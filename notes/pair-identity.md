@@ -1,6 +1,6 @@
 # Paired-tag identity check, 20 May 2018 (exploratory, not a PR)
 
-Inputs: S04 worksheets and FLACs for sw140a_Coda_15/16 and sw140b_Coda_19/21 (checked against `sensor-shape.sha256` on main), and T-1056's `remote_shortage.py` at `8dc0d7c4` (SHA-256 `6ebd0ee5…`) for the pulse-interval estimator. Written after T-1056 and T-1059; not pre-registered.
+Inputs: S04 worksheets and FLACs for sw140a_Coda_15/16 and sw140b_Coda_19/21 (all eight files match `sensor-shape.sha256` on main; checked with shasum, not by the script), and T-1056's `remote_shortage.py` at `8dc0d7c4` (SHA-256 `6ebd0ee5…`) for the pulse-interval estimator. Written after T-1056 and T-1059; not pre-registered.
 
 ```text
 python3 -I notes/pair_identity.py "$DATA_DIR"
