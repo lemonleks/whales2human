@@ -24,7 +24,7 @@ jobs:
           mkdir -p "$D/S19A" "$D/S01" "$D/S04" "$D/t465" "$D/t738" "$D/drive"
           curl -fLsS https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv -o "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"
           curl -fLsS https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/DominicaCodas.csv -o "$D/S01/DominicaCodas.csv"
-          gdown --quiet --folder 18QCPA8cVxPD4j2qKmZoVAfSkJGHuSi5K -O "$D/drive" --remaining-ok
+          gdown --quiet --folder 18QCPA8cVxPD4j2qKmZoVAfSkJGHuSi5K -O "$D/drive"
           find "$D/drive" -name '*.xls' -exec mv {} "$D/S04/" \;
           (cd "$D" && shasum -a 256 -c --quiet "$GITHUB_WORKSPACE/experiments/catch-up.sha256")
           (cd "$D" && grep '  S04/' "$GITHUB_WORKSPACE/experiments/inputs.sha256" | shasum -a 256 -c --quiet -)
