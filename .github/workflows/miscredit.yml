@@ -1,19 +1,25 @@
-name: Miscredited codas
+name: T-1232 scored run
 on:
   push:
-    branches: [ci/miscredit]
+    branches: [ci/miscredit-score]
 permissions:
   contents: read
 jobs:
   run:
+    strategy:
+      fail-fast: false
+      matrix:
+        near: ['0.10', '0.30']
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
       D: ${{ github.workspace }}/../data
       OPENBLAS_NUM_THREADS: 1
-      MODE: --gate
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: 822eb857f671e63c930e476b2c40663d561d92d5  # plan and scorer as frozen
+      - run: git log -1 --format='%H %s'
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
@@ -35,8 +41,8 @@ jobs:
           git show b9d73c0ab9e337f28db918db73f612f02e9b163f:experiments/own_cycle_2018.py > "$D/t738/own_cycle_2018.py"
           cp experiments/inputs.sha256 experiments/sensor-shape.sha256 "$D/t738/"
       - run: python -I experiments/miscredit.py --test
-      - run: set -o pipefail; python -I experiments/miscredit.py "$D" $MODE --procs 4 | tee miscredit.txt
+      - run: set -o pipefail; python -I experiments/miscredit.py "$D" --near ${{ matrix.near }} --procs 4 | tee miscredit.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: miscredit
+          name: score-${{ matrix.near }}
           path: miscredit.txt
