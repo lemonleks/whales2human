@@ -19,12 +19,18 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 HORIZON, CUE, RIDGE = 60.0, 2.0, 1.0  # s, s: T-465's follow-up and cue; its ridge penalty
-LATER, ON = 4.0, 1.0  # s: end of the later band; how recently another coda must have begun for joining (#737)
+BANDS, ON = (
+    ((0, 1), (1, 2), (2, 4)),
+    1.0,
+)  # s after the latest end; how recently a coda must have begun for joining (#737)
 MOVE = (3.0, 10.0)  # s by which the other voices of a bout are moved, either way (#1132's bout-preserving shift)
 SHARES = (0, 0.02, 0.04, 0.06, 0.08, 0.1, 0.125, 0.15, 0.2, 0.25, 0.3, 0.4)  # of the codas labelled "another whale"
-WORLDS, RUNS, SEED, NEAR = 400, 200, 20261222, 0.10  # worlds per share; with whole runs of codas; ms, #71's rule
+JOINS = (0, 0.1, 0.2, 0.3)  # share of the wearer's codas before which another whale's coda is made to begin
+WORLDS, RUNS, SEED, NEAR = 400, 200, 20261222, 0.10  # worlds per cell; with whole runs of codas; ms, #71's rule
 PUBLISHED = {"S19A": 0.776, "S04": 0.676}  # hazard ratios of #929's cohorts, #465's model
-NAMES = ("silence, 0-2 s", "later, 2-4 s", "joining")
+LEVELS = (0.5, 0.05)  # how many of the worlds must reach the published value
+NAMES = ("0-1 s", "1-2 s", "2-4 s", "joining")
+ALONE, PROFILE, JOINING, SHARE = 0, slice(1, 5), 4, 5  # columns of a world
 
 
 class Tag:
@@ -120,7 +126,7 @@ def fit(X, who, start):
 
 
 def measure(tags, owns, others):
-    """Log hazard ratios: T-465's silence alone, then silence, later band and joining in one model."""
+    """Log hazard ratios: T-465's silence alone, then the bands after an end and joining in one model."""
     rows, last = [], 0
     for tag, own, o in zip(tags, owns, others, strict=True):
         r = tag.at_risk(own, o)
@@ -130,26 +136,31 @@ def measure(tags, owns, others):
             rows.append(r)
     r = np.concatenate(rows)
     who, start, since = r[:, 0], r[:, 1] == 1, r[:, 2]
-    quiet, later = since < CUE, (since >= CUE) & (since < LATER)
-    alone = fit(np.column_stack((quiet, r[:, 4:])).astype(float), who, start)
-    both = fit(np.column_stack((quiet, later, r[:, 3:])).astype(float), who, start)
-    return np.append(alone[0], both[:3])
+    alone = fit(np.column_stack((since < CUE, r[:, 4:])).astype(float), who, start)
+    bands = [(since >= a) & (since < b) for a, b in BANDS]
+    return np.append(alone[0], fit(np.column_stack((*bands, r[:, 3:])).astype(float), who, start)[: len(BANDS) + 1])
 
 
 def real(tags):
     return [np.ones(len(t.start), bool) for t in tags], [t.others for t in tags]
 
 
-def world(tags, share, rng, run=1, response=1.0):
-    """No whale responds: the other voices of every bout are moved by a few seconds. Then a share of the codas labelled
-    another whale are really the wearer's: they replace as many others, so the number of labels stays. run > 1 takes
-    whole runs of the wearer's codas. response < 1 removes that share of the starts within CUE of an end instead."""
+def world(tags, share, rng, joins=0.0, run=1, response=1.0):
+    """No whale holds back: the other voices of every bout are moved by a few seconds. joins is the share of the wearer's
+    codas before which, by less than ON, the nearest coda of another whale is made to begin. Then a share of the codas
+    labelled another whale are really the wearer's: they replace as many others, so the number of labels stays. run > 1
+    takes whole runs of the wearer's codas. response < 1 removes starts within CUE of an end instead, all but this part."""
     owns, others, taken = [], [], 0
     for t in tags:
         o = t.others.copy()
         if len(o):
             o += (rng.uniform(*MOVE, len(t.close)) * rng.choice((-1, 1), len(t.close)))[t.their_bout][:, None]
         own = np.ones(len(t.start), bool)
+        for i in np.flatnonzero(rng.random(len(own)) < joins):
+            k = np.flatnonzero(t.their_bout == t.bout[i])
+            if len(k):
+                k = k[np.abs(o[k, 0] - t.start[i]).argmin()]
+                o[k] += t.start[i] - rng.uniform(0, ON) - o[k, 0]
         if response < 1 and len(o):
             ends = np.append(-np.inf, np.sort(o[:, 1]))
             soon = t.start - ends[np.searchsorted(ends, t.start, "right") - 1] < CUE
@@ -172,44 +183,45 @@ _JOB = {}
 
 
 def one(job):
-    name, kind, share, number = job
-    tags = _JOB[name]
-    rng = np.random.default_rng((SEED, number, round(1000 * share), len(name), len(kind)))
-    own, others, got = world(tags, share, rng, 3 if kind == "runs" else 1, PUBLISHED[name] if kind == "response" else 1)
+    name, kind, share, joins, number = job
+    tags, answer = _JOB[name], PUBLISHED[name] if kind == "response" else 1
+    rng = np.random.default_rng((SEED, number, round(1000 * share), round(100 * joins), len(name), len(kind)))
+    own, others, got = world(tags, share, rng, joins, 3 if kind == "runs" else 1, answer)
     return np.append(measure(tags, own, others), got)
 
 
 def worlds(cohorts, procs):
-    """{(cohort, kind, share): log hazard ratios and realized share, one row per world}"""
+    """{(cohort, kind, share, joins): log hazard ratios and the realized share, one row per world}"""
     _JOB.update(cohorts)
-    keys = [(name, kind, s) for name in cohorts for kind in ("single", "runs") for s in SHARES]
-    keys += [(name, "response", 0) for name in cohorts]
+    keys = [(name, "single", s, j) for name in cohorts for s in SHARES for j in JOINS]
+    keys += [(name, "runs", s, 0) for name in cohorts for s in SHARES]
+    keys += [(name, "response", 0, j) for name in cohorts for j in JOINS]
     jobs = [(*k, i) for k in keys for i in range(RUNS if k[1] == "runs" else WORLDS)]
     with multiprocessing.get_context("fork").Pool(procs) as pool:
         got = pool.map(one, jobs, chunksize=20)
     out = {k: [] for k in keys}
     for job, g in zip(jobs, got, strict=True):
-        out[job[:3]].append(g)
+        out[job[:4]].append(g)
     return {k: np.array(v) for k, v in out.items()}
 
 
-def needed(made, name, kind, value):
+def needed(made, name, kind, joins, value):
     """Realized shares at which half, and a twentieth, of the worlds fall to this log hazard ratio (interpolated)."""
-    share = np.array([made[name, kind, s][:, 4].mean() for s in SHARES])
-    part = np.maximum.accumulate([(made[name, kind, s][:, 0] <= value).mean() for s in SHARES])
-    return [float(np.interp(q, part, share)) if part[-1] >= q else np.inf for q in (0.5, 0.05)]
+    some = [made[name, kind, s, joins] for s in SHARES]
+    part = np.maximum.accumulate([(w[:, ALONE] <= value).mean() for w in some])
+    return [float(np.interp(q, part, [w[:, SHARE].mean() for w in some])) if part[-1] >= q else np.inf for q in LEVELS]
 
 
 def off(x, w):
-    """Squared distance of pairs (silence, later) from the centre of some worlds, in units of their spread."""
+    """Squared distance of profiles from the centre of some worlds, in units of their spread."""
     d = x - w.mean(0)
     return np.einsum("...i,ij,...j", d, np.linalg.inv(np.cov(w.T)), d)
 
 
-def fits(made, name, kind, value):
-    """For every share: how often its worlds lie as far from their centre as this pair (silence, later) does."""
-    some = [made[name, kind, s][:, 1:3] for s in SHARES]
-    return np.array([(1 + (off(w, w) >= off(value, w)).sum()) / (1 + len(w)) for w in some])
+def fits(made, name, value):
+    """For every share of mistakes and of joins: how often its worlds lie as far from their centre as this profile."""
+    cells = [[made[name, "single", s, j][:, PROFILE] for j in JOINS] for s in SHARES]
+    return np.array([[(1 + (off(w, w) >= off(value, w)).sum()) / (1 + len(w)) for w in row] for row in cells])
 
 
 # ---------------------------------------------------------------- the real recordings
@@ -280,57 +292,68 @@ def gate(cohorts, procs):
             f"  {name}: {quiet} silences, {starts} starts, hazard ratio {np.exp(measure(tags, own, others)[0]):.4f}, published {PUBLISHED[name]}"
         )
     made = worlds(cohorts, procs)
-    print(f"== No response. Median (5-95%) of {WORLDS} worlds: {', '.join(NAMES)}")
+    print(f"== Nobody holds back. Median (5-95%) of {WORLDS} worlds: {', '.join(NAMES)}")
     for name in cohorts:
         for s in SHARES:
-            w = made[name, "single", s]
-            shown = "; ".join(
-                "{:.2f} ({:.2f}-{:.2f})".format(*np.exp(np.percentile(c, (50, 5, 95)))) for c in w[:, 1:4].T
+            for j in JOINS if s in (0, 0.15, 0.3) else (0,):
+                w = made[name, "single", s, j]
+                print(f"  {name}, {100 * w[:, SHARE].mean():4.1f}% miscredited, {100 * j:2.0f}% joins: {shown(w)}")
+        for j in JOINS:
+            w = made[name, "response", 0, j]
+            told = np.mean([(fits(made, name, x[PROFILE]) < 0.05).all() for x in w[:RUNS]])
+            print(
+                f"  {name}, a real response of {PUBLISHED[name]}, no miscredit, {100 * j:2.0f}% joins: {shown(w)}; told from miscredit in {told:.2f}"
             )
-            print(f"  {name}, {100 * w[:, 4].mean():4.1f}% miscredited: {shown}")
-        w = made[name, "response", 0]
-        shown = "; ".join("{:.2f} ({:.2f}-{:.2f})".format(*np.exp(np.percentile(c, (50, 5, 95)))) for c in w[:, 1:4].T)
-        ruled = np.mean([(fits(made, name, "single", x[1:3]) < 0.05).all() for x in w[:RUNS]])
-        print(f"  {name}, a real response of {PUBLISHED[name]} and no miscredit: {shown}; seen as such in {ruled:.2f}")
     print("== Miscredited share at which half, and a twentieth, of these worlds reach the published hazard ratio")
     for name in cohorts:
-        for kind, words in (("single", "single codas"), ("runs", "runs of three")):
-            half, some = needed(made, name, kind, np.log(PUBLISHED[name]))
-            print(f"  {name}, {words}: {100 * half:.0f}% and {100 * some:.0f}%")
+        for kind, words, some in (("single", "single codas", JOINS), ("runs", "runs of three", (0,))):
+            for j in some:
+                got = [
+                    f"{100 * x:.0f}%" if x < np.inf else "over 40%"
+                    for x in needed(made, name, kind, j, np.log(PUBLISHED[name]))
+                ]
+                print(f"  {name}, {words}, {100 * j:.0f}% joins: {got[0]} and {got[1]}")
     return made
+
+
+def shown(w):
+    return "; ".join("{:.2f} ({:.2f}-{:.2f})".format(*np.exp(np.percentile(c, (50, 5, 95)))) for c in w[:, PROFILE].T)
 
 
 def score(cohorts, made):
     rng = np.random.default_rng(SEED)
     for name, tags in cohorts.items():
         seen = measure(tags, *real(tags))
-        print(f"== {name}, real: " + ", ".join(f"{n} {np.exp(x):.2f}" for n, x in zip(NAMES, seen[1:], strict=True)))
-        for kind, words in (("single", "single codas"), ("runs", "runs of three")):
-            p = fits(made, name, kind, seen[1:3])
-            share = [made[name, kind, s][:, 4].mean() for s in SHARES]
-            fine = [100 * s for s, q in zip(share, p, strict=True) if q >= 0.05]
+        print(
+            f"== {name}, real: " + ", ".join(f"{n} {np.exp(x):.2f}" for n, x in zip(NAMES, seen[PROFILE], strict=True))
+        )
+        p = fits(made, name, seen[PROFILE])
+        share = [made[name, "single", s, 0][:, SHARE].mean() for s in SHARES]
+        for f, row in zip(share, p, strict=True):
             print(
-                f"  {words}: p by share " + " ".join(f"{100 * s:.0f}%:{q:.3f}" for s, q in zip(share, p, strict=True))
+                f"  {100 * f:4.1f}% miscredited, by joins: "
+                + ", ".join(f"{100 * j:.0f}% p {q:.4f}" for j, q in zip(JOINS, row, strict=True))
             )
-            print(
-                f"  READING, silence and later band: {'miscredited codas can fake it, ' + f'{fine[0]:.0f}% to {fine[-1]:.0f}%' if fine else 'miscredited codas alone cannot fake it'}"
-            )
-            above = [
-                ((made[name, kind, s][:, 3] >= seen[3]).sum() + 1) / (len(made[name, kind, s]) + 1) for s in SHARES
-            ]
-            print(
-                f"  READING, joining: {'miscredited codas cannot fake it' if max(above) <= 0.025 else 'miscredited codas could fake it'} (largest p {max(above):.4f})"
-            )
+        fine = [100 * f for f, row in zip(share, p, strict=True) if row.max() >= 0.05]
+        print(
+            f"  READING, the profile: {f'miscredited codas can fake it, {fine[0]:.0f}% to {fine[-1]:.0f}%' if fine else 'miscredited codas cannot fake it'} (largest p {p.max():.4f})"
+        )
+        above = max(
+            (1 + (made[name, "single", s, 0][:, JOINING] >= seen[JOINING]).sum()) / (1 + WORLDS) for s in SHARES
+        )
+        print(
+            f"  READING, joining: miscredited codas {'cannot' if above <= 0.025 else 'could'} fake it (largest p {above:.4f})"
+        )
         rows = overlaps(tags)
         ratio, (low, high), part, most = cap(rows, rng)
-        half, some = needed(made, name, "single", np.log(PUBLISHED[name]))
+        half, some = needed(made, name, "single", 0, np.log(PUBLISHED[name]))
         near, far = rows[rows[:, 1] == 1, 0], rows[rows[:, 1] == 0, 0]
         print(
             f"  overlap a wearer coda: {near.sum():.0f} of {len(near)} near its pulse interval, {far.sum():.0f} of {len(far)} others; ratio {ratio:.2f} ({low:.2f}-{high:.2f})"
         )
-        times = [ratio / (1 - f / part) if f < part else np.inf for f in (half, some)]
+        times = [f"{ratio / (1 - f / part):.1f}" if f < part else "impossibly many" for f in (half, some)]
         print(
-            f"  at most {100 * most:.1f}% miscredited if near companions overlap as often as the others; {100 * half:.0f}% needs them to overlap {times[0]:.1f} times as often, {100 * some:.0f}% {times[1]:.1f} times"
+            f"  at most {100 * most:.1f}% miscredited if near companions overlap as often as the others; {100 * half:.0f}% needs them to overlap {times[0]} times as often, {100 * some:.0f}% {times[1]} times"
         )
         print(
             f"  READING, how many: {'too few for the silence, unless near companions overlap more' if most < some else 'enough of them may exist'}"
@@ -373,7 +396,11 @@ def self_test():
         np.mean([measure(tags, *world(tags, f, rng, response=r)[:2]) for _ in range(6)], 0)
         for f, r in ((0, 1), (0.3, 1), (0, 0.5))
     )
-    assert np.abs(base).max() < 0.12 and wrong[0] < -0.2 and wrong[3] < -0.2 and answer[0] < -0.4
+    assert np.abs(base).max() < 0.15 and wrong[0] < -0.2 and wrong[JOINING] < -0.2 and answer[0] < -0.4
+    assert wrong[1:3].max() < -0.6 and answer[1:3].max() < -0.6  # this wearer never starts within 3 s of its own coda
+    # planted joins raise joining and nothing else much
+    joined = np.mean([measure(tags, *world(tags, 0, rng, joins=0.2)[:2]) for _ in range(6)], 0)
+    assert joined[JOINING] > 0.4 and np.abs(joined[1:4]).max() < 0.25
     # the fit agrees with the partial likelihood written out
     r = tags[0].at_risk(np.ones(500, bool), tags[0].others)
     X = np.column_stack((r[:, 2] < CUE, r[:, 4:])).astype(float)
