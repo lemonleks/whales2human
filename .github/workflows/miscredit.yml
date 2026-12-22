@@ -1,0 +1,42 @@
+name: Miscredited codas
+on:
+  push:
+    branches: [ci/miscredit]
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      D: ${{ github.workspace }}/../data
+      OPENBLAS_NUM_THREADS: 1
+      MODE: --gate
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python -m pip install --quiet numpy==2.3.5 scipy==1.16.3 xlrd==2.0.2 gdown
+      - name: Inputs from their public sources
+        run: |
+          set -euo pipefail
+          mkdir -p "$D/S19A" "$D/S01" "$D/S04" "$D/t465" "$D/t738" "$D/drive"
+          curl -fLsS https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv -o "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"
+          curl -fLsS https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/DominicaCodas.csv -o "$D/S01/DominicaCodas.csv"
+          gdown --quiet --folder 18QCPA8cVxPD4j2qKmZoVAfSkJGHuSi5K -O "$D/drive" --remaining-ok
+          find "$D/drive" -name '*.xls' -exec mv {} "$D/S04/" \;
+          (cd "$D" && shasum -a 256 -c --quiet "$GITHUB_WORKSPACE/experiments/catch-up.sha256")
+          (cd "$D" && grep '  S04/' "$GITHUB_WORKSPACE/experiments/inputs.sha256" | shasum -a 256 -c --quiet -)
+          git fetch -q --depth 1 https://github.com/Takexito/whales2human 82356744f9dd2a83442171f62051976493ed624e
+          git show 82356744f9dd2a83442171f62051976493ed624e:experiments/own_cycle.py > "$D/t465/own_cycle.py"
+          git show 82356744f9dd2a83442171f62051976493ed624e:experiments/own-cycle.sha256 > "$D/t465/own-cycle.sha256"
+          git fetch -q --depth 1 https://github.com/lemonleks/whales2human b9d73c0ab9e337f28db918db73f612f02e9b163f
+          git show b9d73c0ab9e337f28db918db73f612f02e9b163f:experiments/own_cycle_2018.py > "$D/t738/own_cycle_2018.py"
+          cp experiments/inputs.sha256 experiments/sensor-shape.sha256 "$D/t738/"
+      - run: python -I experiments/miscredit.py --test
+      - run: set -o pipefail; python -I experiments/miscredit.py "$D" $MODE --procs 4 | tee miscredit.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: miscredit
+          path: miscredit.txt
