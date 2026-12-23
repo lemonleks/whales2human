@@ -1,0 +1,40 @@
+name: T-2184 after the verdict
+# The recordings that our own check of the click band had left out. Decides nothing.
+on:
+  push:
+    paths: [".github/workflows/posthoc.yml"]
+permissions:
+  contents: read
+  actions: read
+env:
+  COMMIT: 0a0a549b74d4175d2a7435f794f558de9d98f872
+  OPENBLAS_NUM_THREADS: 1
+  OMP_NUM_THREADS: 1
+jobs:
+  posthoc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/download-artifact@v4
+        with: { path: parts, run-id: 51390416315, github-token: "${{ github.token }}" }
+      - name: Programs from the published commit
+        run: |
+          for f in air_gun_beat.py posthoc.py opened-before.txt.gz; do curl -sSfO "https://raw.githubusercontent.com/${{ github.repository }}/$COMMIT/experiments/air-gun-beat/$f"; done
+          echo "0a019164a08b0dc8045062b2c700bf8701d63582813229deaa28d6ffb052791c  air_gun_beat.py" | sha256sum -c
+          pip install -q numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0
+      - name: All parts of the scan together
+        run: |
+          mkdir -p out/stages
+          for k in $(seq 0 19); do find parts/part-$k/stages -name '*.npz' -exec mv -t out/stages {} +; done
+          python - <<'P'
+          import json, pathlib
+          rows = [json.loads(x) for k in range(20) for x in pathlib.Path(f"parts/part-{k}/test-{k}.jsonl").read_text().splitlines()]
+          rows.sort(key=lambda r: (r["station"], r["file"]))
+          assert len(rows) == 75537
+          pathlib.Path("out/test.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows))
+          P
+      - run: python posthoc.py out 4 | tee posthoc.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: posthoc, path: posthoc.txt, retention-days: 14 }
