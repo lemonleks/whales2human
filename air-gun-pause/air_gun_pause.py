@@ -1,6 +1,16 @@
-"""Do hunting sperm whales pause after air-gun shots, or click a few ms later? Eleven minutes at a time. See plan.md."""
+"""Do hunting sperm whales pause after air-gun shots, or click a few ms later? Eleven minutes at a time. See plan.md.
 
+  python3 air_gun_pause.py scan PART OUT K N           shots and clicks of every Nth recording from K on, PART is development or test
+  python3 air_gun_pause.py heard PART TABLES OUT K N   scores of the whales that heard shots, as they are and with a planted reaction on top
+  python3 air_gun_pause.py deaf PART TABLES OUT K N    scores of whales without shots, laid into real shot sound
+  python3 air_gun_pause.py verdict SCORES              the rule
+
+TABLES is a folder with the lines of a complete scan, SCORES one with the lines of both score steps. Every step can be started again.
+"""
+
+import collections
 import concurrent.futures
+import gzip
 import io
 import json
 import pathlib
@@ -21,8 +31,13 @@ PERIOD = (6.0, 16.0)  # s between shots
 CLEAR, EACH, RISE = 0.65, 0.40, 3.0  # how alike the cycles are to the mean one, the middle and each; dB within 0.3 s
 SHOTS, FEW = 20, 8  # shots in a row, at least; and at most if there are none
 PIECE = 61.4  # s
+ZERO, SCALE = 5.0, 1.5  # a peak is worth its height above 5 dB, so that a chain does not cross a pause on weak peaks
 LEAK = 0.1  # dB: above this the shots are heard in the click band
-ALONE = 0.5  # the next best chain in a piece is worth less than half of the whale's
+REACTIONS = ((0.0, 0.0), (0.005, 0.0), (0.0, 0.04))  # none, and the smallest of interest: s by which clicks come later, share of shots with a pause
+TIMES = 2  # moments at which each reaction is planted in a whale that heard shots
+DEAF = 6000  # deaf whales wanted, every whale and every stage is used once
+Z = 2.24  # one-sided 1.25%, for two questions together 2.5%
+MIN_FILES, MIN_DAYS = 500, 40  # recordings that count, and station days with something to count in every group
 
 
 def levels(x, rate):
@@ -123,14 +138,9 @@ def pieces(t):
 
 
 def whale(t, q, seed):
-    """The chain of one whale in a piece, if nobody else clicks there that could be followed instead."""
-    found = a.find_whale(t, q, seed)
-    if not found:
-        return None
-    rest = ~np.isin(t, found[0])
-    other = a.train(t[rest], q[rest])[1] if rest.sum() > 2 else 0.0
-    mine = a.train(*found)[1]
-    return found[0], found[1], round(float(other / mine), 3)
+    """The chain of one whale: times and heights in dB."""
+    found = a.find_whale(t, (q - ZERO) * SCALE, seed)
+    return found and (found[0], found[1] / SCALE + ZERO)
 
 
 def place(s, shots, numbers):
@@ -138,23 +148,29 @@ def place(s, shots, numbers):
     return np.where((s >= shots[0]) & (s <= shots[-1]), np.interp(s, shots, numbers), np.nan)
 
 
-def beside(u):
-    """The places as they are, and as they would be with slightly shorter or longer intervals: 2 to 5 cycles more or fewer over this stretch."""
-    n = max(u.max() - u.min(), 1.0)
-    return u * (1 + np.array([0, -5, -4, -3, -2, 2, 3, 4, 5])[:, None] / n)
+def beside(u, stretch):
+    """The places as they are, and as they would be with slightly shorter or longer intervals: 2 to 5 shots more or fewer over the stretch."""
+    return u * (1 + np.array([0, -5, -4, -3, -2, 2, 3, 4, 5])[:, None] / stretch)
 
 
-def score(trains, shots, numbers):
-    """Delay score and its weight, pause sum and number of pairs. The trains are those of one recording, piece by piece."""
-    parts = [a.beat(np.asarray(tc, float)) for tc in trains]
+def trains(r):
+    """The click times of the whale, one array for each piece in which it was found."""
+    return [np.array(p["tc"]) for p in r["pieces"] if p]
+
+
+def score(r):
+    """Delay score, its weight, pause score, number of pauses of one recording. None if there is too little of the whale or of the shots."""
+    shots, numbers = np.array(r["shots"]), np.array(r["numbers"])
+    parts = [a.beat(tc) for tc in trains(r)]
     u, y, g = (np.concatenate([p[k] for p in parts]) if parts else np.array([]) for k in range(3))
     u, g = place(u, shots, numbers), place(g, shots, numbers)
     y, u, g = y[~np.isnan(u)], u[~np.isnan(u)], g[~np.isnan(g)]
-    if len(y) < 100:
+    if len(y) < 100 or u.max() - u.min() < SHOTS:
         return None
-    d, pairs = a.uneven(beside(u), y), len(g) * (len(g) - 1) // 2
-    p = a.together(beside(g)) if pairs else np.zeros(2)
-    return (d[0] - d[1:].mean()) * len(y) / 1000, len(y) / 1000, p[0] - p[1:].mean(), pairs
+    stretch = u.max() - u.min()
+    d = a.uneven(beside(u, stretch), y)
+    p = a.together(beside(g, stretch)) / len(g) if len(g) > 1 else np.zeros(2)
+    return [float(d[0] - d[1:].mean()) * len(y) / 1000, len(y) / 1000, float(p[0] - p[1:].mean()), len(g)]
 
 
 def leak(t, env, shots, numbers):
@@ -166,16 +182,16 @@ def leak(t, env, shots, numbers):
     u = place(t[:m:k] + 0.025, shots, numbers)
     e, u = np.clip(e[~np.isnan(u)], -3, 3), u[~np.isnan(u)]
     swing = []
-    for v in beside(u):
+    for v in beside(u, u.max() - u.min()):
         b = (v % 1.0 * 20).astype(int) % 20
         f = np.bincount(b, e, minlength=20) / np.maximum(np.bincount(b, minlength=20), 1)
         swing.append(np.abs(f - np.median(f)).max())
     return float(swing[0] - np.mean(swing[1:]))
 
 
-def alone(pieces):
-    """The click times of the whale in every piece in which nobody else could be followed instead."""
-    return [np.array(p["tc"]) for p in pieces if p and p["other"] < ALONE]
+def number(name):
+    """A number of its own for each file, to begin its random numbers with."""
+    return zlib.crc32(name.split("/")[-1].encode()) % 2**31
 
 
 def measure(x, rate, seed):
@@ -188,15 +204,45 @@ def measure(x, rate, seed):
     r["pieces"], peaks = [], []
     for i, w in enumerate(pieces(mid[0])):
         t, q = a.clicks(mid[0][w], mid[1][w])
+        t, q = np.round(t, 4), np.round(q, 1)  # as they are kept, so that a second search finds the same
         found = whale(t, q, seed + i)
-        r["pieces"].append(found and {"tc": [round(float(v), 4) for v in found[0]], "q": [round(float(v), 1) for v in found[1]], "other": found[2]})
-        peaks.append([[round(float(v), 4) for v in t], [round(float(v), 1) for v in q]])
-    if has_shots(r) and alone(r["pieces"]):
+        r["pieces"].append(found and {"tc": found[0].tolist(), "q": np.round(found[1], 1).tolist()})
+        peaks.append([t.tolist(), q.tolist()])
+    if has_shots(r) and any(r["pieces"]):
         r["peaks"] = [p if f else None for p, f in zip(peaks, r["pieces"])]
     return r
 
 
 # ---------------------------------------------------------------- planted reactions
+
+
+def echoes(tc, rest):
+    """For each other peak the click of which it is an echo, or -1.
+
+    An echo follows its click after up to 2 s, and this lag changes evenly while the whale swims. Up to four such lags,
+    each kept, within 6 ms, by a fifth more of the clicks than chance would give.
+    """
+    of, near = np.full(len(rest), -1), 0.006
+    for _ in range(4):
+        x = np.flatnonzero(of < 0)
+        last = np.searchsorted(tc, rest[x]) - 1
+        k, x = np.concatenate([last - b for b in range(4)]), np.tile(x, 4)
+        k, x = k[k >= 0], x[k >= 0]
+        lag = rest[x] - tc[k]
+        k, x, lag = (v[(lag > 0.004) & (lag < 2.0)] for v in (k, x, lag))
+        best = 0, 0.0, lag
+        for drift in np.arange(-25, 26) * 1e-4:
+            even = lag - drift * (tc[k] - tc.mean())
+            order = np.sort(even)
+            n = np.searchsorted(order, order + 2 * near) - np.arange(len(order))
+            if len(n) and n.max() > best[0]:
+                best = int(n.max()), order[int(np.argmax(n))], even
+        chance = (of < 0).sum() / (tc[-1] - tc[0]) * 2 * near * len(tc)
+        if best[0] < chance + 0.2 * len(tc):
+            break
+        on = (best[2] >= best[1]) & (best[2] <= best[1] + 2 * near)
+        of[x[on]] = k[on]
+    return of
 
 
 def arrivals(shots, numbers, rng):
@@ -238,27 +284,177 @@ def choose(part):
     return out
 
 
-def work(job):
+def read(name):
     import soundfile
 
-    station, day, name = job
     x, rate = soundfile.read(io.BytesIO(a.fetch(name)), dtype="float32")
+    return x, rate
+
+
+def work(job):
+    station, day, name = job
+    x, rate = read(name)
     if len(x) < 600 * rate:
-        return None
-    file = name.split("/")[-1]
-    return {"station": station, "day": day, "file": file} | measure(x, rate, zlib.crc32(file.encode()) % 2**31)
+        return {"station": station, "day": day, "file": name, "short": True}
+    return {"station": station, "day": day, "file": name} | measure(x, rate, number(name))
 
 
-def scan(jobs, table, workers):
-    """One line for each recording. Can be stopped and started again."""
+def lines(folder):
+    for f in sorted(pathlib.Path(folder).rglob("*.jsonl*")):
+        with (gzip.open if f.suffix == ".gz" else open)(f, "rt") as g:
+            yield from map(json.loads, g)
+
+
+def each(function, jobs, table, workers=4):
+    """One line for each job, in a random order. Jobs that are done are skipped."""
     table = pathlib.Path(table)
-    done = {json.loads(x)["file"] for x in table.read_text().splitlines()} if table.exists() else set()
-    todo = [j for j in jobs if j[2].split("/")[-1] not in done]
+    done = {json.loads(x)["job"] for x in table.read_text().splitlines()} if table.exists() else set()
+    todo = [j for j in jobs if j[0] not in done]
     np.random.default_rng(a.SEED).shuffle(todo)
     with concurrent.futures.ProcessPoolExecutor(workers) as pool, table.open("a") as f:
-        for n, r in enumerate(pool.map(work, todo, chunksize=4), 1):
-            if r:
-                f.write(json.dumps(r) + "\n")
-                f.flush()
+        for n, (job, r) in enumerate(zip(todo, pool.map(function, [j[1] for j in todo], chunksize=4)), 1):
+            f.write(json.dumps({"job": job[0]} | r) + "\n")
+            f.flush()
             if n % 200 == 0:
                 print(f"{n} of {len(todo)} {time.strftime('%H:%M')}", flush=True)
+
+
+# ---------------------------------------------------------------- scores
+
+
+def takes_part(r):
+    return "short" not in r and has_shots(r) and any(r["pieces"])
+
+
+def is_stage(r):
+    """Real shots and no whale."""
+    return "short" not in r and has_shots(r) and not any(r["pieces"])
+
+
+def is_donor(r):
+    """No regular shots, and a whale over at least four minutes."""
+    tc = trains(r) if "short" not in r and len(r["shots"]) < FEW else []
+    return len(tc) > 1 and tc[-1][-1] - tc[0][0] > 240
+
+
+def plant(r, delay, share, *seed):
+    """The same recording if the whale had reacted, with a new search. An echo falls silent with its click, other whales stay as they were."""
+    rng = np.random.default_rng([a.SEED, number(r["file"]), *seed])
+    arrive = arrivals(np.array(r["shots"]), np.array(r["numbers"]), rng)
+    new = r | {"pieces": [], "peaks": []}
+    for i, (p, k) in enumerate(zip(r["pieces"], r["peaks"])):
+        if p:
+            tc, t, q = np.array(p["tc"]), np.array(k[0]), np.array(k[1])
+            own = np.isin(t, tc)
+            of = np.searchsorted(tc, t)  # which click a peak is, or of which it is an echo
+            of[~own] = echoes(tc, t[~own])
+            left = np.r_[silent(tc, arrive, share, rng), True][of]
+            t, q = np.where(own, late(t, arrive, delay), t)[left], q[left]
+            o = np.argsort(t)
+            k = t[o], q[o]
+            found = whale(*k, number(r["file"]) + i)
+            p = found and {"tc": found[0], "q": found[1]}
+        new["pieces"].append(p)
+        new["peaks"].append(k if p else None)
+    return new
+
+
+def heard(r):
+    """The score of a whale that heard shots, and what it would be with each reaction on top."""
+    out = [[score(r)]]
+    for k, (delay, share) in enumerate(REACTIONS[1:], 1):
+        out.append([score(plant(r, delay, share, k, m)) for m in range(TIMES if out[0][0] else 0)])
+    return {"days": [r["station"] + r["day"]], "leak": r["leak"], "loud": r["loud"], "scores": out}
+
+
+def deaf(job):
+    """A whale that heard no shots, laid into real shot sound: as it was, and with each reaction."""
+    stage, donor = job
+    _, (t, env) = levels(*read(stage["file"]))
+    out = []
+    for delay, share in REACTIONS:
+        rng = np.random.default_rng([a.SEED, number(stage["file"])])
+        arrive, new = arrivals(np.array(stage["shots"]), np.array(stage["numbers"]), rng), []
+        for i, (w, p) in enumerate(zip(pieces(t), donor["pieces"])):
+            if p:
+                tc, q = np.array(p["tc"]), np.array(p["q"])
+                left = silent(tc, arrive, share, rng)
+                found = whale(*a.clicks(t[w], a.lay(env[w], t[w], late(tc, arrive, delay)[left], q[left])), number(stage["file"]) + i)
+                p = found and {"tc": found[0]}
+            new.append(p)
+        out.append([score(stage | {"pieces": new})])
+    return {"days": [stage["station"] + stage["day"], donor["station"] + donor["day"]], "leak": stage["leak"], "loud": stage["loud"], "scores": out}
+
+
+def pairs(rows):
+    """Stages and donors, drawn at random, each used once."""
+    rng = np.random.default_rng(a.SEED)
+    stages, donors = (sorted((r for r in rows if test(r)), key=lambda r: r["file"]) for test in (is_stage, is_donor))
+    n = min(DEAF, len(stages), len(donors))
+    return [(stages[i], donors[k]) for i, k in zip(rng.permutation(len(stages))[:n], rng.permutation(len(donors))[:n])]
+
+
+# ---------------------------------------------------------------- the rule
+
+
+def days(items):
+    """Station days with something to count, for shots and whales apart, the smaller number. And the largest share of one of them."""
+    n = [collections.Counter(d[k] for v, _, d in items if v) for k in range(len(items[0][2]))] if items else [{}]
+    return min(map(len, n)), max((max(c.values()) / sum(c.values()) for c in n if c), default=1.0)
+
+
+def verdict(rows, say=print):
+    """Lines of both score steps. Yes, no or undecided for the delay and for the pauses, and for both together."""
+    out = {}
+    for name, kind, item in (("delay", 1, lambda s: (s[0], s[1])), ("pause", 2, lambda s: (s[2], 1.0))):
+        group = {}
+        for k, n, j in (("heard", 1, 0), ("planted on top", 1, kind), ("deaf", 2, 0), ("planted in deaf", 2, kind)):
+            group[k] = [(*item(s), tuple(r["days"])) for r in rows if len(r["days"]) == n for s in r["scores"][j] if s]
+        got = {
+            "heard over nothing": a.contrast((1, group["heard"])),
+            "heard over deaf": a.contrast((1, group["heard"]), (-1, group["deaf"])),
+            "planted adds more than the real shots did": a.contrast((1, group["planted on top"]), (-2, group["heard"]), (1, group["deaf"])),
+            "planted in deaf over deaf": a.contrast((1, group["planted in deaf"]), (-1, group["deaf"])),
+        }
+        stations = {}
+        for st in sorted({d[0][:5] for _, _, d in group["heard"]}):
+            here = [x for x in group["heard"] if x[2][0].startswith(st)]
+            if len(here) >= 100:
+                stations[st] = a.mean(here) - a.mean(group["deaf"])
+        alone, over, below, _ = (v > Z * e for v, e in got.values())
+        ready = len(group["heard"]) >= MIN_FILES and min(days(v)[0] for v in group.values()) >= MIN_DAYS
+        yes = ready and alone and over and sum(v > 0 for v in stations.values()) > len(stations) / 2
+        no = ready and below
+        out[name] = "yes, but smaller than the planted reaction" if yes and no else "yes" if yes else "no" if no else "undecided"
+        say(f"{name}: {out[name]}")
+        for k, v in group.items():
+            n, most = days(v)
+            say(f"  {k}: {a.mean(v):+.4f} ({len(v)} scores, {n} station days with something to count, the largest holds {most:.1%})")
+        for k, (v, e) in got.items():
+            say(f"  {k}: {v:+.4f} ± {e:.4f}, {v / max(e, 1e-9):+.2f} errors")
+        say(f"  heard over deaf by station: {', '.join(f'{k} {v:+.4f}' for k, v in stations.items())}")
+    says = list(out.values())
+    out["verdict"] = "yes" if any(v.startswith("yes") for v in says) else "no" if says == ["no", "no"] else "undecided"
+    say("verdict: " + out["verdict"])
+    return out
+
+
+if __name__ == "__main__":
+    step, *rest = sys.argv[1:] or [""]
+    if step == "scan" and len(rest) == 4:
+        part, table, k, n = rest[0], rest[1], int(rest[2]), int(rest[3])
+        each(work, [(j[2], j) for j in choose(part)[k::n]], table)
+    elif step in ("heard", "deaf") and len(rest) == 5:
+        part, folder, table, k, n = *rest[:3], int(rest[3]), int(rest[4])
+        rows = sorted(lines(folder), key=lambda r: r["file"])
+        if [r["file"] for r in rows] != sorted(j[2] for j in choose(part)):
+            sys.exit("the scan is not complete, nothing is scored")
+        jobs = [(r["file"], r) for r in rows if takes_part(r)] if step == "heard" else [(s["file"], (s, d)) for s, d in pairs(rows)]
+        each(heard if step == "heard" else deaf, jobs[k::n], table)
+    elif step == "verdict" and len(rest) == 1:
+        rows = list(lines(rest[0]))
+        verdict([r for r in rows if r["leak"] <= LEAK])
+        print("\nNot part of the verdict, recordings in which the shots are heard in the click band:")
+        verdict([r for r in rows if r["leak"] > LEAK])
+    else:
+        sys.exit(__doc__)

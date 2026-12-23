@@ -1,5 +1,5 @@
 name: Long recordings, development stations
-# Stations 14 and 16 only. Shots and clicks, no score, clicks are not compared with shot times.
+# Stations 14 and 16 only. Shots and clicks. Clicks are not compared with the shots of their own recording.
 on:
   push:
     paths: [".github/workflows/dev.yml"]
@@ -9,26 +9,7 @@ env:
   OPENBLAS_NUM_THREADS: 1
   OMP_NUM_THREADS: 1
 jobs:
-  list:
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@v4
-        with: { persist-credentials: false }
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.13" }
-      - run: pip install -q numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0
-      - run: |
-          cd air-gun-pause && python - <<'P'
-          import json, air_gun_pause as g
-          jobs = g.choose("development")
-          print(len(jobs), "recordings")
-          json.dump(jobs, open("../files.json", "w"))
-          P
-      - uses: actions/upload-artifact@v4
-        with: { name: files, path: files.json, retention-days: 3 }
   scan:
-    needs: list
     runs-on: ubuntu-latest
     timeout-minutes: 200
     strategy:
@@ -40,18 +21,9 @@ jobs:
         with: { persist-credentials: false }
       - uses: actions/setup-python@v5
         with: { python-version: "3.13" }
-      - uses: actions/download-artifact@v4
-        with: { name: files }
       - run: pip install -q numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0
       - run: |
-          cat > run.py <<'P'
-          import json, sys
-          sys.path.insert(0, "air-gun-pause")
-          import air_gun_pause as g
-          if __name__ == "__main__":
-              g.scan(json.load(open("files.json"))[int(sys.argv[1])::20], f"part-{sys.argv[1]}.jsonl", 4)
-          P
-          for i in 1 2 3 4 5 6; do python -W ignore run.py ${{ matrix.part }} && break; sleep 30; done
+          for i in 1 2 3 4 5 6; do python -W ignore air-gun-pause/air_gun_pause.py scan development part-${{ matrix.part }}.jsonl ${{ matrix.part }} 20 && break; sleep 30; done
           wc -l part-*.jsonl; gzip part-*.jsonl; ls -la
       - uses: actions/upload-artifact@v4
         with: { name: "part-${{ matrix.part }}", path: "part-*.jsonl.gz", retention-days: 5, compression-level: 0 }
