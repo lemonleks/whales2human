@@ -8,7 +8,7 @@ Evidence for the [check of a yes](https://github.com/DenisSergeevitch/whales2hum
 
 ```sh
 python3 -I recheck/recheck.py
-for n in one two three; do cut -d, -f1-3 tool/$n-result.csv | tr -d '\r' | diff - <(tr -d '\r' < recheck/$n-result.csv) && echo "$n: same"; done
+for n in one two three; do cut -d, -f2-4 tool/$n-result.csv | tail -n +2 | tr -d '\r' | diff - <(tail -n +2 recheck/$n-result.csv | tr -d '\r') && echo "$n: same"; done
 ```
 
 All 90 rows are the same, and so are the three verdicts: the yes stands in the first log and falls in the other two.

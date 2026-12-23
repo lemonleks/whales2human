@@ -64,7 +64,7 @@ comes into view. Ctrl-C stops. Your answers are saved.
 
 30 of 30: film f504, look from 2:17 to 2:35
 
-Wrote /tmp/nt-evidence/tool/two-answers-result.csv, without film names, dates or times.
+Wrote two-answers-result.csv, without film names, dates or times.
 Seconds, where minus means noted early, or a coda after the turn:
 19 after a fresh coda, 0 not seen to begin. Noted late by: 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
 11 after an older coda, 0 not seen to begin. Noted late by: 3 3 3 3 3 3 3 3 3 3 3
