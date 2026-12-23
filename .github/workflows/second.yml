@@ -1,0 +1,27 @@
+name: T-2184 second count
+# A second program for T-2184, written by another model from the published plan alone. Shots and clicks only, no score.
+on:
+  push:
+    paths: [".github/workflows/second.yml"]
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install -q -r requirements.txt
+      - name: Every 10th recording
+        run: |
+          for i in 1 2 3 4 5 6 7 8; do python -W ignore run_slice.py ${{ matrix.part }} 10 out && break; sleep 30; done
+          wc -l out/records.jsonl; ls out; du -sh out
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.part }}", path: out, retention-days: 3 }

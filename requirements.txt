@@ -1,0 +1,4 @@
+# CPython 3.13.2; SoundFile wheel bundles libsndfile 1.2.2.
+numpy==2.5.5
+scipy==1.18.1
+soundfile==0.14.0
