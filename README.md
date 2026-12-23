@@ -1,0 +1,1 @@
+Runs for T-2184, [does an air-gun shot move a hunting whale's next click?](https://github.com/DenisSergeevitch/whales2human/pull/2184) This branch holds only the workflows. They take the program from the published commit and check its SHA-256.

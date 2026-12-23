@@ -1,0 +1,73 @@
+name: T-2184 scan
+# The published program of T-2184, unchanged, on the recordings of its test stations.
+# It keeps shot times and click times. It compares nothing and scores nothing.
+on:
+  push:
+    paths: [".github/workflows/scan.yml"]
+permissions:
+  contents: read
+env:
+  COMMIT: d91aa4e3b7e5b336132aad1f827813dd0018f480 # third version of the plan, 23 Dec 2026, 16:59:53 UTC
+  OPENBLAS_NUM_THREADS: 1
+  OMP_NUM_THREADS: 1
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Program from the published commit
+        run: |
+          for f in air_gun_beat.py opened-before.txt.gz; do curl -sSfO "https://raw.githubusercontent.com/${{ github.repository }}/$COMMIT/experiments/air-gun-beat/$f"; done
+          echo "0a019164a08b0dc8045062b2c700bf8701d63582813229deaa28d6ffb052791c  air_gun_beat.py" | sha256sum -c
+          echo "478fb93174e4576d79acedd75cdc942f4c573dd829af61e38c98e35907374f37  opened-before.txt.gz" | sha256sum -c
+          pip install -q numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0
+      - name: Which recordings
+        run: |
+          python - <<'P'
+          import json, air_gun_beat as a
+          jobs = a.choose("test")
+          early = a.opened()
+          left = [j for j in jobs if j[2].split("/")[-1] not in early]
+          print(len(jobs), "recordings,", len(left), "of them not opened before")
+          assert (len(jobs), len(left)) == (79755, 75537)
+          json.dump(left, open("files.json", "w"))
+          P
+      - uses: actions/upload-artifact@v4
+        with: { name: files, path: files.json, retention-days: 3 }
+  scan:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/download-artifact@v4
+        with: { name: files }
+      - name: Program from the published commit
+        run: |
+          for f in air_gun_beat.py opened-before.txt.gz; do curl -sSfO "https://raw.githubusercontent.com/${{ github.repository }}/$COMMIT/experiments/air-gun-beat/$f"; done
+          echo "0a019164a08b0dc8045062b2c700bf8701d63582813229deaa28d6ffb052791c  air_gun_beat.py" | sha256sum -c
+          echo "478fb93174e4576d79acedd75cdc942f4c573dd829af61e38c98e35907374f37  opened-before.txt.gz" | sha256sum -c
+          pip install -q numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0
+      - name: Shots and clicks of every 20th recording
+        run: |
+          mkdir out
+          python -c "import json; json.dump(json.load(open('files.json'))[${{ matrix.part }}::20], open('out/files-test.json', 'w'))"
+          for i in 1 2 3 4 5 6 7 8; do python -W ignore air_gun_beat.py --scan test out --workers 4 && break; sleep 30; done
+          python - <<'P'
+          import json
+          want = {j[2].split("/")[-1] for j in json.load(open("out/files-test.json"))}
+          got = [json.loads(x)["file"] for x in open("out/test.jsonl")]
+          assert len(got) == len(set(got)) and set(got) <= want
+          print(len(want), "recordings,", len(got), "kept,", len(want) - len(got), "shorter than 60 s")
+          assert len(want) - len(got) < 100
+          P
+          mv out/test.jsonl out/test-${{ matrix.part }}.jsonl && rm out/files-test.json
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.part }}", path: out, retention-days: 3, compression-level: 0 }
