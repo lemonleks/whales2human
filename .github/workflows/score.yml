@@ -1,0 +1,49 @@
+name: T-2184 score
+# The published score of T-2184, once, on what the scan kept.
+on:
+  push:
+    paths: [".github/workflows/score.yml"]
+permissions:
+  contents: read
+  actions: read
+env:
+  COMMIT: d91aa4e3b7e5b336132aad1f827813dd0018f480 # third version of the plan, 23 Dec 2026, 16:59:53 UTC
+  SECOND: 5c35e33a788fad27e0a13f1e8017caf8cf69269a # second version, for comparison only
+  OPENBLAS_NUM_THREADS: 1
+  OMP_NUM_THREADS: 1
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/download-artifact@v4
+        with: { path: parts, run-id: 51390416315, github-token: "${{ github.token }}" }
+      - name: Program from the published commit
+        run: |
+          at=https://raw.githubusercontent.com/${{ github.repository }}
+          for f in air_gun_beat.py replay.py limits.py opened-before.txt.gz; do curl -sSfO "$at/$COMMIT/experiments/air-gun-beat/$f"; done
+          mkdir second && curl -sSf -o second/air_gun_beat.py "$at/$SECOND/experiments/air-gun-beat/air_gun_beat.py"
+          echo "0a019164a08b0dc8045062b2c700bf8701d63582813229deaa28d6ffb052791c  air_gun_beat.py" | sha256sum -c
+          echo "478fb93174e4576d79acedd75cdc942f4c573dd829af61e38c98e35907374f37  opened-before.txt.gz" | sha256sum -c
+          echo "c35378392168e3af948bb77c851786c3ccf5580772019766e3c8d50d7cdd3d15  second/air_gun_beat.py" | sha256sum -c
+          pip install -q numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0
+      - name: The score
+        run: python score.py parts out tables 4
+      - name: The same numbers from the two tables
+        run: python replay.py tables | tee tables/replay.txt
+      - name: Which smaller reactions are ruled out, decides nothing
+        run: python limits.py tables | tee tables/limits.txt
+      - name: The rule of the second version, decides nothing
+        run: |
+          mkdir out2 && cp out/test.jsonl out2/ && ln -s ../out/stages out2/stages
+          python second/air_gun_beat.py --score out2 --workers 4 | tee tables/second-version.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: result, path: tables, retention-days: 14 }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: records, path: out/test.jsonl, retention-days: 14 }
