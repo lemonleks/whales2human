@@ -1,0 +1,72 @@
+Turn the sound off, and do not open the log. In each stretch a whale changes course and closes in on another one.
+Find the second in which it begins to turn, frame by frame if you can. Type the time in the film, such as 95 or 1:35.
+If it began before the stretch, go back and type that time. If this happens more than once in the stretch, only the
+first time counts. Type ? if you cannot see that one begin, for example because the whale is already on its way when it
+comes into view. Ctrl-C stops. Your answers are saved.
+
+1 of 30: film f022, look from 1:20 to 1:45
+
+2 of 30: film f399, look from 0:59 to 1:24
+
+3 of 30: film f618, look from 0:23 to 0:44
+
+4 of 30: film f388, look from 0:45 to 0:56
+
+5 of 30: film f395, look from 0:49 to 1:07
+
+6 of 30: film f096, look from 1:31 to 1:56
+
+7 of 30: film f096, look from 0:47 to 1:12
+
+8 of 30: film f403, look from 1:55 to 2:20
+
+9 of 30: film f021, look from 1:23 to 1:48
+
+10 of 30: film f978, look from 0:39 to 1:04
+
+11 of 30: film f1002, look from 0:28 to 0:53
+
+12 of 30: film f053, look from 0:45 to 1:07
+
+13 of 30: film f331, look from 0:14 to 0:39
+
+14 of 30: film f079, look from 0:33 to 0:58
+
+15 of 30: film f165, look from 1:35 to 1:54
+
+16 of 30: film f744, look from 0:18 to 0:43
+
+17 of 30: film f951, look from 2:18 to 2:43
+
+18 of 30: film f217, look from 1:00 to 1:25
+
+19 of 30: film f621, look from 0:39 to 1:02
+
+20 of 30: film f1022, look from 0:14 to 0:30
+
+21 of 30: film f635, look from 0:06 to 0:26
+
+22 of 30: film f438, look from 0:18 to 0:43
+
+23 of 30: film f1042, look from 1:03 to 1:28
+
+24 of 30: film f162, look from 0:49 to 1:14
+
+25 of 30: film f237, look from 0:44 to 1:09
+
+26 of 30: film f504, look from 1:39 to 2:04
+
+27 of 30: film f1069, look from 1:09 to 1:34
+
+28 of 30: film f174, look from 1:17 to 1:42
+
+29 of 30: film f269, look from 1:12 to 1:37
+
+30 of 30: film f504, look from 2:17 to 2:35
+
+Wrote /tmp/nt-evidence/tool/two-answers-result.csv, without film names, dates or times.
+Seconds, where minus means noted early, or a coda after the turn:
+19 after a fresh coda, 0 not seen to begin. Noted late by: 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+11 after an older coda, 0 not seen to begin. Noted late by: 3 3 3 3 3 3 3 3 3 3 3
+The first fresh coda came before the turn by: 1 1 1 1 1 1 1 1 1 1 2 2 3 5 5 6 6 6 10
+doubtful: 10 of 30, at most 3 are allowed. The yes becomes: cannot tell.
