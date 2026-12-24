@@ -185,7 +185,7 @@ def world(
 
 
 def answer(r, m, hide, i):
-    """The answer of the rule with the check of a yes. Clicks hide a share of the calls, nothing else does, and hidden.py measures it on eight windows for each alarm."""
+    """The answer of the rule with the check of a yes. If clicks hide a share of the calls, hidden.py measures it on eight windows for each alarm."""
     said = s.answer(r)
     if said == "yes" and hide:
         a, rng = m.alarms["orca_call"], np.random.default_rng([i, 1])
@@ -208,7 +208,7 @@ if __name__ == "__main__":
     for i in range(repeats):
         m = s.Minutes(world(record, np.random.default_rng([i, k]), k, **settings))
         got.append(s.verdict(m, say=lambda x: None))
-        answers.append({q: answer(got[-1][q], m, settings.get("hide", 0), i) for q in s.QUESTIONS})
+        answers.append({q: answer(got[-1][q], m, settings.get("hide", 0) if shift < 0 else 0, i) for q, (shift, _) in s.QUESTIONS.items()})
     line = f"{name}, {k} encounters:"
     for q in s.QUESTIONS:
         said, ok = [a[q] for a in answers], [g[q] for g in got if g[q]]

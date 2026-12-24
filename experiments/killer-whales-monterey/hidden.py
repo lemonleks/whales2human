@@ -1,6 +1,6 @@
-"""Do loud clicks hide the killer whales until the sperm whales fall silent? The check of a yes in plan.md.
+"""Do loud clicks hide the killer whales until the sperm whales fall silent? The check of a yes to question 2 in plan.md.
 
-python3 hidden.py FILE.npz         lays the alarms of each encounter that counts over the hours before it: over clicks, and over the rest
+python3 hidden.py FILE.npz         lays the alarms of each encounter that counts for it over the hours before: over clicks, and over the rest
 python3 hidden.py FILE.npz trial   all encounters with sperm whales before them, also without comparable moments (development months)
 """
 
@@ -23,9 +23,10 @@ MOST, TIMES, LEAST = 24, 8, 10  # alarms of an encounter, hosts for each of them
 def main(file, trial=False):
     with np.load(file) as f:
         m, first = s.Minutes(f), datetime.datetime.fromisoformat(str(f["first"]))
-    starts, count = s.begins(m.orca), np.zeros(len(s.begins(m.orca)), bool)
-    for shift, long in s.QUESTIONS.values():
-        count |= m.look(starts + shift, long)[0] if trial else s.Yardsticks(m, long)(starts + shift)[0]
+    starts, (shift, long) = s.begins(m.orca), s.QUESTIONS["around the call"]
+    count = s.Yardsticks(m, long)(starts + shift)[0]
+    if trial:
+        count = np.any([m.look(starts + shift, long)[0] for shift, long in s.QUESTIONS.values()], axis=0)
     detect, noticed = monterey.Detector(), []
 
     def sound(k):
