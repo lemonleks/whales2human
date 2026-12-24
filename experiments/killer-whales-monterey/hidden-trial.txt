@@ -1,6 +1,13 @@
-2018-04-05 13:57: 4 alarms, found over clicks 16% of 32, over the rest 16% of 32; noticed as an encounter 1% and 1%
-2018-04-18 10:48: 24 alarms, found over clicks 58% of 192, over the rest 70% of 192; noticed as an encounter 100% and 100%
-2018-04-20 18:41: 3 alarms, found over clicks 79% of 24, over the rest 92% of 24; noticed as an encounter 50% and 77%
-2018-04-23 22:58: 24 alarms, found over clicks 68% of 192, over the rest 67% of 192; noticed as an encounter 100% and 100%
-2026-04-21 13:04: 7 alarms, found over clicks 45% of 56, over the rest 59% of 56; noticed as an encounter 67% and 89%
-5 of 5 encounters checked, noticed over clicks 3.2, over the rest 3.7: clicks do not hide the calls
+60 calls confirmed by ear over 480 windows with clicks and 480 without:
+   0 dB fainter: found 78% and 79%
+   3 dB fainter: found 69% and 71%
+   6 dB fainter: found 59% and 66%
+   9 dB fainter: found 50% and 56%
+  12 dB fainter: found 43% and 50%
+  15 dB fainter: found 33% and 39%
+
+2018-04-18 10:48: 24 calls of 98, found over clicks and over the rest: 0 dB fainter 58% and 70%, noticed 100% and 100%; 6 dB fainter 17% and 24%, noticed 100% and 100%
+2018-04-23 22:59: 24 calls of 68, found over clicks and over the rest: 0 dB fainter 77% and 73%, noticed 100% and 100%; 6 dB fainter 44% and 40%, noticed 100% and 100%
+0 dB fainter: 2 of 2 encounters checked, noticed over clicks 2.0, over the rest 2.0
+6 dB fainter: 2 of 2 encounters checked, noticed over clicks 2.0, over the rest 2.0
+clicks do not hide the calls

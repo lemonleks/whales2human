@@ -1,49 +1,53 @@
-nothing, 200 encounters, after the call: undecided / undecided, 35 / 35 count: the same
-nothing, 200 encounters, around the call: undecided / undecided, 37 / 37 count: the same
-nothing, 60 encounters, after the call: too few / too few, 11 / 11 count: the same
-nothing, 60 encounters, around the call: too few / too few, 11 / 11 count: the same
-silent, 200 encounters, after the call: yes / yes, 41 / 41 count: the same
-silent, 200 encounters, around the call: yes / yes, 44 / 44 count: the same
-silent for one hour, 200 encounters, after the call: yes / yes, 33 / 33 count: the same
-silent for one hour, 200 encounters, around the call: yes / yes, 32 / 32 count: the same
-half as active, 200 encounters, after the call: undecided / undecided, 29 / 29 count: the same
-half as active, 200 encounters, around the call: undecided / undecided, 31 / 31 count: the same
-silent from 45 min before the first call, 120 encounters, after the call: undecided / undecided, 22 / 22 count: the same
-silent from 45 min before the first call, 120 encounters, around the call: yes / yes, 24 / 24 count: the same
-calls after 10 silent minutes, clicking before, 200 encounters, after the call: undecided / undecided, 151 / 151 count: the same
+nothing, 200 encounters, after the call: undecided / undecided, 29 / 29 count: the same
+nothing, 200 encounters, around the call: undecided / undecided, 25 / 25 count: the same
+nothing, 60 encounters, after the call: too few / too few, 7 / 7 count: the same
+nothing, 60 encounters, around the call: too few / too few, 7 / 7 count: the same
+silent, 200 encounters, after the call: yes / yes, 34 / 34 count: the same
+silent, 200 encounters, around the call: yes / yes, 37 / 37 count: the same
+silent for one hour, 200 encounters, after the call: undecided / undecided, 29 / 29 count: the same
+silent for one hour, 200 encounters, around the call: yes / yes, 29 / 29 count: the same
+half as active, 200 encounters, after the call: undecided / undecided, 25 / 25 count: the same
+half as active, 200 encounters, around the call: undecided / undecided, 26 / 26 count: the same
+silent from 45 min before the first call, 120 encounters, after the call: undecided / undecided, 17 / 17 count: the same
+silent from 45 min before the first call, 120 encounters, around the call: yes / yes, 19 / 19 count: the same
+calls after 10 silent minutes, clicking before, 200 encounters, after the call: no / no, 123 / 123 count: the same
 calls after 10 silent minutes, clicking before, 200 encounters, around the call: undecided / undecided, 104 / 104 count: the same
-weeks with few whales, 200 encounters, after the call: too few / too few, 3 / 3 count: the same
+weeks with few whales, 200 encounters, after the call: too few / too few, 4 / 4 count: the same
 weeks with few whales, 200 encounters, around the call: too few / too few, 3 / 3 count: the same
-a day with whales turns quiet, 120 encounters, after the call: yes / yes, 20 / 20 count: the same
-a day with whales turns quiet, 120 encounters, around the call: undecided / undecided, 22 / 22 count: the same
-half the encounters 6 dB louder, 200 encounters, after the call: too few / too few, 11 / 11 count: the same
-half the encounters 6 dB louder, 200 encounters, around the call: too few / too few, 11 / 11 count: the same
-clicks hide half of the calls, 200 encounters, after the call: undecided / undecided, 34 / 34 count: the same
-clicks hide half of the calls, 200 encounters, around the call: undecided / undecided, 30 / 30 count: the same
-three calls each, clicks hide half of them, 300 encounters, after the call: undecided / undecided, 29 / 29 count: the same
-three calls each, clicks hide half of them, 300 encounters, around the call: undecided / undecided, 32 / 32 count: the same
-something hides a sixth of the clicks, real and laid, 200 encounters, after the call: undecided / undecided, 28 / 28 count: the same
-something hides a sixth of the clicks, real and laid, 200 encounters, around the call: undecided / undecided, 32 / 32 count: the same
-all encounters on 60 following days, 60 encounters, after the call: too few / too few, 4 / 4 count: the same
-all encounters on 60 following days, 60 encounters, around the call: too few / too few, 3 / 3 count: the same
-all encounters on 60 following days, half as active, 60 encounters, after the call: too few / too few, 11 / 11 count: the same
-all encounters on 60 following days, half as active, 60 encounters, around the call: too few / too few, 11 / 11 count: the same
-alone, whales there, 50 encounters, after the call: undecided / undecided, 48 / 48 count: the same
-alone, whales there, 50 encounters, around the call: no / no, 38 / 38 count: the same
-alone, the sperm whales are about to stop, 50 encounters, after the call: no / no, 47 / 47 count: the same
-alone, the sperm whales are about to stop, 50 encounters, around the call: yes / yes, 48 / 48 count: the same
-alone, the sperm whales were about to stop an hour before, 50 encounters, after the call: no / no, 45 / 45 count: the same
-alone, the sperm whales were about to stop an hour before, 50 encounters, around the call: no / no, 45 / 45 count: the same
-alone, calls 30 minutes after the last click, 50 encounters, after the call: undecided / undecided, 46 / 46 count: the same
-alone, calls 30 minutes after the last click, 50 encounters, around the call: undecided / undecided, 37 / 37 count: the same
-alone, whales there, always 2.5 dB louder, 50 encounters, after the call: no / no, 35 / 35 count: the same
-alone, whales there, always 2.5 dB louder, 50 encounters, around the call: no / no, 41 / 41 count: the same
-alone, whales there, half of them silent for an hour, 50 encounters, after the call: yes / yes, 48 / 48 count: the same
-alone, whales there, half of them silent for an hour, 50 encounters, around the call: undecided / undecided, 41 / 41 count: the same
-alone, whales there, a fifth of them silent for an hour, 50 encounters, after the call: undecided / undecided, 48 / 48 count: the same
-alone, whales there, a fifth of them silent for an hour, 50 encounters, around the call: no / no, 42 / 42 count: the same
-alone, silent for 5 minutes, 50 encounters, after the call: no / no, 47 / 47 count: the same
-alone, silent for 5 minutes, 50 encounters, around the call: no / no, 39 / 39 count: the same
-alone, whales there, clicks hide a fifth of the calls, 50 encounters, after the call: undecided / undecided, 48 / 48 count: the same
-alone, whales there, clicks hide a fifth of the calls, 50 encounters, around the call: no / no, 43 / 43 count: the same
-48 of 48 the same
+a day with whales turns quiet, 120 encounters, after the call: yes / yes, 16 / 16 count: the same
+a day with whales turns quiet, 120 encounters, around the call: yes / yes, 16 / 16 count: the same
+half the encounters 6 dB louder, 200 encounters, after the call: undecided / undecided, 12 / 12 count: the same
+half the encounters 6 dB louder, 200 encounters, around the call: too few / too few, 10 / 10 count: the same
+clicks hide half of the calls, 200 encounters, after the call: undecided / undecided, 28 / 28 count: the same
+clicks hide half of the calls, 200 encounters, around the call: undecided / undecided, 28 / 28 count: the same
+five calls each, clicks hide half of them, 300 encounters, after the call: undecided / undecided, 12 / 12 count: the same
+five calls each, clicks hide half of them, 300 encounters, around the call: undecided / undecided, 13 / 13 count: the same
+humpback whales sing for days and hide a fifth of the clicks, 200 encounters, after the call: too few / too few, 11 / 11 count: the same
+humpback whales sing for days and hide a fifth of the clicks, 200 encounters, around the call: undecided / undecided, 15 / 15 count: the same
+silent for one hour, humpback whales sing for days, 200 encounters, after the call: undecided / undecided, 14 / 14 count: the same
+silent for one hour, humpback whales sing for days, 200 encounters, around the call: undecided / undecided, 13 / 13 count: the same
+something hides a sixth of the clicks, real and laid, 200 encounters, after the call: undecided / undecided, 23 / 23 count: the same
+something hides a sixth of the clicks, real and laid, 200 encounters, around the call: undecided / undecided, 21 / 21 count: the same
+all encounters on 60 following days, 60 encounters, after the call: too few / too few, 6 / 6 count: the same
+all encounters on 60 following days, 60 encounters, around the call: too few / too few, 7 / 7 count: the same
+all encounters on 60 following days, half as active, 60 encounters, after the call: too few / too few, 9 / 9 count: the same
+all encounters on 60 following days, half as active, 60 encounters, around the call: too few / too few, 9 / 9 count: the same
+alone, whales there, 50 encounters, after the call: undecided / undecided, 38 / 38 count: the same
+alone, whales there, 50 encounters, around the call: undecided / undecided, 36 / 36 count: the same
+alone, the sperm whales are about to stop, 50 encounters, after the call: no / no, 41 / 41 count: the same
+alone, the sperm whales are about to stop, 50 encounters, around the call: undecided / undecided, 41 / 41 count: the same
+alone, the sperm whales were about to stop an hour before, 50 encounters, after the call: undecided / undecided, 32 / 32 count: the same
+alone, the sperm whales were about to stop an hour before, 50 encounters, around the call: undecided / undecided, 32 / 32 count: the same
+alone, calls 30 minutes after the last click, 50 encounters, after the call: no / no, 42 / 42 count: the same
+alone, calls 30 minutes after the last click, 50 encounters, around the call: undecided / undecided, 34 / 34 count: the same
+alone, whales there, always 2.5 dB louder, 50 encounters, after the call: undecided / undecided, 30 / 30 count: the same
+alone, whales there, always 2.5 dB louder, 50 encounters, around the call: undecided / undecided, 30 / 30 count: the same
+alone, whales there, half of them silent for an hour, 50 encounters, after the call: undecided / undecided, 42 / 42 count: the same
+alone, whales there, half of them silent for an hour, 50 encounters, around the call: undecided / undecided, 37 / 37 count: the same
+alone, whales there, a fifth of them silent for an hour, 50 encounters, after the call: undecided / undecided, 37 / 37 count: the same
+alone, whales there, a fifth of them silent for an hour, 50 encounters, around the call: undecided / undecided, 34 / 34 count: the same
+alone, silent for 5 minutes, 50 encounters, after the call: no / no, 34 / 34 count: the same
+alone, silent for 5 minutes, 50 encounters, around the call: no / no, 33 / 33 count: the same
+alone, whales there, clicks hide a fifth of the calls, 50 encounters, after the call: no / no, 40 / 40 count: the same
+alone, whales there, clicks hide a fifth of the calls, 50 encounters, around the call: undecided / undecided, 41 / 41 count: the same
+52 of 52 the same

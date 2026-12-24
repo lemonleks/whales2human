@@ -4,6 +4,7 @@ python3 silence.py pack LINES DAYS OUT.npz   minutes and alarms of all days in t
 python3 silence.py verdict FILE.npz          the rule, and what is only reported
 """
 
+import csv
 import datetime
 import gzip
 import json
@@ -18,7 +19,8 @@ LIMIT = {"orca_call": 231, "dolphin_call": 193, "ship_noise": 181}  # the author
 LEAD = 200  # hundredths by which orca_call must exceed humpback_song
 DAY, HOUR, GRID = 1440, 60, 5  # minutes; every fifth minute can serve as a yardstick
 TICK = 12  # windows of 5 s in a minute. Alarms are counted in windows, sizes in tenths of a dB, so that all limits are exact
-LEAST = 3  # alarms within an hour make a call certain
+LEAST = 5  # alarms within an hour make a call certain
+SONG, RARE = 79, 72  # the authors' limit for humpback_song, in hundredths; windows above it in an hour, from where on an alarm after it does not count
 FRESH = 12 * HOUR  # an encounter begins if no call was certain for so long. Yardsticks keep the same distance
 SINCE = (1, 2, 3, 4, 5, 6, 8, 11, 15, 20, 30, 45, 60, 90, 120)  # minutes since the last whale minute: where a new class begins
 BACK = (5, 10, 30, 60, 90, 120, 150, 180)  # whale minutes in the last so many minutes, and the background in dB before and after, foretell what comes
@@ -60,29 +62,38 @@ def pack(folder, days, out):
                         n + np.median(w[1]) * 10 if w else library[np.random.default_rng([seed, i]).integers(len(library))]
                         for i, (w, n) in enumerate(zip(r["whale"], noise))
                     ]
-                    rows[at] = np.array([bool(w) for w in r["whale"]], np.int8), np.array(r["laid"], np.int8), noise, np.rint(level).astype(np.int16), over
+                    song = (calls[:, NAMES.index("humpback_song")] > SONG).reshape(-1, TICK).sum(1)
+                    rows[at] = (
+                        np.array([bool(w) for w in r["whale"]], np.int8),
+                        np.array(r["laid"], np.int8),
+                        noise,
+                        np.rint(level).astype(np.int16),
+                        song,
+                        over,
+                    )
     if len(rows) != len(want) * DAY // 10 or not all(rows.values()):
         sys.exit(f"{sum(map(bool, rows.values()))} stretches of ten minutes, not {len(want) * DAY // 10}")
     first = min(rows) // DAY
     days = max(rows) // DAY - first + 1
     whale, laid = np.full((2, days * DAY), -1, np.int8)
-    noise, level = np.zeros((2, days * DAY), np.int16)
+    noise, level, song = np.zeros((3, days * DAY), np.int16)
     alarms = {k: [] for k in LIMIT}
     for at in sorted(rows):
         w, i = rows[at], at - first * DAY
         n = slice(i, i + len(w[0]))
-        whale[n], laid[n], noise[n], level[n] = w[:4]
+        whale[n], laid[n], noise[n], level[n], song[n] = w[:5]
         for k in LIMIT:
-            alarms[k].append(i * TICK + np.flatnonzero(w[4][k]))  # windows from the first midnight
+            alarms[k].append(i * TICK + np.flatnonzero(w[5][k]))  # windows from the first midnight
     first = datetime.date.fromordinal(first)
-    np.savez_compressed(out, first=str(first), whale=whale, laid=laid, noise=noise, level=level, **{k: np.concatenate(v) for k, v in alarms.items()})
+    alarms = {k: np.concatenate(v) for k, v in alarms.items()}
+    np.savez_compressed(out, first=str(first), whale=whale, laid=laid, noise=noise, level=level, song=song, **alarms)
 
 
 # ---------------------------------------------------------------- when somebody calls
 
 
 def certain(alarms, least=LEAST):
-    """The alarms with which a call is certain: at least two others in the hour before."""
+    """The alarms with which a call is certain: at least four others in the hour before."""
     a = np.asarray(alarms, np.int64)
     return a[least - 1 :][a[least - 1 :] - a[: len(a) - least + 1] <= HOUR * TICK] if len(a) >= least else a[:0]
 
@@ -114,22 +125,29 @@ def noticed(alarms, t, share):
 
 
 class Minutes:
-    def __init__(self, z):
+    def __init__(self, z, least=LEAST, rare=RARE):
         self.is_whale, there = z["whale"] == 1, z["whale"] >= 0
         self.n, self.days = len(there), len(there) // DAY
-        self.whale, self.there, self.noise = (np.r_[0, np.cumsum(v, dtype=np.int64)] for v in (self.is_whale, there, np.where(there, z["noise"], 0)))
+        rows = self.is_whale, there, np.where(there, z["noise"], 0), z["song"]
+        self.whale, self.there, self.noise, self.song = (np.r_[0, np.cumsum(v, dtype=np.int64)] for v in rows)
         self.last = np.maximum.accumulate(np.where(self.is_whale, np.arange(self.n), -(10**9)))  # the last whale minute up to each minute
         self.free, self.laid, self.level = there & ~self.is_whale, z["laid"] == 1, z["level"]
-        self.alarms = {k: np.asarray(z[k], np.int64) for k in LIMIT}
-        self.orca = certain(self.alarms["orca_call"])
+        self.alarms, self.rare = {k: np.asarray(z[k], np.int64) for k in LIMIT}, rare
+        self.alarms["orca_call"] = (a := self.alarms["orca_call"])[self.calm(a // TICK + 1)]
+        self.orca = certain(self.alarms["orca_call"], least)
 
     def sum(self, row, a, b):
         return row[np.clip(b, 0, self.n)] - row[np.clip(a, 0, self.n)]
 
-    def look(self, t, long, noise=True):
-        """Of moments t: may it count, its class, what its forecast is made from, whale minutes from t to t + long."""
+    def calm(self, t):
+        """Were humpback whales rare in the hour before the minute t - 1? In this minute lies the alarm that makes a call certain at t."""
+        return self.sum(self.song, t - HOUR - 1, t - 1) < self.rare
+
+    def look(self, t, long, noise=True, shift=0):
+        """Of moments t: may it count, its class, what its forecast is made from, whale minutes from t to t + long. A call was certain at t - shift."""
         pasts = [self.sum(self.whale, t - b, t) for b in BACK]
         ok = (pasts[-1] > 0) & (t >= FRESH) & (t + long <= self.n) & (self.sum(self.there, t - FRESH, t + long) == FRESH + long)
+        ok &= self.calm(t - shift)
         before, after = self.sum(self.noise, t - PAST, t), self.sum(self.noise, t, t + long)  # tenths of a dB in every minute
         if noise:
             ok &= np.abs(after * PAST - before * long) <= LOUDER * 10 * PAST * long
@@ -158,10 +176,10 @@ def forecast(x, fit):
 class Yardsticks:
     """What to expect: what followed at the moments far from any call for which the forecast is most similar."""
 
-    def __init__(self, m, long, reach=FRESH, sure=None, noise=True):
-        self.m, self.long, self.noise, self.have = m, long, noise, {}
+    def __init__(self, m, long, reach=FRESH, sure=None, noise=True, shift=0):
+        self.m, self.how, self.long, self.have = m, (long, noise, shift), long, {}
         t = np.arange(0, m.n, GRID)
-        ok, kind, x, y = m.look(t[far(t, m.orca if sure is None else sure, reach)], long, noise)
+        ok, kind, x, y = m.look(t[far(t, m.orca if sure is None else sure, reach)], *self.how)
         for k in np.unique(kind[ok]):
             i = np.flatnonzero(ok & (kind == k))
             if len(i) >= ALIKE:
@@ -172,7 +190,7 @@ class Yardsticks:
 
     def __call__(self, t):
         """Of moments t: may it count, whale minutes that followed, their mean and variance at its yardsticks, and which these are."""
-        ok, kind, x, y = self.m.look(t, self.long, self.noise)
+        ok, kind, x, y = self.m.look(t, *self.how)
         mean, var, which = np.zeros(len(t)), np.zeros(len(t)), np.zeros((len(t), 3), np.int64)
         for k, (fit, f, _, sums, squares) in self.have.items():
             i = np.flatnonzero(ok & (kind == k))
@@ -280,7 +298,7 @@ def verdict(m, say=print):
     starts, out = begins(m.orca), {}
     say(f"{len(starts)} encounters with killer whales in {m.days} days")
     for q, (shift, long) in QUESTIONS.items():
-        out[q] = compare(m, starts, shift, long, Yardsticks(m, long))
+        out[q] = compare(m, starts, shift, long, Yardsticks(m, long, shift=shift))
         say(
             f"{q}: {line(out[q])}: {answer(out[q])}"
             + (", if hidden.py finds that clicks do not hide the calls" if shift < 0 and answer(out[q]) == "yes" else "")
@@ -288,20 +306,37 @@ def verdict(m, say=print):
     return out
 
 
-def report(m, say=print):
-    """Not part of the verdict."""
+def reserved(m, starts):
+    """Which encounters touch a day that #1670 has set aside for later plans, from four hours before the call to an hour after it?"""
+    with (pathlib.Path(__file__).parents[1] / "monterey-accuracy-reserved.csv").open() as f:
+        days = [datetime.date.fromisoformat(d).toordinal() - m.first for r in csv.DictReader(f) for d in r["dates"].split()]
+    return np.isin((starts - PAST - HOUR) // DAY, days) | np.isin((starts + HOUR) // DAY, days)
+
+
+def report(m, old, say=print):
+    """Not part of the verdict. `old` is the same record under the first published rule for a certain call."""
     starts, (shift, long) = begins(m.orca), QUESTIONS["after the call"]
     hour = Yardsticks(m, long)
+    say("\nWithout encounters on the days that #1670 has set aside:")
+    for q, (s, n) in QUESTIONS.items():
+        r = compare(m, starts[~reserved(m, starts)], s, n, Yardsticks(m, n, shift=s))
+        say(f"  {q}: {line(r)}: {answer(r)}")
     say("\nThe hour that begins so many hours after the call became certain:")
     for h in range(-6, 7):
         say(f"  {h:+d}: {line(compare(m, starts, h * HOUR, long, hour))}")
     say("\nThe first question in other ways:")
+    alarms, sure = m.alarms["orca_call"], m.orca[np.diff(m.orca, prepend=-(10**9)) >= FRESH * TICK]
+    early = alarms[np.searchsorted(alarms, sure) - LEAST + 1] // TICK + 1
+    say(f"  from the first of the five alarms on: {line(compare(m, early, shift, long, hour))}")
     say(f"  whatever the background does: {line(compare(m, starts, shift, long, Yardsticks(m, long, noise=False)))}")
     for h in (6, 24, 48):
         say(f"  yardsticks {h} hours away from any call: {line(compare(m, starts, shift, long, Yardsticks(m, long, h * HOUR)))}")
-    for k in (1, 2, 5):
+    for k in (1, 3, 10):
         s = certain(m.alarms["orca_call"], k)
         say(f"  a call is certain with alarm number {k}: {line(compare(m, begins(s), shift, long, Yardsticks(m, long, sure=s)))}")
+    say(
+        f"  as first published, with alarm number 3 and whatever the humpback whales do: {line(compare(old, begins(old.orca), shift, long, Yardsticks(old, long)))}"
+    )
     r = compare(m, starts, shift, long, hour)
     if r:
         far_off = np.arange(0, m.n, GRID)
@@ -316,7 +351,8 @@ def report(m, say=print):
     d = d[far(d, m.orca, DAY)]
     say(f"\nDolphins, at least a day away from killer whales, {len(d)} encounters:")
     for q, (shift, long) in QUESTIONS.items():
-        say(f"  {q}: {line(compare(m, d, shift, long, Yardsticks(m, long)))}")
+        r = compare(m, d, shift, long, Yardsticks(m, long, shift=shift))
+        say(f"  {q}: {line(r)}: {answer(r)}")
 
 
 if __name__ == "__main__":
@@ -325,8 +361,9 @@ if __name__ == "__main__":
         pack(*rest)
     elif step == "verdict" and len(rest) == 1:
         with np.load(rest[0]) as f:
-            m = Minutes(f)
+            m, old = Minutes(f), Minutes(f, 3, HOUR * TICK + 1)
+            m.first = datetime.date.fromisoformat(str(f["first"])).toordinal()
         verdict(m)
-        report(m)
+        report(m, old)
     else:
         sys.exit(__doc__)

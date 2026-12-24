@@ -1,0 +1,21 @@
+You see pictures of sound from a hydrophone 900 m deep off Monterey, California. Each page holds up to six rows. A row has a number and three pieces of 10 s
+from the same few hours. Time runs from left to right, the scale goes from 0 to 8 kHz, bright is loud. The background has been levelled.
+
+Write one letter for every row:
+
+  K  killer whale calls in at least one of the three pieces
+  N  no killer whale calls in any of them, be it another animal, a machine or nothing at all
+  U  you cannot tell
+
+What helps to tell them apart:
+
+  Killer whale calls are mostly pulsed: 0.5 to 2 s long, a ladder of evenly spaced lines, several hundred Hz to 2 kHz apart, reaching from about 0.5 to 6 kHz
+  and more, often with a sudden step or a bend in the middle of the call. The same call may come again, but not on a beat. Whistles and buzzes may lie between.
+  Humpback whales sing in units that are repeated every few seconds in a fixed order, for hours. Many units are low, below 1.5 kHz, moans, grunts and pulse
+  trains. Some are cries with a ladder of lines too, mostly closer together, and several different units often follow each other evenly.
+  Dolphins whistle: thin single lines that sweep up and down, mostly above 5 kHz.
+  Sperm whales click: thin vertical lines at even distances of 0.5 to 1 s.
+  Ships hum: horizontal lines through the whole piece, or a broad haze.
+
+Judge every row by itself. The rows are in an order of chance, and there is no usual share of K. Do not look for any other file.
+Answer as a CSV with the header row,answer and one line for each number.

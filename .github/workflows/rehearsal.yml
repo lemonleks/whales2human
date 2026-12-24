@@ -18,6 +18,7 @@ jobs:
           persist-credentials: false
           sparse-checkout: |
             experiments/killer-whales-monterey
+            experiments/monterey-accuracy-reserved.csv
             experiments/air-gun-pause
             experiments/air-gun-beat
       - uses: actions/setup-python@v5

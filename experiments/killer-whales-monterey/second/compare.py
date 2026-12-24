@@ -1,4 +1,4 @@
-"""Our score and the second program on the same 24 made-up worlds.
+"""Our score and the second program on the same 26 made-up worlds.
 
 python3 second/compare.py TABLE   TABLE as in worlds.py. Prints compare.txt
 """
@@ -27,7 +27,9 @@ WORLDS = [  # name and number of encounters
     ("a day with whales turns quiet", 120),
     ("half the encounters 6 dB louder", 200),
     ("clicks hide half of the calls", 200),
-    ("three calls each, clicks hide half of them", 300),
+    ("five calls each, clicks hide half of them", 300),
+    ("humpback whales sing for days and hide a fifth of the clicks", 200),
+    ("silent for one hour, humpback whales sing for days", 200),
     ("something hides a sixth of the clicks, real and laid", 200),
     ("all encounters on 60 following days", 60),
     ("all encounters on 60 following days, half as active", 60),
@@ -44,11 +46,13 @@ WORLDS = [  # name and number of encounters
 
 
 def world(record, n):
-    """World n, with laid whales that are often missed, whales of any loudness, and 30 days without a recording."""
+    """World n, with laid whales that are often missed, whales of any loudness, humpback whales near the limit for hours, and 30 days without a recording."""
     name, k = WORLDS[n]
     rng = np.random.default_rng([99, n, k])
     z = worlds.world(record, rng, k, **worlds.worlds(record)[name])
     z["level"] = np.rint(rng.normal(-880, 80, record.n)).astype(np.int16)
+    often = np.repeat(rng.choice([0, 0.08, 0.1, 0.12], record.n // 300 + 1), 300)[: record.n]
+    z["song"] = np.maximum(z["song"], rng.binomial(silence.TICK, often))
     for d in rng.integers(0, record.n // 1440, 30):
         z["whale"][d * 1440 : (d + 1) * 1440] = -1
     return z

@@ -1,8 +1,9 @@
 """Independent Monterey score from the written plan, before the detector check.
 
 Run second.py verdict FILE.npz [FILE.npz ...]. Each archive holds minute arrays
-whale (-1 missing), noise and level (tenths of dB), laid (1 found), and the
-zero-based five-second window indices orca_call. Results use t for both questions.
+whale (-1 missing), noise and level (tenths of dB), laid (1 found), song
+(humpback windows), and the zero-based five-second window indices orca_call.
+Results use t for both questions.
 """
 
 import argparse
@@ -27,7 +28,7 @@ def prefix(values):
     return np.cumsum(np.r_[0, values], dtype=np.int64)
 
 
-def candidates(whale, noise, certain, t, length):
+def candidates(whale, noise, rare, certain, t, length):
     """Return eligible moments and their row: -1 yardstick, 0 real, 1... moves."""
     n = len(whale)
     grid = np.arange(0, n, 5)
@@ -43,6 +44,7 @@ def candidates(whale, noise, certain, t, length):
     missing = prefix(whale < 0)
     count = prefix(whale == 1)
     good = (missing[m + length] == missing[m - 720]) & (count[m] > count[m - 180])
+    good &= rare[m + offset - 1]  # The alarm minute u is t - 1, also for yardsticks and moves.
     m, row = m[good], row[good]
     background = prefix(noise)
     before = background[m] - background[m - 180]
@@ -103,8 +105,8 @@ def recovery(whale, laid, level, moments, length, weights):
     return [share(moments[:, None] + np.arange(length)), share(prior)]
 
 
-def score(whale, noise, level, laid, certain, t, length):
-    m, row, group, x, actual = candidates(whale, noise, certain, t, length)
+def score(whale, noise, level, laid, rare, certain, t, length):
+    m, row, group, x, actual = candidates(whale, noise, rare, certain, t, length)
     counted, expected, variance, distributions = match(row, group, x, actual)
     real = np.flatnonzero(counted & (row == 0))
     heard = recovery(whale, laid, level, m[real], length, expected[real])
@@ -167,11 +169,15 @@ def score(whale, noise, level, laid, certain, t, length):
 def verdict(path):
     with np.load(path) as data:
         whale, noise, level, laid = (data[k] for k in ("whale", "noise", "level", "laid"))
+        song = data["song"]
         windows = np.sort(data["orca_call"].astype(np.int64))
-    assert len(whale) == len(noise) == len(level) == len(laid) and len(whale) % DAY == 0
-    certain = windows[2:][windows[2:] - windows[:-2] <= 720]
+    assert len(whale) == len(noise) == len(level) == len(laid) == len(song) and len(whale) % DAY == 0
+    counts = prefix(np.pad(song, (60, 0)))
+    rare = counts[60:-1] - counts[:-61] < 72  # Before minute u, excluding u itself.
+    windows = windows[rare[windows // 12]]
+    certain = windows[4:][windows[4:] - windows[:-4] <= 720]
     t = certain[np.diff(certain, prepend=-8640) >= 8640] // 12 + 1
-    return {str(q): score(whale, noise, level, laid, certain, t, q * 60) for q in (1, 2)}
+    return {str(q): score(whale, noise, level, laid, rare, certain, t, q * 60) for q in (1, 2)}
 
 
 if __name__ == "__main__":
