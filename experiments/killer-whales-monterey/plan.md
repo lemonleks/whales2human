@@ -25,7 +25,7 @@ Take a stretch of time. Sperm whales were heard in the three hours before it. Do
 
 The MARS hydrophone of MBARI lies at 891 m in Monterey Canyon and has recorded since July 2015, with a few breaks. We use the daily files at 16 kHz ([AWS Open Data](https://registry.opendata.aws/pacific-sound/), CC BY 4.0, [S470M](../../SOURCES.md#s470m-monterey-recordings)): 3,816 complete days up to 1 December 2026.
 
-- **Development:** April 2018, October 2020 and April 2026, 91 days. The detector for killer whales was trained on these months, so they cannot count.
+- **Development:** April 2018, October 2020 and April 2026, 91 days. The detector for killer whales was trained on these months, so they cannot count. Their minutes and alarms are [here](development), and `python3 tables.py development` runs the whole score on them ([too few encounters](development.txt), as expected).
 - **Test:** the other [3,725 days](days-test.txt). We have listed their names and sizes and opened none.
 
 **Seen before.** In the development months we looked at both species together. By the rule below there are six encounters in April 2018, none in October 2020 and one in April 2026. Before two of them sperm whales had been heard in the last three hours. In neither of the two hours after the call did we hear one. The last minute with clicks was 54 and 74 minutes before the call was certain. (The first version of the rule found twelve encounters, five of them with sperm whales before, and in none of the five hours after the call did we hear one.)
@@ -43,7 +43,7 @@ The authors of the detector name the days of May 2018 on which they heard killer
 
 **We take a call as certain** with the fifth such alarm within an hour.
 
-Why so strict? Humpback whales set the detector off. Its makers looked at the 25 strongest alarms of an earlier version in April 2026, and [every one was a humpback](https://github.com/mbari-org/perch-hoplite-orcas-MBNMS/blob/7b4359070/docs/METHOD.md). In September 2024 they found [one to eight alarms on every day](https://github.com/mbari-org/perch-hoplite-orcas-MBNMS/blob/7b4359070/docs/RESULTS.md) and no encounter. In April 2018 they checked all alarms by ear. The five encounters that they confirmed have 28 to 214 alarms each. Our rule finds these five and one more in that month, and one in April 2026. In May 2018, a month that the detector was never trained on, they confirmed calls on eight days. Whenever they heard three within an hour, they heard five.
+Why so strict? Humpback whales set the detector off. Its makers looked at the 25 strongest alarms of an earlier version in April 2026, and [every one was a humpback](https://github.com/mbari-org/perch-hoplite-orcas-MBNMS/blob/7b4359070/docs/METHOD.md). In September 2024 they found [one to eight alarms on every day](https://github.com/mbari-org/perch-hoplite-orcas-MBNMS/blob/7b4359070/docs/RESULTS.md) and no sign of an encounter. In April 2018 they confirmed five encounters by ear, and these have 29 to 218 alarms each. Our rule finds these five and one more in that month, and one in April 2026. In May 2018, a month that the detector was never trained on, they confirmed calls on eight days. Whenever they heard three within an hour, they heard five.
 
 **An encounter** begins with a certain call after twelve hours without one. It counts if sperm whales were heard in the three hours before the stretch, nothing is missing from the recording, the background stays about the same, and there are enough moments to compare it with.
 
@@ -143,7 +143,7 @@ So a yes and a no will mean something, and an "undecided" leaves a halving open.
 
 **24 December 2026, 22:30 UTC, in the commit that adds this section.** The changes were made between 21:15 and 22:20 UTC. By then 8 of the 240 parts of [the scan](https://github.com/lemonleks/whales2human/actions/runs/51660303246) were finished. We have not opened, counted or drawn any line of it, and shall not before the score. What led to the changes: a look at pictures of the development months, what the makers of the detector write about it, a review by @DenisSergeevitch, and a fourth attack on the rule.
 
-1. **A call is certain with the fifth alarm within an hour. It was the third.** Of the eight encounters that the first version found in April 2018, only five had been confirmed by ear, although the authors had checked every alarm of that month. Of all twelve, two blind readers of pictures both took four for killer whales. In our made-up worlds, false encounters in every second place cost more than half of the chance to find a silence.
+1. **A call is certain with the fifth alarm within an hour. It was the third.** Of the eight encounters that the first version found in April 2018, only five had been confirmed by ear. (The authors had checked every alarm of an earlier version of their detector there. The one that we use finds more, so the other three could be real.) Of all twelve, two blind readers of pictures both took four for killer whales. One of these four, on 20 April 2018, had only three alarms, and the new rule loses it. In our made-up worlds, false encounters in every second place cost more than half of the chance to find a silence.
 2. **No alarm counts in the middle of humpback song.** Before three of the four encounters of April 2026 humpback whales filled 42 to 91% of the hour. Before the five confirmed ones it was at most 0.3%. The moments that we compare with must meet the same condition.
 3. **The check of question 2** uses only calls that were found without clicks, and also makes them 6 dB fainter. Until then it could understate what clicks hide, as the review pointed out.
 4. **The wording of every answer is fixed**, above all what a yes for dolphins means.
@@ -164,6 +164,8 @@ The scan itself, the questions, the limits and all other parts of the rule are a
 **The machines.** The same day (18 April 2018) on six rented machines with five kinds of processors: 21 of 86,400 values of the detector differ, by 0.01, and nothing else.
 
 **When it runs.** The scan of 3,725 days takes about a day and a half on 20 machines and gives no answer by itself. The score comes after it, once. If somebody finds a mistake in the rule before that, it will be corrected here with the date. Until then we do not look at the lines of the scan.
+
+**After the score** the second program makes a sample of the test again from the sound. Of the encounters that count for question 1 we take the twelve whose t, written as "YYYY-MM-DD HH:MM", has the smallest SHA-256 (all, if fewer count), and of each the ten minutes that hold minute t - 1 and those that hold minute t - 121. The minutes and alarms of all days go into the repository in the same form as those of the development months, so that anybody can run the score without any sound.
 
 ## What could fool us
 
