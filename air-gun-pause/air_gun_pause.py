@@ -40,7 +40,7 @@ DRIFT = 1.2  # s, up or down, by which the moment of a planted reaction moves in
 TIMES = 2  # moments at which each reaction is planted in a whale that heard shots
 DEAF = 6000  # deaf whales wanted, every whale and every stage is used once
 Z = 2.24  # one-sided 1.25%, for two questions together 2.5%
-MIN_FILES, MIN_WEEKS = 500, 20  # recordings that count, and weeks at a station with something to count in every group
+MIN_FILES, MIN_WEEKS = 500, 20  # recordings that count, and weeks with something to count in every group
 
 
 def levels(x, rate):
@@ -140,6 +140,16 @@ def pieces(t):
     return [slice(*np.searchsorted(t, (b, b + PIECE))) for b in np.arange(t[0], t[-1] - PIECE + 0.01, PIECE)]
 
 
+def highest(t, q):
+    """As the peaks are picked at first: of two closer than 30 ms the higher one, and the 400 highest. In the order of time."""
+    keep = []
+    for k in np.argsort(-q, kind="stable"):
+        if len(keep) < a.MAX_PEAKS and np.all(np.abs(t[keep] - t[k]) >= 0.03):
+            keep.append(k)
+    keep = np.array(keep, int)[np.argsort(t[keep])]
+    return t[keep], q[keep]
+
+
 def whale(t, q, seed):
     """The chain of one whale: times and heights in dB."""
     found = a.find_whale(t, (q - ZERO) * SCALE, seed)
@@ -191,6 +201,8 @@ def score(r):
     most = 2 * 1.4826 * np.median(np.abs(y))  # intervals far off say little about a few ms
     d = uneven(beside(u, np.ptp(u)), np.clip(y, -most, most))
     p = a.together(beside(g, np.ptp(u))) / len(g) if len(g) > 1 else np.zeros(2)
+    if not np.all(np.isfinite(d)):  # no spread within the parts, a machine too
+        return None
     return [float(d[0] - d[1:].mean()) * len(y) / 1000, len(y) / 1000, float(p[0] - p[1:].mean()), len(g)]
 
 
@@ -329,8 +341,9 @@ def lines(folder):
 def each(function, jobs, table, workers=4):
     """One line for each job, in a random order. Jobs that are done are skipped."""
     table = pathlib.Path(table)
-    text = table.read_text() if table.exists() else ""
-    table.write_text(text[: text.rfind("\n") + 1])  # a last line that was cut off is done again
+    table.touch()
+    with table.open("rb+") as f:
+        f.truncate(f.read().rfind(b"\n") + 1)  # a last line that was cut off is done again
     done = {json.loads(x)["job"] for x in table.read_text().splitlines()}
     todo = [j for j in jobs if j[0] not in done]
     np.random.default_rng(a.SEED).shuffle(todo)
@@ -372,19 +385,17 @@ def plant(r, delay, share, *seed):
             of = np.searchsorted(tc, t)  # which click a peak is, or of which it is an echo
             of[~own] = echoes(tc, t[~own])
             left = ~np.r_[silent(tc, arrive, share, *seed), False][of]
-            t, q = (t + np.r_[late(tc, arrive, delay) - tc, 0.0][of])[left], q[left]
-            o = np.argsort(t)
-            k = t[o], q[o]
+            k = highest((t + np.r_[late(tc, arrive, delay) - tc, 0.0][of])[left], q[left])
             found = whale(*k, number(r["file"]) + i)
             p = found and {"tc": found[0], "q": found[1]}
         new["pieces"].append(p)
-        new["peaks"].append(k if p else None)
+        new["peaks"].append(k)
     return new
 
 
 def week(r):
-    """Weeks at a station are left out as a whole for the errors."""
-    return f"{r['station']} {datetime.date.fromisoformat(r['day']).toordinal() // 7}"
+    """Weeks are left out as a whole for the errors, at all stations at once, because they can hear the same ship."""
+    return datetime.date.fromisoformat(r["day"]).toordinal() // 7
 
 
 def heard(r):
@@ -392,7 +403,7 @@ def heard(r):
     out = [[score(r)]]
     for k, (delay, share) in enumerate(REACTIONS[1:], 1):
         out.append([score(plant(r, delay, share, k, m)) for m in range(TIMES if out[0][0] else 0)])
-    return {"weeks": [week(r)], "leak": r["leak"], "loud": r["loud"], "scores": out}
+    return {"station": r["station"], "weeks": [week(r)], "leak": r["leak"], "loud": r["loud"], "scores": out}
 
 
 def deaf(job):
@@ -412,7 +423,7 @@ def deaf(job):
                 p = found and {"tc": found[0]}
             new.append(p)
         out.append([score(stage | {"pieces": new})])
-    return {"weeks": [week(stage), week(donor)], "leak": stage["leak"], "loud": stage["loud"], "scores": out}
+    return {"station": stage["station"], "weeks": [week(stage), week(donor)], "leak": stage["leak"], "loud": stage["loud"], "scores": out}
 
 
 def pairs(rows):
@@ -463,14 +474,15 @@ def verdict(rows, say=print):
             "deaf over nothing": a.contrast((1, deaf)),
         }
         stations = {}
-        for st in sorted({w[0].split()[0] for _, _, w in heard}):
-            here = [x for x in heard if x[2][0].startswith(st)]
+        for st in sorted({r["station"] for r in ears}):
+            here = items([r for r in ears if r["station"] == st], col)
             if len(here) >= 100:
                 stations[st] = a.mean(here) - a.mean(deaf)
         clear = [v > Z * e for v, e in got.values()]
         ready = len(heard) >= MIN_FILES and min(weeks(v)[0] for v in (heard, deaf, adds)) >= MIN_WEEKS
         yes = ready and clear[0] and clear[1] and sum(v > 0 for v in stations.values()) > len(stations) / 2
-        no = ready and clear[2] and clear[3]
+        # a score clearly below zero means a rhythm of the whales' own near the pace of the shots, which could hide a reaction
+        no = ready and clear[2] and clear[3] and clear[4] and got["heard over nothing"][0] > -Z * got["heard over nothing"][1]
         out[name] = "yes, but smaller than the planted reaction" if yes and no else "yes" if yes else "no" if no else "undecided"
         say(f"{name}: {out[name]}")
         for k, v in (("heard", heard), ("deaf", deaf), ("planted adds", adds)):
@@ -479,9 +491,6 @@ def verdict(rows, say=print):
         for k, (v, e) in got.items():
             say(f"  {k}: {v:+.4f} ± {e:.4f}, {v / max(e, 1e-9):+.2f} errors")
         say(f"  heard over deaf by station: {', '.join(f'{k} {v:+.4f}' for k, v in stations.items())}")
-        # what a reaction adds grows with its square
-        most = max(max(v + Z * e, 0.0) for v, e in list(got.values())[:2]) / max(got["planted adds"][0], 1e-9)
-        say(f"  a reaction up to {most**0.5:.2f} times the planted one is left open")
     says = list(out.values())
     out["verdict"] = "yes" if any(v.startswith("yes") for v in says) else "no" if says == ["no", "no"] else "undecided"
     say("verdict: " + out["verdict"])

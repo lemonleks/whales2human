@@ -38,11 +38,11 @@ TRUTH = {
 }
 
 
-def with_shots_of(r, rng):
+def with_shots_of(r, rng, *not_of):
     """The whale of this recording with the shots of another day, and the week of those shots."""
     while True:
         s = SHOTS[rng.integers(len(SHOTS))]
-        if s["day"] != r["day"]:
+        if s["day"] not in (r["day"], *not_of):
             return r | {"shots": s["shots"], "numbers": s["numbers"], "leak": 0.0, "from": g.week(s)}
 
 
@@ -72,10 +72,10 @@ def study(job):
         if rng.random() < some:
             r = quick(r, delay, share, rng, how)
         out = [[g.score(r)]] + [[g.score(quick(r, d, p, rng)) for _ in range(g.TIMES)] for d, p in g.REACTIONS[1:]]
-        rows.append({"weeks": [g.week(r)], "scores": out})
+        rows.append({"station": r["station"], "weeks": [g.week(r)], "scores": out})
         r = with_shots_of(whale, rng)
         out = [[g.score(quick(r, d, p, rng) if d or p else r)] for d, p in g.REACTIONS]
-        rows.append({"weeks": [r["from"], g.week(r)], "scores": out})
+        rows.append({"station": r["station"], "weeks": [r["from"], g.week(r)], "scores": out})
     said = []
     return name, g.verdict(rows, said.append), said
 

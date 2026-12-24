@@ -162,18 +162,14 @@ def second(r):
 
 
 def merged(r, other):
-    """Both whales in one recording: all peaks, of two closer than 30 ms the higher one, the 400 highest of a piece, and a new search."""
+    """Both whales in one recording, with a new search."""
     new = r | {"pieces": [], "peaks": []}
     for i, ks in enumerate(itertools.zip_longest(r["peaks"], other["peaks"])):
         t, q = (np.concatenate([k[n] for k in ks if k] or [[]]) for n in (0, 1))
-        keep = []
-        for j in np.argsort(-q):
-            if len(keep) < g.a.MAX_PEAKS and np.all(np.abs(t[keep] - t[j]) >= 0.03):
-                keep.append(j)
-        keep = np.array(keep, int)[np.argsort(t[keep])]
-        found = g.whale(t[keep], q[keep], i) if len(keep) else None
+        t, q = g.highest(t, q)
+        found = g.whale(t, q, i) if len(t) else None
         new["pieces"].append(found and {"tc": found[0], "q": found[1]})
-        new["peaks"].append((t[keep], q[keep]) if len(keep) else None)
+        new["peaks"].append((t, q) if len(t) else None)
     return new
 
 
@@ -209,7 +205,7 @@ def two(rows):
         while len(jobs) < 240:
             r, other = (single[k] for k in rng.choice(len(single), 2, replace=False))
             if abs(loud(r) - loud(other)) < 4:
-                r = rule.with_shots_of(r, rng)
+                r = rule.with_shots_of(r, rng, other["day"])
                 jobs.append((r, other | {k: r[k] for k in ("shots", "numbers")}))
         got = np.array([v for v in pool.map(reaction_of_both, jobs, chunksize=2) if v])
     for name, v in (("16 ms", got[:, 0]), ("a pause after 1 shot in 8", got[:, 1])):

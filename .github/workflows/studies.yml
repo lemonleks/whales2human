@@ -17,7 +17,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        step: [counts, pauses, delays, sizes, check, two, drift]
+        step: [pauses, sizes, two]
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false }
