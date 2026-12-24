@@ -1,21 +1,17 @@
-name: Rehearsal, one open day
+name: Trial of the check, open months
 on:
   push:
     branches: [scan/monterey-rehearsal]
 permissions:
   contents: read
+  actions: read
 defaults:
   run:
     working-directory: experiments/killer-whales-monterey
 jobs:
-  scan:
+  trial:
     runs-on: ubuntu-latest
-    timeout-minutes: 355
-    strategy:
-      fail-fast: false
-      max-parallel: 20
-      matrix:
-        part: [0, 1, 2, 3, 4, 5]
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false }
@@ -26,11 +22,13 @@ jobs:
         run: |
           git clone -q https://github.com/duane-edgington/perch2-pytorch-port port && git -C port checkout -q 761abac5d
           git clone -q https://github.com/mbari-org/perch-hoplite-orcas-MBNMS mbari && git -C mbari checkout -q 7b4359070 && cp mbari/models/orca_v10.pt mbari/
-          for i in 1 2 3 4 5 6; do python -W ignore port/extract_weights.py | tail -1 && test -s port/perch_weights/weights.npz && break; sleep 120; done
+          python -W ignore port/extract_weights.py | tail -1
           grep -v clicks_soldeg inputs.sha256 | sha256sum -c
-      - run: |
-          lscpu | grep "Model name"; echo 2018-04-18 > days.txt; wc -l days.txt
-          for i in 1 2 3 4 5; do python -W ignore monterey.py scan days.txt lines-${{ matrix.part }}.jsonl 0 1 && ok=1 && break; sleep 60; done
-          date; gzip lines-${{ matrix.part }}.jsonl; test "$ok" = 1
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 51601701861 -R ${{ github.repository }} -D lines
+          python silence.py pack lines days-development.txt development.npz
+          python -W ignore hidden.py development.npz trial | tee hidden-trial.txt
       - uses: actions/upload-artifact@v4
-        with: { name: "lines-${{ matrix.part }}", path: "experiments/killer-whales-monterey/lines-*.jsonl.gz", retention-days: 90, compression-level: 0 }
+        with: { name: trial, path: experiments/killer-whales-monterey/hidden-trial.txt, retention-days: 90 }
