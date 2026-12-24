@@ -1,5 +1,5 @@
 name: Monterey, development months
-# Killer whale calls (MBARI's orca_v10) and sperm whale clicks in April 2018, October 2020 and April 2026, the months in which orca_v10 was trained.
+# Killer whale calls (MBARI orca_v10), sperm whale clicks and a laid whale in every minute. April 2018, October 2020, April 2026: the months in which orca_v10 was trained.
 on:
   push:
     paths: [".github/workflows/dev.yml"]

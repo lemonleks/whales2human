@@ -4,6 +4,7 @@
 
 Killer whales: MBARI's detector orca_v10 (Edgington and Ryan 2026) on Google's Perch V2, in windows of 5 s.
 Sperm whales: the chain of clicks of one whale in every minute, as in T-2565, between 2.5 and 7.5 kHz.
+Could a whale have been heard? Into every minute one whale from library.json is laid as loud as it was, and searched for in the same way.
 """
 
 import base64
@@ -28,6 +29,7 @@ UTC, FS, HEAD = datetime.timezone.utc, 16000, 332  # samples a second, bytes bef
 CHUNK, MINUTE, WINDOW = 600, 60, 5  # s
 BAND, STEP = (2500.0, 7500.0), 0.00025  # Hz and s, for clicks
 EVERY = 1  # look at one window of this many
+LIBRARY = json.loads((HERE / "library.json").read_text())  # minutes with a sperm whale from April 2018: click times, heights in dB of full scale
 
 
 def url(day):
@@ -71,16 +73,34 @@ def level(x):
     return t, np.sqrt(np.mean(env[:m].reshape(-1, k) ** 2, axis=1))
 
 
+def lay(t, env, times, heights):
+    """Clicks of 1 ms on top of the sound, as loud as they were (dB of full scale)."""
+    out, step = env.astype(float) ** 2, t[1] - t[0]
+    k = max(1, round(0.001 / step))
+    for c, h in zip(times, heights):
+        i = round((c - t[0]) / step - k / 2)
+        if 0 <= i and i + k <= len(out):
+            out[i : i + k] += 10 ** (h / 10)
+    return np.sqrt(out)
+
+
+def search(t, env, seed):
+    at, q = g.a.clicks(t, env)
+    return g.whale(np.round(at, 4), np.round(q, 1), seed) if len(at) >= g.a.MIN_CLICKS else None
+
+
 def whales(x, seed):
-    """For every full minute the clicks of one sperm whale, times in s and heights in dB, or nothing."""
+    """For every full minute: the clicks of one sperm whale (times in s, heights in dB) or nothing, the background in dB, and whether a laid whale is found."""
     t, env = level(x)
-    out = []
+    found, noise, laid = [], [], []
     for i in range(len(x) // (MINUTE * FS)):
         w = slice(*np.searchsorted(t, (i * MINUTE, (i + 1) * MINUTE)))
-        at, q = g.a.clicks(t[w], env[w])
-        found = g.whale(np.round(at, 4), np.round(q, 1), seed + i) if len(at) >= g.a.MIN_CLICKS else None
-        out.append(found and [np.round(found[0], 3).tolist(), np.round(found[1], 1).tolist()])
-    return out
+        f = search(t[w], env[w], seed + i)
+        found.append(f and [np.round(f[0], 3).tolist(), np.round(f[1], 1).tolist()])
+        noise.append(round(float(20 * np.log10(np.median(env[w]) + 1e-12)), 1))
+        times, heights = LIBRARY[np.random.default_rng([seed, i]).integers(len(LIBRARY))]
+        laid.append(int(bool(search(t[w], lay(t[w], env[w], np.array(times) + i * MINUTE, heights), seed + i))))
+    return found, noise, laid
 
 
 class Detector:
@@ -137,7 +157,7 @@ def scan(days, out):
             if len(x) >= MINUTE * FS:
                 clicks = search.submit(whales, x, zlib.crc32(f"{day} {start}".encode()) % 2**31)
                 r["calls"] = np.round(detect(x), 2).tolist()
-                r["whale"] = clicks.result()
+                r["whale"], r["noise"], r["laid"] = clicks.result()
                 r["rms"] = round(float(20 * np.log10(np.std(x) + 1e-12)), 1)
             f.write(json.dumps(r, separators=(",", ":")) + "\n")
             f.flush()
