@@ -33,6 +33,7 @@ SHOTS, FEW = 20, 8  # shots in a row, at least; and at most if there are none
 PIECE = 61.4  # s
 ZERO, SCALE = 5.0, 1.5  # a peak is worth its height above 5 dB, so that a chain does not cross a pause on weak peaks
 LEAK = 0.1  # dB: above this the shots are heard in the click band
+PARTS = 12  # of the shot cycle, about a second each
 REACTIONS = ((0.0, 0.0), (0.005, 0.0), (0.0, 0.04))  # none, and the smallest of interest: s by which clicks come later, share of shots with a pause
 TIMES = 2  # moments at which each reaction is planted in a whale that heard shots
 DEAF = 6000  # deaf whales wanted, every whale and every stage is used once
@@ -153,6 +154,16 @@ def beside(u, stretch):
     return u * (1 + np.array([0, -5, -4, -3, -2, 2, 3, 4, 5])[:, None] / stretch)
 
 
+def uneven(u, y):
+    """Spread of the intervals between the parts of the shot cycle, over what chance gives (1.0). One value for each row of places."""
+    k = len(u)
+    b = ((u % 1.0 * PARTS).astype(int) % PARTS + PARTS * np.arange(k)[:, None]).ravel()
+    n = np.bincount(b, minlength=k * PARTS).reshape(k, PARTS)
+    s = np.bincount(b, np.tile(y, k), minlength=k * PARTS).reshape(k, PARTS)
+    held, used = np.sum(s**2 / np.maximum(n, 1), axis=1), np.sum(n > 0, axis=1)
+    return (held - y.sum() ** 2 / len(y)) / (used - 1) / ((np.sum(y**2) - held) / (len(y) - used))
+
+
 def trains(r):
     """The click times of the whale, one array for each piece in which it was found."""
     return [np.array(p["tc"]) for p in r["pieces"] if p]
@@ -168,7 +179,8 @@ def score(r):
     if len(y) < 100 or u.max() - u.min() < SHOTS:
         return None
     stretch = u.max() - u.min()
-    d = a.uneven(beside(u, stretch), y)
+    most = 2 * 1.4826 * np.median(np.abs(y))  # intervals far off say little about a few ms
+    d = uneven(beside(u, stretch), np.clip(y, -most, most))
     p = a.together(beside(g, stretch)) / len(g) if len(g) > 1 else np.zeros(2)
     return [float(d[0] - d[1:].mean()) * len(y) / 1000, len(y) / 1000, float(p[0] - p[1:].mean()), len(g)]
 

@@ -1,0 +1,37 @@
+name: Long recordings, studies on the development stations
+# Whales of stations 14 and 16 with the shots of other days. No whale is compared with the shots of its own recording.
+on:
+  push:
+    paths: [".github/workflows/studies.yml"]
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: 1
+  OMP_NUM_THREADS: 1
+  SCAN: "51466257219"
+jobs:
+  part:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/download-artifact@v4
+        with: { path: table, run-id: "${{ env.SCAN }}", github-token: "${{ github.token }}" }
+      - run: pip install -q numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0
+      - run: |
+          P=${{ matrix.part }}; mkdir out; cd air-gun-pause
+          again() { for i in 1 2 3 4; do python -W ignore "$@" && return; sleep 20; done; return 1; }
+          again rule.py full ../table ../out/full-$P.jsonl $P 20
+          again air_gun_pause.py deaf development ../table ../out/deaf-$P.jsonl $P 20
+          python -W ignore rule.py many ../table ../out/many-$P.jsonl 200 $P 20
+          gzip ../out/*; ls -la ../out
+      - uses: actions/upload-artifact@v4
+        with: { name: "studies-${{ matrix.part }}", path: out, retention-days: 5, compression-level: 0 }
