@@ -1,0 +1,23 @@
+name: Made-up worlds
+on:
+  push:
+    branches: [scan/monterey-worlds]
+permissions:
+  contents: read
+jobs:
+  worlds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        name: [nothing, silent, silent for one hour, half as active, half of them silent, silent from 45 min before the first call]
+        encounters: [100, 200]
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install -q numpy==2.5.5
+      - run: curl -sLO https://raw.githubusercontent.com/woestreich/cachalot_seasonal/3b83f194c4cbd3851865e5a922436273975a0b54/outputs/files/acoustic_outputs/clicks_soldeg.csv && echo "7c57ec6b599ea4409b9076fd798ace28fcb9fa067e61e8091e1a55955dd14904  clicks_soldeg.csv" | sha256sum -c
+      - run: python worlds.py clicks_soldeg.csv "${{ matrix.name }}" ${{ matrix.encounters }} 60
