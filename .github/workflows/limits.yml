@@ -1,0 +1,49 @@
+name: Long recordings, which smaller reactions are ruled out
+# Thought of after the verdict of run 51528805195, decides nothing.
+on:
+  push:
+    paths: [".github/workflows/limits.yml"]
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: 1
+  OMP_NUM_THREADS: 1
+  TEST: "51528805195"
+jobs:
+  plant:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: sha256sum -c limits.sha256
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/download-artifact@v4
+        with: { name: "scan-${{ matrix.part }}", path: table, run-id: "${{ env.TEST }}", github-token: "${{ github.token }}" }
+      - run: pip install -q numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0
+      - run: |
+          P=${{ matrix.part }}; python -W ignore air-gun-pause/limits.py plant table limits-$P.jsonl 0 1; wc -l limits-$P.jsonl; gzip limits-$P.jsonl
+      - uses: actions/upload-artifact@v4
+        with: { name: "limits-${{ matrix.part }}", path: "limits-*.jsonl.gz", retention-days: 30, compression-level: 0 }
+  tell:
+    needs: plant
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: sha256sum -c limits.sha256
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "limits-*", path: lines, merge-multiple: true }
+      - run: pip install -q numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0
+      - run: python -W ignore air-gun-pause/limits.py tell lines | tee limits.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: limits, path: limits.txt, retention-days: 90 }

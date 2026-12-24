@@ -1,0 +1,9 @@
+84d882b9d3f5d1e62f07abd9016750401cdb4b44be9553af05ffd9105b77b22f  air-gun-pause/air_gun_pause.py
+9662ae20d6e19728170a70a05aca0e4ec03cefbc341d227d219758c98654f15e  air-gun-pause/limits.py
+4471dd45c3babef2d4051bcab0802f9112c21fb4fdb50cd057ef74f05879142c  air-gun-pause/replay.py
+db8192fd8ac8a978f95680fb1eae7b908af09f45cf22b70b323b843b5321a519  air-gun-pause/scores/deaf.csv.gz
+64c1dbcfd53be76f27ca73c55f6f89755ed8dc9e1e1536b2af11b1bbd7509999  air-gun-pause/scores/heard-stn13.csv.gz
+40ba2293e971f345ea380602b158212a9c18564eccacf12b7ab42f83ab2813ac  air-gun-pause/scores/heard-stn15.csv.gz
+8b06e817b37c01b5e318a87a5f881c1235da47888b7219cd69fa95eecede6638  air-gun-pause/scores/heard-stn17.csv.gz
+a016ec68575eb1c0593bda3fb284936ce0d950bc1d3bef60a0673cb20ae1540d  air-gun-pause/scores/heard-stn19.csv.gz
+0a019164a08b0dc8045062b2c700bf8701d63582813229deaa28d6ffb052791c  air-gun-beat/air_gun_beat.py
