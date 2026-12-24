@@ -1,6 +1,6 @@
-2018-04-05 13:57: 4 alarms, found over clicks 16% of 32, over the rest 16% of 32
-2018-04-18 10:48: 24 alarms, found over clicks 58% of 192, over the rest 70% of 192
-2018-04-20 18:40: 3 alarms, found over clicks 92% of 24, over the rest 96% of 24
-2018-04-23 22:58: 24 alarms, found over clicks 68% of 192, over the rest 67% of 192
-2026-04-21 13:04: 7 alarms, found over clicks 45% of 56, over the rest 59% of 56
-5 encounters: over clicks 55%, over the rest 61%: clicks do not explain it
+2018-04-05 13:57: 4 alarms, found over clicks 16% of 32, over the rest 16% of 32; noticed as an encounter 1% and 1%
+2018-04-18 10:48: 24 alarms, found over clicks 58% of 192, over the rest 70% of 192; noticed as an encounter 100% and 100%
+2018-04-20 18:41: 3 alarms, found over clicks 79% of 24, over the rest 92% of 24; noticed as an encounter 50% and 77%
+2018-04-23 22:58: 24 alarms, found over clicks 68% of 192, over the rest 67% of 192; noticed as an encounter 100% and 100%
+2026-04-21 13:04: 7 alarms, found over clicks 45% of 56, over the rest 59% of 56; noticed as an encounter 67% and 89%
+5 of 5 encounters checked, noticed over clicks 3.2, over the rest 3.7: clicks do not hide the calls

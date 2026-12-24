@@ -29,7 +29,7 @@ QUESTIONS = {"after the call": (0, 60), "around the call": (-60, 120)}  # minute
 SURE, ERRORS = 0.0125, 1.96  # one-sided chance for each of two questions; standard errors on both sides of an interval of 95%
 LEFT = 0.7  # they carry on if they keep more than this share of their clicking
 ENOUGH = 12  # encounters without which there is no answer
-HEARD = 0.8  # what was heard before must still be heard at least so often, or a yes does not count
+HEARD = 0.8  # laid whales must be found equally often before and after, up to this factor. So must calls over clicks and elsewhere
 DRAWS, SEED = 2000, 20261224
 
 
@@ -99,9 +99,14 @@ def far(t, sure, reach):
     return np.minimum(at - s[i - 1], s[i] - at) > reach * TICK
 
 
+def around(alarms, t):
+    """The alarms of an encounter: from an hour before the one that made it certain to an hour after t."""
+    return alarms[(alarms >= (t - HOUR - 1) * TICK) & (alarms < (t + HOUR) * TICK)]
+
+
 def noticed(alarms, t, share):
     """The chance that a call is certain within an hour of t, if each alarm is found only with the chance `share`."""
-    a = alarms[(alarms >= (t - HOUR) * TICK) & (alarms < (t + HOUR) * TICK)]
+    a = around(alarms, t)
     return np.mean([len(certain(a[k])) > 0 for k in np.random.default_rng(SEED).random((DRAWS, len(a))) < share])
 
 
@@ -132,17 +137,17 @@ class Minutes:
         x = np.stack([np.ones(len(t)), *pasts, noise * before / (10 * PAST), noise * after / (10 * long)], 1)
         return ok, kind, x, self.sum(self.whale, t, t + long)
 
-    def heard(self, moments, long):
-        """How often laid whales are found from the moments on, and in the three hours before. Only whales not louder than those that were heard there."""
-        share = []
-        for shift, length in ((0, long), (-PAST, PAST)):
-            found = []
-            for t in moments:
-                own, w = slice(t - PAST, t), slice(t + shift, t + shift + length)
-                quiet = self.free[w] & (self.level[w] <= np.median(self.level[own][self.is_whale[own]]))
-                found += self.laid[w][quiet].tolist()
-            share.append(np.mean(found) if found else 0.0)
-        return share
+    def heard(self, moments, long, weight):
+        """How often laid whales are found from the moments on, and in the three hours before. Only whales not louder than those that were heard there.
+        Each counts with the weight of its moment: what matters is how we hear where whales are expected."""
+        found = np.zeros((2, 2))
+        for t, w in zip(moments, weight):
+            own = slice(t - PAST, t)
+            loud = np.median(self.level[own][self.is_whale[own]])
+            for k, at in enumerate((slice(t, t + long), own)):
+                quiet = self.free[at] & (self.level[at] <= loud)
+                found[k] += w * self.laid[at][quiet].sum(), w * quiet.sum()
+        return found[:, 0] / np.where(found[:, 1] > 0, found[:, 1], 1)
 
 
 def forecast(x, fit):
@@ -199,13 +204,29 @@ def chance(rows, got):
     return min(float(d.sum()), 1.0)
 
 
+def thin(rows, share):
+    """How often 0, 1, 2 ... whale minutes are heard, if each of them is heard only with the chance `share`."""
+    table = np.zeros((rows.shape[1], rows.shape[1]))
+    table[0, 0] = 1
+    for y in range(1, len(table)):
+        table[y] = (1 - share) * table[y - 1]
+        table[y, 1:] += share * table[y - 1, :-1]
+    return rows @ table
+
+
 def compare(m, starts, shift, long, sticks):
     """Whale minutes in all encounters against what was expected, and the same with all encounters moved by every number of days."""
     t = starts + shift
     ok, got, want, var, which = sticks(t)
-    t, got, want, var, rows = t[ok], int(got[ok].sum()), want[ok].sum(), var[ok].sum(), [sticks.row(*w) for w in which[ok]]
+    t, got, each, var = t[ok], int(got[ok].sum()), want[ok], var[ok].sum()
+    want = each.sum()
     if not want or not var:
         return None
+    now, before = heard = m.heard(t, long, each)
+    rows = thin(np.array([sticks.row(*w) for w in which[ok]]), min(now / before, 1) if before else 1)  # a yes must be clear even if we hear worse than before
+    n = np.arange(long + 1)
+    fair = rows @ n
+    off = (got - fair.sum()) / np.sqrt(max((rows @ n**2 - fair**2).sum(), 1e-12))
     days = np.arange(4, m.days - 3)
     moved = ((starts + days[:, None] * DAY) % (m.days * DAY)).ravel()
     ok, *sums = sticks(moved + shift)
@@ -223,10 +244,10 @@ def compare(m, starts, shift, long, sticks):
         "low": ratio - wide,
         "high": ratio + wide,
         "p": chance(rows, got),
-        "moved": (1 + np.sum(z <= (got - want) / error + 1e-9)) / (1 + len(z)),
+        "moved": (1 + np.sum(z <= off + 1e-9)) / (1 + len(z)),
         "moves": len(z),
         "spread": spread,
-        "heard": m.heard(t, long),
+        "heard": heard,
         "when": t - shift,
     }
 
@@ -234,10 +255,10 @@ def compare(m, starts, shift, long, sticks):
 def answer(r):
     if r is None or r["encounters"] < ENOUGH:
         return "too few"
-    if max(r["p"], r["moved"]) <= SURE:
-        now, before = r["heard"]
-        return "yes" if now >= HEARD * before > 0 else "undecided, because whales could not be heard as well as before"
-    return "no" if r["low"] > LEFT else "undecided"
+    word = "yes" if max(r["p"], r["moved"]) <= SURE else "no" if r["low"] > LEFT else ""
+    if word and not min(r["heard"]) >= HEARD * max(r["heard"]) > 0:
+        return "undecided, because whales could not be heard equally well before and after"
+    return word or "undecided"
 
 
 def hides(over, rest, count):

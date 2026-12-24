@@ -64,7 +64,8 @@ def worlds(r):
         "clicks hide all calls": {"hide": 1.0},
         "three calls each, clicks hide a fifth of them": {"three": True, "hide": 0.2},
         "three calls each, clicks hide half of them": {"three": True, "hide": 0.5},
-        "something hides faint whales, real and laid ones": {"faint": 0.65},
+        "something hides a sixth of the clicks, real and laid": {"faint": 0.17},
+        "something hides two thirds of the clicks, real and laid": {"faint": 0.65},
         "all encounters on 60 following days": {"days": 60},
         "all encounters on 60 following days, half as active": {"days": 60, "left": 0.5},
         "silent": {"left": 0.0},
@@ -140,11 +141,9 @@ def world(
     lead, only     the reaction begins so many minutes before the first call, and lasts so many minutes instead of the encounter and half an hour
     noise          dB more during a share `noisy` of the encounters, for `brief` minutes or as long as they last. 3 dB more hide 30% of the whale minutes, here and everywhere
     hide           share of the calls that a whale minute swallows
-    faint          share of the whale minutes that something hides during the encounter, laid whales as well, if they are no louder than the real ones. Of the louder ones a tenth
+    faint          share of the whale minutes that something hides during the encounter, and of the laid whales that are not louder than the real ones. Of the louder ones a sixth of it
     """
     background = np.repeat(rng.normal(0, 1.2, r.n // 180 + 1), 180)[: r.n] + rng.normal(0, 0.5, r.n)
-    louder = rng.random(r.n) < 0.5
-    laid = np.ones(r.n, bool)
     alarms, silent, hidden = [], [], []
     for t in starts(r, rng, k, r.all if where is None else where, alone, days):
         long = np.exp(rng.uniform(np.log(17), np.log(430)))  # minutes from the first alarm to the last
@@ -160,11 +159,14 @@ def world(
             background[t - 10 : int(t + (brief or long + 30))] += noise
         if faint:
             hidden.append(slice(t, int(t + long + 30)))
-    whale = r.on & (rng.random(r.n) < np.clip(0.8 * 0.7 ** (background / 3), 0, 1))
+    hear = 0.7 ** (background / 3)
+    whale = r.on & (rng.random(r.n) < np.clip(0.8 * hear, 0, 1))
+    louder = rng.random(r.n) < 0.5  # laid whales that are louder than the real ones, and found more often
+    laid = rng.random(r.n) < np.clip(np.where(louder, 0.8, 0.32) * hear, 0, 1)
     for w in hidden:
         gone = rng.random(len(whale[w]))
         whale[w] &= gone >= faint
-        laid[w] = gone >= np.where(louder[w], 0.1, faint)
+        laid[w] &= gone >= np.where(louder[w], faint / 6, faint)
     for w in silent:
         whale[w] &= rng.random(len(whale[w])) < left
     alarms = np.unique(np.concatenate(alarms))
@@ -187,7 +189,7 @@ def answer(r, m, hide, i):
     said = s.answer(r)
     if said == "yes" and hide:
         a, rng = m.alarms["orca_call"], np.random.default_rng([i, 1])
-        windows = [8 * min(24, int(np.sum((a >= (t - 60) * s.TICK) & (a < (t + 60) * s.TICK)))) for t in r["when"]]
+        windows = [8 * min(24, len(s.around(a, t))) for t in r["when"]]
         over = [s.noticed(a, t, rng.binomial(n, 1 - hide) / n) for t, n in zip(r["when"], windows)]
         if s.hides(over, [s.noticed(a, t, 1.0) for t in r["when"]], len(windows)):
             return "undecided"

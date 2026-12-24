@@ -40,8 +40,7 @@ def main(file, trial=False):
     for t in starts[count]:
         name = (first + datetime.timedelta(minutes=int(t))).strftime("%Y-%m-%d %H:%M")
         rng = np.random.default_rng(zlib.crc32(name.encode()))
-        a = m.alarms["orca_call"]
-        a = rng.permutation(a[(a >= (t - 60) * s.TICK) & (a < (t + 60) * s.TICK)])[:MOST]
+        a = rng.permutation(s.around(m.alarms["orca_call"], t))[:MOST]
         host = np.arange((t - 240) * s.TICK, (t - 60) * s.TICK)
         kinds = [rng.permutation(host[m.is_whale[host // s.TICK] == w])[: TIMES * len(a)] for w in (True, False)]
         if min(map(len, kinds)) < LEAST:
