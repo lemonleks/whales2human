@@ -198,8 +198,9 @@ if __name__ == "__main__":
     if len(sys.argv) not in (3, 5):
         sys.exit(__doc__)
     record = Record(sys.argv[1])
-    if sys.argv[2] == "names":
-        sys.exit("\n".join(worlds(record)))
+    if len(sys.argv) == 3:
+        print("\n".join(worlds(record)))
+        sys.exit()
     name, k, repeats = sys.argv[2], int(sys.argv[3]), int(sys.argv[4])
     settings, got, answers = worlds(record)[name], [], []
     for i in range(repeats):
