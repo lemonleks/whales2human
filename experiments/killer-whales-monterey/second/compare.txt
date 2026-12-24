@@ -1,0 +1,49 @@
+nothing, 200 encounters, after the call: no / no, 34 / 34 encounters: the same
+nothing, 200 encounters, around the call: undecided / undecided, 37 / 37 encounters: the same
+nothing, 120 encounters, after the call: no / no, 21 / 21 encounters: the same
+nothing, 120 encounters, around the call: no / no, 23 / 23 encounters: the same
+silent, 200 encounters, after the call: yes / yes, 37 / 37 encounters: the same
+silent, 200 encounters, around the call: yes / yes, 34 / 34 encounters: the same
+silent, 120 encounters, after the call: yes / yes, 13 / 13 encounters: the same
+silent, 120 encounters, around the call: undecided / undecided, 20 / 20 encounters: the same
+silent for one hour, 200 encounters, after the call: yes / yes, 39 / 39 encounters: the same
+silent for one hour, 200 encounters, around the call: yes / yes, 42 / 42 encounters: the same
+silent for one hour, 120 encounters, after the call: yes / yes, 20 / 20 encounters: the same
+silent for one hour, 120 encounters, around the call: undecided / undecided, 24 / 24 encounters: the same
+half as active, 200 encounters, after the call: undecided / undecided, 31 / 31 encounters: the same
+half as active, 200 encounters, around the call: no / no, 32 / 32 encounters: the same
+half as active, 120 encounters, after the call: undecided / undecided, 20 / 20 encounters: the same
+half as active, 120 encounters, around the call: undecided / undecided, 17 / 17 encounters: the same
+silent from 45 min before the first call, 200 encounters, after the call: yes / yes, 27 / 27 encounters: the same
+silent from 45 min before the first call, 200 encounters, around the call: yes / yes, 31 / 31 encounters: the same
+silent from 45 min before the first call, 120 encounters, after the call: undecided / undecided, 17 / 17 encounters: the same
+silent from 45 min before the first call, 120 encounters, around the call: yes / yes, 22 / 22 encounters: the same
+calls after 10 silent minutes, clicking before, 200 encounters, after the call: no / no, 141 / 141 encounters: the same
+calls after 10 silent minutes, clicking before, 200 encounters, around the call: undecided / undecided, 94 / 94 encounters: the same
+calls after 10 silent minutes, clicking before, 120 encounters, after the call: yes / yes, 90 / 90 encounters: the same
+calls after 10 silent minutes, clicking before, 120 encounters, around the call: undecided / undecided, 70 / 70 encounters: the same
+alone, whales there, a fifth of them silent for an hour, 200 encounters, after the call: no / no, 189 / 189 encounters: the same
+alone, whales there, a fifth of them silent for an hour, 200 encounters, around the call: no / no, 168 / 168 encounters: the same
+alone, whales there, a fifth of them silent for an hour, 120 encounters, after the call: undecided / undecided, 115 / 115 encounters: the same
+alone, whales there, a fifth of them silent for an hour, 120 encounters, around the call: undecided / undecided, 100 / 100 encounters: the same
+half the encounters 6 dB louder, 200 encounters, after the call: no / no, 17 / 17 encounters: the same
+half the encounters 6 dB louder, 200 encounters, around the call: undecided / undecided, 21 / 21 encounters: the same
+half the encounters 6 dB louder, 120 encounters, after the call: too few / too few, 11 / 11 encounters: the same
+half the encounters 6 dB louder, 120 encounters, around the call: undecided / undecided, 13 / 13 encounters: the same
+alone, whales there, always 2.5 dB louder, 200 encounters, after the call: no / no, 123 / 123 encounters: the same
+alone, whales there, always 2.5 dB louder, 200 encounters, around the call: no / no, 141 / 141 encounters: the same
+alone, whales there, always 2.5 dB louder, 120 encounters, after the call: no / no, 74 / 74 encounters: the same
+alone, whales there, always 2.5 dB louder, 120 encounters, around the call: no / no, 95 / 95 encounters: the same
+clicks hide half of the calls, 200 encounters, after the call: no / no, 29 / 29 encounters: the same
+clicks hide half of the calls, 200 encounters, around the call: undecided / undecided, 28 / 28 encounters: the same
+clicks hide half of the calls, 120 encounters, after the call: undecided / undecided, 23 / 23 encounters: the same
+clicks hide half of the calls, 120 encounters, around the call: undecided / undecided, 19 / 19 encounters: the same
+a day with whales turns quiet, 200 encounters, after the call: yes / yes, 36 / 36 encounters: the same
+a day with whales turns quiet, 200 encounters, around the call: yes / yes, 40 / 40 encounters: the same
+a day with whales turns quiet, 120 encounters, after the call: yes / yes, 13 / 13 encounters: the same
+a day with whales turns quiet, 120 encounters, around the call: undecided / undecided, 18 / 18 encounters: the same
+weeks with few whales, 200 encounters, after the call: too few / too few, 4 / 4 encounters: the same
+weeks with few whales, 200 encounters, around the call: too few / too few, 3 / 3 encounters: the same
+weeks with few whales, 120 encounters, after the call: too few / too few, 4 / 4 encounters: the same
+weeks with few whales, 120 encounters, around the call: too few / too few, 4 / 4 encounters: the same
+48 of 48 the same

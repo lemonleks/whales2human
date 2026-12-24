@@ -1,0 +1,28 @@
+nothing, 200 encounters: | after the call: 32, ratio 1.02, yes 0, no 28, undecided 32, too few 0 | around the call: 32, ratio 0.96, yes 0, no 20, undecided 40, too few 0 of 60
+killer whales in April, May, September and October only, 200 encounters: | after the call: 32, ratio 0.97, yes 1, no 24, undecided 35, too few 0 | around the call: 31, ratio 1.02, yes 1, no 27, undecided 32, too few 0 of 60
+calls after 3 silent hours, 200 encounters: | after the call: 8, ratio 1.06, yes 0, no 2, undecided 5, too few 53 | around the call: 12, ratio 0.69, yes 2, no 0, undecided 32, too few 26 of 60
+calls after 30 silent minutes, clicking before, 200 encounters: | after the call: 142, ratio 0.91, yes 2, no 25, undecided 33, too few 0 | around the call: 124, ratio 0.43, yes 60, no 0, undecided 0, too few 0 of 60
+calls after 10 silent minutes, clicking before, 200 encounters: | after the call: 140, ratio 0.93, yes 3, no 45, undecided 12, too few 0 | around the call: 100, ratio 0.88, yes 5, no 46, undecided 9, too few 0 of 60
+weeks with few whales, 200 encounters: | after the call: 5, ratio 0.24, yes 0, no 0, undecided 0, too few 60 | around the call: 5, ratio 0.25, yes 0, no 0, undecided 0, too few 60 of 60
+a day with whales turns quiet, 200 encounters: | after the call: 34, ratio 0.30, yes 60, no 0, undecided 0, too few 0 | around the call: 37, ratio 0.56, yes 45, no 0, undecided 15, too few 0 of 60
+half the encounters 2.5 dB louder, 200 encounters: | after the call: 28, ratio 1.00, yes 2, no 20, undecided 38, too few 0 | around the call: 30, ratio 0.98, yes 1, no 16, undecided 43, too few 0 of 60
+half the encounters 6 dB louder, 200 encounters: | after the call: 17, ratio 1.05, yes 1, no 13, undecided 44, too few 2 | around the call: 20, ratio 1.03, yes 1, no 14, undecided 45, too few 0 of 60
+clicks hide half of the calls, 200 encounters: | after the call: 32, ratio 0.98, yes 1, no 23, undecided 36, too few 0 | around the call: 33, ratio 0.94, yes 2, no 21, undecided 37, too few 0 of 60
+clicks hide all calls, 200 encounters: | after the call: 30, ratio 0.98, yes 0, no 13, undecided 47, too few 0 | around the call: 32, ratio 0.84, yes 6, no 13, undecided 41, too few 0 of 60
+clicks hide a fifth of the calls, 200 encounters: | after the call: 32, ratio 1.00, yes 0, no 24, undecided 36, too few 0 | around the call: 32, ratio 0.96, yes 0, no 20, undecided 40, too few 0 of 60
+silent, 200 encounters: | after the call: 30, ratio 0.06, yes 60, no 0, undecided 0, too few 0 | around the call: 32, ratio 0.43, yes 55, no 0, undecided 5, too few 0 of 60
+silent from 45 min before the first call, 200 encounters: | after the call: 27, ratio 0.12, yes 43, no 0, undecided 17, too few 0 | around the call: 31, ratio 0.08, yes 60, no 0, undecided 0, too few 0 of 60
+silent for one hour, 200 encounters: | after the call: 30, ratio 0.31, yes 51, no 0, undecided 9, too few 0 | around the call: 32, ratio 0.53, yes 46, no 0, undecided 14, too few 0 of 60
+silent for 15 min, 200 encounters: | after the call: 31, ratio 1.15, yes 0, no 31, undecided 29, too few 0 | around the call: 32, ratio 0.89, yes 2, no 13, undecided 45, too few 0 of 60
+half as active, 200 encounters: | after the call: 31, ratio 0.61, yes 20, no 0, undecided 40, too few 0 | around the call: 32, ratio 0.70, yes 10, no 3, undecided 47, too few 0 of 60
+half of them silent, 200 encounters: | after the call: 31, ratio 0.68, yes 15, no 0, undecided 45, too few 0 | around the call: 32, ratio 0.73, yes 11, no 2, undecided 47, too few 0 of 60
+alone, calls 2 minutes after the last click, 200 encounters: | after the call: 167, ratio 1.04, yes 0, no 60, undecided 0, too few 0 | around the call: 146, ratio 1.60, yes 0, no 60, undecided 0, too few 0 of 60
+alone, whales there, always 2.5 dB louder, 200 encounters: | after the call: 125, ratio 0.92, yes 5, no 39, undecided 16, too few 0 | around the call: 145, ratio 0.99, yes 1, no 58, undecided 1, too few 0 of 60
+alone, whales there, always 6 dB louder for 29 minutes, 200 encounters: | after the call: 113, ratio 0.95, yes 1, no 42, undecided 17, too few 0 | around the call: 126, ratio 1.01, yes 2, no 56, undecided 2, too few 0 of 60
+alone, whales there, 200 encounters: | after the call: 191, ratio 1.01, yes 0, no 60, undecided 0, too few 0 | around the call: 166, ratio 1.03, yes 1, no 58, undecided 1, too few 0 of 60
+alone, calls 30 minutes after the last click, 200 encounters: | after the call: 193, ratio 1.07, yes 0, no 57, undecided 3, too few 0 | around the call: 142, ratio 0.82, yes 31, no 29, undecided 0, too few 0 of 60
+alone, whales there, half of them silent for an hour, 200 encounters: | after the call: 191, ratio 0.54, yes 60, no 0, undecided 0, too few 0 | around the call: 166, ratio 0.79, yes 39, no 19, undecided 2, too few 0 of 60
+alone, whales there, a fifth of them silent for an hour, 200 encounters: | after the call: 191, ratio 0.82, yes 32, no 18, undecided 10, too few 0 | around the call: 166, ratio 0.94, yes 4, no 53, undecided 3, too few 0 of 60
+alone, silent for 5 minutes, 200 encounters: | after the call: 190, ratio 1.00, yes 0, no 58, undecided 2, too few 0 | around the call: 166, ratio 0.98, yes 1, no 58, undecided 1, too few 0 of 60
+alone, whales there, clicks hide a fifth of the calls, 200 encounters: | after the call: 182, ratio 1.01, yes 1, no 59, undecided 0, too few 0 | around the call: 168, ratio 1.02, yes 1, no 59, undecided 0, too few 0 of 60
+alone, whales there, clicks hide half of the calls, 200 encounters: | after the call: 180, ratio 1.00, yes 0, no 59, undecided 1, too few 0 | around the call: 168, ratio 1.00, yes 3, no 57, undecided 0, too few 0 of 60

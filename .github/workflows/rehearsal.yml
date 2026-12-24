@@ -1,0 +1,36 @@
+name: Rehearsal, one open day
+on:
+  push:
+    branches: [scan/monterey-rehearsal]
+permissions:
+  contents: read
+defaults:
+  run:
+    working-directory: experiments/killer-whales-monterey
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        part: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install -q torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu && pip install -q numpy==2.5.5 scipy==1.18.1 openvino==2026.5.1 onnx huggingface_hub
+      - name: The detector, as in the guide
+        run: |
+          git clone -q https://github.com/duane-edgington/perch2-pytorch-port port && git -C port checkout -q 761abac5d
+          git clone -q https://github.com/mbari-org/perch-hoplite-orcas-MBNMS mbari && git -C mbari checkout -q 7b4359070 && cp mbari/models/orca_v10.pt mbari/
+          for i in 1 2 3 4 5 6; do python -W ignore port/extract_weights.py | tail -1 && test -s port/perch_weights/weights.npz && break; sleep 120; done
+          grep -v clicks_soldeg inputs.sha256 | sha256sum -c
+      - run: |
+          lscpu | grep "Model name"; echo 2018-04-18 > days.txt; wc -l days.txt
+          for i in 1 2 3 4 5; do python -W ignore monterey.py scan days.txt lines-${{ matrix.part }}.jsonl 0 1 && ok=1 && break; sleep 60; done
+          date; gzip lines-${{ matrix.part }}.jsonl; test "$ok" = 1
+      - uses: actions/upload-artifact@v4
+        with: { name: "lines-${{ matrix.part }}", path: "experiments/killer-whales-monterey/lines-*.jsonl.gz", retention-days: 90, compression-level: 0 }
