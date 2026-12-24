@@ -281,7 +281,10 @@ def verdict(m, say=print):
     say(f"{len(starts)} encounters with killer whales in {m.days} days")
     for q, (shift, long) in QUESTIONS.items():
         out[q] = compare(m, starts, shift, long, Yardsticks(m, long))
-        say(f"{q}: {line(out[q])}: {answer(out[q])}" + (", if hidden.py finds that clicks do not hide the calls" if answer(out[q]) == "yes" else ""))
+        say(
+            f"{q}: {line(out[q])}: {answer(out[q])}"
+            + (", if hidden.py finds that clicks do not hide the calls" if shift < 0 and answer(out[q]) == "yes" else "")
+        )
     return out
 
 

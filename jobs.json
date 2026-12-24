@@ -1,120 +1,12 @@
 [
 [
 {
-"name": "nothing",
-"k": 200
-},
-{
-"name": "silent",
-"k": 100
-},
-{
-"name": "alone, whales there, clicks hide a fifth of the calls",
-"k": 50
-}
-],
-[
-{
-"name": "nothing",
-"k": 100
-},
-{
-"name": "silent from 45 min before the first call",
-"k": 200
-},
-{
-"name": "alone, whales there, clicks hide half of the calls",
-"k": 50
-}
-],
-[
-{
-"name": "killer whales in April, May, September and October only",
-"k": 200
-},
-{
-"name": "silent from 45 min before the first call",
-"k": 100
-}
-],
-[
-{
-"name": "calls after 3 silent hours",
-"k": 200
-},
-{
-"name": "silent for one hour",
-"k": 200
-}
-],
-[
-{
-"name": "calls after 30 silent minutes, clicking before",
-"k": 200
-},
-{
-"name": "silent for one hour",
-"k": 100
-}
-],
-[
-{
-"name": "calls after 10 silent minutes, clicking before",
-"k": 200
-},
-{
-"name": "silent for 15 min",
-"k": 200
-}
-],
-[
-{
-"name": "weeks with few whales",
-"k": 200
-},
-{
-"name": "half as active",
-"k": 200
-}
-],
-[
-{
-"name": "a day with whales turns quiet",
-"k": 200
-},
-{
-"name": "half as active",
-"k": 100
-}
-],
-[
-{
-"name": "half the encounters 6 dB louder",
-"k": 200
-},
-{
-"name": "half of them silent",
-"k": 200
-}
-],
-[
-{
-"name": "half the encounters 2.5 dB louder",
-"k": 200
-},
-{
-"name": "half of them silent",
-"k": 100
-}
-],
-[
-{
 "name": "clicks hide a fifth of the calls",
 "k": 200
 },
 {
-"name": "alone, whales there",
-"k": 50
+"name": "three calls each, clicks hide half of them",
+"k": 300
 }
 ],
 [
@@ -123,7 +15,7 @@
 "k": 200
 },
 {
-"name": "alone, the sperm whales are about to stop",
+"name": "alone, whales there, clicks hide a fifth of the calls",
 "k": 50
 }
 ],
@@ -133,7 +25,7 @@
 "k": 200
 },
 {
-"name": "alone, the sperm whales were about to stop an hour before",
+"name": "alone, whales there, clicks hide half of the calls",
 "k": 50
 }
 ],
@@ -141,70 +33,6 @@
 {
 "name": "three calls each, clicks hide a fifth of them",
 "k": 300
-},
-{
-"name": "alone, calls 2 minutes after the last click",
-"k": 50
-}
-],
-[
-{
-"name": "three calls each, clicks hide half of them",
-"k": 300
-},
-{
-"name": "alone, calls 30 minutes after the last click",
-"k": 50
-}
-],
-[
-{
-"name": "something hides a sixth of the clicks, real and laid",
-"k": 200
-},
-{
-"name": "alone, whales there, always 2.5 dB louder",
-"k": 50
-}
-],
-[
-{
-"name": "something hides two thirds of the clicks, real and laid",
-"k": 200
-},
-{
-"name": "alone, whales there, always 6 dB louder for 29 minutes",
-"k": 50
-}
-],
-[
-{
-"name": "all encounters on 60 following days",
-"k": 60
-},
-{
-"name": "alone, whales there, half of them silent for an hour",
-"k": 50
-}
-],
-[
-{
-"name": "all encounters on 60 following days, half as active",
-"k": 60
-},
-{
-"name": "alone, whales there, a fifth of them silent for an hour",
-"k": 50
-}
-],
-[
-{
-"name": "silent",
-"k": 200
-},
-{
-"name": "alone, silent for 5 minutes",
-"k": 50
 }
 ]
 ]
