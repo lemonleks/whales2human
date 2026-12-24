@@ -28,11 +28,11 @@ TRUTH = {
     "16 ms later": (0.016, 0.0, 1.0, ""),
     "8 ms sooner": (-0.008, 0.0, 1.0, ""),
     "8 ms later, two whales take turns": (0.008, 0.0, 1.0, "turns"),
-    "a pause after 1 shot in 50": (0.0, 0.02, 1.0, ""),
-    "a pause after 1 shot in 25": (0.0, 0.04, 1.0, ""),
-    "a pause after 1 shot in 12": (0.0, 1 / 12, 1.0, ""),
-    "a pause after 1 shot in 25, two whales take turns": (0.0, 0.04, 1.0, "turns"),
-    "one whale in ten pauses after 1 shot in 8": (0.0, 0.125, 0.1, ""),
+    "a pause after 1 shot in 40": (0.0, 0.025, 1.0, ""),
+    "a pause after 1 shot in 20": (0.0, 0.05, 1.0, ""),
+    "a pause after 1 shot in 10": (0.0, 0.1, 1.0, ""),
+    "a pause after 1 shot in 20, two whales take turns": (0.0, 0.05, 1.0, "turns"),
+    "one whale in ten pauses after 1 shot in 6": (0.0, 1 / 6, 0.1, ""),
     "a rhythm of their own every 8 to 14 s": (0.03, 0.1, 1.0, "clock 8 to 14 s"),
     "a rhythm of their own at the pace of the shots": (0.03, 0.1, 1.0, "clock like the shots"),
 }
@@ -112,7 +112,7 @@ if __name__ == "__main__":
     elif step == "full" and len(rest) == 4:
         rows = [r for r in load(rest[0], True) if g.takes_part(r) and g.number(r["file"]) % int(rest[3]) == int(rest[2])]
         rows = [with_shots_of(r, np.random.default_rng([g.a.SEED, g.number(r["file"])])) for r in rows]
-        g.each(full, [(f"{n} {r['file']}", (n, r)) for r in rows for n in ("nothing", "8 ms later", "a pause after 1 shot in 25")], rest[1])
+        g.each(full, [(f"{n} {r['file']}", (n, r)) for r in rows for n in ("nothing", "8 ms later", "a pause after 1 shot in 20")], rest[1])
     elif step == "judge" and len(rest) == 1:
         rows = list(g.lines(rest[0]))
         for name in dict.fromkeys(r["truth"] for r in rows if "truth" in r):
