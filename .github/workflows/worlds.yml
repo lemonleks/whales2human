@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false }
@@ -24,6 +24,6 @@ jobs:
           import json, subprocess, concurrent.futures as c
           jobs = json.load(open("jobs.json"))[${{ matrix.part }}]
           with c.ThreadPoolExecutor(4) as p:
-              for out in p.map(lambda j: subprocess.run(["python", "worlds.py", "clicks_soldeg.csv", j["name"], str(j["k"]), "200"], capture_output=True, text=True), jobs):
+              for out in p.map(lambda j: subprocess.run(["python", "worlds.py", "clicks_soldeg.csv", j["name"], str(j["k"]), "400"], capture_output=True, text=True), jobs):
                   print(out.stdout + out.stderr[-2000:], flush=True)
           PY
