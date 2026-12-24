@@ -31,7 +31,7 @@ jobs:
           again() { for i in 1 2 3 4; do python -W ignore "$@" && return; sleep 20; done; return 1; }
           again rule.py full ../table ../out/full-$P.jsonl $P 20
           again air_gun_pause.py deaf development ../table ../out/deaf-$P.jsonl $P 20
-          python -W ignore rule.py many ../table ../out/many-$P.jsonl 200 $P 20
+          python -W ignore rule.py many ../table ../out/many-$P.jsonl 100 $P 20
           gzip ../out/*; ls -la ../out
       - uses: actions/upload-artifact@v4
         with: { name: "studies-${{ matrix.part }}", path: out, retention-days: 5, compression-level: 0 }
