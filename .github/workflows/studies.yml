@@ -11,6 +11,24 @@ env:
   OMP_NUM_THREADS: 1
   SCAN: "51466257219"
 jobs:
+  development:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        step: [counts, pauses, delays, sizes, check, two, drift]
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/download-artifact@v4
+        with: { path: table, run-id: "${{ env.SCAN }}", github-token: "${{ github.token }}" }
+      - run: pip install -q numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0
+      - run: cd air-gun-pause && python -W ignore development.py ../table ${{ matrix.step }} | tee ../${{ matrix.step }}.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: "development-${{ matrix.step }}", path: "${{ matrix.step }}.txt", retention-days: 14 }
   part:
     runs-on: ubuntu-latest
     timeout-minutes: 300

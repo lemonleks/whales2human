@@ -3,13 +3,14 @@
   python3 air_gun_pause.py scan PART OUT K N           shots and clicks of every Nth recording from K on, PART is development or test
   python3 air_gun_pause.py heard PART TABLES OUT K N   scores of the whales that heard shots, as they are and with a planted reaction on top
   python3 air_gun_pause.py deaf PART TABLES OUT K N    scores of whales without shots, laid into real shot sound
-  python3 air_gun_pause.py verdict SCORES              the rule
+  python3 air_gun_pause.py verdict PART TABLES SCORES  the rule
 
 TABLES is a folder with the lines of a complete scan, SCORES one with the lines of both score steps. Every step can be started again.
 """
 
 import collections
 import concurrent.futures
+import datetime
 import gzip
 import io
 import json
@@ -23,7 +24,7 @@ import numpy as np
 from numpy.lib.stride_tricks import sliding_window_view
 from scipy import fft, signal
 
-sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "air-gun-beat"))
+sys.path.append(str(pathlib.Path(__file__).resolve().parents[1] / "air-gun-beat"))
 import air_gun_beat as a
 
 LOW, MID = (40.0, 160.0, 0.02), (2000.0, 3800.0, 0.00025)  # Hz, and s per step: shots, and what the long recordings hold of a click
@@ -35,10 +36,11 @@ ZERO, SCALE = 5.0, 1.5  # a peak is worth its height above 5 dB, so that a chain
 LEAK = 0.1  # dB: above this the shots are heard in the click band
 PARTS = 12  # of the shot cycle, about a second each
 REACTIONS = ((0.0, 0.0), (0.008, 0.0), (0.0, 0.04))  # none, and the smallest of interest: s by which clicks come later, share of shots with a pause
+DRIFT = 1.2  # s, up or down, by which the moment of a planted reaction moves in the shot cycle over a recording, see plan.md
 TIMES = 2  # moments at which each reaction is planted in a whale that heard shots
 DEAF = 6000  # deaf whales wanted, every whale and every stage is used once
 Z = 2.24  # one-sided 1.25%, for two questions together 2.5%
-MIN_FILES, MIN_DAYS = 500, 40  # recordings that count, and station days with something to count in every group
+MIN_FILES, MIN_WEEKS = 500, 20  # recordings that count, and weeks at a station with something to count in every group
 
 
 def levels(x, rate):
@@ -169,19 +171,26 @@ def trains(r):
     return [np.array(p["tc"]) for p in r["pieces"] if p]
 
 
-def score(r):
-    """Delay score, its weight, pause score, number of pauses of one recording. None if there is too little of the whale or of the shots."""
+def beats(r):
+    """Intervals against their neighbours, their places in the shot cycle, and those of the pauses. None if there is too little of the whale or of the shots."""
     shots, numbers = np.array(r["shots"]), np.array(r["numbers"])
     parts = [a.beat(tc) for tc in trains(r)]
     u, y, g = (np.concatenate([p[k] for p in parts]) if parts else np.array([]) for k in range(3))
     u, g = place(u, shots, numbers), place(g, shots, numbers)
     y, u, g = y[~np.isnan(u)], u[~np.isnan(u)], g[~np.isnan(g)]
-    if len(y) < 100 or u.max() - u.min() < SHOTS:
+    # a beat without any wobble is a machine
+    return (y, u, g) if len(y) >= 100 and np.ptp(u) >= SHOTS and np.median(np.abs(y)) else None
+
+
+def score(r):
+    """Delay score, its weight, pause score, number of pauses of one recording."""
+    found = beats(r)
+    if not found:
         return None
-    stretch = u.max() - u.min()
+    y, u, g = found
     most = 2 * 1.4826 * np.median(np.abs(y))  # intervals far off say little about a few ms
-    d = uneven(beside(u, stretch), np.clip(y, -most, most))
-    p = a.together(beside(g, stretch)) / len(g) if len(g) > 1 else np.zeros(2)
+    d = uneven(beside(u, np.ptp(u)), np.clip(y, -most, most))
+    p = a.together(beside(g, np.ptp(u))) / len(g) if len(g) > 1 else np.zeros(2)
     return [float(d[0] - d[1:].mean()) * len(y) / 1000, len(y) / 1000, float(p[0] - p[1:].mean()), len(g)]
 
 
@@ -258,11 +267,11 @@ def echoes(tc, rest):
 
 
 def arrivals(shots, numbers, rng):
-    """When the shots reach the whale: at a random moment of the cycle, which drifts by up to a second as ship and whale move."""
+    """When the shots reach the whale: at a random moment of the cycle, which drifts evenly as ship and whale move."""
     every = np.interp(np.arange(-2, numbers[-1] + 2), numbers, shots)
     pace = np.median(np.diff(shots) / np.diff(numbers))
     every[:2], every[-1] = shots[0] - pace * np.array([2, 1]), shots[-1] + pace
-    return every + rng.uniform(0, pace) + rng.uniform(-1, 1) * (every - every[0]) / (every[-1] - every[0])
+    return every + rng.uniform(0, pace) + rng.uniform(-DRIFT, DRIFT) * (every - every[0]) / (every[-1] - every[0])
 
 
 def late(tc, arrive, delay):
@@ -270,12 +279,12 @@ def late(tc, arrive, delay):
     return tc + delay * np.searchsorted(arrive, tc)
 
 
-def silent(tc, arrive, share, rng):
-    """Which clicks are left if the whale falls silent for 1.5 to 5 s after some of the shots."""
-    left = np.ones(len(tc), bool)
-    for s in arrive[rng.random(len(arrive)) < share]:
-        left &= (tc < s) | (tc > s + rng.uniform(1.5, 5))
-    return left
+def silent(tc, arrive, share, *seed):
+    """Which clicks are gone if the whale falls silent for 1.5 to 5 s after some of the shots."""
+    rng = np.random.default_rng([a.SEED, 1, *seed])
+    start = arrive[rng.random(len(arrive)) < share]
+    end = start + rng.uniform(1.5, 5, len(start))
+    return np.any((tc[:, None] >= start) & (tc[:, None] <= end), axis=1)
 
 
 # ---------------------------------------------------------------- the recordings
@@ -320,7 +329,9 @@ def lines(folder):
 def each(function, jobs, table, workers=4):
     """One line for each job, in a random order. Jobs that are done are skipped."""
     table = pathlib.Path(table)
-    done = {json.loads(x)["job"] for x in table.read_text().splitlines()} if table.exists() else set()
+    text = table.read_text() if table.exists() else ""
+    table.write_text(text[: text.rfind("\n") + 1])  # a last line that was cut off is done again
+    done = {json.loads(x)["job"] for x in table.read_text().splitlines()}
     todo = [j for j in jobs if j[0] not in done]
     np.random.default_rng(a.SEED).shuffle(todo)
     with concurrent.futures.ProcessPoolExecutor(workers) as pool, table.open("a") as f:
@@ -350,9 +361,9 @@ def is_donor(r):
 
 
 def plant(r, delay, share, *seed):
-    """The same recording if the whale had reacted, with a new search. An echo falls silent with its click, other whales stay as they were."""
-    rng = np.random.default_rng([a.SEED, number(r["file"]), *seed])
-    arrive = arrivals(np.array(r["shots"]), np.array(r["numbers"]), rng)
+    """The same recording if the whale had reacted, with a new search. Its echoes move and fall silent with it, other whales stay as they were."""
+    seed = number(r["file"]), *seed
+    arrive = arrivals(np.array(r["shots"]), np.array(r["numbers"]), np.random.default_rng([a.SEED, *seed]))
     new = r | {"pieces": [], "peaks": []}
     for i, (p, k) in enumerate(zip(r["pieces"], r["peaks"])):
         if p:
@@ -360,8 +371,8 @@ def plant(r, delay, share, *seed):
             own = np.isin(t, tc)
             of = np.searchsorted(tc, t)  # which click a peak is, or of which it is an echo
             of[~own] = echoes(tc, t[~own])
-            left = np.r_[silent(tc, arrive, share, rng), True][of]
-            t, q = np.where(own, late(t, arrive, delay), t)[left], q[left]
+            left = ~np.r_[silent(tc, arrive, share, *seed), False][of]
+            t, q = (t + np.r_[late(tc, arrive, delay) - tc, 0.0][of])[left], q[left]
             o = np.argsort(t)
             k = t[o], q[o]
             found = whale(*k, number(r["file"]) + i)
@@ -371,31 +382,37 @@ def plant(r, delay, share, *seed):
     return new
 
 
+def week(r):
+    """Weeks at a station are left out as a whole for the errors."""
+    return f"{r['station']} {datetime.date.fromisoformat(r['day']).toordinal() // 7}"
+
+
 def heard(r):
     """The score of a whale that heard shots, and what it would be with each reaction on top."""
     out = [[score(r)]]
     for k, (delay, share) in enumerate(REACTIONS[1:], 1):
         out.append([score(plant(r, delay, share, k, m)) for m in range(TIMES if out[0][0] else 0)])
-    return {"days": [r["station"] + r["day"]], "leak": r["leak"], "loud": r["loud"], "scores": out}
+    return {"weeks": [week(r)], "leak": r["leak"], "loud": r["loud"], "scores": out}
 
 
 def deaf(job):
     """A whale that heard no shots, laid into real shot sound: as it was, and with each reaction."""
     stage, donor = job
     _, (t, env) = levels(*read(stage["file"]))
+    seed = number(stage["file"])
+    arrive = arrivals(np.array(stage["shots"]), np.array(stage["numbers"]), np.random.default_rng([a.SEED, seed]))
     out = []
     for delay, share in REACTIONS:
-        rng = np.random.default_rng([a.SEED, number(stage["file"])])
-        arrive, new = arrivals(np.array(stage["shots"]), np.array(stage["numbers"]), rng), []
+        new = []
         for i, (w, p) in enumerate(zip(pieces(t), donor["pieces"])):
             if p:
                 tc, q = np.array(p["tc"]), np.array(p["q"])
-                left = silent(tc, arrive, share, rng)
-                found = whale(*a.clicks(t[w], a.lay(env[w], t[w], late(tc, arrive, delay)[left], q[left])), number(stage["file"]) + i)
+                left = ~silent(tc, arrive, share, seed)
+                found = whale(*a.clicks(t[w], a.lay(env[w], t[w], late(tc, arrive, delay)[left], q[left])), seed + i)
                 p = found and {"tc": found[0]}
             new.append(p)
         out.append([score(stage | {"pieces": new})])
-    return {"days": [stage["station"] + stage["day"], donor["station"] + donor["day"]], "leak": stage["leak"], "loud": stage["loud"], "scores": out}
+    return {"weeks": [week(stage), week(donor)], "leak": stage["leak"], "loud": stage["loud"], "scores": out}
 
 
 def pairs(rows):
@@ -409,64 +426,99 @@ def pairs(rows):
 # ---------------------------------------------------------------- the rule
 
 
-def days(items):
-    """Station days with something to count, for shots and whales apart, the smaller number. And the largest share of one of them."""
-    n = [collections.Counter(d[k] for v, _, d in items if v) for k in range(len(items[0][2]))] if items else [{}]
+def weeks(items):
+    """Weeks with something to count, for shots and whales apart, the smaller number. And the largest share of one of them."""
+    n = [collections.Counter(w[k] for v, _, w in items if v) for k in range(len(items[0][2]))] if items else [{}]
     return min(map(len, n)), max((max(c.values()) / sum(c.values()) for c in n if c), default=1.0)
+
+
+def items(rows, col):
+    """What each recording gives: value, weight, weeks. For col 0 the delay score, for col 2 the pause score."""
+    return [(r["scores"][0][0][col], r["scores"][0][0][1] if col == 0 else 1.0, tuple(r["weeks"])) for r in rows if r["scores"][0][0]]
+
+
+def added(rows, col, kind):
+    """What the planted reaction adds in the same recording. If the whale is not found again, nothing."""
+    out = []
+    for r in rows:
+        if r["scores"][0][0]:
+            v, weight = r["scores"][0][0][col], r["scores"][0][0][1] if col == 0 else 1.0
+            for s in r["scores"][kind]:
+                out.append(((s[col] * (weight / s[1] if col == 0 else 1.0) - v) if s else 0.0, weight, tuple(r["weeks"])))
+    return out
 
 
 def verdict(rows, say=print):
     """Lines of both score steps. Yes, no or undecided for the delay and for the pauses, and for both together."""
-    out = {}
-    for name, kind, item in (("delay", 1, lambda s: (s[0], s[1])), ("pause", 2, lambda s: (s[2], 1.0))):
-        group = {}
-        for k, n, j in (("heard", 1, 0), ("planted on top", 1, kind), ("deaf", 2, 0), ("planted in deaf", 2, kind)):
-            group[k] = [(*item(s), tuple(r["days"])) for r in rows if len(r["days"]) == n for s in r["scores"][j] if s]
+    ears, none, out = [r for r in rows if len(r["weeks"]) == 1], [r for r in rows if len(r["weeks"]) == 2], {}
+    for name, col, kind in (("delay", 0, 1), ("pause", 2, 2)):
+        heard, deaf, adds, adds_deaf = items(ears, col), items(none, col), added(ears, col, kind), added(none, col, kind)
         got = {
-            "heard over nothing": a.contrast((1, group["heard"])),
-            "heard over deaf": a.contrast((1, group["heard"]), (-1, group["deaf"])),
-            "planted adds more than the real shots did": a.contrast((1, group["planted on top"]), (-2, group["heard"]), (1, group["deaf"])),
-            "planted in deaf over deaf": a.contrast((1, group["planted in deaf"]), (-1, group["deaf"])),
+            "heard over nothing": a.contrast((1, heard)),
+            "heard over deaf": a.contrast((1, heard), (-1, deaf)),
+            "planted adds more than the shots did, over nothing": a.contrast((1, adds), (-1, heard)),
+            "planted adds more than the shots did, over deaf": a.contrast((1, adds), (-1, heard), (1, deaf)),
+            "planted adds": a.contrast((1, adds)),
+            "planted adds in deaf whales": a.contrast((1, adds_deaf)),
+            "deaf over nothing": a.contrast((1, deaf)),
         }
         stations = {}
-        for st in sorted({d[0][:5] for _, _, d in group["heard"]}):
-            here = [x for x in group["heard"] if x[2][0].startswith(st)]
+        for st in sorted({w[0].split()[0] for _, _, w in heard}):
+            here = [x for x in heard if x[2][0].startswith(st)]
             if len(here) >= 100:
-                stations[st] = a.mean(here) - a.mean(group["deaf"])
-        alone, over, below, _ = (v > Z * e for v, e in got.values())
-        ready = len(group["heard"]) >= MIN_FILES and min(days(v)[0] for v in group.values()) >= MIN_DAYS
-        yes = ready and alone and over and sum(v > 0 for v in stations.values()) > len(stations) / 2
-        no = ready and below
+                stations[st] = a.mean(here) - a.mean(deaf)
+        clear = [v > Z * e for v, e in got.values()]
+        ready = len(heard) >= MIN_FILES and min(weeks(v)[0] for v in (heard, deaf, adds)) >= MIN_WEEKS
+        yes = ready and clear[0] and clear[1] and sum(v > 0 for v in stations.values()) > len(stations) / 2
+        no = ready and clear[2] and clear[3]
         out[name] = "yes, but smaller than the planted reaction" if yes and no else "yes" if yes else "no" if no else "undecided"
         say(f"{name}: {out[name]}")
-        for k, v in group.items():
-            n, most = days(v)
-            say(f"  {k}: {a.mean(v):+.4f} ({len(v)} scores, {n} station days with something to count, the largest holds {most:.1%})")
+        for k, v in (("heard", heard), ("deaf", deaf), ("planted adds", adds)):
+            n, most = weeks(v)
+            say(f"  {k}: {a.mean(v):+.4f} ({len(v)} scores, {n} weeks with something to count, the largest holds {most:.1%})")
         for k, (v, e) in got.items():
             say(f"  {k}: {v:+.4f} ± {e:.4f}, {v / max(e, 1e-9):+.2f} errors")
         say(f"  heard over deaf by station: {', '.join(f'{k} {v:+.4f}' for k, v in stations.items())}")
+        # what a reaction adds grows with its square
+        most = max(max(v + Z * e, 0.0) for v, e in list(got.values())[:2]) / max(got["planted adds"][0], 1e-9)
+        say(f"  a reaction up to {most**0.5:.2f} times the planted one is left open")
     says = list(out.values())
     out["verdict"] = "yes" if any(v.startswith("yes") for v in says) else "no" if says == ["no", "no"] else "undecided"
     say("verdict: " + out["verdict"])
     return out
 
 
+def table(part, folder, keep=lambda r: False):
+    """The lines of a complete scan, in order. The peaks only where they are needed."""
+    rows = sorted((r if keep(r) else {k: v for k, v in r.items() if k != "peaks"} for r in lines(folder)), key=lambda r: r["file"])
+    if [r["file"] for r in rows] != sorted(j[2] for j in choose(part)):
+        sys.exit("the scan is not complete, nothing is scored")
+    return rows
+
+
 if __name__ == "__main__":
     step, *rest = sys.argv[1:] or [""]
     if step == "scan" and len(rest) == 4:
-        part, table, k, n = rest[0], rest[1], int(rest[2]), int(rest[3])
-        each(work, [(j[2], j) for j in choose(part)[k::n]], table)
+        k, n = int(rest[2]), int(rest[3])
+        each(work, [(j[2], j) for j in choose(rest[0])[k::n]], rest[1])
     elif step in ("heard", "deaf") and len(rest) == 5:
-        part, folder, table, k, n = *rest[:3], int(rest[3]), int(rest[4])
-        rows = sorted(lines(folder), key=lambda r: r["file"])
-        if [r["file"] for r in rows] != sorted(j[2] for j in choose(part)):
-            sys.exit("the scan is not complete, nothing is scored")
-        jobs = [(r["file"], r) for r in rows if takes_part(r)] if step == "heard" else [(s["file"], (s, d)) for s, d in pairs(rows)]
-        each(heard if step == "heard" else deaf, jobs[k::n], table)
-    elif step == "verdict" and len(rest) == 1:
-        rows = list(lines(rest[0]))
-        verdict([r for r in rows if r["leak"] <= LEAK])
-        print("\nNot part of the verdict, recordings in which the shots are heard in the click band:")
-        verdict([r for r in rows if r["leak"] > LEAK])
+        k, n = int(rest[3]), int(rest[4])
+        mine = lambda r: step == "heard" and takes_part(r) and number(r["file"]) % n == k
+        rows = table(*rest[:2], mine)
+        jobs = [(r["file"], r) for r in rows if mine(r)] if step == "heard" else [(s["file"], (s, d)) for s, d in pairs(rows)][k::n]
+        each(heard if step == "heard" else deaf, jobs, rest[2])
+    elif step == "verdict" and len(rest) == 3:
+        rows, done = table(*rest[:2]), list(lines(rest[2]))
+        if sorted(r["job"] for r in done) != sorted([r["file"] for r in rows if takes_part(r)] + [s["file"] for s, _ in pairs(rows)]):
+            sys.exit("the scores are not complete, there is no verdict")
+        quiet = [r for r in done if r["leak"] <= LEAK]
+        verdict(quiet)
+        half = np.median([r["loud"] for r in quiet if len(r["weeks"]) == 1])
+        for name, v in (
+            (f"shots of {half:.1f} dB and more, the louder half", [r for r in quiet if r["loud"] >= half]),
+            ("shots that are heard in the click band", [r for r in done if r["leak"] > LEAK]),
+        ):
+            print(f"\nNot part of the verdict, {name}:")
+            verdict(v)
     else:
         sys.exit(__doc__)
