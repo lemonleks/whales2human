@@ -1,0 +1,51 @@
+name: Long recordings, the second program's score of our shots and clicks
+# second.py is the second author's file, unchanged. It reads the tables of the test's scan (run 51528805195), leaves out 9 recordings that
+# could not be read, and scores whales and shots with its own code. The parts are joined and judged by its own rule.
+on:
+  push:
+    paths: [".github/workflows/cross.yml"]
+permissions:
+  contents: read
+  actions: read
+env:
+  OPENBLAS_NUM_THREADS: 1
+  OMP_NUM_THREADS: 1
+  TEST: "51528805195"
+jobs:
+  cross:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: sha256sum -c cross.sha256
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/download-artifact@v4
+        with: { name: "scan-${{ matrix.part }}", path: scan, run-id: "${{ env.TEST }}", github-token: "${{ github.token }}" }
+      - run: pip install -q numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0
+      - run: |
+          P=${{ matrix.part }}; mkdir table; zcat scan/part-$P.jsonl.gz | grep -v '"short": true' > table/part-$P.jsonl
+          python -W ignore second.py cross table part-$P.txt; rm part-$P.txt; wc -l part-$P.txt.scores.jsonl; gzip -c part-$P.txt.scores.jsonl > cross-$P.jsonl.gz
+      - uses: actions/upload-artifact@v4
+        with: { name: "cross-${{ matrix.part }}", path: "cross-*.jsonl.gz", retention-days: 30, compression-level: 0 }
+  verdict:
+    needs: cross
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: sha256sum -c cross.sha256
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "cross-*", path: cross, merge-multiple: true }
+      - run: pip install -q numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0
+      - run: python -W ignore -c "import second; print(second.verdict(second.rows('cross'), True))" | tee cross.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: verdict, path: cross.txt, retention-days: 90 }
