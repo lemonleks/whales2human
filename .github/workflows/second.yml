@@ -1,0 +1,71 @@
+name: Long recordings, second program
+# Written by another model from the plan alone. Stations 13, 15, 17 and 19, all recordings, once.
+# https://github.com/lemonleks/whales2human/blob/26975304c4e31511f061de9e4fec677e173843da/experiments/air-gun-pause/plan.md
+on:
+  push:
+    paths: [".github/workflows/second.yml"]
+permissions:
+  contents: read
+env:
+  OPENBLAS_NUM_THREADS: 1
+  OMP_NUM_THREADS: 1
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: sha256sum -c second.sha256
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install -q numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0
+      - run: |
+          P=${{ matrix.part }}; gunzip -k files-test.json.gz
+          for i in 1 2 3 4 5 6 7 8; do python -W ignore second.py scan files-test.json part-$P.jsonl $P 20 && ok=1 && break; sleep 30; done
+          wc -l part-$P.jsonl; gzip part-$P.jsonl; ls -la part-*; test "$ok" = 1
+      - uses: actions/upload-artifact@v4
+        with: { name: "scan-${{ matrix.part }}", path: "part-*.jsonl.gz", retention-days: 30, compression-level: 0 }
+  score:
+    needs: scan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: sha256sum -c second.sha256
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "scan-*", path: scans, merge-multiple: true }
+      - run: pip install -q numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0
+      - run: |
+          P=${{ matrix.part }}; gunzip -k files-test.json.gz
+          for i in 1 2 3 4 5; do python -W ignore second.py score files-test.json scans score-$P.jsonl $P 20 && ok=1 && break; sleep 30; done
+          wc -l score-$P.jsonl; gzip score-$P.jsonl; test "$ok" = 1
+      - uses: actions/upload-artifact@v4
+        with: { name: "score-${{ matrix.part }}", path: "score-*.jsonl.gz", retention-days: 30, compression-level: 0 }
+  verdict:
+    needs: score
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: sha256sum -c second.sha256
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "score-*", path: scores, merge-multiple: true }
+      - run: pip install -q numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0
+      - run: python -W ignore second.py verdict scores | tee second.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: verdict, path: second.txt, retention-days: 90 }
