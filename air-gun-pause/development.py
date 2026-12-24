@@ -3,6 +3,7 @@
   python3 development.py TABLES counts      how many recordings have shots, a whale, or both
   python3 development.py TABLES pauses      how many planted pauses are found again, with the search of T-2184 and with ours
   python3 development.py TABLES delays      how clearly a delay of 5 ms stands out, by the number of parts of the shot cycle
+  python3 development.py TABLES kept        how much of a planted delay is left after the complete search, against the click times as found
   python3 development.py TABLES sizes       how clearly the rule excludes a reaction of each size if nothing happens
   python3 development.py TABLES check       how often the check of the click band fires at made-up shot times (opens 300 recordings, 3 GB)
   python3 development.py TABLES two         how often a second whale clicks, and what is left of a reaction of both
@@ -86,10 +87,10 @@ def pauses(rows):
 
 def delays(rows):
     rng, got = np.random.default_rng(SEED), collections.defaultdict(list)
-    for whale in rule.WHALES:
+    for whale in rule.WHALES + rule.DONORS:
         r = rule.with_shots_of(whale, rng)
         for ms in (0, 5):
-            found = g.beats(rule.quick(r, ms / 1000, 0.0, rng) if ms else r)
+            found = g.beats(rule.quick(r, ms / 1000 / rule.KEPT, 0.0, rng) if ms else r)
             if found:
                 y, u, _ = found
                 most = 2 * 1.4826 * np.median(np.abs(y))
@@ -105,6 +106,30 @@ def delays(rows):
         print(
             f"{parts} parts, {name}: 5 ms stand out by {(planted[0].sum() / planted[1].sum() - none[0].sum() / none[1].sum()) / error:.1f} errors ({len(none[0])} whales)"
         )
+
+
+def keep(r):
+    """What a delay of 8 ms adds to the delay score: in the click times as found, and after a new search."""
+    before, out = g.score(r), []
+    if not before:
+        return None
+    for k in range(3):
+        rng = np.random.default_rng([g.a.SEED, g.number(r["file"]), SEED, k])  # as in g.plant
+        arrive = g.arrivals(np.array(r["shots"]), np.array(r["numbers"]), rng)
+        quick = r | {"pieces": [p and {"tc": g.late(np.array(p["tc"]), arrive, 0.008)} for p in r["pieces"]]}
+        out.append([s[0] / s[1] - before[0] / before[1] if s else 0.0 for s in (g.score(quick), g.score(g.plant(r, 0.008, 0.0, SEED, k)))])
+    return before[1], *np.mean(out, axis=0)
+
+
+def kept(rows):
+    rng = np.random.default_rng(SEED)
+    pick = [rule.with_shots_of(rule.WHALES[k], rng) for k in rng.choice(len(rule.WHALES), 800, replace=False)]
+    with concurrent.futures.ProcessPoolExecutor(4) as pool:
+        got = np.array([v for v in pool.map(keep, pick, chunksize=4) if v])
+    found, again = (np.sum(got[:, 0] * got[:, k]) / got[:, 0].sum() for k in (1, 2))
+    print(
+        f"a delay of 8 ms adds {found:.3f} in the click times as found and {again:.3f} after a new search ({len(got)} whales near ships). As much as {8 * (again / found) ** 0.5:.1f} ms"
+    )
 
 
 def size(job):
@@ -232,7 +257,7 @@ def drift(rows, n=200000):
 
 if __name__ == "__main__":
     folder, step = (sys.argv[1:] + ["", ""])[:2]
-    if step not in ("counts", "pauses", "delays", "sizes", "check", "two", "drift"):
+    if step not in ("counts", "pauses", "delays", "kept", "sizes", "check", "two", "drift"):
         sys.exit(__doc__)
     rows = rule.load(folder, True)
     sizes(rows, folder) if step == "sizes" else globals()[step](rows)

@@ -17,7 +17,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        step: [pauses, two]
+        step: [delays, kept, sizes, two]
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false }
@@ -48,7 +48,6 @@ jobs:
           P=${{ matrix.part }}; mkdir out; cd air-gun-pause
           again() { for i in 1 2 3 4; do python -W ignore "$@" && return; sleep 20; done; return 1; }
           again rule.py full ../table ../out/full-$P.jsonl $P 20
-          again air_gun_pause.py deaf development ../table ../out/deaf-$P.jsonl $P 20
           python -W ignore rule.py many ../table ../out/many-$P.jsonl 100 $P 20
           gzip ../out/*; ls -la ../out
       - uses: actions/upload-artifact@v4

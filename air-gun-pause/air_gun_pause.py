@@ -34,11 +34,11 @@ SHOTS, FEW = 20, 8  # shots in a row, at least; and at most if there are none
 PIECE = 61.4  # s
 ZERO, SCALE = 5.0, 1.5  # a peak is worth its height above 5 dB, so that a chain does not cross a pause on weak peaks
 LEAK = 0.1  # dB: above this the shots are heard in the click band
-PARTS = 12  # of the shot cycle, about a second each
+PARTS = 24  # of the shot cycle, each about as long as the interval between two clicks
 REACTIONS = ((0.0, 0.0), (0.008, 0.0), (0.0, 0.05))  # none, and the smallest of interest: s by which clicks come later, share of shots with a pause
 DRIFT = 1.2  # s, up or down, by which the moment of a planted reaction moves in the shot cycle over a recording, see plan.md
 TIMES = 2  # moments at which each reaction is planted in a whale that heard shots
-DEAF = 6000  # deaf whales wanted, every whale and every stage is used once
+DEAF = 10000  # deaf whales wanted, every whale and every stage is used once
 Z = 2.24  # one-sided 1.25%, for two questions together 2.5%
 MIN_FILES, MIN_WEEKS = 500, 20  # recordings that count, and weeks with something to count in every group
 
@@ -408,17 +408,17 @@ def heard(r):
 
 def deaf(job):
     """A whale that heard no shots, laid into real shot sound: as it was, and with each reaction."""
-    stage, donor = job
+    stage, donor, *more = job
     _, (t, env) = levels(*read(stage["file"]))
     seed = number(stage["file"])
-    arrive = arrivals(np.array(stage["shots"]), np.array(stage["numbers"]), np.random.default_rng([a.SEED, seed]))
+    arrive = arrivals(np.array(stage["shots"]), np.array(stage["numbers"]), np.random.default_rng([a.SEED, seed, *more]))
     out = []
     for delay, share in REACTIONS:
         new = []
         for i, (w, p) in enumerate(zip(pieces(t), donor["pieces"])):
             if p:
                 tc, q = np.array(p["tc"]), np.array(p["q"])
-                left = ~silent(tc, arrive, share, seed)
+                left = ~silent(tc, arrive, share, seed, *more)
                 found = whale(*a.clicks(t[w], a.lay(env[w], t[w], late(tc, arrive, delay)[left], q[left])), seed + i)
                 p = found and {"tc": found[0]}
             new.append(p)
@@ -426,9 +426,9 @@ def deaf(job):
     return {"station": stage["station"], "weeks": [week(stage), week(donor)], "leak": stage["leak"], "loud": stage["loud"], "scores": out}
 
 
-def pairs(rows):
+def pairs(rows, *more):
     """Stages and donors, drawn at random, each used once."""
-    rng = np.random.default_rng(a.SEED)
+    rng = np.random.default_rng([a.SEED, *more])
     stages, donors = (sorted((r for r in rows if test(r)), key=lambda r: r["file"]) for test in (is_stage, is_donor))
     n = min(DEAF, len(stages), len(donors))
     return [(stages[i], donors[k]) for i, k in zip(rng.permutation(len(stages))[:n], rng.permutation(len(donors))[:n])]

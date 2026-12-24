@@ -2,8 +2,8 @@
 
   python3 rule.py many TABLES OUT STUDIES K N       many quick studies: reactions are planted in the click times that were found
   python3 rule.py count MANY                        how often the rule said what in them
-  python3 rule.py full TABLES OUT K N               every Nth whale from K on, with the complete search. One line for each and each truth
-  python3 rule.py judge FULL                        what the rule says about the lines of full and of "air_gun_pause.py deaf"
+  python3 rule.py full TABLES OUT K N               one study for each of three truths with the complete search, part K of N
+  python3 rule.py judge FULL                        what the rule says in them
 
 No whale here can have reacted to the shots it gets, because they come from another day. A reaction is planted or not.
 """
@@ -17,7 +17,8 @@ import numpy as np
 
 import air_gun_pause as g
 
-FOUND = 0.3  # share of planted pauses that the complete search finds again, see development.txt
+FOUND, KEPT = 0.3, 0.8  # share of planted pauses the complete search finds again, and what is left of a delay, see development.txt
+EARS, DEAF = 5, 2  # how often a study uses each whale that was recorded with shots, and each one without: about the size of the test
 # What the whales do: s by which the next click and all later ones are late, share of shots with a pause, share of the whales that react, and what else.
 # "clock": they follow a clock of their own instead of the shots. It wanders by a tenth of its pace at every beat.
 # "turns": every other minute another whale is followed, which the shots reach at another moment.
@@ -47,7 +48,7 @@ def with_shots_of(r, rng, *not_of):
 
 
 def quick(r, delay, share, rng, how=""):
-    """A reaction in the click times that were found. A pause is found again with the chance FOUND."""
+    """A reaction in the click times that were found, as much of it as the complete search would find again."""
     shots, numbers = np.array(r["shots"]), np.array(r["numbers"])
     arrive = [g.arrivals(shots, numbers, rng) for _ in range(2 if how == "turns" else 1)]
     if how.startswith("clock"):
@@ -57,7 +58,7 @@ def quick(r, delay, share, rng, how=""):
     for i, p in enumerate(r["pieces"]):
         if p:
             tc, at = np.array(p["tc"]), arrive[i % len(arrive)]
-            p = {"tc": g.late(tc, at, delay)[~g.silent(tc, at, share * FOUND, seed)]}
+            p = {"tc": g.late(tc, at, delay * KEPT)[~g.silent(tc, at, share * FOUND, seed)]}
         out.append(p)
     return r | {"pieces": out}
 
@@ -67,12 +68,13 @@ def study(job):
     delay, share, some, how = TRUTH[name]
     rng = np.random.default_rng([g.a.SEED, seed, g.number(name)])
     rows = []
-    for whale in WHALES:  # once as a whale that heard the shots, once as a deaf one with other shots
+    for whale in WHALES * EARS:
         r = with_shots_of(whale, rng)
         if rng.random() < some:
             r = quick(r, delay, share, rng, how)
         out = [[g.score(r)]] + [[g.score(quick(r, d, p, rng)) for _ in range(g.TIMES)] for d, p in g.REACTIONS[1:]]
         rows.append({"station": r["station"], "weeks": [g.week(r)], "scores": out})
+    for whale in DONORS * DEAF:
         r = with_shots_of(whale, rng)
         out = [[g.score(quick(r, d, p, rng) if d or p else r)] for d, p in g.REACTIONS]
         rows.append({"station": r["station"], "weeks": [r["from"], g.week(r)], "scores": out})
@@ -87,10 +89,11 @@ def full(job):
 
 
 def load(folder, peaks=False):
-    global WHALES, SHOTS
+    global WHALES, DONORS, SHOTS
     rows = [r if peaks else {k: v for k, v in r.items() if k != "peaks"} for r in g.lines(folder) if "short" not in r]
     SHOTS = [{k: r[k] for k in ("station", "day", "shots", "numbers")} for r in rows if g.has_shots(r)]
-    WHALES = [r for r in rows if sum(len(tc) for tc in g.trains(r)) > 100]
+    WHALES = [r for r in rows if g.takes_part(r)]
+    DONORS = [r for r in rows if g.is_donor(r)]
     return rows
 
 
@@ -110,11 +113,17 @@ if __name__ == "__main__":
             n = sum(said[name].values()) / 3
             print(f"{name} ({n:.0f} studies): " + ", ".join(f"{q} {v} {c / n:.1%}" for (q, v), c in sorted(said[name].items())))
     elif step == "full" and len(rest) == 4:
-        rows = [r for r in load(rest[0], True) if g.takes_part(r) and g.number(r["file"]) % int(rest[3]) == int(rest[2])]
-        rows = [with_shots_of(r, np.random.default_rng([g.a.SEED, g.number(r["file"])])) for r in rows]
-        g.each(full, [(f"{n} {r['file']}", (n, r)) for r in rows for n in ("nothing", "8 ms later", "a pause after 1 shot in 20")], rest[1])
+        rows, k, n = load(rest[0], True), int(rest[2]), int(rest[3])
+        jobs = []
+        for draw in range(2):  # every whale with two trains of shots
+            for r in WHALES:
+                r = with_shots_of(r | {"file": f"{r['file']} {draw}"}, np.random.default_rng([g.a.SEED, draw, g.number(r["file"])]))
+                jobs += [(f"{name} {r['file']}", (name, r)) for name in ("nothing", "8 ms later", "a pause after 1 shot in 20")]
+        g.each(full, jobs[k::n], rest[1])
+        # every recording with shots and no whale three times, with other whales
+        g.each(g.deaf, [(f"{draw} {s['file']}", (s, d, draw)) for draw in range(3) for s, d in g.pairs(rows, draw)][k::n], rest[1])
     elif step == "judge" and len(rest) == 1:
-        rows = list(g.lines(rest[0]))
+        rows = [r for r in g.lines(rest[0]) if "scores" in r]
         for name in dict.fromkeys(r["truth"] for r in rows if "truth" in r):
             print(f"\nWhat the whales do: {name}")
             g.verdict([r for r in rows if r.get("truth", name) == name and r["leak"] <= g.LEAK])
