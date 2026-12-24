@@ -15,3 +15,5 @@ Derived from the public recordings of 11 minutes in [NOAA's archive](https://doi
 | `short` | the recording is shorter than 600 s and was not used |
 
 A recording has shots, no shots or neither by the rules in the plan of the test. Check the files with `shasum -a 256 -c SHA256SUMS`.
+
+`sample/`: 700 of these whales with the **shots of other days** and made-up station names. It only serves to see whether two programs give the same scores. It says nothing about whales and shots.
