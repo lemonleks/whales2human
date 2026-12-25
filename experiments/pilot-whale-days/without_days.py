@@ -1,4 +1,4 @@
-"""Findings at Blake Escarpment once more, without the days that belong to pilot whales.
+"""Findings from the recorders off the south-eastern United States once more, without the days that belong to pilot whales.
 
   python3 without_days.py [open]     needs numpy, scipy and numba. A few minutes. With "open" the days that cannot be told are left out as well
 
@@ -17,7 +17,6 @@ import tempfile
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
-RECORDERS = {"BLE2018-384": "AMAR384", "BLE2019-705": "AMAR705"}
 FORMATION = """
 import csv, numpy as np
 from heading import boot
@@ -25,6 +24,7 @@ rows = list(csv.DictReader(open("formation-recordings.csv")))
 s, ci, days, *_ = boot(np.array([r["station_day"] for r in rows]), np.array([float(r["score_sum"]) for r in rows]), np.array([float(r["weight"]) for r in rows]))
 print(f"  ahead (+1) or beside (-1)  {s:+.3f}  95% [{ci[0]:+.3f}, {ci[1]:+.3f}]  {days} station-days")
 """
+UNTIL = "hat=20191019", "chb=20191031", "jax=20200112"
 RUNS = (
     ("Shared course and its forecasts (T-1254)", "adeon", ["heading_tables.py", "replay"]),
     ("Side by side (T-1256)", "adeon", ["-c", FORMATION]),
@@ -33,7 +33,10 @@ RUNS = (
     ("The same, 2018-2019", "adeon", ["same_range.py", "first"]),
     ("Shared depth, every day alike (#2713)", "depth-equal-days", ["depth.py", "--score"]),
     ("Neighbours and the next two minutes, three seasons (T-1522)", "adeon", ["season_tables.py", "replay"]),
+    ("Shared course at four other places, 2018-2019 (T-1782)", "adeon", ["far.py", "score", "far-test.csv.gz", "--spent", "far-spent.csv", "--until", *UNTIL]),
+    ("The same, 2019-2020", "adeon", ["far.py", "score", "far-development.csv.gz"]),
     ("Shared pace, 2018-2020 (T-1978)", "adeon", ["pace.py", "score", "pace-development.csv"]),
+    ("Shared pace, the planned test at Savannah and Wilmington (T-1978)", "adeon", ["pace.py", "score", "pace-test-third.csv"]),
     ("What lasts an hour (T-2097)", "moves-together", ["hour.py", "score", "range-fix/test-whales.csv"]),
     ("Three kilometres apart (T-2150)", "moves-together", ["reach.py", "range-fix/test-whales.csv"]),
     ("Pace and company (T-2564)", "crowd-pace", ["even.py"]),
@@ -44,13 +47,13 @@ INTERVAL = re.compile(rf"(?:95%|97\.5%)?\s*[\[(]{NUMBER}(?:,| to) {NUMBER}[\])]"
 
 
 def leave_out(folder, days):
-    """Drop the rows of these days, told by station_day or by the name of the recording"""
+    """Drop the rows of these days, told by station_day (ble20190406) or by the name of the recording (AMAR384.20190406T...)"""
 
     def drop(r):
         if r.get("station_day"):
-            return r["station_day"] in {"ble" + d for _, d in days}
+            return r["station_day"] in days
         m = re.search(r"AMAR\d+\.\d{8}(?=T)", r.get("recording", ""))
-        return bool(m) and tuple(m[0].split(".")) in days
+        return bool(m) and m[0] in days
 
     n = 0
     for p in sorted(folder.rglob("*.csv*")):
@@ -79,9 +82,20 @@ if __name__ == "__main__":
     kinds = {"other", ""} if sys.argv[1:] == ["open"] else {"other"}
     if sys.argv[1:] not in ([], ["open"]):
         sys.exit(__doc__)
-    rows = [r for r in csv.DictReader((ROOT / "whale-minutes" / "days.csv").open()) if r["recorder"] in RECORDERS]
-    days = {(RECORDERS[r["recorder"]], r["day"]) for r in rows if r["kind"] in kinds}
-    print(f"{len(days)} of {len(rows)} days at Blake Escarpment, November 2018 to December 2020, are left out")
+    about = {r["recorder"]: r for r in csv.DictReader((ROOT / "whale-minutes" / "recorders.csv").open())}
+    rows = [
+        r
+        for r in csv.DictReader((ROOT / "whale-minutes" / "days.csv").open())
+        if about[r["recorder"]]["samples_per_s"] == "16000" and r["recorder"][:3].isalpha()
+    ]
+    gone = [r for r in rows if r["kind"] in kinds]
+    days = {r["recorder"][:3].lower() + r["day"] for r in gone} | {f"{about[r['recorder']]['amar']}.{r['day']}" for r in gone}
+    print("days left out, of all days with whales")
+    for place in dict.fromkeys(about[r["recorder"]]["place"] for r in rows):
+        here = [r for r in rows if about[r["recorder"]]["place"] == place]
+        print(
+            f"  {place:18s} {sum(r['kind'] in kinds for r in here):3d} of {len(here):3d}, with {sum(int(r['whales']) for r in here if r['kind'] in kinds):4d} of {sum(int(r['whales']) for r in here):5d} whales"
+        )
     with tempfile.TemporaryDirectory() as tmp:
         sides = pathlib.Path(tmp) / "all", pathlib.Path(tmp) / "without"
         for side in sides:
