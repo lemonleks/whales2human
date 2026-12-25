@@ -54376,3 +54376,31 @@ python3 -I $E/corrections.py $E/leaps.py $D trial 400
 
 Expect `chances  191 days 20  started 0.115  expected 0.107` and `VERDICT NO`. The score takes seconds, made-up worlds some minutes. Fixed seeds, no manual step. `after.txt` prints 7 of 8 for groups noted by two teams, which counts three events twice. Use the 4 of 5 of `corrections.txt`.
 
+## Who clicked when
+
+[Page](../tools/whale-minutes.md) with the meaning of every column. Programs in [whale-minutes](whale-minutes). **Without the sound**, one minute, with Python 3.11 and the repository alone:
+
+```sh
+cd experiments/whale-minutes
+python3 check.py
+```
+
+It compares the tables with the paces, pulses, slow clicks and depths that were published from the same recordings before. Expect [these numbers](whale-minutes/check.txt).
+
+**Two failed tests once more, with the right vertical** ([plan, public before the numbers](whale-minutes/recount-plan.md)), a minute, with numpy, scipy and numba:
+
+```sh
+python3 recount.py score
+```
+
+**From the sound**, 1.9 TB streamed and not kept, about 80 hours on one core and a fast line. Needs numpy, scipy, numba, soundfile and google's public archive. It can be stopped and started again:
+
+```sh
+python3 listen.py files files.json            # names, sizes and MD5, checked against the list of #2069
+python3 listen.py run files.json OUT 8        # 8 processes, about 10 GB in OUT. Add names of recorders to take only these
+python3 place.py lean OUT                     # how far each recorder leans. The result stands in recorders.csv
+python3 tables.py files.json OUT 8 CLICKS     # the tables, and with a folder CLICKS every single click (needs pyarrow)
+python3 check.py clicks OUT                   # are the clicks those of #2069?
+```
+
+No step needs a decision by hand. The lean follows a [fixed rule](whale-minutes/recount-plan.md#what-changes-and-what-does-not).
