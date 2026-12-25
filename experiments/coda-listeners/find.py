@@ -15,6 +15,7 @@ FIRST = 0.055, 0.26  # s, the first gap
 LONGEST = 0.55  # s, any gap
 MERGE = 0.025  # s, later clicks this close from one direction are pulses and near reflections of the click before
 LEAST, MOST = 4, 14
+LOUD = 14.0  # dB over the background, a chain fainter than this is left out
 
 
 def merge(t, level, u):
@@ -179,3 +180,21 @@ def codas(t, level, u, khz, up, loud=12.0):
     k = merge(t, level, u)
     t, level, u, khz = t[k], level[k], u[k], khz[k]
     return echoes(sorted((describe(t, level, u, khz, *c) for c in chains(t, level, u, loud)), key=lambda c: c["start"]), up)
+
+
+def kind(c):
+    """A: stands alone. B: in the midst of other clicks, but long, even and of one loudness. None: not taken for a coda"""
+    if c["echo_of"] is not None or not 5 <= c["count"] <= MOST or not 0.06 < c["first"] < 0.2 or c["loud"] < 15 or c["between"] > 1:
+        return None
+    if min(c["quiet_before"], c["quiet_after"]) > 0.5 and c["rough"] < 0.15 and c["spread"] < 4:
+        return "A"
+    return "B" if c["count"] >= 6 and c["rough"] < 0.08 and c["spread"] < 3 else None
+
+
+def deal(t, *columns):
+    """The control: within blocks of 20 s the clicks keep their times and swap everything else"""
+    g, block, new = np.random.default_rng(0), (t // 20).astype(int), np.arange(len(t))
+    for b in np.unique(block):
+        k = np.flatnonzero(block == b)
+        new[k] = g.permutation(k)
+    return t, *(c[new] for c in columns)

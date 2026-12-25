@@ -1,10 +1,10 @@
 """Listen for codas at Blake Escarpment: once through every recording within three hours of whales. No sound is kept.
 
-  python3 scan.py list LIST.json                  the recordings, with MD5: three hours around those of #2069 with hunting clicks and around the hours that JASCO marked for sperm whales
-  python3 scan.py run LIST.json OUT JOBS [RECORDER ...]    one small file each in OUT. Can be started again
+  python3 codascan.py list LIST.json                  the recordings, with MD5: three hours around those of #2069 with hunting clicks and around the hours that JASCO marked for sperm whales
+  python3 codascan.py run LIST.json OUT JOBS [RECORDER ...]    one small file each in OUT. Can be started again
 
 Kept of each recording: every click with the delays between the hydrophones (adeon/lander.py of @abarsegov, at a lower threshold), and for each chain of clicks (find.py) the cepstra
-of its clicks, from which voice.py reads who called."""
+of its clicks, from which voice.py reads who called. For each hunting whale the mean cepstrum of its clicks as in listen.py, which shows whether it is a sperm whale."""
 
 import bisect
 import csv
@@ -19,9 +19,10 @@ import sys
 for k in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS"):
     os.environ.setdefault(k, "1")
 HERE = pathlib.Path(__file__).resolve().parent
-sys.path[:0] = [str(HERE), str(HERE.parent / "whale-minutes")]
+sys.path[:0] = [str(HERE), str(HERE.parent / "whale-minutes"), str(HERE.parent / "adeon")]
 
 import find
+import length
 import listen
 import numpy as np
 import voice
@@ -32,7 +33,6 @@ RECORDERS = "BLE2018-384", "BLE2019-705", "BLE2017-501", "BLE2018-508"
 HOURS = 3
 THRESHOLD = 6.0  # times the background. #2069 and the whale minutes use 15, and at 8 kHz 8
 LOW = dict(sos=lander.LOW, thr=5.0, h=64)
-LOUD = 14.0  # dB, a chain fainter than this gets no cepstra
 
 
 def when(name):
@@ -87,7 +87,7 @@ def one(job):
         if 10 <= len(d) <= listen.MOST:
             cal = listen.ARRAYS[recorder]
             c, u = lander.directions(d, cal, 0)
-            found = find.codas(c[:, 0].astype(float), c[:, 1].astype(float), u, c[:, 8].astype(float), cal["up"], LOUD)
+            found = find.codas(c[:, 0].astype(float), c[:, 1].astype(float), u, c[:, 8].astype(float), cal["up"], find.LOUD)
             y, times, rows, which = None, [], [], []
             for n, k in enumerate(q for q in found if q["echo_of"] is None and q["count"] <= find.MOST):
                 y = voice.load_band(x, rate) if y is None else y
@@ -96,6 +96,14 @@ def one(job):
                 which.append(np.full(len(rows[-1]), n, "i2"))
             if rows:
                 keep |= {"cepstra": np.concatenate(rows), "times": np.concatenate(times), "chain": np.concatenate(which)}
+            y = None
+            for i, (*_, clicks) in enumerate(
+                listen.whales(d[d[:, 1] > 11.8], cal, len(noise)) if not low else []
+            ):  # as in listen.py: are the hunters sperm whales?
+                if len(clicks) >= 60:
+                    y = np.stack([signal.sosfiltfilt(length.SOS, h).astype("f4") for h in x]) if y is None else y
+                    c = length.cepstra(y, clicks)
+                    keep |= {f"clicks{i}": clicks.astype("f4"), f"pulses{i}": np.stack([c[0::2].mean(0), c[1::2].mean(0)]).astype("f2")}
         part = target.with_suffix(".part.npz")
         np.savez_compressed(part, **keep)
         os.replace(part, target)
