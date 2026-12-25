@@ -1,9 +1,9 @@
 """Does a hunting sperm whale fall silent, or change its pace, when another whale makes a coda? The rules of T-2256 and T-1415 on recorders on the sea floor. See plan.md.
 
-  python3 listeners.py find OUT FOUND.pkl JOBS [RECORDER ...]     codas, and hunting whales just before them, at the real and at moved times. OUT is the folder of whale-minutes/listen.py
-  python3 listeners.py gate FOUND.pkl                             numbers and power, moved codas only
-  python3 listeners.py rehearse FOUND.pkl                         the whole score with one of the moves in place of the real times
-  python3 listeners.py score FOUND.pkl                            once
+  python3 listeners.py find FOUND.pkl JOBS OUT [OUT ...]     codas, and what hunting whales do at the real and at moved times. OUT holds what listen.py or hear.py kept
+  python3 listeners.py gate FOUND.pkl                        numbers and power, moved codas only
+  python3 listeners.py rehearse FOUND.pkl                    the whole score with one of the moves in place of the real times
+  python3 listeners.py score FOUND.pkl                       once
 
 Caller and listener are told apart by direction alone. A listener is found from clicks before the coda only. The statistics are those of the two programs, imported unchanged."""
 
@@ -19,15 +19,22 @@ import sys
 for k in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS"):
     os.environ.setdefault(k, "1")
 HERE = pathlib.Path(__file__).resolve().parent
-sys.path[:0] = [str(HERE), str(HERE.parent / "whale-minutes"), str(HERE.parent / "adeon")]
+sys.path[:0] = [str(HERE.parent / "whale-minutes"), str(HERE.parent / "adeon")]
 
-import find
 import length
 import listen
 import numpy as np
 from listen import lander
 from numba import njit
 
+SAME, FAINTER, SILENT, PULSE = (
+    np.cos(np.radians(4.5)),
+    8.0,
+    0.5,
+    0.025,
+)  # a coda: clicks from one direction, dB below the first one, s of silence around it, s of pulses
+CLICKS, FIRST, EVEN, LOUD, SPREAD = (5, 14), (0.06, 0.2), 0.15, 15.0, 4.0  # number, mean of the first three gaps in s, change of the log gap, dB, SD in dB
+ECHO, WAY = 0.8, np.cos(np.radians(10))  # an echo comes within 0.8 s from the same bearing
 GAP, TIMES, AFTER, FORGET = (
     4.0,
     3.0,
@@ -37,15 +44,63 @@ GAP, TIMES, AFTER, FORGET = (
 BEFORE, LEAST = 15.0, 8  # s of history, regular intervals needed in it (both)
 WAIT, JUMP, QUIET = 1.0, 0.3, 30.0  # T-1415: s between the coda and the second window, largest change of log pace, s without a coda before a bout
 REGULAR, PACE = 0.25, (0.3, 2.0)  # T-1171: share of the median of the eleven intervals around, s
-CONE, APART, REPEAT = (
-    3.0,
-    15.0,
-    0.12,
-)  # degrees around a whale, degrees between caller and listener, s between two clicks of one whale (the first and last as in listen.py)
-EARLY = -10.0  # s, T-2256 asks once more just before the coda
+NARROW, TWICE, OTHER = (np.cos(np.radians(x)) for x in (3, 6, 15))  # around a whale, for the next whale, between caller and listener
+REPEAT, STEEP, SNR = 0.12, np.sin(np.radians(70)), 11.8  # s between two clicks of one whale, height from which a bearing says nothing, dB
 FEW, SURE, PULSES = 5, 3, 0.25  # an encounter needs five codas, three times as many as chance gives, and pulses in the clicks of a quarter of its whales
-MOVES, SEED, NEAR = 999, 20261225, 60.0  # moves by 60 s or more around the circle of the recording
-NARROW, TWICE, OTHER = np.cos(np.radians(CONE)), np.cos(np.radians(2 * CONE)), np.cos(np.radians(APART))
+MOVES, SEED = 999, 20261225
+
+
+@njit(cache=True)
+def groups(t, level, u):
+    """Clicks from one direction with silence before and after them: lists of row numbers"""
+    out = []
+    for i in range(len(t)):
+        j, last, own = i - 1, t[i], [i]
+        while j >= 0 and t[i] - t[j] <= SILENT and not (u[j] @ u[i] > SAME and level[j] > level[i] - FAINTER):
+            j -= 1
+        if j >= 0 and t[i] - t[j] <= SILENT:
+            continue
+        j = i + 1
+        while j < len(t) and t[j] - last <= SILENT and len(own) <= CLICKS[1]:
+            if u[j] @ u[i] > SAME and level[j] > level[i] - FAINTER and t[j] - last > PULSE:
+                own.append(j)
+                last = t[j]
+            j += 1
+        if CLICKS[0] <= len(own) <= CLICKS[1]:
+            out.append(own)
+    return out
+
+
+def codas(t, level, u, up):
+    """(first click, last click, direction) of every coda"""
+    out = []
+    for own in groups(t, level, np.ascontiguousarray(u, float)):
+        gap = np.diff(t[own])
+        if (
+            FIRST[0] < gap[:3].mean() < FIRST[1]
+            and np.median(np.abs(np.diff(np.log(gap)))) < EVEN
+            and np.median(level[own]) >= LOUD
+            and level[own].std() < SPREAD
+        ):
+            way = np.median(u[own], 0)
+            way /= np.linalg.norm(way)
+            if not any(0 < t[own[0]] - c[0] < ECHO and bearing(c[2], up) @ bearing(way, up) > WAY for c in out):
+                out.append((t[own[0]], t[own[-1]], way))
+    return out
+
+
+def bearing(v, up):
+    v = v - (v @ up) * up
+    return v / np.linalg.norm(v)
+
+
+def deal(t, level, u):
+    """The control: within blocks of 20 s the clicks keep their times and swap direction and loudness together"""
+    g, block, new = np.random.default_rng(0), (t // 20).astype(int), np.arange(len(t))
+    for b in np.unique(block):
+        k = np.flatnonzero(block == b)
+        new[k] = g.permutation(k)
+    return t, level[new], u[new]
 
 
 @njit(cache=True)
@@ -60,10 +115,10 @@ def regular(x):
 
 @njit(cache=True)
 def clicks(t, u, g, lo, hi):
-    """Clicks within 3 degrees of g from lo to hi, echoes and pulses close behind a click left out"""
+    """Clicks within 3 degrees of g from lo to hi, without those that follow another one of them within 120 ms"""
     out, last = [], -9.0
     for k in range(np.searchsorted(t, lo), np.searchsorted(t, hi)):
-        if u[k, 0] * g[0] + u[k, 1] * g[1] + u[k, 2] * g[2] > NARROW:
+        if u[k] @ g > NARROW:
             if t[k] - last > REPEAT:
                 out.append(t[k])
             last = t[k]
@@ -72,17 +127,22 @@ def clicks(t, u, g, lo, hi):
 
 @njit(cache=True)
 def hunters(t, u, t0):
-    """Whales that click steadily in the 15 s before t0, from these clicks alone: rows of direction and pace"""
+    """Whales that click steadily in the 15 s before t0, from these clicks alone: direction and pace"""
     i, j = np.searchsorted(t, t0 - BEFORE), np.searchsorted(t, t0)
-    n, out = j - i, []
-    count = np.zeros(n, np.int64)
-    for a in range(n):
-        for b in range(n):
-            count[a] += u[i + a, 0] * u[i + b, 0] + u[i + a, 1] * u[i + b, 1] + u[i + a, 2] * u[i + b, 2] > NARROW
-    while n and count.max() > LEAST:
-        k = count.argmax()
-        near = np.array([a for a in range(n) if u[i + a, 0] * u[i + k, 0] + u[i + a, 1] * u[i + k, 1] + u[i + a, 2] * u[i + k, 2] > NARROW])
-        g = np.array([np.median(u[i + near, c]) for c in range(3)])
+    v, out = u[i:j], []
+    left = np.ones(len(v), np.bool_)
+    while left.sum() > LEAST:
+        most, best = 0, 0
+        for a in np.flatnonzero(left):
+            n = 0
+            for b in range(len(v)):
+                n += v[a] @ v[b] > NARROW
+            if n > most:
+                most, best = n, a
+        if most <= LEAST:
+            break
+        near = np.array([b for b in range(len(v)) if v[best] @ v[b] > NARROW])
+        g = np.array([np.median(v[near, c]) for c in range(3)])
         g /= np.sqrt((g**2).sum())
         q = clicks(t, u, g, t0 - BEFORE, t0)
         x = np.diff(q)
@@ -90,26 +150,26 @@ def hunters(t, u, t0):
         if ok.sum() >= LEAST:
             m = np.median(x[ok])
             if max(x.max(), q[0] - t0 + BEFORE) < max(GAP, TIMES * m) and t0 - q[-1] <= 2 * m:
-                out.append((g[0], g[1], g[2], m))
-        for a in range(n):
-            if u[i + a, 0] * g[0] + u[i + a, 1] * g[1] + u[i + a, 2] * g[2] > TWICE:
-                count[a] = 0
-        count[k] = 0
+                out.append((g, m))
+        for b in range(len(v)):
+            if v[b] @ g > TWICE:
+                left[b] = False
+        left[best] = False
     return out
 
 
 @njit(cache=True)
-def pace(q, lo, hi):
-    """Log of the median regular interval that lies wholly between lo and hi"""
-    x, ok = np.diff(q), regular(np.diff(q))
-    w = np.array([x[k] for k in range(len(x)) if ok[k] and q[k] >= lo and q[k + 1] <= hi])
-    return np.log(np.median(w)) if len(w) >= LEAST else np.nan
+def pace(t, u, g, lo, hi):
+    """Log of the median regular interval between lo and hi, from the clicks between them alone"""
+    x = np.diff(clicks(t, u, g, lo, hi))
+    x = x[regular(x)]
+    return np.log(np.median(x)) if len(x) >= LEAST else np.nan
 
 
 @njit(cache=True)
 def after(t, u, g, m, t0, t1):
     """What the whale at g does: 1 pause, 2 lost, 0 none. Then its change of log pace over the coda, and the change that ends where the coda begins (nan if it cannot be told)"""
-    q = clicks(t, u, g, t0 - BEFORE, t1 + AFTER + FORGET + BEFORE)
+    q = clicks(t, u, g, t0 - BEFORE, t1 + AFTER + FORGET + 1)
     long, state = max(GAP, TIMES * m), 0
     for k in range(np.searchsorted(q, t0) - 1, len(q)):  # from the last click before the coda
         if q[k] > t1 + AFTER:
@@ -118,31 +178,24 @@ def after(t, u, g, m, t0, t1):
         if x >= long:
             state = 1 if x <= FORGET else 2
             break
-    now = pace(q[q < t0], t0 - BEFORE, t0)
-    d = pace(q, t1 + WAIT, t1 + WAIT + BEFORE) - now
-    q = clicks(t, u, g, t0 - 2 * BEFORE - WAIT, t0)
-    b = now - pace(q, t0 - 2 * BEFORE - WAIT, t0 - BEFORE - WAIT)
+    now = pace(t, u, g, t0 - BEFORE, t0)
+    d = pace(t, u, g, t1 + WAIT, t1 + WAIT + BEFORE) - now
+    b = now - pace(t, u, g, t0 - 2 * BEFORE - WAIT, t0 - BEFORE - WAIT) if t0 >= 2 * BEFORE + WAIT else np.nan
     return state, d if abs(d) <= JUMP else np.nan, b if abs(b) <= JUMP else np.nan
 
 
-def cases(t, u, up, events, move, end, shift=0.0):
-    """For each event: listeners, pauses, losses, then number and mean of the changes of pace over the coda and before it. Events are (start, end, direction)"""
+def cases(t, u, up, events, move, end, early=False):
+    """For each event: listeners, pauses, losses, then number and mean of the changes of pace over the coda and before it. early: as if the coda had ended 16 s before it began"""
     out = []
-
-    def bearing(v):
-        v = v - (v @ up) * up
-        return v / np.linalg.norm(v)
-
     for t0, t1, way in events:
         long = t1 - t0
-        a = (t0 + move) % end + shift
+        a = (t0 + move) % end - early * (long + AFTER + FORGET)
         n, change = np.zeros(3), []
-        if BEFORE <= a and a + long + AFTER + FORGET <= end:
-            taken = [bearing(way)]  # an echo off the surface has the bearing of its whale, so nobody else is taken from there
-            for *g, m in hunters(t, u, a):
-                g = np.array(g)
-                if g @ way < OTHER and max(bearing(g) @ b for b in taken) < OTHER:
-                    taken.append(bearing(g))
+        if BEFORE <= a and a + (1 + early) * (long + AFTER + FORGET) <= end and abs(way @ up) < STEEP:
+            taken = [bearing(way, up)]  # an echo off the surface has the bearing of its whale, so nobody else is taken from there
+            for g, m in hunters(t, u, a):
+                if abs(g @ up) < STEEP and g @ way < OTHER and max(bearing(g, up) @ b for b in taken) < OTHER:
+                    taken.append(bearing(g, up))
                     state, *d = after(t, u, g, m, a, a + long)
                     n += (1, state == 1, state == 2)
                     change.append(d)
@@ -153,8 +206,8 @@ def cases(t, u, up, events, move, end, shift=0.0):
 
 def first(events):
     """T-1415: a bout begins with a coda that has no other in the 30 s before it"""
-    starts = sorted(e[0] for e in events)
-    return [i for i, e in enumerate(events) if not any(0 < e[0] - s <= QUIET for s in starts)]
+    starts = [e[0] for e in events]
+    return [not any(0 < e[0] - s <= QUIET for s in starts) for e in events]
 
 
 def one(job):
@@ -166,10 +219,8 @@ def one(job):
     if not 60 <= len(d) <= listen.MOST:
         return None
     c, u = lander.directions(d, cal, 0)
-    clicks = c[:, 0].astype(float), c[:, 1].astype(float), u, c[:, 8].astype(float)
-    found = {}
-    for name, q in (("codas", clicks), ("dealt", find.deal(*clicks))):
-        found[name] = [(x["start"], x["end"], x["u"]) for x in find.codas(*q, cal["up"], find.LOUD) if find.kind(x)]
+    heard = c[:, 0].astype(float), c[:, 1].astype(float), u
+    found = {"codas": codas(*heard, cal["up"]), "dealt": codas(*deal(*heard), cal["up"])}
     out = {
         "recorder": recorder,
         "recording": path.stem.split(".")[1],
@@ -180,17 +231,15 @@ def one(job):
     }
     if not found["codas"]:
         return out
-    keep = (c[:, 1] > 11.8) & (c[:, 8] < listen.far.KHZ)
-    t, u = c[keep, 0].astype(float), np.ascontiguousarray(u[keep], float)
+    keep = (c[:, 1] > SNR) & (c[:, 8] < listen.far.KHZ)
+    t, u = heard[0][keep], np.ascontiguousarray(u[keep], float)
     rng = np.random.default_rng((SEED, int(out["recording"][:8]), int(out["recording"][9:15])))
-    moves = rng.uniform(NEAR, end - NEAR, MOVES)
+    moves = [0.0, *rng.uniform(0, end, MOVES)]  # the first is the real one. Any point of the circle is as likely as any other
     for name, events in found.items():
         if events:
-            bouts = np.isin(np.arange(len(events)), first(events))
-            for label, shift in (("", 0.0), (" before", EARLY)):
-                if name == "codas" or not shift:
-                    out[name + label] = np.stack([cases(t, u, cal["up"], events, m, end, shift) for m in (0.0, *moves)])
-            out[name + " bouts"] = bouts
+            out[name] = np.stack([cases(t, u, cal["up"], events, m, end) for m in moves])
+            out[name + " bouts"] = np.array(first(events))
+    out["codas before"] = np.stack([cases(t, u, cal["up"], found["codas"], m, end, True) for m in moves])
     return out
 
 
@@ -211,26 +260,21 @@ def when(r):
 
 
 def encounters(rows):
-    """Recordings of one recorder less than six hours apart are one encounter. It counts if its codas are more than chance and its hunters are sperm whales"""
-    groups = []
+    """Recordings of one recorder that begin less than six hours after the one before are one encounter. It counts if its codas are more than chance and its hunters are sperm whales"""
+    out = []
     for r in sorted(rows, key=lambda r: (r["recorder"], r["recording"])):
-        if groups and groups[-1][-1]["recorder"] == r["recorder"] and when(r) - when(groups[-1][-1]) < 6 * 3600:
-            groups[-1].append(r)
+        if out and out[-1][-1]["recorder"] == r["recorder"] and when(r) - when(out[-1][-1]) < 6 * 3600:
+            out[-1].append(r)
         else:
-            groups.append([r])
+            out.append([r])
     total = lambda g, k: sum(r[k] for r in g)
-    sixteen = {k for k, v in listen.recorders().items() if v["samples_per_s"] == "16000"}
-    return [
-        g
-        for g in groups
-        if g[0]["recorder"] in sixteen and total(g, "number") >= max(FEW, SURE * total(g, "chance")) and total(g, "clear") >= PULSES * total(g, "whales") > 0
-    ]
+    return [g for g in out if total(g, "number") >= max(FEW, SURE * total(g, "chance")) and total(g, "clear") >= PULSES * total(g, "whales") > 0]
 
 
-def pauses(groups, name):
+def pauses(some, name):
     """Moves (the first is the real one) by encounters by pauses, losses, pairs, codas with a pair: what T-2256 calls run()"""
-    out = np.zeros((MOVES + 1, len(groups), 4))
-    for e, g in enumerate(groups):
+    out = np.zeros((MOVES + 1, len(some), 4))
+    for e, g in enumerate(some):
         for r in g:
             if name in r:
                 q = r[name]
@@ -238,29 +282,30 @@ def pauses(groups, name):
     return out
 
 
-def paces(groups, name, back=False):
+def paces(some, name, back=False):
     """Moves by encounters by the sum over bouts of the mean change, bouts, pairs: what T-1415 calls together()"""
     n = 5 if back else 3
-    out = np.zeros((MOVES + 1, len(groups), 3))
-    for e, g in enumerate(groups):
+    out = np.zeros((MOVES + 1, len(some), 3))
+    for e, g in enumerate(some):
         for r in g:
             if name in r:
-                q = r[name][:, r[name.split()[0] + " bouts"]]
+                q = r[name][:, r[name + " bouts"]]
                 out[:, e] += np.stack([q[:, :, n + 1].sum(1), (q[:, :, n] > 0).sum(1), q[:, :, n].sum(1)], 1)
     return out
 
 
-def gate(groups):
-    a, b = pauses(groups, "codas")[1:], paces(groups, "codas")[1:]
-    print("encounter, codas, by chance, whales, with pulses | codas moved: pairs, pauses, losses | bouts and pairs with a pace")
-    for e, g in enumerate(groups):
+def gate(some):
+    a, b = pauses(some, "codas")[1:], paces(some, "codas")[1:]
+    print("encounter, recordings, codas, by chance, whales, with pulses | codas moved: pairs, pauses, losses | bouts and pairs with a pace")
+    for e, g in enumerate(some):
         n = a[:, e].mean(0)
-        total = lambda k: sum(r[k] for r in g)
+        k = [sum(r[x] for r in g) for x in ("number", "chance", "whales", "clear")]
         print(
-            f"{g[0]['recorder']:12s} {g[0]['recording']} {total('number'):4d} {total('chance'):3d} {total('whales'):4d} {total('clear'):4d} | {n[2]:6.1f} {n[0] / max(n[2], 1e-9):.3f} {n[1] / max(n[2], 1e-9):.3f} | {b[:, e, 1].mean():5.1f} {b[:, e, 2].mean():5.1f}"
+            f"{g[0]['recorder']:12s} {g[0]['recording']} {len(g):3d} {k[0]:4d} {k[1]:3d} {k[2]:4d} {k[3]:4d} | "
+            f"{n[2]:6.1f} {n[0] / max(n[2], 1e-9):.3f} {n[1] / max(n[2], 1e-9):.3f} | {b[:, e, 1].mean():5.1f} {b[:, e, 2].mean():5.1f}"
         )
     print(
-        f"all: {a[:, :, 2].sum(1).mean():.0f} pairs, {b[:, :, 1].sum(1).mean():.0f} bouts. SD of the excess: pause {hush.excess(a, a)[0].std():.4f}, log pace {pace_of.excess(b, b)[0].std():.4f}"
+        f"all: {a[:, :, 2].sum(1).mean():.0f} pairs, {b[:, :, 1].sum(1).mean():.0f} bouts. SD of the moves: pause {hush.excess(a, a)[0].std():.4f}, log pace {pace_of.excess(b, b)[0].std():.4f}"
     )
     rng = np.random.default_rng(1)
     print("planted: more pauses among whales that would not have paused, read as in T-2256")
@@ -276,35 +321,34 @@ def gate(groups):
     pace_of.power(b, 300)
 
 
-def score(groups):
-    names = [f"{g[0]['recorder']} {g[0]['recording'][:8]}" for g in groups]
+def score(some):
+    names = [f"{g[0]['recorder']} {g[0]['recording'][:8]}" for g in some]
 
     def pause(label, name, what=0):
-        both = pauses(groups, name)
-        v = hush.show(label, both[0], both[1:], what)
-        return v, both
+        both = pauses(some, name)
+        return hush.show(label, both[0], both[1:], what), both
 
     v, both = pause("PAUSE after a coda", "codas")
-    _, part, base = hush.excess(both[0], both[1:])
+    _, _, base = hush.excess(both[0], both[1:])
     for name, n, b in zip(names, both[0], base):
         if n[2]:
             print(f"   {name}: {int(n[0])} of {int(n[2])}, expected {b * n[2]:.1f}")
     print("   leaving out one encounter: " + ", ".join(f"{x:+.3f}" for x in v["left"]))
+    print(f"   listeners at the codas {int(both[0][:, 2].sum())}, at moved times {both[1:, :, 2].sum(1).mean():.0f} (SD {both[1:, :, 2].sum(1).std():.0f})")
     before, _ = pause("pause just before the coda", "codas before")
-    chance, _ = pause("pause after a chain made by chance", "dealt")
+    chance, _ = pause("pause after a chance coda", "dealt")
     pause("track lost after a coda", "codas", 1)
     pause("track lost just before the coda", "codas before", 1)
-    print("READING, T-2256:", hush.reading(v, both[0], before, (chance,), {"p": 1.0, "x": 0.0}))
+    both[:, :, 0] += both[:, :, 1]
+    hush.show("pause or track lost after a coda", both[0], both[1:])
+    print("READING, T-2256:", hush.reading(v, pauses(some, "codas")[0], before, (chance,), {"p": 1.0, "x": 0.0}))
     seen = {}
-    for label, name, back in (
-        ("PACE after a coda", "codas", False),
-        ("pace before the coda", "codas", True),
-        ("pace after a chain made by chance", "dealt", False),
-    ):
-        both = paces(groups, name, back)
+    for label, name, back in (("PACE after a coda", "codas", False), ("pace before the coda", "codas", True), ("pace after a chance coda", "dealt", False)):
+        both = paces(some, name, back)
         x, p, half, sd = seen[label] = pace_of.verdict(both[0], both[1:])
+        n = both[0].sum(0)
         print(
-            f"{label}: {int(both[0][:, 1].sum())} bouts, {int(both[0][:, 2].sum())} pairs, {(both[0][:, 1] > 0).sum()} encounters; change {x:+.4f} (95% {x - half:+.4f} to {x + half:+.4f}), p {p:.4f}, SD of moves {sd:.4f}"
+            f"{label}: {int(n[1])} bouts, {int(n[2])} pairs, {(both[0][:, 1] > 0).sum()} encounters; change {x:+.4f} (95% {x - half:+.4f} to {x + half:+.4f}), p {p:.4f}, SD of moves {sd:.4f}"
         )
         if label.startswith("PACE"):
             part = pace_of.excess(both[0], both[1:])[1] / np.maximum(both[0][:, 1], 1)
@@ -317,17 +361,17 @@ def score(groups):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("step", choices=("find", "gate", "rehearse", "score"))
-    p.add_argument("paths", nargs="+")
+    p.add_argument("found")
+    p.add_argument("rest", nargs="*")
     a = p.parse_args()
     if a.step == "find":
-        src, dst, jobs, *only = a.paths
-        work = [(q.parent.name, q) for q in sorted(pathlib.Path(src).glob("*/*Z.npz")) if not only or q.parent.name in only]
-        with multiprocessing.Pool(int(jobs)) as pool:
+        work = [(q.parent.name, q) for out in a.rest[1:] for q in sorted(pathlib.Path(out).glob("*/*Z.npz"))]
+        with multiprocessing.Pool(int(a.rest[0])) as pool:
             rows = [r for r in pool.imap_unordered(one, work, chunksize=4) if r]
-        pickle.dump(sorted(rows, key=lambda r: (r["recorder"], r["recording"])), open(dst, "wb"))
+        pickle.dump(sorted(rows, key=lambda r: (r["recorder"], r["recording"])), open(a.found, "wb"))
         print(len(work), "recordings,", sum(r["number"] for r in rows), "codas,", sum(r["chance"] for r in rows), "by chance")
     else:
-        rows = pickle.load(open(a.paths[0], "rb"))
+        rows = pickle.load(open(a.found, "rb"))
         if a.step == "rehearse":
             for r in rows:
                 r |= {k: np.concatenate([v[1:2], v[1:]]) for k, v in r.items() if getattr(v, "ndim", 0) == 3}
