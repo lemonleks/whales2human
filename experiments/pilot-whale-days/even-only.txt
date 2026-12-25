@@ -1,16 +1,16 @@
 
 2018-2020, where it was found: 5013 whales, evenness known for 5013
   all tracks +0.49  95% [+0.37, +0.60]  3372 pairs, 113 station-days
-  under 10%  +0.48  95% [+0.36, +0.60]  2355 pairs, 108 station-days
-  under 8%   +0.45  95% [+0.30, +0.59]  1488 pairs, 103 station-days
+  under 10%  +0.48  95% [+0.36, +0.60]  2356 pairs, 108 station-days
+  under 8%   +0.45  95% [+0.30, +0.59]  1490 pairs, 103 station-days
   under 6%   +0.47  95% [+0.32, +0.61]   619 pairs,  84 station-days
   under 4%   +0.38  95% [+0.20, +0.54]   119 pairs,  49 station-days
 
 Test 1, Blake Escarpment 2017-2018: 1966 whales, evenness known for 1966
   all tracks +0.24  95% [-0.17, +0.60]  1693 pairs,  31 station-days
-  under 10%  +0.23  95% [-0.22, +0.60]   690 pairs,  29 station-days
-  under 8%   +0.47  95% [+0.11, +0.71]   296 pairs,  25 station-days
-  under 6%   +0.42  95% [+0.12, +0.67]    94 pairs,  19 station-days
+  under 10%  +0.24  95% [-0.22, +0.60]   685 pairs,  29 station-days
+  under 8%   +0.47  95% [+0.11, +0.71]   294 pairs,  25 station-days
+  under 6%   +0.42  95% [+0.12, +0.67]    93 pairs,  19 station-days
   under 4%   -0.18  95% [-0.36, +0.06]    20 pairs,   8 station-days
 
 Test 2, Hatteras and Jacksonville 2017-2018: 422 whales, evenness known for 422
@@ -29,9 +29,9 @@ Test 3, Savannah Deep and Wilmington 2017-2019: 869 whales, evenness known for 8
 
 All three tests together: 3257 whales, evenness known for 3257
   all tracks +0.49  95% [+0.28, +0.65]  1907 pairs,  76 station-days
-  under 10%  +0.47  95% [+0.24, +0.64]   878 pairs,  70 station-days
-  under 8%   +0.56  95% [+0.39, +0.70]   446 pairs,  63 station-days
-  under 6%   +0.57  95% [+0.38, +0.72]   197 pairs,  47 station-days
+  under 10%  +0.47  95% [+0.24, +0.64]   873 pairs,  70 station-days
+  under 8%   +0.56  95% [+0.39, +0.70]   444 pairs,  63 station-days
+  under 6%   +0.57  95% [+0.38, +0.72]   196 pairs,  47 station-days
   under 4%   +0.60  95% [+0.26, +0.81]    51 pairs,  24 station-days
 
 Northeast Channel 2023, with 61 whales off Wilmington (#2022): 1898 whales, evenness known for 1837

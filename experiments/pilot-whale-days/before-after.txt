@@ -1,13 +1,13 @@
-days left out, of all days with whales
-  Northeast Channel            0 of 443, with    0 of  5549 whales
-  Wilmington                   1 of  95, with    4 of   277 whales
-  Gulf of Maine, second site   0 of  52, with    0 of   215 whales
-  Blake Escarpment            12 of 171, with  195 of  4596 whales
-  Charleston Bump              1 of  15, with    7 of    33 whales
-  Cape Hatteras                0 of 108, with    0 of   417 whales
-  Jacksonville                 1 of  45, with    7 of   251 whales
-  Savannah Deep                3 of  57, with   27 of   447 whales
-  Virginia Canyons             0 of 189, with    0 of  1162 whales
+recorder-days left out, of all with tracks
+  Northeast Channel            0 of 443, with    0 of  5549 tracks
+  Wilmington                   1 of  95, with    4 of   277 tracks
+  Gulf of Maine, second site   0 of  52, with    0 of   215 tracks
+  Blake Escarpment            12 of 171, with  195 of  4596 tracks
+  Charleston Bump              1 of  15, with    7 of    33 tracks
+  Cape Hatteras                0 of 108, with    0 of   417 tracks
+  Jacksonville                 1 of  45, with    7 of   251 tracks
+  Savannah Deep                3 of  57, with   27 of   447 tracks
+  Virginia Canyons             0 of 189, with    0 of  1162 tracks
 
 Shared course and its forecasts (T-1254)
   before all pairs                  +0.2012  95% [+0.0756, +0.3081]  2805 rows, 30 station-days
@@ -573,3 +573,5 @@ Pace and company (T-2564)
   after  Inside the Gulf of Maine, limit 12%, 98.33%                -1.5% (-7.9 to +4.7), 1840 whales, 264 days
   before Off Virginia to Florida, limit 12%, 98.33%                 -2.4% (-3.8 to -1.2), 7951 whales, 702 days
   after  Off Virginia to Florida, limit 12%, 98.33%                 -2.5% (-3.9 to -1.3), 7779 whales, 685 days
+
+252 rows with 270 intervals. 3 have no pairs left after. Of the other 267, 5 include zero in one of the two only

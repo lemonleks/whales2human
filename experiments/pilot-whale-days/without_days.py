@@ -4,7 +4,7 @@
 
 The published tables are copied to a temporary folder, once as they are and once without the rows of those days (kind "other" in whale-minutes/days.csv). The published programs then
 run on both, unchanged but for the check that a table is the published one. Course and depth take the tables with the right range (adeon/corrected), "side by side" has none of its own.
-Every line with an interval is printed twice, before and after. A star marks an interval that includes zero in one of the two only."""
+Every row with an interval is printed twice, before and after. A star marks one in which an interval includes zero in one of the two only. The last line counts them."""
 
 import csv
 import gzip
@@ -47,7 +47,7 @@ RUNS = (
 )
 FOLDERS = {f for _, f, _ in RUNS} - {RIGHT} | {"adeon", "gulf-pace"}
 NUMBER = r"([+-]?\d*\.?\d+)%?"
-INTERVAL = re.compile(rf"(?:95%|97\.5%)?\s*[\[(]{NUMBER}(?:,| to) {NUMBER}[\])]")
+INTERVAL = re.compile(rf"\s*[\[(]{NUMBER}(?:,| to) {NUMBER}[\])]")
 
 
 def leave_out(folder, days):
@@ -72,9 +72,9 @@ def leave_out(folder, days):
             p.write_text(new, encoding="utf-8")
 
 
-def zero(line):
-    m = INTERVAL.search(line)
-    return m and float(m[1]) <= 0 <= float(m[2])
+def zeros(line):
+    """For every interval of a row: does it include zero? By the sign, which a number that is rounded to 0.0 still has"""
+    return [m[1].startswith("-") and not m[2].startswith("-") for m in INTERVAL.finditer(line)]
 
 
 if __name__ == "__main__":
@@ -85,12 +85,13 @@ if __name__ == "__main__":
     rows = [r for r in csv.DictReader((ROOT / "whale-minutes" / "days.csv").open()) if about[r["recorder"]]["samples_per_s"] == "16000"]
     gone = [r for r in rows if r["kind"] in kinds]
     days = {r["recorder"][:3].lower() + r["day"] for r in gone} | {f"{about[r['recorder']]['amar']}.{r['day']}" for r in gone}
-    print("days left out, of all days with whales")
+    print("recorder-days left out, of all with tracks")
     for place in dict.fromkeys(about[r["recorder"]]["place"] for r in rows):
         here = [r for r in rows if about[r["recorder"]]["place"] == place]
         print(
-            f"  {place:26s} {sum(r['kind'] in kinds for r in here):3d} of {len(here):3d}, with {sum(int(r['whales']) for r in here if r['kind'] in kinds):4d} of {sum(int(r['whales']) for r in here):5d} whales"
+            f"  {place:26s} {sum(r['kind'] in kinds for r in here):3d} of {len(here):3d}, with {sum(int(r['whales']) for r in here if r['kind'] in kinds):4d} of {sum(int(r['whales']) for r in here):5d} tracks"
         )
+    printed = before = compared = changed = 0
     with tempfile.TemporaryDirectory() as tmp:
         sides = pathlib.Path(tmp) / "all", pathlib.Path(tmp) / "without"
         for side in sides:
@@ -103,7 +104,7 @@ if __name__ == "__main__":
                     shutil.copy(p, side / RIGHT)
         leave_out(sides[1], days)
         for title, folder, command in RUNS:
-            out = [subprocess.run([sys.executable, "-W", "ignore", *command], cwd=side / folder, capture_output=True, text=True) for side in sides]
+            out = [subprocess.run([sys.executable, "-W", "ignore", *command], check=False, cwd=side / folder, capture_output=True, text=True) for side in sides]
             print(f"\n{title}")
             for q in out:
                 if q.returncode:
@@ -115,8 +116,15 @@ if __name__ == "__main__":
                 left = {label(s): s for s in b}
                 b = [left.get(label(s), "") for s in a]
             for x, y in zip(a, b):
-                if INTERVAL.search(x):
-                    mark = "*" if y and bool(zero(x)) != bool(zero(y)) else " "
+                if zeros(x):
+                    both = list(zip(zeros(x), zeros(y)))
+                    assert len(both) in (0, len(zeros(x))), (x, y)
+                    other = sum(p != q for p, q in both)
+                    printed, before, compared, changed = printed + 1, before + len(zeros(x)), compared + len(both), changed + other
+                    mark = "*" if other else " "
                     print(f"{mark} before {x.strip()}\n{mark} after  {y.strip()}")
                 elif not re.search(r"\d", x):
                     print(f"  {x.strip()}")
+    print(
+        f"\n{printed} rows with {before} intervals. {before - compared} have no pairs left after. Of the other {compared}, {changed} include zero in one of the two only"
+    )

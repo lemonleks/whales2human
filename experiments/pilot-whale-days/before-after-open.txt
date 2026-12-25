@@ -1,13 +1,13 @@
-days left out, of all days with whales
-  Northeast Channel           26 of 443, with   34 of  5549 whales
-  Wilmington                  36 of  95, with   62 of   277 whales
-  Gulf of Maine, second site  18 of  52, with   47 of   215 whales
-  Blake Escarpment            63 of 171, with  424 of  4596 whales
-  Charleston Bump              9 of  15, with   18 of    33 whales
-  Cape Hatteras               40 of 108, with  115 of   417 whales
-  Jacksonville                 7 of  45, with   16 of   251 whales
-  Savannah Deep               15 of  57, with   62 of   447 whales
-  Virginia Canyons            22 of 189, with   24 of  1162 whales
+recorder-days left out, of all with tracks
+  Northeast Channel           26 of 443, with   34 of  5549 tracks
+  Wilmington                  36 of  95, with   62 of   277 tracks
+  Gulf of Maine, second site  18 of  52, with   47 of   215 tracks
+  Blake Escarpment            63 of 171, with  424 of  4596 tracks
+  Charleston Bump              9 of  15, with   18 of    33 tracks
+  Cape Hatteras               40 of 108, with  115 of   417 tracks
+  Jacksonville                 7 of  45, with   16 of   251 tracks
+  Savannah Deep               15 of  57, with   62 of   447 tracks
+  Virginia Canyons            22 of 189, with   24 of  1162 tracks
 
 Shared course and its forecasts (T-1254)
   before all pairs                  +0.2012  95% [+0.0756, +0.3081]  2805 rows, 30 station-days
@@ -375,8 +375,8 @@ Three kilometres apart (T-2150)
   after  same recording      0-1.5 km +0.32 (+0.15 to +0.57) 287/33  1.5-3 km +0.46 (+0.24 to +0.81) 507/28  3-5 km +0.30 (+0.12 to +0.57) 322/20  5- km +0.51 (+0.06 to +1.39) 103/12
   before 0.2 to 1.5 hours    0-1.5 km +0.35 (+0.23 to +0.49) 2304/82  1.5-3 km +0.28 (+0.19 to +0.41) 6273/77  3-5 km +0.34 (+0.22 to +0.49) 4625/55  5- km +0.31 (+0.19 to +0.45) 1361/37
   after  0.2 to 1.5 hours    0-1.5 km +0.33 (+0.22 to +0.48) 2154/74  1.5-3 km +0.30 (+0.20 to +0.44) 6021/71  3-5 km +0.33 (+0.22 to +0.47) 4557/51  5- km +0.31 (+0.20 to +0.45) 1360/36
-  before three days or more  0-1.5 km -0.01 (-0.04 to +0.01) 65536/129  1.5-3 km -0.02 (-0.04 to -0.01) 265098/136  3-5 km -0.02 (-0.03 to -0.00) 427707/139  5- km -0.00 (-0.02 to +0.02) 412104/142
-  after  three days or more  0-1.5 km -0.02 (-0.05 to +0.01) 56153/115  1.5-3 km -0.02 (-0.04 to -0.00) 232744/122  3-5 km -0.02 (-0.03 to +0.00) 382579/125  5- km -0.01 (-0.03 to +0.02) 389531/127
+* before three days or more  0-1.5 km -0.01 (-0.04 to +0.01) 65536/129  1.5-3 km -0.02 (-0.04 to -0.01) 265098/136  3-5 km -0.02 (-0.03 to -0.00) 427707/139  5- km -0.00 (-0.02 to +0.02) 412104/142
+* after  three days or more  0-1.5 km -0.02 (-0.05 to +0.01) 56153/115  1.5-3 km -0.02 (-0.04 to -0.00) 232744/122  3-5 km -0.02 (-0.03 to +0.00) 382579/125  5- km -0.01 (-0.03 to +0.02) 389531/127
 
 Pace and course at the Northeast Channel, 2022, and at the second site (T-2022)
   before 1. shared course                               +0.16  95% [-0.01, +0.36]  437 pairs, 85 station-days, 28 weeks
@@ -551,8 +551,8 @@ Pace and company (T-2564)
   after  with nobody else at the same time                          -4.0% (-7.7 to -0.7), 149 whales, 69 days
   before Northeast Channel, limit 10%, 98.33%                       +0.6% (-1.4 to +2.7), 3751 whales, 321 days
   after  Northeast Channel, limit 10%, 98.33%                       +0.5% (-1.5 to +2.7), 3734 whales, 309 days
-* before against whales of the same day                           +1.4% (+0.0 to +2.8), 3751 whales, 321 days
-* after  against whales of the same day                           +1.4% (+0.1 to +2.8), 3734 whales, 309 days
+  before against whales of the same day                           +1.4% (+0.0 to +2.8), 3751 whales, 321 days
+  after  against whales of the same day                           +1.4% (+0.1 to +2.8), 3734 whales, 309 days
   before Inside the Gulf of Maine, limit 10%, 98.33%                -1.6% (-7.8 to +4.4), 1829 whales, 262 days
   after  Inside the Gulf of Maine, limit 10%, 98.33%                -1.7% (-8.1 to +4.5), 1813 whales, 254 days
   before against whales of the same day                           +1.8% (-1.0 to +4.9), 1829 whales, 262 days
@@ -573,3 +573,5 @@ Pace and company (T-2564)
   after  Inside the Gulf of Maine, limit 12%, 98.33%                -1.6% (-7.9 to +4.5), 1824 whales, 256 days
   before Off Virginia to Florida, limit 12%, 98.33%                 -2.4% (-3.8 to -1.2), 7951 whales, 702 days
   after  Off Virginia to Florida, limit 12%, 98.33%                 -2.8% (-4.2 to -1.6), 7367 whales, 597 days
+
+252 rows with 270 intervals. 3 have no pairs left after. Of the other 267, 9 include zero in one of the two only

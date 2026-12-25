@@ -1,8 +1,10 @@
 """The shared pace of #1978 and #2022 with even tracks only: python3 even_only.py > even-only.txt
 
 Where many whales click, a track may hold the clicks of several, and its pace follows the crowd. That would make two whales of one recording alike. How even every published track is
-stands in crowd-pace/atlantic-even.csv.gz (#2564): about 3% for a sperm whale, 17% for clicks at random. The score is that of adeon/pace.py, unchanged."""
+stands in crowd-pace/atlantic-even.csv.gz (#2564): about 3% for a sperm whale, 17% for clicks at random. Tracks of one recording with one pace are told apart by their order, which is
+the same in both tables. The score is that of adeon/pace.py, unchanged."""
 
+import collections
 import csv
 import gzip
 import pathlib
@@ -33,10 +35,16 @@ def rows(path):
 def main():
     whales, measured = rows("crowd-pace/atlantic.csv.gz"), rows("crowd-pace/atlantic-even.csv.gz")
     assert [w["recording"] for w in whales] == [m["recording"] for m in measured]
-    even = {(w["recording"], f"{float(w['interval']):.4f}"): float(m["unevenness"] or "nan") for w, m in zip(whales, measured)}
+    even = collections.defaultdict(list)
+    for w, m in zip(whales, measured):
+        even[w["recording"], f"{float(w['interval']):.4f}"].append(float(m["unevenness"] or "nan"))
     for name, files in SETS.items():
         d = pace.read([ROOT / f"{f}.csv" for f in files])
-        uneven = np.array([even.get((r, f"{p:.4f}"), np.nan) for r, p in zip(d["recording"], d["pace"])])
+        seen, uneven = collections.Counter(), []
+        for key in zip(d["recording"], (f"{p:.4f}" for p in d["pace"])):
+            uneven.append(even[key][seen[key]] if seen[key] < len(even[key]) else np.nan)
+            seen[key] += 1
+        uneven = np.array(uneven)
         print(f"\n{name}: {len(uneven)} whales, evenness known for {np.isfinite(uneven).sum()}")
         for limit in (None, 0.10, 0.08, 0.06, 0.04):
             some = np.ones(len(uneven), bool) if limit is None else uneven < limit
