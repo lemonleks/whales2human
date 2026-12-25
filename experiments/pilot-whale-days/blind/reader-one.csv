@@ -1,0 +1,41 @@
+picture,verdict,sure,whistles,reason
+0,sperm,2,no,Weak bumps repeatedly align near 4.6 ms
+1,unclear,1,no,No clear repeat but noisy ringing obscures weak pulses
+2,other,2,no,Single bursts; only last two show late bumps
+3,other,2,no,Compact clicks with scattered very late pulses
+4,other,3,yes,Single sharp clicks amid sweeping harmonic calls
+5,sperm,2,no,Tiny isolated peaks recur near 4.8 ms
+6,unclear,1,no,Long overlapping oscillations without a distinct consistent second pulse
+7,other,3,yes,Curved harmonic calls and no consistent second pulse
+8,other,2,no,Single decaying bursts without reliable delayed peaks
+9,other,2,no,Late bumps vary widely in timing across clicks
+10,unclear,1,no,Strong prolonged ringing obscures any separate delayed pulse
+11,other,2,no,Compact bursts with only isolated later peaks
+12,other,2,no,Clicks decay rapidly to nearly flat traces
+13,other,2,no,Clear quiet tails without a consistent second pulse
+14,unclear,1,no,Scattered later bursts against substantial background noise
+15,unclear,1,no,Small early bumps merge into ringing; no clear repeat
+16,other,2,yes,Faint slanted tones and mostly single clicks
+17,other,3,yes,Steep descending whistles and short single clicks
+18,unclear,1,no,Repeated doublets appear less than one millisecond apart
+19,other,2,yes,Faint descending calls and no consistent delayed bump
+20,other,2,no,Short clicks with only isolated late bursts
+21,unclear,1,no,Variable ringing without obvious separate aligned pulses
+22,other,2,no,Single fading bursts with occasional unrelated late peaks
+23,other,3,yes,Rising and falling whistles; only one strong multipulse trace
+24,sperm,3,no,Distinct small pulse consistently follows at 4.1 ms
+25,unclear,1,no,Several noisy overlapping bursts with inconsistent delays
+26,other,3,no,Uniform short clicks with quiet tails and no repeats
+27,other,2,no,Single peaks followed by fading irregular oscillations
+28,unclear,1,no,Consistent early doublet but separation below one millisecond
+29,other,3,yes,Strong curved calls; most clicks lack delayed pulses
+30,unclear,1,no,Some weak bumps near four milliseconds amid long ringing
+31,other,3,yes,Short sharp clicks; sweeping calls and scattered late pulses
+32,unclear,1,no,Strong early oscillations but no clear separate repeat
+33,sperm,3,yes,Sharp peaks align near 6.2 ms despite rising whistles
+34,sperm,2,no,Weak fixed 4.5 ms pulse; later peak drifts
+35,sperm,2,yes,Distinct sharp burst recurs near two milliseconds
+36,sperm,2,no,Small isolated pulses repeatedly align near 2.8 ms
+37,unclear,1,no,Noisy tails and changing early waveform obscure possible repeats
+38,sperm,3,no,Strong distinct second pulse near five milliseconds throughout
+39,unclear,1,no,Prominent later pulses shift between three and ten milliseconds

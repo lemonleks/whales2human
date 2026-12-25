@@ -1,0 +1,41 @@
+picture,verdict,sure,whistles,reason
+0,sperm,2,no,slow steady low clicks; faint bump near 4.5 ms
+1,unclear,1,no,only four clicks; high single pulses; no second bump
+2,sperm,1,no,steady half-second rhythm; no clear constant bump
+3,unclear,1,no,weak narrow-band clicks; steady rhythm; no second bump
+4,other,2,yes,strong calls and whistles; single pulses; no bump
+5,unclear,1,no,clean single high pulses; slow rhythm; no bump
+6,sperm,2,no,slow loud low ringing clicks; multi-bump look
+7,sperm,1,yes,steady rhythm; bump near 1 ms; calls nearby
+8,sperm,2,no,bump near 2 ms in some; creak-like buzz
+9,unclear,1,no,weak narrow-band clicks; steady rhythm; no constant bump
+10,sperm,2,no,loud low ringing clicks; steady half-second rhythm
+11,sperm,1,yes,steady rhythm; ringing; faint tonal bits; no clear bump
+12,sperm,1,no,steady rhythm; low energy; no clear second bump
+13,sperm,2,no,loud low clicks; steady; bumps at 1 and 2 ms
+14,unclear,1,no,weak narrow-band clicks; noisy; no constant bump
+15,sperm,2,no,very steady rhythm; low-pitched; single pulses
+16,other,1,yes,faint whistles; uneven rhythm; single pulses
+17,other,2,yes,many whistles; fast single pulses; no bump
+18,unclear,1,no,double clicks in narrow bands; ringing; no clear bump
+19,sperm,1,yes,bump near 1.5-2 ms in several; faint tonal bits
+20,other,2,yes,fast uneven single pulses; faint whistles
+21,sperm,1,no,steady rhythm; single high pulses; no clear bump
+22,unclear,1,no,weak mid-band clicks; no constant bump
+23,other,2,yes,fast clicks; upsweep whistles; single pulses
+24,sperm,3,no,constant small bump at 4 ms in nearly all
+25,sperm,2,no,low-pitched ringing clicks; steady rhythm
+26,unclear,1,no,weak high single pulses; fastish; no bump
+27,sperm,2,no,low-pitched broad pulses; slow rhythm
+28,sperm,2,no,loud broadband steady clicks; bump under 1 ms
+29,other,2,yes,strong whistles; fast single pulses; no bump
+30,sperm,2,no,loud low ringing clicks; slow then quickening
+31,other,2,yes,whistles; uneven fast single pulses; stray bumps only
+32,sperm,1,no,low ringing clicks; steady; no clear constant bump
+33,sperm,3,yes,slow steady; constant bump near 6 ms; faint whistles
+34,sperm,2,no,bump at 8.5-9 ms in nearly all; quickening
+35,sperm,3,no,loud low clicks; constant second bump near 2.2 ms
+36,sperm,2,no,loud low clicks; small bump near 2.5 ms
+37,unclear,1,no,weak narrow-band clicks; ringing; no constant bump
+38,sperm,3,no,constant second bump near 5 ms in nearly all
+39,sperm,2,no,very slow steady loud clicks; only stray bumps
