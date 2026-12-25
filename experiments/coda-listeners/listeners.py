@@ -48,6 +48,7 @@ NARROW, TWICE, OTHER = (np.cos(np.radians(x)) for x in (3, 6, 15))  # around a w
 REPEAT, STEEP, SNR = 0.12, np.sin(np.radians(70)), 11.8  # s between two clicks of one whale, height from which a bearing says nothing, dB
 FEW, SURE, PULSES = 5, 3, 0.25  # an encounter needs five codas, three times as many as chance gives, and pulses in the clicks of a quarter of its whales
 MOVES, SEED = 999, 20261225
+TWIN = "BLE2018-384", "20191028T143956Z"  # from then on BLE2019-705 heard the same whales, 90 m away. It stood upright and stays
 
 
 @njit(cache=True)
@@ -260,10 +261,12 @@ def when(r):
 
 
 def encounters(rows):
-    """Recordings of one recorder that begin less than six hours after the one before are one encounter. It counts if its codas are more than chance and its hunters are sperm whales"""
-    out = []
-    for r in sorted(rows, key=lambda r: (r["recorder"], r["recording"])):
-        if out and out[-1][-1]["recorder"] == r["recorder"] and when(r) - when(out[-1][-1]) < 6 * 3600:
+    """Recordings of one place that begin less than six hours after the one before are one encounter. It counts if its codas are more than chance and its hunters are sperm whales"""
+    out, place = [], lambda r: r["recorder"][:3]
+    for r in sorted(rows, key=lambda r: (place(r), r["recording"])):
+        if r["recorder"] == TWIN[0] and r["recording"] >= TWIN[1]:
+            continue
+        if out and place(out[-1][-1]) == place(r) and when(r) - when(out[-1][-1]) < 6 * 3600:
             out[-1].append(r)
         else:
             out.append([r])

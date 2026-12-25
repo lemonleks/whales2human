@@ -134,3 +134,23 @@ When this plan was written, the table of whale minutes had one lean for each rec
 So [listeners.py](listeners.py) now asks for the vertical of the day, one line. The tables with the pulses of the hunting whales, rule 4, were made with the vertical of before. It decides there only which clicks are taken for echoes.
 
 **The open part hardly changes:** 189 codas in place of 188, 51 by chance, the same two encounters with 68 and 80 codas, 201 pairs in place of 203, 30 bouts in place of 31, and at moved times 12% of the listeners pause and 6% are lost, as before. The second program gets the same verticals.
+
+## Changed on 25 December 2026, 21:49 UTC, before anything that the search found was seen
+
+**Only which recordings and encounters count, at Blake Escarpment and for 19 days.** Limits, readings and the order of work stay as they are. The search of the test part was still running, and nobody had seen what it found. @DenisSergeevitch noticed the gap in his [review](https://github.com/DenisSergeevitch/whales2human/pull/3099).
+
+BLE2018-384 and BLE2019-705 lay 90 m apart. Both recorded from 28 October 2019, 14:39:56 UTC, until BLE2018-384 ended on 16 November. Rule 4 builds encounters of one recorder, so the same whales would have made two. Such twins could fill the least numbers of encounters. And p and the interval would come out too small, because the twin stays in when one encounter is left out.
+
+- **From 28 October 2019, 14:39:56 UTC on, recordings of BLE2018-384 are left out.** BLE2019-705 stays, because it stood nearly upright: it leaned by 2 degrees, the other one by 18 and later 24. The choice looks at no coda and at no listener.
+- **"Recordings of one recorder" in rule 4 now reads "recordings of one place".** An encounter that began on the first recorder can go on on the second.
+
+No other recorders of the test part need this. Those that recorded at the same time are more than 80 km apart ([positions](../whale-minutes/recorders.csv), WIL2020-371 has none there but overlaps only with other places). And no other recorder of the test part begins within six hours after another one ended at its place.
+
+In [listeners.py](listeners.py) this is `encounters()` alone. The open part has one recorder and stays as it was: the same two encounters with 68 and 80 codas, 201 pairs, 30 bouts ([numbers](gate-open-2.txt)). The second program got the new rule as text, not as code, and gives the same two encounters.
+
+**One number of another search is known to us.** [#3112](https://github.com/DenisSergeevitch/whales2human/pull/3112) by @sergey-nechaev says that 71 recordings of the 31 recorders tested there hold a coda-like run by the rule of [#3090](https://github.com/DenisSergeevitch/whales2human/pull/3090). We have not opened the results of #3090.
+
+**The output behind two numbers of the plan,** which the review asked for:
+
+- **"At 8,000 two thirds of the codas are lost".** The two encounters of the open part, thinned to 8,000 samples a second and heard with the settings for the 8 kHz recorders: of 148 codas 51 are found again, 34%, and 49 with the lower threshold of hear.py ([output](eight.txt), [program](eight.py)).
+- **"9 to 15% false alarms" without the first minute.** The program of that night was not kept, so we wrote a [new one](circle.py) with made-up whales of its own. Without the first minute it gives 5.2 to 10.4% false alarms at a limit of 5%, the more the slower and stronger a habit changes. With the full circle it gives 4.2 to 5.3% ([output](circle.txt)). The reason for the full circle stays, but the numbers above are too high for these made-up whales.
