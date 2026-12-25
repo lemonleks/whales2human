@@ -1,5 +1,6 @@
-name: Coda commands that read a type, again
-# Second pass: the type of a coda is copied with its clicks (review of #3074, 25 December 2026, 21:27 UTC). Only commands that read a type, on the published tables and on tables in which both rows of one coda look alike (#3074).
+name: Coda commands, one part once more
+# Part 6 of the first pass was cut off after an hour, probably for lack of memory. It runs once more, two commands at a time and none with more than 7 GB,
+# on the published tables and on tables in which both rows of one coda look alike, now also in their type (#3074).
 # The programs run without a network. The inputs are fetched once from their owners, compared with their checksums and kept in the cache of this branch only.
 on:
   push:
@@ -13,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+        part: [6]
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false }
@@ -29,8 +30,8 @@ jobs:
           sudo apt-get install -yqq ffmpeg > /dev/null
           df -h / /mnt; W=$HOME/w; if [ "$(df --output=avail /mnt | tail -1)" -gt "$(df --output=avail / | tail -1)" ]; then sudo mkdir -p /mnt/work && sudo chown "$USER" /mnt/work && W=/mnt/work/w; fi
           "$HOME/venv/bin/python" experiments/coda-pairs/rerun/fix.py inputs/D inputs/fixed
-          sudo unshare -n sudo -u "$USER" env READS="guy_coda_type|decision_tree_coda_type|CodaType" "$HOME/venv/bin/python" experiments/coda-pairs/rerun/shard.py "$W" inputs/D inputs/fixed ${{ matrix.part }} 10 3
-          mkdir out && cp -r "$W/runs" "$W/changed.json" "$W/inputs.json" out/ && tar -czf typed-${{ matrix.part }}.tar.gz out && ls -l typed-*
+          sudo unshare -n sudo -u "$USER" bash -c "ulimit -v 7000000; exec $HOME/venv/bin/python experiments/coda-pairs/rerun/shard.py $W inputs/D inputs/fixed ${{ matrix.part }} 10 2"
+          mkdir out && cp -r "$W/runs" "$W/changed.json" "$W/inputs.json" out/ && tar -czf again-${{ matrix.part }}.tar.gz out && ls -l again-*
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: "typed-${{ matrix.part }}", path: "typed-*.tar.gz", retention-days: 5, compression-level: 0 }
+        with: { name: "again-${{ matrix.part }}", path: "again-*.tar.gz", retention-days: 5, compression-level: 0 }
