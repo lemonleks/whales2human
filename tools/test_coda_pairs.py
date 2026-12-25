@@ -53,30 +53,64 @@ class Pairs(unittest.TestCase):
         rows, same = made_up()
         self.assertEqual({(a["line"], b["line"]) for a, b, *_ in coda_pairs.pairs(coda_pairs.read(text(rows)))}, same)
 
-    def test_old_rule_finds_all_after_alike(self):
-        rows, same = made_up()
+    def alike(self, rows):
+        """The list of a made-up table, the lines to leave out, and the rows before and after `alike`"""
+        found = [
+            {
+                "line": a["line"],
+                "other_line": b["line"],
+                "part": "0",
+                "usual_rule": str(int(coda_pairs.usual(a, b))),
+                "click_twice": coda_pairs.click_twice(a, b) or 0,
+            }
+            for a, b, *_ in coda_pairs.pairs(coda_pairs.read(text(rows)))
+        ]
+        files, listed = coda_pairs.FILES, coda_pairs.listed
         with tempfile.TemporaryDirectory() as tmp:
             table, out = pathlib.Path(tmp) / "in.csv", pathlib.Path(tmp) / "out.csv"
             table.write_text(text(rows))
-            usual = {(a["line"], b["line"]): coda_pairs.usual(a, b) for a, b, *_ in coda_pairs.pairs(coda_pairs.read(text(rows)))}
-            self.assertLess(sum(usual.values()), len(same))
-            files, listed = coda_pairs.FILES, coda_pairs.listed
-            coda_pairs.FILES, coda_pairs.listed = (
-                {hashlib.sha256(table.read_bytes()).hexdigest(): "S19A"},
-                lambda _: [{"line": a, "other_line": b, "usual_rule": str(int(v)), "part": "0"} for (a, b), v in usual.items()],
-            )
+            coda_pairs.FILES, coda_pairs.listed = {hashlib.sha256(table.read_bytes()).hexdigest(): "S19A"}, lambda _: found
             try:
                 with contextlib.redirect_stderr(io.StringIO()):
                     coda_pairs.alike(table, out)
+                return found, coda_pairs.second("S19A"), *({r["line"]: r for r in coda_pairs.read(t)} for t in (text(rows), out.read_text()))
             finally:
                 coda_pairs.FILES, coda_pairs.listed = files, listed
-            before, after = list(coda_pairs.read(text(rows))), list(coda_pairs.read(out.read_text()))
-            line = {r["line"]: r for r in after}
-            self.assertTrue(all(coda_pairs.usual(line[a], line[b]) for a, b in same))
-            for x, y in zip(before, after, strict=True):
-                self.assertEqual([x["row"][k] for k in ("Tag", "TsTo", "Focal", "codaNUM2018")], [y["row"][k] for k in ("Tag", "TsTo", "Focal", "codaNUM2018")])
-                if not any(x["line"] in pair and not found for pair, found in usual.items()):
-                    self.assertEqual(x["row"], y["row"])
+
+    def test_old_rule_finds_all_after_alike(self):
+        rows, same = made_up()
+        found, left_out, before, after = self.alike(rows)
+        self.assertLess(sum(r["usual_rule"] == "1" for r in found), len(same))
+        self.assertTrue(all(coda_pairs.usual(after[a], after[b]) for a, b in same))
+        for n in before:
+            self.assertEqual(
+                [before[n]["row"][k] for k in ("Tag", "TsTo", "Focal", "codaNUM2018")], [after[n]["row"][k] for k in ("Tag", "TsTo", "Focal", "codaNUM2018")]
+            )
+            if n not in left_out:
+                self.assertEqual(before[n]["row"], after[n]["row"])
+
+    def test_a_click_entered_twice_is_never_copied(self):
+        rows, _ = made_up()
+        good = [0.2, 0.21, 0.19, 0.2]
+        for k, bad in enumerate(([0.2, 0.0, 0.21, 0.19, 0.2], [0.2, 0.21, 0.0131, 0.19, 0.2])):
+            rows += [row("sw001a", 9000 + 100 * k, bad, 300 + k), row("sw001b", 8300.09 + 100 * k, good, 310 + k)]
+            rows += [row("sw001a", 9500 + 100 * k, good, 320 + k), row("sw001b", 8800.09 + 100 * k, bad, 330 + k)]
+        _, left_out, before, after = self.alike(rows)
+        for n in range(len(rows) - 6, len(rows) + 2):
+            self.assertEqual(after[n]["gaps"], good)
+            self.assertEqual(n in left_out, before[n]["n"] == 6)
+
+    def test_three_rows_of_one_coda(self):
+        rows, _ = made_up()
+        base, first = [0.2, 0.21, 0.19, 0.2], len(rows) + 2
+        for tag, late in (("sw001a", 0), ("sw001b", -699.91), ("sw001c", 50)):
+            rows += [
+                row(tag, 9000 + 60 * k + late, [g + 0.003 * "abc".index(tag[-1]) * (-1) ** i + 0.01 * k for i, g in enumerate(base)], 400 + k) for k in range(5)
+            ]
+        _, left_out, _, after = self.alike(rows)
+        for k in range(5):
+            self.assertEqual([n in left_out for n in (first + k, first + 5 + k, first + 10 + k)], [False, True, True])
+            self.assertTrue(all(coda_pairs.usual(after[first + k], after[first + m + k]) for m in (5, 10)))
 
     def test_a_row_that_holds_two_codas(self):
         rows, _ = made_up()

@@ -2,9 +2,9 @@
 
   In a program:      sys.path.insert(0, "tools"); import coda_pairs
                      coda_pairs.other("S19A")     {line: lines of the same coda on other tags, ...}, both ways. The header of the file is line 1
-                     coda_pairs.second("S19A")    lines to leave out so that every coda counts once: all but the first of each coda
-  Any old program:   python3 tools/coda_pairs.py alike S19A.csv OUT.csv     writes a table to test it with. In the pairs that the usual rule misses both rows
-                     get the same clicks, so that "same number of clicks, every gap within 2 ms" finds them. Also for the two tables of S01
+                     coda_pairs.second("S19A")    lines to leave out so that every coda counts once. The first row of a coda stays, or the first in which no click is entered twice
+  Any old program:   python3 tools/coda_pairs.py alike S19A.csv OUT.csv     writes a table to test it with. In the pairs that the usual rule misses the row to leave
+                     out gets the clicks of the one that stays, so that "same number of clicks, every gap within 2 ms" finds them. Also for the two tables of S01
   The list again:    python3 tools/coda_pairs.py find S19A.csv DIALOGUES.csv DOMINICA.csv > tools/coda-pairs.csv
 
 The tables: S19A is dswp-2014-2016-retagged-maor-2025.csv, S01 has sperm-whale-dialogues.csv ("dialogues") and DominicaCodas.csv ("DominicaCodas").
@@ -29,6 +29,7 @@ CLOCKS = {("sw078a", "sw078b"): -1224.22}  # s. Too few codas alike to find it. 
 CLICK = 0.005  # s. The shifts of all clicks that count as shared lie in a window of this width
 WIDE = 0.2  # s. How far that window may lie from the clock of the two tags: the way to one whale is longer, up to 300 m
 SHARE = 0.6  # of the clicks of the shorter row
+TWICE = 0.015  # s. Two marks closer than this are one click entered twice
 
 
 def read(text):
@@ -49,6 +50,12 @@ def read(text):
 def usual(a, b):
     """The rule of most programs here"""
     return a["n"] == b["n"] and len(a["gaps"]) == len(b["gaps"]) > 0 and all(abs(x - y) <= 0.002 for x, y in zip(a["gaps"], b["gaps"]))
+
+
+def click_twice(a, b):
+    """The line of the row in which one click is entered twice, if only one of the two rows has that. A gap can also be exactly 0"""
+    bad = [r["line"] for r in (a, b) if len(r["gaps"]) < min(r["n"], 41) - 1 or min(r["gaps"], default=1) < TWICE]
+    return bad[0] if len(bad) == 1 else ""
 
 
 def clock(first, second):
@@ -122,7 +129,9 @@ def pairs(rows, wrong=0):
 def find(paths):
     texts = {FILES[hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()]: pathlib.Path(p).read_text("utf-8-sig") for p in paths}
     out = csv.writer(sys.stdout, lineterminator="\n")
-    out.writerow(["table", "tag", "line", "other_tag", "other_line", "other_tag_later_s", "clicks", "other_clicks", "together", "part", "usual_rule"])
+    out.writerow(
+        ["table", "tag", "line", "other_tag", "other_line", "other_tag_later_s", "clicks", "other_clicks", "together", "part", "usual_rule", "click_twice"]
+    )
     dominica = {r["row"]["codaNUM2018"]: r for r in read(texts["DominicaCodas"])}
     for table in "S19A", "dialogues", "DominicaCodas":
         for a, b, many, shift, part in pairs(read(texts["S19A" if table == "DominicaCodas" else table])):
@@ -131,12 +140,14 @@ def find(paths):
                 a, b = (dominica.get(r["row"]["codaNUM2018"].split(".")[0]) for r in (a, b))
                 many = ""
             if a and b:
-                out.writerow([table, tags[0], a["line"], tags[1], b["line"], f"{shift:.3f}", a["n"], b["n"], many, int(part), int(usual(a, b))])
+                out.writerow(
+                    [table, tags[0], a["line"], tags[1], b["line"], f"{shift:.3f}", a["n"], b["n"], many, int(part), int(usual(a, b)), click_twice(a, b)]
+                )
 
 
 def listed(table):
     with LIST.open(encoding="utf-8") as f:
-        return [r | {"line": int(r["line"]), "other_line": int(r["other_line"])} for r in csv.DictReader(f) if r["table"] == table]
+        return [r | {k: int(r[k] or 0) for k in ("line", "other_line", "click_twice")} for r in csv.DictReader(f) if r["table"] == table]
 
 
 def other(table):
@@ -147,30 +158,35 @@ def other(table):
     return dict(out)
 
 
+def behind(r):
+    """The row of a pair to leave out"""
+    return r["click_twice"] or max(r["line"], r["other_line"])
+
+
 def second(table):
-    return {max(r["line"], r["other_line"]) for r in listed(table)}
+    return {behind(r) for r in listed(table)}
 
 
-def alike(path, out):
-    """In the missed pairs the number of clicks, the gaps and the length of the row with more clicks, or else of the first, go into both. The times between pulses only where the
-    number of clicks changes. Rows that hold two codas stay as they are"""
+def alike(path, to):
+    """In the missed pairs the number of clicks, the gaps and the length of the row that stays go into the one to leave out. The times between pulses only where the number of clicks
+    changes. Rows that hold two codas stay as they are"""
     data = pathlib.Path(path).read_bytes()
     table = FILES.get(hashlib.sha256(data).hexdigest()) or sys.exit(f"{path} is none of the published tables")
     lines = data.decode("utf-8").splitlines(keepends=True)
     head = next(csv.reader([lines[0].lstrip("\ufeff")]))
-    missed = [(r["line"], r["other_line"]) for r in listed(table) if r["usual_rule"] == "0" and r["part"] == "0"]
-    for a, b in missed:
-        one, two = (next(csv.reader([lines[n - 1]])) for n in (a, b))
-        n = [float(r[head.index("nClicks")]) for r in (one, two)]
-        good, bad, line = (two, one, a) if n[1] > n[0] else (one, two, b)
+    missed = [(r["line"] + r["other_line"] - behind(r), behind(r)) for r in listed(table) if r["usual_rule"] == "0" and r["part"] == "0"]
+    late = second(table)
+    for stays, line in sorted(missed, key=lambda q: q[0] in late):  # of three rows of one coda first those beside the one that stays
+        good, bad = (next(csv.reader([lines[n - 1]])) for n in (stays, line))
+        n = [float(r[head.index("nClicks")]) for r in (good, bad)]
         for i, name in enumerate(head):
             if name in ("nClicks", "Duration") or name.startswith("ICI") or name.startswith("IPI") and n[0] != n[1]:
                 bad[i] = good[i]
         text = io.StringIO()
         csv.writer(text, lineterminator=lines[line - 1][len(lines[line - 1].rstrip("\r\n")) :]).writerow(bad)
         lines[line - 1] = text.getvalue()
-    pathlib.Path(out).write_bytes("".join(lines).encode("utf-8"))
-    print(f"{out}: {table} with the same clicks in both rows of {len(missed)} pairs", file=sys.stderr)
+    pathlib.Path(to).write_bytes("".join(lines).encode("utf-8"))
+    print(f"{to}: {table} with the same clicks in both rows of {len(missed)} pairs", file=sys.stderr)
 
 
 if __name__ == "__main__":

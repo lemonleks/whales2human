@@ -19,7 +19,7 @@ jobs:
           grep -v archive.org experiments/coda-pairs/rerun/inputs.tsv > /tmp/inputs.tsv
           mkdir -p inputs/D inputs/fixed && python experiments/coda-pairs/rerun/fetch.py /tmp/inputs.tsv inputs/D inputs/fixed && du -sh inputs
       - uses: actions/cache/save@v4
-        with: { path: inputs, key: "coda-rerun-2" }
+        with: { path: inputs, key: "coda-rerun-3" }
   run:
     needs: inputs
     runs-on: ubuntu-latest
@@ -37,7 +37,7 @@ jobs:
           pip install -q uv && uv venv -q --python-preference only-managed -p 3.12 "$HOME/venv"
           uv pip install -q -p "$HOME/venv" numpy==2.2.6 scipy==1.18.1 pandas==3.1.2 scikit-learn==1.10.0 statsmodels==0.15.0 matplotlib==3.11.2 networkx==3.7 h5py==3.16.0 openpyxl==3.1.5 xlrd==2.0.2 soundfile==0.14.0 formulaic==1.2.2
       - uses: actions/cache/restore@v4
-        with: { path: inputs, key: "coda-rerun-2", fail-on-cache-miss: true }
+        with: { path: inputs, key: "coda-rerun-3", fail-on-cache-miss: true }
       - name: Run without a network
         run: |
           sudo apt-get install -yqq ffmpeg > /dev/null
