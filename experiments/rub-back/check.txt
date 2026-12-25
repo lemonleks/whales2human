@@ -1,0 +1,2 @@
+runs 58, scored steps 97, next touch is the other's 36
+20,000 shuffles: mean 37.5, as many or more 0.766, as few or fewer 0.355

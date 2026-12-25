@@ -1,0 +1,46 @@
+VERDICT after, cause open
+  g          0.0708
+  lo         0.0152
+  hi         0.1279
+  p          0.0204
+  first      0.0635
+  second     0.0958
+  fin        -0.2115
+  fin_lo     -0.3333
+  fin_hi     -0.1055
+  p_more     0.0000
+  nostrike   0.0427
+  p_nostrike 0.1430
+  meetings   2972.0000
+  voyages    160.0000
+  after      1667.0000
+  before     1553.0000
+  fin_after  406.0000
+  fin_before 502.0000
+
+row                                            talks voy. before after  gain (95%)
+MAIN hunted whales, days 1 to 3, every talk     2972  160  1553  1667  +0.071 (+0.015 to +0.128)  p 0.0222
+  first set                                     2282  130  1205  1284  +0.063 (-0.002 to +0.129)  p 0.0594
+  second set                                     690   30   348   383  +0.096 (-0.021 to +0.224)  p 0.1877
+  finback and blue, not hunted                  2972  160   502   406  -0.211 (-0.329 to -0.106)  p 0.0003
+  pilot, killer, grampus                        2972  160   449   419  -0.069 (-0.179 to +0.042)  p 0.2302
+  sperm whales                                  2972  160   374   429  +0.137 (-0.008 to +0.276)  p 0.0812
+  hunted whales, none struck that day           2972  160  1054  1100  +0.043 (-0.037 to +0.123)  p 0.3030
+  hunted whales, day 1 alone                    2972  160   526   558  +0.059 (-0.026 to +0.153)  p 0.2042
+  hunted whales, day 2 alone                    2972  160   518   562  +0.081 (-0.004 to +0.164)  p 0.0619
+  hunted whales, day 3 alone                    2972  160   509   547  +0.072 (-0.019 to +0.160)  p 0.1301
+  hunted whales, days 4 to 7                    2665  155  1880  1922  +0.022 (-0.036 to +0.086)  p 0.4878
+as many ships before as after the talk          1376  153   645   697  +0.077 (-0.013 to +0.170)  p 0.1046
+  finback and blue                              1376  153   220   202  -0.085 (-0.272 to +0.088)  p 0.3718
+LONE talks, no ship 3 days before or after      1019  146   452   475  +0.050 (-0.059 to +0.163)  p 0.4075
+  finback and blue                              1019  146   168   168  +0.000 (-0.201 to +0.196)  p 1.0000
+  sperm whales                                  1019  146   119   128  +0.073 (-0.192 to +0.332)  p 0.6286
+lone, another ship, no proof of talk             838  152   369   403  +0.088 (-0.029 to +0.216)  p 0.1620
+lone, other ship had whales                       94   60    62    52  -0.175 (-0.471 to +0.113)  p 0.2898
+lone, other ship had none                        112   53    48    42  -0.133 (-0.484 to +0.263)  p 0.5876
+
+usual matched test: after, matched on before     694 talks 136 voyages, no match 325: 0.1681 against 0.1771 a day, difference -0.0090 (-0.0345 to +0.0174)
+its mirror: before, matched on after             704 talks 135 voyages, no match 315: 0.1686 against 0.1847 a day, difference -0.0162 (-0.0366 to +0.0054)
+days to the next whales, at most 30: 12.12; days since the last: 11.94; 961 talks, p 0.6990
+turn at a talk 79.3 degrees, on days without a ship 75.2; difference +4.1 (-4.4 to +12.9); 205 talks, 75 voyages
+known grounds: whale days expected from other voyages 364.8 before, 361.8 after, -0.008 (-0.025 to +0.009); 1019 talks, 232 voyages kept out of the map

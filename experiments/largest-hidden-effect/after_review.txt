@@ -1,0 +1,34 @@
+1. 21 tags with a coda of another whale, 15 names of wearers in the table
+   on more than one tag: FORK sw15_078a, sw15_085a, sw15_090b; JOCASTA sw14_114b, sw16_133a; LAIUS sw15_100a, sw16_134a; TBB sw14_119b, sw15_091a, sw15_097a
+2. Goes down: like moments without the 120 s before a coda
+   day:  0.00 (0.00 to 1.57), 0 seen, 2.3 expected, 7 dates; dives in like moments 26, with those 120 s 47
+   near codas:  0.00 (0.00 to 11.10), 0 seen, 0.5 expected, 3 dates; dives in like moments 3, with those 120 s 24
+3. Seconds only after a coda, only before one, and both, against like moments that are neither (day)
+   turns sharply: 77% of the seconds before a coda are also after another
+     only after    1.79 (0.77 to 4.17), 33 seen, 21.3 expected, 14 dates
+     only before   5.06 (2.41 to 10.61), 51 seen, 17.0 expected, 13 dates
+     both          3.14 (2.18 to 4.51), 116 seen, 60.4 expected, 14 dates
+   swims harder: 76% of the seconds before a coda are also after another
+     only after    2.06 (1.29 to 3.27), 29 seen, 15.9 expected, 14 dates
+     only before   3.59 (1.90 to 6.75), 24 seen, 8.1 expected, 12 dates
+     both          4.72 (3.06 to 7.29), 103 seen, 42.7 expected, 14 dates
+4. The unit is the animal and not the date, day / near codas
+   goes down:  0.09 (0.00 to 0.72), 1 seen, 6.0 expected, 8 dates;  0.08 (0.00 to 0.61), 1 seen, 6.1 expected, 7 dates. Larger upper end 0.72
+   comes up:   inf (0.01 to inf), 2 seen, 1.9 expected, 1 dates;   nan (0.00 to inf), 0 seen, 0.0 expected, 0 dates. Larger upper end inf
+   turns sharply:  2.48 (1.61 to 3.82), 150 seen, 88.6 expected, 15 dates;  1.24 (0.76 to 2.01), 130 seen, 118.4 expected, 15 dates. Larger upper end 3.82
+   swims harder:  3.58 (2.44 to 5.24), 135 seen, 63.6 expected, 15 dates;  1.56 (1.10 to 2.21), 119 seen, 97.9 expected, 15 dates. Larger upper end 5.24
+5. Caller wears a tag. By the plan: the same coda, 4 or more clicks, all gaps within 2 ms. limit.py took any coda of another whale within 3 s
+   160 of 223 codas have the same gaps
+   goes down:  0.00 (0.00 to 9.18), 0 seen, 0.5 expected, 2 dates
+   comes up:   nan (0.00 to inf), 0 seen, 0.0 expected, 0 dates
+   turns sharply:  1.69 (0.97 to 2.78), 20 seen, 13.0 expected, 4 dates
+   swims harder:  2.11 (1.08 to 3.89), 16 seen, 9.3 expected, 4 dates
+6. Dives expected for a silent listener, 0.9 in 14 dates. If nobody answers and dives are independent (Poisson):
+   14 dates: 0.9 expected, middle upper limit 6.2, below 5 in 41%, below 2 in 0%
+   28 dates: 1.8 expected, middle upper limit 4.0, below 5 in 89%, below 2 in 0%
+   35 dates: 2.2 expected, middle upper limit 3.2, below 5 in 92%, below 2 in 11%
+   45 dates: 2.9 expected, middle upper limit 3.0, below 5 in 99%, below 2 in 22%
+   90 dates: 5.8 expected, middle upper limit 2.3, below 5 in 100%, below 2 in 31%
+7. Stays near the surface that hold the seconds at risk after a coda (goes down)
+   135 min in 35 stays, the five longest hold 33%
+8. Codas of others while the listener is deeper than 400 m: 1 of 2319

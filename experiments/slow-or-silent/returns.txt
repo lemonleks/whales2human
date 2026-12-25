@@ -1,0 +1,42 @@
+1. The planned rule (20,000 draws)
+  as planned                                  27 of 51   expected  31.5  difference  -8.8 points (-20.5 to +2.8)  ratio 0.86 (0.67 to 1.05)  30 weeks
+                                              -> IT DOES NOT ADD WHAT THE FINDING HAS, lower end 0.667, limit 0.615
+2. Callers whose return has only two hunting clicks. Seconds after the moment, L = most energy below 4 kHz, * = hunting click
+  AMAR511.20220708T090110Z: 11.6L 11.9 11.9 12.2L 12.4L 12.7L 13.0L 13.2L 61.9L 61.9 62.3L 62.7L 63.0L 95.9 96.3 96.6L 97.0L 97.4L 97.7 98.0L 104.8L 105.1 105.5 105.9 105.9L 106.2 106.2 106.6L 106.6L 106.9 106.9L 107.3 107.6 107.7L 108.0L 108.3L 108.4L 108.7L 108.7L 109.0L 109.3L 109.4L 109.7L 109.7L 110.0L 110.0L 110.3 110.4L 110.7 111.0L 111.0L 111.3 111.7 112.0* 112.7* 113.0 113.3 113.7
+  AMAR511.20220824T160110Z: 38.4L 48.5L 53.3L 75.6L 80.2L 80.5L 85.8L 90.7L 95.6L* 96.4L* 104.8L 116.9L
+  AMAR370.20240910T204124Z: 9.0 9.1L 12.1 15.1L 21.1 23.7 24.1 32.5L 35.7L 53.3L 55.2L* 56.6L* 58.3L 72.0L 75.0L 75.0L 78.0L 87.6L 87.7L 90.6L 90.6L 93.6L 102.6L
+3. If these two are not hunting (touches callers only, so it is no fair test)
+  without AMAR511.20220824                    26 of 51   expected  31.5  difference -10.8 points (-22.9 to +1.0)  ratio 0.83 (0.63 to 1.02)  30 weeks
+                                              -> IT DOES NOT ADD WHAT THE FINDING HAS, lower end 0.627, limit 0.615
+  without AMAR370.20240910                    26 of 51   expected  31.5  difference -10.8 points (-22.9 to +1.0)  ratio 0.83 (0.63 to 1.02)  30 weeks
+                                              -> IT DOES NOT ADD WHAT THE FINDING HAS, lower end 0.629, limit 0.615
+  without AMAR511.20220824 and AMAR370.20240910  25 of 51   expected  31.5  difference -12.7 points (-25.1 to -0.9)  ratio 0.79 (0.59 to 0.99)  30 weeks
+                                              -> THE CALL ADDS, lower end 0.592, limit 0.615
+4. A stricter return, the same for callers and others
+  3 hunting clicks or more                    24 of 51   expected  29.6  difference -11.0 points (-23.9 to +1.7)  ratio 0.81 (0.59 to 1.03)  30 weeks
+                                              -> UNDECIDED, lower end 0.586, limit 0.615
+  4 hunting clicks or more                    23 of 51   expected  29.1  difference -11.9 points (-24.5 to +1.0)  ratio 0.79 (0.57 to 1.02)  30 weeks
+                                              -> UNDECIDED, lower end 0.568, limit 0.615
+  5 hunting clicks or more                    22 of 51   expected  28.0  difference -11.7 points (-25.1 to +2.0)  ratio 0.79 (0.54 to 1.04)  30 weeks
+                                              -> UNDECIDED, lower end 0.537, limit 0.615
+  8 hunting clicks or more                    21 of 51   expected  24.2  difference  -6.3 points (-20.3 to +7.3)  ratio 0.87 (0.58 to 1.15)  30 weeks
+                                              -> UNDECIDED, lower end 0.578, limit 0.615
+  10 hunting clicks or more                   16 of 51   expected  22.2  difference -12.1 points (-24.8 to +2.0)  ratio 0.72 (0.42 to 1.04)  30 weeks
+                                              -> UNDECIDED, lower end 0.421, limit 0.615
+  20 hunting clicks or more                   11 of 51   expected  15.7  difference  -9.3 points (-19.0 to +1.8)  ratio 0.70 (0.37 to 1.06)  30 weeks
+                                              -> UNDECIDED, lower end 0.365, limit 0.615
+  3 clicks in a row, 0.4 to 1.6 s apart       24 of 51   expected  28.3  difference  -8.4 points (-21.1 to +4.0)  ratio 0.85 (0.62 to 1.07)  30 weeks
+                                              -> IT DOES NOT ADD WHAT THE FINDING HAS, lower end 0.617, limit 0.615
+  4 clicks in a row, 0.4 to 1.6 s apart       21 of 51   expected  26.0  difference  -9.8 points (-22.3 to +2.9)  ratio 0.81 (0.56 to 1.06)  30 weeks
+                                              -> UNDECIDED, lower end 0.559, limit 0.615
+  5 clicks in a row, 0.4 to 1.6 s apart       18 of 51   expected  24.5  difference -12.8 points (-27.0 to +2.0)  ratio 0.73 (0.43 to 1.04)  30 weeks
+                                              -> UNDECIDED, lower end 0.431, limit 0.615
+  6 clicks in a row, 0.4 to 1.6 s apart       17 of 51   expected  22.8  difference -11.3 points (-24.3 to +2.2)  ratio 0.75 (0.44 to 1.05)  30 weeks
+                                              -> UNDECIDED, lower end 0.441, limit 0.615
+  9 clicks in a row, 0.4 to 1.6 s apart       11 of 51   expected  16.7  difference -11.2 points (-22.2 to +1.8)  ratio 0.66 (0.30 to 1.05)  30 weeks
+                                              -> UNDECIDED, lower end 0.297, limit 0.615
+  low clicks taken out first                  20 of 51   expected  23.0  difference  -5.9 points (-19.3 to +7.3)  ratio 0.87 (0.58 to 1.16)  30 weeks
+                                              -> UNDECIDED, lower end 0.576, limit 0.615
+5. Are low clicks a mark of callers? Share of returns in which most hunting clicks are low
+  callers: 57% of 28
+  others: 52% of 6328

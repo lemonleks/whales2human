@@ -1,0 +1,35 @@
+reading | next touch is the other's | expected | p more | p fewer
+planned | 36 of 97 | 37.5 | 0.773 | 0.351
+steps up to 5 s | 11 of 24 | 9.6 | 0.318 | 0.853
+steps up to 15 s | 28 of 61 | 25.2 | 0.165 | 0.920
+steps up to 30 s | 31 of 77 | 31.3 | 0.624 | 0.529
+steps up to 120 s | 38 of 106 | 40.5 | 0.873 | 0.223
+steps 2 s apart or less left out | 33 of 91 | 34.5 | 0.767 | 0.359
+every step, any gap | 47 of 120 | 49.5 | 0.864 | 0.232
+unknown givers do not end a run | 39 of 105 | 41.8 | 0.866 | 0.220
+rubs only (static touches dropped) | 3 of 8 | 2.7 | 0.667 | 0.778
+calves and others known by age only are let in | 39 of 108 | 39.9 | 0.686 | 0.447
+
+who gives, by run
+  one giver only: 22 of 58 runs; of runs with three or more touches 6 of 24
+  scored steps with a touch between one of the two and a third dolphin in between: 14 of 97
+
+plain share of changes and excess, dates drawn again 10,000 times (95% range)
+  share 0.37 (0.29 to 0.48), seen / expected 0.96 (0.85 to 1.09), dates more / fewer / equal 4 / 8 / 5
+
+which answering is excluded? share of 1,000 made-up worlds with an excess as low as ours, mean excess in points
+  habits nearly even (spread 4) | 10%: 0.108 (+2) | 20%: 0.027 (+5) | 30%: 0.007 (+7) | 40%: 0.000 (+10) | 50%: 0.000 (+13)
+  habits of every kind (1, as planned) | 10%: 0.084 (+2) | 20%: 0.020 (+5) | 30%: 0.002 (+7) | 40%: 0.000 (+10) | 50%: 0.000 (+13)
+  one-sided habits (0.5) | 10%: 0.067 (+2) | 20%: 0.008 (+4) | 30%: 0.000 (+7) | 40%: 0.000 (+10) | 50%: 0.000 (+13)
+  very one-sided (0.3) | 10%: 0.051 (+2) | 20%: 0.009 (+4) | 30%: 0.001 (+7) | 40%: 0.000 (+10) | 50%: 0.000 (+13)
+  every kind, answers within 10 s only | 10%: 0.576 (+3) | 20%: 0.309 (+5) | 30%: 0.166 (+8) | 40%: 0.049 (+11) | 50%: 0.011 (+14)
+
+July file: 202 touches with both named, 201 different clip+giver+receiver, 202 of them also in February; February has 226 different ones
+  pairs with two touches in a clip 29, next touch is the other's in 28
+
+kind of touch, both named: {'T': 252, 'blank': 12, 'R': 57} | in scored runs: {'R': 31, 'T': 136, 'blank': 11}
+friendly / hostile / both / neither: [229, 89, 0, 3]
+
+how much more film? same runs taken 1 to 4 times as separate dates, the planned rule says 'rubs back' (500 worlds)
+  answers 30% | x1: 0.33 | x2: 0.70 | x3: 0.89 | x4: 0.94
+  answers 40% | x1: 0.63 | x2: 0.91 | x3: 0.99 | x4: 1.00

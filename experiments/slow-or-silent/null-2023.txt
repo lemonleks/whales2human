@@ -1,0 +1,7 @@
+Other whales of 2023
+  other whales silent for 20 s: hunt again in 83% of 525, 82 recordings
+  other whales silent for 40 s: hunt again in 77% of 299, 77 recordings
+  other whales silent for 80 s: hunt again in 57% of 108, 55 recordings
+  other whales silent for 160 s: hunt again in 31% of 29, 25 recordings
+  other whales silent for 240 s: hunt again in 46% of 13, 10 recordings
+false callers, 400 draws of 47: adds 0.5%, not what the finding has 95.8%, undecided 3.8%. Difference +2.6 points on average, spread 6.2

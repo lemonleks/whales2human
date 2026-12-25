@@ -180,6 +180,10 @@ comparable depths with the same identified adults. Verify contact independently,
 measure distance and dive phase before click arrival, and calibrate on
 other encounters before comparing age groups.
 
+For another species there is a film table that names who touched whom.
+In [spotted dolphins](rub-back.md) (T-2781) a touch did not clearly bring
+a touch back.
+
 [Related depth test #238](https://github.com/DenisSergeevitch/whales2human/pull/238)
 reuses J's spent date. [#289](https://github.com/DenisSergeevitch/whales2human/pull/289)
 and [#291](https://github.com/DenisSergeevitch/whales2human/pull/291)

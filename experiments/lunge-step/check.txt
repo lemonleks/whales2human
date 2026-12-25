@@ -1,0 +1,118 @@
+# check.py FOLDER 4999
+worlds 4999
+
+surface 2.0 m
+group 1                     2 dives    24 inner lunges, near 0.417, order 0.235 p 0.0434, shape 0.333 p 0.0002, tied +0.2378 +0.1250, passes False
+group 3                    53 dives   189 inner lunges, near 0.884, order 0.389 p 0.0002, shape 0.282 p 0.0002, tied +0.8096 +0.8380, passes True
+group 4                   124 dives  1015 inner lunges, near 0.319, order 0.244 p 0.0002, shape 0.242 p 0.0002, tied +0.0990 +0.1020, passes False
+group 5                   132 dives  1098 inner lunges, near 0.566, order 0.258 p 0.0002, shape 0.234 p 0.0002, tied +0.4148 +0.4331, passes True
+group 6                    19 dives   162 inner lunges, near 0.216, order 0.212 p 0.4652, shape 0.225 p 0.6408, tied +0.0048 -0.0120, passes False
+groups 3 to 6 that pass: 2 of 4
+the same, but a gap of exactly 2.0 s does not count (times stand on a grid of 0.1 s, so such gaps are common)
+group 3                    53 dives   189 inner lunges, near 0.862, order 0.375 p 0.0002, shape 0.279 p 0.0002, tied +0.7799 +0.8092, passes True
+group 4                   124 dives  1015 inner lunges, near 0.311, order 0.234 p 0.0002, shape 0.243 p 0.0002, tied +0.1005 +0.0907, passes False
+group 5                   132 dives  1098 inner lunges, near 0.557, order 0.247 p 0.0002, shape 0.234 p 0.0002, tied +0.4123 +0.4221, passes True
+group 6                    19 dives   162 inner lunges, near 0.204, order 0.206 p 0.5438, shape 0.225 p 0.7870, tied -0.0025 -0.0273, passes False
+groups 3 to 6 that pass: 2 of 4
+by event and pair, 2.0 s counted
+  A -45 42b shift -0.5      2 dives    24 inner lunges, near 0.417, order 0.235 p 0.0434, shape 0.333 p 0.0002, tied +0.2378 +0.1250, passes False
+  C -54 -55 shift -3.5     53 dives   189 inner lunges, near 0.884, order 0.389 p 0.0002, shape 0.282 p 0.0002, tied +0.8096 +0.8380, passes True
+  D -48 -51 shift -3.5      2 dives     6 inner lunges, near 0.667, order 0.388 p 0.2048, shape 0.333 p 0.0002, tied +0.4551 +0.5000, passes False
+  D -48 -53 shift -5.0      4 dives    13 inner lunges, near 0.231, order 0.292 p 0.8732, shape 0.292 p 0.8378, tied -0.0859 -0.0864, passes False
+  D -51 -53 shift -5.0      3 dives    15 inner lunges, near 0.333, order 0.452 p 0.8720, shape 0.495 p 1.0000, tied -0.2158 -0.3211, passes False
+  E -48 -51 shift -3.5     64 dives   361 inner lunges, near 0.247, order 0.292 p 1.0000, shape 0.288 p 0.9998, tied -0.0637 -0.0582, passes False
+  F -48 -51 shift -5.0     51 dives   620 inner lunges, near 0.360, order 0.210 p 0.0002, shape 0.207 p 0.0002, tied +0.1900 +0.1925, passes True
+  H -48 -52 shift +1.5     11 dives   135 inner lunges, near 0.541, order 0.261 p 0.0002, shape 0.253 p 0.0002, tied +0.3784 +0.3854, passes True
+  H -48 -53 shift +0.5      9 dives   108 inner lunges, near 0.648, order 0.288 p 0.0002, shape 0.272 p 0.0002, tied +0.5058 +0.5167, passes True
+  H -52 -53 shift -0.5     12 dives   142 inner lunges, near 0.514, order 0.262 p 0.0002, shape 0.254 p 0.0002, tied +0.3415 +0.3490, passes True
+  I -52 -53 shift -0.5     99 dives   713 inner lunges, near 0.568, order 0.252 p 0.0002, shape 0.220 p 0.0002, tied +0.4228 +0.4460, passes True
+  J -45 -51 shift -5.0     10 dives    85 inner lunges, near 0.247, order 0.215 p 0.2600, shape 0.216 p 0.2552, tied +0.0413 +0.0402, passes False
+  K -51 -57 shift -5.0      2 dives     9 inner lunges, near 0.222, order 0.329 p 0.9038, shape 0.444 p 1.0000, tied -0.1598 -0.4000, passes False
+  L -51 -57 shift -4.0      7 dives    68 inner lunges, near 0.176, order 0.194 p 0.7102, shape 0.209 p 0.8032, tied -0.0215 -0.0407, passes False
+
+surface 1.0 m
+group 1                     2 dives    24 inner lunges, near 0.417, order 0.236 p 0.0384, shape 0.333 p 0.0002, tied +0.2361 +0.1250, passes False
+group 3                    56 dives   197 inner lunges, near 0.888, order 0.396 p 0.0002, shape 0.284 p 0.0002, tied +0.8151 +0.8441, passes True
+group 4                   123 dives  1016 inner lunges, near 0.318, order 0.245 p 0.0002, shape 0.244 p 0.0002, tied +0.0962 +0.0977, passes False
+group 5                   133 dives  1120 inner lunges, near 0.572, order 0.259 p 0.0002, shape 0.237 p 0.0002, tied +0.4231 +0.4394, passes True
+group 6                    19 dives   162 inner lunges, near 0.216, order 0.212 p 0.4682, shape 0.226 p 0.6592, tied +0.0050 -0.0128, passes False
+groups 3 to 6 that pass: 2 of 4
+
+surface 1.5 m
+group 1                     2 dives    24 inner lunges, near 0.417, order 0.234 p 0.0386, shape 0.333 p 0.0002, tied +0.2389 +0.1250, passes False
+group 3                    54 dives   193 inner lunges, near 0.886, order 0.390 p 0.0002, shape 0.269 p 0.0002, tied +0.8130 +0.8441, passes True
+group 4                   123 dives  1016 inner lunges, near 0.318, order 0.245 p 0.0002, shape 0.244 p 0.0002, tied +0.0964 +0.0981, passes False
+group 5                   132 dives  1111 inner lunges, near 0.569, order 0.258 p 0.0002, shape 0.235 p 0.0002, tied +0.4189 +0.4362, passes True
+group 6                    19 dives   162 inner lunges, near 0.216, order 0.213 p 0.4792, shape 0.226 p 0.6554, tied +0.0040 -0.0124, passes False
+groups 3 to 6 that pass: 2 of 4
+
+surface 2.5 m
+group 1                     2 dives    24 inner lunges, near 0.417, order 0.234 p 0.0408, shape 0.333 p 0.0002, tied +0.2386 +0.1250, passes False
+group 3                    46 dives   175 inner lunges, near 0.874, order 0.371 p 0.0002, shape 0.269 p 0.0002, tied +0.8000 +0.8281, passes True
+group 4                   124 dives  1012 inner lunges, near 0.320, order 0.245 p 0.0002, shape 0.243 p 0.0002, tied +0.0994 +0.1018, passes False
+group 5                   127 dives  1077 inner lunges, near 0.556, order 0.255 p 0.0002, shape 0.235 p 0.0002, tied +0.4039 +0.4200, passes True
+group 6                    19 dives   162 inner lunges, near 0.216, order 0.212 p 0.4616, shape 0.225 p 0.6378, tied +0.0051 -0.0118, passes False
+groups 3 to 6 that pass: 2 of 4
+
+surface 3.0 m
+group 1                     2 dives    24 inner lunges, near 0.417, order 0.237 p 0.0436, shape 0.333 p 0.0002, tied +0.2360 +0.1250, passes False
+group 3                    43 dives   165 inner lunges, near 0.867, order 0.362 p 0.0002, shape 0.258 p 0.0002, tied +0.7911 +0.8203, passes True
+group 4                   121 dives  1005 inner lunges, near 0.314, order 0.244 p 0.0002, shape 0.243 p 0.0002, tied +0.0935 +0.0940, passes False
+group 5                   121 dives  1037 inner lunges, near 0.553, order 0.256 p 0.0002, shape 0.235 p 0.0002, tied +0.3985 +0.4154, passes True
+group 6                    19 dives   162 inner lunges, near 0.216, order 0.213 p 0.4670, shape 0.227 p 0.6582, tied +0.0045 -0.0138, passes False
+groups 3 to 6 that pass: 2 of 4
+
+# check.py FOLDER 999 more
+
+A. no shift between the clocks at all, planned dives and window
+group 3                       dives   189 inner lunges, near 0.116, order 0.192 p 0.9840, shape 0.176 p 0.9420, tied -0.0932 -0.0720, passes False
+group 4                       dives  1015 inner lunges, near 0.170, order 0.202 p 0.9810, shape 0.198 p 0.9580, tied -0.0399 -0.0339, passes False
+group 5                       dives  1098 inner lunges, near 0.546, order 0.223 p 0.0010, shape 0.189 p 0.0010, tied +0.4151 +0.4394, passes True
+group 6                       dives   162 inner lunges, near 0.006, order 0.107 p 1.0000, shape 0.119 p 1.0000, tied -0.1131 -0.1280, passes False
+
+B. group 4 with other settings of the search (the plan: up to 5 s in steps of 0.5 s, window 2 s)
+  plan                        dives  1015 inner lunges, near 0.319, order 0.244 p 0.0010, shape 0.242 p 0.0010, tied +0.0990 +0.1018, passes False
+  step 0.25 s                 dives  1015 inner lunges, near 0.319, order 0.245 p 0.0010, shape 0.245 p 0.0010, tied +0.0979 +0.0982, passes False
+  step 1 s                    dives  1015 inner lunges, near 0.318, order 0.242 p 0.0010, shape 0.239 p 0.0010, tied +0.1009 +0.1038, passes True
+  up to 4 s                   dives  1015 inner lunges, near 0.284, order 0.241 p 0.0020, shape 0.238 p 0.0020, tied +0.0560 +0.0595, passes False
+  up to 6 s                   dives  1015 inner lunges, near 0.347, order 0.248 p 0.0010, shape 0.244 p 0.0010, tied +0.1316 +0.1357, passes True
+  window 1.5 s                dives  1015 inner lunges, near 0.258, order 0.194 p 0.0010, shape 0.191 p 0.0010, tied +0.0795 +0.0827, passes False
+  window 2.5 s                dives  1015 inner lunges, near 0.380, order 0.295 p 0.0010, shape 0.295 p 0.0010, tied +0.1215 +0.1211, passes True
+  window 3 s                  dives  1015 inner lunges, near 0.445, order 0.345 p 0.0010, shape 0.345 p 0.0010, tied +0.1535 +0.1532, passes True
+  without F (one day)         dives   395 inner lunges, near 0.256, order 0.299 p 0.9990, shape 0.295 p 0.9990, tied -0.0621 -0.0558, passes False
+
+C. only neighbouring pauses change places, so any slow common pattern of the dive stays
+  group 3 near 0.884, swapped 0.634, p 0.0010
+  group 4 near 0.319, swapped 0.284, p 0.0040
+  group 5 near 0.566, swapped 0.431, p 0.0010
+  group 6 near 0.216, swapped 0.209, p 0.4540
+
+D. planted artefact: both whales feed alone, but every common dive has one long pause (3 to 6 usual ones) at the same moment. 20 sets, 199 worlds
+  group 3: tied share 0.140, passes the group rule in 65%
+  group 4: tied share 0.053, passes the group rule in 5%
+  group 5: tied share 0.064, passes the group rule in 0%
+
+E. lunges counted and different lunges (in a trio one lunge stands in two pairs)
+  group 3: 189 counted, 189 different
+  group 4: 1015 counted, 1006 different
+  group 5: 1098 counted, 917 different
+  group 6: 162 counted, 162 different
+
+F. published measure, a lunge of the other whale within 5 s, all lunges of the events
+  5619 lunges; 46% of them (first, last, or in dives with fewer than 3) are never moved in the author's 'dive together' worlds
+  clocks as they are: real 0.587; pauses in another order, first and last lunges real 0.516; only the starts of the dives kept, all lunges from another dive of the same whale 0.366
+  best shift up to 5 s for each pair and event, also in every world: real 0.713; pauses in another order 0.594; only the starts kept 0.396
+
+# check_ties.py FOLDER 4999 (the author's step.py)
+group 3 | as committed | hits 165 of 189 | tied order 0.7929, shape 0.8221 | passes True
+group 3 | 2.0 s counts as within | hits 167 of 189 | tied order 0.8094, shape 0.8369 | passes True
+group 3 | 2.0 s does not count | hits 163 of 189 | tied order 0.7798, shape 0.8073 | passes True
+group 4 | as committed | hits 324 of 1015 | tied order 0.1016, shape 0.1014 | passes True
+group 4 | 2.0 s counts as within | hits 324 of 1015 | tied order 0.0988, shape 0.1013 | passes False
+group 4 | 2.0 s does not count | hits 316 of 1015 | tied order 0.1004, shape 0.0910 | passes False
+group 5 | as committed | hits 621 of 1098 | tied order 0.4166, shape 0.4341 | passes True
+group 5 | 2.0 s counts as within | hits 621 of 1098 | tied order 0.4147, shape 0.4340 | passes True
+group 5 | 2.0 s does not count | hits 612 of 1098 | tied order 0.4120, shape 0.4235 | passes True
+group 6 | as committed | hits 35 of 162 | tied order 0.0085, shape -0.0129 | passes False
+group 6 | 2.0 s counts as within | hits 35 of 162 | tied order 0.0055, shape -0.0130 | passes False
+group 6 | 2.0 s does not count | hits 33 of 162 | tied order -0.0015, shape -0.0288 | passes False

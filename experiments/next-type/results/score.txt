@@ -1,0 +1,20 @@
+bits per call, days equal: own calls 1.260; own and stage 1.278; own and other whale 1.244; all three 1.267
+stage, beyond own calls: -0.019 (-0.110 to +0.053), 9 of 14 days
+other whale, stage not known: +0.015 (-0.019 to +0.052), 10 of 14 days
+other whale, stage known: +0.011 (-0.011 to +0.036), 11 of 14 days VERDICT ADDS UNDER .05 BITS
+stage, other whale known: -0.022 (-0.113 to +0.047), 9 of 14 days
+part of the other whale's gain that the stage takes: +0.004 (-0.018 to +0.025), 10 of 14 days
+  sw061: 1.357 1.409 1.349 1.397
+  sw078: 1.226 1.158 1.206 1.151
+  sw085: 0.813 0.746 0.799 0.744
+  sw090: 0.610 0.611 0.605 0.610
+  sw091: 1.054 0.976 0.997 0.952
+  sw097: 1.488 1.400 1.453 1.399
+  sw100: 1.058 1.072 1.045 1.067
+  sw103: 3.486 3.780 3.280 3.667
+  sw106: 2.375 2.308 2.356 2.298
+  sw114: 0.611 0.594 0.602 0.580
+  sw115: 1.452 1.928 1.457 1.836
+  sw119: 0.314 0.287 0.327 0.301
+  sw133: 0.368 0.332 0.498 0.409
+  sw134: 1.421 1.294 1.447 1.324

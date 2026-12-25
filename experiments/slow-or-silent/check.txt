@@ -1,0 +1,2 @@
+53 callers with uncrowded silence, 51 with peers in 30 weeks, 2 without, peers in a median of 42 recordings
+hunt again 27, expected 31.49, difference -8.8 points (-20.7 to +3.1), ratio 0.86 (0.66 to 1.05)

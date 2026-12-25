@@ -1,0 +1,37 @@
+PRIMARY: yelp minus peep, share of follows in which the others change what they do
+  raw: yelp 44 of 104, peep 67 of 165
+  after the call                                 +0.099 (-0.009 to +0.207) p 0.070 | all kinds p 0.011
+  before the call (mirror)                       +0.012 (-0.095 to +0.120) p 0.817 | all kinds p 0.563
+  VERDICT UNDECIDED
+PLANNED, steps from raw to full comparison (change)
+  raw                                            +0.017 (-0.075 to +0.109) p 0.713 | all kinds p 0.000
+  + length of the follow                         +0.071 (-0.015 to +0.157) p 0.105 | all kinds p 0.004
+  + circumstances                                +0.079 (-0.022 to +0.179) p 0.122 | all kinds p 0.022
+  + caller (= primary)                           +0.099 (-0.009 to +0.207) p 0.070 | all kinds p 0.011
+  + the caller's own next act                    +0.091 (-0.019 to +0.201) p 0.104 | all kinds p 0.014
+PLANNED, other outcomes, full comparison
+  move, after                                    +0.086 (-0.018 to +0.190) p 0.105 | all kinds p 0.024
+  move, before                                   -0.013 (-0.114 to +0.088) p 0.802 | all kinds p 0.737
+  voice, after                                   +0.040 (-0.128 to +0.208) p 0.637 | all kinds p 0.004
+  voice, before                                  +0.073 (-0.089 to +0.234) p 0.372 | all kinds p 0.646
+  own change, after                              +0.049 (-0.045 to +0.143) p 0.298 | all kinds p 0.025
+  own change, before                             -0.149 (-0.283 to -0.015) p 0.030 | all kinds p 0.021
+  own move, after                                +0.041 (-0.064 to +0.147) p 0.436 | all kinds p 0.020
+  own move, before                               -0.123 (-0.269 to +0.024) p 0.098 | all kinds p 0.008
+PLANNED, each kind against the peep (change, move)
+  change  ye     +0.099 (-0.009 to +0.207) p 0.070
+  change  py     +0.197 (+0.069 to +0.325) p 0.003
+  change  hh     +0.145 (-0.057 to +0.347) p 0.156
+  change  gr     -0.080 (-0.229 to +0.068) p 0.284
+  change  wi     +0.147 (-0.019 to +0.313) p 0.082
+  change  other  +0.111 (+0.021 to +0.201) p 0.017
+  move    ye     +0.086 (-0.018 to +0.190) p 0.105
+  move    py     +0.133 (-0.002 to +0.268) p 0.053
+  move    hh     +0.087 (-0.157 to +0.332) p 0.477
+  move    gr     -0.113 (-0.258 to +0.033) p 0.126
+  move    wi     +0.098 (-0.084 to +0.281) p 0.286
+  move    other  +0.120 (+0.031 to +0.210) p 0.009
+PLANNED, forecast on unseen days (bits per call; lower is better)
+  change  nothing 1.005, kind 0.987, follow length 0.778, situation 0.845, situation + kind 0.820 | gain from kind +0.0255 (se 0.0118)
+  move    nothing 0.950, kind 0.938, follow length 0.780, situation 0.824, situation + kind 0.813 | gain from kind +0.0103 (se 0.0101)
+  voice   nothing 0.954, kind 0.911, follow length 0.934, situation 0.913, situation + kind 0.895 | gain from kind +0.0184 (se 0.0110)

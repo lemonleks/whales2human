@@ -1,0 +1,96 @@
+
+goes down, 120 s after a call
+  like moments of the day      0.09 (0.00 to 0.72), 1 seen, 6.0 expected, 8 dates
+  like moments of the spell    0.08 (0.00 to 0.61), 1 seen, 6.1 expected, 8 dates
+  UPPER LIMIT 0.72: a doubling is excluded. Rise shown: no
+  usual: 16.4 in 100 windows of 120 s. The limit leaves room for -4.7 more in 100 windows
+  the time before a call       9.12 (5.36 to 15.30), 33 seen, 8.4 expected, 13 dates
+  300 s after                 0.19 (0.05 to 0.56), 4 seen, 13.9 expected, 11 dates
+  caller wears a tag           0.00 (0.00 to 5.52), 0 seen, 0.7 expected, 2 dates
+  and did not do the same      0.00 (0.00 to 5.52), 0 seen, 0.7 expected, 2 dates ; 168 of 223 calls
+    2014-04-16: 0 seen, 0.19 expected; without it  0.09 (0.00 to 0.74), 1 seen, 5.8 expected, 7 dates
+    2014-04-24: 0 seen, 0.00 expected; without it  0.09 (0.00 to 0.72), 1 seen, 6.0 expected, 8 dates
+    2014-04-29: 0 seen, 0.00 expected; without it  0.09 (0.00 to 0.72), 1 seen, 6.0 expected, 8 dates
+    2015-03-02: 1 seen, 2.17 expected; without it  0.00 (0.00 to 0.85), 0 seen, 3.8 expected, 7 dates
+    2015-03-19: 0 seen, 0.13 expected; without it  0.09 (0.00 to 0.73), 1 seen, 5.8 expected, 7 dates
+    2015-03-26: 0 seen, 0.59 expected; without it  0.10 (0.00 to 0.81), 1 seen, 5.4 expected, 7 dates
+    2015-03-31: 0 seen, 1.58 expected; without it  0.11 (0.00 to 1.03), 1 seen, 4.4 expected, 7 dates
+    2015-04-01: 0 seen, 0.37 expected; without it  0.09 (0.00 to 0.77), 1 seen, 5.6 expected, 7 dates
+    2015-04-07: 0 seen, 0.00 expected; without it  0.09 (0.00 to 0.72), 1 seen, 6.0 expected, 8 dates
+    2015-04-10: 0 seen, 0.36 expected; without it  0.09 (0.00 to 0.76), 1 seen, 5.6 expected, 7 dates
+    2016-04-12: 0 seen, 0.00 expected; without it  0.09 (0.00 to 0.72), 1 seen, 6.0 expected, 8 dates
+    2016-04-24: 0 seen, 0.00 expected; without it  0.09 (0.00 to 0.72), 1 seen, 6.0 expected, 8 dates
+    2016-05-12: 0 seen, 0.00 expected; without it  0.09 (0.00 to 0.72), 1 seen, 6.0 expected, 8 dates
+    2016-05-13: 0 seen, 0.56 expected; without it  0.10 (0.00 to 0.84), 1 seen, 5.4 expected, 7 dates
+
+comes up, 120 s after a call
+  like moments of the day       inf (0.01 to inf), 2 seen, 1.9 expected, 1 dates
+  like moments of the spell     nan (0.00 to inf), 0 seen, 0.0 expected, 0 dates
+  UPPER LIMIT inf: the recordings cannot tell (fewer than five dates). Rise shown: no
+  usual: 33.5 in 100 windows of 120 s. The limit leaves room for inf more in 100 windows
+  the time before a call       1.62 (0.07 to 114.72), 3 seen, 2.7 expected, 1 dates
+  300 s after                  inf (0.01 to inf), 2 seen, 1.9 expected, 1 dates
+  caller wears a tag            nan (0.00 to inf), 0 seen, 0.0 expected, 0 dates
+  and did not do the same       nan (0.00 to inf), 0 seen, 0.0 expected, 0 dates ; 223 of 223 calls
+    2014-04-16: 0 seen, 0.00 expected; without it   inf (0.01 to inf), 2 seen, 1.9 expected, 1 dates
+    2014-04-24: 0 seen, 0.00 expected; without it   inf (0.01 to inf), 2 seen, 1.9 expected, 1 dates
+    2014-04-29: 0 seen, 0.00 expected; without it   inf (0.01 to inf), 2 seen, 1.9 expected, 1 dates
+    2015-03-02: 2 seen, 1.89 expected; without it   nan (0.00 to inf), 0 seen, 0.0 expected, 0 dates
+    2015-03-19: 0 seen, 0.00 expected; without it   inf (0.01 to inf), 2 seen, 1.9 expected, 1 dates
+    2015-03-26: 0 seen, 0.00 expected; without it   inf (0.01 to inf), 2 seen, 1.9 expected, 1 dates
+    2015-03-31: 0 seen, 0.00 expected; without it   inf (0.01 to inf), 2 seen, 1.9 expected, 1 dates
+    2015-04-01: 0 seen, 0.00 expected; without it   inf (0.01 to inf), 2 seen, 1.9 expected, 1 dates
+    2015-04-07: 0 seen, 0.00 expected; without it   inf (0.01 to inf), 2 seen, 1.9 expected, 1 dates
+    2015-04-10: 0 seen, 0.00 expected; without it   inf (0.01 to inf), 2 seen, 1.9 expected, 1 dates
+    2016-04-12: 0 seen, 0.00 expected; without it   inf (0.01 to inf), 2 seen, 1.9 expected, 1 dates
+    2016-04-24: 0 seen, 0.00 expected; without it   inf (0.01 to inf), 2 seen, 1.9 expected, 1 dates
+    2016-05-12: 0 seen, 0.00 expected; without it   inf (0.01 to inf), 2 seen, 1.9 expected, 1 dates
+    2016-05-13: 0 seen, 0.00 expected; without it   inf (0.01 to inf), 2 seen, 1.9 expected, 1 dates
+
+turns sharply, 30 s after a call
+  like moments of the day      2.48 (1.79 to 3.45), 150 seen, 88.6 expected, 14 dates
+  like moments of the spell    1.24 (0.86 to 1.78), 130 seen, 118.4 expected, 14 dates
+  UPPER LIMIT 3.45: five times is excluded, a doubling is not. Rise shown: no
+  usual: 27.9 in 100 windows of 30 s. The limit leaves room for 68.3 more in 100 windows
+  the time before a call       3.71 (2.44 to 5.65), 172 seen, 83.3 expected, 14 dates
+   10 s after                 2.52 (1.81 to 3.51), 119 seen, 68.8 expected, 14 dates
+  caller wears a tag           1.43 (0.84 to 2.33), 22 seen, 16.7 expected, 4 dates
+  and did not do the same      0.94 (0.40 to 1.96), 9 seen, 9.4 expected, 4 dates ; 91 of 223 calls
+    2014-04-16: 8 seen, 1.98 expected; without it  2.37 (1.71 to 3.28), 142 seen, 86.6 expected, 13 dates
+    2014-04-24: 1 seen, 0.75 expected; without it  2.50 (1.79 to 3.51), 149 seen, 87.8 expected, 13 dates
+    2014-04-29: 2 seen, 3.30 expected; without it  2.63 (1.87 to 3.69), 148 seen, 85.3 expected, 13 dates
+    2015-03-02: 29 seen, 25.66 expected; without it  2.56 (1.79 to 3.67), 121 seen, 62.9 expected, 13 dates
+    2015-03-19: 14 seen, 5.58 expected; without it  2.35 (1.69 to 3.27), 136 seen, 83.0 expected, 13 dates
+    2015-03-26: 11 seen, 6.19 expected; without it  2.54 (1.74 to 3.69), 139 seen, 82.4 expected, 13 dates
+    2015-03-31: 31 seen, 19.74 expected; without it  2.63 (1.75 to 3.95), 119 seen, 68.8 expected, 13 dates
+    2015-04-01: 21 seen, 12.57 expected; without it  2.58 (1.73 to 3.85), 129 seen, 76.0 expected, 13 dates
+    2015-04-07: 2 seen, 1.54 expected; without it  2.53 (1.79 to 3.57), 148 seen, 87.0 expected, 13 dates
+    2015-04-10: 9 seen, 3.75 expected; without it  2.44 (1.72 to 3.47), 141 seen, 84.8 expected, 13 dates
+    2016-04-12: 12 seen, 3.00 expected; without it  2.30 (1.72 to 3.08), 138 seen, 85.6 expected, 13 dates
+    2016-04-24: 1 seen, 1.07 expected; without it  2.50 (1.79 to 3.48), 149 seen, 87.5 expected, 13 dates
+    2016-05-12: 6 seen, 0.51 expected; without it  2.34 (1.73 to 3.17), 144 seen, 88.1 expected, 13 dates
+    2016-05-13: 3 seen, 2.95 expected; without it  2.55 (1.81 to 3.59), 147 seen, 85.6 expected, 13 dates
+
+swims harder, 30 s after a call
+  like moments of the day      3.58 (2.42 to 5.30), 135 seen, 63.6 expected, 14 dates
+  like moments of the spell    1.56 (1.07 to 2.29), 119 seen, 97.9 expected, 14 dates
+  UPPER LIMIT 5.30: the recordings cannot tell. Rise shown: yes
+  usual: 20.2 in 100 windows of 30 s. The limit leaves room for 86.7 more in 100 windows
+  the time before a call       4.14 (2.70 to 6.35), 130 seen, 57.3 expected, 14 dates
+   10 s after                 3.53 (2.02 to 6.17), 108 seen, 52.1 expected, 14 dates
+  caller wears a tag           2.30 (1.24 to 4.08), 19 seen, 10.6 expected, 4 dates
+  and did not do the same      1.92 (0.83 to 4.05), 10 seen, 6.0 expected, 4 dates ; 117 of 223 calls
+    2014-04-16: 7 seen, 1.63 expected; without it  3.46 (2.27 to 5.28), 128 seen, 62.0 expected, 13 dates
+    2014-04-24: 0 seen, 0.55 expected; without it  3.66 (2.47 to 5.42), 135 seen, 63.1 expected, 13 dates
+    2014-04-29: 5 seen, 1.25 expected; without it  3.50 (2.31 to 5.31), 130 seen, 62.4 expected, 13 dates
+    2015-03-02: 22 seen, 16.60 expected; without it  3.60 (2.36 to 5.51), 113 seen, 47.0 expected, 13 dates
+    2015-03-19: 16 seen, 2.65 expected; without it  3.15 (2.19 to 4.54), 119 seen, 61.0 expected, 13 dates
+    2015-03-26: 15 seen, 6.88 expected; without it  3.74 (2.40 to 5.82), 120 seen, 56.7 expected, 13 dates
+    2015-03-31: 33 seen, 13.61 expected; without it  3.39 (2.03 to 5.64), 102 seen, 50.0 expected, 13 dates
+    2015-04-01: 11 seen, 7.51 expected; without it  3.87 (2.66 to 5.64), 124 seen, 56.1 expected, 13 dates
+    2015-04-07: 1 seen, 1.98 expected; without it  3.76 (2.56 to 5.51), 134 seen, 61.6 expected, 13 dates
+    2015-04-10: 12 seen, 3.27 expected; without it  3.44 (2.20 to 5.37), 123 seen, 60.3 expected, 13 dates
+    2016-04-12: 9 seen, 3.37 expected; without it  3.52 (2.30 to 5.39), 126 seen, 60.3 expected, 13 dates
+    2016-04-24: 1 seen, 1.97 expected; without it  3.68 (2.50 to 5.42), 134 seen, 61.6 expected, 13 dates
+    2016-05-12: 1 seen, 0.83 expected; without it  3.66 (2.46 to 5.45), 134 seen, 62.8 expected, 13 dates
+    2016-05-13: 2 seen, 1.51 expected; without it  3.67 (2.46 to 5.46), 133 seen, 62.1 expected, 13 dates

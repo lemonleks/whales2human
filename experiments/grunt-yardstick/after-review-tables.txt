@@ -1,0 +1,9 @@
+chacma, all acts coded BABY, first or second, where only ONE of the two females has a young infant
+  BABY_1: 812 on the infant of the other, 27 on the infant of the one who came
+  BABY_2: 10 on the infant of the other, 43 on the infant of the one who came
+olive, 16784 approaches. Grunts coded at 0 s: 2035 of 2456. Approaches over at 0 s: silent 3486 of 14328, with a grunt 269 of 2456
+  friendly second act of the other in silent approaches: at 0 s 384 of 595, median 0 s; after a grunt at 0 s 191 of 250
+  other friendly, all silent approaches of the same situation: 3.67% without, 10.01% with, odds x2.92, 2407 grunts
+  other friendly, silent approaches of the same age of the same situation: 3.73% without, 10.01% with, odds x2.87, 2348 grunts
+  caller friendly, all silent approaches of the same situation: 4.91% without, 27.00% with, odds x7.16, 2407 grunts
+  caller friendly, silent approaches of the same age of the same situation: 4.83% without, 26.79% with, odds x7.22, 2348 grunts

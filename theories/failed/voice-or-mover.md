@@ -103,6 +103,8 @@ We were not the first to set a call against a silent walk in meerkats, and our p
 - **Compared moments must stay silent throughout the window**, or the test hides the link it looks for. **Then judge the ratio against made-up calls, not against 1**, because this choice alone lowers it (here to 0.93).
 - **It takes far more pairs than we have.** Here about 120 expected acts on 23 days were enough for a link of 2 times and not for 1.5. The plan's figure of 60 acts for 1.5 times was too low. A sperm whale at the surface dived within two minutes at 3.2% of the moments in [T-128](voice-quorum.md). So 120 acts need about 3,800 first codas with a companion at the surface. If a pair of tags gave 20 such codas a day, a guess, that is about 190 pair-days with one clock. The project has two or three pairs.
 
+**Follow-up on goats, 24 December 2026, [#2741](https://github.com/DenisSergeevitch/whales2human/pull/2741).** [Goat calls](goat-calls.md) uses this page's repaired measure on a herd in which all 16 animals wore collars. Ratio 1.09, where no link shows 0.94 (0.66 to 1.28). About 52 expected acts noticed a planted link of 1.5 times in 75% of studies there, by one p value alone and for an act that is common in goats. So the figure of 120 acts above stays the one to use for whales. It also measures *how far* the herd walks, with the same answer. Nothing on this page changes.
+
 ## Limits
 
 - The published playbacks ([S-BQ11](../../SOURCES.md#s-bq11-quorum-calls)) moved groups with move calls when group members called too. We do not contradict them. We followed single companions for two minutes, not the group for ten.

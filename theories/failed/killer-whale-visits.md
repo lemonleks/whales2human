@@ -13,7 +13,7 @@
 - **Sperm whales:** an hourly table of clicks from recorders in the Gulf of Alaska, made with a program and checked by analysts, by [Posdaljian and others (2024)](../../SOURCES.md#s2672g-gulf-of-alaska-recorders).
 - **Killer whales:** we found no released table of their calls there. But reports of the Scripps Institution for the US Navy [draw every bout of calls](../../SOURCES.md#s2672g-gulf-of-alaska-recorders) by day and hour. We read the times off the drawings.
 
-Different people marked the two species, so attention to one did not cost marks of the other. Only hours without killer whale calls are compared, so the calls could not hide the clicks.
+Different people marked the two species, so attention to one did not cost marks of the other. Only hours without killer whale calls are compared, so the calls could not hide the clicks. Dolphins were not cut. (Note of 25 December 2026: on Atlantic recorders with a related program, a third of the sperm whale entries is missing [while dolphins click](../current/dolphin-masking.md). Whether dolphins matter here has not been checked.)
 
 ## Result
 

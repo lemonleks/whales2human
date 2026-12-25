@@ -1,0 +1,11 @@
+A. Dominica pairs: joint moves within 2 minutes if the clock of the second tag is wrong by some minutes (best of -30 to +30)
+  dom14_106: as used 0 of 17; best at +14 min, 4 of 13; moved by 31 to 120 min: mean 6%, highest 40%
+  dom14_114: as used 0 of 23; best at -26 min, 8 of 23; moved by 31 to 120 min: mean 7%, highest 44%
+  dom15_100: as used 0 of 11; best at +11 min, 6 of 10; moved by 31 to 120 min: mean 4%, highest 60%
+  dom14_119: as used 8 of 32; best at +0 min, 8 of 32; moved by 31 to 120 min: mean 8%, highest 23%
+  dom15_090: as used 12 of 26; best at +2 min, 14 of 26; moved by 31 to 120 min: mean 5%, highest 35%
+  dom15_091: as used 6 of 28; best at -2 min, 10 of 28; moved by 31 to 120 min: mean 9%, highest 33%
+B. Gulf of California: moves of a pair that count as within KM km. Minutes from the move to the nearest GPS fix of the worse-placed whale
+  within 2 km: 1015 moves, median 11 min, a fix of both within 10 min for 48%, none within 30 min for 10%
+  within 1 km: 678 moves, median 10 min, a fix of both within 10 min for 52%, none within 30 min for 10%
+  within 0.5 km: 336 moves, median 9 min, a fix of both within 10 min for 57%, none within 30 min for 7%

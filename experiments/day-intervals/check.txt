@@ -1,0 +1,48 @@
+Published values again, and how many equal days would weigh as much
+  course 2017-2018                published +0.42 (0.35 to 0.52)       here +0.422, 26 days, like 3.3 equal ones, heaviest 47%
+  course 2019-2020                published +0.173 (0.062 to 0.263)    here +0.173, 31 days, like 5.8 equal ones, heaviest 30%
+  depth less strangers 2017-2018  published +0.23 (0.16 to 0.57)       here +0.227, 24 days, like 2.9 equal ones, heaviest 52%
+  depth less strangers 2018-2019  published +0.42 (0.20 to 0.65)       here +0.416, 37 days, like 9.8 equal ones, heaviest 17%
+  depth less strangers 2019-2020  published +0.14 (-0.13 to 0.55)      here +0.136, 26 days, like 5.4 equal ones, heaviest 31%
+  side by side 2019-2020          published -0.496 (-0.602 to -0.281)  here -0.496, 25 days, like 5.8 equal ones, heaviest 30%
+  forecast beside own movement    published +0.23 (0.14 to 0.32)       here +0.225, 54 days, like 16.2 equal ones, heaviest 16%
+  forecast and older course       published +0.10 (0.05 to 0.16)       here +0.100, 54 days, like 16.2 equal ones, heaviest 16%
+  forecast and pooled course      published +0.01 (-0.03 to 0.06)      here +0.013, 54 days, like 16.2 equal ones, heaviest 16%
+Made-up worlds, 4,000 each: how often a 95% interval contains the truth, %. Spread of the day itself, half, falling with weight. Bell, then skewed
+  course 2017-2018
+    days drawn again, as published    88.3   87.8   90.9   83.6   83.0   87.5
+    the same, arms x1.65              98.1   97.7   98.5   94.7   94.7   95.8
+    few-days t                        99.8   99.9  100.0   99.0   99.0  100.0
+  course 2019-2020
+    days drawn again, as published    89.1   89.1   91.8   84.1   83.5   88.3
+    the same, arms x1.55              97.8   97.8   98.4   94.5   94.8   96.0
+    few-days t                        98.8   98.8   99.7   96.9   96.8   99.4
+  depth less strangers 2017-2018
+    days drawn again, as published    89.1   89.0   91.3   84.2   85.0   87.9
+    the same, arms x1.61              98.2   97.8   97.5   95.0   95.1   94.9
+    few-days t                        99.9   99.8  100.0   99.1   99.3  100.0
+  depth less strangers 2018-2019
+    days drawn again, as published    89.8   89.8   92.2   86.5   85.9   89.1
+    the same, arms x1.51              98.0   97.9   98.7   95.7   95.4   96.8
+    few-days t                        96.4   96.3   97.7   93.7   93.6   95.9
+  depth less strangers 2019-2020
+    days drawn again, as published    89.5   87.8   90.6   83.4   82.8   87.2
+    the same, arms x1.68              98.6   98.2   98.7   95.0   94.5   96.3
+    few-days t                        99.0   98.5   99.5   96.9   96.0   99.2
+  side by side 2019-2020
+    days drawn again, as published    88.7   88.8   91.6   83.8   84.7   86.5
+    the same, arms x1.55              97.8   97.8   98.2   94.5   94.9   95.3
+    few-days t                        98.9   99.0   99.7   96.7   97.0   99.2
+  forecast beside own movement
+    days drawn again, as published    91.8   92.7   93.3   87.9   89.5   91.5
+    the same, arms x1.32              98.1   98.0   98.1   94.8   95.4   96.6
+    few-days t                        98.3   98.5   98.5   95.0   95.7   97.7
+  forecast and older course
+    days drawn again, as published    91.8   92.7   93.3   87.9   89.5   91.5
+    the same, arms x1.32              98.1   98.0   98.1   94.8   95.4   96.6
+    few-days t                        98.3   98.5   98.5   95.0   95.7   97.7
+  forecast and pooled course
+    days drawn again, as published    91.8   92.7   93.3   87.9   89.5   91.5
+    the same, arms x1.32              98.1   98.0   98.1   94.8   95.4   96.6
+    few-days t                        98.3   98.5   98.5   95.0   95.7   97.7
+lowest and highest of all: as published 82.8 to 93.3; widened 94.5 to 98.7; few-days t 93.6 to 100.0

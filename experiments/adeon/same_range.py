@@ -6,8 +6,12 @@
     python3 same_range.py write-first tracks.pkl [...]        makes those two tables
     python3 same_range.py tracks.pkl [tracks.pkl ...]         the same from tracks, and the strict forecast with both ranges in it
 
+    python3 same_range.py write-strict OUT.csv tracks.pkl [...]     writes the rows of that forecast
+    python3 same_range.py strict ROWS.csv                     scores it from them
+
 Both whales of a pair are replaced by whales from two other days at the same range from the lander, within 10%. If depth goes with range,
 for example because deep whales are heard further away, such strangers share a depth too."""
+import csv
 import sys
 
 import numpy as np
@@ -55,8 +59,8 @@ def report(files):
             line(f"{label}, {name}", day[m], v[m], np.ones(m.sum()))
 
 
-def forecast(files):
-    day, z = depth_checks.forecasts(files, True)
+def ranges(files, z):
+    """horizontal range of the whale and mean range of its neighbours 36 s before the forecast, km"""
     far = []
     for n, t, b in z[:, :3]:
         f = files[int(n)]
@@ -64,10 +68,32 @@ def forecast(files):
         last = [depth_checks.move(x, DEPTH[f["station"]], t - 60 - depth_checks.GAP, t - depth_checks.GAP, q)[0] if q else np.nan for x, q in zip(f["whales"], r)]
         near = [a for a in range(len(r)) if f["apart"][a, int(b)] and np.isfinite(last[a])]
         far.append((float(r[int(b)](t - 36.0)) / 1000, np.mean([float(r[a](t - 36.0)) for a in near]) / 1000))
-    far, x, y, deep = np.array(far), z[:, 3:9], z[:, 10], z[:, 12] - z[:, 6]
+    return np.array(far)
+
+
+def forecast(day, rec, x, y, theirs, far):
+    """theirs: depth of the neighbours over 500 m"""
     for name, own in (("as published", x), ("and both ranges", np.c_[x, far]), ("and their squares", np.c_[x, far, far ** 2])):
-        partial(name, day, own, y, deep)
-        swap(day, z[:, 0].astype(int), own, y, deep, lambda new: z[new, 12] - z[:, 6])
+        partial(name, day, own, y, theirs - x[:, 3])
+        swap(day, rec, own, y, theirs - x[:, 3], lambda new: theirs[new] - x[:, 3])
+
+
+def write_strict(out, files):
+    day, z = depth_checks.forecasts(files, True)
+    with open(out, "w") as f:
+        f.write("recording,station_day,second,whale,last_rate,rate_before,depth_m,next_rate,neighbours_depth_m,range_km,neighbours_range_km\n")
+        for d, v, (r, q) in zip(day, z, ranges(files, z)):
+            name = files[int(v[0])]["name"].split("/")[-1].replace(".flac", "")
+            f.write(f"{name},{d},{v[1]:.0f},{v[2]:.0f},{v[4]:.4f},{v[5]:.4f},{v[6] * 500:.1f},{v[10]:.4f},{v[12] * 500:.1f},{r:.3f},{q:.3f}\n")
+
+
+def read_strict(path):
+    R = list(csv.DictReader(open(path)))
+    c = lambda k: np.array([float(r[k]) for r in R])
+    d = c("depth_m")
+    rec = np.unique([r["recording"] for r in R], return_inverse=True)[1]
+    x = np.c_[np.ones(len(R)), c("last_rate"), c("rate_before"), d / 500, np.minimum(d, 300) / 300, (d / 500) ** 2]
+    return np.array([r["station_day"] for r in R]), rec, x, c("next_rate"), c("neighbours_depth_m") / 500, np.c_[c("range_km"), c("neighbours_range_km")]
 
 
 def write_first(files):
@@ -84,6 +110,10 @@ if __name__ == "__main__":
     np.seterr(all="ignore")
     if sys.argv[1:2] == ["write-first"]:
         write_first(vertical.load(sys.argv[2:]))
+    elif sys.argv[1:2] == ["write-strict"]:
+        write_strict(sys.argv[2], vertical.load(sys.argv[3:]))
+    elif sys.argv[1:2] == ["strict"]:
+        forecast(*read_strict(sys.argv[2]))
     elif sys.argv[1:] in (["season"], ["first"]):
         vertical_tables.MINUTES, vertical_tables.PAIRS = (vertical_tables.HERE / f"{sys.argv[1]}-{x}.csv" for x in ("minutes", "pairs"))
         report(vertical_tables.load())
@@ -91,6 +121,7 @@ if __name__ == "__main__":
         tracks = vertical.load(sys.argv[1:])
         report(tracks)
         print("strict forecast, partial r of the neighbours' depth")
-        forecast(tracks)
+        day, z = depth_checks.forecasts(tracks, True)
+        forecast(day, z[:, 0].astype(int), z[:, 3:9], z[:, 10], z[:, 12], ranges(tracks, z))
     else:
         report(vertical_tables.load())

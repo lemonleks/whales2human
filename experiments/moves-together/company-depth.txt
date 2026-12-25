@@ -1,0 +1,16 @@
+test-whales.csv, depth
+  as planned                                          same way +0.44 (+0.22 to +0.67)  opposite +0.55 (+0.22 to +0.88)  difference -0.12 (-0.29 to +0.09)  1528/41 and 512/28
+  without 10 and 11 September 2018                    same way +0.32 (+0.15 to +0.55)  opposite +0.33 (+0.10 to +0.63)  difference -0.02 (-0.20 to +0.20)  816/38 and 216/25
+  only 10 and 11 September 2018                       same way +0.83 (+0.53 to +1.55)  opposite +1.07 (+0.47 to +2.51)  difference -0.24 (-0.95 to +0.06)  712/3 and 296/3
+  the same recording, so two whales for certain       same way +0.51 (+0.21 to +0.81)  opposite +0.93 (+0.12 to +1.46)  difference -0.42 (-0.83 to +0.21)  151/18 and 49/8
+    and without the two days                          same way +0.32 (+0.12 to +0.63)  opposite +0.33 (+0.03 to +1.01)  difference -0.01 (-0.63 to +0.41)  72/16 and 16/6
+  too far apart to be one whale at 2 m/s              same way +0.42 (-0.04 to +0.84)  opposite +1.37 (-0.11 to +2.25)  difference -0.95 (-1.60 to +0.05)  181/12 and 51/6
+    and without the two days                          same way +0.10 (-0.19 to +0.51)  opposite +0.46 (-0.38 to +2.37)  difference -0.37 (-1.95 to +0.38)  93/10 and 10/4
+range-fix/test-whales.csv, depth
+  as planned                                          same way +0.45 (+0.24 to +0.68)  opposite +0.59 (+0.24 to +0.94)  difference -0.14 (-0.33 to +0.08)  1555/42 and 505/29
+  without 10 and 11 September 2018                    same way +0.34 (+0.17 to +0.59)  opposite +0.36 (+0.13 to +0.66)  difference -0.02 (-0.20 to +0.18)  837/39 and 220/26
+  only 10 and 11 September 2018                       same way +0.82 (+0.53 to +1.52)  opposite +1.14 (+0.48 to +2.50)  difference -0.32 (-0.99 to +0.06)  718/3 and 285/3
+  the same recording, so two whales for certain       same way +0.60 (+0.25 to +0.95)  opposite +0.95 (+0.10 to +1.50)  difference -0.35 (-0.80 to +0.37)  151/19 and 48/8
+    and without the two days                          same way +0.44 (+0.15 to +0.92)  opposite +0.30 (+0.02 to +0.94)  difference +0.14 (-0.48 to +0.68)  72/17 and 16/6
+  too far apart to be one whale at 2 m/s              same way +0.41 (-0.04 to +0.82)  opposite +1.27 (-0.04 to +2.25)  difference -0.86 (-1.65 to +0.01)  184/12 and 55/6
+    and without the two days                          same way +0.09 (-0.19 to +0.50)  opposite +0.46 (-0.29 to +2.35)  difference -0.37 (-1.94 to +0.29)  94/10 and 11/4

@@ -1,0 +1,38 @@
+                                                           cases enc.  own wrong   gain, % of squared error, whole encounters drawn again
+PLANNED: goose-beaked whales tagged together, 6 new           90   6   31.1    +25.7 ( -23.2 to  +46.9)  p 0.019
+strangers: tagged on other days, same waters and hours       204   8   11.8     +1.0 (  -2.6 to   +2.3)  p 0.262
+sperm whales, T-2544                                        1183  11   15.9     +0.5 (  -1.1 to   +5.4)  p 0.114
+goose-beaked less sperm whales: +25.2 (-24.3 to +45.4)
+VERDICT: SEEN, DIFFERENCE OPEN
+each encounter: cases, gain, own forecast wrong in 100
+  together: bz13 2, +76%, 50; ca11 39, -22%, 8; ca12 10, +35%, 50; ca13 14, -144%, 14; ca14 13, +51%, 62; ca15 12, +16%, 75
+  strangers: x0 4, -56%, 0; x1 3, -52%, 0; x2 32, +3%, 6; x3 24, -8%, 8; x4 37, +2%, 19; x5 36, +1%, 8; x6 36, +2%, 14; x7 32, +2%, 16
+  sperm: bah12 36, +5%, 8; bah13 37, -5%, 8; dom14_106 8, +1%, 25; dom14_114 11, -35%, 9; dom14_119 15, +2%, 7; dom15_078 13, +37%, 0; dom15_090 6, +36%, 0; dom15_091 12, +28%, 0; dom15_100 5, +13%, 40; gulf07 April 493, -1%, 18; gulf07 March 547, +2%, 16
+  companion came up: 45 cases, followed 55.6%, own forecast 41.0%, told 51.9%
+  companion went down: 45 cases, followed 46.7%, own forecast 9.9%, told 38.8%
+  left out, together: {'this whale already in the new state': 167, 'this whale or its next minutes unknown': 108}
+  left out, strangers: {'this whale or its next minutes unknown': 72, 'this whale already in the new state': 200}
+planned rows, no vote
+all 10 encounters, 4 of them published by Cioffi             224  10   36.2    +39.5 (  -3.1 to  +59.0)  p 0.005
+  those 4 alone                                              134   4   39.6    +42.2 (  -0.1 to  +58.6)  p 0.005
+companion came up                                             45   6   15.6    +17.8 ( -18.5 to  +46.3)  p 0.055
+companion went down                                           45   6   46.7    +19.8 ( -41.0 to  +41.7)  p 0.135
+moved by 10 to 30 minutes                                     90   6   31.1    +19.6 ( -19.7 to  +29.2)  p 0.100
+first 12 hours                                                33   6   36.4     +9.1 ( -29.9 to  +39.0)  p 0.255
+first 24 hours                                                53   6   32.1    +13.7 ( -25.5 to  +34.5)  p 0.165
+first 96 hours                                               139   6   31.7    +31.7 ( -26.8 to  +50.0)  p 0.015
+all hours on record                                          566   6   25.1    +15.9 ( -16.0 to  +35.5)  p 0.005
+whale whose dive or rest had sonar on record left out         90   6   31.1    +26.0 ( -23.2 to  +45.7)  p 0.030
+time turned round                                             88   6   34.1    +24.7 ( -13.2 to  +45.2)  p 0.015
+within 5 minutes                                              90   6   40.0    +26.8 ( -41.3 to  +47.5)  p 0.075
+Blainville's beaked whales, one pair, 500 m                    8   1   12.5     +nan (  +0.0 to   +0.0)  p 0.970
+short-finned pilot whales, one trio, 200 m                    57   1   22.8    +16.0 ( +15.9 to  +15.9)  p 0.025
+sperm whales, dive times only, as for the others            1183  11   18.6     +0.7 (  -4.1 to   +2.1)  p 0.165
+second scale: moves made within 2 minutes of the same move of a companion
+                                              moves  real %  moved %  joint, chance taken off %   p
+goose-beaked, 6 new encounters                  265    56.2      1.2                       55.7   0.005
+goose-beaked, 4 published                       428    66.4      1.5                       65.8   0.005
+strangers                                       417     1.9      3.2                       -1.3   0.950
+Blainville's, one pair                           13     0.0      5.2                       -5.5   1.000
+pilot whales, one trio                          140    17.1     13.2                        4.5   0.170
+sperm whales                                   2418    14.8     11.9                        3.3   0.005

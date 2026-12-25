@@ -1,0 +1,11 @@
+dolphin visits: 34868  not fully recorded: 19  over 3 h: 7653  left: 27196
+fewer than 3 comparison days: 2469  scored: 24727 in 157 weeks
+site                     HZ     OC     NC     BC     WC    NFC    HAT     GS     BP     BS    JAX
+scored visits          2760   3104   2908   2729   2809   2728   2172   1417   1216   1357   1527
+dolphin pieces        18150  19263  22277  20154  16483  15547  10237   6402   6899   8171   9381
+% pieces with whale    14.3   13.2   18.9   12.0    9.0    9.9   12.4    3.0    0.5    1.7    1.1  (all time, whole table)
+smallest whale count   47.5   46.6   49.6   42.9   45.8   29.0   25.8   41.2   37.2   41.0   16.6
+dolphin pieces: light 73903  middle 47715  heavy 31346
+steps light to heavy 2008  heavy to light 2172
+visits with a sperm whale in the hour before: 6050  in three or more of its 12 pieces: 4000
+pieces per visit, quartiles: [ 2.  6. 14.]

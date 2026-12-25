@@ -1,0 +1,11 @@
+none                             mean +0.06, spread 0.20, half range 0.31, mirror +0.01 | NO LARGE RISE 84.2%, UNDECIDED 11.0%, LESS 2.8%, MORE 1.5%, MORE, REASON OPEN 0.5%
+none, more drift                 mean +0.08, spread 0.23, half range 0.35, mirror +0.02 | NO LARGE RISE 74.5%, UNDECIDED 20.0%, LESS 3.5%, MORE 1.8%, MORE, REASON OPEN 0.2%
+none, no drift                   mean +0.05, spread 0.12, half range 0.20, mirror -0.02 | NO LARGE RISE 98.2%, UNDECIDED 1.2%, LESS 0.2%, MORE 0.2%
+none, a tenth of the photos      mean +0.06, spread 0.20, half range 0.30, mirror +0.03 | NO LARGE RISE 86.8%, UNDECIDED 9.2%, LESS 2.2%, MORE 1.5%, MORE, REASON OPEN 0.2%
+rise 0.2                         mean +0.23, spread 0.21, half range 0.30, mirror +0.02 | NO LARGE RISE 64.5%, UNDECIDED 25.2%, MORE 7.2%, MORE, REASON OPEN 2.8%, LESS 0.2%
+rise 0.4                         mean +0.39, spread 0.21, half range 0.30, mirror +0.02 | NO LARGE RISE 38.2%, MORE 29.2%, UNDECIDED 29.0%, MORE, REASON OPEN 3.5%
+rise 0.7                         mean +0.58, spread 0.20, half range 0.30, mirror +0.02 | MORE 64.5%, UNDECIDED 17.5%, NO LARGE RISE 11.0%, MORE, REASON OPEN 7.0%
+rise 1.1                         mean +0.79, spread 0.19, half range 0.31, mirror +0.06 | MORE 86.2%, MORE, REASON OPEN 8.5%, UNDECIDED 4.2%, NO LARGE RISE 1.0%
+rise 1.6                         mean +0.93, spread 0.20, half range 0.34, mirror +0.07 | MORE 93.2%, MORE, REASON OPEN 4.5%, UNDECIDED 2.2%
+steady rise from 2 years before  mean +0.56, spread 0.18, half range 0.30, mirror +0.27 | MORE 31.5%, MORE, REASON OPEN 30.0%, UNDECIDED 26.2%, NO LARGE RISE 12.2%
+steady rise from 4 years before  mean +0.37, spread 0.17, half range 0.26, mirror +0.25 | NO LARGE RISE 41.0%, UNDECIDED 31.0%, MORE, REASON OPEN 15.8%, MORE 12.2%

@@ -1,0 +1,4 @@
+copying in 0% of calls: gain from the other whale, stage known, -0.002 bits (-0.005 to +0.005); ADDS UNDER .05 BITS 24 of 24
+copying in 5% of calls: gain from the other whale, stage known, +0.008 bits (-0.000 to +0.043); ADDS 6, ADDS UNDER .05 BITS 18 of 24
+copying in 10% of calls: gain from the other whale, stage known, +0.039 bits (+0.012 to +0.058); ADDS 18, ADDS UNDER .05 BITS 5, UNDECIDED 1 of 24
+copying in 20% of calls: gain from the other whale, stage known, +0.107 bits (+0.065 to +0.145); ADDS 24 of 24

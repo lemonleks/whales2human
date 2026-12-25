@@ -1,0 +1,6 @@
+moment 'over': 193 recordings, 56 callers, 10374 moments of other whales in 171 recordings
+  2022: 35 callers with peers in 20 weeks, 1 without. Peers in a median of 44 recordings. Silence [ 45.  75. 100.] s, loudness 15.4 dB, others 14.5 dB
+  2024: 16 callers with peers in 10 weeks, 1 without. Peers in a median of 42 recordings. Silence [ 60.    80.   106.25] s, loudness 15.3 dB, others 14.5 dB
+moment 'known': 193 recordings, 76 callers, 10374 moments of other whales in 171 recordings
+  2022: 45 callers with peers in 19 weeks, 1 without. Peers in a median of 49 recordings. Silence [35.   55.   78.75] s, loudness 14.5 dB, others 14.5 dB
+  2024: 26 callers with peers in 11 weeks, 0 without. Peers in a median of 49 recordings. Silence [40.   50.   63.75] s, loudness 15.1 dB, others 14.5 dB

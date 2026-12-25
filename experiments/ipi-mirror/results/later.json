@@ -1,0 +1,33 @@
+{
+  "date_counts": {},
+  "date_delta": {},
+  "date_raw": {},
+  "dates": [],
+  "deletions": {},
+  "delta": null,
+  "dual_credit_screen": {
+    "flagged_rows": 109,
+    "focal_cross_tag_comparisons": 12429
+  },
+  "funnel": {
+    "dual_credit": 2,
+    "focal_triples": 70,
+    "insufficient_decoys": 32,
+    "off_primary_or_excluded_tag": 3344,
+    "overlap_or_tied_boundary": 36,
+    "raw_rows": 3933,
+    "retained_annotations": 432,
+    "unusable_focal_time_duration_or_ipi": 157
+  },
+  "largest_negative": [],
+  "largest_positive": [],
+  "minimum_readings": 3,
+  "outcomes": {},
+  "p": null,
+  "raw": null,
+  "sequences": 0,
+  "split": "later",
+  "threshold": "0.0049875415110390736121022024593434719367203494268436",
+  "upper95": null,
+  "verdict": "INCONCLUSIVE_UNDERPOWERED"
+}

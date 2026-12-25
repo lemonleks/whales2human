@@ -1,0 +1,21 @@
+3677 pairs of whales 12 to 90 minutes apart, 1239 read as one whale, 1515 as two whales. Whales 1 to 3 days apart are read as one in 12.3%
+so about 896 of the pairs are one whale and read as one. Slope of the pairs read as two whales: +0.302
+    0 of the 1515 are one whale read as two,  0.0% for each one read rightly: slope +0.000
+   25 of the 1515 are one whale read as two,  2.8% for each one read rightly: slope +0.023
+   50 of the 1515 are one whale read as two,  5.6% for each one read rightly: slope +0.048
+   75 of the 1515 are one whale read as two,  8.4% for each one read rightly: slope +0.066
+  100 of the 1515 are one whale read as two, 11.2% for each one read rightly: slope +0.082
+  125 of the 1515 are one whale read as two, 13.9% for each one read rightly: slope +0.107
+  150 of the 1515 are one whale read as two, 16.7% for each one read rightly: slope +0.134
+  175 of the 1515 are one whale read as two, 19.5% for each one read rightly: slope +0.149
+  200 of the 1515 are one whale read as two, 22.3% for each one read rightly: slope +0.171
+  225 of the 1515 are one whale read as two, 25.1% for each one read rightly: slope +0.185
+  250 of the 1515 are one whale read as two, 27.9% for each one read rightly: slope +0.214
+  275 of the 1515 are one whale read as two, 30.7% for each one read rightly: slope +0.228
+  300 of the 1515 are one whale read as two, 33.5% for each one read rightly: slope +0.244
+  325 of the 1515 are one whale read as two, 36.3% for each one read rightly: slope +0.261
+  350 of the 1515 are one whale read as two, 39.0% for each one read rightly: slope +0.284
+  375 of the 1515 are one whale read as two, 41.8% for each one read rightly: slope +0.296
+  400 of the 1515 are one whale read as two, 44.6% for each one read rightly: slope +0.312
+slope 0.075: 88 pairs, r = 9.9%
+slope 0.15: 176 pairs, r = 19.6%

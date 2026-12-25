@@ -54,6 +54,8 @@ Matched: 49/51 vs 31.1667 expected; O-E=+17.8333; advantage=+0.3497; sign-flip p
 
 A second implementation reproduced the matched score, all five date values, leave-date-out effects, sign flips and bootstrap without reading the primary script. Its first raw count retained six rows with nonpositive later internal gaps. Applying the plan's explicit positive-internal-ICI guard reconciled the raw count to **65/70** without changing the 51 matched cases. It then agreed on **all 70/70 forecast rows**, dates, recorders, triggers, remaining clicks, outcomes, ordered controls and reduced expectations, with zero differences.
 
+Source rows 2174 and 2461 are one call heard on two tags, with two clicks marked 6.5 and 12.3 ms apart. With this call counted once the table gives 64/69, and 48/50 against 30.83 expected. All conditions of the plan still pass: O−E +17.17, +34.3 points, four dates up and none down, +4.67 at the least without one date ([recount](../experiments/second-view/README.md)).
+
 ## What this does not settle
 
 The retagged table describes the same seven development deployments as S01. Shared encounters and inherited coda boundaries can preserve an annotation rule without establishing a biological ending. This result does not identify a listener, hearing, intention or meaning. The two-click allowance was originally chosen after inspecting Caribbean outcomes, so this is reproduction of a frozen rule, not independent confirmation of a new population.

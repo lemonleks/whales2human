@@ -1,0 +1,7 @@
+seen walk for each metre expected, 45 calls: 0.82
+each call left out in turn: 0.75 to 0.94
+weight in the slope of the 1, 3, 5, 10 calls whose expected walk is furthest from the mean: 21% 43% 54% 77%
+without those 3: 1.06
+without those 5: 1.00
+without those 10: 0.97
+95% range, calls drawn again: 0.54 to 1.26; dates drawn again: 0.61 to 1.25

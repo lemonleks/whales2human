@@ -1,0 +1,41 @@
+-- 1. One unit left out at a time: the three highest and lowest upper ends
+   without ice00: 1.00 (0.777 to 1.190)
+   without ice01: 1.01 (0.741 to 1.196)
+   without rb20150929: 1.06 (0.899 to 1.202)
+   without ice14: 0.96 (0.758 to 1.127)
+   without ice10: 0.96 (0.750 to 1.135)
+   without ice09: 0.93 (0.728 to 1.142)
+   upper end at 1.2 or more in 1 of 32
+-- 2. Same-type calls put in one box (Residents)
+   single-type boxes whose note speaks of several calls of a type: {'smru': 17, 'bp': 8, 'rb': 17, 'simres': 4} of {'smru': 283, 'bp': 807, 'rb': 737, 'simres': 1975}
+   boxes labelled with two types: 71, both the same: 18
+   of these with five far calls: 69, same 18, expected 22.1
+   Residents with the two-type boxes added           same 55 of 214, expected 66.2, ratio 0.83 (0.562 to 1.072)
+   both tables with them                             same 144 of 475, expected 149.4, ratio 0.96 (0.771 to 1.119)
+   Residents, and every noted box as a same-type pair same 93 of 252, expected 82.1, ratio 1.13 (0.986 to 1.347)
+   both tables with them (the most it can be)        same 182 of 513, expected 165.4, ratio 1.10 (0.984 to 1.241)
+   both, if 10% of the Residents' same-type pairs were lost same 130 of 406, expected 127.3, ratio 1.02 (0.810 to 1.210)
+   both, if 20% of the Residents' same-type pairs were lost same 135 of 406, expected 127.3, ratio 1.06 (0.856 to 1.272)
+   both, if 30% of the Residents' same-type pairs were lost same 142 of 406, expected 127.3, ratio 1.11 (0.893 to 1.347)
+   both, if 50% of the Residents' same-type pairs were lost same 163 of 406, expected 127.3, ratio 1.28 (1.004 to 1.626)
+-- 3. Other cuts
+   Iceland, second starts 0.2 to 0.7 s after the first same 31 of 109, expected 33.2, ratio 0.93 (0.716 to 1.240)
+   Iceland, second starts 0.7 to 1.0 s after the first same 24 of 72, expected 23.6, ratio 1.02 (0.757 to 1.338)
+   Iceland, second starts 1.0 to 9.0 s after the first same 34 of 80, expected 26.4, ratio 1.29 (0.828 to 1.502)
+   Residents, second starts 0.2 to 0.7 s after the first same 20 of 75, expected 24.2, ratio 0.83 (0.431 to 1.183)
+   Residents, second starts 0.7 to 1.0 s after the first same 14 of 37, expected 13.7, ratio 1.02 (0.601 to 1.503)
+   Residents, second starts 1.0 to 9.0 s after the first same 3 of 33, expected 6.2, ratio 0.48 (0.000 to 1.382)
+   both, subtypes joined                             same 154 of 406, expected 146.7, ratio 1.05 (0.883 to 1.218)
+   Iceland, subtypes joined                          same 115 of 261, expected 102.5, ratio 1.12 (0.956 to 1.322)
+-- 4. Next calls against overlapping calls, difference of the two ratios, units drawn together
+   Iceland, units with overlaps: next 0.81, overlapping 1.07, difference -0.25 (-0.50 to +0.01)
+   Residents, units with overlaps: next 1.40, overlapping 0.84, difference +0.56 (+0.22 to +0.93)
+   Residents without rb20150929, units with overlaps: next 1.40, overlapping 1.03, difference +0.38 (+0.18 to +0.65)
+-- 5. How firm is a "no"? 200 made-up tables a row: "no" by the planned rule, and by Iceland alone, in %; middle ratio both / Iceland
+   10% copied, as planned          0    0   1.26 / 1.27
+   10% copied, strong habit       17   16   1.14 / 1.14
+   10% copied, own types          20   22   1.12 / 1.11
+   10% copied, 2 whales            0    0   1.38 / 1.35
+   20% copied, strong habit        0    0   1.45 / 1.47
+   20% copied, own types           0    0   1.53 / 1.53
+   no link                        94   80   0.90 / 0.89

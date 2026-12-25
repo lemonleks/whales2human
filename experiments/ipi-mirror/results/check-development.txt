@@ -1,0 +1,420 @@
+split=development
+sha256=17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856
+effect_log_1_005=0.004987541511039
+date_normalization=מרץ->03 (March), מאי->05 (May); ISO dates used for grouping
+dual_credit_rule=all raw focal rows on each split date, all documented tags, equal nClicks>=2, >=1 common positive ICI, every common positive pair within 0.002 seconds (2ms)
+numerical_tie_rule=abs(Delta)<1e-40 canonicalized to exact zero
+support_tail_rule=for observed mean>0 count sign flips>=observed; otherwise count sign flips<=observed
+percentile_rule=nearest-rank 95th percentile of exact whole-date sign-flip means
+[funnels]
+date=2014-04-16 tag=sw106a raw_primary_rows=105 raw_all_documented_tag_rows=173 source_date_spellings=['16-04-2014'] unusable_ipi=0 unusable_focal=0 unusable_duration=0 unusable_start=0 unusable_union=0 retained=105 focal_triples=0 overlap_or_horizon_failures=0 strict_overlap_failures=0 horizon_failures=0 dual_credit_exclusions=0 insufficient_decoys=0 scored=0 excluded_intervening_all_triples=0 excluded_intervening_scored=0 dual_flagged_primary_focal_rows=0 dual_flagged_all_tag_focal_rows=0 dual_matching_pairs=0 excluded_before_sequences=excluded before sequence construction: reported large within-label IPI jumps
+date=2014-04-24 tag=sw114b raw_primary_rows=50 raw_all_documented_tag_rows=51 source_date_spellings=['24-04-2014'] unusable_ipi=0 unusable_focal=0 unusable_duration=0 unusable_start=0 unusable_union=0 retained=50 focal_triples=13 overlap_or_horizon_failures=9 strict_overlap_failures=9 horizon_failures=0 dual_credit_exclusions=0 insufficient_decoys=4 scored=0 excluded_intervening_all_triples=0 excluded_intervening_scored=0 dual_flagged_primary_focal_rows=0 dual_flagged_all_tag_focal_rows=0 dual_matching_pairs=0 excluded_before_sequences=None
+date=2014-04-29 tag=sw119b raw_primary_rows=94 raw_all_documented_tag_rows=189 source_date_spellings=['29-04-2014'] unusable_ipi=0 unusable_focal=0 unusable_duration=0 unusable_start=0 unusable_union=0 retained=94 focal_triples=4 overlap_or_horizon_failures=3 strict_overlap_failures=3 horizon_failures=0 dual_credit_exclusions=0 insufficient_decoys=1 scored=0 excluded_intervening_all_triples=0 excluded_intervening_scored=0 dual_flagged_primary_focal_rows=37 dual_flagged_all_tag_focal_rows=74 dual_matching_pairs=39 excluded_before_sequences=None
+date=2015-03-02 tag=sw061b raw_primary_rows=1270 raw_all_documented_tag_rows=1270 source_date_spellings=['02-03-2015', '02-מרץ-2015'] unusable_ipi=8 unusable_focal=0 unusable_duration=0 unusable_start=0 unusable_union=8 retained=1262 focal_triples=168 overlap_or_horizon_failures=122 strict_overlap_failures=122 horizon_failures=1 dual_credit_exclusions=0 insufficient_decoys=18 scored=28 excluded_intervening_all_triples=2 excluded_intervening_scored=0 dual_flagged_primary_focal_rows=0 dual_flagged_all_tag_focal_rows=0 dual_matching_pairs=0 excluded_before_sequences=None
+date=2015-03-19 tag=sw078a raw_primary_rows=182 raw_all_documented_tag_rows=254 source_date_spellings=['19-03-2015', '19-מרץ-2015'] unusable_ipi=0 unusable_focal=0 unusable_duration=0 unusable_start=0 unusable_union=0 retained=182 focal_triples=28 overlap_or_horizon_failures=20 strict_overlap_failures=20 horizon_failures=0 dual_credit_exclusions=0 insufficient_decoys=8 scored=0 excluded_intervening_all_triples=0 excluded_intervening_scored=0 dual_flagged_primary_focal_rows=0 dual_flagged_all_tag_focal_rows=0 dual_matching_pairs=0 excluded_before_sequences=None
+date=2015-03-26 tag=sw085a raw_primary_rows=427 raw_all_documented_tag_rows=427 source_date_spellings=['26-מרץ-2015'] unusable_ipi=0 unusable_focal=0 unusable_duration=0 unusable_start=0 unusable_union=0 retained=427 focal_triples=89 overlap_or_horizon_failures=76 strict_overlap_failures=76 horizon_failures=0 dual_credit_exclusions=0 insufficient_decoys=11 scored=2 excluded_intervening_all_triples=0 excluded_intervening_scored=0 dual_flagged_primary_focal_rows=0 dual_flagged_all_tag_focal_rows=0 dual_matching_pairs=0 excluded_before_sequences=None
+date=2015-03-31 tag=sw090b raw_primary_rows=295 raw_all_documented_tag_rows=628 source_date_spellings=['31-03-2015', '31-מרץ-2015'] unusable_ipi=0 unusable_focal=0 unusable_duration=0 unusable_start=0 unusable_union=0 retained=295 focal_triples=12 overlap_or_horizon_failures=8 strict_overlap_failures=8 horizon_failures=0 dual_credit_exclusions=1 insufficient_decoys=3 scored=0 excluded_intervening_all_triples=0 excluded_intervening_scored=0 dual_flagged_primary_focal_rows=8 dual_flagged_all_tag_focal_rows=16 dual_matching_pairs=8 excluded_before_sequences=None
+dual_flagged_rows_total=90 dual_matching_pairs_total=47
+[candidate_audit]
+2014-04-24|sw114b|sw114b001_3534|triple=1|B1row=3399,Arow=3400,B2row=3401 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2014-04-24|sw114b|sw114b001_3534|triple=2|B1row=3402,Arow=3403,B2row=3404 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2014-04-24|sw114b|sw114b001_3534|triple=3|B1row=3404,Arow=3405,B2row=3406 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2014-04-24|sw114b|sw114b001_3534|triple=4|B1row=3406,Arow=3407,B2row=3408 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2014-04-24|sw114b|sw114b001_3534|triple=5|B1row=3408,Arow=3409,B2row=3410 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2014-04-24|sw114b|sw114b001_3534|triple=6|B1row=3410,Arow=3411,B2row=3412 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2014-04-24|sw114b|sw114b001_3534|triple=7|B1row=3412,Arow=3413,B2row=3414 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2014-04-24|sw114b|sw114b001_3534|triple=8|B1row=3414,Arow=3415,B2row=3416 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2014-04-24|sw114b|sw114b001_3534|triple=9|B1row=3416,Arow=3417,B2row=3418 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2014-04-24|sw114b|sw114b001_3534|triple=10|B1row=3418,Arow=3419,B2row=3420 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2014-04-24|sw114b|sw114b001_3534|triple=11|B1row=3420,Arow=3421,B2row=3422 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2014-04-24|sw114b|sw114b001_3762|triple=12|B1row=3427,Arow=3428,B2row=3429 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2014-04-24|sw114b|sw114b001_3762|triple=13|B1row=3429,Arow=3430,B2row=3431 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2014-04-29|sw119b|sw119b001_1020|triple=1|B1row=3603,Arow=3604,B2row=3605 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2014-04-29|sw119b|sw119b001_1020|triple=2|B1row=3606,Arow=3607,B2row=3608 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2014-04-29|sw119b|sw119b001_1020|triple=3|B1row=3608,Arow=3609,B2row=3610 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2014-04-29|sw119b|sw119b001_1020|triple=4|B1row=3611,Arow=3612,B2row=3613 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=1|B1row=448,Arow=449,B2row=450 SCORED decoys=519 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=2|B1row=450,Arow=451,B2row=452 SCORED decoys=516 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=3|B1row=470,Arow=471,B2row=472 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=4|B1row=482,Arow=483,B2row=484 SCORED decoys=512 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=5|B1row=484,Arow=485,B2row=486 SCORED decoys=512 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=6|B1row=486,Arow=487,B2row=488 SCORED decoys=512 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=7|B1row=488,Arow=489,B2row=490 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=8|B1row=491,Arow=492,B2row=493 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=9|B1row=498,Arow=499,B2row=500 SCORED decoys=512 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=10|B1row=507,Arow=508,B2row=509 SCORED decoys=537 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=11|B1row=509,Arow=510,B2row=511 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=12|B1row=522,Arow=523,B2row=524 SCORED decoys=523 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=13|B1row=527,Arow=528,B2row=529 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=14|B1row=529,Arow=530,B2row=531 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=15|B1row=531,Arow=532,B2row=533 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=16|B1row=533,Arow=534,B2row=535 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=17|B1row=535,Arow=536,B2row=537 SCORED decoys=514 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=18|B1row=537,Arow=538,B2row=539 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=19|B1row=539,Arow=540,B2row=541 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=20|B1row=559,Arow=560,B2row=561 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=21|B1row=561,Arow=562,B2row=563 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=22|B1row=569,Arow=570,B2row=571 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=23|B1row=571,Arow=572,B2row=573 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=24|B1row=583,Arow=584,B2row=585 SCORED decoys=401 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=25|B1row=585,Arow=587,B2row=588 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=1
+2015-03-02|sw061b|sw061b00|triple=26|B1row=597,Arow=598,B2row=599 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=27|B1row=599,Arow=600,B2row=601 SCORED decoys=495 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=28|B1row=601,Arow=602,B2row=603 SCORED decoys=492 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=29|B1row=612,Arow=613,B2row=614 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=30|B1row=690,Arow=691,B2row=692 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=31|B1row=724,Arow=725,B2row=726 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=32|B1row=726,Arow=727,B2row=728 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=33|B1row=728,Arow=729,B2row=730 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=34|B1row=730,Arow=731,B2row=732 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=35|B1row=732,Arow=733,B2row=734 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=36|B1row=772,Arow=773,B2row=774 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=37|B1row=774,Arow=775,B2row=776 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=38|B1row=777,Arow=778,B2row=779 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=39|B1row=786,Arow=787,B2row=788 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=40|B1row=788,Arow=789,B2row=790 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=41|B1row=790,Arow=791,B2row=792 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=42|B1row=792,Arow=793,B2row=794 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=43|B1row=794,Arow=795,B2row=796 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=44|B1row=796,Arow=797,B2row=798 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=45|B1row=798,Arow=799,B2row=800 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=46|B1row=800,Arow=801,B2row=802 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=47|B1row=802,Arow=803,B2row=804 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=48|B1row=804,Arow=805,B2row=806 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=49|B1row=806,Arow=807,B2row=808 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=50|B1row=808,Arow=809,B2row=810 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=51|B1row=810,Arow=811,B2row=812 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=52|B1row=813,Arow=814,B2row=815 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=53|B1row=825,Arow=826,B2row=827 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=54|B1row=852,Arow=853,B2row=854 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=55|B1row=854,Arow=855,B2row=857 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=1
+2015-03-02|sw061b|sw061b00|triple=56|B1row=857,Arow=858,B2row=859 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=57|B1row=866,Arow=867,B2row=868 EXCLUDED timing overlap=1 horizon=1 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=58|B1row=868,Arow=869,B2row=870 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=59|B1row=870,Arow=871,B2row=872 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=60|B1row=904,Arow=905,B2row=906 SCORED decoys=491 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=61|B1row=929,Arow=930,B2row=931 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=62|B1row=936,Arow=937,B2row=938 SCORED decoys=469 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=63|B1row=942,Arow=943,B2row=944 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=64|B1row=944,Arow=945,B2row=946 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=65|B1row=946,Arow=947,B2row=948 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=66|B1row=984,Arow=985,B2row=986 SCORED decoys=487 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=67|B1row=986,Arow=987,B2row=988 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=68|B1row=992,Arow=993,B2row=994 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=69|B1row=994,Arow=995,B2row=996 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=70|B1row=1002,Arow=1003,B2row=1004 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=71|B1row=1004,Arow=1005,B2row=1006 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=72|B1row=1008,Arow=1009,B2row=1010 SCORED decoys=487 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=73|B1row=1155,Arow=1156,B2row=1157 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=74|B1row=1158,Arow=1159,B2row=1160 SCORED decoys=517 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=75|B1row=1183,Arow=1184,B2row=1185 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=76|B1row=1221,Arow=1222,B2row=1223 SCORED decoys=124 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=77|B1row=1226,Arow=1227,B2row=1228 SCORED decoys=555 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=78|B1row=1231,Arow=1232,B2row=1233 SCORED decoys=516 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=79|B1row=1233,Arow=1234,B2row=1235 SCORED decoys=516 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=80|B1row=1235,Arow=1236,B2row=1237 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=81|B1row=1237,Arow=1238,B2row=1239 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=82|B1row=1240,Arow=1241,B2row=1242 SCORED decoys=536 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=83|B1row=1242,Arow=1243,B2row=1244 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=84|B1row=1245,Arow=1246,B2row=1247 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=85|B1row=1247,Arow=1248,B2row=1249 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=86|B1row=1250,Arow=1251,B2row=1252 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=87|B1row=1252,Arow=1253,B2row=1254 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=88|B1row=1261,Arow=1262,B2row=1263 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b00|triple=89|B1row=1267,Arow=1268,B2row=1269 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_124|triple=90|B1row=11,Arow=12,B2row=13 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_124|triple=91|B1row=20,Arow=21,B2row=22 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_124|triple=92|B1row=25,Arow=26,B2row=27 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_124|triple=93|B1row=27,Arow=28,B2row=29 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_124|triple=94|B1row=29,Arow=30,B2row=31 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_124|triple=95|B1row=31,Arow=32,B2row=33 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_124|triple=96|B1row=45,Arow=46,B2row=47 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_124|triple=97|B1row=47,Arow=48,B2row=49 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_124|triple=98|B1row=50,Arow=51,B2row=52 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_3872|triple=99|B1row=92,Arow=93,B2row=94 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_3872|triple=100|B1row=97,Arow=98,B2row=99 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_3872|triple=101|B1row=99,Arow=100,B2row=101 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_3872|triple=102|B1row=101,Arow=102,B2row=103 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_3872|triple=103|B1row=108,Arow=109,B2row=110 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_3872|triple=104|B1row=110,Arow=111,B2row=112 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_3872|triple=105|B1row=113,Arow=114,B2row=115 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_3872|triple=106|B1row=118,Arow=119,B2row=120 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_3872|triple=107|B1row=120,Arow=121,B2row=122 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_3872|triple=108|B1row=127,Arow=128,B2row=129 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_4333|triple=109|B1row=134,Arow=135,B2row=136 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_4333|triple=110|B1row=136,Arow=137,B2row=138 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_4333|triple=111|B1row=142,Arow=143,B2row=144 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_513|triple=112|B1row=58,Arow=59,B2row=60 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_513|triple=113|B1row=63,Arow=64,B2row=65 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_513|triple=114|B1row=65,Arow=66,B2row=67 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_513|triple=115|B1row=67,Arow=68,B2row=69 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_513|triple=116|B1row=69,Arow=70,B2row=71 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_513|triple=117|B1row=72,Arow=73,B2row=74 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_513|triple=118|B1row=74,Arow=75,B2row=76 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_513|triple=119|B1row=76,Arow=77,B2row=78 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_513|triple=120|B1row=78,Arow=79,B2row=80 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_629|triple=121|B1row=83,Arow=84,B2row=85 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_629|triple=122|B1row=85,Arow=86,B2row=87 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_7071|triple=123|B1row=173,Arow=174,B2row=175 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_7071|triple=124|B1row=176,Arow=177,B2row=178 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_7071|triple=125|B1row=179,Arow=180,B2row=181 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_7071|triple=126|B1row=181,Arow=182,B2row=183 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_7071|triple=127|B1row=184,Arow=185,B2row=186 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_7223|triple=128|B1row=189,Arow=190,B2row=191 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_7223|triple=129|B1row=191,Arow=192,B2row=193 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_7223|triple=130|B1row=193,Arow=194,B2row=195 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_7223|triple=131|B1row=206,Arow=207,B2row=208 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_7223|triple=132|B1row=208,Arow=209,B2row=210 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_7223|triple=133|B1row=213,Arow=214,B2row=215 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b001_7223|triple=134|B1row=215,Arow=216,B2row=217 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_11093|triple=135|B1row=231,Arow=232,B2row=233 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_11093|triple=136|B1row=233,Arow=234,B2row=235 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_11093|triple=137|B1row=235,Arow=236,B2row=237 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_11093|triple=138|B1row=238,Arow=239,B2row=240 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_11093|triple=139|B1row=240,Arow=241,B2row=242 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_11093|triple=140|B1row=243,Arow=244,B2row=245 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_13766|triple=141|B1row=270,Arow=271,B2row=272 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_13766|triple=142|B1row=272,Arow=273,B2row=274 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_13766|triple=143|B1row=275,Arow=276,B2row=277 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_13766|triple=144|B1row=277,Arow=278,B2row=279 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_13766|triple=145|B1row=279,Arow=280,B2row=281 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_13766|triple=146|B1row=282,Arow=283,B2row=284 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_13901|triple=147|B1row=304,Arow=305,B2row=306 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_13901|triple=148|B1row=306,Arow=307,B2row=308 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_13901|triple=149|B1row=308,Arow=309,B2row=310 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_13901|triple=150|B1row=310,Arow=311,B2row=312 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_13901|triple=151|B1row=312,Arow=313,B2row=314 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_13901|triple=152|B1row=314,Arow=315,B2row=316 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_13975|triple=153|B1row=319,Arow=320,B2row=321 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_13975|triple=154|B1row=321,Arow=322,B2row=323 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_14375|triple=155|B1row=331,Arow=332,B2row=333 SCORED decoys=22 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_14375|triple=156|B1row=337,Arow=338,B2row=339 SCORED decoys=12 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_14375|triple=157|B1row=339,Arow=340,B2row=341 SCORED decoys=10 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_14375|triple=158|B1row=345,Arow=346,B2row=347 SCORED decoys=4 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_14375|triple=159|B1row=356,Arow=357,B2row=358 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_14375|triple=160|B1row=358,Arow=359,B2row=360 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_14375|triple=161|B1row=363,Arow=364,B2row=365 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_14375|triple=162|B1row=365,Arow=366,B2row=367 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_14375|triple=163|B1row=367,Arow=368,B2row=369 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_14375|triple=164|B1row=369,Arow=370,B2row=371 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_14375|triple=165|B1row=393,Arow=394,B2row=395 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_14375|triple=166|B1row=395,Arow=396,B2row=397 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_14375|triple=167|B1row=403,Arow=404,B2row=405 SCORED decoys=5 excluded_intervening=0
+2015-03-02|sw061b|sw061b002_14375|triple=168|B1row=408,Arow=409,B2row=410 SCORED decoys=7 excluded_intervening=0
+2015-03-19|sw078a|sw078a001_3209|triple=1|B1row=1340,Arow=1341,B2row=1342 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a001_3209|triple=2|B1row=1345,Arow=1346,B2row=1347 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a001_3209|triple=3|B1row=1347,Arow=1348,B2row=1349 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a001_3209|triple=4|B1row=1355,Arow=1356,B2row=1357 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a001_3209|triple=5|B1row=1379,Arow=1380,B2row=1381 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a001_3209|triple=6|B1row=1386,Arow=1387,B2row=1388 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a001_3209|triple=7|B1row=1391,Arow=1392,B2row=1393 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a001_848|triple=8|B1row=1291,Arow=1292,B2row=1293 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a001_848|triple=9|B1row=1294,Arow=1295,B2row=1296 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a001_848|triple=10|B1row=1297,Arow=1298,B2row=1299 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a001_848|triple=11|B1row=1299,Arow=1300,B2row=1301 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a001_848|triple=12|B1row=1305,Arow=1306,B2row=1307 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a001_848|triple=13|B1row=1307,Arow=1308,B2row=1309 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a001_848|triple=14|B1row=1309,Arow=1310,B2row=1311 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a001_848|triple=15|B1row=1314,Arow=1315,B2row=1316 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a001_848|triple=16|B1row=1316,Arow=1317,B2row=1318 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a001_848|triple=17|B1row=1318,Arow=1319,B2row=1320 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a001_848|triple=18|B1row=1320,Arow=1321,B2row=1322 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a001_848|triple=19|B1row=1322,Arow=1323,B2row=1324 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a001_848|triple=20|B1row=1324,Arow=1325,B2row=1326 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a002_8636|triple=21|B1row=1398,Arow=1399,B2row=1400 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a002_8636|triple=22|B1row=1400,Arow=1401,B2row=1402 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a002_8636|triple=23|B1row=1417,Arow=1418,B2row=1419 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a002_8636|triple=24|B1row=1419,Arow=1420,B2row=1421 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a002_8636|triple=25|B1row=1421,Arow=1422,B2row=1423 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a002_8636|triple=26|B1row=1438,Arow=1439,B2row=1440 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a002_8636|triple=27|B1row=1444,Arow=1445,B2row=1446 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-19|sw078a|sw078a002_8636|triple=28|B1row=1446,Arow=1447,B2row=1448 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_116|triple=1|B1row=1543,Arow=1544,B2row=1545 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_1851|triple=2|B1row=1647,Arow=1648,B2row=1649 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_1851|triple=3|B1row=1649,Arow=1650,B2row=1651 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_1851|triple=4|B1row=1651,Arow=1652,B2row=1653 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_1851|triple=5|B1row=1655,Arow=1656,B2row=1657 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_1851|triple=6|B1row=1658,Arow=1659,B2row=1660 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_1851|triple=7|B1row=1660,Arow=1661,B2row=1662 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_1851|triple=8|B1row=1663,Arow=1664,B2row=1665 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_1851|triple=9|B1row=1666,Arow=1667,B2row=1668 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_1851|triple=10|B1row=1668,Arow=1669,B2row=1670 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_1851|triple=11|B1row=1671,Arow=1672,B2row=1673 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_1851|triple=12|B1row=1673,Arow=1674,B2row=1675 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_1851|triple=13|B1row=1676,Arow=1677,B2row=1678 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_2121|triple=14|B1row=1682,Arow=1683,B2row=1684 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_2121|triple=15|B1row=1684,Arow=1685,B2row=1686 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_2121|triple=16|B1row=1686,Arow=1687,B2row=1688 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_2121|triple=17|B1row=1688,Arow=1689,B2row=1690 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_2121|triple=18|B1row=1690,Arow=1691,B2row=1692 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_2121|triple=19|B1row=1692,Arow=1693,B2row=1694 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_2121|triple=20|B1row=1698,Arow=1699,B2row=1700 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_2121|triple=21|B1row=1700,Arow=1701,B2row=1702 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_2121|triple=22|B1row=1702,Arow=1703,B2row=1704 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_2121|triple=23|B1row=1704,Arow=1705,B2row=1706 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_2121|triple=24|B1row=1706,Arow=1707,B2row=1708 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_2121|triple=25|B1row=1709,Arow=1710,B2row=1711 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_2121|triple=26|B1row=1711,Arow=1712,B2row=1713 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_2121|triple=27|B1row=1714,Arow=1715,B2row=1716 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_2121|triple=28|B1row=1716,Arow=1717,B2row=1718 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_2121|triple=29|B1row=1718,Arow=1719,B2row=1720 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_2121|triple=30|B1row=1730,Arow=1731,B2row=1732 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_2121|triple=31|B1row=1732,Arow=1733,B2row=1734 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_51|triple=32|B1row=1526,Arow=1527,B2row=1528 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_51|triple=33|B1row=1528,Arow=1529,B2row=1530 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_51|triple=34|B1row=1530,Arow=1531,B2row=1532 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_795|triple=35|B1row=1551,Arow=1552,B2row=1553 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_795|triple=36|B1row=1554,Arow=1555,B2row=1556 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_828|triple=37|B1row=1559,Arow=1560,B2row=1561 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_850|triple=38|B1row=1569,Arow=1570,B2row=1571 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a001_894|triple=39|B1row=1574,Arow=1575,B2row=1576 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_10006|triple=40|B1row=1823,Arow=1824,B2row=1825 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_10006|triple=41|B1row=1826,Arow=1827,B2row=1828 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_10006|triple=42|B1row=1831,Arow=1832,B2row=1833 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_10097|triple=43|B1row=1850,Arow=1851,B2row=1852 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_10505|triple=44|B1row=1854,Arow=1855,B2row=1856 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_10505|triple=45|B1row=1856,Arow=1857,B2row=1858 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_10505|triple=46|B1row=1859,Arow=1860,B2row=1861 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_10505|triple=47|B1row=1861,Arow=1862,B2row=1863 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_9376|triple=48|B1row=1747,Arow=1748,B2row=1749 SCORED decoys=8 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_9376|triple=49|B1row=1749,Arow=1750,B2row=1751 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_9376|triple=50|B1row=1752,Arow=1753,B2row=1754 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_9376|triple=51|B1row=1755,Arow=1756,B2row=1757 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_9376|triple=52|B1row=1761,Arow=1762,B2row=1763 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_9376|triple=53|B1row=1772,Arow=1773,B2row=1774 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_9376|triple=54|B1row=1774,Arow=1775,B2row=1776 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_9376|triple=55|B1row=1790,Arow=1791,B2row=1792 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_9376|triple=56|B1row=1793,Arow=1794,B2row=1795 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_9376|triple=57|B1row=1795,Arow=1796,B2row=1797 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_9376|triple=58|B1row=1797,Arow=1798,B2row=1799 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_9376|triple=59|B1row=1804,Arow=1805,B2row=1806 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_9376|triple=60|B1row=1807,Arow=1808,B2row=1809 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_9376|triple=61|B1row=1809,Arow=1810,B2row=1811 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_9376|triple=62|B1row=1812,Arow=1813,B2row=1814 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_9376|triple=63|B1row=1815,Arow=1816,B2row=1817 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_9376|triple=64|B1row=1818,Arow=1819,B2row=1820 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a002_9376|triple=65|B1row=1820,Arow=1821,B2row=1822 SCORED decoys=15 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_20590|triple=66|B1row=1870,Arow=1871,B2row=1872 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_20590|triple=67|B1row=1873,Arow=1874,B2row=1875 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_20590|triple=68|B1row=1875,Arow=1876,B2row=1877 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_20590|triple=69|B1row=1877,Arow=1878,B2row=1879 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_20590|triple=70|B1row=1879,Arow=1880,B2row=1881 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_20590|triple=71|B1row=1881,Arow=1882,B2row=1883 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_20590|triple=72|B1row=1883,Arow=1884,B2row=1885 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_20590|triple=73|B1row=1885,Arow=1886,B2row=1887 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_20645|triple=74|B1row=1891,Arow=1892,B2row=1893 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_20645|triple=75|B1row=1894,Arow=1895,B2row=1896 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_20645|triple=76|B1row=1896,Arow=1897,B2row=1898 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_20645|triple=77|B1row=1898,Arow=1899,B2row=1900 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_20645|triple=78|B1row=1900,Arow=1901,B2row=1902 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_20645|triple=79|B1row=1903,Arow=1904,B2row=1905 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_20645|triple=80|B1row=1905,Arow=1906,B2row=1907 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_20645|triple=81|B1row=1907,Arow=1908,B2row=1909 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_20645|triple=82|B1row=1909,Arow=1910,B2row=1911 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_20645|triple=83|B1row=1911,Arow=1912,B2row=1913 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_20753|triple=84|B1row=1918,Arow=1919,B2row=1920 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_20753|triple=85|B1row=1920,Arow=1921,B2row=1922 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_21827|triple=86|B1row=1925,Arow=1926,B2row=1927 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_21827|triple=87|B1row=1929,Arow=1930,B2row=1931 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_21827|triple=88|B1row=1931,Arow=1932,B2row=1933 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-26|sw085a|sw085a003_21827|triple=89|B1row=1941,Arow=1942,B2row=1943 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-31|sw090b|sw090b001_3269|triple=1|B1row=2291,Arow=2292,B2row=2293 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-31|sw090b|sw090b001_3269|triple=2|B1row=2294,Arow=2295,B2row=2296 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-31|sw090b|sw090b001_3269|triple=3|B1row=2296,Arow=2297,B2row=2298 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-31|sw090b|sw090b001_3269|triple=4|B1row=2300,Arow=2301,B2row=2302 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-31|sw090b|sw090b001_3269|triple=5|B1row=2306,Arow=2307,B2row=2308 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-31|sw090b|sw090b001_3269|triple=6|B1row=2308,Arow=2309,B2row=2310 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-31|sw090b|sw090b001_3840|triple=7|B1row=2347,Arow=2348,B2row=2349 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-31|sw090b|sw090b001_4418|triple=8|B1row=2357,Arow=2358,B2row=2359 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-31|sw090b|sw090b001_4418|triple=9|B1row=2359,Arow=2360,B2row=2361 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-31|sw090b|sw090b001_4418|triple=10|B1row=2361,Arow=2362,B2row=2363 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-03-31|sw090b|sw090b004_28424|triple=11|B1row=2511,Arow=2512,B2row=2513 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-03-31|sw090b|sw090b004_28424|triple=12|B1row=2513,Arow=2514,B2row=2515 EXCLUDED dual_credit B1=1 B2=1 excluded_intervening=0
+[sequence_scores]
+2015-03-02|sw061b|sw061b00|triple=1|B1row=448,Arow=449,B2row=450 nIPI_B1=5 nIPI_A=4 nIPI_B2=5 decoys=519 excluded_intervening=0 raw_I=-0.002684554646808 decoy_median_I=-0.002684554646808 Delta=0.000000000000000
+2015-03-02|sw061b|sw061b00|triple=2|B1row=450,Arow=451,B2row=452 nIPI_B1=5 nIPI_A=4 nIPI_B2=5 decoys=516 excluded_intervening=0 raw_I=-0.002684554646808 decoy_median_I=0.002684554646808 Delta=-0.005369109293617
+2015-03-02|sw061b|sw061b00|triple=4|B1row=482,Arow=483,B2row=484 nIPI_B1=6 nIPI_A=4 nIPI_B2=5 decoys=512 excluded_intervening=0 raw_I=-0.002677399189764 decoy_median_I=0.002677399189764 Delta=-0.005354798379528
+2015-03-02|sw061b|sw061b00|triple=5|B1row=484,Arow=485,B2row=486 nIPI_B1=5 nIPI_A=4 nIPI_B2=5 decoys=512 excluded_intervening=0 raw_I=0.000000000000000 decoy_median_I=0.000000000000000 Delta=0.000000000000000
+2015-03-02|sw061b|sw061b00|triple=6|B1row=486,Arow=487,B2row=488 nIPI_B1=5 nIPI_A=4 nIPI_B2=5 decoys=512 excluded_intervening=0 raw_I=0.002684554646808 decoy_median_I=0.002684554646808 Delta=0.000000000000000
+2015-03-02|sw061b|sw061b00|triple=9|B1row=498,Arow=499,B2row=500 nIPI_B1=5 nIPI_A=4 nIPI_B2=5 decoys=512 excluded_intervening=0 raw_I=-0.002656065306494 decoy_median_I=-0.002656065306494 Delta=0.000000000000000
+2015-03-02|sw061b|sw061b00|triple=10|B1row=507,Arow=508,B2row=509 nIPI_B1=5 nIPI_A=5 nIPI_B2=5 decoys=537 excluded_intervening=0 raw_I=0.005376335530849 decoy_median_I=-0.005376335530849 Delta=0.010752671061697
+2015-03-02|sw061b|sw061b00|triple=12|B1row=522,Arow=523,B2row=524 nIPI_B1=5 nIPI_A=5 nIPI_B2=5 decoys=523 excluded_intervening=0 raw_I=-0.002684554646808 decoy_median_I=-0.002684554646808 Delta=0.000000000000000
+2015-03-02|sw061b|sw061b00|triple=17|B1row=535,Arow=536,B2row=537 nIPI_B1=5 nIPI_A=5 nIPI_B2=5 decoys=514 excluded_intervening=0 raw_I=0.002706350786932 decoy_median_I=-0.002706350786932 Delta=0.005412701573864
+2015-03-02|sw061b|sw061b00|triple=24|B1row=583,Arow=584,B2row=585 nIPI_B1=5 nIPI_A=6 nIPI_B2=5 decoys=401 excluded_intervening=0 raw_I=-0.002721111883108 decoy_median_I=-0.002721111883108 Delta=0.000000000000000
+2015-03-02|sw061b|sw061b00|triple=27|B1row=599,Arow=600,B2row=601 nIPI_B1=4 nIPI_A=3 nIPI_B2=5 decoys=495 excluded_intervening=0 raw_I=0.002735968859971 decoy_median_I=0.002735968859971 Delta=0.000000000000000
+2015-03-02|sw061b|sw061b00|triple=28|B1row=601,Arow=602,B2row=603 nIPI_B1=5 nIPI_A=5 nIPI_B2=5 decoys=492 excluded_intervening=0 raw_I=-0.008185584497101 decoy_median_I=-0.008185584497101 Delta=0.000000000000000
+2015-03-02|sw061b|sw061b00|triple=60|B1row=904,Arow=905,B2row=906 nIPI_B1=5 nIPI_A=5 nIPI_B2=5 decoys=491 excluded_intervening=0 raw_I=0.013459164069192 decoy_median_I=0.013459164069192 Delta=0.000000000000000
+2015-03-02|sw061b|sw061b00|triple=62|B1row=936,Arow=937,B2row=938 nIPI_B1=5 nIPI_A=5 nIPI_B2=5 decoys=469 excluded_intervening=0 raw_I=0.008097210232619 decoy_median_I=0.008097210232619 Delta=0.000000000000000
+2015-03-02|sw061b|sw061b00|triple=66|B1row=984,Arow=985,B2row=986 nIPI_B1=5 nIPI_A=5 nIPI_B2=5 decoys=487 excluded_intervening=0 raw_I=-0.002713695002031 decoy_median_I=-0.002713695002031 Delta=0.000000000000000
+2015-03-02|sw061b|sw061b00|triple=72|B1row=1008,Arow=1009,B2row=1010 nIPI_B1=5 nIPI_A=5 nIPI_B2=5 decoys=487 excluded_intervening=0 raw_I=0.000000000000000 decoy_median_I=0.000000000000000 Delta=0.000000000000000
+2015-03-02|sw061b|sw061b00|triple=74|B1row=1158,Arow=1159,B2row=1160 nIPI_B1=5 nIPI_A=5 nIPI_B2=5 decoys=517 excluded_intervening=0 raw_I=-0.002684554646808 decoy_median_I=-0.002684554646808 Delta=0.000000000000000
+2015-03-02|sw061b|sw061b00|triple=76|B1row=1221,Arow=1222,B2row=1223 nIPI_B1=5 nIPI_A=3 nIPI_B2=5 decoys=124 excluded_intervening=0 raw_I=0.005434806885140 decoy_median_I=-0.005434806885140 Delta=0.010869613770279
+2015-03-02|sw061b|sw061b00|triple=77|B1row=1226,Arow=1227,B2row=1228 nIPI_B1=5 nIPI_A=5 nIPI_B2=5 decoys=555 excluded_intervening=0 raw_I=0.000000000000000 decoy_median_I=0.000000000000000 Delta=0.000000000000000
+2015-03-02|sw061b|sw061b00|triple=78|B1row=1231,Arow=1232,B2row=1233 nIPI_B1=5 nIPI_A=4 nIPI_B2=5 decoys=516 excluded_intervening=0 raw_I=0.000000000000000 decoy_median_I=0.000000000000000 Delta=0.000000000000000
+2015-03-02|sw061b|sw061b00|triple=79|B1row=1233,Arow=1234,B2row=1235 nIPI_B1=5 nIPI_A=4 nIPI_B2=5 decoys=516 excluded_intervening=0 raw_I=-0.002706350786932 decoy_median_I=-0.002706350786932 Delta=0.000000000000000
+2015-03-02|sw061b|sw061b00|triple=82|B1row=1240,Arow=1241,B2row=1242 nIPI_B1=6 nIPI_A=5 nIPI_B2=5 decoys=536 excluded_intervening=0 raw_I=0.000000000000000 decoy_median_I=0.000000000000000 Delta=0.000000000000000
+2015-03-02|sw061b|sw061b002_14375|triple=155|B1row=331,Arow=332,B2row=333 nIPI_B1=5 nIPI_A=5 nIPI_B2=5 decoys=22 excluded_intervening=0 raw_I=-0.010752813282260 decoy_median_I=-0.005354656158966 Delta=-0.005398157123294
+2015-03-02|sw061b|sw061b002_14375|triple=156|B1row=337,Arow=338,B2row=339 nIPI_B1=9 nIPI_A=5 nIPI_B2=5 decoys=12 excluded_intervening=0 raw_I=0.097163760115455 decoy_median_I=-0.059779515654493 Delta=0.156943275769948
+2015-03-02|sw061b|sw061b002_14375|triple=157|B1row=339,Arow=340,B2row=341 nIPI_B1=5 nIPI_A=5 nIPI_B2=5 decoys=10 excluded_intervening=0 raw_I=-0.086525372605587 decoy_median_I=0.065012473815782 Delta=-0.151537846421369
+2015-03-02|sw061b|sw061b002_14375|triple=158|B1row=345,Arow=346,B2row=347 nIPI_B1=5 nIPI_A=5 nIPI_B2=5 decoys=4 excluded_intervening=0 raw_I=-0.005347617050456 decoy_median_I=-0.000000000000000 Delta=-0.005347617050456
+2015-03-02|sw061b|sw061b002_14375|triple=167|B1row=403,Arow=404,B2row=405 nIPI_B1=19 nIPI_A=4 nIPI_B2=18 decoys=5 excluded_intervening=0 raw_I=0.001341376469468 decoy_median_I=0.001341376469468 Delta=0.000000000000000
+2015-03-02|sw061b|sw061b002_14375|triple=168|B1row=408,Arow=409,B2row=410 nIPI_B1=19 nIPI_A=4 nIPI_B2=6 decoys=7 excluded_intervening=0 raw_I=0.012056392488851 decoy_median_I=-0.012056392488851 Delta=0.024112784977703
+2015-03-26|sw085a|sw085a002_9376|triple=48|B1row=1747,Arow=1748,B2row=1749 nIPI_B1=5 nIPI_A=5 nIPI_B2=5 decoys=8 excluded_intervening=0 raw_I=0.000000000000000 decoy_median_I=0.000000000000000 Delta=0.000000000000000
+2015-03-26|sw085a|sw085a002_9376|triple=65|B1row=1820,Arow=1821,B2row=1822 nIPI_B1=5 nIPI_A=5 nIPI_B2=5 decoys=15 excluded_intervening=0 raw_I=-0.002509401555175 decoy_median_I=-0.002509401555175 Delta=0.000000000000000
+[primary]
+sequences=30 dates=2
+date_Delta=2015-03-02:0.001252982817330,2015-03-26:0.000000000000000
+date_raw_I=2015-03-02:0.000572560424797,2015-03-26:-0.001254700777587
+per_tag_counts=sw061b:28,sw085a:2
+equal_date_raw_I=-0.000341070176395
+equal_date_Delta=0.000626491408665
+raw_I_wins_ties_losses=(10, 6, 14)
+Delta_wins_ties_losses=(5, 20, 5)
+sign_flip_support_p=2/4=0.500000000000000
+sign_flip_q95_nearest_rank=0.000626491408665
+date_deletions=2015-03-02:0.000000000000000,2015-03-26:0.001252982817330
+largest_date_deletions=2015-03-02:0.000000000000000
+development_or_transfer_gates=at_least_50_sequences_and_5_dates:0,raw_I_positive:0,Delta_at_least_effect:0,sign_flip_p_at_most_0_05:0,all_single_date_deletions_positive:0
+all_gates=0
+delta_largest_positive=2015-03-02|sw061b|sw061b002_14375|triple=156|B1row=337,Arow=338,B2row=339 score=0.156943275769948
+delta_largest_negative=2015-03-02|sw061b|sw061b002_14375|triple=157|B1row=339,Arow=340,B2row=341 score=-0.151537846421369
+actual_largest_positive=2015-03-02|sw061b|sw061b002_14375|triple=156|B1row=337,Arow=338,B2row=339 score=0.097163760115455
+actual_largest_negative=2015-03-02|sw061b|sw061b002_14375|triple=157|B1row=339,Arow=340,B2row=341 score=-0.086525372605587
+[reverse_control]
+sequences=30 dates=2
+date_Delta=2015-03-02:-0.001252982817330,2015-03-26:0.000000000000000
+date_raw_I=2015-03-02:-0.000572560424797,2015-03-26:0.001254700777587
+per_tag_counts=sw061b:28,sw085a:2
+equal_date_raw_I=0.000341070176395
+equal_date_Delta=-0.000626491408665
+raw_I_wins_ties_losses=(14, 6, 10)
+Delta_wins_ties_losses=(5, 20, 5)
+sign_flip_support_p=2/4=0.500000000000000
+sign_flip_q95_nearest_rank=0.000626491408665
+date_deletions=2015-03-02:0.000000000000000,2015-03-26:-0.001252982817330
+largest_date_deletions=2015-03-02:0.000000000000000
+[six_readings_control]
+sequences=0 dates=0
+date_Delta=
+date_raw_I=
+per_tag_counts=
+equal_date_raw_I=NA
+equal_date_Delta=NA
+raw_I_wins_ties_losses=(0, 0, 0)
+Delta_wins_ties_losses=(0, 0, 0)
+sign_flip_support_p=0/0=NA
+sign_flip_q95_nearest_rank=NA
+date_deletions=
+largest_date_deletions=
+within_2_percent_actual_A=B1:10,B2:10,both:10,total:30
+[development_power_before_later]
+seed=20261224 replicates=2000 date_sequence_sizes=[('2015-03-02', 28), ('2015-03-26', 2)]
+centering=random signs on absolute observed date Delta values; alternative adds log(1.005) to each date
+detection_gates=equal-date Delta>=effect, exact sign-flip p<=.05, every date deletion>0 (sample/raw-I gates held at observed pass)
+zero_effect_false_positives=0/2000=0.000000000000000
+detections_at_useful_effect=0/2000=0.000000000000000
+unsupported_replicates=974/2000=0.487000000000000
+alternative_effect_gate_failures=974/2000=0.487000000000000
+alternative_p_gate_failures=2000/2000=1.000000000000000
+alternative_deletion_gate_failures=0/2000=0.000000000000000
+numerical_failures=0/2000=0.000000000000000

@@ -33,6 +33,16 @@ segment. This leaves **74/79** in that encounter and **149/157**
 across the Caribbean. The matched birth comparison becomes 69/73 vs
 38.83 expected. The original counts below are by annotation.
 
+**Two Dominica calls count twice as well.** In [S01](../SOURCES.md#s01-dominica-dialogues)
+rows 2206 and 2494 are one call heard on two tags, and so are 2208 and 2496.
+By the clocks of the tags each pair starts within a millisecond of the
+same moment, but two of its clicks were marked 5 to 12 ms apart, and the
+rule for second views below allows 2 ms. With each call counted once,
+Dominica has 113 eligible calls and **69/72**. Its matched comparison
+becomes 50/52 vs 31.83 expected. Together with the birth rows withheld
+above this leaves **147/155** across the Caribbean.
+[Recount](../experiments/second-view/README.md)
+
 ## Could a listener just count clicks?
 
 At the same click number, take up to three similar calls from the same date and collection. Their elapsed time must be within 100 ms and starting pace within 10 ms. They must not yet have crossed 100 ms from click nine onward. Rank them by the difference in elapsed time plus four times the pace difference. Use their fraction ending within two clicks as the expectation for each matched forecast.
@@ -41,7 +51,7 @@ Three details of the [program](../experiments/closing.py), spelled out later:
 
 - **A peer passes steps 1 to 3 itself,** including the median from 30 through 60 ms. Without that the Pacific row below would read 137/144 against 117.17.
 - **The gap that ends at the forecast click counts.** A peer whose own gap there is already 100 ms does not qualify. If it did, the Pacific row would read 208/218 against 197.5.
-- **A Dominica or May call seen on two tags of one date counts once.** The first view in file order stays. Views match if they have the same number of clicks and every gap agrees within 2 ms.
+- **A Dominica or May call seen on two tags of one date counts once.** The first view in file order stays. Views match if they have the same number of clicks and every gap agrees within 2 ms. Two calls slip through, [see above](#what-happened).
 
 Both Pacific figures come from a [rebuild from the text](../experiments/from-words/README.md).
 

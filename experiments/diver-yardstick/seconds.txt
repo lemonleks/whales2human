@@ -1,0 +1,18 @@
+whole minutes, as scored (up to almost 3 minutes)
+  goose-beaked, five encounters                                   147 of  189 moves,  5 encounters: beyond chance +77.7% (+43.2 to +97.8), p 0.001
+  goose-beaked, six as planned                                    149 of  265 moves,  6 encounters: beyond chance +55.8% (+17.5 to +94.6), p 0.001
+  strangers, eight pairs                                            8 of  417 moves,  8 encounters: beyond chance  -1.3% (-3.0 to +0.5), p 0.953
+  sperm whales                                                    358 of 2418 moves, 11 encounters: beyond chance  +3.3% (-1.7 to +9.1), p 0.001
+  sperm whales, Gulf of California                                320 of 2100 moves,  2 encounters: beyond chance  +3.1% (-1.7 to +7.4), p 0.001
+  five encounters less all sperm whales: +74.3 points (+36.8 to +95.8)
+exact times, 2.0 minutes or less
+  goose-beaked, five encounters                                   141 of  189 moves,  5 encounters: beyond chance +74.5% (+41.7 to +94.6), p 0.001
+  goose-beaked, six as planned                                    143 of  265 moves,  6 encounters: beyond chance +53.6% (+17.0 to +90.8), p 0.001
+  strangers, eight pairs                                            6 of  417 moves,  8 encounters: beyond chance  -1.2% (-2.3 to -0.1), p 0.946
+  sperm whales                                                    306 of 2418 moves, 11 encounters: beyond chance  +3.3% (-1.7 to +8.7), p 0.001
+  sperm whales, Gulf of California                                272 of 2100 moves,  2 encounters: beyond chance  +3.2% (-1.6 to +7.4), p 0.001
+  five encounters less all sperm whales: +71.1 points (+35.7 to +92.4)
+goose-beaked, five: of 147 moves counted by whole minutes 6 lie more than 2 minutes apart, the widest 2.60
+  each encounter, whole minutes / exact, of all moves: ca12 27 / 25 of 36; ca13 6 / 6 of 36; ca14 48 / 46 of 50; ca15 58 / 56 of 58; bz13 8 / 8 of 9
+sperm whales: of 358 moves counted by whole minutes 52 lie more than 2 minutes apart, the widest 2.88
+  each encounter, whole minutes / exact, of all moves: dom14_106 0 / 0 of 17; dom14_114 0 / 0 of 23; dom14_119 8 / 4 of 32; dom15_078 0 / 0 of 32; dom15_090 12 / 12 of 26; dom15_091 6 / 6 of 28; dom15_100 0 / 0 of 11; gulf07 April 102 / 80 of 982; gulf07 March 218 / 192 of 1118; bah12 12 / 12 of 73; bah13 0 / 0 of 76

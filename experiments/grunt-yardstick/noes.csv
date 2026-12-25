@@ -1,0 +1,25 @@
+test,page,listed_by,units,with_cue,without_cue,without_cue_yes,what_is_a_unit
+T-368,buzz-direction,T-970,4,258,153,21,tag pairs
+F05,fast-listener,T-970,4,9,28,2,dates
+T-131,matched-reply,T-970,7,243,223,180,dates
+T-11,overlap,T-970,7,24,24,12,dates
+T-179,repeated-buzz,T-970,4,560,272,44,tag pairs
+T-53,resurfacing,T-970,7,42,9,0,dates
+T-420,return-competition,T-970,7,115,1136,548,dates
+T-38,sixth-click,T-970,9,57,289,37,dates
+T-403,size-reply,T-970,7,41,226,94,dates
+T-51,thirdvoice,T-970,5,56,132,48,dates
+T-156,timing-risk,T-970,7,275,234,65,dates
+T-372,trio-effort,T-970,3,96,96,53,whales of one trio
+T-191,surface-buzz,LOG search,4,84,86,9,tag pairs
+T-31,recipient-roll,LOG search,5,304,33,13,dates
+T-335,caller-acceleration,LOG search,7,45,159,41,dates
+T-386,voice-reply,LOG search,6,84,74,39,dates
+T-426,second-sensor,LOG search,6,54,270,37,dates
+T-500,phase-entry,LOG search,7,70,70,2,dates
+T-641,third-depth,LOG search,3,115,117,52,whales of one trio
+T-211,long-return,LOG search,7,9,25,3,dates
+T-1317,unanswered,LOG search,14,772,153,21,dates
+T-1832,type-change-turn,LOG search,7,18,135,66,dates
+T-2637,same-call-again,LOG search,14,615,568,459,dates
+T01,within-tag-listener,LOG search,12,58,261,5,launch tags (the page does not count dates)

@@ -1,0 +1,34 @@
+undated rows 5
+Maury+CoML (754, 442683, {'sperm': 14210, 'baleen': 38206, 'squid': 3856, 'struck': 5928, 'first day': 10716})
+Townsend (627, 393972, {'sperm': 8006, 'baleen': 5526, 'squid': 15, 'struck': 8006, 'first day': 7479})
+Maury (558, 339278, {'sperm': 10594, 'baleen': 27422, 'squid': 0, 'struck': 3912, 'first day': 7860})
+CoML (196, 103405, {'sperm': 3616, 'baleen': 10784, 'squid': 3856, 'struck': 2016, 'first day': 2856})
+sperm, daily logs noise SD of cos, sin, cos2, sin2: [0.0143 0.0143 0.0139 0.0132] mean [ 0.0033  0.0021 -0.0006 -0.0004]
+baleen, daily logs noise SD of cos, sin, cos2, sin2: [0.0111 0.0106 0.0083 0.0087] mean [ 0.0031 -0.0014  0.0005 -0.0004]
+sperm minus baleen noise SD of cos, sin, cos2, sin2: [0.0165 0.0171 0.0159 0.0156] mean [ 0.0002  0.0035 -0.001   0.    ]
+sperm, catch charts noise SD of cos, sin, cos2, sin2: [0.021  0.0176 0.0158 0.0166] mean [ 0.0112  0.0036  0.0032 -0.0015]
+used at one false month (events, voyage-months): {'sperm': (13747, 4511), 'baleen': (36925, 5328), 'squid': (3627, 1266)} (7426, 3894)
+new-and-full-moon claim, nothing planted: {'NOT SUPPORTED': 0.97, 'SUPPORTED': 0.028, 'UNDECIDED': 0.002}
+  planted coefficient 0.02: {'NOT SUPPORTED': 0.515, 'SUPPORTED': 0.475, 'UNDECIDED': 0.01}
+  planted coefficient 0.03: {'NOT SUPPORTED': 0.155, 'SUPPORTED': 0.84, 'UNDECIDED': 0.005}
+  planted coefficient 0.04: {'NOT SUPPORTED': 0.06, 'SUPPORTED': 0.94}
+  planted coefficient 0.06: {'SUPPORTED': 1.0}
+planted                            swing  first step   YES  HELD?  FOUND  NO  UNDEC
+nothing                               0%       5.3%    0.5    0.0    4.8   90.5    4.2
+full moon, sperm whales only         10%      68.5%   30.5    0.0   38.0   23.5    8.0
+full moon, sperm whales only         15%      97.0%   84.5    0.0   12.5    2.0    1.0
+full moon, sperm whales only         20%     100.0%   99.0    0.0    1.0    0.0    0.0
+full moon, sperm whales only         25%     100.0%  100.0    0.0    0.0    0.0    0.0
+full moon, sperm whales only         30%     100.0%  100.0    0.0    0.0    0.0    0.0
+new and full moon, sperm whales only   10%      74.5%   65.5    2.5    6.5   13.0   12.5
+new and full moon, sperm whales only   15%      99.0%   99.0    0.0    0.0    0.0    1.0
+new and full moon, sperm whales only   20%     100.0%  100.0    0.0    0.0    0.0    0.0
+new and full moon, sperm whales only   25%     100.0%  100.0    0.0    0.0    0.0    0.0
+new and full moon, sperm whales only   30%     100.0%  100.0    0.0    0.0    0.0    0.0
+mixed, sperm whales only             10%      54.5%   31.5    0.5   22.5   24.5   21.0
+mixed, sperm whales only             15%      89.5%   82.5    1.0    6.0    3.5    7.0
+mixed, sperm whales only             20%      99.5%   99.5    0.0    0.0    0.0    0.5
+mixed, sperm whales only             25%     100.0%  100.0    0.0    0.0    0.0    0.0
+mixed, sperm whales only             30%     100.0%  100.0    0.0    0.0    0.0    0.0
+full moon, every whale (crew)        20%     100.0%    5.5   94.5    0.0    0.0    0.0
+full moon, every whale (crew)        30%     100.0%    3.0   97.0    0.0    0.0    0.0

@@ -1,0 +1,26 @@
+as planned                                                                 chances  191 days 20  started 0.115  expected 0.107  extra +0.008 (-0.036 to +0.052)  p 0.364
+  one day left out at a time: extra from -0.004 to +0.017; largest day has 39 of 191 chances
+quiet for 5 min instead of 10                                              chances  290 days 20  started 0.138  expected 0.149  extra -0.011 (-0.049 to +0.027)  p 0.722
+quiet for 15 min                                                           chances  139 days 19  started 0.065  expected 0.077  extra -0.013 (-0.061 to +0.036)  p 0.722
+quiet for 20 min                                                           chances   96 days 19  started 0.062  expected 0.052  extra +0.010 (-0.044 to +0.065)  p 0.358
+comparison minutes 12 to 30 min away                                       chances  189 days 20  started 0.101  expected 0.076  extra +0.025 (-0.027 to +0.077)  p 0.184
+comparison minutes 20 to 75 min away                                       chances  196 days 20  started 0.122  expected 0.113  extra +0.010 (-0.035 to +0.055)  p 0.317
+only comparison minutes before                                             chances  152 days 20  started 0.086  expected 0.079  extra +0.006 (-0.059 to +0.072)  p 0.419
+only comparison minutes after                                              chances  138 days 20  started 0.123  expected 0.095  extra +0.028 (-0.029 to +0.086)  p 0.168
+neighbours 1 to 4 km away                                                  chances   38 days 12  started 0.053  expected 0.102  extra -0.050 (-0.112 to +0.013)  p 0.929
+with the pairs that came within 1 km                                       chances  208 days 22  started 0.115  expected 0.114  extra +0.001 (-0.052 to +0.055)  p 0.477
+leap answered by leap                                                      chances   82 days 16  started 0.073  expected 0.031  extra +0.042 (-0.025 to +0.109)  p 0.133
+slap answered by slap                                                      chances  109 days 19  started 0.064  expected 0.056  extra +0.008 (-0.052 to +0.068)  p 0.383
+neighbour with a calf                                                      chances  133 days 18  started 0.128  expected 0.103  extra +0.025 (-0.025 to +0.075)  p 0.171
+neighbour without a calf                                                   chances   58 days 12  started 0.086  expected 0.117  extra -0.031 (-0.095 to +0.033)  p 0.805
+wind 18 km/h or more at the first group                                    chances   94 days 17  started 0.106  expected 0.104  extra +0.002 (-0.065 to +0.069)  p 0.481
+wind under 18 km/h                                                         chances   97 days 12  started 0.124  expected 0.110  extra +0.013 (-0.064 to +0.091)  p 0.354
+
+REAL POSITIVE CONTROL: the same whales noted by two teams. The second record must start when the first does
+  starts used 8  started 7.0  expected 0.62  chances 8.0
+
+ARE GROUPS ACTIVE TOGETHER AT ALL? pair-minutes in which both had acted in the last 10 min, against 999 worlds with every series turned round
+  1 to 5 km: 136 min, by chance 147 (74 to 226), p 0.599
+  5 to 10 km: 452 min, by chance 467 (346 to 598), p 0.579
+  1 to 10 km: 588 min, by chance 614 (479 to 751), p 0.636
+  10 to 30 km: 586 min, by chance 622 (499 to 761), p 0.713

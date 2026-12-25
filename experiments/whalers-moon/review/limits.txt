@@ -1,0 +1,24 @@
+A. limit with other false-month draws (random start phases)
+  draw 0 limit 16.8% Q 4.60
+  draw 1 limit 16.9% Q 4.62
+  draw 2 limit 17.1% Q 4.44
+  draw 3 limit 17.3% Q 4.24
+B. pooled limit 17.0%; autocorrelation of Q lag1..5 [0.51 0.23 0.18 0.18 0.11] effective months ~165
+   Hotelling limit with 60 months 17.7%
+   Hotelling limit with 100 months 17.4%
+   Hotelling limit with 200 months 17.2%
+   limit with voyage as unit 17.0% Q 4.45
+   limit with date as unit 15.3% Q 6.43
+C. catch charts: mean of false-month coefficients (should be 0)
+   all days mean [ 0.0114  0.0039  0.0029 -0.0013] sd [0.0173 0.0171 0.0158 0.0159] b [ 0.0145  0.0082 -0.0003 -0.022 ] step2 p 0.063, mean removed 0.088
+   without first and last catch day mean [ 0.0005 -0.0034 -0.0012 -0.0011] sd [0.0178 0.0178 0.0166 0.0159] b [-0.0005  0.     -0.0095 -0.0275] step2 p 0.042, mean removed 0.048
+D. narrow bins
+   10 bins: seen range 11.3%, p of largest pair 0.223, largest pair difference allowed 25.0%
+   15 bins: seen range 13.6%, p of largest pair 0.133, largest pair difference allowed 29.4%
+   30 bins: seen range 18.3%, p of largest pair 0.617, largest pair difference allowed 43.3%
+E. planted bump around the full moon, sperm whales only, 200 trials: share with step 1 p<.05, and share with NO (limit<20%)
+   3 days, 20% more: found 76.5%, wrong NO 6.5%
+   3 days, 30% more: found 99.0%, wrong NO 0.5%
+   3 days, 50% more: found 100.0%, wrong NO 0.0%
+   5 days, 20% more: found 98.5%, wrong NO 0.0%
+   5 days, 30% more: found 100.0%, wrong NO 0.0%

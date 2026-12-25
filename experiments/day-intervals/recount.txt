@@ -1,0 +1,11 @@
+shared course 2019-2020: +0.173 (+0.054 to +0.264), 31 days, like 5.8 equal ones
+  its own weights         bell    holds the truth in 88.2% of 2,000, arms x1.55: 97.4%
+  its own weights         skewed  holds the truth in 83.4% of 2,000, arms x1.55: 94.8%
+  15 days of one weight   bell    holds the truth in 91.5% of 2,000
+  15 days of one weight   skewed  holds the truth in 88.7% of 2,000
+  25 days of one weight   bell    holds the truth in 91.8% of 2,000
+  25 days of one weight   skewed  holds the truth in 89.8% of 2,000
+  37 days of one weight   bell    holds the truth in 93.6% of 2,000
+  37 days of one weight   skewed  holds the truth in 91.5% of 2,000
+  87 days of one weight   bell    holds the truth in 93.5% of 2,000
+  87 days of one weight   skewed  holds the truth in 92.8% of 2,000

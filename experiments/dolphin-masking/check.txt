@@ -1,0 +1,47 @@
+A. counts
+visits 34868  not recorded 19  over 3 h 7653  few days 2469  scored 24727  weeks 157
+dolphin pieces 152964  light 73903  middle 47715  heavy 31346  with a whale 11842
+steps up 2008  down 2172
+
+B. main measures, 95% range from 2,000 draws of weeks
+loss                 +0.308  +0.285 to +0.332
+light                +0.274  +0.248 to +0.299
+middle               +0.292  +0.264 to +0.324
+heavy                +0.410  +0.369 to +0.449
+first quiet piece    +0.032  +0.004 to +0.061
+after vs before      -0.015  -0.038 to +0.009
+last before          +0.048  +0.022 to +0.073
+step test            +0.111  +0.017 to +0.202
+first quiet piece minus half the loss, upper end -0.095
+whale pieces seen, expected by flanks: 11842 17054  usual-day factor 1.003  expected with it 17106
+without one recorder: HZ +0.310 OC +0.315 NC +0.291 BC +0.310 WC +0.314 NFC +0.297 HAT +0.318 GS +0.308 BP +0.308 BS +0.307 JAX +0.307
+share of step tests drawn at or below 0: 0.014
+
+D. attacks
+sperm whale cells that are infinite in the file: 2
+smallest listed dolphin counts, 1st, 10th, 25th percentile: [  0.8  41.6  65.8 124.8]
+1. what the step test rests on: whale pieces light, heavy
+   up: 158 light, 136 heavy of 2008
+   down: 162 light, 149 heavy of 2172
+   pairs in which only one of the two holds a whale: 221  light only 128  heavy only 93
+2. gaps inside visits by length, against flanks and usual days
+   gap of 1 pieces                  missing +0.112 (+0.069 to +0.154)  pieces with a whale 1023
+   gap of 2-3 pieces                missing +0.051 (+0.009 to +0.095)  pieces with a whale 1962
+   gap of 4-11 pieces               missing -0.002 (-0.046 to +0.043)  pieces with a whale 5445
+   all gaps                         missing +0.026 (-0.007 to +0.058)  pieces with a whale 8430
+   dolphin piece, alone             missing +0.239 (+0.207 to +0.270)  pieces with a whale 2006
+   dolphin piece, edge of a run     missing +0.261 (+0.235 to +0.289)  pieces with a whale 4410
+   dolphin piece, middle of a run   missing +0.362 (+0.332 to +0.392)  pieces with a whale 5426
+   all pieces of the visits, dolphin or gap: missing 0.213  (the same whichever of the two names wins a piece)
+3. visits of a single piece: could the missing whales be whale pieces that got a dolphin name?
+   all: 5228 visits, beside/usual 1.032, loss 0.241; whale beside a whale piece 0.650, beside a piece without 0.035; wrong names as the whole cause need beside/usual 1.249; beside/usual 1.10 would leave room for a loss of 0.110
+   under 200 clicks: 3816 visits, beside/usual 1.010, loss 0.249; whale beside a whale piece 0.664, beside a piece without 0.035; wrong names as the whole cause need beside/usual 1.258; beside/usual 1.10 would leave room for a loss of 0.110
+4. where the loss of single-piece visits sits: whale heard in neither, one or both of the two pieces beside it
+   neither  visits 4478, whale 48, expected 53  loss +0.092
+   one      visits 360, whale 87, expected 152  loss +0.427
+   both     visits 390, whale 323, expected 351  loss +0.081
+5. pieces further out, all scored visits: real / usual before and after, against pieces 6 to 12 on both sides
+   -5 min           missing +0.058 (+0.028 to +0.085)
+   -10 and -15 min  missing +0.039 (+0.015 to +0.060)
+   +5 min           missing +0.030 (+0.001 to +0.060)
+   +10 and +15 min  missing -0.014 (-0.037 to +0.008)

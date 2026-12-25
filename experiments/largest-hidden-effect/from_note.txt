@@ -1,0 +1,2 @@
+turns sharply: 150 seen, 88.6 expected
+swims harder: 135 seen, 63.6 expected

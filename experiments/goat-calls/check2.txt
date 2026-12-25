@@ -1,0 +1,19 @@
+distinct calls 228
+walk = path, double = distance x2          first calls 60 usable 45 silent 64954 moments 87385 | came -9.92 expected -9.93 extra 0.01 SE by date 3.09
+   scatter of the real calls 24.3 m a call; 95% range from the calls themselves -7.3 to 7.3, from the 9 dates -7.1 to 7.1
+   caller to the middle: mean 48.8 m, nearer than 30 m 23 of 45
+   09-10: 5 calls, extra 9.3
+   09-11: 9 calls, extra 4.6
+   09-12: 1 calls, extra 32.3
+   09-13: 3 calls, extra -1.7
+   09-14: 3 calls, extra 22.4
+   09-15: 6 calls, extra -12.8
+   09-16: 10 calls, extra -3.1
+   09-17: 6 calls, extra -4.5
+   09-18: 2 calls, extra -23.9
+   goats: {2: 3, 3: 4, 6: 1, 7: 4, 8: 1, 9: 2, 10: 4, 11: 1, 12: 2, 13: 11, 14: 6, 16: 6}
+walk = straight line                       first calls 60 usable 45 silent 64975 moments 87412 | came -9.92 expected -9.89 extra -0.02 SE by date 3.15
+double = squared distance x2               first calls 60 usable 45 silent 64954 moments 87385 | came -9.92 expected -9.82 extra -0.10 SE by date 2.98
+grid 5 s later                             first calls 60 usable 45 silent 64939 moments 87351 | came -10.45 expected -10.29 extra -0.16 SE by date 3.05
+no regression to speak of (penalty 1e12)   first calls 60 usable 45 silent 64954 moments 87385 | came -9.92 expected -9.09 extra -0.83 SE by date 3.18
+calls put at any silent moment of the same goat and date (300): middle -0.12, 95% -4.07 to 4.92, share as high 0.48

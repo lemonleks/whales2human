@@ -1,0 +1,6 @@
+30 ms later, heard in nothing planted: as low as the real pairs in 27 of 100, step score above its 97.5% limit in 1, the whole rule says yes in 0, mean -0.05
+30 ms later, heard in a quarter of single clicks: as low as the real pairs in 40 of 100, step score above its 97.5% limit in 1, the whole rule says yes in 0, mean -0.11
+30 ms later, heard in half of single clicks: as low as the real pairs in 5 of 100, step score above its 97.5% limit in 15, the whole rule says yes in 2, mean +0.17
+30 ms later, heard in 70% of single clicks: as low as the real pairs in 0 of 100, step score above its 97.5% limit in 78, the whole rule says yes in 41, mean +0.66
+30 ms later, heard in a quarter of 20-minute blocks: as low as the real pairs in 0 of 100, step score above its 97.5% limit in 52, the whole rule says yes in 17, mean +0.46
+30 ms later, heard in half of 20-minute blocks: as low as the real pairs in 0 of 100, step score above its 97.5% limit in 97, the whole rule says yes in 71, mean +0.92

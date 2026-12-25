@@ -1,0 +1,24 @@
+1. Whale pieces of the whole table with 1,000 or more whale clicks
+   without a dolphin name: 226493 whale pieces, 10719 of them rich (0.047)
+   heavy dolphin pieces in the whole table: 224418, in scored visits 31346
+   chance of a whale in the next piece, beside a rich whale piece: 0.908; 2 to 7 pieces away: 0.868
+2. Whales beside the visits of dolphin pieces, real against usual days. Wrong names as the whole cause would raise it to the last column
+   1 to 199 clicks  loss 0.274 (0.249 to 0.299)   beside/usual 0.942 (0.894 to 0.991)   needed 1.312
+   1,000 or more    loss 0.409 (0.371 to 0.449)   beside/usual 0.953 (0.885 to 1.029)   needed 1.549
+   3,000 or more    loss 0.512 (0.453 to 0.573)   beside/usual 0.921 (0.819 to 1.029)   needed 1.796
+3. The same in the quiet pieces directly beside a dolphin piece
+   1 to 199 clicks  quiet pieces  65626, with whale  6864   real/usual 0.916 (0.868 to 0.965)
+   1,000 or more    quiet pieces  11964, with whale  1061   real/usual 0.873 (0.786 to 0.963)
+   3,000 or more    quiet pieces   3953, with whale   324   real/usual 0.835 (0.714 to 0.967)
+4. Heavy pieces by how many of the two pieces beside them carry a dolphin name
+   none  pieces   2585, with whale   176   loss 0.274 (0.177 to 0.371)
+   one   pieces   6794, with whale   512   loss 0.266 (0.200 to 0.328)
+   both  pieces  21967, with whale  1376   loss 0.461 (0.415 to 0.506)
+5. The pairs of the step test (a light piece next to a heavy one): whales beside their visits, real against usual days
+   heavy pieces of the pairs 3915   beside/usual 0.950 (0.861 to 1.040)
+6. How many heavy pieces would have to be misnamed whales, if nothing else made the loss
+   usual share of whales at the clock time of heavy pieces 0.117; rich whale pieces listed in the whole table 14814
+   the loss of .409: 0.085 of heavy pieces, 19143 in the whole table, that is 0.56 of all rich whale pieces misnamed; whales beside/usual would be 1.55
+   the step of .111: 0.016 of heavy pieces, 3552 in the whole table, that is 0.19 of all rich whale pieces misnamed; whales beside/usual would be 1.10
+   if beside/usual is 1.000: up to 0.0000 of heavy pieces, a false loss of 0.000, a false step of 0.000
+   if beside/usual is 1.029: up to 0.0045 of heavy pieces, a false loss of 0.033, a false step of 0.034

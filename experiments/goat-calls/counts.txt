@@ -1,0 +1,26 @@
+date   herd's first calls  usable  moments | first calls of an animal, pairs that qualify
+09-10        5        5     9265        6       16
+09-11       10        9    13607       11       24
+09-12        1        1     1313        1        2
+09-13        3        3     3972        4        3
+09-14        4        3     7504        4        5
+09-15        8        6     9924       16       22
+09-16       14       10    15638       19       40
+09-17       10        6    13723       19       34
+09-18        5        2    12454        6       15
+all         60       45    87400       86      161
+log odds of a first call per spread: distance 0.59, widest companion 0.06, caller's walk 0.28, herd's drift -0.27
+herd towards the caller in the 120 s before the call: mean -10.6 m, middle -2.4 m; caller to the middle: 29 m (middle)
+
+state before the call, in spreads: all silent moments of that animal and day | the ten nearest
+  caller moved, last 60 s                    0.30   0.21
+  caller moved, last 20 s                    0.47   0.29
+  caller towards the herd, last 60 s         0.20  -0.02
+  caller to the herd's middle                1.09   0.53
+  widest companion from the middle           0.71   0.34
+  herd towards caller, last 60 s            -0.49  -0.08
+  herd towards caller, last 120 s           -0.44  -0.03
+  herd towards caller, last 300 s           -0.38  -0.01
+  companions moved, last 60 s                0.27   0.17
+  share of companions walking                0.06  -0.00
+  time of day                               -0.26   0.03

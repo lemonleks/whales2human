@@ -1,0 +1,63 @@
+-- 1. Blocks of the Iceland table and the tags of Table 1 that fit in order
+   ice00:  648 typed calls,  27 pairs; 09_194a            655 calls found; 2009-07-13
+   ice01: 1532 typed calls, 104 pairs; 09_200a           1751 calls found; 2009-07-19
+   ice02:  334 typed calls,  14 pairs; 09_201a            344 calls found; 2009-07-20
+   ice03:   16 typed calls,   0 pairs; 09_209a             17 calls found; 2009-07-28
+   ice04:   35 typed calls,   1 pairs; 13_068a             64 calls found; 2013-03-09
+   ice05:   10 typed calls,   0 pairs; 13_071a             14 calls found; 2013-03-12
+   ice06:  131 typed calls,   7 pairs; 13_072a            166 calls found; 2013-03-13
+   ice07:  205 typed calls,   2 pairs; 14_048a + 21_175a  248 calls found; 2014-02-17, 2021-06-24
+   ice08:   95 typed calls,   0 pairs; 21_182a            134 calls found; 2021-07-01
+   ice09: 1749 typed calls,  57 pairs; 21_183a + 21_184a 1950 calls found; 2021-07-02, 2021-07-03
+   ice10:  476 typed calls,  22 pairs; 21_186a            592 calls found; 2021-07-05
+   ice11:  103 typed calls,   1 pairs; 21_188a + 21_189a  117 calls found; 2021-07-07, 2021-07-08
+   ice12:  171 typed calls,   1 pairs; 21_199a            182 calls found; 2021-07-18
+   ice13:  166 typed calls,   0 pairs; 21_202b            211 calls found; 2021-07-21
+   ice14:  235 typed calls,   4 pairs; 22_166a            336 calls found; 2022-06-15
+   ice15:  333 typed calls,   7 pairs; 22_170a            402 calls found; 2022-06-19
+   ice16:  456 typed calls,  13 pairs; 22_171a            472 calls found; 2022-06-20
+   ice17:  347 typed calls,   1 pairs; 22_195a            377 calls found; 2022-07-14
+   ice18:   13 typed calls,   0 pairs; 22_228a             13 calls found; 2022-08-16
+   dates that occur in two units: none
+-- 2. Do two blocks or dates list the same calls? Most calls of one type and length (.1 s) that fit one shift in time
+   Iceland, one block, two files: 288 file pairs, most 6 calls, where the shorter file has 157 (ice09, ice09)
+   Iceland, units 0 or 1 day apart: 110 file pairs, most 2 calls, where the shorter file has 38 (ice08, ice09)
+   Iceland, units 2 to 30 days apart: 962 file pairs, most 5 calls, where the shorter file has 62 (ice09, ice10)
+   Iceland, units further apart (cannot share): 2826 file pairs, most 5 calls, where the shorter file has 91 (ice10, ice16)
+   Iceland, planted: a second list with 10% of the calls of a file gives a middle of 10% of that file
+   Iceland, planted: a second list with 30% of the calls of a file gives a middle of 30% of that file
+   Residents, one block, two files: 395 file pairs, most 5 calls, where the shorter file has 38 (simres20220725, simres20220725)
+   Residents, units 0 or 1 day apart: 104 file pairs, most 6 calls, where the shorter file has 54 (simres20220710, simres20220711)
+   Residents, units 2 to 30 days apart: 2106 file pairs, most 5 calls, where the shorter file has 28 (simres20220725, simres20220809)
+   Residents, units further apart (cannot share): 6440 file pairs, most 6 calls, where the shorter file has 34 (simres20220725, simres20221003)
+   Residents, planted: a second list with 10% of the calls of a file gives a middle of 9% of that file
+   Residents, planted: a second list with 30% of the calls of a file gives a middle of 31% of that file
+-- 3. The result with days joined into encounters
+   as planned                                           14 + 18 groups, same 126 of 406, expected 127.3, ratio 0.99 (0.780 to 1.160)
+   days up to 1 apart are one encounter                 12 + 16 groups, same 126 of 406, expected 127.3, ratio 0.99 (0.782 to 1.163)
+   days up to 3 apart are one encounter                  9 + 14 groups, same 126 of 406, expected 127.3, ratio 0.99 (0.735 to 1.173)
+   days up to 7 apart are one encounter                  6 + 11 groups, same 126 of 406, expected 127.3, ratio 0.99 (0.732 to 1.159)
+   days up to 14 apart are one encounter                 5 +  8 groups, same 126 of 406, expected 127.3, ratio 0.99 (0.743 to 1.158)
+   every year is one group                               5 +  5 groups, same 126 of 406, expected 127.3, ratio 0.99 (0.716 to 1.170)
+   joined with days up to 1 apart, ice: ice01+ice02; ice05+ice06; ice08+ice09; ice15+ice16
+   joined with days up to 1 apart, res: bp20190401+bp20190402; rb20150929+rb20150930; rb20160830+rb20160831; simres20220710+simres20220711+simres20220712+simres20220713; simres20220725+simres20220726; smru20190705+smru20190706
+-- 4. Overlapping Resident boxes of killer whales, by how many of the two have one catalogue type
+   550 pairs: both 147, one 207, none 196
+-- 5. What the ratio is without a link: 200 made-up tables a row. Middle and middle 95% of the ratio, middle of each table, middle of next calls
+   in each table; share of tables with a ratio of .99 or more; share with a planned "no"
+   real tables: both .99, Iceland 1.07, Residents .84; next calls Iceland .82, Residents 1.34; "no"
+   no link, no habit of repeating           0.99 (0.83 to 1.17)  Iceland 0.99 Residents 1.02  next 1.00 1.00  .99 or more  50%  no  62%
+   no link, habit .3                        0.95 (0.80 to 1.13)  Iceland 0.93 Residents 0.97  next 1.26 1.14  .99 or more  32%  no  84%
+   no link, habit .6 (planned)              0.89 (0.73 to 1.04)  Iceland 0.87 Residents 0.92  next 1.43 1.24  .99 or more  11%  no  95%
+   no link, strong habit .85                0.77 (0.64 to 0.91)  Iceland 0.75 Residents 0.80  next 1.47 1.25  .99 or more   0%  no 100%
+   no link, each whale its own types        0.70 (0.54 to 0.87)  Iceland 0.68 Residents 0.72  next 1.35 1.23  .99 or more   0%  no 100%
+   no link, 2 whales                        0.89 (0.75 to 1.07)  Iceland 0.84 Residents 0.97  next 1.88 1.52  .99 or more  15%  no  88%
+   no link, 8 whales                        0.93 (0.78 to 1.07)  Iceland 0.91 Residents 0.95  next 1.22 1.12  .99 or more  25%  no  88%
+   no link, habit only in Residents (.85)   0.90 (0.72 to 1.05)  Iceland 1.00 Residents 0.79  next 1.00 1.26  .99 or more  13%  no  91%
+   10% copied, no habit                     1.39 (1.21 to 1.58)  Iceland 1.43 Residents 1.30  next 1.23 1.11  .99 or more 100%  no   0%
+   10% copied, habit .6 (planned)           1.27 (1.10 to 1.45)  Iceland 1.28 Residents 1.26  next 1.65 1.36  .99 or more 100%  no   1%
+   10% copied, strong habit                 1.16 (0.99 to 1.33)  Iceland 1.15 Residents 1.18  next 1.66 1.37  .99 or more  97%  no  16%
+   10% copied, habit only in Residents      1.31 (1.12 to 1.50)  Iceland 1.46 Residents 1.17  next 1.23 1.37  .99 or more 100%  no   0%
+   20% copied, habit only in Residents      1.65 (1.45 to 1.89)  Iceland 1.89 Residents 1.43  next 1.47 1.46  .99 or more 100%  no   0%
+-- 6. Residents alone, with every box noted as several calls of one type counted as a same-type pair (as in after.py and check.py)
+   38 boxes added: same 75 of 183, expected 60.0, ratio 1.25 (1.05 to 1.59)

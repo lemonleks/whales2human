@@ -1,0 +1,30 @@
+3822 calls, 3115 targets on 13 dates with at least 20, 23 kinds
+previous own call: median 4.4 s earlier, another voice between in 61%; rank order of time and own calls r = 0.92
+held-out bits per call, mean of dates; most chosen (setting, beta, floor)
+  last 1.761  (((), 0.8, 0.0), 12)
+  none 1.717  (((), 1.6, 0.0), 13)
+  T    1.579  ((10, 0.4, 0.0), 12)
+  K    1.601  ((1, 0.4, 0.03), 7)
+  TM   1.579  (((10, 16), 0.4, 0.0), 9)
+  TC   1.571  (((10, 0.03), 0.4, 0.0), 12)
+P1 fading memory over never fading: held-out +0.1382 [+0.0995, +0.1788], 13/13 dates, p 0.0002, without best date +0.1272
+P2 whole memory over last call only: held-out +0.1823 [+0.0839, +0.3015], 11/13 dates, p 0.0037, without best date +0.1348
+P3 WEAR other calls weaken memory: held-out -0.0002 [-0.0034, +0.0029], 6/13 dates, p 0.9185, without best date -0.0011
+P4 PULL other calls join memory: held-out +0.0078 [+0.0036, +0.0122], 11/13 dates, p 0.0037, without best date +0.0062
+-- time over own calls, not separable: held-out +0.0220 [+0.0014, +0.0472], 9/13 dates, p 0.0789, without best date +0.0118
+WEAR: fitted gain +0.0010; rotated mean +0.0025, 95th +0.0044, p 0.9703 of 100; NOT SHOWN
+PULL: fitted gain +0.0078; rotated mean +0.0066, 95th +0.0120, p 0.3366 of 100; NOT SHOWN
+by date: targets, bits with T, gains P1 P2 P3 P4
+  sw061 1226 1.907 +0.249 +0.112 +0.000 +0.026
+  sw078  204 1.881 +0.064 -0.022 +0.005 +0.002
+  sw085  385 1.026 +0.180 +0.120 -0.002 +0.012
+  sw090  387 1.102 +0.145 +0.136 -0.004 +0.012
+  sw091  150 1.549 +0.155 +0.229 -0.001 +0.017
+  sw097   38 1.860 +0.085 +0.264 +0.004 +0.007
+  sw100  196 1.229 +0.054 +0.270 -0.004 +0.009
+  sw106  148 2.495 +0.135 +0.123 +0.004 +0.010
+  sw114   42 0.688 +0.036 +0.270 -0.013 +0.004
+  sw115   40 2.493 +0.270 +0.752 -0.008 -0.002
+  sw119   95 0.983 +0.131 +0.140 +0.003 +0.007
+  sw133  170 1.560 +0.064 +0.115 +0.004 -0.004
+  sw134   34 1.751 +0.229 -0.139 +0.011 +0.001

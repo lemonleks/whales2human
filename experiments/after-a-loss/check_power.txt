@@ -1,0 +1,6 @@
+strength 0.7 | each loss adds a further rise (as in synthetic.txt)  | mean before correction +0.57 | MORE, both kinds 68% | NO LARGE RISE 11% | undecided 21%
+strength 0.7 | one step at the first loss, then stays               | mean before correction +0.39 | MORE, both kinds 32% | NO LARGE RISE 34% | undecided 34%
+strength 0.7 | a rise that lasts two years after each loss          | mean before correction +0.58 | MORE, both kinds 64% | NO LARGE RISE 12% | undecided 24%
+strength 1.1 | each loss adds a further rise (as in synthetic.txt)  | mean before correction +0.80 | MORE, both kinds 96% | NO LARGE RISE  0% | undecided  3%
+strength 1.1 | one step at the first loss, then stays               | mean before correction +0.57 | MORE, both kinds 66% | NO LARGE RISE  9% | undecided 26%
+strength 1.1 | a rise that lasts two years after each loss          | mean before correction +0.79 | MORE, both kinds 94% | NO LARGE RISE  1% | undecided  5%

@@ -1,0 +1,100 @@
+THIRD RUN, 2026-12-24, after the second amendment (B needs opposite sides below 0). Earlier runs: gate-first.txt, gate-second.txt. No real score had been computed.
+The audio level does not depend on the change; its output is that of the second run, where B in world (b) reads the same.
+
+== 1. Audio level: python gate_audio.py ==
+noise from AMAR705.20200322T055958 second 330 with 0 clicks from 11 dB in 60 s
+world (a): 20 recordings, {'clicks': 25843, 'flat': 25829, 'long': 52, 'uneven': 15, 'kept': 35, 'interval': 2}; planted whales with a train 32 of 40
+  sign of drift right: 100.0% of 35 trains; 100.0% of the 32 that truly move 1 degree or more
+  pairs 15; flagged as twins 0% (nearest click only, as first written: 0%); largest control 0.02
+  S -0.31 (-0.79 to +0.27), same -0.25, opposite +0.50, without twins (-0.79 to +0.27), p 0.3828, p_day 0.7083, on the same pairs 0.6311; 12 pairs with a stranger. A undecided; B undecided, five conditions met: False
+world (b): 20 recordings, {'clicks': 25151, 'flat': 25137, 'long': 53, 'uneven': 19, 'kept': 33, 'interval': 1}; planted whales with a train 31 of 40
+  sign of drift right: 100.0% of 33 trains; 100.0% of the 33 that truly move 1 degree or more
+  pairs 13; flagged as twins 0% (nearest click only, as first written: 0%); largest control 0.03
+  S +0.59 (+0.08 to +1.00), same +0.33, opposite -1.00, without twins (+0.08 to +1.00), p 0.0005, p_day 0.0031, on the same pairs 0.0007; 10 pairs with a stranger. A reproduced; B weakened, five conditions met: True
+world (c): 20 recordings, {'clicks': 26193, 'flat': 26179, 'long': 55, 'uneven': 19, 'kept': 36}; planted whales with a train 29 of 40
+  sign of drift right: 100.0% of 36 trains; 100.0% of the 36 that truly move 1 degree or more
+  pairs 16; flagged as twins 100% (nearest click only, as first written: 88%); largest control 0.03
+  S -1.00 (-1.00 to -1.00), same -1.00, opposite +nan, without twins (+nan to +nan), p 1.0000, p_day 1.0000, on the same pairs 1.0000; 15 pairs with a stranger. A not reproduced; B undecided, five conditions met: False
+world (d): 20 recordings, {'clicks': 26551, 'flat': 26545, 'long': 56, 'uneven': 16, 'kept': 40}; planted whales with a train 33 of 40
+  sign of drift right: 100.0% of 40 trains; 100.0% of the 39 that truly move 1 degree or more
+  pairs 20; flagged as twins 0% (nearest click only, as first written: 0%); largest control 0.02
+  S -0.05 (-0.65 to +0.71), same +1.00, opposite +0.50, without twins (-0.65 to +0.71), p 0.8906, p_day 0.4321, on the same pairs 0.6481; 17 pairs with a stranger. A undecided; B undecided, five conditions met: False
+REQUIRED sign of drift for 90% of trains, world (a): 100.0% pass
+REQUIRED sign of drift for 90% of trains, world (b): 100.0% pass
+REQUIRED sign of drift for 90% of trains, world (c): 100.0% pass
+REQUIRED sign of drift for 90% of trains, world (d): 100.0% pass
+REQUIRED copy flagged as twin in 90%, world (c): 100% pass
+REQUIRED B not 'stands' in world (a): pass
+REQUIRED B not 'stands' in world (d): pass
+
+== 2. Track level, AMAR705: python gate_tracks.py, 2,000 worlds of each kind ==
+program gate_tracks.py; 2000 worlds of each kind
+skeleton: 1744 trains, 374 whales by the linking rule, 2634 pairs on 26 station-days, twins flagged 0.0%
+pairs that can be scored: true partner 2634; with a stranger of the same hour 1294 on 17 station-days; with a stranger of any hour 2634
+size of drift over its error, median: true partners 3.68, strangers 3.30
+pairs with a stranger for one of the two whales (added test): 1689
+W1: common share of variance 0.00, S mean -0.000, sd 0.074
+   A: 'reproduced' 0.7%, 'not reproduced' 61.4%, 'undecided' 38.0%
+   B: 'stands' 0.1%, 'weakened' 0.5%, 'undecided' 99.4%; the five conditions of 'stands' alone 0.5%
+   one by one: interval above 0 3.6%, p<.05 32.2%, p_day<0.025 5.1%, on the same pairs 4.2%, opposite below 0 49.4%, both halves above 0 23.5%, above 0 without twins 3.6%, without two heaviest 4.4%, S at least 0.165 1.3%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 36.2%): 1.9%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 28.5%): 2.1%
+REQUIRED A 'reproduced' in at most 5% of W1: 0.7% pass
+REQUIRED B 'stands' or 'weakened' in at most 5% of W1: 0.7% pass
+W1 trains: common share of variance 0.00, S mean -0.000, sd 0.025
+   A: 'reproduced' 0.0%, 'not reproduced' 100.0%, 'undecided' 0.0%
+   B: 'stands' 0.0%, 'weakened' 0.7%, 'undecided' 99.4%; the five conditions of 'stands' alone 0.6%
+   one by one: interval above 0 3.6%, p<.05 11.2%, p_day<0.025 3.6%, on the same pairs 4.6%, opposite below 0 49.6%, both halves above 0 24.1%, above 0 without twins 3.6%, without two heaviest 3.6%, S at least 0.165 0.0%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 11.7%): 1.2%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 5.1%): 1.9%
+REQUIRED A 'reproduced' in at most 5% of W1 trains: 0.0% pass
+REQUIRED B 'stands' or 'weakened' in at most 5% of W1 trains: 0.7% pass
+W1 turning: common share of variance 0.00, S mean +0.216, sd 0.064
+   A: 'reproduced' 2.9%, 'not reproduced' 0.3%, 'undecided' 96.9%
+   B: 'stands' 2.3%, 'weakened' 0.1%, 'undecided' 97.7%; the five conditions of 'stands' alone 2.4%
+   one by one: interval above 0 80.7%, p<.05 94.9%, p_day<0.025 65.5%, on the same pairs 50.8%, opposite below 0 2.9%, both halves above 0 98.8%, above 0 without twins 80.7%, without two heaviest 59.7%, S at least 0.165 77.8%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 96.1%): 2.9%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 99.7%): 2.9%
+REQUIRED A 'reproduced' in at most 5% of W1 turning: 2.9% pass
+REQUIRED B 'stands' or 'weakened' in at most 5% of W1 turning: 2.4% pass
+W2: common share of variance 0.40, S mean +0.312, sd 0.109
+   A: 'reproduced' 81.7%, 'not reproduced' 0.2%, 'undecided' 18.1%
+   B: 'stands' 1.0%, 'weakened' 0.0%, 'undecided' 99.0%; the five conditions of 'stands' alone 1.0%
+   one by one: interval above 0 89.5%, p<.05 29.6%, p_day<0.025 3.0%, on the same pairs 3.2%, opposite below 0 94.0%, both halves above 0 98.2%, above 0 without twins 89.5%, without two heaviest 78.1%, S at least 0.165 91.0%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 35.6%): 32.0%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 29.0%): 27.9%
+REQUIRED A 'not reproduced' in at most 5% of W2: 0.2% pass
+REQUIRED B 'stands' or 'weakened' in at most 5% of W2: 1.0% pass
+W3: common share of variance 0.38, S mean +0.296, sd 0.101
+   A: 'reproduced' 80.3%, 'not reproduced' 0.2%, 'undecided' 19.4%
+   B: 'stands' 1.7%, 'weakened' 0.0%, 'undecided' 98.3%; the five conditions of 'stands' alone 1.7%
+   one by one: interval above 0 88.3%, p<.05 32.6%, p_day<0.025 4.3%, on the same pairs 4.6%, opposite below 0 92.3%, both halves above 0 98.3%, above 0 without twins 88.3%, without two heaviest 77.1%, S at least 0.165 90.1%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 37.5%): 33.4%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 99.4%): 83.0%
+REQUIRED A 'not reproduced' in at most 5% of W3: 0.2% pass
+REQUIRED B 'stands' or 'weakened' in at most 5% of W3: 1.7% pass
+W2 by day: common share of variance 0 to 0.8, new for every station-day, S mean +0.321, sd 0.133
+   A: 'reproduced' 74.6%, 'not reproduced' 0.3%, 'undecided' 25.1%
+   B: 'stands' 2.9%, 'weakened' 0.1%, 'undecided' 97.0%; the five conditions of 'stands' alone 2.9%
+   one by one: interval above 0 81.3%, p<.05 43.6%, p_day<0.025 7.1%, on the same pairs 7.6%, opposite below 0 91.8%, both halves above 0 96.7%, above 0 without twins 81.3%, without two heaviest 73.9%, S at least 0.165 88.3%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 49.1%): 41.1%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 53.8%): 47.5%
+REQUIRED B 'stands' or 'weakened' in at most 5% of W2 by day: 3.0% pass
+W3 by day: common share of variance 0 to 0.8, new for every station-day, S mean +0.316, sd 0.128
+   A: 'reproduced' 75.1%, 'not reproduced' 0.1%, 'undecided' 24.8%
+   B: 'stands' 3.0%, 'weakened' 0.1%, 'undecided' 97.0%; the five conditions of 'stands' alone 3.0%
+   one by one: interval above 0 81.9%, p<.05 47.2%, p_day<0.025 8.5%, on the same pairs 7.2%, opposite below 0 90.8%, both halves above 0 97.3%, above 0 without twins 81.9%, without two heaviest 74.2%, S at least 0.165 87.3%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 54.2%): 46.3%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 98.7%): 77.5%
+REQUIRED B 'stands' or 'weakened' in at most 5% of W3 by day: 3.0% pass
+W4: common share of variance 0.51, S mean +0.341, sd 0.097
+   A: 'reproduced' 88.6%, 'not reproduced' 0.0%, 'undecided' 11.4%
+   B: 'stands' 50.3%, 'weakened' 3.4%, 'undecided' 46.3%; the five conditions of 'stands' alone 53.4%
+   one by one: interval above 0 94.7%, p<.05 94.2%, p_day<0.025 74.0%, on the same pairs 61.4%, opposite below 0 94.8%, both halves above 0 99.4%, above 0 without twins 94.7%, without two heaviest 85.0%, S at least 0.165 96.3%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 95.6%): 87.1%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 99.9%): 90.1%
+REQUIRED A 'not reproduced' in at most 5% of W4: 0.0% pass
+REQUIRED A 'reproduced' in at least 80% of W4: 88.6% pass
+REPORTED B 'stands' in W4: 50.3%, 'stands' or 'weakened' 53.7% (the 80% of the plan stays failed, see the amendment)
+real wrong partners: 668 pairs on 35 station-days, S mean +0.069, sd 0.116, interval above 0 8.8%, p<.05 28.1%, p_day 6.7%, on the same pairs 4.0%; B 'stands' 0.4%, 'weakened' 0.8%; A 'reproduced' 7.8%
+REQUIRED B 'stands' or 'weakened' in at most 5% of wrong: 1.2% pass

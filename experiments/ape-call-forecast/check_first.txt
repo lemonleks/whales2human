@@ -1,0 +1,78 @@
+== raw counts by kind and length of follow (others change / follows)
+  pe      3/48  10/40  23/36  31/41  all 67/165
+  ye      7/41   6/22  14/20  17/21  all 44/104
+  py      9/27   9/23  15/24  32/37  all 65/111
+  hh      1/12   4/ 9  11/15  17/23  all 33/59
+  gr      1/13   3/19   3/ 9   3/ 5  all 10/46
+  wi      4/13   5/ 7   9/12   6/ 9  all 24/41
+  other  10/53   9/32  30/40  41/49  all 90/174
+== other cuts
+as planned                                           n 700 | yelp +0.099 p 0.070 | peep-yelp +0.197 (+0.069 to +0.325) p 0.003 | all kinds p 0.011 
+follows of 10 s and more                             n 493 | yelp +0.108 p 0.169 | peep-yelp +0.176 (+0.021 to +0.331) p 0.027 | all kinds p 0.015 
+follows of 30 s and more                             n 341 | yelp +0.115 p 0.267 | peep-yelp +0.201 (+0.032 to +0.369) p 0.021 | all kinds p 0.041 
+full 120 s only                                      n 185 | yelp +0.075 p 0.680 | peep-yelp +0.098 (-0.171 to +0.367) p 0.467 | all kinds p 0.901 
+follows under 120 s only                             n 515 | yelp +0.091 p 0.193 | peep-yelp +0.195 (+0.035 to +0.355) p 0.018 | all kinds p 0.012 
+length in 11 steps instead of a curve                n 700 | yelp +0.088 p 0.087 | peep-yelp +0.199 (+0.071 to +0.327) p 0.003 | all kinds p 0.021 
+without what the others were doing                   n 700 | yelp +0.109 p 0.043 | peep-yelp +0.194 (+0.071 to +0.317) p 0.003 | all kinds p 0.018 
+number of calls in the series held equal             n 700 | yelp +0.103 p 0.062 | peep-yelp +0.207 (+0.070 to +0.344) p 0.004 | all kinds p 0.017 
+the follow just before held equal                    n 700 | yelp +0.099 p 0.075 | peep-yelp +0.194 (+0.065 to +0.322) p 0.004 | all kinds p 0.015 
+outside any nest building or nest                    n 584 | yelp +0.069 p 0.246 | peep-yelp +0.202 (+0.056 to +0.348) p 0.008 | all kinds p 0.063 
+no encounter                                         n 629 | yelp +0.113 p 0.061 | peep-yelp +0.160 (+0.028 to +0.291) p 0.018 | all kinds p 0.026 
+only the first call of each 10-minute bout           n 266 | yelp +0.142 p 0.195 | peep-yelp +0.230 (+0.022 to +0.438) p 0.031 | all kinds p 0.093 
+first 31 days                                        n 345 | yelp -0.041 p 0.524 | peep-yelp +0.027 (-0.131 to +0.185) p 0.730 | all kinds p 0.572 
+last 30 days                                         n 355 | yelp +0.132 p 0.206 | peep-yelp +0.198 (+0.008 to +0.388) p 0.042 | all kinds p 0.567 
+community EKK                                        n 184 | yelp +0.090 p 0.601 | peep-yelp +0.287 (-0.094 to +0.668) p 0.132 | all kinds p 0.274 
+community FKK                                        n 215 | yelp -0.085 p 0.341 | peep-yelp +0.028 (-0.405 to +0.461) p 0.893 | all kinds p 0.311 
+community KKL                                        n 301 | yelp +0.166 p 0.028 | peep-yelp +0.162 (-0.043 to +0.367) p 0.117 | all kinds p 0.051 
+== leaving one out
+  one day less: all kinds, worst p 0.031 (20221221); peep-yelp worst p 0.010, +0.170 (20230304); yelp p<.05 in 3 of 61
+  one caller less: all kinds, worst p 0.031 (Noir); peep-yelp worst p 0.014, +0.161 (Zappa); yelp p<.05 in 4 of 30
+== shuffling the kinds among calls of the same caller, or of the same day (all else stays)
+  within caller          p 0.004
+  within day             p 0.022
+  within 10-minute bout  p 0.346
+  calls in bouts with more than one kind: 517 of 700
+== forecast on unseen days, bits per call
+  change  given nothing                   1.005 -> 0.987 with kind, gain +0.0174 (se 0.0128)
+  change  given length of follow          0.778 -> 0.770 with kind, gain +0.0081 (se 0.0089)
+  change  given circumstances             0.948 -> 0.941 with kind, gain +0.0065 (se 0.0092)
+  change  given length and circumstances  0.750 -> 0.745 with kind, gain +0.0058 (se 0.0078)
+  move    given nothing                   0.950 -> 0.938 with kind, gain +0.0112 (se 0.0111)
+  move    given length of follow          0.780 -> 0.778 with kind, gain +0.0021 (se 0.0071)
+  move    given circumstances             0.915 -> 0.911 with kind, gain +0.0041 (se 0.0086)
+  move    given length and circumstances  0.769 -> 0.767 with kind, gain +0.0017 (se 0.0076)
+  voice   given nothing                   0.954 -> 0.911 with kind, gain +0.0434 (se 0.0155)
+  voice   given length of follow          0.934 -> 0.893 with kind, gain +0.0407 (se 0.0151)
+  voice   given circumstances             0.851 -> 0.840 with kind, gain +0.0108 (se 0.0092)
+  voice   given length and circumstances  0.828 -> 0.817 with kind, gain +0.0110 (se 0.0091)
+== could these checks have seen it? the measured gaps planted in made-up outcomes, before AND after the call
+  gaps planted
+    after, all kinds       p<.05 in  74.9%
+    after, peep-yelp       p<.05 in  83.4%
+    before, all kinds      p<.05 in  48.5%
+    before, peep-yelp      p<.05 in  55.3%
+    first half, all kinds  p<.05 in  31.6%
+    last half, all kinds   p<.05 in  33.7%
+    shuffle within bout    p<.05 in  80.5%
+    shuffle within day     p<.05 in  85.5%
+    forecast gain: middle +0.0118 bits, 5% to 95% of tries -0.0050 to +0.0353
+  nothing planted
+    after, all kinds       p<.05 in   5.0%
+    after, peep-yelp       p<.05 in   3.5%
+    before, all kinds      p<.05 in   4.4%
+    before, peep-yelp      p<.05 in   3.1%
+    first half, all kinds  p<.05 in   3.9%
+    last half, all kinds   p<.05 in   6.9%
+    shuffle within bout    p<.05 in   4.0%
+    shuffle within day     p<.05 in   9.0%
+    forecast gain: middle -0.0078 bits, 5% to 95% of tries -0.0167 to +0.0046
+  real mirror ye     +0.012 (-0.095 to +0.120) p 0.817
+  real mirror py     +0.104 (-0.037 to +0.245) p 0.144
+  real mirror hh     +0.256 (-0.038 to +0.550) p 0.087
+  real mirror gr     +0.013 (-0.365 to +0.391) p 0.944
+  real mirror wi     +0.050 (-0.229 to +0.329) p 0.719
+  real mirror other  +0.096 (-0.070 to +0.261) p 0.250
+== the paper's own way: kind against all other calls, no circumstances (hypergeometric p, only the others' columns)
+  ye: Starts_Builds_nest 4% (all 1%); Starts_Starts 70% (all 78%); Starts_Builds_nest_night 2% (all 0%)
+  pe: Starts_Resting 7% (all 12%); Starts_Vocalization 46% (all 63%); Starts_Branch.dragging 0% (all 2%); Starts_Any_display 0% (all 2%); Starts_Starts 64% (all 78%); Keeps_Playing 11% (all 7%); Keeps_Feeding 52% (all 41%); Keeps_Builds_nest 2% (all 6%); Keeps_Builds_nest_night 2% (all 5%)
+  py: Starts_Vocalization 72% (all 63%); Starts_Drumming 1% (all 0%); Starts_Starts 86% (all 78%); Keeps_Feeding 30% (all 41%); Keeps_Builds_nest 13% (all 6%); Keeps_Resting_nest 3% (all 8%); Stops_Grooming 3% (all 0%); Stops_Stops 51% (all 43%); Keeps_Builds_nest_night 13% (all 5%)

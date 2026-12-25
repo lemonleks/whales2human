@@ -118,4 +118,6 @@ The reviewer also tried to [break the result](../../experiments/humpback-reply/r
 - It said two calls in a hundred given to the wrong whale "are enough to make the effect", and showed the ratio of group E alone. Wrong labels are a possible cause.
 - It said of the shared minutes "That is not a reply". The measure cannot tell.
 
+**Added on 24 December 2026.** With leaps and slaps the group that acts is seen, so a wrong label is hardly a problem. Between separate groups 1 to 10 km apart they are not often followed by a leap or slap of the other group ([T-2746](leap-follow.md)). That says nothing about calls or about whales side by side.
+
 Data: Shearer, Parks, Gillespie, Shorter, Wiley, Smith and Jensen, [S2408H](../../SOURCES.md#s2408h-humpback-calls-on-several-tags), CC BY 4.0. Claim: Zeh, Perez-Marrufo, Adcock, Jensen, Knapp, Robbins, Tackaberry, Weinrich, Friedlaender, Wiley and Parks.

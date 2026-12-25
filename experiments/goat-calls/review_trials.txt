@@ -1,0 +1,31 @@
+1. The 45 real calls
+   scatter 24.3 m a call; extra 0.04 m; 95% range from the calls -7.2 to 7.3, from the 9 dates -7.1 to 7.2
+   studies that would show as little as seen, if the scatter is that of the real calls (drawn from them; from whole dates):
+     pull  2.5 m:  24.9%   21.1%
+     pull  5.0 m:   7.9%    5.5%
+     pull  7.5 m:   1.5%    1.0%
+     pull 10.0 m:   0.2%    0.1%
+   scatter of one companion drawn by lot (200 draws): 33.5 m a call
+   expected walk: mean -10.0, middle -4.3; without one date -13.6 to -6.9
+   seen walk for each metre expected: 0.82; without one date 0.75 to 0.95
+   had every of these bouts stopped the herd, with clock errors: extra 9.3 m (8.8 to 9.8), walk for each metre expected 0.06
+   had half of these bouts stopped the herd, with clock errors: extra 4.4 m (-0.2 to 9.5), walk for each metre expected 0.44
+
+2. Made-up calls that stop the herd, 300 studies a row, limits from 1000 studies as planned
+state counts | bouts that stop the herd | errors | calls  metres gained  extra shown (middle 95%) |   YES     NO  undecided | as little as seen | walk for each metre expected (middle 95%), as high as seen
+   x1   | none | yes |  42.4    0.0    0.4 (-4.7 to 6.0) |   3.3%  95.3%   1.3% |  44.0% | 0.88 (0.64 to 1.10)  70.7%
+   x1   | half | yes |  42.4    1.4    2.0 (-6.1 to 9.2) |  15.7%  81.7%   2.7% |  30.3% | 0.46 (0.22 to 0.72)   1.0%
+   x1   | all  | yes |  42.4    2.9    3.7 (-6.7 to 12.0) |  27.3%  68.0%   4.7% |  22.7% | 0.06 (0.03 to 0.10)   0.0%
+   x1   | all  | no  |  46.4    3.2    3.7 (-5.8 to 12.2) |  30.0%  65.3%   4.7% |  18.7% | 0.06 (0.04 to 0.08)   0.0%
+   x1.5 | none | yes |  42.7    0.0    0.4 (-4.3 to 5.4) |   3.0%  96.3%   0.7% |  44.3% | 0.86 (0.63 to 1.10)  63.7%
+   x1.5 | half | yes |  42.7    3.9    4.5 (-2.4 to 12.2) |  36.3%  59.0%   4.7% |  12.3% | 0.46 (0.23 to 0.77)   1.3%
+   x1.5 | all  | yes |  42.7    7.8    8.3 (0.6 to 16.6) |  66.7%  25.3%   8.0% |   1.7% | 0.07 (0.03 to 0.10)   0.0%
+   x2   | none | yes |  42.6    0.0    1.8 (-4.1 to 7.9) |  10.7%  87.3%   2.0% |  24.7% | 0.82 (0.59 to 1.05)  51.7%
+   x2   | half | yes |  42.9    5.5    7.5 (-1.2 to 16.1) |  68.3%  27.7%   4.0% |   4.0% | 0.43 (0.20 to 0.73)   0.3%
+   x2   | all  | yes |  42.9   10.8   13.1 (3.6 to 21.6) |  91.3%   6.0%   2.7% |   0.3% | 0.06 (0.03 to 0.10)   0.0%
+
+3. T-2629's pair measure, each made-up call working from its own moment on, 300 studies a row
+   real: ratio 1.09, pairs 161, came 57, expected 52.5
+   planted 1: ratio 0.97, expected acts 51.9, noticed in 6.3%, by dates 4.3%
+   planted 1.5: ratio 1.40, expected acts 51.9, noticed in 75.3%, by dates 54.7%
+   planted 2: ratio 1.84, expected acts 51.9, noticed in 99.0%, by dates 88.3%

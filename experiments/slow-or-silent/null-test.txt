@@ -1,0 +1,7 @@
+Other whales of 2022, 2024
+  other whales silent for 20 s: hunt again in 80% of 956, 167 recordings
+  other whales silent for 40 s: hunt again in 74% of 596, 156 recordings
+  other whales silent for 80 s: hunt again in 59% of 248, 119 recordings
+  other whales silent for 160 s: hunt again in 40% of 75, 61 recordings
+  other whales silent for 240 s: hunt again in 35% of 34, 29 recordings
+false callers, 400 draws of 56: adds 4.8%, not what the finding has 90.2%, undecided 5.0%. Difference -2.7 points on average, spread 5.9

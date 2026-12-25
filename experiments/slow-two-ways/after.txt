@@ -1,0 +1,39 @@
+Output of after.py on 2026-12-25, after the test of plan.md. Nothing here is a rule of the plan or a verdict.
+
+$ python3 -I after.py ../slow-listeners
+
+2023: 311 cases at 117 beginnings in 21 weeks, 90 beginnings with two listeners or more
+  all change, steps: 770 a minute earlier, 784 across the onset
+  staying in the sum: 504, 454. Cancelling inside a beginning: 266, 330
+  beginnings where listeners change opposite ways: 38 a minute earlier, 58 across the onset, 24 both
+  score, 95% of whole weeks, and 95% of the scores of 500 rotations
+  A, whole                 +0.00375  [-0.02316, +0.02658]   rotations [-0.02705, +0.02076], mean -0.00157
+  N, staying in the sum    -0.01340  [-0.03935, +0.00724]   rotations [-0.02848, +0.02192], mean -0.00148
+  C, cancelling            +0.01715  [-0.00265, +0.03502]   rotations [-0.03035, +0.03143], mean -0.00008
+
+2022+2024: 611 cases at 246 beginnings in 47 weeks, 188 beginnings with two listeners or more
+  all change, steps: 1536 a minute earlier, 1445 across the onset
+  staying in the sum: 964, 917. Cancelling inside a beginning: 572, 528
+  beginnings where listeners change opposite ways: 98 a minute earlier, 100 across the onset, 62 both
+  score, 95% of whole weeks, and 95% of the scores of 500 rotations
+  A, whole                 -0.01241  [-0.03212, +0.00508]   rotations [-0.02334, +0.01670], mean -0.00186
+  N, staying in the sum    -0.00641  [-0.02255, +0.00957]   rotations [-0.01777, +0.01645], mean -0.00112
+  C, cancelling            -0.00600  [-0.02282, +0.01094]   rotations [-0.01814, +0.01513], mean -0.00074
+
+2022+2024 with the bouts moved to other recordings. Called: the 'more change' of ways.py, read on A and on C
+  nothing put in, 500 rotations: A called 6, C called 8. Mean A -0.00186, N -0.00112, C -0.00074
+     at or below the score of the test: A 67 of 500, C 131 of 500
+  100 rotations each. Cases: share whose number of active steps after the onset changed
+  silent or fully active, 10% of listeners       cases  8.03%   A +0.02647 called  54   C +0.00436 called   5   N +0.02211
+  silent or fully active, 20% of listeners       cases 16.04%   A +0.05657 called  99   C +0.01215 called  25   N +0.04441
+  exchange at 10% of beginnings with a pair      cases  4.38%   A +0.00281 called   6   C +0.00364 called   3   N -0.00083
+  exchange at 20% of beginnings with a pair      cases  8.66%   A +0.00850 called  15   C +0.00933 called  20   N -0.00083
+  exchange at 30% of beginnings with a pair      cases 12.98%   A +0.01440 called  24   C +0.01522 called  36   N -0.00083
+  exchange at 50% of beginnings with a pair      cases 21.53%   A +0.02521 called  56   C +0.02604 called  68   N -0.00083
+  exchange at 100% of beginnings with a pair     cases 43.73%   A +0.05338 called  99   C +0.05421 called 100   N -0.00083
+  500 rotations each: in how many is the score at or below the score of the test (A -0.01241, C -0.00600)
+  exchange at  10% of beginnings with a pair:  A  30 of 500   C  57 of 500     called in 500: A 31, C 31
+  exchange at  20% of beginnings with a pair:  A  11 of 500   C  18 of 500     called in 500: A 76, C 92
+  exchange at  30% of beginnings with a pair:  A   5 of 500   C   6 of 500     called in 500: A 140, C 194
+  exchange at  50% of beginnings with a pair:  A   0 of 500   C   0 of 500     called in 500: A 305, C 365
+  exchange at 100% of beginnings with a pair:  A   0 of 500   C   0 of 500     called in 500: A 495, C 498

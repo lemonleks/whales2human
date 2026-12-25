@@ -1,0 +1,13 @@
+9 days. Agreement: other callers of the episode over 15 s away 0.520, calls of other episodes at the same stage 0.519, at another stage 0.317
+episode over another stage +0.203 (+0.058 to +0.348); same stage over another +0.202 (+0.055 to +0.353)
+share of the stage +1.00 (+0.55 to +1.79): MOSTLY THE STAGE
+  sw061: 0.400 0.326 0.297
+  sw078: 0.578 0.505 0.104
+  sw085: 0.585 0.680 0.061
+  sw090: 0.632 0.627 0.378
+  sw091: 0.530 0.537 0.093
+  sw100: 0.641 0.520 0.463
+  sw103: 0.466 0.373 0.395
+  sw119: 0.366 0.655 0.502
+  sw133: 0.484 0.455 0.560
+without any one day +0.85 to +1.07

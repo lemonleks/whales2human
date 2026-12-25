@@ -65,6 +65,8 @@ That fits what we knew. Companions often leave **within ten seconds** of each ot
 - Codas of both tags of a date are pooled, and one coda can be listed twice.
 - Nothing here shows that a coda keeps a whale at the surface.
 
+**Note, 24 December 2026.** [T-2642](largest-hidden-effect.md) puts an upper limit on this for codas of *other* whales, on 21 tags and 14 dates, these six among them. A dive began once in the two minutes after such a coda, against 6.0 in like moments, so at most 0.72 times as often. For a listener that had been silent for two minutes there were 0 dives against 0.9, and even 4.7 times as often is not excluded. That agrees with the reading here: it is not yet a listener.
+
 ## What would settle it
 
 **Nine other tags were tried and could not tell** ([#1593](https://github.com/DenisSergeevitch/whales2human/pull/1593)). The frozen forecast did not gain from codas there (p = .196), but a coda fell in only 6 of 48 rests, with 0.2 departures expected after one. So this result is still unrepeated.

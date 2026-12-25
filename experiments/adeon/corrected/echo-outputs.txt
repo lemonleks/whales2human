@@ -1,0 +1,368 @@
+Outputs of the programs in this folder on tracks that went through echo_check.py, 2019-2020 and 2017-2018. Names as in outputs.txt, which holds the same without that check. dev: 2018-2019.
+
+===== heading.py
+852 files, 969 whales, 4757 windows, sideways speed rms 1.22 m/s, median error 0.11 m/s
+1 common velocity, m2/s2 per component (rms speed of the group = sqrt(2 x))
+  all pairs                  +0.2022  95% [+0.0597, +0.3087]  2797 rows, 28 station-days 
+                             rms group speed 0.64 m/s
+  product, same side, cos > 0.5 +0.1487  95% [+0.0297, +0.2535]  1848 rows, 25 station-days 
+  product, across, |cos| < 0.5 -0.0829  95% [-0.3371, +0.0743]  638 rows, 14 station-days 
+  product, opposite, cos < -0.5 -0.2906  95% [-0.3917, -0.1151]  311 rows, 9 station-days 
+  both below 300 m           +0.2702  95% [+0.0937, +0.4395]  1381 rows, 22 station-days 
+  both above 300 m           -0.0682  95% [-0.3307, +0.2527]  436 rows, 15 station-days 
+  ble                        +0.2017  95% [+0.0578, +0.3132]  2764 rows, 22 station-days 
+  chb                        too few days (1)
+  sav                        -0.0570  95% [-0.1446, +0.1107]  18 rows, 3 station-days 
+  wil                        too few days (2)
+  18 of 28 station-days positive. Largest weights: ble20200706 +0.21 (29%), ble20200626 +0.37 (24%), ble20200615 +0.06 (12%), ble20200609 +0.01 (9%), ble20200503 -0.13 (6%), ble20200704 +0.02 (5%)
+  without ble20200706        +0.2008  95% [+0.0331, +0.3422]  1907 rows, 27 station-days 
+2 forecast of the next 2 min of sideways movement from the previous 4 min
+  neighbours, gain           +0.0651  95% [+0.0249, +0.0944]  466 rows, 20 station-days MSE 0.525 -> 0.491
+    same direction, |U| > 0.3 +0.7529  95% [+0.6429, +0.8318]  170 rows, 16 station-days 
+   correlation with the next 2 min: neighbours 0.369, own last window 0.219, own mean 0.413
+  decoys from other days, gain -0.0892  95% [-0.1558, -0.0412]  477 rows, 31 station-days MSE 0.485 -> 0.528
+    same direction, |U| > 0.3 +0.4553  95% [+0.3587, +0.5827]  123 rows, 16 station-days 
+3 whales in different recordings, by time apart
+  0-1.5 h                    +0.1333  95% [+0.0965, +0.1594]  5261 rows, 50 station-days 
+  1.5-4 h                    +0.0485  95% [+0.0182, +0.0616]  4682 rows, 22 station-days 
+  4-12 h                     -0.0954  95% [-0.1366, -0.0198]  6598 rows, 11 station-days 
+  12-24 h                    -0.1153  95% [-0.1834, +0.0191]  395 rows, 9 station-days 
+  24-48 h                    -0.0362  95% [-0.0640, +0.1729]  2386 rows, 9 station-days 
+4 changes of heading within a recording (each whale's mean removed)
+  same 30 s                  +0.0090  95% [-0.0531, +0.0581]  2797 rows, 28 station-days 
+  30-120 s apart             +0.0013  95% [-0.0088, +0.0232]  18369 rows, 27 station-days 
+
+===== earlier.py
+whales with neighbours, frozen coefficients, part of the squared error removed
+  neighbours                 +0.0572  95% [+0.0129, +0.0848]  449 rows, 17 station-days 
+  earlier course             +0.1014  95% [+0.0661, +0.1411]  449 rows, 17 station-days 
+  both                       +0.1261  95% [+0.0764, +0.1714]  449 rows, 17 station-days 
+  neighbours after earlier   +0.0275  95% [+0.0025, +0.0428]  449 rows, 17 station-days 
+partial correlation with the next two minutes, given the whale's own movement
+  neighbours                 +0.2418  95% [+0.1279, +0.2980]  449 rows, 17 station-days 
+  earlier course             +0.3508  95% [+0.2625, +0.4317]  449 rows, 17 station-days 
+  neighbours, given earlier  +0.1530  95% [+0.0829, +0.1984]  449 rows, 17 station-days 
+  earlier, given neighbours  +0.3008  95% [+0.2220, +0.3946]  449 rows, 17 station-days 
+  neighbours, given earlier and the whale's whole track +0.1512  95% [+0.0849, +0.1933]  449 rows, 17 station-days 
+    ble                      +0.1534  95% [+0.0851, +0.1982]  446 rows, 15 station-days 
+    without ble20200706      +0.1418  95% [+0.0512, +0.1992]  342 rows, 16 station-days 
+  lone whales, earlier       +0.3697  95% [+0.2400, +0.4927]  144 rows, 26 station-days 
+
+===== strict.py
+nothing from the future: frozen coefficients, then partial correlations
+  neighbours, gain           +0.0548  95% [-0.0048, +0.1026]  467 rows, 20 station-days 
+  neighbours                 +0.2306  95% [+0.1049, +0.3083]  467 rows, 20 station-days 
+  neighbours, given earlier  +0.1397  95% [+0.0048, +0.2209]  450 rows, 17 station-days 
+  other recordings, same day +0.2369 real, +0.0449 swapped, sd 0.0493, one-sided p 0.0005, 460 rows, 14 station-days
+
+===== formation.py
+740 pair-minutes, 67 recordings, 25 station-days. Horizontal distance 25/50/75% [ 608. 1175. 1945.] m, depth difference 117 m
+  all                    -0.474  95% [-0.582, -0.234]  740 rows, 25 station-days, 15 negative, largest ble20200615 27%
+  closer than 600 m      -0.409  95% [-0.589, +0.188]  180 rows, 15 station-days, 8 negative, largest ble20200317 54%
+  600-1500 m             -0.412  95% [-0.620, -0.146]  298 rows, 21 station-days, 13 negative, largest ble20200615 38%
+  beyond 1500 m          -0.600  95% [-0.759, -0.380]  262 rows, 11 station-days, 9 negative, largest ble20200706 44%
+  ble                    -0.480  95% [-0.593, -0.242]  721 rows, 18 station-days, 13 negative, largest ble20200615 28%
+  chb                    too few days
+  sav                    -0.440  95% [-0.841, +0.236]  13 rows, 4 station-days, 2 negative, largest sav20200817 56%
+  wil                    too few days
+  without largest day    -0.438  95% [-0.588, -0.159]  583 rows, 24 station-days, 14 negative, largest ble20200706 28%
+  random courses -0.001 sd 0.133, one-sided p 0.0020
+
+===== others.py
+everyone in the recording  -0.474  95% [-0.582, -0.234]  740 pair-minutes, 67 recordings, 25 station-days, 15 below 0, largest 27%
+                           random days -0.004 sd 0.154, one-sided p 0.0020
+                           without ble20200615 -0.438 [-0.588, -0.159]
+others in the recording    -0.472  95% [-0.614, -0.248]  688 pair-minutes, 51 recordings, 20 station-days, 14 below 0, largest 28%
+                           random days -0.010 sd 0.153, one-sided p 0.0020
+                           without ble20200706 -0.432 [-0.645, -0.159]
+other recordings only      -0.481  95% [-0.566, -0.235]  738 pair-minutes, 65 recordings, 23 station-days, 15 below 0, largest 33%
+                           random days -0.010 sd 0.188, one-sided p 0.0040
+                           without ble20200615 -0.419 [-0.540, -0.144]
+
+===== strangers.py
+everyone in the recording  real -0.474, strangers -0.121 (sd 0.088 over whole days, one-sided p 0.0005), real - strangers -0.353 [-0.492, -0.055], 740 pair-minutes, 25 station-days
+other recordings only      real -0.481, strangers +0.103 (sd 0.075 over whole days, one-sided p 0.0005), real - strangers -0.584 [-0.696, -0.284], 738 pair-minutes, 23 station-days
+
+===== vertical.py
+mean depth and sd {'ble': (368, 182), 'chb': (219, 127), 'sav': (422, 201), 'wil': (185, 105)}
+1 depth of two whales, correlation (mean product of standardised depths)
+  same minute                +0.3629  95% [+0.1695, +0.7708]  1744 rows, 28 station-days 
+    median difference 116 m
+  ble                        +0.3606  95% [+0.1605, +0.7794]  1732 rows, 22 station-days 
+  chb                        too few days (1)
+  sav                        +0.4394  95% [-0.2814, +0.8462]  8 rows, 4 station-days 
+  wil                        too few days (1)
+  without ble20200706        +0.4173  95% [+0.1490, +0.9346]  1195 rows, 27 station-days 
+  range removed              +0.1317  95% [+0.0098, +0.4134]  1744 rows, 28 station-days 
+  both within 1,800 m        +0.3464  95% [+0.0966, +0.5215]  238 rows, 15 station-days 
+2 the same for whales in different recordings
+  0-1 h                      +0.4044  95% [+0.2523, +0.7130]  3261 rows, 44 station-days 
+  1-2 h                      +0.2226  95% [+0.1244, +0.3810]  3379 rows, 27 station-days 
+  2-4 h                      +0.0660  95% [-0.0805, +0.2922]  3669 rows, 20 station-days 
+  4-12 h                     +0.0178  95% [-0.2526, +0.2896]  6283 rows, 11 station-days 
+3 forecast of the next 2 min of vertical movement
+  own history explains 0.275 of the variance
+  neighbours, gain           +0.0163  95% [+0.0077, +0.0310]  632 rows, 15 station-days 
+  partial r, neighbours' rate +0.0995  95% [-0.0702, +0.3205]  632 rows, 15 station-days 
+  partial r, neighbours' relative depth +0.1197  95% [+0.0474, +0.2316]  632 rows, 15 station-days 
+4 the same with the depth of whales in earlier recordings, up to 1.5 h before
+  partial r, earlier depth   +0.0090  95% [-0.0824, +0.1713]  622 rows, 15 station-days 
+  partial r, neighbours' depth, given earlier +0.1496  95% [+0.0733, +0.2550]  622 rows, 15 station-days 
+
+===== depth_checks.py
+range from earlier clicks, line
+  gain, frozen coefficients  +0.0146  95% [+0.0076, +0.0280]  614 rows, 14 station-days 
+  neighbours' depth          +0.1321  95% [+0.0541, +0.2560]  614 rows, 14 station-days 
+  same, given earlier depth  +0.1919  95% [+0.1027, +0.3361]  603 rows, 14 station-days 
+  neighbours' rate           +0.1259  95% [-0.0355, +0.3715]  614 rows, 14 station-days 
+    sinking faster than 0.3  +0.1281  95% [-0.0165, +0.2842]  223 rows, 13 station-days 
+    level                    +0.1115  95% [-0.0174, +0.2656]  281 rows, 13 station-days 
+    rising faster than 0.3   -0.0623  95% [-0.2024, +0.1884]  110 rows, 12 station-days 
+    without ble20200626      +0.1333  95% [+0.0470, +0.2692]  461 rows, 13 station-days 
+  other recordings, same day +0.1294 real, +0.0496 swapped, sd 0.0511, one-sided p 0.0640, 607 rows, 12 station-days
+range from earlier clicks, flat
+  gain, frozen coefficients  +0.0151  95% [+0.0066, +0.0271]  623 rows, 14 station-days 
+  neighbours' depth          +0.1160  95% [+0.0382, +0.2168]  623 rows, 14 station-days 
+  same, given earlier depth  +0.1599  95% [+0.0710, +0.2695]  609 rows, 14 station-days 
+  neighbours' rate           +0.0982  95% [-0.0602, +0.2869]  623 rows, 14 station-days 
+    sinking faster than 0.3  +0.1730  95% [+0.0349, +0.3305]  239 rows, 13 station-days 
+    level                    +0.0155  95% [-0.1010, +0.1285]  293 rows, 12 station-days 
+    rising faster than 0.3   -0.0587  95% [-0.1523, +0.1093]  91 rows, 10 station-days 
+    without ble20200626      +0.1202  95% [+0.0370, +0.2274]  467 rows, 13 station-days 
+  other recordings, same day +0.1122 real, +0.0511 swapped, sd 0.0462, one-sided p 0.0980, 616 rows, 12 station-days
+
+===== depth_without.py
+range from earlier clicks, line
+  gain, frozen coefficients  +0.0112  95% [+0.0023, +0.0260]  591 rows, 14 station-days 
+  neighbours' depth          +0.1049  95% [+0.0238, +0.2413]  591 rows, 14 station-days 
+  same, given earlier depth  +0.1611  95% [+0.0874, +0.2862]  580 rows, 14 station-days 
+  neighbours' rate           +0.1302  95% [-0.0380, +0.3820]  591 rows, 14 station-days 
+    sinking faster than 0.3  +0.1218  95% [-0.0277, +0.2836]  216 rows, 13 station-days 
+    level                    +0.0895  95% [-0.0498, +0.2667]  270 rows, 13 station-days 
+    rising faster than 0.3   -0.1427  95% [-0.2274, +0.0492]  105 rows, 12 station-days 
+    without ble20200626      +0.1030  95% [+0.0118, +0.2664]  438 rows, 13 station-days 
+  other recordings, same day +0.1016 real, +0.0446 swapped, sd 0.0484, one-sided p 0.1149, 584 rows, 12 station-days
+range from earlier clicks, flat
+  gain, frozen coefficients  +0.0125  95% [+0.0006, +0.0266]  598 rows, 14 station-days 
+  neighbours' depth          +0.0945  95% [+0.0052, +0.2123]  598 rows, 14 station-days 
+  same, given earlier depth  +0.1339  95% [+0.0521, +0.2430]  584 rows, 14 station-days 
+  neighbours' rate           +0.0940  95% [-0.0631, +0.2935]  598 rows, 14 station-days 
+    sinking faster than 0.3  +0.1591  95% [+0.0079, +0.3419]  225 rows, 13 station-days 
+    level                    -0.0000  95% [-0.1279, +0.1075]  285 rows, 12 station-days 
+    rising faster than 0.3   -0.1255  95% [-0.2707, +0.0704]  88 rows, 10 station-days 
+    without ble20200626      +0.0958  95% [-0.0182, +0.2272]  442 rows, 13 station-days 
+  other recordings, same day +0.0903 real, +0.0477 swapped, sd 0.0436, one-sided p 0.1694, 591 rows, 12 station-days
+
+===== same_range.py
+1722 of 1744 pair-minutes have strangers at the same range
+  real pairs, all            +0.3585  95% [+0.1626, +0.7935]  1722 rows, 24 station-days 
+  strangers, all             +0.2668  95% [+0.1893, +0.4652]  1722 rows, 24 station-days 
+  real - strangers, all      +0.0917  95% [-0.1679, +0.4267]  1722 rows, 24 station-days 
+  real pairs, without ble20200615 +0.2212  95% [+0.1392, +0.3644]  1525 rows, 23 station-days 
+  strangers, without ble20200615 +0.2529  95% [+0.1757, +0.4976]  1525 rows, 23 station-days 
+  real - strangers, without ble20200615 -0.0317  95% [-0.2237, +0.0933]  1525 rows, 23 station-days 
+strict forecast, partial r of the neighbours' depth
+  as published               +0.1321  95% [+0.0541, +0.2560]  614 rows, 14 station-days 
+  other recordings, same day +0.1294 real, +0.0496 swapped, sd 0.0511, one-sided p 0.0640, 607 rows, 12 station-days
+  and both ranges            +0.0292  95% [-0.0375, +0.1084]  614 rows, 14 station-days 
+  other recordings, same day +0.0362 real, +0.0202 swapped, sd 0.0547, one-sided p 0.3918, 607 rows, 12 station-days
+  and their squares          -0.0037  95% [-0.0988, +0.0781]  614 rows, 14 station-days 
+  other recordings, same day +0.0031 real, +0.0179 swapped, sd 0.0524, one-sided p 0.6127, 607 rows, 12 station-days
+
+===== season.py
+493 recordings, 1224 trains, 2728 minutes with a speed, 1177 pairs
+A neighbours' course in the last 4 min against the next 2 min, given own movement and the older course: partial r
+  neighbours, given older    +0.1286  95% [+0.0587, +0.2004]  426 rows, 15 station-days 
+  other recordings, same day +0.1199 real, -0.0016 swapped, sd 0.0550, one-sided p 0.0155, 409 rows, 9 station-days
+    without ble20180910      +0.1276  95% [+0.0128, +0.2149]  220 rows, 14 station-days 
+    ble                      +0.1286  95% [+0.0587, +0.2004]  426 rows, 15 station-days 
+  neighbours, own only       +0.3040  95% [+0.1663, +0.4623]  426 rows, 15 station-days 
+  older, given neighbours    +0.2893  95% [+0.1056, +0.5607]  426 rows, 15 station-days 
+  share of variance left: own 0.751, and older 0.636, and neighbours 0.626
+B neighbours' relative depth in the last minute against the next 2 min of vertical movement, given own dive and older depth
+  neighbours, given older    +0.0219  95% [-0.0510, +0.2245]  677 rows, 14 station-days 
+  other recordings, same day +0.0314 real, +0.0076 swapped, sd 0.0546, one-sided p 0.3423, 650 rows, 9 station-days
+    without ble20180910      +0.0923  95% [-0.0640, +0.3293]  322 rows, 13 station-days 
+    ble                      +0.0219  95% [-0.0510, +0.2245]  677 rows, 14 station-days 
+  neighbours, own only       +0.0244  95% [-0.0475, +0.2037]  677 rows, 14 station-days 
+  older, given neighbours    +0.0008  95% [-0.2012, +0.1365]  677 rows, 14 station-days 
+C earlier findings again
+  common velocity            +0.4581  95% [+0.3530, +0.5448]  1777 rows, 24 station-days 
+    opposite sides, product  -0.6214  95% [-0.9473, -0.4315]  231 rows, 7 station-days 
+  depth, same minute         +0.2244  95% [+0.1482, +0.5947]  1612 rows, 23 station-days 
+  side by side               -0.4045  95% [-0.6204, -0.2957]  516 rows, 26 station-days 
+  random courses -0.003 sd 0.146, one-sided p 0.0020
+
+===== season_decoy.py
+493 recordings, 1224 trains, 2728 minutes with a speed, 1177 pairs
+A neighbours' course in the last 4 min against the next 2 min, given own movement and the older course: partial r
+  neighbours, given older    +0.1228  95% [-0.0218, +0.2085]  171 rows, 25 station-days 
+
+===== checks_all.py
+1 neighbours' present movement: partial r with the next two minutes
+  beyond the pooled course   +0.0267  95% [-0.0301, +0.0820]  1281 rows, 51 station-days 
+  beyond the older course    +0.1085  95% [+0.0487, +0.1708]  1281 rows, 51 station-days 
+  beyond own movement        +0.2379  95% [+0.1368, +0.3428]  1281 rows, 51 station-days 
+3 shared course
+  common velocity            +0.2709  95% [+0.1866, +0.3446]  5253 rows, 87 station-days 
+    64 of 87 station-days above 0, heaviest ble20180910 14%
+    without the heaviest day +0.2435  95% [+0.1684, +0.3214]  4399 rows, 86 station-days 
+    without the two heaviest +0.2135  95% [+0.1604, +0.2786]  3895 rows, 85 station-days 
+    ble                      +0.2667  95% [+0.1776, +0.3415]  5147 rows, 70 station-days 
+    sav                      +0.3054  95% [-0.0193, +0.8336]  93 rows, 13 station-days 
+    wil                      +1.6539  95% [+0.1372, +2.4119]  13 rows, 4 station-days 
+    product, same side       +0.2013  95% [+0.1409, +0.2536]  3629 rows, 78 station-days 
+    product, across          -0.0762  95% [-0.1649, +0.0001]  1083 rows, 44 station-days 
+    product, opposite sides  -0.4349  95% [-0.5987, -0.2780]  541 rows, 25 station-days 
+    0-1.5 h apart            +0.2263  95% [+0.1344, +0.2979]  13163 rows, 127 station-days 
+    1.5-4 h apart            +0.0752  95% [+0.0251, +0.1236]  8915 rows, 72 station-days 
+    4-12 h apart             -0.1334  95% [-0.1892, -0.0256]  15502 rows, 45 station-days 
+    12-24 h apart            +0.0742  95% [-0.0866, +0.1156]  11936 rows, 23 station-days 
+    24-48 h apart            -0.0635  95% [-0.1568, +0.0343]  12106 rows, 29 station-days 
+  shared depth
+  depth, same minute         +0.4897  95% [+0.3195, +0.6328]  4818 rows, 83 station-days 
+    64 of 83 station-days above 0, heaviest ble20180910 17%
+    without the heaviest day +0.4192  95% [+0.2855, +0.5621]  3977 rows, 82 station-days 
+    without the two heaviest +0.4560  95% [+0.3102, +0.5924]  3499 rows, 81 station-days 
+    ble                      +0.4946  95% [+0.3178, +0.6343]  4741 rows, 66 station-days 
+    sav                      +0.2316  95% [-0.0266, +0.8622]  66 rows, 13 station-days 
+    wil                      -0.0729  95% [-1.0807, +0.1425]  11 rows, 4 station-days 
+    range removed            +0.4520  95% [+0.2341, +0.6357]  4818 rows, 83 station-days 
+    0-1 h apart              +0.3767  95% [+0.2678, +0.4641]  11160 rows, 143 station-days 
+    1-2 h apart              +0.2666  95% [+0.1613, +0.3679]  11572 rows, 100 station-days 
+    2-4 h apart              +0.1165  95% [-0.0512, +0.2921]  9756 rows, 74 station-days 
+    4-12 h apart             +0.2058  95% [+0.0106, +0.4010]  21002 rows, 54 station-days 
+  whales at least 15 degrees apart
+  beyond own movement        +0.2387  95% [+0.1360, +0.3389]  1103 rows, 44 station-days 
+  beyond the pooled course   +0.0417  95% [-0.0033, +0.0835]  1103 rows, 44 station-days 
+  common velocity            +0.2506  95% [+0.1525, +0.3300]  3967 rows, 75 station-days 
+  depth, same minute         +0.5164  95% [+0.3073, +0.6951]  3675 rows, 71 station-days 
+
+===== dev/heading.py
+1211 files, 1961 whales, 6356 windows, sideways speed rms 1.16 m/s, median error 0.09 m/s
+1 common velocity, m2/s2 per component (rms speed of the group = sqrt(2 x))
+  all pairs                  +0.1638  95% [+0.0852, +0.2704]  3596 rows, 41 station-days 
+                             rms group speed 0.57 m/s
+  product, same side, cos > 0.5 +0.1207  95% [+0.0641, +0.2012]  2743 rows, 38 station-days 
+  product, across, |cos| < 0.5 -0.0122  95% [-0.1181, +0.1224]  580 rows, 19 station-days 
+  product, opposite, cos < -0.5 -0.3048  95% [-0.6126, -0.0713]  273 rows, 10 station-days 
+  both below 300 m           +0.2228  95% [+0.1330, +0.3466]  2119 rows, 26 station-days 
+  both above 300 m           +0.0118  95% [-0.0849, +0.1352]  415 rows, 27 station-days 
+  ble                        +0.1573  95% [+0.0789, +0.2640]  3451 rows, 29 station-days 
+  sav                        +0.3712  95% [+0.0422, +0.9833]  135 rows, 9 station-days 
+  wil                        -0.0089  95% [-0.1764, +0.2547]  10 rows, 3 station-days 
+  31 of 41 station-days positive. Largest weights: ble20181218 +0.03 (16%), ble20190826 +0.07 (15%), ble20191031 +0.38 (14%), ble20191003 +0.14 (11%), ble20191004 +0.03 (10%), ble20191030 +0.08 (5%)
+  without ble20181218        +0.1881  95% [+0.1054, +0.2908]  3040 rows, 40 station-days 
+2 forecast of the next 2 min of sideways movement from the previous 4 min
+  neighbours, gain           +0.0580  95% [+0.0149, +0.0989]  528 rows, 32 station-days MSE 0.488 -> 0.460
+    same direction, |U| > 0.3 +0.6686  95% [+0.5882, +0.7600]  169 rows, 22 station-days 
+   correlation with the next 2 min: neighbours 0.327, own last window 0.309, own mean 0.422
+  decoys from other days, gain -0.0654  95% [-0.1314, -0.0091]  428 rows, 52 station-days MSE 0.482 -> 0.513
+    same direction, |U| > 0.3 +0.5300  95% [+0.3932, +0.6807]  100 rows, 27 station-days 
+3 whales in different recordings, by time apart
+  0-1.5 h                    +0.1064  95% [+0.0452, +0.1830]  8768 rows, 65 station-days 
+  1.5-4 h                    +0.0615  95% [-0.0043, +0.1412]  6202 rows, 44 station-days 
+  4-12 h                     -0.0223  95% [-0.0389, +0.0365]  8868 rows, 28 station-days 
+  12-24 h                    +0.0763  95% [-0.0578, +0.1344]  4648 rows, 13 station-days 
+  24-48 h                    -0.0682  95% [-0.1794, +0.0600]  6857 rows, 13 station-days 
+4 changes of heading within a recording (each whale's mean removed)
+  same 30 s                  -0.0088  95% [-0.0317, +0.0178]  3596 rows, 41 station-days 
+  30-120 s apart             +0.0047  95% [-0.0003, +0.0097]  23112 rows, 44 station-days 
+
+===== dev/earlier.py
+whales with neighbours, frozen coefficients, part of the squared error removed
+  neighbours                 +0.0560  95% [+0.0114, +0.0984]  502 rows, 27 station-days 
+  earlier course             +0.0833  95% [+0.0222, +0.1317]  502 rows, 27 station-days 
+  both                       +0.1109  95% [+0.0449, +0.1694]  502 rows, 27 station-days 
+  neighbours after earlier   +0.0302  95% [+0.0074, +0.0527]  502 rows, 27 station-days 
+partial correlation with the next two minutes, given the whale's own movement
+  neighbours                 +0.2368  95% [+0.1163, +0.3830]  502 rows, 27 station-days 
+  earlier course             +0.2883  95% [+0.1581, +0.4397]  502 rows, 27 station-days 
+  neighbours, given earlier  +0.1759  95% [+0.0940, +0.2762]  502 rows, 27 station-days 
+  earlier, given neighbours  +0.2420  95% [+0.1428, +0.3496]  502 rows, 27 station-days 
+  neighbours, given earlier and the whale's whole track +0.1766  95% [+0.0928, +0.2793]  502 rows, 27 station-days 
+    ble                      +0.1649  95% [+0.0755, +0.2717]  475 rows, 23 station-days 
+    sav                      +0.3619  95% [+0.2781, +0.9792]  25 rows, 3 station-days 
+    without ble20191003      +0.1994  95% [+0.1052, +0.2974]  427 rows, 26 station-days 
+  lone whales, earlier       +0.1944  95% [+0.0523, +0.3178]  174 rows, 41 station-days 
+
+===== dev/strict.py
+nothing from the future: frozen coefficients, then partial correlations
+  neighbours, gain           +0.0552  95% [+0.0094, +0.0991]  528 rows, 32 station-days 
+  neighbours                 +0.2320  95% [+0.1116, +0.3777]  528 rows, 32 station-days 
+  neighbours, given earlier  +0.1720  95% [+0.0883, +0.2742]  503 rows, 27 station-days 
+  other recordings, same day +0.2264 real, +0.0655 swapped, sd 0.0472, one-sided p 0.0005, 491 rows, 17 station-days
+
+===== dev/formation.py
+1588 pair-minutes, 133 recordings, 35 station-days. Horizontal distance 25/50/75% [ 498.  888. 1555.] m, depth difference 111 m
+  all                    -0.261  95% [-0.440, -0.084]  1588 rows, 35 station-days, 23 negative, largest ble20191031 30%
+  closer than 600 m      -0.242  95% [-0.379, -0.135]  525 rows, 29 station-days, 19 negative, largest ble20191031 36%
+  600-1500 m             -0.221  95% [-0.438, -0.014]  639 rows, 25 station-days, 18 negative, largest ble20191031 29%
+  beyond 1500 m          -0.350  95% [-0.595, -0.077]  424 rows, 18 station-days, 12 negative, largest ble20191031 23%
+  ble                    -0.234  95% [-0.417, -0.031]  1500 rows, 26 station-days, 18 negative, largest ble20191031 34%
+  sav                    -0.453  95% [-0.600, +0.227]  84 rows, 7 station-days, 4 negative, largest sav20190417 61%
+  wil                    too few days
+  without largest day    -0.277  95% [-0.473, -0.052]  1325 rows, 34 station-days, 22 negative, largest ble20191004 20%
+  random courses +0.008 sd 0.087, one-sided p 0.0040
+
+===== dev/others.py
+everyone in the recording  -0.261  95% [-0.440, -0.084]  1588 pair-minutes, 133 recordings, 35 station-days, 23 below 0, largest 30%
+                           random days +0.002 sd 0.093, one-sided p 0.0020
+                           without ble20191031 -0.277 [-0.473, -0.052]
+others in the recording    -0.244  95% [-0.395, -0.061]  1520 pair-minutes, 109 recordings, 27 station-days, 19 below 0, largest 32%
+                           random days +0.015 sd 0.087, one-sided p 0.0020
+                           without ble20191031 -0.231 [-0.440, +0.010]
+other recordings only      -0.281  95% [-0.528, -0.088]  1544 pair-minutes, 124 recordings, 27 station-days, 20 below 0, largest 26%
+                           random days -0.012 sd 0.108, one-sided p 0.0080
+                           without ble20191031 -0.411 [-0.574, -0.250]
+
+===== dev/strangers.py
+everyone in the recording  real -0.261, strangers -0.034 (sd 0.053 over whole days, one-sided p 0.0015), real - strangers -0.227 [-0.399, -0.052], 1588 pair-minutes, 35 station-days
+other recordings only      real -0.281, strangers +0.113 (sd 0.061 over whole days, one-sided p 0.0005), real - strangers -0.394 [-0.666, -0.187], 1544 pair-minutes, 27 station-days
+
+===== dev/vertical.py
+mean depth and sd {'ble': (399, 229), 'sav': (399, 166), 'wil': (154, 120)}
+1 depth of two whales, correlation (mean product of standardised depths)
+  same minute                +0.4277  95% [+0.2065, +0.6706]  1919 rows, 37 station-days 
+    median difference 118 m
+  ble                        +0.4383  95% [+0.2218, +0.6848]  1849 rows, 26 station-days 
+  sav                        +0.1707  95% [-0.0972, +0.8715]  68 rows, 9 station-days 
+  wil                        too few days (2)
+  without ble20181218        +0.4038  95% [+0.1766, +0.6871]  1592 rows, 36 station-days 
+  range removed              +0.4036  95% [+0.1895, +0.6164]  1919 rows, 37 station-days 
+  both within 1,800 m        +0.4390  95% [+0.1166, +1.0763]  448 rows, 23 station-days 
+2 the same for whales in different recordings
+  0-1 h                      +0.3084  95% [+0.1374, +0.4632]  4988 rows, 65 station-days 
+  1-2 h                      +0.1843  95% [+0.0709, +0.2979]  5536 rows, 47 station-days 
+  2-4 h                      -0.0332  95% [-0.2903, +0.2346]  5032 rows, 35 station-days 
+  4-12 h                     +0.0804  95% [+0.0028, +0.2826]  9626 rows, 28 station-days 
+3 forecast of the next 2 min of vertical movement
+  own history explains 0.376 of the variance
+  neighbours, gain           +0.0136  95% [-0.0017, +0.0260]  587 rows, 24 station-days 
+  partial r, neighbours' rate +0.0030  95% [-0.0971, +0.1358]  587 rows, 24 station-days 
+  partial r, neighbours' relative depth +0.1171  95% [+0.0228, +0.1831]  587 rows, 24 station-days 
+4 the same with the depth of whales in earlier recordings, up to 1.5 h before
+  partial r, earlier depth   +0.0217  95% [-0.0501, +0.0834]  555 rows, 22 station-days 
+  partial r, neighbours' depth, given earlier +0.1313  95% [+0.0333, +0.2012]  555 rows, 22 station-days 
+
+===== dev/depth_checks.py
+range from earlier clicks, line
+  gain, frozen coefficients  +0.0051  95% [-0.0109, +0.0215]  568 rows, 24 station-days 
+  neighbours' depth          +0.0682  95% [-0.0466, +0.1717]  568 rows, 24 station-days 
+  same, given earlier depth  +0.1166  95% [-0.0229, +0.2275]  536 rows, 22 station-days 
+  neighbours' rate           +0.0777  95% [-0.0348, +0.1899]  568 rows, 24 station-days 
+    sinking faster than 0.3  +0.0840  95% [-0.0849, +0.2123]  220 rows, 20 station-days 
+    level                    -0.0224  95% [-0.1850, +0.1312]  218 rows, 21 station-days 
+    rising faster than 0.3   +0.0069  95% [-0.1593, +0.1660]  130 rows, 15 station-days 
+    without ble20181218      +0.0375  95% [-0.0738, +0.1629]  466 rows, 23 station-days 
+  other recordings, same day +0.0546 real, -0.0235 swapped, sd 0.0750, one-sided p 0.1544, 539 rows, 15 station-days
+range from earlier clicks, flat
+  gain, frozen coefficients  +0.0059  95% [-0.0081, +0.0215]  566 rows, 24 station-days 
+  neighbours' depth          +0.0784  95% [-0.0086, +0.1698]  566 rows, 24 station-days 
+  same, given earlier depth  +0.1139  95% [+0.0072, +0.2116]  534 rows, 22 station-days 
+  neighbours' rate           +0.0782  95% [-0.0471, +0.1965]  566 rows, 24 station-days 
+    sinking faster than 0.3  +0.0506  95% [-0.0950, +0.1972]  240 rows, 21 station-days 
+    level                    +0.0746  95% [-0.0700, +0.2546]  215 rows, 20 station-days 
+    rising faster than 0.3   +0.0085  95% [-0.1724, +0.1811]  111 rows, 14 station-days 
+    without ble20181218      +0.0512  95% [-0.0322, +0.1640]  466 rows, 23 station-days 
+  other recordings, same day +0.0643 real, -0.0189 swapped, sd 0.0588, one-sided p 0.0830, 535 rows, 15 station-days

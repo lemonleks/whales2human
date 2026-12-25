@@ -1,0 +1,6 @@
+stage 0, episode 0: share +0.15 (-2.38 to +1.87); NOTHING TO DIVIDE 0.95, UNDECIDED 0.05
+stage 1, episode 0: share +1.10 (+0.97 to +1.26); MOSTLY THE STAGE 0.99, UNDECIDED 0.01
+stage 0, episode 1: share +0.00 (-0.08 to +0.09); MOSTLY NOT THE STAGE 0.99, UNDECIDED 0.01
+stage 0.5, episode 0.5: share +0.55 (+0.36 to +0.72); MOSTLY NOT THE STAGE 0.02, MOSTLY THE STAGE 0.09, UNDECIDED 0.90
+stage 0.7, episode 0.3: share +0.93 (+0.75 to +1.17); MOSTLY THE STAGE 0.87, NOTHING TO DIVIDE 0.01, UNDECIDED 0.12
+stage 0.3, episode 0.7: share +0.14 (+0.03 to +0.30); MOSTLY NOT THE STAGE 0.89, UNDECIDED 0.11

@@ -1,0 +1,95 @@
+MAIN AMAR705 all listed dates
+  S +0.291 (+0.171 to +0.426); 2634 pairs, 26 station-days
+  A, does the measurement come back from separate code: REPRODUCED (undecided if compare.py finds too few trains)
+  B, do whales of one recording beat strangers of the same hour: UNDECIDED (five conditions of 'stands': False)
+  README row, if this is the main sample: measured again by separate code; not shown to beat strangers of the same hour, in a test that would miss a true finding about half the time
+  strangers of the same hour: p 0.1484, score of these 1294 pairs +0.246, strangers mean +0.200, 95% below +0.268
+  S minus strangers, whole days redrawn, all pairs: +0.106 (-0.018 to +0.441), p_day 0.0496 (must be below 0.025)
+  S minus strangers, whole days redrawn, same pairs only: +0.065 (-0.034 to +0.212), p_day 0.0920 (must be below 0.025)
+  1689 pairs with a stranger for one of the two
+  plain product, same side: +0.242 (+0.150 to +0.365), 25 station-days
+  plain product, opposite side: -0.599 (-0.856 to -0.077), 11 station-days
+  twins flagged: 0 (0.0%); S without them +0.291 (+0.171 to +0.426)
+  halves in time: +0.311, +0.287
+  without the two heaviest days (no vote in A) ['AMAR705.20200626', 'AMAR705.20200706']: +0.284 (+0.105 to +0.507)
+  without the heaviest: +0.281
+  leave one station-day out: +0.250 to +0.314
+  same hour, each pair drawing alone: p 0.0375, mean +0.200, 95% below +0.242
+  published scheme, any other day at any hour: p 0.0005, score of these 2634 pairs +0.291, strangers mean -0.009, 95% below +0.033
+  consecutive dates joined: 19 encounters (+0.149 to +0.453)
+  station-day, share of the weight, own score: AMAR705.20200113 1.4% +0.57; AMAR705.20200126 2.1% -0.29; AMAR705.20200315 0.7% +0.24; AMAR705.20200317 2.7% +0.77; AMAR705.20200324 0.1% -0.86; AMAR705.20200414 0.8% +0.30; AMAR705.20200415 1.6% +0.42; AMAR705.20200428 0.0% -1.00; AMAR705.20200503 3.7% +0.34; AMAR705.20200518 0.1% +1.00; AMAR705.20200520 1.9% +0.07; AMAR705.20200601 0.4% +0.44; AMAR705.20200607 1.5% +0.28; AMAR705.20200608 6.1% -0.06; AMAR705.20200609 10.9% +0.10; AMAR705.20200612 0.3% -0.09; AMAR705.20200615 4.1% -0.07; AMAR705.20200616 0.3% +0.02; AMAR705.20200620 0.1% +1.00; AMAR705.20200621 1.5% +0.35; AMAR705.20200625 0.4% +0.89; AMAR705.20200626 19.8% +0.27; AMAR705.20200703 3.3% +0.49; AMAR705.20200704 7.4% +0.80; AMAR705.20200706 28.5% +0.32; AMAR705.20201024 0.4% +1.00
+  median drift 0.486 degrees a minute, median elevation 13.6: a tilt would have to change by 2.01 degrees a minute
+  that is 10.0 degrees in a median train of 298 s
+S0 constants of the plan as first written
+  S +0.426 (+0.230 to +0.624); 788 pairs, 20 station-days
+  A, does the measurement come back from separate code: REPRODUCED
+  B, do whales of one recording beat strangers of the same hour: UNDECIDED (five conditions of 'stands': False)
+  strangers of the same hour: p 0.3863, score of these 316 pairs +0.397, strangers mean +0.380, 95% below +0.461
+  S minus strangers, whole days redrawn, all pairs: +0.052 (-0.114 to +0.618), p_day 0.3095 (must be below 0.025)
+  S minus strangers, whole days redrawn, same pairs only: +0.044 (-0.048 to +0.532), p_day 0.2416 (must be below 0.025)
+  405 pairs with a stranger for one of the two
+S1 threshold 11 dB
+  S +0.314 (+0.168 to +0.435); 2943 pairs, 29 station-days
+  A, does the measurement come back from separate code: REPRODUCED
+  B, do whales of one recording beat strangers of the same hour: UNDECIDED (five conditions of 'stands': False)
+  strangers of the same hour: p 0.2674, score of these 1400 pairs +0.282, strangers mean +0.238, 95% below +0.332
+  S minus strangers, whole days redrawn, all pairs: +0.102 (-0.019 to +0.330), p_day 0.0484 (must be below 0.025)
+  S minus strangers, whole days redrawn, same pairs only: +0.068 (-0.062 to +0.185), p_day 0.2037 (must be below 0.025)
+  1843 pairs with a stranger for one of the two
+S1 threshold 17 dB
+  S +0.287 (+0.130 to +0.406); 1976 pairs, 22 station-days
+  A, does the measurement come back from separate code: REPRODUCED
+  B, do whales of one recording beat strangers of the same hour: UNDECIDED (five conditions of 'stands': False)
+  strangers of the same hour: p 0.3198, score of these 864 pairs +0.227, strangers mean +0.199, 95% below +0.290
+  S minus strangers, whole days redrawn, all pairs: +0.124 (-0.024 to +0.405), p_day 0.0560 (must be below 0.025)
+  S minus strangers, whole days redrawn, same pairs only: +0.033 (-0.043 to +0.191), p_day 0.2161 (must be below 0.025)
+  1120 pairs with a stranger for one of the two
+S2 gate 3 degrees
+  S +0.290 (+0.154 to +0.472); 2058 pairs, 25 station-days
+  A, does the measurement come back from separate code: REPRODUCED
+  B, do whales of one recording beat strangers of the same hour: STANDS (five conditions of 'stands': True)
+  strangers of the same hour: p 0.0060, score of these 958 pairs +0.266, strangers mean +0.143, 95% below +0.238
+  S minus strangers, whole days redrawn, all pairs: +0.167 (+0.004 to +0.480), p_day 0.0218 (must be below 0.025)
+  S minus strangers, whole days redrawn, same pairs only: +0.134 (+0.020 to +0.312), p_day 0.0058 (must be below 0.025)
+  1273 pairs with a stranger for one of the two
+S2 gate 6 degrees
+  S +0.302 (+0.178 to +0.426); 2609 pairs, 26 station-days
+  A, does the measurement come back from separate code: REPRODUCED
+  B, do whales of one recording beat strangers of the same hour: UNDECIDED (five conditions of 'stands': False)
+  strangers of the same hour: p 0.1704, score of these 1259 pairs +0.223, strangers mean +0.182, 95% below +0.248
+  S minus strangers, whole days redrawn, all pairs: +0.139 (-0.002 to +0.372), p_day 0.0270 (must be below 0.025)
+  S minus strangers, whole days redrawn, same pairs only: +0.056 (-0.072 to +0.283), p_day 0.2099 (must be below 0.025)
+  1613 pairs with a stranger for one of the two
+S3 pairs 20 degrees apart
+  S +0.281 (+0.125 to +0.434); 2256 pairs, 24 station-days
+  A, does the measurement come back from separate code: REPRODUCED
+  B, do whales of one recording beat strangers of the same hour: UNDECIDED (five conditions of 'stands': False)
+  strangers of the same hour: p 0.1519, score of these 1082 pairs +0.224, strangers mean +0.177, 95% below +0.246
+  S minus strangers, whole days redrawn, all pairs: +0.092 (-0.052 to +0.397), p_day 0.1125 (must be below 0.025)
+  S minus strangers, whole days redrawn, same pairs only: +0.043 (-0.073 to +0.133), p_day 0.1606 (must be below 0.025)
+  1444 pairs with a stranger for one of the two
+S4 blocks of 20 s
+  S +0.292 (+0.169 to +0.430); 2692 pairs, 26 station-days
+  A, does the measurement come back from separate code: REPRODUCED
+  B, do whales of one recording beat strangers of the same hour: UNDECIDED (five conditions of 'stands': False)
+  strangers of the same hour: p 0.1639, score of these 1327 pairs +0.250, strangers mean +0.203, 95% below +0.273
+  S minus strangers, whole days redrawn, all pairs: +0.097 (-0.026 to +0.439), p_day 0.0690 (must be below 0.025)
+  S minus strangers, whole days redrawn, same pairs only: +0.064 (-0.027 to +0.232), p_day 0.0807 (must be below 0.025)
+  1733 pairs with a stranger for one of the two
+S4 blocks of 60 s
+  S +0.299 (+0.163 to +0.497); 1139 pairs, 21 station-days
+  A, does the measurement come back from separate code: REPRODUCED
+  B, do whales of one recording beat strangers of the same hour: UNDECIDED (five conditions of 'stands': False)
+  strangers of the same hour: p 0.9310, score of these 550 pairs +0.235, strangers mean +0.297, 95% below +0.371
+  S minus strangers, whole days redrawn, all pairs: +0.014 (-0.145 to +0.473), p_day 0.4251 (must be below 0.025)
+  S minus strangers, whole days redrawn, same pairs only: -0.039 (-0.191 to +0.363), p_day 0.6218 (must be below 0.025)
+  700 pairs with a stranger for one of the two
+S6 twins of a longer train under 4 degrees away dropped
+  464 of 1744 trains dropped as twins of a longer train
+  S +0.296 (+0.165 to +0.426); 1390 pairs, 26 station-days
+  A, does the measurement come back from separate code: REPRODUCED
+  B, do whales of one recording beat strangers of the same hour: UNDECIDED (five conditions of 'stands': False)
+  strangers of the same hour: p 0.0130, score of these 599 pairs +0.288, strangers mean +0.187, 95% below +0.266
+  S minus strangers, whole days redrawn, all pairs: +0.118 (-0.006 to +0.429), p_day 0.0313 (must be below 0.025)
+  S minus strangers, whole days redrawn, same pairs only: +0.119 (+0.029 to +0.253), p_day 0.0085 (must be below 0.025)
+  800 pairs with a stranger for one of the two

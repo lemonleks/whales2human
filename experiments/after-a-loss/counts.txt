@@ -1,0 +1,213 @@
+CR002 | CR002 | LOST 2010-12-05
+CR002 | CR004 | no later family day
+CR002 | CR006 | LOST 2018-01-22
+CR002 | CR135 | LOST 2010-12-05
+CR002 | CR199 | no later family day
+CR002 | CR238 | no later family day
+CR002 | CR257 | no later family day
+CR012 | CR012 | LOST 2012-02-07
+CR012 | CR080 | LOST 2007-02-24
+CR012 | CR131 | LOST 2010-05-23
+CR012 | CR132 | LOST 2009-12-20
+CR012 | CR133 | LOST 2009-08-07
+CR012 | CR137 | no later family day
+CR012 | CR187 | no later family day
+CR012 | CR241 | no later family day
+CR013/CR111 | CR013 | no later family day
+CR013/CR111 | CR087 | no later family day
+CR013/CR111 | CR111 | not surely gone, 3 later days
+CR013/CR111 | CR122 | not surely gone, 3 later days
+CR013/CR111 | CR142 | LOST 2018-03-05
+CR013/CR111 | CR173 | not surely gone, 2 later days
+CR013/CR111 | CR174 | not surely gone, 3 later days
+CR013/CR111 | CR213 | no later family day
+CR013/CR111 | CR223 | not surely gone, 3 later days
+CR013/CR111 | CR253 | no later family day
+CR016 | CR016 | LOST 2010-01-20
+CR016 | CR017 | LOST 2010-03-07
+CR016 | CR023 | no later family day
+CR016 | CR149 | LOST 2015-09-10
+CR018 | CR014 | LOST 2008-05-21
+CR018 | CR015 | LOST 2010-03-13
+CR018 | CR018 | LOST 2014-10-05
+CR018 | CR019 | no later family day
+CR018 | CR020 | no later family day
+CR018 | CR148 | no later family day
+CR018 | CR178 | known for less than a year
+CR018 | CR237 | no later family day
+CR018 | CR240 | LOST 2017-12-03
+CR022 | CR009 | LOST 2019-03-22
+CR022 | CR022 | LOST 2013-02-27
+CR022 | CR156 | no later family day
+CR022 | CR235 | no later family day
+CR024 | CR010 | LOST 2009-11-14
+CR024 | CR024 | LOST 2010-02-23
+CR024 | CR032 | no later family day
+CR024 | CR157 | LOST 2009-10-28
+CR024 | CR158 | LOST 2009-11-14
+CR037 | CR035 | no later family day
+CR037 | CR037 | LOST 2008-11-15
+CR037 | CR038 | not surely gone, 4 later days
+CR027/CR139 | CR027 | LOST 2012-10-16
+CR027/CR139 | CR106 | LOST 2017-01-04
+CR027/CR139 | CR139 | LOST 2019-04-26
+CR027/CR139 | CR140 | LOST 2018-02-19
+CR027/CR139 | CR151 | no later family day
+CR027/CR139 | CR155 | no later family day
+CR027/CR139 | CR243 | known for less than a year
+CR063 | CR063 | not surely gone, 1 later days
+CR063 | CR064 | no later family day
+CR081 | CR081 | no later family day
+CR081 | CR082 | not surely gone, 5 later days
+CR081 | CR083 | no later family day
+CR121 | CR007 | LOST 2006-02-20
+CR121 | CR021 | LOST 2008-05-21
+CR121 | CR121 | LOST 2013-03-28
+CR121 | CR143 | no later family day
+CR121 | CR175 | known for less than a year
+CR121 | CR200 | no later family day
+CR121 | CR211 | not surely gone, 2 later days
+CR127 | CR025 | no later family day
+CR127 | CR119 | not surely gone, 1 later days
+CR127 | CR127 | not surely gone, 1 later days
+CR127 | CR188 | no later family day
+CR128 | CR067 | LOST 2005-11-29
+CR128 | CR068 | no later family day
+CR128 | CR069 | no later family day
+CR128 | CR116 | moved or never seen
+CR128 | CR128 | no later family day
+CR128 | CR161 | not surely gone, 1 later days
+CR128 | CR229 | not surely gone, 3 later days
+CR138 | CR138 | LOST 2019-02-08
+CR138 | CR184 | no later family day
+CR138 | CR185 | no later family day
+CR138 | CR186 | LOST 2022-03-04
+CR138 | CR212 | LOST 2014-02-05
+CR138 | CR230 | LOST 2014-11-16
+CR138 | CR245 | no later family day
+CR138 | CR251 | known for less than a year
+CR153/CR198 | CR153 | no later family day
+CR153/CR198 | CR198 | not surely gone, 1 later days
+CR153/CR198 | CR222 | not surely gone, 1 later days
+CR153/CR198 | CR224 | no later family day
+CR153/CR198 | CR227 | no later family day
+CR153/CR198 | CR247 | no later family day
+CR153/CR198 | CR248 | no later family day
+CR153/CR198 | CR252 | no later family day
+CR167 | CR165 | no later family day
+CR167 | CR166 | LOST 2014-05-09
+CR167 | CR167 | no later family day
+CR167 | CR168 | LOST 2012-02-29
+CR167 | CR169 | not surely gone, 1 later days
+CR167 | CR170 | no later family day
+CR180 | CR177 | not surely gone, 3 later days
+CR180 | CR179 | not surely gone, 3 later days
+CR180 | CR180 | LOST 2021-02-04
+CR180 | CR181 | no later family day
+CR180 | CR255 | no later family day
+CR191 | CR190 | LOST 2021-02-24
+CR191 | CR191 | not surely gone, 5 later days
+CR191 | CR202 | no later family day
+CR192/CR228 | CR189 | no later family day
+CR192/CR228 | CR192 | no later family day
+CR192/CR228 | CR228 | no later family day
+CR192/CR228 | CR239 | no later family day
+CR195 | CR193 | LOST 2021-02-24
+CR195 | CR194 | not surely gone, 1 later days
+CR195 | CR195 | not surely gone, 1 later days
+CR195 | CR196 | no later family day
+CR195 | CR201 | not surely gone, 1 later days
+CR195 | CR220 | LOST 2017-02-06
+CR195 | CR221 | not surely gone, 1 later days
+CR195 | CR225 | not surely gone, 2 later days
+CR195 | CR226 | not surely gone, 1 later days
+CR195 | CR236 | not surely gone, 1 later days
+CR195 | CR244 | not surely gone, 1 later days
+CR195 | CR249 | not surely gone, 1 later days
+CR204 | CR204 | no later family day
+CR204 | CR206 | no later family day
+CR204 | CR207 | moved or never seen
+CR204 | CR210 | not surely gone, 1 later days
+CR204 | CR231 | LOST 2015-10-31
+CR204 | CR234 | known for less than a year
+CR204 | CR246 | no later family day
+CR204 | CR250 | LOST 2019-10-30
+CR204 | CR256 | not surely gone, 2 later days
+CR214 | CR154 | moved or never seen
+CR214 | CR214 | no later family day
+CR214 | CR215 | not surely gone, 4 later days
+CR214 | CR216 | no later family day
+CR214 | CR218 | no later family day
+CR214 | CR219 | no later family day
+CR214 | CR232 | no later family day
+CR214 | CR233 | no later family day
+CR214 | CR254 | not surely gone, 1 later days
+losses 43 families 17
+
+main
+CR002 | 2010-12-05 | 2010-12-05 | losses | 2 | IN  | days 31/13, comparison families 7
+CR002 | 2018-01-22 | 2018-01-22 | losses | 1 | IN  | days 22/24, comparison families 8
+CR012 | 2007-02-24 | 2007-02-24 | losses | 1 | IN  | days 15/25, comparison families 5
+CR012 | 2009-08-07 | 2012-02-07 | losses | 4 | IN  | days 25/34, comparison families 4
+CR013/CR111 | 2018-03-05 | 2018-03-05 | losses | 1 | IN  | days 64/39, comparison families 9
+CR016 | 2010-01-20 | 2010-03-07 | losses | 2 | IN  | days 26/13, comparison families 7
+CR016 | 2015-09-10 | 2015-09-10 | losses | 1 | IN  | days 40/34, comparison families 8
+CR018 | 2008-05-21 | 2010-03-13 | losses | 2 | IN  | days 16/65, comparison families 5
+CR018 | 2014-10-05 | 2014-10-05 | losses | 1 | IN  | days 53/25, comparison families 8
+CR018 | 2017-12-03 | 2017-12-03 | losses | 1 | IN  | days 54/39, comparison families 8
+CR022 | 2013-02-27 | 2013-02-27 | losses | 1 | IN  | days 29/26, comparison families 5
+CR022 | 2019-03-22 | 2019-03-22 | losses | 1 | IN  | days 23/17, comparison families 6
+CR024 | 2009-10-28 | 2010-02-23 | losses | 4 | IN  | days 23/11, comparison families 7
+CR037 | 2008-11-15 | 2008-11-15 | losses | 1 | out | days 25/7
+CR027/CR139 | 2012-10-16 | 2012-10-16 | losses | 1 | IN  | days 31/37, comparison families 5
+CR027/CR139 | 2017-01-04 | 2019-04-26 | losses | 3 | IN  | days 38/29, comparison families 6
+CR121 | 2006-02-20 | 2006-02-20 | losses | 1 | IN  | days 10/9, comparison families 4
+CR121 | 2008-05-21 | 2008-05-21 | losses | 1 | out | days 7/34
+CR121 | 2013-03-28 | 2013-03-28 | losses | 1 | IN  | days 30/20, comparison families 6
+CR128 | 2005-11-29 | 2005-11-29 | losses | 1 | out | no spot with enough days
+CR138 | 2014-02-05 | 2014-11-16 | losses | 2 | IN  | days 22/40, comparison families 7
+CR138 | 2019-02-08 | 2019-02-08 | losses | 1 | IN  | days 64/52, comparison families 7
+CR138 | 2022-03-04 | 2022-03-04 | losses | 1 | IN  | days 75/11, comparison families 3
+CR167 | 2012-02-29 | 2012-02-29 | losses | 1 | out | days 8/4
+CR167 | 2014-05-09 | 2014-05-09 | losses | 1 | out | days 6/8
+CR180 | 2021-02-04 | 2021-02-04 | losses | 1 | IN  | days 43/31, comparison families 7
+CR191 | 2021-02-24 | 2021-02-24 | losses | 1 | out | days 1/5
+CR195 | 2017-02-06 | 2017-02-06 | losses | 1 | IN  | days 29/28, comparison families 10
+CR195 | 2021-02-24 | 2021-02-24 | losses | 1 | out | days 16/6
+CR204 | 2015-10-31 | 2015-10-31 | losses | 1 | IN  | days 18/20, comparison families 8
+CR204 | 2019-10-30 | 2019-10-30 | losses | 1 | IN  | days 30/16, comparison families 5
+episodes 24 families 13
+
+mirror, two years earlier
+CR002 | 2010-12-05 | 2010-12-05 | losses | 2 | IN  | days 15/34, comparison families 6
+CR002 | 2018-01-22 | 2018-01-22 | losses | 1 | IN  | days 18/22, comparison families 8
+CR012 | 2007-02-24 | 2007-02-24 | losses | 1 | out | days 0/0
+CR012 | 2009-08-07 | 2012-02-07 | losses | 4 | IN  | days 17/37, comparison families 7
+CR013/CR111 | 2018-03-05 | 2018-03-05 | losses | 1 | IN  | days 29/65, comparison families 7
+CR016 | 2010-01-20 | 2010-03-07 | losses | 2 | IN  | days 12/30, comparison families 7
+CR016 | 2015-09-10 | 2015-09-10 | losses | 1 | IN  | days 33/43, comparison families 5
+CR018 | 2008-05-21 | 2010-03-13 | losses | 2 | out | no spot with enough days
+CR018 | 2014-10-05 | 2014-10-05 | losses | 1 | IN  | days 66/56, comparison families 5
+CR018 | 2017-12-03 | 2017-12-03 | losses | 1 | IN  | days 25/53, comparison families 9
+CR022 | 2013-02-27 | 2013-02-27 | losses | 1 | IN  | days 50/29, comparison families 5
+CR022 | 2019-03-22 | 2019-03-22 | losses | 1 | IN  | days 22/33, comparison families 7
+CR024 | 2009-10-28 | 2010-02-23 | losses | 4 | IN  | days 18/35, comparison families 6
+CR037 | 2008-11-15 | 2008-11-15 | losses | 1 | out | no spot with enough days
+CR027/CR139 | 2012-10-16 | 2012-10-16 | losses | 1 | IN  | days 50/33, comparison families 7
+CR027/CR139 | 2017-01-04 | 2019-04-26 | losses | 3 | IN  | days 31/45, comparison families 9
+CR121 | 2006-02-20 | 2006-02-20 | losses | 1 | out | days 3/10
+CR121 | 2008-05-21 | 2008-05-21 | losses | 1 | out | no spot with enough days
+CR121 | 2013-03-28 | 2013-03-28 | losses | 1 | IN  | days 44/29, comparison families 5
+CR128 | 2005-11-29 | 2005-11-29 | losses | 1 | out | days 5/9
+CR138 | 2014-02-05 | 2014-11-16 | losses | 2 | IN  | days 24/23, comparison families 5
+CR138 | 2019-02-08 | 2019-02-08 | losses | 1 | IN  | days 40/65, comparison families 9
+CR138 | 2022-03-04 | 2022-03-04 | losses | 1 | IN  | days 35/84, comparison families 9
+CR167 | 2012-02-29 | 2012-02-29 | losses | 1 | out | days 4/8
+CR167 | 2014-05-09 | 2014-05-09 | losses | 1 | out | days 7/8
+CR180 | 2021-02-04 | 2021-02-04 | losses | 1 | IN  | days 38/43, comparison families 6
+CR191 | 2021-02-24 | 2021-02-24 | losses | 1 | out | days 17/3
+CR195 | 2017-02-06 | 2017-02-06 | losses | 1 | IN  | days 15/31, comparison families 7
+CR195 | 2021-02-24 | 2021-02-24 | losses | 1 | IN  | days 29/18, comparison families 7
+CR204 | 2015-10-31 | 2015-10-31 | losses | 1 | out | days 5/19
+CR204 | 2019-10-30 | 2019-10-30 | losses | 1 | IN  | days 20/30, comparison families 7
+episodes 21 families 13

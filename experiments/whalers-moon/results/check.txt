@@ -1,0 +1,21 @@
+slices from new moon: new, crescent, first quarter, gibbous, full, gibbous, last quarter, crescent (each starts at its name)
+sperm, daily logs: 517 voyages, 13795 days
+   days      1717   1732   1703   1788   1691   1683   1772   1709
+   ratio    0.992  1.006  0.989  1.028  0.979  0.980  1.031  0.994
+   SD       0.024  0.025  0.025  0.022  0.022  0.023  0.025  0.023
+   sum of squares 5.3 (about 7 by chance)
+baleen, daily logs: 628 voyages, 37200 days
+   days      4630   4636   4670   4549   4684   4630   4718   4683
+   ratio    0.993  0.992  1.005  0.978  1.005  0.999  1.016  1.012
+   SD       0.013  0.013  0.013  0.013  0.013  0.013  0.012  0.013
+   sum of squares 6.4 (about 7 by chance)
+sperm, catch charts: 540 voyages, 7747 days
+   days       976    965   1006    957    946    931   1011    955
+   ratio    1.008  0.999  1.041  0.986  0.979  0.960  1.044  0.982
+   SD       0.030  0.032  0.031  0.030  0.027  0.028  0.030  0.030
+   sum of squares 7.3 (about 7 by chance)
+baleen, catch charts: 384 voyages, 5339 days
+   days       663    658    660    694    690    673    644    657
+   ratio    0.995  0.982  0.991  1.037  1.032  1.006  0.967  0.987
+   SD       0.033  0.032  0.034  0.036  0.036  0.033  0.032  0.034
+   sum of squares 3.5 (about 7 by chance)

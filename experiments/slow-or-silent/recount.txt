@@ -1,0 +1,39 @@
+193 recordings
+
+A. Rows of slow clicks from the first program
+  what becomes of the rows: {'recording ends too soon': 57, 'rows still open at the end': 8, 'hunted in the last 20 s': 27, 'fewer than 20 hunting clicks': 85, 'qualifies': 53, 'crowded': 3, 'without peers': 2} | 9856 moments of other whales
+  both years: 27 of 51 hunt again, expected 30.99, difference -7.8 points (-19.4 to +3.7), ratio 0.871 (0.674 to 1.060), 30 weeks, 45 recordings
+  verdict of the plan: NO (limit 0.615)
+  other whales drawn by weeks too: 27 of 51 hunt again, expected 30.99, difference -7.8 points (-21.7 to +7.6), ratio 0.871 (0.661 to 1.136), 30 weeks, 45 recordings
+  2022: 20 of 35 hunt again, expected 22.76, difference -7.9 points (-21.2 to +5.4), ratio 0.879 (0.668 to 1.081), 20 weeks, 29 recordings
+  2024: 7 of 16 hunt again, expected 8.23, difference -7.7 points (-30.5 to +15.6), ratio 0.851 (0.406 to 1.310), 10 weeks, 16 recordings
+  the 27 returns: hunting clicks in the two minutes, sorted [2, 2, 2, 3, 4, 7, 8, 8, 8, 8, 9, 11, 13, 17, 18, 19, 22, 30, 40, 43, 47, 50, 51, 71, 84, 106, 108]
+  returns in which most of these clicks are low, as slow clicks and their echoes are: 16
+  chosen after the score: a return needs more hunting clicks in the two minutes, for callers and others alike
+    3 or more: 24 of 51 hunt again, expected 29.00, difference -9.8 points (-22.9 to +2.4), ratio 0.828 (0.601 to 1.043), 30 weeks, 45 recordings
+    4 or more: 23 of 51 hunt again, expected 28.49, difference -10.8 points (-23.5 to +1.8), ratio 0.807 (0.580 to 1.033), 30 weeks, 45 recordings
+    5 or more: 22 of 51 hunt again, expected 27.49, difference -10.8 points (-24.2 to +2.6), ratio 0.800 (0.553 to 1.049), 30 weeks, 45 recordings
+    8 or more: 21 of 51 hunt again, expected 23.80, difference -5.5 points (-18.7 to +8.3), ratio 0.882 (0.599 to 1.177), 30 weeks, 45 recordings
+    10 or more: 16 of 51 hunt again, expected 21.84, difference -11.5 points (-23.7 to +2.3), ratio 0.732 (0.441 to 1.052), 30 weeks, 45 recordings
+    20 or more: 11 of 51 hunt again, expected 15.41, difference -8.6 points (-18.1 to +2.4), ratio 0.714 (0.385 to 1.079), 30 weeks, 45 recordings
+  what the returns with two hunting clicks look like: seconds after the moment, L = most energy below 4 kHz, * = hunting click
+    AMAR370.20240910T204124Z from 95 s: 9.0 9.1L 12.1 15.1L 21.1 23.7 24.1 32.5L 35.7L 53.3L 55.2L* 56.6L* 58.3L 72.0L 75.0L 75.0L 78.0L 87.6L 87.7L 90.6L 90.6L 93.6L 102.6L
+    AMAR511.20220708T090110Z from 355 s: 11.6L 11.9 11.9 12.2L 12.4L 12.7L 13.0L 13.2L 61.9L 61.9 62.3L 62.7L 63.0L 95.9 96.3 96.6L 97.0L 97.4L 97.7 98.0L 104.8L 105.1 105.5 105.9 105.9L 106.2 106.2 106.6L 106.6L 106.9 106.9L 107.3 107.6 107.7L 108.0L 108.3L 108.4L 108.7L 108.7L 109.0L 109.3L 109.4L 109.7L 109.7L 110.0L 110.0L 110.3 110.4L 110.7 111.0L 111.0L 111.3 111.7 112.0* 112.7* 113.0 113.3 113.7
+    AMAR511.20220824T160110Z from 185 s: 38.4L 48.5L 53.3L 75.6L 80.2L 80.5L 85.8L 90.7L 95.6L* 96.4L* 104.8L 116.9L
+
+B. Rows of slow clicks found by this program
+  what becomes of the rows: {'recording ends too soon': 58, 'rows still open at the end': 7, 'hunted in the last 20 s': 24, 'fewer than 20 hunting clicks': 88, 'qualifies': 48, 'crowded': 1, 'without peers': 2} | 10156 moments of other whales
+  both years: 25 of 46 hunt again, expected 28.03, difference -6.6 points (-19.6 to +7.0), ratio 0.892 (0.679 to 1.118), 27 weeks, 39 recordings
+  verdict of the plan: NO (limit 0.615)
+  other whales drawn by weeks too: 25 of 46 hunt again, expected 28.03, difference -6.6 points (-22.0 to +10.7), ratio 0.892 (0.661 to 1.196), 27 weeks, 39 recordings
+  2022: 19 of 34 hunt again, expected 22.45, difference -10.1 points (-23.7 to +3.6), ratio 0.847 (0.643 to 1.054), 19 weeks, 27 recordings
+  2024: 6 of 12 hunt again, expected 5.58, difference +3.5 points (-25.7 to +41.1), ratio 1.075 (0.470 to 2.003), 8 weeks, 12 recordings
+  the 25 returns: hunting clicks in the two minutes, sorted [2, 2, 2, 4, 7, 8, 8, 8, 8, 9, 11, 13, 17, 18, 19, 22, 40, 43, 47, 50, 51, 80, 82, 106, 108]
+  returns in which most of these clicks are low, as slow clicks and their echoes are: 13
+  chosen after the score: a return needs more hunting clicks in the two minutes, for callers and others alike
+    3 or more: 22 of 46 hunt again, expected 26.37, difference -9.5 points (-23.6 to +5.6), ratio 0.834 (0.594 to 1.099), 27 weeks, 39 recordings
+    4 or more: 22 of 46 hunt again, expected 25.81, difference -8.3 points (-22.3 to +6.7), ratio 0.852 (0.609 to 1.123), 27 weeks, 39 recordings
+    5 or more: 21 of 46 hunt again, expected 25.01, difference -8.7 points (-23.1 to +6.2), ratio 0.840 (0.581 to 1.115), 27 weeks, 39 recordings
+    8 or more: 20 of 46 hunt again, expected 21.73, difference -3.8 points (-18.6 to +11.4), ratio 0.920 (0.615 to 1.247), 27 weeks, 39 recordings
+    10 or more: 15 of 46 hunt again, expected 20.11, difference -11.1 points (-24.3 to +3.9), ratio 0.746 (0.459 to 1.091), 27 weeks, 39 recordings
+    20 or more: 10 of 46 hunt again, expected 14.17, difference -9.1 points (-19.4 to +2.4), ratio 0.706 (0.383 to 1.084), 27 weeks, 39 recordings

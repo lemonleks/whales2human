@@ -1,0 +1,30 @@
+                                                           calls   seen | without a link: middle (middle 95%) | share of 1000 made-up studies at least as high
+HERD after the call, m in 120 s                               45   0.04 |   0.45 (-4.16 to 5.35) | 0.5604
+HERD without the date with most calls                         45   0.96 |   0.40 (-5.49 to 6.39) | 0.4266
+herd in the 120 s before the call                             38  -3.97 |  -0.92 (-5.23 to 3.34) | 0.9151
+herd with time run backwards                                  40  -5.05 |   1.86 (-3.34 to 7.09) | 0.9960
+herd after the call, m in 60 s                                45  -0.45 |   0.07 (-2.15 to 2.38) | 0.6583
+herd after the call, m in 180 s                               44   0.59 |   0.82 (-6.66 to 8.78) | 0.5305
+herd after the call, m in 240 s                               42   0.27 |   1.33 (-8.72 to 11.27) | 0.5784
+herd after the call, m in 300 s                               42   5.39 |   1.41 (-10.44 to 13.34) | 0.2557
+the caller's own way to the herd, m in 120 s                  45   4.21 |   0.73 (-7.59 to 8.25) | 0.1738
+herd, caller 30 m or more from its middle                     22  -6.12 |   0.30 (-7.47 to 8.66) | 0.9441
+herd, caller nearer than 30 m                                 23   5.94 |   0.48 (-6.44 to 7.26) | 0.0589
+herd, state not matched (same goat and date only)             45 -13.32 |  -5.86 (-14.45 to 2.90) | 0.9461
+PAIR (T-2629), ratio, caller's walk matched all through      161   1.09 |   0.94 (0.66 to 1.28) | 0.2008
+pair, caller's walk matched only before the call             161   1.19 |   0.93 (0.63 to 1.31) | 0.0789
+pair, the 120 s before the call                              169   1.09 |   0.98 (0.75 to 1.22) | 0.1918
+
+extra beyond no link -0.4 m (95% range -5.3 to 4.2); p 0.5604; after minus before p 0.2168; without the heaviest date p 0.4266; signs of whole dates p 0.5096
+PLANNED ANSWER: no
+
+date   calls  metres come  expected  extra a call
+09-10     5      -19.4     -29.0       9.6
+09-11     9      -10.2     -14.2       4.0
+09-12     1       43.7      12.1      31.6
+09-13     3      -13.6     -15.4       1.8
+09-14     3      -30.8     -52.9      22.1
+09-15     6       -2.5      11.0     -13.5
+09-16    10       -0.3       2.9      -3.2
+09-17     6       -6.7      -2.5      -4.2
+09-18     2      -55.1     -31.2     -24.0

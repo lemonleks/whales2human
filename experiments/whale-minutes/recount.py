@@ -18,6 +18,7 @@ import listen
 import numpy as np
 from listen import far
 
+sys.path.insert(0, str(listen.SOURCE))  # others.py of start-stop, not the one of adeon
 import others
 
 HERE = pathlib.Path(__file__).resolve().parent
@@ -93,7 +94,7 @@ def same(out):
     for r in csv.DictReader(gzip.open(ADEON / "far-test.csv.gz", "rt")):
         if r["tilt"] == "0":
             theirs.setdefault(r["recording"], []).append((float(r["second"]), float(r["bearing"])))
-    with multiprocessing.Pool(2) as pool:
+    with multiprocessing.Pool(listen.JOBS) as pool:
         for r in COURSE:
             pairs, n = [], 0
             for name, whales in pool.imap(bearings, [(p, arrays[r], 0) for p in kept(out, r) if p.stem in theirs], chunksize=20):

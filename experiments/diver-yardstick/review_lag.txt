@@ -1,0 +1,3 @@
+all in step, ends moved by up to 0 min: mean cases 0, gain median nan, passes p<=.025 and gain>=10: 0% of 24
+all in step, ends moved by up to 1 min: mean cases 80, gain median 81.6, passes p<=.025 and gain>=10: 100% of 24
+all in step, ends moved by up to 2 min: mean cases 97, gain median 85.3, passes p<=.025 and gain>=10: 100% of 24

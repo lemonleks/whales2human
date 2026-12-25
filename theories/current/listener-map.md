@@ -67,3 +67,5 @@ Dates like these six (two or three tagged whales, 5–12 h) needed to see a chan
 ## Next
 
 Do not test departures or turns against these cues again on these six dates. Two ways forward: many more paired dates with sound and depth, or a test that needs fewer events, such as playback. For the size of such an answer in another species, and why to time its length, see [T-2555](who-calls.md).
+
+**Note, 24 December 2026.** [T-2642](largest-hidden-effect.md) tried leaving and coming up again on 14 dates, these six included. Leaving can be bounded for whales in a conversation: at most 0.72 times as often after another whale's coda as in like moments. For a silent listener (up to 4.7 times) and for coming up (no limit) "mostly untestable" stands.

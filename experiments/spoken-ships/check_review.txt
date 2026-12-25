@@ -1,0 +1,63 @@
+PART 1. The plan's comparison, own program
+                                                     talks voy. before after gain
+both sets                                             2972  160  1553  1667  +0.071 (+0.015 to +0.130)  p 0.0195
+first set                                             2282  130  1205  1284  +0.063 (+0.000 to +0.129)  p 0.0607
+second set                                             690   30   348   383  +0.096 (-0.025 to +0.234)  p 0.1864
+finback and blue                                      2972  160   502   406  -0.211 (-0.331 to -0.106)  p 0.0004
+whales, none struck that day                          2972  160  1054  1100  +0.043 (-0.037 to +0.123)  p 0.3049
+share of draws with a rise when none struck 0.860 (0.90 asked)
+
+PART 2. Attacks (all chosen after the result)
+a. Does it need a talk? Differences drawn over voyages together
+   another ship, no proof of talk                     3375  165  1857  1926  +0.036 (-0.014 to +0.090)  p 0.1578
+   another ship, talk or not                          6347  176  3410  3593  +0.052 (+0.014 to +0.090)  p 0.0096
+   talk less no proof of talk                         +0.034 (-0.042 to +0.110), share of draws above 0 0.806
+   harpoon days less days without harpoon             +0.085 (-0.046 to +0.216), share of draws above 0 0.894
+b. Same day counted more than once
+   different whale days: before 1355, after 1413; 398 of them are in both columns; only before 957, only after 1015
+c. Farther off, where no news of three days should show
+   whale, days 4 to 7, all logged at sea              2665  155  1880  1922  +0.022 (-0.038 to +0.088)  p 0.4916
+   fin, days 4 to 7, all logged at sea                2665  155   639   486  -0.272 (-0.419 to -0.138)  p 0.0003
+   whale, days 8 to 14, all logged at sea             2293  148  2874  2830  -0.015 (-0.087 to +0.058)  p 0.6860
+   fin, days 8 to 14, all logged at sea               2293  148  1009   771  -0.267 (-0.411 to -0.149)  p 0.0001
+   whale, days 15 to 30, gaps allowed                 2806  154  7198  6809  -0.056 (-0.138 to +0.023)  p 0.1861
+   fin, days 15 to 30, gaps allowed                   2806  154  2597  1839  -0.342 (-0.485 to -0.201)  p 0.0000
+   whale, days 31 to 60, gaps allowed                 2570  144 10965 10423  -0.051 (-0.160 to +0.075)  p 0.4200
+   fin, days 31 to 60, gaps allowed                   2570  144  4414  2781  -0.454 (-0.626 to -0.286)  p 0.0000
+d. Edge of a stretch at sea: gain expected from days since the stretch began (days with no ship within 3 days)
+   since start: rate by bin [0.    0.128 0.088 0.066 0.06  0.066 0.072 0.095 0.109 0.094]; expected gain -0.0058
+   before end: rate by bin [0.    0.126 0.082 0.065 0.063 0.062 0.08  0.095 0.099 0.098]; expected gain +0.0023
+   talks 10 or more days inside a stretch             2499  152  1332  1450  +0.085 (+0.025 to +0.150)  p 0.0075
+   talks 20 or more days inside a stretch             2022  147  1149  1240  +0.076 (+0.012 to +0.144)  p 0.0296
+   talks 30 or more days inside a stretch             1582  135   990  1036  +0.045 (-0.019 to +0.114)  p 0.1924
+e. Another null: flip blocks, not voyages; and real whales moved against the talks
+   blocks of 15 days: p 0.0255
+   blocks of 30 days: p 0.0219
+   blocks of 90 days: p 0.0173
+   whales moved: mean +0.0010, sd 0.0446 on 1758 whale days; sd scaled to the real 3220 days 0.0330; seen gain is 2.12 such sd; as large or larger unscaled 0.110
+f. Other readings of the plan
+   'near land' days not counted as at sea             2773  158  1448  1550  +0.068 (+0.009 to +0.129)  p 0.0312
+   ... second set alone                                491   28   243   266  +0.090 (-0.061 to +0.248)  p 0.3936
+   lone talks (the usual test uses only these)        1019  146   452   475  +0.050 (-0.061 to +0.156)  p 0.4061
+   no ship in the 3 days before                       1726  158   846   881  +0.041 (-0.043 to +0.125)  p 0.3654
+   no ship in the 3 days after                        1568  157   769   822  +0.067 (-0.016 to +0.150)  p 0.1309
+g. The finback fall: a step at the talk or a slow change over the voyage? And harpoon days farther off
+   fin, no proof of talk, days 1 to 3                 3375  165   460   463  +0.007 (-0.103 to +0.118)  p 0.9357
+   struck, talk, days 1 to 3                          2972  160   499   567  +0.128 (+0.039 to +0.220)  p 0.0085
+   fin, no proof of talk, days 4 to 7                 2935  164   603   588  -0.025 (-0.172 to +0.140)  p 0.7991
+   struck, talk, days 4 to 7                          2665  155   615   710  +0.143 (+0.023 to +0.271)  p 0.0252
+   fin, no proof of talk, days 8 to 14                2411  158   963   778  -0.213 (-0.330 to -0.071)  p 0.0082
+   struck, talk, days 8 to 14                         2293  148  1053  1050  -0.003 (-0.115 to +0.114)  p 0.9733
+   fin, no proof of talk, days 15 to 30               3200  163  2759  2240  -0.208 (-0.358 to -0.062)  p 0.0048
+   struck, talk, days 15 to 30                        2806  154  2702  2555  -0.056 (-0.160 to +0.051)  p 0.2986
+   fin, no proof of talk, days 31 to 60               2952  155  4282  3376  -0.237 (-0.391 to -0.069)  p 0.0077
+   struck, talk, days 31 to 60                        2570  144  3900  3922  +0.006 (-0.127 to +0.153)  p 0.9408
+   finback gate: share of draws with whales above finbacks 1.000; the same draws with the finback fall taken out (centred on 0) 0.858 (0.90 asked)
+   finbacks without the 1 voyages with the largest fall: 474 to 388, -0.200
+   finbacks without the 3 voyages with the largest fall: 445 to 376, -0.168
+   finbacks without the 5 voyages with the largest fall: 393 to 338, -0.150
+   finbacks without the 10 voyages with the largest fall: 341 to 315, -0.079
+h. How sure is the yardstick? Same formula as after.py, at the ends of the 95% range of the gain
+   gain 0.015: 1,000 talks find it in 6% of tries; 80% needs 94809 talks
+   gain 0.071: 1,000 talks find it in 29% of tries; 80% needs 4025 talks
+   gain 0.128: 1,000 talks find it in 71% of tries; 80% needs 1239 talks

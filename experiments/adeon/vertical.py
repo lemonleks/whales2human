@@ -20,6 +20,12 @@ OWN = (0.29, 0.332, 0.189, -0.125, -0.087, -0.066)
 NEIGHBOUR = (0.215, 0.323, 0.187, -0.035, -0.069, -0.083, 0.01, 0.128)  # the same, then neighbours' rate and relative depth
 
 
+def deep(path, flat, lander):
+    """Depth in m of a source whose surface echo comes `path` m later than the direct sound, at horizontal range `flat`."""
+    q = np.minimum(path ** 2 / 4, .99 * lander ** 2)
+    return np.sqrt(q * (np.asarray(flat) ** 2 + lander ** 2 - q) / (lander ** 2 - q))
+
+
 def depths(x, lander):
     """Depth in m per click, from echo delay and smoothed range. Also the median range."""
     t, r = x["t"], x["r"]
@@ -30,8 +36,7 @@ def depths(x, lander):
         e = r - slope * s
         base = np.median(e[good])
         good = abs(e - base) < 2.5 * 1.48 * np.median(abs(e[good] - base)) + 1
-    path = SOUND * x["lag"]
-    return path * (2 * (slope * s + base) + path) / (4 * lander), base
+    return deep(SOUND * x["lag"], slope * s + base, lander), base
 
 
 def move(x, a, b):

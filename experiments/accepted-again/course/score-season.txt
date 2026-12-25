@@ -1,0 +1,22 @@
+MAIN AMAR501,AMAR508 all listed dates
+  S +0.563 (+0.199 to +0.610); 1186 pairs, 17 station-days
+  A, does the measurement come back from separate code: REPRODUCED (undecided if compare.py finds too few trains)
+  B, do whales of one recording beat strangers of the same hour: UNDECIDED (five conditions of 'stands': False)
+  README row, if this is the main sample: measured again by separate code; not shown to beat strangers of the same hour, in a test that would miss a true finding about half the time
+  strangers of the same hour: p 1.0000, score of these 0 pairs +nan, strangers none
+  S minus strangers, whole days redrawn, all pairs: -0.028 (-0.651 to +1.595), p_day 0.5803 (must be below 0.025)
+  S minus strangers, whole days redrawn, same pairs only: +0.242 (-0.247 to +2.000), p_day 0.3004 (must be below 0.025)
+  3 pairs with a stranger for one of the two
+  plain product, same side: +0.551 (+0.132 to +0.604), 15 station-days
+  plain product, opposite side: -0.854 (-1.000 to -0.806), 7 station-days
+  twins flagged: 0 (0.0%); S without them +0.563 (+0.199 to +0.610)
+  halves in time: +0.129, +0.596
+  without the two heaviest days (no vote in A) ['AMAR508.20180910', 'AMAR508.20180911']: +0.291 (+0.040 to +0.659)
+  without the heaviest: +0.463
+  leave one station-day out: +0.463 to +0.582
+  same hour, each pair drawing alone: p 1.0000, none
+  published scheme, any other day at any hour: p 0.0005, score of these 1186 pairs +0.563, strangers mean +0.066, 95% below +0.118
+  consecutive dates joined: 15 encounters (+0.118 to +0.605)
+  station-day, share of the weight, own score: AMAR501.20171207 0.2% +0.29; AMAR501.20171225 0.2% +1.00; AMAR501.20180206 2.3% -0.27; AMAR501.20180214 0.4% +0.67; AMAR501.20180217 0.3% +0.25; AMAR501.20180324 0.0% +1.00; AMAR501.20180331 3.4% +0.27; AMAR501.20180410 0.3% -0.16; AMAR501.20180430 0.1% +0.96; AMAR501.20180604 0.1% -1.00; AMAR508.20180710 0.5% +0.99; AMAR508.20180714 1.0% +1.00; AMAR508.20180909 0.1% -0.57; AMAR508.20180910 75.9% +0.59; AMAR508.20180911 12.0% +0.64; AMAR508.20181004 2.8% +0.24; AMAR508.20181006 0.6% +1.00
+  median drift 0.839 degrees a minute, median elevation 10.3: a tilt would have to change by 4.60 degrees a minute
+  that is 22.9 degrees in a median train of 299 s

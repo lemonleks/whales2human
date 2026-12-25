@@ -1,0 +1,13 @@
+groups 159 | second records dropped 7 {'141007_BEF1': '141007_FAF1', '141020_FAF2': '141020_CAF1', '141023_UEU2': '141023_COU1', '141024_BEU1': '141024_UEU2', '141024_UEU5': '141024_BLU1', '141016_CAF1': '141016_FAF1', '141001_ATUX': '141001_ATU4'} | pairs ever nearer than 1 km, left out 9 [('141005_COF1', '141005_FAF3'), ('141006_BEF1', '141006_CAF1'), ('141012_BEF1', '141012_BLF1'), ('141012_COF2', '141012_FAF4'), ('141017_BLF1', '141017_CAF2'), ('140929_ATU2', '140929_ATU3'), ('140929_ATU2', '140929_UEU1'), ('151001_BEF1', '151001_CAF1'), ('151007_BEF1', '151007_CAF1')] | pairs kept 214
+made-up worlds per row 400
+no link                               yes 0.01  no 0.88  undecided 0.11 | chances to answer 198, days 19, expected 0.123, extra -0.011 (-0.045 to +0.030), median top of range +0.036
+no link, shared wave 4 h, mild        yes 0.03  no 0.74  undecided 0.23 | chances to answer 140, days 19, expected 0.084, extra -0.002 (-0.044 to +0.042), median top of range +0.047
+no link, shared wave 4 h, strong      yes 0.03  no 0.63  undecided 0.34 | chances to answer 103, days 17, expected 0.069, extra +0.002 (-0.040 to +0.048), median top of range +0.058
+no link, shared wave 2 h, mild        yes 0.04  no 0.70  undecided 0.25 | chances to answer 142, days 19, expected 0.080, extra +0.003 (-0.041 to +0.044), median top of range +0.051
+ARTEFACT: shared wave 2 h, strong     yes 0.12  no 0.44  undecided 0.43 | chances to answer 105, days 18, expected 0.054, extra +0.019 (-0.023 to +0.067), median top of range +0.076
+ARTEFACT: shared wave 40 min, strong  yes 0.07  no 0.60  undecided 0.33 | chances to answer 108, days 18, expected 0.060, extra +0.008 (-0.039 to +0.053), median top of range +0.062
+planted 5%                            yes 0.18  no 0.40  undecided 0.42 | chances to answer 203, days 19, expected 0.140, extra +0.022 (-0.024 to +0.065), median top of range +0.077
+planted 10%                           yes 0.47  no 0.15  undecided 0.38 | chances to answer 206, days 19, expected 0.157, extra +0.049 (-0.001 to +0.096), median top of range +0.109
+planted 15%                           yes 0.68  no 0.05  undecided 0.28 | chances to answer 210, days 19, expected 0.176, extra +0.071 (+0.021 to +0.128), median top of range +0.135
+planted 20%                           yes 0.87  no 0.00  undecided 0.12 | chances to answer 210, days 19, expected 0.189, extra +0.096 (+0.044 to +0.159), median top of range +0.167
+planted 30%                           yes 0.98  no 0.00  undecided 0.01 | chances to answer 212, days 19, expected 0.223, extra +0.137 (+0.081 to +0.205), median top of range +0.218

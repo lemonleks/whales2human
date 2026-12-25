@@ -1,0 +1,36 @@
+1. Share of days with whales, day by day around a talk (talk days with 7 logged days each side)
+   day          -7     -6     -5     -4     -3     -2     -1     +0     +1     +2     +3     +4     +5     +6     +7
+   hunted    0.176  0.168  0.182  0.179  0.172  0.174  0.180  0.159  0.191  0.192  0.190  0.183  0.174  0.184  0.179  talks 2665
+   sperm     0.049  0.050  0.047  0.045  0.044  0.039  0.039  0.032  0.045  0.050  0.051  0.050  0.048  0.050  0.054  talks 2665
+   strike    0.061  0.058  0.054  0.058  0.056  0.058  0.053  0.043  0.063  0.067  0.065  0.063  0.063  0.071  0.069  talks 2665
+   nostrike  0.115  0.110  0.128  0.121  0.117  0.116  0.128  0.116  0.128  0.126  0.125  0.120  0.112  0.113  0.110  talks 2665
+   fin       0.063  0.055  0.054  0.067  0.060  0.057  0.059  0.032  0.047  0.051  0.045  0.052  0.045  0.041  0.044  talks 2665
+   small     0.053  0.050  0.048  0.059  0.051  0.050  0.049  0.037  0.041  0.052  0.045  0.044  0.049  0.041  0.047  talks 2665
+   meet      0.165  0.165  0.168  0.165  0.180  0.192  0.218  1.000  0.275  0.217  0.186  0.188  0.187  0.184  0.179  talks 2665
+
+2. Other choices of days                      talks voy. before after  gain
+another ship, NO proof of talk, every day: hunted  3375  165  1857  1926  +0.036 (-0.014 to +0.091)  p 0.1587
+any other ship, every day: hunted               6347  176  3410  3593  +0.052 (+0.013 to +0.092)  p 0.0095
+another ship, NO proof of talk, every day: fin  3375  165   460   463  +0.007 (-0.104 to +0.115)  p 0.9377
+any other ship, every day: fin                  6347  176   962   869  -0.102 (-0.184 to -0.031)  p 0.0083
+no whale struck within 3 days either side       2192  154   640   652  +0.019 (-0.080 to +0.121)  p 0.7437
+days with a struck whale                        2972  160   499   567  +0.128 (+0.036 to +0.219)  p 0.0082
+whales on the talk day itself: no               2500  158   994  1078  +0.081 (-0.003 to +0.173)  p 0.0727
+whales on the talk day itself: yes               472  107   559   589  +0.052 (-0.038 to +0.138)  p 0.2918
+first year of the voyage: hunted                1504  154   751   835  +0.106 (+0.027 to +0.184)  p 0.0143
+first year of the voyage: fin                   1504  154   241   196  -0.206 (-0.385 to -0.038)  p 0.0203
+later: hunted                                   1468   96   802   832  +0.037 (-0.040 to +0.121)  p 0.3865
+later: fin                                      1468   96   261   210  -0.217 (-0.374 to -0.095)  p 0.0013
+
+3. Single voyages
+   voyages with more after 71 fewer 58 same 31
+   leave one voyage out: gain 0.061 to 0.077 ; largest p 0.0348 without AV00140 ; p above .05 in 0
+   finbacks, largest falls: [('AV05689', 28, 18), ('AV15572', 18, 9), ('AV05093', 11, 3), ('AV05903', 8, 1), ('AV02696', 42, 35)]
+
+4. What planted gain gives the seen one, and how many talks would be needed
+   50% of tries would find a gain of 0.071 with 1902 talks (now 2972, error 0.029)
+   80% of tries would find a gain of 0.071 with 3881 talks (now 2972, error 0.029)
+   with 100 talks: 7%
+   with 300 talks: 12%
+   with 1000 talks: 30%
+   with 3000 talks: 69%

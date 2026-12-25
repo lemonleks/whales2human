@@ -1,0 +1,38 @@
+made-up calls, pull of the state x1 (score.py: x1), 400 studies
+   caller to the middle, m                    real   48.8 | made-up   36.8 (29.6 to 44.4), as high 0.003
+   widest companion, m                        real   63.3 | made-up   55.1 (48.2 to 62.0), as high 0.010
+   herd towards caller, 120 s before, m       real  -10.6 | made-up   -5.2 (-14.8 to 4.2), as high 0.833
+   metres come                                real   -9.9 | made-up   -3.1 (-12.8 to 6.8), as high 0.922
+   scatter of a call around the expected, m   real   24.3 | made-up   16.8 (13.3 to 21.4), as high 0.000
+   extra metres                               real    0.0 | made-up    0.5 (-4.4 to 5.5), as high 0.562
+   with a 5 m pull, as little as seen: 2.2%
+made-up calls, pull of the state x1.5 (score.py: x1), 400 studies
+   caller to the middle, m                    real   48.8 | made-up   45.1 (37.2 to 52.7), as high 0.142
+   widest companion, m                        real   63.3 | made-up   61.1 (55.0 to 67.3), as high 0.258
+   herd towards caller, 120 s before, m       real  -10.6 | made-up  -11.5 (-20.9 to -1.5), as high 0.422
+   metres come                                real   -9.9 | made-up   -7.8 (-16.3 to 2.7), as high 0.728
+   scatter of a call around the expected, m   real   24.3 | made-up   17.9 (13.9 to 22.4), as high 0.005
+   extra metres                               real    0.0 | made-up    0.9 (-4.4 to 5.9), as high 0.613
+   with a 5 m pull, as little as seen: 1.5%
+made-up calls, pull of the state x2 (score.py: x1), 400 studies
+   caller to the middle, m                    real   48.8 | made-up   52.3 (45.6 to 58.8), as high 0.840
+   widest companion, m                        real   63.3 | made-up   66.4 (59.6 to 72.2), as high 0.830
+   herd towards caller, 120 s before, m       real  -10.6 | made-up  -17.7 (-26.3 to -7.5), as high 0.070
+   metres come                                real   -9.9 | made-up  -11.9 (-20.0 to -2.6), as high 0.310
+   scatter of a call around the expected, m   real   24.3 | made-up   19.1 (14.5 to 23.7), as high 0.018
+   extra metres                               real    0.0 | made-up    1.6 (-4.2 to 6.6), as high 0.710
+   with a 5 m pull, as little as seen: 1.8%
+callers who know the herd's next move, now with the sign turned: they call when it is about to LEAVE (200 studies a row)
+   foresight  0.0, pull  0 m: extra   0.3, yes   1.5%, no  98.5%, as little as seen  46.5%
+   foresight  0.0, pull  5 m: extra   5.4, yes  38.5%, no  52.0%, as little as seen   4.0%
+   foresight  0.0, pull 10 m: extra  10.4, yes  89.0%, no   6.5%, as little as seen   0.0%
+   foresight -0.1, pull  0 m: extra  -1.0, yes   0.5%, no  99.5%, as little as seen  67.0%
+   foresight -0.1, pull  5 m: extra   4.1, yes  19.0%, no  74.5%, as little as seen  11.0%
+   foresight -0.1, pull 10 m: extra   8.9, yes  75.5%, no  15.5%, as little as seen   0.5%
+   foresight -0.2, pull  0 m: extra  -3.2, yes   0.0%, no 100.0%, as little as seen  91.5%
+   foresight -0.2, pull  5 m: extra   1.8, yes   8.5%, no  91.5%, as little as seen  30.0%
+   foresight -0.2, pull 10 m: extra   6.6, yes  54.0%, no  37.5%, as little as seen   2.5%
+   foresight -0.3, pull  0 m: extra  -5.4, yes   0.0%, no 100.0%, as little as seen  97.0%
+   foresight -0.3, pull  5 m: extra  -0.2, yes   2.0%, no  98.0%, as little as seen  55.0%
+   foresight -0.3, pull 10 m: extra   4.6, yes  31.0%, no  61.0%, as little as seen   8.5%
+pair measure: pairs 161, came 57, expected 52.5

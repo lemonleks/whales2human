@@ -1,0 +1,102 @@
+Version 2 of the plan, 2026-12-24. Python 3.13.18, standard library. Run in experiments/slow-two-ways.
+The output of version 1 is in development-v1.txt. Readings of version 2 that were left are in trials.txt.
+
+$ python3 -I ways.py count ../slow-listeners 2023
+  2023: 228 beginnings in 28 weeks, 75 of clear bouts, 212 with no other bout within the two minutes, 555 listeners at them, 526 pairs 30 degrees apart at 135
+
+$ python3 -I ways.py score ../slow-listeners 2023
+2023: 228 beginnings in 28 weeks, 555 listeners at them, 143 pairs at 62
+  A: 555 listeners have a reference, 0 have none, 0 beginnings with listeners lose all of them
+  A. change of a listener, either way, beyond chance -0.0033  95% [-0.0219, +0.0134] of the minute  555 cases at 209 beginnings, 25 weeks
+     500 null scores of the same tables: mean -0.0008, 95% of them from -0.0177 to +0.0170
+     one week left out: from -0.0074 to +0.0017. Largest week 19% of the cases, 9.0 weeks by weight
+    -> NO HIDDEN CHANGE OF 0.029 OR MORE
+  B: 143 pairs have a reference, 0 have none, 0 beginnings with pairs lose all of them
+  B. both clicking at once, beyond chance            -0.0448  95% [-0.2950, +0.0878] steps of 12  143 cases at 62 beginnings, 11 weeks
+     500 null scores of the same tables: mean -0.0061, 95% of them from -0.1958 to +0.1947
+     one week left out: from -0.1192 to -0.0121. Largest week 34% of the cases, 4.6 weeks by weight
+    -> open
+Weeks: first day, cases and score for A, for B
+  2023-04-06    0           0
+  2023-04-13    0           0
+  2023-05-18    2 -0.093    0
+  2023-05-25   20 +0.086    3 +0.417
+  2023-06-01   12 +0.004    0
+  2023-06-08    1 -0.207    0
+  2023-06-15    3 -0.083    0
+  2023-06-22    2 +0.052    0
+  2023-07-13    9 -0.117    0
+  2023-07-20   11 +0.074    1 -0.591
+  2023-07-27   24 -0.058    0
+  2023-08-03   92 -0.029   29 -0.100
+  2023-08-10  104 +0.014   48 +0.033
+  2023-08-17   37 +0.001   16 -0.077
+  2023-08-24   84 +0.017   30 +0.236
+  2023-08-31   58 -0.001    9 -0.437
+  2023-09-07   25 -0.036    2 -0.637
+  2023-09-14   14 -0.039    1 -0.121
+  2023-09-21   29 -0.051    3 -1.569
+  2023-09-28    1 -0.029    0
+  2023-10-05    6 +0.018    0
+  2023-10-12    2 +0.160    0
+  2023-10-19    5 +0.006    0
+  2023-10-26    6 +0.018    1 -1.554
+  2023-11-02    0           0
+  2023-11-16    4 +0.268    0
+  2023-11-23    3 -0.088    0
+  2023-11-30    1 -0.130    0
+Without a vote
+  handovers beyond chance                            +0.1502  95% [+0.0979, +0.2653] in a minute  143 cases at 62 beginnings, 11 weeks
+     500 null scores of the same tables: mean -0.0027, 95% of them from -0.1589 to +0.1439
+  pairs 60 degrees apart or more: B                  -0.0600  95% [-0.2992, +0.0928]   104 cases at 49 beginnings, 11 weeks
+  clear bouts only: A                                -0.0129  95% [-0.0458, +0.0134]   189 cases at 66 beginnings, 17 weeks
+  clear bouts only: B                                +0.0220  95% [-0.2348, +0.1105]   66 cases at 25 beginnings, 8 weeks
+  no other bout within the two minutes: A            -0.0022  95% [-0.0230, +0.0169]   517 cases at 193 beginnings, 25 weeks
+  no other bout within the two minutes: B            -0.1100  95% [-0.3520, +0.0250]   125 cases at 56 beginnings, 11 weeks
+  chance windows of the same recording, at least 25 steps earlier, a reference that the null check finds biased
+    A                                                +0.0106  95% [-0.0125, +0.0360]   194 cases at 98 beginnings, 17 weeks
+    B                                                -0.5829  95% [-0.7551, +0.0065]   18 cases at 12 beginnings, 5 weeks
+
+$ python3 -I ways.py null ../slow-listeners 2023
+2023: 500 rotations of the bouts among recordings of the same season and length. No reaction is in these data.
+Verdicts are read against the scores of 500 other rotations.
+  A. null scores -0.0008, 95% of them from -0.0177 to +0.0170. Bias limit 0.0073: holds
+     verdicts in 500: more change than by chance 11, less change than by chance 10, small 406, open 73, too few cases 0. Limit 25 for a direction: holds
+     the week interval alone, left: above 0 in 19, below 0 in 25. Limit 25: holds
+  B. null scores -0.0061, 95% of them from -0.1958 to +0.1947. Bias limit 0.0525: holds
+     verdicts in 500: more at once 10, less at once 15, small 43, open 425, too few cases 7. Limit 25 for a direction: holds
+     the week interval alone, left: above 0 in 16, below 0 in 34. Limit 25: FAILS
+  'more change' for A or 'less at once' for B: 25 of 500. Limit 37.5: holds
+     the week interval alone, left: 52
+  -> THE RULES MAY BE SCORED
+Without a vote
+  handovers, null scores -0.0027, 95% of them from -0.1589 to +0.1439
+  chance windows of the same recording, at least 25 steps earlier: A -0.0196, 95% of them from -0.0505 to +0.0100
+                                                                    B -0.1224, 95% of them from -0.6161 to +0.3662
+  20% of the clicks lost in steps with a slow click, 100 rotations: A -0.0018, 95% of them from -0.0183 to +0.0165
+     verdicts: more change than by chance 1, less change than by chance 1, small 76, open 22, too few cases 0
+                                                                    B -0.0352, 95% of them from -0.2261 to +0.1397
+     verdicts: more at once 0, less at once 6, small 10, open 83, too few cases 1
+
+$ python3 -I ways.py plant ../slow-listeners 2023
+2023: an effect put into data with no reaction, 100 rotations each, read against 500 other rotations
+  in 5%: A +0.0150, verdicts: more change than by chance 34, less change than by chance 0, small 29, open 37, too few cases 0
+          B -0.0665, verdicts: more at once 0, less at once 12, small 6, open 81, too few cases 1
+  in 10%: A +0.0290, verdicts: more change than by chance 84, less change than by chance 0, small 4, open 12, too few cases 0
+          B -0.1037, verdicts: more at once 0, less at once 20, small 6, open 73, too few cases 1
+  in 20%: A +0.0579, verdicts: more change than by chance 100, less change than by chance 0, small 0, open 0, too few cases 0
+          B -0.1697, verdicts: more at once 0, less at once 42, small 2, open 55, too few cases 1
+  in 25%: A +0.0733, verdicts: more change than by chance 100, less change than by chance 0, small 0, open 0, too few cases 0
+          B -0.2068, verdicts: more at once 0, less at once 54, small 3, open 42, too few cases 1
+  in 30%: A +0.0892, verdicts: more change than by chance 100, less change than by chance 0, small 0, open 0, too few cases 0
+          B -0.2419, verdicts: more at once 0, less at once 64, small 1, open 34, too few cases 1
+  in 50%: A +0.1493, verdicts: more change than by chance 100, less change than by chance 0, small 0, open 0, too few cases 0
+          B -0.3863, verdicts: more at once 0, less at once 95, small 0, open 4, too few cases 1
+
+$ python3 -I toy.py
+  independent  A +0.0009 (se 0.0004)   B -0.0030 (se 0.0047)   same recording, earlier: A -0.0104 (se 0.0007)   B +0.0129 (se 0.0105)
+  shared       A -0.0003 (se 0.0006)   B -0.0019 (se 0.0062)   same recording, earlier: A -0.0120 (se 0.0011)   B +0.0578 (se 0.0112)
+  runs         A -0.0023 (se 0.0012)   B -0.0085 (se 0.0107)   same recording, earlier: A -0.0228 (se 0.0021)   B +0.0830 (se 0.0253)
+
+$ git show 506b1caac:experiments/slow-two-ways/ways.py > /tmp/v1/ways_v1.py && python3 -I v1_null.py /tmp/v1 ../slow-listeners
+  version 1 on 200 rotations of 2023: A +0.0069 (se 0.0009), B -0.1165 (se 0.0129)

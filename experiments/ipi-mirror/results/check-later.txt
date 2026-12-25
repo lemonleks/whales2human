@@ -1,0 +1,135 @@
+split=later
+sha256=17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856
+effect_log_1_005=0.004987541511039
+date_normalization=מרץ->03 (March), מאי->05 (May); ISO dates used for grouping
+dual_credit_rule=all raw focal rows on each split date, all documented tags, equal nClicks>=2, >=1 common positive ICI, every common positive pair within 0.002 seconds (2ms)
+numerical_tie_rule=abs(Delta)<1e-40 canonicalized to exact zero
+support_tail_rule=for observed mean>0 count sign flips>=observed; otherwise count sign flips<=observed
+percentile_rule=nearest-rank 95th percentile of exact whole-date sign-flip means
+[funnels]
+date=2015-04-01 tag=sw091b raw_primary_rows=128 raw_all_documented_tag_rows=247 source_date_spellings=['01-04-2015'] unusable_ipi=0 unusable_focal=0 unusable_duration=0 unusable_start=0 unusable_union=0 retained=128 focal_triples=19 overlap_or_horizon_failures=5 strict_overlap_failures=5 horizon_failures=0 dual_credit_exclusions=2 insufficient_decoys=12 scored=0 excluded_intervening_all_triples=0 excluded_intervening_scored=0 dual_flagged_primary_focal_rows=11 dual_flagged_all_tag_focal_rows=19 dual_matching_pairs=11 excluded_before_sequences=None
+date=2015-04-07 tag=sw097a raw_primary_rows=44 raw_all_documented_tag_rows=44 source_date_spellings=['07-04-2015'] unusable_ipi=0 unusable_focal=0 unusable_duration=0 unusable_start=0 unusable_union=0 retained=44 focal_triples=9 overlap_or_horizon_failures=4 strict_overlap_failures=4 horizon_failures=0 dual_credit_exclusions=0 insufficient_decoys=5 scored=0 excluded_intervening_all_triples=0 excluded_intervening_scored=0 dual_flagged_primary_focal_rows=0 dual_flagged_all_tag_focal_rows=0 dual_matching_pairs=0 excluded_before_sequences=None
+date=2015-04-10 tag=sw100b raw_primary_rows=173 raw_all_documented_tag_rows=220 source_date_spellings=['10-04-2015'] unusable_ipi=0 unusable_focal=0 unusable_duration=0 unusable_start=0 unusable_union=0 retained=173 focal_triples=28 overlap_or_horizon_failures=20 strict_overlap_failures=20 horizon_failures=0 dual_credit_exclusions=0 insufficient_decoys=8 scored=0 excluded_intervening_all_triples=0 excluded_intervening_scored=0 dual_flagged_primary_focal_rows=0 dual_flagged_all_tag_focal_rows=0 dual_matching_pairs=0 excluded_before_sequences=None
+date=2016-04-24 tag=sw115b raw_primary_rows=45 raw_all_documented_tag_rows=45 source_date_spellings=['24-04-2016'] unusable_ipi=0 unusable_focal=0 unusable_duration=0 unusable_start=0 unusable_union=0 retained=45 focal_triples=6 overlap_or_horizon_failures=2 strict_overlap_failures=2 horizon_failures=0 dual_credit_exclusions=0 insufficient_decoys=4 scored=0 excluded_intervening_all_triples=0 excluded_intervening_scored=0 dual_flagged_primary_focal_rows=0 dual_flagged_all_tag_focal_rows=0 dual_matching_pairs=0 excluded_before_sequences=None
+date=2016-05-12 tag=sw133b raw_primary_rows=157 raw_all_documented_tag_rows=209 source_date_spellings=['12-05-2016', '12-מאי-2016'] unusable_ipi=18 unusable_focal=157 unusable_duration=0 unusable_start=0 unusable_union=157 retained=0 focal_triples=0 overlap_or_horizon_failures=0 strict_overlap_failures=0 horizon_failures=0 dual_credit_exclusions=0 insufficient_decoys=0 scored=0 excluded_intervening_all_triples=0 excluded_intervening_scored=0 dual_flagged_primary_focal_rows=0 dual_flagged_all_tag_focal_rows=0 dual_matching_pairs=0 excluded_before_sequences=excluded before sequence construction: lacks wearer flags
+date=2016-05-13 tag=sw134a raw_primary_rows=42 raw_all_documented_tag_rows=42 source_date_spellings=['13-05-2016'] unusable_ipi=0 unusable_focal=0 unusable_duration=0 unusable_start=0 unusable_union=0 retained=42 focal_triples=8 overlap_or_horizon_failures=5 strict_overlap_failures=5 horizon_failures=0 dual_credit_exclusions=0 insufficient_decoys=3 scored=0 excluded_intervening_all_triples=0 excluded_intervening_scored=0 dual_flagged_primary_focal_rows=0 dual_flagged_all_tag_focal_rows=0 dual_matching_pairs=0 excluded_before_sequences=None
+date=2016-04-12 tag=sw103a raw_primary_rows=134 raw_all_documented_tag_rows=134 source_date_spellings=['12-04-2016'] unusable_ipi=8 unusable_focal=0 unusable_duration=0 unusable_start=0 unusable_union=8 retained=126 focal_triples=0 overlap_or_horizon_failures=0 strict_overlap_failures=0 horizon_failures=0 dual_credit_exclusions=0 insufficient_decoys=0 scored=0 excluded_intervening_all_triples=0 excluded_intervening_scored=0 dual_flagged_primary_focal_rows=0 dual_flagged_all_tag_focal_rows=0 dual_matching_pairs=0 excluded_before_sequences=excluded before sequence construction: reported large within-label IPI jumps
+dual_flagged_rows_total=19 dual_matching_pairs_total=11
+[candidate_audit]
+2015-04-01|sw091b|sw091b001_5849|triple=1|B1row=2707,Arow=2708,B2row=2709 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-01|sw091b|sw091b002_13101|triple=2|B1row=2737,Arow=2738,B2row=2739 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-01|sw091b|sw091b002_13101|triple=3|B1row=2739,Arow=2740,B2row=2741 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-01|sw091b|sw091b002_13101|triple=4|B1row=2741,Arow=2742,B2row=2743 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-01|sw091b|sw091b002_13101|triple=5|B1row=2743,Arow=2744,B2row=2745 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-01|sw091b|sw091b002_13142|triple=6|B1row=2749,Arow=2750,B2row=2751 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-01|sw091b|sw091b002_13142|triple=7|B1row=2752,Arow=2753,B2row=2754 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-01|sw091b|sw091b002_13142|triple=8|B1row=2755,Arow=2756,B2row=2757 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-01|sw091b|sw091b002_13142|triple=9|B1row=2757,Arow=2758,B2row=2759 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-01|sw091b|sw091b002_13142|triple=10|B1row=2759,Arow=2760,B2row=2761 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-01|sw091b|sw091b002_13142|triple=11|B1row=2761,Arow=2762,B2row=2763 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-01|sw091b|sw091b002_13142|triple=12|B1row=2763,Arow=2764,B2row=2765 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-01|sw091b|sw091b002_13142|triple=13|B1row=2765,Arow=2766,B2row=2767 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-01|sw091b|sw091b004_27401|triple=14|B1row=2774,Arow=2775,B2row=2776 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-01|sw091b|sw091b004_27401|triple=15|B1row=2779,Arow=2780,B2row=2781 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-01|sw091b|sw091b004_28079|triple=16|B1row=2789,Arow=2790,B2row=2791 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-01|sw091b|sw091b004_28079|triple=17|B1row=2792,Arow=2793,B2row=2794 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-01|sw091b|sw091b004_28079|triple=18|B1row=2794,Arow=2795,B2row=2796 EXCLUDED dual_credit B1=0 B2=1 excluded_intervening=0
+2015-04-01|sw091b|sw091b004_28079|triple=19|B1row=2803,Arow=2804,B2row=2805 EXCLUDED dual_credit B1=1 B2=0 excluded_intervening=0
+2015-04-07|sw097a|sw097a001_480|triple=1|B1row=2827,Arow=2828,B2row=2829 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-07|sw097a|sw097a001_480|triple=2|B1row=2829,Arow=2830,B2row=2831 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-07|sw097a|sw097a001_480|triple=3|B1row=2831,Arow=2832,B2row=2833 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-07|sw097a|sw097a001_480|triple=4|B1row=2833,Arow=2834,B2row=2835 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-07|sw097a|sw097a001_480|triple=5|B1row=2838,Arow=2839,B2row=2840 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-07|sw097a|sw097a001_524|triple=6|B1row=2842,Arow=2843,B2row=2844 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-07|sw097a|sw097a001_524|triple=7|B1row=2844,Arow=2845,B2row=2846 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-07|sw097a|sw097a001_524|triple=8|B1row=2846,Arow=2847,B2row=2848 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-07|sw097a|sw097a001_524|triple=9|B1row=2848,Arow=2849,B2row=2850 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_10029|triple=1|B1row=2976,Arow=2977,B2row=2978 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_10029|triple=2|B1row=2978,Arow=2979,B2row=2980 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_10029|triple=3|B1row=2985,Arow=2986,B2row=2987 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_10029|triple=4|B1row=2988,Arow=2989,B2row=2990 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_10029|triple=5|B1row=2990,Arow=2991,B2row=2992 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_10029|triple=6|B1row=2993,Arow=2994,B2row=2995 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_10029|triple=7|B1row=2995,Arow=2996,B2row=2997 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_10029|triple=8|B1row=2999,Arow=3000,B2row=3001 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_10029|triple=9|B1row=3006,Arow=3007,B2row=3008 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_10029|triple=10|B1row=3009,Arow=3010,B2row=3011 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_10029|triple=11|B1row=3011,Arow=3012,B2row=3013 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_10029|triple=12|B1row=3013,Arow=3014,B2row=3015 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_10029|triple=13|B1row=3015,Arow=3016,B2row=3017 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_131|triple=14|B1row=2929,Arow=2930,B2row=2931 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_131|triple=15|B1row=2934,Arow=2935,B2row=2936 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_131|triple=16|B1row=2936,Arow=2937,B2row=2938 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_131|triple=17|B1row=2939,Arow=2940,B2row=2941 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_131|triple=18|B1row=2943,Arow=2944,B2row=2945 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_131|triple=19|B1row=2945,Arow=2946,B2row=2947 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_131|triple=20|B1row=2947,Arow=2948,B2row=2949 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_131|triple=21|B1row=2955,Arow=2956,B2row=2957 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_131|triple=22|B1row=2957,Arow=2958,B2row=2959 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_19048|triple=23|B1row=3075,Arow=3076,B2row=3077 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_19048|triple=24|B1row=3077,Arow=3078,B2row=3079 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_19092|triple=25|B1row=3082,Arow=3083,B2row=3084 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_19092|triple=26|B1row=3085,Arow=3086,B2row=3087 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_19092|triple=27|B1row=3087,Arow=3088,B2row=3089 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2015-04-10|sw100b|sw100b001_229|triple=28|B1row=2962,Arow=2963,B2row=2964 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2016-04-24|sw115b|sw115b001_45|triple=1|B1row=3452,Arow=3453,B2row=3454 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2016-04-24|sw115b|sw115b001_45|triple=2|B1row=3454,Arow=3455,B2row=3456 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2016-04-24|sw115b|sw115b001_45|triple=3|B1row=3456,Arow=3457,B2row=3458 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2016-04-24|sw115b|sw115b001_45|triple=4|B1row=3458,Arow=3459,B2row=3460 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2016-04-24|sw115b|sw115b001_45|triple=5|B1row=3460,Arow=3461,B2row=3462 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2016-04-24|sw115b|sw115b001_45|triple=6|B1row=3462,Arow=3463,B2row=3464 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2016-05-13|sw134a|sw134a001_10|triple=1|B1row=3897,Arow=3898,B2row=3899 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2016-05-13|sw134a|sw134a001_10|triple=2|B1row=3899,Arow=3900,B2row=3901 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2016-05-13|sw134a|sw134a001_10|triple=3|B1row=3901,Arow=3902,B2row=3903 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2016-05-13|sw134a|sw134a001_10|triple=4|B1row=3904,Arow=3905,B2row=3906 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2016-05-13|sw134a|sw134a001_319|triple=5|B1row=3910,Arow=3911,B2row=3912 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2016-05-13|sw134a|sw134a001_319|triple=6|B1row=3912,Arow=3913,B2row=3914 EXCLUDED insufficient_decoys n=0 excluded_intervening=0
+2016-05-13|sw134a|sw134a001_319|triple=7|B1row=3915,Arow=3916,B2row=3917 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+2016-05-13|sw134a|sw134a001_319|triple=8|B1row=3917,Arow=3918,B2row=3919 EXCLUDED timing overlap=1 horizon=0 excluded_intervening=0
+[sequence_scores]
+[primary]
+sequences=0 dates=0
+date_Delta=
+date_raw_I=
+per_tag_counts=
+equal_date_raw_I=NA
+equal_date_Delta=NA
+raw_I_wins_ties_losses=(0, 0, 0)
+Delta_wins_ties_losses=(0, 0, 0)
+sign_flip_support_p=0/0=NA
+sign_flip_q95_nearest_rank=NA
+date_deletions=
+largest_date_deletions=
+development_or_transfer_gates=at_least_50_sequences_and_5_dates:0,raw_I_positive:0,Delta_at_least_effect:0,sign_flip_p_at_most_0_05:0,all_single_date_deletions_positive:0
+all_gates=0
+delta_largest_positive=NONE
+delta_largest_negative=NONE
+actual_largest_positive=NONE
+actual_largest_negative=NONE
+[reverse_control]
+sequences=0 dates=0
+date_Delta=
+date_raw_I=
+per_tag_counts=
+equal_date_raw_I=NA
+equal_date_Delta=NA
+raw_I_wins_ties_losses=(0, 0, 0)
+Delta_wins_ties_losses=(0, 0, 0)
+sign_flip_support_p=0/0=NA
+sign_flip_q95_nearest_rank=NA
+date_deletions=
+largest_date_deletions=
+[six_readings_control]
+sequences=0 dates=0
+date_Delta=
+date_raw_I=
+per_tag_counts=
+equal_date_raw_I=NA
+equal_date_Delta=NA
+raw_I_wins_ties_losses=(0, 0, 0)
+Delta_wins_ties_losses=(0, 0, 0)
+sign_flip_support_p=0/0=NA
+sign_flip_q95_nearest_rank=NA
+date_deletions=
+largest_date_deletions=
+within_2_percent_actual_A=B1:0,B2:0,both:0,total:0

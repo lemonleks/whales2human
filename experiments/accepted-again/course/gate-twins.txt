@@ -1,0 +1,2 @@
+same direction (under 4 degrees apart): 968 pairs, flagged 453 (46.8%); T 50/90/99/100% [0.462 0.818 0.949 0.982] control, largest 0.062
+12 degrees apart or more: 2722 pairs, flagged 0 (0.0%); T 50/90/99/100% [0.01  0.019 0.029 0.05 ] control, largest 0.055

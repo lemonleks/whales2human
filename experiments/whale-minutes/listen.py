@@ -33,6 +33,7 @@ from scipy import signal
 
 OCTAVES = 16 * 2.0 ** np.arange(9)  # Hz, middle of each band of the background, 16 Hz to 4 kHz
 MOST = 40000  # clicks in a recording, above it is noise (as in far.py)
+JOBS = int(os.environ.get("JOBS", 2))  # processes at a time in the programs that read OUT
 
 
 def recorders():

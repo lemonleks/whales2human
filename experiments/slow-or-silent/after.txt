@@ -1,0 +1,27 @@
+1. The margin
+   ratio 0.857, range with 20,000 draws 0.667 to 1.045, limit 0.615
+   without any one week the lower end lies between 0.628 and 0.700. Weeks whose loss turns the verdict: 0 of 30
+   if callers came back 0.62 times as often, 27 or more of 51: chance 0.019. If as often as others, 27 or fewer: 0.112
+2. How many callers are chance rows, or another whale than the one that hunted?
+   callers 53. With every low click moved by up to 2 s: 2.8 ([3, 3, 5, 3, 0]). With the rows turned to another direction: 4.6 ([5, 2, 8, 5, 3])
+3. Clear rows only: seven slow clicks or more, steady within 5%, as in T-2038
+   clear rows                                  7 of 14   expected   9.0  difference -13.9 points (-36.4 to +13.1)  ratio 0.78 (0.43 to 1.21)  12 weeks
+4. With 2023, whose outcomes had been seen (not a test)
+   2023 by these rules                        12 of 21   expected  11.5  difference  +2.6 points (-12.1 to +16.3)  ratio 1.05 (0.81 to 1.32)  10 weeks
+   all three years                            39 of 72   expected  43.0  difference  -5.5 points (-14.9 to +3.8)  ratio 0.91 (0.75 to 1.06)  40 weeks
+   all three, when the row is first known     61 of 98   expected  65.0  difference  -4.1 points (-11.8 to +3.8)  ratio 0.94 (0.82 to 1.06)  43 weeks
+5. Other horizons
+   60 s                                       23 of 63   expected  28.3  difference  -8.4 points (-20.9 to +5.4)  ratio 0.81 (0.53 to 1.12)  31 weeks
+   180 s                                      20 of 33   expected  24.6  difference -14.1 points (-30.5 to +1.8)  ratio 0.81 (0.58 to 1.02)  21 weeks
+6. Could another whale in the same direction be taken for his return?
+   any direction without hunting for 80 s, at the same moments: hunting within 120 s in 5.9% of 15131
+7. The verdict with some callers that are none
+   3 of 53 wrong: lower end for the true callers 0.65, best value 0.85. 27 or more at 0.62 for the true ones: chance 0.030
+   5 of 53 wrong: lower end for the true callers 0.63, best value 0.84. 27 or more at 0.62 for the true ones: chance 0.041
+   7 of 53 wrong: lower end for the true callers 0.62, best value 0.84. 27 or more at 0.62 for the true ones: chance 0.054
+   callers that hunt again: 53%, range over weeks ['40%', '65%']
+8. Both at once: some callers are none, and some returns are another whale's
+   0 of 53 wrong, 5.9% foreign returns: ratio 0.84 (0.63 to 1.05)
+   3 of 53 wrong, 5.9% foreign returns: ratio 0.83 (0.61 to 1.05)
+   5 of 53 wrong, 5.9% foreign returns: ratio 0.83 (0.59 to 1.06)
+   7 of 53 wrong, 5.9% foreign returns: ratio 0.82 (0.58 to 1.06)

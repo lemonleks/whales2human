@@ -1,0 +1,45 @@
+found in draws of the size of each whale test / with the grunts dealt anew / with the same odds at the base rate of the whale test
+| Test | Page | Units | With cue | Without | Pairs drawn | friendly | gives way | caller |
+(odds used, friendly: x0.63)
+(odds used, gives way: x0.30)
+(odds used, caller: x4.53)
+| T-368 | buzz-direction | 4 | 258 | 153 | 69 | 0 / 4 / 44% | 100 / 5 / 95% | 100 / 5 / 100% |
+| F05 | fast-listener | 4 | 9 | 28 | 6 | 5 / 10 / 0% | 32 / 4 / 0% | 68 / 6 / 48% |
+| T-131 | matched-reply | 7 | 243 | 223 | 71 | 0 / 5 / 69% | 100 / 5 / 100% | 100 / 5 / 100% |
+| T-11 | overlap | 7 | 24 | 24 | 8 | 0 / 1 / 21% | 48 / 5 / 63% | 79 / 5 / 77% |
+| T-179 | repeated-buzz | 4 | 560 | 272 | 145 | 0 / 4 / 70% | 100 / 5 / 100% | 100 / 4 / 100% |
+| T-53 | resurfacing | 7 | 42 | 9 | 11 | 0 / 0 / 15% | 46 / 6 / 23% | 66 / 4 / 15% |
+| T-420 | return-competition | 7 | 115 | 1136 | 177 | 0 / 6 / 76% | 100 / 4 / 100% | 100 / 4 / 100% |
+| T-38 | sixth-click | 9 | 57 | 289 | 52 | 0 / 6 / 21% | 94 / 4 / 64% | 100 / 4 / 100% |
+| T-403 | size-reply | 7 | 41 | 226 | 39 | 1 / 7 / 36% | 87 / 4 / 93% | 100 / 5 / 100% |
+| T-51 | thirdvoice | 5 | 56 | 132 | 28 | 0 / 5 / 39% | 89 / 5 / 94% | 99 / 5 / 100% |
+| T-156 | timing-risk | 7 | 275 | 234 | 79 | 0 / 5 / 72% | 100 / 6 / 100% | 100 / 5 / 100% |
+| T-372 | trio-effort | 3 | 96 | 96 | 28 | 0 / 4 / 48% | 93 / 6 / 99% | 100 / 5 / 100% |
+| T-191 | surface-buzz | 4 | 84 | 86 | 27 | 0 / 5 / 21% | 90 / 6 / 58% | 100 / 6 / 99% |
+| T-31 | recipient-roll | 5 | 304 | 33 | 76 | 0 / 2 / 35% | 95 / 5 / 90% | 100 / 5 / 99% |
+| T-335 | caller-acceleration | 7 | 45 | 159 | 29 | 1 / 8 / 30% | 84 / 5 / 81% | 99 / 6 / 100% |
+| T-386 | voice-reply | 6 | 84 | 74 | 25 | 0 / 4 / 43% | 89 / 5 / 97% | 100 / 5 / 100% |
+| T-426 | second-sensor | 6 | 54 | 270 | 47 | 0 / 7 / 22% | 94 / 5 / 65% | 100 / 5 / 100% |
+| T-500 | phase-entry | 7 | 70 | 70 | 21 | 0 / 3 / 11% | 86 / 4 / 19% | 99 / 5 / 70% |
+| T-641 | third-depth | 3 | 115 | 117 | 37 | 0 / 6 / 54% | 97 / 5 / 99% | 100 / 5 / 100% |
+| T-211 | long-return | 7 | 9 | 25 | 5 | 4 / 9 / 1% | 29 / 3 / 2% | 64 / 5 / 57% |
+| T-1317 | unanswered | 14 | 772 | 153 | 192 | 0 / 4 / 54% | 100 / 6 / 98% | 100 / 5 / 100% |
+| T-1832 | type-change-turn | 7 | 18 | 135 | 22 | 3 / 9 / 24% | 60 / 4 / 71% | 92 / 6 / 87% |
+| T-2637 | same-call-again | 14 | 615 | 568 | 177 | 0 / 4 / 96% | 100 / 5 / 100% | 100 / 6 / 100% |
+| T01 | within-tag-listener | 12 | 58 | 261 | 47 | 0 / 7 / 0% | 94 / 5 / 0% | 100 / 5 / 74% |
+friendly: 80% or more in 0 of 24 by draws (median 0%, by chance 5%), in 1 of 24 at the own base rate (median 35%)
+gives way: 80% or more in 19 of 24 by draws (median 93%, by chance 5%), in 14 of 24 at the own base rate (median 92%)
+caller: 80% or more in 20 of 24 by draws (median 100%, by chance 5%), in 18 of 24 at the own base rate (median 100%)
+approaches needed, 28% with a grunt
+   30 asked, 34 drawn from 5 pairs: {'friendly': '4% (chance 8%)', 'gives way': '27% (chance 3%)', 'caller': '61% (chance 6%)'}
+   50 asked, 54 drawn from 8 pairs: {'friendly': '1% (chance 4%)', 'gives way': '40% (chance 4%)', 'caller': '75% (chance 5%)'}
+   100 asked, 105 drawn from 15 pairs: {'friendly': '1% (chance 5%)', 'gives way': '65% (chance 4%)', 'caller': '93% (chance 6%)'}
+   200 asked, 205 drawn from 29 pairs: {'friendly': '1% (chance 5%)', 'gives way': '89% (chance 5%)', 'caller': '100% (chance 5%)'}
+   300 asked, 306 drawn from 42 pairs: {'friendly': '0% (chance 6%)', 'gives way': '98% (chance 5%)', 'caller': '100% (chance 5%)'}
+   500 asked, 507 drawn from 70 pairs: {'friendly': '0% (chance 6%)', 'gives way': '100% (chance 4%)', 'caller': '100% (chance 5%)'}
+   700 asked, 707 drawn from 98 pairs: {'friendly': '0% (chance 6%)', 'gives way': '100% (chance 5%)', 'caller': '100% (chance 5%)'}
+   1000 asked, 1008 drawn from 139 pairs: {'friendly': '0% (chance 6%)', 'gives way': '100% (chance 5%)', 'caller': '100% (chance 5%)'}
+   1500 asked, 1510 drawn from 209 pairs: {'friendly': '0% (chance 6%)', 'gives way': '100% (chance 5%)', 'caller': '100% (chance 4%)'}
+   2000 asked, 2012 drawn from 278 pairs: {'friendly': '0% (chance 5%)', 'gives way': '100% (chance 5%)', 'caller': '100% (chance 5%)'}
+   3000 asked, 3018 drawn from 416 pairs: {'friendly': '0% (chance 5%)', 'gives way': '100% (chance 5%)', 'caller': '100% (chance 6%)'}
+   4000 asked, 4021 drawn from 554 pairs: {'friendly': '0% (chance 5%)', 'gives way': '100% (chance 5%)', 'caller': '100% (chance 5%)'}

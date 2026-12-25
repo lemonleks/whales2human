@@ -64,7 +64,7 @@ The group with the poorest marks gives the most "answers" and nearly half of the
 - **Do not take the loudest tag for the caller when whales are close.** Ask for a margin, or for arrival times with a source far enough from its tag. A chance level that moves one whale's calls against the other's does not see wrong marks, because the fault moves away with the shift.
 - **Where this could matter here.** [@egbred showed](../current/caller-audio.md) that the wearer marks of S19A and S04 behave as marks of loudness. We read the five pages that a reviewer named. [gap-transfer](../current/gap-transfer.md) (S19A and S04), [join-witness](../current/join-witness.md) (S19A), [may-five](../current/may-five.md) and [arrival-level](../current/arrival-level.md) (both S04) do use such marks. Only join-witness looks at quick starts, and it is itself a check of the credit. The other three forecast rhythm or stop before the outcome, and none of the four claims a reply. [convergence](../current/convergence.md) uses S01, counts no starts and is not affected.
 - The lag at two tags can be read from short cut-out files, though their times are rounded to a tenth of a second. It is then known within 100 ms only.
-- **Not answered:** whether humpbacks answer each other.
+- **Not answered:** whether humpbacks answer each other. A later test of leaps and slaps between separate groups, where the sender is certain, found no frequent answer either ([T-2746](leap-follow.md), 24 December 2026). It says nothing about calls or about whales side by side.
 
 ## What was known
 

@@ -1,0 +1,8 @@
+set off within 5 km 0 row (0, 5) chances 58.0 p<=.05 0.025 NO 0.435 extra -0.01
+set off within 5 km 0 row (0, 10) chances 199.0 p<=.05 0.02 NO 0.855 extra -0.01
+set off within 5 km 0.2 row (0, 5) chances 58.0 p<=.05 0.63 NO 0.0 extra 0.121
+set off within 5 km 0.2 row (0, 10) chances 203.0 p<=.05 0.14 NO 0.335 extra 0.026
+set off within 5 km 0.3 row (0, 5) chances 58.0 p<=.05 0.795 NO 0.0 extra 0.171
+set off within 5 km 0.3 row (0, 10) chances 205.0 p<=.05 0.345 NO 0.22 extra 0.04
+set off within 5 km 0.4 row (0, 5) chances 57.0 p<=.05 0.95 NO 0.0 extra 0.234
+set off within 5 km 0.4 row (0, 10) chances 206.0 p<=.05 0.475 NO 0.085 extra 0.054

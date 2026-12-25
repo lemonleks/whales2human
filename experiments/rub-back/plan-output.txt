@@ -1,0 +1,30 @@
+touches 1035, clips 99, dates 42
+  2014: touches 94, giver and receiver both named 67
+  2015: touches 159, giver and receiver both named 99
+  2016: touches 253, giver and receiver both named 155
+  2017: touches 219, giver and receiver both named 0
+  2018: touches 310, giver and receiver both named 0
+giver and receiver both named 321, dates 27
+touches of a named pair with unknown giver 484
+unbroken runs 58, dates 17, pairs 49, steps 120
+  steps up to 10 s 50, up to 60 s 97, longer 23
+  runs of three or more touches 24, dates 14, pairs 21, steps 86
+  touches per run [9, 9, 8, 7, 6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+
+1000 made-up worlds each, seed 9; per cent with each verdict
+world | rubs back | goes on | one date | not shown beyond 10 s | plain undecided | mean seen | mean expected
+no link, givers of every kind | 0.9 | 1.1 | 0.4 | 0.6 | 97.0 | 33 | 33
+no link, givers nearly even | 0.5 | 1.2 | 0.3 | 0.7 | 97.3 | 44 | 44
+no link, one is nearly always the giver | 0.5 | 0.9 | 0.6 | 0.6 | 97.4 | 19 | 18
+no link, the habit drifts | 0.3 | 3.4 | 0.8 | 0.1 | 95.4 | 38 | 39
+no link, same giver within 5 s logged once | 2.3 | 0.0 | 3.1 | 52.8 | 41.8 | 50 | 44
+no link, same giver within 10 s logged once | 0.6 | 0.0 | 1.0 | 93.3 | 5.1 | 59 | 47
+no link, every touch within 3 s is a double entry | 1.6 | 0.0 | 0.5 | 11.9 | 86.0 | 45 | 41
+rubs back 30% | 35.3 | 0.0 | 3.8 | 17.9 | 43.0 | 56 | 49
+rubs back 40% | 62.7 | 0.0 | 1.6 | 18.1 | 17.6 | 63 | 53
+rubs back 50% | 83.1 | 0.0 | 1.0 | 12.0 | 3.9 | 69 | 57
+rubs back 50%, givers nearly even | 82.4 | 0.0 | 1.3 | 10.7 | 5.6 | 73 | 60
+rubs back 50%, only within 10 s | 1.6 | 0.0 | 0.6 | 35.6 | 62.2 | 53 | 47
+rubs back 70% | 98.9 | 0.0 | 0.0 | 1.1 | 0.0 | 82 | 63
+goes on 30% | 0.0 | 17.3 | 5.3 | 0.0 | 77.4 | 23 | 27
+goes on 50% | 0.0 | 35.7 | 8.0 | 0.0 | 56.3 | 17 | 21

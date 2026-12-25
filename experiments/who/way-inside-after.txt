@@ -1,0 +1,23 @@
+georges2022 and georges2023 and georges2024 and jordan2023 and wilkinson2024 and basin2023
+  likeness of the course with its own earlier one, with another whale's, then the share of the drift that each foretells
+  as planned                                   +0.49 (+0.32 to +0.60) n=408  +0.27 (+0.00 to +0.53) n=259  both: +0.53 (+0.32 to +0.63), +0.13 (-0.04 to +0.34) n=177
+    georges2022 alone                          +0.35 (-0.19 to +0.71) n=82   +0.46 (-0.80 to +0.61) n=30  
+    georges2023 alone                          +0.50 (+0.12 to +0.76) n=39                      too few n=11  
+    georges2024 alone                          +0.21 (-0.12 to +0.54) n=55   +0.22 (-0.55 to +0.50) n=48  
+    jordan2023 alone                           +0.63 (+0.50 to +0.71) n=198  +0.22 (-0.09 to +0.63) n=165  both: +0.62 (+0.43 to +0.73), +0.12 (-0.07 to +0.34) n=129
+    wilkinson2024 alone                        +0.26 (-0.74 to +0.70) n=32                      too few n=5   
+    basin2023 alone                                               too few n=2                       too few n=0   
+  two whales from 0.3 ms                       +0.49 (+0.32 to +0.60) n=408  +0.35 (+0.19 to +0.50) n=309  both: +0.46 (+0.27 to +0.54), +0.21 (+0.08 to +0.34) n=213
+  two whales from 1 ms                         +0.49 (+0.32 to +0.60) n=408  +0.26 (-0.18 to +0.63) n=174  both: +0.51 (+0.14 to +0.61), +0.19 (-0.12 to +0.54) n=126
+  another whale 12 degrees away or more        +0.49 (+0.32 to +0.60) n=408  +0.24 (-0.04 to +0.52) n=223  both: +0.58 (+0.36 to +0.67), +0.04 (-0.14 to +0.27) n=161
+  another whale 25 degrees away or more        +0.49 (+0.32 to +0.60) n=408  +0.20 (-0.08 to +0.48) n=181  both: +0.62 (+0.43 to +0.70), +0.06 (-0.12 to +0.24) n=136
+  0.05 to 0.4 hours earlier                    +0.56 (+0.39 to +0.68) n=204  +0.24 (-0.06 to +0.59) n=140  both: +0.48 (+0.17 to +0.75), +0.09 (-0.19 to +0.28) n=47
+  0.2 to 0.8 hours earlier                     +0.51 (+0.33 to +0.63) n=332  +0.29 (-0.05 to +0.62) n=205  both: +0.51 (+0.25 to +0.60), +0.19 (+0.01 to +0.43) n=116
+  0.8 to 1.5 hours earlier                     +0.40 (+0.24 to +0.51) n=227  +0.17 (-0.04 to +0.50) n=156  both: +0.44 (+0.12 to +0.61), +0.16 (-0.09 to +0.52) n=91
+  1.5 to 3 hours earlier                       +0.11 (-0.08 to +0.28) n=254  -0.00 (-0.22 to +0.27) n=175  both: +0.16 (-0.03 to +0.40), -0.04 (-0.37 to +0.26) n=106
+  3 to 6 hours earlier                         -0.32 (-0.53 to -0.03) n=195  +0.36 (+0.11 to +0.66) n=186  both: -0.42 (-0.74 to +0.18), +0.74 (+0.46 to +1.34) n=87
+  6 to 12 hours earlier                        -0.40 (-0.56 to -0.13) n=128  -0.19 (-0.48 to -0.03) n=177  both: -0.55 (-0.87 to +0.19), -0.11 (-0.81 to +0.13) n=67
+  20 to 28 hours earlier                       +0.07 (-0.41 to +0.26) n=113  -0.22 (-0.64 to -0.03) n=136  both: +0.25 (-0.26 to +0.68), -0.15 (-1.13 to +0.21) n=57
+  two whales of one recording, 12 degrees apart or more, whole tracks
+  all with a clear spacing                     +0.37 (+0.23 to +0.55) 160 pairs, 20 weeks
+  surely two by the spacing                    +0.36 (+0.03 to +0.76) 76 pairs, 16 weeks

@@ -1,0 +1,3 @@
+each encounter in step with chance 0.0, moves up to 2 min apart: 66 seas, mean cases 90, median gain -0.8, seen in 2%
+each encounter in step with chance 0.8, moves up to 2 min apart: 66 seas, mean cases 75, median gain +61.7, seen in 79%
+each encounter in step with chance 0.8, moves up to 1 min apart: 66 seas, mean cases 64, median gain +51.8, seen in 71%

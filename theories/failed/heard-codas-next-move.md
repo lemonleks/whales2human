@@ -41,3 +41,5 @@ The plan reads the rows in order. A over 50 means "Not shown", and nothing furth
 - **A displaced stream can win by chance.** Before the run we compared both programs on one displaced stream. It had places 7, 1 and 624, which would have read "a lead". The plan expects this in 1 to 3 of 100 empty tries. No option was changed after it.
 
 **Next decisive test.** 20 to 24 new dates with at least 90 forecast moments each, for a full reaction to 1 coda in 5, with uncut sound, movement at 10 Hz and callers proven by a second tag. The [plan](../../experiments/listener-plan/plan.md#what-a-confirmation-needs) has the numbers. These 13 dates should not be asked again.
+
+**Note, 24 December 2026.** [T-2642](../current/largest-hidden-effect.md) asks for one limit per act on the same dates and one more, the dive included. After a coda of another whale sharp turns are at most 3.45 times as frequent as in like moments, and dives at most 0.72 times. For hard swimming (5.3) and coming up (no limit) the recordings cannot tell.

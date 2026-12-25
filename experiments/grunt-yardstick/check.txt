@@ -1,0 +1,5 @@
+12215 3386
+situations 1025 rows 4707
+friendly: same situation -0.44 points, p 0.193; squared error taken off on unseen pairs +0.08%
+gives way: same situation -13.51 points, p 0.003; squared error taken off on unseen pairs +3.49%
+caller: same situation +27.88 points, p 0.003; squared error taken off on unseen pairs +7.77%

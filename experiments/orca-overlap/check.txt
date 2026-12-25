@@ -1,0 +1,36 @@
+Iceland: 7055 calls (3 listed twice), 97 files, 19 units; pairs 266 in 14 units, 13 left out
+Residents: 3802 calls (0 listed twice), 199 files, 46 units; pairs 145 in 18 units, 2 left out
+Planned
+  both, far                                             127 of  411, expected   128.2, ratio 0.99 (0.783 to 1.153)
+  both, near                                             39 of  164, expected    50.4, ratio 0.77 (0.442 to 1.050)
+  Iceland, far                                           90 of  266, expected    84.1, ratio 1.07 (0.879 to 1.259)
+  Residents, far                                         37 of  145, expected    44.1, ratio 0.84 (0.471 to 1.161)
+  next call, Iceland                                    914 of 3260, expected  1110.2, ratio 0.82 (0.692 to 0.966)
+  next call, Residents                                 1099 of 2032, expected   817.2, ratio 1.34 (1.218 to 1.493)
+  without rb20150929                                    126 of  365, expected   119.2, ratio 1.06 (0.919 to 1.195)
+Pairs whose .2 s or .1 s sits exactly on the edge: with plain floating-point comparison 261 and 145 pairs, with exact edges 266 and 145
+  both, near, one near call is enough                   112 of  380, expected   127.8, ratio 0.88 (0.664 to 1.036)
+The date rb20150929
+  1 sound file, 298 s from first to last call, 155 typed calls, 76 with any note of calls overlapped
+  boxes with a note of several calls of one type: {'rb20150929': 10, 'smru20190827': 8, 'smru20200913': 5, 'bp20180915': 4, 'smru20190822': 3} of 46
+  types in its pairs: [('S36', 31), ('S10', 20), ('S19', 18), ('S42', 7), ('S37i', 4), ('S44', 3)]
+  its noted boxes added as same-type pairs              137 of  421, expected   131.5, ratio 1.04 (0.913 to 1.165)
+  all noted boxes added (single-type only)              165 of  449, expected   144.1, ratio 1.14 (1.020 to 1.312)
+Long calls overlap more often: calls around weighted by their length
+  both                                                  127 of  411, expected   135.9, ratio 0.93 (0.744 to 1.079)
+  Iceland                                                90 of  266, expected    90.0, ratio 1.00 (0.839 to 1.164)
+  Residents                                              37 of  145, expected    45.9, ratio 0.81 (0.448 to 1.105)
+Made-up types, own program, 200 tables a row: "no" in %; middle ratio of overlapping calls; middle ratio of next calls in Iceland and Residents (real: 0.82 and 1.34); share of calls within 3 s of another whale that really copied
+  no link                                                    96   0.88   1.44 1.24    0%
+  no link, no habit                                          66   1.00   1.00 1.00    0%
+  10% copied                                                  0   1.27   1.65 1.36   10%
+  20% copied                                                  0   1.64   1.84 1.47   20%
+  20% copied, strong habit                                    0   1.46   1.81 1.47   20%
+  20% copied, own lists, only own types copied               44   1.04   1.51 1.34   10%
+  the same, strong habit                                     78   0.96   1.54 1.34   10%
+  the same, 40% tried                                         0   1.34   1.68 1.45   20%
+  the same, 40% tried, strong habit                          10   1.20   1.67 1.43   21%
+  20% copied, no habit                                        0   1.75   1.48 1.22   20%
+  the same, own lists, only own types copied                 21   1.09   1.19 1.11   10%
+  20% copied, strong habit, 30% of Resident matches lost      0   1.39   1.81 1.47   20%
+  20% copied, own lists, 30% of Resident matches lost        72   0.95   1.51 1.35   10%

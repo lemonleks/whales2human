@@ -1,0 +1,124 @@
+Output of version 4 of ways.py and toy.py on 2026-12-24. The development season and made-up tables only.
+
+$ python3 -I ways.py count ../slow-listeners 2023
+  2023: 229 beginnings of T-2038, 123 of this plan in 24 weeks, 34 of clear bouts, 311 listeners at them, 289 pairs 30 degrees apart at 80
+
+$ python3 -I ways.py score ../slow-listeners 2023
+2023: 229 beginnings of T-2038, 90 too early or too late in the recording, 16 with a slow click of another bout in the three minutes before
+  123 beginnings in 24 weeks, 311 listeners at them, 289 pairs at 80, 63 live pairs at 31
+Null check: 500 rotations of the bouts among recordings of the same season and length, read against 500 other rotations
+  null scores of A: mean -0.0016, 95% of them from -0.0270 to +0.0208. Bias limit 0.0075: holds
+  verdicts: above 8, above and small 0, below 8, below and small 0, small 74, open 410, no verdict 0
+  large enough for a verdict: 500, at least 475: holds. A direction at most 25 times: holds
+  A. change across the onset minus change a minute earlier +0.0038  95% [-0.0232, +0.0266] of the minute  311 cases at 117 beginnings, 21 weeks
+     one week left out: from -0.0099 to +0.0093. Largest week 24% of the cases, 8.1 weeks by weight
+    -> open
+Weeks: first day, cases and score for A, for B
+  2023-04-13    0           0       
+  2023-05-25   13 +0.051    8 +0.146
+  2023-06-01    4 +0.146    0       
+  2023-06-08    1 +0.083    0       
+  2023-06-22    2 -0.042    0       
+  2023-07-13    4 -0.125    1 +0.417
+  2023-07-20    8 +0.052    4 -0.250
+  2023-07-27   14 -0.012    7 +0.119
+  2023-08-03   51 +0.000   44 +0.076
+  2023-08-10   76 +0.046  107 -0.057
+  2023-08-17   23 -0.011   26 +0.353
+  2023-08-24   30 -0.028   38 -0.057
+  2023-08-31   33 -0.043   32 -0.034
+  2023-09-07   18 -0.037   11 -0.197
+  2023-09-14    7 -0.036    6 -0.361
+  2023-09-21    9 -0.019    3 -1.028
+  2023-10-05    6 +0.028    0       
+  2023-10-12    0           0       
+  2023-10-19    2 +0.167    0       
+  2023-10-26    6 +0.000    2 -0.542
+  2023-11-02    0           0       
+  2023-11-16    2 +0.292    0       
+  2023-11-23    1 -0.417    0       
+  2023-11-30    1 -0.417    0       
+Without a vote
+  the rises in A                                       -0.0086  95% [-0.0246, +0.0091]   311 cases at 117 beginnings, 21 weeks
+     null scores: mean +0.0019, 95% of them from -0.0301 to +0.0324
+  the falls in A                                       +0.0123  95% [-0.0225, +0.0398]   311 cases at 117 beginnings, 21 weeks
+     null scores: mean -0.0035, 95% of them from -0.0294 to +0.0224
+  change with its sign, after minus before             -0.0225  95% [-0.0417, +0.0034]   311 cases at 117 beginnings, 21 weeks
+     null scores: mean -0.0012, 95% of them from -0.0285 to +0.0247
+     whether the mean moved by 0.04 is not known
+  A, 30 clicks or more outside the minute after        -0.0036  95% [-0.0332, +0.0202]   298 cases at 115 beginnings, 21 weeks
+     null scores: mean -0.0063, 95% of them from -0.0321 to +0.0178
+  A, 30 clicks or more before the onset step           -0.0058  95% [-0.0417, +0.0241]   257 cases at 113 beginnings, 21 weeks
+     null scores: mean -0.0154, 95% of them from -0.0455 to +0.0088
+  B. both at once, after minus before                  -0.0136  95% [-0.0969, +0.0995]   289 cases at 80 beginnings, 13 weeks
+     null scores: mean -0.0174, 95% of them from -0.0972 to +0.0592
+  B one minute earlier: before minus the minute earlier -0.0580  95% [-0.1279, +0.0229]   289 cases at 80 beginnings, 13 weeks
+     null scores: mean +0.0049, 95% of them from -0.0815 to +0.0899
+  handovers, after minus before                        +0.0138  95% [-0.0293, +0.0780]   289 cases at 80 beginnings, 13 weeks
+     null scores: mean +0.0066, 95% of them from -0.0659 to +0.0839
+  pairs 60 degrees apart or more: B                    -0.0428  95% [-0.1393, +0.1426]   226 cases at 69 beginnings, 13 weeks
+  clear bouts only: A                                  -0.0063  95% [-0.0662, +0.0493]   92 cases at 33 beginnings, 14 weeks
+  no other bout in the minute after either: A          +0.0030  95% [-0.0254, +0.0264]   306 cases at 115 beginnings, 21 weeks
+  beginnings from step 25: A                           -0.0053  95% [-0.0332, +0.0144]   410 cases at 155 beginnings, 24 weeks
+  and two minutes without a slow click, not three: A   -0.0068  95% [-0.0357, +0.0135]   417 cases at 160 beginnings, 24 weeks
+For a recount, in full
+  A 311 cases at 117 beginnings in 21 weeks, score 0.0037513397642015005, interval -0.02316076294277929 0.026581865622961512, one week left out -0.009929078014184398 0.009292565947242206
+  U 311 cases at 117 beginnings in 21 weeks, score -0.00857449088960343, interval -0.02462121212121212 0.009099616858237548, one week left out -0.012295081967213115 -0.005775577557755775
+  D 311 cases at 117 beginnings in 21 weeks, score 0.01232583065380493, interval -0.022549019607843137 0.039792387543252594, one week left out -0.0014184397163120568 0.017985611510791366
+  S 311 cases at 117 beginnings in 21 weeks, score -0.022508038585209004, interval -0.041666666666666664 0.003391472868217054, one week left out -0.02665544332210999 -0.01524822695035461
+  F 298 cases at 115 beginnings in 21 weeks, score -0.003635346756152125, interval -0.033154121863799284 0.020214521452145213, one week left out -0.018229166666666668 0.0028089887640449437
+  G 257 cases at 113 beginnings in 21 weeks, score -0.005836575875486381, interval -0.041666666666666664 0.024096385542168676, one week left out -0.02465986394557823 0.0021645021645021645
+  B 289 cases at 80 beginnings in 13 weeks, score -0.013552479815455595, interval -0.0969298245614035 0.0994949494949495, one week left out -0.04974651457541191 0.011904761904761904
+  P 289 cases at 80 beginnings in 13 weeks, score -0.05795847750865052, interval -0.12791375291375293 0.022857142857142857, one week left out -0.08100929614873838 -0.036172161172161175
+  H 289 cases at 80 beginnings in 13 weeks, score 0.01384083044982699, interval -0.029315960912052116 0.07804878048780488, one week left out -0.00398406374501992 0.038461538461538464
+  A null scores: 500, mean -0.001567649984302238, 13th -0.027049180327868853, 488th 0.020763187429854096
+    seed 0: -0.023344191096634093 seed 1: 0.00027056277056277056 seed 2: -0.005074786324786325 seed 3: -0.028058361391694726 seed 4: -0.029542920847268672
+  U null scores: 500, mean 0.001908461640400624, 13th -0.030054644808743168, 488th 0.032359679266895765
+    seed 0: -0.038273615635179156 seed 1: 0.017316017316017316 seed 2: 0.002670940170940171 seed 3: -0.016835016835016835 seed 4: -0.015050167224080268
+  D null scores: 500, mean -0.003476111624702862, 13th -0.029442691903259727, 488th 0.022415611814345992
+    seed 0: 0.01492942453854506 seed 1: -0.017045454545454544 seed 2: -0.007745726495726496 seed 3: -0.01122334455667789 seed 4: -0.014492753623188406
+  S null scores: 500, mean -0.001203213482090041, 13th -0.02849462365591398, 488th 0.02465986394557823
+    seed 0: -0.023072747014115092 seed 1: 0.01001082251082251 seed 2: -0.010683760683760684 seed 3: 0.0 seed 4: -0.0002787068004459309
+  F null scores: 500, mean -0.006296558958746578, 13th -0.03213879408418657, 488th 0.017754868270332187
+    seed 0: -0.02976190476190476 seed 1: -0.006688963210702341 seed 2: -0.005700325732899023 seed 3: -0.03103448275862069 seed 4: -0.032534246575342464
+  G null scores: 500, mean -0.01544885160620555, 13th -0.04551539491298527, 488th 0.0087890625
+    seed 0: -0.040364583333333336 seed 1: -0.014465408805031447 seed 2: -0.014705882352941176 seed 3: -0.04435483870967742 seed 4: -0.045850066934404285
+  B null scores: 500, mean -0.017434625955054295, 13th -0.09716459197786999, 488th 0.059218559218559216
+    seed 0: 0.030960648148148147 seed 1: 0.029900332225913623 seed 2: 0.0 seed 3: -0.042565947242206234 seed 4: -0.04122182680901542
+  P null scores: 500, mean 0.0048672139069508005, 13th -0.0815018315018315, 488th 0.08990318118948824
+    seed 0: -0.02980324074074074 seed 1: 0.00858250276854928 seed 2: -0.009166666666666667 seed 3: 0.0815347721822542 seed 4: 0.08214709371293001
+  H null scores: 500, mean 0.006585674623794578, 13th -0.06593406593406594, 488th 0.08391608391608392
+    seed 0: -0.04513888888888889 seed 1: -0.0033222591362126247 seed 2: -0.0033333333333333335 seed 3: 0.0539568345323741 seed 4: 0.06761565836298933
+
+$ python3 -I ways.py plant ../slow-listeners 2023
+2023: an effect put into data with no reaction, 100 rotations each, read against 500 other rotations
+  in 5%: A +0.0144, with its sign +0.0115, verdicts: above 19, above and small 0, below 0, below and small 0, small 6, open 75, no verdict 0
+          B -0.0340
+  in 10%: A +0.0285, with its sign +0.0228, verdicts: above 48, above and small 0, below 0, below and small 0, small 1, open 51, no verdict 0
+          B -0.0413
+  in 20%: A +0.0562, with its sign +0.0441, verdicts: above 96, above and small 0, below 0, below and small 0, small 0, open 4, no verdict 0
+          B -0.0536
+  in 25%: A +0.0716, with its sign +0.0568, verdicts: above 100, above and small 0, below 0, below and small 0, small 0, open 0, no verdict 0
+          B -0.0607
+  in 30%: A +0.0885, with its sign +0.0706, verdicts: above 100, above and small 0, below 0, below and small 0, small 0, open 0, no verdict 0
+          B -0.0702
+  in 50%: A +0.1511, with its sign +0.1186, verdicts: above 100, above and small 0, below 0, below and small 0, small 0, open 0, no verdict 0
+          B -0.1012
+20% of the clicks removed in steps with a slow click, the same 100 rotations with and without
+  A: -0.0006 without, -0.0026 with, mean difference -0.0020, largest 0.0074
+  B: -0.0259 without, -0.0233 with, mean difference +0.0026, largest 0.0306
+     verdicts of A without: above 3, above and small 0, below 0, below and small 0, small 12, open 85, no verdict 0
+     verdicts of A with:    above 2, above and small 0, below 0, below and small 0, small 12, open 86, no verdict 0. Changed in 9 trials
+one click removed in every step with a slow click, the same 100 rotations with and without
+  A: -0.0006 without, -0.0041 with, mean difference -0.0035, largest 0.0139
+  B: -0.0259 without, -0.0253 with, mean difference +0.0006, largest 0.0432
+     verdicts of A without: above 3, above and small 0, below 0, below and small 0, small 12, open 85, no verdict 0
+     verdicts of A with:    above 1, above and small 0, below 1, below and small 0, small 15, open 83, no verdict 0. Changed in 18 trials
+
+$ python3 -I toy.py
+  independent  A +0.0012 (se 0.0006), null scores -0.0000. The null check fails in 0 seasons. Before it: above 4, below 1, small 95, open 0, no verdict 0. Verdicts that count: above 4, below 1, small 95, open 0, no verdict 0. Holds
+  shared       A +0.0005 (se 0.0010), null scores +0.0002. The null check fails in 0 seasons. Before it: above 3, below 1, small 54, open 42, no verdict 0. Verdicts that count: above 3, below 1, small 54, open 42, no verdict 0. Holds
+  runs         A +0.0009 (se 0.0016), null scores -0.0007. The null check fails in 8 seasons. Before it: above 1, below 0, small 0, open 99, no verdict 0. Verdicts that count: above 1, below 0, small 0, open 91, no verdict 8. Holds
+  kinds        A +0.0001 (se 0.0004), null scores +0.0001. The null check fails in 0 seasons. Before it: above 0, below 1, small 99, open 0, no verdict 0. Verdicts that count: above 0, below 1, small 99, open 0, no verdict 0. Holds
+  fading       A -0.0078 (se 0.0007), null scores -0.0089. The null check fails in 84 seasons. Before it: above 0, below 3, small 13, open 84, no verdict 0. Verdicts that count: above 0, below 1, small 13, open 2, no verdict 84. FAILS
+  history      A +0.3332 (se 0.0005), null scores -0.0005. The null check fails in 64 seasons. Before it: above 100, below 0, small 0, open 0, no verdict 0. Verdicts that count: above 36, below 0, small 0, open 0, no verdict 64. no limit applies

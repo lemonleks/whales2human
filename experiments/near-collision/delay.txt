@@ -1,0 +1,8 @@
+30 ms later, travel time plus clock error -1.5 s: as low as the real pairs in 1 of 100, step score above its 97.5% limit in 28, mean +0.31
+30 ms later, travel time plus clock error -1.2 s: as low as the real pairs in 0 of 100, step score above its 97.5% limit in 75, mean +0.63
+30 ms later, travel time plus clock error -1.0 s: as low as the real pairs in 0 of 100, step score above its 97.5% limit in 100, mean +1.54
+30 ms later, travel time plus clock error +0.0 s: as low as the real pairs in 0 of 100, step score above its 97.5% limit in 100, mean +3.01
+30 ms later, travel time plus clock error +2.5 s: as low as the real pairs in 0 of 100, step score above its 97.5% limit in 100, mean +2.49
+30 ms later, travel time plus clock error +3.0 s: as low as the real pairs in 0 of 100, step score above its 97.5% limit in 100, mean +1.17
+30 ms later, travel time plus clock error +3.2 s: as low as the real pairs in 0 of 100, step score above its 97.5% limit in 29, mean +0.33
+30 ms later, travel time plus clock error +3.5 s: as low as the real pairs in 21 of 100, step score above its 97.5% limit in 3, mean +0.01

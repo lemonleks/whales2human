@@ -1,0 +1,93 @@
+251951 rows, 2073 encounters, 196 whales, 2003-04-10 to 2022-12-25 | 23 families, 145 listed whales
+in two lists: ['CR124']
+losses 44 in 17 families; episodes 31
+the same with days of the OTHER members only: 43 | differs in [('CR191', ['CR190', 'CR191'], ['CR190'])]
+CR002        2010  lost 2  days  31  13  +0.056  comparison families 7
+CR002        2018  lost 1  days  22  24  +0.353  comparison families 8
+CR012        2007  lost 1  days  15  25  +1.228  comparison families 5
+CR012        2009  lost 4  days  25  34  +0.064  comparison families 4
+CR013/CR111  2018  lost 1  days  64  39  +0.078  comparison families 9
+CR016        2010  lost 2  days  26  13  +0.845  comparison families 7
+CR016        2015  lost 1  days  40  34  +0.168  comparison families 8
+CR018        2008  lost 2  days  16  65  -0.146  comparison families 5
+CR018        2014  lost 1  days  53  25  +0.177  comparison families 8
+CR018        2017  lost 1  days  54  39  -0.486  comparison families 8
+CR022        2013  lost 1  days  29  26  -0.105  comparison families 5
+CR022        2019  lost 1  days  23  17  -0.403  comparison families 6
+CR024        2009  lost 4  days  23  11  -2.147  comparison families 7
+CR037        2008  lost 1  days  25   7  left out (days)
+CR027/CR139  2012  lost 1  days  31  37  +0.279  comparison families 5
+CR027/CR139  2017  lost 3  days  38  29  +0.357  comparison families 6
+CR121        2006  lost 1  days  10   9  -0.598  comparison families 4
+CR121        2008  lost 1  days   7  34  left out (days)
+CR121        2013  lost 1  days  30  20  +0.417  comparison families 6
+CR128        2005  lost 1  days   9  24  left out (place)
+CR138        2014  lost 2  days  22  40  +0.382  comparison families 7
+CR138        2019  lost 1  days  64  52  -0.438  comparison families 7
+CR138        2022  lost 1  days  75  11  +0.037  comparison families 3
+CR167        2012  lost 1  days   8   4  left out (days)
+CR167        2014  lost 1  days   6   8  left out (days)
+CR180        2021  lost 1  days  43  31  +0.388  comparison families 7
+CR191        2021  lost 2  days   1   5  left out (days)
+CR195        2017  lost 1  days  29  28  -0.310  comparison families 10
+CR195        2021  lost 1  days  16   6  left out (days)
+CR204        2015  lost 1  days  18  20  +0.698  comparison families 8
+CR204        2019  lost 1  days  30  16  +0.384  comparison families 5
+
+family votes
+   CR002 +0.20
+   CR012 +0.65
+   CR013/CR111 +0.08
+   CR016 +0.51
+   CR018 -0.15
+   CR022 -0.25
+   CR024 -2.15
+   CR027/CR139 +0.32
+   CR121 -0.09
+   CR138 -0.01
+   CR180 +0.39
+   CR195 -0.31
+   CR204 +0.54
+qualify 24 episodes, 36 whales
+
+main, no correction                         -0.02 (-0.37 to +0.33), 13 families, 24 episodes, up 7
+corrected -0.10 (-0.54 to +0.34) -> NO LARGE RISE
+mirror two years earlier                     -0.02 (-0.26 to +0.23), 13 families, 21 episodes, up 7
+one lost whale                               +0.17 (-0.06 to +0.39), 12 families, 17 episodes, up 7
+more than one                                -0.08 (-0.79 to +0.62), 7 families, 7 episodes, up 5
+ships only                                   -0.01 (-0.37 to +0.34), 13 families, 24 episodes, up 7
+any member                                   +0.08 (-0.23 to +0.38), 14 families, 26 episodes, up 8
+one year each side                           -0.27 (-0.86 to +0.32), 10 families, 15 episodes, up 5
+any other family, yes or no                  -0.01 (-0.09 to +0.06), 13 families, 24 episodes, up 4
+without CR002                                -0.04 (-0.42 to +0.34), 12 families, 22 episodes, up 6
+without CR012                                -0.08 (-0.45 to +0.29), 12 families, 22 episodes, up 6
+without CR013/CR111                          -0.03 (-0.41 to +0.35), 12 families, 23 episodes, up 6
+without CR016                                -0.07 (-0.44 to +0.31), 12 families, 22 episodes, up 6
+without CR018                                -0.01 (-0.39 to +0.37), 12 families, 21 episodes, up 7
+without CR022                                -0.00 (-0.38 to +0.38), 12 families, 22 episodes, up 7
+without CR024                                +0.16 (-0.01 to +0.32), 12 families, 23 episodes, up 7
+without CR027/CR139                          -0.05 (-0.43 to +0.33), 12 families, 22 episodes, up 6
+without CR121                                -0.02 (-0.40 to +0.37), 12 families, 22 episodes, up 7
+without CR138                                -0.02 (-0.41 to +0.36), 12 families, 21 episodes, up 7
+without CR180                                -0.06 (-0.43 to +0.32), 12 families, 23 episodes, up 6
+without CR195                                +0.00 (-0.38 to +0.38), 12 families, 23 episodes, up 7
+without CR204                                -0.07 (-0.44 to +0.31), 12 families, 22 episodes, up 6
+
+NOT IN THE PLAN, chosen after the score, plain ranges
+main without CR024 (one survivor, 11 later days) +0.16 (-0.01 to +0.32), 12 families, 23 episodes, up 7
+mirror without CR024                         -0.05 (-0.31 to +0.21), 12 families, 20 episodes, up 6
+first qualifying loss of each family only    +0.05 (-0.36 to +0.46), 13 families, 13 episodes, up 8
+  [levels before 2.57, after 2.92]
+ships and shore pooled                       +0.13 (-0.27 to +0.53), 14 families, 25 episodes, up 9
+ships and shore pooled, no CR024             +0.32 (+0.08 to +0.56), 13 families, 24 episodes, up 9
+  [levels before 2.39, after 2.68]
+ships and shore pooled, mirror               +0.15 (-0.11 to +0.40), 14 families, 24 episodes, up 10
+ships and shore pooled, mirror, no CR024     +0.11 (-0.15 to +0.38), 13 families, 23 episodes, up 9
+  [levels before 7.66, after 8.50]
+different families in 5 random days          +0.29 (-0.48 to +1.06), 14 families, 25 episodes, up 7
+different families in 5 random days, no CR024 +0.62 (+0.07 to +1.16), 13 families, 24 episodes, up 7
+  [levels before 7.14, after 8.02]
+different families in 5 random days, mirror  +0.18 (-0.48 to +0.83), 14 families, 24 episodes, up 7
+different families in 5 random days, mirror, no CR024 +0.11 (-0.59 to +0.80), 13 families, 23 episodes, up 6
+episodes in the test whose first loss is 2003-2014, the years Busson et al. call after illegal fishing: 12 of 24
+encounters 2003-2014: 1046 of 2073

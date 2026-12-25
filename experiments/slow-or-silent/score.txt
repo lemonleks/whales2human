@@ -1,0 +1,20 @@
+193 recordings, 2 callers without peers
+PLANNED: 20 s after the last slow click       27 of 51   expected  31.5  difference  -8.8 points (-20.4 to +2.8)  ratio 0.86 (0.67 to 1.04)  30 weeks
+  -> IT DOES NOT ADD WHAT THE FINDING HAS   without the heaviest week -7.3, seasons ['-8.9', '-8.7']
+Without a vote
+  other whales silent for 20 s: hunt again in 81% of 1017, 168 recordings
+  other whales silent for 40 s: hunt again in 74% of 610, 156 recordings
+  other whales silent for 80 s: hunt again in 60% of 254, 119 recordings
+  other whales silent for 160 s: hunt again in 40% of 77, 62 recordings
+  other whales silent for 240 s: hunt again in 35% of 34, 29 recordings
+  2022                                        20 of 35   expected  23.1  difference  -8.9 points (-22.3 to +4.2)  ratio 0.87 (0.66 to 1.06)  20 weeks
+  2024                                         7 of 16   expected   8.4  difference  -8.7 points (-32.5 to +16.4)  ratio 0.83 (0.39 to 1.32)  10 weeks
+  peers of any loudness                       28 of 53   expected  32.7  difference  -8.9 points (-20.7 to +2.9)  ratio 0.86 (0.66 to 1.05)  30 weeks
+  peers of like pace, within 20%              24 of 48   expected  29.1  difference -10.6 points (-24.9 to +3.2)  ratio 0.82 (0.60 to 1.05)  29 weeks
+  crowded silences too                        31 of 55   expected  35.4  difference  -8.0 points (-18.9 to +2.8)  ratio 0.88 (0.70 to 1.04)  31 weeks
+  callers silent up to 60 s                   11 of 19   expected  13.8  difference -14.6 points (-38.6 to +9.6)  ratio 0.80 (0.46 to 1.13)  17 weeks
+  callers silent longer                       16 of 32   expected  17.7  difference  -5.4 points (-22.2 to +12.0)  ratio 0.90 (0.60 to 1.23)  21 weeks
+  louder half of the callers                  14 of 25   expected  16.0  difference  -7.8 points (-24.8 to +11.9)  ratio 0.88 (0.60 to 1.18)  19 weeks
+  fainter half                                13 of 26   expected  15.5  difference  -9.7 points (-24.8 to +5.3)  ratio 0.84 (0.58 to 1.09)  19 weeks
+  when the row is first known                 43 of 71   expected  48.0  difference  -7.0 points (-16.8 to +3.2)  ratio 0.90 (0.75 to 1.05)  30 weeks
+  MIRROR: had he hunted just before the row?  18 of 23   expected  14.5  difference +15.3 points (-1.5 to +29.4)  ratio 1.24 (0.98 to 1.45)  15 weeks

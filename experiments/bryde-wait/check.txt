@@ -1,0 +1,2 @@
+tracks 145, calls heard 1220, pairs 39, days 22, due in 20 s 61.4, due before either heard the other 68.0
+observed 10 to 30 s after arrival 4, ratio 0.065; first 10 s 8, ratio 0.260; before either heard the other 95, ratio 1.398; pairs below 38, above 0

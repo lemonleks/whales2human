@@ -1,0 +1,59 @@
+$ check2.py feb.xlsx
+touches 1035 clips 99 dates 42
+known giver 321 dates 27 unknown giver 484
+runs 58 pairs 49 dates 17 steps 120 runs of 3 or more 24
+planned, up to 60 s | 36 of 97 | 37.5 | p more 0.7727 | p fewer 0.3512
+up to 10 s | 24 of 50 | 22.3 | p more 0.2945 | p fewer 0.8399
+10 to 60 s | 12 of 47 | 15.2 | p more 0.9496 | p fewer 0.1146
+over 60 s | 11 of 23 | 12.0 | p more 0.8219 | p fewer 0.3855
+without date most for (2014-08-16) | 33 of 93 | 35.5 | p more 0.8789 | p fewer 0.2165
+without date most against (2015-06-24) | 34 of 93 | 34.5 | p more 0.6556 | p fewer 0.4928
+dates more/fewer/equal 4 8 5
+runs with one giver 22
+runs whose count can differ between orders 17 dates 13 pairs 16 scored steps in them 48
+only those runs | 24 of 48 | 25.5 | p more 0.7727 | p fewer 0.3512
+
+$ check2_limits.py check2.py feb.xlsx
+fewest and most changes any order of these givers can give: 23 52 | expected 37.5 | highest possible ratio 1.38
+chance of 36 or fewer, answers up to 60 s
+  habit spread 4.0 0%: 0.351 10%: 0.161 20%: 0.056 30%: 0.014 40%: 0.003 50%: 0.000
+  habit spread 1.0 0%: 0.351 10%: 0.130 20%: 0.036 30%: 0.007 40%: 0.001 50%: 0.000
+  habit spread 0.5 0%: 0.351 10%: 0.104 20%: 0.024 30%: 0.004 40%: 0.000 50%: 0.000
+  habit spread 0.3 0%: 0.351 10%: 0.081 20%: 0.015 30%: 0.002 40%: 0.000 50%: 0.000
+one date left out, spread 1: chance as low, answers 20% / 30%
+   2014-07-15 0.021 0.004
+   2014-07-24 0.022 0.005
+   2014-07-26 0.036 0.007
+   2014-07-28 0.049 0.011
+   2014-08-16 0.016 0.003
+   2015-05-05 0.088 0.028
+   2015-06-24 0.085 0.024
+   2015-07-13 0.039 0.009
+   2015-07-17 0.050 0.012
+   2015-07-22 0.036 0.007
+   2016-06-09 0.025 0.005
+   2016-06-23 0.049 0.011
+   2016-06-29 0.049 0.011
+   2016-07-03 0.056 0.013
+   2016-07-06 0.036 0.007
+   2016-07-09 0.085 0.023
+   2016-08-20 0.036 0.007
+answers within 10 s only, steps up to 10 s, spread 1 0%: 0.840 10%: 0.638 20%: 0.415 30%: 0.228 40%: 0.103 50%: 0.036
+unknown giver, both named, by year {2015: 41, 2016: 60, 2017: 100, 2018: 268, 2014: 15}
+initiator cell filled, by year {2014: 82, 2015: 127, 2016: 199}
+receiver response, known giver {'Neut': 158, 'Neg': 27, 'Pos': 134, '': 2}
+
+$ check2_worlds.py rub.py feb.xlsx
+real runs>=3 touches with both givers, scored steps in them, runs with both givers (18, 48, 36)
+4 0 [18.9 58.6 34.1] share of worlds with as few runs / steps / both-giver runs [0.408 0.04  0.753]
+4 0.2 [20.8 63.8 39. ] share of worlds with as few runs / steps / both-giver runs [0.076 0.001 0.221]
+4 0.3 [21.5 65.4 41. ] share of worlds with as few runs / steps / both-giver runs [0.035 0.    0.088]
+1 0 [14.7 46.2 26. ] share of worlds with as few runs / steps / both-giver runs [0.951 0.593 0.997]
+1 0.2 [18.5 58.3 33.6] share of worlds with as few runs / steps / both-giver runs [0.481 0.037 0.794]
+1 0.3 [19.7 61.4 36.6] share of worlds with as few runs / steps / both-giver runs [0.233 0.007 0.492]
+0.5 0 [11.  34.9 19.3] share of worlds with as few runs / steps / both-giver runs [1.    0.952 1.   ]
+0.5 0.2 [16.6 53.4 29.2] share of worlds with as few runs / steps / both-giver runs [0.802 0.196 0.972]
+0.5 0.3 [18.4 58.6 33. ] share of worlds with as few runs / steps / both-giver runs [0.517 0.041 0.849]
+0.3 0 [ 8.3 26.7 14.6] share of worlds with as few runs / steps / both-giver runs [1.    0.997 1.   ]
+0.3 0.2 [15.2 49.9 26.1] share of worlds with as few runs / steps / both-giver runs [0.93  0.412 1.   ]
+0.3 0.3 [17.2 55.9 30.3] share of worlds with as few runs / steps / both-giver runs [0.723 0.114 0.96 ]

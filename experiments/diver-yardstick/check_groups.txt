@@ -1,0 +1,3 @@
+forecast: 51 cases {'ca12': 10, 'ca13': 14, 'ca14': 13, 'ca15': 12, 'bz13': 2}, gain +24.1 (-47.8 to +60.7), 9990 moved copies, p 0.182
+joint moves: 147 of 189 moves joint, 77.8%, moved 0.6%, beyond chance +77.6% (+43 to +98), p 0.005
+    ca12 27/36 +75%; ca13 6/36 +16%; ca14 48/50 +96%; ca15 58/58 +100%; bz13 8/9 +89%

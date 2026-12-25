@@ -1,0 +1,64 @@
+families up 7 of 13 , median +0.08
+episodes up 16 of 24 , median +0.12
+
+before and after without comparison families (ships and shore as they come)
+  with a loss    +0.31 (-0.21 to +0.84), 13 families | level 2.65 -> 3.01
+  without a loss +0.15 (-0.05 to +0.34), 13 families
+
+how many of the family were lost: lost, survivors in the test, change
+   CR024 2009-10-28 4 1 -2.15
+   CR012 2009-08-07 4 2 +0.06
+   CR027/CR139 2017-01-04 3 2 +0.36
+   CR002 2010-12-05 2 2 +0.06
+   CR016 2010-01-20 2 2 +0.84
+   CR016 2015-09-10 1 1 +0.17
+   CR018 2008-05-21 2 4 -0.15
+   CR022 2013-02-27 1 2 -0.11
+   CR022 2019-03-22 1 2 -0.40
+   CR138 2014-02-05 2 4 +0.38
+   CR002 2018-01-22 1 3 +0.35
+   CR018 2014-10-05 1 3 +0.18
+   CR121 2006-02-20 1 3 -0.60
+   CR121 2013-03-28 1 3 +0.42
+   CR138 2022-03-04 1 3 +0.04
+   CR204 2015-10-31 1 3 +0.70
+   CR018 2017-12-03 1 4 -0.49
+   CR138 2019-02-08 1 4 -0.44
+   CR180 2021-02-04 1 4 +0.39
+   CR204 2019-10-30 1 4 +0.38
+   CR012 2007-02-24 1 5 +1.23
+   CR027/CR139 2012-10-16 1 5 +0.28
+   CR013/CR111 2018-03-05 1 8 +0.08
+   CR195 2017-02-06 1 10 -0.31
+  lost half or more -0.23 (-1.27 to +0.80), 5 families
+  lost less than half +0.19 (-0.06 to +0.43), 11 families
+
+all other families as comparison, with or without a loss of their own
+   -0.12 (-0.48 to +0.25), 13 families
+
+one steady partner instead of many? share of days with the most frequent other family
+   +0.02 (-0.07 to +0.12), 13 families
+
+whales left alone: all days by year, share with their most frequent other family (whale taken out of its listed family)
+   CR116 last kin 2009-11-08 two years before days 18 [('CR128', 4), ('CR018', 1)]
+   CR116 last kin 2009-11-08 two years after days 1 [('CR128', 1)]
+   CR154 last kin 2010-02-19 two years before days 11 [('CR013/CR111', 5), ('CR204', 3)]
+   CR154 last kin 2010-02-19 two years after days 1 []
+   CR023 last kin 2015-09-10 two years before days 40 [('CR027/CR139', 25), ('CR012', 19)]
+   CR023 last kin 2015-09-10 two years after days 34 [('CR027/CR139', 22), ('CR013/CR111', 14)]
+   CR032 last kin 2010-02-23 two years before days 36 [('CR022', 13), ('CR012', 12)]
+   CR032 last kin 2010-02-23 two years after days 11 [('CR018', 2), ('CR127', 2)]
+
+after the maintainer's review of 24 December 2026
+mirror episodes whose family had an earlier loss inside the mirror windows
+   mirror CR012 2009 change +0.66
+   mirror CR018 2017 change +0.34
+   mirror CR138 2022 change -0.56
+   mirror without them -0.06 (-0.32 to +0.19), 12 families 18 episodes
+main without CR024, three decimals: +0.156 (-0.013 to +0.325)
+comparison families that also lost no whale our rule was unsure of
+   unsure whales 37 in 17 families
+   main -0.01 (-0.37 to +0.35), 13 families 23 episodes | newly left out: [('CR138', 2022, 'comparison families 2')]
+   main, corrected as planned -0.09 (-0.53 to +0.36), 13 families
+   main without CR024 +0.17 (-0.01 to +0.35), 12 families
+   mirror -0.02 (-0.26 to +0.22), 13 families 21 episodes | newly left out: []

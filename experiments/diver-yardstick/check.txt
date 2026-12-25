@@ -1,0 +1,1 @@
+90 cases, gain +27.4, moved companions +2.4, difference +25.0, p 0.037

@@ -1,0 +1,18 @@
+development
+date, codas, bouts, tracks, expected bouts and pairs with a second whale (codas moved)
+1990-04-05   175   50   903    4.9    5.6
+1990-10-14   107   27   304    3.6    4.5
+all: 8.5 bouts, 10.1 pairs; SD of the pooled change 0.0231
+scoring
+date, codas, bouts, tracks, expected bouts and pairs with a second whale (codas moved)
+1981-11-12   176    7   116    0.0    0.0
+1983-11-09    63   19    99    0.1    0.1
+1983-11-11    21    6     1    0.0    0.0
+1984-03-20    73   12   123    0.7    0.7
+1984-03-21     2    2     2    0.0    0.0
+1987-02-01   802    2  1707    0.0    0.0
+1987-05-02   420   39  1864    2.6    2.8
+1990-04-03   221   33   858    0.1    0.1
+1990-04-06    77   18   615    0.8    0.9
+1994-05-05    34   11    89    0.7    0.7
+all: 5.0 bouts, 5.4 pairs; SD of the pooled change 0.0360

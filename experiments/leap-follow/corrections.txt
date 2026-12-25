@@ -1,0 +1,56 @@
+1. RULE 8, two readings. As scored: distance asked at the start only. As written: also at the comparison minutes
+PLANNED TEST: any start, neighbours 1 to | as scored chances  191 days 20  started  22 (0.115)  expected  20.5 (0.107)  extra +0.008 (-0.036 to +0.052)  p 0.349  NO
+PLANNED TEST: any start, neighbours 1 to | as written chances  184 days 20  started  18 (0.098)  expected  18.3 (0.099)  extra -0.001 (-0.060 to +0.057)  p 0.516  NO
+answer within 5 min | as scored                      chances  191 days 20  started  16 (0.084)  expected  12.5 (0.065)  extra +0.018 (-0.023 to +0.060)  p 0.164  
+answer within 5 min | as written                     chances  184 days 20  started  12 (0.065)  expected  11.1 (0.060)  extra +0.005 (-0.048 to +0.058)  p 0.411  
+answer within 15 min | as scored                     chances  191 days 20  started  27 (0.141)  expected  26.8 (0.140)  extra +0.001 (-0.054 to +0.055)  p 0.482  
+answer within 15 min | as written                    chances  184 days 20  started  22 (0.120)  expected  23.8 (0.129)  extra -0.010 (-0.077 to +0.058)  p 0.615  
+the first group starts with a leap | as scored       chances   82 days 16  started  10 (0.122)  expected   8.5 (0.104)  extra +0.018 (-0.067 to +0.104)  p 0.341  
+the first group starts with a leap | as written      chances   80 days 16  started   9 (0.113)  expected   7.7 (0.096)  extra +0.016 (-0.073 to +0.105)  p 0.359  
+the first group starts with a slap | as scored       chances  109 days 19  started  12 (0.110)  expected  12.0 (0.110)  extra +0.000 (-0.054 to +0.055)  p 0.500  
+the first group starts with a slap | as written      chances  104 days 19  started   9 (0.087)  expected  10.6 (0.101)  extra -0.015 (-0.085 to +0.056)  p 0.587  
+answer that starts with a leap | as scored           chances  191 days 20  started  11 (0.058)  expected   8.4 (0.044)  extra +0.013 (-0.017 to +0.044)  p 0.194  
+answer that starts with a leap | as written          chances  184 days 20  started   9 (0.049)  expected   7.1 (0.039)  extra +0.010 (-0.022 to +0.042)  p 0.264  
+answer that starts with a slap | as scored           chances  191 days 20  started  11 (0.058)  expected  12.1 (0.063)  extra -0.006 (-0.041 to +0.030)  p 0.626  
+answer that starts with a slap | as written          chances  184 days 20  started   9 (0.049)  expected  11.1 (0.060)  extra -0.012 (-0.056 to +0.033)  p 0.671  
+neighbour 1 to 5 km away | as scored                 chances   60 days 13  started   4 (0.067)  expected   5.9 (0.099)  extra -0.032 (-0.093 to +0.029)  p 0.827  
+neighbour 1 to 5 km away | as written                chances   51 days 12  started   3 (0.059)  expected   4.3 (0.083)  extra -0.025 (-0.076 to +0.027)  p 0.816  
+neighbour 5 to 10 km away | as scored                chances  131 days 20  started  18 (0.137)  expected  14.6 (0.111)  extra +0.026 (-0.039 to +0.092)  p 0.181  
+neighbour 5 to 10 km away | as written               chances  122 days 18  started  15 (0.123)  expected  10.7 (0.088)  extra +0.035 (-0.073 to +0.143)  p 0.211  
+FAR CONTROL: neighbour 10 to 30 km away | as scored  chances  142 days 17  started  17 (0.120)  expected  19.1 (0.135)  extra -0.015 (-0.078 to +0.048)  p 0.690  
+FAR CONTROL: neighbour 10 to 30 km away | as written chances  128 days 17  started  13 (0.102)  expected  16.9 (0.132)  extra -0.030 (-0.091 to +0.030)  p 0.829  
+neither group in a ship trial | as scored            chances   41 days 14  started   7 (0.171)  expected   7.5 (0.183)  extra -0.012 (-0.135 to +0.110)  p 0.588  
+neither group in a ship trial | as written           chances   38 days 14  started   5 (0.132)  expected   6.2 (0.162)  extra -0.030 (-0.146 to +0.086)  p 0.701  
+at least one group in a ship trial | as scored       chances  150 days 12  started  15 (0.100)  expected  13.0 (0.087)  extra +0.013 (-0.035 to +0.062)  p 0.282  
+at least one group in a ship trial | as written      chances  146 days 12  started  13 (0.089)  expected  12.1 (0.083)  extra +0.006 (-0.066 to +0.079)  p 0.419  
+both watched from land | as scored                   chances   63 days 12  started  10 (0.159)  expected   7.7 (0.123)  extra +0.036 (-0.033 to +0.106)  p 0.175  
+both watched from land | as written                  chances   60 days 12  started   9 (0.150)  expected   6.4 (0.106)  extra +0.044 (-0.031 to +0.119)  p 0.125  
+at least one followed by boat | as scored            chances  128 days 17  started  12 (0.094)  expected  12.8 (0.100)  extra -0.006 (-0.058 to +0.046)  p 0.608  
+at least one followed by boat | as written           chances  124 days 17  started   9 (0.073)  expected  11.9 (0.096)  extra -0.023 (-0.096 to +0.049)  p 0.735  
+MIRROR: neighbour starts in the 10 min B | as scored chances  195 days 20  started  21 (0.108)  expected  19.4 (0.100)  extra +0.008 (-0.028 to +0.044)  p 0.322  
+MIRROR: neighbour starts in the 10 min B | as written chances  184 days 20  started  18 (0.098)  expected  16.3 (0.089)  extra +0.009 (-0.025 to +0.043)  p 0.291  
+
+2. SAME WHALES NOTED BY TWO TEAMS. Every case, then starts within 10 min of each other joined into one event
+  141001_ATUX then 141001_ATU4: start 43204, nearest act of the other none s away, counted as started 0, expected 0.0
+  141016_CAF1 then 141016_FAF1: start 36866, nearest act of the other 3 s away, counted as started 1, expected 0.0
+  141016_FAF1 then 141016_CAF1: start 36869, nearest act of the other -3 s away, counted as started 1, expected 0.0   (same event again)
+  141016_CAF1 then 141016_FAF1: start 40730, nearest act of the other 4 s away, counted as started 1, expected 0.0
+  141016_FAF1 then 141016_CAF1: start 40734, nearest act of the other 3 s away, counted as started 1, expected 0.0   (same event again)
+  141023_COU1 then 141023_UEU2: start 41772, nearest act of the other 3 s away, counted as started 1, expected 0.0
+  141024_UEU5 then 141024_BLU1: start 55161, nearest act of the other 4 s away, counted as started 1, expected 0.625
+  141024_BLU1 then 141024_UEU5: start 55165, nearest act of the other -4 s away, counted as started 1, expected 0.0   (same event again)
+  cases 8, distinct events 5 on 4 days, second record started in 4, expected 0.62
+
+3. ROWS NAMED Surface.Activity, not mentioned in the plan, counted as slaps
+  889 rows, 670 of them within 10 min of a named leap or slap of the same group
+  as scored                                          chances  220 days 20  started  35 (0.159)  expected  39.7 (0.180)  extra -0.021 (-0.064 to +0.022)  p 0.851  
+  as written                                         chances  211 days 20  started  32 (0.152)  expected  36.3 (0.172)  extra -0.020 (-0.065 to +0.024)  p 0.822  
+
+4. GROUPS WITH TREATMENT CODE AT, and groups marked Analysis = N by the data owners
+  columns used: Analysis Treatment Phse
+  codes {'FC': 33, 'FA': 34, 'UE': 90, 'AT': 9} | AT groups marked N: 9 of 9 | phases seen in them ['B', 'D', 'P']
+  chances with neither group in a ship trial 41 | of these with an AT group [('140929_ATU7', '140929_ATU5'), ('141001_UEU9', '141001_ATU8')]
+  without AT groups | as scored                      chances  189 days 19  started  21 (0.111)  expected  19.8 (0.105)  extra +0.006 (-0.038 to +0.050)  p 0.377  
+  only groups marked Y | as scored                   chances  189 days 19  started  21 (0.111)  expected  19.8 (0.105)  extra +0.006 (-0.038 to +0.050)  p 0.377  
+  without AT groups | as written                     chances  182 days 19  started  17 (0.093)  expected  17.5 (0.096)  extra -0.003 (-0.062 to +0.056)  p 0.536  
+  only groups marked Y | as written                  chances  182 days 19  started  17 (0.093)  expected  17.5 (0.096)  extra -0.003 (-0.062 to +0.056)  p 0.536  

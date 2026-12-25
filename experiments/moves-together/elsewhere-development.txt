@@ -1,0 +1,5 @@
+all, up to 1.5 hours apart        same way +0.35 (+0.21 to +0.53)  opposite ways +0.29 (+0.09 to +0.56)  same less opposite +0.05 (-0.22 to +0.30)  464/79 and 145/38
+development                       same way +0.35 (+0.21 to +0.53)  opposite ways +0.29 (+0.09 to +0.56)  same less opposite +0.05 (-0.22 to +0.30)  464/79 and 145/38
+one recording                     same way +0.14 (+0.02 to +0.27)  opposite ways +0.46 (-0.25 to +1.61)  same less opposite -0.32 (-1.46 to +0.41)  67/30 and 12/11
+two whales heard at once, 2 min   same way +0.20 (+0.08 to +0.34)  opposite ways +0.02 (-0.05 to +0.06)  same less opposite +0.18 (+0.06 to +0.33)  50/23 and 7/7
+three days apart or more          same way -0.00 (-0.04 to +0.03)  opposite ways -0.02 (-0.05 to +0.02)  same less opposite +0.01 (-0.03 to +0.05)  22223/184 and 22170/187

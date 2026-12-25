@@ -1,0 +1,6 @@
+#2711 course 2017-2018, every day alike    26 days, x1.23: +0.466 (+0.165 to +0.791) becomes (+0.096 to +0.865)
+#2711 the same, Blake Escarpment alone     23 days, x1.30: +0.286 (+0.054 to +0.496) becomes (-0.015 to +0.558)
+#2713 depth, three seasons                 87 days, x1.07: +0.290 (+0.130 to +0.443) becomes (+0.118 to +0.454)
+#2714 forecast beside own movement         37 days, x1.16: +0.560 (+0.341 to +0.775) becomes (+0.307 to +0.808)
+#2714 forecast and older course            37 days, x1.16: +0.310 (+0.060 to +0.561) becomes (+0.021 to +0.600)
+course 2019-2020, corrected table: +0.201 (+0.069 to +0.313), x1.58 becomes (-0.007 to +0.377)

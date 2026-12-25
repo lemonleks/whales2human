@@ -1,0 +1,97 @@
+Output of version 3 of ways.py and toy.py on 2026-12-24. The development season and made-up tables only.
+
+$ python3 -I ways.py count ../slow-listeners 2023
+  2023: 229 beginnings of T-2038, 167 of this plan in 26 weeks, 51 of clear bouts, 410 listeners at them, 381 pairs 30 degrees apart at 103
+
+$ python3 -I ways.py score ../slow-listeners 2023
+2023: 229 beginnings of T-2038, 42 too early or too late in the recording, 20 with a slow click of another bout in the three minutes before
+  167 beginnings in 26 weeks, 410 listeners at them, 381 pairs at 103, 99 live pairs at 48
+Null check: 500 rotations of the bouts among recordings of the same season and length, read against 500 other rotations
+  A. null scores: mean +0.0020, 95% of them from -0.0241 to +0.0216. Bias limit 0.0075: holds
+     verdicts: above 7, above and small 0, below 11, below and small 0, small 152, open 330, no verdict 0. Limit 25 for a direction: holds
+  B. null scores: mean -0.0147, 95% of them from -0.0807 to +0.0541. Bias limit 0.0150: holds
+     verdicts: above 6, above and small 0, below 7, below and small 0, small 0, open 421, no verdict 66. Limit 25 for a direction: holds
+  A. change after the onset minus change before it   -0.0053  95% [-0.0332, +0.0144] of the minute  410 cases at 155 beginnings, 24 weeks
+     one week left out: from -0.0168 to -0.0004. Largest week 21% of the cases, 8.8 weeks by weight
+    -> open
+     change with its sign, after minus before        -0.0195  95% [-0.0373, +0.0076] of the minute  410 cases at 155 beginnings, 24 weeks
+     inside 0.04: the changes cancel
+  B, without a vote. Both at once, after minus before +0.0009  95% [-0.0790, +0.0699] steps of 12  381 cases at 103 beginnings, 14 weeks
+     one week left out: from -0.0211 to +0.0156. Largest week 31% of the cases, 5.6 weeks by weight
+    -> no vote, as the plan says. Its null check here holds, and with a vote it would read: open
+Weeks: first day, cases and score for A, for B
+  2023-04-13    0           0       
+  2023-05-25   17 +0.015   10 +0.275
+  2023-06-01    5 +0.117    0       
+  2023-06-08    1 +0.083    0       
+  2023-06-15    2 -0.167    0       
+  2023-06-22    2 -0.042    0       
+  2023-07-13    7 -0.095    2 -0.542
+  2023-07-20   11 +0.061    4 -0.250
+  2023-07-27   16 -0.021    7 +0.119
+  2023-08-03   70 -0.007   64 +0.047
+  2023-08-10   88 +0.037  120 -0.031
+  2023-08-17   32 -0.036   37 +0.205
+  2023-08-24   45 +0.011   64 +0.062
+  2023-08-31   42 -0.016   39 -0.013
+  2023-09-07   22 -0.030   12 -0.250
+  2023-09-14   13 -0.071   13 -0.288
+  2023-09-21   13 -0.154    6 -0.653
+  2023-09-28    1 +0.083    0       
+  2023-10-05    6 +0.028    0       
+  2023-10-12    2 -0.083    1 +0.250
+  2023-10-19    4 +0.042    0       
+  2023-10-26    6 +0.000    2 -0.542
+  2023-11-02    0           0       
+  2023-11-16    2 +0.292    0       
+  2023-11-23    2 -0.292    0       
+  2023-11-30    1 -0.417    0       
+Without a vote
+  B one minute earlier: before minus the minute earlier -0.0709  95% [-0.1190, +0.0065]   381 cases at 103 beginnings, 14 weeks
+     null scores: mean +0.0085, 95% of them from -0.0644 to +0.0846
+  handovers, after minus before                      +0.0184  95% [-0.0120, +0.0506]   381 cases at 103 beginnings, 14 weeks
+     null scores: mean +0.0071, 95% of them from -0.0523 to +0.0781
+  A, listeners with 30 clicks outside the minute after -0.0114  95% [-0.0410, +0.0093]   395 cases at 153 beginnings, 24 weeks
+  pairs 60 degrees apart or more: B                  -0.0176  95% [-0.0902, +0.1002]   293 cases at 89 beginnings, 14 weeks
+  clear bouts only: A                                -0.0032  95% [-0.0501, +0.0384]   131 cases at 46 beginnings, 16 weeks
+  clear bouts only: B                                +0.0515  95% [-0.1068, +0.1800]   136 cases at 31 beginnings, 10 weeks
+  no other bout in the minute after either: A        -0.0058  95% [-0.0351, +0.0143]   401 cases at 151 beginnings, 24 weeks
+  no other bout in the minute after either: B        +0.0022  95% [-0.0736, +0.0697]   377 cases at 100 beginnings, 14 weeks
+For a recount, in full
+  A 410 cases, score -0.005284552845528455, interval -0.033179012345679014 0.014372362869198312, one week left out -0.016821946169772256 -0.00041981528127623844
+  S 410 cases, score -0.01951219512195122, interval -0.0373015873015873 0.0076103500761035, one week left out -0.02442922374429224 -0.012681159420289856
+  F 395 cases, score -0.01139240506329114, interval -0.04101049868766404 0.009259259259259259, one week left out -0.023462783171521034 -0.005874673629242821
+  B 381 cases, score 0.0008748906386701663, interval -0.07900432900432901 0.06986215538847118, one week left out -0.021075581395348836 0.015644955300127713
+  P 381 cases, score -0.07086614173228346, interval -0.11901815181518151 0.006498470948012233, one week left out -0.08648790746582545 -0.04853128991060026
+  H 381 cases, score 0.01837270341207349, interval -0.011976047904191617 0.05063291139240506, one week left out 0.011695906432748537 0.025236593059936908
+  A null scores: 500, mean 0.0019869122237335486, 13th -0.02409162717219589, 488th 0.021573604060913704, seeds 0 to 4 -0.019841 +0.004428 -0.003102 -0.028115 -0.032574
+  B null scores: 500, mean -0.01469776536494487, 13th -0.08070388349514564, 488th 0.05410122164048866, seeds 0 to 4 +0.003769 +0.031616 -0.005661 -0.008125 -0.044730
+
+$ python3 -I ways.py plant ../slow-listeners 2023
+2023: an effect put into data with no reaction, 100 rotations each, read against 500 other rotations
+  in 5%: A +0.0177, verdicts: above 29, above and small 0, below 0, below and small 0, small 6, open 65, no verdict 0
+          B -0.0311, verdicts: above 1, above and small 0, below 5, below and small 0, small 0, open 84, no verdict 10
+  in 10%: A +0.0316, verdicts: above 60, above and small 0, below 0, below and small 0, small 1, open 39, no verdict 0
+          B -0.0394, verdicts: above 1, above and small 0, below 6, below and small 0, small 0, open 83, no verdict 10
+  in 20%: A +0.0605, verdicts: above 96, above and small 0, below 0, below and small 0, small 0, open 4, no verdict 0
+          B -0.0541, verdicts: above 1, above and small 0, below 14, below and small 0, small 0, open 75, no verdict 10
+  in 25%: A +0.0756, verdicts: above 100, above and small 0, below 0, below and small 0, small 0, open 0, no verdict 0
+          B -0.0634, verdicts: above 1, above and small 0, below 19, below and small 0, small 0, open 70, no verdict 10
+  in 30%: A +0.0908, verdicts: above 100, above and small 0, below 0, below and small 0, small 0, open 0, no verdict 0
+          B -0.0704, verdicts: above 1, above and small 0, below 24, below and small 0, small 0, open 65, no verdict 10
+  in 50%: A +0.1502, verdicts: above 100, above and small 0, below 0, below and small 0, small 0, open 0, no verdict 0
+          B -0.1026, verdicts: above 0, above and small 0, below 57, below and small 0, small 0, open 33, no verdict 10
+20% of the clicks removed in steps with a slow click, the same 100 rotations with and without
+  A: +0.0028 without, +0.0010 with, mean difference -0.0018
+     verdicts without: above 1, above and small 0, below 3, below and small 0, small 21, open 75, no verdict 0
+     verdicts with:    above 1, above and small 0, below 3, below and small 0, small 22, open 74, no verdict 0
+  B: -0.0225 without, -0.0233 with, mean difference -0.0008
+     verdicts without: above 1, above and small 0, below 3, below and small 0, small 0, open 86, no verdict 10
+     verdicts with:    above 2, above and small 0, below 3, below and small 0, small 0, open 85, no verdict 10
+
+$ python3 -I toy.py
+  independent  A +0.0003 (se 0.0005)   B +0.0025 (se 0.0030)   A in 100 seasons: above 3, below 2, small 95, open 0, no verdict 0. Holds. Mean null score of a season -0.0000, beyond 0.0075 in 0 seasons
+  shared       A +0.0004 (se 0.0009)   B +0.0001 (se 0.0059)   A in 100 seasons: above 3, below 1, small 82, open 14, no verdict 0. Holds. Mean null score of a season +0.0001, beyond 0.0075 in 0 seasons
+  runs         A -0.0011 (se 0.0015)   B -0.0093 (se 0.0042)   A in 100 seasons: above 1, below 2, small 2, open 95, no verdict 0. Holds. Mean null score of a season -0.0002, beyond 0.0075 in 2 seasons
+  kinds        A +0.0001 (se 0.0004)   B +0.0041 (se 0.0096)   A in 100 seasons: above 0, below 1, small 99, open 0, no verdict 0. Holds. Mean null score of a season +0.0001, beyond 0.0075 in 0 seasons
+  fading       A -0.0082 (se 0.0006)   B +0.0007 (se 0.0029)   A in 100 seasons: above 0, below 3, small 26, open 71, no verdict 0. FAILS. Mean null score of a season -0.0083, beyond 0.0075 in 72 seasons

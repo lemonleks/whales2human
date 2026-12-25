@@ -1,0 +1,17 @@
+200 made-up sets a row, seed 7. True = share of whale pieces really removed during visits
+world                                      machine small company undec. | away stay undec. |  true  found  in range | step  first  after
+nothing happens                                  0   200       0      0 |    0  200      0 | +0.000 -0.001    196    | +0.006 -0.001 +0.003
+nothing, both like the same days                 0   200       0      0 |    0  200      0 | +0.000 -0.012    147    | +0.007 -0.010 +0.003
+nothing, dolphins come as whales fade            0   200       0      0 |  200    0      0 | +0.000 +0.004    193    | +0.013 -0.079 +0.385
+nothing, dolphins come in whales' breaks         3     0       0    197 |    0  200      0 | +0.000 +0.257      0    | +0.007 +0.103 +0.001
+machine loses clicks, weak                       0   200       0      0 |    0  200      0 | +0.045 +0.043    193    | +0.114 -0.001 +0.001
+machine loses clicks, middle                   100     3       0     97 |    0  200      0 | +0.102 +0.100    197    | +0.262 -0.000 +0.001
+machine loses clicks, strong                   200     0       0      0 |    0  200      0 | +0.169 +0.168    199    | +0.449 -0.000 +0.001
+machine gives one name, weak                    12    39       0    149 |    0  200      0 | +0.089 +0.088    191    | +0.082 -0.001 +0.002
+machine gives one name, middle                 198     0       0      2 |    0  200      0 | +0.178 +0.177    198    | +0.169 -0.002 +0.001
+machine middle, both meet on purpose             0     0     200      0 |    0  200      0 | +0.100 -0.137      0    | +0.267 -0.099 +0.002
+whales leave in 15% of visits                    0   200       0      0 |  200    0      0 | +0.065 -0.011      0    | +0.011 -0.001 +0.150
+whales leave in 30% of visits                    0   200       0      0 |  200    0      0 | +0.129 -0.026      0    | +0.009 -0.002 +0.300
+whales silent till 15 min after, 20%             0     0       0    200 |    0  200      0 | +0.201 +0.171     53    | +0.009 +0.142 +0.038
+whales silent exactly during, 20%                7     0       0    193 |    0  200      0 | +0.198 +0.197    199    | +0.008 -0.001 +0.000
+2% of heavy pieces falsely named whale           0   200       0      0 |    0  200      0 | -0.032 -0.032    194    | -0.144 +0.000 +0.001

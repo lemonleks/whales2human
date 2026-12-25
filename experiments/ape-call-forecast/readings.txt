@@ -1,0 +1,11 @@
+mirror (yelp minus peep, change before the call), two readings of 'within 60 s'
+  pairs 349, scored 332
+  under 60 s, as in ape.py                       +0.012 (-0.095 to +0.120) p 0.817 | all kinds p 0.563
+  pairs 350, scored 333
+  60 s included                                  +0.012 (-0.095 to +0.119) p 0.816 | all kinds p 0.466
+ten-minute stretches: 266; with a yelp and a peep: 27; with a peep-yelp and a peep: 20
+a stretch is a chain of calls with at most 10 minutes between neighbours. First to last call, stretches of two and more calls (132): median 0 minutes, 90% up to 10, longest 19
+without what the others were doing (8 terms after the 3 for the length of the follow), after and before the call
+  after                                          +0.109 (+0.004 to +0.214) p 0.043 | all kinds p 0.018
+  before                                         +0.004 (-0.105 to +0.114) p 0.938 | all kinds p 0.615
+  the rule would say YES

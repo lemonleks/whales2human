@@ -128,7 +128,7 @@ We rebuilt Figure 2a of the paper from the open photographs. Its index adds up, 
 - The verdict needs the years after the birth and the years with older calves. Without either it is undecided.
 - Four mothers and the age of at least four calves are uncertain, see above.
 - Company here means lying close together at the surface. Whales keep in touch by sound over kilometres.
-- We picked births because other events seemed too few: the loss of an adult, or the visit of a mature male. The counts of those events in the plan are rough. No program in this folder replays them.
+- We picked births because other events seemed too few: the loss of an adult, or the visit of a mature male. The counts of those events in the plan are rough. No program in this folder replays them. Losses were tested later on killer whales: [T-2740](after-a-loss.md), no large rise in company with other families.
 
 ## Corrected after review
 

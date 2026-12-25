@@ -1,0 +1,54 @@
+('Shore', 2003) encounters 68 with two families or more 0.43
+('Shore', 2007) encounters 115 with two families or more 0.50
+('Shore', 2011) encounters 152 with two families or more 0.38
+('Shore', 2015) encounters 45 with two families or more 0.44
+('Shore', 2019) encounters 88 with two families or more 0.55
+('Vessel', 2003) encounters 54 with two families or more 0.61
+('Vessel', 2007) encounters 291 with two families or more 0.79
+('Vessel', 2011) encounters 343 with two families or more 0.78
+('Vessel', 2015) encounters 501 with two families or more 0.70
+('Vessel', 2019) encounters 386 with two families or more 0.73
+
+number of other families
+   CR002 dates 21 mean -0.32, root mean square 0.84
+   CR012 dates 28 mean +0.00, root mean square 0.71
+   CR013/CR111 dates 40 mean +0.16, root mean square 0.89
+   CR016 dates 16 mean -0.62, root mean square 0.81
+   CR018 dates 8 mean -0.43, root mean square 0.60
+   CR022 dates 22 mean +0.22, root mean square 0.40
+   CR024 dates 3 mean +1.02, root mean square 1.10
+   CR027/CR139 dates 16 mean +0.05, root mean square 0.47
+   CR063 dates 33 mean -0.42, root mean square 1.12
+   CR121 dates 3 mean +0.44, root mean square 0.44
+   CR127 dates 44 mean +0.04, root mean square 1.32
+   CR128 dates 31 mean +0.36, root mean square 1.34
+   CR138 dates 11 mean +0.68, root mean square 1.41
+   CR153/CR198 dates 9 mean -0.16, root mean square 0.34
+   CR180 dates 11 mean +0.27, root mean square 0.68
+   CR191 dates 5 mean -0.32, root mean square 0.66
+   CR192/CR228 dates 30 mean -0.63, root mean square 1.06
+   CR195 dates 11 mean +0.30, root mean square 0.61
+   CR214 dates 25 mean +0.47, root mean square 0.60
+   families 19 dates 367 level 2.51 root mean square: dates 0.957, families equal 0.873
+
+any other family
+   CR002 dates 21 mean +0.01, root mean square 0.05
+   CR012 dates 28 mean -0.06, root mean square 0.11
+   CR013/CR111 dates 40 mean +0.01, root mean square 0.15
+   CR016 dates 16 mean -0.19, root mean square 0.24
+   CR018 dates 8 mean +0.12, root mean square 0.14
+   CR022 dates 22 mean +0.03, root mean square 0.06
+   CR024 dates 3 mean +0.07, root mean square 0.13
+   CR027/CR139 dates 16 mean +0.06, root mean square 0.11
+   CR063 dates 33 mean -0.02, root mean square 0.10
+   CR121 dates 3 mean +0.01, root mean square 0.02
+   CR127 dates 44 mean -0.01, root mean square 0.18
+   CR128 dates 31 mean +0.02, root mean square 0.30
+   CR138 dates 11 mean -0.06, root mean square 0.17
+   CR153/CR198 dates 9 mean -0.04, root mean square 0.07
+   CR180 dates 11 mean +0.01, root mean square 0.05
+   CR191 dates 5 mean -0.05, root mean square 0.06
+   CR192/CR228 dates 30 mean -0.04, root mean square 0.08
+   CR195 dates 11 mean +0.09, root mean square 0.15
+   CR214 dates 25 mean +0.11, root mean square 0.22
+   families 19 dates 367 level 0.84 root mean square: dates 0.158, families equal 0.144

@@ -1,0 +1,77 @@
+  whales by misfit, steps of 2 deg from -20: [37, 21, 34, 30, 19, 16, 38, 58, 213, 966, 1424, 688, 168, 98, 71, 65, 33, 19, 1, 1]
+ble384: 862 recordings, 0 not remade, 4000 whales. Middle misfit +0.7 deg, beyond 5 deg 14.4%, taken out 533 whales (13.3%), echoes taken out 10.6%
+    tracks in the recording alone    :   195, beyond 5 deg 14%, more than 5 deg too low 10%
+    tracks in the recording 2 or 3   :   597, beyond 5 deg 10%, more than 5 deg too low 5%
+    tracks in the recording 4 to 6   :   968, beyond 5 deg 12%, more than 5 deg too low 5%
+    tracks in the recording 7 or more:  2240, beyond 5 deg 17%, more than 5 deg too low 5%
+  whales by misfit, steps of 2 deg from -20: [54, 15, 11, 7, 10, 18, 23, 34, 54, 758, 1220, 592, 233, 61, 53, 35, 20, 5, 0, 0]
+ble705: 723 recordings, 0 not remade, 3203 whales. Middle misfit +0.8 deg, beyond 5 deg 13.0%, taken out 388 whales (12.1%), echoes taken out 7.6%
+    tracks in the recording alone    :   166, beyond 5 deg 13%, more than 5 deg too low 11%
+    tracks in the recording 2 or 3   :   543, beyond 5 deg 9%, more than 5 deg too low 3%
+    tracks in the recording 4 to 6   :   741, beyond 5 deg 10%, more than 5 deg too low 4%
+    tracks in the recording 7 or more:  1753, beyond 5 deg 15%, more than 5 deg too low 6%
+  whales by misfit, steps of 2 deg from -20: [303, 48, 67, 58, 49, 72, 79, 83, 175, 551, 679, 395, 141, 70, 46, 15, 8, 0, 0, 0]
+ble508: 402 recordings, 0 not remade, 2839 whales. Middle misfit -0.2 deg, beyond 5 deg 32.3%, taken out 881 whales (31.0%), echoes taken out 13.8%
+    tracks in the recording alone    :    79, beyond 5 deg 33%, more than 5 deg too low 25%
+    tracks in the recording 2 or 3   :   223, beyond 5 deg 27%, more than 5 deg too low 18%
+    tracks in the recording 4 to 6   :   431, beyond 5 deg 31%, more than 5 deg too low 25%
+    tracks in the recording 7 or more:  2106, beyond 5 deg 33%, more than 5 deg too low 26%
+  whales by misfit, steps of 2 deg from -20: [21, 4, 2, 3, 4, 5, 3, 5, 34, 190, 263, 132, 61, 32, 15, 13, 6, 1, 0, 0]
+ble501: 298 recordings, 0 not remade, 794 whales. Middle misfit +0.7 deg, beyond 5 deg 16.2%, taken out 116 whales (14.6%), echoes taken out 15.8%
+    tracks in the recording alone    :   113, beyond 5 deg 21%, more than 5 deg too low 15%
+    tracks in the recording 2 or 3   :   247, beyond 5 deg 18%, more than 5 deg too low 6%
+    tracks in the recording 4 to 6   :   270, beyond 5 deg 14%, more than 5 deg too low 3%
+    tracks in the recording 7 or more:   164, beyond 5 deg 15%, more than 5 deg too low 2%
+  whales by misfit, steps of 2 deg from -20: [38, 13, 9, 4, 12, 19, 8, 11, 25, 85, 182, 132, 66, 36, 27, 8, 3, 0, 0, 0]
+sav509: 178 recordings, 0 not remade, 678 whales. Middle misfit +1.2 deg, beyond 5 deg 31.0%, taken out 188 whales (27.7%), echoes taken out 30.3%
+    tracks in the recording alone    :    51, beyond 5 deg 22%, more than 5 deg too low 14%
+    tracks in the recording 2 or 3   :   125, beyond 5 deg 32%, more than 5 deg too low 14%
+    tracks in the recording 4 to 6   :   192, beyond 5 deg 41%, more than 5 deg too low 19%
+    tracks in the recording 7 or more:   310, beyond 5 deg 26%, more than 5 deg too low 15%
+  whales by misfit, steps of 2 deg from -20: [10, 2, 2, 0, 2, 1, 3, 4, 18, 41, 72, 54, 30, 13, 1, 3, 3, 0, 0, 0]
+sav679: 89 recordings, 0 not remade, 259 whales. Middle misfit +1.5 deg, beyond 5 deg 20.8%, taken out 51 whales (19.7%), echoes taken out 21.6%
+    tracks in the recording alone    :    34, beyond 5 deg 38%, more than 5 deg too low 18%
+    tracks in the recording 2 or 3   :    83, beyond 5 deg 14%, more than 5 deg too low 2%
+    tracks in the recording 4 to 6   :    67, beyond 5 deg 18%, more than 5 deg too low 9%
+    tracks in the recording 7 or more:    75, beyond 5 deg 23%, more than 5 deg too low 9%
+  whales by misfit, steps of 2 deg from -20: [15, 3, 6, 2, 0, 3, 2, 4, 5, 27, 24, 21, 21, 12, 8, 1, 0, 0, 0, 0]
+sav505: 46 recordings, 0 not remade, 154 whales. Middle misfit +0.5 deg, beyond 5 deg 40.3%, taken out 65 whales (42.2%), echoes taken out 51.5%
+    tracks in the recording alone    :    18, beyond 5 deg 33%, more than 5 deg too low 11%
+    tracks in the recording 2 or 3   :    32, beyond 5 deg 41%, more than 5 deg too low 16%
+    tracks in the recording 4 to 6   :    44, beyond 5 deg 34%, more than 5 deg too low 9%
+    tracks in the recording 7 or more:    60, beyond 5 deg 47%, more than 5 deg too low 37%
+  whales by misfit, steps of 2 deg from -20: [10, 0, 0, 2, 2, 3, 0, 2, 4, 7, 14, 7, 5, 0, 1, 0, 2, 1, 0, 0]
+sav510: 34 recordings, 0 not remade, 60 whales. Middle misfit -0.0 deg, beyond 5 deg 41.7%, taken out 25 whales (41.7%), echoes taken out 38.1%
+    tracks in the recording alone    :    21, beyond 5 deg 48%, more than 5 deg too low 29%
+    tracks in the recording 2 or 3   :    20, beyond 5 deg 40%, more than 5 deg too low 35%
+    tracks in the recording 4 to 6   :    19, beyond 5 deg 37%, more than 5 deg too low 32%
+  whales by misfit, steps of 2 deg from -20: [8, 2, 1, 3, 1, 0, 0, 1, 3, 56, 180, 131, 78, 26, 15, 1, 1, 0, 0, 0]
+wil504: 171 recordings, 0 not remade, 507 whales. Middle misfit +2.0 deg, beyond 5 deg 17.0%, taken out 63 whales (12.4%), echoes taken out 20.1%
+    tracks in the recording alone    :    73, beyond 5 deg 25%, more than 5 deg too low 5%
+    tracks in the recording 2 or 3   :   114, beyond 5 deg 23%, more than 5 deg too low 4%
+    tracks in the recording 4 to 6   :   163, beyond 5 deg 18%, more than 5 deg too low 2%
+    tracks in the recording 7 or more:   157, beyond 5 deg 8%, more than 5 deg too low 2%
+  whales by misfit, steps of 2 deg from -20: [3, 1, 0, 0, 0, 0, 0, 1, 5, 48, 132, 140, 137, 49, 5, 4, 0, 0, 0, 0]
+wil532: 158 recordings, 0 not remade, 525 whales. Middle misfit +3.0 deg, beyond 5 deg 23.4%, taken out 95 whales (18.1%), echoes taken out 24.9%
+    tracks in the recording alone    :    58, beyond 5 deg 29%, more than 5 deg too low 7%
+    tracks in the recording 2 or 3   :   131, beyond 5 deg 33%, more than 5 deg too low 0%
+    tracks in the recording 4 to 6   :   116, beyond 5 deg 21%, more than 5 deg too low 0%
+    tracks in the recording 7 or more:   220, beyond 5 deg 18%, more than 5 deg too low 0%
+  whales by misfit, steps of 2 deg from -20: [56, 6, 1, 13, 12, 1, 6, 1, 10, 44, 148, 146, 102, 46, 34, 9, 2, 0, 0, 0]
+wil379: 198 recordings, 0 not remade, 637 whales. Middle misfit +2.4 deg, beyond 5 deg 35.9%, taken out 200 whales (31.4%), echoes taken out 39.6%
+    tracks in the recording alone    :    72, beyond 5 deg 36%, more than 5 deg too low 3%
+    tracks in the recording 2 or 3   :   161, beyond 5 deg 40%, more than 5 deg too low 9%
+    tracks in the recording 4 to 6   :   162, beyond 5 deg 28%, more than 5 deg too low 9%
+    tracks in the recording 7 or more:   242, beyond 5 deg 39%, more than 5 deg too low 26%
+  whales by misfit, steps of 2 deg from -20: [7, 3, 3, 0, 0, 0, 1, 1, 2, 19, 46, 37, 25, 13, 4, 0, 0, 0, 0, 0]
+wil511: 74 recordings, 0 not remade, 161 whales. Middle misfit +2.0 deg, beyond 5 deg 28.6%, taken out 39 whales (24.2%), echoes taken out 31.7%
+    tracks in the recording alone    :    36, beyond 5 deg 36%, more than 5 deg too low 3%
+    tracks in the recording 2 or 3   :    50, beyond 5 deg 32%, more than 5 deg too low 4%
+    tracks in the recording 4 to 6   :    67, beyond 5 deg 25%, more than 5 deg too low 18%
+    tracks in the recording 7 or more:     8, beyond 5 deg 0%, more than 5 deg too low 0%
+  whales by misfit, steps of 2 deg from -20: [49, 0, 2, 7, 8, 13, 6, 16, 19, 16, 21, 7, 13, 5, 3, 0, 0, 0, 0, 0]
+chb706: 94 recordings, 0 not remade, 185 whales. Middle misfit -5.0 deg, beyond 5 deg 56.2%, taken out 104 whales (56.2%), echoes taken out 51.7%
+    tracks in the recording alone    :    45, beyond 5 deg 51%, more than 5 deg too low 47%
+    tracks in the recording 2 or 3   :    85, beyond 5 deg 69%, more than 5 deg too low 62%
+    tracks in the recording 4 to 6   :    41, beyond 5 deg 39%, more than 5 deg too low 32%
+    tracks in the recording 7 or more:    14, beyond 5 deg 43%, more than 5 deg too low 43%

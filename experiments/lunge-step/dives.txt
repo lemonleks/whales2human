@@ -1,0 +1,7 @@
+identical lunges and dives of 15 tags and 331 common dives: True
+lunge times of the archive's own column LungeDN differ by at most 0.100006 s
+best shift up to 5 s, a gap of exactly 2.0 s counts; 99 worlds
+  group 3 dives  53 inner  189 real 0.884 | order 0.396 tied +0.8074 p 0.0100 | shape 0.288 tied +0.8365 p 0.0100
+  group 4 dives 124 inner 1015 real 0.319 | order 0.245 tied +0.0988 p 0.0100 | shape 0.244 tied +0.0995 p 0.0100
+  group 5 dives 131 inner 1098 real 0.566 | order 0.259 tied +0.4138 p 0.0100 | shape 0.233 tied +0.4336 p 0.0100
+  group 6 dives  19 inner  162 real 0.216 | order 0.210 tied +0.0073 p 0.4400 | shape 0.219 tied -0.0044 p 0.6300

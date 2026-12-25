@@ -1,0 +1,6 @@
+rule 8 as written, made-up worlds per row 400
+set off 0%: yes 0.02  no 0.89  undecided 0.09 | median extra -0.012, chances 187
+set off 5%: yes 0.15  no 0.42  undecided 0.42 | median extra +0.020, chances 191
+set off 10%: yes 0.36  no 0.19  undecided 0.45 | median extra +0.043, chances 194
+set off 15%: yes 0.65  no 0.03  undecided 0.32 | median extra +0.073, chances 196
+set off 20%: yes 0.85  no 0.01  undecided 0.14 | median extra +0.096, chances 197

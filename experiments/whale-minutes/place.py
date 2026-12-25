@@ -179,6 +179,6 @@ if __name__ == "__main__":
     step = {"arms": arms, "lean": leaning}.get((sys.argv[1:] or [""])[0])
     if not step or len(sys.argv) < 3:
         sys.exit(__doc__)
-    with multiprocessing.Pool(2) as pool:
+    with multiprocessing.Pool(listen.JOBS) as pool:
         for line in pool.imap(step, [(sys.argv[2], r) for r in sys.argv[3:] or listen.ARRAYS]):
             print(line, flush=True)

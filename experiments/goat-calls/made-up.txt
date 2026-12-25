@@ -1,0 +1,25 @@
+Tracks are real, every call time is made up. 1000 studies without a link set the limits, 400 new ones fill each row.
+without a link, middle and middle 95%: herd, m 0.45 (-4.16 to 5.35) before -0.92 (-5.23 to 3.34) backwards 1.86 (-3.34 to 7.09) pair ratio 0.94 (0.66 to 1.28)
+calls follow       mean pull m | herd: calls  extra m  p<.05  p<.05 by dates   YES    NO  undecided | backwards m | pair: ratio  p<.05  p<.05 by dates
+state                 0.0 |   46.5     0.05    5.5%    6.5%          2.2%  97.0%    0.8%  |   1.64   |   0.95    5.5%    3.2%
+any time              0.0 |   46.5     0.13    3.0%    5.5%          1.0%  98.2%    0.8%  |   0.50   |   0.97    5.0%    1.5%
+herd settles     2    0.0 |   46.4     2.31   21.2%   14.2%         11.2%  87.2%    1.5%  |   3.29   |   0.82    1.0%    0.5%
+herd settles     4    0.0 |   46.4     3.17   34.5%   20.8%         21.0%  73.2%    5.8%  |   4.12   |   0.72    0.2%    0.0%
+herd turns     0.1    0.0 |   46.5     1.99   14.5%   17.5%          6.8%  91.5%    1.8%  |   1.23   |   0.95    5.0%    2.2%
+herd turns     0.3    0.0 |   46.3     5.63   65.5%   58.0%         25.0%  49.8%   25.2%  |   1.07   |   1.02   11.2%    5.5%
+herd turns       1    0.0 |   46.0    18.86  100.0%  100.0%         98.5%   0.0%    1.5%  |   3.60   |   1.13   28.2%   16.0%
+state                 2.5 |   46.5     2.54   22.8%   24.2%         10.2%  87.0%    2.8%  |   1.64   |   1.11   24.0%   10.5%
+state                 5.0 |   46.5     5.12   59.8%   51.7%         37.8%  55.0%    7.2%  |   1.64   |   2.11  100.0%   94.8%
+state                 7.5 |   46.5     7.63   90.5%   77.5%         70.0%  19.0%   11.0%  |   1.64   |   2.25  100.0%   96.2%
+state                10.0 |   46.5    10.28   98.5%   92.2%         90.5%   3.0%    6.5%  |   1.64   |   2.26  100.0%   96.2%
+state                15.0 |   46.5    15.46  100.0%   99.2%         99.5%   0.2%    0.2%  |   1.64   |   2.26  100.0%   96.2%
+
+pair measure, each pair made more likely to come, as in T-2629 (half of the calls work, twice as strongly)
+  1.5 times: ratio 1.30, noticed in 70.5%, by dates 50.0%
+  2.0 times: ratio 1.43, noticed in 88.0%, by dates 68.5%
+
+herd measure with fewer or more calls, no link: spread of the extra metres, and the pull seen in 80% of studies
+   13.0 calls: spread 5.00 m, about 18 m a call; pull needed 12.5 m
+   23.6 calls: spread 3.57 m, about 17 m a call; pull needed 8.9 m
+   46.5 calls: spread 2.51 m, about 17 m a call; pull needed 6.3 m
+   57.4 calls: spread 2.31 m, about 18 m a call; pull needed 5.8 m

@@ -1,0 +1,24 @@
+3704 calls on 22 tags
+  100a: 47 calls, 5 episodes, stages {'up': 24, 'shallow': 3, 'down': 20}; pairs in one episode 65, others at one stage 0, at another 540
+  100b: 173 calls, 7 episodes, stages {'down': 70, 'shallow': 103}; pairs in one episode 1317, others at one stage 3576, at another 7210
+  103a: 134 calls, 14 episodes, stages {'up': 38, 'deep': 4, 'shallow': 1, 'down': 91}; pairs in one episode 339, others at one stage 3008, at another 3990
+  106a: 46 calls, 4 episodes, stages {'deep': 6, 'down': 39, 'up': 1}; pairs in one episode 342, others at one stage 8, at another 123
+  106b: 67 calls, 5 episodes, stages {'shallow': 52, 'down': 12, 'deep': 3}; pairs in one episode 241, others at one stage 0, at another 780
+  114a: 1 calls, 1 episodes, stages {'deep': 1}; pairs in one episode 0, others at one stage 0, at another 0
+  114b: 50 calls, 6 episodes, stages {'up': 34, 'shallow': 1, 'down': 12, 'deep': 3}; pairs in one episode 117, others at one stage 0, at another 561
+  115b: 45 calls, 2 episodes, stages {'deep': 45}; pairs in one episode 219, others at one stage 0, at another 0
+  119a: 95 calls, 8 episodes, stages {'deep': 12, 'shallow': 66, 'down': 17}; pairs in one episode 253, others at one stage 1148, at another 2118
+  119b: 93 calls, 8 episodes, stages {'deep': 12, 'shallow': 64, 'down': 17}; pairs in one episode 223, others at one stage 1080, at another 2060
+  133a: 52 calls, 8 episodes, stages {'down': 40, 'up': 10, 'shallow': 2}; pairs in one episode 91, others at one stage 165, at another 500
+  134a: 42 calls, 5 episodes, stages {'shallow': 17, 'down': 25}; pairs in one episode 49, others at one stage 0, at another 334
+  61b: 1264 calls, 20 episodes, stages {'shallow': 514, 'down': 165, 'up': 194, 'deep': 391}; pairs in one episode 228966, others at one stage 94665, at another 336238
+  78a: 182 calls, 8 episodes, stages {'shallow': 178, 'down': 4}; pairs in one episode 2174, others at one stage 10622, at another 712
+  78b: 14 calls, 3 episodes, stages {'shallow': 5, 'up': 7, 'down': 2}; pairs in one episode 0, others at one stage 0, at another 59
+  78c: 58 calls, 12 episodes, stages {'shallow': 40, 'down': 18}; pairs in one episode 24, others at one stage 0, at another 720
+  85a: 423 calls, 27 episodes, stages {'shallow': 394, 'down': 29}; pairs in one episode 3366, others at one stage 65389, at another 11426
+  90a: 333 calls, 23 episodes, stages {'shallow': 209, 'down': 70, 'up': 43, 'deep': 11}; pairs in one episode 1645, others at one stage 19697, at another 29944
+  90b: 295 calls, 21 episodes, stages {'shallow': 171, 'down': 30, 'up': 34, 'deep': 60}; pairs in one episode 1090, others at one stage 12686, at another 25854
+  91a: 119 calls, 13 episodes, stages {'up': 21, 'shallow': 28, 'down': 70}; pairs in one episode 159, others at one stage 1342, at another 3997
+  91b: 128 calls, 11 episodes, stages {'down': 110, 'up': 10, 'deep': 3, 'shallow': 5}; pairs in one episode 194, others at one stage 3989, at another 1980
+  97a: 43 calls, 3 episodes, stages {'down': 43}; pairs in one episode 77, others at one stage 0, at another 0
+days with all three columns: 9 of 14: sw061, sw078, sw085, sw090, sw091, sw100, sw103, sw119, sw133

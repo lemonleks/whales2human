@@ -1,0 +1,39 @@
+1. The planned forecast score without the whales of 2011, 999 moved companions, 10,000 redraws
+  five encounters                                                  51 cases, 5 encounters:  +24.4% (-47.8 to +60.0), p 0.183
+     by the rule of the plan: UNDECIDED; less sperm whales +23.8 (-47.6 to +59.6)
+  five encounters, whales of 2011 still train the own forecast     51 cases, 5 encounters:  +25.3% (-47.4 to +60.1), p 0.152
+     by the rule of the plan: UNDECIDED; less sperm whales +24.7 (-47.8 to +59.8)
+     seed 1: +25.5, p 0.163
+     seed 2: +23.8, p 0.184
+     seed 3: +23.9, p 0.182
+     seed 4: +24.9, p 0.174
+     seed 5: +22.9, p 0.206
+  strangers, with the three whales of 2011 among them             243 cases, 9 encounters:   +1.1% (-1.8 to +2.5), p 0.229
+  strangers, six pairs in the same waters                         197 cases, 6 encounters:   +1.3% (-1.4 to +2.7), p 0.229
+2. Every planned row on goose-beaked whales without those of 2011, 199 moved companions, 4,000 redraws
+  all encounters, 4 of them published by Cioffi                   185 cases, 9 encounters:  +46.0% (+1.8 to +64.8), p 0.005
+  companion came up                                                28 cases, 5 encounters:  +16.3% (-30.1 to +58.7), p 0.210
+  companion went down                                              23 cases, 5 encounters:   +8.6% (-74.1 to +55.9), p 0.590
+  moved by 10 to 30 minutes                                        51 cases, 5 encounters:  +18.3% (-46.1 to +33.4), p 0.175
+  first 12 hours                                                   22 cases, 5 encounters:   -2.4% (-50.6 to +31.3), p 0.440
+  first 24 hours                                                   33 cases, 5 encounters:   +1.9% (-53.7 to +37.6), p 0.430
+  first 96 hours                                                   76 cases, 5 encounters:  +35.2% (-32.9 to +66.6), p 0.090
+  all hours on record                                             187 cases, 5 encounters:  +48.6% (-48.7 to +66.8), p 0.010
+  time turned round                                                54 cases, 5 encounters:  +33.1% (+14.0 to +59.1), p 0.160
+  within 5 minutes                                                 51 cases, 5 encounters:  +34.2% (-27.8 to +65.0), p 0.070
+3. Joint moves within 2 minutes, 999 moved companions
+  goose-beaked, five encounters                                   147 of  189 moves,  5 encounters: beyond chance +77.7% (+43.2 to +97.8), p 0.001
+  goose-beaked, the whales of 2011 alone                            2 of   76 moves,  1 encounters: beyond chance  +0.3% (+0.3 to +0.3), p 0.305
+  goose-beaked, only the two pairs known to be from one group      33 of   72 moves,  2 encounters: beyond chance +45.4% (+15.7 to +74.8), p 0.001
+  strangers, eight pairs as planned                                 8 of  417 moves,  8 encounters: beyond chance  -1.3% (-2.9 to +0.4), p 0.941
+  strangers, with the whales of 2011                               10 of  493 moves,  9 encounters: beyond chance  -1.1% (-2.6 to +0.4), p 0.916
+  strangers, six pairs in the same waters                           8 of  397 moves,  6 encounters: beyond chance  -1.3% (-3.0 to +0.4), p 0.937
+  sperm whales                                                    358 of 2418 moves, 11 encounters: beyond chance  +3.3% (-1.8 to +9.1), p 0.002
+  sperm whales, without 106, 114 and 100                          358 of 2367 moves,  8 encounters: beyond chance  +3.6% (-1.5 to +11.6), p 0.001
+  five encounters less all sperm whales: +74.3 points (+38.4 to +96.2)
+  five encounters less without those three: +74.1 points (+38.1 to +95.6)
+  goose-beaked, five encounters, within 1 min                     135 of  189 moves,  5 encounters: beyond chance +71.3% (+40.4 to +90.2), p 0.005
+  goose-beaked, five encounters, within 5 min                     152 of  185 moves,  5 encounters: beyond chance +82.0% (+47.4 to +99.5), p 0.005
+  goose-beaked, five encounters, within 10 min                    154 of  184 moves,  5 encounters: beyond chance +83.3% (+51.0 to +99.5), p 0.005
+4. Blainville's pair: why the score printed no number
+  8 cases, gain of the real companion +0.0%; 3 of 199 moved companions leave no case at all; mean gain of the other 196: +0.0%

@@ -1,0 +1,25 @@
+Iceland: 7055 typed calls (3 listed twice), 97 files, 19 units. Overlapping pairs 261 in 14 units (+13 with under 5 far calls). Next calls 3258 (+338)
+   pairs by unit: ice00:27 ice01:104 ice02:14 ice04:1 ice06:7 ice07:2 ice09:57 ice10:22 ice11:1 ice12:1 ice14:4 ice15:7 ice16:13 ice17:1
+Residents: 3802 typed calls (0 listed twice), 199 files, 46 units. Overlapping pairs 145 in 18 units (+2 with under 5 far calls). Next calls 2032 (+168)
+   pairs by unit: bp20180907:2 bp20180915:2 bp20190402:2 rb20150929:46 rb20151016:7 rb20160809:3 rb20160817:2 rb20160821:2 rb20160831:4 rb20160922:1 simres20220710:4 simres20220711:26 simres20220713:2 simres20220723:3 simres20220725:2 simres20220729:4 simres20220804:32 simres20221003:1
+200 made-up tables a row: no / shared / within seconds / undecided in %, middle ratio against far and near calls
+2 whales, no link              86    0    0   14   0.93  0.56
+4 whales, no link              96    0    0    4   0.89  0.65
+8 whales, no link              90    0    0    9   0.94  0.79
+4 whales, no habit             61    1    3   35   1.00  1.00
+4 whales, strong habit        100    0    0    0   0.77  0.55
+mood of 5 min                  70   27    0    2   1.06  0.90
+mood of 1 min                   0  100    0    0   1.31  0.90
+mood of 15 s                    0  100    0    0   1.58  0.88
+weak mood of 5 min             94    0    0    6   0.95  0.74
+weak mood of 1 min             56    9    0   34   1.05  0.74
+mood of 1 min, no habit         0   74   26    0   1.56  1.05
+mood of 15 s, no habit          0    6   94    0   2.29  1.20
+each whale its own types      100    0    0    0   0.71  0.55
+own types, copy 20%             0   94    6    0   1.52  1.04
+copy 10%                        0   79    0   20   1.27  0.89
+copy 20%                        0   74   26    0   1.64  1.08
+copy 30%                        0    8   92    0   1.95  1.23
+copy 50%                        0    0  100    0   2.56  1.43
+5% of pairs one call twice     40   10    0   49   1.06  0.77
+15% of pairs one call twice     0   89   10    2   1.41  1.04

@@ -1,0 +1,8 @@
+goes down, day: 8094 s after calls, 64647 s like them, 1 seen, 5.95 expected, ratio 0.091
+goes down, spell: 7923 s after calls, 21890 s like them, 1 seen, 6.10 expected, ratio 0.076
+comes up, day: 7356 s after calls, 28260 s like them, 2 seen, 1.89 expected, ratio 10000.000
+comes up, spell: 6404 s after calls, 5522 s like them, 0 seen, 0.00 expected, ratio 0.000
+turns sharply, day: 10159 s after calls, 148402 s like them, 150 seen, 88.58 expected, ratio 2.482
+turns sharply, spell: 9350 s after calls, 18287 s like them, 130 seen, 118.43 expected, ratio 1.238
+swims harder, day: 10545 s after calls, 157083 s like them, 135 seen, 63.62 expected, ratio 3.578
+swims harder, spell: 9548 s after calls, 19403 s like them, 119 seen, 97.87 expected, ratio 1.562

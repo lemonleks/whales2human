@@ -1,0 +1,1 @@
+groups 159, pairs 214, chances 190 on 20 days: started 22 (0.116), expected 20.0 (0.105), extra +0.011

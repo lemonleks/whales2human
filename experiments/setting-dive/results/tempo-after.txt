@@ -1,0 +1,24 @@
+calls named 5LLss: length in seconds and ratio of the first gap to the last, by stage
+  down: 214 calls, length quantiles 0.31 0.32 0.36 0.74 0.96; under 0.55 s 112, of these with a ratio under 2: 110; from 0.55 s on with a ratio under 2: 93
+  up: 268 calls, length quantiles 0.90 1.19 1.28 1.36 1.47; under 0.55 s 0, of these with a ratio under 2: 0; from 0.55 s on with a ratio under 2: 26
+  shallow: 1299 calls, length quantiles 0.77 0.97 1.18 1.28 1.36; under 0.55 s 1, of these with a ratio under 2: 1; from 0.55 s on with a ratio under 2: 335
+  deep: 347 calls, length quantiles 0.70 0.85 1.05 1.21 1.44; under 0.55 s 16, of these with a ratio under 2: 16; from 0.55 s on with a ratio under 2: 71
+as planned: 9 days, episode 0.239, same stage 0.214, another stage 0.611; another minus same +0.396 (+0.257 to +0.556); share +1.07 (+0.80 to +1.48) MOSTLY THE STAGE
+1+1+3 with the first gap at least twice the last: 3 days, episode 0.109, same stage 0.113, another stage 0.127; another minus same +0.014 (-0.008 to +0.029); share +0.79 (-16.91 to +11.39) NOTHING TO DIVIDE
+the same and 0.55 s or longer: 3 days, episode 0.106, same stage 0.113, another stage 0.126; another minus same +0.013 (-0.008 to +0.029); share +0.66 (-1.33 to +4.97) UNDECIDED
+one kind and nearly one shape, parts of the call differ by under .15 in sum: 9 days, episode 0.230, same stage 0.206, another stage 0.437; another minus same +0.231 (+0.121 to +0.356); share +1.11 (+0.69 to +1.92) MOSTLY THE STAGE
+the wearer against other voices only: 9 days, episode 0.226, same stage 0.267, another stage 0.570; another minus same +0.303 (+0.173 to +0.463); share +0.88 (+0.71 to +1.03) MOSTLY THE STAGE
+calls of five clicks by length: 0.20 to 0.30 s 19, 0.30 to 0.40 s 469, 0.40 to 0.50 s 99, 0.50 to 0.60 s 69, 0.60 to 0.70 s 53, 0.70 to 0.80 s 222, 0.80 to 0.90 s 250, 0.90 to 1.00 s 176
+one kind, quick calls of five clicks (under 0.55 s) taken as a kind of their own: 8 days, episode 0.149, same stage 0.185, another stage 0.257; another minus same +0.072 (+0.003 to +0.153); share +0.67 (+0.01 to +1.98) UNDECIDED
+1+1+3 of the rule from 0.55 s on: 5 days, episode 0.174, same stage 0.231, another stage 0.238; another minus same +0.007 (-0.024 to +0.042); share +0.10 (-1.52 to +1.67) NOTHING TO DIVIDE
+quick calls apart, without sw133 and sw091: 7 days, episode 0.161, same stage 0.205, another stage 0.248; another minus same +0.043 (-0.010 to +0.112); share +0.50 (-0.76 to +2.28) NOTHING TO DIVIDE
+FIRST SCORE, kinds with quick calls of five apart: 9 days, 0.456 0.492 0.235, share +1.16 (+0.77 to +2.75) MOSTLY THE STAGE
+   by day sw061 0.38 0.32 0.27; sw078 0.58 0.50 0.05; sw085 0.58 0.68 0.03; sw090 0.63 0.62 0.31; sw091 0.52 0.53 0.03; sw100 0.59 0.50 0.38; sw103 0.47 0.37 0.40; sw119 0.37 0.65 0.32; sw133 0.00 0.24 0.34
+FIRST SCORE, kinds with number of clicks and quick or not, no rhythm: 9 days, 0.537 0.578 0.259, share +1.15 (+0.81 to +2.73) MOSTLY THE STAGE
+its kind of five clicks without a long gap: 2535 calls, 638 under 0.55 s, 1862 named 1+1+3 by our rule
+AS IN T-1866, its kinds: 9 days, within 5 s 0.192, episode 0.245, other episodes of the tag 0.437; episode minus 5 s +0.052 (+0.025 to +0.084); other minus episode +0.192 (+0.050 to +0.333)
+AS IN T-1866, its kinds, quick calls of five apart: 9 days, within 5 s 0.101, episode 0.124, other episodes of the tag 0.192; episode minus 5 s +0.023 (+0.005 to +0.040); other minus episode +0.068 (+0.009 to +0.142)
+AUTHORS' TYPES of our 5LLss under 0.55 s: 5R1 129
+AUTHORS' TYPES of our 5LLss from 0.55 s on: 1+1+3 1998, 6R 1
+AUTHORS' TYPES, tempo within one type: 8 days, episode 0.147, same stage 0.183, another stage 0.238; another minus same +0.055 (-0.027 to +0.146); share +0.60 (-0.99 to +2.44) NOTHING TO DIVIDE
+FIRST SCORE with the AUTHORS' TYPES: 9 days, 0.488 0.553 0.242, share +1.27 (+0.81 to +3.61) MOSTLY THE STAGE; 3704 of 3704 calls have a type

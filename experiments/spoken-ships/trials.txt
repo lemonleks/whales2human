@@ -1,0 +1,12 @@
+whale days per day at sea, 8 days or more from any meeting: {'hunted': 0.079, 'fin': 0.037}
+whales again next day, far from meetings 0.337
+none     0.00  mean gain +0.012  sd 0.037  whale days 1997  first step 6/200  {'NO': 183, 'YES': 3, 'undecided': 10, 'FEWER AFTER': 1, 'after, cause open': 3}
+shifted  0.00  mean gain +0.004  sd 0.047  whale days 1765  first step 6/200  {'after, cause open': 2, 'FEWER AFTER': 6, 'NO': 163, 'undecided': 25, 'YES': 2, 'not in both sets': 2}
+careful  0.50  mean gain +0.009  sd 0.031  whale days 2859  first step 10/200  {'NO': 190, 'YES': 2, 'after, cause open': 7, 'not in both sets': 1}
+effect   0.15  mean gain +0.091  sd 0.037  whale days 2173  first step 119/200  {'after, cause open': 55, 'undecided': 32, 'NO': 49, 'YES': 60, 'not in both sets': 4}
+effect   0.25  mean gain +0.146  sd 0.034  whale days 2291  first step 196/200  {'YES': 151, 'after, cause open': 42, 'undecided': 4, 'not in both sets': 3}
+effect   0.35  mean gain +0.184  sd 0.034  whale days 2407  first step 200/200  {'YES': 175, 'after, cause open': 25}
+effect   0.50  mean gain +0.238  sd 0.033  whale days 2564  first step 200/200  {'YES': 198, 'after, cause open': 2}
+busy     0.50  mean gain +0.105  sd 0.047  whale days 1764  first step 129/200  {'after, cause open': 100, 'YES': 24, 'undecided': 40, 'NO': 31, 'not in both sets': 5}
+arrival  0.30  mean gain +0.136  sd 0.036  whale days 2384  first step 193/200  {'after, cause open': 170, 'NO': 5, 'YES': 21, 'undecided': 2, 'not in both sets': 2}
+company  1.00  mean gain +0.037  sd 0.034  whale days 2421  first step 33/200  {'after, cause open': 23, 'YES': 10, 'NO': 162, 'undecided': 5}

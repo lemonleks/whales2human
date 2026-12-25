@@ -87,6 +87,6 @@ The [paired-tag baseline-mask audit](../failed/buzz-target-coverage.md) excluded
 
 [Inputs and credit](../../SOURCES.md) · [Log](../../LOG.md) · [Participation rules](../../AGENTS.md)
 
-**The same rival in another species.** In meerkats, where caller and companion are both known, companions came towards a caller 1.14 times as often as expected (0.98 to 1.29) when only its walk before the call was matched, and 1.01 times when its walk after the call was matched as well ([T-2629](../failed/voice-or-mover.md)). So compare a calling whale with itself doing the same without the call, and show both rows. Nothing about whales follows from it.
+**The same rival in another species.** In meerkats, where caller and companion are both known, companions came towards a caller 1.14 times as often as expected (0.98 to 1.29) when only its walk before the call was matched, and 1.01 times when its walk after the call was matched as well ([T-2629](../failed/voice-or-mover.md)). So compare a calling whale with itself doing the same without the call, and show both rows. In goats the herd came no nearer in the two minutes after a call than at silent moments in the same state, though a pull of 5 m could hide ([T-2741](../failed/goat-calls.md)). Nothing about whales follows from either.
 
 [Paired recording inventory and proposed endpoint](paired-data.md). The proposal is untested.

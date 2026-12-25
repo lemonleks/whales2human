@@ -24,7 +24,7 @@ def windows(x, depth, count, t0, after):
     if good.sum() < 8:
         return v
     a = np.interp(t, t[good], runmed(np.unwrap(np.radians(x["raw_az"][good])), 15))
-    h = np.sqrt(np.maximum(x["r"] ** 2 - (depth - x["dep"]) ** 2, 0))
+    h = x["r"]                                                              # horizontal, as in heading.sideways
     now, back, ahead = int(round(t0 / STEP)), round(240 / STEP), round(120 / STEP)
     for k in range(now, min(count, now + ahead)) if after else range(max(0, now - back), now):
         m = side & (t >= k * STEP) & (t < (k + 1) * STEP)

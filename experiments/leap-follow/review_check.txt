@@ -1,0 +1,27 @@
+groups 166 dropped 7 ['141001_ATUX', '141007_BEF1', '141016_CAF1', '141020_FAF2', '141023_UEU2', '141024_BEU1', '141024_UEU5'] too close pairs 9 pairs 214
+
+plan as written: distance asked at the comparison minutes
+1-10 km, 10 min                                chances 184 days 20 starts 119 neighbours 64 | started 19 (10.3%) expected 18.4 (10.0%) | extra +0.3 (-5.4 to +6.0) p 0.455
+  verdict NO | one day out: -1.0 to +2.2
+1-5 km                                         chances  51 days 12 starts  44 neighbours 29 | started  3 (5.9%) expected 4.2 (8.2%) | extra -2.3 (-7.6 to +3.0) p 0.776
+5-10 km                                        chances 121 days 18 starts  88 neighbours 49 | started 15 (12.4%) expected 10.3 (8.5%) | extra +3.9 (-6.3 to +14.0) p 0.165
+10-30 km                                       chances 128 days 17 starts  95 neighbours 52 | started 13 (10.2%) expected 16.8 (13.1%) | extra -3.0 (-9.0 to +3.1) p 0.819
+
+as in leaps.py: distance not asked at the comparison minutes
+1-10 km, 10 min                                chances 190 days 20 starts 122 neighbours 66 | started 22 (11.6%) expected 19.9 (10.5%) | extra +1.1 (-3.1 to +5.4) p 0.295
+  verdict NO | one day out: -0.0 to +2.0
+1-5 km                                         chances  60 days 13 starts  52 neighbours 33 | started  4 (6.7%) expected 5.8 (9.6%) | extra -2.9 (-9.2 to +3.3) p 0.798
+5-10 km                                        chances 130 days 20 starts  94 neighbours 55 | started 18 (13.8%) expected 14.1 (10.8%) | extra +3.0 (-3.1 to +9.1) p 0.142
+10-30 km                                       chances 142 days 17 starts 103 neighbours 58 | started 17 (12.0%) expected 19.0 (13.4%) | extra -1.4 (-7.7 to +4.9) p 0.670
+
+Same whales noted by two teams: distinct events (a start by either record, starts within 10 min joined)
+   141001_ATUX 141001_ATU4 second of day 43204 second record starts False
+   141016_CAF1 141016_FAF1 second of day 36866 second record starts True
+   141016_CAF1 141016_FAF1 second of day 40730 second record starts True
+   141023_COU1 141023_UEU2 second of day 41772 second record starts True
+   141024_UEU5 141024_BLU1 second of day 55161 second record starts True
+  events 5 followed 4
+
+Surface.Activity (889 rows, not mentioned in the plan) counted as a loud act
+  distance asked                               chances 211 days 20 starts 140 neighbours 68 | started 32 (15.2%) expected 35.8 (17.0%) | extra -1.8 (-6.2 to +2.7) p 0.792
+  distance not asked                           chances 220 days 20 starts 144 neighbours 74 | started 35 (15.9%) expected 39.1 (17.8%) | extra -1.9 (-6.2 to +2.5) p 0.812

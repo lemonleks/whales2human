@@ -106,6 +106,8 @@ The authors checked 26 tracks by hand and found 4.6% of the calls missing, mostl
 
 A fixed test on boings not in this table: slow with slow, 10 to 45 km, 10 to 30 s after arrival, at most 0.80 with the range below 1, and deepest at the true speed of sound. The recorders off Kauai have run in other years. We found no open table of those. The older open set from the same place, [DECAF](https://seamap.env.duke.edu/dataset/675/html) of 2006 and 2007, has by its description about three hours of calls joined across recorders, partly in ten-minute pieces. That is too little.
 
+**Added on 24 December 2026: another species was tried, and it does not settle this.** [T-2751](bryde-wait.md) took the same window and distances to Bryde's whales on the same recorders. There 4 calls stand where 61 were due. But calls lost for about a minute after another whale's call would give the same result, and in 32 of 150 tracks the authors of that table could not tell whether a missing call belonged to the whale or to a neighbour. The planned rule there cannot tell the two apart, and it left out the condition on the speed of sound. So the pattern in minke whales stays exploratory. What speaks against lost calls here is that fast callers miss nothing. A new test should also plant losses that last a minute or more.
+
 ## Limits
 
 - Every row of the open table was used in the first look. There is no untouched part.

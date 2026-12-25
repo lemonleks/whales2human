@@ -1,0 +1,25 @@
+$ python3 -I ways.py count ../slow-listeners 2022 2023 2024
+  2022: 307 beginnings in 31 weeks, 582 listeners, 72 pairs at 53 beginnings
+  2023: 228 beginnings in 28 weeks, 555 listeners, 143 pairs at 62 beginnings
+  2024: 200 beginnings in 25 weeks, 453 listeners, 72 pairs at 45 beginnings
+
+$ python3 -I ways.py score ../slow-listeners 2023
+2023: 228 beginnings in 28 weeks. THE RULES. Chance windows hold no slow click of any bout: 219 beginnings have one, median 45 for a beginning
+  listeners 555, with a matched window 394; pairs with a window 89 at 43 beginnings
+  A. change of a listener, either way, beyond chance   +0.0024  95% [-0.0191, +0.0222] of the minute  175 beginnings, 23 weeks
+    -> NOTHING HIDDEN, fewer than one listener in ten (below 0.032)
+  B. both clicking at once, beyond chance              -0.1436  95% [-0.4550, +0.1791] bins of 12  43 beginnings, 10 weeks
+    -> open
+     without a vote: handovers                         -0.0785  95% [-0.3406, +0.1456] in a minute  43 beginnings, 10 weeks
+2023: 228 beginnings in 28 weeks. WITHOUT A VOTE. Chance windows hold no bout beginning: 228 beginnings have one, median 57 for a beginning
+  listeners 555, with a matched window 442; pairs with a window 98 at 48 beginnings
+  A. change of a listener, either way, beyond chance   -0.0089  95% [-0.0362, +0.0142] of the minute  190 beginnings, 24 weeks
+  B. both clicking at once, beyond chance              -0.1276  95% [-0.4919, +0.1271] bins of 12  48 beginnings, 10 weeks
+     without a vote: handovers                         -0.0084  95% [-0.1664, +0.1947] in a minute  48 beginnings, 10 weeks
+
+$ python3 -I ways.py plant ../slow-listeners 2023
+  planted in 5%: A +0.0183, interval above 0 in 24 of 100; B -0.1858, interval below 0 in 0 of 100
+  planted in 10%: A +0.0347, interval above 0 in 88 of 100; B -0.2217, interval below 0 in 0 of 100
+  planted in 20%: A +0.0661, interval above 0 in 100 of 100; B -0.2930, interval below 0 in 11 of 100
+  planted in 30%: A +0.0987, interval above 0 in 100 of 100; B -0.3615, interval below 0 in 44 of 100
+  planted in 50%: A +0.1611, interval above 0 in 100 of 100; B -0.5057, interval below 0 in 95 of 100

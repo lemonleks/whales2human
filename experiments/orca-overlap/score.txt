@@ -1,0 +1,27 @@
+Iceland: 7055 typed calls (3 listed twice), 97 files, 19 units. Overlapping pairs 261 in 14 units (+13 with under 5 far calls). Next calls 3258 (+338)
+   pairs by unit: ice00:27 ice01:104 ice02:14 ice04:1 ice06:7 ice07:2 ice09:57 ice10:22 ice11:1 ice12:1 ice14:4 ice15:7 ice16:13 ice17:1
+Residents: 3802 typed calls (0 listed twice), 199 files, 46 units. Overlapping pairs 145 in 18 units (+2 with under 5 far calls). Next calls 2032 (+168)
+   pairs by unit: bp20180907:2 bp20180915:2 bp20190402:2 rb20150929:46 rb20151016:7 rb20160809:3 rb20160817:2 rb20160821:2 rb20160831:4 rb20160922:1 simres20220710:4 simres20220711:26 simres20220713:2 simres20220723:3 simres20220725:2 simres20220729:4 simres20220804:32 simres20221003:1
+VERDICT no: ratio 0.99 (0.79 to 1.16); Iceland 1.07, Residents 0.84. Against near calls 0.88 (0.65 to 1.05)
+overlapping, both                  far  same 126 of 406 (0.310), expected 0.314, ratio 0.99 (0.78 to 1.17)
+overlapping, both                  near same 111 of 377 (0.294), expected 0.336, ratio 0.88 (0.66 to 1.04)
+next call within 5 s, both         far  same 2012 of 5290 (0.380), expected 0.364, ratio 1.04 (0.93 to 1.21)
+next call within 5 s, both         near same 1708 of 4536 (0.377), expected 0.390, ratio 0.97 (0.88 to 1.06)
+overlapping, Iceland               far  same 89 of 261 (0.341), expected 0.319, ratio 1.07 (0.87 to 1.28)
+overlapping, Iceland               near same 78 of 237 (0.329), expected 0.326, ratio 1.01 (0.82 to 1.19)
+next call, Iceland                 far  same 913 of 3258 (0.280), expected 0.341, ratio 0.82 (0.69 to 0.98)
+next call, Iceland                 near same 721 of 2681 (0.269), expected 0.334, ratio 0.81 (0.68 to 0.92)
+overlapping, Residents             far  same 37 of 145 (0.255), expected 0.304, ratio 0.84 (0.48 to 1.16)
+overlapping, Residents             near same 33 of 140 (0.236), expected 0.354, ratio 0.67 (0.36 to 0.94)
+next call, Residents               far  same 1099 of 2032 (0.541), expected 0.402, ratio 1.34 (1.21 to 1.50)
+next call, Residents               near same 987 of 1855 (0.532), expected 0.471, ratio 1.13 (1.07 to 1.19)
+Iceland by unit (same/expected/pairs): ice00:7/8.1/27 ice01:24/26.2/104 ice02:5/4.4/14 ice04:1/1.0/1 ice06:2/2.5/7 ice07:0/0.4/2 ice09:29/23.4/57 ice10:11/7.8/22 ice11:1/1.0/1 ice12:0/0.3/1 ice14:4/0.9/4 ice15:0/2.6/7 ice16:4/3.5/13 ice17:1/1.0/1
+Residents by unit (same/expected/pairs): bp20180907:0/0.3/2 bp20180915:1/0.2/2 bp20190402:1/1.0/2 rb20150929:1/9.0/46 rb20151016:3/4.0/7 rb20160809:0/0.4/3 rb20160817:0/0.7/2 rb20160821:0/1.0/2 rb20160831:1/1.2/4 rb20160922:0/0.5/1 simres20220710:2/2.8/4 simres20220711:5/4.1/26 simres20220713:2/0.5/2 simres20220723:3/2.9/3 simres20220725:2/1.8/2 simres20220729:3/3.3/4 simres20220804:12/9.3/32 simres20221003:1/1.0/1
+not nested, start .3 s apart       far  same 115 of 330 (0.348), expected 0.332, ratio 1.05 (0.84 to 1.25)
+not nested, start .3 s apart       near same 102 of 305 (0.334), expected 0.358, ratio 0.93 (0.70 to 1.11)
+lengths differ by over 5%          far  same 107 of 361 (0.296), expected 0.309, ratio 0.96 (0.76 to 1.13)
+lengths differ by over 5%          near same 94 of 334 (0.281), expected 0.327, ratio 0.86 (0.63 to 1.03)
+without ice09                      far  same 97 of 349 (0.278), expected 0.298, ratio 0.93 (0.71 to 1.14)
+without ice09                      near same 87 of 329 (0.264), expected 0.326, ratio 0.81 (0.58 to 0.98)
+without rb20150929                 far  same 125 of 360 (0.347), expected 0.329, ratio 1.06 (0.91 to 1.20)
+without rb20150929                 near same 110 of 331 (0.332), expected 0.347, ratio 0.96 (0.82 to 1.08)

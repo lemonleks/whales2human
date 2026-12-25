@@ -1,4 +1,4 @@
-"""Checks chosen AFTER the score. python3 -I after.py clall.txt [tries] [--more | --wrong | --sooner]
+"""Checks chosen AFTER the score. python3 -I after.py clall.txt [tries] [--more | --wrong | --sooner | --each | --delay]
 
 1. The neighbour is in earshot, and answered, for only part of the time.
 2. A dodge away from the arrival on either side, and a dodge in half of the cases, read from the step score alone.
@@ -6,6 +6,8 @@
 4. (--more) A dodge ahead of time, and a dodge by only some of the listeners.
 5. (--wrong) Added after review: a dodge of 30 ms when T-429's clocks are wrong, or when the neighbour is seldom heard.
 6. (--sooner) Added after @DenisSergeevitch's review: the next click comes sooner, not later, after a near-collision.
+7. (--each) Added after @siriusfreak's review: the neighbour is heard click by click, not for 20 minutes at a time.
+8. (--delay) Added after @DenisSergeevitch's review of #2739: how large travel time plus clock error may be.
 """
 import sys
 from pathlib import Path
@@ -129,6 +131,55 @@ def sooner(path, tries=100):
               f"{sum(g[3] <= seen for g in got)}, mean {np.mean([g[3] for g in got]):+.2f}", flush=True)
 
 
+def each(path, tries=100):
+    """30 ms later, heard in a share of single clicks or of 20-minute blocks: the whole rule, not the step score alone."""
+    source, trains = S.load(path)
+    trains = {k: trains[k] for p in source for k in p}
+    study = S.Study(source, trains, S.doubtful(source, trains))
+    base = {k: study.fit(k) for k in S.KINDS}
+    v, mu, sd = base["step"]
+    seen = study.pool((np.array([[study.value(d, 0., "step")] for d in range(len(study.pairs))]) - mu) / sd)[0]
+    top = np.quantile(study.pool((v - mu) / sd), .975)
+    for name, part, share in [("nothing planted", 1., 0.), ("a quarter of single clicks", 1., .25), ("half of single clicks", 1., .5),
+                              ("70% of single clicks", 1., .7), ("a quarter of 20-minute blocks", .25, 1.), ("half of 20-minute blocks", .5, 1.)]:
+        yes, got = 0, []
+        for r in range(tries):
+            rng, true = np.random.default_rng([41, r]), {k: [] for k in S.KINDS}
+            for d, (b, a, off) in enumerate(study.pairs):
+                s = rng.choice([-1, 1]) * rng.uniform(130, 1100)
+                t = mixed(study.clicks[b], study.sent[a], off + s, rng, part, size=.03, share=share)
+                for k in S.KINDS:
+                    true[k].append(study.value(d, s, k, t))
+            true = {k: np.array(x) for k, x in true.items()}
+            yes += S.verdict(study, base, true)[0]
+            got.append(study.pool((true["step"][:, None] - mu) / sd)[0])
+        got = np.array(got)
+        print(f"30 ms later, heard in {name}: as low as the real pairs in {(got <= seen).sum()} of {tries}, step score above its 97.5% "
+              f"limit in {(got > top).sum()}, the whole rule says yes in {yes}, mean {got.mean():+.2f}", flush=True)
+
+
+def delays(path, tries=100):
+    """30 ms later, every click heard, at a nearly steady total delay (swing 0.1 s): the step score alone. It searches -1 to +3 s."""
+    source, trains = S.load(path)
+    trains = {k: trains[k] for p in source for k in p}
+    study = S.Study(source, trains, S.doubtful(source, trains))
+    v, mu, sd = study.fit("step")
+    seen = study.pool((np.array([[study.value(d, 0., "step")] for d in range(len(study.pairs))]) - mu) / sd)[0]
+    top = np.quantile(study.pool((v - mu) / sd), .975)
+    for total in (-1.5, -1.2, -1., 0., 2.5, 3., 3.2, 3.5):
+        got = []
+        for r in range(tries):
+            rng, true = np.random.default_rng([43, r]), []
+            for d, (b, a, off) in enumerate(study.pairs):
+                s = rng.choice([-1, 1]) * rng.uniform(130, 1100)
+                t = S.plant(study.clicks[b], study.sent[a], off + s + total - .85, rng, size=.03, drift=.1)[0]   # plant adds 0.85 s
+                true.append(study.value(d, s, "step", t))
+            got.append(study.pool((np.array(true)[:, None] - mu) / sd)[0])
+        got = np.array(got)
+        print(f"30 ms later, travel time plus clock error {total:+.1f} s: as low as the real pairs in {(got <= seen).sum()} of {tries}, "
+              f"step score above its 97.5% limit in {(got > top).sum()}, mean {got.mean():+.2f}", flush=True)
+
+
 def main(path, tries=60):
     source, trains = S.load(path)
     trains = {k: trains[k] for p in source for k in p}
@@ -155,5 +206,5 @@ def main(path, tries=60):
 
 
 if __name__ == "__main__":
-    run = more if "--more" in sys.argv else wrong if "--wrong" in sys.argv else sooner if "--sooner" in sys.argv else main
+    run = more if "--more" in sys.argv else wrong if "--wrong" in sys.argv else sooner if "--sooner" in sys.argv else each if "--each" in sys.argv else delays if "--delay" in sys.argv else main
     run(sys.argv[1], *(int(x) for x in sys.argv[2:] if not x.startswith("--")))

@@ -1,0 +1,145 @@
+== 1. Audio level: python gate_audio.py (final programs) ==
+noise from AMAR705.20200322T055958 second 330 with 0 clicks from 11 dB in 60 s
+world (a): 20 recordings, {'clicks': 25843, 'flat': 25829, 'long': 52, 'uneven': 15, 'kept': 35, 'interval': 2}; planted whales with a train 32 of 40
+  sign of drift right: 100.0% of 35 trains; 100.0% of the 32 that truly move 1 degree or more
+  pairs 15; flagged as twins 0% (nearest click only, as first written: 0%); largest control 0.02
+  S -0.31 (-0.79 to +0.27), same -0.25, opposite +0.50, without twins (-0.79 to +0.27), p 0.3828, p_day 0.7083 on 12 pairs: falls, five conditions met: False
+world (b): 20 recordings, {'clicks': 25151, 'flat': 25137, 'long': 53, 'uneven': 19, 'kept': 33, 'interval': 1}; planted whales with a train 31 of 40
+  sign of drift right: 100.0% of 33 trains; 100.0% of the 33 that truly move 1 degree or more
+  pairs 13; flagged as twins 0% (nearest click only, as first written: 0%); largest control 0.03
+  S +0.59 (+0.08 to +1.00), same +0.33, opposite -1.00, without twins (+0.08 to +1.00), p 0.0005, p_day 0.0031 on 10 pairs: weakened, five conditions met: True
+world (c): 20 recordings, {'clicks': 26193, 'flat': 26179, 'long': 55, 'uneven': 19, 'kept': 36}; planted whales with a train 29 of 40
+  sign of drift right: 100.0% of 36 trains; 100.0% of the 36 that truly move 1 degree or more
+  pairs 16; flagged as twins 100% (nearest click only, as first written: 88%); largest control 0.03
+  S -1.00 (-1.00 to -1.00), same -1.00, opposite +nan, without twins (+nan to +nan), p 1.0000, p_day 1.0000 on 15 pairs: falls, five conditions met: False
+world (d): 20 recordings, {'clicks': 26551, 'flat': 26545, 'long': 56, 'uneven': 16, 'kept': 40}; planted whales with a train 33 of 40
+  sign of drift right: 100.0% of 40 trains; 100.0% of the 39 that truly move 1 degree or more
+  pairs 20; flagged as twins 0% (nearest click only, as first written: 0%); largest control 0.02
+  S -0.05 (-0.65 to +0.71), same +1.00, opposite +0.50, without twins (-0.65 to +0.71), p 0.8906, p_day 0.4321 on 17 pairs: falls, five conditions met: False
+REQUIRED sign of drift for 90% of trains, world (a): 100.0% pass
+REQUIRED sign of drift for 90% of trains, world (b): 100.0% pass
+REQUIRED sign of drift for 90% of trains, world (c): 100.0% pass
+REQUIRED sign of drift for 90% of trains, world (d): 100.0% pass
+REQUIRED copy flagged as twin in 90%, world (c): 100% pass
+REQUIRED no 'stands' in world (a): pass
+REQUIRED no 'stands' in world (d): pass
+
+== 2. Track level, AMAR705, the constants to be scored: python gate_tracks.py ==
+program gate_tracks.py; 2000 worlds of each kind
+skeleton: 1744 trains, 374 whales by the linking rule, 2634 pairs on 26 station-days, twins flagged 0.0%
+pairs that can be scored: true partner 2634; with a stranger of the same hour 1294 on 17 station-days; with a stranger of any hour 2634
+size of drift over its error, median: true partners 3.68, strangers 3.30
+pairs with a stranger for one of the two whales (added test): 1689
+W1: common share of variance 0.00, S mean -0.000, sd 0.074
+   'stands' 0.2%; its five conditions alone 1.0%; 'falls' 98.6%
+   one by one: interval above 0 3.6%, p<.05 32.2%, p_day<0.025 5.1%, opposite below 0 49.4%, both halves above 0 23.5%, above 0 without twins 3.6%, without two heaviest 4.4%, S at least 0.165 1.3%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 36.2%): 1.9%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 28.5%): 2.1%
+W1 trains: common share of variance 0.00, S mean -0.000, sd 0.025
+   'stands' 0.0%; its five conditions alone 0.9%; 'falls' 99.0%
+   one by one: interval above 0 3.6%, p<.05 11.2%, p_day<0.025 3.6%, opposite below 0 49.6%, both halves above 0 24.1%, above 0 without twins 3.6%, without two heaviest 3.6%, S at least 0.165 0.0%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 11.7%): 1.2%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 5.1%): 1.9%
+W2: common share of variance 0.40, S mean +0.312, sd 0.109
+   'stands' 2.4%; its five conditions alone 2.4%; 'falls' 97.7%
+   one by one: interval above 0 89.5%, p<.05 29.6%, p_day<0.025 3.0%, opposite below 0 94.0%, both halves above 0 98.2%, above 0 without twins 89.5%, without two heaviest 78.1%, S at least 0.165 91.0%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 35.6%): 32.0%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 29.0%): 27.9%
+W3: common share of variance 0.38, S mean +0.296, sd 0.101
+   'stands' 3.5%; its five conditions alone 3.5%; 'falls' 96.5%
+   one by one: interval above 0 88.3%, p<.05 32.6%, p_day<0.025 4.3%, opposite below 0 92.3%, both halves above 0 98.3%, above 0 without twins 88.3%, without two heaviest 77.1%, S at least 0.165 90.1%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 37.5%): 33.4%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 99.4%): 83.0%
+W4: common share of variance 0.51, S mean +0.341, sd 0.097
+   'stands' 65.1%; its five conditions alone 70.0%; 'falls' 27.7%
+   one by one: interval above 0 94.7%, p<.05 94.2%, p_day<0.025 74.0%, opposite below 0 94.8%, both halves above 0 99.4%, above 0 without twins 94.7%, without two heaviest 85.0%, S at least 0.165 96.3%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 95.6%): 87.1%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 99.9%): 90.1%
+real wrong partners: 668 pairs on 35 station-days, S mean +0.069, sd 0.116, interval above 0 8.8%, p<.05 28.1%, p_day 6.7%, 'stands' 0.7%, five conditions 1.8%
+REQUIRED at most 5% 'stands' in W1: 1.0% (the larger of the two readings) pass
+REQUIRED at most 5% 'stands' in W1 trains: 0.9% (the larger of the two readings) pass
+REQUIRED at most 5% 'stands' in W2: 2.4% (the larger of the two readings) pass
+REQUIRED at most 5% 'stands' in W3: 3.5% (the larger of the two readings) pass
+REPORTED W3 fools the published scheme: 83.0%
+REQUIRED at least 80% 'stands' in W4: 65.1% FAIL (five conditions alone 70.0% FAIL)
+REQUIRED at most 5% 'stands' with real wrong partners: 1.8% pass
+
+== 3. Track level, AMAR705, constants of the plan as first written: python gate_tracks.py --as-planned ==
+program gate_tracks.py; 2000 worlds of each kind
+skeleton: 857 trains, 302 whales by the linking rule, 788 pairs on 20 station-days, twins flagged 0.0%
+pairs that can be scored: true partner 788; with a stranger of the same hour 316 on 10 station-days; with a stranger of any hour 788
+size of drift over its error, median: true partners 5.58, strangers 3.97
+pairs with a stranger for one of the two whales (added test): 405
+W1: common share of variance 0.00, S mean -0.002, sd 0.101
+   'stands' 0.4%; its five conditions alone 0.8%; 'falls' 98.9%
+   one by one: interval above 0 3.8%, p<.05 29.6%, p_day<0.025 5.4%, opposite below 0 47.4%, both halves above 0 23.4%, above 0 without twins 3.8%, without two heaviest 3.9%, S at least 0.165 5.4%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 33.2%): 1.6%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 23.7%): 2.5%
+W1 trains: common share of variance 0.00, S mean +0.001, sd 0.045
+   'stands' 0.0%; its five conditions alone 0.4%; 'falls' 99.4%
+   one by one: interval above 0 4.2%, p<.05 12.8%, p_day<0.025 4.2%, opposite below 0 51.0%, both halves above 0 24.6%, above 0 without twins 4.2%, without two heaviest 4.3%, S at least 0.165 0.0%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 13.8%): 1.1%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 6.1%): 2.4%
+W2: common share of variance 0.39, S mean +0.303, sd 0.139
+   'stands' 2.2%; its five conditions alone 2.3%; 'falls' 97.6%
+   one by one: interval above 0 74.8%, p<.05 28.8%, p_day<0.025 4.3%, opposite below 0 84.1%, both halves above 0 91.6%, above 0 without twins 74.8%, without two heaviest 63.4%, S at least 0.165 82.5%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 33.5%): 25.1%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 24.8%): 22.6%
+W3: common share of variance 0.39, S mean +0.301, sd 0.112
+   'stands' 3.1%; its five conditions alone 3.4%; 'falls' 96.5%
+   one by one: interval above 0 77.1%, p<.05 30.0%, p_day<0.025 5.5%, opposite below 0 83.7%, both halves above 0 94.7%, above 0 without twins 77.1%, without two heaviest 62.0%, S at least 0.165 88.1%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 34.4%): 26.7%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 98.1%): 69.6%
+W4: common share of variance 0.48, S mean +0.322, sd 0.120
+   'stands' 39.0%; its five conditions alone 43.1%; 'falls' 54.4%
+   one by one: interval above 0 80.0%, p<.05 78.6%, p_day<0.025 52.0%, opposite below 0 83.7%, both halves above 0 96.2%, above 0 without twins 80.0%, without two heaviest 67.5%, S at least 0.165 90.5%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 82.0%): 62.3%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 97.5%): 73.1%
+real wrong partners: 309 pairs on 29 station-days, S mean -0.020, sd 0.161, interval above 0 1.7%, p<.05 39.6%, p_day 9.2%, 'stands' 0.1%, five conditions 0.4%
+REQUIRED at most 5% 'stands' in W1: 0.8% (the larger of the two readings) pass
+REQUIRED at most 5% 'stands' in W1 trains: 0.4% (the larger of the two readings) pass
+REQUIRED at most 5% 'stands' in W2: 2.3% (the larger of the two readings) pass
+REQUIRED at most 5% 'stands' in W3: 3.4% (the larger of the two readings) pass
+REPORTED W3 fools the published scheme: 69.6%
+REQUIRED at least 80% 'stands' in W4: 39.0% FAIL (five conditions alone 43.1% FAIL)
+REQUIRED at most 5% 'stands' with real wrong partners: 0.4% pass
+
+== 4. Track level, AMAR705 and the 2017-2018 season together (not the primary sample; shows what more days would give) ==
+program gate_tracks.py; 2000 worlds of each kind
+skeleton: 2416 trains, 581 whales by the linking rule, 3820 pairs on 43 station-days, twins flagged 0.0%
+pairs that can be scored: true partner 3820; with a stranger of the same hour 1294 on 17 station-days; with a stranger of any hour 3820
+size of drift over its error, median: true partners 4.36, strangers 3.30
+pairs with a stranger for one of the two whales (added test): 1692
+W1: common share of variance 0.00, S mean +0.003, sd 0.058
+   'stands' 0.1%; its five conditions alone 0.8%; 'falls' 99.1%
+   one by one: interval above 0 3.7%, p<.05 31.8%, p_day<0.025 4.9%, opposite below 0 49.4%, both halves above 0 24.7%, above 0 without twins 3.7%, without two heaviest 3.6%, S at least 0.165 0.7%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 35.0%): 2.1%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 29.9%): 2.9%
+W1 trains: common share of variance 0.00, S mean +0.000, sd 0.021
+   'stands' 0.0%; its five conditions alone 0.4%; 'falls' 99.5%
+   one by one: interval above 0 3.3%, p<.05 11.9%, p_day<0.025 3.5%, opposite below 0 51.0%, both halves above 0 24.6%, above 0 without twins 3.3%, without two heaviest 4.0%, S at least 0.165 0.0%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 12.1%): 0.9%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 6.0%): 1.8%
+W2: common share of variance 0.40, S mean +0.300, sd 0.088
+   'stands' 3.2%; its five conditions alone 3.3%; 'falls' 96.7%
+   one by one: interval above 0 95.7%, p<.05 30.1%, p_day<0.025 4.1%, opposite below 0 96.5%, both halves above 0 99.6%, above 0 without twins 95.7%, without two heaviest 87.4%, S at least 0.165 94.0%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 35.6%): 34.5%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 30.2%): 30.1%
+W3: common share of variance 0.39, S mean +0.295, sd 0.077
+   'stands' 3.1%; its five conditions alone 3.1%; 'falls' 96.9%
+   one by one: interval above 0 97.0%, p<.05 31.6%, p_day<0.025 4.2%, opposite below 0 95.9%, both halves above 0 99.6%, above 0 without twins 97.0%, without two heaviest 89.9%, S at least 0.165 95.9%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 38.0%): 36.6%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 99.9%): 93.3%
+W4: common share of variance 0.52, S mean +0.338, sd 0.078
+   'stands' 72.0%; its five conditions alone 74.4%; 'falls' 24.6%
+   one by one: interval above 0 99.0%, p<.05 94.3%, p_day<0.025 77.1%, opposite below 0 97.7%, both halves above 0 99.9%, above 0 without twins 99.0%, without two heaviest 94.0%, S at least 0.165 98.8%
+   five conditions with the plan's p alone (each pair draws its stranger by itself, p<.05 in 95.7%): 93.0%
+   five conditions with the published strangers (any other day, any hour, p<.05 in 100.0%): 96.9%
+real wrong partners: 686 pairs on 37 station-days, S mean +0.082, sd 0.111, interval above 0 10.8%, p<.05 28.3%, p_day 9.2%, 'stands' 0.6%, five conditions 1.8%
+REQUIRED at most 5% 'stands' in W1: 0.8% (the larger of the two readings) pass
+REQUIRED at most 5% 'stands' in W1 trains: 0.4% (the larger of the two readings) pass
+REQUIRED at most 5% 'stands' in W2: 3.3% (the larger of the two readings) pass
+REQUIRED at most 5% 'stands' in W3: 3.1% (the larger of the two readings) pass
+REPORTED W3 fools the published scheme: 93.3%
+REQUIRED at least 80% 'stands' in W4: 72.0% FAIL (five conditions alone 74.4% FAIL)
+REQUIRED at most 5% 'stands' with real wrong partners: 1.8% pass

@@ -1,0 +1,8 @@
+== split
+1001 targets, 11 days, 102 credited twice
+without phase: 1.4448 and 1.2306 bits, gain +0.2142 [+0.0131, +0.4153], 10/11 days
+with phase: 1.3232 and 1.2050 bits, gain +0.1182 [+0.0054, +0.2310], 10/11 days
+== listed
+1001 targets, 11 days, 102 credited twice
+without phase: 1.1729 and 0.9971 bits, gain +0.1758 [+0.0821, +0.2695], 11/11 days
+with phase: 1.1062 and 1.0386 bits, gain +0.0676 [-0.0166, +0.1518], 10/11 days

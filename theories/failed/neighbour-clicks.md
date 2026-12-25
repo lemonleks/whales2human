@@ -55,7 +55,7 @@ In review @DenisSergeevitch pointed out that this skips the weak link, the whale
 
 - Nothing about codas, surface behaviour, or whales closer than about 5 degrees apart as seen from the lander.
 - Nothing about a rare or individual reaction. These are averages.
-- Nothing about a small dodge only when two clicks nearly meet. [T-2655](near-collision.md) looked for one of 30 ms on paired tags and saw none.
+- Nothing about a small dodge only when two clicks nearly meet. [T-2655](near-collision.md) looked for one of 30 ms on paired tags and saw none. That holds if the neighbour is heard throughout, in a quarter of 20-minute stretches or in 70% of single clicks (half is on the border). How far apart the whales were is not known.
 - Nothing about minutes to hours. An open pull request of ours, [#1254](https://github.com/DenisSergeevitch/whales2human/pull/1254), finds that whales on these recorders keep a common course. If that holds, they are not independent as travellers.
 - The same errors sorted by time at the recorder, not at the whale, give chi² 24 on 10 (p = 0.007). One whale's click can hide another's from our detector. A study that uses the recorder's clock can mistake this for a reaction.
 

@@ -1,0 +1,64 @@
+PLANNED SCORE, chacma baboons
+the other does something friendly: 12215 approaches, 3386 with a grunt; the act 0.008 with, 0.029 without
+  unseen pairs: squared error 0.02257 to 0.02255, taken off +0.07% (-0.11% to +0.22%); log loss +0.33%, 0.0005 bits an approach; better for 36 of 59 callers
+  same pair: 0.012 without, 0.008 with, -0.44 points (-1.44 to +0.48), p 0.2246, odds x0.63, r -0.023; 1025 situations, 4707 rows, 2283 grunts
+  same pair, only if the other did not give way: 0.015 without, 0.008 with, -0.79 points (-2.05 to +0.34), p 0.0548; 3589 rows
+  verdict: NOT SHOWN
+the other gives way or submits: 12215 approaches, 3386 with a grunt; the act 0.098 with, 0.261 without
+  unseen pairs: squared error 0.13953 to 0.13467, taken off +3.49% (+2.03% to +4.78%); log loss +3.03%, 0.0183 bits an approach; better for 47 of 59 callers
+  same pair: 0.240 without, 0.105 with, -13.51 points (-17.96 to -9.39), p 0.0002, odds x0.30, r -0.197; 1025 situations, 4707 rows, 2283 grunts
+  verdict: no vote, REAL AND LARGE (range of the gain above 1%)
+the caller herself does something friendly: 12215 approaches, 3386 with a grunt; the act 0.423 with, 0.107 without
+  unseen pairs: squared error 0.14251 to 0.13132, taken off +7.85% (+5.23% to +11.11%); log loss +7.15%, 0.0460 bits an approach; better for 50 of 59 callers
+  same pair: 0.148 without, 0.427 with, +27.88 points (+22.25 to +34.26), p 0.0002, odds x4.53, r +0.330; 1025 situations, 4707 rows, 2283 grunts
+  verdict: no vote, REAL AND LARGE (range of the gain above 1%)
+
+PLANNED ROWS WITHOUT A VOTE
+mirror: 3871 approaches with two acts
+  grunt first, act after   friendly    1991 grunts; same pair -16.66 points (-25.44 to -8.41) p 0.0002; unseen pairs +7.41% (+3.14% to +12.58%)
+  grunt first, act after   gives way   1991 grunts; same pair -13.61 points (-26.54 to -2.28) p 0.0002; unseen pairs +1.76% (-0.38% to +3.94%)
+  grunt first, act after   caller      1991 grunts; same pair +43.58 points (+30.37 to +57.06) p 0.0002; unseen pairs +11.01% (+6.38% to +15.96%)
+  act first, grunt after   friendly     311 grunts; same pair +2.95 points (-7.90 to +16.90) p 0.6224; unseen pairs +0.21% (-0.87% to +1.11%)
+  act first, grunt after   gives way    311 grunts; same pair -1.72 points (-23.81 to +26.93) p 0.9938; unseen pairs -0.41% (-1.07% to +0.23%)
+  act first, grunt after   caller       311 grunts; same pair +20.88 points (-13.06 to +46.25) p 0.0224; unseen pairs +1.74% (-0.92% to +4.67%)
+grunts dealt anew within the same situation, friendly: gain +0.03% (largest +0.11%), real +0.07%
+grunts dealt anew within the same situation, gives way: gain +0.83% (largest +1.11%), real +3.49%
+grunts dealt anew within the same situation, caller: gain +1.30% (largest +1.76%), real +7.85%
+neither female seen before, friendly: +0.05% (-0.18% to +0.21%)
+neither female seen before, gives way: +3.63% (+2.18% to +4.98%)
+neither female seen before, caller: +8.17% (+5.43% to +11.57%)
+second act for all, as in the olive table (fakes a gain, see plan), friendly: 12215 rows; unseen pairs +0.41% (+0.02% to +0.84%); same pair 2.3 to 0.8%, -2.70 to -0.51, p 0.0004
+second act for all, as in the olive table (fakes a gain, see plan), gives way: 12215 rows; unseen pairs +1.36% (+0.17% to +2.49%); same pair 3.5 to 10.5%, +4.09 to +9.91, p 0.0002
+second act for all, as in the olive table (fakes a gain, see plan), caller: 12215 rows; unseen pairs +16.75% (+12.81% to +20.83%); same pair 5.0 to 42.7%, +33.42 to +41.55, p 0.0002
+no infant with the other, friendly: 6576 rows; unseen pairs +0.10% (-0.19% to +0.30%); same pair 1.6 to 1.0%, -2.92 to +1.86, p 0.7074
+no infant with the other, gives way: 6576 rows; unseen pairs +2.22% (+0.75% to +3.56%); same pair 30.8 to 8.5%, -32.13 to -12.82, p 0.0002
+no infant with the other, caller: 6576 rows; unseen pairs +5.03% (+1.41% to +8.97%); same pair 11.6 to 41.2%, +19.22 to +40.49, p 0.0002
+infant with the other, friendly: 5639 rows; unseen pairs -0.01% (-0.32% to +0.23%); same pair 1.1 to 0.7%, -1.44 to +0.60, p 0.3104
+infant with the other, gives way: 5639 rows; unseen pairs +5.48% (+2.75% to +8.23%); same pair 22.2 to 11.0%, -15.69 to -7.11, p 0.0002
+infant with the other, caller: 5639 rows; unseen pairs +9.26% (+5.36% to +14.53%); same pair 15.7 to 43.1%, +19.98 to +35.20, p 0.0002
+caller ranks above, friendly: 7251 rows; unseen pairs +0.07% (-0.34% to +0.30%); same pair 0.9 to 0.6%, -1.68 to +0.84, p 0.4998
+caller ranks above, gives way: 7251 rows; unseen pairs +3.99% (+2.38% to +5.56%); same pair 33.0 to 14.4%, -24.79 to -13.00, p 0.0002
+caller ranks above, caller: 7251 rows; unseen pairs +11.29% (+7.54% to +16.11%); same pair 14.2 to 48.3%, +26.67 to +43.10, p 0.0002
+caller ranks below, friendly: 3359 rows; unseen pairs +0.01% (-0.35% to +0.23%); same pair 1.6 to 1.3%, -2.82 to +2.35, p 0.9078
+caller ranks below, gives way: 3359 rows; unseen pairs +0.00% (-0.23% to +0.10%); same pair 1.0 to 0.5%, -2.79 to +1.33, p 0.6454
+caller ranks below, caller: 3359 rows; unseen pairs +1.79% (-0.55% to +4.46%); same pair 14.0 to 30.2%, +7.23 to +24.60, p 0.0002
+not kin, friendly: 10040 rows; unseen pairs +0.09% (-0.17% to +0.26%); same pair 0.7 to 0.7%, -0.91 to +0.95, p 0.9976
+not kin, gives way: 10040 rows; unseen pairs +3.18% (+1.67% to +4.57%); same pair 24.7 to 11.1%, -18.01 to -9.47, p 0.0002
+not kin, caller: 10040 rows; unseen pairs +7.45% (+4.51% to +11.10%); same pair 14.9 to 41.7%, +20.76 to +33.66, p 0.0002
+kin, friendly: 2175 rows; unseen pairs -0.11% (-0.86% to +0.37%); same pair 3.4 to 0.9%, -6.25 to +0.43, p 0.0250
+kin, gives way: 2175 rows; unseen pairs +4.89% (+1.32% to +8.66%); same pair 21.1 to 7.7%, -24.73 to -5.11, p 0.0002
+kin, caller: 2175 rows; unseen pairs +9.51% (+3.36% to +15.80%); same pair 14.4 to 46.9%, +18.93 to +45.93, p 0.0002
+joint friendly acts counted: unseen pairs +0.12% (-0.17% to +0.34%); same pair 1.9 to 1.1%, p 0.0668
+a grunt back counted as friendly: unseen pairs +0.12% (-0.19% to +0.42%); same pair 4.7 to 3.9%, p 0.2482
+gives way after a grunt or after a friendly act of the caller: 4.3% after the act, 10.9% after a grunt (+1.62 to +11.86), p 0.0004, 1036 rows
+without 10% of the silent givings-way: -11.79 points, p 0.002
+without 20% of the silent givings-way: -10.09 points, p 0.002
+without 30% of the silent givings-way: -8.56 points, p 0.002
+without 40% of the silent givings-way: -6.78 points, p 0.002
+without 50% of the silent givings-way: -4.89 points, p 0.002
+without 60% of the silent givings-way: -2.79 points, p 0.002
+without 70% of the silent givings-way: +0.70 points, p 0.456
+without 80% of the silent givings-way: +2.96 points, p 0.002
+without 90% of the silent givings-way: +5.59 points, p 0.002
+acts after a grunt [('------', 1221), ('BABY_1', 1012), ('NICE_1', 421), ('DISP_1', 242), ('GRUNT1', 174), ('GRUNT2', 95), ('SUBM_2', 80), ('SUBM_1', 32), ('SUBMV1', 28), ('NICE_2', 15), ('BABY_3', 13), ('BABY_2', 11)]
+first acts without [('------', 2080), ('DISP_1', 2049), ('>30__-', 850), ('NICE_1', 746), ('LEAVE5', 677), ('LEAVE4', 604), ('GRUNT2', 413), ('NICE_2', 244), ('SUBM_2', 233), ('BABY_1', 198), ('AGGR_1', 135), ('OTHR_1', 101), ('OTHRV1', 76), ('NICE_3', 72)]

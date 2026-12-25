@@ -1,0 +1,24 @@
+264 pages of theories/failed/ found by the words
+in the list "24": 24, of them found by the words 22, not found: return-competition, timing-risk
+in the list "more": 36, of them found by the words 36, not found: none
+(the pages not found are from T-970, their log rows give no such counts)
+
+out, the cue is not another whale's sound but the whale's own, or a movement: 22
+  bearing-reversal bleik-clangs caller-ascent clan-shared-ending closing-clock depth-disagreement depthsign dive-state fast-call-below first-down last-buzz listener-follow mismatch-risk pause-lead prefix-code rank-spacing raw-final-gap-within-type spanish-bearing w01-count-clock w02-conditional-survival w02-every-coda who-comes-next
+
+out, the outcome belongs to both whales together, is not a yes or no, or is not an act of the listener: 20
+  anticipated-ending before-joining bend-minute calling-together close-start-precision coda-1518 coda-context dcpp-phase gap-change heard-codas-next-move matched-settling near-collision norway-click-beat overlap-tempo pulse-turn-5s remembered-openings reply-shortening sequence-cue sustained-lead vertical-persistence
+
+out, the two counts are not cases with and without the cue (before and after, observed and expected, one rule against another, matched uses): 49
+  address-memory buzz-agreement buzz-bend buzz-choice buzz-search buzz-switch calf-contact coda-1485 coda-1516 coda-1549 coda-1580 count-convergence count-copy dive-anchored final-slowdown finish-lead floor-holding fourth-budget gap-activity gulf-presence hawaii-within-group-join heading-audit identified-floor identity-reply join-opening-match join-pulse joint-search lag-window last-minute length-and-voice off-beat-audit overlap-ending own-return-clock pace-triangles paired-swing reciprocal remote-reply-gap returning-partner search-gap short-return sound-travel start-before-turn stop-or-turn-back sync-buildup tempo-sign-bridge three-cadence trio-replies turn-reversal-placebo veto
+
+out, an audit of a test that is already in the list: 3
+  listener-clock obs403 overlap-audit
+
+out, the page says that encounters cannot be counted: 1
+  duet-history
+
+out, a question about measuring, clocks, detection or names: 111
+  acoustic-id audible-returns azores-angles burst-end-calibration buzz-cap buzz-target-coverage channel-abx click-bandwidth-pair click-permutation coda-1117 coda-1127 coda-1148 coda-1220 coda-1222 coda-1231 coda-1432 coda-1483 companion-wait content-loss content-test content-test-prevalence cross-phase drive-catalog duet duration-cycle echo-ridges fifth-owner fifth-spectrum fractional-crops fusion-across-years hawaii-two-voices hawaii-witness hidden-opening-pairs hidden-return hidden-starter id-boundarysplit id-clutter id-coloration id-crossmono id-distance id-driftsearch id-emptysearch id-galleryjack id-hydroblind id-hydroclock id-hydrocontext id-hydrohold id-longgap id-microtime id-missingfamily id-mutual id-namesupport id-offerage id-oneanchor id-partialstream id-partitiontempo id-peakquality id-peakset id-presencealert id-pulseshape id-riskmono id-setconsistency id-sevenambiguity id-sevennames id-sevensearch id-spacingtransfer id-tailgate id-tournament id-trackcount id-weaksingle id-window ipi-vector-ties label-density lag-switch last-minute-new-pair late-tail long-partner madeira-return mark-quality mbarc-flip-array mirror-angle moving-search-copy overdue-travel overlap-pulse peak-choice phase-witness pulse-origin pulse-swap pursuit-rate quiet-sectors raw-ipi rejected-rhythm remote-voice reply-gap-marks sea-range search-time second-drive sensor-shape sparring-raw spectral-change splice-slot stroke-clock stroke-replay tag-order two-depth variety-sex vertical-order w04-first-mark wearer-physics wilkinson-pairs window-timing
+
+check, names in WHY that the words do not find: none

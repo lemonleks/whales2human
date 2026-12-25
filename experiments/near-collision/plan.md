@@ -91,3 +91,16 @@ With 10% of arrivals listed, step alone passes in 40 of 40 and skip stops 37 of 
 - **Before or after.** Both rhythms are steady, so clicks before a near-collision often nearly collide too. A planted dodge of 50 ms also moves "before". A YES would mean coordination at the click, not proven hearing.
 - **How far apart the whales were.** T-429 did not know it either. If they were often out of earshot, a dodge is thinned out, and the limits are for whales that hear the neighbour all the time.
 - The closest minutes, which step 3 removes. Anything about codas.
+
+## Notes added after the score, 24 December 2026
+
+Constants that stood in `score.py` and not in the text above. They were found by @siriusfreak [in review](https://github.com/DenisSergeevitch/whales2human/pull/2655#pullrequestreview-6498584471). No rule and no score changed.
+
+- **Slightly wrong clocks** (10 to 110 s) run in steps of 5 s, both signs, 42 clocks.
+- **Made-up data sets.** The partner's clock is wrong by a random 130 to 1,100 s, either sign, drawn anew for each direction. The delay of the sound is 0.85 + 0.65 · sin(phase + t / 380 s), with a random phase and t in seconds.
+- **Arrivals** count if the delay lies between −1 and +3 s, both ends left out.
+- **Standard deviations** divide by the number of clocks, not by one less.
+- **The column "Scored clicks x partners"** counts the listener's scored clicks that have a click of that partner within 1.5 s, at an assumed delay of 0.5 s. A click is counted once for each partner. It is not the number of pairs of clicks in the score.
+- **"Within 15 ms"** is what chance gives at that one assumed delay and a wrong clock.
+- **Hearing.** The limits above are for whales that hear every click of the neighbour. `after.py --each` shows what is left if they hear only some.
+- **Delay.** Arrivals count only up to +3 s, so a dodge at a longer total delay (travel time plus clock error) is not seen. `after.py --delay` shows how sharp that limit is. Added after @DenisSergeevitch's [review of #2739](https://github.com/DenisSergeevitch/whales2human/pull/2739#pullrequestreview-6501293579).

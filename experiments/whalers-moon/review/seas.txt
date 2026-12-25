@@ -1,0 +1,10 @@
+Pacific and Indian Ocean  days  11524 false months 400 p 0.270 swing 7.8% limit 19.6%
+Pacific and Indian Ocean  days  11524 false months 600 p 0.231 swing 7.8% limit 19.2%
+Atlantic                  days   2207 false months 400 p 0.899 swing 7.7% limit 33.0%
+Atlantic                  days   2207 false months 600 p 0.895 swing 7.7% limit 32.1%
+tropics                   days   7161 false months 400 p 0.131 swing 12.4% limit 29.2%
+tropics                   days   7161 false months 600 p 0.111 swing 12.4% limit 28.4%
+north of the tropics      days   3388 false months 400 p 0.845 swing 8.5% limit 31.7%
+north of the tropics      days   3388 false months 600 p 0.845 swing 8.5% limit 31.5%
+south of the tropics      days   2706 false months 400 p 0.741 swing 11.2% limit 36.3%
+south of the tropics      days   2706 false months 600 p 0.750 swing 11.2% limit 35.9%

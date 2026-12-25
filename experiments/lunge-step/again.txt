@@ -1,0 +1,49 @@
+1. a lunge of the other whale within 5 s, all lunges; 200 worlds
+   lunges that the worlds 'order' and 'shape' leave where they were: 2623 of 5620
+  clocks as they are | group, lunges, apart, start, order, shape, real
+    1 47 0.134 0.230 0.417 0.371 0.681
+    2 37 0.053 0.187 0.348 0.406 0.378
+    3 784 0.167 0.273 0.756 0.718 0.847
+    4 2152 0.251 0.424 0.436 0.435 0.415
+    5 2366 0.244 0.380 0.554 0.536 0.712
+    6 234 0.058 0.178 0.215 0.256 0.111
+    all 5620 0.226 0.371 0.520 0.509 0.590
+  clocks up to 5 s | group, lunges, apart, start, order, shape, real
+    1 47 0.188 0.429 0.517 0.480 0.766
+    2 37 0.078 0.276 0.454 0.461 0.486
+    3 784 0.187 0.297 0.829 0.792 0.939
+    4 2152 0.272 0.453 0.569 0.558 0.662
+    5 2366 0.265 0.405 0.571 0.553 0.714
+    6 234 0.084 0.244 0.408 0.393 0.504
+    all 5620 0.247 0.401 0.598 0.580 0.716
+  clocks up to 30 s | group, lunges, apart, start, order, shape, real
+    1 47 0.250 0.516 0.534 0.515 0.766
+    2 37 0.114 0.356 0.461 0.480 0.486
+    3 784 0.205 0.303 0.829 0.792 0.939
+    4 2152 0.291 0.470 0.595 0.584 0.686
+    5 2366 0.282 0.414 0.572 0.553 0.714
+    6 234 0.112 0.317 0.575 0.532 0.880
+    all 5620 0.266 0.416 0.615 0.596 0.741
+2. common dives with 3 or more lunges of both whales, more than 10 minutes outside their listed company, pairs with 30 or more inner lunges
+   180304-45 180305-42b | dives 8 inner lunges 117 | over 1.2 h | minutes from listed company: 13 to 83 | median distance in mean depth of the lunges 1.2 m | starts of the two dives apart: median 17.3 s, at most 20.8 s
+   190226-48 190226-53 | dives 29 inner lunges 181 | over 4.1 h | minutes from listed company: 56 to 301 | median distance in mean depth of the lunges 1.8 m | starts of the two dives apart: median 13.1 s, at most 28.5 s
+   190226-51 190226-53 | dives 33 inner lunges 215 | over 4.1 h | minutes from listed company: 53 to 301 | median distance in mean depth of the lunges 1.7 m | starts of the two dives apart: median 10.8 s, at most 27.4 s
+   190304-45 190304-57 | dives 10 inner lunges 84 | over 1.8 h | never listed together | median distance in mean depth of the lunges 2.7 m | starts of the two dives apart: median 2.5 s, at most 17.7 s
+   190304-51 190304-57 | dives 17 inner lunges 125 | over 6.6 h | minutes from listed company: 18 to 99 | median distance in mean depth of the lunges 2.1 m | starts of the two dives apart: median 13.2 s, at most 29.9 s
+3. the planned count, a gap of exactly 2.0 s counts; 4999 worlds
+  best shift up to 5 s
+    group 3   dives  53 inner  189 real 0.884 | order 0.389 tied +0.8096 (+0.717 to +0.899) p 0.0002 | shape 0.287 tied +0.8368 (+0.751 to +0.916) p 0.0002
+    group 4   dives 124 inner 1015 real 0.319 | order 0.245 tied +0.0986 (+0.049 to +0.149) p 0.0002 | shape 0.242 tied +0.1014 (+0.052 to +0.152) p 0.0002
+      event D dives   9 inner   34 real 0.353 | order 0.378 tied -0.0404 (-0.262 to +0.274) p 0.6940 | shape 0.389 tied -0.0584 (-0.382 to +0.296) p 0.8054
+      event E dives  64 inner  361 real 0.247 | order 0.291 tied -0.0632 (-0.146 to +0.028) p 1.0000 | shape 0.289 tied -0.0598 (-0.144 to +0.032) p 0.9996
+      event F dives  51 inner  620 real 0.360 | order 0.210 tied +0.1897 (+0.138 to +0.242) p 0.0002 | shape 0.208 tied +0.1920 (+0.139 to +0.245) p 0.0002
+    group 5   dives 131 inner 1098 real 0.566 | order 0.257 tied +0.4150 (+0.359 to +0.470) p 0.0002 | shape 0.233 tied +0.4336 (+0.376 to +0.490) p 0.0002
+    group 6   dives  19 inner  162 real 0.216 | order 0.212 tied +0.0051 (-0.069 to +0.089) p 0.4626 | shape 0.225 tied -0.0122 (-0.094 to +0.077) p 0.6430
+  no shift
+    group 3   dives  53 inner  189 real 0.116 | order 0.194 tied -0.0965 (-0.176 to -0.012) p 0.9888 | shape 0.183 tied -0.0818 (-0.153 to -0.000) p 0.9620
+    group 4   dives 124 inner 1015 real 0.170 | order 0.202 tied -0.0399 (-0.073 to -0.007) p 0.9754 | shape 0.197 tied -0.0331 (-0.069 to +0.003) p 0.9518
+      event D dives   9 inner   34 real 0.206 | order 0.157 tied +0.0585 (-0.086 to +0.228) p 0.3200 | shape 0.223 tied -0.0216 (-0.180 to +0.182) p 0.6552
+      event E dives  64 inner  361 real 0.233 | order 0.252 tied -0.0257 (-0.090 to +0.053) p 0.7698 | shape 0.236 tied -0.0050 (-0.083 to +0.078) p 0.5694
+      event F dives  51 inner  620 real 0.132 | order 0.176 tied -0.0529 (-0.092 to -0.014) p 0.9840 | shape 0.173 tied -0.0490 (-0.089 to -0.009) p 0.9778
+    group 5   dives 131 inner 1098 real 0.546 | order 0.222 tied +0.4155 (+0.363 to +0.469) p 0.0002 | shape 0.189 tied +0.4399 (+0.385 to +0.495) p 0.0002
+    group 6   dives  19 inner  162 real 0.006 | order 0.106 tied -0.1119 (-0.132 to -0.087) p 1.0000 | shape 0.119 tied -0.1275 (-0.155 to -0.101) p 1.0000

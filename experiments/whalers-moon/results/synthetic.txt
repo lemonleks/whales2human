@@ -1,0 +1,8 @@
+phase angle 2451550.26 360.0 expected 0
+phase angle 2451564.7 180.2 expected 180
+phase angle 2394024.796 0.0 expected 0
+phase angle 2397332.106 359.9 expected 0
+nothing {'UNDECIDED': 15, 'NO': 4, 'FOUND, NOT HELD': 1} first step 1 of 20; mean curve [-0.005  0.002 -0.001  0.001]
+moon 15% {'YES': 20} first step 20 of 20; mean curve [-0.152  0.001 -0.001  0.002]
+crew 15% {'YES': 2, 'HELD, WHALES OR CREW': 18} first step 20 of 20; mean curve [-0.152  0.001 -0.001  0.002]
+calendar habit 60% on days 30, 31, 1 {'UNDECIDED': 14, 'NO': 5, 'FOUND, NOT HELD': 1} first step 1 of 20; mean curve [-0.005  0.004 -0.002  0.003]

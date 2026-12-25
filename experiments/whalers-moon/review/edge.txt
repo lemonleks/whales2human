@@ -1,0 +1,7 @@
+edge days 1240 with sperm 879
+as scored | days used 7479 b [ 0.0144  0.0079 -0.0003 -0.0218] false-month mean [ 0.0112  0.0036  0.0032 -0.0015] SD [0.021  0.0176 0.0158 0.0166] | step 2 p 0.0701 share of false months pointing as far 0.088 | own p 0.671 limit 21.2%
+    joined b [ 0.0101  0.0046 -0.0018 -0.0248] z [ 0.81  0.41 -0.17 -2.37] p 0.1537 swing 6.4% limit 15.1% false months with any term as large 0.063
+    claim of 1959 ('NOT SUPPORTED', np.float64(-0.001537146059235913), np.float64(0.010442252310075294), 0.5585146777979639, np.float64(0.015640358990837946))
+first and last date dropped | days used 7010 b [-0.0006 -0.0003 -0.0094 -0.0272] false-month mean [-0.0003 -0.0034  0.0006 -0.0025] SD [0.0182 0.018  0.016  0.017 ] | step 2 p 0.0545 share of false months pointing as far 0.060 | own p 0.555 limit 19.7%
+    joined b [ 0.0049  0.0013 -0.0054 -0.0271] z [ 0.43  0.12 -0.51 -2.55] p 0.1251 swing 6.2% limit 14.5% false months with any term as large 0.033
+    claim of 1959 ('NOT SUPPORTED', np.float64(-0.005496099101612418), np.float64(0.010505384533292233), 0.6995719250003055, np.float64(0.011785258455653307))

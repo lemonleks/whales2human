@@ -1,0 +1,23 @@
+90018 1990-04-05 development 34 openings 0 plan 0 any source 0 any click 0 
+90040 1990-10-14 development 34 openings 39 plan 11 any source 8 any click 4 
+81019 1981-11-12 scoring 23 openings 45 plan 3 any source 2 any click 0 
+83022 1983-11-09 scoring 34 openings 7 plan 0 any source 0 any click 0 
+83031 1983-11-11 scoring 34 openings 2 plan 1 any source 0 any click 0 
+84015 1984-03-20 scoring 34 openings 7 plan 0 any source 0 any click 0 
+84017 1984-03-21 scoring 12 openings 2 plan 2 any source 0 any click 0 
+87005 1987-02-01 scoring 12 openings 31 plan 1 any source 0 any click 0 LEFT OUT
+87006 1987-02-01 scoring 34 openings 15 plan 0 any source 0 any click 0 LEFT OUT
+87018 1987-05-02 scoring 34 openings 1 plan 0 any source 0 any click 0 
+87019 1987-05-02 scoring 12 openings 0 plan 0 any source 0 any click 0 
+87022 1987-05-02 scoring 34 openings 3 plan 0 any source 0 any click 0 LEFT OUT
+87023 1987-05-02 scoring 12 openings 11 plan 0 any source 0 any click 0 LEFT OUT
+87024 1987-05-02 scoring 12 openings 6 plan 0 any source 0 any click 0 LEFT OUT
+90012 1990-04-03 scoring 12 openings 6 plan 0 any source 0 any click 0 
+90013 1990-04-03 scoring 12 openings 2 plan 0 any source 0 any click 0 LEFT OUT
+90026 1990-04-06 scoring 12 openings 13 plan 0 any source 0 any click 0 
+94002 1994-05-05 scoring 34 openings 2 plan 1 any source 0 any click 0 
+94003 1994-05-05 scoring 34 openings 1 plan 0 any source 0 any click 0 LEFT OUT
+90019 1990-04-05 development 34 openings 1 plan 0 any source 0 any click 0 
+90021 1990-04-05 development 34 openings 1 plan 0 any source 0 any click 0 
+90036 1990-10-14 development 12 openings 19 plan 9 any source 8 any click 0 
+{'development openings': 60, 'development plan': 20, 'development any source': 16, 'development any click': 4, 'scoring openings': 85, 'scoring plan': 7, 'scoring any source': 2, 'scoring any click': 0}

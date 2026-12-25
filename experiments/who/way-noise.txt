@@ -1,0 +1,9 @@
+georges2022 and georges2023 and georges2024 and jordan2023 and wilkinson2024 and basin2023
+  halves of one track agree by 0.34, so 51% of a drift is course and the rest noise. 922 tracks
+  noise alone would give another whale +0.15 beside its own +0.53, seen +0.13
+2023 and 2024
+  halves of one track agree by 0.07, so 13% of a drift is course and the rest noise. 1388 tracks
+  noise alone would give another whale +0.14 beside its own +0.16, seen +0.25
+2022
+  halves of one track agree by 0.21, so 35% of a drift is course and the rest noise. 899 tracks
+  noise alone would give another whale +0.12 beside its own +0.32, seen +0.13

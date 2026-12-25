@@ -1,11 +1,13 @@
 """Do the tables agree with what was published from the same sound before?
 
   python3 check.py              the tables of this folder against published paces, pulses, slow clicks and depths. A minute, needs only this repository
+  python3 check.py findings     the shared pace of #1978 and #2022, scored by its own program on the published whales and on ours from the same recordings. Needs numpy, numba, scipy
   python3 check.py clicks OUT   what listen.py kept in OUT, with the arrays of #2069, against its starts and stops: are the clicks the same?
   python3 check.py directions OUT   how far apart are the directions that the arrays of #2069 and ours give for the same clicks of whales?
 
-The published whales were told apart with other verticals and with echoes among their clicks, so theirs and ours have no common number. A published whale counts as found if
-one of ours in the same recording, heard for half of the same time, has the same pace within 2%. Beside it stands how often a whale of the next recording has it."""
+The published whales were told apart with other verticals and with echoes among their clicks, so theirs and ours have no common number. The pace is compared with the whale
+of ours that was followed in the same direction through the same minutes. Beside it stands how often a whale there in the next recording has the same pace. Pulses are
+compared where one of ours in the same recording has the same pace within 2%, depths where one lies in the same direction. These are selected tables, not all that was published."""
 
 import collections
 import csv
@@ -15,6 +17,7 @@ import multiprocessing
 import pathlib
 import statistics
 import sys
+import tempfile
 
 HERE = pathlib.Path(__file__).resolve().parent
 OTHER = HERE.parent
@@ -41,10 +44,27 @@ def ours(kind):
     return out
 
 
+def between(a, b):
+    """Degrees from one bearing to another"""
+    return abs((a - b + 180) % 360 - 180)
+
+
+def turned_by(both):
+    """The zero of a published bearing is arbitrary, and it may run the other way round: the mirror and the turn that bring most pairs (theirs, ours) within 4 degrees"""
+    some = both[:: max(1, len(both) // 400)]
+    return max(((m, t) for m in (1, -1) for t in range(-180, 180, 2)), key=lambda h: sum(between(h[0] * a + h[1], b) < 4 for a, b in some))
+
+
+def nearest(bearing, some, how):
+    """The whale in this direction, within 5 degrees"""
+    there = [(between(how[0] * bearing + how[1], float(w["bearing"])), w) for w in some]
+    return min((v for v in there if v[0] < 5), key=lambda v: v[0], default=(0, None))[1]
+
+
 def tables():
     heard = list(ours("recordings"))
     after = dict(zip(heard, [*heard[1:], heard[0]]))
-    whales, slow, minutes = ours("whales"), ours("slow"), ours("minutes")
+    whales, slow = ours("whales"), ours("slow")
 
     def same(r, name):
         a, b = float(r["start"]), float(r["end"])
@@ -53,14 +73,35 @@ def tables():
         best = min(near, key=lambda v: v[0], default=(1, None))
         return best[1] if best[0] <= 0.02 else None
 
+    def beside(r, name):
+        """Whales followed through the same minutes, within 30 s at both ends"""
+        return [
+            w
+            for w in whales.get(name, ())
+            if abs(float(w["first"]) - float(r["start"])) <= 30 and abs(float(w["last"]) - float(r["end"])) <= 30 and w["interval"]
+        ]
+
     match = {}
-    print("Whales with the same pace")
+    print("Pace of the published whales that the tables follow through the same minutes in the same direction")
     for f in PACES:
         every = [r for r in rows(OTHER / f"{f}.csv") if r["recording"] in after]
-        if every:
-            match |= {(r["recording"], r["whale"]): w for r in every if (w := same(r, r["recording"]))}
-            by_chance = sum(same(r, after[r["recording"]]) is not None for r in every)
-            print(f"  {f:24s} {len(every)} published, {sum((r['recording'], r['whale']) in match for r in every)} found, {by_chance} by chance")
+        match |= {(r["recording"], r["whale"]): w for r in every if (w := same(r, r["recording"]))}
+        here, there = [], []
+        for amar in {r["recording"].split(".")[0] for r in every}:
+            mine = [r for r in every if r["recording"].startswith(amar)]
+            both = [(float(r["bearing"]), float(w["bearing"])) for r in mine for w in beside(r, r["recording"])]
+            if len(both) < 20:
+                continue
+            how = turned_by(both)
+            for r in mine:
+                for found, name in (here, r["recording"]), (there, after[r["recording"]]):
+                    if w := nearest(float(r["bearing"]), beside(r, name), how):
+                        found.append(abs(float(w["interval"]) / float(r["pace"]) - 1))
+        if len(here) > 20:
+            chance = f"{sum(x <= 0.02 for x in there) / len(there):.0%} of {len(there)}" if there else "none to compare"
+            print(
+                f"  {f:24s} {len(here)} of {len(every)} published, {sum(x <= 0.02 for x in here) / len(here):.0%} within 2%, half within {statistics.median(here):.1%} (in the next recording {chance})"
+            )
     print("Pulses inside the clicks of these whales")
     for f in LENGTHS:
         d = [
@@ -78,25 +119,23 @@ def tables():
             same_row = sum(any(all(abs(float(r[k]) - float(q[k])) <= d + 1e-6 for k, d in keys) for q in slow.get(r["recording"], ())) for r in every)
             at_once = sum(any(float(q["end"]) > float(r["begin"]) and float(q["begin"]) < float(r["end"]) for q in slow.get(r["recording"], ())) for r in every)
             here = sum(len(v) for k, v in slow.items() if k.startswith(every[0]["recording"][:7]))
-            print(f"  {y:24s} {len(every)} published, {at_once} found, {same_row} of them click for click, {here} in our tables")
-    print("Depth and range")
-    short = {}
-    for name in minutes:
-        a, b = name.split(".")
-        short[a[-3:], b[:15]] = name
+            print(f"  {y:24s} {len(every)} published, {at_once} found, {same_row} of them with the same begin, end, number and gap, {here} in our tables")
+    print("Depth and range of whales in the same direction")
+    short = {(name.split(".")[0][-3:], name.split(".")[1][:15]): name for name in whales}
     for f in DEPTHS:
-        d = []
+        every = collections.defaultdict(list)
         for r in rows(OTHER / f"{f}.csv"):
-            here = [m for m in minutes.get(short.get((r["deployment"][-3:], r["file"])), ()) if m["depth"]]
-            if here:
-                best = min(here, key=lambda m: abs(float(m["range"]) / float(r["range"]) - 1) + abs(float(m["depth"]) - float(r["depth"])) / 300)
-                d.append((r["deployment"], float(best["depth"]) - float(r["depth"]), float(best["range"]) / float(r["range"])))
-        for k in sorted({x[0] for x in d}):
-            v = [x for x in d if x[0] == k]
-            off, far = [x[1] for x in v], [x[2] for x in v]
-            print(
-                f"  {k:24s} {len(v)} whales, depth {statistics.median(off):+.0f} m, half within {statistics.median(map(abs, off)):.0f} m, range x{statistics.median(far):.2f}"
-            )
+            if there := [w for w in whales.get(short.get((r["deployment"][-3:], r["file"])), ()) if w["depth"]]:
+                every[r["deployment"]].append((r, there))
+        for k, some in sorted(every.items()):
+            how = turned_by([(float(r["bearing"]), float(w["bearing"])) for r, there in some for w in there])
+            pairs = [(r, w) for r, there in some if (w := nearest(float(r["bearing"]), there, how))]
+            if len(pairs) >= 20:
+                deeper, farther = [float(w["depth"]) - float(r["depth"]) for r, w in pairs], [float(w["range"]) / float(r["range"]) for r, w in pairs]
+                print(
+                    f"  {k:24s} {len(pairs)} of {len(some)} whales, depth {statistics.median(deeper):+.0f} m, half within {statistics.median(map(abs, deeper)):.0f} m, "
+                    f"range x{statistics.median(farther):.2f}, half within {statistics.median(abs(x - 1) for x in farther):.0%}"
+                )
 
 
 # ---------------------------------------------------------------- starts and stops
@@ -115,6 +154,39 @@ def published():
         e = [x.split(":") for x in r["events"].split()]
         out[r["recorder"], r["recording"]] = int(r["whales"]), [(int(i), int(c), k, int(s)) for i, c, k, s, _ in e]
     return out
+
+
+def findings():
+    """Our whales, written in the form of the published tables of paces, go through the published score"""
+    sys.path.append(str(OTHER / "adeon"))
+    import pace
+
+    def score(some):
+        with tempfile.TemporaryDirectory() as folder:
+            path = pathlib.Path(folder) / "whales.csv"
+            with path.open("w", newline="") as f:
+                w = csv.DictWriter(f, pace.FIELDS, extrasaction="ignore")
+                w.writeheader()
+                w.writerows(some)
+            d = pace.read([path])
+        pairs = pace.pairs(d)
+        z = pace.centred(d, pairs)
+        value, (low, high), days, _ = pace.score_of(d["station_day"][pairs[:, 0]], z[pairs[:, 0]], z[pairs[:, 1]])
+        return f"{value:+.2f} ({low:+.2f} to {high:+.2f}), {len(some)} whales, {len(pairs)} pairs, {len(days)} station-days"
+
+    whales, heard = ours("whales"), ours("recordings")
+    for f in PACES:
+        every = [r for r in rows(OTHER / f"{f}.csv") if r["recording"] in heard]
+        days = {r["recording"]: r["station_day"] for r in every}
+        if len(set(days.values())) < 10:
+            continue
+        mine = [
+            dict(w, recording=name, station_day=day, hour=0, start=w["first"], end=w["last"], pace=w["interval"], early="", late="", snr=w["loud"], noise="")
+            for name, day in days.items()
+            for w in whales.get(name, ())
+            if int(w["steady"]) >= pace.LEAST and 0.5 < float(w["uneven"] or 99) < 10
+        ]
+        print(f"{f}\n  published    {score(every)}\n  this table   {score(mine)}")
 
 
 def again(job):
@@ -141,6 +213,8 @@ def again(job):
 
 
 def clicks(kept):
+    import listen
+
     want, count = published(), collections.defaultdict(collections.Counter)
     bouts = collections.defaultdict(list)
     for y in YEARS:
@@ -148,7 +222,7 @@ def clicks(kept):
             bouts[y, r["recording"]].append((float(r["begin"]), int(r["clicks"])))
     arrays = json.loads((OTHER / "start-stop/array.json").read_text()) | json.loads((OTHER / "start-stop/others-array.json").read_text())
     jobs = [(p.parent.name, p, arrays[p.parent.name]) for p in sorted(pathlib.Path(kept).glob("*/*Z.npz"))]
-    with multiprocessing.Pool(2) as pool:
+    with multiprocessing.Pool(listen.JOBS) as pool:
         for key, got, slow_rows in pool.imap_unordered(again, jobs, chunksize=20):
             c = count[key[0]]
             c["recordings"] += 1
@@ -221,6 +295,7 @@ def turned(job):
 
 
 def directions(kept):
+    import listen
     import numpy as np
 
     arrays = json.loads((OTHER / "start-stop/array.json").read_text()) | json.loads((OTHER / "start-stop/others-array.json").read_text())
@@ -231,7 +306,7 @@ def directions(kept):
     print(
         "recorder, recordings, clicks | half of them move by more than, in height and in bearing | clicks more than 5 degrees below the horizon, #2069 and here"
     )
-    with multiprocessing.Pool(2) as pool:
+    with multiprocessing.Pool(listen.JOBS) as pool:
         for recorder, n, clicks_, down, height, bearing, (here, there) in sorted(pool.imap_unordered(turned, jobs), key=lambda v: -v[4] - v[5]):
             print(f"{recorder:12s} {n:5d} {clicks_:7d} | {height:4.0f} {bearing:4.0f} | {there:3.0f}% {here:3.0f}%{'  upside down' if down else ''}")
 
@@ -239,6 +314,8 @@ def directions(kept):
 if __name__ == "__main__":
     if len(sys.argv) == 1:
         tables()
+    elif sys.argv[1:] == ["findings"]:
+        findings()
     elif sys.argv[1] in ("clicks", "directions") and len(sys.argv) == 3:
         (clicks if sys.argv[1] == "clicks" else directions)(sys.argv[2])
     else:

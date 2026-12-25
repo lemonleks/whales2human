@@ -56,6 +56,11 @@ Without the pair the verdict stays: with the first start kept +.27 against +.09 
 - It fits [T-373](../current/dive-phase.md), which also found no pull of one whale's cycle on the next dive of another and was too weak to exclude it.
 - Common rests can come from the group, the prey, the hour or a sound. Nothing here tells these apart.
 
+## The same idea on whales known to move together
+
+*Added 2026-12-25.* [T-2749](../current/lunge-step.md) shuffles the pauses between single mouthfuls of Antarctic minke whales in company, first and last mouthful of each dive kept. In two of four groups the match survives clearly (41% and 81% of mouthfuls beyond chance), though its own rule needed three. So shuffling pauses can find a link where there is a strong one.
+It says nothing new about sperm whales, and the weak spot named above stays: a weak pull would be missed here.
+
 ## What would settle it
 
 The ends of rests. When two whales have rested together for half an hour, does the second leave sooner after the first than its own rests predict, and only when it can hear the first?

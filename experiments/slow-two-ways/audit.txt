@@ -1,0 +1,100 @@
+Output of audit_2748.py on 2026-12-25. The program was written by ChatGPT for the owner after the test and is kept unchanged.
+
+$ python3 -I audit_2748.py ../slow-listeners
+
+Seasons 2023
+Eligible beginnings: 123
+cases             311 at 117 beginnings in 21 weeks
+multi              90 at  90 beginnings in 16 weeks
+pairs             289 at  80 beginnings in 13 weeks
+live               63 at  31 beginnings in 10 weeks
+states_either     156 at  62 beginnings in 13 weeks
+runs_either        90 at  49 beginnings in 13 weeks
+runs_both           6 at   5 beginnings in  3 weeks
+G                 770 ->  784
+N                 504 ->  454
+C                 266 ->  330
+mixed              38 ->   58
+raw               231 ->  177
+pq               2941 -> 2340
+H                  42 ->   46
+states            103 ->  102
+runs               50 ->   46
+mixed_both         24
+zero_zero         223
+same_positive       3
+up                 33
+down               30
+H_gain             41
+H_loss             37
+states_both        49
+runs_both           6
+G, N, C and mixed compare earlier->before with before->after.
+raw (joint steps), pq (product of margins), H (switches), states and runs compare before with after.
+states and runs count pair-windows where H can vary. runs adds fixed run lengths.
+Neither is a reference distribution or a test of animal behaviour.
+Score, week bootstrap 95% interval, rotation mean and central 95% range
+A         +0.0037513 -0.0231608 +0.0265819 -0.0015676 -0.0270492 +0.0207632
+N         -0.0133976 -0.0393519 +0.0072374 -0.0014833 -0.0284848 +0.0219156
+C         +0.0171490 -0.0026455 +0.0350219 -0.0000843 -0.0303532 +0.0314254
+B         -0.0135525 -0.0969298 +0.0994949 -0.0174346 -0.0971646 +0.0592186
+raw       -0.1868512 -0.4452381 +0.1578947 -0.0462212 -0.3031250 +0.1941392
+expected  -0.1732987 -0.3905591 +0.1162352 -0.0287865 -0.2871622 +0.1928721
+H         +0.0138408 -0.0293160 +0.0780488 +0.0065857 -0.0659341 +0.0839161
+
+Seasons 2022 2024
+Eligible beginnings: 275
+cases             611 at 246 beginnings in 47 weeks
+multi             188 at 188 beginnings in 44 weeks
+pairs             497 at 158 beginnings in 42 weeks
+live               85 at  58 beginnings in 26 weeks
+states_either     233 at 110 beginnings in 37 weeks
+runs_either       129 at  74 beginnings in 29 weeks
+runs_both          14 at  11 beginnings in  8 weeks
+G                1536 -> 1445
+N                 964 ->  917
+C                 572 ->  528
+mixed              98 ->  100
+raw               285 ->  304
+pq               3773 -> 3748
+H                  67 ->   67
+states            146 ->  149
+runs               71 ->   72
+mixed_both         62
+zero_zero         397
+same_positive       6
+up                 47
+down               47
+H_gain             57
+H_loss             57
+states_both        62
+runs_both          14
+G, N, C and mixed compare earlier->before with before->after.
+raw (joint steps), pq (product of margins), H (switches), states and runs compare before with after.
+states and runs count pair-windows where H can vary. runs adds fixed run lengths.
+Neither is a reference distribution or a test of animal behaviour.
+Score, week bootstrap 95% interval, rotation mean and central 95% range
+A         -0.0124113 -0.0321247 +0.0050843 -0.0018560 -0.0233388 +0.0166957
+N         -0.0064103 -0.0225508 +0.0095721 -0.0011206 -0.0177686 +0.0164526
+C         -0.0060011 -0.0228175 +0.0109375 -0.0007354 -0.0181406 +0.0151261
+B         +0.0424212 -0.0049116 +0.0940285 +0.0022182 -0.0521755 +0.0559361
+raw       +0.0382294 -0.1527197 +0.1841584 -0.0066518 -0.2019608 +0.1802575
+expected  -0.0041918 -0.1960537 +0.1434986 -0.0088700 -0.2028487 +0.1724608
+H         +0.0000000 -0.0511811 +0.0459184 -0.0015614 -0.0588235 +0.0564334
+A, B and H match test.txt (scores, intervals and rotation summaries).
+
+Rotated 2022+2024, 100 trials per setting. MORE threshold: 0.016353811149032994
+R = change in frequency of strict overtakes with opposite moves. Rotation threshold: 0.0437636761487965
+R measured only in simulations. Its screen copies the MORE conditions using pairs.
+No plant, rotations 0..499: A 6/500, R 11/500.
+extreme: original assignment to 0 or 12 per direction, at the stated probability.
+swap: one random pair per eligible onset, at the stated probability.
+Assigned = directions assigned, trace = different binary traces, count = changed counts.
+All shares use all A direction-onset cases pooled across the 100 trials.
+extreme  10%   A +0.026468    MORE  54/100    R +0.009054    R flags   5/100    assigned 9.83%    trace 8.03%    count 8.03% (4735/58993)
+extreme  20%   A +0.056566    MORE  99/100    R +0.019562    R flags  15/100    assigned 19.65%    trace 16.04%    count 16.04% (9464/58993)
+swap      0%   A -0.002700    MORE   0/100    R -0.001615    R flags   2/100    assigned 0.00%    trace 0.00%    count 0.00% (0/58993)
+swap     10%   A +0.002815    MORE   6/100    R +0.011332    R flags   6/100    assigned 5.20%    trace 4.59%    count 4.38% (2582/58993)
+swap     20%   A +0.008498    MORE  15/100    R +0.023465    R flags  17/100    assigned 10.27%    trace 9.08%    count 8.66% (5106/58993)
+swap     50%   A +0.025206    MORE  56/100    R +0.058680    R flags  55/100    assigned 25.42%    trace 22.56%    count 21.53% (12704/58993)
+swap    100%   A +0.053378    MORE  99/100    R +0.120858    R flags  99/100    assigned 51.59%    trace 45.94%    count 43.73% (25800/58993)
