@@ -1,297 +1,517 @@
-63 of 171 days at Blake Escarpment, November 2018 to December 2020, are left out
-3804 rows of the published tables fall away
+days left out, of all days with whales
+  Northeast Channel           26 of 443, with   34 of  5549 whales
+  Wilmington                  36 of  95, with   62 of   277 whales
+  Gulf of Maine, second site  18 of  52, with   47 of   215 whales
+  Blake Escarpment            63 of 171, with  424 of  4596 whales
+  Charleston Bump              9 of  15, with   18 of    33 whales
+  Cape Hatteras               40 of 108, with  115 of   417 whales
+  Jacksonville                 7 of  45, with   16 of   251 whales
+  Savannah Deep               15 of  57, with   62 of   447 whales
+  Virginia Canyons            22 of 189, with   24 of  1162 whales
 
 Shared course and its forecasts (T-1254)
-  before all pairs                  +0.1733  95% [+0.0623, +0.2630]  2830 rows, 31 station-days
-  after  all pairs                  +0.1915  95% [+0.0756, +0.2915]  2673 rows, 27 station-days
-  before product, same side         +0.1243  95% [+0.0180, +0.2206]  1850 rows, 28 station-days
-  after  product, same side         +0.1404  95% [+0.0322, +0.2440]  1714 rows, 24 station-days
-  before product, opposite sides    -0.2587  95% [-0.3405, -0.0982]  334 rows, 8 station-days
-  after  product, opposite sides    -0.2580  95% [-0.3425, -0.0960]  332 rows, 7 station-days
-  before both below 300 m           +0.2358  95% [+0.0512, +0.3756]  1345 rows, 22 station-days
-  after  both below 300 m           +0.2611  95% [+0.0725, +0.4115]  1249 rows, 18 station-days
-  before both above 300 m           -0.0384  95% [-0.2113, +0.2505]  475 rows, 17 station-days
-  after  both above 300 m           -0.0372  95% [-0.2251, +0.2590]  460 rows, 15 station-days
-  before without 26 June, 6 July    +0.0885  95% [+0.0160, +0.2274]  1261 rows, 29 station-days
-  after  without 26 June, 6 July    +0.1147  95% [+0.0359, +0.2899]  1104 rows, 25 station-days
-  before without CHB                +0.1654  95% [+0.0445, +0.2495]  2817 rows, 30 station-days
-  after  without CHB                +0.1831  95% [+0.0622, +0.2715]  2660 rows, 26 station-days
-  before 15 degrees apart, no CHB   +0.1009  95% [-0.0344, +0.1884]  2170 rows, 24 station-days
-  after  15 degrees apart, no CHB   +0.1166  95% [-0.0245, +0.2138]  2086 rows, 20 station-days
-  before 0-1.5 h apart              +0.1214  95% [+0.0837, +0.1482]  5504 rows, 53 station-days
-  after  0-1.5 h apart              +0.1250  95% [+0.0906, +0.1523]  5087 rows, 44 station-days
-  before 1.5-4 h apart              +0.0451  95% [+0.0166, +0.0580]  5094 rows, 23 station-days
-  after  1.5-4 h apart              +0.0442  95% [+0.0114, +0.0564]  5048 rows, 20 station-days
-  before 4-12 h apart               -0.0846  95% [-0.1270, -0.0213]  7213 rows, 12 station-days
-  after  4-12 h apart               -0.0895  95% [-0.1348, -0.0362]  6947 rows, 9 station-days
-* before 12-24 h apart              -0.0892  95% [-0.1396, +0.0198]  463 rows, 9 station-days
-* after  12-24 h apart              -0.0933  95% [-0.1324, -0.0148]  371 rows, 7 station-days
-  before 24-48 h apart              -0.0244  95% [-0.0505, +0.1626]  2536 rows, 9 station-days
-  after  24-48 h apart              -0.0350  95% [-0.0519, +0.2005]  2263 rows, 5 station-days
+  before all pairs                  +0.2012  95% [+0.0756, +0.3081]  2805 rows, 30 station-days
+  after  all pairs                  +0.2007  95% [+0.0779, +0.2963]  2580 rows, 22 station-days
+  before product, same side         +0.1473  95% [+0.0327, +0.2563]  1848 rows, 27 station-days
+  after  product, same side         +0.1445  95% [+0.0359, +0.2485]  1652 rows, 19 station-days
+  before product, opposite sides    -0.2837  95% [-0.3918, -0.1035]  322 rows, 9 station-days
+  after  product, opposite sides    -0.2824  95% [-0.3917, -0.0977]  320 rows, 8 station-days
+  before both below 300 m           +0.2710  95% [+0.0790, +0.4565]  1377 rows, 22 station-days
+  after  both below 300 m           +0.2519  95% [+0.0519, +0.3974]  1227 rows, 16 station-days
+  before both above 300 m           -0.0455  95% [-0.2638, +0.2290]  447 rows, 17 station-days
+  after  both above 300 m           -0.0319  95% [-0.2469, +0.2707]  430 rows, 12 station-days
+  before without 26 June, 6 July    +0.1272  95% [+0.0248, +0.3373]  1278 rows, 28 station-days
+  after  without 26 June, 6 July    +0.1040  95% [+0.0386, +0.2747]  1053 rows, 20 station-days
+  before without CHB                +0.1936  95% [+0.0605, +0.2959]  2792 rows, 29 station-days
+  after  without CHB                +0.2007  95% [+0.0779, +0.2963]  2580 rows, 22 station-days
+  before 15 degrees apart, no CHB   +0.1208  95% [-0.0130, +0.2165]  2136 rows, 24 station-days
+  after  15 degrees apart, no CHB   +0.1318  95% [-0.0071, +0.2288]  2015 rows, 18 station-days
+  before 0-1.5 h apart              +0.1339  95% [+0.0950, +0.1618]  5400 rows, 52 station-days
+  after  0-1.5 h apart              +0.1374  95% [+0.0987, +0.1689]  4854 rows, 39 station-days
+  before 1.5-4 h apart              +0.0479  95% [+0.0189, +0.0602]  4740 rows, 23 station-days
+  after  1.5-4 h apart              +0.0470  95% [+0.0136, +0.0588]  4675 rows, 19 station-days
+  before 4-12 h apart               -0.0931  95% [-0.1373, -0.0185]  6717 rows, 11 station-days
+  after  4-12 h apart               -0.0997  95% [-0.1475, -0.0389]  6436 rows, 9 station-days
+* before 12-24 h apart              -0.1138  95% [-0.1779, +0.0105]  437 rows, 9 station-days
+* after  12-24 h apart              -0.1175  95% [-0.1734, -0.0196]  341 rows, 7 station-days
+  before 24-48 h apart              -0.0413  95% [-0.0702, +0.1722]  2394 rows, 9 station-days
+  after  24-48 h apart              -0.0530  95% [-0.0712, +0.2157]  2117 rows, 5 station-days
   planned forecast, looks a few seconds ahead: part of the squared error removed by the neighbours
-  before neighbours                 +0.0726  95% [+0.0313, +0.0972]  477 rows, 22 station-days
-  after  neighbours                 +0.0742  95% [+0.0309, +0.1003]  455 rows, 20 station-days
-  before 15 degrees apart, no CHB   +0.0363  95% [-0.0214, +0.0679]  389 rows, 18 station-days
-  after  15 degrees apart, no CHB   +0.0397  95% [-0.0128, +0.0702]  379 rows, 16 station-days
+  before neighbours                 +0.0736  95% [+0.0334, +0.1005]  470 rows, 22 station-days
+  after  neighbours                 +0.0747  95% [+0.0349, +0.0980]  439 rows, 18 station-days
+  before 15 degrees apart, no CHB   +0.0471  95% [-0.0078, +0.0766]  378 rows, 18 station-days
+  after  15 degrees apart, no CHB   +0.0500  95% [-0.0010, +0.0771]  362 rows, 15 station-days
   strict forecast, nothing from the future
-  before neighbours, gain           +0.0479  95% [-0.0028, +0.0824]  477 rows, 22 station-days
-  after  neighbours, gain           +0.0484  95% [-0.0050, +0.0838]  455 rows, 20 station-days
-  before without 26 June, 6 July    +0.0182  95% [-0.0231, +0.0626]  261 rows, 20 station-days
-  after  without 26 June, 6 July    +0.0170  95% [-0.0285, +0.0648]  239 rows, 18 station-days
-  before neighbours                 +0.2200  95% [+0.1033, +0.2827]  477 rows, 22 station-days
-  after  neighbours                 +0.2235  95% [+0.1008, +0.2891]  455 rows, 20 station-days
-* before neighbours, given earlier  +0.1439  95% [+0.0047, +0.2530]  461 rows, 18 station-days
-* after  neighbours, given earlier  +0.1511  95% [-0.0012, +0.2634]  442 rows, 16 station-days
+  before neighbours, gain           +0.0557  95% [-0.0091, +0.1021]  476 rows, 22 station-days
+  after  neighbours, gain           +0.0578  95% [-0.0086, +0.1012]  445 rows, 18 station-days
+  before without 26 June, 6 July    +0.0241  95% [-0.0361, +0.0980]  265 rows, 20 station-days
+  after  without 26 June, 6 July    +0.0241  95% [-0.0418, +0.0895]  234 rows, 16 station-days
+  before neighbours                 +0.2318  95% [+0.0931, +0.3141]  476 rows, 22 station-days
+  after  neighbours                 +0.2396  95% [+0.0954, +0.3137]  445 rows, 18 station-days
+  before neighbours, given earlier  +0.1335  95% [+0.0026, +0.2154]  458 rows, 18 station-days
+  after  neighbours, given earlier  +0.1477  95% [+0.0094, +0.2299]  434 rows, 15 station-days
 
 Side by side (T-1256)
   before ahead (+1) or beside (-1)  -0.496  95% [-0.602, -0.281]  27 station-days
-  after  ahead (+1) or beside (-1)  -0.485  95% [-0.614, -0.142]  23 station-days
+  after  ahead (+1) or beside (-1)  -0.498  95% [-0.638, -0.173]  19 station-days
 
 Shared depth, 2019-2020 (T-1257)
   depth of two whales in the same minute, correlation
-  before all pairs                  +0.3567  95% [+0.1524, +0.7941]  1818 rows, 30 station-days
-  after  all pairs                  +0.3550  95% [+0.1466, +0.8533]  1718 rows, 26 station-days
-  before without 15 June 2020       +0.2078  95% [+0.1313, +0.3413]  1612 rows, 29 station-days
-  after  without 15 June 2020       +0.2055  95% [+0.1224, +0.3568]  1512 rows, 25 station-days
-* before range removed              +0.1868  95% [+0.0424, +0.5447]  1818 rows, 30 station-days
-* after  range removed              +0.0764  95% [-0.0075, +0.2939]  1718 rows, 26 station-days
-* before without 15 June 2020     +0.1419  95% [+0.0282, +0.5617]  1612 rows, 29 station-days
-* after  without 15 June 2020     +0.0457  95% [-0.0220, +0.2662]  1512 rows, 25 station-days
-  before without CHB                +0.3549  95% [+0.1460, +0.7983]  1813 rows, 29 station-days
-  after  without CHB                +0.3531  95% [+0.1412, +0.8402]  1713 rows, 25 station-days
-  before without them             +0.2945  95% [+0.1500, +0.5930]  1757 rows, 30 station-days
-  after  without them             +0.2922  95% [+0.1421, +0.6498]  1657 rows, 26 station-days
+  before all pairs                  +0.3636  95% [+0.1646, +0.7960]  1818 rows, 30 station-days
+  after  all pairs                  +0.3559  95% [+0.1456, +0.8147]  1708 rows, 23 station-days
+  before without 15 June 2020       +0.2192  95% [+0.1440, +0.3677]  1612 rows, 29 station-days
+  after  without 15 June 2020       +0.2069  95% [+0.1220, +0.3768]  1502 rows, 22 station-days
+* before range removed              +0.1718  95% [+0.0413, +0.5031]  1818 rows, 30 station-days
+* after  range removed              +0.0709  95% [-0.0104, +0.2548]  1708 rows, 23 station-days
+* before without 15 June 2020     +0.1288  95% [+0.0260, +0.5107]  1612 rows, 29 station-days
+* after  without 15 June 2020     +0.0416  95% [-0.0265, +0.2733]  1502 rows, 22 station-days
+  before without CHB                +0.3618  95% [+0.1564, +0.7978]  1813 rows, 29 station-days
+  after  without CHB                +0.3559  95% [+0.1456, +0.8147]  1708 rows, 23 station-days
+  before without them             +0.3035  95% [+0.1622, +0.6054]  1757 rows, 30 station-days
+  after  without them             +0.2939  95% [+0.1418, +0.6062]  1647 rows, 23 station-days
   strict forecast, partial r of the neighbours' depth with the next movement
-  before gain                       +0.0147  95% [+0.0088, +0.0260]  629 rows, 16 station-days
-  after  gain                       +0.0163  95% [+0.0096, +0.0296]  609 rows, 14 station-days
-  before neighbours' depth          +0.1311  95% [+0.0631, +0.2453]  629 rows, 16 station-days
-  after  neighbours' depth          +0.1555  95% [+0.0794, +0.3128]  609 rows, 14 station-days
-  before without 15 June 2020       +0.1321  95% [+0.0529, +0.2740]  546 rows, 15 station-days
-  after  without 15 June 2020       +0.1575  95% [+0.0669, +0.3463]  526 rows, 13 station-days
+  before gain                       +0.0143  95% [+0.0080, +0.0262]  629 rows, 16 station-days
+  after  gain                       +0.0155  95% [+0.0088, +0.0291]  608 rows, 13 station-days
+  before neighbours' depth          +0.1320  95% [+0.0656, +0.2480]  629 rows, 16 station-days
+  after  neighbours' depth          +0.1514  95% [+0.0770, +0.2885]  608 rows, 13 station-days
+  before without 15 June 2020       +0.1346  95% [+0.0558, +0.2815]  546 rows, 15 station-days
+  after  without 15 June 2020       +0.1550  95% [+0.0688, +0.3416]  525 rows, 12 station-days
 
 Shared depth against strangers at the same range, 2019-2020 (T-1257)
-  before real pairs, all            +0.3503  95% [+0.1431, +0.7989]  1764 rows, 26 station-days
-  after  real pairs, all            +0.3445  95% [+0.1320, +0.8215]  1674 rows, 22 station-days
-  before strangers, all             +0.2144  95% [+0.1511, +0.3538]  1764 rows, 26 station-days
-  after  strangers, all             +0.2170  95% [+0.1589, +0.3422]  1674 rows, 22 station-days
-  before real - strangers, all      +0.1358  95% [-0.1251, +0.5451]  1764 rows, 26 station-days
-  after  real - strangers, all      +0.1275  95% [-0.0725, +0.5073]  1674 rows, 22 station-days
-  before real pairs, without ble20200615 +0.1954  95% [+0.1226, +0.3289]  1558 rows, 25 station-days
-  after  real pairs, without ble20200615 +0.1890  95% [+0.1153, +0.3345]  1468 rows, 21 station-days
-  before strangers, without ble20200615 +0.2090  95% [+0.1459, +0.4010]  1558 rows, 25 station-days
-  after  strangers, without ble20200615 +0.1950  95% [+0.1435, +0.3242]  1468 rows, 21 station-days
-  before real - strangers, without ble20200615 -0.0136  95% [-0.1604, +0.0992]  1558 rows, 25 station-days
-  after  real - strangers, without ble20200615 -0.0061  95% [-0.0964, +0.0817]  1468 rows, 21 station-days
+  before real pairs, all            +0.3551  95% [+0.1548, +0.7963]  1764 rows, 26 station-days
+  after  real pairs, all            +0.3464  95% [+0.1371, +0.8144]  1671 rows, 21 station-days
+  before strangers, all             +0.2341  95% [+0.1620, +0.3989]  1764 rows, 26 station-days
+  after  strangers, all             +0.2268  95% [+0.1646, +0.3723]  1671 rows, 21 station-days
+  before real - strangers, all      +0.1210  95% [-0.1482, +0.5140]  1764 rows, 26 station-days
+  after  real - strangers, all      +0.1197  95% [-0.0743, +0.4734]  1671 rows, 21 station-days
+  before real pairs, without ble20200615 +0.2046  95% [+0.1336, +0.3487]  1558 rows, 25 station-days
+  after  real pairs, without ble20200615 +0.1924  95% [+0.1148, +0.3373]  1465 rows, 20 station-days
+  before strangers, without ble20200615 +0.2284  95% [+0.1553, +0.4548]  1558 rows, 25 station-days
+  after  strangers, without ble20200615 +0.2029  95% [+0.1498, +0.3523]  1465 rows, 20 station-days
+  before real - strangers, without ble20200615 -0.0237  95% [-0.1906, +0.0893]  1558 rows, 25 station-days
+  after  real - strangers, without ble20200615 -0.0105  95% [-0.1105, +0.0717]  1465 rows, 20 station-days
 
 The same, 2018-2019
-  before real pairs, all            +0.4124  95% [+0.1982, +0.6437]  1962 rows, 37 station-days
-  after  real pairs, all            +0.3903  95% [+0.1944, +0.6026]  1920 rows, 33 station-days
-  before strangers, all             -0.0037  95% [-0.0102, +0.0014]  1962 rows, 37 station-days
-  after  strangers, all             +0.0067  95% [-0.0017, +0.0130]  1920 rows, 33 station-days
-  before real - strangers, all      +0.4160  95% [+0.2046, +0.6482]  1962 rows, 37 station-days
-  after  real - strangers, all      +0.3836  95% [+0.1876, +0.5993]  1920 rows, 33 station-days
-  before real pairs, without ble20181218 +0.3912  95% [+0.1675, +0.6571]  1624 rows, 36 station-days
-  after  real pairs, without ble20181218 +0.3643  95% [+0.1545, +0.6176]  1582 rows, 32 station-days
-* before strangers, without ble20181218 -0.0057  95% [-0.0123, -0.0001]  1624 rows, 36 station-days
-* after  strangers, without ble20181218 +0.0059  95% [-0.0033, +0.0137]  1582 rows, 32 station-days
-  before real - strangers, without ble20181218 +0.3969  95% [+0.1751, +0.6602]  1624 rows, 36 station-days
-  after  real - strangers, without ble20181218 +0.3584  95% [+0.1450, +0.6163]  1582 rows, 32 station-days
+  before real pairs, all            +0.4141  95% [+0.2028, +0.6403]  1965 rows, 37 station-days
+  after  real pairs, all            +0.3885  95% [+0.1823, +0.5913]  1906 rows, 29 station-days
+* before strangers, all             +0.0013  95% [-0.0053, +0.0062]  1965 rows, 37 station-days
+* after  strangers, all             +0.0133  95% [+0.0059, +0.0194]  1906 rows, 29 station-days
+  before real - strangers, all      +0.4128  95% [+0.2067, +0.6392]  1965 rows, 37 station-days
+  after  real - strangers, all      +0.3752  95% [+0.1667, +0.5792]  1906 rows, 29 station-days
+  before real pairs, without ble20181218 +0.3929  95% [+0.1713, +0.6509]  1627 rows, 36 station-days
+  after  real pairs, without ble20181218 +0.3616  95% [+0.1519, +0.6089]  1568 rows, 28 station-days
+* before strangers, without ble20181218 -0.0009  95% [-0.0072, +0.0043]  1627 rows, 36 station-days
+* after  strangers, without ble20181218 +0.0126  95% [+0.0039, +0.0201]  1568 rows, 28 station-days
+  before real - strangers, without ble20181218 +0.3938  95% [+0.1746, +0.6514]  1627 rows, 36 station-days
+  after  real - strangers, without ble20181218 +0.3490  95% [+0.1362, +0.5995]  1568 rows, 28 station-days
 
 Shared depth, every day alike (#2713)
   Real pairs less strangers at the same range, every day alike, depths repaired
   before PRIMARY all three seasons                    5416 minutes  87 days  +0.290 (+0.130 to +0.443)
-  after  PRIMARY all three seasons                    5284 minutes  79 days  +0.305 (+0.137 to +0.472)
+  after  PRIMARY all three seasons                    5264 minutes  74 days  +0.270 (+0.101 to +0.438)
   before without 10 Sept 2018 and 15 June 2020      4334 minutes  85 days  +0.281 (+0.124 to +0.439)
-  after  without 10 Sept 2018 and 15 June 2020      4202 minutes  77 days  +0.297 (+0.122 to +0.466)
+  after  without 10 Sept 2018 and 15 June 2020      4182 minutes  72 days  +0.260 (+0.093 to +0.430)
   before 2017-2018                                  1690 minutes  24 days  +0.431 (+0.240 to +0.643)
   after  2017-2018                                  1690 minutes  24 days  +0.431 (+0.240 to +0.643)
   before 2018-2019                                  1962 minutes  37 days  +0.442 (+0.211 to +0.678)
-  after  2018-2019                                  1920 minutes  33 days  +0.453 (+0.193 to +0.720)
+  after  2018-2019                                  1903 minutes  29 days  +0.395 (+0.134 to +0.655)
   before 2019-2020                                  1764 minutes  26 days  -0.055 (-0.365 to +0.272)
-  after  2019-2020                                  1674 minutes  22 days  -0.052 (-0.417 to +0.308)
+  after  2019-2020                                  1671 minutes  21 days  -0.087 (-0.450 to +0.275)
   before days with 10 pair-minutes or more          5253 minutes  41 days  +0.278 (+0.146 to +0.411)
-  after  days with 10 pair-minutes or more          5139 minutes  38 days  +0.301 (+0.195 to +0.414)
+  after  days with 10 pair-minutes or more          5128 minutes  37 days  +0.299 (+0.192 to +0.416)
   before Blake Escarpment alone                     5322 minutes  70 days  +0.284 (+0.124 to +0.448)
   after  Blake Escarpment alone                     5190 minutes  62 days  +0.302 (+0.124 to +0.478)
   Beside it
   before real, every day alike                      5416 minutes  87 days  +0.427 (+0.285 to +0.570)
-  after  real, every day alike                      5284 minutes  79 days  +0.437 (+0.282 to +0.591)
+  after  real, every day alike                      5264 minutes  74 days  +0.420 (+0.265 to +0.579)
   before strangers, every day alike                 5416 minutes  87 days  +0.137 (+0.073 to +0.209)
-  after  strangers, every day alike                 5284 minutes  79 days  +0.131 (+0.059 to +0.219)
+  after  strangers, every day alike                 5264 minutes  74 days  +0.150 (+0.076 to +0.239)
   before every pair-minute alike                    5416 minutes  87 days  +0.258 (+0.132 to +0.423)
-  after  every pair-minute alike                    5284 minutes  79 days  +0.247 (+0.132 to +0.403)
+  after  every pair-minute alike                    5264 minutes  74 days  +0.245 (+0.128 to +0.401)
   before 2017-2018                                1690 minutes  24 days  +0.222 (+0.155 to +0.561)
   after  2017-2018                                1690 minutes  24 days  +0.222 (+0.155 to +0.561)
   before 2018-2019                                1962 minutes  37 days  +0.412 (+0.205 to +0.631)
-  after  2018-2019                                1920 minutes  33 days  +0.379 (+0.182 to +0.582)
+  after  2018-2019                                1903 minutes  29 days  +0.374 (+0.169 to +0.583)
   before 2019-2020                                1764 minutes  26 days  +0.121 (-0.141 to +0.518)
-  after  2019-2020                                1674 minutes  22 days  +0.122 (-0.075 to +0.503)
+  after  2019-2020                                1671 minutes  21 days  +0.120 (-0.079 to +0.495)
   before primary, tables as published               5416 minutes  87 days  +0.321 (+0.156 to +0.482)
-  after  primary, tables as published               5284 minutes  79 days  +0.330 (+0.154 to +0.505)
+  after  primary, tables as published               5264 minutes  74 days  +0.286 (+0.113 to +0.459)
 
 Neighbours and the next two minutes, three seasons (T-1522)
   A neighbours' course and the next two minutes, partial r
-  before given own movement         +0.2786  95% [+0.1664, +0.4663]  432 rows, 16 station-days
-  after  given own movement         +0.2786  95% [+0.1664, +0.4663]  432 rows, 16 station-days
-  before given the older course     +0.1135  95% [+0.0446, +0.2853]  432 rows, 16 station-days
-  after  given the older course     +0.1135  95% [+0.0446, +0.2853]  432 rows, 16 station-days
-  before given the pooled course    +0.0228  95% [-0.0418, +0.0912]  432 rows, 16 station-days
-  after  given the pooled course    +0.0228  95% [-0.0418, +0.0912]  432 rows, 16 station-days
+  before given own movement         +0.2892  95% [+0.1711, +0.4884]  435 rows, 16 station-days
+  after  given own movement         +0.2892  95% [+0.1711, +0.4884]  435 rows, 16 station-days
+  before given the older course     +0.1162  95% [+0.0568, +0.2549]  435 rows, 16 station-days
+  after  given the older course     +0.1162  95% [+0.0568, +0.2549]  435 rows, 16 station-days
+  before given the pooled course    +0.0389  95% [-0.0150, +0.1262]  435 rows, 16 station-days
+  after  given the pooled course    +0.0389  95% [-0.0150, +0.1262]  435 rows, 16 station-days
   B neighbours' depth and the next two minutes, partial r
-  before given the older depth      +0.0448  95% [-0.0322, +0.2649]  714 rows, 15 station-days
-  after  given the older depth      +0.0448  95% [-0.0322, +0.2649]  714 rows, 15 station-days
+  before given the older depth      +0.0439  95% [-0.0388, +0.2417]  714 rows, 15 station-days
+  after  given the older depth      +0.0439  95% [-0.0388, +0.2417]  714 rows, 15 station-days
   C shared course and shared depth
-  before common velocity            +0.4217  95% [+0.3481, +0.5180]  1761 rows, 26 station-days
-  after  common velocity            +0.4217  95% [+0.3481, +0.5180]  1761 rows, 26 station-days
-  before without the heaviest day +0.4575  95% [+0.3078, +0.5487]  892 rows, 25 station-days
-  after  without the heaviest day +0.4575  95% [+0.3078, +0.5487]  892 rows, 25 station-days
-  before without the two heaviest +0.4291  95% [+0.2487, +0.5924]  393 rows, 24 station-days
-  after  without the two heaviest +0.4291  95% [+0.2487, +0.5924]  393 rows, 24 station-days
-  before ble                      +0.4122  95% [+0.3199, +0.4910]  1751 rows, 23 station-days
-  after  ble                      +0.4122  95% [+0.3199, +0.4910]  1751 rows, 23 station-days
-  before wil                      +1.8375  95% [+0.1224, +2.5695]  10 rows, 3 station-days
-  after  wil                      +1.8375  95% [+0.1224, +2.5695]  10 rows, 3 station-days
-  before product, opposite sides  -0.5920  95% [-0.9522, -0.4347]  231 rows, 6 station-days
-  after  product, opposite sides  -0.5920  95% [-0.9522, -0.4347]  231 rows, 6 station-days
-  before 15 degrees apart         +0.3910  95% [+0.2685, +0.4860]  1410 rows, 19 station-days
-  after  15 degrees apart         +0.3910  95% [+0.2685, +0.4860]  1410 rows, 19 station-days
-  before 0-1.5 h apart            +0.3118  95% [+0.1657, +0.3414]  5381 rows, 43 station-days
-  after  0-1.5 h apart            +0.3118  95% [+0.1657, +0.3414]  5381 rows, 43 station-days
-  before 1.5-4 h apart            +0.1103  95% [-0.0006, +0.1504]  3136 rows, 22 station-days
-  after  1.5-4 h apart            +0.1103  95% [-0.0006, +0.1504]  3136 rows, 22 station-days
-  before 4-12 h apart             -0.1576  95% [-0.1739, -0.0012]  8384 rows, 16 station-days
-  after  4-12 h apart             -0.1576  95% [-0.1739, -0.0012]  8384 rows, 16 station-days
-  before 12-24 h apart            +0.0732  95% [-0.1392, +0.1152]  11349 rows, 8 station-days
-  after  12-24 h apart            +0.0732  95% [-0.1392, +0.1152]  11349 rows, 8 station-days
-  before 24-48 h apart            -0.0355  95% [-0.1272, +0.0978]  9766 rows, 14 station-days
-  after  24-48 h apart            -0.0355  95% [-0.1272, +0.0978]  9766 rows, 14 station-days
-  before depth, same minute         +0.2372  95% [+0.1625, +0.5884]  1730 rows, 24 station-days
-  after  depth, same minute         +0.2372  95% [+0.1625, +0.5884]  1730 rows, 24 station-days
-  before without the heaviest day +0.2690  95% [+0.1464, +0.6868]  825 rows, 23 station-days
-  after  without the heaviest day +0.2690  95% [+0.1464, +0.6868]  825 rows, 23 station-days
-  before without the two heaviest +0.4663  95% [+0.2238, +0.7940]  361 rows, 22 station-days
-  after  without the two heaviest +0.4663  95% [+0.2238, +0.7940]  361 rows, 22 station-days
-  before ble                      +0.2373  95% [+0.1615, +0.6022]  1720 rows, 21 station-days
-  after  ble                      +0.2373  95% [+0.1615, +0.6022]  1720 rows, 21 station-days
-  before wil                      +0.2098  95% [-0.2626, +0.2874]  10 rows, 3 station-days
-  after  wil                      +0.2098  95% [-0.2626, +0.2874]  10 rows, 3 station-days
-  before range removed            +0.2233  95% [+0.1520, +0.5207]  1730 rows, 24 station-days
-  after  range removed            +0.2233  95% [+0.1520, +0.5207]  1730 rows, 24 station-days
-  before given own movement         +0.2786  95% [+0.1664, +0.4663]  432 rows, 16 station-days
-  after  given own movement         +0.2786  95% [+0.1664, +0.4663]  432 rows, 16 station-days
-  before given the older course     +0.1135  95% [+0.0446, +0.2853]  432 rows, 16 station-days
-  after  given the older course     +0.1135  95% [+0.0446, +0.2853]  432 rows, 16 station-days
-  before given the pooled course    +0.0228  95% [-0.0418, +0.0912]  432 rows, 16 station-days
-  after  given the pooled course    +0.0228  95% [-0.0418, +0.0912]  432 rows, 16 station-days
-  before given own movement         +0.1753  95% [+0.1073, +0.2467]  865 rows, 38 station-days
-  after  given own movement         +0.1783  95% [+0.1050, +0.2508]  845 rows, 34 station-days
-  before given the older course     +0.0816  95% [+0.0187, +0.1548]  865 rows, 38 station-days
-  after  given the older course     +0.0847  95% [+0.0214, +0.1596]  845 rows, 34 station-days
-  before given the pooled course    -0.0000  95% [-0.0553, +0.0672]  865 rows, 38 station-days
-  after  given the pooled course    +0.0033  95% [-0.0525, +0.0704]  845 rows, 34 station-days
+  before common velocity            +0.4371  95% [+0.3524, +0.5388]  1798 rows, 26 station-days
+  after  common velocity            +0.4371  95% [+0.3524, +0.5388]  1798 rows, 26 station-days
+  before without the heaviest day +0.4761  95% [+0.3077, +0.5716]  909 rows, 25 station-days
+  after  without the heaviest day +0.4761  95% [+0.3077, +0.5716]  909 rows, 25 station-days
+  before without the two heaviest +0.4342  95% [+0.2488, +0.6204]  400 rows, 24 station-days
+  after  without the two heaviest +0.4342  95% [+0.2488, +0.6204]  400 rows, 24 station-days
+  before ble                      +0.4264  95% [+0.3259, +0.5133]  1788 rows, 23 station-days
+  after  ble                      +0.4264  95% [+0.3259, +0.5133]  1788 rows, 23 station-days
+  before wil                      +2.0570  95% [+0.1568, +3.0066]  10 rows, 3 station-days
+  after  wil                      +2.0570  95% [+0.1568, +3.0066]  10 rows, 3 station-days
+  before product, opposite sides  -0.6033  95% [-0.9501, -0.4394]  237 rows, 7 station-days
+  after  product, opposite sides  -0.6033  95% [-0.9501, -0.4394]  237 rows, 7 station-days
+  before 15 degrees apart         +0.3965  95% [+0.2641, +0.4943]  1442 rows, 19 station-days
+  after  15 degrees apart         +0.3965  95% [+0.2641, +0.4943]  1442 rows, 19 station-days
+  before 0-1.5 h apart            +0.3181  95% [+0.1670, +0.3460]  5453 rows, 44 station-days
+  after  0-1.5 h apart            +0.3181  95% [+0.1670, +0.3460]  5453 rows, 44 station-days
+  before 1.5-4 h apart            +0.1141  95% [+0.0025, +0.1541]  3084 rows, 22 station-days
+  after  1.5-4 h apart            +0.1141  95% [+0.0025, +0.1541]  3084 rows, 22 station-days
+  before 4-12 h apart             -0.1549  95% [-0.1706, +0.0062]  8404 rows, 16 station-days
+  after  4-12 h apart             -0.1549  95% [-0.1706, +0.0062]  8404 rows, 16 station-days
+  before 12-24 h apart            +0.0752  95% [-0.1572, +0.1215]  11270 rows, 8 station-days
+  after  12-24 h apart            +0.0752  95% [-0.1572, +0.1215]  11270 rows, 8 station-days
+  before 24-48 h apart            -0.0420  95% [-0.1324, +0.1081]  9749 rows, 13 station-days
+  after  24-48 h apart            -0.0420  95% [-0.1324, +0.1081]  9749 rows, 13 station-days
+  before depth, same minute         +0.2392  95% [+0.1649, +0.5721]  1730 rows, 25 station-days
+  after  depth, same minute         +0.2392  95% [+0.1649, +0.5721]  1730 rows, 25 station-days
+  before without the heaviest day +0.2705  95% [+0.1500, +0.6869]  825 rows, 24 station-days
+  after  without the heaviest day +0.2705  95% [+0.1500, +0.6869]  825 rows, 24 station-days
+  before without the two heaviest +0.4656  95% [+0.2279, +0.7694]  361 rows, 23 station-days
+  after  without the two heaviest +0.4656  95% [+0.2279, +0.7694]  361 rows, 23 station-days
+  before ble                      +0.2394  95% [+0.1628, +0.5789]  1720 rows, 22 station-days
+  after  ble                      +0.2394  95% [+0.1628, +0.5789]  1720 rows, 22 station-days
+  before wil                      +0.1925  95% [-0.3006, +0.2717]  10 rows, 3 station-days
+  after  wil                      +0.1925  95% [-0.3006, +0.2717]  10 rows, 3 station-days
+  before range removed            +0.2228  95% [+0.1551, +0.5068]  1730 rows, 25 station-days
+  after  range removed            +0.2228  95% [+0.1551, +0.5068]  1730 rows, 25 station-days
+  before given own movement         +0.2892  95% [+0.1711, +0.4884]  435 rows, 16 station-days
+  after  given own movement         +0.2892  95% [+0.1711, +0.4884]  435 rows, 16 station-days
+  before given the older course     +0.1162  95% [+0.0568, +0.2549]  435 rows, 16 station-days
+  after  given the older course     +0.1162  95% [+0.0568, +0.2549]  435 rows, 16 station-days
+  before given the pooled course    +0.0389  95% [-0.0150, +0.1262]  435 rows, 16 station-days
+  after  given the pooled course    +0.0389  95% [-0.0150, +0.1262]  435 rows, 16 station-days
+  before given own movement         +0.1765  95% [+0.1081, +0.2518]  871 rows, 39 station-days
+  after  given own movement         +0.1814  95% [+0.1123, +0.2565]  847 rows, 35 station-days
+  before given the older course     +0.0844  95% [+0.0182, +0.1640]  871 rows, 39 station-days
+  after  given the older course     +0.0889  95% [+0.0237, +0.1713]  847 rows, 35 station-days
+  before given the pooled course    +0.0058  95% [-0.0588, +0.0921]  871 rows, 39 station-days
+  after  given the pooled course    +0.0102  95% [-0.0502, +0.0941]  847 rows, 35 station-days
   D neighbours' movement and the next two minutes, all three seasons, partial r
-  before given own movement         +0.2251  95% [+0.1404, +0.3165]  1297 rows, 54 station-days
-  after  given own movement         +0.2272  95% [+0.1399, +0.3210]  1277 rows, 50 station-days
-  before given the older course     +0.0999  95% [+0.0490, +0.1560]  1297 rows, 54 station-days
-  after  given the older course     +0.1019  95% [+0.0499, +0.1622]  1277 rows, 50 station-days
-  before given the pooled course    +0.0129  95% [-0.0299, +0.0555]  1297 rows, 54 station-days
-  after  given the pooled course    +0.0150  95% [-0.0272, +0.0584]  1277 rows, 50 station-days
+  before given own movement         +0.2297  95% [+0.1394, +0.3243]  1306 rows, 55 station-days
+  after  given own movement         +0.2331  95% [+0.1413, +0.3316]  1282 rows, 51 station-days
+  before given the older course     +0.1032  95% [+0.0504, +0.1620]  1306 rows, 55 station-days
+  after  given the older course     +0.1061  95% [+0.0545, +0.1635]  1282 rows, 51 station-days
+  before given the pooled course    +0.0231  95% [-0.0241, +0.0770]  1306 rows, 55 station-days
+  after  given the pooled course    +0.0260  95% [-0.0199, +0.0780]  1282 rows, 51 station-days
+
+Shared course at four other places, 2018-2019 (T-1782)
+  before all pairs                          +0.06  95% [-0.12, +0.32]  112 pairs, 29 station-days, 19 of them above 0
+  after  all pairs                          +0.06  95% [-0.12, +0.32]  112 pairs, 29 station-days, 19 of them above 0
+  before hat                                +1.00  95% [+1.00, +1.00]  3 pairs, 3 station-days, 3 of them above 0
+  after  hat                                +1.00  95% [+1.00, +1.00]  3 pairs, 3 station-days, 3 of them above 0
+  before without hat                      +0.03  95% [-0.16, +0.26]  109 pairs, 26 station-days, 16 of them above 0
+  after  without hat                      +0.03  95% [-0.16, +0.26]  109 pairs, 26 station-days, 16 of them above 0
+  before jax                                -0.22  95% [-0.41, +1.00]  8 pairs, 2 station-days, 1 of them above 0
+  after  jax                                -0.22  95% [-0.41, +1.00]  8 pairs, 2 station-days, 1 of them above 0
+  before without jax                      +0.08  95% [-0.11, +0.35]  104 pairs, 27 station-days, 18 of them above 0
+  after  without jax                      +0.08  95% [-0.11, +0.35]  104 pairs, 27 station-days, 18 of them above 0
+  before vac                                +0.04  95% [-0.16, +0.31]  101 pairs, 24 station-days, 15 of them above 0
+  after  vac                                +0.04  95% [-0.16, +0.31]  101 pairs, 24 station-days, 15 of them above 0
+  before without vac                      +0.24  95% [-0.28, +1.00]  11 pairs, 5 station-days, 4 of them above 0
+  after  without vac                      +0.24  95% [-0.28, +1.00]  11 pairs, 5 station-days, 4 of them above 0
+  before plain product, same side           +0.07  95% [-0.16, +0.32]  73 pairs, 25 station-days
+  after  plain product, same side           +0.07  95% [-0.16, +0.32]  73 pairs, 25 station-days
+  before plain product, across              +0.25  95% [-0.22, +0.51]  30 pairs, 13 station-days
+  after  plain product, across              +0.25  95% [-0.22, +0.51]  30 pairs, 13 station-days
+  before plain product, opposite sides      +0.48  95% [-0.38, +1.00]  9 pairs, 6 station-days
+  after  plain product, opposite sides      +0.48  95% [-0.38, +1.00]  9 pairs, 6 station-days
+  before without the two heaviest days      +0.09  95% [-0.21, +0.41]  69 pairs, 27 station-days, 18 of them above 0
+  after  without the two heaviest days      +0.09  95% [-0.21, +0.41]  69 pairs, 27 station-days, 18 of them above 0
+  before days in a row as one               +0.06  95% [-0.13, +0.43]  22 encounters
+  after  days in a row as one               +0.06  95% [-0.13, +0.43]  22 encounters
+
+The same, 2019-2020
+  the outputs have 17 and 15 lines, matched by their labels
+  before all pairs                          +0.61  95% [+0.46, +0.74]  132 pairs, 44 station-days, 32 of them above 0
+  after  all pairs                          +0.59  95% [+0.44, +0.73]  118 pairs, 39 station-days, 28 of them above 0
+  before chb                                +1.00  95% [+1.00, +1.00]  4 pairs, 1 station-days, 1 of them above 0
+  after  
+  before without chb                      +0.58  95% [+0.44, +0.72]  128 pairs, 43 station-days, 31 of them above 0
+  after  
+  before hat                                +0.46  95% [-0.18, +0.81]  32 pairs, 13 station-days, 7 of them above 0
+  after  hat                                +0.48  95% [-0.29, +0.85]  23 pairs, 10 station-days, 5 of them above 0
+  before without hat                      +0.63  95% [+0.48, +0.78]  100 pairs, 31 station-days, 25 of them above 0
+  after  without hat                      +0.60  95% [+0.46, +0.75]  95 pairs, 29 station-days, 23 of them above 0
+  before jax                                +0.48  95% [+0.31, +0.68]  28 pairs, 3 station-days, 3 of them above 0
+  after  jax                                +0.48  95% [+0.31, +0.68]  28 pairs, 3 station-days, 3 of them above 0
+  before without jax                      +0.64  95% [+0.46, +0.78]  104 pairs, 41 station-days, 29 of them above 0
+  after  without jax                      +0.62  95% [+0.44, +0.78]  90 pairs, 36 station-days, 25 of them above 0
+  before vac                                +0.64  95% [+0.45, +0.81]  68 pairs, 27 station-days, 21 of them above 0
+  after  vac                                +0.64  95% [+0.45, +0.81]  67 pairs, 26 station-days, 20 of them above 0
+  before without vac                      +0.55  95% [+0.28, +0.78]  64 pairs, 17 station-days, 11 of them above 0
+  after  without vac                      +0.48  95% [+0.18, +0.71]  51 pairs, 13 station-days, 8 of them above 0
+  before plain product, same side           +0.66  95% [+0.50, +0.79]  113 pairs, 40 station-days
+  after  plain product, same side           +0.64  95% [+0.47, +0.78]  99 pairs, 35 station-days
+  before plain product, across              -0.43  95% [-0.97, +0.24]  11 pairs, 9 station-days
+  after  plain product, across              -0.43  95% [-0.97, +0.24]  11 pairs, 9 station-days
+  before plain product, opposite sides      -0.33  95% [-1.00, +0.46]  8 pairs, 5 station-days
+  after  plain product, opposite sides      -0.33  95% [-1.00, +0.46]  8 pairs, 5 station-days
+  before without the two heaviest days      +0.63  95% [+0.44, +0.78]  107 pairs, 42 station-days, 30 of them above 0
+  after  without the two heaviest days      +0.61  95% [+0.42, +0.77]  93 pairs, 37 station-days, 26 of them above 0
+  before days in a row as one               +0.61  95% [+0.47, +0.74]  34 encounters
+  after  days in a row as one               +0.59  95% [+0.45, +0.72]  29 encounters
 
 Shared pace, 2018-2020 (T-1978)
   before whales that hunt at the same time        +0.49  95% [+0.37, +0.60]  3372 pairs, 113 station-days, 87 of them above 0
-  after  whales that hunt at the same time        +0.48  95% [+0.35, +0.60]  3318 pairs, 100 station-days, 76 of them above 0
+  after  whales that hunt at the same time        +0.49  95% [+0.35, +0.61]  3307 pairs, 97 station-days, 73 of them above 0
   before forecast, neighbours against the season's middle   +18.6% squared error less  95% [+9.4%, +27.0%]  2057 whales, 97 station-days
-  after  forecast, neighbours against the season's middle   +16.3% squared error less  95% [+5.9%, +24.9%]  2023 whales, 87 station-days
+  after  forecast, neighbours against the season's middle   +17.2% squared error less  95% [+6.9%, +26.1%]  2013 whales, 84 station-days
   before forecast, neighbours beyond the own pace           +4.7% squared error less  95% [-1.0%, +9.6%]  2057 whales, 97 station-days
-  after  forecast, neighbours beyond the own pace           +3.1% squared error less  95% [-2.6%, +7.8%]  2023 whales, 87 station-days
+  after  forecast, neighbours beyond the own pace           +3.3% squared error less  95% [-2.2%, +8.0%]  2013 whales, 84 station-days
   before ble                                      +0.46  95% [+0.36, +0.55]  3250 pairs, 70 station-days, 58 of them above 0
-  after  ble                                      +0.46  95% [+0.35, +0.54]  3196 pairs, 57 station-days, 47 of them above 0
+  after  ble                                      +0.47  95% [+0.37, +0.55]  3198 pairs, 58 station-days, 48 of them above 0
   before chb                                      -0.51  95% [-0.51, -0.51]  4 pairs, 1 station-days, 0 of them above 0
-  after  chb                                      -0.51  95% [-0.51, -0.51]  4 pairs, 1 station-days, 0 of them above 0
+  after  chb                                      0 pairs
   before hat                                      +0.53  95% [+0.22, +0.78]  30 pairs, 12 station-days, 9 of them above 0
-  after  hat                                      +0.53  95% [+0.22, +0.78]  30 pairs, 12 station-days, 9 of them above 0
+  after  hat                                      +0.51  95% [+0.10, +0.82]  21 pairs, 9 station-days, 5 of them above 0
   before jax                                      -0.06  95% [-0.18, +0.82]  28 pairs, 4 station-days, 2 of them above 0
   after  jax                                      -0.06  95% [-0.18, +0.82]  28 pairs, 4 station-days, 2 of them above 0
   before vac                                      +0.60  95% [+0.30, +0.78]  60 pairs, 26 station-days, 18 of them above 0
   after  vac                                      +0.60  95% [+0.30, +0.78]  60 pairs, 26 station-days, 18 of them above 0
   before without the two fullest days             +0.48  95% [+0.36, +0.59]  2691 pairs, 111 station-days, 85 of them above 0
-  after  without the two fullest days             +0.48  95% [+0.35, +0.60]  2637 pairs, 98 station-days, 74 of them above 0
+  after  without the two fullest days             +0.49  95% [+0.35, +0.61]  2626 pairs, 95 station-days, 71 of them above 0
   before noise, loudness, gaps, clock taken out   +0.41  95% [+0.28, +0.55]  3372 pairs, 113 station-days, 81 of them above 0
-  after  noise, loudness, gaps, clock taken out   +0.41  95% [+0.26, +0.55]  3318 pairs, 100 station-days, 69 of them above 0
+  after  noise, loudness, gaps, clock taken out   +0.41  95% [+0.26, +0.55]  3307 pairs, 97 station-days, 68 of them above 0
   before 12 to 45 degrees apart                   +0.49  95% [+0.37, +0.59]  1934 pairs, 105 station-days, 80 of them above 0
-  after  12 to 45 degrees apart                   +0.48  95% [+0.37, +0.58]  1904 pairs, 95 station-days, 74 of them above 0
+  after  12 to 45 degrees apart                   +0.48  95% [+0.37, +0.59]  1893 pairs, 92 station-days, 70 of them above 0
   before 45 to 180 degrees apart                  +0.42  95% [+0.21, +0.59]  1438 pairs, 64 station-days, 47 of them above 0
-  after  45 to 180 degrees apart                  +0.41  95% [+0.19, +0.61]  1414 pairs, 58 station-days, 40 of them above 0
+  after  45 to 180 degrees apart                  +0.41  95% [+0.18, +0.61]  1414 pairs, 58 station-days, 40 of them above 0
+
+Shared pace, the planned test at Savannah and Wilmington (T-1978)
+  before whales that hunt at the same time        +0.59  95% [+0.36, +0.76]  160 pairs, 30 station-days, 26 of them above 0
+  after  whales that hunt at the same time        +0.57  95% [+0.32, +0.76]  152 pairs, 26 station-days, 21 of them above 0
+  before forecast, neighbours against the season's middle   +32.7% squared error less  95% [+13.3%, +47.8%]  134 whales, 23 station-days
+  after  forecast, neighbours against the season's middle   +34.3% squared error less  95% [+14.0%, +49.7%]  131 whales, 22 station-days
+  before forecast, neighbours beyond the own pace           +1.7% squared error less  95% [-9.2%, +11.7%]  134 whales, 23 station-days
+  after  forecast, neighbours beyond the own pace           +2.6% squared error less  95% [-9.1%, +13.1%]  131 whales, 22 station-days
+* before sav                                      +0.40  95% [+0.14, +0.69]  125 pairs, 19 station-days, 17 of them above 0
+* after  sav                                      +0.30  95% [-0.01, +0.63]  117 pairs, 15 station-days, 12 of them above 0
+  before wil                                      +0.76  95% [+0.53, +0.89]  35 pairs, 11 station-days, 9 of them above 0
+  after  wil                                      +0.76  95% [+0.53, +0.89]  35 pairs, 11 station-days, 9 of them above 0
+  before without the two fullest days             +0.59  95% [+0.36, +0.77]  83 pairs, 28 station-days, 24 of them above 0
+  after  without the two fullest days             +0.56  95% [+0.31, +0.76]  75 pairs, 24 station-days, 19 of them above 0
+  before noise, loudness, gaps, clock taken out   +0.41  95% [+0.18, +0.58]  160 pairs, 30 station-days, 23 of them above 0
+  after  noise, loudness, gaps, clock taken out   +0.41  95% [+0.18, +0.60]  152 pairs, 26 station-days, 21 of them above 0
+  before 12 to 45 degrees apart                   +0.65  95% [+0.42, +0.80]  99 pairs, 24 station-days, 20 of them above 0
+  after  12 to 45 degrees apart                   +0.64  95% [+0.38, +0.81]  96 pairs, 21 station-days, 18 of them above 0
+  before 45 to 180 degrees apart                  +0.33  95% [-0.10, +0.74]  61 pairs, 11 station-days, 9 of them above 0
+  after  45 to 180 degrees apart                  +0.32  95% [-0.21, +0.79]  56 pairs, 9 station-days, 7 of them above 0
 
 What lasts an hour (T-2097)
   before course          same recording                         +0.535 (+0.292 to +0.840)  568 whales, 32 station-days
-  after  course          same recording                         +0.571 (+0.312 to +0.884)  550 whales, 30 station-days
+  after  course          same recording                         +0.582 (+0.322 to +0.895)  548 whales, 29 station-days
   before course          0.2 to 1.5 hours                       +0.302 (+0.178 to +0.419)  892 whales, 55 station-days
-  after  course          0.2 to 1.5 hours                       +0.311 (+0.178 to +0.438)  852 whales, 51 station-days
+  after  course          0.2 to 1.5 hours                       +0.318 (+0.186 to +0.445)  844 whales, 50 station-days
   before course          1.5 to 6 hours                         +0.112 (+0.023 to +0.209)  791 whales, 34 station-days
-  after  course          1.5 to 6 hours                         +0.110 (+0.016 to +0.212)  778 whales, 32 station-days
+  after  course          1.5 to 6 hours                         +0.110 (+0.013 to +0.219)  771 whales, 31 station-days
   before course          three days or more                     -0.006 (-0.019 to +0.010)  996 whales, 91 station-days
-  after  course          three days or more                     -0.004 (-0.019 to +0.013)  953 whales, 86 station-days
+  after  course          three days or more                     -0.007 (-0.024 to +0.010)  944 whales, 84 station-days
   before course          same recording less 0.2 to 1.5 hours   +0.021 (-0.122 to +0.184)   30 station-days
-  after  course          same recording less 0.2 to 1.5 hours   +0.040 (-0.103 to +0.215)   28 station-days
+  after  course          same recording less 0.2 to 1.5 hours   +0.037 (-0.112 to +0.210)   27 station-days
   before depth           same recording                         +0.458 (+0.269 to +0.684)  531 whales, 30 station-days
   after  depth           same recording                         +0.442 (+0.239 to +0.676)  519 whales, 28 station-days
   before depth           0.2 to 1.5 hours                       +0.251 (+0.117 to +0.387)  821 whales, 50 station-days
-  after  depth           0.2 to 1.5 hours                       +0.230 (+0.094 to +0.362)  788 whales, 48 station-days
+  after  depth           0.2 to 1.5 hours                       +0.233 (+0.092 to +0.369)  782 whales, 47 station-days
   before depth           1.5 to 6 hours                         +0.101 (-0.040 to +0.240)  729 whales, 33 station-days
-  after  depth           1.5 to 6 hours                         +0.107 (-0.039 to +0.251)  717 whales, 31 station-days
+  after  depth           1.5 to 6 hours                         +0.108 (-0.040 to +0.256)  712 whales, 30 station-days
   before depth           three days or more                     -0.031 (-0.047 to -0.017)  917 whales, 90 station-days
-  after  depth           three days or more                     -0.034 (-0.048 to -0.019)  880 whales, 86 station-days
+  after  depth           three days or more                     -0.035 (-0.050 to -0.019)  874 whales, 85 station-days
   before depth           same recording less 0.2 to 1.5 hours   +0.063 (-0.072 to +0.187)   28 station-days
   after  depth           same recording less 0.2 to 1.5 hours   +0.058 (-0.080 to +0.193)   26 station-days
   before vertical speed  same recording                         +0.137 (+0.015 to +0.276)  531 whales, 30 station-days
   after  vertical speed  same recording                         +0.109 (+0.003 to +0.221)  519 whales, 28 station-days
   before vertical speed  0.2 to 1.5 hours                       +0.164 (+0.050 to +0.310)  821 whales, 50 station-days
-  after  vertical speed  0.2 to 1.5 hours                       +0.155 (+0.045 to +0.302)  788 whales, 48 station-days
+  after  vertical speed  0.2 to 1.5 hours                       +0.154 (+0.040 to +0.299)  782 whales, 47 station-days
   before vertical speed  1.5 to 6 hours                         +0.119 (+0.022 to +0.246)  729 whales, 33 station-days
-  after  vertical speed  1.5 to 6 hours                         +0.075 (+0.009 to +0.140)  717 whales, 31 station-days
+  after  vertical speed  1.5 to 6 hours                         +0.074 (+0.009 to +0.141)  712 whales, 30 station-days
   before vertical speed  three days or more                     -0.014 (-0.019 to -0.008)  917 whales, 90 station-days
-  after  vertical speed  three days or more                     -0.013 (-0.021 to -0.006)  880 whales, 86 station-days
+  after  vertical speed  three days or more                     -0.014 (-0.023 to -0.005)  874 whales, 85 station-days
   before vertical speed  same recording less 0.2 to 1.5 hours   +0.065 (-0.048 to +0.205)   28 station-days
   after  vertical speed  same recording less 0.2 to 1.5 hours   +0.051 (-0.060 to +0.189)   26 station-days
   before pace            same recording                         +0.462 (+0.288 to +0.694)  949 whales, 49 station-days
-  after  pace            same recording                         +0.478 (+0.291 to +0.729)  924 whales, 47 station-days
+  after  pace            same recording                         +0.458 (+0.274 to +0.702)  917 whales, 45 station-days
   before pace            0.2 to 1.5 hours                       +0.355 (+0.236 to +0.494)  1484 whales, 68 station-days
-  after  pace            0.2 to 1.5 hours                       +0.371 (+0.248 to +0.517)  1430 whales, 63 station-days
+  after  pace            0.2 to 1.5 hours                       +0.347 (+0.232 to +0.486)  1413 whales, 61 station-days
   before pace            1.5 to 6 hours                         +0.206 (+0.089 to +0.367)  1397 whales, 51 station-days
-  after  pace            1.5 to 6 hours                         +0.201 (+0.082 to +0.364)  1380 whales, 49 station-days
+  after  pace            1.5 to 6 hours                         +0.204 (+0.083 to +0.364)  1369 whales, 48 station-days
   before pace            three days or more                     -0.022 (-0.034 to -0.011)  1660 whales, 109 station-days
-  after  pace            three days or more                     -0.024 (-0.035 to -0.013)  1602 whales, 102 station-days
+  after  pace            three days or more                     -0.021 (-0.034 to -0.010)  1584 whales, 99 station-days
   before pace            same recording less 0.2 to 1.5 hours   +0.052 (-0.053 to +0.171)   46 station-days
-  after  pace            same recording less 0.2 to 1.5 hours   +0.054 (-0.055 to +0.170)   44 station-days
+  after  pace            same recording less 0.2 to 1.5 hours   +0.066 (-0.045 to +0.189)   42 station-days
 
 Three kilometres apart (T-2150)
   COURSE
   before closer than 1.5 km   +0.48 (+0.18 to +0.77) 97.5%  203 pairs, 26 station-days
-  after  closer than 1.5 km   +0.51 (+0.19 to +0.82) 97.5%  191 pairs, 24 station-days
+  after  closer than 1.5 km   +0.52 (+0.20 to +0.84) 97.5%  190 pairs, 23 station-days
   before 3 km apart or more   +0.91 (+0.16 to +1.73) 97.5%  210 pairs, 13 station-days
-  after  3 km apart or more   +0.91 (+0.15 to +1.72) 97.5%  210 pairs, 13 station-days
+  after  3 km apart or more   +0.91 (+0.17 to +1.74) 97.5%  210 pairs, 13 station-days
   before near less far        -0.44 (-1.30 to +0.37) 97.5%
-  after  near less far        -0.40 (-1.24 to +0.41) 97.5%
+  after  near less far        -0.39 (-1.28 to +0.42) 97.5%
   before same recording      0-1.5 km +0.48 (+0.22 to +0.73) 203/26  1.5-3 km +0.58 (+0.28 to +1.01) 334/22  3-5 km +0.96 (+0.37 to +1.59) 188/13  5- km +0.43 (-1.61 to +2.39) 22/6
-  after  same recording      0-1.5 km +0.51 (+0.23 to +0.77) 191/24  1.5-3 km +0.59 (+0.28 to +1.03) 331/21  3-5 km +0.96 (+0.38 to +1.59) 188/13  5- km +0.43 (-1.66 to +2.43) 22/6
+  after  same recording      0-1.5 km +0.52 (+0.24 to +0.79) 190/23  1.5-3 km +0.59 (+0.29 to +1.01) 331/21  3-5 km +0.96 (+0.38 to +1.59) 188/13  5- km +0.43 (-1.63 to +2.43) 22/6
   before 0.2 to 1.5 hours    0-1.5 km +0.40 (+0.29 to +0.52) 1500/63  1.5-3 km +0.45 (+0.32 to +0.56) 3488/57  3-5 km +0.41 (+0.19 to +0.56) 2288/37  5- km +0.41 (+0.10 to +0.58) 250/11
-  after  0.2 to 1.5 hours    0-1.5 km +0.41 (+0.30 to +0.53) 1432/60  1.5-3 km +0.44 (+0.31 to +0.55) 3397/54  3-5 km +0.43 (+0.22 to +0.59) 2262/36  5- km +0.41 (+0.11 to +0.58) 250/11
+  after  0.2 to 1.5 hours    0-1.5 km +0.42 (+0.30 to +0.54) 1427/59  1.5-3 km +0.44 (+0.31 to +0.56) 3390/53  3-5 km +0.43 (+0.22 to +0.58) 2262/36  5- km +0.41 (+0.12 to +0.58) 250/11
   before three days or more  0-1.5 km -0.01 (-0.03 to +0.02) 37621/113  1.5-3 km -0.01 (-0.03 to +0.01) 132855/113  3-5 km -0.04 (-0.06 to -0.01) 170187/114  5- km +0.00 (-0.03 to +0.03) 59583/79
-  after  three days or more  0-1.5 km +0.00 (-0.03 to +0.03) 32481/105  1.5-3 km -0.01 (-0.03 to +0.01) 115042/105  3-5 km -0.04 (-0.07 to -0.02) 151827/106  5- km +0.00 (-0.02 to +0.03) 56636/71
+  after  three days or more  0-1.5 km +0.01 (-0.02 to +0.04) 32330/98  1.5-3 km -0.01 (-0.03 to +0.01) 114697/99  3-5 km -0.04 (-0.07 to -0.01) 151653/100  5- km +0.00 (-0.02 to +0.03) 56630/70
   PACE
   before closer than 1.5 km   +0.35 (+0.15 to +0.62) 97.5%  315 pairs, 37 station-days
-  after  closer than 1.5 km   +0.36 (+0.15 to +0.66) 97.5%  291 pairs, 35 station-days
+  after  closer than 1.5 km   +0.32 (+0.13 to +0.61) 97.5%  287 pairs, 33 station-days
   before 3 km apart or more   +0.41 (+0.16 to +0.92) 97.5%  425 pairs, 22 station-days
-  after  3 km apart or more   +0.41 (+0.15 to +0.92) 97.5%  425 pairs, 22 station-days
+  after  3 km apart or more   +0.41 (+0.15 to +0.93) 97.5%  425 pairs, 22 station-days
   before near less far        -0.06 (-0.45 to +0.21) 97.5%
-  after  near less far        -0.05 (-0.44 to +0.24) 97.5%
+  after  near less far        -0.09 (-0.48 to +0.18) 97.5%
   before same recording      0-1.5 km +0.35 (+0.18 to +0.59) 315/37  1.5-3 km +0.44 (+0.22 to +0.78) 512/29  3-5 km +0.30 (+0.12 to +0.57) 322/20  5- km +0.51 (+0.05 to +1.34) 103/12
-  after  same recording      0-1.5 km +0.36 (+0.18 to +0.61) 291/35  1.5-3 km +0.46 (+0.24 to +0.81) 507/28  3-5 km +0.30 (+0.11 to +0.56) 322/20  5- km +0.51 (+0.05 to +1.35) 103/12
+  after  same recording      0-1.5 km +0.32 (+0.15 to +0.57) 287/33  1.5-3 km +0.46 (+0.24 to +0.81) 507/28  3-5 km +0.30 (+0.12 to +0.57) 322/20  5- km +0.51 (+0.06 to +1.39) 103/12
   before 0.2 to 1.5 hours    0-1.5 km +0.35 (+0.23 to +0.49) 2304/82  1.5-3 km +0.28 (+0.19 to +0.41) 6273/77  3-5 km +0.34 (+0.22 to +0.49) 4625/55  5- km +0.31 (+0.19 to +0.45) 1361/37
-  after  0.2 to 1.5 hours    0-1.5 km +0.35 (+0.23 to +0.50) 2175/76  1.5-3 km +0.30 (+0.20 to +0.43) 6045/72  3-5 km +0.35 (+0.24 to +0.51) 4564/53  5- km +0.31 (+0.20 to +0.45) 1360/36
+  after  0.2 to 1.5 hours    0-1.5 km +0.33 (+0.22 to +0.48) 2154/74  1.5-3 km +0.30 (+0.20 to +0.44) 6021/71  3-5 km +0.33 (+0.22 to +0.47) 4557/51  5- km +0.31 (+0.20 to +0.45) 1360/36
   before three days or more  0-1.5 km -0.01 (-0.04 to +0.01) 65536/129  1.5-3 km -0.02 (-0.04 to -0.01) 265098/136  3-5 km -0.02 (-0.03 to -0.00) 427707/139  5- km -0.00 (-0.02 to +0.02) 412104/142
-  after  three days or more  0-1.5 km -0.01 (-0.04 to +0.02) 56588/121  1.5-3 km -0.02 (-0.04 to -0.00) 233586/128  3-5 km -0.02 (-0.04 to -0.00) 383174/131  5- km -0.01 (-0.03 to +0.02) 390115/133
+  after  three days or more  0-1.5 km -0.02 (-0.05 to +0.01) 56153/115  1.5-3 km -0.02 (-0.04 to -0.00) 232744/122  3-5 km -0.02 (-0.03 to +0.00) 382579/125  5- km -0.01 (-0.03 to +0.02) 389531/127
+
+Pace and course at the Northeast Channel, 2022, and at the second site (T-2022)
+  before 1. shared course                               +0.16  95% [-0.01, +0.36]  437 pairs, 85 station-days, 28 weeks
+  after  1. shared course                               +0.16  95% [-0.01, +0.36]  437 pairs, 85 station-days, 28 weeks
+  -> not confirmed
+  before drifts alone, no angle                     +0.08  95% [-0.06, +0.25]  437 pairs, 85 station-days, 28 weeks
+  after  drifts alone, no angle                     +0.08  95% [-0.06, +0.25]  437 pairs, 85 station-days, 28 weeks
+  before same side                                  +0.19  95% [+0.01, +0.39]  308 pairs, 77 station-days, 27 weeks
+  after  same side                                  +0.19  95% [+0.01, +0.39]  308 pairs, 77 station-days, 27 weeks
+  before opposite sides                             +0.07  95% [-0.24, +0.35]  129 pairs, 47 station-days, 23 weeks
+  after  opposite sides                             +0.07  95% [-0.24, +0.35]  129 pairs, 47 station-days, 23 weeks
+  before without the two fullest days               +0.19  95% [+0.02, +0.38]  366 pairs, 83 station-days, 28 weeks
+  after  without the two fullest days               +0.19  95% [+0.02, +0.38]  366 pairs, 83 station-days, 28 weeks
+  before 2. shared pace, number of whales taken out     +0.39  95% [+0.26, +0.53]  355 pairs, 76 station-days, 28 weeks
+  after  2. shared pace, number of whales taken out     +0.39  95% [+0.26, +0.53]  355 pairs, 76 station-days, 28 weeks
+  -> HELD
+  before as it is                                   +0.40  95% [+0.25, +0.55]  355 pairs, 76 station-days, 28 weeks
+  after  as it is                                   +0.40  95% [+0.25, +0.55]  355 pairs, 76 station-days, 28 weeks
+  before number, noise, loudness, clock taken out   +0.20  95% [+0.10, +0.32]  355 pairs, 76 station-days, 28 weeks
+  after  number, noise, loudness, clock taken out   +0.20  95% [+0.10, +0.32]  355 pairs, 76 station-days, 28 weeks
+  before both slower than 0.45 s                    +0.32  95% [+0.16, +0.49]  271 pairs, 66 station-days, 26 weeks
+  after  both slower than 0.45 s                    +0.32  95% [+0.16, +0.49]  271 pairs, 66 station-days, 26 weeks
+  before 12 to 45 degrees apart                     +0.54  95% [+0.37, +0.69]  168 pairs, 59 station-days, 27 weeks
+  after  12 to 45 degrees apart                     +0.54  95% [+0.37, +0.69]  168 pairs, 59 station-days, 27 weeks
+  before 45 to 180 degrees apart                    +0.23  95% [-0.01, +0.47]  187 pairs, 56 station-days, 25 weeks
+  after  45 to 180 degrees apart                    +0.23  95% [-0.01, +0.47]  187 pairs, 56 station-days, 25 weeks
+  before 3. forecast: neighbours beyond the own pace    -4.2% squared error less  95% [-15.3%, +6.4%]  268 whales, 66 station-days, 27 weeks
+  after  3. forecast: neighbours beyond the own pace    -4.2% squared error less  95% [-15.3%, +6.4%]  268 whales, 66 station-days, 27 weeks
+  -> not confirmed
+  before neighbours alone against the middle        +14.5% squared error less  95% [-2.8%, +32.3%]  268 whales, 66 station-days, 27 weeks
+  after  neighbours alone against the middle        +14.5% squared error less  95% [-2.8%, +32.3%]  268 whales, 66 station-days, 27 weeks
+  before 1. shared course                               +0.27  95% [-0.60, +0.70]  16 pairs, 6 station-days, 5 weeks
+  after  1. shared course                               +0.26  95% [-0.65, +0.69]  15 pairs, 5 station-days, 5 weeks
+  -> no verdict
+  before drifts alone, no angle                     +0.06  95% [-0.80, +0.27]  16 pairs, 6 station-days, 5 weeks
+  after  drifts alone, no angle                     +0.04  95% [-0.87, +0.26]  15 pairs, 5 station-days, 5 weeks
+  before same side                                  +0.26  95% [-0.67, +0.68]  14 pairs, 5 station-days, 4 weeks
+  after  same side                                  +0.25  95% [-0.78, +0.67]  13 pairs, 4 station-days, 4 weeks
+  before without the two fullest days               -0.47  95% [-1.00, +1.00]  6 pairs, 4 station-days, 3 weeks
+  after  without the two fullest days               -0.56  95% [-1.00, +1.00]  5 pairs, 3 station-days, 3 weeks
+  before 2. shared pace, number of whales taken out     -0.05  95% [-0.32, +0.33]  13 pairs, 6 station-days, 5 weeks
+  after  2. shared pace, number of whales taken out     +0.05  95% [-0.09, +0.77]  12 pairs, 5 station-days, 5 weeks
+  -> no verdict
+  before as it is                                   -0.07  95% [-0.36, +0.54]  13 pairs, 6 station-days, 5 weeks
+  after  as it is                                   +0.05  95% [-0.13, +0.80]  12 pairs, 5 station-days, 5 weeks
+* before number, noise, loudness, clock taken out   -0.18  95% [-0.61, +0.11]  13 pairs, 6 station-days, 5 weeks
+* after  number, noise, loudness, clock taken out   -0.70  95% [-0.92, -0.50]  12 pairs, 5 station-days, 5 weeks
+  before both slower than 0.45 s                    -0.28  95% [-0.69, +0.25]  12 pairs, 5 station-days, 4 weeks
+  after  both slower than 0.45 s                    -0.20  95% [-0.47, +0.68]  11 pairs, 4 station-days, 4 weeks
+  before 12 to 45 degrees apart                     -0.21  95% [-0.46, +0.90]  9 pairs, 3 station-days, 3 weeks
+  after  12 to 45 degrees apart                     -0.09  95% [-0.20, +0.86]  9 pairs, 3 station-days, 3 weeks
+* before 45 to 180 degrees apart                    +0.35  95% [-0.28, +0.61]  4 pairs, 4 station-days, 3 weeks
+* after  45 to 180 degrees apart                    +0.68  95% [+0.18, +1.00]  3 pairs, 3 station-days, 3 weeks
+
+The same, 2023, and at Wilmington
+  before 1. shared course                               +0.01  95% [-0.14, +0.24]  396 pairs, 73 station-days, 24 weeks
+  after  1. shared course                               +0.01  95% [-0.14, +0.24]  396 pairs, 73 station-days, 24 weeks
+  -> not confirmed
+  before drifts alone, no angle                     -0.05  95% [-0.13, +0.10]  396 pairs, 73 station-days, 24 weeks
+  after  drifts alone, no angle                     -0.05  95% [-0.13, +0.10]  396 pairs, 73 station-days, 24 weeks
+  before same side                                  -0.04  95% [-0.21, +0.24]  239 pairs, 62 station-days, 23 weeks
+  after  same side                                  -0.04  95% [-0.21, +0.24]  239 pairs, 62 station-days, 23 weeks
+  before opposite sides                             +0.07  95% [-0.09, +0.36]  157 pairs, 46 station-days, 13 weeks
+  after  opposite sides                             +0.07  95% [-0.09, +0.36]  157 pairs, 46 station-days, 13 weeks
+  before without the two fullest days               +0.01  95% [-0.18, +0.24]  339 pairs, 71 station-days, 24 weeks
+  after  without the two fullest days               +0.01  95% [-0.18, +0.24]  339 pairs, 71 station-days, 24 weeks
+  before 2. shared pace, number of whales taken out     +0.26  95% [+0.15, +0.40]  316 pairs, 67 station-days, 22 weeks
+  after  2. shared pace, number of whales taken out     +0.26  95% [+0.15, +0.40]  316 pairs, 67 station-days, 22 weeks
+  -> HELD
+  before as it is                                   +0.26  95% [+0.15, +0.41]  316 pairs, 67 station-days, 22 weeks
+  after  as it is                                   +0.26  95% [+0.15, +0.41]  316 pairs, 67 station-days, 22 weeks
+  before number, noise, loudness, clock taken out   +0.16  95% [+0.04, +0.30]  316 pairs, 67 station-days, 22 weeks
+  after  number, noise, loudness, clock taken out   +0.16  95% [+0.04, +0.30]  316 pairs, 67 station-days, 22 weeks
+  before both slower than 0.45 s                    +0.26  95% [+0.17, +0.40]  224 pairs, 57 station-days, 19 weeks
+  after  both slower than 0.45 s                    +0.26  95% [+0.17, +0.40]  224 pairs, 57 station-days, 19 weeks
+  before 12 to 45 degrees apart                     +0.36  95% [+0.24, +0.51]  146 pairs, 51 station-days, 19 weeks
+  after  12 to 45 degrees apart                     +0.36  95% [+0.24, +0.51]  146 pairs, 51 station-days, 19 weeks
+  before 45 to 180 degrees apart                    +0.14  95% [-0.00, +0.39]  170 pairs, 53 station-days, 16 weeks
+  after  45 to 180 degrees apart                    +0.14  95% [-0.00, +0.39]  170 pairs, 53 station-days, 16 weeks
+  before 3. forecast: neighbours beyond the own pace    -11.1% squared error less  95% [-20.1%, +0.7%]  250 whales, 52 station-days, 17 weeks
+  after  3. forecast: neighbours beyond the own pace    -11.1% squared error less  95% [-20.1%, +0.7%]  250 whales, 52 station-days, 17 weeks
+  -> not confirmed
+  before neighbours alone against the middle        +1.1% squared error less  95% [-12.3%, +17.9%]  250 whales, 52 station-days, 17 weeks
+  after  neighbours alone against the middle        +1.1% squared error less  95% [-12.3%, +17.9%]  250 whales, 52 station-days, 17 weeks
+  before 1. shared course                               +1.00  95% [+1.00, +1.00]  5 pairs, 3 station-days, 3 weeks
+  after  1. shared course                               +1.00  95% [+1.00, +1.00]  5 pairs, 3 station-days, 3 weeks
+  -> no verdict
+  before drifts alone, no angle                     +1.00  95% [+1.00, +1.00]  5 pairs, 3 station-days, 3 weeks
+  after  drifts alone, no angle                     +1.00  95% [+1.00, +1.00]  5 pairs, 3 station-days, 3 weeks
+  before same side                                  +1.00  95% [+1.00, +1.00]  5 pairs, 3 station-days, 3 weeks
+  after  same side                                  +1.00  95% [+1.00, +1.00]  5 pairs, 3 station-days, 3 weeks
+  before without the two fullest days               +1.00  95% [+1.00, +1.00]  1 pairs, 1 station-days, 1 weeks
+  after  without the two fullest days               +1.00  95% [+1.00, +1.00]  1 pairs, 1 station-days, 1 weeks
+  before 2. shared pace, number of whales taken out     +0.45  95% [+0.29, +0.94]  6 pairs, 4 station-days, 4 weeks
+  after  2. shared pace, number of whales taken out     +0.45  95% [+0.29, +0.94]  6 pairs, 4 station-days, 4 weeks
+  -> no verdict
+  before as it is                                   +0.49  95% [+0.25, +0.95]  6 pairs, 4 station-days, 4 weeks
+  after  as it is                                   +0.49  95% [+0.25, +0.95]  6 pairs, 4 station-days, 4 weeks
+  before number, noise, loudness, clock taken out   -0.98  95% [-1.00, -0.84]  6 pairs, 4 station-days, 4 weeks
+  after  number, noise, loudness, clock taken out   -0.98  95% [-1.00, -0.84]  6 pairs, 4 station-days, 4 weeks
+  before both slower than 0.45 s                    +0.49  95% [+0.25, +0.95]  6 pairs, 4 station-days, 4 weeks
+  after  both slower than 0.45 s                    +0.49  95% [+0.25, +0.95]  6 pairs, 4 station-days, 4 weeks
+  before 12 to 45 degrees apart                     +0.49  95% [+0.25, +0.95]  6 pairs, 4 station-days, 4 weeks
+  after  12 to 45 degrees apart                     +0.49  95% [+0.25, +0.95]  6 pairs, 4 station-days, 4 weeks
+
+The same, 2024 to 2025
+  before 1. shared course                               +0.00  95% [-0.16, +0.15]  217 pairs, 48 station-days, 18 weeks
+  after  1. shared course                               +0.00  95% [-0.16, +0.15]  217 pairs, 48 station-days, 18 weeks
+  -> not confirmed
+  before drifts alone, no angle                     +0.09  95% [-0.13, +0.30]  217 pairs, 48 station-days, 18 weeks
+  after  drifts alone, no angle                     +0.09  95% [-0.13, +0.30]  217 pairs, 48 station-days, 18 weeks
+  before same side                                  +0.08  95% [-0.11, +0.28]  109 pairs, 39 station-days, 16 weeks
+  after  same side                                  +0.08  95% [-0.11, +0.28]  109 pairs, 39 station-days, 16 weeks
+  before opposite sides                             -0.10  95% [-0.42, +0.28]  108 pairs, 32 station-days, 13 weeks
+  after  opposite sides                             -0.10  95% [-0.42, +0.28]  108 pairs, 32 station-days, 13 weeks
+  before without the two fullest days               -0.05  95% [-0.32, +0.14]  183 pairs, 46 station-days, 18 weeks
+  after  without the two fullest days               -0.05  95% [-0.32, +0.14]  183 pairs, 46 station-days, 18 weeks
+  before 2. shared pace, number of whales taken out     +0.36  95% [+0.16, +0.51]  179 pairs, 43 station-days, 17 weeks
+  after  2. shared pace, number of whales taken out     +0.36  95% [+0.16, +0.51]  179 pairs, 43 station-days, 17 weeks
+  -> HELD
+  before as it is                                   +0.36  95% [+0.17, +0.51]  179 pairs, 43 station-days, 17 weeks
+  after  as it is                                   +0.36  95% [+0.17, +0.51]  179 pairs, 43 station-days, 17 weeks
+  before number, noise, loudness, clock taken out   +0.27  95% [+0.10, +0.41]  179 pairs, 43 station-days, 17 weeks
+  after  number, noise, loudness, clock taken out   +0.27  95% [+0.10, +0.41]  179 pairs, 43 station-days, 17 weeks
+  before both slower than 0.45 s                    +0.25  95% [+0.06, +0.44]  128 pairs, 41 station-days, 17 weeks
+  after  both slower than 0.45 s                    +0.25  95% [+0.06, +0.44]  128 pairs, 41 station-days, 17 weeks
+  before 12 to 45 degrees apart                     +0.32  95% [+0.02, +0.51]  71 pairs, 36 station-days, 16 weeks
+  after  12 to 45 degrees apart                     +0.32  95% [+0.02, +0.51]  71 pairs, 36 station-days, 16 weeks
+  before 45 to 180 degrees apart                    +0.36  95% [+0.13, +0.54]  108 pairs, 31 station-days, 13 weeks
+  after  45 to 180 degrees apart                    +0.36  95% [+0.13, +0.54]  108 pairs, 31 station-days, 13 weeks
+  before 3. forecast: neighbours beyond the own pace    -10.9% squared error less  95% [-26.5%, +2.5%]  141 whales, 37 station-days, 16 weeks
+  after  3. forecast: neighbours beyond the own pace    -10.9% squared error less  95% [-26.5%, +2.5%]  141 whales, 37 station-days, 16 weeks
+  -> not confirmed
+  before neighbours alone against the middle        +1.3% squared error less  95% [-17.5%, +19.9%]  141 whales, 37 station-days, 16 weeks
+  after  neighbours alone against the middle        +1.3% squared error less  95% [-17.5%, +19.9%]  141 whales, 37 station-days, 16 weeks
 
 Pace and company (T-2564)
   Gulf of Mexico, new hours
@@ -330,26 +550,26 @@ Pace and company (T-2564)
   before with nobody else at the same time                          -4.0% (-7.7 to -0.7), 149 whales, 69 days
   after  with nobody else at the same time                          -4.0% (-7.7 to -0.7), 149 whales, 69 days
   before Northeast Channel, limit 10%, 98.33%                       +0.6% (-1.4 to +2.7), 3751 whales, 321 days
-  after  Northeast Channel, limit 10%, 98.33%                       +0.6% (-1.4 to +2.7), 3751 whales, 321 days
-  before against whales of the same day                           +1.4% (+0.0 to +2.8), 3751 whales, 321 days
-  after  against whales of the same day                           +1.4% (+0.0 to +2.8), 3751 whales, 321 days
+  after  Northeast Channel, limit 10%, 98.33%                       +0.5% (-1.5 to +2.7), 3734 whales, 309 days
+* before against whales of the same day                           +1.4% (+0.0 to +2.8), 3751 whales, 321 days
+* after  against whales of the same day                           +1.4% (+0.1 to +2.8), 3734 whales, 309 days
   before Inside the Gulf of Maine, limit 10%, 98.33%                -1.6% (-7.8 to +4.4), 1829 whales, 262 days
-  after  Inside the Gulf of Maine, limit 10%, 98.33%                -1.6% (-7.8 to +4.4), 1829 whales, 262 days
+  after  Inside the Gulf of Maine, limit 10%, 98.33%                -1.7% (-8.1 to +4.5), 1813 whales, 254 days
   before against whales of the same day                           +1.8% (-1.0 to +4.9), 1829 whales, 262 days
-  after  against whales of the same day                           +1.8% (-1.0 to +4.9), 1829 whales, 262 days
+  after  against whales of the same day                           +1.8% (-1.1 to +4.8), 1813 whales, 254 days
   before Off Virginia to Florida, limit 10%, 98.33%                 -2.6% (-4.0 to -1.3), 7193 whales, 694 days
-  after  Off Virginia to Florida, limit 10%, 98.33%                 -2.9% (-4.4 to -1.7), 6891 whales, 655 days
+  after  Off Virginia to Florida, limit 10%, 98.33%                 -2.9% (-4.3 to -1.7), 6650 whales, 594 days
   before against whales of the same day                           -0.4% (-1.1 to +0.3), 7193 whales, 694 days
-  after  against whales of the same day                           -0.5% (-1.2 to +0.1), 6891 whales, 655 days
+  after  against whales of the same day                           -0.5% (-1.2 to +0.2), 6650 whales, 594 days
   before Northeast Channel, limit 8%, 98.33%                        +0.6% (-1.5 to +2.9), 3749 whales, 320 days
-  after  Northeast Channel, limit 8%, 98.33%                        +0.6% (-1.5 to +2.9), 3749 whales, 320 days
+  after  Northeast Channel, limit 8%, 98.33%                        +0.5% (-1.5 to +2.8), 3732 whales, 308 days
   before Inside the Gulf of Maine, limit 8%, 98.33%                 -1.8% (-8.0 to +4.2), 1810 whales, 260 days
-  after  Inside the Gulf of Maine, limit 8%, 98.33%                 -1.8% (-8.0 to +4.2), 1810 whales, 260 days
+  after  Inside the Gulf of Maine, limit 8%, 98.33%                 -1.9% (-8.2 to +4.1), 1796 whales, 252 days
   before Off Virginia to Florida, limit 8%, 98.33%                  -2.8% (-4.1 to -1.4), 5970 whales, 682 days
-  after  Off Virginia to Florida, limit 8%, 98.33%                  -3.1% (-4.5 to -1.8), 5720 whales, 644 days
+  after  Off Virginia to Florida, limit 8%, 98.33%                  -3.1% (-4.5 to -1.8), 5504 whales, 584 days
   before Northeast Channel, limit 12%, 98.33%                       +0.6% (-1.4 to +2.7), 3751 whales, 321 days
-  after  Northeast Channel, limit 12%, 98.33%                       +0.6% (-1.4 to +2.7), 3751 whales, 321 days
+  after  Northeast Channel, limit 12%, 98.33%                       +0.5% (-1.5 to +2.7), 3734 whales, 309 days
   before Inside the Gulf of Maine, limit 12%, 98.33%                -1.5% (-7.9 to +4.7), 1840 whales, 264 days
-  after  Inside the Gulf of Maine, limit 12%, 98.33%                -1.5% (-7.9 to +4.7), 1840 whales, 264 days
+  after  Inside the Gulf of Maine, limit 12%, 98.33%                -1.6% (-7.9 to +4.5), 1824 whales, 256 days
   before Off Virginia to Florida, limit 12%, 98.33%                 -2.4% (-3.8 to -1.2), 7951 whales, 702 days
-  after  Off Virginia to Florida, limit 12%, 98.33%                 -2.9% (-4.3 to -1.6), 7625 whales, 662 days
+  after  Off Virginia to Florida, limit 12%, 98.33%                 -2.8% (-4.2 to -1.6), 7367 whales, 597 days
