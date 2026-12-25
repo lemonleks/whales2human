@@ -30,6 +30,7 @@ CLICK = 0.005  # s. The shifts of all clicks that count as shared lie in a windo
 WIDE = 0.2  # s. How far that window may lie from the clock of the two tags: the way to one whale is longer, up to 300 m
 SHARE = 0.6  # of the clicks of the shorter row
 TWICE = 0.015  # s. Two marks closer than this are one click entered twice
+COPIED = "nClicks", "Duration", "guy_coda_type", "decision_tree_coda_type", "CodaType"  # by `alike`, beside the gaps
 
 
 def read(text):
@@ -168,8 +169,8 @@ def second(table):
 
 
 def alike(path, to):
-    """In the missed pairs the number of clicks, the gaps and the length of the row that stays go into the one to leave out. The times between pulses only where the number of clicks
-    changes. Rows that hold two codas stay as they are"""
+    """In the missed pairs the number of clicks, the gaps, the length and the type of the row that stays go into the one to leave out. The times between pulses only where the number
+    of clicks changes. Rows that hold two codas stay as they are"""
     data = pathlib.Path(path).read_bytes()
     table = FILES.get(hashlib.sha256(data).hexdigest()) or sys.exit(f"{path} is none of the published tables")
     lines = data.decode("utf-8").splitlines(keepends=True)
@@ -180,7 +181,7 @@ def alike(path, to):
         good, bad = (next(csv.reader([lines[n - 1]])) for n in (stays, line))
         n = [float(r[head.index("nClicks")]) for r in (good, bad)]
         for i, name in enumerate(head):
-            if name in ("nClicks", "Duration") or name.startswith("ICI") or name.startswith("IPI") and n[0] != n[1]:
+            if name in COPIED or name.startswith("ICI") or name.startswith("IPI") and n[0] != n[1]:
                 bad[i] = good[i]
         text = io.StringIO()
         csv.writer(text, lineterminator=lines[line - 1][len(lines[line - 1].rstrip("\r\n")) :]).writerow(bad)

@@ -14,11 +14,13 @@ HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import coda_pairs
 
-HEAD = ["Tag", "TsTo", "nClicks", "Duration", "Focal", *(f"ICI{k}" for k in range(1, 41)), "IPI1", "codaNUM2018"]
+TYPES = ["guy_coda_type", "decision_tree_coda_type", "CodaType"]
+HEAD = ["Tag", "TsTo", "nClicks", "Duration", "Focal", *(f"ICI{k}" for k in range(1, 41)), "IPI1", "codaNUM2018", *TYPES]
 
 
 def row(tag, start, gaps, number):
-    return [tag, f"{start:.4f}", len(gaps) + 1, f"{sum(gaps):.4f}", "1.0", *(f"{g:.4f}" for g in gaps), *["0.0"] * (40 - len(gaps)), "3.5", number]
+    gaps, types = [f"{g:.4f}" for g in gaps], [f"{name} of {number}" for name in TYPES]
+    return [tag, f"{start:.4f}", len(gaps) + 1, f"{sum(map(float, gaps)):.4f}", "1.0", *gaps, *["0.0"] * (40 - len(gaps)), "3.5", number, *types]
 
 
 def made_up():
@@ -96,9 +98,12 @@ class Pairs(unittest.TestCase):
             rows += [row("sw001a", 9000 + 100 * k, bad, 300 + k), row("sw001b", 8300.09 + 100 * k, good, 310 + k)]
             rows += [row("sw001a", 9500 + 100 * k, good, 320 + k), row("sw001b", 8800.09 + 100 * k, bad, 330 + k)]
         _, left_out, before, after = self.alike(rows)
-        for n in range(len(rows) - 6, len(rows) + 2):
-            self.assertEqual(after[n]["gaps"], good)
-            self.assertEqual(n in left_out, before[n]["n"] == 6)
+        first = len(rows) - 6
+        for bad, stays in ((0, 1), (3, 2), (4, 5), (7, 6)):
+            self.assertEqual([first + bad in left_out, first + stays in left_out], [True, False])
+            self.assertEqual(after[first + bad]["gaps"], good)
+            self.assertEqual(before[first + stays]["row"], after[first + stays]["row"])
+            self.assertEqual([after[first + bad]["row"][k] for k in TYPES], [before[first + stays]["row"][k] for k in TYPES])
 
     def test_three_rows_of_one_coda(self):
         rows, _ = made_up()

@@ -1,5 +1,5 @@
-name: Coda commands again
-# Every published command that reads a Dominica coda table, on the published tables and on tables in which both rows of one coda look alike (#3074).
+name: Coda commands that read a type, again
+# Second pass: the type of a coda is copied with its clicks (review of #3074, 25 December 2026, 21:27 UTC). Only commands that read a type, on the published tables and on tables in which both rows of one coda look alike (#3074).
 # The programs run without a network. The inputs are fetched once from their owners, compared with their checksums and kept in the cache of this branch only.
 on:
   push:
@@ -7,21 +7,7 @@ on:
 permissions:
   contents: read
 jobs:
-  inputs:
-    runs-on: ubuntu-latest
-    timeout-minutes: 120
-    steps:
-      - uses: actions/checkout@v4
-        with: { persist-credentials: false }
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: |
-          grep -v archive.org experiments/coda-pairs/rerun/inputs.tsv > /tmp/inputs.tsv
-          mkdir -p inputs/D inputs/fixed && python experiments/coda-pairs/rerun/fetch.py /tmp/inputs.tsv inputs/D inputs/fixed && du -sh inputs
-      - uses: actions/cache/save@v4
-        with: { path: inputs, key: "coda-rerun-3" }
   run:
-    needs: inputs
     runs-on: ubuntu-latest
     timeout-minutes: 350
     strategy:
@@ -42,8 +28,9 @@ jobs:
         run: |
           sudo apt-get install -yqq ffmpeg > /dev/null
           df -h / /mnt; W=$HOME/w; if [ "$(df --output=avail /mnt | tail -1)" -gt "$(df --output=avail / | tail -1)" ]; then sudo mkdir -p /mnt/work && sudo chown "$USER" /mnt/work && W=/mnt/work/w; fi
-          sudo unshare -n sudo -u "$USER" "$HOME/venv/bin/python" experiments/coda-pairs/rerun/shard.py "$W" inputs/D inputs/fixed ${{ matrix.part }} 10 3
-          mkdir out && cp -r "$W/runs" "$W/changed.json" "$W/inputs.json" out/ && tar -czf runs-${{ matrix.part }}.tar.gz out && ls -l runs-*
+          "$HOME/venv/bin/python" experiments/coda-pairs/rerun/fix.py inputs/D inputs/fixed
+          sudo unshare -n sudo -u "$USER" env READS="guy_coda_type|decision_tree_coda_type|CodaType" "$HOME/venv/bin/python" experiments/coda-pairs/rerun/shard.py "$W" inputs/D inputs/fixed ${{ matrix.part }} 10 3
+          mkdir out && cp -r "$W/runs" "$W/changed.json" "$W/inputs.json" out/ && tar -czf typed-${{ matrix.part }}.tar.gz out && ls -l typed-*
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: "runs-${{ matrix.part }}", path: "runs-*.tar.gz", retention-days: 5, compression-level: 0 }
+        with: { name: "typed-${{ matrix.part }}", path: "typed-*.tar.gz", retention-days: 5, compression-level: 0 }
