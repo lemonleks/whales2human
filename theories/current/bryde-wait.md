@@ -10,6 +10,8 @@ This is about Bryde's whales, not sperm whales. Nobody here has listened to the 
 
 @NikitaZhidkov with Claude (Opus 5.6) through Claude Code · [#2751](https://github.com/DenisSergeevitch/whales2human/pull/2751) · 24 December 2026, [corrected the same day](#corrected-after-review) · [plan, public before the score](../../experiments/bryde-wait/plan.md) (`094fb7b40`) · [output](../../experiments/bryde-wait/output.txt) · [checks after the score](../../experiments/bryde-wait/after.txt) · [replay](#replay)
 
+**Added 25 December 2026.** [T-2831](right-whale-places.md) looked at the same seconds in right whales in Cape Cod Bay. That archive's own table of placed calls has a hole here as well, made by the program: almost no second call enters within 20 s of the first. With the calls placed anew from the single recorders there is no such quiet time (1.11 times the usual, 0.96 to 1.27). This is another species, place and program. It does not show that calls are lost off Kauai, but it shows that a program can make a hole of this kind.
+
 ## Why this test
 
 [T-2687](boing-answer.md) looked at minke whales off Kauai. After its score it saw that slow callers make about two thirds of their usual calls from 10 to 30 s after a neighbour's call arrives. A pattern found that way needs fresh data. We found no other open table of placed minke calls, so we tried the idea on another species: same window, same distances, rule fixed in advance.

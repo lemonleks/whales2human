@@ -1,0 +1,21 @@
+visits of nobody from 30 moved tables; 200 draws a row, seed 5. loss / no / undecided / more | stopped by the mirror alone
+T-2752, 1.00 real: 1.00 / 0.00 / 0.00 / 0.00 | 0.00 | missing +0.471, mirror -0.191, scored 89
+T-2752, 0.75 real: 0.63 / 0.00 / 0.37 / 0.00 | 0.06 | missing +0.386, mirror -0.171, scored 89
+T-2752, 0.50 real: 0.32 / 0.00 / 0.68 / 0.00 | 0.10 | missing +0.298, mirror -0.150, scored 89
+T-2752, 0.25 real: 0.10 / 0.00 / 0.91 / 0.00 | 0.09 | missing +0.165, mirror -0.115, scored 89
+T-2752, 0.00 real: 0.04 / 0.00 / 0.96 / 0.00 | 0.05 | missing +0.052, mirror -0.140, scored 89
+T-2769, 1.00 real: 1.00 / 0.00 / 0.00 / 0.00 | 0.00 | missing +0.558, mirror -0.076, scored 246
+T-2769, 0.75 real: 0.74 / 0.00 / 0.26 / 0.00 | 0.20 | missing +0.413, mirror -0.082, scored 245
+T-2769, 0.50 real: 0.29 / 0.00 / 0.70 / 0.00 | 0.22 | missing +0.279, mirror -0.078, scored 246
+T-2769, 0.25 real: 0.05 / 0.00 / 0.95 / 0.00 | 0.10 | missing +0.141, mirror -0.080, scored 245
+T-2769, 0.00 real: 0.00 / 0.01 / 0.99 / 0.00 | 0.01 | missing -0.011, mirror -0.079, scored 246
+T-2672, 1.00 real: 1.00 / 0.00 / 0.00 / 0.00 | 0.00 | missing +0.436, mirror +0.118, scored 252
+T-2672, 0.75 real: 0.55 / 0.00 / 0.45 / 0.00 | 0.42 | missing +0.361, mirror +0.089, scored 252
+T-2672, 0.50 real: 0.28 / 0.01 / 0.71 / 0.00 | 0.30 | missing +0.269, mirror +0.070, scored 252
+T-2672, 0.25 real: 0.07 / 0.04 / 0.89 / 0.00 | 0.12 | missing +0.138, mirror +0.021, scored 253
+T-2672, 0.00 real: 0.01 / 0.35 / 0.63 / 0.00 | 0.01 | missing -0.027, mirror -0.014, scored 252
+T-2757, 1.00 real: 1.00 / 0.00 / 0.00 / 0.00 | 0.00 | missing +0.345, mirror -0.404, scored 97
+T-2757, 0.75 real: 0.50 / 0.00 / 0.50 / 0.00 | 0.04 | missing +0.284, mirror -0.336, scored 97
+T-2757, 0.50 real: 0.24 / 0.01 / 0.74 / 0.00 | 0.05 | missing +0.206, mirror -0.245, scored 97
+T-2757, 0.25 real: 0.07 / 0.05 / 0.88 / 0.00 | 0.04 | missing +0.099, mirror -0.219, scored 97
+T-2757, 0.00 real: 0.03 / 0.08 / 0.89 / 0.00 | 0.02 | missing +0.026, mirror -0.171, scored 97

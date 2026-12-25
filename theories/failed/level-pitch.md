@@ -13,6 +13,8 @@ for every event after seeing the movements left a loss on that date.
 · [decisions](../../experiments/level-pitch-audit.md)
 · [commands and every miss](../../experiments/README.md#leveling-after-three-clicks)
 
+**Tried on planted answers, 25 December 2026:** this test [was given whales that answer. How often it notices them, and what its number still says, is in the tables](../current/which-no.md) ([#2818](https://github.com/DenisSergeevitch/whales2human/pull/2818)). The result below is unchanged.
+
 ## Whose clicks reached which tag?
 
 We reused the four Dominica pairs from [#210](../current/recipient-sex.md).

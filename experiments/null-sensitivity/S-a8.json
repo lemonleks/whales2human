@@ -1,0 +1,1 @@
+{"S": 0.5190538401979046, "worlds": 200, "cases": 73058, "world_median_5_95": [0.22503351419739961, 0.878261683736003], "rule": "median absolute scored outcome pooled over all scored cases of the zero cell, draws 0-199"}

@@ -1,0 +1,136 @@
+
+===== sperm
+ -- days
+  planned: 196 cases, 97 dates, near 0.332, far 0.126, +0.206 (+0.111 to +0.302, by months), near over far 2.52
+  cases with any near animal seen again with A 123, any far one 72, of 196
+  only near and far animals that are themselves seen again in the window: 97 cases, 35 dates, near 0.580, far 0.408, +0.172 (+0.029 to +0.366, by months), near over far 1.41
+  near only within 10 minutes and 500 m: 61 cases, 32 dates, near 0.438, far 0.113, +0.325 (+0.132 to +0.507, by months), near over far 3.64
+  near only within 5 minutes and 200 m: 44 cases, 23 dates, near 0.487, far 0.138, +0.349 (+0.111 to +0.553, by families), near over far 3.36
+  CAMERA: an animal seen before and after a day with photographs is seen on that day in 0.198 (0.135 to 0.236) of cases, 852 animals and days
+  CAMERA, only days on which some other animal of the first day is seen: 0.364, 508 animals and days
+  animals named there within 30 days before but not on the first day: share seen with A later 0.024
+  first days 1900 to 2021: 187 cases, 94 dates, near 0.331, far 0.127, +0.204 (+0.109 to +0.304, by months), near over far 2.49
+  first days 2022 to 2030: 9 cases on 3 dates, too few
+  4 to 4 animals with place and time on the first day: 24 cases, 13 dates, near 0.227, far 0.022, +0.205 (+0.005 to +0.428, by weeks), near over far 7.47
+  5 to 10 animals with place and time on the first day: 150 cases, 73 dates, near 0.323, far 0.145, +0.179 (+0.067 to +0.287, by months), near over far 2.16
+  11 to 98 animals with place and time on the first day: 10 cases on 4 dates, too few
+  each animal A counts once: 85 animals, near 0.430, far 0.189
+ -- years
+  planned: 419 cases, 165 dates, near 0.222, far 0.092, +0.131 (+0.086 to +0.174, by months), near over far 2.28
+  cases with any near animal seen again with A 294, any far one 169, of 419
+  only near and far animals that are themselves seen again in the window: 279 cases, 103 dates, near 0.277, far 0.177, +0.101 (+0.046 to +0.162, by months), near over far 1.54
+  near only within 10 minutes and 500 m: 141 cases, 75 dates, near 0.198, far 0.062, +0.136 (+0.078 to +0.199, by months), near over far 2.89
+  near only within 5 minutes and 200 m: 105 cases, 57 dates, near 0.230, far 0.071, +0.159 (+0.078 to +0.239, by months), near over far 2.97
+  animals named there within 30 days before or after but not on the first day: share seen with A later 0.009
+  first days 1900 to 2021: 409 cases, 158 dates, near 0.226, far 0.096, +0.130 (+0.083 to +0.177, by months), near over far 2.22
+  first days 2022 to 2030: 10 cases, 7 dates, near 0.151, far 0.000, +0.151 (+0.000 to +0.413, by months), near over far 16.08
+  4 to 4 animals with place and time on the first day: 54 cases, 25 dates, near 0.272, far 0.115, +0.157 (+0.014 to +0.285, by months), near over far 2.26
+  5 to 10 animals with place and time on the first day: 300 cases, 115 dates, near 0.221, far 0.071, +0.150 (+0.103 to +0.204, by months), near over far 2.87
+  11 to 98 animals with place and time on the first day: 40 cases, 11 dates, near 0.150, far 0.054, +0.096 (+0.019 to +0.189, by months), near over far 2.49
+  each animal A counts once: 198 animals, near 0.212, far 0.098
+
+===== humpback
+ -- days
+  planned: 596 cases, 199 dates, near 0.269, far 0.216, +0.052 (-0.008 to +0.111, by weeks), near over far 1.23
+  cases with any near animal seen again with A 367, any far one 373, of 596
+  only near and far animals that are themselves seen again in the window: 431 cases, 127 dates, near 0.380, far 0.292, +0.088 (+0.026 to +0.150, by weeks), near over far 1.29
+  near only within 10 minutes and 500 m: 214 cases, 87 dates, near 0.304, far 0.153, +0.151 (+0.057 to +0.254, by months), near over far 1.92
+  near only within 5 minutes and 200 m: 159 cases, 67 dates, near 0.310, far 0.170, +0.141 (+0.022 to +0.270, by months), near over far 1.78
+  CAMERA: an animal seen before and after a day with photographs is seen on that day in 0.328 (0.295 to 0.356) of cases, 2350 animals and days
+  CAMERA, only days on which some other animal of the first day is seen: 0.376, 1936 animals and days
+  animals named there within 30 days before but not on the first day: share seen with A later 0.067
+  first days 1900 to 2021: 30 cases, 14 dates, near 0.151, far 0.204, -0.053 (-0.289 to +0.082, by families), near over far 0.75
+  first days 2022 to 2030: 566 cases, 185 dates, near 0.278, far 0.217, +0.061 (-0.002 to +0.122, by weeks), near over far 1.27
+  4 to 4 animals with place and time on the first day: 37 cases, 21 dates, near 0.237, far 0.281, -0.043 (-0.255 to +0.193, by families), near over far 0.85
+  5 to 10 animals with place and time on the first day: 300 cases, 121 dates, near 0.291, far 0.229, +0.063 (-0.023 to +0.144, by months), near over far 1.26
+  11 to 98 animals with place and time on the first day: 246 cases, 48 dates, near 0.255, far 0.158, +0.097 (+0.037 to +0.172, by months), near over far 1.58
+  each animal A counts once: 271 animals, near 0.322, far 0.212
+ -- years
+  planned: 457 cases, 170 dates, near 0.037, far 0.033, +0.004 (-0.009 to +0.019, by families), near over far 1.10
+  cases with any near animal seen again with A 128, any far one 179, of 457
+  only near and far animals that are themselves seen again in the window: 285 cases, 91 dates, near 0.075, far 0.066, +0.009 (-0.018 to +0.045, by families), near over far 1.12
+  near only within 10 minutes and 500 m: 167 cases, 78 dates, near 0.042, far 0.031, +0.011 (-0.015 to +0.043, by weeks), near over far 1.26
+  near only within 5 minutes and 200 m: 123 cases, 59 dates, near 0.048, far 0.031, +0.018 (-0.003 to +0.045, by months), near over far 1.43
+  animals named there within 30 days before or after but not on the first day: share seen with A later 0.023
+  first days 1900 to 2021: 67 cases, 28 dates, near 0.007, far 0.010, -0.003 (-0.011 to +0.007, by months), near over far 0.87
+  first days 2022 to 2030: 390 cases, 142 dates, near 0.044, far 0.038, +0.006 (-0.010 to +0.025, by families), near over far 1.12
+  4 to 4 animals with place and time on the first day: 29 cases, 19 dates, near 0.016, far 0.032, -0.017 (-0.046 to +0.006, by months), near over far 0.61
+  5 to 10 animals with place and time on the first day: 224 cases, 96 dates, near 0.048, far 0.040, +0.008 (-0.012 to +0.040, by families), near over far 1.15
+  11 to 98 animals with place and time on the first day: 185 cases, 43 dates, near 0.033, far 0.026, +0.007 (-0.011 to +0.018, by months), near over far 1.19
+  each animal A counts once: 186 animals, near 0.040, far 0.042
+
+===== killer
+ -- days
+  planned: 183 cases, 58 dates, near 0.564, far 0.181, +0.383 (+0.229 to +0.504, by months), near over far 3.00
+  cases with any near animal seen again with A 153, any far one 71, of 183
+  only near and far animals that are themselves seen again in the window: 110 cases, 26 dates, near 0.749, far 0.354, +0.394 (+0.263 to +0.536, by families), near over far 2.08
+  near only within 10 minutes and 500 m: 150 cases, 48 dates, near 0.561, far 0.144, +0.418 (+0.266 to +0.540, by months), near over far 3.72
+  near only within 5 minutes and 200 m: 133 cases, 45 dates, near 0.543, far 0.158, +0.385 (+0.256 to +0.540, by families), near over far 3.29
+  CAMERA: an animal seen before and after a day with photographs is seen on that day in 0.295 (0.140 to 0.411) of cases, 774 animals and days
+  CAMERA, only days on which some other animal of the first day is seen: 0.488, 564 animals and days
+  animals named there within 30 days before but not on the first day: share seen with A later 0.069
+  first days 1900 to 2021: 3 cases on 2 dates, too few
+  first days 2022 to 2030: 180 cases, 56 dates, near 0.559, far 0.185, +0.375 (+0.241 to +0.550, by families), near over far 2.92
+  4 to 4 animals with place and time on the first day: 15 cases, 8 dates, near 0.630, far 0.190, +0.439 (-0.154 to +0.817, by weeks), near over far 3.19
+  5 to 10 animals with place and time on the first day: 109 cases, 34 dates, near 0.624, far 0.211, +0.413 (+0.231 to +0.561, by months), near over far 2.87
+  11 to 98 animals with place and time on the first day: 56 cases, 14 dates, near 0.388, far 0.136, +0.252 (+0.070 to +0.438, by months), near over far 2.73
+  each animal A counts once: 109 animals, near 0.656, far 0.201
+ -- years
+  planned: 278 cases, 65 dates, near 0.453, far 0.148, +0.305 (+0.201 to +0.393, by months), near over far 2.94
+  cases with any near animal seen again with A 246, any far one 123, of 278
+  only near and far animals that are themselves seen again in the window: 259 cases, 57 dates, near 0.475, far 0.171, +0.304 (+0.207 to +0.377, by months), near over far 2.68
+  near only within 10 minutes and 500 m: 230 cases, 58 dates, near 0.473, far 0.145, +0.328 (+0.221 to +0.420, by months), near over far 3.11
+  near only within 5 minutes and 200 m: 193 cases, 53 dates, near 0.486, far 0.153, +0.333 (+0.214 to +0.432, by months), near over far 3.04
+  animals named there within 30 days before or after but not on the first day: share seen with A later 0.057
+  first days 1900 to 2021: 43 cases, 11 dates, near 0.278, far 0.103, +0.175 (+0.005 to +0.392, by months), near over far 2.55
+  first days 2022 to 2030: 235 cases, 54 dates, near 0.485, far 0.156, +0.330 (+0.217 to +0.424, by months), near over far 2.99
+  4 to 4 animals with place and time on the first day: 16 cases, 6 dates, near 0.541, far 0.218, +0.322 (-0.337 to +0.615, by families), near over far 2.41
+  5 to 10 animals with place and time on the first day: 163 cases, 38 dates, near 0.470, far 0.141, +0.330 (+0.211 to +0.440, by months), near over far 3.19
+  11 to 98 animals with place and time on the first day: 88 cases, 15 dates, near 0.384, far 0.132, +0.251 (+0.030 to +0.379, by months), near over far 2.76
+  each animal A counts once: 163 animals, near 0.435, far 0.141
+
+===== humpback less sperm whale, points, 97.5%
+  days, as planned: -15.4 (-29.9 to -4.3); less three quarters of sperm whale -21.1 to +0.3
+  days, sperm whales with any source, as for humpbacks: -15.3 (-27.8 to -4.6); less three quarters of sperm whale -21.0 to -1.3
+  days, near within 10 minutes and 500 m in both: -17.4 (-41.7 to +7.3); less three quarters of sperm whale -28.7 to +11.1
+  years, as planned: -12.6 (-18.1 to -7.2); less three quarters of sperm whale -13.5 to -5.1
+  years, sperm whales with any source, as for humpbacks: -14.6 (-19.4 to -9.7); less three quarters of sperm whale -14.5 to -7.1
+  years, near within 10 minutes and 500 m in both: -12.5 (-20.4 to -4.8); less three quarters of sperm whale -15.1 to -3.0
+
+===== animals photographed within 10 minutes and 500 m: place or company?
+ -- humpback
+  1 to 1 days: 93 cases, 47 dates, near 0.441, far 0.215, +0.226 (+0.027 to +0.418, by weeks), near over far 2.00
+  2 to 3 days: 97 cases, 52 dates, near 0.388, far 0.129, +0.258 (+0.092 to +0.408, by months), near over far 2.86
+  4 to 7 days: 111 cases, 61 dates, near 0.176, far 0.173, +0.003 (-0.098 to +0.101, by families), near over far 1.02
+  8 to 14 days: 112 cases, 66 dates, near 0.134, far 0.074, +0.061 (-0.022 to +0.154, by months), near over far 1.72
+  15 to 60 days: 158 cases, 74 dates, near 0.133, far 0.093, +0.040 (-0.077 to +0.094, by families), near over far 1.38
+  61 to 250 days: 75 cases, 50 dates, near 0.006, far 0.022, -0.016 (-0.088 to -0.004, by families), near over far 0.49
+  251 to 800 days: 160 cases, 73 dates, near 0.045, far 0.035, +0.010 (-0.017 to +0.046, by weeks), near over far 1.22
+  days, A next seen 8 km or more away: 103 cases, 59 dates, near 0.253, far 0.160, +0.092 (-0.052 to +0.227, by months), near over far 1.54
+  days, mirror in time: 209 cases, 90 dates, near 0.255, far 0.140, +0.115 (+0.058 to +0.178, by weeks), near over far 1.77
+  days, without pairs of the very same minute and place: 163 cases, 66 dates, near 0.289, far 0.133, +0.156 (+0.050 to +0.275, by months), near over far 2.09
+  days, only side by side at 3 km but NOT this close: 492 cases, 170 dates, near 0.255, far 0.225, +0.031 (-0.033 to +0.090, by weeks), near over far 1.13
+  days, beyond the other animal's rate at A's second place on days without A: 140 cases, 66 dates, near 0.072, far 0.014, +0.058 (-0.081 to +0.203, by families), near over far 3.45
+  years, A next seen 8 km or more away: 134 cases, 75 dates, near 0.019, far 0.032, -0.013 (-0.044 to +0.000, by families), near over far 0.70
+  years, mirror in time: 219 cases, 92 dates, near 0.030, far 0.023, +0.007 (-0.008 to +0.021, by weeks), near over far 1.21
+  years, without pairs of the very same minute and place: 134 cases, 63 dates, near 0.042, far 0.026, +0.016 (-0.013 to +0.052, by weeks), near over far 1.46
+  years, only side by side at 3 km but NOT this close: 374 cases, 143 dates, near 0.037, far 0.035, +0.002 (-0.013 to +0.020, by families), near over far 1.04
+  years, beyond the other animal's rate at A's second place on days without A: 142 cases, 72 dates, near 0.003, far -0.008, +0.011 (-0.011 to +0.033, by weeks), near over far 6.16
+ -- sperm
+  1 to 1 days: 13 cases, 10 dates, near 0.405, far 0.071, +0.335 (-0.082 to +0.702, by weeks), near over far 5.15
+  2 to 3 days: 21 cases, 15 dates, near 0.347, far 0.042, +0.304 (+0.000 to +0.600, by families), near over far 6.82
+  4 to 7 days: 32 cases, 18 dates, near 0.434, far 0.108, +0.326 (+0.081 to +0.532, by families), near over far 3.76
+  8 to 14 days: 28 cases, 14 dates, near 0.360, far 0.155, +0.205 (-0.051 to +0.449, by months), near over far 2.25
+  15 to 60 days: 40 cases, 26 dates, near 0.114, far 0.051, +0.064 (+0.005 to +0.144, by months), near over far 2.05
+  61 to 250 days: 14 cases, 10 dates, near 0.000, far 0.037, -0.037 (-0.155 to +0.000, by families), near over far 0.21
+  251 to 800 days: 104 cases, 58 dates, near 0.267, far 0.073, +0.194 (+0.105 to +0.312, by families), near over far 3.33
+  days, A next seen 8 km or more away: 46 cases, 23 dates, near 0.488, far 0.108, +0.380 (+0.183 to +0.589, by months), near over far 4.21
+  days, mirror in time: 59 cases, 32 dates, near 0.414, far 0.102, +0.312 (+0.167 to +0.455, by weeks), near over far 3.77
+  days, without pairs of the very same minute and place: 39 cases, 21 dates, near 0.347, far 0.085, +0.263 (+0.072 to +0.488, by months), near over far 3.78
+  days, only side by side at 3 km but NOT this close: 162 cases, 84 dates, near 0.289, far 0.136, +0.153 (+0.046 to +0.256, by months), near over far 2.05
+  days, beyond the other animal's rate at A's second place on days without A: 25 cases, 14 dates, near 0.285, far 0.068, +0.217 (-0.022 to +0.505, by families), near over far 3.79
+  years, A next seen 8 km or more away: 128 cases, 70 dates, near 0.229, far 0.062, +0.167 (+0.102 to +0.239, by months), near over far 3.32
+  years, mirror in time: 163 cases, 82 dates, near 0.211, far 0.075, +0.135 (+0.075 to +0.198, by weeks), near over far 2.58
+  years, without pairs of the very same minute and place: 100 cases, 55 dates, near 0.183, far 0.046, +0.137 (+0.071 to +0.211, by weeks), near over far 3.44
+  years, only side by side at 3 km but NOT this close: 350 cases, 137 dates, near 0.235, far 0.098, +0.137 (+0.086 to +0.189, by months), near over far 2.26
+  years, beyond the other animal's rate at A's second place on days without A: 129 cases, 69 dates, near 0.202, far 0.051, +0.151 (+0.092 to +0.218, by months), near over far 3.46

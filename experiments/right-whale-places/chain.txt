@@ -1,0 +1,9 @@
+2009 calls by recorders used (4, 5, ..) [1946, 1007, 482, 269, 85, 20, 10, 0] with every recorder moved by its own minutes [457, 19, 1, 0, 0, 0, 0, 0]
+   share of recorders within 16 km that catch a call, by seconds since their last sound {'0-1.5': 0.1, '1.5-3': 0.36, '3-5': 0.5, '5-8': 0.53, '8-12': 0.57, '12-20': 0.62, '20-40': 0.6, '40-80': 0.58, '80-160': 0.49}
+   archive: 4797 rows, 3125 under 6 km from a recorder, 1093 of them also placed here with 5 or more recorders; middle distance 0.87 km, over 4 km 97; recorders that fit the archive place / ours: 5.1 / 6.0 where close, 3.3 / 5.6 where over 4 km
+2010 calls by recorders used (4, 5, ..) [3754, 1826, 687, 219, 73, 17, 7, 0] with every recorder moved by its own minutes [625, 30, 1, 0, 0, 0, 0, 0]
+   share of recorders within 16 km that catch a call, by seconds since their last sound {'0-1.5': 0.04, '1.5-3': 0.36, '3-5': 0.5, '5-8': 0.37, '8-12': 0.41, '12-20': 0.45, '20-40': 0.49, '40-80': 0.5, '80-160': 0.42}
+   archive: 5573 rows, 2943 under 6 km from a recorder, 739 of them also placed here with 5 or more recorders; middle distance 1.12 km, over 4 km 161; recorders that fit the archive place / ours: 5.1 / 5.8 where close, 3.6 / 5.4 where over 4 km
+2012 calls by recorders used (4, 5, ..) [2380, 1398, 884, 643, 382, 233, 38, 0] with every recorder moved by its own minutes [1512, 192, 17, 0, 0, 0, 0, 0]
+   share of recorders within 16 km that catch a call, by seconds since their last sound {'0-1.5': 0.28, '1.5-3': 0.61, '3-5': 0.66, '5-8': 0.67, '8-12': 0.7, '12-20': 0.68, '20-40': 0.65, '40-80': 0.7, '80-160': 0.66}
+   archive: 6041 rows, 3692 under 6 km from a recorder, 1509 of them also placed here with 5 or more recorders; middle distance 0.57 km, over 4 km 188; recorders that fit the archive place / ours: 5.9 / 6.3 where close, 3.2 / 6.1 where over 4 km

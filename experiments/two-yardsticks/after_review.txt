@@ -1,0 +1,43 @@
+===== 1. killer whales by the kind written in their names
+animals 754 {'TROPIC': 110, 'SEAL': 383, 'None': 154, 'FISH': 107}
+  pairs far different kinds 57
+  pairs far not both known 412
+  pairs far same kind 588
+  pairs near not both known 1002
+  pairs near same kind 3333
+  days, as planned: 183 cases, 58 dates, near 0.564, far 0.181, +0.383 (+0.257 to +0.581, by families), near over far 3.00
+  days, far animals of the same known kind only: 84 cases, 27 dates, near 0.596, far 0.223, +0.373 (+0.085 to +0.586, by months), near over far 2.60
+  days, far animals not known to be of another kind: 177 cases, 57 dates, near 0.574, far 0.188, +0.385 (+0.263 to +0.584, by families), near over far 2.95
+  days, A of kind SEAL: 79 cases, 30 dates, near 0.586, far 0.157, +0.429 (+0.121 to +0.641, by months), near over far 3.58
+  days, A of kind FISH: 15 cases, 10 dates, near 0.563, far 0.395, +0.168 (-0.107 to +0.575, by whales A), near over far 1.41
+  years, as planned: 278 cases, 65 dates, near 0.453, far 0.148, +0.305 (+0.184 to +0.407, by months), near over far 2.94
+  years, far animals of the same known kind only: 153 cases, 33 dates, near 0.455, far 0.191, +0.265 (+0.109 to +0.428, by weeks), near over far 2.32
+  years, far animals not known to be of another kind: 268 cases, 62 dates, near 0.453, far 0.155, +0.298 (+0.169 to +0.408, by months), near over far 2.80
+  years, A of kind SEAL: 156 cases, 39 dates, near 0.432, far 0.095, +0.338 (+0.196 to +0.472, by weeks), near over far 4.23
+  years, A of kind FISH: 35 cases, 18 dates, near 0.391, far 0.244, +0.147 (-0.250 to +0.299, by families), near over far 1.58
+===== 2. place without company, 95%. Animals not seen on the first day, photographed there 3 to 30 days from it (days: before it only):
+      within 3 km of A's first place (here called near) against 8 km or more from it in the same area (far)
+  sperm, days, those never near A on any date: 110 cases, 58 dates, near 0.039, far 0.019, +0.021 (-0.004 to +0.062, by families), near over far 1.72
+  sperm, days, all of them: 117 cases, 61 dates, near 0.102, far 0.030, +0.072 (+0.028 to +0.152, by families), near over far 2.81
+  sperm, years, those never near A on any date: 308 cases, 129 dates, near 0.007, far 0.005, +0.002 (-0.001 to +0.005, by months), near over far 1.14
+  sperm, years, all of them: 318 cases, 131 dates, near 0.022, far 0.012, +0.010 (+0.001 to +0.019, by weeks), near over far 1.44
+  humpback, days, those never near A on any date: 503 cases, 178 dates, near 0.076, far 0.058, +0.018 (-0.002 to +0.042, by weeks), near over far 1.26
+  humpback, days, all of them: 518 cases, 179 dates, near 0.095, far 0.066, +0.029 (+0.007 to +0.054, by weeks), near over far 1.38
+  humpback, years, those never near A on any date: 414 cases, 156 dates, near 0.036, far 0.020, +0.016 (+0.008 to +0.031, by families), near over far 1.54
+  humpback, years, all of them: 421 cases, 156 dates, near 0.044, far 0.024, +0.020 (+0.012 to +0.034, by families), near over far 1.59
+  killer, days, those never near A on any date: 38 cases, 17 dates, near 0.071, far 0.031, +0.040 (-0.022 to +0.138, by weeks), near over far 1.99
+  killer, days, all of them: 48 cases, 19 dates, near 0.147, far 0.046, +0.101 (+0.021 to +0.171, by weeks), near over far 2.79
+  killer, years, those never near A on any date: 58 cases, 19 dates, near 0.071, far 0.020, +0.050 (-0.014 to +0.121, by months), near over far 2.66
+  killer, years, all of them: 70 cases, 20 dates, near 0.122, far 0.036, +0.086 (-0.004 to +0.147, by families), near over far 2.90
+===== 3. humpback less three quarters of sperm whale, points: ends of the 97.5% range, 40,000 draws, eight seeds
+  days: lower -21.17 to -20.93, upper +0.02 to +0.37
+  years: lower -13.62 to -13.54, upper -5.21 to -5.14
+===== 4. weights read literally, 97.5%
+  sperm, days: 196 cases, 97 dates, near 0.413, far 0.242, +0.171 (+0.047 to +0.295, by months), near over far 1.68
+  humpback, days: 596 cases, 199 dates, near 0.289, far 0.230, +0.060 (+0.019 to +0.138, by families), near over far 1.25
+  killer, days: 183 cases, 58 dates, near 0.599, far 0.196, +0.403 (+0.281 to +0.585, by families), near over far 2.95
+  days: humpback less three quarters of sperm whale -16.8 to +5.6 points
+  sperm, years: 419 cases, 165 dates, near 0.228, far 0.116, +0.112 (+0.072 to +0.155, by months), near over far 1.89
+  humpback, years: 457 cases, 170 dates, near 0.044, far 0.044, -0.000 (-0.028 to +0.018, by families), near over far 1.00
+  killer, years: 278 cases, 65 dates, near 0.417, far 0.131, +0.287 (+0.190 to +0.369, by months), near over far 3.04
+  years: humpback less three quarters of sperm whale -12.5 to -4.9 points

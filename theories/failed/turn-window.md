@@ -13,6 +13,8 @@ times are aligned to movement. Giving each date equal weight, the rule failed
 even after dropping any one date. This is a result about forecast
 bias. It cannot determine whether B heard or responded to A.
 
+**Tried on planted answers, 25 December 2026:** this test [was given whales that answer. How often it notices them, and what its number still says, is in the tables](../current/which-no.md) ([#2818](https://github.com/DenisSergeevitch/whales2human/pull/2818)). The result below is unchanged.
+
 ## The question the second tag can answer
 
 [@weals-theater's #453](https://github.com/DenisSergeevitch/whales2human/pull/453)

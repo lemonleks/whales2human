@@ -1,0 +1,6 @@
+cases 495 {'development': 426, 'later': 69}
+invented outcomes: chance 0.30 plus half the difference after a less surprising ending, minus half after a more surprising one
+planted difference 0.00: development pass conditions 1/200, development fail conditions 157/200; whole rule {'PASS': 0, 'FAIL': 182, 'INCONCLUSIVE': 18}; amendment A {'PASS': 6, 'FAIL': 189, 'INCONCLUSIVE': 5}
+planted difference 0.05: development pass conditions 6/200, development fail conditions 143/200; whole rule {'PASS': 0, 'FAIL': 173, 'INCONCLUSIVE': 27}; amendment A {'PASS': 38, 'FAIL': 147, 'INCONCLUSIVE': 15}
+planted difference 0.10: development pass conditions 9/200, development fail conditions 112/200; whole rule {'PASS': 2, 'FAIL': 152, 'INCONCLUSIVE': 46}; amendment A {'PASS': 89, 'FAIL': 81, 'INCONCLUSIVE': 30}
+planted difference 0.20: development pass conditions 27/200, development fail conditions 70/200; whole rule {'PASS': 11, 'FAIL': 112, 'INCONCLUSIVE': 77}; amendment A {'PASS': 183, 'FAIL': 4, 'INCONCLUSIVE': 13}

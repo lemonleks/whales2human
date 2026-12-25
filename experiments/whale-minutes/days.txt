@@ -1,0 +1,15 @@
+kind, days, whales, and the mean share of recordings in which JASCO heard sperm whales, pilot whales, dolphins
+sperm    939  12145  0.43  0.01  0.56
+other     18    240  0.06  0.34  0.57
+open     407   3447  0.18  0.09  0.46
+
+place, days with whales | days called `other`, and how many would be if all were sperm whales, by the least number of whales on a day
+Northeast Channel             443 | 1 or more: 20 and 20.0, 2 or more:  4 and  6.5, 3 or more:  2 and  2.6, 4 or more:  0 and  1.0, 5 or more:  0 and  0.6
+Wilmington                     95 | 1 or more: 14 and  7.5, 2 or more:  6 and  1.3, 3 or more:  3 and  0.2, 4 or more:  1 and  0.1, 5 or more:  0 and  0.0
+Gulf of Maine, second site     52 | 1 or more:  4 and  2.9, 2 or more:  1 and  0.7, 3 or more:  0 and  0.2, 4 or more:  0 and  0.1, 5 or more:  0 and  0.1
+Blake Escarpment              171 | 1 or more: 33 and  2.5, 2 or more: 23 and  0.5, 3 or more: 16 and  0.2, 4 or more: 12 and  0.1, 5 or more: 12 and  0.1
+Charleston Bump                15 | 1 or more:  4 and  1.7, 2 or more:  2 and  0.2, 3 or more:  1 and  0.1, 4 or more:  1 and  0.0, 5 or more:  1 and  0.0
+Cape Hatteras                 108 | 1 or more:  3 and  1.9, 2 or more:  1 and  0.5, 3 or more:  0 and  0.0, 4 or more:  0 and  0.0, 5 or more:  0 and  0.0
+Jacksonville                   45 | 1 or more:  4 and  1.3, 2 or more:  3 and  0.3, 3 or more:  1 and  0.0, 4 or more:  1 and  0.0, 5 or more:  1 and  0.0
+Savannah Deep                  57 | 1 or more:  8 and  1.3, 2 or more:  6 and  0.3, 3 or more:  4 and  0.1, 4 or more:  3 and  0.0, 5 or more:  2 and  0.0
+Virginia Canyons              189 | 1 or more:  5 and  4.7, 2 or more:  0 and  0.9, 3 or more:  0 and  0.2, 4 or more:  0 and  0.0, 5 or more:  0 and  0.0

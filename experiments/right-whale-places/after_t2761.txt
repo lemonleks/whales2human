@@ -1,0 +1,4 @@
+calls 2750 | found among our sounds within 0.5 s 2741 | in fast trains 606
+all calls: linked to a neighbour, backwards (282, 196)
+without fast trains: 2144 calls, linked and backwards (143, 140) | as many drawn from the same recorder and 3 hours: linked 161 (131 to 186), backwards 140 (122 to 159), difference 22 (-7 to 59)
+only fast trains: 606 calls, linked and backwards (164, 175) | as many drawn from the same recorder and 3 hours: linked 80 (30 to 135), backwards 48 (21 to 75), difference 32 (-8 to 69)

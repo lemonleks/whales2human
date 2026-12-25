@@ -1,0 +1,12 @@
+{
+ "S": 4.317515834869894,
+ "unit": "deg, median |5 s roll change| over all scored windows",
+ "base_rate": 0.2596604929902107,
+ "base_rate_slow": 0.26285327839202305,
+ "worlds": 200,
+ "cases": 73754,
+ "cases_per_world": 368.77,
+ "slow_per_world": 317.915,
+ "fast_per_world": 50.855,
+ "share_of_slow_windows_that_start_a_bout": 0.23925276464484846
+}

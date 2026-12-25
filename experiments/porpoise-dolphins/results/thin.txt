@@ -1,0 +1,17 @@
+40 tables a row, seed 3. loss / no / undecided / more
+1.00 real, T-2752: 1.00 / 0.00 / 0.00 / 0.00 | missing +0.471, mirror -0.191, scored 89
+1.00 real, T-2769: 1.00 / 0.00 / 0.00 / 0.00 | missing +0.558, mirror -0.076, scored 246
+1.00 real, T-2672: 1.00 / 0.00 / 0.00 / 0.00 | missing +0.436, mirror +0.118, scored 252
+1.00 real, T-2757: 1.00 / 0.00 / 0.00 / 0.00 | missing +0.375, mirror -0.494, scored 90
+0.50 real, T-2752: 0.03 / 0.00 / 0.97 / 0.00 | missing +0.067, mirror -0.213, scored 69
+0.50 real, T-2769: 0.40 / 0.00 / 0.60 / 0.00 | missing +0.283, mirror -0.080, scored 256
+0.50 real, T-2672: 0.07 / 0.12 / 0.80 / 0.00 | missing +0.094, mirror -0.024, scored 160
+0.50 real, T-2757: 0.07 / 0.12 / 0.80 / 0.00 | missing -0.051, mirror -0.415, scored 52
+0.25 real, T-2752: 0.00 / 0.00 / 1.00 / 0.00 | missing +0.001, mirror -0.118, scored 60
+0.25 real, T-2769: 0.10 / 0.00 / 0.90 / 0.00 | missing +0.145, mirror -0.056, scored 249
+0.25 real, T-2672: 0.05 / 0.23 / 0.72 / 0.00 | missing +0.043, mirror +0.033, scored 132
+0.25 real, T-2757: 0.00 / 0.10 / 0.90 / 0.00 | missing -0.138, mirror -0.196, scored 37
+0.00 real, T-2752: 0.05 / 0.00 / 0.95 / 0.00 | missing +0.054, mirror -0.046, scored 54
+0.00 real, T-2769: 0.00 / 0.00 / 1.00 / 0.00 | missing -0.041, mirror -0.055, scored 244
+0.00 real, T-2672: 0.05 / 0.20 / 0.75 / 0.00 | missing +0.005, mirror -0.025, scored 114
+0.00 real, T-2757: 0.10 / 0.10 / 0.80 / 0.00 | missing -0.057, mirror -0.033, scored 28

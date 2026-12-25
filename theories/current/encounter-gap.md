@@ -26,6 +26,8 @@ Share of date pairs with a unit, or a whale, in common. In brackets the 95% rang
 - **The same whales** never fade out, because the units come back every year.
 - Units F and U travel together and count as one. Mature males are left out of the photographs. A photographed whale is a row with a catalogue number.
 
+**Added on 25 December 2026.** The same question in space, for whales seen from ships and without names: sightings less than 20 km apart on one day are not independent, and no safe distance could be named ([T-2820](next-group.md)).
+
 ## The dates most pages use
 
 Unit of the recorded codas. For 2018, where S01 has none, all units in the field log that day.

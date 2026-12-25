@@ -1,0 +1,31 @@
+--- 1. gaps between one call and the next in the archive table, 2009, 2010 and 2012 together
+   1 to 8 s: 1 gaps, 0.1 for each second
+   8 to 20 s: 298 gaps, 24.8 for each second
+   20 to 30 s: 1262 gaps, 126.2 for each second
+   30 to 40 s: 1687 gaps, 168.7 for each second
+   40 to 50 s: 1687 gaps, 168.7 for each second
+   50 to 60 s: 1429 gaps, 142.9 for each second
+--- 2. the archive's check by hand; clock of that list = clock of the sounds minus so many hours
+   2007: 7 days, right 522 wrong 47 missed 70: 92% of finds right, 12% of calls missed; 5 h; 80% of the right finds are among the sounds we used
+   2008: 6 days, right 420 wrong 60 missed 149: 88% of finds right, 26% of calls missed; 5 h; 77% of the right finds are among the sounds we used
+   2009: 7 days, right 597 wrong 29 missed 195: 95% of finds right, 25% of calls missed; 5 h; 76% of the right finds are among the sounds we used
+   2010: 7 days, right 369 wrong 87 missed 107: 81% of finds right, 22% of calls missed; 4 h; 83% of the right finds are among the sounds we used
+   2011: 7 days, right 721 wrong 33 missed 192: 96% of finds right, 21% of calls missed; 5 h; 63% of the right finds are among the sounds we used
+   2012: 7 days, right 426 wrong 29 missed 123: 94% of finds right, 22% of calls missed; 0 h; 85% of the right finds are among the sounds we used
+   2013: 7 days, right 529 wrong 0 missed 183: 100% of finds right, 26% of calls missed; 0 h; 52% of the right finds are among the sounds we used
+--- 3. calls by hour of the day, each day by the root of its counts: by how many hours must a year be moved to fit 2008 to 2011?
+   2008: best +1 h (95% -1 to +4); likeness 0.73 as marked, 0.43 if 5 hours were missing
+   2009: best +0 h (95% -2 to +4); likeness 0.81 as marked, 0.26 if 5 hours were missing
+   2010: best +1 h (95% -3 to +1); likeness 0.78 as marked, 0.01 if 5 hours were missing
+   2011: best -1 h (95% -4 to +0); likeness 0.76 as marked, -0.06 if 5 hours were missing
+   2012: best -1 h (95% -4 to +0); likeness 0.85 as marked, -0.18 if 5 hours were missing
+   2013: best +0 h (95% -1 to +0); likeness 0.95 as marked, 0.10 if 5 hours were missing
+--- 4. share of calls, made where the used calls were made, that 4 or more recorders catch
+   2008: 36% (used below); 39% if any sound at the right moment counts
+   2011: 75% (used below); 79% if any sound at the right moment counts
+   2013: 83% (used below); 88% if any sound at the right moment counts
+--- 5. made-up seasons in which so many of 100 heard calls get an answer, and answers are lost at the rate of their year (200 each)
+   5 of 100: ratio 1.13 (1.02 to 1.24); as low as the real 1.108 in 43.5%; rule says "sooner" in 26%, "no change that matters" in 36%
+   10 of 100: ratio 1.22 (1.10 to 1.32); as low as the real 1.108 in 6.0%; rule says "sooner" in 80%, "no change that matters" in 5%
+   15 of 100: ratio 1.30 (1.18 to 1.41); as low as the real 1.108 in 0.5%; rule says "sooner" in 94%, "no change that matters" in 0%
+   20 of 100: ratio 1.38 (1.26 to 1.49); as low as the real 1.108 in 0.0%; rule says "sooner" in 100%, "no change that matters" in 0%

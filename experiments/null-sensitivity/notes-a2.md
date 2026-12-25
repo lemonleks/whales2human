@@ -1,0 +1,17 @@
+- 2026-12-24. Helper shared by a1, a2, a4: a124_common.py (readers, displacement, cue list). It replaces the S06 reader and the hashing of S06 files (each file really hashed once per process). Program SHA-256 checked. No program text changed.
+- 2026-12-24. Displacement: one Delta per date, rounded to 0.1 s, same for every tag of the date. Source and target samples both limited to on_whale_s..min(off_whale_s, release - 30 s, record end). At real alignment the record is untouched.
+- 2026-12-24. A response is planted only if all of it (start to return) lies inside the displaced on-animal span.
+- 2026-12-24. 'held to X s' and 'back by Y s' are counted from the start of the response (core.pulse).
+- 2026-12-24. A cue is any annotated call with S01 Whale != 1. No call on these tags has label 0; roles 2 to 11 occur. The count is in note (label0).
+- 2026-12-24. Share by date (vary): one Beta draw per date for all its tags.
+- 2026-12-24. change is averaged over cue cases kept by the program in the PLANTED run, with the unplanted value taken at the same times. Planting can alter which cases are kept.
+- 2026-12-24. note fields for draw < 200: cue = scored cue cases, first = those that start a bout, answered = those that got a response, own = change over the answered ones.
+- 2026-12-24. rng cells outside the grid: 99 for S, 98 for G3. Cell number = position in CELLS.
+- 2026-12-24. PLAN PROBLEM, not changed by me: a bout is chained (each cue within 10 s of the previous cue joins it) and only its first cue is answered. Cues come every few seconds, so most scored cue cases are never answered even at q = 1. 'Every whale answers' then means every bout. W2H_BOUTS=refractory (off by default) answers a cue if the last answered-or-skipped trigger was more than 10 s ago; it exists only so the lead can compare.
+- 2026-12-24. Roll only; pitch and depth unchanged. Overlapping responses add up with their own random sides; roll wraps at +-180 deg.
+- 2026-12-24. Slow = at least 0.5 s over five clicks. Bouts use first arrivals; latency counts from the fifth.
+- 2026-12-24. S = median |5 s roll change| in deg over all scored windows; base_rate = share with >= 10 deg. change is in event-rate points; note gives deg = mean size of the difference in degrees.
+- 2026-12-24. passed = the rule as quoted in plan section 3 (support, gain >= .01, slopes > 0, deletions > 0, corrected tail < .05). The page's supported checks go to note as guards=1/0, only for passing worlds.
+- 2026-12-24. If fewer than three dates keep a window and the program stops with an error: stat empty, support 0. Any other error is raised.
+- 2026-12-24. The scored roll rate is .478 at real alignment and .260 in displaced worlds. It falls smoothly with displacement (.35-.41 at 60 s, .30-.31 at 120 s, .21-.22 at 200-300 s). Rolling and hearing codas share minutes, not only seconds. B0 removes that too.
+- 2026-12-24. G3 FAILS as written: planted 34.5 deg, realised 11.4 over all slow windows (33%), 34.2 over answered ones. Cause: 73 of 304 slow windows start a bout. With refractory bouts 21.6 (62%).

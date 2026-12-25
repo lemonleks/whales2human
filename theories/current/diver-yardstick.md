@@ -141,6 +141,8 @@ The author's [second program](../../experiments/diver-yardstick/check.py) and it
 
 Use the count of joint moves beside any forecast, with strangers as chance and whole groups as the unit. **Next test:** sperm whales tagged in one close group, with distances: does the share keep rising below half a kilometre? For a real yardstick: 15 or more groups of beaked whales that the taggers saw together. The [tags of 2018 off Hatteras](https://github.com/williamcioffi/zc_series) hold more, at one depth every five minutes.
 
+**Added on 25 December 2026, [T-2828](two-yardsticks.md):** a yardstick for another measure of company, photographs instead of dives. An animal once photographed near another is there again after eight months or more 31 points more often than a far one in killer whales, 13 in sperm whales and 0.4 in humpbacks. It does not touch the numbers on this page.
+
 ## Sources
 
 - **Erin A. Falcone, Gregory S. Schorr, Stephanie L. Watwood, Stacy L. DeRuiter, Alexandre N. Zerbini, Russel D. Andrews, Ronald P. Morrissey and David J. Moretti** (2017), [Diving behaviour of Cuvier's beaked whales exposed to two types of military sonar](https://doi.org/10.1098/rsos.170629), [data](https://doi.org/10.5061/dryad.125g5), CC0, read from the [Zenodo copy](https://zenodo.org/records/4952811) ([S2750F](../../SOURCES.md#s2750f-goose-beaked-whales-off-california)). They tagged the whales and marked the deep dives and the sonar times.

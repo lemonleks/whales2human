@@ -1,0 +1,30 @@
+Steps between two rows of one day, 5 km or more apart, that need more than 30 km/h (2 h at most between the rows)
+  SEFSC GoMMAPPS Vessel Survey 2018 Summer                     30 of 83
+  AMAPPS Southeast Shipboard Cruise Summer 2016                26 of 172
+  SEFSC GoMMAPPS Vessel Survey 2017 Summer                     13 of 94
+  SEFSC GoMMAPPS Vessel Survey 2018 Winter                     3 of 28
+  SEFSC GoMex Oceanic 1994                                     7 of 365
+  NEFSC Harbor Porpoise 1991                                   1 of 101
+  all surveys but the four odd ones: 12 of 7327
+Pairs of surveys with ten or more dates in common: dates, median and largest of the least distance on a date
+  NEFSC 1995 AJ9501 (Part I) + NEFSC 1995 pe9501: 14 dates, 48.3 and 180.6 km
+  NEFSC Survey 1998 1 + SEFSC Atlantic surveys, 1998 (3): 18 dates, 587.7 and 1134.0 km
+  NEFSC Survey 1998 2 + SEFSC Atlantic surveys, 1998 (3): 10 dates, 1649.4 and 2308.3 km
+  AMAPPS Southeast Shipboard Cruise Summer 2016 + AMAPPS Northeast Shipboard Cruise Summer 2016: 29 dates, 1001.8 and 2240.4 km
+  AMAPPS_NOAA/NMFS_NEFSCBoat2011 + AMAPPS Northeast Shipboard Cruise Summer 2011: 36 dates, 0.0 and 2.1 km
+  NOAA Ship Gordon Gunter Vessel Line-transect Survey 2021 (GU2103) + AMAPPS Northeast Shipboard Cruise Summer 2021: 15 dates, 320.2 and 854.3 km
+Atlantic by the rule of the plan
+  as planned                                     meetings 1081 | 5-20 2.31 (1.71-3.84) | over fixed places 1.70 (1.20-2.97) | 20-50 1.01 (0.77-1.66) | 50-100 0.97 (0.67-1.70) | near yes, steep True, separate from none
+  without the second copy of the 2011 cruise     meetings 1079 | 5-20 2.19 (1.60-3.92) | over fixed places 1.60 (1.14-2.97) | 20-50 0.96 (0.72-1.72) | 50-100 0.92 (0.63-1.70) | near yes, steep True, separate from none
+  without the sperm whale cruise of 2000         meetings 1054 | 5-20 2.27 (1.69-3.80) | over fixed places 1.68 (1.20-3.05) | 20-50 0.99 (0.77-1.64) | 50-100 0.94 (0.65-1.69) | near yes, steep True, separate from none
+  without both                                   meetings 1052 | 5-20 2.16 (1.61-3.57) | over fixed places 1.59 (1.12-2.78) | 20-50 0.95 (0.73-1.59) | 50-100 0.90 (0.62-1.45) | near yes, steep True, separate from 50
+  without the four odd surveys                   meetings 963 | 5-20 2.19 (1.63-3.87) | over fixed places 1.62 (1.15-2.90) | 20-50 0.98 (0.76-1.67) | 50-100 0.92 (0.62-1.69) | near yes, steep True, separate from none
+  without all six                                meetings 934 | 5-20 2.03 (1.47-3.61) | over fixed places 1.52 (1.04-2.79) | 20-50 0.92 (0.69-1.60) | 50-100 0.85 (0.54-1.52) | near yes, steep True, separate from none
+One survey left out at a time
+  pacific, 55 surveys: not steep 2 ['16252004', '16512018']
+    pairs 5 to 20 km apart: 146 on 58 days, the five busiest days give 60 (41%)
+  atlantic, 41 surveys: no wide clump 41 | a distance is named 1 ['AMAPPS Northeast Shipboard Cruise Summer 2016 (50 km)']
+    pairs 5 to 20 km apart: 650 on 170 days, the five busiest days give 99 (15%)
+Whales written in one row
+  Atlantic, rows with a number: 1274 | one whale 53%, one or two 76%, five or more 7%
+  Pacific, sightings with a best estimate: 692 of 692 | one whale 31%, one or two 42%, five or more 48%

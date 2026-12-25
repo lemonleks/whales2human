@@ -1,0 +1,35 @@
+--- 1. size of a hidden answer: made-up seasons with a ratio as low as the real 1.108
+   no link            ratio 1.108 or less in 97% of 400, 1.108 or more in 3%
+   answers 3          ratio 1.108 or less in 48% of 100, 1.108 or more in 52%
+   answers 5          ratio 1.108 or less in 6% of 100, 1.108 or more in 94%
+   answers 10         ratio 1.108 or less in 0% of 100, 1.108 or more in 100%
+   answers 20         ratio 1.108 or less in 0% of 100, 1.108 or more in 100%
+   slow answers 10    ratio 1.108 or less in 94% of 100, 1.108 or more in 6%
+--- 2. all years, and years apart
+four scored years                            10-30 s:   230 seen  208.3 due  1.10 (0.96 to 1.27) | 30-90 s:   634 seen  607.5 due  1.04 (0.97 to 1.13)
+2008                                         10-30 s:   131 seen  100.0 due  1.31 (1.11 to 1.58) | 30-90 s:   337 seen  304.6 due  1.11 (1.00 to 1.22)
+2011                                         10-30 s:    38 seen   39.5 due  0.96 (0.66 to 1.44) | 30-90 s:   107 seen  111.7 due  0.96 (0.75 to 1.20)
+2013                                         10-30 s:    60 seen   67.4 due  0.89 (0.69 to 1.14) | 30-90 s:   187 seen  188.0 due  0.99 (0.86 to 1.15)
+2009                                         10-30 s:    41 seen   42.5 due  0.96 (0.75 to 1.12) | 30-90 s:   108 seen  122.7 due  0.88 (0.74 to 0.97)
+2010                                         10-30 s:    15 seen   17.9 due  0.84 (0.52 to 1.31) | 30-90 s:    54 seen   43.9 due  1.23 (0.91 to 1.72)
+2012                                         10-30 s:    60 seen   59.6 due  1.01 (0.78 to 1.63) | 30-90 s:   193 seen  174.6 due  1.11 (0.98 to 1.33)
+all seven years                              10-30 s:   346 seen  335.1 due  1.03 (0.92 to 1.15) | 30-90 s:   989 seen  953.0 due  1.04 (0.98 to 1.10)
+all seven years, both places steady          10-30 s:   207 seen  210.5 due  0.98 (0.85 to 1.13) | 30-90 s:   639 seen  608.3 due  1.05 (0.97 to 1.13)
+--- 3. where does the small excess sit?
+four years, both places steady               10-30 s:   125 seen  128.2 due  0.98 (0.80 to 1.19) | 30-90 s:   396 seen  381.0 due  1.04 (0.94 to 1.15)
+four years, neither place steady             10-30 s:    19 seen   10.2 due  1.87 (1.21 to 2.74) | 30-90 s:    36 seen   27.2 due  1.32 (0.71 to 2.17)
+four years, 6 or more recorders              10-30 s:    36 seen   38.9 due  0.93 (0.66 to 1.25) | 30-90 s:   112 seen  116.0 due  0.97 (0.76 to 1.18)
+four years, 7 or more recorders              10-30 s:    10 seen    9.9 due  1.01 (0.31 to 1.71) | 30-90 s:    19 seen   23.4 due  0.81 (0.38 to 1.34)
+four years, 5 to 10 km                       10-30 s:   134 seen  132.7 due  1.01 (0.84 to 1.21) | 30-90 s:   388 seen  384.6 due  1.01 (0.90 to 1.12)
+four years, 10 to 15 km                      10-30 s:    96 seen   75.7 due  1.27 (1.00 to 1.59) | 30-90 s:   246 seen  223.2 due  1.10 (0.97 to 1.26)
+four years, 15 to 30 km                      10-30 s:    86 seen   63.0 due  1.37 (1.08 to 1.67) | 30-90 s:   206 seen  190.1 due  1.08 (0.87 to 1.29)
+2008, both places steady                     10-30 s:    58 seen   48.0 due  1.21 (0.85 to 1.58) | 30-90 s:   176 seen  156.1 due  1.13 (0.96 to 1.30)
+2008, neither place steady                   10-30 s:    14 seen    7.7 due  1.82 (1.04 to 2.83) | 30-90 s:    24 seen   21.5 due  1.11 (0.43 to 2.04)
+2008, 6 or more recorders                    10-30 s:     7 seen    7.9 due  0.89 (0.33 to 1.91) | 30-90 s:    25 seen   25.2 due  0.99 (0.68 to 1.37)
+2008, 5 to 10 km                             10-30 s:    74 seen   62.8 due  1.18 (0.94 to 1.44) | 30-90 s:   215 seen  197.3 due  1.09 (0.91 to 1.28)
+2008, 10 to 15 km                            10-30 s:    57 seen   37.2 due  1.53 (1.12 to 2.03) | 30-90 s:   122 seen  110.6 due  1.10 (0.91 to 1.35)
+2008, 15 to 30 km                            10-30 s:    19 seen   15.2 due  1.25 (0.56 to 2.58) | 30-90 s:    45 seen   46.8 due  0.96 (0.72 to 1.53)
+--- 4. the nine days of T-2761, 2 to 10 April 2010, our places
+   calls 1482 crowded at 3 or more recorders 1103
+nine days, no crowding rule                  10-30 s:   475 seen  232.1 due  2.05 (1.68 to 2.62) | 30-90 s:   386 seen  469.0 due  0.82 (0.61 to 1.01)
+nine days, with it                           10-30 s:     7 seen    7.5 due  0.93 (0.39 to 1.70) | 30-90 s:    25 seen   17.4 due  1.43 (0.74 to 2.22)

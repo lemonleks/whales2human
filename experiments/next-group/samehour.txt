@@ -1,0 +1,10 @@
+pacific | 1 to 2 hours later: 5-20 km 42 found, 2.7 expected; 20-50 km 35, 5.6 | first over second 2.52 (1.38-4.49)
+  made-up sea: independent                                      median 0.90, lower limit above 1 in 1%
+  made-up sea: the same, three times stronger on sperm whales   median 1.08, lower limit above 1 in 3%
+  made-up sea: fixed good spots, 25 km                          median 1.28, lower limit above 1 in 3%
+  made-up sea: clumps, 40 km, x3                                median 1.45, lower limit above 1 in 5%
+atlantic | 1 to 2 hours later: 5-20 km 123 found, 38.4 expected; 20-50 km 128, 60.8 | first over second 1.52 (1.18-2.01)
+  made-up sea: independent                                      median 0.97, lower limit above 1 in 2%
+  made-up sea: the same, three times stronger on sperm whales   median 1.08, lower limit above 1 in 12%
+  made-up sea: fixed good spots, 25 km                          median 1.42, lower limit above 1 in 50%
+  made-up sea: clumps, 40 km, x3                                median 1.32, lower limit above 1 in 40%

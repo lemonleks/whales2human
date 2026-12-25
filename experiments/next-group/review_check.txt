@@ -1,0 +1,31 @@
+PART 1. The plan, recounted. Rate = found over expected, divided by the same at 100-200 km (95%, whole surveys drawn)
+  sightings with sperm whales on effort 692, without angle or distance 1
+PACIFIC searched km 558459, days 4266, surveys 55 | meetings 691 on 483 days, 128 with two or more | others 22238
+  found    [43, 63, 83, 95, 62, 21] 
+  expected [1.3, 3.4, 8.2, 20.0, 23.0, 13.0]
+  as planned                                                     N 7.78 (4.13-16.23) | 10-20 6.26 (3.48-12.86) | M 2.95 (1.60-6.01) | P 1.66 (0.93-3.21) | pairs [43, 63, 83, 95, 62, 21]
+  N not one group 8.74 (4.80-17.48) | N other kinds 1.15 (0.87-1.53) | N fixed 0.94 (0.62-1.28) | N over others 6.79 (3.36-15.32) | N over fixed 8.32 (3.90-19.64) | M over others 2.75 (1.37-6.15)
+ATLANTIC searched km 124081, days 1155, surveys 41 | meetings 1081 on 432 days, 242 with two or more | others 8005
+  found    [225, 302, 348, 425, 302, 77] 
+  expected [50.7, 52.8, 95.9, 223.1, 164.6, 40.6]
+  as planned                                                     N 2.31 (1.76-3.83) | 10-20 1.92 (1.46-3.18) | M 1.01 (0.78-1.66) | P 0.97 (0.68-1.64) | pairs [225, 302, 348, 425, 302, 77]
+  N not one group 2.26 (1.74-3.69) | N other kinds 0.73 (0.55-0.99) | N fixed 1.36 (1.20-1.55) | N over others 3.15 (1.93-5.82) | N over fixed 1.70 (1.25-2.86) | M over others 1.18 (0.77-2.24)
+
+PART 2. Attacks, chosen after reading the output
+PACIFIC: near pairs (5-20 km) 146 on 58 days; the five busiest days give 60 (41%); days with one near pair or more: 58 of 4266
+  each ring over the fixed-place control: 5-10 11.59 (4.31-42.46) | 10-20 6.79 (3.25-16.48) | 20-50 2.87 (1.54-6.17)
+  leaving out one survey at a time (55): "steep" fails in 2; a safe distance of 50 km is named in 0; M lower limit above 1 in 55
+ATLANTIC: near pairs (5-20 km) 650 on 170 days; the five busiest days give 99 (15%); days with one near pair or more: 170 of 1155
+  each ring over the fixed-place control: 5-10 1.99 (1.38-3.47) | 10-20 1.46 (1.07-2.48) | 20-50 0.81 (0.63-1.35)
+  leaving out one survey at a time (41): "steep" fails in 0; a safe distance of 50 km is named in 1; M lower limit above 1 in 0
+ATLANTIC whales per meeting: 1 in 51%, 1-2 in 75%, 5 or more in 7%
+  track from rows of other animals only, meetings inside it (649) N 2.55 (1.77-5.23) | 10-20 2.14 (1.45-4.40) | M 0.94 (0.63-1.95) | P 0.98 (0.59-1.91) | pairs [135, 188, 222, 215, 164, 41]
+                                                                 N over fixed 1.70 (1.11-3.45)
+  without Gomex Sperm Whale Survey 2000 and the 2011 double (1052) N 2.16 (1.60-3.65) | 10-20 1.78 (1.31-2.97) | M 0.95 (0.73-1.59) | P 0.90 (0.63-1.51) | pairs [223, 301, 343, 422, 297, 77]
+                                                                 N over fixed 1.59 (1.12-2.80)
+  without GoMMAPPS and AMAPPS SE 2016 (jumps over 30 km/h) (963) N 2.19 (1.60-3.82) | 10-20 1.83 (1.34-3.20) | M 0.98 (0.73-1.71) | P 0.92 (0.60-1.69) | pairs [201, 271, 320, 398, 274, 73]
+                                                                 N over fixed 1.62 (1.11-2.92)
+  one meeting per 5 km                                           N 2.04 (1.56-3.41) | 10-20 1.58 (1.19-2.66) | M 0.97 (0.78-1.61) | P 0.83 (0.64-1.36) | pairs [5, 208, 210, 301, 185, 55]
+                                                                 N over fixed 1.46 (1.09-2.41), 10-20 over fixed 1.17 (0.86-1.96)
+  one meeting per 10 km                                          N 1.34 (1.02-2.08) | 10-20 2.05 (1.56-3.19) | M 1.09 (0.85-1.77) | P 1.00 (0.77-1.58) | pairs [0, 1, 161, 203, 135, 34]
+                                                                 N over fixed 0.98 (0.72-1.58), 10-20 over fixed 1.55 (1.14-2.48)

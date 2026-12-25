@@ -1,0 +1,14 @@
+cases 495 development 426 later 69
+all 495 cases, outcomes and cues agree with the scorer (largest cue difference 5.0e-10)
+
+development: 426 cases, wearer started after 191
+date n started: 106a 13 3 · 114b 5 4 · 119a 24 6 · 061b 277 126 · 078a 36 19 · 085a 37 20 · 090a 34 13
+wearer started after 100/215 less surprising and 91/211 more surprising endings
+mean surprise before a start minus before none: +0.0244 on 6 dates, two-sided permutation p 0.279
+same for the signed departure: -0.0228 on 6 dates, p 0.397
+
+later: 69 cases, wearer started after 35
+date n started: 091a 9 9 · 097a 17 5 · 100b 13 10 · 103a 15 3 · 115b 6 3 · 133a 5 2 · 134a 4 3
+wearer started after 18/37 less surprising and 17/32 more surprising endings
+mean surprise before a start minus before none: +0.0009 on 4 dates, two-sided permutation p 0.985
+same for the signed departure: +0.0575 on 4 dates, p 0.342

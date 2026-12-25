@@ -1,0 +1,6 @@
+around in 30% of visits, friend brought with chance 0.1: following 1 times 0.90, following 2 times 1.80, following 3 times 2.70 | same haul, nobody follows 2.4
+around in 30% of visits, friend brought with chance 0.3: following 1 times 0.83, following 2 times 1.61, following 3 times 2.47 | same haul, nobody follows 4.9
+around in 30% of visits, friend brought with chance 0.8: following 1 times 0.48, following 2 times 1.01, following 3 times 1.45 | same haul, nobody follows 10.6
+around in 60% of visits, friend brought with chance 0.1: following 1 times 0.96, following 2 times 1.93, following 3 times 2.82 | same haul, nobody follows 2.3
+around in 60% of visits, friend brought with chance 0.3: following 1 times 0.88, following 2 times 1.76, following 3 times 2.55 | same haul, nobody follows 4.6
+around in 60% of visits, friend brought with chance 0.8: following 1 times 0.62, following 2 times 1.21, following 3 times 1.76 | same haul, nobody follows 9.1

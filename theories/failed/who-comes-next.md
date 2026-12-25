@@ -37,6 +37,8 @@ A rule that is right 49.6% of the time gets 49 or more of 72 with probability .0
 
 We also planned to ask whether A's presence forecasts the arrival of F and U, the one pair that the paper names. On planted data that test said "yes" in 30 of 200 worlds where families merely visit in the same weeks (limit 20). **The gate failed, so we did not score it.** The gate also showed that the comparison above would not notice a true link between two units. It judges a published number and nothing more.
 
+**A cross-note, 25 December 2026.** The same kind of question on killer whales, where families, ships and hours are known: a family is not seen more often at a ship once a usual companion has been there ([T-2819](ship-companions.md)). It is another species and another log, and it leaves a small rise open.
+
 ## Limits
 
 - Our pairs are a reconstruction, and not a close one: 377 against the paper's 358, and 238 runs of days against 232. We count 102 runs of a single day, the paper ten. We cannot explain that. Of ours, 213 are neither "same" nor "nobody", or 158 if both days must have whales. The paper has 164. The plan asked for about 164 and we missed it, so the verdict had to hold on both sets of pairs. It did, in the main coding.

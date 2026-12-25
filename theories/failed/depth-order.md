@@ -13,6 +13,8 @@ open.
 · [Recording audit](../../experiments/depth-order-audit.md)
 · [Replay every case](../../experiments/README.md#five-click-order-and-listener-depth)
 
+**Tried on planted answers, 25 December 2026:** this test [mostly rejects the idea even when every whale answers with a move of ordinary size, so the rejection reads as "not shown"](../current/which-no.md) ([#2818](https://github.com/DenisSergeevitch/whales2human/pull/2818)). The result below is unchanged.
+
 ## What could the third click add?
 
 Imagine five clicks with the same four gaps. Put the longer gaps first

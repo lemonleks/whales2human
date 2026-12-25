@@ -1,0 +1,36 @@
+years 2007 2008 2011 2013 | calls 8206 | days 181 with calls due 115 | weeks 31
+MAIN seen 230 due 207.6 (before the division by 1.029: 201.7)
+{'R': 1.108, 'lo': 0.957, 'hi': 1.269, 'p_hi': 0.053, 'p_lo': 0.948, 'no_day': 1.087, 'no_year': 0.952, 'long_': 1.043}
+worlds without a link: 95% of ratios 0.88 to 1.13
+VERDICT undecided
+   2007 seen 1 due 0.6 ratio 1.75
+   2008 seen 131 due 103.5 ratio 1.27
+   2011 seen 38 due 40.3 ratio 0.94
+   2013 seen 60 due 63.2 ratio 0.95
+   five days furthest from what was due (seen, due): [('2011-03-16', 2, 7.3), ('2008-03-14', 6, 1.5), ('2008-04-02', 5, 0.8), ('2008-03-27', 6, 2.4), ('2013-02-22', 7, 10.2)]
+   days above 56 below 60
+10 to 15 s after arrival                           seen    48  due    52.9  ratio 0.91 (0.65 to 1.21)
+15 to 20 s after arrival                           seen    68  due    50.9  ratio 1.34 (0.98 to 1.66)
+20 to 30 s after arrival                           seen   114  due   103.8  ratio 1.10 (0.91 to 1.34)
+30 to 45 s after arrival                           seen   156  due   153.9  ratio 1.01 (0.86 to 1.18)
+45 to 60 s after arrival                           seen   161  due   143.9  ratio 1.12 (0.95 to 1.32)
+60 to 90 s after arrival                           seen   317  due   309.9  ratio 1.02 (0.90 to 1.14)
+30 to 90 s after arrival                           seen   634  due   607.7  ratio 1.04 (0.97 to 1.13)
+90 to 120 s after arrival                          seen   291  due   306.1  ratio 0.95 (0.83 to 1.08)
+0 to 2 km                                          seen   372  due   374.0  ratio 0.99 (0.83 to 1.23)
+2 to 5 km                                          seen   174  due   161.3  ratio 1.08 (0.93 to 1.24)
+5 to 7.5 km                                        seen    86  due    77.4  ratio 1.11 (0.87 to 1.38)
+7.5 to 10 km                                       seen    48  due    55.3  ratio 0.87 (0.64 to 1.11)
+10 to 15 km                                        seen    96  due    75.1  ratio 1.28 (1.01 to 1.59)
+15 to 30 km                                        seen    86  due    65.1  ratio 1.32 (1.03 to 1.63)
+up to the end of March                             seen   118  due   113.6  ratio 1.04 (0.84 to 1.26)
+April and May                                      seen   112  due    94.1  ratio 1.19 (0.95 to 1.49)
+both places steady                                 seen   125  due   127.3  ratio 0.98 (0.80 to 1.17)
+crowded at up to 0 recorders                       seen    74  due    59.2  ratio 1.25 (0.94 to 1.62)
+crowded at up to 1 recorders                       seen   141  due   123.4  ratio 1.14 (0.94 to 1.36)
+crowded at up to 3 recorders                       seen   339  due   314.8  ratio 1.08 (0.96 to 1.22)
+no crowding rule                                   seen   752  due   704.6  ratio 1.07 (0.97 to 1.20)
+no crowding rule, sound still on its way           seen    78  due    98.0  ratio 0.80 (0.62 to 0.98)
+no crowding rule, 0 to 10 s                        seen   388  due   352.5  ratio 1.10 (0.95 to 1.25)
+first call opens a spell, 10 to 90 s after         seen   530  due   482.2  ratio 1.10 (1.00 to 1.22)
+mirror: second call closes a spell                 seen   517  due   482.4  ratio 1.07 (0.97 to 1.18)

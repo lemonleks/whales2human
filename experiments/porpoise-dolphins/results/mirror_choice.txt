@@ -1,0 +1,3 @@
+T-2769, 20 made-up tables without any reaction
+  all visits: missing after +0.00, mirror -0.05 (-0.26 to +0.13), scored 238, mirror visits 273
+  visits the check keeps: missing after +0.01, mirror -1.26 (-2.02 to -0.83), scored 214, mirror visits 98

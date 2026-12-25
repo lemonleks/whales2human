@@ -1,0 +1,14 @@
+pacific searched km 558459, meetings 676
+  later meetings by ring [29, 44, 64, 84, 59, 22]
+  km searched later by ring [1485, 2075, 4486, 12058, 14194, 7943]
+  meetings per 1000 km [19.5, 21.2, 14.3, 7.0, 4.2, 2.8]
+  5-20 km over 100-200 km: 5.26 (3.01 to 11.28)
+  20-50 km over 100-200 km: 2.30 (1.25 to 4.96)
+  50-100 km over 100-200 km: 1.37 (0.78 to 2.71)
+atlantic searched km 124081, meetings 1081
+  later meetings by ring [225, 302, 348, 425, 302, 77]
+  km searched later by ring [4588, 4712, 8634, 20709, 15380, 3984]
+  meetings per 1000 km [49.0, 64.1, 40.3, 20.5, 19.6, 19.3]
+  5-20 km over 100-200 km: 1.90 (1.28 to 3.25)
+  20-50 km over 100-200 km: 0.85 (0.58 to 1.44)
+  50-100 km over 100-200 km: 0.81 (0.52 to 1.41)

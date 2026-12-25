@@ -1,0 +1,10 @@
+1. T-2757 in full: what the committed rule says about the hours without dolphins, which score.txt does not print
+  answer fewer, perhaps hidden. All scored hours +0.345 (+0.102 to +0.572), visits 97; only hours without dolphins +0.131 (-0.158 to +0.387), visits 90
+  dolphins heard in the first scored hour of 0.36 of the visits, in the second of 0.16, in one or both of 0.45
+  with dolphins in one or both scored hours: visits 44, missing +0.630 (+0.346 to +0.917)
+  with none in either: visits 53, missing +0.022 (-0.406 to +0.308)
+2. How often would such a sea give "loss"? The calendar weeks of the real table drawn with return 1000 times, then the committed answer. The full loss, no made-up visits
+  T-2752: weeks 30, loss 0.77, no 0.00, stopped by the mirror alone 0.04
+  T-2769: weeks 33, loss 0.89, no 0.00, stopped by the mirror alone 0.11
+  T-2672: weeks 34, loss 0.68, no 0.00, stopped by the mirror alone 0.30
+  T-2757: weeks 27, loss 0.76, no 0.00, stopped by the mirror alone 0.06

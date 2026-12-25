@@ -1,0 +1,15 @@
+all rows
+   companion new at the last haul                     57/909                       ratio 0.96 (0.66 to 1.39)
+   companion there for longer                         38/769                       ratio 1.07 (0.68 to 1.69)
+   new, B itself there 1 to 10 days before counted    57/909                       ratio 1.03 (0.73 to 1.45)
+      that term: B there 1 to 10 days before          252/1377                     ratio 3.71 (2.92 to 4.71)
+   second haul of a visit only                        14/301 against 128/2048      ratio 0.74 (0.39 to 1.39)
+sure absences
+   companion new at the last haul                     14/419                       ratio 0.62 (0.37 to 1.03)
+   companion there for longer                         22/640                       ratio 0.86 (0.46 to 1.61)
+   new, B itself there 1 to 10 days before counted    14/419                       ratio 0.72 (0.45 to 1.15)
+      that term: B there 1 to 10 days before          222/1272                     ratio 3.44 (2.65 to 4.48)
+   second haul of a visit only                        2/124 against 128/2048       ratio 0.34 (0.08 to 1.37)
+made-up one 2.5/50/97.5%: companion new at the last haul [1.68 2.49 3.33], companion there for longer [1.15 2.03 2.77], new, B itself there 1 to 10 days before counted [1.67 2.42 3.26], that term: B there 1 to 10 days before [1.34 2.05 2.83], second haul of a visit only [1.68 2.43 3.76]
+made-up two 2.5/50/97.5%: companion new at the last haul [1.81 2.89 3.82], companion there for longer [1.86 2.49 4.11], new, B itself there 1 to 10 days before counted [1.79 2.84 3.66], that term: B there 1 to 10 days before [1.52 1.9  2.57], second haul of a visit only [1.59 2.78 4.66]
+made-up three 2.5/50/97.5%: companion new at the last haul [2.2  3.01 4.5 ], companion there for longer [2.11 3.09 4.62], new, B itself there 1 to 10 days before counted [2.21 2.94 4.38], that term: B there 1 to 10 days before [1.33 1.78 2.44], second haul of a visit only [1.83 3.05 4.87]

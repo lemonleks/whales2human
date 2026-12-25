@@ -22,6 +22,8 @@ the same margin. That pattern is consistent with a shared state, such as
 the pair descending together while the caller used *a*. It does not show a
 response to the sound.
 
+**Tried on planted answers, 25 December 2026:** this test [mostly rejects the idea even when every whale answers with a move of ordinary size, so the rejection reads as "not shown"](../current/which-no.md) ([#2818](https://github.com/DenisSergeevitch/whales2human/pull/2818)). The result below is unchanged.
+
 ## The test
 
 - **Caller A**: the wearer of one tag. Its coda's spectral category comes

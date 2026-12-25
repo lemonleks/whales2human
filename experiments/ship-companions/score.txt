@@ -1,0 +1,8 @@
+like enough to the made-up tables: True
+all rows: companion there, turned up 95 of 1678; none there 484 of 8417; odds ratio 1.00 (errors 0.17 by blocks, 0.17 by families); due with no following 2.20, 95% 1.70 to 2.83
+sure absences: companion there, turned up 36 of 1059; none there 484 of 8417; odds ratio 0.74 (errors 0.26 by blocks, 0.24 by families); due with no following 2.09, 95% 1.38 to 3.00
+STRENGTH OF FOLLOWING 0.28 | yes from 2.04, no (doubling excluded) below 1.21, tripling excluded below 1.80 | share of tables with no following at or above it 1.000, of doubled at or below it 0.000, of tripled 0.000
+VERDICT NO
+90% point of tables with no following 1.58
+appears 150, vanishes 158 beside a usual companion that stays; ratio over other pairs 0.72; made-up 95%: one [0.73 1.08], two [0.8  1.16], three [0.82 1.18]
+time turned round: ratios 1.35, 1.18; forward over turned round 0.74, 0.63; made-up 95%: one [0.68 1.14], two [0.75 1.3 ], three [0.87 1.43]

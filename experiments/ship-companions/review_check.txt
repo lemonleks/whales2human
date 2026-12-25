@@ -1,0 +1,20 @@
+hauls 1463, dates 874, ships 11, families 17, steps 725, blocks 194, hauls without a place 7, usual pairs per year 15.8
+
+miss chance <= 1.0: companion there 95 of 1678, none at the last haul 484 of 8417; ratio exact 1.00, tied-weights form 1.00
+   of "none at the last haul": companion at an earlier haul of the 24 h 9 of 224 (its own ratio 0.80); no companion at all 475 of 8193
+   errors: blocks 0.171, families 0.168, both at once 0.201 -> 0.67 to 1.48; with 16 degrees of freedom 0.65 to 1.53
+   blocks of dates drawn anew 1,000 times: 0.70 to 1.34
+   chance level, companion list handed to other families, 400 times: median 1.00, 95% 0.79 to 1.30; at or above the real one 0.49
+
+miss chance <= 0.15: companion there 36 of 1059, none at the last haul 484 of 8417; ratio exact 0.72, tied-weights form 0.74
+   of "none at the last haul": companion at an earlier haul of the 24 h 9 of 224 (its own ratio 0.75); no companion at all 475 of 8193
+   errors: blocks 0.260, families 0.236, both at once 0.289 -> 0.42 to 1.31; with 16 degrees of freedom 0.40 to 1.37
+   blocks of dates drawn anew 1,000 times: 0.45 to 1.21
+   chance level, companion list handed to other families, 400 times: median 1.00, 95% 0.67 to 1.36; at or above the real one 0.95
+
+steps shorter than 1 h 10, 1 to 3 h 178, median 5.5 h; photographs filed under two hauls 0 of 129262
+only steps of 1 h or more: 95 of 1639 against 483 of 8348, ratio 1.00
+steps of 0 minutes (two hauls of one ship logged at the same minute): 1
+line numbers of the two hauls of a step differ by exactly 1 in 255 of 725 steps, by 2 or more in 469
+   neighbouring line numbers: 34 of 613 against 154 of 2907, ratio 1.11 (0.60 to 2.05)
+   other steps: 61 of 1065 against 330 of 5510, ratio 0.94 (0.67 to 1.31)

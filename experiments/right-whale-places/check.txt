@@ -1,0 +1,5 @@
+2007 used 189 seen 1 usual in 20 s 0.6
+2008 used 4412 seen 131 usual in 20 s 100.6
+2011 used 1396 seen 38 usual in 20 s 39.2
+2013 used 2209 seen 60 usual in 20 s 61.4
+all: used 8206 seen 230 usual 201.7 ratio before the division 1.140 | calls whose number of arrivals does not agree 0

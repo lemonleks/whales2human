@@ -4,6 +4,8 @@
 
 [@levdikpavel · PR #31](https://github.com/DenisSergeevitch/whales2human/pull/31) · Exploratory reuse of [Sharma et al. dialogue annotations](../../SOURCES.md#s01-dominica-dialogues) and [Jacobs et al. tag measurements](../../SOURCES.md#s06-depth-and-posture). Codex chose the question, froze the [plan](https://github.com/levdikpavel/whales2human/blob/1c6b912f916256c04aaeac05ec268a3bbc73d430/experiments/roll-plan.md), implemented the [replay](../../experiments/README.md#recipient-roll), challenged the result and independently recomputed it. All calculations share recordings.
 
+**Tried on planted answers, 25 December 2026:** this test [mostly rejects the idea even when every whale answers with a move of ordinary size, so the rejection reads as "not shown"](../current/which-no.md) ([#2818](https://github.com/DenisSergeevitch/whales2human/pull/2818)). The result below is unchanged.
+
 ## The prediction
 
 Roll is rotation around the whale's long axis. It can change even when the head points the same way. [W02](../../discoveries/dive.md) linked fast openings to the **caller's** travel. I expected more banking by the potential recipient after a slower opening, allowing for the wearer's earlier motion and shared activity.

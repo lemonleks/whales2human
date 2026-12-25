@@ -1,0 +1,10 @@
+recorders 29 recorder days 5178 dates 233
+pieces with porpoises 0.0222, with dolphins 0.0287; hours with porpoises 0.102
+T-2752 visits 2707; scored 89 weeks 28 dates 59 mirror 97 sum of expected 243.7916664205482
+T-2769 visits 3388; scored 246 weeks 31 dates 121 mirror 227 expected pieces 331.2109166326006
+T-2672 visits 3627; scored 252 weeks 34 dates 133 mirror 263
+T-2757 visits 3627; starts 2131 scored 97 weeks 25 mirror 77
+own curve, hour and tide : arrivals 2206 dates 225 weeks 36 in each block [1087, 1748, 2206, 2206, 2206, 1575, 1242, 978, 478, 1434, 1408] expected pieces [557.0, 476.0, 633.0, 725.0, 796.0, 592.0, 494.0, 406.0, 388.0, 1402.0, 1270.0]
+own curve, hour only : arrivals 2300 dates 227 weeks 36 in each block [1165, 1832, 2300, 2300, 2300, 1633, 1294, 1025, 501, 1461, 1444] expected pieces [595.0, 460.0, 600.0, 690.0, 731.0, 549.0, 446.0, 358.0, 386.0, 1339.0, 1236.0]
+neighbours: times 1342 dates 192
+  scored 1227 recorders 29 in each block [382, 934, 1227, 1227, 1227, 1146, 985, 746, 237, 488, 528] expected pieces [173.0, 241.0, 331.0, 333.0, 366.0, 382.0, 347.0, 252.0, 119.0, 419.0, 471.0]

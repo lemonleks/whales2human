@@ -144,6 +144,8 @@ So a coast, a season or a lasting current is not the reason. Something in the wa
 - Only 66 of the 562 near steps (12%) are of strangers.
 - The 2013 companions include the one pair of [#1931](https://github.com/DenisSergeevitch/whales2human/pull/1931), whose hourly agreement was known.
 
+**Added on 25 December 2026.** Being within 20 km of other sperm whales is ordinary. Survey ships met more of them 5 to 20 km from an earlier meeting 2 to 8 times as often as 100 to 200 km from it ([T-2820](next-group.md)). No number here changes.
+
 ## What would settle it
 
 Two groups tagged apart that meet, with positions every hour. If the place does it, they turn together from the first hour near each other. If they join, the likeness grows after they meet and stays when they move to other water.

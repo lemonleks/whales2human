@@ -1,0 +1,42 @@
+
+===== sperm
+named rows 6193 whales 2629 dates 1712 whale-days with own place and time 4541
+pairs of one day, same source: {'near': 2316, None: 4847, 'far': 1961} dates {'near': 694, None: 748, 'far': 393}
+later days whale-days 196 first dates 97 whales A 85
+later months whale-days 158 first dates 85 whales A 61
+later years whale-days 419 first dates 165 whales A 198
+earlier days whale-days 194 first dates 97 whales A 83
+earlier months whale-days 168 first dates 87 whales A 74
+earlier years whale-days 439 first dates 177 whales A 214
+place check, days: whale-days 102, first dates 54
+place check, years: whale-days 384, first dates 155
+days units {'months': 46, 'weeks': 66, 'families': 41, 'whales A': 85} largest family holds 52 of 196 | areas [('CE', 191), ('SM', 5)]
+years units {'months': 64, 'weeks': 119, 'families': 114, 'whales A': 198} largest family holds 75 of 419 | areas [('CE', 407), ('SM', 12)]
+
+===== humpback
+named rows 11200 whales 2056 dates 1893 whale-days with own place and time 4981
+pairs of one day, same source: {None: 8192, 'near': 2542, 'far': 5394} dates {None: 727, 'near': 543, 'far': 482}
+later days whale-days 596 first dates 199 whales A 271
+later months whale-days 486 first dates 189 whales A 185
+later years whale-days 457 first dates 170 whales A 186
+earlier days whale-days 612 first dates 205 whales A 267
+earlier months whale-days 447 first dates 183 whales A 179
+earlier years whale-days 611 first dates 205 whales A 233
+place check, days: whale-days 401, first dates 166
+place check, years: whale-days 389, first dates 159
+days units {'months': 40, 'weeks': 105, 'families': 179, 'whales A': 271} largest family holds 237 of 596 | areas [('north Iceland', 590), ('Westfjords', 3), ('Svalbard', 2), ('Barents coast', 1)]
+years units {'months': 39, 'weeks': 98, 'families': 123, 'whales A': 186} largest family holds 195 of 457 | areas [('north Iceland', 450), ('Svalbard', 2), ('Westfjords', 2), ('Barents coast', 2), ('other 22 -2', 1)]
+
+===== killer
+named rows 4374 whales 754 dates 1016 whale-days with own place and time 3414
+pairs of one day, same source: {'near': 4335, None: 4474, 'far': 1057} dates {'near': 587, None: 325, 'far': 126}
+later days whale-days 183 first dates 58 whales A 109
+later months whale-days 258 first dates 77 whales A 132
+later years whale-days 278 first dates 65 whales A 163
+earlier days whale-days 186 first dates 58 whales A 110
+earlier months whale-days 251 first dates 79 whales A 138
+earlier years whale-days 429 first dates 99 whales A 205
+place check, days: whale-days 52, first dates 21
+place check, years: whale-days 211, first dates 57
+days units {'months': 24, 'weeks': 43, 'families': 29, 'whales A': 109} largest family holds 48 of 183 | areas [('south-east Alaska, north', 92), ('Salish Sea', 30), ('Monterey', 25), ('south California', 21), ('Kenai', 15)]
+years units {'months': 31, 'weeks': 50, 'families': 44, 'whales A': 163} largest family holds 77 of 278 | areas [('south-east Alaska, north', 127), ('Salish Sea', 78), ('Monterey', 39), ('Kenai', 17), ('south California', 17)]

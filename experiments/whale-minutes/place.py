@@ -114,7 +114,7 @@ def step(side, w, day, order):
 
 
 def moved(rows, stamps):
-    """The day from which on a recorder leaned another way, if there is one. Two verticals must gain more than they do in any of 40 random orders of the days"""
+    """The first day with echoes on which a recorder leaned another way, if there is one. Two verticals must gain more than they do in any of 40 random orders of the days"""
     side, w = planes(rows, stamps)
     day, rng = stamps.astype("U8"), np.random.default_rng(0)
     days = sorted(set(day))
@@ -124,7 +124,7 @@ def moved(rows, stamps):
 
 def settled(pool, paths, cal):
     """The vertical of these recordings, their minutes with echoes, and when the recording of each begins. Which sound passes for an echo depends on the vertical, and with the mast
-    alone a lean comes out too small. So the echoes are looked for again with the vertical that came out, until it stays"""
+    alone a lean comes out too small. So the echoes are looked for again with the vertical that came out, until it stays within 0.3 degrees"""
     up = MAST
     for _ in range(9):
         found = pool.map(minutes, [(p, cal | {"up": up}) for p in paths], chunksize=4)

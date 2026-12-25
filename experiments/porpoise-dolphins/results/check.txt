@@ -1,0 +1,8 @@
+own curve, 3 h before: arrivals 2206, heard 1815, expected 2154.5, missing +0.158 (-0.086 to +0.368)
+own curve, 1 h before: arrivals 2206, heard 561, expected 795.8, missing +0.295 (+0.040 to +0.499)
+own curve, +1 h: arrivals 1575, heard 233, expected 592.0, missing +0.606 (+0.486 to +0.718)
+own curve, +2 h: arrivals 1242, heard 295, expected 494.1, missing +0.403 (+0.214 to +0.566)
+T-2752: scored 89, missing +0.471 (+0.188 to +0.643, not widened), left out {'not recorded': 1467, 'none before': 1075, 'few days': 76}
+T-2752, mirror: scored 97, missing -0.191 (-0.618 to +0.178, not widened), left out {'not recorded': 1467, 'none before': 1083, 'few days': 60}
+T-2769: scored 246, missing +0.558 (+0.402 to +0.693, not widened), left out {'not recorded': 1221, 'none before': 1878, 'few days': 43}
+T-2769, mirror: scored 227, missing -0.076 (-0.355 to +0.271, not widened), left out {'none before': 1925, 'not recorded': 1205, 'few days': 31}

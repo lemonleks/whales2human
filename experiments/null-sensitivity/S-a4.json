@@ -1,0 +1,11 @@
+{
+ "S": 12.371890222722374,
+ "unit": "deg, median absolute deviation of |pitch| four seconds after the decision, all scored cases",
+ "median_tilt": 15.19486563894999,
+ "median_4s_change": 2.190295546527814,
+ "worlds": 200,
+ "cases": 12218,
+ "cases_per_world": 61.09,
+ "cue_cases_per_world": 35.0,
+ "share_of_cue_cases_that_start_a_bout": 0.22857142857142856
+}

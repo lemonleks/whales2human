@@ -2,7 +2,7 @@
 
   python3 check.py              the tables of this folder against published paces, pulses, slow clicks and depths. A minute, needs only this repository
   python3 check.py findings     the shared pace of #1978 and #2022, scored by its own program on the published whales and on ours from the same recordings. Needs numpy, numba, scipy
-  python3 check.py two CLICKS   the same whales on two recorders 280 m apart: do both put them at one depth? CLICKS is a folder with their files of the release. Needs numpy, pyarrow
+  python3 check.py two CLICKS   the same whales on two recorders side by side: do both put them at one depth? CLICKS is a folder with their files of the release. Needs pyarrow too
   python3 check.py clicks OUT   what listen.py kept in OUT, with the arrays of #2069, against its starts and stops: are the clicks the same?
   python3 check.py directions OUT   how far apart are the directions that the arrays of #2069 and ours give for the same clicks of whales?
 

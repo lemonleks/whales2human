@@ -1,0 +1,476 @@
+report.py: every cell, with Wilson 95% intervals. 'as low' = share of worlds with a statistic at or below the published one.
+Cells: q = share of calls answered, m = size in ordinary moves, f = fraction, r = share of buzz minutes, real_ = in place, drop_ = largest date unanswered.
+
+## a1  published 0.238734  errors 0
+zero           n  1000 pass 0.002 (0.001-0.007) survive 0.007 support 0.90 | as low 0.9830 (0.973-0.989) median -0.048101 change +0.0000 no stat 0
+q1_m0.5        n   200 pass 0.000 (0.000-0.019) survive 0.015 support 0.99 | as low 0.9800 (0.950-0.992) median -0.041292 change +0.4430 no stat 0
+q1_m1          n  1000 pass 0.016 (0.010-0.026) survive 0.039 support 0.97 | as low 0.9500 (0.935-0.962) median -0.027207 change +0.8952 no stat 0
+q1_m2          n   200 pass 0.070 (0.042-0.114) survive 0.180 support 0.94 | as low 0.8050 (0.745-0.854) median +0.035027 change +2.0679 no stat 0
+q1_m4          n   200 pass 0.485 (0.417-0.554) survive 0.765 support 0.91 | as low 0.1750 (0.129-0.234) median +0.600005 change +5.0805 no stat 0
+q0.5_m1        n  1000 pass 0.005 (0.002-0.012) survive 0.014 support 0.94 | as low 0.9770 (0.966-0.985) median -0.038015 change +0.4276 no stat 0
+q0.5_m2        n   200 pass 0.025 (0.011-0.057) survive 0.050 support 0.97 | as low 0.9350 (0.892-0.962) median -0.035420 change +0.9508 no stat 0
+q0.2_m1        n  1000 pass 0.001 (0.000-0.006) survive 0.006 support 0.93 | as low 0.9830 (0.973-0.989) median -0.041298 change +0.1531 no stat 0
+q0.2_m2        n   200 pass 0.005 (0.001-0.028) survive 0.020 support 0.91 | as low 0.9700 (0.936-0.986) median -0.035032 change +0.3597 no stat 0
+vary_m1        n  1000 pass 0.008 (0.004-0.016) survive 0.033 support 0.96 | as low 0.9540 (0.939-0.965) median -0.031300 change +0.6910 no stat 0
+real_q1_m1     n   400 pass 0.000 (0.000-0.010) survive 1.000 support 1.00 | as low 0.0000 (0.000-0.010) median +0.663475 change +2.8388 no stat 0
+drop_q1_m1     n   200 pass 0.010 (0.003-0.036) survive 0.040 support 0.95 | as low 0.9600 (0.923-0.980) median -0.034719 change +0.6032 no stat 0
+real_q0.5_m1   n   400 pass 0.000 (0.000-0.010) survive 0.853 support 1.00 | as low 0.1325 (0.103-0.169) median +0.392142 change +1.4054 no stat 0
+real_q0.2_m1   n   400 pass 0.000 (0.000-0.010) survive 0.640 support 1.00 | as low 0.3175 (0.274-0.365) median +0.289356 change +0.6248 no stat 0
+D80 none  D5 none  scored calls answered at 'all' 0.66  base flagged True  highest pass 0.485
+labels of the plan, withdrawn by its section 10: could not notice; open; gates failed: none
+
+## a2  published -0.0050589  errors 0
+zero           n  2000 pass 0.000 (0.000-0.002) survive 0.002 support 1.00 | as low 0.0290 (0.023-0.037) median -0.000593 change +0.0000 no stat 0
+q1_m0.5        n   200 pass 0.000 (0.000-0.019) survive 0.000 support 1.00 | as low 0.0250 (0.011-0.057) median -0.000675 change +0.0036 no stat 0
+q1_m1          n  2000 pass 0.002 (0.001-0.005) survive 0.008 support 1.00 | as low 0.0525 (0.044-0.063) median -0.000784 change +0.0236 no stat 0
+q1_m2          n   200 pass 0.025 (0.011-0.057) survive 0.045 support 1.00 | as low 0.1050 (0.070-0.155) median -0.000798 change +0.1235 no stat 0
+q1_m4          n   200 pass 0.345 (0.283-0.413) survive 0.440 support 1.00 | as low 0.0850 (0.054-0.132) median +0.007816 change +0.2901 no stat 0
+q0.5_m1        n  2000 pass 0.002 (0.001-0.005) survive 0.004 support 1.00 | as low 0.0415 (0.034-0.051) median -0.000705 change +0.0097 no stat 0
+q0.5_m2        n   200 pass 0.005 (0.001-0.028) survive 0.025 support 1.00 | as low 0.0850 (0.054-0.132) median -0.001193 change +0.0615 no stat 0
+q0.2_m1        n  2000 pass 0.001 (0.000-0.003) survive 0.002 support 1.00 | as low 0.0320 (0.025-0.041) median -0.000577 change +0.0042 no stat 0
+q0.2_m2        n   200 pass 0.000 (0.000-0.019) survive 0.005 support 1.00 | as low 0.0450 (0.024-0.083) median -0.000720 change +0.0219 no stat 0
+vary_m1        n  2000 pass 0.002 (0.001-0.004) survive 0.004 support 1.00 | as low 0.0455 (0.037-0.056) median -0.000720 change +0.0185 no stat 0
+real_q1_m1     n   400 pass 0.000 (0.000-0.010) survive 0.000 support 1.00 | as low 0.0475 (0.031-0.073) median -0.001821 change +0.0695 no stat 0
+drop_q1_m1     n   200 pass 0.000 (0.000-0.019) survive 0.000 support 1.00 | as low 0.0750 (0.046-0.120) median -0.000804 change +0.0133 no stat 0
+real_q0.5_m1   n   400 pass 0.000 (0.000-0.010) survive 0.000 support 1.00 | as low 0.1050 (0.079-0.139) median -0.002152 change +0.0322 no stat 0
+real_q0.2_m1   n   400 pass 0.000 (0.000-0.010) survive 0.000 support 1.00 | as low 0.1475 (0.116-0.186) median -0.003855 change +0.0137 no stat 0
+D80 none  D5 q1_m0.5  scored calls answered at 'all' 0.47  base flagged False  highest pass 0.345
+labels of the plan, withdrawn by its section 10: could not notice; open; gates failed: none
+
+## a3  published -0.09207701  errors 0
+zero           n  1000 pass 0.018 (0.011-0.028) survive 0.079 support 1.00 | as low 0.0000 (0.000-0.004) median -0.001980 change +0.0000 no stat 0
+q1_f0.1        n   200 pass 0.040 (0.020-0.077) survive 0.165 support 1.00 | as low 0.0000 (0.000-0.019) median +0.006703 change -0.0364 no stat 0
+q1_f0.25       n   200 pass 0.135 (0.094-0.189) survive 0.305 support 1.00 | as low 0.0000 (0.000-0.019) median +0.015158 change -0.0985 no stat 0
+q1_f0.5        n  1000 pass 0.552 (0.521-0.583) survive 0.707 support 1.00 | as low 0.0000 (0.000-0.004) median +0.046087 change -0.2298 no stat 0
+q1_f0.9        n   200 pass 0.990 (0.964-0.997) survive 0.995 support 1.00 | as low 0.0000 (0.000-0.019) median +0.118972 change -0.6248 no stat 0
+q0.5_f0.25     n   200 pass 0.050 (0.027-0.090) survive 0.215 support 1.00 | as low 0.0000 (0.000-0.019) median +0.009797 change -0.0497 no stat 0
+q0.5_f0.5      n  1000 pass 0.211 (0.187-0.237) survive 0.386 support 1.00 | as low 0.0010 (0.000-0.006) median +0.021233 change -0.1138 no stat 0
+q0.2_f0.25     n   200 pass 0.025 (0.011-0.057) survive 0.135 support 1.00 | as low 0.0050 (0.001-0.028) median +0.004244 change -0.0199 no stat 0
+q0.2_f0.5      n  1000 pass 0.046 (0.035-0.061) survive 0.176 support 1.00 | as low 0.0000 (0.000-0.004) median +0.010336 change -0.0469 no stat 0
+vary_f0.5      n  1000 pass 0.404 (0.374-0.435) survive 0.605 support 1.00 | as low 0.0000 (0.000-0.004) median +0.036945 change -0.1863 no stat 0
+real_q1_f0.5   n   400 pass 0.000 (0.000-0.010) survive 0.000 support 1.00 | as low 0.0000 (0.000-0.010) median -0.022129 change -0.2206 no stat 0
+drop_q1_f0.5   n   200 pass 0.330 (0.269-0.398) survive 0.655 support 1.00 | as low 0.0000 (0.000-0.019) median +0.034303 change -0.1050 no stat 0
+real_q0.5_f0.5 n   400 pass 0.000 (0.000-0.010) survive 0.000 support 1.00 | as low 0.0100 (0.004-0.025) median -0.053699 change -0.1078 no stat 0
+real_q0.2_f0.5 n   400 pass 0.000 (0.000-0.010) survive 0.000 support 1.00 | as low 0.1000 (0.074-0.133) median -0.071659 change -0.0435 no stat 0
+one_zero       n   200 pass 0.000 (0.000-0.019) survive 0.060 support 1.00 | as low 0.0050 (0.001-0.028) median -0.025347 change +0.0000 no stat 0
+one_q1_f0.5    n   200 pass 0.710 (0.644-0.768) survive 0.885 support 1.00 | as low 0.0000 (0.000-0.019) median +0.043321 change -0.2209 no stat 0
+D80 q1_f0.9  D5 q1_f0.1  scored calls answered at 'all' 0.44  base flagged True  highest pass 0.990
+labels of the plan, withdrawn by its section 10: could not notice; limited no; gates failed: none
+
+## a4  published -0.20613973  errors 0
+zero           n  1000 pass 0.000 (0.000-0.004) survive 0.125 support 1.00 | as low 0.2670 (0.241-0.295) median -0.129227 change +0.0000 no stat 0
+q1_f0.1        n   200 pass 0.000 (0.000-0.019) survive 0.440 support 1.00 | as low 0.0450 (0.024-0.083) median -0.009320 change -1.5774 no stat 0
+q1_f0.25       n   200 pass 0.025 (0.011-0.057) survive 0.860 support 1.00 | as low 0.0050 (0.001-0.028) median +0.095198 change -3.7959 no stat 0
+q1_f0.5        n  1000 pass 0.089 (0.073-0.108) survive 0.996 support 1.00 | as low 0.0000 (0.000-0.004) median +0.161272 change -7.7880 no stat 0
+q1_f0.9        n   200 pass 0.205 (0.155-0.266) survive 1.000 support 1.00 | as low 0.0000 (0.000-0.019) median +0.218045 change -14.0596 no stat 0
+q0.5_f0.25     n   200 pass 0.000 (0.000-0.019) survive 0.450 support 1.00 | as low 0.0350 (0.017-0.070) median -0.011248 change -1.9826 no stat 0
+q0.5_f0.5      n  1000 pass 0.014 (0.008-0.023) survive 0.621 support 1.00 | as low 0.0090 (0.005-0.017) median +0.036068 change -3.9490 no stat 0
+q0.2_f0.25     n   200 pass 0.000 (0.000-0.019) survive 0.275 support 1.00 | as low 0.1300 (0.090-0.184) median -0.082052 change -0.8005 no stat 0
+q0.2_f0.5      n  1000 pass 0.002 (0.001-0.007) survive 0.263 support 1.00 | as low 0.1220 (0.103-0.144) median -0.063998 change -1.5104 no stat 0
+vary_f0.5      n  1000 pass 0.043 (0.032-0.057) survive 0.857 support 1.00 | as low 0.0070 (0.003-0.014) median +0.119100 change -6.4081 no stat 0
+real_q1_f0.5   n   400 pass 0.003 (0.000-0.014) survive 1.000 support 1.00 | as low 0.0000 (0.000-0.010) median +0.278747 change -8.3509 no stat 0
+drop_q1_f0.5   n   200 pass 0.000 (0.000-0.019) survive 0.085 support 1.00 | as low 0.1450 (0.103-0.200) median -0.104772 change -0.9196 no stat 0
+real_q0.5_f0.5 n   400 pass 0.000 (0.000-0.010) survive 0.630 support 1.00 | as low 0.0200 (0.010-0.039) median +0.056989 change -4.1967 no stat 0
+real_q0.2_f0.5 n   400 pass 0.000 (0.000-0.010) survive 0.175 support 1.00 | as low 0.1650 (0.132-0.205) median -0.116564 change -1.6743 no stat 0
+D80 none  D5 q1_f0.1  scored calls answered at 'all' 0.37  base flagged False  highest pass 0.205
+labels of the plan, withdrawn by its section 10: could not notice; informative no, strong; gates failed: none
+
+## a5  published -0.02077  errors 0
+zero           n  1000 pass 0.019 (0.012-0.029) survive 0.208 support 1.00 | as low 0.0010 (0.000-0.006) median -0.001496 change +0.0000 no stat 0
+q1_m0.5        n   200 pass 0.700 (0.633-0.759) survive 0.910 support 1.00 | as low 0.0000 (0.000-0.019) median +0.007430 change +0.1067 no stat 0
+q1_m1          n  1000 pass 0.988 (0.979-0.993) survive 1.000 support 1.00 | as low 0.0000 (0.000-0.004) median +0.015390 change +0.2149 no stat 0
+q1_m2          n   200 pass 1.000 (0.981-1.000) survive 1.000 support 1.00 | as low 0.0000 (0.000-0.019) median +0.021779 change +0.2655 no stat 0
+q1_m4          n   200 pass 1.000 (0.981-1.000) survive 1.000 support 1.00 | as low 0.0000 (0.000-0.019) median +0.022486 change +0.2492 no stat 0
+q0.5_m1        n  1000 pass 0.742 (0.714-0.768) survive 0.933 support 1.00 | as low 0.0000 (0.000-0.004) median +0.007411 change +0.1041 no stat 0
+q0.5_m2        n   200 pass 0.925 (0.880-0.954) survive 0.980 support 1.00 | as low 0.0000 (0.000-0.019) median +0.011525 change +0.1260 no stat 0
+q0.2_m1        n  1000 pass 0.207 (0.183-0.233) survive 0.607 support 1.00 | as low 0.0000 (0.000-0.004) median +0.002727 change +0.0401 no stat 0
+q0.2_m2        n   200 pass 0.310 (0.250-0.377) survive 0.745 support 1.00 | as low 0.0000 (0.000-0.019) median +0.003996 change +0.0482 no stat 0
+vary_m1        n  1000 pass 0.870 (0.848-0.889) survive 0.968 support 1.00 | as low 0.0000 (0.000-0.004) median +0.012054 change +0.1758 no stat 0
+real_q1_m1     n   400 pass 0.037 (0.023-0.061) survive 0.275 support 1.00 | as low 0.0000 (0.000-0.010) median -0.001225 change +0.2338 no stat 0
+drop_q1_m1     n   200 pass 0.765 (0.702-0.818) survive 0.965 support 1.00 | as low 0.0000 (0.000-0.019) median +0.008913 change +0.0590 no stat 0
+real_q0.5_m1   n   400 pass 0.000 (0.000-0.010) survive 0.000 support 1.00 | as low 0.0000 (0.000-0.010) median -0.010458 change +0.1165 no stat 0
+real_q0.2_m1   n   400 pass 0.000 (0.000-0.010) survive 0.000 support 1.00 | as low 0.0025 (0.000-0.014) median -0.016652 change +0.0488 no stat 0
+D80 q1_m1  D5 q1_m0.5  scored calls answered at 'all' 0.46  base flagged True  highest pass 1.000
+labels of the plan, withdrawn by its section 10: depends on the base; limited no; gates failed: none
+
+## a6  published -0.020231  errors 0
+zero           n  2000 pass 0.046 (0.038-0.057) survive 0.046 support 1.00 | as low 0.5385 (0.517-0.560) median -0.028995 change +0.0000 no stat 0
+q1_m0.5        n   200 pass 0.060 (0.035-0.102) survive 0.060 support 1.00 | as low 0.5350 (0.466-0.603) median -0.030481 change +0.0680 no stat 0
+q1_m1          n  2000 pass 0.049 (0.040-0.059) survive 0.049 support 1.00 | as low 0.5625 (0.541-0.584) median -0.039839 change +0.1361 no stat 0
+q1_m2          n   200 pass 0.050 (0.027-0.090) survive 0.050 support 1.00 | as low 0.5400 (0.471-0.608) median -0.039406 change +0.2721 no stat 0
+q1_m4          n   200 pass 0.065 (0.038-0.108) survive 0.065 support 1.00 | as low 0.5850 (0.516-0.651) median -0.117652 change +0.5450 no stat 0
+q0.5_m1        n  2000 pass 0.045 (0.037-0.056) survive 0.045 support 1.00 | as low 0.5370 (0.515-0.559) median -0.032470 change +0.0669 no stat 0
+q0.5_m2        n   200 pass 0.055 (0.031-0.096) survive 0.055 support 1.00 | as low 0.5350 (0.466-0.603) median -0.038980 change +0.1367 no stat 0
+q0.2_m1        n  2000 pass 0.042 (0.034-0.051) survive 0.042 support 1.00 | as low 0.5235 (0.502-0.545) median -0.027758 change +0.0261 no stat 0
+q0.2_m2        n   200 pass 0.035 (0.017-0.070) survive 0.035 support 1.00 | as low 0.5800 (0.511-0.646) median -0.039816 change +0.0545 no stat 0
+vary_m1        n  2000 pass 0.056 (0.046-0.066) survive 0.056 support 1.00 | as low 0.5335 (0.512-0.555) median -0.029450 change +0.1093 no stat 0
+real_q1_m1     n   400 pass 0.000 (0.000-0.010) survive 0.000 support 1.00 | as low 1.0000 (0.990-1.000) median -0.220542 change +0.8610 no stat 0
+drop_q1_m1     n   200 pass 0.025 (0.011-0.057) survive 0.025 support 1.00 | as low 0.5800 (0.511-0.646) median -0.043855 change +0.0728 no stat 0
+real_q0.5_m1   n   400 pass 0.000 (0.000-0.010) survive 0.000 support 1.00 | as low 1.0000 (0.990-1.000) median -0.120184 change +0.4314 no stat 0
+real_q0.2_m1   n   400 pass 0.000 (0.000-0.010) survive 0.000 support 1.00 | as low 0.9525 (0.927-0.969) median -0.064223 change +0.1701 no stat 0
+D80 none  D5 none  scored calls answered at 'all' nan  base flagged False  highest pass 0.065
+labels of the plan, withdrawn by its section 10: could not notice; open; gates failed: none
+
+## a7  published -0.90474  errors 0
+zero           n  1000 pass 0.001 (0.000-0.006) survive 0.001 support 1.00 | as low 0.3920 (0.362-0.423) median -0.760583 change +0.0000 no stat 0
+q1_m0.5        n   200 pass 0.440 (0.373-0.509) survive 0.440 support 1.00 | as low 0.0350 (0.017-0.070) median +0.809812 change +1.1064 no stat 0
+q1_m1          n  1000 pass 0.739 (0.711-0.765) survive 0.739 support 1.00 | as low 0.0000 (0.000-0.004) median +5.512145 change +2.1980 no stat 0
+q1_m2          n   200 pass 0.730 (0.665-0.787) survive 0.730 support 1.00 | as low 0.0000 (0.000-0.019) median +24.039195 change +4.3664 no stat 0
+q1_m4          n   200 pass 0.815 (0.755-0.863) survive 0.815 support 1.00 | as low 0.0000 (0.000-0.019) median +88.761828 change +8.5405 no stat 0
+q0.5_m1        n  1000 pass 0.381 (0.351-0.412) survive 0.381 support 1.00 | as low 0.0620 (0.049-0.079) median +0.701666 change +1.0961 no stat 0
+q0.5_m2        n   200 pass 0.685 (0.618-0.745) survive 0.685 support 1.00 | as low 0.0100 (0.003-0.036) median +4.701515 change +2.2080 no stat 0
+q0.2_m1        n  1000 pass 0.036 (0.026-0.049) survive 0.036 support 1.00 | as low 0.3000 (0.272-0.329) median -0.563731 change +0.4440 no stat 0
+q0.2_m2        n   200 pass 0.145 (0.103-0.200) survive 0.145 support 1.00 | as low 0.1900 (0.142-0.250) median -0.063968 change +0.8673 no stat 0
+vary_m1        n  1000 pass 0.633 (0.603-0.662) survive 0.633 support 1.00 | as low 0.0180 (0.011-0.028) median +3.079407 change +1.7640 no stat 0
+real_q1_m1     n   400 pass 1.000 (0.990-1.000) survive 1.000 support 1.00 | as low 0.0000 (0.000-0.010) median +2.688913 change +2.3069 no stat 0
+drop_q1_m1     n   200 pass 0.475 (0.407-0.544) survive 0.475 support 1.00 | as low 0.0150 (0.005-0.043) median +2.512112 change +1.6236 no stat 0
+real_q0.5_m1   n   400 pass 0.005 (0.001-0.018) survive 0.005 support 1.00 | as low 0.5300 (0.481-0.578) median -0.928368 change +1.1380 no stat 0
+real_q0.2_m1   n   400 pass 0.000 (0.000-0.010) survive 0.000 support 1.00 | as low 0.9975 (0.986-1.000) median -1.336164 change +0.4577 no stat 0
+D80 q1_m4  D5 q1_m0.5  scored calls answered at 'all' nan  base flagged False  highest pass 1.000
+labels of the plan, withdrawn by its section 10: depends on the base; informative no; gates failed: none
+
+## a8  published -0.00048308  errors 0
+zero           n  1000 pass 0.000 (0.000-0.004) survive 0.058 support 1.00 | as low 0.5370 (0.506-0.568) median -0.000564 change +0.0000 no stat 0
+q1_m0.5        n   200 pass 0.000 (0.000-0.019) survive 0.285 support 1.00 | as low 0.2450 (0.191-0.309) median +0.000994 change +0.0702 no stat 0
+q1_m1          n  1000 pass 0.014 (0.008-0.023) survive 0.394 support 1.00 | as low 0.1650 (0.143-0.189) median +0.003601 change +0.1403 no stat 0
+q1_m2          n   200 pass 0.045 (0.024-0.083) survive 0.550 support 1.00 | as low 0.0750 (0.046-0.120) median +0.014349 change +0.2810 no stat 0
+q1_m4          n   200 pass 0.130 (0.090-0.184) survive 0.755 support 1.00 | as low 0.0700 (0.042-0.114) median +0.047684 change +0.5628 no stat 0
+q0.5_m1        n  1000 pass 0.001 (0.000-0.006) survive 0.224 support 1.00 | as low 0.3400 (0.311-0.370) median +0.000529 change +0.0695 no stat 0
+q0.5_m2        n   200 pass 0.000 (0.000-0.019) survive 0.310 support 1.00 | as low 0.2700 (0.213-0.335) median +0.002872 change +0.1391 no stat 0
+q0.2_m1        n  1000 pass 0.001 (0.000-0.006) survive 0.138 support 1.00 | as low 0.4680 (0.437-0.499) median -0.000370 change +0.0276 no stat 0
+q0.2_m2        n   200 pass 0.000 (0.000-0.019) survive 0.160 support 1.00 | as low 0.3950 (0.330-0.464) median +0.000114 change +0.0568 no stat 0
+vary_m1        n  1000 pass 0.009 (0.005-0.017) survive 0.319 support 1.00 | as low 0.2500 (0.224-0.278) median +0.002059 change +0.1113 no stat 0
+real_q1_m1     n   400 pass 0.000 (0.000-0.010) survive 0.090 support 1.00 | as low 0.0000 (0.000-0.010) median +0.018754 change +0.3411 no stat 0
+drop_q1_m1     n   200 pass 0.000 (0.000-0.019) survive 0.075 support 1.00 | as low 0.6300 (0.561-0.694) median -0.001179 change +0.0749 no stat 0
+real_q0.5_m1   n   400 pass 0.000 (0.000-0.010) survive 0.050 support 1.00 | as low 0.0100 (0.004-0.025) median +0.005425 change +0.1711 no stat 0
+real_q0.2_m1   n   400 pass 0.000 (0.000-0.010) survive 0.003 support 1.00 | as low 0.1400 (0.109-0.177) median +0.000882 change +0.0688 no stat 0
+D80 none  D5 none  scored calls answered at 'all' nan  base flagged False  highest pass 0.130
+labels of the plan, withdrawn by its section 10: could not notice; open; gates failed: none
+
+## b1  published -4.866237  errors 0
+zero           n  1000 pass 0.000 (0.000-0.004) survive 0.042 support 1.00 | as low 0.5370 (0.506-0.568) median -5.203723 change +0.0000 no stat 0
+q1_m0.5        n   200 pass 0.030 (0.014-0.064) survive 0.920 support 1.00 | as low 0.0000 (0.000-0.019) median +10.996932 change +19.0794 no stat 0
+q1_m1          n  1000 pass 0.316 (0.288-0.345) survive 0.998 support 1.00 | as low 0.0000 (0.000-0.004) median +24.997013 change +32.7634 no stat 0
+q1_m2          n   200 pass 0.695 (0.628-0.755) survive 1.000 support 1.00 | as low 0.0000 (0.000-0.019) median +37.477124 change +47.1935 no stat 0
+q1_m4          n   200 pass 0.695 (0.628-0.755) survive 1.000 support 1.00 | as low 0.0000 (0.000-0.019) median +37.760142 change +50.1391 no stat 0
+q0.5_m1        n  1000 pass 0.006 (0.003-0.013) survive 0.865 support 1.00 | as low 0.0010 (0.000-0.006) median +10.513300 change +17.2872 no stat 0
+q0.5_m2        n   200 pass 0.015 (0.005-0.043) survive 0.970 support 1.00 | as low 0.0000 (0.000-0.019) median +16.701833 change +22.8257 no stat 0
+q0.2_m1        n  1000 pass 0.000 (0.000-0.004) survive 0.338 support 1.00 | as low 0.1040 (0.087-0.124) median +0.767583 change +7.7045 no stat 0
+q0.2_m2        n   200 pass 0.000 (0.000-0.019) survive 0.445 support 1.00 | as low 0.0850 (0.054-0.132) median +2.541475 change +9.2050 no stat 0
+vary_m1        n  1000 pass 0.098 (0.081-0.118) survive 0.973 support 1.00 | as low 0.0000 (0.000-0.004) median +19.177335 change +26.4535 no stat 0
+real_q1_m1     n   400 pass 0.432 (0.385-0.481) survive 1.000 support 1.00 | as low 0.0000 (0.000-0.010) median +24.913466 change +32.4921 no stat 0
+drop_q1_m1     n   200 pass 0.000 (0.000-0.019) survive 0.835 support 1.00 | as low 0.0000 (0.000-0.019) median +11.841390 change +20.4250 no stat 0
+q1_5m          n   200 pass 0.000 (0.000-0.019) survive 0.085 support 1.00 | as low 0.3250 (0.264-0.393) median -2.961795 change +3.3676 no stat 0
+real_q0.5_m1   n   400 pass 0.000 (0.000-0.010) survive 0.940 support 1.00 | as low 0.0000 (0.000-0.010) median +11.171809 change +17.1210 no stat 0
+real_q0.2_m1   n   400 pass 0.000 (0.000-0.010) survive 0.455 support 1.00 | as low 0.0075 (0.003-0.022) median +1.693692 change +7.3502 no stat 0
+D80 none  D5 q1_m0.5  scored calls answered at 'all' nan  base flagged False  highest pass 0.695
+labels of the plan, withdrawn by its section 10: could not notice; informative no, strong; gates failed: none
+
+## b2  published 6.12446e-05  errors 0
+zero           n  1000 pass 0.027 (0.019-0.039) survive 0.341 support 1.00 | as low 0.0220 (0.015-0.033) median +0.000736 change +0.0000 no stat 0
+r.02           n   200 pass 0.020 (0.008-0.050) survive 0.365 support 1.00 | as low 0.0250 (0.011-0.057) median +0.000785 change +0.0058 no stat 0
+r.05           n   200 pass 0.050 (0.027-0.090) survive 0.465 support 1.00 | as low 0.0050 (0.001-0.028) median +0.000836 change +0.0136 no stat 0
+r.10           n  1000 pass 0.047 (0.036-0.062) survive 0.460 support 1.00 | as low 0.0060 (0.003-0.013) median +0.000860 change +0.0260 no stat 0
+r.20           n  1000 pass 0.095 (0.078-0.115) survive 0.581 support 1.00 | as low 0.0020 (0.001-0.007) median +0.000984 change +0.0500 no stat 0
+r.40           n   200 pass 0.190 (0.142-0.250) survive 0.710 support 1.00 | as low 0.0000 (0.000-0.019) median +0.001189 change +0.0911 no stat 0
+vary_r.20      n  1000 pass 0.076 (0.061-0.094) survive 0.527 support 1.00 | as low 0.0010 (0.000-0.006) median +0.000953 change +0.0407 no stat 0
+real_r.20      n   400 pass 0.000 (0.000-0.010) survive 0.343 support 1.00 | as low 0.0075 (0.003-0.022) median +0.000400 change +0.0539 no stat 0
+drop_r.20      n   200 pass 0.085 (0.054-0.132) survive 0.500 support 1.00 | as low 0.0050 (0.001-0.028) median +0.000879 change +0.0286 no stat 0
+r.04           n  1000 pass 0.025 (0.017-0.037) survive 0.394 support 1.00 | as low 0.0090 (0.005-0.017) median +0.000809 change +0.0107 no stat 0
+real_r.10      n   400 pass 0.000 (0.000-0.010) survive 0.083 support 1.00 | as low 0.0675 (0.047-0.096) median +0.000236 change +0.0284 no stat 0
+real_r.04      n   400 pass 0.000 (0.000-0.010) survive 0.003 support 1.00 | as low 0.1775 (0.143-0.218) median +0.000129 change +0.0116 no stat 0
+D80 none  D5 r.02  scored calls answered at 'all' nan  base flagged True  highest pass 0.190
+labels of the plan, withdrawn by its section 10: could not notice; limited no; gates failed: none
+
+
+extra.py: towards the buzz, checks added after the internal review
+near-q0.5            n 400 pass 0.000 as low as published 0.163 (0.130-0.202) median -0.07
+near-q1              n 400 pass 0.000 as low as published 0.070 (0.049-0.099) median +2.14
+near-real_q0.5       n 400 pass 0.000 as low as published 0.000 (0.000-0.010) median +2.80
+near-real_q1         n 400 pass 0.000 as low as published 0.000 (0.000-0.010) median +6.93
+recorded-q0.5        n 400 pass 0.000 as low as published 0.003 (0.000-0.014) median +9.48
+recorded-q1          n 400 pass 0.060 as low as published 0.000 (0.000-0.010) median +19.70
+recorded-real_q0.5   n 400 pass 0.000 as low as published 0.000 (0.000-0.010) median +9.86
+recorded-real_q1     n 400 pass 0.003 as low as published 0.000 (0.000-0.010) median +19.40
+
+marks.py: the two feeding tests without the dives whose marks are missing
+baseline minutes left out: 487
+b1 real record: {'stat': -5.433965, 'support': 1, 'survive': 0, 'passed': 0, 'cases': 1450} published -4.866237
+b2 real record: {'stat': -0.00064042, 'support': 1, 'survive': 0, 'passed': 0, 'cases': 3061} published 6.12446e-05
+b1 real record inside the middle 95% of the worlds without an answer: True (full run: True)
+b1-zero        n 200 pass 0.000 as low as the real record 0.395 (0.330-0.464)
+b1-q1_m1       n 200 pass 0.260 as low as the real record 0.000 (0.000-0.019)
+b1-q0.5_m1     n 200 pass 0.000 as low as the real record 0.005 (0.001-0.028)
+b1-real_q1_m1  n 200 pass 0.145 as low as the real record 0.000 (0.000-0.019)
+b2 real record inside the middle 95% of the worlds without an answer: True (full run: False)
+b2-zero        n 200 pass 0.020 as low as the real record 0.055 (0.031-0.096)
+b2-r.20        n 200 pass 0.125 as low as the real record 0.010 (0.003-0.036)
+b2-r.10        n 200 pass 0.035 as low as the real record 0.015 (0.005-0.043)
+b2-real_r.20   n 200 pass 0.000 as low as the real record 0.015 (0.005-0.043)
+
+
+check.py: a second agent's own program, 300 worlds a cell. pass = every condition, alt = without two checks that the plan left unclear
+a2     zero   n300 pass 0.000 alt 0.000 surv 0.007 s2 nan core nan <=pub 0.017 med -0.00045 [-0.004, 0.0076] chg 0.0000 chg2 0.0000 touch 0.000 sup 1.000 n 367 cue 317 dup 0
+a2     q1m1   n300 pass 0.000 alt 0.000 surv 0.007 s2 nan core nan <=pub 0.057 med -0.00091 [-0.0069, 0.0048] chg 0.7498 chg2 0.0244 touch 0.978 sup 1.000 n 367 cue 317 dup 0
+a2     q.5m1  n300 pass 0.000 alt 0.000 surv 0.000 s2 nan core nan <=pub 0.047 med -0.00068 [-0.0062, 0.0067] chg 0.4012 chg2 0.0104 touch 0.640 sup 1.000 n 369 cue 319 dup 0
+a2     q1m4   n300 pass 0.330 alt 0.330 surv 0.470 s2 nan core nan <=pub 0.100 med 0.00912 [-0.0377, 0.0469] chg 6.3513 chg2 0.2870 touch 0.978 sup 1.000 n 368 cue 317 dup 0
+a2     real   n300 pass 0.000 alt 0.000 surv 0.000 s2 nan core nan <=pub 0.057 med -0.00179 [-0.0059, 0.0016] chg 1.6402 chg2 0.0700 touch 0.978 sup 1.000 n 337 cue 304 dup 0
+a6     zero   n300 pass 0.053 alt 0.053 surv 0.053 s2 0.397 core nan <=pub 0.530 med -0.02946 [-3.0741, 6.3658] chg 0.0000 chg2 nan touch 0.000 sup 1.000 n 206 cue 110 dup 0
+a6     q1m1   n300 pass 0.050 alt 0.047 surv 0.050 s2 0.383 core nan <=pub 0.533 med -0.03121 [-2.8128, 5.2896] chg 0.1307 chg2 nan touch 1.000 sup 1.000 n 206 cue 110 dup 0
+a6     q.5m1  n300 pass 0.047 alt 0.047 surv 0.047 s2 0.397 core nan <=pub 0.543 med -0.02769 [-2.6802, 4.1786] chg 0.0640 chg2 nan touch 0.750 sup 1.000 n 206 cue 110 dup 0
+a6     q1m4   n300 pass 0.083 alt 0.087 surv 0.083 s2 0.430 core nan <=pub 0.543 med -0.04893 [-11.6148, 9.472] chg 0.5232 chg2 nan touch 1.000 sup 1.000 n 206 cue 110 dup 0
+a6     real   n300 pass 0.000 alt 0.000 surv 0.000 s2 0.000 core nan <=pub 1.000 med -0.24861 [-0.2954, -0.1867] chg 0.8282 chg2 nan touch 1.000 sup 1.000 n 206 cue 110 dup 0
+b1     zero   n300 pass 0.000 alt 0.000 surv 0.040 s2 nan core 0.000 <=pub 0.503 med -4.88030 [-12.4441, 2.1821] chg 0.0000 chg2 nan touch 0.000 sup 1.000 n 1629 cue 685 dup 0
+b1     q1m1   n300 pass 0.000 alt 0.043 surv 0.940 s2 nan core 0.043 <=pub 0.000 med 18.63885 [5.84, 30.2084] chg 31.8894 chg2 nan touch 0.906 sup 1.000 n 1924 cue 776 dup 0
+b1     q.5m1  n300 pass 0.000 alt 0.003 surv 0.840 s2 nan core 0.003 <=pub 0.003 med 11.00581 [0.646, 22.6953] chg 20.1116 chg2 nan touch 0.725 sup 1.000 n 1807 cue 745 dup 0
+b1     q1m4   n300 pass 0.003 alt 0.030 surv 0.973 s2 nan core 0.030 <=pub 0.000 med 21.04609 [6.6509, 31.7871] chg 36.3081 chg2 nan touch 0.907 sup 1.000 n 1945 cue 785 dup 0
+b1     real   n300 pass 0.000 alt 0.007 surv 0.990 s2 nan core 0.007 <=pub 0.000 med 19.39836 [12.1079, 27.0748] chg 29.4841 chg2 nan touch 0.919 sup 1.000 n 2019 cue 866 dup 0
+b1stop q1m1   n300 pass 0.000 alt 0.080 surv 0.970 s2 nan core 0.080 <=pub 0.000 med 17.67068 [7.4411, 30.2887] chg 31.8731 chg2 nan touch 0.908 sup 1.000 n 1915 cue 770 dup 0
+b1stop q.5m1  n300 pass 0.000 alt 0.003 surv 0.857 s2 nan core 0.003 <=pub 0.000 med 10.68397 [0.223, 20.5016] chg 20.0503 chg2 nan touch 0.730 sup 1.000 n 1801 cue 739 dup 0
+b1stop q1m4   n300 pass 0.000 alt 0.043 surv 0.950 s2 nan core 0.043 <=pub 0.000 med 19.88989 [6.5774, 33.4563] chg 36.3982 chg2 nan touch 0.912 sup 1.000 n 1937 cue 784 dup 0
+b1stop real   n300 pass 0.000 alt 0.007 surv 0.993 s2 nan core 0.007 <=pub 0.000 med 18.76684 [11.2494, 26.6527] chg 29.4283 chg2 nan touch 0.924 sup 1.000 n 1999 cue 855 dup 0
+b1cap  q1m1   n300 pass 0.003 alt 0.043 surv 0.953 s2 nan core 0.043 <=pub 0.000 med 16.36174 [6.0199, 27.7824] chg 29.8699 chg2 nan touch 0.933 sup 1.000 n 1927 cue 781 dup 0
+b1cap  q.5m1  n300 pass 0.000 alt 0.010 surv 0.810 s2 nan core 0.010 <=pub 0.003 med 9.44400 [-0.4815, 21.3452] chg 18.9150 chg2 nan touch 0.766 sup 1.000 n 1814 cue 747 dup 0
+b1cap  q1m4   n300 pass 0.010 alt 0.033 surv 0.950 s2 nan core 0.033 <=pub 0.000 med 17.15765 [6.0289, 28.765] chg 32.4357 chg2 nan touch 0.941 sup 1.000 n 1953 cue 791 dup 0
+b1cap  real   n300 pass 0.000 alt 0.000 surv 1.000 s2 nan core 0.000 <=pub 0.000 med 17.41732 [10.8348, 24.1353] chg 27.4947 chg2 nan touch 0.942 sup 1.000 n 2023 cue 866 dup 0
+
+
+table.py
+| Test | Planted answer | What arrives on average | Yes, moved | Yes, in place |
+| --- | --- | --- | ---: | ---: |
+| [buzz-depth-target](../failed/buzz-depth-target.md) · towards the depth of a feeding buzz | 70 m, at most 90 m | 33 m | 32 / 1 / 0 | 43 / 0 / 0 |
+| [level-pitch](../failed/level-pitch.md) · flatter posture after shrinking gaps | tilt halved | 8° flatter | 9 / 1 / <1 | <1 / 0 / 0 |
+| [pitch-neighbour](../failed/pitch-neighbour.md) · nose follows the rhythm of the other's gaps | 3.3° for each step of the rhythm | 2.2° | 74 / 38 / 4 | 100 / 0 / 0 |
+| [turn-window](../failed/turn-window.md) · less turning after a coda | turning halved | about 21% less turning | 55 / 21 / 5 | 0 / 0 / 0 † |
+| [delayed-motion](../failed/delayed-motion.md) · a jerk 4 to 6 s after a coda | one jolt of 1 s | a jerk in 21 more calls of 100 | 99 / 74 / 21 | 4 / 0 / 0 † |
+| [delayed-buzz](../failed/delayed-buzz.md) · own feeding 11 to 13 min after a buzz | a feeding minute after each fifth buzz minute | 5 more feeding minutes in 100 | 10 / 5 / 2 | 0 / 0 / 0 † |
+| [recipient-pitch](../failed/recipient-pitch.md) · nose down after a fast opening | 1.9° down | 0.9° | 2 / 0 / <1 | 0 / 0 / 0 † |
+| [recipient-roll](../failed/recipient-roll.md) · roll after a slow opening | 4.3° roll | rolls of 10° in 2 more calls of 100 | <1 / <1 / <1 | 0 / 0 / 0 |
+| [vowel-move](../failed/vowel-move.md) · deeper after an *a* coda | 0.21 m deeper | 0.14 m | 5 / 5 / 4 | 0 / 0 / 0 |
+| [depth-order](../failed/depth-order.md) · deeper after an opening that speeds up | 0.52 m deeper | 0.14 m | 1 / <1 / <1 | 0 / 0 / 0 |
+
+| Test | No answer | All | Half | A fifth |
+| --- | ---: | ---: | ---: | ---: |
+| buzz-depth-target | 54 | 0 | <1 | 10 |
+| level-pitch | 27 | 0 | 1 | 12 |
+| pitch-neighbour | 39 | 0 | 6 | 30 |
+| turn-window † | 0 | 0 | <1 | 0 |
+| delayed-motion † | <1 | 0 | 0 | 0 |
+| delayed-buzz † | 2 | <1 | 1 | 1 |
+| recipient-pitch † | 98 | 95 | 98 | 98 |
+| recipient-roll | 3 | 5 | 4 | 3 |
+| vowel-move | 54 | 56 | 54 | 52 |
+| depth-order | 54 | 16 | 34 | 47 |
+
+When all calls are answered, moved / in place. First: enough cases, but the rule for the idea to survive fails
+(for vowel-move and pitch-neighbour: any condition of the rule fails). Second: gain at or below zero, other conditions ignored
+buzz-depth-target <1 0 | 0 0
+level-pitch <1 0 | <1 0
+pitch-neighbour 26 0 | 0 0
+turn-window 29 100 | 7 100
+delayed-motion 0 72 | 0 72
+delayed-buzz 42 66 | <1 0
+recipient-pitch 93 0 | 62 0
+recipient-roll 99 100 | 70 90
+vowel-move 95 100 | 62 100
+depth-order 61 91 | 20 0
+depth-order, gain at or below zero on the seven development tags, on 103a, on at least one of the two:
+  moved 20 50 61
+  in place 0 91 91
+  nothing planted 70 60 90
+
+worlds {'b1': (1000, 1000, 400), 'a4': (1000, 1000, 400), 'a7': (1000, 1000, 400), 'a3': (1000, 1000, 400), 'a5': (1000, 1000, 400), 'b2': (1000, 1000, 400), 'a1': (1000, 1000, 400), 'a2': (2000, 2000, 400), 'a6': (2000, 2000, 400), 'a8': (1000, 1000, 400)}
+zero pass {'b1': np.float64(0.0), 'a4': np.float64(0.0), 'a7': np.float64(0.001), 'a3': np.float64(0.018), 'a5': np.float64(0.019), 'b2': np.float64(0.027), 'a1': np.float64(0.002), 'a2': np.float64(0.0), 'a6': np.float64(0.0465), 'a8': np.float64(0.0)}
+
+
+half.py
+yes / as low as published, in percent; full range, then half
+a1 zero 0.2 1.0 / 98.3 96.5 | q1_m1 1.6 0.5 / 95.0 94.5 | q0.5_m1 0.5 0.5 / 97.7 94.0 | q0.2_m1 0.1 1.0 / 98.3 95.0 | vary_m1 0.8 1.0 / 95.4 89.0 | (False, 'open') (False, 'open') same | worlds 200
+a2 zero 0.0 0.0 / 2.9 6.5 | q1_m1 0.2 0.0 / 5.2 9.0 | q0.5_m1 0.2 1.0 / 4.2 7.5 | q0.2_m1 0.1 0.5 / 3.2 6.0 | vary_m1 0.1 0.5 / 4.5 6.0 | (False, 'open') (False, 'open') same | worlds 200
+a3 zero 1.8 1.5 / 0.0 0.0 | q1_f0.5 55.2 48.5 / 0.0 0.0 | q0.5_f0.5 21.1 15.0 / 0.1 0.0 | q0.2_f0.5 4.6 5.5 / 0.0 0.0 | vary_f0.5 40.4 39.5 / 0.0 0.0 | (False, 'limited') (False, 'limited') same | worlds 200
+a4 zero 0.0 0.0 / 26.7 19.5 | q1_f0.5 8.9 8.5 / 0.0 0.0 | q0.5_f0.5 1.4 1.5 / 0.9 2.5 | q0.2_f0.5 0.2 0.5 / 12.2 7.0 | vary_f0.5 4.3 6.0 / 0.7 1.0 | (False, 'strong') (False, 'strong') same | worlds 200
+a5 zero 1.9 1.5 / 0.1 0.0 | q1_m1 98.8 97.0 / 0.0 0.0 | q0.5_m1 74.2 74.5 / 0.0 0.0 | q0.2_m1 20.7 20.0 / 0.0 0.0 | vary_m1 87.0 89.5 / 0.0 0.0 | (True, 'limited') (True, 'limited') same | worlds 200
+a6 zero 4.7 6.0 / 53.8 50.5 | q1_m1 4.9 3.5 / 56.2 59.5 | q0.5_m1 4.5 6.0 / 53.7 56.5 | q0.2_m1 4.2 7.0 / 52.3 59.0 | vary_m1 5.5 5.5 / 53.3 60.5 | (False, 'open') (False, 'open') same | worlds 200
+a7 zero 0.1 0.0 / 39.2 46.5 | q1_m1 73.9 67.5 / 0.0 0.0 | q0.5_m1 38.1 35.5 / 6.2 5.5 | q0.2_m1 3.6 4.0 / 30.0 34.5 | vary_m1 63.3 59.5 / 1.8 3.0 | (False, 'informative') (False, 'informative') same | worlds 200
+a8 zero 0.0 0.0 / 53.7 57.0 | q1_m1 1.4 1.5 / 16.5 21.5 | q0.5_m1 0.1 0.5 / 34.0 43.5 | q0.2_m1 0.1 0.0 / 46.8 56.5 | vary_m1 0.9 1.0 / 25.0 32.5 | (False, 'open') (False, 'open') same | worlds 200
+b1 zero 0.0 0.0 / 53.7 39.5 | q1_m1 31.6 38.0 / 0.0 0.0 | q0.5_m1 0.6 0.5 / 0.1 0.0 | q0.2_m1 0.0 0.0 / 10.4 5.5 | vary_m1 9.8 12.0 / 0.0 0.0 | (False, 'strong') (False, 'strong') same | worlds 200
+b2 zero 2.7 0.0 / 2.2 3.0 | r.20 9.5 5.5 / 0.2 0.0 | r.10 4.7 1.5 / 0.6 0.5 | r.04 2.5 0.0 / 0.9 1.0 | vary_r.20 7.6 2.5 / 0.1 0.0 | (False, 'limited') (False, 'strong') CHANGED | worlds 200
+tests whose label changes: 1
+
+
+Real runs and wrapper checks
+== a1
+S {'S': 1.8810842477471368, 'unit': 'deg, median |pitch now - pitch 5 s later| over all scored cases', 'worlds': 200, 'cases': 12235, 'cases_per_world': 61.175, 'cue_cases_per_world': 16.78, 'worlds_without_cue': 0}
+G1 ('5.810903', '6.385559', '6.146825') 1788/3600 42 True
+G2 retired with support True
+G3 planted 15.05 realised over all cue cases 32.81 guards=0;label0=0;cue=6;first=6;answered=6;own=32.8645
+physical check 20 records per tag; largest step / record's largest 1.009 bad [('q1_m4', 3, '085a', 'p', 'step ratio 1.009'), ('q0.2_m1', 6, '085a', 'p', 'step ratio 1.003')]
+short = full on 40 of 40 [] | support, survive, passed among them [35, 10, 1]
+seconds per short run: mean 0.498 median 0.405 max 1.58
+== a2
+S {'S': 4.317515834869894, 'unit': 'deg, median |5 s roll change| over all scored windows', 'base_rate': 0.2596604929902107, 'base_rate_slow': 0.26285327839202305, 'worlds': 200, 'cases': 73754, 'cases_per_world': 368.77, 'slow_per_world': 317.915, 'fast_per_world': 50.855, 'share_of_slow_windows_that_start_a_bout': 0.23925276464484846}
+G1 ('0.26790422', '0.27296312') ('813/999', 0.814) 161 337 True
+G2 retired with support True
+G3 planted 34.54 deg; realised over all slow windows 44.89 deg, over answered ones 70.95 ; event rate 0.37 guards=0;label0=0;cue=304;first=147;answered=147;own=0.4830;deg=44.959;owndeg=71.422
+physical check 20 records per tag; largest step / record's largest 1.0 bad []
+short = full on 40 of 40 [] | support, survive, passed among them [40, 1, 1]
+seconds per short run: mean 0.413 median 0.369 max 2.86
+== a3
+program checksum True
+G1 stat -0.09207701259169099 equal True cases 101 B=-0.060988;A=0.031089;april=0.006951;no119_B=-0.042412;no119=-0.069986;lost=0;answered=0;n=119:11/078:1/090:48/091:41
+G2 support 1 retired True passed 0
+short run on real data equal True
+G3 planted 301 answered cases 45 of 101 | answered: realised 1.3926255451262248 planted size 1.5231756985922689 ratio 0.9142908112395047 | all cases: realised 0.6192305737805724 ratio 0.41955670503042247
+records checked 20 cell q1_f0.9
+0 zero 1 0 0 0.73
+1 q1_f0.1 1 0 0 1.1
+2 q1_f0.25 1 0 0 1.28
+3 q1_f0.5 1 1 1 2.06
+4 q1_f0.9 1 1 1 2.4
+5 q0.5_f0.25 1 0 0 1.27
+6 q0.5_f0.5 1 0 0 1.27
+7 q0.2_f0.25 1 0 0 1.27
+8 q0.2_f0.5 1 0 0 1.25
+9 vary_f0.5 1 0 0 0.84
+10 real_q1_f0.5 1 0 0 1.09
+11 drop_q1_f0.5 1 1 0 1.25
+12 real_q0.5_f0.5 1 0 0 1.18
+13 real_q0.2_f0.5 1 0 0 0.97
+14 one_zero 1 0 0 0.8
+15 one_q1_f0.5 1 1 1 2.32
+16 zero 1 0 0 1.2
+17 q1_f0.1 1 0 0 1.26
+18 q1_f0.25 1 1 0 1.24
+19 q1_f0.5 1 0 0 1.22
+20 q1_f0.9 1 1 1 1.76
+21 q0.5_f0.25 1 0 0 0.76
+22 q0.5_f0.5 1 0 0 1.21
+23 q0.2_f0.25 1 1 1 2.3
+24 q0.2_f0.5 1 0 0 0.76
+25 vary_f0.5 1 1 0 0.81
+26 real_q1_f0.5 1 0 0 1.23
+27 drop_q1_f0.5 1 1 1 2.36
+28 real_q0.5_f0.5 1 0 0 1.22
+29 real_q0.2_f0.5 1 0 0 1.2
+30 one_zero 1 0 0 1.22
+31 one_q1_f0.5 1 1 1 2.36
+32 zero 1 0 0 1.21
+33 q1_f0.1 1 0 0 1.25
+34 q1_f0.25 1 1 1 2.38
+35 q1_f0.5 1 1 1 1.58
+36 q1_f0.9 1 1 1 1.52
+37 q0.5_f0.25 1 0 0 0.77
+38 q0.5_f0.5 1 0 0 1.1
+39 q0.2_f0.25 1 0 0 1.04
+worlds 40 different 0 passes among them 10 median seconds 1.2261184453964233
+{'S': 0.28768414800118614, 'kind': 'mad', 'n': 200, 'scored': 200, 'support': 1.0} mean cases 100.745
+== a4
+S {'S': 12.371890222722374, 'unit': 'deg, median absolute deviation of |pitch| four seconds after the decision, all scored cases', 'median_tilt': 15.19486563894999, 'median_4s_change': 2.190295546527814, 'worlds': 200, 'cases': 12218, 'cases_per_world': 61.09, 'cue_cases_per_world': 35.0, 'share_of_cue_cases_that_start_a_bout': 0.22857142857142856}
+G1 ['6.38465215', '6.19466088', '6.40080461', '6.88577591'] 5328 12800 ['2.39222655', '2.84740131', '4.80837905', '8.18803153'] 18 117 62 True
+G2 retired with support True
+G3 f=.9: |pitch| of 21.47 changes by -14.87 over all cue cases, -27.58 over answered ones; planted -19.32 label0=0;cue=35;first=13;answered=13;own=-27.5789;tilt=21.467
+physical check 20 records per tag; largest step / record's largest 1.015 bad [('q0.5_f0.25', 4, '090a', 'p', 'step ratio 1.002'), ('q0.5_f0.25', 4, '091b', 'p', 'step ratio 1.002'), ('vary_f0.5', 8, '091b', 'p', 'step ratio 1.012'), ('real_q1_f0.5', 9, '090a', 'p', 'step ratio 1.005'), ('real_q1_f0.5', 9, '091b', 'p', 'step ratio 1.000'), ('real_q0.5_f0.5', 11, '090a', 'p', 'step ratio 1.005'), ('q1_f0.9', 16, '091b', 'p', 'step ratio 1.015'), ('q0.5_f0.5', 18, '091b', 'p', 'step ratio 1.005')]
+short = full on 40 of 40 [] | support, survive, passed among them [40, 22, 1]
+seconds per short run: mean 0.666 median 0.693 max 1.05
+== a5
+program checksum True
+G1 stat -0.02077 equal True cases 524 early=-0.008313;late=-0.013705;tail=0.9764;mixed=174;lost=7;answered=0;n=114b:12/061b:364/085a:101/103a:47
+G2 support 1 retired True passed 0
+short run on real data equal True
+G3 planted 676 answered cases 240 of 524 | answered: realised 0.6875 planted size 0.7 ratio 0.9821428571428572 | all cases: realised 0.2633587786259542 ratio 0.3603133159268929
+records checked 20 cell q1_m4
+0 zero 1 0 0 2.39
+1 q1_m0.5 1 0 0 2.69
+2 q1_m1 1 1 1 2.79
+3 q1_m2 1 1 1 3.14
+4 q1_m4 1 1 1 2.65
+5 q0.5_m1 1 1 0 1.93
+6 q0.5_m2 1 1 1 1.94
+7 q0.2_m1 1 1 0 2.96
+8 q0.2_m2 1 1 0 2.9
+9 vary_m1 1 1 1 2.89
+10 real_q1_m1 1 1 1 2.4
+11 drop_q1_m1 1 1 1 2.54
+12 real_q0.5_m1 1 0 0 2.78
+13 real_q0.2_m1 1 0 0 3.05
+14 zero 1 0 0 2.92
+15 q1_m0.5 1 1 1 3.0
+16 q1_m1 1 1 1 3.02
+17 q1_m2 1 1 1 2.97
+18 q1_m4 1 1 1 3.11
+19 q0.5_m1 1 0 0 2.96
+20 q0.5_m2 1 1 0 2.97
+21 q0.2_m1 1 0 0 3.09
+22 q0.2_m2 1 1 1 2.96
+23 vary_m1 1 1 1 2.94
+24 real_q1_m1 1 0 0 3.15
+25 drop_q1_m1 1 1 0 2.96
+26 real_q0.5_m1 1 0 0 2.91
+27 real_q0.2_m1 1 0 0 2.99
+28 zero 1 0 0 3.18
+29 q1_m0.5 1 0 0 3.06
+30 q1_m1 1 1 1 3.03
+31 q1_m2 1 1 1 3.2
+32 q1_m4 1 1 1 3.16
+33 q0.5_m1 1 1 1 3.18
+34 q0.5_m2 1 1 1 3.23
+35 q0.2_m1 1 1 1 3.25
+36 q0.2_m2 1 1 0 3.27
+37 vary_m1 1 1 1 3.25
+38 real_q1_m1 1 0 0 3.21
+39 drop_q1_m1 1 1 0 3.2
+worlds 40 different 0 passes among them 20 median seconds 2.9809887409210205
+{'S': 0.3040891945103676, 'kind': 'base', 'n': 200, 'scored': 200, 'support': 1.0} mean cases 516.205
+== a6
+G1 PASS stat -0.020231
+G2 PASS {'stat': -0.020231, 'support': 1, 'survive': 0, 'passed': 0, 'cases': 206, 'change': 0.0, 'planted': 0, 'note': ''} | page: not supported
+real short run equal True
+S 0.20530592537954295
+cue bouts 80 {'2014-04-29': 4, '2015-03-19': 15, '2015-03-31': 35, '2015-04-01': 26} a-codas credited to both wearers, left out: 59
+G3 at 1 x S: change +0.869 m on 110 cue cases, planted 0.205, ratio 4.24, capped 0/80
+G3 at 8 x S: change +6.867 m on 110 cue cases, planted 1.642, ratio 4.18, capped 57/80
+cases lost by displacement, of 206: mean 0.0 max 0
+short = full on 40/40 worlds; seconds per short run mean 0.38 max 1.48; full 1.57
+seconds per short run with change 0.57
+20 records: max |pitch| 90.0 | samples above surface 0 | records whose largest depth step exceeds their own 1 | own largest step per 0.1 s, min-max 0.321 374.66 | largest step the plant adds 0.013
+== a7
+G1 PASS stat -0.90474
+G2 PASS {'stat': -0.90474, 'support': 1, 'survive': 0, 'passed': 0, 'cases': 745, 'note': 'n=225/81/393/46 B=41.642357 ctx=42.779387 timed=42.547097 slopes=0 self=3 wins=3', 'change': 0.0, 'planted': 0} | page: failed
+real short run equal True
+S 3.2915616548437243
+G3 at 1 x S: change per SD +2.372 deg on 745 cases (plain mean +0.088), planted 3.292, ratio 0.72, capped 0/1647
+G3 at 8 x S: change per SD +16.419 deg on 745 cases (plain mean +0.366), planted 26.332, ratio 0.62, capped 6/1647
+cases under displacement, 745 without: mean 724.95 min 667 max 777
+short = full on 40/40 worlds; seconds per short run mean 2.80 max 3.72; full 15.76
+seconds per short run with change 3.68
+20 records: max |pitch| 90.0 | samples above surface 0 | records whose largest depth step exceeds their own 2 | own largest step per 0.1 s, min-max 0.263 2022.198 | largest step the plant adds 0.246
+largest change of |Aw| 4.292122213200855e-13
+== a8
+G1 PASS stat -0.00048308
+G2 PASS {'stat': -0.00048308, 'support': 1, 'survive': 0, 'passed': 0, 'cases': 371, 'note': 'transfer_gain=-0.01125392', 'change': 0.0, 'planted': 0} | page: failed on both panels
+real short run equal True
+S 0.5190538401979046
+cue bouts 417 {'106a': 7, '114b': 10, '119a': 12, '061b': 201, '078a': 33, '085a': 73, '090a': 73, '103a': 8} cues with label 0: 0
+G3 at 1 x S: change +0.339 m on 322 cue cases, planted 0.519, ratio 0.65 (first in bout 166: 1.49; other cue cases -0.24; non-cue -0.20), capped 0/417
+G3 at 8 x S: change +1.860 m on 322 cue cases, planted 4.152, ratio 0.45 (first in bout 166: 1.01; other cue cases -0.15; non-cue -0.14), capped 417/417
+cases lost by displacement, of 371: mean 5.7099999999999795 max 14
+short = full on 40/40 worlds; seconds per short run mean 0.43 max 0.53; full 1.67
+seconds per short run with change 1.20
+20 records: max |pitch| 90.0 | samples above surface 0 | records whose largest depth step exceeds their own 0 | own largest step per 0.1 s, min-max 0.321 544.361 | largest step the plant adds 0.065
+== b1
+S {"S": 69.77423248977288, "unit": "m", "worlds": 200, "cell": "zero", "per_world_median_range": [60.21262258535876, 78.49266834253683], "cases_mean": 1626.295, "cases_range": [1455, 1840]}
+G1 True | whole summary same as saved output: not given
+G2 True fails retired,1%,group,H,reverse,tail,omit-1,omit-3,omit-8,omit-9,no-prior-approach
+G3 q=1 1xS=69.8 m: realised 32.73 m = 0.469 of nominal, 0.633 of the 51.7 m moved per response; planted/capped/reach [1016.6  279.3  222.9]
+G3 q=1 8xS=558.2 m: realised 47.96 m = 0.086 of nominal, 0.634 of the 75.6 m moved per response; planted/capped/reach [942.5 744.  850.9]
+short = full on 40 of 40; seconds per short run 0.36 max 0.65
+20 records: no depth above the surface beyond the original, largest step / own largest 1.0
+== b2
+S {"S": 0.29425219705988576, "unit": "share of minutes", "worlds": 200, "cell": "zero", "per_world_range": [0.2816426601287159, 0.30670339761248855], "cases_mean": 3364.155, "cases_range": [3152, 3566]}
+G1 True
+['primary n 3644 directions 8 Brier 0.14654253 0.12344544 0.12338420 0.12411072 0.12575404 0.12562273 gain +0.00006124', 'runs movable 18 3644 observed +0.00006124 rotation gain -0.00043046 0.00022661 0.00093475 tail 0.676']
+G2 True fails retired,size,group,recent,tail
+G3 r=0.2: realised over all cue cases 0.0529 (0.264 of r); over deep cue minutes without a buzz 0.1195
+G3 r=1.0: realised over all cue cases 0.1893 (0.189 of r); over deep cue minutes without a buzz 0.4266
+short = full on 40 of 40; seconds per short run 0.19 max 0.29
+20 records: flags 0/1, new ones only deeper than 100 m on the eight test tags, no other column touched

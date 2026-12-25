@@ -23,6 +23,8 @@ and roll ([#31](https://github.com/DenisSergeevitch/whales2human/pull/31),
 This test measures signed pitch change at five seconds. The development
 dates overlap across analyses. No fresh replication is claimed.
 
+**Tried on planted answers, 25 December 2026:** this test [mostly rejects the idea even when every whale answers with a move of ordinary size, so the rejection reads as "not shown"](../current/which-no.md) ([#2818](https://github.com/DenisSergeevitch/whales2human/pull/2818)). The result below is unchanged.
+
 ## What did the wearer do?
 
 One second after the first click reached the tag, predict how far the

@@ -1,0 +1,34 @@
+trained on 1800 near tables; near among checks {'one': 873, 'two': 316, 'three': 315}
+   hauls with 1 family                      real   481.00  made-up 5/50/95% [217. 387. 575.]
+   2                                        real   425.00  made-up 5/50/95% [311. 413. 494.]
+   3+                                       real   557.00  made-up 5/50/95% [432. 656. 920.]
+   family-hauls                             real  3654.00  made-up 5/50/95% [3165.85 4054.5  5425.05]
+   usual pairs together, times chance       real     3.10  made-up 5/50/95% [2.32 3.77 5.79]
+   pairs 1.2 to 1.5, times chance           real     1.75  made-up 5/50/95% [1.56 2.03 2.42]
+   stays to the next haul                   real     0.71  made-up 5/50/95% [0.62 0.72 0.79]
+   joins                                    real   714.00  made-up 5/50/95% [ 471.95  718.   1022.05]
+   missed between, <25 photos               real     0.41  made-up 5/50/95% [0.28 0.4  0.55]
+   25-99                                    real     0.17  made-up 5/50/95% [0.11 0.19 0.3 ]
+   100+                                     real     0.12  made-up 5/50/95% [0.03 0.07 0.2 ]
+   runs that begin with one family          real     0.42  made-up 5/50/95% [0.16 0.3  0.48]
+one: strength 5/50/95% [0.76 1.16 1.73]
+two: strength 5/50/95% [1.21 1.78 2.54]
+three: strength 5/50/95% [1.8  2.52 3.5 ]
+yes from 2.040, no below 1.206, tripling excluded below 1.799
+nobody follows, tables not used for the line (433): yes 0.005, no 0.547, tripling excluded 0.970
+two: yes 0.310, no 0.051, tripling excluded 0.513
+three: yes 0.800, no 0.000, tripling excluded 0.051
+   false yes, bring  lowest fifth 0.000, highest fifth 0.040
+   false yes, shape  lowest fifth 0.011, highest fifth 0.006
+   false yes, sd     lowest fifth 0.006, highest fifth 0.011
+   false yes, out    lowest fifth 0.006, highest fifth 0.000
+   false yes, back   lowest fifth 0.006, highest fifth 0.011
+   false yes, loose  lowest fifth 0.007, highest fifth 0.017
+   false yes, own    lowest fifth 0.002, highest fifth 0.029
+   false yes, newm   lowest fifth 0.008, highest fifth 0.017
+   false yes, solo   lowest fifth 0.015, highest fifth 0.000
+   false yes, add    lowest fifth 0.000, highest fifth 0.017
+   false yes, join   lowest fifth 0.012, highest fifth 0.009
+   false yes, dep    lowest fifth 0.017, highest fifth 0.006
+   false yes, det    lowest fifth 0.011, highest fifth 0.006
+   false yes, always together and often missed (friends brought, sd>1, out>.12, 325): 0.012; find the ship alone in shared weeks (loose>.7, 244): 0.016

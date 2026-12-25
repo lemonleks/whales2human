@@ -1,0 +1,203 @@
+Made-up animals in the real dates, places and numbers of names. Ranges from 400 draws, 99 exchanges of names.
+Command: yard.py worlds DIR SOCIETY RUNS SEED. A society named A/B/C is A for sperm whales, B for humpbacks, C for killer whales (A/B: killer whales get A).
+
+== First round, 30 runs, seed 1. Rows of the first version of the reading are left out: it called humpbacks LOWER as soon as the range lay below zero.
+   'points LOWER' below shows how often that happened though all three species had the same company.
+alone | sperm days | {'undecided': 22, 'no': 8} | near 0.049 far 0.043 cases 253 dates 139 animals 2120 on two dates 909 away +0.005
+alone | sperm years | {'undecided': 24, 'no': 6} | near 0.005 far 0.005 cases 460 dates 197 animals 2120 on two dates 909 away -0.000
+alone | humpback days | {'no': 26, 'undecided': 4} | near 0.067 far 0.067 cases 488 dates 179 animals 2425 on two dates 1578 away -0.002
+alone | humpback years | {'undecided': 24, 'no': 6} | near 0.009 far 0.008 cases 377 dates 158 animals 2425 on two dates 1578 away +0.001
+alone | killer days | {'undecided': 9, 'no': 21} | near 0.175 far 0.157 cases 221 dates 80 animals 1107 on two dates 619 away +0.010
+alone | killer years | {'undecided': 18, 'no': 12} | near 0.036 far 0.033 cases 206 dates 65 animals 1107 on two dates 619 away +0.003
+alone | against sperm points humpback days | {'LOWER': 2, 'OPEN': 28} | median -0.01, middle 80% -0.03 to +0.01
+alone | against sperm points killer days | {'OPEN': 29, 'HIGHER': 1} | median +0.01, middle 80% -0.02 to +0.05
+alone | against sperm points humpback years | {'OPEN': 29, 'HIGHER': 1} | median +0.00, middle 80% -0.01 to +0.01
+alone | against sperm points killer years | {'OPEN': 30} | median +0.00, middle 80% -0.01 to +0.02
+corners | sperm days | {'undecided': 20, 'no': 9, 'yes': 1} | near 0.091 far 0.070 cases 292 dates 152 animals 2169 on two dates 828 away +0.010
+corners | sperm years | {'undecided': 28, 'no': 2} | near 0.009 far 0.006 cases 429 dates 194 animals 2169 on two dates 828 away +0.002
+corners | humpback days | {'no': 10, 'undecided': 17, 'yes, place not excluded': 3} | near 0.116 far 0.079 cases 497 dates 188 animals 2933 on two dates 1305 away +0.018
+corners | humpback years | {'undecided': 25, 'yes': 1, 'no': 3, 'yes, place not excluded': 1} | near 0.012 far 0.009 cases 356 dates 156 animals 2933 on two dates 1305 away +0.004
+corners | killer days | {'undecided': 22, 'yes': 3, 'yes, place not excluded': 4, 'no': 1} | near 0.145 far 0.079 cases 122 dates 63 animals 2324 on two dates 424 away +0.046
+corners | killer years | {'undecided': 29, 'yes, place not excluded': 1} | near 0.021 far 0.015 cases 114 dates 54 animals 2324 on two dates 424 away +0.003
+corners | against sperm points humpback days | {'OPEN': 28, 'HIGHER': 2} | median +0.02, middle 80% -0.01 to +0.05
+corners | against sperm points killer days | {'OPEN': 26, 'HIGHER': 4} | median +0.04, middle 80% +0.01 to +0.10
+corners | against sperm points humpback years | {'OPEN': 28, 'HIGHER': 1, 'LOWER': 1} | median -0.00, middle 80% -0.01 to +0.01
+corners | against sperm points killer years | {'OPEN': 29, 'HIGHER': 1} | median +0.00, middle 80% -0.01 to +0.02
+corners with regulars | sperm days | {'no': 15, 'undecided': 15} | near 0.070 far 0.062 cases 254 dates 145 animals 2350 on two dates 844 away +0.005
+corners with regulars | sperm years | {'undecided': 24, 'no': 6} | near 0.007 far 0.005 cases 410 dates 187 animals 2350 on two dates 844 away +0.001
+corners with regulars | humpback days | {'undecided': 18, 'no': 12} | near 0.104 far 0.079 cases 447 dates 182 animals 2997 on two dates 1277 away +0.006
+corners with regulars | humpback years | {'undecided': 26, 'no': 2, 'yes, place not excluded': 2} | near 0.013 far 0.009 cases 365 dates 153 animals 2997 on two dates 1277 away +0.002
+corners with regulars | killer days | {'undecided': 21, 'no': 5, 'yes, place not excluded': 4} | near 0.120 far 0.084 cases 110 dates 58 animals 2330 on two dates 401 away +0.015
+corners with regulars | killer years | {'yes, place not excluded': 3, 'undecided': 25, 'no': 1, 'yes': 1} | near 0.037 far 0.025 cases 120 dates 53 animals 2330 on two dates 401 away +0.009
+corners with regulars | against sperm points humpback days | {'OPEN': 28, 'HIGHER': 2} | median +0.02, middle 80% -0.01 to +0.04
+corners with regulars | against sperm points killer days | {'OPEN': 25, 'HIGHER': 5} | median +0.02, middle 80% -0.02 to +0.09
+corners with regulars | against sperm points humpback years | {'HIGHER': 2, 'OPEN': 27, 'LOWER': 1} | median +0.00, middle 80% -0.00 to +0.01
+corners with regulars | against sperm points killer years | {'HIGHER': 3, 'OPEN': 27} | median +0.01, middle 80% -0.01 to +0.03
+corners for a stay | sperm days | {'no': 8, 'undecided': 21, 'yes, place not excluded': 1} | near 0.092 far 0.067 cases 287 dates 151 animals 2209 on two dates 843 away +0.017
+corners for a stay | sperm years | {'undecided': 26, 'no': 4} | near 0.004 far 0.004 cases 415 dates 190 animals 2209 on two dates 843 away +0.000
+corners for a stay | humpback days | {'undecided': 18, 'yes, place not excluded': 2, 'no': 10} | near 0.114 far 0.078 cases 498 dates 188 animals 2959 on two dates 1355 away +0.012
+corners for a stay | humpback years | {'undecided': 18, 'no': 12} | near 0.006 far 0.007 cases 336 dates 151 animals 2959 on two dates 1355 away -0.000
+corners for a stay | killer days | {'yes': 6, 'no': 1, 'undecided': 19, 'yes, place not excluded': 4} | near 0.152 far 0.081 cases 124 dates 63 animals 2356 on two dates 443 away +0.052
+corners for a stay | killer years | {'undecided': 22, 'no': 8} | near 0.009 far 0.012 cases 108 dates 53 animals 2356 on two dates 443 away -0.002
+corners for a stay | against sperm points humpback days | {'OPEN': 28, 'HIGHER': 1, 'LOWER': 1} | median +0.01, middle 80% -0.02 to +0.04
+corners for a stay | against sperm points killer days | {'HIGHER': 2, 'OPEN': 28} | median +0.05, middle 80% +0.00 to +0.09
+corners for a stay | against sperm points humpback years | {'OPEN': 27, 'LOWER': 2, 'HIGHER': 1} | median -0.00, middle 80% -0.01 to +0.00
+corners for a stay | against sperm points killer years | {'OPEN': 28, 'LOWER': 2} | median -0.00, middle 80% -0.01 to +0.01
+passing threes | sperm days | {'undecided': 20, 'no': 10} | near 0.048 far 0.044 cases 248 dates 139 animals 2151 on two dates 887 away +0.004
+passing threes | sperm years | {'no': 5, 'undecided': 25} | near 0.006 far 0.004 cases 454 dates 196 animals 2151 on two dates 887 away +0.001
+passing threes | humpback days | {'no': 20, 'undecided': 10} | near 0.071 far 0.064 cases 484 dates 183 animals 2533 on two dates 1531 away +0.005
+passing threes | humpback years | {'undecided': 21, 'no': 9} | near 0.008 far 0.009 cases 374 dates 158 animals 2533 on two dates 1531 away -0.001
+passing threes | killer days | {'undecided': 18, 'no': 12} | near 0.160 far 0.125 cases 203 dates 78 animals 1242 on two dates 593 away +0.028
+passing threes | killer years | {'undecided': 25, 'no': 5} | near 0.034 far 0.027 cases 195 dates 65 animals 1242 on two dates 593 away +0.004
+passing threes | against sperm points humpback days | {'OPEN': 30} | median -0.00, middle 80% -0.02 to +0.04
+passing threes | against sperm points killer days | {'OPEN': 29, 'HIGHER': 1} | median +0.03, middle 80% -0.02 to +0.07
+passing threes | against sperm points humpback years | {'HIGHER': 1, 'OPEN': 27, 'LOWER': 2} | median -0.00, middle 80% -0.01 to +0.00
+passing threes | against sperm points killer years | {'OPEN': 30} | median +0.01, middle 80% -0.01 to +0.02
+passing threes in corners | sperm days | {'no': 17, 'undecided': 13} | near 0.052 far 0.053 cases 238 dates 136 animals 2445 on two dates 825 away -0.003
+passing threes in corners | sperm years | {'undecided': 25, 'no': 5} | near 0.004 far 0.004 cases 417 dates 192 animals 2445 on two dates 825 away +0.000
+passing threes in corners | humpback days | {'no': 19, 'undecided': 11} | near 0.076 far 0.068 cases 451 dates 181 animals 3256 on two dates 1419 away +0.002
+passing threes in corners | humpback years | {'no': 10, 'undecided': 20} | near 0.007 far 0.007 cases 341 dates 153 animals 3256 on two dates 1419 away -0.001
+passing threes in corners | killer days | {'undecided': 26, 'no': 4} | near 0.086 far 0.066 cases 92 dates 49 animals 2650 on two dates 403 away +0.006
+passing threes in corners | killer years | {'undecided': 27, 'no': 3} | near 0.013 far 0.009 cases 99 dates 47 animals 2650 on two dates 403 away +0.003
+passing threes in corners | against sperm points humpback days | {'OPEN': 29, 'HIGHER': 1} | median +0.01, middle 80% -0.02 to +0.03
+passing threes in corners | against sperm points killer days | {'OPEN': 29, 'HIGHER': 1} | median +0.02, middle 80% -0.01 to +0.05
+passing threes in corners | against sperm points humpback years | {'OPEN': 30} | median -0.00, middle 80% -0.01 to +0.00
+passing threes in corners | against sperm points killer years | {'OPEN': 30} | median +0.00, middle 80% -0.01 to +0.02
+groups | sperm days | {'yes': 30} | near 0.192 far 0.050 cases 295 dates 147 animals 2393 on two dates 696 away +0.125
+groups | sperm years | {'yes': 30} | near 0.221 far 0.008 cases 413 dates 156 animals 2393 on two dates 696 away +0.218
+groups | humpback days | {'yes, place not excluded': 12, 'yes': 13, 'undecided': 5} | near 0.193 far 0.083 cases 478 dates 186 animals 3263 on two dates 1093 away +0.063
+groups | humpback years | {'yes': 30} | near 0.200 far 0.011 cases 330 dates 126 animals 3263 on two dates 1093 away +0.175
+groups | killer days | {'yes': 28, 'undecided': 2} | near 0.429 far 0.081 cases 127 dates 48 animals 2165 on two dates 356 away +0.360
+groups | killer years | {'yes': 30} | near 0.478 far 0.076 cases 118 dates 36 animals 2165 on two dates 356 away +0.413
+groups | against sperm points humpback days | {'OPEN': 28, 'LOWER': 2} | median -0.03, middle 80% -0.07 to +0.00
+groups | against sperm points killer days | {'HIGHER': 23, 'OPEN': 7} | median +0.20, middle 80% +0.12 to +0.29
+groups | against sperm points humpback years | {'OPEN': 27, 'LOWER': 3} | median -0.02, middle 80% -0.06 to +0.01
+groups | against sperm points killer years | {'HIGHER': 19, 'OPEN': 11} | median +0.20, middle 80% +0.11 to +0.25
+groups half | sperm days | {'undecided': 19, 'no': 11} | near 0.070 far 0.058 cases 273 dates 146 animals 2124 on two dates 987 away +0.008
+groups half | sperm years | {'undecided': 14, 'yes': 14, 'yes, place not excluded': 2} | near 0.021 far 0.003 cases 438 dates 191 animals 2124 on two dates 987 away +0.017
+groups half | humpback days | {'undecided': 10, 'no': 20} | near 0.103 far 0.083 cases 518 dates 189 animals 2455 on two dates 1560 away +0.014
+groups half | humpback years | {'undecided': 21, 'yes, place not excluded': 4, 'yes': 5} | near 0.019 far 0.007 cases 343 dates 150 animals 2455 on two dates 1560 away +0.011
+groups half | killer days | {'undecided': 21, 'no': 9} | near 0.209 far 0.148 cases 206 dates 78 animals 1306 on two dates 607 away +0.052
+groups half | killer years | {'undecided': 24, 'yes': 5, 'yes, place not excluded': 1} | near 0.051 far 0.022 cases 179 dates 62 animals 1306 on two dates 607 away +0.031
+groups half | against sperm points humpback days | {'OPEN': 28, 'HIGHER': 1, 'LOWER': 1} | median +0.01, middle 80% -0.02 to +0.03
+groups half | against sperm points killer days | {'OPEN': 26, 'HIGHER': 4} | median +0.05, middle 80% +0.00 to +0.10
+groups half | against sperm points humpback years | {'OPEN': 25, 'LOWER': 4, 'HIGHER': 1} | median -0.01, middle 80% -0.02 to +0.01
+groups half | against sperm points killer years | {'OPEN': 28, 'HIGHER': 2} | median +0.01, middle 80% -0.01 to +0.04
+groups third | sperm days | {'undecided': 19, 'no': 10, 'yes': 1} | near 0.062 far 0.051 cases 266 dates 145 animals 2149 on two dates 980 away +0.008
+groups third | sperm years | {'yes': 4, 'undecided': 26} | near 0.012 far 0.003 cases 438 dates 194 animals 2149 on two dates 980 away +0.008
+groups third | humpback days | {'no': 20, 'undecided': 10} | near 0.090 far 0.077 cases 519 dates 187 animals 2440 on two dates 1571 away +0.004
+groups third | humpback years | {'undecided': 24, 'no': 5, 'yes, place not excluded': 1} | near 0.012 far 0.007 cases 353 dates 153 animals 2440 on two dates 1571 away +0.004
+groups third | killer days | {'undecided': 13, 'no': 17} | near 0.196 far 0.165 cases 215 dates 79 animals 1222 on two dates 619 away +0.026
+groups third | killer years | {'undecided': 25, 'yes': 1, 'no': 2, 'yes, place not excluded': 2} | near 0.039 far 0.022 cases 187 dates 63 animals 1222 on two dates 619 away +0.017
+groups third | against sperm points humpback days | {'OPEN': 29, 'LOWER': 1} | median -0.00, middle 80% -0.02 to +0.03
+groups third | against sperm points killer days | {'OPEN': 29, 'HIGHER': 1} | median +0.02, middle 80% -0.02 to +0.06
+groups third | against sperm points humpback years | {'OPEN': 27, 'LOWER': 3} | median -0.00, middle 80% -0.01 to +0.00
+groups third | against sperm points killer years | {'OPEN': 28, 'LOWER': 2} | median +0.01, middle 80% -0.01 to +0.02
+groups/passing threes in corners/groups | sperm days | {'yes': 30} | near 0.192 far 0.050 cases 295 dates 147 animals 2393 on two dates 696 away +0.125
+groups/passing threes in corners/groups | sperm years | {'yes': 30} | near 0.221 far 0.008 cases 413 dates 156 animals 2393 on two dates 696 away +0.218
+groups/passing threes in corners/groups | humpback days | {'no': 20, 'undecided': 10} | near 0.076 far 0.068 cases 451 dates 181 animals 3256 on two dates 1419 away +0.002
+groups/passing threes in corners/groups | humpback years | {'no': 10, 'undecided': 20} | near 0.007 far 0.007 cases 341 dates 153 animals 3256 on two dates 1419 away -0.001
+groups/passing threes in corners/groups | killer days | {'yes': 28, 'undecided': 2} | near 0.429 far 0.081 cases 127 dates 48 animals 2165 on two dates 356 away +0.360
+groups/passing threes in corners/groups | killer years | {'yes': 30} | near 0.478 far 0.076 cases 118 dates 36 animals 2165 on two dates 356 away +0.413
+groups/passing threes in corners/groups | against sperm points humpback days | {'LOWER': 30} | median -0.13, middle 80% -0.17 to -0.09
+groups/passing threes in corners/groups | against sperm points killer days | {'HIGHER': 21, 'OPEN': 9} | median +0.20, middle 80% +0.12 to +0.29
+groups/passing threes in corners/groups | against sperm points humpback years | {'LOWER': 30} | median -0.22, middle 80% -0.23 to -0.19
+groups/passing threes in corners/groups | against sperm points killer years | {'HIGHER': 20, 'OPEN': 10} | median +0.20, middle 80% +0.11 to +0.25
+
+== Second round, 40 runs, seed 2, with the reading as planned (LOWER only below three quarters of the sperm whale points)
+groups | sperm days | {'yes': 40} | near 0.191 far 0.049 cases 290 dates 147 animals 2362 on two dates 691 away +0.126
+groups | sperm years | {'yes': 40} | near 0.224 far 0.007 cases 426 dates 159 animals 2362 on two dates 691 away +0.221
+groups | humpback days | {'yes, place not excluded': 13, 'yes': 22, 'undecided': 5} | near 0.198 far 0.082 cases 479 dates 187 animals 3279 on two dates 1087 away +0.065
+groups | humpback years | {'yes': 40} | near 0.205 far 0.011 cases 343 dates 129 animals 3279 on two dates 1087 away +0.173
+groups | killer days | {'yes': 40} | near 0.423 far 0.075 cases 133 dates 50 animals 2116 on two dates 355 away +0.345
+groups | killer years | {'yes': 39, 'undecided': 1} | near 0.454 far 0.082 cases 127 dates 40 animals 2116 on two dates 355 away +0.382
+groups | against sperm ratio humpback days | {'OPEN': 32, 'LOWER': 8} | median -0.43, middle 80% -0.66 to -0.13
+groups | against sperm points humpback days | {'OPEN': 38, 'LOWER': 2} | median -0.03, middle 80% -0.06 to +0.02
+groups | against sperm ratio killer days | {'OPEN': 37, 'HIGHER': 3} | median +0.46, middle 80% +0.02 to +0.72
+groups | against sperm points killer days | {'HIGHER': 35, 'OPEN': 5} | median +0.21, middle 80% +0.15 to +0.27
+groups | against reading days | {'OPEN': 32, 'THE SCALE FAILS': 8}
+groups | against sperm ratio humpback years | {'LOWER': 8, 'OPEN': 32} | median -0.20, middle 80% -0.72 to +0.09
+groups | against sperm points humpback years | {'LOWER': 5, 'OPEN': 35} | median -0.02, middle 80% -0.06 to +0.01
+groups | against sperm ratio killer years | {'LOWER': 18, 'OPEN': 22} | median -1.01, middle 80% -1.37 to -0.40
+groups | against sperm points killer years | {'OPEN': 21, 'HIGHER': 19} | median +0.15, middle 80% +0.09 to +0.25
+groups | against reading years | {'OPEN': 4, 'THE SCALE FAILS': 36}
+groups half | sperm days | {'undecided': 30, 'no': 6, 'yes': 1, 'yes, place not excluded': 3} | near 0.078 far 0.055 cases 278 dates 148 animals 2128 on two dates 989 away +0.019
+groups half | sperm years | {'yes': 12, 'yes, place not excluded': 2, 'undecided': 26} | near 0.019 far 0.003 cases 432 dates 188 animals 2128 on two dates 989 away +0.015
+groups half | humpback days | {'no': 26, 'undecided': 14} | near 0.102 far 0.083 cases 526 dates 190 animals 2440 on two dates 1554 away +0.014
+groups half | humpback years | {'yes, place not excluded': 8, 'undecided': 26, 'yes': 5, 'no': 1} | near 0.021 far 0.007 cases 344 dates 149 animals 2440 on two dates 1554 away +0.010
+groups half | killer days | {'no': 13, 'undecided': 26, 'yes, place not excluded': 1} | near 0.219 far 0.161 cases 209 dates 78 animals 1320 on two dates 611 away +0.054
+groups half | killer years | {'undecided': 33, 'no': 1, 'yes': 4, 'yes, place not excluded': 2} | near 0.052 far 0.021 cases 176 dates 61 animals 1320 on two dates 611 away +0.029
+groups half | against sperm ratio humpback days | {'OPEN': 37, 'HIGHER': 1, 'LOWER': 2} | median -0.06, middle 80% -0.51 to +0.26
+groups half | against sperm points humpback days | {'OPEN': 37, 'HIGHER': 1, 'LOWER': 2} | median +0.00, middle 80% -0.04 to +0.03
+groups half | against sperm ratio killer days | {'OPEN': 38, 'LOWER': 2} | median +0.01, middle 80% -0.49 to +0.49
+groups half | against sperm points killer days | {'OPEN': 37, 'HIGHER': 3} | median +0.04, middle 80% -0.03 to +0.09
+groups half | against reading days | {'THE SCALE FAILS': 14, 'OPEN': 26}
+groups half | against sperm ratio humpback years | {'OPEN': 38, 'LOWER': 2} | median -0.26, middle 80% -0.66 to +0.24
+groups half | against sperm points humpback years | {'OPEN': 38, 'LOWER': 2} | median -0.00, middle 80% -0.02 to +0.01
+groups half | against sperm ratio killer years | {'OPEN': 38, 'LOWER': 2} | median -0.14, middle 80% -0.65 to +0.59
+groups half | against sperm points killer years | {'OPEN': 36, 'LOWER': 1, 'HIGHER': 3} | median +0.01, middle 80% -0.01 to +0.05
+groups half | against reading years | {'OPEN': 38, 'THE SCALE FAILS': 2}
+groups third | sperm days | {'undecided': 28, 'no': 12} | near 0.058 far 0.050 cases 266 dates 142 animals 2155 on two dates 978 away +0.005
+groups third | sperm years | {'undecided': 39, 'yes': 1} | near 0.011 far 0.004 cases 442 dates 193 animals 2155 on two dates 978 away +0.007
+groups third | humpback days | {'no': 29, 'undecided': 11} | near 0.092 far 0.079 cases 513 dates 187 animals 2440 on two dates 1571 away +0.002
+groups third | humpback years | {'undecided': 36, 'no': 3, 'yes, place not excluded': 1} | near 0.012 far 0.008 cases 352 dates 152 animals 2440 on two dates 1571 away +0.003
+groups third | killer days | {'undecided': 17, 'no': 23} | near 0.196 far 0.162 cases 216 dates 80 animals 1221 on two dates 622 away +0.032
+groups third | killer years | {'undecided': 33, 'no': 6, 'yes': 1} | near 0.038 far 0.026 cases 188 dates 63 animals 1221 on two dates 622 away +0.010
+groups third | against sperm ratio humpback days | {'OPEN': 38, 'HIGHER': 2} | median +0.01, middle 80% -0.28 to +0.41
+groups third | against sperm points humpback days | {'OPEN': 40} | median +0.00, middle 80% -0.02 to +0.03
+groups third | against sperm ratio killer days | {'OPEN': 38, 'HIGHER': 2} | median +0.03, middle 80% -0.19 to +0.37
+groups third | against sperm points killer days | {'OPEN': 40} | median +0.03, middle 80% -0.02 to +0.06
+groups third | against reading days | {'OPEN': 16, 'THE SCALE FAILS': 24}
+groups third | against sperm ratio humpback years | {'OPEN': 38, 'LOWER': 2} | median -0.17, middle 80% -0.62 to +0.30
+groups third | against sperm points humpback years | {'OPEN': 38, 'LOWER': 2} | median -0.00, middle 80% -0.01 to +0.01
+groups third | against sperm ratio killer years | {'OPEN': 37, 'LOWER': 3} | median -0.06, middle 80% -0.66 to +0.33
+groups third | against sperm points killer years | {'OPEN': 38, 'LOWER': 2} | median +0.01, middle 80% -0.02 to +0.03
+groups third | against reading years | {'OPEN': 34, 'THE SCALE FAILS': 6}
+groups/passing threes in corners/groups | sperm days | {'yes': 40} | near 0.191 far 0.049 cases 290 dates 147 animals 2362 on two dates 691 away +0.126
+groups/passing threes in corners/groups | sperm years | {'yes': 40} | near 0.224 far 0.007 cases 426 dates 159 animals 2362 on two dates 691 away +0.221
+groups/passing threes in corners/groups | humpback days | {'undecided': 14, 'no': 26} | near 0.068 far 0.066 cases 448 dates 181 animals 3273 on two dates 1422 away -0.010
+groups/passing threes in corners/groups | humpback years | {'no': 16, 'undecided': 24} | near 0.007 far 0.008 cases 342 dates 152 animals 3273 on two dates 1422 away -0.001
+groups/passing threes in corners/groups | killer days | {'yes': 40} | near 0.423 far 0.075 cases 133 dates 50 animals 2116 on two dates 355 away +0.345
+groups/passing threes in corners/groups | killer years | {'yes': 39, 'yes, place not excluded': 1} | near 0.454 far 0.082 cases 127 dates 40 animals 2116 on two dates 355 away +0.382
+groups/passing threes in corners/groups | against sperm ratio humpback days | {'LOWER': 40} | median -1.19, middle 80% -1.60 to -0.82
+groups/passing threes in corners/groups | against sperm points humpback days | {'LOWER': 40} | median -0.14, middle 80% -0.17 to -0.10
+groups/passing threes in corners/groups | against sperm ratio killer days | {'OPEN': 37, 'HIGHER': 3} | median +0.46, middle 80% +0.02 to +0.72
+groups/passing threes in corners/groups | against sperm points killer days | {'HIGHER': 35, 'OPEN': 5} | median +0.21, middle 80% +0.15 to +0.27
+groups/passing threes in corners/groups | against reading days | {'THE SCALE HOLDS': 39, 'OPEN': 1}
+groups/passing threes in corners/groups | against sperm ratio humpback years | {'LOWER': 40} | median -2.71, middle 80% -3.18 to -2.36
+groups/passing threes in corners/groups | against sperm points humpback years | {'LOWER': 40} | median -0.22, middle 80% -0.24 to -0.19
+groups/passing threes in corners/groups | against sperm ratio killer years | {'LOWER': 17, 'OPEN': 23} | median -1.01, middle 80% -1.37 to -0.40
+groups/passing threes in corners/groups | against sperm points killer years | {'OPEN': 17, 'HIGHER': 23} | median +0.15, middle 80% +0.09 to +0.25
+groups/passing threes in corners/groups | against reading years | {'THE SCALE HOLDS': 40}
+groups/corners/groups | sperm days | {'yes': 40} | near 0.191 far 0.049 cases 290 dates 147 animals 2362 on two dates 691 away +0.126
+groups/corners/groups | sperm years | {'yes': 40} | near 0.224 far 0.007 cases 426 dates 159 animals 2362 on two dates 691 away +0.221
+groups/corners/groups | humpback days | {'undecided': 23, 'yes, place not excluded': 1, 'no': 16} | near 0.116 far 0.083 cases 497 dates 189 animals 2937 on two dates 1299 away +0.016
+groups/corners/groups | humpback years | {'undecided': 28, 'no': 9, 'yes, place not excluded': 3} | near 0.013 far 0.010 cases 355 dates 154 animals 2937 on two dates 1299 away +0.000
+groups/corners/groups | killer days | {'yes': 40} | near 0.423 far 0.075 cases 133 dates 50 animals 2116 on two dates 355 away +0.345
+groups/corners/groups | killer years | {'yes': 39, 'undecided': 1} | near 0.454 far 0.082 cases 127 dates 40 animals 2116 on two dates 355 away +0.382
+groups/corners/groups | against sperm ratio humpback days | {'LOWER': 35, 'OPEN': 5} | median -0.90, middle 80% -1.31 to -0.57
+groups/corners/groups | against sperm points humpback days | {'LOWER': 35, 'OPEN': 5} | median -0.11, middle 80% -0.14 to -0.07
+groups/corners/groups | against sperm ratio killer days | {'OPEN': 36, 'HIGHER': 4} | median +0.46, middle 80% +0.02 to +0.72
+groups/corners/groups | against sperm points killer days | {'HIGHER': 34, 'OPEN': 6} | median +0.21, middle 80% +0.15 to +0.27
+groups/corners/groups | against reading days | {'OPEN': 12, 'THE SCALE HOLDS': 28}
+groups/corners/groups | against sperm ratio humpback years | {'LOWER': 40} | median -2.53, middle 80% -2.91 to -2.05
+groups/corners/groups | against sperm points humpback years | {'LOWER': 40} | median -0.22, middle 80% -0.23 to -0.19
+groups/corners/groups | against sperm ratio killer years | {'LOWER': 17, 'OPEN': 23} | median -1.01, middle 80% -1.37 to -0.40
+groups/corners/groups | against sperm points killer years | {'OPEN': 19, 'HIGHER': 21} | median +0.15, middle 80% +0.09 to +0.25
+groups/corners/groups | against reading years | {'THE SCALE HOLDS': 39, 'OPEN': 1}
+groups/groups half/groups | sperm days | {'yes': 40} | near 0.191 far 0.049 cases 290 dates 147 animals 2362 on two dates 691 away +0.126
+groups/groups half/groups | sperm years | {'yes': 40} | near 0.224 far 0.007 cases 426 dates 159 animals 2362 on two dates 691 away +0.221
+groups/groups half/groups | humpback days | {'no': 27, 'undecided': 13} | near 0.102 far 0.083 cases 526 dates 190 animals 2440 on two dates 1554 away +0.014
+groups/groups half/groups | humpback years | {'yes, place not excluded': 9, 'undecided': 24, 'yes': 6, 'no': 1} | near 0.021 far 0.007 cases 344 dates 149 animals 2440 on two dates 1554 away +0.010
+groups/groups half/groups | killer days | {'yes': 40} | near 0.423 far 0.075 cases 133 dates 50 animals 2116 on two dates 355 away +0.345
+groups/groups half/groups | killer years | {'yes': 39, 'undecided': 1} | near 0.454 far 0.082 cases 127 dates 40 animals 2116 on two dates 355 away +0.382
+groups/groups half/groups | against sperm ratio humpback days | {'LOWER': 38, 'OPEN': 2} | median -1.04, middle 80% -1.39 to -0.75
+groups/groups half/groups | against sperm points humpback days | {'LOWER': 39, 'OPEN': 1} | median -0.12, middle 80% -0.16 to -0.09
+groups/groups half/groups | against sperm ratio killer days | {'OPEN': 39, 'HIGHER': 1} | median +0.46, middle 80% +0.02 to +0.72
+groups/groups half/groups | against sperm points killer days | {'HIGHER': 34, 'OPEN': 6} | median +0.21, middle 80% +0.15 to +0.27
+groups/groups half/groups | against reading days | {'THE SCALE HOLDS': 35, 'OPEN': 5}
+groups/groups half/groups | against sperm ratio humpback years | {'LOWER': 40} | median -2.09, middle 80% -2.38 to -1.69
+groups/groups half/groups | against sperm points humpback years | {'LOWER': 40} | median -0.20, middle 80% -0.22 to -0.18
+groups/groups half/groups | against sperm ratio killer years | {'LOWER': 17, 'OPEN': 23} | median -1.01, middle 80% -1.37 to -0.40
+groups/groups half/groups | against sperm points killer years | {'OPEN': 18, 'HIGHER': 22} | median +0.15, middle 80% +0.09 to +0.25
+groups/groups half/groups | against reading years | {'THE SCALE HOLDS': 39, 'OPEN': 1}

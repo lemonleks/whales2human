@@ -1,0 +1,9 @@
+{
+ "S": 1.8810842477471368,
+ "unit": "deg, median |pitch now - pitch 5 s later| over all scored cases",
+ "worlds": 200,
+ "cases": 12235,
+ "cases_per_world": 61.175,
+ "cue_cases_per_world": 16.78,
+ "worlds_without_cue": 0
+}

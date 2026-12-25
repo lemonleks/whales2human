@@ -1,0 +1,127 @@
+PLANNED T-2752: fewer. scored 89, mirror 97. missing +0.471 (+0.181 to +0.633); mirror -0.191; difference, 5% point +0.276; smallest without one part +0.332
+PLANNED T-2769: fewer. scored 246, mirror 227. missing +0.558 (+0.367 to +0.719); mirror -0.076; difference, 5% point +0.265; smallest without one part +0.466
+PLANNED T-2672: yes. scored 252, mirror 263. missing +0.436 (+0.281 to +0.570); mirror +0.118; difference, 5% point +0.074; smallest without one part +0.344
+PLANNED T-2757: fewer, perhaps hidden. scored 97, mirror 77. missing +0.345 (+0.102 to +0.572); mirror -0.404; difference, 5% point +0.259; smallest without one part +0.268
+PLANNED own curve, same hour and tide: arrivals 2206, recorders 29, dates 225, weeks 36
+  -6 to -4 h: missing -0.125 (-0.575 to +0.253), arrivals 1087
+  -4 to -3 h: missing -0.099 (-0.521 to +0.265), arrivals 1748
+  -3 to -2 h: missing +0.078 (-0.255 to +0.337), arrivals 2206
+  -2 to -1 h: missing +0.076 (-0.189 to +0.297), arrivals 2206
+  -1 to 0 h: missing +0.295 (+0.044 to +0.499), arrivals 2206
+  0 to +1 h: missing +0.606 (+0.485 to +0.721), arrivals 1575
+  +1 to +2 h: missing +0.403 (+0.211 to +0.573), arrivals 1242
+  +2 to +3 h: missing +0.265 (-0.055 to +0.531), arrivals 978
+  +3 to +5 h: missing +0.167 (-0.210 to +0.482), arrivals 478
+  a day earlier: missing +0.124 (-0.139 to +0.362), arrivals 1434
+  a day later: missing +0.055 (-0.226 to +0.303), arrivals 1408
+  3 h BEFORE: missing +0.158 (-0.100 to +0.367)
+  SAME HOURS A DAY AWAY: missing +0.092 (-0.169 to +0.321)
+  2 h AFTER: missing +0.514 (+0.384 to +0.630)
+  BEFORE minus A DAY AWAY: missing +0.066 (-0.059 to +0.177)
+PLANNED dolphins heard 1 to 5 km away and not here: arrivals 1227, recorders 29, dates 191, weeks 34
+  -6 to -4 h: missing -0.134 (-0.694 to +0.366), arrivals 382
+  -4 to -3 h: missing -0.129 (-0.669 to +0.311), arrivals 934
+  -3 to -2 h: missing -0.141 (-0.508 to +0.201), arrivals 1227
+  -2 to -1 h: missing -0.102 (-0.457 to +0.218), arrivals 1227
+  -1 to 0 h: missing -0.100 (-0.427 to +0.194), arrivals 1227
+  0 to +1 h: missing +0.029 (-0.309 to +0.348), arrivals 1146
+  +1 to +2 h: missing +0.083 (-0.240 to +0.396), arrivals 985
+  +2 to +3 h: missing +0.207 (-0.100 to +0.475), arrivals 746
+  +3 to +5 h: missing -0.016 (-0.661 to +0.438), arrivals 237
+  a day earlier: missing -0.385 (-1.139 to +0.188), arrivals 488
+  a day later: missing -0.167 (-0.647 to +0.236), arrivals 528
+  3 h BEFORE: missing -0.114 (-0.432 to +0.182)
+  SAME HOURS A DAY AWAY: missing -0.269 (-0.845 to +0.180)
+  2 h AFTER: missing +0.055 (-0.244 to +0.349)
+  BEFORE minus A DAY AWAY: missing +0.156 (-0.156 to +0.540)
+without one recorder: 3 h before +0.114 to +0.183, 2 h after +0.442 to +0.529, before minus a day away -0.001 to +0.105
+without one week: 3 h before +0.124 to +0.232, 2 h after +0.498 to +0.556, before minus a day away +0.040 to +0.091
+Reported only
+same hour, tide not matched: arrivals 2300, recorders 29, dates 227, weeks 36
+  -6 to -4 h: missing -0.107 (-0.468 to +0.219), arrivals 1165
+  -4 to -3 h: missing -0.148 (-0.508 to +0.189), arrivals 1832
+  -3 to -2 h: missing +0.003 (-0.295 to +0.247), arrivals 2300
+  -2 to -1 h: missing +0.010 (-0.219 to +0.211), arrivals 2300
+  -1 to 0 h: missing +0.199 (-0.036 to +0.395), arrivals 2300
+  0 to +1 h: missing +0.559 (+0.430 to +0.679), arrivals 1633
+  +1 to +2 h: missing +0.331 (+0.149 to +0.501), arrivals 1294
+  +2 to +3 h: missing +0.101 (-0.181 to +0.358), arrivals 1025
+  +3 to +5 h: missing +0.113 (-0.140 to +0.366), arrivals 501
+  a day earlier: missing +0.082 (-0.115 to +0.281), arrivals 1461
+  a day later: missing -0.011 (-0.292 to +0.236), arrivals 1444
+  3 h BEFORE: missing +0.076 (-0.150 to +0.268)
+  SAME HOURS A DAY AWAY: missing +0.037 (-0.189 to +0.244)
+  2 h AFTER: missing +0.457 (+0.324 to +0.576)
+  BEFORE minus A DAY AWAY: missing +0.039 (-0.093 to +0.163)
+without any day with pile driving in 2014, own curve: arrivals 1687, recorders 29, dates 174, weeks 32
+  -6 to -4 h: missing -0.218 (-0.736 to +0.218), arrivals 829
+  -4 to -3 h: missing -0.124 (-0.580 to +0.256), arrivals 1329
+  -3 to -2 h: missing +0.087 (-0.275 to +0.365), arrivals 1687
+  -2 to -1 h: missing +0.112 (-0.133 to +0.334), arrivals 1687
+  -1 to 0 h: missing +0.255 (-0.049 to +0.499), arrivals 1687
+  0 to +1 h: missing +0.559 (+0.417 to +0.693), arrivals 1210
+  +1 to +2 h: missing +0.357 (+0.128 to +0.555), arrivals 947
+  +2 to +3 h: missing +0.232 (-0.150 to +0.523), arrivals 750
+  +3 to +5 h: missing +0.128 (-0.226 to +0.446), arrivals 362
+  a day earlier: missing +0.080 (-0.242 to +0.338), arrivals 1086
+  a day later: missing +0.019 (-0.335 to +0.289), arrivals 1039
+  3 h BEFORE: missing +0.157 (-0.127 to +0.385)
+  SAME HOURS A DAY AWAY: missing +0.051 (-0.269 to +0.292)
+  2 h AFTER: missing +0.468 (+0.316 to +0.601)
+  BEFORE minus A DAY AWAY: missing +0.107 (-0.047 to +0.253)
+  T-2752: fewer. scored 62, mirror 71. missing +0.382 (+0.019 to +0.600); mirror -0.067; difference, 5% point +0.029; smallest without one part +0.181
+  T-2769: fewer. scored 179, mirror 172. missing +0.508 (+0.281 to +0.717); mirror -0.123; difference, 5% point +0.189; smallest without one part +0.412
+  T-2672: undecided (stopped by the mirror alone). scored 180, mirror 206. missing +0.391 (+0.180 to +0.561); mirror +0.145; difference, 5% point -0.039; smallest without one part +0.348
+  T-2757: undecided (stopped by the mirror alone). scored 60, mirror 50. missing +0.397 (+0.062 to +0.680); mirror -0.086; difference, 5% point -0.033; smallest without one part +0.289
+all days, own curve: arrivals 2306, recorders 29, dates 238, weeks 36
+  -6 to -4 h: missing -0.134 (-0.575 to +0.238), arrivals 1143
+  -4 to -3 h: missing -0.088 (-0.518 to +0.274), arrivals 1832
+  -3 to -2 h: missing +0.077 (-0.253 to +0.334), arrivals 2306
+  -2 to -1 h: missing +0.051 (-0.225 to +0.277), arrivals 2306
+  -1 to 0 h: missing +0.271 (+0.023 to +0.478), arrivals 2306
+  0 to +1 h: missing +0.595 (+0.474 to +0.706), arrivals 1643
+  +1 to +2 h: missing +0.384 (+0.187 to +0.562), arrivals 1294
+  +2 to +3 h: missing +0.253 (-0.066 to +0.519), arrivals 1028
+  +3 to +5 h: missing +0.214 (-0.153 to +0.508), arrivals 499
+  a day earlier: missing +0.109 (-0.147 to +0.346), arrivals 1540
+  a day later: missing +0.068 (-0.209 to +0.307), arrivals 1509
+  3 h BEFORE: missing +0.140 (-0.121 to +0.351)
+  SAME HOURS A DAY AWAY: missing +0.089 (-0.166 to +0.312)
+  2 h AFTER: missing +0.498 (+0.367 to +0.616)
+  BEFORE minus A DAY AWAY: missing +0.051 (-0.072 to +0.165)
+  T-2752: fewer. scored 97, mirror 105. missing +0.467 (+0.223 to +0.621); mirror -0.211; difference, 5% point +0.324; smallest without one part +0.297
+  T-2769: fewer. scored 261, mirror 242. missing +0.522 (+0.315 to +0.692); mirror -0.227; difference, 5% point +0.380; smallest without one part +0.417
+  T-2672: undecided (stopped by the mirror alone). scored 267, mirror 274. missing +0.335 (+0.146 to +0.491); mirror +0.119; difference, 5% point -0.036; smallest without one part +0.257
+  T-2757: fewer, perhaps hidden. scored 103, mirror 84. missing +0.287 (+0.054 to +0.508); mirror -0.394; difference, 5% point +0.195; smallest without one part +0.195
+2013, own curve: arrivals 1159, recorders 28, dates 115, weeks 18
+  -6 to -4 h: missing -0.320 (-1.089 to +0.288), arrivals 544
+  -4 to -3 h: missing -0.080 (-0.714 to +0.387), arrivals 917
+  -3 to -2 h: missing +0.011 (-0.553 to +0.404), arrivals 1159
+  -2 to -1 h: missing +0.098 (-0.237 to +0.376), arrivals 1159
+  -1 to 0 h: missing +0.220 (-0.246 to +0.540), arrivals 1159
+  0 to +1 h: missing +0.467 (+0.271 to +0.640), arrivals 826
+  +1 to +2 h: missing +0.325 (-0.009 to +0.589), arrivals 646
+  +2 to +3 h: missing +0.341 (-0.183 to +0.675), arrivals 519
+  +3 to +5 h: missing +0.333 (-0.131 to +0.713), arrivals 258
+  a day earlier: missing +0.111 (-0.345 to +0.453), arrivals 755
+  a day later: missing -0.018 (-0.516 to +0.343), arrivals 755
+  3 h BEFORE: missing +0.117 (-0.322 to +0.421)
+  SAME HOURS A DAY AWAY: missing +0.048 (-0.409 to +0.377)
+  2 h AFTER: missing +0.401 (+0.172 to +0.575)
+  BEFORE minus A DAY AWAY: missing +0.069 (-0.130 to +0.261)
+2014, own curve: arrivals 1047, recorders 24, dates 110, weeks 18
+  -6 to -4 h: missing +0.050 (-0.453 to +0.483), arrivals 543
+  -4 to -3 h: missing -0.117 (-0.740 to +0.390), arrivals 831
+  -3 to -2 h: missing +0.144 (-0.260 to +0.452), arrivals 1047
+  -2 to -1 h: missing +0.056 (-0.329 to +0.382), arrivals 1047
+  -1 to 0 h: missing +0.365 (+0.110 to +0.598), arrivals 1047
+  0 to +1 h: missing +0.738 (+0.610 to +0.857), arrivals 749
+  +1 to +2 h: missing +0.480 (+0.265 to +0.693), arrivals 596
+  +2 to +3 h: missing +0.183 (-0.242 to +0.569), arrivals 459
+  +3 to +5 h: missing -0.008 (-0.593 to +0.451), arrivals 220
+  a day earlier: missing +0.136 (-0.179 to +0.430), arrivals 679
+  a day later: missing +0.129 (-0.189 to +0.450), arrivals 653
+  3 h BEFORE: missing +0.196 (-0.116 to +0.469)
+  SAME HOURS A DAY AWAY: missing +0.133 (-0.165 to +0.421)
+  2 h AFTER: missing +0.622 (+0.475 to +0.767)
+  BEFORE minus A DAY AWAY: missing +0.063 (-0.077 to +0.205)

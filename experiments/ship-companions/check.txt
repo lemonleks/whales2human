@@ -1,0 +1,2 @@
+chance of a miss <= 1.0: companion there 95 of 1678, none there 484 of 8417, ratio by exact likelihood 1.00, naive error 0.10
+chance of a miss <= 0.15: companion there 36 of 1059, none there 484 of 8417, ratio by exact likelihood 0.71, naive error 0.12

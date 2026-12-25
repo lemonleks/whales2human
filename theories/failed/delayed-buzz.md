@@ -15,6 +15,8 @@ window in advance for [new recordings](../../SOURCES.md#s160w-norway-2019-paired
 A favorable result could reflect the same prey layer or a shared
 disturbance without either whale responding to the other.
 
+**Tried on planted answers, 25 December 2026:** this test [was given whales that answer. How often it notices them, and what its number still says, is in the tables](../current/which-no.md) ([#2818](https://github.com/DenisSergeevitch/whales2human/pull/2818)). The result below is unchanged.
+
 ## A distinct source of paired observations
 
 [Wensveen et al.](../../SOURCES.md#s160w-norway-2019-paired-tags)

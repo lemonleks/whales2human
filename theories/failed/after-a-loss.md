@@ -132,6 +132,7 @@ Chosen **after the score**, plain ranges. Rows marked R are the reviewer's. Prog
 
 - **Being at the same fishing line is not friendship.** Food draws families to ships, and most of these days are from ships. A change that shows only away from ships would be missed.
 - One place, 13 families. Families share years and comparison families.
+- Which families keep company shifts from year to year. In photographs of the same whales at ships, pairs picked as usual company from other years were together only 1.4 times as often as chance ([T-2819](ship-companions.md), 25 December 2026).
 - One family, CR002, was partly known from the paper's own story. Without it the verdict is the same.
 - The mirror two years earlier would have caught a rise that was already under way only about half the time. It did not matter here, as there was no rise.
 - One lost whale is about a third of a family in this measure. Whether a lost whale is replaced one for one cannot be told.

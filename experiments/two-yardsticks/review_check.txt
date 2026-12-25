@@ -1,0 +1,55 @@
+=== 1. main counts, my own program; ranges 97.5%, widest of months, weeks, families, animals
+-- sperm: 6193 named rows, 2629 animals
+days: 196 cases, 97 dates, near 0.3322, far 0.1259, +20.6 points (+9.8 to +31.6, by months)
+days, A away: 151 cases, 82 dates, near 0.3382, far 0.1466, +19.2 points (+6.7 to +31.6, by weeks)
+days, beyond own rate: 190 cases, 93 dates, near 0.2795, far 0.0802, +19.9 points (+9.7 to +33.7, by families)
+days, literal reading of the plan sentence on weights: 196 cases, 97 dates, near 0.4132, far 0.2419, +17.1 points (+3.9 to +29.9, by months)
+years: 419 cases, 165 dates, near 0.2222, far 0.0917, +13.1 points (+8.1 to +18.5, by months)
+years, A away: 381 cases, 156 dates, near 0.2346, far 0.0929, +14.2 points (+8.8 to +20.1, by months)
+years, beyond own rate: 320 cases, 131 dates, near 0.2477, far 0.1224, +12.5 points (+6.6 to +18.8, by months)
+years, literal reading of the plan sentence on weights: 419 cases, 165 dates, near 0.2283, far 0.1161, +11.2 points (+7.3 to +15.5, by months)
+-- humpback: 11200 named rows, 2056 animals
+days: 596 cases, 199 dates, near 0.2685, far 0.2164, +5.2 points (-1.6 to +11.7, by weeks)
+days, A away: 267 cases, 134 dates, near 0.2121, far 0.2206, -0.9 points (-11.0 to +7.5, by months)
+days, beyond own rate: 596 cases, 199 dates, near 0.1467, far 0.0879, +5.9 points (-0.4 to +11.7, by weeks)
+days, literal reading of the plan sentence on weights: 596 cases, 199 dates, near 0.2893, far 0.2297, +6.0 points (+2.0 to +13.8, by families)
+years: 457 cases, 170 dates, near 0.0371, far 0.0328, +0.4 points (-1.1 to +2.3, by families)
+years, A away: 373 cases, 155 dates, near 0.0302, far 0.0318, -0.2 points (-2.7 to +1.5, by families)
+years, beyond own rate: 452 cases, 168 dates, near 0.0204, far 0.0088, +1.2 points (-0.7 to +2.9, by families)
+years, literal reading of the plan sentence on weights: 457 cases, 170 dates, near 0.0439, far 0.0442, -0.0 points (-2.8 to +1.8, by families)
+-- killer: 4374 named rows, 754 animals
+days: 183 cases, 58 dates, near 0.5642, far 0.1811, +38.3 points (+25.9 to +58.1, by families)
+days, A away: 151 cases, 50 dates, near 0.5880, far 0.1624, +42.6 points (+25.1 to +56.0, by months)
+days, beyond own rate: 168 cases, 55 dates, near 0.5223, far 0.0524, +47.0 points (+36.3 to +66.7, by families)
+days, literal reading of the plan sentence on weights: 183 cases, 58 dates, near 0.5991, far 0.1961, +40.3 points (+27.5 to +58.2, by families)
+years: 278 cases, 65 dates, near 0.4530, far 0.1476, +30.5 points (+17.8 to +40.5, by months)
+years, A away: 257 cases, 63 dates, near 0.4380, far 0.1410, +29.7 points (+19.2 to +39.8, by months)
+years, beyond own rate: 272 cases, 64 dates, near 0.4189, far 0.0916, +32.7 points (+20.0 to +43.5, by months)
+years, literal reading of the plan sentence on weights: 278 cases, 65 dates, near 0.4173, far 0.1306, +28.7 points (+18.9 to +36.6, by months)
+=== 2. humpback less sperm whale, points
+days: humpback less 1 of sperm whale -28.9 to -2.9
+days: humpback less 0.75 of sperm whale -21.2 to +0.0
+days: humpback less 0.5 of sperm whale -14.2 to +3.4
+years: humpback less 1 of sperm whale -18.4 to -7.3
+years: humpback less 0.75 of sperm whale -13.8 to -5.1
+years: humpback less 0.5 of sperm whale -9.3 to -3.0
+=== 3. killer whales: the kind is written in the table (organism_name: T.., CA.., AT.., "Bigg's KW", CAKW = seal hunters; J K L, A.., AB to AY = fish eaters)
+animals by kind {None: 327, 'M': 382, 'F': 45}
+days, far animals of the same known kind only: 73 cases, 25 dates, near 0.5731, far 0.1804, +39.3 points (+7.4 to +60.4, by months)
+days, far animals not known to be of another kind: 183 cases, 58 dates, near 0.5642, far 0.1843, +38.0 points (+25.5 to +58.1, by families)
+years, far animals of the same known kind only: 139 cases, 30 dates, near 0.4387, far 0.1268, +31.2 points (+13.6 to +45.5, by months)
+years, far animals not known to be of another kind: 271 cases, 63 dates, near 0.4500, far 0.1531, +29.7 points (+17.5 to +40.1, by months)
+pairs with both kinds known {('near', 'same'): 2911, ('far', 'same'): 516, ('far', 'different'): 22} ; far pairs in all 1057
+=== 4. does the place alone bring animals back together? Animals photographed 3 to 30 days before or after the first day, not on it, never near A,
+    within 3 km of A's first place ("near") against 8 km or more from it in the same area ("far"). No company here, only place.
+sperm days: 110 cases, 58 dates, near 0.0392, far 0.0186, +2.1 points (-0.4 to +6.1, by families)
+sperm years: 309 cases, 129 dates, near 0.0074, far 0.0054, +0.2 points (-0.1 to +0.5, by months)
+humpback days: 503 cases, 178 dates, near 0.0816, far 0.0627, +1.9 points (-0.1 to +4.3, by weeks)
+humpback years: 414 cases, 156 dates, near 0.0360, far 0.0202, +1.6 points (+0.8 to +3.0, by families)
+=== 5. does A itself come back to its place? Later days with A within 8 km of its first place, against the other animals photographed within 15 days of that later day
+sperm days: "near" is A, "far" the others: 179 cases, 91 dates, near 0.2971, far 0.2554, +4.2 points (-3.5 to +16.7, by families)
+sperm years: "near" is A, "far" the others: 391 cases, 159 dates, near 0.1741, far 0.1390, +3.5 points (+1.0 to +6.5, by families)
+humpback days: "near" is A, "far" the others: 475 cases, 188 dates, near 0.5907, far 0.3368, +25.4 points (+18.9 to +29.1, by families)
+humpback years: "near" is A, "far" the others: 409 cases, 161 dates, near 0.2813, far 0.2255, +5.6 points (+0.6 to +8.6, by families)
+killer days: "near" is A, "far" the others: 174 cases, 56 dates, near 0.1805, far 0.2458, -6.5 points (-15.1 to +1.2, by months)
+killer years: "near" is A, "far" the others: 270 cases, 64 dates, near 0.1759, far 0.1572, +1.9 points (-1.3 to +5.4, by weeks)

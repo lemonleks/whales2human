@@ -23,10 +23,16 @@ def main() -> None:
     ls = run([sys.executable, "-I", str(TOOL), "--list"])
     assert ls.returncode == 0
     for expected in (
+        "tools/test_affected.py",
+        "tools/test_cutoff_check.py",
         "tools/test_ledger_pilot.py",
+        "tools/test_listener_family.py",
         "tools/test_pr_hygiene.py",
+        "tools/test_prior_work_scan.py",
         "tools/test_corpus_hygiene.py",
+        "tools/test_recheck.py",
         "tools/test_replays.py",
+        "tools/test_who_was_asked.py",
     ):
         assert expected in ls.stdout, f"missing {expected} in {ls.stdout}"
 

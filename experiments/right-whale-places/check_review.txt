@@ -1,0 +1,36 @@
+--- check_review.py IN 2007 2008 2011 2013   (reviewer's own placing and count, 200 worlds)
+2007 recorders 7 arrivals 137279 placed 3779 usable 301
+2008 recorders 10 arrivals 353561 placed 16268 usable 5767
+2011 recorders 10 arrivals 97160 placed 5708 usable 2215
+2013 recorders 11 arrivals 85623 placed 6501 usable 3106
+2007         calls   185 | 10-30 s: seen 1 usual 0.4 due 0.8 ratio 1.25 (0.00 to 1.66), worlds as high 26.0% | 30-90 s: seen 3 usual 1.3 due 2.2 ratio 1.34 (0.00 to 3000000000.00), worlds as high 18.5% |
+2008         calls  4354 | 10-30 s: seen 125 usual 97.1 due 95.1 ratio 1.31 (1.10 to 1.60), worlds as high 0.5% | 30-90 s: seen 333 usual 291.3 due 291.9 ratio 1.14 (1.03 to 1.29), worlds as high 2.0% |
+2011         calls  1392 | 10-30 s: seen 38 usual 38.9 due 39.2 ratio 0.97 (0.70 to 1.39), worlds as high 55.5% | 30-90 s: seen 108 usual 116.8 due 113.1 ratio 0.95 (0.74 to 1.18), worlds as high 65.5% |
+2013         calls  2205 | 10-30 s: seen 61 usual 61.4 due 66.0 ratio 0.92 (0.73 to 1.18), worlds as high 73.5% | 30-90 s: seen 187 usual 184.3 due 187.2 ratio 1.00 (0.86 to 1.15), worlds as high 45.5% |
+all          calls  8136 | 10-30 s: seen 225 usual 197.9 due 200.7 ratio 1.12 (0.98 to 1.29), worlds as high 4.5% | 30-90 s: seen 631 usual 593.8 due 594.5 ratio 1.06 (0.98 to 1.15), worlds as high 9.0% |
+without 2008 calls  3782 | 10-30 s: seen 100 usual 100.8 due 106.1 ratio 0.94 (0.79 to 1.14), worlds as high 71.5% | 30-90 s: seen 298 usual 302.5 due 302.8 ratio 0.98 (0.88 to 1.10), worlds as high 60.0% |
+--- check_review.py IN 2009 2010 2012
+2009 recorders 10 arrivals 66869 placed 4334 usable 1832
+2010 recorders 10 arrivals 130056 placed 7823 usable 2782
+2012 recorders 12 arrivals 107574 placed 7893 usable 3546
+2009         calls  1301 | 10-30 s: seen 43 usual 42.3 due 42.2 ratio 1.02 (0.83 to 1.14), worlds as high 45.5% | 30-90 s: seen 109 usual 127.0 due 118.0 ratio 0.92 (0.78 to 1.03), worlds as high 73.0% |
+2010         calls  1010 | 10-30 s: seen 17 usual 14.6 due 16.4 ratio 1.04 (0.70 to 1.58), worlds as high 36.0% | 30-90 s: seen 55 usual 43.8 due 44.7 ratio 1.23 (0.88 to 1.69), worlds as high 1.5% |
+2012         calls  2110 | 10-30 s: seen 60 usual 60.7 due 61.7 ratio 0.97 (0.76 to 1.53), worlds as high 57.0% | 30-90 s: seen 194 usual 182.0 due 177.4 ratio 1.09 (0.98 to 1.33), worlds as high 10.5% |
+all          calls  4421 | 10-30 s: seen 120 usual 117.6 due 123.2 ratio 0.97 (0.84 to 1.18), worlds as high 63.0% | 30-90 s: seen 358 usual 352.8 due 344.6 ratio 1.04 (0.94 to 1.15), worlds as high 22.0% |
+--- check_review_heard.py IN WORK 60
+2008 recorders 10 | caught, by km {0.0: 0.3, 2.0: 0.31, 4.0: 0.38, 6.0: 0.39, 8.0: 0.35, 12.0: 0.26, 16.0: 0.2, 20.0: 0.22, 25.0: 0.09, 30.0: 0.0, 40.0: 0.0} | calls from the places of used calls that 4 or more recorders catch: 35% (5 or more: 15%); with unequal loudness 43% (31%)
+2011 recorders 10 | caught, by km {0.0: 0.42, 2.0: 0.52, 4.0: 0.61, 6.0: 0.56, 8.0: 0.51, 12.0: 0.45, 16.0: 0.36, 20.0: 0.3, 25.0: 0.32, 30.0: 0.0, 40.0: 0.0} | calls from the places of used calls that 4 or more recorders catch: 75% (5 or more: 52%); with unequal loudness 63% (51%)
+2013 recorders 11 | caught, by km {0.0: 0.46, 2.0: 0.54, 4.0: 0.63, 6.0: 0.66, 8.0: 0.62, 12.0: 0.43, 16.0: 0.28, 20.0: 0.16, 25.0: 0.1, 30.0: 0.0, 40.0: 0.0} | calls from the places of used calls that 4 or more recorders catch: 83% (5 or more: 64%); with unequal loudness 69% (57%)
+mean over years, weighted by calls due: 0.58, with unequal loudness 0.55
+10 of 100 heard calls answered, of which 5.8 are caught: ratio 1.22 (1.09 to 1.32); as low as the real 1.108 in 13% of 60
+20 of 100 heard calls answered, of which 11.5 are caught: ratio 1.38 (1.24 to 1.50); as low as the real 1.108 in 0% of 60
+30 of 100 heard calls answered, of which 17.3 are caught: ratio 1.52 (1.42 to 1.65); as low as the real 1.108 in 0% of 60
+--- check_review_archive.py IN WORK CCB_2007_to_2018_Verification.csv
+2007 gaps between calls in the archive table, 1-8, 8-20, 20-30, 30-40, 40-50, 50-60 s: [0, 162, 697, 718, 702, 556] | checked calls meet our sounds best when shifted by ['5 h (80%)', '6 h (7%)'] | checked by hand: right 522 false 47 missed 70
+2008 gaps between calls in the archive table, 1-8, 8-20, 20-30, 30-40, 40-50, 50-60 s: [1, 303, 1309, 1673, 1758, 1565] | checked calls meet our sounds best when shifted by ['5 h (77%)', '8 h (10%)'] | checked by hand: right 420 false 60 missed 149
+2009 gaps between calls in the archive table, 1-8, 8-20, 20-30, 30-40, 40-50, 50-60 s: [0, 80, 331, 452, 460, 412] | checked calls meet our sounds best when shifted by ['5 h (76%)', '3 h (7%)'] | checked by hand: right 597 false 29 missed 195
+2010 gaps between calls in the archive table, 1-8, 8-20, 20-30, 30-40, 40-50, 50-60 s: [0, 100, 474, 551, 544, 447] | checked calls meet our sounds best when shifted by ['4 h (83%)', '5 h (21%)'] | checked by hand: right 369 false 87 missed 107
+2011 gaps between calls in the archive table, 1-8, 8-20, 20-30, 30-40, 40-50, 50-60 s: [0, 96, 362, 468, 476, 475] | checked calls meet our sounds best when shifted by ['5 h (63%)', '6 h (6%)'] | checked by hand: right 721 false 33 missed 192
+2012 gaps between calls in the archive table, 1-8, 8-20, 20-30, 30-40, 40-50, 50-60 s: [1, 118, 457, 684, 683, 570] | checked calls meet our sounds best when shifted by ['0 h (85%)', '-8 h (9%)'] | checked by hand: right 426 false 29 missed 123
+2013 gaps between calls in the archive table, 1-8, 8-20, 20-30, 30-40, 40-50, 50-60 s: [0, 86, 355, 502, 414, 416] | checked calls meet our sounds best when shifted by ['0 h (52%)', '1 h (7%)'] | checked by hand: right 529 false 0 missed 183
+2009, 2010, 2012 together [1, 298, 1262, 1687, 1687, 1429] per second [0.1, 24.8, 126.2, 168.7, 168.7, 142.9]

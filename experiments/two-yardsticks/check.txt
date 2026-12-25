@@ -1,0 +1,14 @@
+humpback 11200 named rows 2056 animals 1893 dates
+days later: 596 cases, 199 dates, near 0.2685, far 0.2164
+days later, A away: 267 cases, 134 dates, near 0.2121, far 0.2206
+days earlier: 612 cases, 205 dates, near 0.2338, far 0.1519
+years later: 457 cases, 170 dates, near 0.0371, far 0.0328
+years later, A away: 373 cases, 155 dates, near 0.0302, far 0.0318
+years earlier: 611 cases, 205 dates, near 0.0309, far 0.0252
+killer 4374 named rows 754 animals 1016 dates
+days later: 183 cases, 58 dates, near 0.5642, far 0.1811
+days later, A away: 151 cases, 50 dates, near 0.5880, far 0.1624
+days earlier: 186 cases, 58 dates, near 0.4924, far 0.1569
+years later: 278 cases, 65 dates, near 0.4530, far 0.1476
+years later, A away: 257 cases, 63 dates, near 0.4380, far 0.1410
+years earlier: 429 cases, 99 dates, near 0.3786, far 0.1272

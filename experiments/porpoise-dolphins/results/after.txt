@@ -1,0 +1,27 @@
+1. Dolphin clicks taken for porpoises just before a visit? Only visits with porpoises heard more than 15 minutes before the first dolphin click
+  T-2752: fewer. scored 85, mirror 38. missing +0.451 (+0.136 to +0.628); mirror -1.521; difference, 5% point +1.367; smallest without one part +0.290
+  T-2769: undecided (stopped by the mirror alone). scored 236, mirror 77. missing +0.554 (+0.359 to +0.725); mirror -1.379; difference, 5% point +1.196; smallest without one part +0.456
+  T-2672: yes. scored 167, mirror 81. missing +0.383 (+0.204 to +0.536); mirror -0.703; difference, 5% point +0.595; smallest without one part +0.217
+  T-2757: fewer, perhaps hidden. scored 90, mirror 41. missing +0.375 (+0.149 to +0.576); mirror -1.358; difference, 5% point +1.048; smallest without one part +0.301
+   the same, porpoise pieces that touch dolphins (15 min either side) struck out of the table
+  T-2752: fewer. scored 86, mirror 95. missing +0.447 (+0.121 to +0.621); mirror -0.204; difference, 5% point +0.236; smallest without one part +0.282
+  T-2769: fewer. scored 231, mirror 215. missing +0.546 (+0.335 to +0.718); mirror -0.124; difference, 5% point +0.302; smallest without one part +0.443
+  T-2672: yes. scored 250, mirror 259. missing +0.438 (+0.282 to +0.573); mirror +0.129; difference, 5% point +0.065; smallest without one part +0.343
+  T-2757: fewer, perhaps hidden. scored 97, mirror 71. missing +0.361 (+0.141 to +0.573); mirror -0.389; difference, 5% point +0.215; smallest without one part +0.274
+2. The mirror hour by hour. T-2752, missing after the last click and, with time turned round, before the first
+  0 to 60 min: after +0.631 (+0.311 to +0.802, 89 visits), mirror +0.028 (97 visits)
+  60 to 120 min: after +0.475 (+0.223 to +0.633, 89 visits), mirror -0.305 (97 visits)
+  120 to 180 min: after +0.080 (-0.531 to +0.485, 82 visits), mirror +0.166 (96 visits)
+3. Visits without porpoises before: do fewer come?
+  T-2752: 956 visits, missing +0.375 (+0.159 to +0.556); mirror +0.122
+4. Own curve: the last hour before against the same three hours a day away, and the last hour against the two before it
+  -1 to 0 h minus a day away: +0.204 (+0.070 to +0.333)
+  -1 to 0 h minus -3 to -1 h: +0.218 (+0.072 to +0.386)
+  +1 h minus the last hour before: +0.311 (+0.133 to +0.505)
+  2 h after minus 3 h before: +0.356 (+0.204 to +0.540)
+5. Own curve, 10 minutes at a time in the last hour and the first
+  -120 to -110 min +0.03; -110 to -100 min -0.00; -100 to -90 min +0.07; -90 to -80 min -0.04; -80 to -70 min +0.20; -70 to -60 min +0.19; -60 to -50 min +0.20; -50 to -40 min +0.14; -40 to -30 min +0.16; -30 to -20 min +0.26; -20 to -10 min +0.37; -10 to +0 min +0.63; +0 to +10 min +0.83; +10 to +20 min +0.73; +20 to +30 min +0.53; +30 to +40 min +0.48; +40 to +50 min +0.50; +50 to +60 min +0.41
+6. Single dolphin pieces against longer visits, own curve, 2 h after
+  one piece: 1 h before +0.305 (-0.044 to +0.591), 3 h before +0.136 (-0.176 to +0.383), 2 h after +0.397 (+0.138 to +0.618)
+  2 to 5 pieces: 1 h before +0.322 (+0.085 to +0.528), 3 h before +0.163 (-0.097 to +0.382), 2 h after +0.571 (+0.430 to +0.690)
+  6 pieces or more: 1 h before +0.256 (-0.166 to +0.563), 3 h before +0.163 (-0.287 to +0.476), 2 h after +0.502 (+0.298 to +0.687)

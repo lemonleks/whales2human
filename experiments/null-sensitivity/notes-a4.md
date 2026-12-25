@@ -1,0 +1,18 @@
+- 2026-12-24. Helper shared by a1, a2, a4: a124_common.py (readers, displacement, cue list). It replaces the S06 reader and the hashing of S06 files (each file really hashed once per process). Program SHA-256 checked. No program text changed.
+- 2026-12-24. Displacement: one Delta per date, rounded to 0.1 s, same for every tag of the date. Source and target samples both limited to on_whale_s..min(off_whale_s, release - 30 s, record end). At real alignment the record is untouched.
+- 2026-12-24. A response is planted only if all of it (start to return) lies inside the displaced on-animal span.
+- 2026-12-24. 'held to X s' and 'back by Y s' are counted from the start of the response (core.pulse).
+- 2026-12-24. A cue is any annotated call with S01 Whale != 1. No call on these tags has label 0; roles 2 to 11 occur. The count is in note (label0).
+- 2026-12-24. Share by date (vary): one Beta draw per date for all its tags.
+- 2026-12-24. change is averaged over cue cases kept by the program in the PLANTED run, with the unplanted value taken at the same times. Planting can alter which cases are kept.
+- 2026-12-24. note fields for draw < 200: cue = scored cue cases, first = those that start a bout, answered = those that got a response, own = change over the answered ones.
+- 2026-12-24. rng cells outside the grid: 99 for S, 98 for G3. Cell number = position in CELLS.
+- 2026-12-24. PLAN PROBLEM, not changed by me: a bout is chained (each cue within 10 s of the previous cue joins it) and only its first cue is answered. Cues come every few seconds, so most scored cue cases are never answered even at q = 1. 'Every whale answers' then means every bout. W2H_BOUTS=refractory (off by default) answers a cue if the last answered-or-skipped trigger was more than 10 s ago; it exists only so the lead can compare.
+- 2026-12-24. pitch' = pitch x (1 - f x envelope); overlapping responses multiply. Depth as in A1 (given back over 60 s after the response; the plan names no time for A4).
+- 2026-12-24. Listener's own arrivals on every one of the eight tags are cues, also those the program does not pair. April 1 tags are planted with the same settings.
+- 2026-12-24. S = pooled median absolute deviation of |pitch| at decision + 4 s. It mixes level and steep animals; the median 4 s change of |pitch| is in the same file as median_4s_change. change is negative when flatter.
+- 2026-12-24. passed = dev run: >= 10 updates over >= 2 dates, gain >= .1, loss on < 2 dates, MAE below 'hold now' and 'always reduce', gain above the 8 s earlier score, above the printed 95th percentile, equal-date mean of the printed 'clean' gains > 0; then --spent gain > 0. The --spent run is made only if the rest holds.
+- 2026-12-24. A date with no 'clean' case is left out of the clean mean. A date with gain exactly 0 is not a loss.
+- 2026-12-24. planted counts the development tags only.
+- 2026-12-24. G3 for a fraction: f = .9 at q = 1, real alignment. FAILS narrowly as written: mean |pitch| 21.47 deg, planted 19.32, realised 9.59 (49.7%); 8 of 35 cue cases start a bout. With refractory bouts 14.87 (77%).
+- 2026-12-24. Physical check: the largest depth step in a few planted records exceeds the record's own largest by up to 0.8% in the 20 checked, and by up to 1.9 cm in 0.1 s over 72 more (all cells, 6 draws each). Pitch and surface limits hold. Left as is.

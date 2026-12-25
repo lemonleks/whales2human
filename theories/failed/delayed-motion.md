@@ -19,6 +19,8 @@ wearer was reacting to the caller.
 · [Decisions](../../experiments/delayed-motion-plan.md)
 · [Replay and errors](../../experiments/README.md#delayed-movement)
 
+**Tried on planted answers, 25 December 2026:** this test [was given whales that answer. How often it notices them, and what its number still says, is in the tables](../current/which-no.md) ([#2818](https://github.com/DenisSergeevitch/whales2human/pull/2818)). The result below is unchanged.
+
 ## Where the four seconds came from
 
 In [#286](https://github.com/DenisSergeevitch/whales2human/pull/286),

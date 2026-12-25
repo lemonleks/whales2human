@@ -1,0 +1,42 @@
+GBIF key | DOI | survey | rows | sperm whale rows
+de8134a7-3912-4f14-aa73-c2e6b690004a | 10.82144/e629a091 | AMAPPS Northeast Shipboard Cruise Spring 2014 | 573 | 36
+ae7dfcab-3fdd-4ee2-88c7-81050a649e83 | 10.82144/51704061 | AMAPPS Northeast Shipboard Cruise Summer 2011 | 943 | 43
+a5662ff8-18f5-4ffc-a40a-d750f1f84fb0 | 10.82144/98eefea9 | AMAPPS Northeast Shipboard Cruise Summer 2013 | 779 | 61
+5d89b3ba-fad9-4481-9a4e-d1303f776a65 | 10.82144/328ed025 | AMAPPS Northeast Shipboard Cruise Summer 2016 | 1312 | 83
+e5de46e1-0c31-4b44-befb-7fe2b69da813 | 10.82144/46695a9e | AMAPPS Northeast Shipboard Cruise Summer 2021 | 708 | 81
+40234e8a-0a5d-4eb1-aa3c-1e0989366046 | 10.82144/a20ffb32 | AMAPPS Southeast Shipboard Cruise Summer 2016 | 319 | 20
+402fe4b9-dc81-4ebf-be66-cc15f028c391 | 10.82144/c4a28016 | AMAPPS_NOAA/NMFS_NEFSCBoat2011 | 2596 | 2
+82c4c3d2-559a-4aaf-be85-bb57c9266804 | 10.82144/a75a0355 | Gomex Sperm Whale Survey 2000 | 278 | 30
+0c77e38a-51d5-4db0-ba9f-bfd2c0730d97 | 10.82144/e926a26b | NEFSC 1995 AJ9501 (Part I) | 150 | 31
+f2276bd7-f791-4d17-ab1f-21a8c400222c | 10.82144/e4889d93 | NEFSC 1995 pe9501 | 440 | 92
+820ebc77-bba5-4921-ac3c-398772ec9267 | 10.82144/ce6bb622 | NEFSC 1995 pe9502 | 154 | 18
+a4ab13a5-0357-4d3e-b5d3-3a8abe84933c | 10.82144/99b1bbdb | NEFSC Deepwater Marine Mammal 2002 | 108 | 8
+731820d0-5054-4dec-b630-daed72751475 | 10.82144/f095db80 | NEFSC Harbor Porpoise 1991 | 782 | 2
+eca6ce5b-72ce-4ce3-b96f-c6ed82eebcc9 | 10.82144/4634c06f | NEFSC Mid-Atlantic Marine Mammal Abundance Survey 2004 | 529 | 70
+7844aadd-65db-456b-a2ea-986c3da1e74a | 10.82144/30851d7f | NEFSC Survey 1997 | 60 | 13
+0f1784e3-b4b2-4022-89f4-73bc94dd1832 | 10.82144/a255b66b | NEFSC Survey 1998 1 | 505 | 47
+1f821639-7911-4ed8-b15f-382dca9e294a | 10.82144/57ac4875 | NEFSC Survey 1998 2 | 315 | 20
+5a915296-7a66-4b24-bbac-912806ca5ccd | 10.82144/45674eb3 | NOAA Ship Gordon Gunter Vessel Line-transect Survey 2021 (GU2103) | 650 | 53
+0a785fa9-67e8-48ae-b3c5-570c1f66ecb6 | 10.82144/1792dae4 | NOAA Ship Gordon Gunter Vessel Line-transect Survey 2023 (GU2301) | 468 | 38
+452c007f-433e-4593-913c-a296851578df | 10.82144/f1c66392 | SEFSC Atlantic surveys 1992 | 1208 | 2
+9be55037-1e81-4870-aaea-ab89c29bf741 | 10.82144/cc5b9bff | SEFSC Atlantic surveys 1999 | 1067 | 14
+52b430e7-923e-479a-8cb7-2f875c748d81 | 10.82144/ad9e60d9 | SEFSC Atlantic surveys, 1998 (3) | 918 | 34
+44ead6c2-6006-4f45-b785-87fa81c9ecbd | 10.82144/ce1cfaa5 | SEFSC Caribbean Survey 1995 | 1483 | 8
+b7d5f7db-0bec-4a64-9fde-31a15d571bc7 | 10.82144/ebae47f8 | SEFSC Caribbean Survey 2000 | 835 | 16
+d9c4fc62-453a-4721-8517-e6cf6bff2301 | 10.82144/dcecd9c7 | SEFSC GoMMAPPS Vessel Survey 2017 Summer | 202 | 41
+8bd1df3e-4c6b-4e1f-afc3-a064a90a8bf9 | 10.82144/6a399452 | SEFSC GoMMAPPS Vessel Survey 2018 Summer | 172 | 57
+5af68f8f-689b-4c4f-bdfd-75f060a2111b | 10.82144/5bc59b0a | SEFSC GoMMAPPS Vessel Survey 2018 Winter | 88 | 14
+9f5eb59d-e736-40c9-85e5-22f8c449ee82 | 10.82144/5a71a0b0 | SEFSC GoMex Oceanic 1992 (199) | 1937 | 19
+65bdcbf8-076c-4231-a6ec-3760d55c6d79 | 10.82144/bb3060fe | SEFSC GoMex Oceanic 1993 (S) | 3191 | 11
+21ad676e-2b33-4134-83c5-c79d7a80ff69 | 10.82144/11db62f7 | SEFSC GoMex Oceanic 1993 (W) | 835 | 9
+fd412600-3cc4-466c-b2d2-281f21d2103f | 10.82144/d8b31338 | SEFSC GoMex Oceanic 1994 | 2473 | 30
+56f10d68-66ec-4a5d-a636-4bad5722ab60 | 10.82144/44e945e3 | SEFSC GoMex Oceanic 1996 | 3544 | 24
+72ea2b98-32a9-4803-8dc3-5e8813cb2322 | 10.82144/e7fd3bd7 | SEFSC GoMex Oceanic 1997 | 2098 | 15
+185fe247-2db3-4cc8-bae1-8b0ad2bb1899 | 10.82144/3055897f | SEFSC GoMex Oceanic 1999 | 1275 | 35
+7e639463-8e22-40e0-a347-967012d61f5b | 10.82144/fbd29175 | SEFSC GoMex Oceanic 2000 | 1242 | 20
+d3e48d53-0b95-430c-bc92-d7221b4b262d | 10.82144/a6cc19e6 | SEFSC GoMex Oceanic 2001 | 825 | 27
+44638b52-06f7-4f96-9d1e-ea6df568a1bf | 10.82144/3159e66a | SEFSC Gomex Shelf 1994 | 1763 | 4
+34b60255-3e3d-472c-948d-b653cec3b6d3 | 10.82144/4c9843fa | SEFSC Gomex Shelf 2000 | 250 | 2
+2c308770-2fa2-4c66-b037-ae9fa541d6e1 | 10.82144/4de93ec0 | SEFSC Gomex Shelf 2001 | 870 | 3
+5012a30d-02d1-44a7-8db7-40c88ae3a5af | 10.82144/88be26f1 | Vessel Surveys for Abundance and Distribution of Marine Mammals and Seabirds project 2023 (GU2303) | 403 | 66
+46a7de85-6281-4754-aa75-a74b058e5844 | 10.82144/df496fc2 | Vessel Surveys for Abundance and Distribution of Marine Mammals and Seabirds project 2024 (GU2402) | 812 | 76

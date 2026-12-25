@@ -1,0 +1,16 @@
+hauls 1463 dates 874 ships 11 families 17 runs 738 steps 725 blocks 194 usual pairs, mean over years 16 by year [16, 16, 16, 16, 13, 15, 18, 16, 14, 17, 15, 13, 18, 15, 14, 21, 16, 15]
+   hauls with 1 family 481.0
+   2 425.0
+   3+ 557.0
+   family-hauls 3654.0
+   usual pairs together, times chance 3.103
+   pairs 1.2 to 1.5, times chance 1.748
+   stays to the next haul 0.707
+   joins 714.0
+   missed between, <25 photos 0.411
+   25-99 0.165
+   100+ 0.122
+   runs that begin with one family 0.421
+chance of a miss <= 1.0 rows 10095 steps 725 companion there 1678 on dates 391 turned up, of any kind 579 on dates 271
+chance of a miss <= 0.15 rows 9476 steps 725 companion there 1059 on dates 231 turned up, of any kind 520 on dates 248
+usual pairs: CR018 with CR012 1.7, CR027/CR139 with CR012 1.6, CR027/CR139 with CR013/CR111 1.5, CR027/CR139 with CR016 1.8, CR127 with CR012 1.7, CR153/CR198 with CR063 1.6, CR153/CR198 with CR128 1.5, CR191 with CR002 2.0, CR191 with CR063 2.4, CR191 with CR153/CR198 2.2, CR192/CR228 with CR002 2.6, CR192/CR228 with CR191 2.6, CR195 with CR002 1.5, CR195 with CR191 1.9, CR195 with CR192/CR228 1.6, CR204 with CR153/CR198 2.5

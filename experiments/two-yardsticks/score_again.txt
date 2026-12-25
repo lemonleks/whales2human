@@ -1,0 +1,212 @@
+
+===== sperm: the rule of T-2799 as it stands
+days: whale-days 196, first dates 97, near 0.332, far 0.126, near minus far +0.206 (+0.118 to +0.333), names exchanged +0.006, p 0.0002, near minus twice far +0.080 (-0.028 to +0.253)
+   beyond own rate: near +0.280, far +0.080, difference +0.199 (+0.096 to +0.339)
+   only when A is 8 km or more from its first place: whale-days 151, dates 82, near 0.338, far 0.147, difference +0.192 (+0.095 to +0.334)
+   VERDICT days: yes
+years: whale-days 419, first dates 165, near 0.222, far 0.092, near minus far +0.131 (+0.083 to +0.179), names exchanged +0.003, p 0.0002, near minus twice far +0.039 (-0.035 to +0.108)
+   beyond own rate: near +0.248, far +0.122, difference +0.125 (+0.062 to +0.183)
+   only when A is 8 km or more from its first place: whale-days 381, dates 156, near 0.235, far 0.093, difference +0.142 (+0.091 to +0.188)
+   VERDICT years: yes
+  days, widest of four units, 97.5%: 196 cases, 97 dates, near 0.332, far 0.126, +0.206 (+0.099 to +0.316, by months), near over far 2.52
+  years, widest of four units, 97.5%: 419 cases, 165 dates, near 0.222, far 0.092, +0.131 (+0.078 to +0.185, by months), near over far 2.28
+
+===== humpback: the rule of T-2799 as it stands
+days: whale-days 596, first dates 199, near 0.269, far 0.216, near minus far +0.052 (-0.018 to +0.120), names exchanged +0.000, p 0.0134, near minus twice far -0.164 (-0.276 to -0.062)
+   beyond own rate: near +0.147, far +0.088, difference +0.059 (+0.018 to +0.138)
+   only when A is 8 km or more from its first place: whale-days 267, dates 134, near 0.212, far 0.221, difference -0.009 (-0.085 to +0.090)
+   VERDICT days: no
+years: whale-days 457, first dates 170, near 0.037, far 0.033, near minus far +0.004 (-0.011 to +0.022), names exchanged -0.000, p 0.2586, near minus twice far -0.029 (-0.049 to +0.002)
+   beyond own rate: near +0.020, far +0.009, difference +0.012 (-0.007 to +0.030)
+   only when A is 8 km or more from its first place: whale-days 373, dates 155, near 0.030, far 0.032, difference -0.002 (-0.027 to +0.015)
+   VERDICT years: undecided
+  days, widest of four units, 97.5%: 596 cases, 199 dates, near 0.269, far 0.216, +0.052 (-0.016 to +0.118, by weeks), near over far 1.23
+  years, widest of four units, 97.5%: 457 cases, 170 dates, near 0.037, far 0.033, +0.004 (-0.011 to +0.022, by families), near over far 1.10
+
+===== killer: the rule of T-2799 as it stands
+days: whale-days 183, first dates 58, near 0.564, far 0.181, near minus far +0.383 (+0.259 to +0.567), names exchanged -0.000, p 0.0002, near minus twice far +0.202 (-0.026 to +0.501)
+   beyond own rate: near +0.522, far +0.052, difference +0.470 (+0.359 to +0.655)
+   only when A is 8 km or more from its first place: whale-days 151, dates 50, near 0.588, far 0.162, difference +0.426 (+0.298 to +0.607)
+   VERDICT days: yes
+years: whale-days 278, first dates 65, near 0.453, far 0.148, near minus far +0.305 (+0.200 to +0.395), names exchanged +0.000, p 0.0002, near minus twice far +0.158 (-0.024 to +0.316)
+   beyond own rate: near +0.419, far +0.092, difference +0.327 (+0.225 to +0.428)
+   only when A is 8 km or more from its first place: whale-days 257, dates 63, near 0.438, far 0.141, difference +0.297 (+0.189 to +0.388)
+   VERDICT years: yes
+  days, widest of four units, 97.5%: 183 cases, 58 dates, near 0.564, far 0.181, +0.383 (+0.257 to +0.572, by families), near over far 3.00
+  years, widest of four units, 97.5%: 278 cases, 65 dates, near 0.453, far 0.148, +0.305 (+0.187 to +0.406, by months), near over far 2.94
+
+===== one scale
+days, ratio: humpback against sperm whale 0.49 (0.24 to 0.83) times: LOWER
+days, points: humpback against sperm whale -15.42 (-28.54 to -3.12) points: LOWER
+days, ratio: killer against sperm whale 1.19 (0.53 to 4.17) times: OPEN
+days, points: killer against sperm whale 17.68 (0.72 to 39.85) points: HIGHER
+days: humpback less three quarters of sperm whale -20.9 to +0.5 points, less half -13.9 to +3.3; READING days: OPEN
+years, ratio: humpback against sperm whale 0.48 (0.27 to 0.84) times: LOWER
+years, points: humpback against sperm whale -12.63 (-18.12 to -7.30) points: LOWER
+years, ratio: killer against sperm whale 1.29 (0.69 to 2.95) times: OPEN
+years, points: killer against sperm whale 17.48 (4.43 to 28.65) points: HIGHER
+years: humpback less three quarters of sperm whale -13.6 to -5.3 points, less half -9.1 to -3.1; READING years: THE SCALE HOLDS
+
+===== sperm: other planned rows, 95%
+  later 1-1 days: 49 cases, 35 dates, near 0.291, far 0.157, +0.134 (-0.053 to +0.379, by months), near over far 1.80
+  later 2-3 days: 76 cases, 50 dates, near 0.274, far 0.077, +0.197 (+0.079 to +0.304, by months), near over far 3.26
+  later 4-7 days: 85 cases, 47 dates, near 0.338, far 0.133, +0.205 (+0.096 to +0.405, by families), near over far 2.44
+  later 8-14 days: 94 cases, 54 dates, near 0.306, far 0.115, +0.191 (+0.067 to +0.322, by weeks), near over far 2.52
+  later 15-60 days: 142 cases, 77 dates, near 0.151, far 0.101, +0.050 (-0.007 to +0.105, by months), near over far 1.45
+  later 61-250 days: 49 cases, 35 dates, near 0.073, far 0.014, +0.058 (-0.013 to +0.148, by months), near over far 3.39
+  later 251-800 days: 310 cases, 134 dates, near 0.256, far 0.119, +0.137 (+0.071 to +0.201, by families), near over far 2.06
+  later 801-1600 days: 265 cases, 127 dates, near 0.222, far 0.112, +0.110 (+0.054 to +0.165, by families), near over far 1.90
+  later 1601-99999 days: 332 cases, 143 dates, near 0.167, far 0.065, +0.102 (+0.064 to +0.145, by months), near over far 2.37
+  earlier 1-1 days: 55 cases, 36 dates, near 0.253, far 0.172, +0.081 (-0.034 to +0.221, by months), near over far 1.44
+  earlier 2-3 days: 78 cases, 48 dates, near 0.363, far 0.157, +0.206 (+0.101 to +0.423, by families), near over far 2.23
+  earlier 4-7 days: 71 cases, 37 dates, near 0.277, far 0.147, +0.130 (+0.002 to +0.307, by months), near over far 1.83
+  earlier 8-14 days: 95 cases, 55 dates, near 0.293, far 0.172, +0.122 (+0.033 to +0.204, by weeks), near over far 1.67
+  earlier 15-60 days: 145 cases, 75 dates, near 0.232, far 0.149, +0.083 (-0.006 to +0.160, by months), near over far 1.52
+  earlier 61-250 days: 46 cases, 30 dates, near 0.247, far 0.145, +0.102 (-0.051 to +0.345, by families), near over far 1.66
+  earlier 251-800 days: 334 cases, 146 dates, near 0.242, far 0.111, +0.131 (+0.082 to +0.181, by months), near over far 2.09
+  earlier 801-1600 days: 267 cases, 129 dates, near 0.162, far 0.081, +0.081 (+0.036 to +0.130, by months), near over far 1.90
+  earlier 1601-99999 days: 216 cases, 115 dates, near 0.166, far 0.045, +0.121 (+0.058 to +0.189, by months), near over far 3.21
+ -- days
+  mirror in time: 194 cases, 97 dates, near 0.328, far 0.164, +0.163 (+0.092 to +0.268, by families), near over far 1.94
+  beyond the other whale's rate at A's second place on days without A: 102 cases, 54 dates, near 0.185, far 0.101, +0.084 (-0.058 to +0.238, by weeks), near over far 1.75
+  A next seen 0 to 3 km from its first place: 26 cases, 21 dates, near 0.408, far 0.253, +0.155 (-0.075 to +0.347, by weeks), near over far 1.59
+  A next seen 3 to 8 km from its first place: 71 cases, 42 dates, near 0.410, far 0.198, +0.212 (+0.062 to +0.372, by families), near over far 2.02
+  A next seen 8 to 20 km from its first place: 100 cases, 62 dates, near 0.290, far 0.183, +0.107 (-0.031 to +0.238, by weeks), near over far 1.56
+  A next seen 20 to 9999 km from its first place: 73 cases, 44 dates, near 0.430, far 0.169, +0.262 (+0.119 to +0.404, by weeks), near over far 2.46
+  seen side by side with A again (30 min, 3 km): 179 cases, 91 dates, near 0.141, far 0.018, +0.123 (+0.070 to +0.203, by families), near over far 5.36
+  far whales 8 to 30 km away: 171 cases, 84 dates, near 0.330, far 0.128, +0.203 (+0.104 to +0.304, by months), near over far 2.48
+  far whales 8 to 80 km away: 196 cases, 97 dates, near 0.332, far 0.126, +0.206 (+0.110 to +0.303, by months), near over far 2.52
+  far too far for one moving group: 76 cases, 37 dates, near 0.329, far 0.102, +0.227 (+0.082 to +0.389, by months), near over far 3.03
+  without near pairs of the very same minute and place: 179 cases, 90 dates, near 0.296, far 0.129, +0.167 (+0.073 to +0.266, by months), near over far 2.21
+  any source of photographs: 251 cases, 128 dates, near 0.314, far 0.108, +0.205 (+0.133 to +0.301, by families), near over far 2.73
+  without the area that carries most (CE): 5 cases on 3 dates, too few
+  without the month that carries most (2012-07): 158 cases, 81 dates, near 0.322, far 0.108, +0.214 (+0.109 to +0.317, by months), near over far 2.82
+  without the family that carries most: 144 cases, 76 dates, near 0.353, far 0.113, +0.241 (+0.124 to +0.354, by months), near over far 2.97
+  without the whale that carries most: 185 cases, 94 dates, near 0.344, far 0.129, +0.215 (+0.118 to +0.316, by months), near over far 2.55
+  months with near above far 20, below 6, equal 20
+ -- years
+  mirror in time: 439 cases, 177 dates, near 0.218, far 0.096, +0.122 (+0.083 to +0.161, by months), near over far 2.15
+  beyond the other whale's rate at A's second place on days without A: 384 cases, 155 dates, near 0.224, far 0.084, +0.140 (+0.095 to +0.192, by months), near over far 2.49
+  A next seen 0 to 3 km from its first place: 118 cases, 69 dates, near 0.224, far 0.116, +0.108 (-0.031 to +0.182, by families), near over far 1.86
+  A next seen 3 to 8 km from its first place: 217 cases, 114 dates, near 0.189, far 0.111, +0.078 (+0.020 to +0.137, by months), near over far 1.65
+  A next seen 8 to 20 km from its first place: 270 cases, 129 dates, near 0.246, far 0.102, +0.145 (+0.091 to +0.205, by months), near over far 2.30
+  A next seen 20 to 9999 km from its first place: 350 cases, 147 dates, near 0.214, far 0.087, +0.127 (+0.083 to +0.177, by months), near over far 2.31
+  seen side by side with A again (30 min, 3 km): 393 cases, 160 dates, near 0.095, far 0.030, +0.065 (+0.041 to +0.091, by months), near over far 2.65
+  far whales 8 to 30 km away: 360 cases, 141 dates, near 0.204, far 0.104, +0.101 (+0.057 to +0.145, by months), near over far 1.89
+  far whales 8 to 80 km away: 419 cases, 165 dates, near 0.222, far 0.092, +0.131 (+0.086 to +0.177, by months), near over far 2.28
+  far too far for one moving group: 145 cases, 57 dates, near 0.248, far 0.084, +0.164 (+0.090 to +0.233, by months), near over far 2.74
+  without near pairs of the very same minute and place: 388 cases, 151 dates, near 0.219, far 0.094, +0.125 (+0.079 to +0.170, by months), near over far 2.20
+  any source of photographs: 540 cases, 207 dates, near 0.225, far 0.074, +0.150 (+0.111 to +0.189, by months), near over far 2.78
+  without the area that carries most (CE): 12 cases, 6 dates, near 0.065, far 0.065, +0.000 (-0.071 to +0.051, by whales A), near over far 1.00
+  without the month that carries most (2012-07): 373 cases, 149 dates, near 0.215, far 0.081, +0.134 (+0.086 to +0.183, by months), near over far 2.47
+  without the family that carries most: 344 cases, 141 dates, near 0.220, far 0.087, +0.133 (+0.079 to +0.183, by months), near over far 2.37
+  without the whale that carries most: 405 cases, 165 dates, near 0.219, far 0.091, +0.128 (+0.082 to +0.175, by months), near over far 2.27
+  months with near above far 40, below 13, equal 11
+
+===== humpback: other planned rows, 95%
+  later 1-1 days: 256 cases, 118 dates, near 0.320, far 0.271, +0.049 (-0.050 to +0.144, by weeks), near over far 1.17
+  later 2-3 days: 275 cases, 138 dates, near 0.268, far 0.165, +0.103 (+0.019 to +0.187, by weeks), near over far 1.59
+  later 4-7 days: 302 cases, 150 dates, near 0.193, far 0.172, +0.021 (-0.017 to +0.109, by families), near over far 1.11
+  later 8-14 days: 308 cases, 149 dates, near 0.166, far 0.116, +0.049 (-0.004 to +0.101, by weeks), near over far 1.39
+  later 15-60 days: 439 cases, 179 dates, near 0.108, far 0.075, +0.033 (-0.035 to +0.059, by families), near over far 1.39
+  later 61-250 days: 218 cases, 128 dates, near 0.024, far 0.026, -0.002 (-0.066 to +0.010, by families), near over far 0.94
+  later 251-800 days: 430 cases, 162 dates, near 0.039, far 0.032, +0.007 (-0.005 to +0.023, by families), near over far 1.17
+  later 801-1600 days: 110 cases, 58 dates, near 0.014, far 0.017, -0.003 (-0.025 to +0.007, by families), near over far 0.88
+  later 1601-99999 days: 46 cases, 23 dates, near 0.006, far 0.006, +0.000 (-0.011 to +0.014, by months), near over far 1.01
+  earlier 1-1 days: 225 cases, 114 dates, near 0.379, far 0.220, +0.159 (+0.061 to +0.257, by weeks), near over far 1.69
+  earlier 2-3 days: 265 cases, 132 dates, near 0.208, far 0.160, +0.049 (-0.035 to +0.118, by months), near over far 1.29
+  earlier 4-7 days: 314 cases, 156 dates, near 0.157, far 0.141, +0.016 (-0.035 to +0.070, by weeks), near over far 1.11
+  earlier 8-14 days: 335 cases, 163 dates, near 0.127, far 0.078, +0.049 (-0.002 to +0.098, by months), near over far 1.55
+  earlier 15-60 days: 401 cases, 175 dates, near 0.069, far 0.058, +0.011 (-0.010 to +0.034, by weeks), near over far 1.16
+  earlier 61-250 days: 207 cases, 109 dates, near 0.028, far 0.015, +0.013 (-0.006 to +0.040, by months), near over far 1.52
+  earlier 251-800 days: 513 cases, 191 dates, near 0.042, far 0.030, +0.012 (-0.001 to +0.026, by weeks), near over far 1.30
+  earlier 801-1600 days: 343 cases, 154 dates, near 0.021, far 0.015, +0.005 (-0.009 to +0.025, by whales A), near over far 1.22
+  earlier 1601-99999 days: 234 cases, 122 dates, near 0.006, far 0.004, +0.002 (-0.004 to +0.007, by whales A), near over far 1.16
+ -- days
+  mirror in time: 612 cases, 205 dates, near 0.234, far 0.152, +0.082 (+0.034 to +0.132, by weeks), near over far 1.51
+  beyond the other whale's rate at A's second place on days without A: 401 cases, 166 dates, near 0.066, far 0.055, +0.011 (-0.045 to +0.097, by families), near over far 1.16
+  A next seen 0 to 3 km from its first place: 179 cases, 102 dates, near 0.291, far 0.225, +0.067 (-0.000 to +0.225, by families), near over far 1.28
+  A next seen 3 to 8 km from its first place: 255 cases, 137 dates, near 0.256, far 0.212, +0.044 (-0.029 to +0.157, by families), near over far 1.20
+  A next seen 8 to 20 km from its first place: 206 cases, 107 dates, near 0.242, far 0.230, +0.012 (-0.080 to +0.108, by months), near over far 1.05
+  A next seen 20 to 9999 km from its first place: 82 cases, 60 dates, near 0.168, far 0.230, -0.062 (-0.187 to +0.066, by whales A), near over far 0.74
+  seen side by side with A again (30 min, 3 km): 475 cases, 188 dates, near 0.064, far 0.009, +0.055 (+0.034 to +0.078, by weeks), near over far 3.91
+  far whales 8 to 30 km away: 287 cases, 104 dates, near 0.279, far 0.229, +0.050 (-0.010 to +0.177, by families), near over far 1.21
+  far whales 8 to 80 km away: 592 cases, 196 dates, near 0.270, far 0.221, +0.049 (-0.013 to +0.107, by weeks), near over far 1.21
+  far too far for one moving group: 514 cases, 167 dates, near 0.270, far 0.216, +0.054 (-0.015 to +0.118, by weeks), near over far 1.24
+  without near pairs of the very same minute and place: 567 cases, 191 dates, near 0.263, far 0.216, +0.048 (-0.012 to +0.106, by weeks), near over far 1.21
+  without the area that carries most (north Iceland): 6 cases on 4 dates, too few
+  without the month that carries most (2025-06): 530 cases, 182 dates, near 0.263, far 0.218, +0.045 (-0.015 to +0.109, by weeks), near over far 1.20
+  without the family that carries most: 359 cases, 156 dates, near 0.274, far 0.204, +0.070 (-0.007 to +0.143, by weeks), near over far 1.33
+  without the whale that carries most: 584 cases, 198 dates, near 0.270, far 0.215, +0.055 (-0.006 to +0.114, by weeks), near over far 1.25
+  months with near above far 19, below 19, equal 2
+ -- years
+  mirror in time: 611 cases, 205 dates, near 0.031, far 0.025, +0.006 (-0.004 to +0.016, by weeks), near over far 1.16
+  beyond the other whale's rate at A's second place on days without A: 389 cases, 159 dates, near 0.007, far -0.001, +0.008 (-0.006 to +0.025, by families), near over far 1.89
+  A next seen 0 to 3 km from its first place: 136 cases, 87 dates, near 0.021, far 0.036, -0.015 (-0.060 to +0.010, by families), near over far 0.68
+  A next seen 3 to 8 km from its first place: 205 cases, 113 dates, near 0.037, far 0.043, -0.006 (-0.026 to +0.041, by families), near over far 0.88
+  A next seen 8 to 20 km from its first place: 248 cases, 137 dates, near 0.032, far 0.027, +0.005 (-0.018 to +0.036, by families), near over far 1.14
+  A next seen 20 to 9999 km from its first place: 273 cases, 133 dates, near 0.028, far 0.034, -0.006 (-0.028 to +0.024, by families), near over far 0.86
+  seen side by side with A again (30 min, 3 km): 411 cases, 162 dates, near 0.004, far 0.002, +0.002 (-0.002 to +0.006, by months), near over far 1.14
+  far whales 8 to 30 km away: 214 cases, 86 dates, near 0.046, far 0.040, +0.006 (-0.024 to +0.039, by families), near over far 1.12
+  far whales 8 to 80 km away: 452 cases, 167 dates, near 0.038, far 0.034, +0.004 (-0.009 to +0.020, by families), near over far 1.10
+  far too far for one moving group: 375 cases, 138 dates, near 0.039, far 0.031, +0.008 (-0.007 to +0.021, by months), near over far 1.20
+  without near pairs of the very same minute and place: 437 cases, 164 dates, near 0.038, far 0.032, +0.006 (-0.007 to +0.024, by families), near over far 1.14
+  without the area that carries most (north Iceland): 7 cases, 5 dates, near 0.000, far 0.000, +0.000 (+0.000 to +0.000, by months), near over far 1.00
+  without the month that carries most (2025-07): 403 cases, 153 dates, near 0.034, far 0.033, +0.001 (-0.013 to +0.015, by weeks), near over far 1.03
+  without the family that carries most: 262 cases, 129 dates, near 0.032, far 0.026, +0.007 (-0.013 to +0.025, by weeks), near over far 1.18
+  without the whale that carries most: 451 cases, 168 dates, near 0.036, far 0.033, +0.003 (-0.010 to +0.019, by families), near over far 1.07
+  months with near above far 11, below 16, equal 12
+
+===== killer: other planned rows, 95%
+  later 1-1 days: 40 cases, 17 dates, near 0.497, far 0.142, +0.355 (+0.119 to +0.654, by families), near over far 3.33
+  later 2-3 days: 40 cases, 18 dates, near 0.375, far 0.111, +0.264 (+0.124 to +0.531, by families), near over far 3.19
+  later 4-7 days: 82 cases, 30 dates, near 0.525, far 0.208, +0.318 (+0.102 to +0.481, by months), near over far 2.46
+  later 8-14 days: 90 cases, 36 dates, near 0.391, far 0.109, +0.282 (+0.175 to +0.408, by weeks), near over far 3.37
+  later 15-60 days: 181 cases, 58 dates, near 0.414, far 0.152, +0.262 (+0.152 to +0.446, by families), near over far 2.62
+  later 61-250 days: 147 cases, 52 dates, near 0.331, far 0.092, +0.239 (+0.134 to +0.338, by months), near over far 3.36
+  later 251-800 days: 264 cases, 64 dates, near 0.420, far 0.146, +0.274 (+0.170 to +0.366, by months), near over far 2.76
+  later 801-1600 days: 102 cases, 28 dates, near 0.495, far 0.179, +0.316 (+0.150 to +0.450, by months), near over far 2.67
+  later 1601-99999 days: 38 cases, 11 dates, near 0.289, far 0.057, +0.232 (+0.056 to +0.455, by months), near over far 4.45
+  earlier 1-1 days: 50 cases, 22 dates, near 0.572, far 0.145, +0.427 (+0.226 to +0.693, by families), near over far 3.74
+  earlier 2-3 days: 45 cases, 23 dates, near 0.329, far 0.146, +0.184 (+0.024 to +0.443, by families), near over far 2.18
+  earlier 4-7 days: 68 cases, 26 dates, near 0.298, far 0.192, +0.106 (+0.013 to +0.211, by weeks), near over far 1.53
+  earlier 8-14 days: 87 cases, 29 dates, near 0.493, far 0.140, +0.353 (+0.193 to +0.638, by families), near over far 3.36
+  earlier 15-60 days: 158 cases, 57 dates, near 0.376, far 0.121, +0.256 (+0.139 to +0.364, by families), near over far 2.95
+  earlier 61-250 days: 153 cases, 55 dates, near 0.434, far 0.079, +0.355 (+0.205 to +0.543, by families), near over far 4.99
+  earlier 251-800 days: 360 cases, 91 dates, near 0.372, far 0.103, +0.269 (+0.206 to +0.350, by families), near over far 3.39
+  earlier 801-1600 days: 267 cases, 79 dates, near 0.339, far 0.101, +0.238 (+0.130 to +0.348, by families), near over far 3.13
+  earlier 1601-99999 days: 233 cases, 79 dates, near 0.269, far 0.098, +0.171 (+0.070 to +0.251, by families), near over far 2.59
+ -- days
+  mirror in time: 186 cases, 58 dates, near 0.492, far 0.157, +0.336 (+0.228 to +0.525, by families), near over far 3.01
+  beyond the other whale's rate at A's second place on days without A: 52 cases, 21 dates, near 0.541, far 0.049, +0.492 (+0.241 to +1.103, by families), near over far 9.32
+  A next seen 0 to 3 km from its first place: 22 cases, 13 dates, near 0.535, far 0.281, +0.255 (-0.067 to +0.625, by families), near over far 1.88
+  A next seen 3 to 8 km from its first place: 29 cases, 14 dates, near 0.396, far 0.206, +0.190 (-0.108 to +0.588, by families), near over far 1.88
+  A next seen 8 to 20 km from its first place: 78 cases, 33 dates, near 0.589, far 0.132, +0.457 (+0.297 to +0.727, by families), near over far 4.21
+  A next seen 20 to 9999 km from its first place: 89 cases, 32 dates, near 0.498, far 0.179, +0.319 (+0.164 to +0.487, by weeks), near over far 2.68
+  seen side by side with A again (30 min, 3 km): 174 cases, 56 dates, near 0.457, far 0.108, +0.349 (+0.227 to +0.527, by families), near over far 3.96
+  far whales 8 to 30 km away: 124 cases, 44 dates, near 0.559, far 0.266, +0.293 (+0.163 to +0.501, by families), near over far 2.06
+  far whales 8 to 80 km away: 161 cases, 52 dates, near 0.563, far 0.214, +0.349 (+0.236 to +0.516, by families), near over far 2.56
+  far too far for one moving group: 119 cases, 39 dates, near 0.572, far 0.181, +0.391 (+0.190 to +0.567, by months), near over far 3.04
+  without near pairs of the very same minute and place: 142 cases, 49 dates, near 0.525, far 0.191, +0.334 (+0.186 to +0.576, by families), near over far 2.66
+  without the area that carries most (south-east Alaska, north): 91 cases, 28 dates, near 0.601, far 0.192, +0.409 (+0.231 to +0.688, by families), near over far 3.02
+  without the month that carries most (2024-07): 157 cases, 51 dates, near 0.537, far 0.197, +0.340 (+0.192 to +0.461, by months), near over far 2.65
+  without the family that carries most: 135 cases, 46 dates, near 0.582, far 0.167, +0.415 (+0.228 to +0.572, by months), near over far 3.34
+  without the whale that carries most: 176 cases, 58 dates, near 0.577, far 0.186, +0.390 (+0.236 to +0.511, by months), near over far 2.99
+  months with near above far 19, below 3, equal 2
+ -- years
+  mirror in time: 429 cases, 99 dates, near 0.379, far 0.127, +0.251 (+0.178 to +0.316, by families), near over far 2.83
+  beyond the other whale's rate at A's second place on days without A: 211 cases, 57 dates, near 0.386, far 0.038, +0.348 (+0.255 to +0.454, by families), near over far 8.26
+  A next seen 0 to 3 km from its first place: 44 cases, 22 dates, near 0.345, far 0.265, +0.079 (-0.161 to +0.288, by families), near over far 1.29
+  A next seen 3 to 8 km from its first place: 108 cases, 35 dates, near 0.442, far 0.173, +0.268 (+0.150 to +0.379, by months), near over far 2.47
+  A next seen 8 to 20 km from its first place: 140 cases, 43 dates, near 0.345, far 0.133, +0.212 (+0.105 to +0.306, by families), near over far 2.48
+  A next seen 20 to 9999 km from its first place: 236 cases, 61 dates, near 0.443, far 0.119, +0.324 (+0.219 to +0.416, by months), near over far 3.51
+  seen side by side with A again (30 min, 3 km): 271 cases, 65 dates, near 0.364, far 0.083, +0.280 (+0.193 to +0.360, by months), near over far 4.01
+  far whales 8 to 30 km away: 163 cases, 40 dates, near 0.447, far 0.236, +0.211 (+0.104 to +0.327, by months), near over far 1.86
+  far whales 8 to 80 km away: 217 cases, 50 dates, near 0.446, far 0.184, +0.263 (+0.157 to +0.357, by months), near over far 2.36
+  far too far for one moving group: 182 cases, 44 dates, near 0.515, far 0.104, +0.410 (+0.292 to +0.506, by months), near over far 4.58
+  without near pairs of the very same minute and place: 224 cases, 56 dates, near 0.413, far 0.130, +0.283 (+0.174 to +0.387, by months), near over far 3.02
+  without the area that carries most (south-east Alaska, north): 151 cases, 34 dates, near 0.468, far 0.183, +0.285 (+0.119 to +0.440, by months), near over far 2.47
+  without the month that carries most (2024-07): 231 cases, 56 dates, near 0.458, far 0.160, +0.297 (+0.184 to +0.395, by months), near over far 2.74
+  without the family that carries most: 201 cases, 54 dates, near 0.436, far 0.143, +0.294 (+0.163 to +0.410, by months), near over far 2.92
+  without the whale that carries most: 269 cases, 65 dates, near 0.452, far 0.147, +0.305 (+0.204 to +0.394, by months), near over far 2.94
+  months with near above far 24, below 6, equal 1

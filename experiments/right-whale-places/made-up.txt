@@ -1,0 +1,15 @@
+no link              {'sooner': 3, 'later': 0, 'no change that matters': 321, 'undecided': 76} ratio mean 1.00 (0.90 to 1.10) 30 to 90 s 1.02 divided by 1.02
+bad places 5         {'sooner': 2, 'later': 0, 'no change that matters': 80, 'undecided': 18} ratio mean 1.03 (0.92 to 1.14) 30 to 90 s 1.06 divided by 1.03
+bad places 10        {'sooner': 7, 'later': 0, 'no change that matters': 76, 'undecided': 17} ratio mean 1.07 (0.95 to 1.16) 30 to 90 s 1.10 divided by 1.03
+bad places 20        {'sooner': 3, 'later': 0, 'no change that matters': 61, 'undecided': 36} ratio mean 1.10 (1.01 to 1.18) 30 to 90 s 1.14 divided by 1.02
+shared spells 1      {'sooner': 0, 'later': 0, 'no change that matters': 38, 'undecided': 62} ratio mean 1.02 (0.91 to 1.15) 30 to 90 s 1.02 divided by 1.03
+shared spells 3      {'sooner': 5, 'later': 0, 'no change that matters': 27, 'undecided': 68} ratio mean 1.05 (0.91 to 1.20) 30 to 90 s 1.04 divided by 1.03
+shared spells 10     {'sooner': 2, 'later': 0, 'no change that matters': 40, 'undecided': 58} ratio mean 1.03 (0.87 to 1.15) 30 to 90 s 1.04 divided by 1.03
+answers 3            {'sooner': 19, 'later': 0, 'no change that matters': 42, 'undecided': 39} ratio mean 1.11 (1.00 to 1.25) 30 to 90 s 1.02 divided by 1.05
+answers 5            {'sooner': 72, 'later': 0, 'no change that matters': 5, 'undecided': 23} ratio mean 1.22 (1.10 to 1.33) 30 to 90 s 1.03 divided by 1.07
+answers 10           {'sooner': 100, 'later': 0, 'no change that matters': 0, 'undecided': 0} ratio mean 1.35 (1.25 to 1.46) 30 to 90 s 1.02 divided by 1.11
+answers 20           {'sooner': 100, 'later': 0, 'no change that matters': 0, 'undecided': 0} ratio mean 1.56 (1.46 to 1.65) 30 to 90 s 1.03 divided by 1.17
+slow answers 10      {'sooner': 2, 'later': 0, 'no change that matters': 81, 'undecided': 17} ratio mean 1.01 (0.91 to 1.12) 30 to 90 s 1.13 divided by 1.02
+waits 0.7            {'sooner': 0, 'later': 21, 'no change that matters': 7, 'undecided': 72} ratio mean 0.84 (0.75 to 0.94) 30 to 90 s 1.04 divided by 0.97
+waits 0.5            {'sooner': 0, 'later': 86, 'no change that matters': 0, 'undecided': 14} ratio mean 0.72 (0.63 to 0.81) 30 to 90 s 1.06 divided by 0.93
+waits 0.3            {'sooner': 0, 'later': 99, 'no change that matters': 0, 'undecided': 1} ratio mean 0.59 (0.51 to 0.68) 30 to 90 s 1.08 divided by 0.90
