@@ -40,6 +40,20 @@ Hunting pilot whales can click as steadily as sperm whales, about twice a second
 
 [All 159 lines, before and after](before-after.txt), a star where an interval changes sides at zero. If the 31 days that cannot be told are left out as well, the same lines hold ([output](before-after-open.txt)). A second model replayed some 130 numbers of 20 pages with its own scripts and came to the same. It also found one more line that moves: 24 to 48 hours apart the shared course can now reach +0.20, as high as for whales heard together (+0.19), so that check no longer speaks against a current.
 
+## Two whales read as one
+
+A second fault could make neighbours look alike. Where many whales click, a track may hold the clicks of several, and its pace follows the crowd. @abarsegov has [measured how even every track is](../../discoveries/crowd-pace.md): about 3% from one interval to the next for a sperm whale, 17% for clicks at random. With even tracks only, the [shared pace](../../discoveries/shared-pace.md) stays:
+
+| Shared pace | All tracks | Under 6% |
+| --- | ---: | ---: |
+| 2018-2020, where it was found | +0.49 (0.37 to 0.60) | +0.47 (0.32 to 0.61), 619 pairs |
+| Test 1, Blake Escarpment | +0.24 (-0.17 to 0.60) | +0.42 (0.12 to 0.67), 94 pairs |
+| Test 2, Hatteras and Jacksonville | +0.63 (0.21 to 0.88) | +0.73 (0.36 to 0.93), 46 pairs |
+| Test 3, Savannah Deep and Wilmington | +0.59 (0.36 to 0.76) | +0.54 (0.16 to 0.76), 57 pairs |
+| **All three tests** | +0.49 (0.28 to 0.65) | **+0.57 (0.38 to 0.72)**, 197 pairs |
+
+[Limits of 10, 8, 6 and 4%, and the Northeast Channel](even-only.txt). Under 4% test 1 has 20 pairs left and gives -0.18 (-0.36 to 0.06), the other sets stay above zero. **Test 1 stays "not confirmed"**: its verdict is that of the frozen program.
+
 ## Limits
 
 - **A label for a day is not one for each whale.** On some days both kinds are there.
@@ -55,4 +69,5 @@ Half a minute, needs numpy, scipy and numba:
 cd experiments/pilot-whale-days
 python3 without_days.py > before-after.txt
 python3 without_days.py open > before-after-open.txt
+python3 even_only.py > even-only.txt
 ```
