@@ -1,0 +1,47 @@
+days: whale-days A 375, whales A 53, first dates 126, A with one later day 1197, by family {'F': 141, 'A': 62, 'T': 47, 'J': 44, 'R': 29, 'N': 17, 'U': 17, 'S': 14, 'V': 4}
+   near over far 1.29, near minus 1.3 far (-12.0 to +8.5)
+   all company: 375 whale-days, 126 dates, near 43.7%, far 33.8% (dealt again 39.5% and 38.1%), difference +9.9, dealt again +1.4, over chance +8.5 (-2.9 to +17.1), p 0.0030
+   beyond B's share with the others: 324 whale-days, 108 dates, difference +9.5, dealt again -0.3, over chance +9.8 (+2.9 to +21.9), p 0.0060
+   only company without a calf: 202 whale-days, 80 dates, near 33.3%, far 24.2% (dealt again 28.1% and 26.3%), difference +9.1, dealt again +1.8, over chance +7.3 (-8.5 to +21.2), p 0.0240
+   VERDICT days: undecided
+years: whale-days A 371, whales A 48, first dates 137, A with one later day 4294, by family {'F': 129, 'A': 63, 'T': 51, 'J': 46, 'R': 35, 'U': 16, 'N': 12, 'S': 12, 'V': 7}
+   near over far 1.25, near minus 1.3 far (-7.0 to +8.8)
+   all company: 371 whale-days, 137 dates, near 44.1%, far 35.3% (dealt again 40.6% and 40.4%), difference +8.8, dealt again +0.2, over chance +8.6 (+3.4 to +18.0), p 0.0010
+   beyond B's share with the others: 321 whale-days, 114 dates, difference +10.3, dealt again +0.2, over chance +10.2 (+2.2 to +26.1), p 0.0010
+   only company without a calf: 208 whale-days, 90 dates, near 23.8%, far 15.7% (dealt again 19.7% and 19.6%), difference +8.1, dealt again +0.1, over chance +8.1 (+1.6 to +22.1), p 0.0010
+   VERDICT years: yes, but small
+days names of the first day exchanged, as in T-2799: difference -0.002, p 0.0012
+years names of the first day exchanged, as in T-2799: difference -0.004, p 0.0002
+
+Curve, 95% ranges
+1 to 3: 232 whale-days, 81 dates, near 43.1%, far 32.2%, difference +10.8 (+2.6 to +28.7), near over far 1.34
+4 to 14: 293 whale-days, 100 dates, near 41.8%, far 34.6%, difference +7.2 (-7.6 to +15.3), near over far 1.21
+15 to 120: 227 whale-days, 80 dates, near 41.5%, far 28.7%, difference +12.8 (+4.1 to +22.4), near over far 1.45
+251 to 800: 308 whale-days, 114 dates, near 50.0%, far 38.9%, difference +11.1 (+6.2 to +16.4), near over far 1.29
+over 800: 223 whale-days, 84 dates, near 39.4%, far 31.7%, difference +7.6 (-0.8 to +20.4), near over far 1.24
+
+Other planned rows, 95% ranges
+days, all three within an hour of each other on both days: 279 whale-days, 106 dates, near 51.1%, far 44.1%, difference +7.0 (-3.2 to +16.1), near over far 1.16
+days, all families mixed: 494 whale-days, 146 dates, near 38.8%, far 29.2%, difference +9.6 (+4.5 to +14.7), near over far 1.33
+days, without family F: 234 whale-days, 80 dates, near 46.7%, far 35.9%, difference +10.8 (-2.9 to +19.1), near over far 1.30
+days, family F alone: 141 whale-days, 49 dates, near 37.7%, far 29.6%, difference +8.1 (-0.8 to +18.7), near over far 1.27
+days, only whales on the published list: 318 whale-days, 112 dates, near 46.9%, far 36.5%, difference +10.4 (+1.2 to +19.8), near over far 1.29
+days, without grown young whose number begins with that of another whale (mother and young): 375 whale-days, 126 dates, near 43.7%, far 33.8%, difference +9.9 (+0.6 to +17.2), near over far 1.29
+days, first day 2005 to 2012 (team DAL): 280 whale-days, 92 dates, near 41.6%, far 31.2%, difference +10.3 (+3.1 to +18.5), near over far 1.33
+days, first day 2014 to 2016 (team AU): 95 whale-days, 34 dates, near 49.5%, far 40.8%, difference +8.7 (-9.6 to +21.5), near over far 1.21
+days, backwards in time: 356 whale-days, 125 dates, near 40.7%, far 29.6%, difference +11.2 (+2.5 to +24.0), near over far 1.38
+days, squared error taken off, base -> near: +0.5% (-0.7 to +1.7), 3743 pairs of days, 63 weeks
+days, squared error taken off, base -> past: +3.1% (+0.7 to +5.7), 3743 pairs of days, 63 weeks
+days, squared error taken off, past -> both: +0.3% (-0.7 to +1.3), 3743 pairs of days, 63 weeks
+years, all three within an hour of each other on both days: 294 whale-days, 118 dates, near 54.4%, far 45.7%, difference +8.7 (+2.4 to +18.0), near over far 1.19
+years, all families mixed: 478 whale-days, 162 dates, near 42.3%, far 31.4%, difference +10.9 (+6.5 to +15.6), near over far 1.35
+years, without family F: 242 whale-days, 90 dates, near 49.2%, far 36.3%, difference +12.9 (+6.2 to +20.3), near over far 1.35
+years, family F alone: 129 whale-days, 48 dates, near 34.3%, far 33.4%, difference +0.9 (-1.8 to +4.1), near over far 1.03
+years, only whales on the published list: 310 whale-days, 121 dates, near 42.8%, far 37.7%, difference +5.0 (+2.2 to +11.5), near over far 1.13
+years, without grown young whose number begins with that of another whale (mother and young): 371 whale-days, 137 dates, near 44.1%, far 35.3%, difference +8.8 (+4.0 to +17.2), near over far 1.25
+years, first day 2005 to 2012 (team DAL): 322 whale-days, 116 dates, near 42.9%, far 32.3%, difference +10.7 (+4.6 to +21.3), near over far 1.33
+years, first day 2014 to 2016 (team AU): 49 whale-days, 21 dates, near 50.4%, far 51.9%, difference -1.5 (-14.8 to +14.3), near over far 0.97
+years, backwards in time: 378 whale-days, 131 dates, near 39.2%, far 32.0%, difference +7.2 (+1.0 to +12.9), near over far 1.23
+years, squared error taken off, base -> near: +0.2% (-0.1 to +0.6), 13549 pairs of days, 72 weeks
+years, squared error taken off, base -> past: +0.0% (-0.4 to +0.5), 13549 pairs of days, 72 weeks
+years, squared error taken off, past -> both: +0.1% (-0.2 to +0.4), 13549 pairs of days, 72 weeks

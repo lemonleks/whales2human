@@ -1,0 +1,42 @@
+A. AS PLANNED
+largest difference between the depth stored with a lunge and the depth record: 0.000007 and 0.000008 m
+both tags on 19.90 h | lunges 822 and 102 | dives 343 and 341 | common 170, both lunge 21, both 3 or more 12
+inner lunges 49 + 38 = 87 | by dive [9, 9, 7, 9, 9, 11, 5, 5, 7, 4, 4, 8]
+the vote, shift learned on every second dive: 10 of 87 hits, by dive [0, 1, 2, 0, 0, 2, 2, 0, 0, 3, 0, 0]
+   order: chance 0.100, beyond chance +0.017 (-0.082 to +0.132), p 0.3698
+   shape: chance 0.088, beyond chance +0.029 (-0.062 to +0.141), p 0.2710
+second reading, best shift up to 5 s: 20 of 87 hits, by dive [0, 1, 0, 2, 0, 2, 3, 2, 4, 3, 3, 0]
+   order: chance 0.137, beyond chance +0.107 (-0.016 to +0.267), p 0.0146
+   shape: chance 0.152, beyond chance +0.091 (-0.023 to +0.259), p 0.0274
+   learned for half 0: -13.0 s with 12 hits; next best [(-12.0, 12), (25.0, 12), (-12.5, 10), (-11.5, 10)]
+   learned for half 1: 0.5 s with 12 hits; next best [(-2.0, 10), (-1.0, 10), (1.0, 10), (1.5, 10)]
+published measure: 0.784 within 20 s, 0.294 within 5 s of 102 lunges in 32 dives
+   moved, only the beginning kept inside her feeding time (as in the program): mean 0.609 and 0.155, middle 95% 0.490 to 0.716 and 0.088 to 0.225, p 0.0002 and 0.0002
+      of these, end after her last lunge: 0 of 4999; her lunges run 18.34 h, his first to last 11.43 h, room before 3.67 h and after 3.25 h
+   moved, both ends kept inside (as the plan says): mean 0.609 and 0.155, middle 95% 0.490 to 0.716 and 0.088 to 0.225, p 0.0002 and 0.0002
+   only the start of each dive kept: mean 0.755 and 0.203, middle 95% 0.680 to 0.828 and 0.130 to 0.284, p 0.2266 and 0.0134
+
+B. CHOSEN BY THE REVIEWER, RESULT ALREADY KNOWN
+shift learned on the other eleven dives: 13 of 87 hits, by dive [0, 1, 0, 2, 0, 2, 3, 2, 0, 0, 3, 0]
+   order: chance 0.102, beyond chance +0.052 (-0.047 to +0.183), p 0.2826
+   shape: chance 0.090, beyond chance +0.065 (-0.030 to +0.195), p 0.2354
+all shifts, all dives, hits: -1 s 20, -1.5 s 18, 0.5 s 18, -2 s 17, 0 s 17, -13 s 16, -12 s 16, -11.5 s 16
+all 462 ways to halve the dives: hits 1 to 20, median 9; the planned halves gave 10
+   order: beyond chance median +0.004, middle 80% -0.044 to +0.059; mean hits over all halvings 9.21, chance 8.72, p 0.3654 (300 worlds)
+   shape: beyond chance median +0.014, middle 80% -0.036 to +0.071; mean hits over all halvings 9.21, chance 7.87, p 0.2292 (300 worlds)
+the twelve dives run from 16.98 to 19.08 h local time; the marking of the calf goes on to 10.18 h, the mother's tag to 7.77 h
+lunges of the mother in these dives 73: marked with less than full confidence 0, shallower than 10 m 0
+published shares as whole numbers of lunges, 84.26 35.19 60.19 79.63 53.70 52.78%: {108: [91.0, 38.01, 65.01, 86.0, 58.0, 57.0], 118: [99.43, 41.52, 71.02, 93.96, 63.37, 62.28]}
+lunges of the calf from 17:00 to 19:30: 96 of 102; first 17.02 h, last 4.44 h
+inner lunges of the calf in the 20 s after one of hers 24, in the 20 s before one of hers 6
+   order: chance 19.1, p 0.0654 | chance 12.8, p for as few 0.0050
+   shape: chance 17.5, p 0.0136 | chance 14.9, p for as few 0.0008
+tag a: clock minus samples at the seams between files, s: 13:19 -0.5, 15:29 -1.0, 17:25 -1.6, 19:17 -1.2, 21:05 -1.9, 23:01 -2.1, 00:48 -1.5, 02:32 -1.9, 04:19 -2.5, 05:58 -2.2, 07:39 -2.5
+tag b: clock minus samples at the seams between files, s: 14:02 -1.1, 16:05 -1.0, 17:55 -1.0, 19:48 -1.6, 21:46 -1.1, 23:53 -1.9, 01:46 -2.3, 03:39 -2.0, 05:26 -2.5, 07:04 -2.4, 08:51 -3.0, 11:00 -3.1, 13:42 -3.5
+made-up pairs, 200 a row, 199 worlds: part tied | mean share found | yes | no | undecided | upper limit below the mean share (should be about 2.5%) | upper limit as low as the real one
+   0.0 | -0.006 | 0.015 | 0.985 | 0.000 | 0.080 | 0.855
+   0.2 | +0.106 | 0.260 | 0.735 | 0.005 | 0.210 | 0.340
+   0.3 | +0.199 | 0.585 | 0.410 | 0.005 | 0.175 | 0.120
+   0.4 | +0.285 | 0.880 | 0.120 | 0.000 | 0.095 | 0.020
+   0.5 | +0.379 | 0.965 | 0.035 | 0.000 | 0.075 | 0.000
+   0.6 | +0.463 | 1.000 | 0.000 | 0.000 | 0.045 | 0.000

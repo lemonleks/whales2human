@@ -1,0 +1,18 @@
+0 3 early late fixed edges 144 52 46 52
+13 16 early late fixed edges 144 103 50 52
+L U in ms 190.929608 42.852057
+speed lag_error boundary_m q_ms 5 0.002 71.798646 92.877907
+first integer radius allowing 96 rematched 72
+m lower_ms upper_ms common_all96 rematched
+40 135.417902 71.607910 0 53
+70 95.284123 91.674799 0 91
+71 93.946331 92.343696 0 94
+72 92.608538 93.012592 1 97
+75 88.595160 95.019281 1 97
+speed lag_error boundary_m q_ms 15 0.004 69.338388 93.544574
+first integer radius allowing 96 rematched 70
+m lower_ms upper_ms common_all96 rematched
+40 133.057554 73.788084 0 53
+69 94.000315 93.316703 0 95
+70 92.653514 93.990104 1 97
+75 85.919507 97.357107 1 98

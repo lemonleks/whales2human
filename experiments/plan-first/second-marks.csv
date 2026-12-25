@@ -1,0 +1,21 @@
+key,by_hand,same_result_commit_as_program,why
+af6c461c3a,first,yes,
+59006da042,first,yes,
+e793ab7001,first,yes,
+2787276a00,first,yes,
+4c561dcad6,first,yes,
+88c28e1a49,first,yes,
+c507f066ed,first,yes,
+1c5bab6271,first,yes,
+f9fcb29e44,first,yes,
+b3f43168a7,first,no,an earlier page of the study already gave the answer; it does not link the plan
+6ef3e04602,first,yes,
+441910196d,first,yes,
+11c9c388ee,first,yes,
+77d59fd42b,first,yes,
+0333263f08,first,yes,
+b3ffdc219d,first,yes,
+3d36cf4ecf,first,yes,
+8bc9530c0e,first,yes,
+7e6ee00174,first,no,"the first scores were written into a later version of the plan, minutes before the page"
+d1bb666d4a,first,no,"follow-up plan, page of the older parent study; the program says later"

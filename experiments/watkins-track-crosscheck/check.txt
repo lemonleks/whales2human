@@ -1,0 +1,7 @@
+83022 34 1062 127 65
+83022 12 528 53 21
+84015 34 674 78 55
+84015 12 263 50 21
+90040 34 717 279 173
+90040 12 738 212 146
+Agreed: 72 tape-direction-tolerance-shift panels; 11 counts per panel; all run, remainder and edge counts.

@@ -1,0 +1,4 @@
+uniform bound and simulated max in samples 0.00947511 0.00617988 100000
+circle clicks gap_s emission_offset_s hearing_to_emission_s spread_s 180 0.2010531957 0.8856991658 0.1674043140 0.0000000000
+largest compact and smallest extra-channel difference in samples 0.00133813 52.11937753
+measured fitted separated image_wins alternative_wins changed max_difference 5126 4996 4996 4950 4950 0 0.002393548

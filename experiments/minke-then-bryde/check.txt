@@ -1,0 +1,5 @@
+tracks 145 2162
+Bryde's after minke: 5459 arrivals; 10 to 30 s 237 / 226.6; neither has heard 445 / 425.5; first 10 s 128 / 113.3
+minke after Bryde's: 4753 arrivals; 10 to 30 s 222 / 227.7; neither has heard 456 / 429.3; first 10 s 109 / 113.8
+Bryde's after Bryde's: 1220 arrivals; 10 to 30 s 4 / 61.4; neither has heard 95 / 68.0; first 10 s 8 / 30.7
+part 2: 57435 arrivals; whale's window 1884 / 2460.6; recorders' window 2238 / 2460.6

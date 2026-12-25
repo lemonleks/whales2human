@@ -41,3 +41,11 @@ Another model (GPT-6.3 Astra) worked out the arrays from the clicks alone, witho
 | Otherwise | We say so, and correct the page |
 
 We report both scores side by side whatever they are, and thank those who measured first. This is a correction and no new evidence: the recordings and the days are the same.
+
+## Outcome, 25 December 2026, 14:48 UTC
+
+Scored once, on all 58,609 recordings ([output](recount.txt)). Arms and lean were measured on all of them before, by the rules above: the arms come out at 45 to 53 cm, and 7 of 32 recorders lean by 3 degrees or more ([recorders.csv](recorders.csv)). None of the four recorders of #1782 does.
+
+1. **The clicks are the same.** All published half minutes of #1782 come back at each of the four recorders, 10,316 together ([output](recount-same.txt)), and 64,278 of 64,281 starts and stops of #2069 ([output](clicks.txt)).
+2. **#1782 misses both of its conditions again:** +0.17 (-0.01 to 0.43), and 95% of strangers stay below +0.24. Published was +0.06 (-0.12 to 0.32). By the table above: the wrong vertical was not the reason, and the failure stands on firmer ground. With the six verticals that are wrong by 10 degrees the score is +0.08 to +0.21.
+3. **#2069 stays as it was:** a start after a stop +0.4 in 100 (-0.1 to 0.9), joint starts +1.0 (0.1 to 1.9), joint stops +0.8 (0.1 to 1.6), all within 3 in 100. Worked out again were the starts and stops of 13 recorders.

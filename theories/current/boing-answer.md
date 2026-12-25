@@ -95,6 +95,8 @@ The authors checked 26 tracks by hand and found 4.6% of the calls missing, mostl
 
 **One thing we cannot explain.** Some calls are also missing *before* either whale could hear the other: 0.84 among two slow callers at 10 to 45 km, 1.00 among two fast ones. A likely reason, not tested, is the wider pattern above: two whales that waited for each other last time are still out of step. The finder may also lose a few there, since double gaps are a little more frequent (7.6% against 7.4%, which may be chance).
 
+**Added on 25 December 2026: the finder does seem to lose calls that come close together.** [T-2804](minke-then-bryde.md) used the same table and took arrivals in which the recorders had the call at least 20 s before the listening whale. Among slow callers 30% of the listener's calls are missing when both calls reach the *recorders* within 10 s of each other (0.70 times the usual, 0.66 to 0.74), and 13% next to a fast neighbour. That is before either whale could hear the other. Lost calls are the likely cause, not tested. So this is another likely reason for the 0.84 above, and "fast callers miss nothing" does not hold for calls that close. The dip after arrival is a separate one: it follows the moment the call reaches the whale (0.77), not the recorders (0.91). That speaks against a recorder fault behind it. It is a new cut of the same table, so the pattern still needs fresh data.
+
 ## What follows for sperm whales
 
 - **Can follow:** a reaction to a call can be a *silence*, tens of seconds long, in an animal more than ten kilometres away. A test that looks only for replies in the next seconds would miss it. A test that mixes animals in different states can come out empty, as ours did.

@@ -1,0 +1,11 @@
+python3 beat.py develop 900 40, with the 101 recordings of 2023 ready on 24 December, slow clicks of another day laid over every case
+168 cases, 101 recordings, 19 weeks. Middle interval 0.497 s, usual scatter of an interval 0.040 (log), 30% left out, pauses begin after 3.6% of the clicks, slow clicks a case 10
+nothing                                    delay -0.019 ± 0.099 (spread 0.114) yes   2%, checked   0% no  88% | pause +0.002 ± 0.030 (spread 0.029) yes   0%, checked   0% no  88%
+10 ms later                                delay +0.121 ± 0.103 (spread 0.121) yes  15%, checked  15% no  45% | pause +0.001 ± 0.029 (spread 0.029) yes   0%, checked   0% no  82%
+20 ms later                                delay +0.419 ± 0.118 (spread 0.131) yes  85%, checked  70% no   0% | pause +0.001 ± 0.029 (spread 0.030) yes   0%, checked   0% no  78%
+20 ms sooner                               delay +0.428 ± 0.123 (spread 0.114) yes  88%, checked  72% no   0% | pause +0.001 ± 0.030 (spread 0.028) yes   0%, checked   0% no  88%
+30 ms later                                delay +0.752 ± 0.140 (spread 0.139) yes 100%, checked 100% no   0% | pause +0.001 ± 0.029 (spread 0.030) yes   0%, checked   0% no  85%
+silence after 1 in 10                      delay -0.023 ± 0.100 (spread 0.107) yes   0%, checked   0% no  82% | pause +0.029 ± 0.034 (spread 0.032) yes   5%, checked   2% no  48%
+silence after 1 in 4                       delay -0.022 ± 0.100 (spread 0.104) yes   0%, checked   0% no  80% | pause +0.167 ± 0.051 (spread 0.057) yes  88%, checked  48% no   2%
+silence after 1 in 3                       delay -0.016 ± 0.104 (spread 0.103) yes   0%, checked   0% no  68% | pause +0.303 ± 0.067 (spread 0.061) yes 100%, checked  92% no   0%
+20 ms later, the moment wanders by 0.5 s   delay +0.052 ± 0.105 (spread 0.094) yes   2%, checked   2% no  52% | pause +0.001 ± 0.029 (spread 0.030) yes   0%, checked   0% no  85%

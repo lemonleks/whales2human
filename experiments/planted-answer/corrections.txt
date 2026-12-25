@@ -1,0 +1,45 @@
+1. tests that see the answer by their full rule / by the main comparison alone
+   size 0.3 the 22 of the plan         0 of 22 (0%, 0 to 15)    / 2 of 20 (10%, 3 to 30)
+   size 0.3 answers in time            0 of 6 (0%, 0 to 39)     / 1 of 6 (17%, 3 to 56)
+   size 0.3 copied rhythm              0 of 16 (0%, 0 to 19)    / 1 of 14 (7%, 1 to 31)
+   size 0.3 without two wrong labels   0 of 20 (0%, 0 to 16)    / 2 of 18 (11%, 3 to 33)
+   size 0.3 and with four left out     0 of 24 (0%, 0 to 14)    / 2 of 22 (9%, 3 to 28)
+   size 1   the 22 of the plan         2 of 21 (10%, 3 to 29)   / 4 of 19 (21%, 9 to 43)
+   size 1   answers in time            0 of 5 (0%, 0 to 43)     / 0 of 5 (0%, 0 to 43)
+   size 1   copied rhythm              2 of 16 (12%, 3 to 36)   / 4 of 14 (29%, 12 to 55)
+   size 1   without two wrong labels   2 of 19 (11%, 3 to 31)   / 4 of 17 (24%, 10 to 47)
+   size 1   and with four left out     2 of 23 (9%, 2 to 27)    / 5 of 21 (24%, 11 to 45)
+2. tables in which at least one test says yes by its full rule, of 5 planted and 5 sham tables
+   size 0.3 time of the 22      planted 0, sham 0
+   size 0.3 type of the 22      planted 3, sham 0
+   size 0.3 type with the four  planted 4, sham 3
+   size 1   time of the 22      planted 0, sham 0
+   size 1   type of the 22      planted 5, sham 1
+   size 1   type with the four  planted 5, sham 3
+3. main number of each test, all planted tables on one side of all shams?   size 0.3 | size 1
+   failed/turn-speed            time  - | moves
+   failed/other-count           type  - | moves
+   current/quiet-recruit        time  - | -
+   failed/pace-turns            type  moves | moves
+   failed/type-switch           type  - | -
+   failed/rubato-overlap        type  - | -
+   current/coda-1095            type  - | -
+   current/twin-start           time  - | stops
+   failed/tempo-news            type  - | moves
+   failed/change-following      type  - | moves
+   failed/pace-following        time  - | -
+   failed/recipient-pace        type  - | -
+   failed/reverse-pace          time  - | -
+   failed/quarter-step          type  - | -
+   failed/elastic-return        type  - | -
+   failed/masked                type  - | -
+   failed/dialogue-history      type  - | moves
+   failed/regularity-following  type  moves | moves
+   current/half-second          time  - | -
+   failed/cross-transition      type  - | moves
+   failed/coda-context          type  - | -
+   failed/count-direction       type  - | moves
+   failed/reversal              type  - | -
+   current/reply-tempo          type  - | moves
+   failed/even-opening          type  - | -
+   failed/opening-memory        type  - | -

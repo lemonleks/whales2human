@@ -1,0 +1,13 @@
+T-2700's own case, 74482 files: evidence needed 12.7, about 7 files in a row. Of 1547 known pairs 1135 found, 0 pairs found that are not on the list
+cleared, Gulf without S9 of 2020: {'files': 69371, 'folders': 18, 'no_clock': 0, 'tiny': 0, 'same_bytes_one_day': 0, 'same_bytes': 0, 'telling_sizes': 1.0, 'found_10': 1.0, 'found_20': 1.0, 'found_50': 1.0, 'chains': 0, 'files_in_chains': 0, 'chains_one_day': 0, 'in_long_lists': 1.0, 'comparisons': 46140500, 'traces': 0, 'traces_one_day': 0, 'too_many': False}
+cleared, ADEON SAV: {'files': 330282, 'folders': 16, 'no_clock': 0, 'tiny': 5, 'same_bytes_one_day': 0, 'same_bytes': 0, 'telling_sizes': 0.9718518518518519, 'found_10': 0.8966666666666666, 'found_20': 0.98, 'found_50': 0.9866666666666667, 'chains': 0, 'files_in_chains': 0, 'chains_one_day': 46, 'in_long_lists': 1.0, 'comparisons': 1104001140, 'traces': 0, 'traces_one_day': 3388, 'too_many': False}
+same recording at 10 and 200 kHz: 66 pieces at 9 deployments, r median 0.77, at or over 0.68: 79% of pieces, at least one piece at 8 deployments
+cut half a file later: 172 pieces, r median 0.55, at or over 0.68: 6%
+made-up lists, no copy: alarm by sizes 0, by trace 0, by any look 0 of 300
+made-up lists, same sound, 6 files: alarm by sizes 28, by trace 0, by any look 28 of 100
+made-up lists, same sound, 10 files backward: alarm by sizes 100, by trace 0, by any look 100 of 100
+made-up lists, same sound, 20 files: alarm by sizes 100, by trace 0, by any look 100 of 100
+made-up lists, packed otherwise, 200 files: alarm by sizes 0, by trace 32, by any look 32 of 100
+made-up lists, packed otherwise, 400 files: alarm by sizes 0, by trace 79, by any look 79 of 100
+made-up lists, packed otherwise, 400 files backward: alarm by sizes 0, by trace 82, by any look 82 of 100
+made-up lists, packed otherwise, 1,000 files: alarm by sizes 0, by trace 90, by any look 90 of 100

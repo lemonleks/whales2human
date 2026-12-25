@@ -1,0 +1,14 @@
+A training size m slope hits 117 198 -1.5 69 test length line corrected shift 192 119 141 98
+B training size m slope hits 121 197 -1.7 64 test length line corrected shift 192 87 137 120
+speed error radius 5 0.002 20
+edges with repeats 39 distinct limit 39 unique witness 39 range ms 0.0000 2.6208 6.4788
+edges with repeats 48 distinct limit 48 unique witness 48 range ms 0.0000 0.0000 1.7970
+edges with repeats 48 distinct limit 48 unique witness 48 range ms 102.0003 112.5808 119.4044
+speed error radius 15 0.004 20
+edges with repeats 46 distinct limit 46 unique witness 46 range ms 0.0000 0.0000 0.1683
+edges with repeats 50 distinct limit 50 unique witness 50 range ms 0.0000 0.0000 0.0000
+edges with repeats 50 distinct limit 50 unique witness 50 range ms 97.1352 107.7157 114.6098
+speed error radius 15 0.004 40
+edges with repeats 50 distinct limit 47 unique witness 47 range ms 0.0000 0.0000 0.0000
+edges with repeats 51 distinct limit 51 unique witness 51 range ms 0.0000 0.0000 0.0000
+edges with repeats 51 distinct limit 51 unique witness 51 range ms 70.1991 80.7797 87.6737

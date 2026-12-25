@@ -1,0 +1,64 @@
+Output of 25 December 2026 BEFORE the correction of the same day (commit f9ffdda0d). Kept, not to be cited:
+the program took the last listed version of a file for today's text, and that could be a side branch's version. See README.md.
+
+== count.txt
+studies with a plan 2867 | with a result the program can name 2649
+all studies                        n  2649  first  2528  same commit   40  later   67  cannot tell   14  share first 95.4 to 96.0%
+every contributor alike (146): share first 90.1 to 90.7%
+with an output file                n   760  first   745  same commit   14  later    0  cannot tell    1  share first 98.0 to 98.2%
+dated by the page alone            n  1889  first  1783  same commit   26  later   67  cannot tell   13  share first 94.4 to 95.1%
+this contributor's own             n    57  first    57  same commit    0  later    0  cannot tell    0  share first 100.0 to 100.0%
+all others                         n  2592  first  2471  same commit   40  later   67  cannot tell   14  share first 95.3 to 95.9%
+without the largest contributor    n  2138  first  2022  same commit   40  later   62  cannot tell   14  share first 94.6 to 95.2%
+minutes from plan to result, those with the plan first: 10% 1, 25% 2, middle 5, 75% 10, 90% 24
+  under one minute 118  under five 1204  clock runs backwards 1
+one of the two commits was saved again later (rebased or amended) 340
+text of the plan after the result: {'none': 2089, 'note': 262, 'rewritten': 92, 'links': 82, 'added': 3} (plan first)
+                                   {'note': 21, 'none': 82, 'rewritten': 15, 'links': 3} (all others)
+  first        plan or page says the plan was late or not public: 10 of 2528; says exploratory, or that outcomes had been seen: 2270
+  same         plan or page says the plan was late or not public: 3 of 40; says exploratory, or that outcomes had been seen: 32
+  later        plan or page says the plan was late or not public: 0 of 67; says exploratory, or that outcomes had been seen: 63
+  cannot tell  plan or page says the plan was late or not public: 0 of 14; says exploratory, or that outcomes had been seen: 13
+nine in ten, by the rule: yes
+
+== after.txt
+program cannot tell  by hand first                    14
+program later        by hand first                    67
+program same         by hand cannot tell              10
+program same         by hand first                    13
+program same         by hand no result yet            1
+program same         by hand same commit              16
+reasons {'one commit': 16, 'follow-up plan': 63, 'result of another study on a parallel branch': 6, 'plan renamed in a merge or later': 11, 'other file taken for the result': 14, 'branch rebuilt as one commit': 10, 'page without a result': 1}
+corrected {'first': 2622, 'same commit': 16, 'cannot tell': 10} first 99.0% of 2648
+every contributor alike 96.5% of 146; contributors with any study outside first 11
+first in the history, seconds to the result: under 10 s 9 under 60 s 118 an hour or more 118 of 2528
+plans touched after the result 439 of 2528, 17% (16 to 19) {'none': 2089, 'note': 262, 'rewritten': 92, 'links': 82, 'added': 3}
+first | one push | 26
+first | one push, branch was rewritten | 6
+first | plan in an earlier push | 66
+first | plan public before the commit time of the result | 65
+first | plan public only after that time | 33
+later | one push | 9
+later | one push, branch was rewritten | 2
+same | one push | 4
+minutes from the commit time of the plan to its push: middle 0.3, longest 154, under 0: 0, of 113
+minutes between the two pushes, plan first in the history: middle 4.1, of 98
+earlier push 66 of 98, 67% (58 to 76) | contributors 34 largest 22 | every contributor alike 69%
+range when whole contributors are redrawn 46 to 89%
+contributors all earlier 22 none earlier 8
+plan or page says: nothing | plan in an earlier push False | 31
+plan or page says: nothing | plan in an earlier push True | 60
+plan or page says: public before | plan in an earlier push False | 1
+plan or page says: public before | plan in an earlier push True | 6
+
+== public.txt
+first | one push | 8
+first | one push, branch was rewritten | 4
+first | plan in an earlier push | 28
+first | plan public before the commit time of the result | 28
+first | plan public only after that time | 12
+later | one push | 9
+later | one push, branch was rewritten | 2
+same | one push | 4
+minutes from the commit time of the plan to its push: middle 0.3, longest 154, under 0: 0, of 55
+minutes between the two pushes, plan first in the history: middle 4.6, of 40

@@ -1,0 +1,125 @@
+key,program,by_hand,why
+3bec3b8c63,same,same commit,one commit
+6747f7b24a,same,same commit,one commit
+78fa022bd9,later,first,"follow-up plan, page of the older parent study"
+188cc18a88,same,same commit,one commit
+725b055738,same,same commit,one commit
+64fcc9ade6,cannot tell,first,result of another study on a parallel branch
+e8fd361b36,cannot tell,first,result of another study on a parallel branch
+db200c6586,later,first,"follow-up plan, page of the older parent study"
+ad96cc709d,cannot tell,first,plan renamed in a merge or later
+828e858059,later,first,"follow-up plan, page of the older parent study"
+a016a1d94f,same,same commit,one commit
+f1c2eaffad,later,first,"follow-up plan, page of the older parent study"
+1f4e571b1e,later,first,"follow-up plan, page of the older parent study"
+2f673534c8,same,first,other file taken for the result
+6d6b3c8e50,later,first,"follow-up plan, page of the older parent study"
+6deb2d54ff,later,first,"follow-up plan, page of the older parent study"
+0d8d78b272,same,cannot tell,branch rebuilt as one commit
+5660bf8cd6,same,same commit,one commit
+27ad60b2fd,later,first,"follow-up plan, page of the older parent study"
+5a01e82113,same,same commit,one commit
+49fd6ae8ea,later,first,"follow-up plan, page of the older parent study"
+65b7224a93,later,first,"follow-up plan, page of the older parent study"
+9cf7c43837,same,same commit,one commit
+de0ac719bf,cannot tell,first,plan renamed in a merge or later
+6444761953,cannot tell,first,result of another study on a parallel branch
+b5dcf4d26b,later,first,"follow-up plan, page of the older parent study"
+c1555a72ee,later,first,"follow-up plan, page of the older parent study"
+27737aab78,cannot tell,first,result of another study on a parallel branch
+2d903499e4,later,first,"follow-up plan, page of the older parent study"
+c90f53c98f,later,first,"follow-up plan, page of the older parent study"
+41d016bc6e,same,first,other file taken for the result
+e46a0928d4,same,first,other file taken for the result
+18eeab0574,same,same commit,one commit
+5bbd00149a,same,same commit,one commit
+589b989c19,same,same commit,one commit
+2f2ac4cd3f,cannot tell,first,plan renamed in a merge or later
+a4fb12026f,later,first,"follow-up plan, page of the older parent study"
+0cb0c48597,later,first,"follow-up plan, page of the older parent study"
+0048ada2a1,later,first,"follow-up plan, page of the older parent study"
+0db327be62,later,first,"follow-up plan, page of the older parent study"
+caa33261ef,later,first,"follow-up plan, page of the older parent study"
+527760b46c,later,first,"follow-up plan, page of the older parent study"
+ed4974e204,later,first,"follow-up plan, page of the older parent study"
+88ffa00990,later,first,"follow-up plan, page of the older parent study"
+6d49f731db,later,first,"follow-up plan, page of the older parent study"
+26bcf6690a,same,first,other file taken for the result
+3f01d31424,later,first,"follow-up plan, page of the older parent study"
+ec35856208,same,first,other file taken for the result
+b38f4324e4,same,cannot tell,branch rebuilt as one commit
+4bc97000b8,later,first,"follow-up plan, page of the older parent study"
+7676649ef7,cannot tell,first,plan renamed in a merge or later
+695e372b1f,same,cannot tell,branch rebuilt as one commit
+22af2c6e3b,later,first,"follow-up plan, page of the older parent study"
+a486ccad37,later,first,"follow-up plan, page of the older parent study"
+2dc1d9c2d4,same,cannot tell,branch rebuilt as one commit
+93a25f98ae,later,first,"follow-up plan, page of the older parent study"
+35500bb8c9,same,first,other file taken for the result
+1080b04cea,same,first,other file taken for the result
+891a4ac632,later,first,"follow-up plan, page of the older parent study"
+6751e60373,later,first,"follow-up plan, page of the older parent study"
+3c8e41c336,same,first,other file taken for the result
+9599d07909,later,first,"follow-up plan, page of the older parent study"
+c875c65137,same,cannot tell,branch rebuilt as one commit
+7b1b8299fe,later,first,"follow-up plan, page of the older parent study"
+0a1f7b534c,later,first,"follow-up plan, page of the older parent study"
+7edf57e09e,later,first,plan renamed in a merge or later
+c386c46b51,later,first,"follow-up plan, page of the older parent study"
+09aa4100d5,later,first,"follow-up plan, page of the older parent study"
+9e7f48ac94,same,first,other file taken for the result
+8fc2f3cafa,later,first,"follow-up plan, page of the older parent study"
+bde6235709,later,first,"follow-up plan, page of the older parent study"
+23a4070738,later,first,"follow-up plan, page of the older parent study"
+f4a3a1f0a9,later,first,"follow-up plan, page of the older parent study"
+665d0698db,cannot tell,first,plan renamed in a merge or later
+f3f71f357b,later,first,"follow-up plan, page of the older parent study"
+65bb15ac0a,same,cannot tell,branch rebuilt as one commit
+90ea8fa4c5,same,cannot tell,branch rebuilt as one commit
+4d82863f67,later,first,"follow-up plan, page of the older parent study"
+7341eea9d7,cannot tell,first,result of another study on a parallel branch
+acb1fe244f,later,first,"follow-up plan, page of the older parent study"
+bdb9825d8f,later,first,"follow-up plan, page of the older parent study"
+aeebc05ca7,later,first,"follow-up plan, page of the older parent study"
+3f76f8c958,later,first,"follow-up plan, page of the older parent study"
+49ac135656,same,same commit,one commit
+3167391b25,same,first,other file taken for the result
+f5d62c8918,later,first,"follow-up plan, page of the older parent study"
+88758c13ae,later,first,plan renamed in a merge or later
+fbaff143de,same,no result yet,page without a result
+b1c3615856,same,same commit,one commit
+fd84508cdf,later,first,"follow-up plan, page of the older parent study"
+2d7c9aa39a,later,first,plan renamed in a merge or later
+933c743d77,later,first,"follow-up plan, page of the older parent study"
+0048aa8b98,later,first,"follow-up plan, page of the older parent study"
+a5b20dcc4a,later,first,"follow-up plan, page of the older parent study"
+85e463d2ea,later,first,"follow-up plan, page of the older parent study"
+949de5914a,same,same commit,one commit
+686c5ebfaa,cannot tell,first,plan renamed in a merge or later
+9d85a5578c,later,first,"follow-up plan, page of the older parent study"
+c4b7f9cd62,later,first,"follow-up plan, page of the older parent study"
+9a54f12f9b,cannot tell,first,plan renamed in a merge or later
+81471646ad,cannot tell,first,result of another study on a parallel branch
+e589a3b94e,later,first,other file taken for the result
+64a2293b4a,same,first,other file taken for the result
+a56cfabd48,cannot tell,first,plan renamed in a merge or later
+6928363839,later,first,"follow-up plan, page of the older parent study"
+4d0bb1f6f9,later,first,"follow-up plan, page of the older parent study"
+62ff0ffc43,same,cannot tell,branch rebuilt as one commit
+5b754e0d77,same,same commit,one commit
+d14fbe337b,later,first,"follow-up plan, page of the older parent study"
+b3267e1afd,same,same commit,one commit
+f119e201b7,later,first,"follow-up plan, page of the older parent study"
+31341ba9c9,later,first,"follow-up plan, page of the older parent study"
+e3c9ea718a,later,first,"follow-up plan, page of the older parent study"
+ba1fd3aaa7,same,cannot tell,branch rebuilt as one commit
+44386db2e1,same,cannot tell,branch rebuilt as one commit
+8b5798f8c6,later,first,"follow-up plan, page of the older parent study"
+d1bb666d4a,later,first,"follow-up plan, page of the older parent study"
+3efe540e2a,later,first,"follow-up plan, page of the older parent study"
+6bf74e8398,same,first,other file taken for the result
+828faef941,later,first,"follow-up plan, page of the older parent study"
+c4546f3385,same,first,other file taken for the result
+fa4093c42e,cannot tell,first,result of another study on a parallel branch
+7b7c5a76ad,cannot tell,first,"follow-up plan, page of the older parent study"
+8977143340,cannot tell,first,result of another study on a parallel branch

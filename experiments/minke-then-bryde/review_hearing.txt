@@ -1,0 +1,6 @@
+heard only within 15 km, as deep as own kind: 40 runs, {'no quiet': 26, 'not as deep as after their own kind': 13, 'quiet': 1}; ratio at 10 to 45 km 0.91
+heard only within 15 km, half as strong: 40 runs, {'no quiet': 38, 'not as deep as after their own kind': 2}; ratio at 10 to 45 km 0.95
+heard only within 20 km, as deep as own kind: 40 runs, {'no quiet': 11, 'quiet': 19, 'not as deep as after their own kind': 10}; ratio at 10 to 45 km 0.80
+heard only within 20 km, half as strong: 40 runs, {'no quiet': 32, 'not as deep as after their own kind': 6, 'quiet': 2}; ratio at 10 to 45 km 0.90
+heard only within 30 km, as deep as own kind: 40 runs, {'quiet': 39, 'not as deep as after their own kind': 1}; ratio at 10 to 45 km 0.51
+heard only within 30 km, half as strong: 40 runs, {'quiet': 23, 'no quiet': 12, 'not as deep as after their own kind': 5}; ratio at 10 to 45 km 0.79

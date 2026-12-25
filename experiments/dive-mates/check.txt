@@ -1,0 +1,39 @@
+dates 371 visits 4305 with a tail 3937 splits 71
+B, together but outside the limits of "both seen again": 2 (the plan does not say how they count; here: not together)
+  A both seen mates 152 on 96 dates, 70 pairs, together 83 | date vote 52.6, pair vote 54.6
+  A both seen non-mates 59 on 37 dates, 43 pairs, together 23 | date vote 46.4, pair vote 39.0
+   difference: date vote +6.2, pair vote +15.6
+   date vote, dates drawn -12.1 to +23.3; families drawn -7.4 to +22.7
+  B first seen mates 403 on 179 dates, 171 pairs, together 83 | date vote 18.9, pair vote 20.6
+  B first seen non-mates 147 on 74 dates, 100 pairs, together 23 | date vote 18.2, pair vote 15.6
+   difference: date vote +0.7, pair vote +4.9
+   date vote, dates drawn -7.9 to +9.6; families drawn -5.1 to +6.0
+
+1. "Just as close in time"? Minutes between the two tails, both seen again
+   mates median 6 s, within 1 minute 138 of 152 (91%) | in all of B: within 1 minute 89%
+   non-mates median 148 s, within 1 minute 14 of 59 (24%) | in all of B: within 1 minute 24%
+   back within how many minutes of each other: mates median 1.0, non-mates 2.8
+
+2. What is one vote?
+   each two WHALES one vote: mates 50% (70), non-mates 43% (43), difference +7, dates drawn -7 to +22
+   the same, families drawn -6 to +26 | for comparison each pair of DIVES one vote: +15.6, dates drawn -2 to +32, families drawn -2 to +37
+
+3. The same date or the same two whales in both arms, each pair of dives one vote
+   dates with both kinds: mates 18 of 41, non-mates 16 of 41, pair vote +5 (dates drawn -24 to +32), date vote -13
+   dates with one kind only: mates 65 of 111, non-mates 7 of 18, pair vote +20 (dates drawn -7 to +43), date vote +15
+   two whales seen as both kinds: mates 39 of 76, non-mates 18 of 40, pair vote +6 (dates drawn -16 to +27), date vote -5
+   without family F: mates 57 of 117, non-mates 20 of 46, pair vote +5 (dates drawn -14 to +24), date vote -3
+   without days of two clocks: mates 66 of 126, non-mates 21 of 46, pair vote +7 (dates drawn -14 to +26), date vote -4
+   without 2006-02-09: mates 77 of 146, non-mates 23 of 56, pair vote +12 (dates drawn -4 to +27), date vote +4
+   date vote, one date left out: +4.5 to +8.3
+
+4. The mates seen in different clusters: did they part?
+   apart 69 of 152, 45%, dates drawn 37 to 54
+   same number in the table, called two clusters only by the 15 minute rule: 0
+   back 0 to 1 minutes apart: mates apart 5 of 76, non-mates apart 6 of 26
+   back 1 to 5 minutes apart: mates apart 17 of 24, non-mates apart 14 of 15
+   back 5 to 10 minutes apart: mates apart 25 of 29, non-mates apart 10 of 11
+   back 10 to 20 minutes apart: mates apart 22 of 23, non-mates apart 6 of 7
+   grown whales noted in the two later clusters: Counter({'both 1': 31, 'one of them 1': 29, 'both 2 or more, or unsure': 9})
+   first photograph within 1 minute of the next tail, in these 422 visits: 88%
+   whales of these pairs without a family on the published list: 24 of 63 | pairs of one listed family: mates 112 non-mates 41

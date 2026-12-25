@@ -1,0 +1,17 @@
+speed error radius dual-arrivals fixed-latency
+drop86 False accepted False earlier 122 alternatives 239
+5 0.002 20 68 52@73.495
+15 0.004 20 69 57@79.451
+15 0.004 40 69 62@79.729
+drop86 False accepted True earlier 122 alternatives 77
+5 0.002 20 40 33@72.103
+15 0.004 20 40 35@69.923
+15 0.004 40 40 35@42.987
+drop86 True accepted False earlier 119 alternatives 215
+5 0.002 20 65 50@73.495
+15 0.004 20 66 55@79.451
+15 0.004 40 66 60@79.729
+drop86 True accepted True earlier 119 alternatives 68
+5 0.002 20 37 31@72.103
+15 0.004 20 37 33@69.923
+15 0.004 40 37 33@42.987

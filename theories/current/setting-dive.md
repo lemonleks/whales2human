@@ -43,6 +43,8 @@ Nine days, 2014 to 2016, days counted equally. The stage (down, up, shallow, dee
 
 The gap between same and other stage is about .22 in each of the first three rows, against .20 as planned. So neither one whale nor nearness in time makes it.
 
+> **Added 25 December 2026, [T-2824](one-date-out.md) by @NikitaZhidkov** ([#2824](https://github.com/DenisSergeevitch/whales2human/pull/2824)). Without 26 March 2015 (085) the share is .92, but its band starts at .31, so the rule says undecided. The verdict holds without 2 March. Of cuts as large as 26 March, spread over all days, 70 of 100 keep it. Without 31 March (090) the share is 1.00 and the band starts at .39, and 16 of 26 cuts of that size keep the verdict. So the verdict is thin with fewer codas and does not hang on one day.
+
 ## Tempo: the rule said yes, but it was two types
 
 [T-1866](tempo-agreement-scale.md) by @lebedevilya found that calls of one kind are closer in tempo within an episode than between episodes. We [planned](../../experiments/setting-dive/plan-tempo.md) the same division for that, before comparing any tempo.

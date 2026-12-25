@@ -1,0 +1,18 @@
+studies with a plan 2867 | with a result the program can name 2652
+all studies                        n  2652  first  2528  same commit   40  later   67  cannot tell   17  share first 95.3 to 96.0%
+every contributor alike (146): share first 89.99 to 90.70%
+with an output file                n   760  first   745  same commit   14  later    0  cannot tell    1  share first 98.0 to 98.2%
+dated by the page alone            n  1892  first  1783  same commit   26  later   67  cannot tell   16  share first 94.2 to 95.1%
+this contributor's own             n    57  first    57  same commit    0  later    0  cannot tell    0  share first 100.0 to 100.0%
+all others                         n  2595  first  2471  same commit   40  later   67  cannot tell   17  share first 95.2 to 95.9%
+without the largest contributor    n  2141  first  2022  same commit   40  later   62  cannot tell   17  share first 94.4 to 95.2%
+minutes from plan to result, those with the plan first: 10% 1, 25% 2, middle 5, 75% 10, 90% 24
+  under one minute 118  under five 1204  clock runs backwards 1
+one of the two commits was saved again later (rebased or amended) 340
+text of the plan after the result: {'none': 2096, 'note': 263, 'rewritten': 85, 'added': 3, 'links': 81} (plan first)
+                                   {'note': 25, 'none': 82, 'rewritten': 14, 'links': 3} (all others)
+  first        plan or page says the plan was late or not public: 10 of 2528; says exploratory, or that outcomes had been seen: 2270
+  same         plan or page says the plan was late or not public: 3 of 40; says exploratory, or that outcomes had been seen: 32
+  later        plan or page says the plan was late or not public: 0 of 67; says exploratory, or that outcomes had been seen: 63
+  cannot tell  plan or page says the plan was late or not public: 0 of 17; says exploratory, or that outcomes had been seen: 16
+nine in ten, by the rule: undecided

@@ -81,5 +81,5 @@ So the changes of 12:16 and later came after an answer was public, but before we
 ## What is left
 
 - **Tables for others:** the clicks of a sperm whale in 41,853 recordings, with the shots ([release](https://github.com/lemonleks/whales2human/releases/tag/air-gun-pause-tables)). No sound needed.
-- **Next test: another whale's slow clicks in place of the shots.** Males make one every 5 to 8 seconds, and they are thought to be meant for others. [T-2038](slow-click-listeners.md) found that hunting goes on when they begin. Whether the hunting beat keeps step with them is not known. If not even they move it, this measure can be laid aside.
+- **Next test: another whale's slow clicks in place of the shots.** Males make one every 5 to 8 seconds, and they are thought to be meant for others. [T-2038](slow-click-listeners.md) found that hunting goes on when they begin. Whether the hunting beat keeps step with them is not known. If not even they move it, this measure can be laid aside. Tried in [T-2827](../theories/current/slow-click-beat.md): undecided.
 - **Also open: do the whales stop hunting or leave when the shooting begins?** Shooting starts and stops again and again. The tables say for every 20 minutes whether there are shots and whether a whale clicks. Days without whales have to be added, because leaving out the days on which they left would hide the answer.

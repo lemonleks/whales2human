@@ -1,0 +1,22 @@
+studies with a plan 2867 | with a result 2655 | pages without an answer: words of the plan only
+all                                              n  2655  first  2530  same  40  later  68  cannot tell  17  first 95.3%
+every contributor alike: 89.896% of 146, with "cannot tell" counted for 90.6%
+  planned rule, both at 90% or more: undecided
+studies with a plan 2867 | with a result 2654 | pages without an answer: wide list
+all                                              n  2654  first  2529  same  40  later  68  cannot tell  17  first 95.3%
+every contributor alike: 89.880% of 146, with "cannot tell" counted for 90.6%
+  planned rule, both at 90% or more: undecided
+  contributors redrawn: 86.0 to 93.4%, below 90% in 51% of draws
+  contributors with one study: 33, plan first in 27
+dated by an output file                          n   760  first   745  same  14  later   0  cannot tell   1  first 98.0%
+dated by a page that links one or two plans      n  1777  first  1678  same  17  later  68  cannot tell  14  first 94.4%
+dated only by versions that name the plan        n   114  first   103  same   9  later   0  cannot tell   2  first 90.4%
+seconds plan to result: middle 320 | under 60 118 | under 10 9
+files whose last listed version is not the file at the pinned commit 49 | plans among them 16
+author outside "first" 124 | same class here 124 | "first" here 0 | outside here but not there 1
+keys that turn back into study names by hashing the file list 124 of 124
+pushes | first one push | 32
+pushes | first plan in an earlier push | 66
+pushes | later RESULT in an earlier push | 6
+pushes | later one push | 5
+pushes | same one push | 4

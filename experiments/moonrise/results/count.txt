@@ -1,0 +1,72 @@
+atlantic dark  sperm moonrise: of 11638 at all recorders 2819 in full dark and recorded, animal there before 315, compared 259 (on both sides 137, median nights 3)
+      bright: 230 cases, 136 dates, 36 lunar months | HZ 39 OC 47 NC 41 BC 26 WC 34 NFC 27 HAT 13 BS 1 JAX 2
+      thin: 29 cases, 23 dates, 15 lunar months | HZ 4 OC 5 NC 5 BC 6 WC 2 HAT 4 GS 2 BS 1
+atlantic dark  sperm moonset: of 11638 at all recorders 2842 in full dark and recorded, animal there before 259, compared 220 (on both sides 131, median nights 3)
+      bright: 159 cases, 100 dates, 35 lunar months | HZ 27 OC 22 NC 30 BC 25 WC 17 NFC 9 HAT 19 GS 8 BS 2
+      thin: 61 cases, 41 dates, 26 lunar months | HZ 7 OC 6 NC 12 BC 8 WC 7 NFC 11 HAT 7 GS 2 BS 1
+atlantic light sperm moonrise: of 11638 at all recorders 4136 in full light and recorded, animal there before 590, compared 549 (on both sides 372, median nights 4)
+      bright: 355 cases, 195 dates, 37 lunar months | HZ 45 OC 36 NC 86 BC 47 WC 40 NFC 39 HAT 52 GS 8 BS 1 JAX 1
+      thin: 194 cases, 104 dates, 36 lunar months | HZ 28 OC 22 NC 43 BC 28 WC 26 NFC 16 HAT 25 GS 5 JAX 1
+atlantic light sperm moonset: of 11638 at all recorders 4080 in full light and recorded, animal there before 630, compared 582 (on both sides 393, median nights 4)
+      bright: 421 cases, 234 dates, 37 lunar months | HZ 70 OC 65 NC 89 BC 45 WC 33 NFC 47 HAT 60 GS 6 BS 6
+      thin: 161 cases, 78 dates, 34 lunar months | HZ 21 OC 25 NC 29 BC 21 WC 23 NFC 22 HAT 16 GS 4
+atlantic dark  near  moonrise: of 11638 at all recorders 2819 in full dark and recorded, animal there before 1063, compared 1022 (on both sides 849, median nights 8)
+      bright: 877 cases, 228 dates, 38 lunar months | HZ 88 OC 91 NC 94 BC 123 WC 144 NFC 149 HAT 117 GS 7 BP 16 BS 20 JAX 28
+      thin: 145 cases, 48 dates, 28 lunar months | HZ 16 OC 13 NC 22 BC 22 WC 20 NFC 23 HAT 18 GS 1 BP 1 BS 4 JAX 5
+atlantic dark  near  moonset: of 11638 at all recorders 2842 in full dark and recorded, animal there before 994, compared 972 (on both sides 821, median nights 7)
+      bright: 641 cases, 180 dates, 37 lunar months | HZ 61 OC 77 NC 76 BC 113 WC 94 NFC 107 HAT 67 GS 5 BP 9 BS 16 JAX 16
+      thin: 331 cases, 92 dates, 37 lunar months | HZ 24 OC 32 NC 42 BC 47 WC 60 NFC 55 HAT 42 GS 3 BP 9 BS 10 JAX 7
+atlantic light near  moonrise: of 11638 at all recorders 4136 in full light and recorded, animal there before 322, compared 281 (on both sides 176, median nights 4)
+      bright: 126 cases, 93 dates, 32 lunar months | HZ 20 OC 13 NC 12 BC 9 WC 20 NFC 18 HAT 31 GS 1 BS 1 JAX 1
+      thin: 155 cases, 94 dates, 35 lunar months | HZ 12 OC 18 NC 13 BC 16 WC 24 NFC 29 HAT 41 BS 1 JAX 1
+atlantic light near  moonset: of 11638 at all recorders 4080 in full light and recorded, animal there before 292, compared 250 (on both sides 141, median nights 3)
+      bright: 189 cases, 132 dates, 37 lunar months | HZ 13 OC 23 NC 10 BC 20 WC 22 NFC 39 HAT 58 JAX 4
+      thin: 61 cases, 47 dates, 25 lunar months | HZ 7 OC 10 NC 4 BC 1 WC 7 NFC 14 HAT 11 BP 3 BS 1 JAX 3
+atlantic dark  clean moonrise: of 11638 at all recorders 2819 in full dark and recorded, animal there before 175, compared 122 (on both sides 45, median nights 2)
+      bright: 100 cases, 77 dates, 32 lunar months | HZ 26 OC 28 NC 16 BC 6 WC 8 NFC 5 HAT 9 BS 1 JAX 1
+      thin: 22 cases, 20 dates, 13 lunar months | HZ 3 OC 5 NC 3 BC 4 WC 1 HAT 3 GS 2 BS 1
+atlantic dark  clean moonset: of 11638 at all recorders 2842 in full dark and recorded, animal there before 141, compared 104 (on both sides 45, median nights 2)
+      bright: 72 cases, 53 dates, 25 lunar months | HZ 10 OC 11 NC 12 BC 8 WC 5 NFC 2 HAT 15 GS 7 BS 2
+      thin: 32 cases, 24 dates, 16 lunar months | HZ 8 OC 4 NC 5 BC 3 WC 1 NFC 3 HAT 4 GS 2 BS 2
+atlantic light clean moonrise: of 11638 at all recorders 4136 in full light and recorded, animal there before 503, compared 454 (on both sides 275, median nights 3)
+      bright: 300 cases, 179 dates, 37 lunar months | HZ 41 OC 33 NC 77 BC 37 WC 32 NFC 33 HAT 37 GS 8 BS 1 JAX 1
+      thin: 154 cases, 96 dates, 36 lunar months | HZ 26 OC 20 NC 38 BC 22 WC 13 NFC 10 HAT 19 GS 5 JAX 1
+atlantic light clean moonset: of 11638 at all recorders 4080 in full light and recorded, animal there before 544, compared 481 (on both sides 310, median nights 4)
+      bright: 349 cases, 214 dates, 37 lunar months | HZ 65 OC 56 NC 77 BC 39 WC 30 NFC 24 HAT 46 GS 6 BS 6
+      thin: 132 cases, 72 dates, 32 lunar months | HZ 20 OC 22 NC 27 BC 16 WC 15 NFC 17 HAT 11 GS 4
+gulf     dark  sperm moonrise: of 7770 at all recorders 1203 in full dark and recorded, animal there before 329, compared 298 (on both sides 209, median nights 5)
+      bright: 245 cases, 222 dates, 73 lunar months | MC 169 GC 58 DT 18
+      thin: 53 cases, 46 dates, 34 lunar months | MC 37 GC 14 DT 2
+gulf     dark  sperm moonset: of 7767 at all recorders 1216 in full dark and recorded, animal there before 310, compared 282 (on both sides 193, median nights 5)
+      bright: 200 cases, 175 dates, 65 lunar months | MC 133 GC 53 DT 14
+      thin: 82 cases, 76 dates, 46 lunar months | MC 52 GC 24 DT 6
+gulf     light sperm moonrise: of 7770 at all recorders 1612 in full light and recorded, animal there before 442, compared 399 (on both sides 256, median nights 3)
+      bright: 255 cases, 220 dates, 74 lunar months | MC 147 GC 88 DT 20
+      thin: 144 cases, 131 dates, 62 lunar months | MC 86 GC 48 DT 10
+gulf     light sperm moonset: of 7767 at all recorders 1576 in full light and recorded, animal there before 407, compared 387 (on both sides 266, median nights 4)
+      bright: 275 cases, 228 dates, 68 lunar months | MC 163 GC 88 DT 24
+      thin: 112 cases, 99 dates, 58 lunar months | MC 70 GC 30 DT 12
+gulf     dark  near  moonrise: of 7770 at all recorders 989 in full dark and recorded, animal there before 156, compared 135 (on both sides 82, median nights 3)
+      bright: 113 cases, 107 dates, 44 lunar months | MC 61 GC 22 DT 30
+      thin: 22 cases, 18 dates, 16 lunar months | MC 13 GC 2 DT 7
+gulf     dark  near  moonset: of 7767 at all recorders 998 in full dark and recorded, animal there before 187, compared 165 (on both sides 88, median nights 3)
+      bright: 125 cases, 106 dates, 45 lunar months | MC 56 GC 23 DT 46
+      thin: 40 cases, 37 dates, 28 lunar months | MC 23 GC 5 DT 12
+gulf     light near  moonrise: of 7770 at all recorders 1317 in full light and recorded, animal there before 24, compared 10 (on both sides 4, median nights 2)
+      bright: 5 cases, 5 dates, 4 lunar months | MC 4 GC 1
+      thin: 5 cases, 5 dates, 5 lunar months | MC 2 GC 1 DT 2
+gulf     light near  moonset: of 7767 at all recorders 1294 in full light and recorded, animal there before 25, compared 11 (on both sides 2, median nights 1)
+      bright: 11 cases, 11 dates, 10 lunar months | MC 9 DT 2
+      thin: 0 cases, 0 dates, 0 lunar months | 
+gulf     dark  clean moonrise: of 7770 at all recorders 925 in full dark and recorded, animal there before 224, compared 202 (on both sides 123, median nights 4)
+      bright: 164 cases, 155 dates, 54 lunar months | MC 130 GC 21 DT 13
+      thin: 38 cases, 35 dates, 28 lunar months | MC 31 GC 4 DT 3
+gulf     dark  clean moonset: of 7767 at all recorders 934 in full dark and recorded, animal there before 208, compared 190 (on both sides 118, median nights 3)
+      bright: 137 cases, 122 dates, 53 lunar months | MC 104 GC 23 DT 10
+      thin: 53 cases, 50 dates, 34 lunar months | MC 37 GC 9 DT 7
+gulf     light clean moonrise: of 7770 at all recorders 1232 in full light and recorded, animal there before 348, compared 313 (on both sides 200, median nights 4)
+      bright: 201 cases, 179 dates, 62 lunar months | MC 133 GC 50 DT 18
+      thin: 112 cases, 105 dates, 51 lunar months | MC 75 GC 27 DT 10
+gulf     light clean moonset: of 7767 at all recorders 1210 in full light and recorded, animal there before 301, compared 286 (on both sides 207, median nights 4)
+      bright: 201 cases, 176 dates, 56 lunar months | MC 144 GC 37 DT 20
+      thin: 85 cases, 79 dates, 45 lunar months | MC 63 GC 13 DT 9

@@ -1,0 +1,53 @@
+exposure, expected pairs within 0.15 s by stage of the wearer
+  01-04-2015: ascent 0.29, descent 1.13, surface 0.45
+  02-03-2015: ascent 3.08, descent 2.01, shallow 9.89, surface 9.81
+  07-04-2015: descent 0.44
+  10-04-2015: descent 1.08, surface 0.59
+  12-04-2016: ascent 0.37, descent 1.21
+  12-05-2016: descent 0.73
+  13-05-2016: descent 0.27, surface 0.39
+  16-04-2014: descent 0.65
+  19-03-2015: shallow 1.33, surface 1.79
+  24-04-2014: ascent 0.86
+  24-04-2016: descent 0.40
+  26-03-2015: descent 0.23, shallow 5.29, surface 1.00
+  29-04-2014: shallow 0.51, surface 0.19
+  31-03-2015: ascent 0.43, descent 0.68, shallow 1.50, surface 1.09
+
+PLANNED VOTE
+within 0.15 s: down 32 / 6.6 = 4.84; not down 66 / 34.2 = 1.93; ratio inside a date 2.65 on 7 dates, estimates of worlds with this ratio 1.18 to 5.44
+  without one date: 01-04-2015 2.89, 02-03-2015 2.94, 10-04-2015 2.81, 12-04-2016 2.68, 13-05-2016 2.58, 26-03-2015 2.53, 31-03-2015 2.24
+VERDICT: MORE ON THE WAY DOWN
+
+PLANNED CHECKS
+0.15 to 1 s, both sides: down 57 / 36.5 = 1.56; not down 262 / 194.6 = 1.35; ratio inside a date 1.22 on 7 dates, estimates of worlds with this ratio 0.65 to 2.24
+  near over far 2.17
+the other starts first, within 0.15 s: down 14 / 3.3 = 4.28; not down 38 / 16.9 = 2.24; ratio inside a date 1.95 on 7 dates, estimates of worlds with this ratio 0.65 to 4.53
+the wearer starts first, within 0.15 s: down 18 / 3.3 = 5.40; not down 28 / 17.2 = 1.62; ratio inside a date 3.73 on 7 dates, estimates of worlds with this ratio 1.41 to 8.95
+against shallow dives only: down 17 / 2.9 = 5.83; not down 25 / 16.7 = 1.50; ratio inside a date 4.02 on 3 dates, estimates of worlds with this ratio 1.34 to 11.94
+against the surface only: down 25 / 5.4 = 4.63; not down 34 / 13.3 = 2.55; ratio inside a date 2.13 on 6 dates, estimates of worlds with this ratio 0.91 to 5.79
+stages by depth alone: down 32 / 6.6 = 4.84; not down 66 / 34.2 = 1.93; ratio inside a date 2.65 on 7 dates, estimates of worlds with this ratio 1.24 to 5.38
+within 0.05 s: down 8 / 2.2 = 3.63; not down 18 / 11.4 = 1.58; ratio inside a date 1.70 on 7 dates, estimates of worlds with this ratio 0.38 to 5.20
+within 0.10 s: down 21 / 4.4 = 4.77; not down 42 / 22.8 = 1.84; ratio inside a date 2.06 on 7 dates, estimates of worlds with this ratio 0.79 to 4.39
+within 0.20 s: down 36 / 8.8 = 4.09; not down 86 / 45.6 = 1.89; ratio inside a date 2.42 on 7 dates, estimates of worlds with this ratio 1.14 to 4.68
+second tags of the same dates: down 10 / 2.6 = 3.88; not down 9 / 3.0 = 2.98; ratio inside a date 1.91 on 5 dates, estimates of worlds with this ratio 0.47 to 10.94
+all 14 dates as one, partly known before: down 42 / 8.8 = 4.76; not down 72 / 38.9 = 1.85; ratio inside a date 2.57 on 1 dates, estimates of worlds with this ratio 1.38 to 4.54
+
+ONLY ANSWERS, the parent's planted whales scored by stage
+ratio inside a date: median 1.02, 95% 0.25 to 2.42, as high as observed 5 of 300
+
+PIECES, observed / expected within 0.15 s
+  01-04-2015: ascent #0 1/0.29; descent #1 0/0.35; surface #2 1/0.45; descent #3 2/0.79
+  02-03-2015: surface #0 6/1.32; descent #1 1/0.56; surface #2 5/1.12; descent #3 2/0.27; ascent #4 3/1.09; descent #5 3/0.68; ascent #6 0/1.08; surface #6 0/0.06; shallow #7 0/0.24; surface #7 7/4.00; shallow #8 0/0.34; surface #8 0/1.41; shallow #9 10/4.61; shallow #10 1/1.46; surface #10 6/0.61; surface #11 2/0.53; surface #12 0/0.15; shallow #13 1/3.24; surface #13 1/0.62; descent #14 3/0.28; descent #15 0/0.22; ascent #16 0/0.91
+  07-04-2015: descent #0 2/0.44
+  10-04-2015: descent #0 3/0.66; surface #1 2/0.59; descent #2 2/0.42
+  12-04-2016: ascent #0 1/0.30; descent #1 4/0.41; ascent #2 0/0.08; descent #3 2/0.64; descent #4 1/0.16
+  12-05-2016: descent #0 7/0.73
+  13-05-2016: surface #0 0/0.39; descent #1 1/0.27
+  16-04-2014: descent #0 0/0.65
+  19-03-2015: shallow #0 0/0.65; surface #0 0/0.04; surface #1 1/1.64; shallow #2 2/0.68; surface #2 1/0.11
+  24-04-2014: ascent #0 0/0.86
+  24-04-2016: descent #0 1/0.40
+  26-03-2015: shallow #0 0/0.43; shallow #1 1/0.39; surface #2 3/0.71; shallow #3 3/0.89; surface #3 0/0.04; shallow #4 0/1.56; surface #4 0/0.17; shallow #5 0/0.31; surface #5 1/0.09; descent #6 2/0.23; shallow #7 4/1.32; shallow #8 2/0.38
+  29-04-2014: shallow #0 2/0.40; shallow #1 0/0.11; surface #1 0/0.19
+  31-03-2015: surface #0 0/0.58; shallow #1 0/0.34; shallow #2 2/0.41; shallow #3 1/0.16; descent #4 0/0.09; shallow #5 0/0.03; surface #6 0/0.19; shallow #7 0/0.49; surface #7 0/0.30; shallow #8 0/0.08; surface #8 0/0.02; descent #9 0/0.11; ascent #10 2/0.43; descent #11 6/0.47

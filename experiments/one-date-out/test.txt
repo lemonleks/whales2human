@@ -1,0 +1,10 @@
+made-up finding | without 061: holds rests thin | without 090 | without 085 | an even draw played as the day
+spread over all days, strong | 99% 0% 1% | 100% 0% 0% | 100% 0% 0% | 0.0%
+spread over all days, just enough | 63% 9% 28% | 84% 5% 11% | 85% 8% 7% | 2.2%
+only on 2 March 2015 | 3% 64% 32% | 98% 1% 1% | 98% 0% 2% | 1.5%
+only on 31 March 2015 | 97% 0% 2% | 4% 75% 21% | 97% 0% 2% | 2.0%
+needs 60 cases, 70% of them on 2 March | 0% 100% 0% | 100% 0% 0% | 100% 0% 0% | 0.1%
+verdict by number of findings that rest on a day, of 25, 30 and 33:
+  of 25: does not lean up to 3, leans from 9
+  of 30: does not lean up to 4, leans from 11
+  of 33: does not lean up to 5, leans from 12

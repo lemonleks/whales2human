@@ -1,0 +1,61 @@
+1. The planned numbers, bright moon (thin moon where named)
+sperm whales                       atlantic rises: there before  267, compared  231,   -0.4% | sets  189,  157,   -4.4% | turn   +2.0%
+sperm whales                       gulf     rises: there before  270, compared  245,   +4.3% | sets  216,  200,   +0.7% | turn   +1.8%
+sperm whales                       both     rises: there before  537, compared  476,   +2.5% | sets  405,  357,   -1.0% | turn   +1.8%
+      atlantic: share after 0.448, expected 0.450, dates 136
+      gulf: share after 0.707, expected 0.678, dates 222
+      both: share after 0.581, expected 0.567, dates 344
+sperm whales, thin moon            atlantic rises: there before   48, compared   30,  +21.2% | sets   70,   62,  +21.4% | turn   -0.1%
+sperm whales, thin moon            gulf     rises: there before   59, compared   53,  +11.0% | sets   95,   82,   +9.3% | turn   +0.8%
+sperm whales, thin moon            both     rises: there before  107, compared   83,  +13.5% | sets  165,  144,  +13.0% | turn   +0.2%
+sperm whales, by day (bright)      atlantic rises: there before  380, compared  356,   +0.3% | sets  450,  418,   -0.3% | turn   +0.3%
+sperm whales, by day (bright)      gulf     rises: there before  281, compared  254,   -2.5% | sets  289,  275,   -1.0% | turn   -0.7%
+sperm whales, by day (bright)      both     rises: there before  661, compared  610,   -1.0% | sets  739,  693,   -0.6% | turn   -0.2%
+sperm whales, by day (thin)        atlantic rises: there before  210, compared  192,   +1.9% | sets  178,  162,   -1.1% | turn   +1.5%
+sperm whales, by day (thin)        gulf     rises: there before  162, compared  142,   -3.8% | sets  117,  112,   -0.4% | turn   -1.7%
+sperm whales, by day (thin)        both     rises: there before  372, compared  334,   -1.1% | sets  295,  274,   -0.7% | turn   -0.2%
+sperm whales, dolphin-free         atlantic rises: there before  140, compared  101,  +18.8% | sets   98,   73,   -5.8% | turn  +12.3%
+sperm whales, dolphin-free         gulf     rises: there before  184, compared  165,   +4.1% | sets  146,  137,   -1.4% | turn   +2.8%
+sperm whales, dolphin-free         both     rises: there before  324, compared  266,   +8.2% | sets  244,  210,   -2.5% | turn   +5.3%
+common dolphins                    atlantic rises: there before  910, compared  877,   -1.7% | sets  658,  641,   +5.7% | turn   -3.7%
+
+2. Reviewer's checks, chosen after the result
+against moonlit nights only        atlantic rises: there before  267, compared  181,   -0.6% | sets  189,  130,   -3.8% | turn   +1.6%
+against moonlit nights only        gulf     rises: there before  270, compared  212,   +5.2% | sets  216,  165,   -2.3% | turn   +3.8%
+against moonlit nights only        both     rises: there before  537, compared  393,   +3.1% | sets  405,  295,   -2.8% | turn   +3.0%
+against moonless nights only       atlantic rises: there before  267, compared  190,   +5.0% | sets  189,  127,   -9.5% | turn   +7.3%
+against moonless nights only       gulf     rises: there before  270, compared  214,   +2.6% | sets  216,  167,   +1.9% | turn   +0.3%
+against moonless nights only       both     rises: there before  537, compared  404,   +3.4% | sets  405,  294,   -1.8% | turn   +2.6%
+dolphins, moonlit nights only      atlantic rises: there before  910, compared  817,   +1.5% | sets  658,  593,   +7.4% | turn   -2.9%
+dolphins, moonless nights only     atlantic rises: there before  910, compared  843,   -4.5% | sets  658,  626,   +3.5% | turn   -4.0%
+mean of log10(1 + clicks)          atlantic rises: there before  267, compared  231,   -0.5% | sets  189,  157,   -4.9% | turn   +2.2%
+mean of log10(1 + clicks)          gulf     rises: there before  270, compared  245,   +5.7% | sets  216,  200,   -3.5% | turn   +4.6%
+mean of log10(1 + clicks)          both     rises: there before  537, compared  476,   +2.7% | sets  405,  357,   -4.1% | turn   +3.4%
+      atlantic: if every piece with clicks held half as many, the log measure would move by -13%
+      gulf: if every piece with clicks held half as many, the log measure would move by -18%
+   change by half hours; error = scatter with the 32 false moons of the plan, made anew
+      sperm both pieces 1 to 24          moonrise   +2.5% (-7 to +12) | turn   +1.8% (-4 to +8)
+      sperm both pieces 1 to 6           moonrise   -0.1% (-8 to +8) | turn   -1.4% (-6 to +3)
+      sperm both pieces 7 to 12          moonrise   +3.3% (-6 to +13) | turn   +1.3% (-5 to +8)
+      sperm both pieces 13 to 18         moonrise   +4.4% (-9 to +18) | turn   +4.6% (-4 to +13)
+      sperm both pieces 19 to 24         moonrise   +2.9% (-13 to +18) | turn   +3.1% (-6 to +12)
+      sperm atlantic pieces 1 to 24      moonrise   -0.4% (-16 to +15) | turn   +2.0% (-10 to +14)
+      sperm atlantic pieces 1 to 6       moonrise   -3.0% (-21 to +15) | turn   -3.2% (-15 to +9)
+      sperm atlantic pieces 7 to 12      moonrise   +5.6% (-11 to +22) | turn   +6.1% (-6 to +19)
+      sperm atlantic pieces 13 to 18     moonrise   +2.5% (-18 to +23) | turn   +2.9% (-12 to +18)
+      sperm atlantic pieces 19 to 24     moonrise   -7.0% (-29 to +15) | turn   +3.1% (-13 to +19)
+      dolphin atlantic pieces 1 to 24    moonrise   -1.7% (-10 to +6) | turn   -3.7% (-11 to +4)
+   planted: 35% of the pieces with clicks lost in the first half hour after a false moonrise. The two-hour number moves by -9.4%, and the frozen rule says no in 18 of 32 sets
+   dolphins: bright moon up against no moon -15.9% (error 6.8). As a quick drop it would give a turn of -13.0%. Seen minus that: +9.3% (error 6.3, range -3 to +22)
+   clock of the Atlantic table: hour with the middle of the common dolphins' pieces (circular mean) and hour of local midnight by the sun, universal time
+      HZ     3.7   4.4   pieces 45228
+      OC     4.4   4.5   pieces 46300
+      NC     4.3   4.7   pieces 49632
+      BC     4.6   4.8   pieces 64243
+      WC     4.7   4.9   pieces 78219
+      NFC    4.8   5.0   pieces 82482
+      HAT    5.6   5.0   pieces 61393
+      GS     4.0   5.1   pieces 4097
+      BP     4.4   5.1   pieces 6680
+      BS     5.1   5.2   pieces 7799
+      JAX    5.6   5.3   pieces 10200

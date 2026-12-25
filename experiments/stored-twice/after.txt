@@ -1,0 +1,50 @@
+collection	shortest row looked for	evidence needed	share of files whose size says something	rows apart	rows within a day	seconds
+cleared, Gulf	4	12.7	1.000	83	0	1
+   of 1547 known pairs 1135 found, 0 others
+cleared, ADEON SAV	4	14.0	0.971	0	45	3
+PASCAL	4	12.5	0.956	0	0	2
+CCES	4	12.5	0.992	0	0	2
+PIPAN, 10 kHz	4	12.5	1.000	0	0	2
+PIPAN, 200 kHz	4	13.9	0.997	0	0	4
+ESRF, 8 kHz	4	14.3	0.998	0	0	5
+ESRF, 250 kHz	8	14.2	0.900	0	0	7
+DCLDE 2015	4	10.5	0.995	0	0	2
+DCLDE 2018	4	9.9	0.990	0	0	2
+DCLDE 2022	4	11.8	0.991	0	0	2
+DCLDE 2027	4	11.6	0.997	0	0	2
+FLIP	4	11.4	1.000	0	0	2
+SHRU	4	10.0	1.000	0	0	2
+
+31 trace alarms of PIPAN at 200 kHz, all at Palmyra: True
+r	r without the usual size at each hour	r at 10 kHz	hour of start a	hour of start or end b	direction	a	b
+0.76	0.41	none	16.3	3.7	backward	Palmyra_WT_03_070607_162000.x.flac	Palmyra_WT_03_070424_052345.x.flac
+0.75	0.38	none	22.0	21.7	backward	Palmyra_WT_03_070428_220115.x.flac	Palmyra_WT_03_070602_234230.x.flac
+0.74	0.27	none	22.0	22.3	forward	Palmyra_WT_03_070428_220115.x.flac	Palmyra_WT_03_070608_222000.x.flac
+0.73	0.35	none	19.7	19.4	forward	Palmyra_WT_06_090228_193928.x.flac	Palmyra_WT_03_070423_192345.x.flac
+0.73	0.26	none	16.3	16.0	forward	Palmyra_WT_03_070607_162000.x.flac	Palmyra_WT_03_070427_160115.x.flac
+0.72	0.31	none	8.7	8.7	forward	Palmyra_WT_03_070806_084000.x.flac	Palmyra_WT_05_080813_084345.x.flac
+0.72	-0.08	none	0.0	23.7	forward	Palmyra_WT_03_070409_000000.x.flac	Palmyra_WT_03_070602_234230.x.flac
+0.72	0.30	none	6.4	6.0	forward	Palmyra_WT_05_080813_062115.x.flac	Palmyra_WT_03_070806_060230.x.flac
+0.71	0.19	0.59	10.4	11.3	forward	Palmyra_WT_03_070717_102345.x.flac	Palmyra_NS_07_090606_112000.x.flac
+0.71	0.33	0.62	19.7	19.4	forward	Palmyra_WT_06_090228_193928.x.flac	Palmyra_WT_02_070128_192313.x.flac
+0.71	0.33	0.54	19.7	19.4	forward	Palmyra_WT_06_090228_193928.x.flac	Palmyra_WT_02_070223_192313.x.flac
+0.71	0.06	none	0.0	6.2	forward	Palmyra_WT_03_070409_000000.x.flac	Palmyra_NS_08_091003_061300.x.flac
+0.71	0.06	none	6.2	0.0	forward	Palmyra_NS_08_091003_061300.x.flac	Palmyra_WT_03_070409_000000.x.flac
+0.71	0.34	0.62	4.0	4.0	forward	Palmyra_WT_02_070123_035928.x.flac	Palmyra_WT_06_090223_040043.x.flac
+0.70	0.21	none	22.0	22.0	forward	Palmyra_WT_06_081110_220000.x.flac	Palmyra_WT_03_070428_220115.x.flac
+0.70	0.21	none	22.0	22.0	forward	Palmyra_WT_03_070428_220115.x.flac	Palmyra_WT_06_081110_220000.x.flac
+0.70	0.31	none	0.0	1.0	forward	Palmyra_WT_03_070409_000000.x.flac	Palmyra_WT_02_070222_010043.x.flac
+0.70	0.26	none	8.7	10.4	backward	Palmyra_WT_03_070806_084000.x.flac	Palmyra_WT_03_070529_134115.x.flac
+0.70	0.19	none	21.6	0.4	forward	Palmyra_WT_06_081021_213330.x.flac	Palmyra_WT_03_070424_002345.x.flac
+0.70	0.19	none	6.4	12.7	backward	Palmyra_WT_05_080813_062115.x.flac	Palmyra_WT_03_070529_160345.x.flac
+0.70	-0.10	none	16.3	16.4	forward	Palmyra_WT_03_070607_162000.x.flac	Palmyra_WT_03_070413_162230.x.flac
+0.70	0.20	none	4.2	17.4	forward	Palmyra_NS_07_000101_041351.x.flac	Palmyra_WT_03_070712_172230.x.flac
+0.69	-0.00	0.50	19.7	19.3	forward	Palmyra_WT_06_090228_193928.x.flac	Palmyra_WT_03_070605_192000.x.flac
+0.69	0.14	none	6.4	7.0	forward	Palmyra_WT_05_080813_062115.x.flac	Palmyra_WT_03_070503_070115.x.flac
+0.69	0.10	0.50	16.3	3.7	backward	Palmyra_WT_03_070607_162000.x.flac	Palmyra_NS_07_090603_054230.x.flac
+0.69	0.09	0.38	16.3	17.0	forward	Palmyra_WT_03_070607_162000.x.flac	Palmyra_WT_02_070216_165928.x.flac
+0.69	-0.02	0.51	16.3	16.7	forward	Palmyra_WT_03_070607_162000.x.flac	Palmyra_WT_06_090302_163928.x.flac
+0.68	0.33	none	16.3	2.7	backward	Palmyra_WT_03_070607_162000.x.flac	Palmyra_WT_03_070423_042345.x.flac
+0.68	0.15	none	16.3	3.4	backward	Palmyra_WT_03_070607_162000.x.flac	Palmyra_NS_08_091020_052231.x.flac
+0.68	0.09	0.36	21.6	0.4	forward	Palmyra_WT_06_081021_213330.x.flac	Palmyra_WT_02_070224_002313.x.flac
+0.68	-0.01	0.39	16.3	16.4	forward	Palmyra_WT_03_070607_162000.x.flac	Palmyra_WT_02_070213_162158.x.flac

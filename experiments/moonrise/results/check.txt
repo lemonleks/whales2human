@@ -1,0 +1,17 @@
+HZ        moonrise: there before 42, compared 39, change +14.6% | moonset: 27, 27, -18.5% | turn +16.5%
+OC        moonrise: there before 50, compared 47, change +2.7% | moonset: 23, 22, +6.3% | turn -1.8%
+NC        moonrise: there before 45, compared 41, change +2.4% | moonset: 32, 30, -16.1% | turn +9.3%
+BC        moonrise: there before 30, compared 27, change +8.8% | moonset: 30, 25, +25.0% | turn -8.1%
+WC        moonrise: there before 39, compared 34, change -20.2% | moonset: 19, 17, -30.2% | turn +5.0%
+NFC       moonrise: there before 30, compared 27, change +11.3% | moonset: 13, 9, -4.6% | turn +8.0%
+HAT       moonrise: there before 18, compared 13, change -23.7% | moonset: 23, 19, +13.5% | turn -18.6%
+GS        moonrise: there before 5, compared 0, change +nan% | moonset: 10, 8, -16.4% | turn +nan%
+BP        moonrise: there before 2, compared 0, change +nan% | moonset: 3, 0, +nan% | turn +nan%
+BS        moonrise: there before 3, compared 1, change +nan% | moonset: 7, 2, +100.0% | turn +nan%
+JAX       moonrise: there before 4, compared 2, change -58.3% | moonset: 3, 0, +nan% | turn +nan%
+MC        moonrise: there before 176, compared 169, change +4.8% | moonset: 137, 133, +2.8% | turn +1.0%
+GC        moonrise: there before 66, compared 58, change -1.8% | moonset: 61, 53, -5.0% | turn +1.6%
+DT        moonrise: there before 28, compared 19, change +38.7% | moonset: 18, 14, -4.9% | turn +21.8%
+atlantic  moonrise: there before 268, compared 231, change +1.0% | moonset: 190, 159, -3.8% | turn +2.4%
+gulf      moonrise: there before 270, compared 246, change +4.9% | moonset: 216, 200, +0.5% | turn +2.2%
+both      moonrise: there before 538, compared 477, change +3.4% | moonset: 406, 359, -0.9% | turn +2.1%

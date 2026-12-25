@@ -1,0 +1,32 @@
+PART 1. Bryde's whales after a minke whale's call
+VERDICT: no quiet
+  10 to 30 s after arrival, 10-45 km: 237 / 226.6 = 1.05, range 0.89 to 1.11; arrivals 5459, days 18, listeners 36
+  worlds with the link cut that are as low: p = 0.742; their middle 1.00, 2.5% 0.87, 97.5% 1.13
+  without the pair or the day that carries most of the lack: 1.06
+  neither whale has heard the other: 445 / 425.5 = 1.05 (0.96 to 1.18)
+  first 10 s after arrival: 128 / 113.3 = 1.13 (0.96 to 1.31)
+  planned rows that do not decide
+    3-10 km: 16 / 20.1 = 0.80 (0.52 to 1.10)
+    10-20 km: 50 / 49.7 = 1.01 (0.75 to 1.76)
+    20-30 km: 69 / 77.1 = 0.90 (0.59 to 1.06)
+    30-45 km: 118 / 99.8 = 1.18 (0.76 to 1.36)
+    45-80 km: 18 / 14.4 = 1.25 (0.58 to 1.91)
+    fast neighbours, 10-45 km: 139 / 132.2 = 1.05 (0.96 to 1.20)
+    usual level from the whole 300 s either side: 237 / 228.9 = 1.04 (0.90 to 1.09)
+    10 s steps from arrival: -60: 0.90, -50: 1.09, -40: 0.94, -30: 1.01, -20: 1.09, -10: 1.09, 0: 1.13, 10: 0.96, 20: 1.13, 30: 0.99, 40: 1.01, 50: 0.91, 60: 0.99, 70: 0.86, 80: 1.00, 90: 1.04, 100: 1.18, 110: 1.02
+    every day (seen / due): 2014-03-03 3/2.6; 2015-11-21 0/1.1; 2015-11-22 2/1.3; 2015-11-24 19/18.9; 2016-03-02 2/1.3; 2016-11-11 0/1.4; 2017-02-07 10/10.2; 2017-02-08 18/20.9; 2017-03-10 5/5.9; 2017-03-17 9/9.3; 2017-03-20 11/10.8; 2017-03-21 2/2.2; 2017-04-03 60/58.0; 2017-04-04 49/41.3; 2017-04-05 25/20.3; 2017-04-06 9/6.5; 2017-04-15 0/0.6; 2017-04-16 13/13.9
+
+THE REVERSE. slow minke whales after a Bryde's whale's call (does not decide)
+VERDICT: no quiet
+  10 to 30 s after arrival, 10-45 km: 222 / 227.7 = 0.98, range 0.77 to 1.06; arrivals 4753, days 18, listeners 102
+  worlds with the link cut that are as low: p = 0.376; their middle 1.00, 2.5% 0.87, 97.5% 1.13
+  without the pair or the day that carries most of the lack: 1.00
+  neither whale has heard the other: 456 / 429.3 = 1.06 (0.98 to 1.20)
+  first 10 s after arrival: 109 / 113.8 = 0.96 (0.73 to 1.19)
+  planned rows that do not decide
+    3-10 km: 23 / 20.8 = 1.11 (0.64 to 1.49)
+    10-20 km: 42 / 50.6 = 0.83 (0.52 to 1.11)
+    20-30 km: 71 / 74.9 = 0.95 (0.70 to 1.21)
+    30-45 km: 109 / 102.2 = 1.07 (0.81 to 1.30)
+    45-80 km: 12 / 15.7 = 0.76 (0.33 to 1.32)
+(the program stopped here with a division by zero: no Bryde's whale is a fast caller, so this row is empty. Part 2 had not been computed)

@@ -1,0 +1,5 @@
+differs: e46a0928d4 | pair wrong | read first | program same | the first table of a data set was taken for the answer; the planned judging came later
+differs: 7edf57e09e | pair wrong | read first | program later | the plan was renamed inside a merge, so its first commit was missed
+differs: 527760b46c | pair wrong | read first | program later | a check on an older study: the page of the parent, written before the plan, was taken for the answer
+not marked 0 | plan first by hand 60 by the program 57
+right pair and right order: 57 of 60; needed 54

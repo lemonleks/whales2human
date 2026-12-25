@@ -59,6 +59,8 @@ The companion joined and still called next, although the clocks favoured the wea
 - Callers are annotators' labels. A companion's coda that was missed or credited to the wearer after an overlap would produce the same pattern. The early wearer codas do have the wearer's usual pulse interval (150 of 157, other wearer codas 931 of 991), but on several tags other whales have a similar one.
 - Start order is measured at the wearer's tag. Hearing is not shown.
 - 103 of the 262 joined cases come from 2 March 2015. Without that date the effect is −0.66 (−1.20 to −0.12).
+
+> **Added 25 December 2026, [T-2824](one-date-out.md) by @NikitaZhidkov** ([#2824](https://github.com/DenisSergeevitch/whales2human/pull/2824)). In that check the day is still used to learn how fast whales call. With the day gone from that step too, the range reaches zero (−1.17 to +0.15). But so it does in 11 of 26 cuts of the same size spread over all days: the result is thin and does not hang on this day.
 - When the joiner's rate was cut to about a third in invented data, the frozen test noticed it in about 70% of sets. A weaker rule could be missed.
 - No cause, intent or meaning follows.
 

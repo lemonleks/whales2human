@@ -115,6 +115,7 @@ Chosen after the score:
 - **One group on one occasion**, used here before for other questions. The p-values speak about these two days.
 - **Something outside can bring two whales up at once:** a boat, or prey that leaves.
 - No sound. At one or two kilometres the whales could probably hear each other's clicks, but nothing here measures it.
+- Off Dominica, named pairs that left side by side were in one cluster again an hour later in 53% of cases, pairs that left from two clusters in 46%. A strong tie is not seen, a weaker one stays open ([T-2844](dive-mates.md), added 25 December 2026).
 - A real meeting is not excluded either. If the whales met as often as the published total suggests, the stricter test would miss it in about one of three tries.
 
 ## What would settle it

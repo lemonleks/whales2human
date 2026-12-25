@@ -184,7 +184,7 @@ def findings():
             dict(w, recording=name, station_day=day, hour=0, start=w["first"], end=w["last"], pace=w["interval"], early="", late="", snr=w["loud"], noise="")
             for name, day in days.items()
             for w in whales.get(name, ())
-            if int(w["steady"]) >= pace.LEAST and 0.5 < float(w["uneven"] or 99) < 10
+            if int(w["steady"]) >= pace.LEAST and 0.5 <= float(w["uneven"] or 99) < 10
         ]
         print(f"{f}\n  published    {score(every)}\n  this table   {score(mine)}")
 

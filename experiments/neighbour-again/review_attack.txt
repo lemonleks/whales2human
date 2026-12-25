@@ -1,0 +1,89 @@
+
+AS PLANNED
+days: whale-days A 375, whales A 53, first dates 126, A with one later day 1197, by family {'F': 141, 'A': 62, 'T': 47, 'J': 44, 'R': 29, 'N': 17, 'U': 17, 'S': 14, 'V': 4}
+   near over far 1.29, near minus 1.3 far (-12.0 to +8.5)
+   all company: 375 whale-days, 126 dates, near 43.7%, far 33.8% (dealt again 39.3% and 38.2%), difference +9.9, dealt again +1.2, over chance +8.7 (-2.7 to +17.4), p 0.0050
+   beyond B's share with the others: 324 whale-days, 108 dates, difference +9.5, dealt again -0.2, over chance +9.7 (+2.8 to +21.8), p 0.0100
+   only company without a calf: 202 whale-days, 80 dates, near 33.3%, far 24.2% (dealt again 27.8% and 26.6%), difference +9.1, dealt again +1.2, over chance +7.9 (-7.9 to +21.8), p 0.0150
+   VERDICT days: undecided
+years: whale-days A 371, whales A 48, first dates 137, A with one later day 4294, by family {'F': 129, 'A': 63, 'T': 51, 'J': 46, 'R': 35, 'U': 16, 'N': 12, 'S': 12, 'V': 7}
+   near over far 1.25, near minus 1.3 far (-7.0 to +8.8)
+   all company: 371 whale-days, 137 dates, near 44.1%, far 35.3% (dealt again 40.6% and 40.4%), difference +8.8, dealt again +0.2, over chance +8.6 (+3.4 to +18.1), p 0.0025
+   beyond B's share with the others: 321 whale-days, 114 dates, difference +10.3, dealt again +0.2, over chance +10.2 (+2.1 to +26.1), p 0.0025
+   only company without a calf: 208 whale-days, 90 dates, near 23.8%, far 15.7% (dealt again 19.5% and 19.6%), difference +8.1, dealt again -0.1, over chance +8.2 (+1.8 to +22.3), p 0.0025
+   VERDICT years: yes, but small
+
+5973, 6069, 6087 IN D AS LISTED, 5988 IN NO FAMILY
+days: whale-days A 370, whales A 49, first dates 125, A with one later day 1191, by family {'F': 139, 'A': 59, 'T': 47, 'J': 44, 'R': 29, 'N': 17, 'U': 17, 'S': 14, 'V': 4}
+   near over far 1.29, near minus 1.3 far (-12.4 to +8.3)
+   all company: 370 whale-days, 125 dates, near 43.6%, far 33.8% (dealt again 39.8% and 38.3%), difference +9.8, dealt again +1.5, over chance +8.3 (-2.8 to +16.7), p 0.0025
+   beyond B's share with the others: 317 whale-days, 106 dates, difference +9.6, dealt again +0.1, over chance +9.6 (+0.1 to +19.5), p 0.0150
+   only company without a calf: 202 whale-days, 80 dates, near 33.3%, far 24.9% (dealt again 29.0% and 27.3%), difference +8.4, dealt again +1.7, over chance +6.7 (-8.8 to +19.7), p 0.0274
+   VERDICT days: undecided
+years: whale-days A 363, whales A 44, first dates 135, A with one later day 4256, by family {'F': 125, 'A': 59, 'T': 51, 'J': 46, 'R': 35, 'U': 16, 'N': 12, 'S': 12, 'V': 7}
+   near over far 1.24, near minus 1.3 far (-7.3 to +8.4)
+   all company: 363 whale-days, 135 dates, near 44.6%, far 36.1% (dealt again 41.6% and 41.5%), difference +8.5, dealt again +0.1, over chance +8.4 (+3.5 to +17.9), p 0.0025
+   beyond B's share with the others: 313 whale-days, 112 dates, difference +10.1, dealt again -0.0, over chance +10.1 (+3.3 to +25.9), p 0.0025
+   only company without a calf: 204 whale-days, 88 dates, near 24.0%, far 16.0% (dealt again 20.0% and 20.1%), difference +8.0, dealt again -0.1, over chance +8.0 (+1.5 to +22.0), p 0.0025
+   VERDICT years: yes, but small
+
+THE SAME AND 5742 IN D
+days: whale-days A 374, whales A 52, first dates 126, A with one later day 1195, by family {'F': 139, 'A': 59, 'T': 47, 'J': 44, 'R': 29, 'N': 17, 'U': 17, 'S': 14, 'D': 4, 'V': 4}
+   near over far 1.29, near minus 1.3 far (-11.8 to +8.8)
+   all company: 374 whale-days, 126 dates, near 43.2%, far 33.4% (dealt again 39.3% and 38.0%), difference +9.8, dealt again +1.2, over chance +8.6 (-2.2 to +17.0), p 0.0025
+   beyond B's share with the others: 319 whale-days, 107 dates, difference +9.1, dealt again -0.0, over chance +9.1 (-0.1 to +19.0), p 0.0125
+   only company without a calf: 202 whale-days, 80 dates, near 33.3%, far 24.9% (dealt again 29.1% and 27.5%), difference +8.4, dealt again +1.6, over chance +6.9 (-8.9 to +19.8), p 0.0399
+   VERDICT days: undecided
+years: whale-days A 365, whales A 48, first dates 135, A with one later day 4258, by family {'F': 125, 'A': 55, 'T': 51, 'J': 46, 'R': 35, 'U': 16, 'N': 12, 'S': 12, 'V': 7, 'D': 6}
+   near over far 1.20, near minus 1.3 far (-8.5 to +7.2)
+   all company: 365 whale-days, 135 dates, near 43.3%, far 36.1% (dealt again 41.5% and 41.3%), difference +7.2, dealt again +0.2, over chance +7.0 (+2.4 to +16.8), p 0.0025
+   beyond B's share with the others: 311 whale-days, 111 dates, difference +9.3, dealt again +0.0, over chance +9.2 (+3.0 to +27.0), p 0.0025
+   only company without a calf: 204 whale-days, 88 dates, near 24.0%, far 16.0% (dealt again 20.2% and 20.2%), difference +8.0, dealt again -0.0, over chance +8.0 (+1.5 to +21.9), p 0.0025
+   VERDICT years: yes, but small
+
+ONLY 5973, 6069, 6087 IN D
+days: whale-days A 372, whales A 50, first dates 126, A with one later day 1193, by family {'F': 141, 'A': 59, 'T': 47, 'J': 44, 'R': 29, 'N': 17, 'U': 17, 'S': 14, 'V': 4}
+   near over far 1.28, near minus 1.3 far (-12.3 to +8.2)
+   all company: 372 whale-days, 126 dates, near 44.0%, far 34.3% (dealt again 40.1% and 38.7%), difference +9.7, dealt again +1.4, over chance +8.3 (-3.0 to +16.8), p 0.0025
+   beyond B's share with the others: 319 whale-days, 107 dates, difference +9.5, dealt again +0.1, over chance +9.5 (+2.6 to +21.8), p 0.0125
+   only company without a calf: 202 whale-days, 80 dates, near 33.3%, far 24.9% (dealt again 28.9% and 27.2%), difference +8.4, dealt again +1.6, over chance +6.8 (-8.7 to +19.7), p 0.0399
+   VERDICT days: undecided
+years: whale-days A 367, whales A 45, first dates 136, A with one later day 4260, by family {'F': 129, 'A': 59, 'T': 51, 'J': 46, 'R': 35, 'U': 16, 'N': 12, 'S': 12, 'V': 7}
+   near over far 1.24, near minus 1.3 far (-7.1 to +8.6)
+   all company: 367 whale-days, 136 dates, near 44.2%, far 35.7% (dealt again 41.0% and 40.9%), difference +8.4, dealt again +0.1, over chance +8.3 (+3.4 to +18.0), p 0.0025
+   beyond B's share with the others: 317 whale-days, 113 dates, difference +9.5, dealt again -0.0, over chance +9.5 (+2.3 to +25.9), p 0.0025
+   only company without a calf: 208 whale-days, 90 dates, near 23.5%, far 15.7% (dealt again 19.6% and 19.7%), difference +7.8, dealt again -0.1, over chance +7.9 (+1.6 to +22.2), p 0.0025
+   VERDICT years: yes, but small
+
+ONLY 5988 IN NO FAMILY
+days: whale-days A 373, whales A 52, first dates 125, A with one later day 1195, by family {'F': 139, 'A': 62, 'T': 47, 'J': 44, 'R': 29, 'N': 17, 'U': 17, 'S': 14, 'V': 4}
+   near over far 1.30, near minus 1.3 far (-12.1 to +8.6)
+   all company: 373 whale-days, 125 dates, near 43.3%, far 33.3% (dealt again 39.0% and 37.6%), difference +10.0, dealt again +1.4, over chance +8.6 (-2.6 to +17.1), p 0.0025
+   beyond B's share with the others: 322 whale-days, 107 dates, difference +9.6, dealt again -0.2, over chance +9.8 (+0.4 to +19.5), p 0.0100
+   only company without a calf: 202 whale-days, 80 dates, near 33.3%, far 24.2% (dealt again 28.1% and 26.3%), difference +9.1, dealt again +1.8, over chance +7.4 (-8.3 to +21.2), p 0.0125
+   VERDICT days: undecided
+years: whale-days A 367, whales A 47, first dates 136, A with one later day 4290, by family {'F': 125, 'A': 63, 'T': 51, 'J': 46, 'R': 35, 'U': 16, 'N': 12, 'S': 12, 'V': 7}
+   near over far 1.25, near minus 1.3 far (-7.1 to +8.8)
+   all company: 367 whale-days, 136 dates, near 44.5%, far 35.6% (dealt again 41.2% and 40.9%), difference +8.9, dealt again +0.3, over chance +8.6 (+3.5 to +18.1), p 0.0025
+   beyond B's share with the others: 317 whale-days, 113 dates, difference +11.0, dealt again +0.3, over chance +10.6 (+2.9 to +26.4), p 0.0025
+   only company without a calf: 204 whale-days, 88 dates, near 24.3%, far 16.0% (dealt again 20.0% and 20.1%), difference +8.3, dealt again -0.0, over chance +8.4 (+1.8 to +22.3), p 0.0025
+   VERDICT years: yes, but small
+
+ONLY WHALES WHOSE FAMILY THE TABLE GIVES, ALONE OR IN A TWO-WHALE SAMPLE
+days: whale-days A 361, whales A 43, first dates 122, A with one later day 1176, by family {'F': 139, 'A': 57, 'T': 45, 'J': 44, 'R': 29, 'U': 17, 'N': 16, 'S': 14}
+   near over far 1.30, near minus 1.3 far (-10.9 to +9.5)
+   all company: 361 whale-days, 122 dates, near 44.1%, far 33.8% (dealt again 39.9% and 38.4%), difference +10.3, dealt again +1.5, over chance +8.8 (-2.1 to +17.7), p 0.0025
+   beyond B's share with the others: 310 whale-days, 103 dates, difference +9.0, dealt again +0.1, over chance +8.9 (-0.7 to +18.8), p 0.0075
+   only company without a calf: 197 whale-days, 78 dates, near 33.1%, far 23.9% (dealt again 28.8% and 26.6%), difference +9.2, dealt again +2.2, over chance +7.0 (-8.4 to +20.4), p 0.0474
+   VERDICT days: undecided
+years: whale-days A 351, whales A 39, first dates 131, A with one later day 4233, by family {'F': 125, 'A': 54, 'T': 51, 'J': 46, 'R': 35, 'U': 16, 'N': 12, 'S': 12}
+   near over far 1.18, near minus 1.3 far (-9.8 to +6.2)
+   all company: 351 whale-days, 131 dates, near 43.8%, far 37.2% (dealt again 42.1% and 41.7%), difference +6.6, dealt again +0.4, over chance +6.2 (+1.7 to +16.2), p 0.0025
+   beyond B's share with the others: 301 whale-days, 108 dates, difference +8.1, dealt again +0.2, over chance +7.9 (+1.8 to +23.9), p 0.0025
+   only company without a calf: 197 whale-days, 86 dates, near 23.3%, far 15.9% (dealt again 19.8% and 19.4%), difference +7.5, dealt again +0.4, over chance +7.1 (+0.3 to +21.3), p 0.0025
+   VERDICT years: yes, but small
+
+What the forecast score gives when friends are made up (error taken off, base to near; mean of 10 seas)
+deal {'days': 'near +0.2%, past -0.0%', 'years': 'near -0.0%, past -0.0%'}
+fixed:1 {'days': 'near +1.2%, past +2.0%', 'years': 'near +0.3%, past +2.2%'}
+fixed:2 {'days': 'near +2.7%, past +7.4%', 'years': 'near +1.2%, past +5.9%'}

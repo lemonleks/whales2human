@@ -1,0 +1,2 @@
+100000 valid. largest fraction of permitted log change 0.998725
+restored at minimum error 100000

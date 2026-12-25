@@ -1,0 +1,15 @@
+1. Whales of the main set 63 | on the published list 39 | put into a family by presence 12 | no family 12
+   pairs whose family rests on presence: 13 of 211
+
+2. Ranges of A, both seen again
+   each date one vote: dates drawn -11.1 to +23.8 | families drawn, as in the program -11.7 to +21.9 | families drawn, published list only -6.5 to +25.0
+   each pair of dives one vote: dates drawn -1.4 to +32.1 | families drawn, as in the program -5.8 to +32.4 | families drawn, published list only -1.1 to +36.4
+
+3. D, dealt again 1000 times: difference expected, p
+   as in the program, all whales without a family count as one family: +3.1, p 0.27
+   whales without a family stay in place: +1.3, p 0.16
+   published list only, all others stay in place: +0.7, p 0.09
+
+4. Cluster numbers split by the 15 minute rule
+   column TrueTime (program): 72 | under cluster number 0: 0 | gaps within 0.01 minute of the limit: 1
+   column DateTime (second agent): 71 | under cluster number 0: 0 | gaps within 0.01 minute of the limit: 1

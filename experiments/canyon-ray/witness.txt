@@ -1,0 +1,14 @@
+Observed times less first O [   0  -40 -119 -155]
+Waveform correlations [0.825753 0.883135 0.881716]
+Lower minus upper dB 4.272 peak Hz and spectral shares [[2238.042, 0.474], [1831.125, 0.274], [2238.042, 0.309], [2339.771, 0.348]]
+Short O-only lag and signed match 302 -0.725404
+Observed times less first O [1797 1757 1678 1642]
+Waveform correlations [0.873078 0.831275 0.911307]
+Lower minus upper dB 7.749 peak Hz and spectral shares [[2644.958, 0.383], [2746.688, 0.333], [2238.042, 0.263], [2644.958, 0.377]]
+Short O-only lag and signed match 303 -0.726095
+Baseline, divisor, excluded at 4/5 ms, last excluded microsecond 75 1 1 1 8609
+Baseline, divisor, excluded at 4/5 ms, last excluded microsecond 75 3 1 1 5351
+Baseline, divisor, excluded at 4/5 ms, last excluded microsecond 100 1 1 1 12265
+Baseline, divisor, excluded at 4/5 ms, last excluded microsecond 100 3 1 1 5853
+Coherent marks in two minutes, adjacent gaps equal to 1797 ticks 468 1
+Other occupied slots and nearby periods median/max 0 0.0 4

@@ -1,0 +1,12 @@
+first | one push | 8
+first | one push, branch was rewritten | 4
+first | plan in an earlier push | 28
+first | plan public before the commit time of the result | 28
+first | plan public only after that time | 12
+later | one push | 4
+later | one push, branch was rewritten | 1
+later | result in an earlier push | 5
+later | result in an earlier push, branch was rewritten | 1
+same | one push | 4
+minutes from the commit time of the plan to its push: middle 0.3, longest 154, under 0: 0, of 55
+minutes between the two pushes, plan first in the history: middle 4.6, of 40

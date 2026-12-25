@@ -1,0 +1,28 @@
+rows 25001 named 21695 cluster numbers split 10 grown whales with a family 70 days 327
+families {'A': 14, 'N': 8, 'T': 8, 'F': 8, 'R': 7, 'V': 6, 'U': 4, 'J': 4, 'S': 3, 'D': 3, 'P': 3, 'C': 2} of them on the published list 47
+days by team {'DAL': 248, 'AU': 78, '?': 1}
+family days  | whale-days 375 whales 53 first dates 126 weeks 54 A with a later day 1197 {'F': 141, 'A': 62, 'T': 47, 'J': 44, 'R': 29, 'N': 17, 'U': 17, 'S': 14, 'V': 4}
+family days own share | whale-days 324 whales 46 first dates 108 weeks 47 A with a later day 1043 {'F': 135, 'A': 61, 'T': 47, 'R': 29, 'J': 28, 'N': 17, 'U': 7}
+family days within reach | whale-days 279 whales 47 first dates 106 weeks 47 A with a later day 661 {'F': 99, 'A': 52, 'T': 41, 'J': 38, 'R': 20, 'U': 10, 'N': 9, 'S': 8, 'V': 2}
+family years  | whale-days 371 whales 48 first dates 137 weeks 59 A with a later day 4294 {'F': 129, 'A': 63, 'T': 51, 'J': 46, 'R': 35, 'U': 16, 'N': 12, 'S': 12, 'V': 7}
+family years own share | whale-days 321 whales 42 first dates 114 weeks 50 A with a later day 3114 {'F': 129, 'A': 63, 'T': 51, 'J': 34, 'R': 25, 'N': 12, 'V': 7}
+family years within reach | whale-days 294 whales 41 first dates 118 weeks 56 A with a later day 2251 {'F': 98, 'T': 50, 'A': 48, 'J': 38, 'R': 30, 'U': 12, 'N': 11, 'S': 7}
+family 1 to 3  | whale-days 232 whales 45 first dates 81 weeks 39 A with a later day 343 {'F': 109, 'A': 34, 'T': 28, 'J': 22, 'R': 17, 'N': 8, 'U': 6, 'S': 4, 'V': 4}
+family 4 to 14  | whale-days 293 whales 49 first dates 100 weeks 45 A with a later day 854 {'F': 126, 'A': 48, 'J': 32, 'T': 26, 'R': 21, 'U': 17, 'S': 12, 'N': 9, 'V': 2}
+family 15 to 120  | whale-days 227 whales 36 first dates 80 weeks 30 A with a later day 1195 {'F': 108, 'A': 35, 'J': 30, 'T': 30, 'R': 12, 'S': 10, 'V': 2}
+family 251 to 800  | whale-days 308 whales 45 first dates 114 weeks 53 A with a later day 1612 {'F': 116, 'T': 49, 'J': 42, 'A': 33, 'R': 21, 'U': 16, 'N': 12, 'S': 12, 'V': 7}
+family over 800  | whale-days 223 whales 39 first dates 84 weeks 42 A with a later day 2682 {'F': 102, 'A': 40, 'J': 27, 'R': 23, 'U': 10, 'N': 8, 'T': 7, 'S': 6}
+all whales days  | whale-days 494 whales 60 first dates 146 weeks 61 A with a later day 1441 {'all': 494}
+all whales years  | whale-days 478 whales 51 first dates 162 weeks 63 A with a later day 5102 {'all': 478}
+all whales 1 to 3  | whale-days 308 whales 52 first dates 97 weeks 45 A with a later day 457 {'all': 308}
+all whales 4 to 14  | whale-days 369 whales 54 first dates 112 weeks 48 A with a later day 984 {'all': 369}
+all whales 15 to 120  | whale-days 262 whales 42 first dates 87 weeks 32 A with a later day 1311 {'all': 262}
+all whales 251 to 800  | whale-days 388 whales 49 first dates 133 weeks 56 A with a later day 1913 {'all': 388}
+all whales over 800  | whale-days 284 whales 40 first dates 103 weeks 48 A with a later day 3189 {'all': 284}
+company without a calf days  | whale-days 202 whales 42 first dates 80 weeks 38 A with a later day 610 {'F': 90, 'J': 27, 'A': 24, 'R': 16, 'S': 14, 'T': 13, 'N': 8, 'U': 6, 'V': 4}
+company without a calf years  | whale-days 208 whales 38 first dates 90 weeks 47 A with a later day 1782 {'F': 85, 'J': 34, 'A': 30, 'T': 19, 'R': 12, 'S': 12, 'U': 6, 'V': 6, 'N': 4}
+company without a calf 1 to 3  | whale-days 101 whales 31 first dates 44 weeks 26 A with a later day 141 {'F': 60, 'J': 10, 'R': 8, 'A': 7, 'T': 5, 'S': 4, 'V': 4, 'N': 3}
+company without a calf 4 to 14  | whale-days 167 whales 39 first dates 65 weeks 32 A with a later day 469 {'F': 79, 'A': 21, 'J': 19, 'R': 13, 'S': 12, 'T': 10, 'U': 6, 'N': 5, 'V': 2}
+company without a calf 15 to 120  | whale-days 121 whales 32 first dates 49 weeks 21 A with a later day 639 {'F': 62, 'J': 13, 'T': 13, 'A': 11, 'R': 10, 'S': 10, 'V': 2}
+company without a calf 251 to 800  | whale-days 177 whales 36 first dates 76 weeks 42 A with a later day 661 {'F': 71, 'J': 33, 'A': 23, 'T': 18, 'S': 12, 'U': 6, 'V': 6, 'N': 4, 'R': 4}
+company without a calf over 800  | whale-days 122 whales 26 first dates 53 weeks 29 A with a later day 1121 {'F': 70, 'J': 18, 'R': 10, 'A': 9, 'S': 6, 'U': 4, 'T': 3, 'N': 2}

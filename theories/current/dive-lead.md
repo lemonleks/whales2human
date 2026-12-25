@@ -109,6 +109,7 @@ Age is not the whole story. Among whales not young by this rule the record still
 - **With no link at all** the first test says yes in 3% of tries and the second in 6.5% of 200, a little more than the 5% it should.
 - On 26 March 2011 one whale has two rows in the same second under two cluster numbers, which the plan did not settle. Read the other way it is 38 of 64 (47 to 72%), still undecided.
 - It is one island, usually one boat, and only whales that were photographed at both dives.
+- **It counts only pairs that left together both times.** In the same photographs 45% of 152 pairs that left side by side were not in one cluster at the next photograph ([T-2844](dive-mates.md), added 25 December 2026).
 
 ## Who checked it
 

@@ -129,6 +129,8 @@ In these sets every whale keeps its own rhythm. Whales that call at the same tim
 
 The same gap in the calls shows in a second species, with a rule written first. It is far deeper here: 0.07, against 0.54 expected from minke whales at the same distances. But both tables come from **the same recorders, the same team and the same line of processing**, and the rule does not tell waiting from lost calls. A shared fault could make both. In minke whales one thing speaks against lost calls that we cannot check here: fast callers pass through the same finder and miss nothing. This is no repeat with minke whales, and their pattern stays exploratory.
 
+**Added on 25 December 2026: a call of another species does not leave this gap.** [T-2804](minke-then-bryde.md) asked what Bryde's whales on the same recorders do 10 to 30 s after a *minke* whale's call arrives. They call as usual: 237 calls, 227 due (1.05 times, 0.89 to 1.11). 18 listeners that heard both kinds made 3 calls of 18.6 due after their own kind. So the recorders do not fail after just any call. Still open are waiting, and Bryde's calls lost after another Bryde's call when they are found, placed, matched to a whale or joined into tracks. In minke whales the same page finds calls missing when two calls reach the recorders within 10 s of each other, also next to fast callers. So "fast callers miss nothing" above is no full protection against lost calls.
+
 ## What follows for sperm whales
 
 - **Can follow:** a test on placed or detected calls must ask first whether a call can be lost *because another whale has just called*. Such a loss looks like a polite silence.

@@ -101,7 +101,7 @@ def invent(job):
     dealt[:, 0] = np.minimum(d[:, 0] // 20 * 20 + g.uniform(0, 20, len(d)), len(noise) - 0.01)
     for x in d, dealt[np.argsort(dealt[:, 0])]:
         whales = [t for *_, t in tables.alone(listen.whales(x, listen.ARRAYS[recorder], len(noise)))]
-        says += [len(whales), sum(0.5 < tables.uneven(t, np.median(s)) < 10 for t in whales if len(s := steady(t)) >= pace.LEAST)]
+        says += [len(whales), sum(0.5 <= tables.uneven(t, np.median(s)) < 10 for t in whales if len(s := steady(t)) >= pace.LEAST)]
     return np.array(says)
 
 
@@ -114,7 +114,7 @@ def main(out):
         more += [(out, recorder, about["amar"], k) for k in sorted(recordings)[::EACH]]
         for w in read("whales", recorder):
             whales[w["recording"]].append(w)
-        clear = lambda k, w: int(w["steady"]) >= pace.LEAST and 0.5 < float(w["uneven"] or 99) < 10 and float(recordings[k]["fit"] or 0) >= 70
+        clear = lambda k, w: int(w["steady"]) >= pace.LEAST and 0.5 <= float(w["uneven"] or 99) < 10 and float(recordings[k]["fit"] or 0) >= 70
         single = [k for k, v in whales.items() if len(v) == 1 and clear(k, v[0]) and (recorder, k[:8]) not in other]
         for giver in rng.permutation(single)[:MOST]:
             length = int(recordings[giver]["seconds"])

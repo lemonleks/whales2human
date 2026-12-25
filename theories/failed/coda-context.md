@@ -84,3 +84,5 @@ This is not a rerun of WhaleLM: the model, the coda labels and the cleaned table
 It agrees with narrower tests here: [type switches](type-switch.md), [click-count order](count-order.md), [preceding sequences](sequence-heldout.md) and open [#4](https://github.com/DenisSergeevitch/whales2human/pull/4) and [#896](https://github.com/DenisSergeevitch/whales2human/pull/896). They share recordings, so they are not independent confirmation.
 
 **What would reopen it:** new dates with callers located independently, overlapping calls included, and a control that copying cannot contaminate. Any next-coda model should report the caller's own last coda as its baseline.
+
+*Added 25 December 2026 in [#2806](https://github.com/DenisSergeevitch/whales2human/pull/2806).* [T-2806](../current/planted-answer.md) hid copied rhythms in the raw table, in about one coda in eleven. The three conditions kept here say yes in 5 of 5 such tables, in line with the planted copies above. They also say yes in 5 of 5 tables where as many rhythms were copied at random moments. So a later yes from these three alone would not show that whales copy the coda just heard. The verdict here stands.

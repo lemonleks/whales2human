@@ -1,0 +1,82 @@
+PART 1. Codas by day, S01 and S19A
+  061   1284  1270
+  090    631   628
+  085    436   427
+  078    264   254
+  091    249   247
+  100    220   220
+  133    210   209
+  119    189   189
+  106    175   173
+  103      0   134
+  114     51    51
+  115     45    45
+  097     44    44
+  134     42    42
+  all  3840 on 13 days, 3933 on 14 days
+
+PART 2. The slowdown near the end, own code: hits / matched forecasts, expected, dates, yes by the rule of T-78
+  S01  all          52/54  32.67  5  True
+  S01  without 061  17/18  11.17  4  False
+  S01  without 090  44/46  28.67  4  True
+  S01  without 085  49/50  31.17  4  True
+  S01  1,000 own even cuts as large as 061: yes in 62.1%, matched forecasts 15 to 48, median 34
+  S01  1,000 own even cuts as large as 090: yes in 91.8%, matched forecasts 26 to 53, median 43
+  S01  1,000 own even cuts as large as 085: yes in 99.3%, matched forecasts 32 to 54, median 46
+  S19A all          49/51  31.17  5  True
+  S19A without 061  16/17  10.67  4  False
+  S19A without 090  42/44  27.67  4  True
+  S19A without 085  46/47  29.67  4  True
+  S19A 1,000 own even cuts as large as 061: yes in 59.8%, matched forecasts 14 to 46, median 33
+  S19A 1,000 own even cuts as large as 090: yes in 91.8%, matched forecasts 25 to 50, median 42
+  S19A 1,000 own even cuts as large as 085: yes in 96.8%, matched forecasts 29 to 51, median 44
+
+PART 3. The printed outputs, own readers
+  yes on the full tables: 31 of 31 
+
+  without 061: untouched ['current/hush-then-call']
+    not read by the plan: ['current/caller-depth', 'current/role-arrival', 'current/way-down', 'discoveries/smooth-cut']
+    lost: closing (5/6, effect 0.905), closing-retagged (5/6, effect 0.897), double-marks (6/6, effect 0.991), next-move (5/6, effect 0.658), after-overlap (5/6, effect 0.973), stillness (0/6, effect 1.385)
+    plan                                    5 of 26 = 19.2% (8.5% to 37.9%) undecided
+    a missing line counts as no             5 of 30 = 16.7% (7.3% to 33.6%) undecided
+      and the slowdown once, not twice      4 of 29 = 13.8% (5.5% to 30.6%) does not lean
+    plan, the slowdown once                 4 of 25 = 16.0% (6.4% to 34.7%) undecided
+    plan, only pages with a rule of their own 4 of 23 = 17.4% (7.0% to 37.1%) undecided
+    plan, without pages that doubt their yes  4 of 24 = 16.7% (6.7% to 35.9%) undecided
+    rests judged on all 26 even cuts        1 of 30 = 3.3% (0.6% to 16.7%) does not lean ['double-marks'] {'closing': 21, 'closing-retagged': 21, 'double-marks': 26, 'next-move': 14, 'after-overlap': 15}
+    verdicts lost: the day 6 of 30, the even cuts [9, 6, 6, 7, 5, 4], mean 6.2
+      of the 6 lost without the day, each even cut loses [4, 1, 1, 2, 1, 1]; other findings it loses [5, 5, 5, 5, 4, 3]
+    effect smaller than after every one of the six even cuts: 1 of 26, 3.7 by luck, p 0.982 if findings were independent; below the median even cut 13 of 26
+      the same count when each even cut plays the day against the other five: [6, 5, 3, 2, 8, 2], 4.3 by luck
+
+  without 090: untouched ['current/hush-then-call']
+    not read by the plan: ['current/role-arrival', 'discoveries/smooth-cut']
+    lost: spectrum-depth (5/6, effect 0.437), uneven-return (4/6, effect 0.600), setting-dive (4/6, effect 0.975), next-move (2/6, effect 0.684), role-arrival (4/6, effect 2.213)
+    plan                                    1 of 28 = 3.6% (0.6% to 17.7%) does not lean
+    a missing line counts as no             1 of 30 = 3.3% (0.6% to 16.7%) does not lean
+      and the slowdown once, not twice      1 of 29 = 3.4% (0.6% to 17.2%) does not lean
+    plan, the slowdown once                 1 of 27 = 3.7% (0.7% to 18.3%) does not lean
+    plan, only pages with a rule of their own 1 of 24 = 4.2% (0.7% to 20.2%) does not lean
+    plan, without pages that doubt their yes  1 of 26 = 3.8% (0.7% to 18.9%) does not lean
+    rests judged on all 26 even cuts        1 of 30 = 3.3% (0.6% to 16.7%) does not lean ['spectrum-depth'] {'spectrum-depth': 23}
+    verdicts lost: the day 5 of 30, the even cuts [6, 5, 3, 3, 1, 3], mean 3.5
+      of the 5 lost without the day, each even cut loses [3, 2, 2, 2, 1, 1]; other findings it loses [3, 3, 1, 1, 0, 2]
+    effect smaller than after every one of the six even cuts: 9 of 28, 4.0 by luck, p 0.013 if findings were independent; below the median even cut 19 of 28
+      the same count when each even cut plays the day against the other five: [6, 3, 4, 6, 4, 4], 4.7 by luck
+
+  without 085: untouched ['current/next-move']
+    not read by the plan: ['current/way-down', 'discoveries/smooth-cut']
+    lost: setting-dive (5/6, effect 0.743), hush-then-call (3/6, effect 0.772)
+    plan                                    1 of 28 = 3.6% (0.6% to 17.7%) does not lean
+    a missing line counts as no             1 of 30 = 3.3% (0.6% to 16.7%) does not lean
+      and the slowdown once, not twice      1 of 29 = 3.4% (0.6% to 17.2%) does not lean
+    plan, the slowdown once                 1 of 27 = 3.7% (0.7% to 18.3%) does not lean
+    plan, only pages with a rule of their own 1 of 25 = 4.0% (0.7% to 19.5%) does not lean
+    plan, without pages that doubt their yes  1 of 26 = 3.8% (0.7% to 18.9%) does not lean
+    rests judged on all 26 even cuts        1 of 30 = 3.3% (0.6% to 16.7%) does not lean ['setting-dive'] {'setting-dive': 22}
+    verdicts lost: the day 2 of 30, the even cuts [3, 3, 4, 1, 0, 2], mean 2.2
+      of the 2 lost without the day, each even cut loses [1, 0, 1, 1, 0, 1]; other findings it loses [2, 3, 3, 0, 0, 1]
+    effect smaller than after every one of the six even cuts: 8 of 28, 4.0 by luck, p 0.038 if findings were independent; below the median even cut 18 of 28
+      the same count when each even cut plays the day against the other five: [2, 5, 5, 3, 6, 4], 4.7 by luck
+
+  keep it (or do not use the day) without each of the three days: 20

@@ -1,0 +1,41 @@
+0 3 early late fixed edges 144 52 46 52
+13 16 early late fixed edges 144 103 50 52
+early min max lag A B ms 158.31912 196.91709 152.66043 190.92961
+speed lag_error radius 5 0.002 20
+fixed A 46 at 168.1612  B 46 at 162.1738  either 46 at 162.1738
+width 75 90 100 0.0000 0.0000 0.0000
+free A 47 at 168.1612  B 47 at 162.1738  either 47 at 162.1738
+speed lag_error radius 15 0.004 20
+fixed A 46 at 165.9811  B 46 at 159.9936  either 46 at 159.9936
+width 75 90 100 0.0000 0.0000 0.0000
+free A 47 at 165.9811  B 47 at 159.9936  either 47 at 159.9936
+speed lag_error radius 15 0.004 40
+fixed A 46 at 139.0450  B 46 at 133.0576  either 46 at 133.0576
+width 75 90 100 0.0000 0.0000 0.0000
+free A 47 at 139.0450  B 47 at 133.0576  either 47 at 133.0576
+late min max lag A B ms 42.85206 77.78832 40.48513 73.32217
+speed lag_error radius 5 0.002 20
+fixed A 50 at 49.0325  B 50 at 44.5663  either 50 at 44.5663
+width 75 90 100 0.0000 0.0000 0.0000
+free A 51 at 49.0325  B 51 at 44.5663  either 51 at 44.5663
+speed lag_error radius 15 0.004 20
+fixed A 50 at 46.8523  B 50 at 42.3861  either 50 at 42.3861
+width 75 90 100 0.0000 0.0000 0.0000
+free A 51 at 46.8523  B 51 at 42.3861  either 51 at 42.3861
+speed lag_error radius 15 0.004 40
+fixed A 50 at 19.9163  B 50 at 15.4501  either 50 at 15.4501
+width 75 90 100 0.0000 0.0000 0.0000
+free A 51 at 19.9163  B 51 at 15.4501  either 51 at 15.4501
+all min max lag A B ms 42.85206 196.91709 40.48513 190.92961
+speed lag_error radius 5 0.002 20
+fixed A 50 at 49.0325  B 50 at 44.5663  either 50 at 44.5663
+width 75 90 100 86.1260 96.9451 103.9438
+free A 51 at 49.0325  B 51 at 44.5663  either 51 at 44.5663
+speed lag_error radius 15 0.004 20
+fixed A 50 at 46.8523  B 50 at 42.3861  either 50 at 42.3861
+width 75 90 100 81.8558 92.6749 99.6735
+free A 51 at 46.8523  B 51 at 42.3861  either 51 at 42.3861
+speed lag_error radius 15 0.004 40
+fixed A 50 at 19.9163  B 50 at 15.4501  either 50 at 15.4501
+width 75 90 100 41.4517 52.2708 59.2695
+free A 53 at 59.9629  B 53 at 54.5687  either 53 at 54.5687

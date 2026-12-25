@@ -1,0 +1,46 @@
+PART 1, Bryde's whale after a minke call, 10 to 30 s after arrival
+  3 to 6 April 2017 (one group): 143 / 126.1 = 1.13; all other days: 94 / 100.5 = 0.94 (0.81 to 1.06)
+  nearer than 20 km, 3 to 20 km: 66 / 69.8 = 0.95 (0.77 to 1.51)
+  no other minke call had arrived in the 30 s before: 176 / 162.0 = 1.09 (0.96 to 1.18), arrivals 3798
+  no other minke call had arrived in the 60 s before: 130 / 127.4 = 1.02 (0.87 to 1.21), arrivals 2974
+  no other minke call had arrived in the 90 s before: 88 / 93.2 = 0.94 (0.81 to 1.13), arrivals 2197
+  0 to 60 s after arrival: 694 / 679.8 = 1.02 (0.91 to 1.06); 5 to 35 s: 353 / 339.9 = 1.04 (0.94 to 1.07)
+  own kind, only on the 18 days of part 1: 3 / 18.6 = 0.16; own kind, same listeners on those days: 3 / 18.6 = 0.16
+  the 18 listeners that heard both kinds: own kind 3 / 18.6 = 0.16, minke 175 / 160.8 = 1.09
+PART 2, minke whales
+  as planned: whale 0.77, recorders 0.91, difference -0.14 (-0.20 to -0.09), due 2461, days 291
+  with a finer clock inside the program: 1884 and 2238 calls
+  winter ending 2013: whale 0.59, recorders 1.06, difference -0.47 (-0.63 to -0.25), due 62, days 14
+  winter ending 2014: whale 0.60, recorders 0.80, difference -0.20 (-0.42 to -0.02), due 168, days 26
+  winter ending 2015: whale 0.75, recorders 0.83, difference -0.08 (-0.18 to 0.03), due 619, days 102
+  winter ending 2016: whale 0.83, recorders 0.90, difference -0.08 (-0.21 to 0.03), due 595, days 76
+  winter ending 2017: whale 0.78, recorders 0.97, difference -0.20 (-0.28 to -0.11), due 1017, days 73
+  10 to 20 km: whale 0.73, recorders 1.11, difference -0.38 (-0.85 to 0.12), due 29, days 76
+  20 to 30 km: whale 0.65, recorders 0.78, difference -0.13 (-0.24 to -0.03), due 558, days 216
+  30 to 45 km: whale 0.80, recorders 0.94, difference -0.14 (-0.21 to -0.08), due 1874, days 282
+  listeners with 3 or more calls due: 256; fewer in the whale's window 150, fewer in the recorders' 83
+  another idea of the recorders' moment: fewer than n recorders still have the listener's call first
+    n = 4: whale 0.76, recorders 0.93, difference -0.16 (-0.24 to -0.08), due 1436, days 269
+    n = 8: whale 0.77, recorders 0.91, difference -0.14 (-0.20 to -0.09), due 2461, days 291
+    n = 12: whale 0.75, recorders 0.90, difference -0.15 (-0.20 to -0.09), due 3645, days 300
+    n = 24: whale 0.71, recorders 0.87, difference -0.17 (-0.20 to -0.13), due 8199, days 313
+    n = 40: whale 0.68, recorders 0.86, difference -0.18 (-0.22 to -0.15), due 13685, days 318
+  30 to 45 km only, recorders 0 to 5 s ahead, 10 to 30 s after arrival at the whale: 0.71, due 2233
+  30 to 45 km only, recorders 5 to 20 s ahead, 10 to 30 s after arrival at the whale: 0.74, due 4481
+  30 to 45 km only, recorders 20 to 60 s ahead, 10 to 30 s after arrival at the whale: 0.80, due 1874
+  the two calls within 10 s of each other at the recorders, recorders 20 s or more ahead: 1716 / 2460.6 = 0.70 (0.66 to 0.74)
+  the same with fast neighbours: 1402 / 1605.6 = 0.87 (0.83 to 0.94)
+  by the recorders' clock, 10 s steps -60 to 60
+    recorders 0 to 5 s ahead: -60: 0.66, -50: 0.71, -40: 0.77, -30: 0.80, -20: 0.77, -10: 0.76, 0: 0.87, 10: 0.64, 20: 0.56, 30: 0.70, 40: 0.87, 50: 0.97, 60: 0.99
+    recorders 10 to 20 s ahead: -60: 0.78, -50: 0.75, -40: 0.79, -30: 0.84, -20: 0.83, -10: 0.77, 0: 0.83, 10: 0.92, 20: 0.77, 30: 0.67, 40: 0.73, 50: 0.90, 60: 1.00
+    recorders 20 to 60 s ahead: -60: 0.83, -50: 0.77, -40: 0.80, -30: 0.87, -20: 0.89, -10: 0.66, 0: 0.73, 10: 0.87, 20: 0.95, 30: 0.86, 40: 0.75, 50: 0.81, 60: 0.92
+  both at once, whale's clock, recorders' held: -60: 1.18 (1.10-1.25), -55: 1.17 (1.11-1.24), -50: 1.13 (1.07-1.20), -45: 1.14 (1.08-1.21), -40: 1.12 (1.06-1.17), -35: 1.10 (1.04-1.14), -30: 1.06 (1.01-1.10), -25: 1.07 (1.02-1.13), -20: 1.09 (1.04-1.13), -15: 1.12 (1.07-1.18), -10: 1.15 (1.11-1.19), -5: 1.20 (1.16-1.26), 0: 1.23 (1.17-1.29), 5: 1.06 (1.02-1.10), 10: 0.87 (0.83-0.91), 15: 0.73 (0.69-0.77), 20: 0.73 (0.69-0.76), 25: 0.70 (0.67-0.75), 30: 0.76 (0.71-0.81), 35: 0.81 (0.76-0.87), 40: 0.85 (0.80-0.91), 45: 0.89 (0.82-0.97), 50: 0.92 (0.85-0.99), 55: 0.91 (0.84-0.98)
+  both at once, recorders' clock, whale's held: -60: 0.75 (0.66-0.82), -55: 0.72 (0.67-0.78), -50: 0.78 (0.73-0.83), -45: 0.83 (0.79-0.89), -40: 0.86 (0.81-0.91), -35: 0.91 (0.87-0.96), -30: 0.96 (0.91-1.01), -25: 0.99 (0.93-1.04), -20: 0.97 (0.92-1.02), -15: 0.93 (0.89-0.98), -10: 0.88 (0.83-0.92), -5: 0.89 (0.85-0.92), 0: 0.92 (0.88-0.96), 5: 0.92 (0.88-0.95), 10: 0.96 (0.93-1.00), 15: 0.99 (0.95-1.03), 20: 1.00 (0.97-1.05), 25: 1.08 (1.03-1.12), 30: 1.13 (1.07-1.18), 35: 1.21 (1.15-1.27), 40: 1.27 (1.19-1.35), 45: 1.32 (1.23-1.42), 50: 1.36 (1.25-1.45), 55: 1.39 (1.29-1.48)
+  fast callers as neighbours: whale 1.01, recorders 1.05, difference -0.04 (-0.10 to 0.03), due 1606, days 92
+  usual level from the whole 300 s either side: whale 0.79, recorders 0.94, difference -0.15 (-0.21 to -0.09), due 2379, days 291
+  link cut, 40 worlds: whale 0.95 to 1.05, recorders 0.93 to 1.04
+BRYDE'S WHALES AMONG THEMSELVES, between the recorders' moment (6 recorders) and the whale's; few calls, only a look
+  10-45 km, both moments 0 s later: seen 3, due 4.8
+  10-45 km, both moments 5 s later: seen 2, due 4.8
+  3-45 km, both moments 0 s later: seen 3, due 6.8
+  3-45 km, both moments 5 s later: seen 2, due 6.8

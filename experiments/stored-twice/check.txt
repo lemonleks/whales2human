@@ -1,0 +1,119 @@
+Files {'PASCAL': 53827, 'CCES': 56414, 'PIPAN, 10 kHz': 53492, 'PIPAN, 200 kHz': 278911, 'ESRF, 8 kHz': 430970, 'ESRF, 250 kHz': 419581, 'DCLDE 2015': 5611, 'DCLDE 2018': 2861, 'DCLDE 2022': 26332, 'DCLDE 2027': 20766, 'FLIP': 16067, 'SHRU': 3113} in all 1367945
+Names without a clock 0
+
+BYTES. Groups of files with one MD5 and size, all collections together, small files included
+   in PASCAL, within a day 31609861 bytes 2 files: 1543540774.160905013146.flac 1543540774.160905083146.flac
+  counts: {'in PASCAL, within a day': 1}
+
+SIZES, whole look of the plan without any break-off
+collection	needed	shortest row	rows over a day apart	within a day
+PASCAL	12.5	7	0	0
+CCES	12.5	7	0	0
+PIPAN, 10 kHz	12.5	7	0	0
+PIPAN, 200 kHz	13.9	7	0	0
+ESRF, 8 kHz	14.3	8	0	0
+ESRF, 250 kHz	14.2	8	1	0
+   14 15.5 AMAR384.9.20151005T070345Z.flac AMAR383.9.20151212T220759Z.flac -1 68.63 days
+DCLDE 2015	10.5	6	0	0
+DCLDE 2018	9.9	5	0	0
+DCLDE 2022	11.8	6	0	0
+DCLDE 2027	11.6	6	0	0
+FLIP	11.4	6	0	0
+SHRU	10.0	5	0	0
+
+TRACE
+collection	compared	alarms over a day apart	different pairs of stretches	within a day
+PASCAL	27132520	0	0	0
+CCES	30835584	0	0	0
+PIPAN, 10 kHz	19806740	0	0	0
+PIPAN, 200 kHz	752369650	31	20	0
+   within an hour of the same time of day: 19 of 31 (chance 1 in 12); all at Palmyra: True
+   pieces that raise most alarms: [('Palmyra_WT_03_070607_162000.x.flac', 9), ('Palmyra_WT_06_090228_193928.x.flac', 4), ('Palmyra_WT_03_070409_000000.x.flac', 3), ('Palmyra_WT_03_070428_220115.x.flac', 3)]
+ESRF, 8 kHz	1910129340	0	0	0
+ESRF, 250 kHz	1810140416	0	0	0
+DCLDE 2015	109434	0	0	0
+DCLDE 2018	1990	0	0	0
+DCLDE 2022	7057856	0	0	0
+DCLDE 2027	4249964	0	0	0
+FLIP	2178638	0	0	60
+   within a day: 0.89 FLIP07S3_sit3_071120_160115.x.flac FLIP07S2_sit2_071120_160115.x.flac 1
+   within a day: 0.89 FLIP07S2_sit2_071121_024730.x.flac FLIP07S3_sit3_071121_024730.x.flac 1
+   within a day: 0.88 FLIP07S1_sit1_071120_160115.x.flac FLIP07S2_sit2_071120_160115.x.flac 1
+   within a day: 0.87 FLIP07S2_sit2_071121_024730.x.flac FLIP07S1_sit1_071121_024730.x.flac 1
+SHRU	60970	0	0	0
+
+CROSS. All collections in one: evidence needed 15.3, shortest row 8; rows over a day apart 1, within a day 0
+   14 15.5 ESRF, 250 kHz AMAR384.9.20151005T070345Z.flac ESRF, 250 kHz AMAR383.9.20151212T220759Z.flac -1 68.63 days
+   trace: 18425957560 comparisons
+     	ESRF, 250 kHz | ESRF, 8 kHz	within a day	97
+     	FLIP | FLIP	within a day	60
+     	PIPAN, 10 kHz | PIPAN, 200 kHz	over a day apart	7
+     	PIPAN, 10 kHz | PIPAN, 200 kHz	within a day	313
+     	PIPAN, 200 kHz | PIPAN, 200 kHz	over a day apart	31
+      0.72 Palmyra_WT_03_070806_084000.x.flac Palmyra_NS_07_090626_092115.d20.x.flac 1 690.03 days
+      0.71 Palmyra_NS_07_090820_164115.d20.x.flac Palmyra_WT_02_070217_075928.x.flac -1 915.36 days
+      0.70 Palmyra_WT_06_090120_012043.x.flac Palmyra_NS_07_090730_024000.d20.x.flac 1 191.06 days
+      0.70 Palmyra_WT_02_070123_035928.d20.x.flac Palmyra_WT_06_090223_040043.x.flac 1 762.00 days
+      0.69 Palmyra_WT_03_070607_162000.x.flac Palmyra_NS_07_090607_172000.d20.x.flac 1 731.04 days
+      0.68 Palmyra_WT_03_070717_102345.x.flac Palmyra_NS_07_090606_112000.d20.x.flac 1 690.04 days
+      0.68 Palmyra_NS_07_090731_184000.d20.x.flac Palmyra_WT_06_090121_172043.x.flac 1 191.06 days
+
+PLANTED. 20 stretches written over 20 other places, sizes moved by -4,094 to 4,094 bytes, half backward. Found = at least half of the files joined
+collection	10 files	20 files	wrong rows
+PASCAL	18 of 20	20 of 20	0
+CCES	20 of 20	20 of 20	0
+PIPAN, 10 kHz	20 of 20	19 of 20	0
+PIPAN, 200 kHz	20 of 20	20 of 20	0
+ESRF, 8 kHz	19 of 20	20 of 20	0
+ESRF, 250 kHz	16 of 20	20 of 20	2
+DCLDE 2015	20 of 20	20 of 20	0
+DCLDE 2018	20 of 20	20 of 20	0
+DCLDE 2022	20 of 20	19 of 20	0
+DCLDE 2027	20 of 20	20 of 20	0
+FLIP	20 of 20	20 of 20	0
+SHRU	20 of 20	20 of 20	0
+
+CLEARED (check.py cleared CLEARED REPEATED)
+Gulf 74482 files: rows over a day apart 83 within a day 0 needed 12.7; known pairs found 1135 of 1547 others 0
+Gulf without S9 of 2020 69371 files: rows over a day apart 0 within a day 0 needed 12.7; known pairs found 0 of 1547 others 0
+ADEON SAV 330282 files: rows over a day apart 0 within a day 46 needed 14.0; known pairs found 0 of 1547 others 0
+
+ROW (check.py row LISTS)
+file a	bytes	file b	bytes	a - b	evidence a	evidence b	8 kHz bytes a - b	of b
+AMAR384.9.20151005T070345Z.flac	9425158	AMAR383.9.20151212T220759Z.flac	9422874	2284	1.40	1.40	-70350	-0.8%
+AMAR384.9.20151005T072345Z.flac	9414401	AMAR383.9.20151212T214759Z.flac	9417482	-3081	1.00	1.00	-1974	-0.0%
+AMAR384.9.20151005T074345Z.flac	9419370	AMAR383.9.20151212T212759Z.flac	9415896	3474	1.00	1.00	-11140	-0.1%
+AMAR384.9.20151005T080345Z.flac	9419093	AMAR383.9.20151212T210759Z.flac	9419757	-664	1.00	1.05	22240	0.2%
+AMAR384.9.20151005T082345Z.flac	9416474	AMAR383.9.20151212T204759Z.flac	9420043	-3569	0.93	1.10	142424	1.6%
+AMAR384.9.20151005T084345Z.flac	9416872	AMAR383.9.20151212T202759Z.flac	9416572	300	0.93	0.96	206952	2.3%
+AMAR384.9.20151005T090345Z.flac	9418880	AMAR383.9.20151212T200759Z.flac	9416004	2876	1.00	0.96	232342	2.7%
+AMAR384.9.20151005T092345Z.flac	9416199	AMAR383.9.20151212T194759Z.flac	9414757	1442	0.89	1.05	238916	2.7%
+AMAR384.9.20151005T094345Z.flac	9412075	AMAR383.9.20151212T192759Z.flac	9413410	-1335	1.16	1.00	217109	2.5%
+AMAR384.9.20151005T100345Z.flac	9407893	AMAR383.9.20151212T190759Z.flac	9408434	-541	1.31	1.31	276325	3.2%
+AMAR384.9.20151005T102345Z.flac	9408422	AMAR383.9.20151212T184759Z.flac	9412490	-4068	1.16	1.05	396605	4.7%
+AMAR384.9.20151005T104345Z.flac	9407257	AMAR383.9.20151212T182759Z.flac	9406986	271	1.23	1.31	347113	4.1%
+AMAR384.9.20151005T110345Z.flac	9405236	AMAR383.9.20151212T180759Z.flac	9405574	-338	1.23	1.40	339756	4.0%
+AMAR384.9.20151005T112345Z.flac	9395323	AMAR383.9.20151212T174759Z.flac	9396179	-856	1.31	1.31	441251	5.3%
+evidence 15.5 and 15.9
+evidence of its pieces of 8 files, place a: 8.2 7.9 8.2 8.4 8.6 8.9 9.3
+
+ADDED AT THE REVISION OF 25 DECEMBER 2026 (check.py more LISTS SECOND, check.py decoy LISTS "ESRF, 250 kHz" "PIPAN, 200 kHz")
+
+MORE. Folders whose sizes repeat after p files, so that every p-th file makes a list of its own
+collection	folder	p	files
+PIPAN, 10 kHz	pipan_phr_a_02	8	878
+PIPAN, 10 kHz	pipan_saipan_03	20	222
+PIPAN, 10 kHz	pipan_saipan_05	20	240
+PIPAN, 10 kHz	pipan_saipan_06	20	282
+PIPAN, 10 kHz	pipan_tinian_03	20	301
+PIPAN, 10 kHz	pipan_tinian_06	20	297
+the look at sizes in PIPAN, 10 kHz without the split: rows over a day apart 0, within a day 0
+Palmyra at 200 kHz: of all pairs of a piece and a place, 0.084 start within an hour of the same time of day
+clock before 2004: PIPAN, 200 kHz pipan_palmyra_ns_07_200 ['Palmyra_NS_07_000101_041351.x.flac', 'Palmyra_NS_07_000101_064102.x.flac', 'Palmyra_NS_07_000101_091102.x.flac'] next file Palmyra_NS_07_090531_074230.x.flac
+DCLDE 2022: 26332 files, second bucket 26333, same name, size and MD5 26332, only in the second ['1705_20171201_032145_428.flac']
+PIPAN: files at 10 kHz with a file at 200 kHz of the same start and the same first four letters of the name: 46810
+
+DECOY. Rows over a day apart when sizes must differ by a fixed step
+collection	no step	10000	20000	30000	40000	50000	60000	70000	80000	90000	100000	mean of the ten, halved
+ESRF, 250 kHz	1	2	0	0	0	0	0	2	0	0	0	0.20
+PIPAN, 200 kHz	0	0	0	0	0	0	0	0	0	0	0	0.00

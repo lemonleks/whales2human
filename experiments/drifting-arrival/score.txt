@@ -1,0 +1,42 @@
+prefix 46 intercept and slope 0.2326387561 -0.0017092622 0.2287610368 -0.0017037753
+triggers 192 gap 123 tail 69 midpoint 102
+line
+gap 123 hits 55 shifts 26 28 26 20 11 6 10 15 85 25 12 20 15 5 9 16 cycle 42 43 unclipped 55 123
+tail 69 hits 6 shifts 5 2 12 20 20 23 20 9 11 49 42 10 11 5 5 2 cycle 9 8 unclipped 6 69
+all 192 hits 61 shifts 31 30 38 40 31 29 30 24 96 74 54 30 26 10 14 18 cycle 51 51 unclipped 61 192
+midpoint 30 17 wins losses 23 10
+bins 23 12 13 3 3 1 0 6
+vs line 0 0 min leave-bin-out gain 0.0
+own
+gap 123 hits 85 shifts 35 23 15 14 8 8 15 6 72 11 19 14 14 9 11 14 cycle 46 49 unclipped 85 123
+tail 69 hits 52 shifts 4 20 25 27 19 5 6 7 48 12 9 3 5 2 12 8 cycle 27 25 unclipped 52 69
+all 192 hits 137 shifts 39 43 40 41 27 13 21 13 120 23 28 17 19 11 23 22 cycle 73 74 unclipped 137 192
+midpoint 69 21 wins losses 59 11
+bins 23 13 17 14 14 20 21 15
+vs line 84 8 min leave-bin-out gain 0.32934
+other
+gap 123 hits 84 shifts 34 22 16 17 6 5 16 10 82 13 17 15 13 8 10 14 cycle 50 48 unclipped 84 123
+tail 69 hits 52 shifts 3 19 24 24 22 7 6 6 55 11 12 7 5 2 9 9 cycle 24 23 unclipped 52 69
+all 192 hits 136 shifts 37 41 40 41 28 12 22 16 137 24 29 22 18 10 19 23 cycle 74 71 unclipped 136 192
+midpoint 69 23 wins losses 55 9
+bins 23 13 16 14 14 20 21 15
+vs line 81 6 min leave-bin-out gain 0.32335
+older
+gap 123 hits 84 shifts 35 21 15 19 6 6 15 10 83 11 16 15 13 8 10 14 cycle 50 48 unclipped 84 123
+tail 69 hits 52 shifts 3 19 23 24 23 8 7 6 55 13 12 7 6 3 8 10 cycle 24 23 unclipped 52 69
+all 192 hits 136 shifts 38 40 38 43 29 14 22 16 138 24 28 22 19 11 18 24 cycle 74 71 unclipped 136 192
+midpoint 69 24 wins losses 56 11
+bins 23 13 16 14 14 20 21 15
+vs line 81 6 min leave-bin-out gain 0.32335
+mean
+gap 123 hits 85 shifts 34 24 15 17 7 7 15 9 76 13 18 14 13 8 11 14 cycle 48 50 unclipped 85 123
+tail 69 hits 53 shifts 5 18 24 24 19 6 6 6 52 12 10 4 5 2 12 9 cycle 26 25 unclipped 53 69
+all 192 hits 138 shifts 39 42 39 41 26 13 21 15 128 25 28 18 18 10 23 23 cycle 74 75 unclipped 138 192
+midpoint 70 23 wins losses 58 11
+bins 23 13 17 14 14 20 21 16
+vs line 84 7 min leave-bin-out gain 0.33533
+own only / other only 3 2
+bin sizes 27 19 22 26 24 24 25 25
+unchanged through 65 46
+unchanged through 95 118
+unchanged through 115 167

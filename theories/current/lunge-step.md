@@ -138,6 +138,8 @@ So we have no working control for company itself.
 
 For these whales: the same count on new pairs, with ties settled, shifts up to 30 s learned on other dives, and tags whose clocks are known.
 
+*Added 25 December 2026.* The humpback mother and calf named above, on clocks set to GPS time, were [counted that way](../failed/calf-step.md) (T-2791). In twelve dives they do not match as strongly as groups 3 and 5: 1 to 3% beyond chance, 95% limit 15%, and 9 to 11%, limit 27%, by the rule of this page. A small or loose tie is not excluded. It is one pair and says nothing about minke whales.
+
 The question we came with was whether a **call** comes before the common lunge, as is told of humpbacks in Alaska. We found no open table with lunges and calls of two tagged whales, apart from 43 marks of calls on one tag of the blue whale pair in #2494. Tags with sound on two humpbacks of one feeding group, clocks set by a call that both tags hold, would answer it. They would also show who starts.
 
 ## Credit

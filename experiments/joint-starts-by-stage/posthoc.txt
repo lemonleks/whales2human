@@ -1,0 +1,36 @@
+observed ratio 2.65
+
+1. CHANCE LIMITS
+made-up worlds, spread 0.5: as high 0.0057, 97.5% point 2.12
+made-up worlds, spread 1: as high 0.0175, 97.5% point 2.45
+made-up worlds, spread 2: as high 0.0483, 97.5% point 3.17
+stages dealt anew among the stretches of a date: as high 0.0025
+spread of the real stretches, by moments 0.14
+
+2. ONE STRETCH LEFT OUT
+lowest 2.11 without 31-03-2015 6/0.47, next 2.38, highest 2.97
+
+3. ONE CODA LISTED FOR TWO WHALES
+down, near: 42 pairs, 5 where all clicks of the other coda but one fit the wearer's to 5 ms; in S01 both listed 27, two voices 27
+down, far: 74 pairs, 4 where all clicks of the other coda but one fit the wearer's to 5 ms; in S01 both listed 57, two voices 57
+not down, near: 72 pairs, 8 where all clicks of the other coda but one fit the wearer's to 5 ms; in S01 both listed 69, two voices 69
+not down, far: 292 pairs, 11 where all clicks of the other coda but one fit the wearer's to 5 ms; in S01 both listed 285, two voices 285
+on the way down, delay of the other start in ms: -149, -139, -131, -110, -110, -105, -100, -90, -81, -79, -66, -62, -52, -50, -29, -29, -24, -19, -15, -12, 7, 11, 12, 28, 40, 50, 52, 65, 70, 73, 73, 78, 81, 87, 98, 105, 114, 126, 128, 130, 136, 137
+if 10% of the near pairs on the way down were false and none elsewhere: ratio 2.37
+if 22% of the near pairs on the way down were false and none elsewhere: ratio 2.03
+if 30% of the near pairs on the way down were false and none elsewhere: ratio 1.81
+if 40% of the near pairs on the way down were false and none elsewhere: ratio 1.53
+if 50% of the near pairs on the way down were false and none elsewhere: ratio 1.25
+if 60% of the near pairs on the way down were false and none elsewhere: ratio 0.98
+
+4. THE KIND OF CODA, the wearer's: even gaps or not
+down, even: 20 / 4.0 = 4.95
+down, uneven: 22 / 4.8 = 4.60
+not down, even: 1 / 1.5 = 0.67
+not down, uneven: 71 / 37.4 = 1.90
+ratio inside a date and a kind 2.86
+even over uneven, inside a date and a side 0.72
+
+5. WHAT THE OTHER TAGGED WHALE OF THE DATE DID at each near start on the way down, clocks by TagOnTime
+wearer down: {'no record': 8, 'descent': 2, 'ascent': 3}
+wearer not down: {'no record': 5, 'surface': 12, 'shallow': 2}

@@ -1,0 +1,7 @@
+time with both tags on 19.9 h
+mother lunges 822 in dives 820 | dives 343 with a lunge 277 with 3 or more 154
+calf lunges 102 in dives 102 | dives 341 with a lunge 32 with 3 or more 17
+common dives 170 | both lunge 21 | both lunge 3 times or more 12 [(7, 6), (7, 6), (6, 5), (7, 6), (8, 5), (7, 8), (5, 4), (4, 5), (7, 4), (3, 5), (5, 3), (7, 5)]
+inner lunges 49 of the mother, 38 of the calf
+own pauses in these dives, mother quartiles [42.  46.2 49.2]
+own pauses in these dives, calf quartiles [28.6 39.8 45.8]

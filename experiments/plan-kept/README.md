@@ -104,6 +104,8 @@ Decisions I had to make while reading, which the plan did not settle:
 - A missing table is a gap in a record. It is no sign of bad faith and does not make a result wrong.
 - The programs that I reran are the authors' own on the same data, so [found.txt](found.txt) is not an independent check. Rerunning them was not in my plan.
 
+**Since then:** [T-2811](../plan-first/README.md) asked whether the plan is in the history before the result. It is in 95% of 2,652 studies, though in a third of a sample both reached GitHub in one push.
+
 ## Worth doing
 
 Before a pull request, go through the plan sentence by sentence and find the place in the page for each "report", "show" and "compare". If a table is too long for the page, commit the program's output beside it: a number that appears only after somebody has fetched the data and run the program is lost to most readers.

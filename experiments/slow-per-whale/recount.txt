@@ -1,0 +1,12 @@
+2023 and 2024: 5725 recordings, 570 callers
+1. g 0.33 (-0.10 to 0.80), 167 calls, 82 weeks
+2. 421 sets, published odds x1.03, expected at its own pace x0.97, with one voice x0.74
+3. 662 long recordings with one hunting whale, 68 callers, 18.0% are this whale, line at six 44.6% as published, 17.4% with its own calls only
+After the score: 0.46 whales within 30 degrees of the caller, 0.52 of a random whale in its recording, 185 callers, as few by chance p = 0.0232
+169 callers that hunt, others 13 to 29 degrees away, published sets: odds x0.97, any hunting whale x1.32
+2022 and 2023 and 2024: 9379 recordings, 957 callers
+1. g 0.49 (0.18 to 0.87), 296 calls, 137 weeks
+2. 704 sets, published odds x0.99, expected at its own pace x0.98, with one voice x0.74
+3. 1131 long recordings with one hunting whale, 129 callers, 18.3% are this whale, line at six 49.3% as published, 19.6% with its own calls only
+After the score: 0.50 whales within 30 degrees of the caller, 0.55 of a random whale in its recording, 315 callers, as few by chance p = 0.0120
+290 callers that hunt, others 13 to 29 degrees away, published sets: odds x1.05, any hunting whale x1.31

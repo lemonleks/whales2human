@@ -1,0 +1,41 @@
+1. clocks as they are, or the calf moved by the 4.5 s of the paper; hits of other widths
+  shift 0.0 s, within 2 s | real 0.195 | order: chance 0.095, beyond +0.111 (+0.012 to +0.254), p 0.0140 | shape: chance 0.090, beyond +0.116 (+0.007 to +0.266), p 0.0130
+  shift 0.0 s, within 5 s | real 0.322 | order: chance 0.201, beyond +0.152 (+0.020 to +0.323), p 0.0190 | shape: chance 0.230, beyond +0.119 (-0.021 to +0.298), p 0.0785
+  shift 0.0 s, within 10 s | real 0.506 | order: chance 0.373, beyond +0.212 (+0.061 to +0.386), p 0.0325 | shape: chance 0.449, beyond +0.103 (-0.105 to +0.326), p 0.2245
+  shift -4.5 s, within 2 s | real 0.115 | order: chance 0.078, beyond +0.040 (-0.043 to +0.124), p 0.2220 | shape: chance 0.101, beyond +0.015 (-0.065 to +0.086), p 0.3855
+  shift -4.5 s, within 5 s | real 0.322 | order: chance 0.207, beyond +0.145 (-0.017 to +0.303), p 0.0420 | shape: chance 0.253, beyond +0.092 (-0.076 to +0.260), p 0.1450
+  shift -4.5 s, within 10 s | real 0.644 | order: chance 0.449, beyond +0.353 (+0.155 to +0.550), p 0.0040 | shape: chance 0.471, beyond +0.327 (+0.172 to +0.497), p 0.0065
+2. other ways to cut and pair the dives, the vote (learned shift) and the old way
+  surface at 1 m, 12 dives, 87 lunges, best shift up to 5 s | real 0.230 | order: chance 0.138, beyond +0.107 (-0.017 to +0.271), p 0.0155 | shape: chance 0.152, beyond +0.092 (-0.029 to +0.255), p 0.0280 | NO
+  surface at 1 m, 12 dives, 87 lunges, learned shift up to 30 s | real 0.115 | order: chance 0.100, beyond +0.017 (-0.079 to +0.139), p 0.3665 | shape: chance 0.086, beyond +0.031 (-0.061 to +0.151), p 0.2480 | NO
+  surface at 3 m, 12 dives, 87 lunges, best shift up to 5 s | real 0.230 | order: chance 0.137, beyond +0.107 (-0.015 to +0.270), p 0.0140 | shape: chance 0.152, beyond +0.091 (-0.029 to +0.254), p 0.0335 | NO
+  surface at 3 m, 12 dives, 87 lunges, learned shift up to 30 s | real 0.115 | order: chance 0.103, beyond +0.014 (-0.085 to +0.137), p 0.3910 | shape: chance 0.089, beyond +0.029 (-0.065 to +0.150), p 0.2785 | NO
+  dives begun within 10 s, 12 dives, 87 lunges, best shift up to 5 s | real 0.230 | order: chance 0.138, beyond +0.107 (-0.015 to +0.269), p 0.0145 | shape: chance 0.154, beyond +0.090 (-0.032 to +0.254), p 0.0280 | NO
+  dives begun within 10 s, 12 dives, 87 lunges, learned shift up to 30 s | real 0.115 | order: chance 0.101, beyond +0.016 (-0.081 to +0.138), p 0.3765 | shape: chance 0.086, beyond +0.031 (-0.060 to +0.151), p 0.2620 | NO
+  dives begun within 60 s, 14 dives, 102 lunges, best shift up to 5 s | real 0.235 | order: chance 0.130, beyond +0.121 (-0.006 to +0.292), p 0.0040 | shape: chance 0.145, beyond +0.106 (-0.015 to +0.273), p 0.0090 | YES
+  dives begun within 60 s, 14 dives, 102 lunges, learned shift up to 30 s | real 0.059 | order: chance 0.101, beyond -0.047 (-0.103 to +0.026), p 0.8325 | shape: chance 0.084, beyond -0.028 (-0.087 to +0.046), p 0.7550 | NO
+  two lunges of each are enough, 17 dives, 96 lunges, best shift up to 5 s | real 0.229 | order: chance 0.134, beyond +0.109 (-0.002 to +0.254), p 0.0095 | shape: chance 0.153, beyond +0.090 (-0.012 to +0.230), p 0.0245 | NO
+  two lunges of each are enough, 17 dives, 96 lunges, learned shift up to 30 s | real 0.125 | order: chance 0.105, beyond +0.023 (-0.070 to +0.151), p 0.3380 | shape: chance 0.086, beyond +0.042 (-0.049 to +0.167), p 0.1855 | NO
+3. without one dive: smallest and largest share beyond chance (smaller of the two worlds)
+  best shift up to 5 s: +0.054 to +0.115
+  learned shift up to 30 s: -0.060 to +0.043
+4. how often a made-up pair with a given link shows as little as the real one, 200 studies, 199 worlds each
+  20% of the calf's inner lunges tied: best shift up to 5 s 0.310; learned shift up to 30 s 0.245
+  30% of the calf's inner lunges tied: best shift up to 5 s 0.025; learned shift up to 30 s 0.075
+  40% of the calf's inner lunges tied: best shift up to 5 s 0.005; learned shift up to 30 s 0.035
+  50% of the calf's inner lunges tied: best shift up to 5 s 0.000; learned shift up to 30 s 0.015
+5. each lunge of the calf in a dive where the mother lunged too: seconds to her nearest lunge (+ the calf is later)
+  76 lunges, the calf later in 56; shares by 5 s from -25 to 25: [3, 0, 4, 2, 11, 13, 8, 13, 14, 7] farther 1
+6. the published figures: all lunges of the calf below 10 m 102 within 20 s and 5 s, calf later in 0.667
+7. looser links: the planned count with a learned shift and wider hits
+  within 2 s, shifts [-13.0, 0.5] | real 0.115 | order: chance 0.103, beyond +0.014 (-0.084 to +0.135), p 0.3845 | shape: chance 0.087, beyond +0.031 (-0.062 to +0.152), p 0.2640
+  within 5 s, shifts [-10.0, 0.5] | real 0.207 | order: chance 0.247, beyond -0.053 (-0.189 to +0.111), p 0.6615 | shape: chance 0.219, beyond -0.015 (-0.138 to +0.140), p 0.5410
+  within 10 s, shifts [-10.5, -4.5] | real 0.529 | order: chance 0.482, beyond +0.090 (-0.075 to +0.266), p 0.3755 | shape: chance 0.430, beyond +0.174 (-0.008 to +0.350), p 0.1700
+8. the calf's inner lunges in the 20 s after a lunge of the mother and in the 20 s before one, against her and its pauses in another order or shape
+  order: after 24, chance 19.1, p 0.0580 | before 6, chance 12.8, p for as few 0.0030 | of 38
+  shape: after 24, chance 17.6, p 0.0150 | before 6, chance 14.9, p for as few 0.0010 | of 38
+9. how often the vote says yes when the calf follows by 5 s, but loosely, 200 studies, 199 worlds each
+  50% of the calf's inner lunges tied, s.d. 3 s: yes in 0.390; with hits of 10 s p at most .01 in 0.415
+  100% of the calf's inner lunges tied, s.d. 3 s: yes in 0.870; with hits of 10 s p at most .01 in 0.995
+  50% of the calf's inner lunges tied, s.d. 5 s: yes in 0.080; with hits of 10 s p at most .01 in 0.380
+  100% of the calf's inner lunges tied, s.d. 5 s: yes in 0.465; with hits of 10 s p at most .01 in 0.985

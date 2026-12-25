@@ -31,7 +31,7 @@ We gave each expedition a wrong moon and added a known change. The Pacific test 
 
 ## Limits
 
-- The catalogues give a date and no clock time in the columns we used, so calls by day and by night are mixed. An effect limited to the dark hours would be diluted.
+- The catalogues give a date and no clock time in the columns we used, so calls by day and by night are mixed. An effect limited to the dark hours would be diluted. (Added 25 December 2026: at fixed recorders with a clock, the share of time with clicks does not change by a fifth in the two hours after moonrise, [T-2854](moonrise.md). That is about clicks, not calls.)
 - Cloud, and whether the moon was up, are unknown. The phase also sets the tide.
 - Different groups were met on different dates. Clan is accounted for, the individual group is not, and this adds noise.
 - We tested length and click count only. How often whales call, or which types they choose, was not tested.

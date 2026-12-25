@@ -1,0 +1,13 @@
+held predictions 15749 measured 14875
+filter edges changes max 0 0 0.000000000
+BLE qualifying passed 18 16
+balanced 0.96175
+SAV qualifying passed 4 4
+balanced 0.99114
+all qualifying passed 22 20
+balanced 0.96709
+leave-one and date bootstrap 0.96553 0.97743 0.94014 0.98513
+matched dates links positive median 36 1234 1195 1.78817
+mirror n wins error alternative root 5126 5080 0.12876 1.99960 0.12491
+stable n wins error alternative root 9749 9494 0.07386 2.16872 0.31200
+chosen root-only changed stronger-single 14574 14244 656 9540

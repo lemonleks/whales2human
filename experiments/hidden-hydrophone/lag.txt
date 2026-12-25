@@ -1,0 +1,7 @@
+selected wins vector-wins flips norm-wins flips 14875 14574 14499 75 14469 105
+qualifying 33
+mean median errors mirror zero root fixed rotated shallow deep 0.23955 1.84481 0.20279 0.30847 0.38340 1.04231 0.88203
+wins >0 over root 14 wins >=0.1 over all four 9
+minimum leave-date gain vs rotated 0.134675
+local eligible passed 22 21
+nearby n wins losses 4003 3301 702

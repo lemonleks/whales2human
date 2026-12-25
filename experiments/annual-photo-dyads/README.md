@@ -25,6 +25,8 @@ The result is exploratory reuse of [S1645B](../../SOURCES.md#s1645b-dominica-sig
 
 [T-1645](../../theories/current/unit-drift.md) measured social-unit association for an acoustic convergence feasibility study. [T-1663](../../theories/current/encounter-gap.md) measured reuse of animals across dates. Here an individual pair's earlier association is evaluated relative to later observation margins. No calls or between-file timestamps enter the two estimates.
 
+**Later, on the same photographs:** [T-2830](../../theories/current/neighbour-again.md) keeps to whales of one family that were all there on both days, and asks who shares a cluster. A whale is beside the one it lay beside before on 44% of days, 251 days or more later, against 35% for another member. So a small recurrence is left inside families too.
+
 ## Replay
 
 Credit Christine M. Konrad, Timothy R. Frasier, Hal Whitehead, Shane Gero and the Dominica Sperm Whale Project. Use the CC0 [Dryad workbook](https://doi.org/10.5061/dryad.34j84c0) named in the plan. Run from the repository root with Python 3.11 or later. The scorer verifies its SHA-256. The independent observation check uses openpyxl 3.1.5 to read the workbook and independently counts shared rosters by intersecting per-whale encounter sets. It reuses the registered Monte Carlo reference and reproduces both loss estimates on 1,165 distinct dyad-years.
