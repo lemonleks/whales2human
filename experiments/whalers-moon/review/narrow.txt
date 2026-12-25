@@ -1,0 +1,10 @@
+Maury days 10378 b [ 0.01   0.015 -0.009 -0.027] p 0.282 swing 8.1% limit 19.7%
+Census days 3405 b [ 0.003 -0.034  0.019 -0.026] p 0.486 swing 11.4% limit 31.1%
+extra sperm whale days only within a peak centred on full moon, 200 trials with false months
+  1 day(s), 20% more: found 7.5%, wrong NO 65.5%
+  1 day(s), 30% more: found 16.5%, wrong NO 36.0%
+  1 day(s), 50% more: found 44.0%, wrong NO 9.5%
+  1 day(s), 100% more: found 93.5%, wrong NO 0.0%
+  2 day(s), 20% more: found 35.5%, wrong NO 31.0%
+  2 day(s), 30% more: found 70.0%, wrong NO 2.5%
+  2 day(s), 50% more: found 98.5%, wrong NO 0.0%

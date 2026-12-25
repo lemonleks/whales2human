@@ -34,6 +34,8 @@ The project asks what one whale tells us about another's next move, beyond that 
 
 **By date, corrected.** Moments after a coda: 251 on 2 March 2015, 206 on 31 March, 42 on 1 April, 26 on 12 May 2016, none on 29 April 2014 and 19 March 2015. The small gains of the last two come from the fitted level alone. Gains where there were codas: +.55, +.49, +.07 and −.01.
 
+> **Added 25 December 2026, [T-2824](one-date-out.md) by @NikitaZhidkov** ([#2824](https://github.com/DenisSergeevitch/whales2human/pull/2824)). The corrected program was run on tables without one of the two large days. Without 2 March 2015 the gain is +.057 bits (30%, p = .006), without 31 March +.059 (31%, p = .040, limit .025). With as many codas taken evenly from all days, 55 to 100% is left and the verdict stays in all 32 cuts tried. So the size of the gain needs both days, as the gains by date above suggest.
+
 In plain words: at a random moment of a rest a whale left within two minutes 16% of the time. If a coda had been listed in the last minute, never in 525 moments. In 190 of these the whale was already at 10 m or deeper, on a shallow dive, so "does not start a deep dive" fits better than "stays up". After a companion's dive it was 19% against 14%.
 
 ## Trying to break the coda result
@@ -64,6 +66,8 @@ That fits what we knew. Companions often leave **within ten seconds** of each ot
 - Silence before a dive was already seen in part: before joint departures ([T-1405](https://github.com/DenisSergeevitch/whales2human/pull/1405)), and not beyond luck on seven other tags ([T-1442](hush-then-call.md)), where departures were only estimated from clicks. New are the forecast, the whale's own movement as a rival, and measured departures.
 - Codas of both tags of a date are pooled, and one coda can be listed twice.
 - Nothing here shows that a coda keeps a whale at the surface.
+
+**Note, 24 December 2026.** [T-2642](largest-hidden-effect.md) puts an upper limit on this for codas of *other* whales, on 21 tags and 14 dates, these six among them. A dive began once in the two minutes after such a coda, against 6.0 in like moments, so at most 0.72 times as often. For a listener that had been silent for two minutes there were 0 dives against 0.9, and even 4.7 times as often is not excluded. That agrees with the reading here: it is not yet a listener.
 
 ## What would settle it
 

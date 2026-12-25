@@ -1,0 +1,2 @@
+W01's table: 115 openings; 71 forecasts, 51 matched on 4 dates, ended within two clicks 49, expected 30.00, excess without possible missed clicks 17.33 on 43: holds
+400 made-up sets without W01: {'planned rule: fails': 308, 'planned rule: too few cases': 92, 'rule of #1680: fails': 283, 'rule of #1680: holds': 25, 'rule of #1680: too few cases': 92}

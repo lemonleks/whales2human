@@ -1,0 +1,64 @@
+page,plant,asks,plain_strict,plain_loose,number,strict_1,strict_0.6,strict_0.3,strict_0.1,loose_1,loose_0.6,loose_0.3,loose_0.1,note
+failed/turn-speed,time,this,no,no,0.1629,,,,,,,,,
+failed/phase-landing,time,near,no,no,0,,,,,,,,,
+failed/interrupted-yields,time,near,no,no,-0.0003,,,,,,,,,
+failed/w01-focal-listener,time,near,no,no,-0.02164,,,,,,,,,
+failed/overlap-ending,time,other,no,no,-0.006313,,,,,,,,,
+current/role-recovery,time,near,no,no,0.003644,,,,,,,,,
+failed/dominica-order-gap,type,this,no,yes,0.0085364,,,,,,,,,
+failed/coda-813,time,other,no,no,-0.018024,,,,,,,,,
+current/off-beat-join,time,this,yes,yes,2.5381,,,,,,,,,
+failed/other-count,type,this,no,no,0.0031651,,,,,,,,,
+failed/turn-length,time,near,no,no,-0.00077,,,,,,,,,
+failed/first-click-clock,time,near,no,no,-171.43,,,,,,,,,
+failed/who-adjusts,time,this,,,,,,,,,,,,takes about 8 minutes and needs two programs of other branches
+current/quiet-recruit,time,this,no,no,0.01158,,,,,,,,,
+failed/shared-overlap,time,near,yes,yes,2.467,,,,,,,,,
+failed/pace-turns,type,this,no,no,-0.0079135,,,,,,,,,
+failed/content-test,type,this,,,,,,,,,,,,"the test was chosen on people, whose words we do not hold"
+failed/relative-role,type,near,no,no,-0.011541,,,,,,,,,
+failed/reply-shortening,time,other,no,no,-0.0107,,,,,,,,,
+failed/floor-holding,time,near,no,yes,0.00124,,,,,,,,,
+current/reciprocity,type,near,no,no,0.21606,,,,,,,,,
+failed/regular-invites,time,near,no,no,-0.00047,,,,,,,,,
+failed/opener-invites,time,near,no,no,-0.00011,,,,,,,,,
+failed/phase-response,time,near,no,no,-0.0356,,,,,,,,,
+failed/type-switch,type,this,no,no,-0.00383,,,,,,,,,
+current/vowel-match,type,near,,,,,,,,,,,,"needs the table of vowels, where nothing can be planted from here"
+current/voice-dependence,time,this,yes,yes,1,,,,,,,,,
+failed/overlap-gap-repair,type,other,no,no,-0.77895,,,,,,,,,
+current/uneven-return,type,this,yes,yes,0.06059,,,,,,,,,
+failed/dialect-clock,time,near,no,no,-9.8678,,,,,,,,,
+failed/returning-partner,time,near,no,no,3.162,,,,,,,,,
+failed/rubato-overlap,type,this,no,no,-0.0097,,,,,,,,,
+failed/onset-and-form,time,this,no,no,-0.00016129,,,,,,,,,
+failed/local-turn,time,near,no,no,0.011501,,,,,,,,,
+current/coda-1095,type,this,no,no,-0.032337,,,,,,,,,
+current/interference,time,other,no,no,0.016356,,,,,,,,,
+failed/bout-exit,time,near,no,no,-0.0013156,,,,,,,,,
+failed/matched-repeats,type,near,no,no,-0.0008,,,,,,,,,
+current/audience-identity,type,other,,,,,,,,,,,,takes over 5 minutes
+failed/alternation-runs,time,near,no,no,0.026751,,,,,,,,,
+failed/ending-change,type,near,,,,,,,,,,,,needs a library that we lack (pandas)
+current/twin-start,time,this,no,no,0,,,,,,,,,
+failed/tempo-news,type,this,no,yes,-0.025,,,,,,,,,
+current/fourth-cross,type,near,yes,yes,0.0054211,,,,,,,,,
+failed/change-following,type,this,no,no,-1e-05,,,,,,,,,
+failed/pace-following,time,this,no,no,1,,,,,,,,,
+failed/recipient-pace,type,this,no,no,1.6887,,,,,,,,,
+failed/reverse-pace,time,this,no,no,1,,,,,,,,,
+current/join-cycle,time,this,,,,,,,,,,,,already yes: supported by its plan. Takes over 5 minutes
+failed/quarter-step,type,this,no,no,-5.895,,,,,,,,,
+failed/elastic-return,type,this,no,yes,0.082187,,,,,,,,,
+failed/masked,type,this,no,no,-0.01528,,,,,,,,,
+failed/early-return,time,this,,,,,,,,,,,,needs a deployment table in a version that we do not hold
+current/wearer-join,time,this,,,,,,,,,,,,already yes: supported by its plan. Takes over 5 minutes
+failed/dialogue-history,type,this,no,no,-0.1766,,,,,,,,,
+current/own-cycle,time,this,,,,,,,,,,,,already yes: supported by its plan. Takes over 5 minutes
+failed/partner-step,type,this,,,,,,,,,,,,needs a table of results from a paper that we do not hold
+failed/regularity-following,type,this,no,no,-0.0001,,,,,,,,,
+current/half-second,time,this,no,no,0.012496,,,,,,,,,
+failed/tempo-forecast,type,this,,,,,,,,,,,,"reads events prepared by hand, where nothing is planted"
+failed/cross-transition,type,this,no,no,-0.00066,,,,,,,,,
+failed/coda-context,type,this,no,no,0.0328,,,,,,,,,
+failed/count-direction,type,this,no,no,-0.00532,,,,,,,,,

@@ -1,0 +1,15 @@
+2022: 211 click tables, 211 of 361 recordings with a row
+2023: 188 click tables, 188 of 275 recordings with a row
+2024: 163 click tables, 163 of 254 recordings with a row
+rows with 4 slow clicks or more found: 676; all listed clicks found in 605
+cases 800, rows with a case 561, recordings 509, weeks 72
+slow clicks 5995 in the rows with a case (8890 counted for each case), of them filled in 1102; hunting clicks 34975
+delay: score +0.10973 +- 0.07469 (+1.47 errors), deaf sums at least as high 7.00%
+  planted 20 ms later: +0.27074 +- 0.07996; adds +0.16102 +- 0.05670 (+2.84); adds more than the slow clicks did +0.05129 +- 0.10580 (+0.48)
+  check of a yes: +0.08494 +- 0.05780 (+1.47, limit 1.96)
+  -> undecided
+pause: score +0.05343 +- 0.03241 (+1.65 errors), deaf sums at least as high 2.00%
+  planted silent after 1 in 4: +0.18352 +- 0.05117; adds +0.13009 +- 0.04561 (+2.85); adds more than the slow clicks did +0.07666 +- 0.06035 (+1.27)
+  check of a yes: -0.02261 +- 0.01878 (-1.20, limit 1.96)
+  -> undecided
+verdict: undecided

@@ -1,0 +1,39 @@
+page | plain effect | day: state, share of the effect left (lowest and highest of the even draws), what fails | whole other days
+discoveries/closing | 0.358 | 061: rests 0.90 (0.63 to 1.18), yes in 5/6, fails: cases | 090: holds 0.93 (0.93 to 1.30), yes in 6/6 | 085: holds 1.00 (0.81 to 1.06), yes in 6/6
+discoveries/closing-gap-order | 80.56 | 061: holds 1.00 (0.93 to 1.04), yes in 6/6 | 090: holds 0.99 (0.94 to 1.00), yes in 6/6 | 085: holds 1.01 (0.98 to 1.00), yes in 6/6
+discoveries/closing-retagged | 0.3497 | 061: rests 0.90 (0.54 to 1.17), yes in 5/6, fails: cases | 090: holds 0.93 (0.89 to 1.35), yes in 6/6 | 085: holds 0.99 (0.76 to 1.06), yes in 6/6
+discoveries/smooth-cut | 0.8056 | 061: not read (not readable: ValueError not found: ^equal dates {} {} {} {} .*recovered {}) | 090: not read (not readable: ValueError not found: ^equal dates {} {} {} {} .*recovered {}) | 085: not read (not readable: ValueError not found: ^equal dates {} {} {} {} .*recovered {})
+discoveries/fourth-click-dominica | 0.3441 | 061: holds 1.32 (0.90 to 1.23), yes in 6/6 | 090: holds 0.89 (0.89 to 1.01), yes in 6/6 | 085: holds 1.02 (0.89 to 1.03), yes in 6/6
+discoveries/fourth-click-tails | 0.9688 | 061: holds 1.15 (0.73 to 1.16), yes in 6/6 | 090: holds 0.95 (0.96 to 1.05), yes in 6/6 | 085: holds 1.06 (0.99 to 1.05), yes in 6/6
+discoveries/dive | 0.87 | 061: holds 1.09 (0.97 to 1.09), yes in 6/6 | 090: holds 1.01 (0.95 to 1.02), yes in 6/6 | 085: holds 0.95 (0.98 to 1.09), yes in 6/6
+current/coda-order | 0.1687 | 061: not read (stops: ValueError: not enough values to unpack (expected 1, got 0)) | 090: untouched | 085: untouched
+current/spectrum-depth | 0.007747 | 061: untouched | 090: untouched | 085: untouched
+current/caller-depth | 0.4 | 061: not read (stops: ZeroDivisionError: division by zero) | 090: holds 1.01 (0.88 to 1.07), yes in 5/6 | 085: holds 1.00 (0.91 to 1.03), yes in 6/6
+current/tempo-weights | 0.1462 | 061: holds 0.98 (0.64 to 1.37), yes in 6/6 | 090: holds 1.02 (0.72 to 1.48), yes in 6/6 | 085: holds 0.99 (1.41 to 1.76), yes in 6/6
+current/uneven-return | 0.06059 | 061: holds 0.84 (0.22 to 2.04), yes in 4/6 | 090: thin 0.60 (0.31 to 1.32), yes in 4/6, fails: size | 085: holds 0.94 (0.97 to 1.16), yes in 6/6
+current/pulse-direction | 0.1228 | 061: holds 1.03 (0.94 to 1.30), yes in 4/6 | 090: holds 1.09 (0.99 to 1.03), yes in 6/6 | 085: holds 0.97 (0.95 to 1.06), yes in 6/6
+current/agreement-scale | 0.105 | 061: holds 0.95 (1.02 to 2.16), yes in 6/6 | 090: holds 0.90 (0.70 to 1.22), yes in 6/6 | 085: holds 1.02 (0.62 to 1.21), yes in 4/6
+current/double-marks | 0.8796 | 061: rests 0.99 (0.89 to 1.14), yes in 6/6, fails: chance | 090: holds 1.02 (0.93 to 1.06), yes in 6/6 | 085: holds 1.04 (0.98 to 1.06), yes in 6/6
+current/alternating-voices | 0.297 | 061: holds 1.14 (0.81 to 1.22), yes in 6/6 | 090: holds 0.86 (0.87 to 0.98), yes in 6/6 | 085: holds 0.98 (0.81 to 0.99), yes in 6/6
+current/setting-dive | 0.202 | 061: holds 1.11 (0.82 to 1.30), yes in 2/6 | 090: thin 0.98 (0.88 to 1.23), yes in 4/6, fails: chance | 085: rests 0.74 (0.94 to 1.35), yes in 5/6, fails: chance
+current/companion-regular | 0.392 | 061: holds 1.13 (0.77 to 1.28), yes in 6/6 | 090: holds 0.89 (0.73 to 1.10), yes in 6/6 | 085: holds 0.92 (0.91 to 1.18), yes in 6/6
+current/pre-pair-onset-grid | 0.06702 | 061: holds 1.10 (0.82 to 1.45), yes in 6/6 | 090: holds 0.90 (1.02 to 1.14), yes in 6/6 | 085: holds 1.00 (0.91 to 1.12), yes in 6/6
+current/idle-roles | 0.3195 | 061: holds 1.01 (1.00 to 1.16), yes in 6/6 | 090: holds 1.01 (1.02 to 1.15), yes in 6/6 | 085: holds 1.01 (1.01 to 1.14), yes in 6/6
+current/next-move | 0.2115 | 061: rests 0.66 (0.28 to 0.99), yes in 5/6, fails: chance | 090: thin 0.68 (0.30 to 1.00), yes in 2/6, fails: chance | 085: untouched
+current/coda-1389 | 0.1809 | 061: holds 1.07 (0.50 to 1.63), yes in 6/6 | 090: holds 1.11 (0.50 to 1.22), yes in 6/6 | 085: holds 0.96 (0.42 to 1.32), yes in 6/6
+current/exchange-state | 45.3 | 061: holds 0.93 (0.77 to 0.95), yes in 6/6 | 090: holds 1.06 (0.87 to 0.97), yes in 6/6 | 085: holds 1.00 (0.86 to 1.02), yes in 6/6
+current/tempoalias | 0.01061 | 061: holds 1.00 (0.90 to 1.60), yes in 6/6 | 090: holds 0.90 (0.95 to 1.27), yes in 6/6 | 085: holds 0.99 (0.94 to 1.17), yes in 6/6
+current/role-arrival | 0.404 | 061: not read (not readable: KeyError 'track: G at least 0.20') | 090: not read (not readable: KeyError 'track: G at least 0.20') | 085: holds 1.00 (0.24 to 1.12), yes in 5/6
+current/hush-then-call | 0.2727 | 061: untouched | 090: untouched | 085: thin 0.77 (0.83 to 1.05), yes in 3/6, fails: chance
+current/pause-across-tags | 8.292 | 061: holds 1.00 (0.68 to 1.90), yes in 6/6 | 090: holds 0.73 (0.89 to 1.11), yes in 6/6 | 085: holds 1.00 (0.92 to 1.12), yes in 6/6
+current/opening-pulse-pair | 0.3316 | 061: holds 1.03 (0.76 to 1.09), yes in 6/6 | 090: holds 1.00 (0.94 to 1.06), yes in 6/6 | 085: holds 0.98 (0.96 to 1.04), yes in 6/6
+current/after-overlap | 0.52 | 061: rests 0.97 (0.68 to 1.66), yes in 5/6, fails: chance | 090: holds 1.01 (0.71 to 1.11), yes in 5/6 | 085: holds 0.90 (0.94 to 1.18), yes in 6/6
+current/stillness | 0.053 | 061: thin 1.38 (0.23 to 1.21), yes in 0/6, fails: omit | 090: holds 0.99 (0.65 to 1.14), yes in 2/6 | 085: holds 0.84 (0.89 to 1.21), yes in 3/6
+current/way-down | 87 | 061: not read (not readable: ValueError not found: mean {} points.*?exact two-sided p {}) | 090: holds 0.98 (0.91 to 1.11), yes in 5/6 | 085: not read (not readable: ValueError not found: mean {} points.*?exact two-sided p {})
+current/voice-dependence | 8.73 | 061: holds 1.15 (0.74 to 1.20), yes in 6/6 | 090: holds 0.85 (0.93 to 1.17), yes in 6/6 | 085: holds 0.92 (0.93 to 1.23), yes in 6/6
+
+day 061: {'rests': 5, 'holds': 19, 'not read': 5, 'untouched': 2, 'thin': 1} | rests 5 of 25 = 20% (9% to 39%) | undecided
+day 090: {'holds': 24, 'not read': 2, 'untouched': 3, 'thin': 3} | rests 0 of 27 = 0% (0% to 12%) | the record does not lean on this day
+day 085: {'holds': 25, 'not read': 2, 'untouched': 3, 'rests': 1, 'thin': 1} | rests 1 of 27 = 4% (1% to 18%) | the record does not lean on this day
+an even draw played as the day is called 'rests' in 9 of 474 = 1.9%
+rests by day: {'061': 5, '085': 1}

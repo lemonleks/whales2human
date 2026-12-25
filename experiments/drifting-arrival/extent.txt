@@ -1,0 +1,13 @@
+speed error radius 5 0.002 20
+edges with repeats 48 distinct limit 47 unique witness 47 range ms 0.0000 0.0000 0.0000
+edges with repeats 51 distinct limit 51 unique witness 51 range ms 0.0000 0.0000 0.0000
+edges with repeats 51 distinct limit 51 unique witness 51 range ms 86.1260 96.9451 103.9438
+speed error radius 15 0.004 20
+edges with repeats 50 distinct limit 47 unique witness 47 range ms 0.0000 0.0000 0.0000
+edges with repeats 51 distinct limit 51 unique witness 51 range ms 0.0000 0.0000 0.0000
+edges with repeats 51 distinct limit 51 unique witness 51 range ms 81.8558 92.6749 99.6735
+speed error radius 15 0.004 40
+greedy lower, distinct upper, exhaustive 47 48 47
+edges with repeats 52 distinct limit 48 unique witness 47 range ms 0.0000 0.0000 0.0000
+edges with repeats 52 distinct limit 51 unique witness 51 range ms 0.0000 0.0000 0.0000
+edges with repeats 53 distinct limit 53 unique witness 53 range ms 41.4517 52.2708 59.2695

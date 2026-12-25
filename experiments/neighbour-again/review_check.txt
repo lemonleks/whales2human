@@ -1,0 +1,60 @@
+PART 1. THE PLAN
+rows 25001 named 21695 cluster numbers split 10 grown whales with a family 70 on the list 47 days 327
+days all company: cases 375, whales 53, first dates 126, later days 1197, near 43.72% far 33.82% (dealt 39.6% 38.1%), over chance +8.4 (-3.6 to +16.7; weeks +0.7 to +16.6, families -3.6 to +16.7), p 0.0060
+   by family {'A': 62, 'F': 141, 'J': 44, 'N': 17, 'R': 29, 'S': 14, 'T': 47, 'U': 17, 'V': 4}
+days beyond own share: cases 324, whales 46, first dates 108, later days 1043, near -12.79% far -22.31% (dealt -25.2% -25.2%), over chance +9.6 (+0.3 to +19.8; weeks +0.3 to +19.8, families +3.1 to +21.0), p 0.0100
+days without calves, a whale seen only in clusters with a calf counts as far: cases 202, whales 42, first dates 80, later days 610, near 33.31% far 24.17% (dealt 27.7% 26.4%), over chance +7.8 (-8.6 to +21.8; weeks -2.4 to +17.3, families -8.6 to +21.8), p 0.0250
+days without calves, such a whale is left out: cases 180, whales 41, first dates 72, later days 494, near 38.45% far 29.40% (dealt 32.9% 31.7%), over chance +7.9 (-7.3 to +28.9; weeks -3.1 to +18.6, families -7.3 to +28.9), p 0.0410
+days forecast: pairs of days 3976, error taken off base to near +0.47%, base to past +4.11%, past to both +0.18%
+years all company: cases 371, whales 48, first dates 137, later days 4294, near 44.07% far 35.28% (dealt 40.9% 40.8%), over chance +8.6 (+3.4 to +18.5; weeks +3.3 to +14.7, families +3.4 to +18.5), p 0.0010
+   by family {'A': 63, 'F': 129, 'J': 46, 'N': 12, 'R': 35, 'S': 12, 'T': 51, 'U': 16, 'V': 7}
+years beyond own share: cases 321, whales 42, first dates 114, later days 3114, near -12.39% far -22.74% (dealt -24.4% -24.5%), over chance +10.2 (+2.2 to +26.6; weeks +3.2 to +18.1, families +2.2 to +26.6), p 0.0010
+years without calves, a whale seen only in clusters with a calf counts as far: cases 208, whales 38, first dates 90, later days 1782, near 23.79% far 15.66% (dealt 19.8% 19.8%), over chance +8.2 (+1.8 to +21.6; weeks +2.4 to +15.5, families +1.8 to +21.6), p 0.0010
+years without calves, such a whale is left out: cases 179, whales 34, first dates 78, later days 1033, near 26.68% far 18.70% (dealt 26.4% 26.4%), over chance +8.0 (+1.1 to +25.6; weeks +0.5 to +16.5, families +1.1 to +25.6), p 0.0050
+years forecast: pairs of days 15728, error taken off base to near +0.08%, base to past +0.27%, past to both +0.01%
+
+PART 2. REVIEWER'S CHECKS, not in the plan
+added by rule 3 {'A': ['5713', '5742', '5973', '6069', '6087'], 'C': ['5756'], 'D': ['6034'], 'F': ['5988'], 'J': [], 'N': ['5121', '5739', '5740', '6090'], 'P': ['6032', '6156'], 'R': ['5734'], 'S': [], 'T': ['5126', '5585', '55891', '5699'], 'U': [], 'V': ['5162', '5548', '5588', '5589']}
+two-whale samples of the table of families, their family there, and where rule 3 put the grown whales named in them:
+   5585_6093a listed T | rule 3: {'5585': 'T'} 
+   5589_5968a listed V | rule 3: {'5589': 'V'} 
+   5699_56981 listed T | rule 3: {'5699': 'T'} 
+   5739_5121_ listed N | rule 3: {'5739': 'N', '5121': 'N'} 
+   5739_5121a listed N | rule 3: {'5739': 'N', '5121': 'N'} 
+   5740_1C listed N | rule 3: {'5740': 'N'} 
+   6069_5973a listed D | rule 3: {'6069': 'A', '5973': 'A'} <- NOT THE SAME
+   6069_6087a listed D | rule 3: {'6069': 'A', '6087': 'A'} <- NOT THE SAME
+whales with an empty family in that table that rule 3 put into one: ['5988']
+grown whales that the table calls male: ['5133', '5710', '5727', '5988', '6028', '6033', '6035', '6059', '6070', '6084', '6088', '6154']
+(251, 500) days later, family F alone (weeks range only): cases 110, whales 6, first dates 45, later days 398, near 50.78% far 45.09% (dealt 50.1% 50.3%), over chance +6.0 (-2.8 to +12.9; weeks -2.8 to +12.9, families +6.0 to +6.0), p 0.0589
+(501, 1200) days later, family F alone (weeks range only): cases 114, whales 5, first dates 43, later days 837, near 30.64% far 26.71% (dealt 34.1% 34.0%), over chance +3.8 (-1.9 to +11.4; weeks -1.9 to +11.4, families +3.8 to +3.8), p 0.0779
+(1201, 1000000) days later, family F alone (weeks range only): cases 92, whales 5, first dates 33, later days 1058, near 32.94% far 37.25% (dealt 41.6% 41.6%), over chance -4.3 (-10.4 to +1.1; weeks -10.4 to +1.1, families -4.3 to -4.3), p 0.9820
+(251, 500) days later, family A alone (weeks range only): cases 27, whales 10, first dates 10, later days 135, near 40.00% far 30.68% (dealt 40.5% 40.7%), over chance +9.6 (-9.5 to +27.7; weeks -9.5 to +27.7, families +9.6 to +9.6), p 0.1588
+(501, 1200) days later, family A alone (weeks range only): cases 18, whales 11, first dates 7, later days 64, near 26.87% far 28.49% (dealt 31.3% 29.9%), over chance -3.0 (-26.4 to +21.7; weeks -26.4 to +21.7, families -3.0 to -3.0), p 0.5864
+(1201, 1000000) days later, family A alone (weeks range only): cases 37, whales 9, first dates 15, later days 304, near 63.18% far 35.86% (dealt 46.3% 46.3%), over chance +27.4 (+5.6 to +56.0; weeks +5.6 to +56.0, families +27.4 to +27.4), p 0.0010
+(251, 500) days later, family T alone (weeks range only): cases 44, whales 6, first dates 13, later days 131, near 62.15% far 34.30% (dealt 43.0% 43.1%), over chance +28.0 (+12.2 to +48.6; weeks +12.2 to +48.6, families +28.0 to +28.0), p 0.0010
+whales whose family the table gives, alone or in a two-whale sample: 56 of 70
+days only whales whose family the table gives, alone or in a two-whale sample: cases 361, whales 43, first dates 122, later days 1176, near 44.11% far 33.82% (dealt 40.0% 38.4%), over chance +8.7 (-1.9 to +17.7; weeks +1.4 to +17.0, families -1.9 to +17.7), p 0.0025
+days only whales whose family the table gives, alone or in a two-whale sample, beyond own share: cases 310, whales 39, first dates 103, later days 1026, near -13.33% far -22.34% (dealt -25.6% -25.5%), over chance +9.1 (+2.9 to +22.0; weeks -0.2 to +18.9, families +2.9 to +22.0), p 0.0075
+years only whales whose family the table gives, alone or in a two-whale sample: cases 351, whales 39, first dates 131, later days 4233, near 43.81% far 37.19% (dealt 42.2% 41.9%), over chance +6.3 (+1.8 to +16.4; weeks +1.6 to +11.4, families +1.8 to +16.4), p 0.0025
+years only whales whose family the table gives, alone or in a two-whale sample, beyond own share: cases 301, whales 33, first dates 108, later days 2933, near -16.33% far -24.46% (dealt -26.7% -26.7%), over chance +8.1 (+2.0 to +22.9; weeks +2.5 to +14.1, families +2.0 to +22.9), p 0.0025
+days only whales listed alone: cases 318, whales 36, first dates 112, later days 1108, near 46.91% far 36.46% (dealt 42.7% 40.8%), over chance +8.6 (-2.4 to +18.7; weeks +1.2 to +16.8, families -2.4 to +18.7), p 0.0025
+days only whales listed alone, beyond own share: cases 263, whales 32, first dates 91, later days 948, near -17.48% far -22.82% (dealt -29.4% -29.8%), over chance +5.0 (-6.2 to +16.7; weeks -5.4 to +16.2, families -6.2 to +16.7), p 0.1197
+years only whales listed alone: cases 310, whales 33, first dates 121, later days 4054, near 42.75% far 37.71% (dealt 42.8% 42.7%), over chance +4.9 (+1.7 to +12.3; weeks +0.6 to +9.3, families +1.7 to +12.3), p 0.0050
+years only whales listed alone, beyond own share: cases 260, whales 27, first dates 98, later days 2740, near -23.82% far -26.91% (dealt -31.1% -31.1%), over chance +3.1 (-1.8 to +7.1; weeks -1.8 to +7.1, families -0.4 to +6.4), p 0.1147
+days three whales listed with D put in D, 5988 in no family: cases 370, whales 49, first dates 125, later days 1191, near 43.58% far 33.80% (dealt 39.6% 38.3%), over chance +8.5 (-2.2 to +16.7; weeks +1.0 to +16.8, families -2.2 to +16.7), p 0.0050
+days three whales listed with D put in D, 5988 in no family, beyond own share: cases 317, whales 42, first dates 106, later days 1033, near -12.40% far -22.03% (dealt -25.4% -25.2%), over chance +9.9 (+0.5 to +20.3; weeks +0.5 to +20.3, families +3.4 to +21.7), p 0.0025
+years three whales listed with D put in D, 5988 in no family: cases 363, whales 44, first dates 135, later days 4256, near 44.62% far 36.09% (dealt 41.7% 41.8%), over chance +8.6 (+3.7 to +18.3; weeks +3.0 to +15.1, families +3.7 to +18.3), p 0.0025
+years three whales listed with D put in D, 5988 in no family, beyond own share: cases 313, whales 38, first dates 112, later days 2966, near -13.97% far -24.10% (dealt -26.6% -26.4%), over chance +10.3 (+3.2 to +25.7; weeks +3.0 to +18.0, families +3.2 to +25.7), p 0.0025
+days the same and 5742 in D: cases 374, whales 52, first dates 126, later days 1195, near 43.24% far 33.44% (dealt 39.5% 37.8%), over chance +8.1 (-2.2 to +16.3; weeks +0.4 to +15.8, families -2.2 to +16.3), p 0.0050
+days the same and 5742 in D, beyond own share: cases 319, whales 45, first dates 107, later days 1035, near -12.76% far -21.85% (dealt -24.9% -25.2%), over chance +8.8 (-0.4 to +18.8; weeks -0.4 to +18.8, families +2.8 to +20.6), p 0.0125
+years the same and 5742 in D: cases 365, whales 48, first dates 135, later days 4258, near 43.32% far 36.09% (dealt 41.7% 41.5%), over chance +7.0 (+2.6 to +16.3; weeks +2.3 to +12.1, families +2.6 to +16.3), p 0.0025
+years the same and 5742 in D, beyond own share: cases 311, whales 40, first dates 111, later days 2948, near -16.10% far -25.38% (dealt -26.7% -26.7%), over chance +9.3 (+3.0 to +27.5; weeks +2.9 to +16.4, families +3.0 to +27.5), p 0.0025
+days the added whales left out of A and F only: cases 368, whales 48, first dates 124, later days 1189, near 43.94% far 34.08% (dealt 40.0% 38.7%), over chance +8.6 (-2.0 to +16.8; weeks +0.9 to +16.6, families -2.0 to +16.8), p 0.0025
+days the added whales left out of A and F only, beyond own share: cases 313, whales 41, first dates 104, later days 1029, near -13.61% far -22.00% (dealt -25.4% -25.2%), over chance +8.6 (-0.9 to +18.9; weeks -0.9 to +18.9, families +2.4 to +19.9), p 0.0100
+years the added whales left out of A and F only: cases 358, whales 43, first dates 133, later days 4242, near 43.97% far 36.82% (dealt 42.1% 42.0%), over chance +7.0 (+2.4 to +17.9; weeks +1.9 to +12.2, families +2.4 to +17.9), p 0.0025
+years the added whales left out of A and F only, beyond own share: cases 308, whales 37, first dates 110, later days 2942, near -15.89% far -24.71% (dealt -26.7% -26.5%), over chance +8.9 (+2.7 to +25.6; weeks +2.9 to +15.4, families +2.7 to +25.6), p 0.0025
+days without whales the table calls male: cases 302, whales 47, first dates 108, later days 853, near 40.09% far 32.08% (dealt 37.3% 36.2%), over chance +6.9 (-4.9 to +15.8; weeks -1.1 to +15.3, families -4.9 to +15.8), p 0.0224
+days without whales the table calls male, beyond own share: cases 241, whales 38, first dates 84, later days 649, near -13.21% far -14.63% (dealt -22.0% -21.8%), over chance +1.7 (-8.4 to +11.6; weeks -8.4 to +11.6, families -6.7 to +12.4), p 0.3591
+years without whales the table calls male: cases 297, whales 42, first dates 116, later days 3021, near 45.88% far 35.40% (dealt 40.5% 40.5%), over chance +10.4 (+4.0 to +19.1; weeks +4.1 to +17.3, families +4.0 to +19.1), p 0.0025
+years without whales the table calls male, beyond own share: cases 247, whales 36, first dates 93, later days 1751, near -10.58% far -24.68% (dealt -25.9% -25.9%), over chance +14.1 (+0.4 to +29.0; weeks +3.2 to +25.9, families +0.4 to +29.0), p 0.0025

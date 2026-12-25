@@ -1,0 +1,13 @@
+check of this program, the published +0.173, in #2716 (-0.01 to 0.32): +0.173 (+0.053 to +0.264); 31 units, like 5.8 equal ones; widened (-0.017 to +0.317), lower end over five seeds -0.023 to -0.011
+shared course 2019-2020, days: +0.291 (+0.166 to +0.424); 26 units, like 6.8 equal ones; widened (+0.105 to +0.488), lower end over five seeds +0.099 to +0.108
+shared course 2019-2020, runs of days: +0.291 (+0.150 to +0.453); 19 units, like 5.8 equal ones; widened (+0.059 to +0.558), lower end over five seeds +0.049 to +0.067
+opposite sides 2019-2020, days: -0.599 (-0.849 to -0.089); 11 units, like 3.9 equal ones; widened (-1.066 to +0.356), lower end over five seeds -1.072 to -1.056
+shared course 2017-2018, days: +0.563 (+0.199 to +0.610); 17 units, like 1.7 equal ones; widened (-0.172 to +0.659), lower end over five seeds -0.182 to -0.157
+shared course 2017-2018, runs of days: +0.563 (+0.119 to +0.604); 15 units, like 1.3 equal ones; widened (-0.447 to +0.657), lower end over five seeds -0.491 to -0.396
+opposite sides 2017-2018, days: -0.854 (-1.000 to -0.808); 7 units, like 2.0 equal ones; widened (-1.237 to -0.732), lower end over five seeds -1.248 to -1.218
+forecast of course, G2, weeks: +0.132 (+0.089 to +0.168); 50 units, like 6.9 equal ones; widened (+0.075 to +0.179), lower end over five seeds +0.075 to +0.077
+forecast of depth, G2, weeks: +0.096 (+0.017 to +0.197); 44 units, like 7.0 equal ones; widened (-0.011 to +0.233), lower end over five seeds -0.015 to -0.009
+forecast of pace, G2, weeks: +0.166 (+0.095 to +0.254); 60 units, like 13.1 equal ones; widened (+0.070 to +0.285), lower end over five seeds +0.067 to +0.072
+forecast of course, only whales too far to be the same, G2, weeks: +0.079 (+0.045 to +0.103); 19 units, like 3.0 equal ones; widened (+0.020 to +0.120), lower end over five seeds +0.018 to +0.022
+forecast of depth, only whales too far to be the same, G2, weeks: +0.015 (-0.002 to +0.042); 18 units, like 3.3 equal ones; widened (-0.012 to +0.058), lower end over five seeds -0.013 to -0.012
+forecast of pace, only whales too far to be the same, G2, weeks: +0.071 (+0.005 to +0.162); 34 units, like 8.2 equal ones; widened (-0.030 to +0.210), lower end over five seeds -0.031 to -0.029

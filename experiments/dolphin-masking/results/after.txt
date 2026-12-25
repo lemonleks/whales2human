@@ -1,0 +1,80 @@
+1. Loss by dolphin clicks, finer
+       1 to     75   +0.302 (+0.269 to +0.332)   pieces 31948, with whale 2108
+      75 to    125   +0.271 (+0.236 to +0.308)   pieces 24451, with whale 1980
+     125 to    200   +0.239 (+0.205 to +0.272)   pieces 17502, with whale 1667
+     200 to    500   +0.282 (+0.248 to +0.315)   pieces 29333, with whale 2596
+     500 to   1000   +0.312 (+0.276 to +0.349)   pieces 18382, with whale 1427
+    1000 to   3000   +0.352 (+0.307 to +0.394)   pieces 19681, with whale 1455
+    3000 to  10000   +0.507 (+0.455 to +0.563)   pieces 9825, with whale 534
+   10000 to 1000000000   +0.542 (+0.380 to +0.689)   pieces 1840, with whale 75
+2. Loss by dolphin kind (pieces with that name alone, and with two or more dolphin names)
+  common       +0.364 (+0.338 to +0.390)   pieces 93476, with whale 6293
+  Risso 1      +0.218 (+0.172 to +0.266)   pieces 24761, with whale 2808
+  Risso 2      +0.237 (+0.177 to +0.296)   pieces 8012, with whale 952
+  pilot        +0.256 (+0.207 to +0.306)   pieces 24768, with whale 1590
+  two or more  +0.188 (+0.092 to +0.282)   pieces 1947, with whale 199
+3. Loss by length of the visit
+   1 to  1 pieces +0.240 (+0.185 to +0.297)   pieces 5228, with whale 458
+   2 to  3 pieces +0.295 (+0.235 to +0.354)   pieces 7883, with whale 639
+   4 to 12 pieces +0.299 (+0.268 to +0.329)   pieces 46216, with whale 3608
+  13 to 36 pieces +0.317 (+0.283 to +0.349)   pieces 93637, with whale 7137
+4. Quiet pieces inside a visit, between dolphin pieces
+  all           +0.027 (-0.007 to +0.059)   pieces 81254, with whale 8430
+5. Loss by place in the visit (visits of 4 pieces and more)
+  dolphin piece 1 from the start +0.274 (+0.242 to +0.302)   pieces 16093, with whale 1297
+  dolphin piece 2 from the start +0.332 (+0.301 to +0.365)   pieces 16093, with whale 1189
+  dolphin piece 3 from the start +0.309 (+0.276 to +0.342)   pieces 15116, with whale 1151
+  dolphin piece 3 from the end   +0.299 (+0.262 to +0.334)   pieces 15116, with whale 1165
+  dolphin piece 2 from the end   +0.255 (+0.221 to +0.289)   pieces 16093, with whale 1311
+  dolphin piece 1 from the end   +0.234 (+0.199 to +0.267)   pieces 16093, with whale 1351
+6. Step test with other limits, and by recorder left out
+  under 200, 1000 or more: +0.111 (+0.011 to +0.204)   steps 4180
+    up alone   +0.139 (+0.007 to +0.259)   down alone +0.080 (-0.044 to +0.199)
+    without one recorder: HZ +0.132 OC +0.098 NC +0.108 BC +0.103 WC +0.117 NFC +0.121 HAT +0.104 GS +0.111 BP +0.110 BS +0.108 JAX +0.109
+  under 100, 1000 or more: +0.165 (+0.025 to +0.282)   steps 2168
+  under 200, 2000 or more: +0.033 (-0.146 to +0.166)   steps 1545
+  under 300, 1000 or more: +0.148 (+0.074 to +0.224)   steps 5753
+  under 200, 500 or more: +0.104 (+0.045 to +0.164)   steps 10434
+  under 500, 1000 or more: +0.113 (+0.055 to +0.171)   steps 8750
+7. Delay: light pieces just after a heavy one against light pieces just before a heavy one
+  loss after against before +0.052 (-0.135 to +0.207)
+8. Whales heard on both sides: short visits with a whale in the piece before and in the piece after
+   share of pieces between them with a whale: real, usual days
+   1 to 1 pieces: 323/390 = 0.828   usual 3430/3814 = 0.899   loss +0.079 (+0.038 to +0.124)
+   2 to 3 pieces: 401/541 = 0.741   usual 4580/5299 = 0.864   loss +0.142 (+0.091 to +0.201)
+   4 to 6 pieces: 702/1023 = 0.686   usual 8142/9732 = 0.837   loss +0.180 (+0.126 to +0.231)
+9. By how loud (many) the whales are: mean count in the 12 pieces beside the visit, whales in 3 or more of them
+     0 to          100: 0.197 usual 0.378   loss +0.478 (+0.428 to +0.525)  visits 1288
+          light pieces only: loss against the same usual +0.440 (+0.382 to +0.498)
+          heavy pieces only: loss against the same usual +0.563 (+0.465 to +0.643)
+   100 to          200: 0.355 usual 0.541   loss +0.344 (+0.304 to +0.380)  visits 1523
+          light pieces only: loss against the same usual +0.285 (+0.240 to +0.327)
+          heavy pieces only: loss against the same usual +0.477 (+0.416 to +0.539)
+   200 to          500: 0.523 usual 0.657   loss +0.205 (+0.151 to +0.260)  visits 1003
+          light pieces only: loss against the same usual +0.142 (+0.090 to +0.197)
+          heavy pieces only: loss against the same usual +0.342 (+0.258 to +0.435)
+   500 to   1000000000: 0.628 usual 0.753   loss +0.166 (+0.081 to +0.253)  visits 436
+          light pieces only: loss against the same usual +0.109 (+0.019 to +0.200)
+          heavy pieces only: loss against the same usual +0.337 (+0.215 to +0.447)
+10. Clicks counted in the pieces that keep the whale: median during, median beside the visit
+    173.0 131.0   total whale clicks per piece: during 24.17  beside, same visits' weight 30.0593664105458
+11. The whole table: how often does a piece carry 1, 2, 3.. of these five names?
+    [2390788  812518   65685    1151       9]
+    recorded pieces with listed dolphins: 0.200
+12. Second count by plain loops, Nantucket and Hatteras
+    NC: visits 2908, whale pieces 2847, loss +0.356
+    HAT: visits 2172, whale pieces 1215, loss +0.201
+13. Are some 'dolphin visits' made of misnamed whale clicks? Then whales would be commoner beside them than on usual days
+   visits of 1 to 1 pieces, under 200 clicks: 3816, beside against usual +1.011 (+0.937 to +1.094)   loss +0.249 (+0.192 to +0.308)   pieces 3816, with whale 338
+   visits of 1 to 1 pieces, under 1000000000 clicks: 5228, beside against usual +1.032 (+0.970 to +1.100)   loss +0.240 (+0.181 to +0.294)   pieces 5228, with whale 458
+   visits of 2 to 3 pieces, under 1000000000 clicks: 3406, beside against usual +1.045 (+0.964 to +1.134)   loss +0.295 (+0.237 to +0.350)   pieces 7883, with whale 639
+   visits of 4 to 36 pieces, under 1000000000 clicks: 16093, beside against usual +0.965 (+0.918 to +1.011)   loss +0.311 (+0.287 to +0.335)   pieces 139853, with whale 10745
+14. All visits, also those over 3 h: a dolphin piece against the quiet piece next to it (starts and ends of clicking, equal weight)
+   all        +0.181 (+0.165 to +0.197)   changes 263826
+   up to 3 h  +0.203 (+0.183 to +0.223)   changes 119248
+   over 3 h   +0.165 (+0.148 to +0.185)   changes 144578
+   dolphin pieces: {'scored': 152964, 'all': 652870, 'in visits over 3 h': 466859}
+15. The other way round: are dolphins named less while sperm whales click? Pieces inside a visit, whale piece against the whale-free piece next to it
+    loss of the dolphin name +0.159 (+0.138 to +0.179)  changes 10716
+16. A scout's count of common dolphin arrivals (5,260) and ours, with other readings of 'an hour'
+    quiet 11, recorded 35: 5507    quiet 11, recorded 36: 5507    quiet 11, recorded 37: 5507    quiet 12, recorded 35: 5267    quiet 12, recorded 36: 5267    quiet 12, recorded 37: 5267    quiet 13, recorded 35: 5018    quiet 13, recorded 36: 5018    quiet 13, recorded 37: 5018

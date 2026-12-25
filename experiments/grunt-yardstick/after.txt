@@ -1,0 +1,36 @@
+1. odds in the same situation, females drawn again
+  friendly: x0.63 (0.18 to 1.99); acts 286, in mixed situations 47
+  gives way: x0.30 (0.21 to 0.42); acts 2637, in mixed situations 851
+  caller: x4.53 (3.12 to 7.88); acts 2377, in mixed situations 1304
+2. does the caller only take the turn? friendly act of the other, approaches in which neither the caller acted friendly nor the other gave way
+  2.16% without, 1.22% with (-3.03 to +0.88), p 0.1898, odds x0.54 (0.07 to 2.38), 1896 rows
+   caller, only if the other did not give way: 19.2% without, 46.8% with (+20.46 to +35.20), p 0.0002
+3. each kind of friendly act
+  caller, friendly to the other: 1167 acts; same pair 9.42 to 12.19%, +0.35 to +5.61, p 0.0044; unseen pairs +0.28% (-0.24 to +0.79)
+  caller, handles the infant: 1210 acts; same pair 5.41 to 30.53%, +19.44 to +31.48, p 0.0002; unseen pairs +11.96% (+7.81 to +16.79)
+  other, friendly to the caller: 259 acts; same pair 1.07 to 0.49%, -1.46 to +0.16, p 0.0540; unseen pairs +0.10% (-0.12 to +0.27)
+  other, handles the infant: 27 acts; same pair 0.14 to 0.28%, -0.35 to +0.67, p 0.5356; unseen pairs -0.01% (-0.14 to +0.12)
+  other, grunts back: 508 acts; same pair 3.47 to 3.16%, -1.90 to +1.44, p 0.6180; unseen pairs +0.04% (-0.20 to +0.26)
+  other, threatens: 21 acts; same pair 0.02 to 0.13%, -0.06 to +0.65, p 0.3504; unseen pairs -0.02% (-0.21 to +0.18)
+  caller threatens: 137 acts; same pair 1.31 to -0.00%, -2.32 to -0.55, p 0.0002; unseen pairs +0.37% (+0.04 to +0.73)
+4. without any one female: gain on unseen pairs, lowest and highest (forecasts not fitted again)
+  friendly: +0.07%, +0.05 to +0.11%; every caller weighted alike -0.25% (median +0.12%)
+  gives way: +3.49%, +3.22 to +3.69%; every caller weighted alike +2.81% (median +3.13%)
+  caller: +7.85%, +7.34 to +8.25%; every caller weighted alike +7.63% (median +8.00%)
+5. would the test have noticed at the real, lower rate of friendly acts? 200 made-up tables each
+  friendly acts x1.0: SHOWN 0.0%, friendly acts 2.0% of approaches, odds in the same situation x1.02, as low as the real one in 4.5%
+  friendly acts x1.5: SHOWN 7.0%, friendly acts 2.4% of approaches, odds in the same situation x1.52, as low as the real one in 0.0%
+  friendly acts x2.0: SHOWN 59.0%, friendly acts 2.7% of approaches, odds in the same situation x2.01, as low as the real one in 0.0%
+  friendly acts x3.0: SHOWN 99.5%, friendly acts 3.2% of approaches, odds in the same situation x3.05, as low as the real one in 0.0%
+  friendly acts x5.0: SHOWN 100.0%, friendly acts 4.3% of approaches, odds in the same situation x5.05, as low as the real one in 0.0%
+6. the published odds for a friendly act of the other in olive baboons (x1.59) at the base rate of each whale test
+  odds x1.59: 80% or more in 1 of 24, median 39%
+  odds x2.89: 80% or more in 17 of 24, median 92%
+  odds x3.33: 80% or more in 17 of 24, median 97%
+  odds x4.53: 80% or more in 18 of 24, median 100%
+7. what gain on unseen pairs can so rare an act give? 8 made-up tables each at the real rate
+  friendly acts x1.0: -0.04% (-0.07 to +0.03)
+  friendly acts x1.5: +0.09% (-0.09 to +0.25)
+  friendly acts x2.0: +0.32% (+0.01 to +0.54)
+  friendly acts x3.0: +0.99% (+0.56 to +1.38)
+  friendly acts x5.0: +2.66% (+2.02 to +3.38)

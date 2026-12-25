@@ -9,6 +9,8 @@ Owner @abarsegov, with a Claude Code agent. [#1522](https://github.com/DenisSerg
 
 The [plan](../experiments/adeon/season-plan.md) was frozen before any sound of the new season was read, and changed in the open before scoring. The comparison with the pooled course was made **after scoring**, so read it as exploratory.
 
+> **Corrected on 2026-12-23, verdict unchanged.** Our programs made whales slightly too near, as @GusevV1987 found. With the right range the first planned test gives +0.116 (0.057 to 0.255) and not +0.114 (0.045 to 0.285), the second still fails, +0.044 (-0.039 to 0.242). The numbers below are as first scored: [all numbers again](../experiments/adeon/range-fix.md).
+
 ![Whales near one lander shared a course in all three seasons. The neighbours' movement goes with a whale's next two minutes, also given the course heard before, but adds nothing we can detect beyond one course pooled from both.](../experiments/adeon/season.png)
 
 ## A season nobody here had opened

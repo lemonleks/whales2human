@@ -1,0 +1,18 @@
+MC clicks a second in bins with clicks, 10, 50, 90%: 0.01 0.12 1.16
+  any click          -20% (-24 to -16), heard in 32.3% of bins at the sides
+  up to 1 a second   -18% (-22 to -13), heard in 28.6% of bins at the sides
+  1 to 2             -31% (-46 to -12), heard in 2.2% of bins at the sides
+  2 to 4             -45% (-65 to -22), heard in 1.1% of bins at the sides
+  more than 4        -73% (-89 to -48), heard in 0.3% of bins at the sides
+GC clicks a second in bins with clicks, 10, 50, 90%: 0.01 0.07 0.83
+  any click          -19% (-25 to -13), heard in 14.4% of bins at the sides
+  up to 1 a second   -17% (-24 to -10), heard in 13.2% of bins at the sides
+  1 to 2             -30% (-58 to +5), heard in 0.7% of bins at the sides
+  2 to 4             -37% (-72 to +18), heard in 0.4% of bins at the sides
+  more than 4        -79% (-100 to -43), heard in 0.1% of bins at the sides
+DT clicks a second in bins with clicks, 10, 50, 90%: 0.00 0.04 0.60
+  any click          +11% (+2 to +20), heard in 6.3% of bins at the sides
+  up to 1 a second   +11% (+0 to +23), heard in 5.8% of bins at the sides
+  1 to 2             +0% (-49 to +83), heard in 0.3% of bins at the sides
+  2 to 4             +37% (-50 to +178), heard in 0.1% of bins at the sides
+  more than 4        -100% (-100 to -100), heard in 0.0% of bins at the sides

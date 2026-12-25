@@ -23,7 +23,7 @@ FULL = (0.515, 0.026, 0.382)  # frozen forecast from neighbours, own last window
 def sideways(x, depth, dur):
     """Per 30 s window: sideways speed m/s, its standard error, bearing rad, horizontal range m. NaN when not usable."""
     t, a = x["t"], np.unwrap(np.radians(x["az"]))
-    h = np.sqrt(np.maximum(x["r"] ** 2 - (depth - x["dep"]) ** 2, 0))
+    h = x["r"]                                                              # lander.locate gives the horizontal range
     v = np.full((int(dur // STEP), 4), np.nan)
     for k in range(len(v)):
         m = (t >= k * STEP) & (t < (k + 1) * STEP)

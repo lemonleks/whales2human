@@ -1,0 +1,26 @@
+2023 and 2024: 5725 recordings, 14143 hunting whales, 570 callers
+1. calls of the hunting whales = rate of the day x N ** g
+   decides                                      g 0.33 (-0.10 to 0.78), 167 calls, 82 weeks  NOT MORE in company, FEWER for each whale, one voice not excluded
+   inside 6 hours                               g 0.55 (-0.00 to 1.19), 167 calls, 82 weeks
+   inside a week                                g 0.51 (0.06 to 0.98), 167 calls, 82 weeks
+   a hunting whale within 15 degrees            g 0.35 (-0.14 to 0.87), 159 calls, 82 weeks
+   rows of 7 slow clicks or more                g 0.21 (-0.30 to 0.75), 103 calls, 82 weeks
+   directions closer than 30 degrees are one    g 0.99 (0.36 to 1.62), 167 calls, 82 weeks
+   long recordings only                         g 0.13 (-0.28 to 0.61), 147 calls, 82 weeks
+   2023 alone                                   g -0.13 (-0.58 to 0.27), 95 calls, 43 weeks
+   2024 alone                                   g 0.99 (0.15 to 1.96), 72 calls, 39 weeks
+   hunting whales in a recording, their calls for 100 of them, calls of other whales for 100 recordings
+   1   1144 recordings   1.1   8.1
+   2   1262 recordings   1.3   8.3
+   3   1069 recordings   1.6   6.8
+   4    778 recordings   0.9   5.6
+   5    442 recordings   1.0   9.3
+   6+   292 recordings   0.9   6.2
+2. the published score: odds of slow clicks for each other whale
+   seen x1.03 (0.87 to 1.22), 421 sets
+   expected if each at its own pace, g = 1: x0.97 (95% of studies 0.85 to 1.11)
+   expected if one voice, g = 0: x0.74 (95% of studies 0.65 to 0.86)
+3. the line of the published figure
+   662 long recordings with one hunting whale: slow clicks in 9.4% (6.8% to 11.9%), 68 callers, of them this whale 18.0% (7.7% to 29.4%): most are OTHERS
+   this whale makes slow clicks in 1.8% (0.7% to 3.2%)
+   expected with six, as the published line has it 44.6% (34.6% to 53.3%), if each further whale adds its own calls only 17.4% (11.0% to 24.2%), seen with six or more 11.2% (6.7% to 16.3%)

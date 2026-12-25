@@ -1,0 +1,55 @@
+651 attempts, 30 dates; 296 count, starter flew in 276 by the list of fliers, 275 by the column FocalFlight
+PART 1. The plan
+A, starter is in the list of fliers
+  61 records, 22 dates, 44 birds, 53 departures
+  flew: with 22 of 28, without 5 of 33
+  extra share +0.509 (+0.273 to +0.744), p 0.0009; error taken off +24.5% (-4.7% to +50.3%)
+A, starter flew by the column FocalFlight (as the program under review reads it)
+  60 records, 21 dates, 43 birds, 52 departures
+  flew: with 22 of 28, without 5 of 32
+  extra share +0.497 (+0.247 to +0.743), p 0.0016; error taken off +22.8% (-8.1% to +48.9%)
+B
+  598 records, 30 dates, 124 birds, 201 departures
+  flew: with 54 of 93, without 226 of 505
+  extra share +0.108 (+0.009 to +0.202), p 0.0558; error taken off +0.4% (-1.7% to +2.4%)
+A, unnamed fliers allowed
+  94 records, 26 dates, 57 birds, 80 departures
+  flew: with 39 of 48, without 9 of 46
+  extra share +0.536 (+0.343 to +0.734), p 0.0001; error taken off +29.1% (+5.3% to +50.8%)
+PART 2. Attacks, chosen after the score
+2a. Neighbours counted as no companion whom other columns of the table show to be mate or family
+  attempt 161, answered, flew; attempt 281: the only caller, and the family caller is "Mate"
+  attempt 252, answered, flew; attempt 281: the only caller, and the family caller is "Mate"
+  attempt 349, answered, flew; attempt 349: flew together, "0" fliers from outside the family, note "One pair"
+  attempt 393, answered, flew; attempt 393: flew together, "0" fliers from outside the family, note "Family"
+  attempt 444, answered, flew; attempt 444: flew together, "0" fliers from outside the family, note "1 pair"
+A without them
+  55 records, 21 dates, 40 birds, 48 departures
+  flew: with 17 of 23, without 5 of 32
+  extra share +0.498 (+0.248 to +0.735), p 0.0018; error taken off +21.4% (-9.8% to +48.8%)
+A without them, the "2 unpaired" of attempt 612 and the third bird of the "Trio" of attempt 41 (attempt 101)
+  53 records, 20 dates, 38 birds, 46 departures
+  flew: with 16 of 22, without 4 of 31
+  extra share +0.514 (+0.241 to +0.778), p 0.0025; error taken off +22.8% (-10.3% to +50.0%)
+B without them
+  592 records, 30 dates, 124 birds, 200 departures
+  flew: with 54 of 93, without 220 of 499
+  extra share +0.105 (+0.008 to +0.197), p 0.0588; error taken off +0.4% (-1.7% to +2.4%)
+2b. Did any OTHER bird that is no companion of the starter fly? (A without the kin of 2a)
+ yes: 27 records, with 12 of 17, without 5 of 10
+  27 records, 14 dates, 22 birds, 21 departures
+  flew: with 12 of 17, without 5 of 10
+  extra share +0.159 (-0.112 to +0.503), p 0.3118; error taken off -10.6% (-38.1% to +7.3%)
+ no: 28 records, with 5 of 6, without 0 of 22
+  28 records, 13 dates, 24 birds, 27 departures
+  flew: with 5 of 6, without 0 of 22
+  extra share +0.807 (+0.732 to +0.983), p 0.0002; error taken off +68.9% (+57.5% to +91.4%)
+ both kinds in one fit, "another unrelated bird flew" (yes or no) held equal as well
+  extra share +0.434, p 0.0145
+  starter flew all alone: with 0 of 0, without 0 of 10
+2c. Share of draws of k dates that show A at p < .05: dates drawn without and with putting back
+   5 dates: without 0%, with 0%
+   8 dates: without 40%, with 46%
+  10 dates: without 60%, with 60%
+  15 dates: without 98%, with 86%
+  21 dates: without 100%, with 96%

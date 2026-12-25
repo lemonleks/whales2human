@@ -1,0 +1,15 @@
+rows 12273, used 12215, with a grunt 3386, females 64, callers 61, directed pairs 1717, pairs 987
+situations with and without a grunt 1025, rows 4707, grunts 2283
+
+other friendly: 0.0077 with, 0.0294 without
+  same situation 1.21 to 0.77%, -0.44 points (-1.40 to +0.44), p 0.2136, odds x0.63, 47 acts
+  the same if the other did not give way -0.79 points (-1.94 to +0.30), p 0.0616, 3589 rows
+  taken off on unseen pairs, three ways of making the ten parts: +0.05%, +0.05%, +0.06% (first: -0.16 to +0.21)
+
+other gives way: 0.0981 with, 0.2611 without
+  same situation 23.97 to 10.46%, -13.51 points (-17.90 to -9.29), p 0.0004, odds x0.30, 851 acts
+  taken off on unseen pairs, three ways of making the ten parts: +3.49%, +3.44%, +3.48% (first: +2.00 to +4.81)
+
+caller friendly: 0.4232 with, 0.1069 without
+  same situation 14.83 to 42.71%, +27.88 points (+22.23 to +34.42), p 0.0004, odds x4.53, 1304 acts
+  taken off on unseen pairs, three ways of making the ten parts: +7.89%, +7.75%, +7.79% (first: +5.13 to +11.52)

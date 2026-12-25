@@ -1,0 +1,102 @@
+== 2017: recorders 42
+1. PLANNED, recomputed
+  T-2757, +1 to +4: 634, weeks 43, heard 12274, expected 14703, missing +0.165 (+0.023 to +0.276)
+  T-2757, quiet hours: 545, weeks 41, heard 8998, expected 10055, missing +0.105 (-0.033 to +0.236)
+  T-2757, mirror: 613, weeks 43, heard 13685, expected 13919, missing +0.017 (-0.035 to +0.083)
+  T-2706, hour after: 365, weeks 44, heard 1906, expected 1794, missing -0.063 (-0.204 to +0.060)
+  T-2706, mirror: 352, weeks 42, heard 1905, expected 1847, missing -0.032 (-0.189 to +0.127)
+  curve
+  visits 611
+  ship there: 611, weeks 44, heard 6884, expected 8300, missing +0.171 (+0.019 to +0.264)
+  +1: 586, weeks 43, heard 3083, expected 3176, missing +0.029 (-0.118 to +0.165)
+  +2: 553, weeks 41, heard 2624, expected 3154, missing +0.168 (+0.002 to +0.331)
+  +3: 531, weeks 39, heard 2819, expected 2884, missing +0.023 (-0.220 to +0.233)
+  +4 to +6: 414, weeks 34, heard 5355, expected 6898, missing +0.224 (+0.099 to +0.366)
+  +7 to +12: 274, weeks 24, heard 9170, expected 10805, missing +0.151 (+0.051 to +0.258)
+2. What the page leaves out
+  by the nearest ship in the first hour, and never nearer than 3 km up to +4
+    under 3 km: 258, weeks 33, heard 5673, expected 6564, missing +0.136 (-0.069 to +0.295)
+    3 to 5 km: 376, weeks 43, heard 6601, expected 8139, missing +0.189 (+0.075 to +0.290)
+    never nearer than 3 km: 274, weeks 40, heard 4848, expected 5899, missing +0.178 (+0.017 to +0.325)
+  hours +1 to +4 with a ship there: 704, weeks 38, heard 2878, expected 4185, missing +0.312 (+0.162 to +0.414)
+  hours +1 to +4 without: 1832, weeks 41, heard 9396, expected 10518, missing +0.107 (-0.033 to +0.235)
+  share of the expected minutes that lies in hours with a ship: 0.28
+  same arrivals: missing HOURS with porpoises +0.084, missing porpoise MINUTES +0.165
+  without any one week +0.141 to +0.211; the 7 weeks with most expected minutes hold 0.75 of them
+  all hours: missing hours with porpoises / missing porpoise minutes / number of hours
+    within 3 km: 0 to 30 min +0.14 / +0.18 / 521; 30 to 75 min +0.30 / +0.51 / 6921; 75 to 150 min +0.54 / +0.66 / 1440; 150 to 300 min +0.68 / +0.84 / 327; 300 to more min +1.00 / +1.00 / 4
+    3 to 5 km: 0 to 30 min +0.02 / +0.02 / 4888; 30 to 75 min +0.08 / +0.28 / 13378; 75 to 150 min +0.20 / +0.37 / 3549; 150 to 300 min +0.21 / +0.04 / 782; 300 to more min -0.64 / -0.32 / 9
+    these losses put on the ship hours of the scored arrivals (nothing lost once the ship is gone): missing over +1 to +4, by the hours line +0.035, by the minutes line +0.073
+  all hours, without hours with a ship under 1 km as in the paper: missing hours with porpoises / missing porpoise minutes / number of hours
+    within 3 km: 0 to 30 min +0.09 / +0.13 / 357; 30 to 75 min +0.26 / +0.50 / 5328; 75 to 150 min +0.49 / +0.64 / 994; 150 to 300 min +0.52 / +0.72 / 159; 300 to more min +nan / +nan / 0
+    3 to 5 km: 0 to 30 min +0.02 / +0.02 / 4882; 30 to 75 min +0.08 / +0.28 / 13242; 75 to 150 min +0.20 / +0.36 / 3364; 150 to 300 min +0.21 / +0.01 / 699; 300 to more min -0.64 / -0.32 / 9
+    these losses put on the ship hours of the scored arrivals (nothing lost once the ship is gone): missing over +1 to +4, by the hours line +0.032, by the minutes line +0.071
+== 2018+2019: recorders 81
+1. PLANNED, recomputed
+  T-2757, +1 to +4: 1278, weeks 102, heard 28088, expected 27098, missing -0.037 (-0.116 to +0.044)
+  T-2757, quiet hours: 1101, weeks 102, heard 19440, expected 18605, missing -0.045 (-0.129 to +0.040)
+  T-2757, mirror: 1282, weeks 99, heard 26694, expected 27143, missing +0.017 (-0.060 to +0.101)
+  T-2706, hour after: 659, weeks 98, heard 3245, expected 3139, missing -0.034 (-0.142 to +0.068)
+  T-2706, mirror: 684, weeks 96, heard 3182, expected 3230, missing +0.015 (-0.087 to +0.122)
+  curve
+  visits 1270
+  ship there: 1270, weeks 102, heard 18034, expected 18517, missing +0.026 (-0.051 to +0.107)
+  +1: 1216, weeks 102, heard 6582, expected 6555, missing -0.004 (-0.097 to +0.086)
+  +2: 1174, weeks 102, heard 6085, expected 6320, missing +0.037 (-0.074 to +0.142)
+  +3: 1121, weeks 101, heard 6166, expected 5901, missing -0.045 (-0.159 to +0.069)
+  +4 to +6: 873, weeks 96, heard 15290, expected 14490, missing -0.055 (-0.178 to +0.066)
+  +7 to +12: 528, weeks 91, heard 17608, expected 18433, missing +0.045 (-0.070 to +0.153)
+2. What the page leaves out
+  by the nearest ship in the first hour, and never nearer than 3 km up to +4
+    under 3 km: 558, weeks 93, heard 12061, expected 12061, missing -0.000 (-0.118 to +0.105)
+    3 to 5 km: 720, weeks 95, heard 16027, expected 15037, missing -0.066 (-0.162 to +0.032)
+    never nearer than 3 km: 463, weeks 92, heard 10021, expected 9754, missing -0.027 (-0.152 to +0.099)
+  hours +1 to +4 with a ship there: 1557, weeks 96, heard 7795, expected 7672, missing -0.016 (-0.120 to +0.086)
+  hours +1 to +4 without: 3555, weeks 102, heard 20293, expected 19426, missing -0.045 (-0.132 to +0.042)
+  share of the expected minutes that lies in hours with a ship: 0.28
+  same arrivals: missing HOURS with porpoises +0.001, missing porpoise MINUTES -0.037
+  without any one week -0.051 to -0.017; the 7 weeks with most expected minutes hold 0.20 of them
+  all hours: missing hours with porpoises / missing porpoise minutes / number of hours
+    within 3 km: 0 to 30 min +0.03 / -0.03 / 3651; 30 to 75 min +0.11 / +0.17 / 14930; 75 to 150 min +0.21 / +0.22 / 6724; 150 to 300 min +0.38 / +0.45 / 2566; 300 to more min +0.34 / +0.51 / 316
+    3 to 5 km: 0 to 30 min +0.02 / +0.02 / 10427; 30 to 75 min +0.08 / +0.13 / 16716; 75 to 150 min +0.09 / +0.10 / 6376; 150 to 300 min +0.07 / +0.11 / 2861; 300 to more min +0.03 / +0.24 / 326
+    these losses put on the ship hours of the scored arrivals (nothing lost once the ship is gone): missing over +1 to +4, by the hours line +0.019, by the minutes line +0.024
+  all hours, without hours with a ship under 1 km as in the paper: missing hours with porpoises / missing porpoise minutes / number of hours
+    within 3 km: 0 to 30 min +0.07 / +0.01 / 2137; 30 to 75 min +0.10 / +0.14 / 11187; 75 to 150 min +0.14 / +0.13 / 3952; 150 to 300 min +0.32 / +0.31 / 1429; 300 to more min +0.32 / +0.35 / 143
+    3 to 5 km: 0 to 30 min +0.02 / +0.01 / 10293; 30 to 75 min +0.08 / +0.13 / 16190; 75 to 150 min +0.09 / +0.11 / 5597; 150 to 300 min +0.05 / +0.04 / 2306; 300 to more min -0.14 / -0.05 / 178
+    these losses put on the ship hours of the scored arrivals (nothing lost once the ship is gone): missing over +1 to +4, by the hours line +0.019, by the minutes line +0.022
+== 2017+2018+2019: recorders 99
+1. PLANNED, recomputed
+  T-2757, +1 to +4: 1966, weeks 144, heard 41170, expected 42552, missing +0.032 (-0.045 to +0.104)
+  T-2757, quiet hours: 1684, weeks 142, heard 28927, expected 29086, missing +0.005 (-0.072 to +0.079)
+  T-2757, mirror: 1940, weeks 141, heard 41151, expected 41734, missing +0.014 (-0.040 to +0.070)
+  T-2706, hour after: 1045, weeks 141, heard 5229, expected 5008, missing -0.044 (-0.125 to +0.039)
+  T-2706, mirror: 1048, weeks 137, heard 5087, expected 5093, missing +0.001 (-0.086 to +0.084)
+  curve
+  visits 1923
+  ship there: 1923, weeks 145, heard 25314, expected 27239, missing +0.071 (-0.003 to +0.140)
+  +1: 1839, weeks 144, heard 9812, expected 9878, missing +0.007 (-0.071 to +0.082)
+  +2: 1764, weeks 142, heard 8788, expected 9620, missing +0.086 (-0.002 to +0.173)
+  +3: 1684, weeks 139, heard 9067, expected 8912, missing -0.017 (-0.118 to +0.083)
+  +4 to +6: 1313, weeks 130, heard 20937, expected 21741, missing +0.037 (-0.067 to +0.133)
+  +7 to +12: 815, weeks 116, heard 27145, expected 29732, missing +0.087 (+0.001 to +0.162)
+2. What the page leaves out
+  by the nearest ship in the first hour, and never nearer than 3 km up to +4
+    under 3 km: 831, weeks 125, heard 18157, expected 18847, missing +0.037 (-0.073 to +0.138)
+    3 to 5 km: 1135, weeks 137, heard 23013, expected 23705, missing +0.029 (-0.055 to +0.107)
+    never nearer than 3 km: 765, weeks 132, heard 15200, expected 16049, missing +0.053 (-0.055 to +0.151)
+  hours +1 to +4 with a ship there: 2368, weeks 133, heard 10992, expected 12173, missing +0.097 (-0.012 to +0.196)
+  hours +1 to +4 without: 5496, weeks 142, heard 30178, expected 30379, missing +0.007 (-0.071 to +0.081)
+  share of the expected minutes that lies in hours with a ship: 0.29
+  same arrivals: missing HOURS with porpoises +0.031, missing porpoise MINUTES +0.032
+  without any one week +0.020 to +0.047; the 7 weeks with most expected minutes hold 0.26 of them
+  all hours: missing hours with porpoises / missing porpoise minutes / number of hours
+    within 3 km: 0 to 30 min +0.06 / +0.03 / 4172; 30 to 75 min +0.19 / +0.34 / 21857; 75 to 150 min +0.34 / +0.43 / 8165; 150 to 300 min +0.46 / +0.57 / 2893; 300 to more min +0.35 / +0.52 / 320
+    3 to 5 km: 0 to 30 min +0.02 / +0.02 / 15321; 30 to 75 min +0.08 / +0.21 / 30129; 75 to 150 min +0.13 / +0.23 / 9940; 150 to 300 min +0.11 / +0.12 / 3647; 300 to more min +0.01 / +0.23 / 335
+    these losses put on the ship hours of the scored arrivals (nothing lost once the ship is gone): missing over +1 to +4, by the hours line +0.027, by the minutes line +0.046
+  all hours, without hours with a ship under 1 km as in the paper: missing hours with porpoises / missing porpoise minutes / number of hours
+    within 3 km: 0 to 30 min +0.07 / +0.05 / 2494; 30 to 75 min +0.17 / +0.32 / 16521; 75 to 150 min +0.29 / +0.41 / 4947; 150 to 300 min +0.38 / +0.44 / 1588; 300 to more min +0.32 / +0.35 / 143
+    3 to 5 km: 0 to 30 min +0.02 / +0.01 / 15181; 30 to 75 min +0.08 / +0.21 / 29467; 75 to 150 min +0.13 / +0.23 / 8975; 150 to 300 min +0.09 / +0.05 / 3009; 300 to more min -0.16 / -0.07 / 187
+    these losses put on the ship hours of the scored arrivals (nothing lost once the ship is gone): missing over +1 to +4, by the hours line +0.025, by the minutes line +0.045
+== Expected loss from the paper, .37 to .02 at 9.8 ship minutes per square km, 2 km: one ship for the whole hour, missing hours with porpoises, by the shape of the line between
+  logit (the page): +0.159
+  cloglog (a link the paper names): +0.179

@@ -1,0 +1,5 @@
+both sets  2972 talks, 160 voyages, 1553 before, 1667 after, gain +0.071, p 0.021
+first set  2282 talks, 130 voyages, 1205 before, 1284 after, gain +0.063, p 0.061
+second set 690 talks, 30 voyages, 348 before, 383 after, gain +0.096, p 0.174
+95% range of the gain +0.013 to +0.129
+more than for finbacks in 100.0% of draws, a rise without a harpooned whale in 85.0% (90% asked of both)

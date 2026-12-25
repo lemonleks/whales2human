@@ -1,0 +1,36 @@
+A. nearest neighbour, no companion of the starter: answered or silent
+  MAIN                                                   60 records 21 dates | +0.497 (+0.242 to +0.740) p 0.0017 | error taken off +22.8% (-8.6 to +49.5) | flew: with the answer 22 of 28 (79%), without 5 of 32 (16%) | VERDICT yes
+  with its habit on other dates held equal               60 records 21 dates | +0.495 (+0.264 to +0.735) p 0.0017 | error taken off +22.8% (-8.3 to +48.8) | flew: with the answer 22 of 28 (79%), without 5 of 32 (16%)
+  mirror: habit on other dates in place of the answer    60 records 21 dates | -0.324 (-0.789 to +0.369) p 0.4184 | error taken off -3.8% (-10.0 to +2.9) | habit, not the answer
+  unnamed fliers allowed, not named = stayed             94 records 26 dates | +0.536 (+0.346 to +0.733) p 0.0005 | error taken off +29.5% (+6.7 to +51.7) | flew: with the answer 39 of 48 (81%), without 9 of 46 (20%)
+  one neighbour named only                               35 records 14 dates | +0.617 (+0.307 to +0.881) p 0.0062 | error taken off +38.5% (-24.6 to +69.1) | flew: with the answer 11 of 14 (79%), without 1 of 21 (5%)
+  starter not "Alone"                                    60 records 21 dates | +0.497 (+0.252 to +0.734) p 0.0017 | error taken off +22.8% (-7.9 to +48.9) | flew: with the answer 22 of 28 (79%), without 5 of 32 (16%)
+  each date left out: +0.451 to +0.597; dates up 17, down 4, level 0
+  each bird left out: +0.448 (leonidas) to +0.540 (julian)
+   3 dates drawn at random (about 7 records): seen at p < .05 in 0%
+   5 dates drawn at random (about 13 records): seen at p < .05 in 0%
+   8 dates drawn at random (about 25 records): seen at p < .05 in 37%
+  10 dates drawn at random (about 27 records): seen at p < .05 in 62%
+  15 dates drawn at random (about 43 records): seen at p < .05 in 98%
+  20 dates drawn at random (about 57 records): seen at p < .05 in 100%
+B. birds that answered, no companions of the starter: loud call too, or common call only
+  MAIN                                                  598 records 30 dates | +0.108 (+0.011 to +0.203) p 0.0547 | error taken off +0.4% (-1.7 to +2.4) | flew: with the answer 54 of 93 (58%), without 226 of 505 (45%) | VERDICT undecided
+  with its habit on other dates held equal              598 records 30 dates | +0.179 (+0.076 to +0.270) p 0.0070 | error taken off +0.4% (-1.7 to +2.4) | flew: with the answer 54 of 93 (58%), without 226 of 505 (45%)
+  mirror: habit on other dates in place of the answer   598 records 30 dates | -0.229 (-0.388 to -0.058) p 0.0152 | error taken off +0.6% (-1.0 to +2.1) | habit, not the answer
+  unnamed fliers allowed, not named = stayed           1115 records 30 dates | +0.116 (+0.053 to +0.176) p 0.0032 | error taken off +0.6% (-0.7 to +1.8) | flew: with the answer 101 of 156 (65%), without 491 of 959 (51%)
+  same bird with and without, same departure           +0.174 (+0.106 to +0.255) p 0.0002
+  after: of those that stayed, gone at the next one     305 records 24 dates | +0.064 (-0.163 to +0.264) p 0.5449 | error taken off +1.3% (-1.2 to +3.8) | flew: with the answer 26 of 38 (68%), without 126 of 267 (47%)
+  each date left out: +0.083 to +0.133; dates up 14, down 11, level 5
+  each bird left out: +0.087 (taras) to +0.128 (janosch)
+   3 dates drawn at random (about 58 records): seen at p < .05 in 0%
+   5 dates drawn at random (about 89 records): seen at p < .05 in 0%
+   8 dates drawn at random (about 161 records): seen at p < .05 in 2%
+  10 dates drawn at random (about 203 records): seen at p < .05 in 5%
+  15 dates drawn at random (about 308 records): seen at p < .05 in 12%
+  20 dates drawn at random (about 400 records): seen at p < .05 in 16%
+  25 dates drawn at random (about 498 records): seen at p < .05 in 21%
+C. every named neighbour in every attempt, companions too (the forecast that stands beside the whales; no vote)
+  all                                                   673 records 30 dates | +0.465 (+0.347 to +0.568) p 0.0002 | error taken off +14.5% (+6.7 to +21.8) | flew: with the answer 413 of 535 (77%), without 37 of 138 (27%)
+  companions                                            565 records 30 dates | +0.442 (+0.300 to +0.553) p 0.0005 | error taken off +11.5% (+3.9 to +18.9) | flew: with the answer 374 of 481 (78%), without 28 of 84 (33%)
+  no companions                                         108 records 28 dates | +0.496 (+0.312 to +0.680) p 0.0002 | error taken off +23.2% (+3.5 to +42.2) | flew: with the answer 39 of 54 (72%), without 9 of 54 (17%)
+  companions beside a starter that flew, all fliers named: flew: with the answer 231 of 236 (98%), without 17 of 20 (85%)

@@ -1,0 +1,25 @@
+T-368  buzz-direction         units   4 30/258 v 21/153 odds 0.82 (0.46-1.49) z -0.62 fisher up 0.7829 down 0.3170  excl4.53 excl .30 FEW
+F05    fast-listener          units   4 0/9 v 2/28 odds 0.56 (0.02-12.70) z -0.82 fisher up 1.0000 down 0.5676  NOT excl 4.53 NOT excl .30 FEW
+T-131  matched-reply          units   7 192/243 v 180/223 odds 0.90 (0.57-1.42) z -0.46 fisher up 0.7166 down 0.3663  excl4.53 excl .30 
+T-11   overlap                units   7 12/24 v 12/24 odds 1.00 (0.33-3.03) z +0.00 fisher up 0.6134 down 0.6134  excl4.53 excl .30 
+T-179  repeated-buzz          units   4 85/560 v 44/272 odds 0.92 (0.62-1.37) z -0.37 fisher up 0.6848 down 0.3904  excl4.53 excl .30 FEW
+T-53   resurfacing            units   7 24/42 v 0/9 odds 25.16 (1.37-460.62) z +3.12 fisher up 0.0015 down 1.0000 NOTICED NOT excl 4.53 excl .30 
+T-420  return-competition     units   7 93/115 v 548/1136 odds 4.46 (2.77-7.17) z +6.67 fisher up 0.0000 down 1.0000 NOTICED NOT excl 4.53 excl .30 
+T-38   sixth-click            units   9 20/57 v 37/289 odds 3.68 (1.94-6.97) z +4.15 fisher up 0.0001 down 1.0000 NOTICED NOT excl 4.53 excl .30 
+T-403  size-reply             units   7 11/41 v 94/226 odds 0.53 (0.26-1.09) z -1.78 fisher up 0.9767 down 0.0521 NOTICED excl4.53 NOT excl .30 
+T-51   thirdvoice             units   5 29/56 v 48/132 odds 1.87 (1.00-3.50) z +1.97 fisher up 0.0360 down 0.9830 NOTICED excl4.53 excl .30 
+T-156  timing-risk            units   7 94/275 v 65/234 odds 1.35 (0.92-1.97) z +1.55 fisher up 0.0722 down 0.9507  excl4.53 excl .30 
+T-372  trio-effort            units   3 44/96 v 53/96 odds 0.69 (0.39-1.21) z -1.30 fisher up 0.9256 down 0.1241  excl4.53 excl .30 FEW
+T-191  surface-buzz           units   4 4/84 v 9/86 odds 0.46 (0.14-1.46) z -1.40 fisher up 0.9561 down 0.1332  excl4.53 NOT excl .30 FEW
+T-31   recipient-roll         units   5 148/304 v 13/33 odds 1.44 (0.70-2.97) z +1.01 fisher up 0.2033 down 0.8850  excl4.53 excl .30 
+T-335  caller-acceleration    units   7 14/45 v 41/159 odds 1.31 (0.64-2.69) z +0.71 fisher up 0.2974 down 0.8170  excl4.53 excl .30 
+T-386  voice-reply            units   6 32/84 v 39/74 odds 0.56 (0.30-1.04) z -1.84 fisher up 0.9775 down 0.0462 NOTICED excl4.53 NOT excl .30 
+T-426  second-sensor          units   6 7/54 v 37/270 odds 0.98 (0.42-2.29) z -0.15 fisher up 0.6293 down 0.5430  excl4.53 excl .30 
+T-500  phase-entry            units   7 3/70 v 2/70 odds 1.42 (0.27-7.45) z +0.46 fisher up 0.5000 down 0.8170  NOT excl 4.53 NOT excl .30 
+T-641  third-depth            units   3 65/115 v 52/117 odds 1.62 (0.97-2.71) z +1.84 fisher up 0.0437 down 0.9757 NOTICED excl4.53 excl .30 FEW
+T-211  long-return            units   7 8/9 v 3/25 odds 36.43 (4.60-288.44) z +4.23 fisher up 0.0001 down 1.0000 NOTICED NOT excl 4.53 excl .30 
+T-1317 unanswered             units  14 48/772 v 21/153 odds 0.41 (0.24-0.71) z -3.23 fisher up 0.9992 down 0.0021 NOTICED excl4.53 NOT excl .30 
+T-1832 type-change-turn       units   7 7/18 v 66/135 odds 0.68 (0.26-1.82) z -0.80 fisher up 0.8530 down 0.2936  excl4.53 NOT excl .30 
+T-2637 same-call-again        units  14 492/615 v 459/568 odds 0.95 (0.71-1.27) z -0.35 fisher up 0.6639 down 0.3910  excl4.53 excl .30 
+T01    within-tag-listener    units  12 0/58 v 5/261 odds 0.40 (0.02-7.31) z -1.06 fisher up 1.0000 down 0.3641  NOT excl 4.53 NOT excl .30 
+smallest possible one-sided p when the signs of whole dates or tag pairs are flipped is 1 in 2^units: above .05 for 6 ['T-368', 'F05', 'T-179', 'T-372', 'T-191', 'T-641']

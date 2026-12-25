@@ -1,0 +1,43 @@
+theories/current/pause-summary.md
+  109 numbers on 27 lines with a linked file: 98 found, 3 found rounded, 8 not found
+  not looked up: 40 years or days of a date, 32 numbers on lines without a linked file
+  63 links to files and folders here: 0 do not lead where they say, 0 lead to a folder or to a file that is not read, 2 lead to a file with more than 1000 different numbers, which is not used
+  line 16: 0.68 not on theories/current/one-whale-ranges.md  (but on theories/current/own-cycle-2018.md, linked on line 27; theories/current/may-own-cycle.md, linked on line 39; theories/current/known-callers.md, linked on line 53; and 11 more)
+  line 16: 0.43 not on theories/current/one-whale-ranges.md  (but on theories/current/own-cycle-2018.md, linked on line 27; theories/current/may-own-cycle.md, linked on line 39; theories/current/known-callers.md, linked on line 53; and 7 more)
+  line 16: 1.06 not on theories/current/one-whale-ranges.md  (but on theories/current/own-cycle-2018.md, linked on line 27; theories/current/may-own-cycle.md, linked on line 39; theories/current/known-callers.md, linked on line 53; and 5 more)
+  line 45: 7 not on theories/failed/who-adjusts.md  (but on theories/current/goodbye-control.md, linked on line 64; theories/current/may-own-cycle.md, linked on line 39; theories/failed/faint-groups.md, linked on line 30; and 20 more)
+  line 45: 36% not on theories/failed/who-adjusts.md  (but on theories/current/goodbye-control.md, linked on line 64; theories/current/may-own-cycle.md, linked on line 39; theories/failed/faint-groups.md, linked on line 30; and 8 more)
+  line 45: 58 not on theories/failed/who-adjusts.md  (but on theories/current/goodbye-control.md, linked on line 64; theories/current/may-own-cycle.md, linked on line 39; theories/current/cross-view-callers.md, linked on line 59)
+  line 45: 92% not on theories/failed/who-adjusts.md  (but on theories/current/goodbye-control.md, linked on line 64; theories/current/other-shortage.md, linked on line 50; theories/current/hidden-beat.md, linked on line 32)
+  line 45: 76% not on theories/failed/who-adjusts.md  (but on theories/current/goodbye-control.md, linked on line 64; theories/failed/recipient-clock.md, linked on line 51)
+theories/current/joining-summary.md
+  144 numbers on 28 lines with a linked file: 118 found, 20 found rounded, 6 not found
+  not looked up: 48 years or days of a date, 34 numbers on lines without a linked file
+  74 links to files and folders here: 0 do not lead where they say, 0 lead to a folder or to a file that is not read, 3 lead to a file with more than 1000 different numbers, which is not used
+  line 15: 2.10 not on theories/current/wearer-join-interval.md  (but on theories/current/may-wearer-join.md, linked on line 32; theories/current/remote-join.md, linked on line 61; theories/current/wearer-join.md, linked on line 32; and 6 more)
+  line 15: 1.51 not on theories/current/wearer-join-interval.md  (but on theories/current/may-wearer-join.md, linked on line 32; theories/current/remote-join.md, linked on line 61; theories/failed/last-round.md, linked on line 38; and 5 more)
+  line 15: 2.89 not on theories/current/wearer-join-interval.md  (but on theories/current/may-wearer-join.md, linked on line 32; theories/current/remote-join.md, linked on line 61; theories/current/wearer-join.md, linked on line 32; and 2 more)
+  line 18: 1.40 not on theories/current/one-whale-ranges.md  (but on theories/current/may-join.md, linked on line 62; theories/failed/overlap-tempo.md, linked on line 50; theories/failed/answering-alone.md, linked on line 56; and 10 more)
+  line 18: 1.65 not on theories/current/one-whale-ranges.md  (but on theories/current/may-join.md, linked on line 62; theories/current/may-wearer-join.md, linked on line 32; theories/failed/last-round.md, linked on line 38)
+  line 18: 0.76 not on theories/current/one-whale-ranges.md  (but on theories/current/may-join.md, linked on line 62; theories/failed/overlap-tempo.md, linked on line 50; theories/failed/answering-alone.md, linked on line 56; and 4 more)
+theories/current/coda-choice-summary.md
+  33 numbers on 9 lines with a linked file: 33 found, 0 found rounded, 0 not found
+  not looked up: 2 years or days of a date, 1 numbers on lines without a linked file
+  30 links to files and folders here: 0 do not lead where they say, 0 lead to a folder or to a file that is not read, 5 lead to a file with more than 1000 different numbers, which is not used
+theories/current/listener-summary.md
+  103 numbers on 27 lines with a linked file: 98 found, 2 found rounded, 3 not found
+  not looked up: 2 years or days of a date, 12 numbers on lines without a linked file
+  70 links to files and folders here: 0 do not lead where they say, 0 lead to a folder or to a file that is not read, 17 lead to a file with more than 1000 different numbers, which is not used
+  line 69: 318 not on theories/failure-map.md
+  line 69: 208 not on theories/failure-map.md
+  line 69: 110 not on theories/failure-map.md  (but on theories/current/date-weights.md, linked on line 20; theories/failed/buzz-next-move.md, linked on line 23; theories/failed/partner-silence.md, linked on line 30; and 2 more)
+theories/current/listener-map.md
+  5 numbers on 3 lines with a linked file: 5 found, 0 found rounded, 0 not found
+  not looked up: 0 years or days of a date, 86 numbers on lines without a linked file
+  9 links to files and folders here: 0 do not lead where they say, 0 lead to a folder or to a file that is not read, 1 lead to a file with more than 1000 different numbers, which is not used
+
+What a found number is worth
+  numbers of one or two digits: on a file linked on another line of the guide 4144 of 8571 (48%); still found with the last digit raised by one 167 of 247 (68%)
+  numbers of three digits or more: on a file linked on another line of the guide 770 of 4788 (16%); still found with the last digit raised by one 44 of 147 (30%)
+
+5 pages, 17 numbers or links to look at by hand.

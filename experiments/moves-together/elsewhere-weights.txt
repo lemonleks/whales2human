@@ -1,0 +1,56 @@
+same way, opposite ways, same less opposite
+ADEON 2017-2018+ADEON 2018-2019+AEON 2021-2025
+  up to 1.5 hours apart
+    root n                      +0.54 (+0.42 to +0.67)   +0.17 (+0.07 to +0.26)   +0.37 (+0.24 to +0.51)   2277 and 1322 pairs
+    every pair alike            +0.54 (+0.41 to +0.69)   +0.19 (+0.11 to +0.29)   +0.35 (+0.22 to +0.49)   2277 and 1322 pairs
+    every day alike             +0.54 (+0.41 to +0.70)   +0.14 (+0.02 to +0.27)   +0.41 (+0.23 to +0.59)   2277 and 1322 pairs
+    mean gap, every pair alike  +0.74 (+0.67 to +0.82)   +0.87 (+0.79 to +0.95)   -0.12 (-0.19 to -0.05)   2277 and 1322 pairs
+  one recording
+    root n                      +0.40 (+0.25 to +0.56)   +0.08 (-0.10 to +0.25)   +0.33 (+0.10 to +0.55)   255 and 163 pairs
+    every pair alike            +0.41 (+0.27 to +0.56)   +0.12 (-0.07 to +0.32)   +0.30 (+0.07 to +0.53)   255 and 163 pairs
+    every day alike             +0.38 (+0.22 to +0.55)   +0.04 (-0.15 to +0.21)   +0.34 (+0.11 to +0.58)   255 and 163 pairs
+    mean gap, every pair alike  +0.75 (+0.64 to +0.87)   +0.93 (+0.79 to +1.09)   -0.18 (-0.35 to -0.02)   255 and 163 pairs
+ADEON 2017-2018+ADEON 2018-2019
+  up to 1.5 hours apart
+    root n                      +0.42 (+0.28 to +0.59)   +0.26 (+0.14 to +0.38)   +0.16 (+0.03 to +0.32)   843 and 362 pairs
+    every pair alike            +0.38 (+0.23 to +0.54)   +0.27 (+0.17 to +0.40)   +0.10 (-0.01 to +0.22)   843 and 362 pairs
+    every day alike             +0.53 (+0.31 to +0.80)   +0.23 (+0.07 to +0.38)   +0.30 (+0.06 to +0.59)   843 and 362 pairs
+    mean gap, every pair alike  +0.49 (+0.42 to +0.59)   +0.57 (+0.47 to +0.69)   -0.08 (-0.18 to +0.02)   843 and 362 pairs
+  one recording
+    root n                      +0.28 (+0.12 to +0.46)   +0.30 (+0.12 to +0.50)   -0.02 (-0.23 to +0.19)   92 and 41 pairs
+    every pair alike            +0.25 (+0.11 to +0.43)   +0.30 (+0.13 to +0.48)   -0.05 (-0.23 to +0.16)   92 and 41 pairs
+    every day alike             +0.29 (+0.11 to +0.50)   +0.30 (+0.11 to +0.53)   -0.01 (-0.26 to +0.23)   92 and 41 pairs
+    mean gap, every pair alike  +0.53 (+0.42 to +0.68)   +0.57 (+0.39 to +0.78)   -0.04 (-0.23 to +0.14)   92 and 41 pairs
+AEON 2021-2025
+  up to 1.5 hours apart
+    root n                      +0.59 (+0.44 to +0.77)   +0.13 (+0.02 to +0.26)   +0.46 (+0.29 to +0.64)   1434 and 960 pairs
+    every pair alike            +0.64 (+0.46 to +0.85)   +0.16 (+0.05 to +0.29)   +0.47 (+0.31 to +0.67)   1434 and 960 pairs
+    every day alike             +0.55 (+0.39 to +0.73)   +0.11 (-0.04 to +0.27)   +0.44 (+0.22 to +0.66)   1434 and 960 pairs
+    mean gap, every pair alike  +0.89 (+0.82 to +0.97)   +0.98 (+0.89 to +1.06)   -0.09 (-0.17 to -0.01)   1434 and 960 pairs
+  one recording
+    root n                      +0.45 (+0.25 to +0.67)   +0.00 (-0.22 to +0.23)   +0.45 (+0.16 to +0.75)   163 and 122 pairs
+    every pair alike            +0.50 (+0.30 to +0.72)   +0.05 (-0.18 to +0.31)   +0.45 (+0.14 to +0.75)   163 and 122 pairs
+    every day alike             +0.41 (+0.20 to +0.63)   -0.04 (-0.27 to +0.17)   +0.45 (+0.16 to +0.75)   163 and 122 pairs
+    mean gap, every pair alike  +0.87 (+0.73 to +1.03)   +1.05 (+0.88 to +1.23)   -0.18 (-0.39 to +0.03)   163 and 122 pairs
+development
+  up to 1.5 hours apart
+    root n                      +0.35 (+0.21 to +0.53)   +0.29 (+0.09 to +0.56)   +0.05 (-0.22 to +0.30)   464 and 145 pairs
+    every pair alike            +0.28 (+0.15 to +0.47)   +0.18 (+0.00 to +0.41)   +0.10 (-0.14 to +0.35)   464 and 145 pairs
+    every day alike             +0.38 (+0.24 to +0.56)   +0.44 (+0.16 to +0.80)   -0.06 (-0.42 to +0.23)   464 and 145 pairs
+    mean gap, every pair alike  +0.46 (+0.39 to +0.56)   +0.61 (+0.44 to +0.80)   -0.15 (-0.32 to -0.01)   464 and 145 pairs
+  one recording
+    root n                      +0.14 (+0.02 to +0.27)   +0.46 (-0.25 to +1.61)   -0.32 (-1.46 to +0.41)   67 and 12 pairs
+    every pair alike            +0.15 (+0.05 to +0.26)   +0.46 (-0.24 to +1.57)   -0.30 (-1.41 to +0.41)   67 and 12 pairs
+    every day alike             +0.13 (-0.01 to +0.29)   +0.47 (-0.26 to +1.65)   -0.33 (-1.52 to +0.42)   67 and 12 pairs
+    mean gap, every pair alike  +0.49 (+0.36 to +0.66)   +0.90 (+0.47 to +1.45)   -0.41 (-0.96 to +0.04)   67 and 12 pairs
+Gulf of Maine, inner
+  up to 1.5 hours apart
+    root n                      +0.41 (+0.14 to +0.70)   +0.17 (-0.08 to +0.41)   +0.24 (-0.05 to +0.59)   557 and 252 pairs
+    every pair alike            +0.43 (+0.10 to +0.84)   +0.19 (-0.08 to +0.47)   +0.25 (-0.03 to +0.57)   557 and 252 pairs
+    every day alike             +0.38 (+0.11 to +0.70)   +0.15 (-0.12 to +0.39)   +0.23 (-0.10 to +0.64)   557 and 252 pairs
+    mean gap, every pair alike  +0.83 (+0.66 to +1.07)   +0.98 (+0.79 to +1.23)   -0.15 (-0.31 to +0.04)   557 and 252 pairs
+  one recording
+    root n                      +0.42 (-0.03 to +0.90)   -0.08 (-0.51 to +0.33)   +0.50 (-0.05 to +1.24)   61 and 28 pairs
+    every pair alike            +0.48 (+0.02 to +0.97)   -0.07 (-0.49 to +0.36)   +0.55 (+0.05 to +1.24)   61 and 28 pairs
+    every day alike             +0.34 (-0.14 to +0.83)   -0.10 (-0.55 to +0.31)   +0.44 (-0.18 to +1.22)   61 and 28 pairs
+    mean gap, every pair alike  +0.78 (+0.56 to +1.05)   +0.90 (+0.56 to +1.32)   -0.12 (-0.56 to +0.29)   61 and 28 pairs

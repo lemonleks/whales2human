@@ -64,6 +64,10 @@ In the test neither choice changes a verdict.
 - **A second program** that shares no code gives A, B and D again. It is by the same agent. @siriusfreak and a second analyst rebuilt all four from the plan. All of these start from the table of trains.
 - **The table against the sound.** [`rebuild.py`](../experiments/deep-gulf/rebuild.py) reads files drawn at random from the archive again and finds the same trains, 102 of 102 in 30 files ([output](../experiments/deep-gulf/rebuild.txt)). It uses our program, so it checks the table and not the method.
 
+## Another sea
+
+Off Dominica the same question is open: 0.01 (0.00 to 0.19) for recordings of one day in 2015 to 2023, with trains too short to say no ([T-2768](../theories/current/pace-one-day.md), @vectorvp, 25 December 2026).
+
 ## Weak points
 
 - "Different" rests on size alone, and [size is read with errors](#are-they-different-whales). Whales of one size are left out, though they may be different too.

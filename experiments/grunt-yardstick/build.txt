@@ -1,0 +1,32 @@
+penalty 3.0 {'friendly': 0.047777, 'gives way': 0.015314, 'caller': 0.071769}
+penalty 10.0 {'friendly': 0.04768, 'gives way': 0.015286, 'caller': 0.07167}
+penalty 30.0 {'friendly': 0.047631, 'gives way': 0.015285, 'caller': 0.071587}
+penalty 100.0 {'friendly': 0.047645, 'gives way': 0.01529, 'caller': 0.071575}
+olive, the other does something friendly: 16784 approaches, 2456 with a grunt; the act 0.102 with, 0.042 without
+  unseen pairs: squared error 0.04763 to 0.04714, taken off +1.04% (+0.09% to +1.99%); log loss +2.08%, 0.0059 bits an approach; better for 24 of 32 callers
+  same pair: 0.037 without, 0.099 with, +6.23 points (+3.59 to +9.40), p 0.0002, odds x2.89, r +0.114; 711 situations, 11460 rows, 2407 grunts
+  same pair, only if the other did not give way: 0.037 without, 0.100 with, +6.22 points (+3.49 to +9.39), p 0.0002; 11276 rows
+  verdict: REAL, SIZE OPEN
+olive, the other gives way or submits: 16784 approaches, 2456 with a grunt; the act 0.010 with, 0.017 without
+  unseen pairs: squared error 0.01528 to 0.01529, taken off -0.02% (-0.15% to +0.08%); log loss -0.12%, -0.0001 bits an approach; better for 23 of 32 callers
+  same pair: 0.015 without, 0.010 with, -0.43 points (-1.54 to +0.76), p 0.1462, odds x0.71, r -0.015; 711 situations, 11460 rows, 2407 grunts
+  verdict: no vote, NOT SHOWN
+olive, the caller herself does something friendly: 16784 approaches, 2456 with a grunt; the act 0.271 with, 0.046 without
+  unseen pairs: squared error 0.07159 to 0.06569, taken off +8.24% (+4.47% to +11.40%); log loss +10.00%, 0.0389 bits an approach; better for 30 of 32 callers
+  same pair: 0.050 without, 0.263 with, +21.31 points (+15.61 to +26.22), p 0.0002, odds x6.86, r +0.295; 711 situations, 11460 rows, 2407 grunts
+  verdict: no vote, REAL AND LARGE (range of the gain above 1%)
+
+only approaches with a second event within 30 s, as in the paper
+olive, the other does something friendly: 8464 approaches, 2195 with a grunt; the act 0.107 with, 0.081 without
+  unseen pairs: squared error 0.07926 to 0.07897, taken off +0.36% (-0.48% to +1.15%); log loss +0.66%, 0.0028 bits an approach; better for 17 of 31 callers
+  same pair: 0.062 without, 0.103 with, +4.07 points (+0.76 to +7.20), p 0.0002, odds x1.73, r +0.072; 621 situations, 6396 rows, 2035 grunts
+  same pair, only if the other did not give way: 0.064 without, 0.103 with, +3.93 points (+0.64 to +6.95), p 0.0002; 6246 rows
+  verdict: REAL, SIZE OPEN
+olive, the other gives way or submits: 8464 approaches, 2195 with a grunt; the act 0.010 with, 0.036 without
+  unseen pairs: squared error 0.02789 to 0.02778, taken off +0.36% (-0.18% to +0.74%); log loss +1.27%, 0.0023 bits an approach; better for 24 of 31 callers
+  same pair: 0.026 without, 0.011 with, -1.53 points (-3.18 to +0.16), p 0.0002, odds x0.42, r -0.049; 621 situations, 6396 rows, 2035 grunts
+  verdict: no vote, NOT SHOWN
+olive, the caller herself does something friendly: 8464 approaches, 2195 with a grunt; the act 0.286 with, 0.092 without
+  unseen pairs: squared error 0.12229 to 0.11418, taken off +6.63% (+3.00% to +9.71%); log loss +7.10%, 0.0420 bits an approach; better for 26 of 31 callers
+  same pair: 0.083 without, 0.282 with, +19.84 points (+13.29 to +25.06), p 0.0002, odds x4.29, r +0.262; 621 situations, 6396 rows, 2035 grunts
+  verdict: no vote, REAL AND LARGE (range of the gain above 1%)

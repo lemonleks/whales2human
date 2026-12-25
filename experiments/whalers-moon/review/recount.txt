@@ -1,0 +1,14 @@
+bad dates {'Maury': 0, 'CoML': 0, 'Townsend': 5}
+voyages both 9 daily 754 townsend 695 kept 627
+daily ship-days 442683 sperm 14210 baleen 38206 struck 5928
+charts ship-days 393817 sperm 8006 baleen 5526
+daily sperm                days  13783 months   5184 b [ 0.0083  0.0027 -0.0023 -0.0269] sd [0.0144 0.014  0.0128 0.0142] Q 3.95 p 0.4526 swing 6.6% limit 17.5%
+daily baleen               days  37204 months   6343 b [ 0.0049 -0.0079 -0.0053 -0.0059] sd [0.0109 0.0105 0.0084 0.0083] Q 1.67 p 0.8203 swing 2.8% limit 10.1%
+daily sperm struck         days   5733 months   3030 b [ 0.0263  0.003   0.0018 -0.0482] sd [0.0197 0.0199 0.0183 0.0183] Q 8.75 p 0.0676 swing 13.5% limit 28.1%
+charts sperm               days   7478 months   4305 b [ 0.0145  0.0082 -0.0003 -0.022 ] sd [0.0208 0.0178 0.0165 0.0156] Q 2.69 p 0.6108 swing 6.6% limit 20.4%
+step 2 with V charts z 1.57 p 0.0581 false share 0.0867
+step 2 with V daily z 1.60 p 0.0553 false share 0.0950
+step 3 with V diff z 1.30 p 0.0974 false share 0.0783
+step 3 with V daily z 1.29 p 0.0988 false share 0.0783
+claim of 1959: b3 -0.0016 sd 0.0103 upper 0.0153
+joined                     days      0 months      0 b [ 0.0103  0.0047 -0.0017 -0.0247] sd [0.0127 0.0113 0.0102 0.0108] Q 5.94 p 0.2063 swing 6.4% limit 15.4%

@@ -1,0 +1,63 @@
+A. Ranges of near minus far by unit, 97.5%, chance not taken off
+days weeks +2.4 to +17.9 | families -1.1 to +18.4 | both at once -7.0 to +23.7 | whales A +3.7 to +15.6
+years weeks +3.5 to +15.0 | families +3.6 to +18.5 | both at once +1.0 to +23.8 | whales A +3.9 to +15.2
+
+B. One family at a time, over chance; each first day of the family one vote; one family left out
+days, F: 141 cases, 49 dates, near 38%, far 30%, over chance +7.5, p 0.025
+days, without F: 234 cases, 80 dates, near 47%, far 36%, over chance +9.2, p 0.015
+days, A: 62 cases, 21 dates, near 63%, far 46%, over chance +14.6, p 0.007
+days, without A: 313 cases, 107 dates, near 41%, far 31%, over chance +7.8, p 0.007
+days, T: 47 cases, 14 dates, near 34%, far 21%, over chance +13.4, p 0.077
+days, without T: 328 cases, 113 dates, near 45%, far 35%, over chance +7.9, p 0.007
+days, J: 44 cases, 18 dates, near 63%, far 40%, over chance +21.0, p 0.010
+days, without J: 331 cases, 110 dates, near 41%, far 33%, over chance +7.0, p 0.022
+days, R: 29 cases, 11 dates, near 31%, far 39%, over chance -7.0, p 0.731
+days, without R: 346 cases, 117 dates, near 44%, far 34%, over chance +9.1, p 0.002
+days, N: 17 cases, 5 dates, near 23%, far 14%, over chance +8.3, p 0.234
+days, without N: 358 cases, 121 dates, near 45%, far 35%, over chance +8.7, p 0.005
+days, U: 17 cases, 7 dates, near 54%, far 21%, over chance +30.2, p 0.055
+days, without U: 358 cases, 122 dates, near 43%, far 34%, over chance +7.3, p 0.015
+days, S: 14 cases, 7 dates, near 11%, far 50%, over chance -47.3, p 0.985
+days, without S: 361 cases, 121 dates, near 45%, far 33%, over chance +10.9, p 0.002
+days, V: 4 cases, 2 dates, near 42%, far 62%, over chance -9.0, p 0.529
+days, without V: 371 cases, 125 dates, near 44%, far 33%, over chance +8.9, p 0.007
+years, F: 129 cases, 48 dates, near 34%, far 33%, over chance +1.0, p 0.229
+years, without F: 242 cases, 90 dates, near 49%, far 36%, over chance +12.4, p 0.002
+years, A: 63 cases, 23 dates, near 49%, far 38%, over chance +10.8, p 0.027
+years, without A: 308 cases, 115 dates, near 43%, far 35%, over chance +8.1, p 0.002
+years, T: 51 cases, 15 dates, near 58%, far 33%, over chance +25.5, p 0.002
+years, without T: 320 cases, 122 dates, near 42%, far 36%, over chance +6.5, p 0.002
+years, J: 46 cases, 19 dates, near 42%, far 35%, over chance +7.2, p 0.030
+years, without J: 325 cases, 121 dates, near 45%, far 35%, over chance +9.2, p 0.002
+years, R: 35 cases, 15 dates, near 52%, far 47%, over chance +5.1, p 0.015
+years, without R: 336 cases, 123 dates, near 43%, far 34%, over chance +8.8, p 0.002
+years, N: 12 cases, 4 dates, near 48%, far 37%, over chance +9.7, p 0.152
+years, without N: 359 cases, 133 dates, near 44%, far 35%, over chance +8.5, p 0.002
+years, U: 16 cases, 8 dates, near 42%, far 26%, over chance +13.8, p 0.115
+years, without U: 355 cases, 129 dates, near 44%, far 36%, over chance +8.3, p 0.002
+years, S: 12 cases, 6 dates, near 39%, far 34%, over chance +2.9, p 0.347
+years, without S: 359 cases, 132 dates, near 44%, far 35%, over chance +8.6, p 0.002
+years, V: 7 cases, 3 dates, near 67%, far 17%, over chance +58.6, p 0.042
+years, without V: 364 cases, 135 dates, near 44%, far 36%, over chance +8.0, p 0.002
+
+C. One whale left out altogether (as A, B and C)
+days least +8.1 most +11.9
+years least +7.1 most +10.7
+
+D. The whole planned rule with whales of the published list only
+days: whale-days A 318, whales A 36, first dates 112, A with one later day 1108, by family {'F': 139, 'A': 57, 'J': 44, 'R': 29, 'T': 18, 'U': 17, 'S': 14}
+   near over far 1.29, near minus 1.3 far (-13.6 to +10.0)
+   all company: 318 whale-days, 112 dates, near 46.9%, far 36.5% (dealt again 42.6% and 40.9%), difference +10.4, dealt again +1.7, over chance +8.8 (-2.7 to +19.4), p 0.0050
+   beyond B's share with the others: 263 whale-days, 91 dates, difference +5.3, dealt again -0.4, over chance +5.8 (-5.8 to +17.7), p 0.0973
+   only company without a calf: 185 whale-days, 73 dates, near 33.6%, far 26.0% (dealt again 30.1% and 28.3%), difference +7.6, dealt again +1.8, over chance +5.8 (-12.0 to +18.7), p 0.0549
+   VERDICT days: undecided
+years: whale-days A 310, whales A 33, first dates 121, A with one later day 4054, by family {'F': 125, 'A': 54, 'J': 46, 'R': 35, 'T': 22, 'U': 16, 'S': 12}
+   near over far 1.13, near minus 1.3 far (-10.1 to +1.8)
+   all company: 310 whale-days, 121 dates, near 42.8%, far 37.7% (dealt again 42.8% and 42.4%), difference +5.0, dealt again +0.4, over chance +4.6 (+1.4 to +12.2), p 0.0125
+   beyond B's share with the others: 260 whale-days, 98 dates, difference +3.1, dealt again +0.0, over chance +3.1 (-1.8 to +7.2), p 0.0823
+   only company without a calf: 187 whale-days, 81 dates, near 24.1%, far 16.2% (dealt again 20.9% and 20.7%), difference +7.9, dealt again +0.2, over chance +7.7 (+1.3 to +24.7), p 0.0025
+   VERDICT years: undecided
+
+E. Was the pair beside each other before? Only near pairs whose first shared cluster on record is on the first day, later days only
+days: 87 whale-days, 33 dates, near 34.6%, far 30.4%, difference +4.2 (-19.1 to +19.4), near over far 1.14
+years: 103 whale-days, 42 dates, near 34.7%, far 33.7%, difference +0.9 (-4.8 to +13.1), near over far 1.03

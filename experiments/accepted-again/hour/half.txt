@@ -1,0 +1,8 @@
+course: 99% of the gain is left; at least half in 100% of redraws of weeks; lost -0.7 to +0.9 points
+depth: 53% of the gain is left; at least half in 55% of redraws of weeks; lost -1.1 to +14.0 points
+pace: 108% of the gain is left; at least half in 100% of redraws of weeks; lost -5.9 to +3.1 points
+
+How much can the hour of the day take out? c = mean of other days at the same hour, a = 1 takes all of it out
+course: c against value, correlation -0.04; fitted a -0.50; with a = 1 the gain is 14.7%, 109% of the published; 32% of scored whales have no c
+depth: c against value, correlation +0.12; fitted a +0.28; with a = 1 the gain is 8.4%, 46% of the published; 35% of scored whales have no c
+pace: c against value, correlation +0.02; fitted a +0.09; with a = 1 the gain is 19.7%, 128% of the published; 11% of scored whales have no c

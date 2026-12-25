@@ -1,0 +1,92 @@
+clicks s5 days 20200706,20200626,20200609,20200608,20200704
+MAIN AMAR705 20200706,20200626,20200609,20200608,20200704
+  S +0.287 (+0.164 to +0.470); 2098 pairs, 5 station-days
+  A, does the measurement come back from separate code: REPRODUCED (undecided if compare.py finds too few trains)
+  B, do whales of one recording beat strangers of the same hour: UNDECIDED (five conditions of 'stands': False)
+  README row, if this is the main sample: measured again by separate code; not shown to beat strangers of the same hour, in a test that would miss a true finding about half the time
+  strangers of the same hour: p 0.0070, score of these 682 pairs +0.269, strangers mean +0.193, 95% below +0.244
+  S minus strangers, whole days redrawn, all pairs: +0.107 (-0.008 to +0.300), p_day 0.0301 (must be below 0.025)
+  S minus strangers, whole days redrawn, same pairs only: +0.085 (-0.838 to +0.242), p_day 0.2427 (must be below 0.025)
+  993 pairs with a stranger for one of the two
+  plain product, same side: +0.223 (+0.131 to +0.355), 5 station-days
+  plain product, opposite side: -0.575 (-0.851 to +0.160), 4 station-days
+  twins flagged: 0 (0.0%); S without them +0.287 (+0.164 to +0.470)
+  halves in time: +0.199, +0.380
+  without the two heaviest days (no vote in A) ['AMAR705.20200626', 'AMAR705.20200706']: +0.310 (-0.034 to +0.800)
+  without the heaviest: +0.295
+  leave one station-day out: +0.231 to +0.315
+  same hour, each pair drawing alone: p 0.0090, mean +0.193, 95% below +0.246
+  published scheme, any other day at any hour: p 0.0005, score of these 2098 pairs +0.287, strangers mean -0.008, 95% below +0.038
+  consecutive dates joined: 4 encounters (+0.174 to +0.501)
+  station-day, share of the weight, own score: AMAR705.20200608 8.1% -0.03; AMAR705.20200609 17.7% +0.20; AMAR705.20200626 25.9% +0.27; AMAR705.20200704 9.8% +0.80; AMAR705.20200706 38.6% +0.27
+  median drift 0.428 degrees a minute, median elevation 13.5: a tilt would have to change by 1.78 degrees a minute
+  that is 8.8 degrees in a median train of 298 s
+clicks 705 days 20200706,20200626,20200609,20200608,20200704
+MAIN AMAR705 20200706,20200626,20200609,20200608,20200704
+  S +0.291 (+0.130 to +0.468); 1985 pairs, 5 station-days
+  A, does the measurement come back from separate code: REPRODUCED (undecided if compare.py finds too few trains)
+  B, do whales of one recording beat strangers of the same hour: UNDECIDED (five conditions of 'stands': False)
+  README row, if this is the main sample: measured again by separate code; not shown to beat strangers of the same hour, in a test that would miss a true finding about half the time
+  strangers of the same hour: p 0.0855, score of these 553 pairs +0.379, strangers mean +0.333, 95% below +0.390
+  S minus strangers, whole days redrawn, all pairs: -0.025 (-0.409 to +0.165), p_day 0.6288 (must be below 0.025)
+  S minus strangers, whole days redrawn, same pairs only: +0.045 (-1.113 to +0.136), p_day 0.2446 (must be below 0.025)
+  794 pairs with a stranger for one of the two
+  plain product, same side: +0.222 (+0.121 to +0.334), 5 station-days
+  plain product, opposite side: -0.583 (-0.867 to +0.152), 4 station-days
+  twins flagged: 0 (0.0%); S without them +0.291 (+0.130 to +0.468)
+  halves in time: +0.168, +0.417
+  without the two heaviest days (no vote in A) ['AMAR705.20200626', 'AMAR705.20200706']: +0.276 (-0.056 to +0.804)
+  without the heaviest: +0.275
+  leave one station-day out: +0.233 to +0.325
+  same hour, each pair drawing alone: p 0.0805, mean +0.334, 95% below +0.387
+  published scheme, any other day at any hour: p 0.0005, score of these 1982 pairs +0.292, strangers mean +0.008, 95% below +0.054
+  consecutive dates joined: 4 encounters (+0.142 to +0.531)
+  station-day, share of the weight, own score: AMAR705.20200608 8.4% -0.06; AMAR705.20200609 15.0% +0.10; AMAR705.20200626 27.2% +0.27; AMAR705.20200704 10.2% +0.80; AMAR705.20200706 39.2% +0.32
+  median drift 0.431 degrees a minute, median elevation 13.5: a tilt would have to change by 1.80 degrees a minute
+  that is 8.9 degrees in a median train of 298 s
+clicks s5 days 20191126,20200504,20200529,20200615,20200620
+MAIN AMAR705 20191126,20200504,20200529,20200615,20200620
+  S -0.045 (-0.069 to +1.000); 123 pairs, 2 station-days
+  A, does the measurement come back from separate code: UNDECIDED (undecided if compare.py finds too few trains)
+  B, do whales of one recording beat strangers of the same hour: UNDECIDED (five conditions of 'stands': False)
+  README row, if this is the main sample: undecided
+  strangers of the same hour: p 1.0000, score of these 2 pairs +1.000, strangers mean +1.000, 95% below +1.000
+  S minus strangers, whole days redrawn, all pairs: +0.279 (+0.254 to +0.279), p_day 0.0001 (must be below 0.025)
+  S minus strangers, whole days redrawn, same pairs only: +1.324 (+1.324 to +1.324), p_day 0.0001 (must be below 0.025)
+  4 pairs with a stranger for one of the two
+  plain product, same side: -0.028 (-0.052 to +1.000), 2 station-days
+  plain product, opposite side: -1.000 (-1.000 to -1.000), 1 station-days
+  twins flagged: 0 (0.0%); S without them -0.045 (-0.069 to +1.000)
+  halves in time: -0.069, +1.000
+  without the two heaviest days (no vote in A) ['AMAR705.20200615', 'AMAR705.20200620']: +nan (+nan to +nan)
+  without the heaviest: +1.000
+  leave one station-day out: -0.069 to +1.000
+  same hour, each pair drawing alone: p 1.0000, mean +1.000, 95% below +1.000
+  published scheme, any other day at any hour: p 0.3903, score of these 54 pairs +0.087, strangers mean +0.044, 95% below +0.272
+  consecutive dates joined: 2 encounters (-0.069 to +1.000)
+  station-day, share of the weight, own score: AMAR705.20200615 97.7% -0.07; AMAR705.20200620 2.3% +1.00
+  median drift 0.726 degrees a minute, median elevation 10.7: a tilt would have to change by 3.85 degrees a minute
+  that is 19.2 degrees in a median train of 298 s
+clicks 705 days 20191126,20200504,20200529,20200615,20200620
+MAIN AMAR705 20191126,20200504,20200529,20200615,20200620
+  S -0.045 (-0.069 to +1.000); 123 pairs, 2 station-days
+  A, does the measurement come back from separate code: UNDECIDED (undecided if compare.py finds too few trains)
+  B, do whales of one recording beat strangers of the same hour: UNDECIDED (five conditions of 'stands': False)
+  README row, if this is the main sample: undecided
+  strangers of the same hour: p 1.0000, score of these 0 pairs +nan, strangers none
+  S minus strangers, whole days redrawn, all pairs: +nan (+nan to +nan), p_day 1.0000 (must be below 0.025)
+  S minus strangers, whole days redrawn, same pairs only: +nan (+nan to +nan), p_day 1.0000 (must be below 0.025)
+  0 pairs with a stranger for one of the two
+  plain product, same side: -0.028 (-0.052 to +1.000), 2 station-days
+  plain product, opposite side: -1.000 (-1.000 to -1.000), 1 station-days
+  twins flagged: 0 (0.0%); S without them -0.045 (-0.069 to +1.000)
+  halves in time: -0.069, +1.000
+  without the two heaviest days (no vote in A) ['AMAR705.20200615', 'AMAR705.20200620']: +nan (+nan to +nan)
+  without the heaviest: +1.000
+  leave one station-day out: -0.069 to +1.000
+  same hour, each pair drawing alone: p 1.0000, none
+  published scheme, any other day at any hour: p 0.9795, score of these 38 pairs -0.140, strangers mean +0.152, 95% below +0.361
+  consecutive dates joined: 2 encounters (-0.069 to +1.000)
+  station-day, share of the weight, own score: AMAR705.20200615 97.7% -0.07; AMAR705.20200620 2.3% +1.00
+  median drift 0.726 degrees a minute, median elevation 10.7: a tilt would have to change by 3.85 degrees a minute
+  that is 19.2 degrees in a median train of 298 s

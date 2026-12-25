@@ -1,0 +1,19 @@
+ dates 371 visits 4305 with a tail 3937 cluster numbers split 72
+main 
+  first seen again: mates 403 on 179 dates, 171 pairs | non-mates 147 on 74 dates, 100 pairs 
+  both seen again:  mates 152 on 96 dates, 70 pairs | non-mates 59 on 37 dates, 43 pairs
+     mates {'F': 36, 'other': 34, 'A': 25, 'J': 24, 'T': 12, 'R': 7, 'U': 6, 'S': 5, 'N': 2, 'V': 1} {'DAL': 102, 'AU': 50}
+     non-mates {'F': 16, 'J': 12, 'other': 11, 'R': 7, 'T': 5, 'A': 5, 'U': 2, 'N': 1} {'DAL': 42, 'AU': 17}
+non-mates within 15 
+  first seen again: mates 413 on 180 dates, 178 pairs | non-mates 519 on 173 dates, 219 pairs 
+  both seen again:  mates 156 on 96 dates, 72 pairs | non-mates 177 on 86 dates, 84 pairs
+     mates {'F': 36, 'other': 36, 'J': 26, 'A': 25, 'T': 12, 'R': 7, 'U': 6, 'S': 5, 'N': 2, 'V': 1} {'DAL': 103, 'AU': 53}
+     non-mates {'other': 43, 'J': 32, 'F': 29, 'A': 21, 'R': 20, 'T': 16, 'U': 8, 'S': 6, 'N': 2} {'DAL': 127, 'AU': 50}
+one dive missed 
+  first seen again: mates 129 on 81 dates, 79 pairs | non-mates 38 on 26 dates, 35 pairs 
+  both seen again:  mates 45 on 37 dates, 37 pairs | non-mates 7 on 6 dates, 7 pairs
+     mates {'other': 14, 'F': 6, 'A': 5, 'R': 4, 'N': 4, 'T': 4, 'J': 3, 'U': 3, 'V': 1, 'S': 1} {'DAL': 32, 'AU': 13}
+     non-mates {'R': 2, 'A': 1, 'other': 1, 'T': 1, 'J': 1, 'U': 1} {'DAL': 4, 'AU': 3}
+with an own share from other dates: mates 140 on 88 dates, 60 pairs | non-mates 57 on 36 dates, 41 pairs
+visits after the first of the day 2557 | first photograph within 1 minute of the tail 2094 | 3 minutes or more before it 139 | no tail 257
+families 9 | whales 63 | dates 111 | dates with both kinds 22

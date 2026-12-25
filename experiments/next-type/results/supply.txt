@@ -1,0 +1,6 @@
+1278 calls of wearers, 118 left out as credited to two wearers
+down: 16 tags with 5 calls or more, 12 whales; pairs of tags of different dates 116, of one whale 4: LAIUS 100a and 134a, JOCASTA 114b and 133a, FORK 85a and 90b, TBB 91a and 97a
+shallow: 12 tags with 5 calls or more, 9 whales; pairs of tags of different dates 63, of one whale 4: TBB 119b and 91a, FORK 78a and 85a, FORK 78a and 90b, FORK 85a and 90b
+both stages together, each date its own mix: p at .05 or less in 0.07 of 200 worlds
+both stages together, half of the stretches from the whale's own mix: p at .05 or less in 0.15 of 200 worlds
+both stages together, all from the whale's own mix: p at .05 or less in 0.76 of 200 worlds

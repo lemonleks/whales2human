@@ -1,0 +1,11 @@
+matched triggers / predictions / scores 192 960 960
+line hits and strongest displacement (55, 85) (6, 49) (61, 96)
+actual midpoint eligible 30 17 102
+own hits and strongest displacement (85, 72) (52, 48) (137, 120)
+actual midpoint eligible 69 21 102
+other hits and strongest displacement (84, 82) (52, 55) (136, 137)
+actual midpoint eligible 69 23 102
+older hits and strongest displacement (84, 83) (52, 55) (136, 138)
+actual midpoint eligible 69 24 102
+mean hits and strongest displacement (85, 76) (53, 52) (138, 128)
+actual midpoint eligible 70 23 102

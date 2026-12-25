@@ -1,0 +1,38 @@
+709 trains, 290 recordings, 64 dates
+
+sample      sheet year  recordings dates trains  pairs: one date  two dates
+systematic  A     2015           4     2      5                0          3   no vote
+systematic  A     2022           3     2      5                0          2   no vote
+systematic  A     2023          39    10    136               62        636
+systematic  F&U   2015          19     3     66               76         81
+systematic  F&U   2016           1     1      4                0          0   no vote
+systematic  F&U   2023          18     6     44               24        116
+systematic  J     2016          10     3     19                7         26
+systematic  J     2022           1     1      1                0          0   no vote
+systematic  J     2023           9     2     24               15         18
+systematic  R     2015          22     4     62               62        156
+systematic  R     2023          11     3     31               20         31
+systematic  S     2015           5     1     20               10          0   no vote
+systematic  V     2022           8     4     15                5         19
+systematic  V     2023           1     1      2                0          0   no vote
+systematic  Z     2023           2     1      5                0          0   no vote
+1st         A     2016           8     5     16                4         17
+1st         A     2023          34    13     70               27        380
+1st         F&U   2015          11     4     16                8         23
+1st         F&U   2016           3     2      3                1          2
+1st         F&U   2023          24     8     43               29        131
+1st         J     2015          10     4     25                7         16
+1st         J     2016           4     3      5                1          2
+1st         J     2023           5     1     14                8          0   no vote
+1st         R     2015          12     7     20                3         40
+1st         R     2023          19     4     44               48         84
+1st         V     2022           4     3      7                0          0   no vote
+1st         V     2023           3     1      7                2          0   no vote
+17 strata have pairs of both kinds, with 399 pairs from one date
+
+score +0.0047, one-sided p 0.4340 (9999 deals)
+likeness 0.01, 95% range 0.00 to 0.16 (1000 runs for each r, r in steps of 0.01)
+verdict OPEN
+
+systematic recordings alone: score +0.0074, one-sided p 0.4176
+1st clicks alone: score -0.0010, one-sided p 0.4909

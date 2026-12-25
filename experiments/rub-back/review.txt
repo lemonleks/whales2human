@@ -1,0 +1,11 @@
+chance of 36 or fewer, given how often each dolphin really gave (habits of every kind)
+  answers 10%: random draws 0.139, exact sum 0.130
+  answers 20%: random draws 0.037, exact sum 0.036
+  answers 30%: random draws 0.006, exact sum 0.007
+
+with these runs and givers the planned rule needs 44 of 97 changes or more; chance to reach that
+  habits nearly even: answers 20% 0.15, answers 30% 0.32, answers 40% 0.55, answers 50% 0.77, answers 70% 0.98
+  habits of every kind: answers 20% 0.20, answers 30% 0.41, answers 40% 0.65, answers 50% 0.84, answers 70% 0.99
+  very one-sided: answers 20% 0.31, answers 30% 0.56, answers 40% 0.78, answers 50% 0.92, answers 70% 1.00
+
+July file: 394 rows, 202 with giver and receiver known by name, 200 of them the first touch of that clip, giver and receiver in February

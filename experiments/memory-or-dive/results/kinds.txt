@@ -1,0 +1,51 @@
+1001 codas on 11 days. Bits saved by the codas before the last one, by day, 95% interval over days
+kind 5LLss of the plan holds, by the listed types: 1+1+3 799, 5R1 78
+kind 5R of the plan holds, by the listed types: 5R1 143, 5R2 44, 5R3 35, 1+1+3 2
+
+rhythm: 10 kinds: 11+ 4R 5LLLs 5LLss 5R 6LLssL 6LLsss 8R 9R other
+  bits per coda: last coda only 1.307, with older codas 1.232; with the phase 1.227 and 1.152
+  phase unknown       +0.0749 [+0.0267, +0.1231], 9/11 days: sw061 +0.088 sw078 -0.023 sw085 +0.031 sw090 +0.089 sw091 +0.075 sw100 -0.059 sw103 +0.121 sw106 +0.059 sw114 +0.125 sw119 +0.124 sw133 +0.194
+  phase known         +0.0749 [+0.0210, +0.1287], 10/11 days: sw061 +0.095 sw078 -0.075 sw085 +0.041 sw090 +0.074 sw091 +0.014 sw100 +0.011 sw103 +0.127 sw106 +0.191 sw114 +0.130 sw119 +0.034 sw133 +0.182
+  taken by the phase  +0.0001 [-0.0409, +0.0410], 5/11 days: sw061 -0.007 sw078 +0.052 sw085 -0.011 sw090 +0.015 sw091 +0.061 sw100 -0.070 sw103 -0.006 sw106 -0.131 sw114 -0.004 sw119 +0.090 sw133 +0.012
+  phase helps last    +0.0799 [+0.0012, +0.1585], 9/11 days: sw061 +0.053 sw078 +0.112 sw085 +0.122 sw090 +0.091 sw091 +0.187 sw100 -0.020 sw103 +0.100 sw106 -0.211 sw114 +0.197 sw119 +0.192 sw133 +0.053
+  phase helps full    +0.0798 [+0.0325, +0.1271], 10/11 days: sw061 +0.060 sw078 +0.060 sw085 +0.133 sw090 +0.076 sw091 +0.126 sw100 +0.050 sw103 +0.106 sw106 -0.080 sw114 +0.202 sw119 +0.102 sw133 +0.041
+  without sw106: phase known +0.0633 [+0.0102, +0.1164], 9/10 days; taken by the phase +0.0132 [-0.0190, +0.0453]
+  without sw103: phase known +0.0696 [+0.0106, +0.1286], 9/10 days; taken by the phase +0.0007 [-0.0452, +0.0466]
+  taken by a phase read elsewhere on the tag: -0.0185, p 0.020 of 200
+  phase known, one day left out: +0.0633 to +0.0899; the rule of the plan: NOT ABSORBED
+
+split: 11 kinds: 11+ 4R 5LLss 5LLssq 5R 5Rq 6LLssL 6LLsss 8R 9R other
+  bits per coda: last coda only 1.445, with older codas 1.231; with the phase 1.323 and 1.205
+  phase unknown       +0.2142 [+0.0131, +0.4153], 10/11 days: sw061 +0.142 sw078 -0.004 sw085 +0.110 sw090 +0.175 sw091 +0.199 sw100 +0.027 sw103 +0.116 sw106 +0.067 sw114 +0.342 sw119 +0.109 sw133 +1.073
+  phase known         +0.1182 [+0.0054, +0.2310], 10/11 days: sw061 +0.039 sw078 -0.112 sw085 +0.019 sw090 +0.086 sw091 +0.070 sw100 +0.019 sw103 +0.251 sw106 +0.303 sw114 +0.067 sw119 +0.063 sw133 +0.495
+  taken by the phase  +0.0960 [-0.0448, +0.2368], 9/11 days: sw061 +0.103 sw078 +0.109 sw085 +0.091 sw090 +0.089 sw091 +0.129 sw100 +0.009 sw103 -0.135 sw106 -0.236 sw114 +0.275 sw119 +0.046 sw133 +0.578
+  phase helps last    +0.1216 [-0.0614, +0.3047], 8/11 days: sw061 +0.168 sw078 +0.164 sw085 +0.177 sw090 +0.177 sw091 +0.221 sw100 -0.041 sw103 -0.279 sw106 -0.336 sw114 +0.358 sw119 +0.087 sw133 +0.641
+  phase helps full    +0.0256 [-0.0303, +0.0815], 8/11 days: sw061 +0.065 sw078 +0.055 sw085 +0.086 sw090 +0.088 sw091 +0.092 sw100 -0.050 sw103 -0.143 sw106 -0.100 sw114 +0.083 sw119 +0.041 sw133 +0.063
+  without sw106: phase known +0.0997 [-0.0182, +0.2176], 9/10 days; taken by the phase +0.1292 [-0.0052, +0.2637]
+  without sw103: phase known +0.1049 [-0.0173, +0.2271], 9/10 days; taken by the phase +0.1192 [-0.0279, +0.2662]
+  taken by a phase read elsewhere on the tag: -0.0381, p 0.005 of 200
+  phase known, one day left out: +0.0805 to +0.1412; the rule of the plan: NOT ABSORBED
+
+listed: 14 kinds: 1+1+3 10R 10i 3D 4R2 5R1 5R2 5R3 6R 6i 8R 9R 9i other
+  bits per coda: last coda only 1.173, with older codas 0.997; with the phase 1.106 and 1.039
+  phase unknown       +0.1758 [+0.0821, +0.2695], 11/11 days: sw061 +0.095 sw078 +0.195 sw085 +0.140 sw090 +0.076 sw091 +0.080 sw100 +0.028 sw103 +0.355 sw106 +0.494 sw114 +0.227 sw119 +0.080 sw133 +0.164
+  phase known         +0.0676 [-0.0166, +0.1518], 10/11 days: sw061 +0.026 sw078 +0.066 sw085 +0.056 sw090 +0.005 sw091 -0.013 sw100 +0.019 sw103 +0.028 sw106 +0.434 sw114 +0.014 sw119 +0.012 sw133 +0.097
+  taken by the phase  +0.1082 [+0.0487, +0.1678], 11/11 days: sw061 +0.070 sw078 +0.128 sw085 +0.084 sw090 +0.072 sw091 +0.093 sw100 +0.009 sw103 +0.327 sw106 +0.060 sw114 +0.213 sw119 +0.068 sw133 +0.067
+  phase helps last    +0.0667 [-0.0484, +0.1818], 9/11 days: sw061 +0.087 sw078 +0.013 sw085 +0.079 sw090 +0.131 sw091 +0.194 sw100 +0.058 sw103 -0.376 sw106 -0.047 sw114 +0.278 sw119 +0.159 sw133 +0.158
+  phase helps full    -0.0415 [-0.1972, +0.1142], 7/11 days: sw061 +0.018 sw078 -0.115 sw085 -0.005 sw090 +0.059 sw091 +0.101 sw100 +0.049 sw103 -0.703 sw106 -0.107 sw114 +0.065 sw119 +0.091 sw133 +0.091
+  without sw106: phase known +0.0310 [+0.0075, +0.0545], 9/10 days; taken by the phase +0.1130 [+0.0472, +0.1788]
+  without sw103: phase known +0.0716 [-0.0224, +0.1655], 9/10 days; taken by the phase +0.0863 [+0.0480, +0.1245]
+  taken by a phase read elsewhere on the tag: +0.0080, p 0.005 of 200
+  phase known, one day left out: +0.0310 to +0.0757; the rule of the plan: NO ANSWER
+
+tree: 12 kinds: 1+1+3 10i 4R2 5R1 5R2 5R3 6i 7D2 8D 8i 9i other
+  bits per coda: last coda only 1.070, with older codas 0.937; with the phase 0.970 and 0.926
+  phase unknown       +0.1328 [+0.0503, +0.2154], 11/11 days: sw061 +0.081 sw078 +0.244 sw085 +0.156 sw090 +0.034 sw091 +0.078 sw100 +0.034 sw103 +0.005 sw106 +0.411 sw114 +0.223 sw119 +0.034 sw133 +0.162
+  phase known         +0.0445 [-0.0441, +0.1330], 10/11 days: sw061 +0.072 sw078 +0.135 sw085 +0.078 sw090 +0.005 sw091 +0.014 sw100 +0.050 sw103 -0.244 sw106 +0.319 sw114 +0.004 sw119 +0.014 sw133 +0.044
+  taken by the phase  +0.0884 [+0.0319, +0.1448], 10/11 days: sw061 +0.009 sw078 +0.109 sw085 +0.078 sw090 +0.029 sw091 +0.063 sw100 -0.017 sw103 +0.249 sw106 +0.093 sw114 +0.220 sw119 +0.021 sw133 +0.118
+  phase helps last    +0.0995 [-0.0011, +0.2002], 9/11 days: sw061 +0.115 sw078 +0.083 sw085 +0.137 sw090 +0.093 sw091 +0.188 sw100 +0.065 sw103 -0.216 sw106 -0.056 sw114 +0.384 sw119 +0.109 sw133 +0.192
+  phase helps full    +0.0112 [-0.1088, +0.1312], 8/11 days: sw061 +0.106 sw078 -0.026 sw085 +0.059 sw090 +0.064 sw091 +0.125 sw100 +0.082 sw103 -0.465 sw106 -0.149 sw114 +0.164 sw119 +0.088 sw133 +0.074
+  without sw106: phase known +0.0171 [-0.0549, +0.0890], 9/10 days; taken by the phase +0.0879 [+0.0246, +0.1512]
+  without sw103: phase known +0.0734 [+0.0051, +0.1416], 10/10 days; taken by the phase +0.0723 [+0.0233, +0.1212]
+  taken by a phase read elsewhere on the tag: -0.0053, p 0.005 of 200
+  phase known, one day left out: +0.0171 to +0.0734; the rule of the plan: NO ANSWER

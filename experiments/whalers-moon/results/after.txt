@@ -1,0 +1,25 @@
+1. Parts of the daily logs, each with its own noise
+sperm                                events  13783  b [ 0.008  0.003 -0.003 -0.027]  SD [0.014 0.014 0.014 0.014]  p 0.354  swing 7%, limit 17%
+struck                               events   5733  b [ 0.026  0.003  0.002 -0.048]  SD [0.02  0.02  0.018 0.019]  p 0.087  swing 13%, limit 28%
+first day                            events  10362  b [ 0.016 -0.007 -0.    -0.031]  SD [0.013 0.013 0.013 0.014]  p 0.109  swing 9%, limit 19%
+squid                                events   3627  b [-0.028 -0.003  0.04  -0.029]  SD [0.027 0.028 0.024 0.025]  p 0.267  swing 14%, limit 33%
+sperm, catch charts                  events   7479  b [ 0.014  0.008 -0.    -0.022]  SD [0.021 0.018 0.016 0.017]  p 0.683  swing 7%, limit 21%
+2. Daily logs and catch charts joined
+both                                 events  21262  b [ 0.01   0.005 -0.002 -0.025]  SD [0.012 0.011 0.01  0.011]  p 0.192  swing 6%, limit 15%
+   each term in units of its noise: [ 0.84  0.4  -0.16 -2.26]  false months with any term as large as the largest: 0.107
+3. Seas apart (noon position)
+tropics, 23.5 S to 23.5 N            events   7161  b [ 0.019  0.01  -0.    -0.048]  SD [0.021 0.027 0.019 0.022]  p 0.131  swing 12%, limit 29%
+north of the tropics                 events   3388  b [-0.001  0.026  0.016  0.018]  SD [0.029 0.03  0.028 0.029]  p 0.845  swing 8%, limit 32%
+south of the tropics                 events   2706  b [-0.016  0.021 -0.036  0.003]  SD [0.03  0.035 0.03  0.03 ]  p 0.741  swing 11%, limit 36%
+Atlantic                             events   2207  b [ 0.013 -0.023  0.018  0.011]  SD [0.032 0.033 0.034 0.031]  p 0.899  swing 8%, limit 33%
+Pacific and Indian Ocean             events  11524  b [ 0.009  0.009 -0.005 -0.032]  SD [0.017 0.016 0.015 0.015]  p 0.270  swing 8%, limit 20%
+4. Are the dates right? Voyages copied by both teams: sperm whale days of the Census found in Maury's rows, by shift
+   AV02280 days in both 491 | Census sperm days 3 found at shift {-3: 0, -2: 0, -1: 0, 0: 0, 1: 0, 2: 0, 3: 0} | same latitude at shift -1, 0, +1: [21, 304, 14]
+   AV02696 days in both 820 | Census sperm days 10 found at shift {-3: 0, -2: 0, -1: 0, 0: 0, 1: 0, 2: 0, 3: 0} | same latitude at shift -1, 0, +1: [31, 817, 31]
+   AV03829 days in both 990 | Census sperm days 66 found at shift {-3: 5, -2: 8, -1: 13, 0: 42, 1: 18, 2: 10, 3: 8} | same latitude at shift -1, 0, +1: [50, 238, 57]
+   AV06168 days in both 145 | Census sperm days 4 found at shift {-3: 0, -2: 0, -1: 0, 0: 3, 1: 0, 2: 0, 3: 0} | same latitude at shift -1, 0, +1: [2, 54, 3]
+   AV06987 days in both 516 | Census sperm days 4 found at shift {-3: 0, -2: 0, -1: 0, 0: 4, 1: 0, 2: 0, 3: 0} | same latitude at shift -1, 0, +1: [13, 515, 13]
+   AV07157 days in both 859 | Census sperm days 81 found at shift {-3: 19, -2: 20, -1: 26, 0: 71, 1: 26, 2: 15, 3: 15} | same latitude at shift -1, 0, +1: [26, 630, 27]
+   AV08910 days in both 120 | Census sperm days 0 found at shift {-3: 0, -2: 0, -1: 0, 0: 0, 1: 0, 2: 0, 3: 0} | same latitude at shift -1, 0, +1: [0, 0, 0]
+   AV10371 days in both 208 | Census sperm days 4 found at shift {-3: 0, -2: 0, -1: 0, 0: 0, 1: 0, 2: 0, 3: 0} | same latitude at shift -1, 0, +1: [13, 34, 8]
+   AV15599 days in both 146 | Census sperm days 4 found at shift {-3: 0, -2: 0, -1: 0, 0: 2, 1: 1, 2: 0, 3: 0} | same latitude at shift -1, 0, +1: [5, 106, 4]

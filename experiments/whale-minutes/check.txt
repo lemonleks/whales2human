@@ -1,0 +1,24 @@
+Pace of the published whales that the tables follow through the same minutes in the same direction
+  adeon/pace-development   2705 of 5013 published, 68% within 2%, half within 1.0% (in the next recording 12% of 217)
+  adeon/pace-late          93 of 189 published, 70% within 2%, half within 0.7% (in the next recording 0% of 3)
+  adeon/pace-test-ble      583 of 1966 published, 47% within 2%, half within 2.2% (in the next recording 14% of 74)
+  adeon/pace-test-other    135 of 422 published, 79% within 2%, half within 0.7% (in the next recording 22% of 9)
+  adeon/pace-test-third    417 of 869 published, 77% within 2%, half within 0.6% (in the next recording 18% of 28)
+  aeon/pace                1622 of 1898 published, 92% within 2%, half within 0.2% (in the next recording 2% of 42)
+  aeon/last-pace           1066 of 1241 published, 92% within 2%, half within 0.2% (in the next recording 9% of 34)
+  aeon/sides-pace          1842 of 2108 published, 93% within 2%, half within 0.2% (in the next recording 9% of 56)
+Pulses inside the clicks of these whales
+  adeon/length-development 555 whales with both, 463 within 0.1 ms
+  adeon/length-test        144 whales with both, 134 within 0.1 ms
+Rows of slow clicks (with the array of #2069 our clicks give all of them, see `check.py clicks`)
+  2022                     439 published, 389 found, 337 of them with the same begin, end, number and gap, 428 in our tables
+  2023                     332 published, 297 found, 251 of them with the same begin, end, number and gap, 343 in our tables
+  2024                     298 published, 271 found, 227 of them with the same begin, end, number and gap, 308 in our tables
+Depth and range of whales in the same direction
+  ble384                   799 of 1034 whales, depth +12 m, half within 61 m, range x1.05, half within 16%
+  ble501                   143 of 205 whales, depth -26 m, half within 36 m, range x0.96, half within 8%
+  ble508                   592 of 719 whales, depth -34 m, half within 68 m, range x0.95, half within 10%
+  ble705                   886 of 1099 whales, depth -5 m, half within 50 m, range x1.02, half within 13%
+  sav509                   89 of 116 whales, depth -12 m, half within 37 m, range x0.99, half within 8%
+  sav679                   47 of 61 whales, depth +14 m, half within 38 m, range x1.06, half within 12%
+  wil379                   30 of 40 whales, depth -45 m, half within 50 m, range x0.83, half within 24%

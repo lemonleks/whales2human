@@ -1,0 +1,56 @@
+1. NEAR PAIRS BY DATE: observed / expected by stage of the wearer
+date       tag     wearer other screened clusters        descent       surface       shallow        ascent        bottom          none           all
+2014-04-16 sw106a      50    55        2        4      0 / 0.647     0 / 0.000     0 / 0.000     0 / 0.000     0 / 0.000     2 / 0.666     2 / 1.312
+2014-04-24 sw114b      28    22        0        1      0 / 0.000     0 / 0.000     0 / 0.000     0 / 0.863     0 / 0.000     0 / 0.000     0 / 0.863
+2014-04-29 sw119a      59    36        0        2      0 / 0.000     0 / 0.191     2 / 0.513     0 / 0.000     0 / 0.000     0 / 0.000     2 / 0.704
+2015-03-02 sw061b     407   863       45       17      9 / 2.012    27 / 9.812    12 / 9.895     3 / 3.077     0 / 0.000     0 / 0.000   51 / 24.796
+2015-03-19 sw078a      70   112       16        3      0 / 0.000     2 / 1.788     2 / 1.328     0 / 0.000     0 / 0.000     0 / 0.000     4 / 3.116
+2015-03-26 sw085a     199   228       20        9      2 / 0.227     4 / 1.001    10 / 5.292     0 / 0.000     0 / 0.000     0 / 0.000    16 / 6.519
+2015-03-31 sw090a     142   191       16       12      6 / 0.675     0 / 1.093     3 / 1.496     2 / 0.431     0 / 0.000     0 / 0.000    11 / 3.695
+2015-04-01 sw091a      56    63       15        4      2 / 1.132     1 / 0.446     0 / 0.000     1 / 0.285     0 / 0.000     0 / 0.000     4 / 1.863
+2015-04-07 sw097a      15    29        5        1      2 / 0.441     0 / 0.000     0 / 0.000     0 / 0.000     0 / 0.000     0 / 0.000     2 / 0.441
+2015-04-10 sw100b      55   118       17        3      5 / 1.077     2 / 0.586     0 / 0.000     0 / 0.000     0 / 0.000     0 / 0.000     7 / 1.663
+2016-04-12 sw103a      47    87        4        5      7 / 1.211     0 / 0.000     0 / 0.000     1 / 0.374     0 / 0.000     0 / 0.000     8 / 1.584
+2016-04-24 sw115b       7    38        0        1      1 / 0.404     0 / 0.000     0 / 0.000     0 / 0.000     0 / 0.000     0 / 0.000     1 / 0.404
+2016-05-12 sw133a      31    21        3        1      7 / 0.731     0 / 0.000     0 / 0.000     0 / 0.000     0 / 0.000     0 / 0.000     7 / 0.731
+2016-05-13 sw134a      17    25        3        2      1 / 0.272     0 / 0.388     0 / 0.000     0 / 0.000     0 / 0.000     0 / 0.000     1 / 0.660
+                                                     42 / 8.829   36 / 15.304   29 / 18.523     7 / 5.030     0 / 0.000     2 / 0.666
+all 14 dates: 116 / 48.352 = 2.399
+expected again by stepping the shift every 0.02 s: descent 8.828, surface 15.306, shallow 18.524, ascent 5.029, none 0.666
+
+2. THETA: down over not down, inside dates
+  2015-03-02 sw061b: down 9 / 2.012, not down 42 / 22.783
+  2015-03-26 sw085a: down 2 / 0.227, not down 14 / 6.293
+  2015-03-31 sw090a: down 6 / 0.675, not down 5 / 3.020
+  2015-04-01 sw091a: down 2 / 1.132, not down 2 / 0.731
+  2015-04-10 sw100b: down 5 / 1.077, not down 2 / 0.586
+  2016-04-12 sw103a: down 7 / 1.211, not down 1 / 0.374
+  2016-05-13 sw134a: down 1 / 0.272, not down 0 / 0.388
+  pooled: dates 7; down 32 / 6.606 = 4.844; other 66 / 34.174 = 1.931; theta 2.6501
+  without 2015-03-02 sw061b: theta 2.9424
+  without 2015-03-26 sw085a: theta 2.5286
+  without 2015-03-31 sw090a: theta 2.2403
+  without 2015-04-01 sw091a: theta 2.8930
+  without 2015-04-10 sw100b: theta 2.8142
+  without 2016-04-12 sw103a: theta 2.6827
+  without 2016-05-13 sw134a: theta 2.5846
+  verdict by the plan's rule: MORE ON THE WAY DOWN
+
+3. CHECKS
+  check 1, delta < 0 alone (-0.15 to 0): dates 7; down 14 / 3.273 = 4.278; other 38 / 16.940 = 2.243; theta 1.9465
+    (delta >= 0 alone, 0 to 0.15): dates 7; down 18 / 3.333 = 5.400; other 28 / 17.234 = 1.625; theta 3.7281
+  check 3, against shallow alone: dates 3; down 17 / 2.914 = 5.834; other 25 / 16.682 = 1.499; theta 4.0152
+  check 4, 0.15 to 1 s, both sides: dates 7; down 57 / 36.548 = 1.560; other 262 / 194.587 = 1.346; theta 1.2230
+
+4. WORLDS WITH NO DIFFERENCE (20000 each)
+  variance 0.5, overall total held (98 pairs, 62 cells): theta >= observed in 90 of 20000 = 0.0045; median 0.98, 95% between 0.39 and 2.10
+  variance 1.0, overall total held (98 pairs, 62 cells): theta >= observed in 279 of 20000 = 0.0140; median 0.98, 95% between 0.33 and 2.39
+  variance 0.5, each date total held (98 pairs, 62 cells): theta >= observed in 110 of 20000 = 0.0055; median 0.98, 95% between 0.45 and 2.13
+  variance 1.0, each date total held (98 pairs, 62 cells): theta >= observed in 357 of 20000 = 0.0179; median 0.98, 95% between 0.39 and 2.47
+
+OTHER READINGS OF THE TEXT (near pairs)
+  as above: dates 7; down 32 / 6.606 = 4.844; other 66 / 34.174 = 1.931; theta 2.6501
+  clusters drawn before the screens: dates 7; down 32 / 6.606 = 4.844; other 66 / 34.174 = 1.931; theta 2.6501
+  distance taken round the circle: dates 7; down 32 / 6.709 = 4.770; other 66 / 34.427 = 1.917; theta 2.6325
+  stage by depth alone (phase_b): dates 7; down 32 / 6.606 = 4.844; other 66 / 34.174 = 1.931; theta 2.6501
+  seconds where the tag had moved left out: dates 6; down 26 / 4.969 = 5.232; other 58 / 32.272 = 1.797; theta 3.3655

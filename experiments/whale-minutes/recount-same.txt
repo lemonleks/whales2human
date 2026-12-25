@@ -1,0 +1,4 @@
+VAC2018-510: 8236 of 8236 published half minutes with a whale at the same bearing (100%) after a turn (1, -2)
+HAT2018-501: 1419 of 1419 published half minutes with a whale at the same bearing (100%) after a turn (1, -2)
+JAX2018-511: 547 of 547 published half minutes with a whale at the same bearing (100%) after a turn (1, -2)
+CHB2018-507: 114 of 114 published half minutes with a whale at the same bearing (100%) after a turn (1, -2)

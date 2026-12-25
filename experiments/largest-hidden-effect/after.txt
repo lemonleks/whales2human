@@ -1,0 +1,52 @@
+1. In plain numbers: acts begun after calls, per 100 windows, and in like moments of the day without a call
+  goes down: 1 in 135 min at risk = 1.5 per 100 windows of 120 s (at most 8.3 by chance alone, acts independent); like moments 9.8
+  comes up: 2 in 123 min at risk = 3.3 per 100 windows of 120 s (at most 11.8 by chance alone, acts independent); like moments 0.0
+  turns sharply: 150 in 169 min at risk = 44.3 per 100 windows of 30 s (at most 52.0 by chance alone, acts independent); like moments 36.9
+  swims harder: 135 in 176 min at risk = 38.4 per 100 windows of 30 s (at most 45.5 by chance alone, acts independent); like moments 14.6
+2. The first call after 120 s without any listed call: the same act just after and just before it
+  turns sharply, 10 s, another whale's call: 57 calls, 11 dates: 6 acts after, 12 before, ratio 0.52 (0.10 to 2.63)
+  turns sharply, 30 s, another whale's call: 57 calls, 11 dates: 16 acts after, 25 before, ratio 0.65 (0.27 to 1.55)
+  turns sharply, 60 s, another whale's call: 56 calls, 10 dates: 36 acts after, 44 before, ratio 0.82 (0.44 to 1.52)
+  turns sharply, 30 s, the whale's own call: 55 calls, 13 dates: 18 acts after, 21 before, ratio 0.86 (0.52 to 1.41)
+  swims harder, 10 s, another whale's call: 57 calls, 11 dates: 2 acts after, 6 before, ratio 0.38 (0.07 to 1.99)
+  swims harder, 30 s, another whale's call: 57 calls, 11 dates: 14 acts after, 16 before, ratio 0.88 (0.55 to 1.39)
+  swims harder, 60 s, another whale's call: 56 calls, 10 dates: 30 acts after, 30 before, ratio 1.00 (0.64 to 1.56)
+  swims harder, 30 s, the whale's own call: 55 calls, 13 dates: 11 acts after, 9 before, ratio 1.21 (0.52 to 2.82)
+3. Calls of a companion that only its own tag lists are added
+  goes down: day  0.19 (0.02 to 0.90), 2 seen, 6.8 expected, 8 dates; spell  0.16 (0.02 to 0.75), 2 seen, 7.3 expected, 8 dates
+  comes up: day  1.18 (0.01 to 70.98), 2 seen, 2.0 expected, 2 dates; spell   nan (0.00 to inf), 0 seen, 0.0 expected, 0 dates
+  turns sharply: day  2.43 (1.86 to 3.19), 160 seen, 93.6 expected, 14 dates; spell  1.27 (0.93 to 1.71), 140 seen, 125.6 expected, 14 dates
+  swims harder: day  3.15 (2.34 to 4.24), 137 seen, 67.4 expected, 14 dates; spell  1.51 (1.07 to 2.13), 122 seen, 100.5 expected, 14 dates
+4. Dates up to three days apart are one unit
+  goes down: day  0.09 (0.00 to 0.72), 1 seen, 6.0 expected, 7 dates; spell  0.08 (0.00 to 0.61), 1 seen, 6.1 expected, 7 dates
+  comes up: day   inf (0.01 to inf), 2 seen, 1.9 expected, 1 dates; spell   nan (0.00 to inf), 0 seen, 0.0 expected, 0 dates
+  turns sharply: day  2.48 (1.70 to 3.62), 150 seen, 88.6 expected, 11 dates; spell  1.24 (0.79 to 1.94), 130 seen, 118.4 expected, 11 dates
+  swims harder: day  3.58 (2.55 to 5.02), 135 seen, 63.6 expected, 11 dates; spell  1.56 (1.00 to 2.44), 119 seen, 97.9 expected, 11 dates
+5. Moments in which the listener itself had called in the last window or would in the next are left out
+  goes down: day  0.00 (0.00 to 9.57), 0 seen, 0.5 expected, 4 dates; spell  0.00 (0.00 to 24.76), 0 seen, 0.3 expected, 1 dates
+  comes up: day   inf (0.00 to inf), 1 seen, 0.8 expected, 1 dates; spell   nan (0.00 to inf), 0 seen, 0.0 expected, 0 dates
+  turns sharply: day  2.41 (1.68 to 3.46), 52 seen, 29.9 expected, 14 dates; spell  1.21 (0.70 to 2.10), 38 seen, 34.1 expected, 13 dates
+  swims harder: day  3.34 (2.11 to 5.30), 49 seen, 23.8 expected, 14 dates; spell  1.38 (0.87 to 2.14), 40 seen, 33.5 expected, 12 dates
+   goes down, own calls in the last 120 s only left out; and the same act after the whale's own call with no other whale's call
+  listener silent for 120 s:  0.00 (0.00 to 4.66), 0 seen, 0.9 expected, 6 dates, 37 min after calls
+  after its own call alone:   0.00 (0.00 to 4.05), 0 seen, 0.9 expected, 8 dates, 14 min after calls
+6. Going down, by the depth of the listener
+  0 to 2 m:  0.00 (0.00 to 0.66), 0 seen, 4.8 expected, 8 dates, 101 min after calls
+  2 to 10 m:  0.59 (0.00 to 112.83), 1 seen, 1.2 expected, 2 dates, 34 min after calls
+7. The time before a call, against like moments of the spell
+  goes down: 41.85 (11.19 to 156.46), 32 seen, 7.9 expected, 13 dates
+  comes up:  0.94 (0.01 to 73.88), 1 seen, 1.0 expected, 1 dates
+  turns sharply:  2.08 (1.17 to 3.73), 157 seen, 118.3 expected, 14 dates
+  swims harder:  1.77 (1.11 to 2.82), 118 seen, 92.9 expected, 13 dates
+8. Nobody answers, but acts are 3 times as frequent just before and after calls: how often is a rise 'shown'?
+  turns sharply, within 30 s of a call: 100% of 100
+  turns sharply, within 60 s of a call: 81% of 100
+  turns sharply, within 120 s of a call: 9% of 100
+  swims harder, within 30 s of a call: 100% of 100
+  swims harder, within 60 s of a call: 82% of 100
+  swims harder, within 120 s of a call: 4% of 100
+9. Is check 2 to be trusted? Calls at false times, 30 s, 'after' made this many times as frequent: interval holds it, lies below it, lies above 1
+  turns sharply, 1: holds 99%, below 0%, above 1 0%, middle upper limit 1.87
+  turns sharply, 2: holds 96%, below 3%, above 1 48%, middle upper limit 3.61
+  swims harder, 1: holds 96%, below 2%, above 1 2%, middle upper limit 2.00
+  swims harder, 2: holds 94%, below 5%, above 1 33%, middle upper limit 3.53

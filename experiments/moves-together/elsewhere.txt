@@ -1,0 +1,7 @@
+all, up to 1.5 hours apart        same way +0.54 (+0.42 to +0.67)  opposite ways +0.17 (+0.07 to +0.26)  same less opposite +0.37 (+0.24 to +0.51)  2277/296 and 1322/228
+ADEON 2017-2018                   same way +0.66 (+0.35 to +1.11)  opposite ways +0.40 (+0.05 to +0.79)  same less opposite +0.26 (-0.06 to +0.76)  237/21 and 99/11
+ADEON 2018-2019                   same way +0.34 (+0.19 to +0.52)  opposite ways +0.22 (+0.10 to +0.33)  same less opposite +0.13 (-0.02 to +0.30)  606/66 and 263/45
+AEON 2021-2025                    same way +0.59 (+0.43 to +0.77)  opposite ways +0.13 (+0.02 to +0.26)  same less opposite +0.46 (+0.29 to +0.64)  1434/209 and 960/172
+one recording                     same way +0.40 (+0.25 to +0.56)  opposite ways +0.08 (-0.10 to +0.25)  same less opposite +0.33 (+0.10 to +0.55)  255/139 and 163/85
+two whales heard at once, 2 min   same way +0.47 (+0.28 to +0.69)  opposite ways +0.17 (-0.02 to +0.38)  same less opposite +0.30 (+0.01 to +0.59)  172/108 and 115/66
+three days apart or more          same way +0.02 (-0.00 to +0.03)  opposite ways +0.00 (-0.01 to +0.02)  same less opposite +0.01 (-0.00 to +0.03)  389665/605 and 387576/603

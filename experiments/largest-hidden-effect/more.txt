@@ -1,0 +1,16 @@
+goes down, 1 x the tags (14 dates): middle upper limit 2.35, <2 30%, <5 92%
+goes down, 2 x the tags (28 dates): middle upper limit 1.76, <2 63%, <5 99%
+goes down, 4 x the tags (56 dates): middle upper limit 1.46, <2 89%, <5 100%
+goes down, 8 x the tags (112 dates): middle upper limit 1.17, <2 100%, <5 100%
+comes up, 1 x the tags (14 dates): middle upper limit 40.81, <2 0%, <5 4%
+comes up, 2 x the tags (28 dates): middle upper limit 12.71, <2 2%, <5 14%
+comes up, 4 x the tags (56 dates): middle upper limit 5.27, <2 8%, <5 48%
+comes up, 8 x the tags (112 dates): middle upper limit 2.92, <2 19%, <5 86%
+turns sharply, 1 x the tags (14 dates): middle upper limit 1.45, <2 94%, <5 100%
+turns sharply, 2 x the tags (28 dates): middle upper limit 1.25, <2 100%, <5 100%
+turns sharply, 4 x the tags (56 dates): middle upper limit 1.14, <2 100%, <5 100%
+turns sharply, 8 x the tags (112 dates): middle upper limit 1.07, <2 100%, <5 100%
+swims harder, 1 x the tags (14 dates): middle upper limit 1.49, <2 88%, <5 100%
+swims harder, 2 x the tags (28 dates): middle upper limit 1.27, <2 100%, <5 100%
+swims harder, 4 x the tags (56 dates): middle upper limit 1.16, <2 100%, <5 100%
+swims harder, 8 x the tags (112 dates): middle upper limit 1.07, <2 100%, <5 100%

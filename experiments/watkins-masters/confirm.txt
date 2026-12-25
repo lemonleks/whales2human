@@ -1,0 +1,42 @@
+90040 development 34 asked of 12: clean 4/11, not clean 17/28, random 2/40
+   clean openings at ['966.1 yes', '1208.9 no', '1214.4 no', '1238.1 yes', '1242.3 no', '1311.9 no', '1322.1 no', '1356.1 no', '1361.1 no', '1366.1 yes', '1426.4 yes']
+81019 scoring 23 asked of 12: clean 3/3, not clean 31/42, random 1/40
+   clean openings at ['254.9 yes', '410.8 yes', '865.7 yes']
+81019 scoring 23 asked of 13: clean 3/3, not clean 28/42, random 0/40
+   clean openings at ['254.9 yes', '410.8 yes', '865.7 yes']
+83022 scoring 34 asked of 12: clean 0/0, not clean 6/7, random 0/40
+   clean openings at []
+83031 scoring 34 asked of 12: clean 1/1, not clean 0/1, random 0/40
+   clean openings at ['4.6 yes']
+84015 scoring 34 asked of 12: clean 0/0, not clean 2/7, random 0/40
+   clean openings at []
+84017 scoring 12 asked of 34: clean 0/2, not clean 0/0, random 0/40
+   clean openings at ['138.3 no', '183.7 no']
+87005 scoring 12 asked of 34: clean 0/1, not clean 0/30, random 0/40
+   clean openings at ['1245.1 no']
+87006 scoring 34 asked of 12: clean 0/0, not clean 0/15, random 0/40
+   clean openings at []
+87018 scoring 34 asked of 12: clean 0/0, not clean 0/1, random 0/40
+   clean openings at []
+87022 scoring 34 asked of 12: clean 0/0, not clean 0/3, random 0/40
+   clean openings at []
+87023 scoring 12 asked of 34: clean 0/0, not clean 4/11, random 0/40
+   clean openings at []
+87024 scoring 12 asked of 34: clean 0/0, not clean 0/6, random 0/40
+   clean openings at []
+90012 scoring 12 asked of 34: clean 0/0, not clean 0/6, random 0/40
+   clean openings at []
+90013 scoring 12 asked of 34: clean 0/0, not clean 0/2, random 0/40
+   clean openings at []
+90026 scoring 12 asked of 34: clean 0/0, not clean 0/13, random 0/40
+   clean openings at []
+94002 scoring 34 asked of 12: clean 0/1, not clean 0/1, random 0/40
+   clean openings at ['415.9 no']
+94003 scoring 34 asked of 12: clean 0/0, not clean 0/1, random 0/40
+   clean openings at []
+90019 development 34 asked of 12: clean 0/0, not clean 0/1, random 0/40
+   clean openings at []
+90021 development 34 asked of 12: clean 0/0, not clean 0/1, random 0/40
+   clean openings at []
+90036 development 12 asked of 34: clean 1/9, not clean 0/10, random 0/40
+   clean openings at ['952.2 no', '971.8 no', '977.6 no', '982.0 no', '1011.0 no', '1014.4 no', '1026.2 no', '1029.4 no', '1031.5 yes']

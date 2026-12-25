@@ -44,6 +44,7 @@ These are the numbers of the program as it ran before the review. The two single
 - **Coming up.** The upper end is 0.4%, or 2.9% with whole encounters drawn again. In [made-up seas](../../experiments/companion-gain/review_attacks.txt) where whales answer only returns, and one return in four, 95 of 100 gains in this row were above 1.3%. So on more days of these groups that much is not expected.
 - **Going down.** Whales followed in 71% of cases where their own clock said 63%. That is **4.5 points more than after a moved companion (+1.6 to +9.0, p .015)**. This is a sign of a link. (Trained on every minute it is 4.5 points too, +1.7 to +9.1.) But the gain of the forecast has a range that includes zero and halves with the training of the plan, and T-1577 had already seen this cue on four of the same whales. So we call it open.
 - **Could the rule see a link at all?** Yes. Adult male Cuvier's beaked whales that were [published](https://doi.org/10.1111/mms.12799) as diving in step gave **+59%** and 43 wrong forecasts fewer in a hundred (368 cases).
+- **The same measure in geese** *(added 24 December 2026, [T-2755](../current/goose-answer.md))*. Whether the nearest neighbour answered a call to fly took 23% off the error of forecasting its flight, but the range is wide and includes zero (−9 to +50). That is about a call, not a move, and geese have no own clock to compare with.
 
 ## Trained on every minute, as the plan says
 

@@ -1,0 +1,23 @@
+no call on both: sw078a with 4 qualifying calls, sw078b with 0
+no call on both: sw106a with 15 qualifying calls, sw106b with 1
+no call on both: sw114a with 0 qualifying calls, sw114b with 0
+lines 2174 and 2461: 19 and 19 clicks, clocks differ by 1449.6689 s, by 1449.6697 s in the nearest call on both, 2.9 s away. Clicks marked at another place: 4 by -6.5 ms, 12 by -12.3 ms
+calls of 4 clicks or more that two tags share by the clock: 356, kept twice by the 2 ms rule 95
+
+as published
+Dominica: 109 eligible, 39 no forecast, 65/70 within two on 5 recording date(s)
+  clicks remaining [0, 1, 2, 3+]: [8, 41, 16, 5]
+  matched 49/51 vs 31.17 expected. Equal weight per date (5 dates): 94.4% vs 68.2%
+  exactly one in matched calls: 32/51 vs 7.83 expected
+
+without the second view
+Dominica: 108 eligible, 39 no forecast, 64/69 within two on 5 recording date(s)
+  clicks remaining [0, 1, 2, 3+]: [8, 40, 16, 5]
+  matched 48/50 vs 30.83 expected. Equal weight per date (5 dates): 94.4% vs 68.8%
+  exactly one in matched calls: 31/50 vs 7.83 expected
+
+without the first view
+Dominica: 108 eligible, 39 no forecast, 64/69 within two on 5 recording date(s)
+  clicks remaining [0, 1, 2, 3+]: [8, 40, 16, 5]
+  matched 48/50 vs 30.83 expected. Equal weight per date (5 dates): 94.4% vs 68.8%
+  exactly one in matched calls: 31/50 vs 7.83 expected

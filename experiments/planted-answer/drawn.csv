@@ -1,0 +1,251 @@
+place,page,stage,label,reason
+1,current/paired-gates,1,out,"a check of data, marks or sound paths"
+2,current/overlap-reversal,1,out,"a check of data, marks or sound paths"
+3,failed/overlap-packing,1,out,movement or depth
+4,failed/turn-speed,1,this,
+5,failed/return-after-switch,1,out,"a whale's own calls, or calls in general"
+6,failed/phase-landing,1,near,
+7,current/tempo-view-agreement,1,out,"a check of data, marks or sound paths"
+8,current/seven-ceiling,1,out,"a whale's own calls, or calls in general"
+9,failed/pace-adjustment,1,out,movement or depth
+10,failed/closing-range,1,out,movement or depth
+11,failed/interrupted-yields,1,near,
+12,failed/w01-focal-listener,1,near,
+13,failed/overlap-ending,1,other,
+14,failed/overdue-travel,1,out,"a check of data, marks or sound paths"
+15,discoveries/fourth-click-fifth,1,out,"a whale's own calls, or calls in general"
+16,failed/offset-site,1,out,"a whale's own calls, or calls in general"
+17,failed/heard-coda-surfacing,1,out,movement or depth
+18,current/role-recovery,1,near,
+19,discoveries/closing-retagged,1,out,"a whale's own calls, or calls in general"
+20,current/paired-dive,1,out,movement or depth
+21,failed/turn-displacement,1,out,"a whale's own calls, or calls in general"
+22,failed/syntax,1,out,"a whale's own calls, or calls in general"
+23,failed/hidden-beats,1,out,"a whale's own calls, or calls in general"
+24,failed/opening-tempo-closing,1,out,"a whale's own calls, or calls in general"
+25,failed/dominica-order-gap,1,this,
+26,current/grid-trace,1,out,"a check of data, marks or sound paths"
+27,failed/coda-813,1,other,
+28,failed/phase-witness,1,out,"a check of data, marks or sound paths"
+29,failed/tempo-decades-confounds,1,out,"a whale's own calls, or calls in general"
+30,current/off-beat-join,1,this,
+31,failed/opening-width,1,out,"a whale's own calls, or calls in general"
+32,failed/tempo-scale,1,out,"a whale's own calls, or calls in general"
+33,failed/stage-lull,1,out,movement or depth
+34,current/side-roll,1,out,movement or depth
+35,current/missed-click-slope,1,out,"a whale's own calls, or calls in general"
+36,current/braided-paths,1,out,"a check of data, marks or sound paths"
+37,failed/credit-check,1,out,who the caller is
+38,failed/other-count,1,this,
+39,failed/turn-length,1,near,
+40,failed/first-click-clock,1,near,
+41,failed/who-adjusts,1,this,
+42,current/calf-stay,1,out,movement or depth
+43,current/reply-witness,1,out,"about tests, or an earlier test counted anew"
+44,current/quiet-recruit,1,this,
+45,failed/shared-overlap,1,near,
+46,failed/offbeat,1,out,movement or depth
+47,failed/hidden-time,1,out,"a whale's own calls, or calls in general"
+48,failed/role-permutation,1,out,who the caller is
+49,discoveries/fourth-click-tails,1,out,"a whale's own calls, or calls in general"
+50,failed/ipi-vector-ties,1,out,who the caller is
+51,failed/photo-names,1,out,who the caller is
+52,failed/pace-turns,1,this,
+53,failed/content-test-prevalence,1,out,"about tests, or an earlier test counted anew"
+54,current/covered-calls,1,out,"a check of data, marks or sound paths"
+55,current/surface-pairs,1,out,movement or depth
+56,failed/tempo-sign-bridge,1,out,"about tests, or an earlier test counted anew"
+57,current/coda-exit-contour,1,out,movement or depth
+58,failed/content-test,1,this,
+59,current/remote-join,1,out,main result on other recordings
+60,current/may-own-cycle,1,out,main result on other recordings
+61,failed/motion-links,1,out,movement or depth
+62,failed/relative-role,1,near,
+63,failed/reply-shortening,1,other,
+64,failed/triplet,1,out,"a whale's own calls, or calls in general"
+65,current/ship-noise,1,out,ship noise
+66,failed/floor-holding,1,near,
+67,current/reciprocity,1,near,
+68,failed/fifth-rank,1,out,movement or depth
+69,failed/marked-grid,1,out,"a whale's own calls, or calls in general"
+70,discoveries/fourth-click-tail-transfer,1,out,"a whale's own calls, or calls in general"
+71,failed/regular-invites,1,near,
+72,current/coda-1142,1,out,"a check of data, marks or sound paths"
+73,failed/count-order,1,out,"a whale's own calls, or calls in general"
+74,failed/opener-invites,1,near,
+75,failed/phase-response,1,near,
+76,current/audio-ipi,1,out,who the caller is
+77,failed/overlap-turn,1,out,movement or depth
+78,failed/type-switch,1,this,
+79,failed/norway-pair-separation,1,out,who the caller is
+80,current/vowel-match,1,near,
+81,discoveries/fourth-click-tail-opening,1,out,"a whale's own calls, or calls in general"
+82,failed/early-count,1,out,movement or depth
+83,current/voice-dependence,1,this,
+84,failed/inner-order,1,out,"a whale's own calls, or calls in general"
+85,failed/alignment,1,out,movement or depth
+86,failed/noise-wearer-join,1,out,ship noise
+87,failed/overlap-gap-repair,1,other,
+88,current/uneven-return,1,this,
+89,current/motion-context,1,out,movement or depth
+90,current/fourth-turn,1,out,movement or depth
+91,current/fourth-remote,1,out,"a whale's own calls, or calls in general"
+92,failed/dialect-clock,1,near,
+93,failed/returning-partner,1,near,
+94,failed/rubato-overlap,1,this,
+95,failed/onset-and-form,1,this,
+96,current/depth-credit,1,out,who the caller is
+97,failed/local-turn,1,near,
+98,current/swing,1,out,movement or depth
+99,current/caller-audio,1,out,who the caller is
+100,failed/mirror-window,1,out,"a check of data, marks or sound paths"
+101,failed/paired-span,1,out,"out, but a second reader may keep it"
+102,current/cue-envelope,1,out,"a check of data, marks or sound paths"
+103,current/coda-1095,1,this,
+104,failed/intervening,1,out,movement or depth
+105,failed/pulse-rival,1,out,who the caller is
+106,current/interference,1,other,
+107,failed/remote-rhythm-vertical,1,out,movement or depth
+108,failed/bout-exit,1,near,
+109,failed/matched-repeats,1,near,
+110,failed/listener-power,1,out,"about tests, or an earlier test counted anew"
+111,current/date-weights,1,out,"about tests, or an earlier test counted anew"
+112,current/audience-identity,1,other,
+113,failed/duration-cycle,1,out,"a whale's own calls, or calls in general"
+114,failed/answer-rows,1,out,who the caller is
+115,failed/tempo-midpoint,1,out,"out, but a second reader may keep it"
+116,failed/alternation-runs,1,near,
+117,failed/ending-change,1,near,
+118,current/endings,1,out,"a whale's own calls, or calls in general"
+119,current/twin-start,1,this,
+120,current/w04-two-prior-sequence,1,out,"a whale's own calls, or calls in general"
+121,failed/tempo-news,1,this,
+122,current/closing-voice,1,out,who the caller is
+123,current/fourth-cross,1,near,
+124,current/hidden-dates,1,out,"a whale's own calls, or calls in general"
+125,current/caller-depth,1,out,movement or depth
+126,current/age-direction,1,out,"out, but a second reader may keep it"
+127,current/return-to-rest,1,out,movement or depth
+128,failed/change-following,1,this,
+129,failed/unit-order,1,out,"a whale's own calls, or calls in general"
+130,failed/rhythm-roles,1,out,who the caller is
+131,current/pause-alignment,2,out,"a check of data, marks or sound paths"
+132,failed/clicks-so-far,2,out,"about tests, or an earlier test counted anew"
+133,current/terminal-censoring,2,out,movement or depth
+134,failed/full-train-window,2,out,"a whale's own calls, or calls in general"
+135,current/role-from-voice,2,out,who the caller is
+136,failed/pace-stability,2,out,"asks it only of special codas, of who comes next, or of another answer"
+137,discoveries/whales-or-instruments,2,out,movement or depth
+138,failed/pace-triangles,2,out,who the caller is
+139,failed/extra-gap,2,out,"a whale's own calls, or calls in general"
+140,current/role-ranks,2,out,"a check of data, marks or sound paths"
+141,current/playback-size,2,out,"about tests, or an earlier test counted anew"
+142,failed/stale-gap,2,out,"a whale's own calls, or calls in general"
+143,failed/pace-following,2,this,
+144,current/one-click-edit,2,out,"a whale's own calls, or calls in general"
+145,failed/small-caller-rise,2,out,movement or depth
+146,failed/coda-1139,2,out,"a whale's own calls, or calls in general"
+147,failed/pause-after-repeats,2,out,"a whale's own calls, or calls in general"
+148,current/intervening-call,2,out,"asks it only of special codas, of who comes next, or of another answer"
+149,current/join-witness,2,out,"a check of data, marks or sound paths"
+150,failed/recipient-pace,2,this,
+151,current/way-down,2,out,movement or depth
+152,failed/stereotyped-run,2,out,"asks it only of special codas, of who comes next, or of another answer"
+153,failed/coda-ensemble,2,out,"a whale's own calls, or calls in general"
+154,current/click-avoidance,2,out,"asks it only of special codas, of who comes next, or of another answer"
+155,failed/interior-delay,2,out,"a whale's own calls, or calls in general"
+156,failed/date-transfer,2,out,"a whale's own calls, or calls in general"
+157,failed/matched-wearer,2,out,"asks it only of special codas, of who comes next, or of another answer"
+158,failed/tilt-mismatch,2,out,movement or depth
+159,failed/reverse-pace,2,this,
+160,failed/duet,2,out,who the caller is
+161,failed/shared-occasion,2,out,who the caller is
+162,discoveries/dive-redundancy,2,out,movement or depth
+163,failed/choice-of-ending,2,out,"a whale's own calls, or calls in general"
+164,failed/opening-memory,2,out,"asks the planted question. Left out by mistake, run later (added.txt)"
+165,failed/voice-reply,2,out,"asks it only of special codas, of who comes next, or of another answer"
+166,current/join-cycle,2,this,
+167,current/quorum-descent,2,out,movement or depth
+168,current/blind-view,2,out,"a check of data, marks or sound paths"
+169,failed/quarter-step,2,this,
+170,failed/elastic-return,2,this,
+171,current/ntp-rangefinder-controls,2,out,"a check of data, marks or sound paths"
+172,current/pair-range,2,out,movement or depth
+173,failed/click-order,2,out,who the caller is
+174,current/exchange-state,2,out,movement or depth
+175,failed/clan-depth,2,out,movement or depth
+176,current/w01-rhythm-template,2,out,"a whale's own calls, or calls in general"
+177,current/opening-pulse-pair,2,out,who the caller is
+178,current/paired-smooth,2,out,movement or depth
+179,current/follower-age,2,out,"asks it only of special codas, of who comes next, or of another answer"
+180,failed/variety-sex,2,out,who the caller is
+181,failed/w02-cycle-memory,2,out,movement or depth
+182,failed/opening-voice,2,out,who the caller is
+183,failed/masked,2,this,
+184,current/role-holdout,2,out,movement or depth
+185,failed/coda-1386,2,out,"a whale's own calls, or calls in general"
+186,failed/coda-1149,2,out,"a whale's own calls, or calls in general"
+187,failed/rare-turn,2,out,movement or depth
+188,failed/size-wait,2,out,"asks it only of special codas, of who comes next, or of another answer"
+189,current/pause-and-role,2,out,"asks it only of special codas, of who comes next, or of another answer"
+190,current/overlap-repeat,2,out,"asks it only of special codas, of who comes next, or of another answer"
+191,current/stroke-pause,2,out,movement or depth
+192,current/voice-marker,2,out,who the caller is
+193,current/bridgesound,2,out,"a whale's own calls, or calls in general"
+194,failed/early-return,2,this,
+195,failed/steering,2,out,movement or depth
+196,failed/pause-direction,2,out,"a whale's own calls, or calls in general"
+197,current/wearer-join,2,this,
+198,current/role-arrival,2,out,who the caller is
+199,failed/pulse-slip,2,out,"asks it only of special codas, of who comes next, or of another answer"
+200,failed/mirror-rhythm,2,out,"asks it only of special codas, of who comes next, or of another answer"
+201,failed/paired-changes,2,out,"asks it only of special codas, of who comes next, or of another answer"
+202,failed/reversal,2,out,"asks the planted question. Left out by mistake, run later (added.txt)"
+203,failed/prefix-overlap,2,out,"a check of data, marks or sound paths"
+204,failed/vowel-move,2,out,movement or depth
+205,failed/click-horizon,2,out,"a whale's own calls, or calls in general"
+206,current/number-two,2,out,who the caller is
+207,current/birth-endings,2,out,"a whale's own calls, or calls in general"
+208,failed/dialogue-history,2,this,
+209,failed/join-opening-match,2,out,"asks it only of special codas, of who comes next, or of another answer"
+210,current/own-cycle,2,this,
+211,failed/tempo-window,2,out,"asks the planted question. Left out by mistake, run later (added.txt)"
+212,failed/who-is-missing,2,out,"a check of data, marks or sound paths"
+213,failed/two-before,2,out,"a check of data, marks or sound paths"
+214,current/local-echo,2,out,"asks it only of special codas, of who comes next, or of another answer"
+215,current/remote-peaks,2,out,"a whale's own calls, or calls in general"
+216,failed/partner-step,2,this,
+217,failed/ipi-octave-recurrence,2,out,"a whale's own calls, or calls in general"
+218,failed/regularity-following,2,this,
+219,failed/tempo-rhythm-invariance,2,out,"a whale's own calls, or calls in general"
+220,failed/final-slowdown,2,out,"asks it only of special codas, of who comes next, or of another answer"
+221,current/alternating-cadence,2,out,"asks it only of special codas, of who comes next, or of another answer"
+222,current/half-second,2,this,
+223,failed/five-click-scaling,2,out,"a whale's own calls, or calls in general"
+224,failed/trio-replies,2,out,"asks it only of special codas, of who comes next, or of another answer"
+225,current/pulse-portability,2,out,"a check of data, marks or sound paths"
+226,failed/forecast-limits,2,out,"about tests, or an earlier test counted anew"
+227,current/encounter-gap,2,out,who the caller is
+228,failed/two-view-pulses,2,out,who the caller is
+229,current/last-ascent,2,out,movement or depth
+230,failed/interior-coda-deceleration,2,out,"a whale's own calls, or calls in general"
+231,current/tempo-weights,2,out,"a whale's own calls, or calls in general"
+232,failed/coda-weight-transfer,2,out,"a whale's own calls, or calls in general"
+233,current/reply-tempo,2,out,"asks the planted question. Left out by mistake, run later (added.txt)"
+234,failed/listener-tempo,2,out,"asks it only of special codas, of who comes next, or of another answer"
+235,failed/trio-majority,2,out,"a whale's own calls, or calls in general"
+236,current/stereo-tail-steering,2,out,movement or depth
+237,failed/trio-shape,2,out,"a whale's own calls, or calls in general"
+238,current/buzz-vertical-retreat,2,out,movement or depth
+239,current/pause-or-rise,2,out,movement or depth
+240,failed/change-code,2,out,"a whale's own calls, or calls in general"
+241,failed/phase-return,2,out,"asks it only of special codas, of who comes next, or of another answer"
+242,current/two-tag-pause,2,out,"a check of data, marks or sound paths"
+243,failed/tempo-forecast,2,this,
+244,failed/cross-transition,2,this,
+245,failed/coda-context,2,this,
+246,failed/birth-coda-specificity,2,out,"a whale's own calls, or calls in general"
+247,failed/opening-vertical-speed,2,out,movement or depth
+248,failed/even-opening,2,out,"asks the planted question. Left out by mistake, run later (added.txt)"
+249,current/heard-call,2,out,movement or depth
+250,failed/count-direction,2,this,

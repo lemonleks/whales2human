@@ -36,8 +36,7 @@ def range_before(x, t0, slope):
 
 def move(x, lander, a, b, far):
     """Vertical speed and depth between a and b seconds"""
-    path = vertical.SOUND * x["lag"]
-    y = dict(x, z=path * (2 * far(x["t"]) + path) / (4 * lander), far=np.median(far(x["t"])))
+    y = dict(x, z=vertical.deep(vertical.SOUND * x["lag"], far(x["t"]), lander), far=np.median(far(x["t"])))
     m = (x["t"] >= a) & (x["t"] < b) & x["paired"]
     # vertical.move() asks for 60% of the window, the gap takes up to 10% of it
     return vertical.move(y, a, b) if m.sum() >= 12 else (np.nan, np.nan)

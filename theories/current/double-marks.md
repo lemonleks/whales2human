@@ -90,6 +90,8 @@ There are too many at 1 ms and too few just beyond, and by 20 ms the sum is abou
 All chosen after the score ([program](../../experiments/double-marks/after.py), [output](../../experiments/double-marks/after.txt)).
 
 - **Without 2 March 2015**, the day with most codas: repaired 2.39 (1.46 to 3.92), dropped 1.95 (1.10 to 3.43). The number holds. By our rule this part alone is **undecided**, because 1.46 is just below 1.5. The table as listed is no surer there (1.42 to 4.49). *This row was planned.*
+
+> **Added 25 December 2026, [T-2824](one-date-out.md) by @NikitaZhidkov** ([#2824](https://github.com/DenisSergeevitch/whales2human/pull/2824)). The verdict "stands" is kept in 26 of 26 cuts of the same size spread over all days. So it is this day that the width of the range needs. The ratio hardly moves.
 - **Without any other date:** 2.36 to 2.50.
 - **Other limits for a double mark:** the repaired ratio is 2.41 at 0.1 to 2 ms and 2.40 at 5 ms. At 20 ms it is 2.17, but then twice as many codas lose clicks, mostly real ones. At 20 ms the comparison with near misses cannot be used: 337 codas count as doubled, but only 165 near misses are left to drop. So the 1.44 and 1.92 in that row of the output say nothing about inflation. *(Pointed out in review by @DenisSergeevitch.)*
 - **Repaired on one side only:** 2.47 and 2.46.

@@ -1,0 +1,16 @@
+3029 calls, one tag on each of 14 days, 147 exchanges; types: 1+1+3, 10i, 3D, 4R2, 5R1, 5R2, 5R3, 6i, 8R, 9i, rare
+2322 targets with an own earlier call and one by another caller that ended in time and began within 30 s, on 14 days with 15 or more
+  sw061: 1092 targets, down 123, up 171, shallow 457, deep 341; by the wearer 360
+  sw078: 137 targets, down 0, up 0, shallow 137, deep 0; by the wearer 58
+  sw085: 333 targets, down 12, up 0, shallow 321, deep 0; by the wearer 154
+  sw090: 224 targets, down 35, up 28, shallow 154, deep 7; by the wearer 103
+  sw091: 75 targets, down 61, up 7, shallow 5, deep 2; by the wearer 34
+  sw097: 30 targets, down 30, up 0, shallow 0, deep 0; by the wearer 10
+  sw100: 148 targets, down 57, up 0, shallow 91, deep 0; by the wearer 48
+  sw103: 77 targets, down 56, up 20, shallow 1, deep 0; by the wearer 29
+  sw106: 50 targets, down 6, up 0, shallow 44, deep 0; by the wearer 23
+  sw114: 31 targets, down 0, up 30, shallow 1, deep 0; by the wearer 16
+  sw115: 34 targets, down 0, up 0, shallow 0, deep 34; by the wearer 6
+  sw119: 34 targets, down 0, up 0, shallow 34, deep 0; by the wearer 8
+  sw133: 27 targets, down 27, up 0, shallow 0, deep 0; by the wearer 13
+  sw134: 30 targets, down 16, up 0, shallow 14, deep 0; by the wearer 13

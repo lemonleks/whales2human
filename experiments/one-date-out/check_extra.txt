@@ -1,0 +1,26 @@
+After a coda few deep dives start, with the page's own correction (gap.py): bits, share of the full gain, p, yes at p <= .025
+  plain       +0.1895  100%  0.0010  yes
+  day-061     +0.0573   30%  0.0060  yes
+  even-061-1  +0.1575   83%  0.0010  yes
+  even-061-2  +0.1531   81%  0.0010  yes
+  even-061-3  +0.1666   88%  0.0010  yes
+  even-061-4  +0.1874   99%  0.0010  yes
+  even-061-5  +0.1439   76%  0.0010  yes
+  even-061-6  +0.1040   55%  0.0010  yes
+  day-090     +0.0592   31%  0.0400  no
+  even-090-1  +0.1684   89%  0.0010  yes
+  even-090-2  +0.1827   96%  0.0010  yes
+  even-090-3  +0.1633   86%  0.0010  yes
+  even-090-4  +0.1895  100%  0.0010  yes
+  even-090-5  +0.1877   99%  0.0010  yes
+  even-090-6  +0.1275   67%  0.0010  yes
+Findings called thin with 3 or 4 of 6: even cuts that keep the yes, of the first 6 and of 26 ('rests' needs 21.7)
+  current/uneven-return, 090: 4, 19
+  current/setting-dive, 090: 4, 16
+  current/role-arrival, 090: 4, 11
+  current/hush-then-call, 085: 3, 18
+  the rule of the plan for 4 of 26 = 15.4% (6.1% to 33.5%) undecided
+  the rule of the plan for 2 of 28 = 7.1% (2.0% to 22.6%) does not lean
+  the rule of the plan for 4 of 30 = 13.3% (5.3% to 29.7%) does not lean
+  the rule of the plan for 2 of 30 = 6.7% (1.8% to 21.3%) does not lean
+  the rule of the plan for 1 of 30 = 3.3% (0.6% to 16.7%) does not lean

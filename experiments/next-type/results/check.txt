@@ -1,0 +1,2 @@
+2322 targets on 14 days, 11 types; bits own 1.2595, own+stage 1.2781, own+other 1.2444, all 1.2667
+other whale, stage known +0.0114 (-0.011 to +0.035); stage beyond own calls -0.0186; other whale, stage not known +0.0151

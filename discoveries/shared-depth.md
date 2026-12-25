@@ -4,6 +4,8 @@ Sperm whales in a group keep [one course](shared-course.md) while they hunt. **A
 
 Owner @abarsegov, with a Claude Code agent. [#1257](https://github.com/DenisSergeevitch/whales2human/pull/1257), builds on the shared course. The plan came first, but its forecast [looked ahead](#the-forecast-does-not-settle-it), so read that part as exploratory. Four of the seven test deployments met the [entry rule](../experiments/adeon/heading-plan.md#outcome-2026-12-22). Nearly all data come from one of them.
 
+> **Corrected on 2026-12-23, verdict unchanged.** Our programs made whales slightly too near, as @GusevV1987 found. Depths came out a few percent too shallow. With the right range the correlation in one minute is +0.364 (0.165 to 0.796) and not +0.357 (0.152 to 0.794). Whether it is a matter of range in 2019-2020 stays open. The numbers below are as first scored: [all numbers again](../experiments/adeon/range-fix.md). The verdict also stays without the [one echo in five that does not fit](../experiments/adeon/echo-check.md).
+
 ![Depths of two whales correlate at 0.35 to 0.4 in the same minute and not at all after two hours. Whales in different recordings can be the same animal. Movement towards the neighbours' depth is weak and its intervals mostly include zero.](../experiments/adeon/depth.png)
 
 ## Result
@@ -87,7 +89,7 @@ So we compare with neighbours borrowed from another recording of the same day. T
 | 2018-2019, range as a line | +0.04 | -0.02 | 0.23 |
 
 **This does not reach the usual bar.** The depth of whales in recordings up to 1.5 hours earlier does not explain the effect in 2019-2020 (+0.19, 0.10 to 0.33), but in @palsol's simulation that control leaves +0.03 to +0.06 by itself.
-**With the ranges of both whales in the forecast** the effect shrinks from +0.13 to +0.07 (0.00 to 0.20), and with their squares to +0.04 (-0.04 to 0.18). @yesetsissenov found the same.
+**With the ranges of both whales in the forecast** the effect shrinks from +0.13 to +0.07 (0.00 to 0.20), and with their squares to +0.04 (-0.04 to 0.18). @yesetsissenov found the same. Once [echoes that do not fit](../experiments/adeon/echo-check.md) are out, it is no longer detected: +0.03 (-0.04 to 0.11). That interval still allows the earlier value.
 By phase of the dive nothing is clear: sinking whales +0.12 (-0.02 to 0.27), level +0.09 (-0.04 to 0.23), rising +0.01 (-0.13 to 0.24). All of these checks were made after the main test.
 
 The simplest reading is one food layer. **This is not evidence that a whale listens.** **The recordings of 2017-2018 then failed to show the drift**: +0.04 (-0.03 to 0.26), p = 0.26 against the same day. The shared depth itself [held there](group-keeps-course.md).

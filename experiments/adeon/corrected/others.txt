@@ -1,0 +1,243 @@
+===== T-1692 score.py, corrected tables
+629 rows, 100 recordings, 16 dates, 439 files in manifest
+714 rows, 66 recordings, 15 dates, 396 files in manifest
+2019-20
+screen {'missing depth or history': 12, 'opposite': 154, 'agreement': 463}
+dates current shallower/deeper 9 11
+date files n shallower deeper wins misses ties toward already gains(old,own)
+20200317 1 2 0 2 2 0 0 2 2 +0.0116609 +0.0058154
+20200415 1 1 0 1 1 0 0 1 1 +0.0217010 +0.0105484
+20200503 5 7 3 4 2 5 0 4 5 +0.0086640 +0.0040016
+20200608 3 9 7 2 7 2 0 5 2 +0.0106768 +0.0052568
+20200609 7 16 3 13 8 8 0 9 10 +0.0043448 +0.0021383
+20200612 2 6 0 6 4 2 0 5 5 +0.0271383 +0.0133573
+20200615 9 28 6 22 19 9 0 20 17 +0.0104136 +0.0049942
+20200621 1 2 2 0 0 2 0 1 2 -0.0008369 -0.0004200
+20200626 11 30 11 19 13 17 0 16 21 -0.0049970 -0.0026410
+20200703 2 6 0 6 1 5 0 2 4 -0.0129496 -0.0070138
+20200704 2 6 4 2 5 1 0 4 4 +0.0053801 +0.0026770
+20200706 11 40 27 13 32 8 0 31 30 +0.0100467 +0.0047900
+20200817 1 1 1 0 1 0 0 1 1 +0.0680802 +0.0334474
+wins, ties, toward 95 0 101
+largest miss line 322 AMAR705.20200626T145958Z.flac older-current -0.05539544008015873
+largest win line 22 AMAR705.20200503T153956Z.flac older-current 0.16738948437671963
+primary n=154 dates=13 own 0.272822488 current 0.266903136 older 0.279158745 gains +0.012255609 +0.005919351
+older positive dates 10 CI 0.003350906302376372 0.02384007075416891 omit range 0.007603561451188624 0.014356043109991492
+own positive dates 10 CI 0.001488260334708934 0.01163793031186083 omit range 0.0036253486444165826 0.006997116796555787
+verdict passed
+slope, cost, ceiling 0.006127804444807987 0.0002084533241148327 0.04503404715810984
+recording n=154 dates=13 own 0.279391544 current 0.273792718 older 0.285392943 gains +0.011600225 +0.005598826
+balanced n=136 dates=7 own 0.241424735 current 0.239149941 older 0.243971740 gains +0.004821799 +0.002274794
+not already n=50 dates=9 own 0.254713518 current 0.252155877 older 0.257578800 gains +0.005422922 +0.002557641
+BLE n=153 dates=12 own 0.254829124 current 0.251203775 older 0.258807337 gains +0.007603561 +0.003625349
+omit 20200615 n=126 dates=12 own 0.278421195 current 0.272424744 older 0.284833854 gains +0.012409110 +0.005996451
+all complete untrimmed n=617 dates=14 own 0.242168317 current 0.239407029 older 0.248200907 gains +0.008793878 +0.002761287
+2017-18
+screen {'agreement': 562, 'opposite': 152}
+dates current shallower/deeper 5 9
+date files n shallower deeper wins misses ties toward already gains(old,own)
+20180206 2 2 0 2 1 1 0 1 2 -0.0050381 -0.0026575
+20180331 6 7 5 2 5 2 0 5 3 +0.0127675 +0.0053992
+20180430 2 2 1 1 0 2 0 0 1 -0.0328198 -0.0173070
+20180710 2 3 0 3 2 1 0 3 2 +0.0017176 +0.0007561
+20180714 1 3 0 3 0 3 0 2 3 -0.0013707 -0.0007168
+20180910 13 63 1 62 25 38 0 24 34 -0.0008426 -0.0004939
+20180911 7 36 8 28 20 16 0 21 18 +0.0021328 +0.0008975
+20181004 2 11 0 11 8 3 0 8 6 +0.0042835 +0.0019582
+20181006 3 24 0 24 10 14 0 4 11 -0.0123749 -0.0063262
+20181008 1 1 1 0 0 1 0 0 0 -0.1047996 -0.0537790
+wins, ties, toward 71 0 68
+largest miss line 647 AMAR508.20181006T152934Z.flac older-current -0.11100102177455118
+largest win line 172 AMAR508.20180910T132934Z.flac older-current 0.14132510937632947
+primary n=152 dates=10 own 0.316195255 current 0.323422188 older 0.309787770 gains -0.013634418 -0.007226933
+older positive dates 4 CI -0.03623023661895483 0.0017701477846793837 omit range -0.016567969448181747 -0.00350495799486896
+own positive dates 4 CI -0.018737403464141832 0.0006188574100128658 omit range -0.008629836164711838 -0.002054480703865932
+verdict failed
+slope, cost, ceiling -0.006817208890488838 0.00040972404598095416 0.0
+recording n=152 dates=10 own 0.307442955 current 0.314418624 older 0.301292727 gains -0.013125897 -0.006975670
+balanced n=108 dates=4 own 0.270891944 current 0.275301742 older 0.267699548 gains -0.007602194 -0.004409798
+not already n=72 dates=8 own 0.287150818 current 0.296557369 older 0.278754665 gains -0.017802704 -0.009406551
+BLE n=152 dates=10 own 0.316195255 current 0.323422188 older 0.309787770 gains -0.013634418 -0.007226933
+omit 20200615 n=152 dates=10 own 0.316195255 current 0.323422188 older 0.309787770 gains -0.013634418 -0.007226933
+all complete untrimmed n=714 dates=15 own 0.622821763 current 0.642188771 older 0.629539899 gains -0.012648873 -0.019367008
+
+===== T-1789 score.py, corrected tables
+source rows, files, dates 629 100 16
+lag 120 excluded {'no earlier row': 372}
+date n files tracks M-F H-F wins/ties/losses vs M, H
+20200415 1 1 1 +0.00017826 +0.03940826 (1, 0, 0) (1, 0, 0)
+20200503 2 2 2 +0.08034724 +0.10126545 (2, 0, 0) (2, 0, 0)
+20200607 8 2 4 -0.00362784 +0.00970316 (3, 0, 5) (6, 0, 2)
+20200608 15 4 7 -0.00281382 +0.01282663 (7, 0, 8) (10, 0, 5)
+20200609 27 5 12 +0.00078716 +0.00225799 (10, 0, 17) (16, 0, 11)
+20200612 6 1 2 +0.01395961 +0.02011365 (5, 0, 1) (5, 0, 1)
+20200615 29 8 13 +0.00285913 +0.00826522 (15, 0, 14) (19, 0, 10)
+20200621 6 1 2 -0.00466076 +0.00410648 (2, 0, 4) (3, 0, 3)
+20200626 74 11 31 +0.00200693 +0.00227937 (38, 0, 36) (42, 0, 32)
+20200703 13 3 6 -0.00280478 -0.00688456 (7, 0, 6) (5, 0, 8)
+20200704 17 2 6 -0.00222855 +0.00314325 (5, 0, 12) (7, 0, 10)
+20200706 56 11 25 -0.00103512 +0.00368140 (29, 0, 27) (32, 0, 24)
+20200817 3 1 2 +0.00226632 -0.00679637 (1, 0, 2) (1, 0, 2)
+date-weighted MSE {'H': 0.254294929, 'M': 0.245976765, 'F': 0.239420321, 'projected': 0.239092925, 'depth': 0.239760539, 'reverse': 0.253660484}
+M - F (125, 0, 132) 0.006556444039007179 95% (-0.0013955973820088683, 0.019869275557205635) drop one 0.00040721120524092575 0.007491210982218389
+H - F (149, 0, 108) 0.014874607980138121 95% (0.003107797192374079, 0.03204140709732529) drop one 0.007675371511730196 0.016687871972516227
+projected - F (121, 0, 136) -0.0003273963854579835 95% (-0.005238827359541138, 0.0042523073471123956) drop one -0.001958590335403156 0.0015292411206781088
+M - depth (118, 0, 139) 0.00621622650539034 95% (-0.0016082215775025852, 0.01954072157145315) drop one 3.473209639790665e-06 0.007253145487107993
+reverse - F (127, 0, 130) 0.014240162703118259 95% (-0.0019109294952521293, 0.04125891475137015) drop one 0.0017485924822377445 0.01617904076673156
+misses vs M [34, 37, 38, 39, 43, 51, 61, 62, 63, 64, 74, 75, 79, 86, 87, 98, 100, 101, 102, 103, 104, 120, 122, 123, 132, 135, 136, 138, 139, 140, 156, 173, 176, 197, 202, 209, 210, 217, 223, 226, 233, 238, 239, 242, 243, 248, 249, 252, 253, 268, 271, 272, 273, 275, 286, 291, 292, 304, 306, 313, 320, 321, 322, 332, 333, 337, 338, 347, 353, 354, 355, 362, 363, 374, 377, 378, 379, 381, 389, 390, 391, 395, 406, 407, 408, 417, 420, 427, 436, 437, 438, 448, 451, 452, 454, 455, 456, 457, 458, 464, 465, 467, 468, 476, 496, 497, 500, 501, 502, 513, 516, 519, 531, 534, 536, 547, 548, 549, 550, 556, 559, 569, 570, 573, 580, 582, 583, 584, 585, 596, 623, 626]
+largest miss 622 626 -0.0888 {'H': 0.41636248544, 'M': 0.38889713472, 'F': 0.45252393472, 'projected': 0.40403902272, 'depth': 0.45822193472, 'reverse': 0.32527033472}
+misses vs H [37, 38, 59, 62, 64, 77, 79, 85, 86, 98, 100, 116, 119, 120, 123, 124, 132, 140, 156, 176, 183, 197, 209, 210, 211, 225, 238, 240, 241, 248, 249, 250, 266, 271, 273, 274, 275, 286, 288, 291, 304, 305, 306, 307, 313, 320, 322, 323, 333, 336, 337, 338, 347, 355, 364, 378, 379, 380, 391, 392, 393, 394, 395, 397, 418, 419, 420, 434, 435, 436, 437, 438, 447, 448, 449, 452, 453, 454, 456, 463, 464, 468, 476, 477, 502, 514, 518, 533, 534, 535, 537, 547, 548, 549, 550, 554, 555, 559, 560, 570, 573, 581, 583, 585, 609, 611, 623, 626]
+largest miss 112 116 1.1858 {'H': 0.61061296896, 'M': 0.53775091248, 'F': 0.55801171248, 'projected': 0.56890099248, 'depth': 0.56368371248, 'reverse': 0.51749011248}
+opposite F/M 7 [(79, 0.0749), (100, 0.0435), (154, 0.693), (250, -0.1054), (337, 0.2321), (559, 0.0565), (574, -0.1796)] correct F/M [3, 4]
+check n files tracks days M-F H-F
+primary 257 52 113 13 0.006556444 0.014874608
+before 115 42 79 11 0.001734826 0.007860768
+during 120 36 77 10 0.002033154 0.007673392
+first 113 52 113 13 0.004653334 0.010687645
+BLE 254 51 111 12 0.006913955 0.016680523
+M pooled 0.0010607059076873015 file 0.006840483433616631 blocks 10 0.009152010692564107
+H pooled 0.004966225936377094 file 0.015054428023720505 blocks 10 0.017871537665306053
+lag 180 excluded {'no earlier row': 475}
+longer 154 46 89 12 0.004694435 0.010581196
+
+===== T-1760 score.py --score, corrected tables
+2019-2020: 1711 resident-minutes in 245 recordings on 54 station-days, 237 with an arrival on 24 station-days, 13.0% leave in the next minute
+  arrivals farther than the resident 148, nearer 89
+  odds of leaving, newcomer farther than the resident  0.87 (0.45-1.56), 148 cases
+  odds of leaving, newcomer nearer                     0.49 (0.19-0.98), 89 cases
+  odds of leaving, any newcomer                        0.73 (0.44-1.17), 237 cases
+  nearer over farther 0.57 (0.18-1.39), above 1 in 9.5% of draws
+  move in depth in the next minute, any newcomer +1.7 m (-3.1 to +4.1), 212 cases
+  dealt out again: leaving, farther  p low 0.5190, high 0.4815, median 0.86
+  dealt out again: leaving, nearer   p low 0.0300, high 0.9705, median 1.02
+  dealt out again: leaving, any      p low 0.1555, high 0.8450, median 0.92
+  dealt out again: depth, any        p low 0.6155, high 0.3850, median +1.2 m
+READING: UNDETERMINED | NO SHIFT OF 10 M A MINUTE
+
+Reported, never in a reading: without one of the five days with most arrivals
+  odds farther 0.92, nearer 0.52, any 0.77, depth +0.4 m
+  odds farther 0.69, nearer 0.55, any 0.64, depth +0.9 m
+  odds farther 1.03, nearer 0.55, any 0.84, depth +2.7 m
+  odds farther 0.91, nearer 0.43, any 0.73, depth +1.2 m
+  odds farther 0.89, nearer 0.49, any 0.74, depth +1.5 m
+
+===== T-1760 score.py --first, corrected tables
+2018-2019: 1972 resident-minutes in 376 recordings on 83 station-days, 301 with an arrival on 29 station-days, 22.8% leave in the next minute
+  odds of leaving, newcomer farther than the resident  0.93 (0.57-1.38), 156 cases
+  odds of leaving, newcomer nearer                     1.51 (0.96-2.63), 145 cases
+  odds of leaving, any newcomer                        1.19 (0.85-1.71), 301 cases
+  nearer over farther 1.63 (0.93-3.32), above 1 in 96.2% of draws
+  move in depth in the next minute, any newcomer +0.6 m (-2.9 to +4.4), 231 cases
+  dealt out again, p low / high: farther 0.357 / 0.643, nearer 0.985 / 0.016, any 0.887 / 0.113, depth 0.235 / 0.765
+
+===== T-1731 heading_leverage.py, corrected tables
+
+common: 2805 rows, 30 days, denominator 6031.0620; two days 54.4% rows / 51.3% weight; largest ble20200706 (28.9%)
+  ble20200113 n=9 weight=14.9782 mean=+0.4154
+  ble20200126 n=15 weight=24.4522 mean=-0.0667
+  ble20200315 n=10 weight=36.1114 mean=-0.1814
+  ble20200317 n=50 weight=190.3448 mean=+0.7780
+  ble20200324 n=5 weight=1.5736 mean=-0.6103
+  ble20200405 n=2 weight=8.1704 mean=+0.0936
+  ble20200415 n=30 weight=44.8636 mean=+0.0665
+  ble20200503 n=142 weight=367.4664 mean=-0.1344
+  ble20200520 n=2 weight=6.0836 mean=-2.2261
+  ble20200528 n=3 weight=5.0287 mean=-0.0465
+  ble20200601 n=2 weight=7.9920 mean=-0.3343
+  ble20200607 n=65 weight=113.2080 mean=+0.4229
+  ble20200608 n=52 weight=72.6999 mean=+0.7916
+  ble20200609 n=251 weight=500.0807 mean=+0.0232
+  ble20200612 n=19 weight=50.1868 mean=-0.3469
+  ble20200615 n=328 weight=706.0503 mean=+0.0226
+  ble20200616 n=10 weight=36.3246 mean=-0.0534
+  ble20200621 n=24 weight=84.4038 mean=+0.3651
+  ble20200626 n=640 weight=1350.2150 mean=+0.3529
+  ble20200703 n=54 weight=77.6007 mean=+0.4058
+  ble20200704 n=132 weight=341.5117 mean=+0.0371
+  ble20200706 n=887 weight=1742.1692 mean=+0.2086
+  ble20201024 n=4 weight=10.2962 mean=+0.9460
+  chb20200808 n=13 weight=45.5221 mean=+1.2127
+  sav20200402 n=1 weight=0.6635 mean=+0.0167
+  sav20200412 n=6 weight=20.0247 mean=+0.2037
+  sav20200817 n=46 weight=163.9945 mean=+0.2026
+  wil20191127 n=1 weight=3.9570 mean=+0.0071
+  wil20191201 n=1 weight=1.4404 mean=+0.0862
+  wil20200511 n=1 weight=3.6481 mean=-0.0811
+  ble 2736 rows, 23 days, 96.0% weight
+  chb 13 rows, 1 days, 0.8% weight
+  sav 53 rows, 3 days, 3.1% weight
+  wil 3 rows, 3 days, 0.1% weight
+  all: 2805 rows, 30 days, 0 abstentions, pooled +0.2012 / equal +0.0859 [+0.0745, +0.3119] [-0.1375, +0.2730]
+  drop two: 1278 rows, 28 days, 0 abstentions, pooled +0.1272 / equal +0.0720 [+0.0208, +0.3280] [-0.1612, +0.2756]
+
+same: 1848 rows, 27 days, denominator 6719.5415; two days 51.9% rows / 51.4% weight; largest ble20200626 (26.9%)
+  ble20200113 n=5 weight=20.4746 mean=+0.9437
+  ble20200126 n=11 weight=42.3207 mean=-0.0999
+  ble20200315 n=10 weight=41.1362 mean=-0.1701
+  ble20200317 n=50 weight=205.3100 mean=+0.7375
+  ble20200405 n=2 weight=8.1705 mean=+0.0936
+  ble20200415 n=15 weight=60.1525 mean=+0.0281
+  ble20200503 n=113 weight=443.0965 mean=-0.1371
+  ble20200520 n=2 weight=7.9667 mean=-1.9185
+  ble20200601 n=2 weight=8.2213 mean=-0.3293
+  ble20200607 n=28 weight=111.1573 mean=+0.2393
+  ble20200608 n=27 weight=85.4564 mean=+0.6888
+  ble20200609 n=207 weight=711.9089 mean=+0.0519
+  ble20200612 n=16 weight=54.9753 mean=-0.4572
+  ble20200615 n=232 weight=844.1984 mean=-0.0283
+  ble20200616 n=10 weight=37.7689 mean=-0.0522
+  ble20200621 n=24 weight=92.6973 mean=+0.3377
+  ble20200626 n=515 weight=1804.4441 mean=+0.2836
+  ble20200703 n=34 weight=122.5787 mean=+0.3068
+  ble20200704 n=28 weight=98.7185 mean=-0.1833
+  ble20200706 n=445 weight=1648.1131 mean=+0.1002
+  ble20201024 n=4 weight=11.8960 mean=+0.8802
+  chb20200808 n=13 weight=51.8138 mean=+1.1293
+  sav20200412 n=6 weight=22.6802 mean=+0.1787
+  sav20200817 n=46 weight=171.9069 mean=+0.1987
+  wil20191127 n=1 weight=4.1494 mean=+0.0070
+  wil20191201 n=1 weight=4.0940 mean=+0.0511
+  wil20200511 n=1 weight=4.1353 mean=-0.0761
+  ble 1780 rows, 21 days, 96.1% weight
+  chb 13 rows, 1 days, 0.8% weight
+  sav 52 rows, 2 days, 2.9% weight
+  wil 3 rows, 3 days, 0.2% weight
+  sign exceptions: ble20200126, ble20200315, ble20200503, ble20200520, ble20200601, ble20200612, ble20200615, ble20200616, ble20200704, wil20200511
+  all: 1848 rows, 27 days, 3 abstentions, pooled +0.1473 / equal +0.1039 [+0.0336, +0.2616] [-0.1143, +0.2991]
+  drop two: 888 rows, 25 days, 3 abstentions, pooled +0.0957 / equal +0.0968 [-0.0103, +0.2959] [-0.1385, +0.3078]
+
+across: 635 rows, 14 days, denominator 2330.9948; two days 59.8% rows / 58.2% weight; largest ble20200706 (39.7%)
+  ble20200113 n=4 weight=15.8679 mean=-2.1348
+  ble20200126 n=4 weight=14.1457 mean=+0.4647
+  ble20200324 n=5 weight=18.2725 mean=-0.1625
+  ble20200415 n=9 weight=35.9731 mean=-0.1827
+  ble20200503 n=27 weight=110.4450 mean=+0.0382
+  ble20200607 n=28 weight=112.8533 mean=-0.5624
+  ble20200608 n=20 weight=61.9834 mean=-1.0205
+  ble20200609 n=44 weight=153.5294 mean=-0.1565
+  ble20200615 n=78 weight=315.9642 mean=-0.2967
+  ble20200626 n=125 weight=432.9422 mean=+0.1966
+  ble20200703 n=20 weight=71.4562 mean=+0.2353
+  ble20200704 n=15 weight=59.4575 mean=-0.0614
+  ble20200706 n=255 weight=924.4228 mean=-0.0510
+  sav20200402 n=1 weight=3.6817 mean=+0.0071
+  ble 634 rows, 13 days, 99.8% weight
+  sav 1 rows, 1 days, 0.2% weight
+  all: 635 rows, 14 days, 16 abstentions, pooled -0.0969 / equal -0.2633 [-0.3375, +0.0426] [-0.6257, +0.0227]
+  drop two: 255 rows, 12 days, 16 abstentions, pooled -0.2711 / equal -0.3193 [-0.4796, -0.0761] [-0.7244, +0.0044]
+
+opposite: 322 rows, 9 days, denominator 1189.5330; two days 58.1% rows / 58.5% weight; largest ble20200706 (58.5%)
+  ble20200415 n=6 weight=23.9830 mean=-0.2535
+  ble20200503 n=2 weight=8.0729 mean=-0.4744
+  ble20200528 n=3 weight=10.4653 mean=+0.0358
+  ble20200607 n=9 weight=36.4831 mean=-0.4626
+  ble20200608 n=5 weight=17.0798 mean=+0.0527
+  ble20200612 n=3 weight=12.3022 mean=-0.7054
+  ble20200615 n=18 weight=72.2053 mean=-0.4245
+  ble20200704 n=89 weight=312.9462 mean=-0.0690
+  ble20200706 n=187 weight=695.9952 mean=-0.3606
+  ble 322 rows, 9 days, 100.0% weight
+  sign exceptions: ble20200528, ble20200608
+  all: 322 rows, 9 days, 21 abstentions, pooled -0.2837 / equal -0.2957 [-0.3971, -0.1014] [-0.4528, -0.1364]
+  drop two: 135 rows, 8 days, 20 abstentions, pooled -0.1751 / equal -0.2876 [-0.4321, -0.0836] [-0.4618, -0.1113]
+

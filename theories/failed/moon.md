@@ -31,10 +31,12 @@ We gave each expedition a wrong moon and added a known change. The Pacific test 
 
 ## Limits
 
-- The catalogues give a date and no clock time in the columns we used, so calls by day and by night are mixed. An effect limited to the dark hours would be diluted.
+- The catalogues give a date and no clock time in the columns we used, so calls by day and by night are mixed. An effect limited to the dark hours would be diluted. (Added 25 December 2026: at fixed recorders with a clock, the share of time with clicks does not change by a fifth in the two hours after moonrise, [T-2854](moonrise.md). That is about clicks, not calls.)
 - Cloud, and whether the moon was up, are unknown. The phase also sets the tide.
 - Different groups were met on different dates. Clan is accounted for, the individual group is not, and this adds noise.
 - We tested length and click count only. How often whales call, or which types they choose, was not tested.
 - 36 Pacific rows with a year and no day were left out. All three catalogues have served other questions here.
+
+**Added 2026-12-25.** A separate study asked whether whalers met more sperm whales at some phases of the moon. Averaged over the American grounds they did not, up to a smooth swing of about 17% ([T-2770](whalers-moon.md)). It is about sightings by day, not about calls.
 
 **Next decisive test.** Use a fixed recorder that runs through several lunar months. Compare calls per hour on bright and dark nights with the moon above and below the horizon.

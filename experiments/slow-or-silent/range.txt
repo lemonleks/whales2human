@@ -1,0 +1,15 @@
+2023: 12 of 21 callers hunt again. Expected from others silent for
+  exactly as long, every silence counts once (the plan)    11.5
+  exactly as long, mean over recordings first              11.7
+  about as long (factor 1.5), every moment counts once     11.7
+  about as long (factor 1.5), mean over recordings first   13.6
+2022 and 2024: 27 of 51 callers hunt again. Expected from others silent for
+  exactly as long, every silence counts once (the plan)    31.5
+  exactly as long, mean over recordings first              30.7
+  about as long (factor 1.5), every moment counts once     32.2
+  about as long (factor 1.5), mean over recordings first   34.4
+Made-up whales without a link, 400 studies of the real size
+  exactly as long, every silence counts once (the plan)   false yes 3.2%, callers seem +1.5 points off
+  exactly as long, mean over recordings first             false yes 2.2%, callers seem +2.9 points off
+  about as long (factor 1.5), every moment counts once    false yes 2.8%, callers seem +2.0 points off
+  about as long (factor 1.5), mean over recordings first  false yes 12.2%, callers seem -4.2 points off

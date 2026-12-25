@@ -1,0 +1,2 @@
+days: cases 375, first dates 126, near 43.72%, far 33.82%, difference +9.90
+years: cases 371, first dates 137, near 44.07%, far 35.28%, difference +8.80

@@ -1,0 +1,5 @@
+window 2 to 4 s: yes on 5 of 5 plants, 0 of 5 shams. Real table: {'real': 681, 'chance': 790.2, 'p': 1.0, 'dates': '2/14', 'yes': False}
+window 1 to 3 s: yes on 0 of 5 plants, 0 of 5 shams. Real table: {'real': 459, 'chance': 915.1, 'p': 1.0, 'dates': '1/14', 'yes': False}
+window 0 to 5 s: yes on 3 of 5 plants, 0 of 5 shams. Real table: {'real': 2338, 'chance': 2000.6, 'p': 0.005, 'dates': '2/14', 'yes': False}
+window 1 to 8 s: yes on 0 of 5 plants, 0 of 5 shams. Real table: {'real': 1645, 'chance': 1746.5, 'p': 0.945, 'dates': '1/14', 'yes': False}
+window 3 to 6 s: yes on 5 of 5 plants, 5 of 5 shams. Real table: {'real': 1050, 'chance': 677.2, 'p': 0.005, 'dates': '12/13', 'yes': True}

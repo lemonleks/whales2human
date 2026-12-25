@@ -1,0 +1,13 @@
+archive	files	folders	no_clock	tiny	same_bytes_one_day	same_bytes	telling_sizes	found_10	found_20	found_50	chains	files_in_chains	chains_one_day	in_long_lists	comparisons	traces	traces_one_day	too_many	seconds
+PASCAL	53827	20	0	1	1	0	0.95	0.94	0.97	0.98	0	0	0	1	27132520	0	0	False	4
+CCES	56414	15	0	0	0	0	0.99	0.97	1	1	0	0	0	1	30835584	0	0	False	3
+PIPAN, 10 kHz	53492	78	0	34	0	0	1	0.99	1	1	0	0	0	0.86	19806740	0	0	False	3
+PIPAN, 200 kHz	278911	68	0	790	0	0	0	1	1	1	0	0	0	1	752369650	31	0	False	23
+ESRF, 8 kHz	430970	19	0	0	0	0	1	0.97	1	1	0	0	0	1	1910129340	0	0	False	21
+ESRF, 250 kHz	419581	19	0	0	0	0	0	0.69	0.96	0.96	0	0	0	1	1810140416	0	0	False	29
+DCLDE 2015	5611	27	0	1	0	0	0.99	1	1	1	0	0	0	0.55	109434	0	0	False	2
+DCLDE 2018	2861	35	0	5	0	0	0.99	1	1	1	0	0	0	0	1990	0	0	False	2
+DCLDE 2022	26332	2	0	13	0	0	0.99	0.99	1	1	0	0	0	1	7057856	0	0	False	2
+DCLDE 2027	20766	4	0	1	0	0	1	0.99	1	1	0	0	0	0.99	4249964	0	0	False	2
+FLIP	16067	10	0	1	0	0	1	1	1	1	0	0	0	1	2178638	0	60	False	2
+SHRU	3113	4	0	99	0	0	1	1	1	1	0	0	0	0.9	60970	0	0	False	2

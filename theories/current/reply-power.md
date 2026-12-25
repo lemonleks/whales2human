@@ -134,6 +134,10 @@ The second recount tried both for T-264 and found 24 / 28 with the tests' own co
 
 *Added 2026-12-24 in [#2623](https://github.com/DenisSergeevitch/whales2human/pull/2623).* Caller numbers start again in each conversation, as @NikitaZhidkov showed in [#2595](https://github.com/DenisSergeevitch/whales2human/pull/2595), and four files hold several. With these taken apart both readings stand, the second one narrowly: 13 of 14 tests speak against doubled odds, with T-251 open, and 16 of 20 pass at a link of .3. In the second list T-264 leaves (7.6% and 4.4% of 1,000 worlds, limit 5%) and T-268 comes in (4.3% and 1.5%). It does not pass firmly, since another start of the draws that set the planted effect can move such a share by up to 2 points. T-257 is at the limit too. Without both the reading would be *mixed*. [Numbers](../../experiments/number-scope/README.md)
 
+## Beside a call with a known effect
+
+*Added 2026-12-25 in [#2763](https://github.com/DenisSergeevitch/whales2human/pull/2763).* [T-2763](../failed/grunt-yardstick.md) asks the same of tests that count yes and no after another whale's sound, with real baboon grunts in place of planted effects. It adds one warning for reply tests: a call needs time, so an answer that comes at once is counted as "no call". No number on this page changes.
+
 ## Independent check
 
 [reply_power_check.py](../../experiments/reply_power_check.py) shares no code and checks the SHA-256 of the input itself. It rebuilds three tests from their plans and page corrections. Cases and gains match (1,646, 1,670 and 559). At .3 it finds 30 / 30 of 30 worlds for T-263, 29 / 28 for T-262 and 18 / 15 for T-269, against 59 / 59, 59 / 58 and 34 / 33 of 60 here. The same agent wrote both.
@@ -141,3 +145,5 @@ The second recount tried both for T-264 and found 24 / 28 with the tests' own co
 ## Next
 
 For a new reply test, plant the effect with the final rule before scoring, and state its size in odds as well. Compare the coefficient as well as the gain. No test of this set is put first for new recordings. T-251 is the one where S01 leaves a doubling open, and for T-256, T-257 and T-268 one more long date would show whether the reading holds without 2 March 2015.
+
+*Added 25 December 2026 in [#2806](https://github.com/DenisSergeevitch/whales2human/pull/2806).* [T-2806](planted-answer.md) hid copied rhythms in the raw table, in about one coda in eleven, and ran four of these tests on it. T-264 said yes in 2 of 5 tables, T-250, T-251 and T-252 in none. This does not touch the numbers here: a link of .3 in what a test itself scores is another thing than a copy now and then.

@@ -1,0 +1,8 @@
+AMAR384.20190416T170618Z.flac peaks qualified combinations bearing supported assigned 2616 1886 2571 513 92 55
+AMAR384.20190416T174618Z.flac peaks qualified combinations bearing supported assigned 5355 4223 14690 1618 263 188
+AMAR384.20190416T180618Z.flac peaks qualified combinations bearing supported assigned 4932 4395 15850 3717 2118 909
+AMAR384.20191102T180618Z.flac peaks qualified combinations bearing supported assigned 5196 4791 18010 7183 5198 1647
+AMAR384.20191102T184618Z.flac peaks qualified combinations bearing supported assigned 6361 5805 25597 6295 3014 1270
+AMAR509.20190731T160141Z.flac peaks qualified combinations bearing supported assigned 1349 1065 542 410 239 189
+AMAR509.20190731T164141Z.flac peaks qualified combinations bearing supported assigned 1798 1423 1627 682 210 107
+61c789df23acb7530e9f89f997755588822e10906723a77bdd1e605e1e21dbb2 pairs.csv

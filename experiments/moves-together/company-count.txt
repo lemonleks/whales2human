@@ -1,0 +1,4 @@
+depth  at most 1.5 hours apart   same way 1528 pairs, 41 station-days · opposite ways 512 pairs, 28 station-days
+depth  three days apart or more  same way 35623 pairs, 88 station-days · opposite ways 36421 pairs, 89 station-days
+pace   at most 1.5 hours apart   same way 1698 pairs, 45 station-days · opposite ways 557 pairs, 33 station-days
+pace   three days apart or more  same way 43278 pairs, 88 station-days · opposite ways 44254 pairs, 90 station-days

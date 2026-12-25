@@ -1,0 +1,6 @@
+30 recordings, in 30 our run gives exactly the published directions
+7200 rows put at any direction, 90% found. By the angle to the nearest hunting whale: 0-5: 60% of 892, 6-9: 80% of 479, 10-12: 91% of 309, 13-19: 93% of 489, 20-29: 94% of 723, 30-59: 95% of 1944, 60-180: 96% of 2364
+Rows of a hunting whale that stops its usual clicks for them: 0 others closer than 30 degrees 94% of 1440, 1 others closer than 30 degrees 93% of 4080, 2 or more others closer than 30 degrees 92% of 1200
+Rows of a hunting whale whose usual clicks go on: 0 others closer than 30 degrees 56% of 1440, 1 others closer than 30 degrees 56% of 4080, 2 or more others closer than 30 degrees 51% of 1200
+Clicks 0.06 to 0.25 s apart in two directions, seen / expected of two whales that do not listen to each other: 13-19 degrees 0.87 in 31 pairs, 20-29 degrees 1.08 in 23 pairs, 30-59 degrees 0.93 in 26 pairs, 60-180 degrees 0.94 in 89 pairs
+Loudness of the usual clicks, whales with another closer than 30 degrees minus those without, inside a recording: +0.4 dB (-0.2 to +1.1) in 18 recordings

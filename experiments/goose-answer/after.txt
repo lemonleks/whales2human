@@ -1,0 +1,57 @@
+1. Which answer did the neighbour give?
+  common only  flew 16 of 21
+  loud only    flew 3 of 3
+  both         flew 3 of 4
+  silent       flew 5 of 32
+2. Listed as answering: 81% of those that flew, 18% of those that stayed. With no link, 78% of the answers of birds that stayed must have gone unnoted
+3. More held equal
+  as planned                                                  60 records +0.497 (+0.248 to +0.740) p 0.0017
+  + log of attempt length                                     60 records +0.499 (+0.261 to +0.737) p 0.0020
+  + log of number of OTHER birds that flew                    60 records +0.479 (+0.228 to +0.738) p 0.0032
+  + site                                                      60 records +0.443 (+0.173 to +0.723) p 0.0060
+  + morning                                                   60 records +0.443 (+0.189 to +0.707) p 0.0060
+4. Hidden companions?
+  neighbour has its own named mate, or table says Unrelated: 26 flew: with the answer 9 of 12 (75%), without 2 of 14 (14%)
+    same                                                      26 records +0.584 (+0.225 to +0.912) p 0.0085
+  flown together on other dates known: 60 flew: with the answer 22 of 28 (79%), without 5 of 32 (16%) | mean tie, answered 0.11 silent 0.03
+  and under a fifth of flocks shared: 51 flew: with the answer 14 of 20 (70%), without 4 of 31 (13%)
+  a companion of the NEIGHBOUR flew: 14 records, flew: with the answer 12 of 12 (100%), without 2 of 2 (100%)
+  none did: 46 records, flew: with the answer 10 of 16 (62%), without 3 of 30 (10%)
+5. Same neighbour with and without an answer
+  birds with both 7 records 19 flew: with the answer 8 of 11 (73%), without 1 of 8 (12%)
+  difference within birds +0.63, birds up 5 down 0 level 2
+6. Answers shuffled within the date, 20,000 times
+  as high in 165
+7. One record a departure, or one a date, drawn 2,000 times
+  one a dep   52 records, difference +0.65 (middle 95% +0.55 to +0.72)
+  one a date  21 records, difference +0.55 (middle 95% +0.29 to +0.80)
+  one a bird  43 records, difference +0.63 (middle 95% +0.52 to +0.73)
+8. Nearest neighbours against birds further off, same departures (starter flew, all named)
+  common call given by: nearest neighbour  flew: with the answer 3 of 4 (75%), without 16 of 21 (76%)
+  common call given by: any other bird     flew: with the answer 42 of 78 (54%), without 174 of 419 (42%)
+  the same, only departures whose neighbour answered: 24 of 48 flew
+9. Every other bird known to be there (it flew then or later that session), named as caller or not; distance unknown
+  7470 records: flew: with the answer 243 of 522 (47%), without 81 of 6948 (1%)
+10. Failed attempts, no companions:  Counter({'silent': 5, 'answered': 2})
+11. The gain by date
+  26/09/2021 -0.98 (5); 15/10/2021 -0.33 (2); 28/09/2021 -0.28 (1); 19/10/2021 -0.27 (1); 23/10/2021 -0.12 (2); 24/10/2021 -0.05 (2); 24/09/2021 +0.06 (1); 30/09/2021 +0.07 (1); 23/09/2021 +0.09 (1); 04/10/2021 +0.14 (4); 20/10/2021 +0.14 (1); 11/10/2021 +0.22 (2); 02/10/2021 +0.24 (2); 01/10/2021 +0.26 (6); 17/10/2021 +0.26 (2); 18/10/2021 +0.31 (4); 25/10/2021 +0.40 (3); 13/10/2021 +0.49 (3); 09/10/2021 +0.52 (6); 26/10/2021 +0.72 (4); 27/09/2021 +0.88 (7) | better on 15 of 21 dates
+  base forecast error 0.202; only the share on other dates 0.262; answer alone 0.160
+12. Pairs the note of the SAME date calls one pair, family or two unpaired birds, with starter and neighbour in it, taken out
+  taken out 4; flew: with the answer 18 of 24 (75%), without 5 of 32 (16%)
+    rest                                                      56 records +0.471 (+0.233 to +0.709) p 0.0022
+13. Plain recount: is the neighbour's name, as typed or mended, in the typed lists?
+  answered and flew 22, answered and stayed 6, silent and flew 5, silent and stayed 27
+14. Without the five neighbours that other columns show to be mate or family (check.py, 2a): did another bird fly that is no companion of the starter?
+  left 55; flew: with the answer 17 of 23 (74%), without 5 of 32 (16%)
+  the neighbour's own companions counted         yes  27 records, flew: with the answer 12 of 17 (71%), without 5 of 10 (50%)
+  the neighbour's own companions counted         no   28 records, flew: with the answer 5 of 6 (83%), without 0 of 22 (0%)
+    this yes or no held equal                                 55 records +0.434 (+0.150 to +0.677) p 0.0132
+  the neighbour's own companions not counted     yes  23 records, flew: with the answer 8 of 13 (62%), without 5 of 10 (50%)
+  the neighbour's own companions not counted     no   32 records, flew: with the answer 9 of 10 (90%), without 0 of 22 (0%)
+    this yes or no held equal                                 55 records +0.489 (+0.241 to +0.738) p 0.0027
+15. A small study: n answering and n silent listeners, all independent, shares as in test A; how often is Fisher's two-sided p < .05?
+   5 and  5: 42%
+   6 and  6: 32%
+   7 and  7: 50%
+  10 and 10: 70%
+  13 and 13: 91%

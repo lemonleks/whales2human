@@ -1,0 +1,10 @@
+3 to 15 days away, same hour (1.5 h): +0.185 (-0.176 to +0.298), 1689 pairs on 18 station-days
+3 to 15 days away, any hour: +0.029 (-0.036 to +0.106), 2605 pairs on 25 station-days
+16 to 60 days away, same hour (1.5 h): -0.040 (-0.100 to +0.050), 2326 pairs on 24 station-days
+16 to 60 days away, any hour: -0.021 (-0.050 to +0.018), 2626 pairs on 25 station-days
+more than 60 days away, same hour (1.5 h): +0.027 (-0.046 to +0.077), 2028 pairs on 24 station-days
+more than 60 days away, any hour: -0.020 (-0.089 to +0.039), 2634 pairs on 26 station-days
+test for the hour, share of the weight: 20200706 36%, 20200626 35%, 20200608 10%
+all pairs, two heaviest days: 48%
+strangers of 20200706 come from 20200626 74%, 20200625 25%, 20200621 1%
+strangers of 20200626 come from 20200706 48%, 20200621 40%, 20200615 13%, 20200704 0%

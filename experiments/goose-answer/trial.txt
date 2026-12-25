@@ -1,0 +1,24 @@
+A records 60 answers 28 share that flew 0.45
+  no link                            yes   2%  no  22%  undecided  76%  | also with habit   2% | mean difference +0.00, gain -1.7%
+  no link, birds differ 1, days 1    yes   2%  no  22%  undecided  77%  | also with habit   2% | mean difference +0.01, gain -1.8%
+  no link, pull of other callers     yes   2%  no  24%  undecided  75%  | also with habit   2% | mean difference -0.00, gain -2.0%
+  ARTEFACT habit of the bird 4       yes   1%  no  18%  undecided  80%  | also with habit   1% | mean difference +0.01, gain -2.7%
+  ARTEFACT 20% unnoted if stayed     yes   6%  no   6%  undecided  87%  | also with habit   6% | mean difference +0.11, gain -0.7%
+  ARTEFACT 40% unnoted if stayed     yes  25%  no   1%  undecided  74%  | also with habit  24% | mean difference +0.23, gain +2.9%
+  true link, log odds 0.5            yes   4%  no   7%  undecided  89%  | also with habit   4% | mean difference +0.10, gain -1.1%
+  true link, log odds 1.0            yes  18%  no   0%  undecided  81%  | also with habit  18% | mean difference +0.22, gain +1.9%
+  true link, log odds 1.5            yes  47%  no   1%  undecided  52%  | also with habit  47% | mean difference +0.33, gain +7.3%
+  true link, log odds 2.0            yes  68%  no   0%  undecided  32%  | also with habit  68% | mean difference +0.42, gain +13.6%
+  true link, log odds 3.0            yes  96%  no   0%  undecided   4%  | also with habit  96% | mean difference +0.59, gain +30.0%
+B records 598 answers 93 share that flew 0.47
+  no link                            yes   2%  no  68%  undecided  30%  | also with habit   2% | mean difference +0.02, gain -0.1%
+  no link, birds differ 1, days 1    yes   0%  no  73%  undecided  27%  | also with habit   0% | mean difference +0.01, gain -0.1%
+  no link, pull of other callers     yes   1%  no  70%  undecided  29%  | also with habit   1% | mean difference +0.02, gain -0.1%
+  ARTEFACT habit of the bird 4       yes   5%  no  23%  undecided  72%  | also with habit   0% | mean difference +0.07, gain +0.2%
+  ARTEFACT 20% unnoted if stayed     yes   4%  no  42%  undecided  54%  | also with habit   3% | mean difference +0.05, gain +0.7%
+  ARTEFACT 40% unnoted if stayed     yes  15%  no  18%  undecided  67%  | also with habit  14% | mean difference +0.09, gain +1.9%
+  true link, log odds 0.5            yes   5%  no  38%  undecided  57%  | also with habit   4% | mean difference +0.06, gain +0.2%
+  true link, log odds 1.0            yes  22%  no  14%  undecided  63%  | also with habit  20% | mean difference +0.10, gain +0.5%
+  true link, log odds 1.5            yes  47%  no   3%  undecided  50%  | also with habit  45% | mean difference +0.14, gain +0.8%
+  true link, log odds 2.0            yes  72%  no   0%  undecided  28%  | also with habit  70% | mean difference +0.17, gain +1.1%
+  true link, log odds 3.0            yes  96%  no   0%  undecided   4%  | also with habit  95% | mean difference +0.22, gain +1.6%

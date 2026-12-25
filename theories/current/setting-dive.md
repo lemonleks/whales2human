@@ -43,6 +43,8 @@ Nine days, 2014 to 2016, days counted equally. The stage (down, up, shallow, dee
 
 The gap between same and other stage is about .22 in each of the first three rows, against .20 as planned. So neither one whale nor nearness in time makes it.
 
+> **Added 25 December 2026, [T-2824](one-date-out.md) by @NikitaZhidkov** ([#2824](https://github.com/DenisSergeevitch/whales2human/pull/2824)). Without 26 March 2015 (085) the share is .92, but its band starts at .31, so the rule says undecided. The verdict holds without 2 March. Of cuts as large as 26 March, spread over all days, 70 of 100 keep it. Without 31 March (090) the share is 1.00 and the band starts at .39, and 16 of 26 cuts of that size keep the verdict. So the verdict is thin with fewer codas and does not hang on one day.
+
 ## Tempo: the rule said yes, but it was two types
 
 [T-1866](tempo-agreement-scale.md) by @lebedevilya found that calls of one kind are closer in tempo within an episode than between episodes. We [planned](../../experiments/setting-dive/plan-tempo.md) the same division for that, before comparing any tempo.
@@ -73,7 +75,7 @@ The verdict of T-1560 itself [stays with the split](../../experiments/setting-di
 | [T-1530](../failed/call-memory.md), the habit reaches past the last call | +.097 bits | [+.182](../../experiments/setting-dive/results/split-call-memory.txt) (+.084 to +.302), still held. Other voices still do not wear it away |
 | [T-2265](../failed/memory-or-dive.md) by @solucas1, older calls still help once the dive is known | .075 bits without the dive, .075 with it | [.214 without, .118 with it](../../experiments/setting-dive/results/split-memory-or-dive.txt) (+.005 to +.231), still help |
 
-**In T-2265 the dive no longer takes nothing.** With one type hidden in another the stage could not show what it knows. Now it takes nearly half of what the older calls gave. Part of that is one day: without `sw133` the gain falls from .13 to .08, by over a third. The answer of that page stays: neither replaces the other.
+**In T-2265 the dive no longer takes nothing.** With one type hidden in another the stage could not show what it knows. Now it takes nearly half of what the older calls gave. Part of that is one day: without `sw133` the gain falls from .13 to .08, by over a third. The answer of that page stays: neither replaces the other. *(Added by @solucas1 in [#2771](https://github.com/DenisSergeevitch/whales2human/pull/2771), 25 December 2026: true for this split. With all the types listed in the table .176 bits without the phase and .068 with it (-.017 to .152), so the answer there is now [open](../failed/memory-or-dive.md#correction-the-kinds-were-mixed).)*
 
 ## What this says and what not
 

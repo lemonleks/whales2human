@@ -1,0 +1,80 @@
+{"kind": "time", "share": 0.1, "seed": 1, "sham": true, "chances": 1229, "answers": 112, "codas": 3933, "in_company": 3526, "sham_moves": 112, "sham_lost": 0, "median_shift": 3.9}
+{"kind": "time", "share": 0.1, "seed": 1, "sham": false, "chances": 1229, "answers": 112, "codas": 3933, "in_company": 3526, "median_shift": 3.9}
+{"kind": "time", "share": 0.1, "seed": 2, "sham": true, "chances": 1244, "answers": 128, "codas": 3933, "in_company": 3526, "sham_moves": 128, "sham_lost": 0, "median_shift": 3.3}
+{"kind": "time", "share": 0.1, "seed": 2, "sham": false, "chances": 1244, "answers": 128, "codas": 3933, "in_company": 3526, "median_shift": 3.3}
+{"kind": "time", "share": 0.1, "seed": 3, "sham": true, "chances": 1221, "answers": 112, "codas": 3933, "in_company": 3526, "sham_moves": 112, "sham_lost": 0, "median_shift": 2.5}
+{"kind": "time", "share": 0.1, "seed": 3, "sham": false, "chances": 1221, "answers": 112, "codas": 3933, "in_company": 3526, "median_shift": 2.5}
+{"kind": "time", "share": 0.1, "seed": 4, "sham": true, "chances": 1253, "answers": 122, "codas": 3933, "in_company": 3526, "sham_moves": 122, "sham_lost": 0, "median_shift": 4.9}
+{"kind": "time", "share": 0.1, "seed": 4, "sham": false, "chances": 1253, "answers": 122, "codas": 3933, "in_company": 3526, "median_shift": 4.9}
+{"kind": "time", "share": 0.1, "seed": 5, "sham": true, "chances": 1206, "answers": 114, "codas": 3933, "in_company": 3526, "sham_moves": 114, "sham_lost": 0, "median_shift": 3.0}
+{"kind": "time", "share": 0.1, "seed": 5, "sham": false, "chances": 1206, "answers": 114, "codas": 3933, "in_company": 3526, "median_shift": 3.0}
+{"kind": "time", "share": 0.3, "seed": 1, "sham": true, "chances": 1303, "answers": 375, "codas": 3933, "in_company": 3526, "sham_moves": 375, "sham_lost": 0, "median_shift": 5.0}
+{"kind": "time", "share": 0.3, "seed": 1, "sham": false, "chances": 1303, "answers": 375, "codas": 3933, "in_company": 3526, "median_shift": 5.0}
+{"kind": "time", "share": 0.3, "seed": 2, "sham": true, "chances": 1293, "answers": 388, "codas": 3933, "in_company": 3526, "sham_moves": 388, "sham_lost": 0, "median_shift": 4.1}
+{"kind": "time", "share": 0.3, "seed": 2, "sham": false, "chances": 1293, "answers": 388, "codas": 3933, "in_company": 3526, "median_shift": 4.1}
+{"kind": "time", "share": 0.3, "seed": 3, "sham": true, "chances": 1304, "answers": 371, "codas": 3933, "in_company": 3526, "sham_moves": 371, "sham_lost": 0, "median_shift": 3.6}
+{"kind": "time", "share": 0.3, "seed": 3, "sham": false, "chances": 1304, "answers": 371, "codas": 3933, "in_company": 3526, "median_shift": 3.6}
+{"kind": "time", "share": 0.3, "seed": 4, "sham": true, "chances": 1309, "answers": 393, "codas": 3933, "in_company": 3526, "sham_moves": 393, "sham_lost": 0, "median_shift": 4.4}
+{"kind": "time", "share": 0.3, "seed": 4, "sham": false, "chances": 1309, "answers": 393, "codas": 3933, "in_company": 3526, "median_shift": 4.4}
+{"kind": "time", "share": 0.3, "seed": 5, "sham": true, "chances": 1267, "answers": 348, "codas": 3933, "in_company": 3526, "sham_moves": 348, "sham_lost": 0, "median_shift": 4.0}
+{"kind": "time", "share": 0.3, "seed": 5, "sham": false, "chances": 1267, "answers": 348, "codas": 3933, "in_company": 3526, "median_shift": 4.0}
+{"kind": "time", "share": 0.6, "seed": 1, "sham": true, "chances": 1349, "answers": 779, "codas": 3933, "in_company": 3526, "sham_moves": 779, "sham_lost": 0, "median_shift": 5.3}
+{"kind": "time", "share": 0.6, "seed": 1, "sham": false, "chances": 1349, "answers": 779, "codas": 3933, "in_company": 3526, "median_shift": 5.3}
+{"kind": "time", "share": 0.6, "seed": 2, "sham": true, "chances": 1412, "answers": 802, "codas": 3933, "in_company": 3526, "sham_moves": 802, "sham_lost": 0, "median_shift": 5.1}
+{"kind": "time", "share": 0.6, "seed": 2, "sham": false, "chances": 1412, "answers": 802, "codas": 3933, "in_company": 3526, "median_shift": 5.1}
+{"kind": "time", "share": 0.6, "seed": 3, "sham": true, "chances": 1382, "answers": 807, "codas": 3933, "in_company": 3526, "sham_moves": 807, "sham_lost": 0, "median_shift": 5.3}
+{"kind": "time", "share": 0.6, "seed": 3, "sham": false, "chances": 1382, "answers": 807, "codas": 3933, "in_company": 3526, "median_shift": 5.3}
+{"kind": "time", "share": 0.6, "seed": 4, "sham": true, "chances": 1381, "answers": 802, "codas": 3933, "in_company": 3526, "sham_moves": 802, "sham_lost": 0, "median_shift": 5.5}
+{"kind": "time", "share": 0.6, "seed": 4, "sham": false, "chances": 1381, "answers": 802, "codas": 3933, "in_company": 3526, "median_shift": 5.5}
+{"kind": "time", "share": 0.6, "seed": 5, "sham": true, "chances": 1389, "answers": 825, "codas": 3933, "in_company": 3526, "sham_moves": 825, "sham_lost": 0, "median_shift": 5.1}
+{"kind": "time", "share": 0.6, "seed": 5, "sham": false, "chances": 1389, "answers": 825, "codas": 3933, "in_company": 3526, "median_shift": 5.1}
+{"kind": "time", "share": 1.0, "seed": 1, "sham": true, "chances": 1795, "answers": 1722, "codas": 3933, "in_company": 3526, "sham_moves": 1636, "sham_lost": 86, "median_shift": 7.7}
+{"kind": "time", "share": 1.0, "seed": 1, "sham": false, "chances": 1795, "answers": 1722, "codas": 3933, "in_company": 3526, "median_shift": 8.5}
+{"kind": "time", "share": 1.0, "seed": 2, "sham": true, "chances": 1803, "answers": 1733, "codas": 3933, "in_company": 3526, "sham_moves": 1655, "sham_lost": 78, "median_shift": 7.8}
+{"kind": "time", "share": 1.0, "seed": 2, "sham": false, "chances": 1803, "answers": 1733, "codas": 3933, "in_company": 3526, "median_shift": 8.2}
+{"kind": "time", "share": 1.0, "seed": 3, "sham": true, "chances": 1813, "answers": 1743, "codas": 3933, "in_company": 3526, "sham_moves": 1661, "sham_lost": 82, "median_shift": 7.5}
+{"kind": "time", "share": 1.0, "seed": 3, "sham": false, "chances": 1813, "answers": 1743, "codas": 3933, "in_company": 3526, "median_shift": 8.0}
+{"kind": "time", "share": 1.0, "seed": 4, "sham": true, "chances": 1806, "answers": 1735, "codas": 3933, "in_company": 3526, "sham_moves": 1650, "sham_lost": 85, "median_shift": 7.8}
+{"kind": "time", "share": 1.0, "seed": 4, "sham": false, "chances": 1806, "answers": 1735, "codas": 3933, "in_company": 3526, "median_shift": 8.4}
+{"kind": "time", "share": 1.0, "seed": 5, "sham": true, "chances": 1803, "answers": 1735, "codas": 3933, "in_company": 3526, "sham_moves": 1653, "sham_lost": 82, "median_shift": 7.7}
+{"kind": "time", "share": 1.0, "seed": 5, "sham": false, "chances": 1803, "answers": 1735, "codas": 3933, "in_company": 3526, "median_shift": 8.3}
+{"kind": "type", "share": 0.1, "seed": 1, "sham": true, "pairs": 3117, "other_type": 1463, "answers": 137, "codas": 3933, "sham_moves": 137, "sham_lost": 0}
+{"kind": "type", "share": 0.1, "seed": 1, "sham": false, "pairs": 3117, "other_type": 1463, "answers": 137, "codas": 3933}
+{"kind": "type", "share": 0.1, "seed": 2, "sham": true, "pairs": 3117, "other_type": 1463, "answers": 135, "codas": 3933, "sham_moves": 135, "sham_lost": 0}
+{"kind": "type", "share": 0.1, "seed": 2, "sham": false, "pairs": 3117, "other_type": 1463, "answers": 135, "codas": 3933}
+{"kind": "type", "share": 0.1, "seed": 3, "sham": true, "pairs": 3117, "other_type": 1463, "answers": 125, "codas": 3933, "sham_moves": 125, "sham_lost": 0}
+{"kind": "type", "share": 0.1, "seed": 3, "sham": false, "pairs": 3117, "other_type": 1463, "answers": 125, "codas": 3933}
+{"kind": "type", "share": 0.1, "seed": 4, "sham": true, "pairs": 3117, "other_type": 1463, "answers": 127, "codas": 3933, "sham_moves": 127, "sham_lost": 0}
+{"kind": "type", "share": 0.1, "seed": 4, "sham": false, "pairs": 3117, "other_type": 1463, "answers": 127, "codas": 3933}
+{"kind": "type", "share": 0.1, "seed": 5, "sham": true, "pairs": 3117, "other_type": 1463, "answers": 122, "codas": 3933, "sham_moves": 122, "sham_lost": 0}
+{"kind": "type", "share": 0.1, "seed": 5, "sham": false, "pairs": 3117, "other_type": 1463, "answers": 122, "codas": 3933}
+{"kind": "type", "share": 0.3, "seed": 1, "sham": true, "pairs": 3117, "other_type": 1463, "answers": 344, "codas": 3933, "sham_moves": 344, "sham_lost": 0}
+{"kind": "type", "share": 0.3, "seed": 1, "sham": false, "pairs": 3117, "other_type": 1463, "answers": 344, "codas": 3933}
+{"kind": "type", "share": 0.3, "seed": 2, "sham": true, "pairs": 3117, "other_type": 1463, "answers": 309, "codas": 3933, "sham_moves": 309, "sham_lost": 0}
+{"kind": "type", "share": 0.3, "seed": 2, "sham": false, "pairs": 3117, "other_type": 1463, "answers": 309, "codas": 3933}
+{"kind": "type", "share": 0.3, "seed": 3, "sham": true, "pairs": 3117, "other_type": 1463, "answers": 314, "codas": 3933, "sham_moves": 314, "sham_lost": 0}
+{"kind": "type", "share": 0.3, "seed": 3, "sham": false, "pairs": 3117, "other_type": 1463, "answers": 314, "codas": 3933}
+{"kind": "type", "share": 0.3, "seed": 4, "sham": true, "pairs": 3117, "other_type": 1463, "answers": 316, "codas": 3933, "sham_moves": 316, "sham_lost": 0}
+{"kind": "type", "share": 0.3, "seed": 4, "sham": false, "pairs": 3117, "other_type": 1463, "answers": 316, "codas": 3933}
+{"kind": "type", "share": 0.3, "seed": 5, "sham": true, "pairs": 3117, "other_type": 1463, "answers": 336, "codas": 3933, "sham_moves": 336, "sham_lost": 0}
+{"kind": "type", "share": 0.3, "seed": 5, "sham": false, "pairs": 3117, "other_type": 1463, "answers": 336, "codas": 3933}
+{"kind": "type", "share": 0.6, "seed": 1, "sham": true, "pairs": 3117, "other_type": 1463, "answers": 496, "codas": 3933, "sham_moves": 496, "sham_lost": 0}
+{"kind": "type", "share": 0.6, "seed": 1, "sham": false, "pairs": 3117, "other_type": 1463, "answers": 496, "codas": 3933}
+{"kind": "type", "share": 0.6, "seed": 2, "sham": true, "pairs": 3117, "other_type": 1463, "answers": 517, "codas": 3933, "sham_moves": 517, "sham_lost": 0}
+{"kind": "type", "share": 0.6, "seed": 2, "sham": false, "pairs": 3117, "other_type": 1463, "answers": 517, "codas": 3933}
+{"kind": "type", "share": 0.6, "seed": 3, "sham": true, "pairs": 3117, "other_type": 1463, "answers": 515, "codas": 3933, "sham_moves": 515, "sham_lost": 0}
+{"kind": "type", "share": 0.6, "seed": 3, "sham": false, "pairs": 3117, "other_type": 1463, "answers": 515, "codas": 3933}
+{"kind": "type", "share": 0.6, "seed": 4, "sham": true, "pairs": 3117, "other_type": 1463, "answers": 508, "codas": 3933, "sham_moves": 508, "sham_lost": 0}
+{"kind": "type", "share": 0.6, "seed": 4, "sham": false, "pairs": 3117, "other_type": 1463, "answers": 508, "codas": 3933}
+{"kind": "type", "share": 0.6, "seed": 5, "sham": true, "pairs": 3117, "other_type": 1463, "answers": 525, "codas": 3933, "sham_moves": 525, "sham_lost": 0}
+{"kind": "type", "share": 0.6, "seed": 5, "sham": false, "pairs": 3117, "other_type": 1463, "answers": 525, "codas": 3933}
+{"kind": "type", "share": 1.0, "seed": 1, "sham": true, "pairs": 3117, "other_type": 1463, "answers": 664, "codas": 3933, "sham_moves": 664, "sham_lost": 0}
+{"kind": "type", "share": 1.0, "seed": 1, "sham": false, "pairs": 3117, "other_type": 1463, "answers": 664, "codas": 3933}
+{"kind": "type", "share": 1.0, "seed": 2, "sham": true, "pairs": 3117, "other_type": 1463, "answers": 664, "codas": 3933, "sham_moves": 664, "sham_lost": 0}
+{"kind": "type", "share": 1.0, "seed": 2, "sham": false, "pairs": 3117, "other_type": 1463, "answers": 664, "codas": 3933}
+{"kind": "type", "share": 1.0, "seed": 3, "sham": true, "pairs": 3117, "other_type": 1463, "answers": 664, "codas": 3933, "sham_moves": 663, "sham_lost": 1}
+{"kind": "type", "share": 1.0, "seed": 3, "sham": false, "pairs": 3117, "other_type": 1463, "answers": 664, "codas": 3933}
+{"kind": "type", "share": 1.0, "seed": 4, "sham": true, "pairs": 3117, "other_type": 1463, "answers": 664, "codas": 3933, "sham_moves": 664, "sham_lost": 0}
+{"kind": "type", "share": 1.0, "seed": 4, "sham": false, "pairs": 3117, "other_type": 1463, "answers": 664, "codas": 3933}
+{"kind": "type", "share": 1.0, "seed": 5, "sham": true, "pairs": 3117, "other_type": 1463, "answers": 664, "codas": 3933, "sham_moves": 664, "sham_lost": 0}
+{"kind": "type", "share": 1.0, "seed": 5, "sham": false, "pairs": 3117, "other_type": 1463, "answers": 664, "codas": 3933}

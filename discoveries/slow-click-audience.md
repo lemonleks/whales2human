@@ -8,11 +8,13 @@ Male sperm whales make *slow clicks*, one every 5 to 8 seconds, thought to be a 
 
 [Our first test](slow-click-listeners.md) found no reaction of hunting whales within a minute, no answer in kind and no strong steering to the caller. Together this speaks against a signal to the hunting whales nearby. It may be meant for whales far away or for silent ones.
 
-Owner @abarsegov, with a Claude Code agent. No second person has checked it.
+Owner @abarsegov, with a Claude Code agent. @YevgeniyMovsesov and @DenisSergeevitch each [recounted](https://github.com/DenisSergeevitch/whales2human/pull/2122#pullrequestreview-6482360703) [both tests](https://github.com/DenisSergeevitch/whales2human/pull/2122#pullrequestreview-6497802861) from the tables.
 
 ![Share of recordings with slow clicks by the number of whales that hunt in them. It stays between 10 and 13 percent from one whale to six or more. If every whale made them as often as a lone one, it would rise to 49 percent.](../experiments/slow-audience/audience.png)
 
 *Northeast Channel, 5,736 recordings of 2022 to 2025, with 95% intervals. A whale is a direction with hunting clicks.*
+
+**Corrected on 2026-12-25 ([#2803](https://github.com/DenisSergeevitch/whales2human/pull/2803)): the dashed line is wrong.** It takes every slow click heard beside a lone hunting whale for a call of that whale. Only 18% of those callers are that whale (12 to 26%). With its own calls only, the line ends at 20% (15 to 25%), not at 49%. The test below does not use the line. [Counted for each hunting whale](slow-click-company.md), slow clicks are no more frequent in company either, perhaps rarer, and whales near in direction seem to make the difference. The test below leaves these out.
 
 ## The test
 
@@ -64,6 +66,8 @@ Take only the *first* hour with slow clicks after a pause, and there seem to be 
 ## What was known
 
 [Oliveira and colleagues 2013](https://doi.org/10.1121/1.4795798) tagged six males and concluded that slow clicks are a long-range signal. That fits an indifference to the whales nearby. It is no proof of it.
+
+**The other way:** off Kaikoura, New Zealand, males were reported to make slow clicks at a higher rate with more whales around ([Fernandes 2016](https://doi.org/10.26021/8676), a thesis of which we read only the abstract).
 
 **What would refute it:** tagged males that slow-click more when others hunt within a few kilometres.
 

@@ -19,6 +19,8 @@ The code was written from the text of the two pages. The project's scripts were 
 
 Every published count reproduces, as it did in [#1449](../from-words/README.md).
 
+These counts are by annotation, and W01 counts two Dominica calls twice, once for each of two tags. With each call once the Dominica row is 113, 69/72 and 50/52 vs 31.83 ([recount](../second-view/README.md)).
+
 **Counting alone is a strong rival in the Pacific.** At click nine, at most two clicks remain in 258 of 354 Pacific calls (73%) and 50 of 223 Caribbean calls (22%). Of the 285 Pacific forecasts, 222 are made in calls of at most 11 clicks and cannot miss. The other 63 give 46 hits. In the Caribbean only 4 of 162 cannot miss.
 
 **The gap still adds something, by date.** Each date is one unit, with an exact sign-flip test.

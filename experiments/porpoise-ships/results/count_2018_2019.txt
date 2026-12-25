@@ -1,0 +1,10 @@
+holes in the ship reports (start, hours) [('2018-04-02 00:00:00', 31), ('2018-10-18 13:00:00', 443), ('2019-01-15 00:00:00', 360), ('2019-10-30 00:00:00', 240)] | deployments without a ship table (recorder, deployment, hours) [('188', 852, 48), ('187', 857, 48), ('193', 860, 48)] | hours with two recorders at one place 5743
+ship rows without a time stamp 0 | hours with fewer than 60 minutes 107 | ship tables {'ships 2018': ['2018-01-01 00:00:00', '2018-12-31 23:00:00'], 'ships 2019': ['2019-01-01 00:00:00', '2019-12-31 23:00:00']} | piling hours 633
+recorders 81, areas {'SW': 15, 'SE': 19, 'NW': 5, 'NE': 14, 'coast': 28} | recorded hours 287220, with a ship within 5 km 0.49
+hours missing in short holes of the record {'no ship': [30, 146764], 'under 1 km': [5, 24657], '1 to 3 km': [13, 65646], '3 to 5 km': [29, 50230]}
+T-2706: lone ship hours 4240; not recorded before 1571, no porpoises in the hour before 1756, porpoises 913
+T-2757: a ship comes 23908 times; after 4 h without, all recorded 9060; piling within 4 h 1371; left 7689; porpoises in the hour before 2446, recorders 73, dates 572, weeks 102, different hours 1893; comparison hours 63458, porpoises in 0.44 of them, 3.30 minutes an hour
+  nearest in the first hour: under 1 km 201, 1 to 3 km 764, 3 to 5 km 1481 | areas {'SW': 827, 'SE': 449, 'NW': 148, 'NE': 378, 'coast': 644} | ship still there at +1, +2, +3, +4: [0.67, 0.41, 0.38, 0.37]
+  planned: scored 1278, left out {'no_whales': 5243, 'few_days': 1168, 'no_quiet_hour': 0}
+  quiet hours: scored 1101, left out {'no_whales': 5243, 'few_days': 744, 'no_quiet_hour': 601}
+own curve: visits 6050, scored 1270, left out {'no_porpoises': 3999, 'few_days': 781}, with the ship and in each block [1270, 1216, 1174, 1121, 873, 528], weeks 102, hours the ship stays {'1 to 1': 508, '2 to 3': 485, '4 to 6': 173, '7 to 12': 104}

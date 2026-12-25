@@ -1,0 +1,73 @@
+PART 1. The planned count, six even cuts. Findings that rest on the day
+  061, as planned: 5 of 26 = 19.2% (8.5% to 37.9%), undecided
+      one vote for each group of pages: 3.66667 of 23 = 15.9% (6.1% to 35.5%), undecided
+      the slowdown in two tables as one: 4 of 25 = 16.0% (6.4% to 34.7%), undecided
+      only pages with a rule of their own: 4 of 23 = 17.4% (7.0% to 37.1%), undecided
+      without the pages that limit their own yes: 4 of 24 = 16.7% (6.7% to 35.9%), undecided
+      with next-move corrected: 4 of 26 = 15.4% (6.1% to 33.5%), undecided
+  061, a missing line read as 'not met': 5 of 30 = 16.7% (7.3% to 33.6%), undecided
+      one vote for each group of pages: 3.5 of 26 = 13.5% (5.0% to 31.3%), the record does not lean on this day
+      the slowdown in two tables as one: 4 of 29 = 13.8% (5.5% to 30.6%), the record does not lean on this day
+      only pages with a rule of their own: 4 of 26 = 15.4% (6.1% to 33.5%), undecided
+      without the pages that limit their own yes: 4 of 28 = 14.3% (5.7% to 31.5%), the record does not lean on this day
+      with next-move corrected: 4 of 30 = 13.3% (5.3% to 29.7%), the record does not lean on this day
+  090, as planned: 1 of 28 = 3.6% (0.6% to 17.7%), the record does not lean on this day
+      one vote for each group of pages: 1 of 25 = 4.0% (0.7% to 19.5%), the record does not lean on this day
+      the slowdown in two tables as one: 1 of 27 = 3.7% (0.7% to 18.3%), the record does not lean on this day
+      only pages with a rule of their own: 1 of 24 = 4.2% (0.7% to 20.2%), the record does not lean on this day
+      without the pages that limit their own yes: 1 of 26 = 3.8% (0.7% to 18.9%), the record does not lean on this day
+      with next-move corrected: 2 of 28 = 7.1% (2.0% to 22.6%), the record does not lean on this day
+  090, a missing line read as 'not met': 1 of 30 = 3.3% (0.6% to 16.7%), the record does not lean on this day
+      one vote for each group of pages: 1 of 26 = 3.8% (0.7% to 18.9%), the record does not lean on this day
+      the slowdown in two tables as one: 1 of 29 = 3.4% (0.6% to 17.2%), the record does not lean on this day
+      only pages with a rule of their own: 1 of 26 = 3.8% (0.7% to 18.9%), the record does not lean on this day
+      without the pages that limit their own yes: 1 of 28 = 3.6% (0.6% to 17.7%), the record does not lean on this day
+      with next-move corrected: 2 of 30 = 6.7% (1.8% to 21.3%), the record does not lean on this day
+  085, as planned: 1 of 28 = 3.6% (0.6% to 17.7%), the record does not lean on this day
+      one vote for each group of pages: 1 of 25 = 4.0% (0.7% to 19.5%), the record does not lean on this day
+      the slowdown in two tables as one: 1 of 27 = 3.7% (0.7% to 18.3%), the record does not lean on this day
+      only pages with a rule of their own: 1 of 25 = 4.0% (0.7% to 19.5%), the record does not lean on this day
+      without the pages that limit their own yes: 1 of 26 = 3.8% (0.7% to 18.9%), the record does not lean on this day
+      with next-move corrected: 1 of 28 = 3.6% (0.6% to 17.7%), the record does not lean on this day
+  085, a missing line read as 'not met': 1 of 30 = 3.3% (0.6% to 16.7%), the record does not lean on this day
+      one vote for each group of pages: 1 of 26 = 3.8% (0.7% to 18.9%), the record does not lean on this day
+      the slowdown in two tables as one: 1 of 29 = 3.4% (0.6% to 17.2%), the record does not lean on this day
+      only pages with a rule of their own: 1 of 26 = 3.8% (0.7% to 18.9%), the record does not lean on this day
+      without the pages that limit their own yes: 1 of 28 = 3.6% (0.6% to 17.7%), the record does not lean on this day
+      with next-move corrected: 1 of 30 = 3.3% (0.6% to 16.7%), the record does not lean on this day
+
+PART 2. Many even cuts. A finding rests on the day if it says no without it and yes in 5 of 6 even cuts or more, over all that were made
+  061
+    discoveries/closing: effect left 90%, yes in 5 of the first 6, in 21 of 26 = 81% (62% to 91%): thin. With this share 5 or 6 of 6 come by luck in 67%
+    discoveries/closing-retagged: effect left 90%, yes in 5 of the first 6, in 21 of 26 = 81% (62% to 91%): thin. With this share 5 or 6 of 6 come by luck in 67%
+    current/double-marks: effect left 99%, yes in 6 of the first 6, in 26 of 26 = 100% (87% to 100%): rests. With this share 5 or 6 of 6 come by luck in 100%
+    current/after-overlap: effect left 97%, yes in 5 of the first 6, in 15 of 26 = 58% (39% to 74%): thin. With this share 5 or 6 of 6 come by luck in 20%
+    current/stillness: effect left 138%, yes in 0 of the first 6, in 0 of 6 = 0% (0% to 39%): thin. With this share 5 or 6 of 6 come by luck in 0%
+    all: 1 of 30 = 3.3% (0.6% to 16.7%), the record does not lean on this day
+    without the pages that limit their own yes: 1 of 28 = 3.6% (0.6% to 17.7%), the record does not lean on this day
+  090
+    current/spectrum-depth: effect left 44%, yes in 5 of the first 6, in 96 of 100 = 96% (90% to 98%): rests. With this share 5 or 6 of 6 come by luck in 98%
+    current/uneven-return: effect left 60%, yes in 4 of the first 6, in 19 of 26 = 73% (54% to 86%): thin. With this share 5 or 6 of 6 come by luck in 49%
+    current/setting-dive: effect left 98%, yes in 4 of the first 6, in 16 of 26 = 62% (43% to 78%): thin. With this share 5 or 6 of 6 come by luck in 26%
+    current/next-move: effect left 31%, yes in 6 of the first 6, in 26 of 26 = 100% (87% to 100%): rests. With this share 5 or 6 of 6 come by luck in 100%
+    current/role-arrival: effect left 221%, yes in 4 of the first 6, in 11 of 26 = 42% (26% to 61%): thin. With this share 5 or 6 of 6 come by luck in 5%
+    all: 2 of 30 = 6.7% (1.8% to 21.3%), the record does not lean on this day
+    without the pages that limit their own yes: 1 of 28 = 3.6% (0.6% to 17.7%), the record does not lean on this day
+  085
+    current/setting-dive: effect left 74%, yes in 5 of the first 6, in 70 of 100 = 70% (60% to 78%): thin. With this share 5 or 6 of 6 come by luck in 42%
+    current/hush-then-call: effect left 77%, yes in 3 of the first 6, in 18 of 26 = 69% (50% to 83%): thin. With this share 5 or 6 of 6 come by luck in 40%
+    all: 0 of 30 = 0.0% (0.0% to 11.4%), the record does not lean on this day
+    without the pages that limit their own yes: 0 of 28 = 0.0% (0.0% to 12.1%), the record does not lean on this day
+  next-move, corrected (gap.py): bits, share left, p
+    plain: +0.190, 100%, p 0.001, yes
+    day-061: +0.057, 30%, p 0.006, yes
+    day-090: +0.059, 31%, p 0.040, no
+
+PART 3. Verdicts lost, finding by finding (a missing line read as 'not met')
+  061, next-move as planned: without the day 6. In the six even cuts [9, 6, 6, 7, 5, 4], of these the same findings [4, 1, 1, 2, 1, 1], others [5, 5, 5, 5, 4, 3]
+  090, next-move as planned: without the day 5. In the six even cuts [6, 5, 3, 3, 1, 3], of these the same findings [3, 2, 2, 2, 1, 1], others [3, 3, 1, 1, 0, 2]
+  085, next-move as planned: without the day 2. In the six even cuts [3, 3, 4, 1, 0, 2], of these the same findings [1, 0, 1, 1, 0, 1], others [2, 3, 3, 0, 0, 1]
+  061, next-move corrected: without the day 5. In the six even cuts [8, 6, 6, 7, 5, 4], of these the same findings [3, 1, 1, 2, 1, 1], others [5, 5, 5, 5, 4, 3]
+  090, next-move corrected: without the day 5. In the six even cuts [5, 5, 2, 3, 0, 2], of these the same findings [2, 2, 1, 2, 0, 0], others [3, 3, 1, 1, 0, 2]
+  085, next-move corrected: without the day 2. In the six even cuts [3, 3, 4, 1, 0, 2], of these the same findings [1, 0, 1, 1, 0, 1], others [2, 3, 3, 0, 0, 1]
+  Keep their verdict without each of the three days: 20

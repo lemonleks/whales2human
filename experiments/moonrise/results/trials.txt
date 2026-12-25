@@ -1,0 +1,224 @@
+== real:0 (32 sets)
+   sperm whales: yes 1, no 27, undecided 4 {'too wide': 2, 'gone without dolphins': 1, 'not seen at moonrise itself, not in the Gulf, gone without dolphins': 1}
+   dolphins: yes 0, no 32, undecided 0 {}
+      atlantic sperm rise dark       mean   -0.6%, scatter  8.4%, range holds 0 in 100%
+      gulf sperm rise dark           mean   -0.9%, scatter  5.7%, range holds 0 in  94%
+      both sperm rise dark           mean   -0.7%, scatter  5.3%, range holds 0 in  91%
+      both sperm set dark            mean   -0.7%, scatter  4.5%, range holds 0 in  97%
+      atlantic sperm turn dark       mean   -0.3%, scatter  6.1%, range holds 0 in  91%
+      gulf sperm turn dark           mean   +0.0%, scatter  3.1%, range holds 0 in  97%
+      both sperm turn dark           mean   -0.0%, scatter  3.3%, range holds 0 in  94%
+      both sperm turn light          mean   +0.2%, scatter  1.3%, range holds 0 in 100%
+      both clean turn dark           mean   +0.4%, scatter  3.6%, range holds 0 in  97%
+      both sperm rise thin           mean   +1.2%, scatter  8.7%, range holds 0 in  97%
+      atlantic near rise dark        mean   +0.0%, scatter  4.2%, range holds 0 in 100%
+      atlantic near turn dark        mean   +0.6%, scatter  3.7%, range holds 0 in 100%
+      atlantic near turn light       mean   +0.4%, scatter  7.9%, range holds 0 in  94%
+== real:-0.15 (32 sets)
+   sperm whales: yes 19, no 0, undecided 13 {'too wide': 10, 'not seen at moonrise itself': 3}
+   dolphins: yes 0, no 32, undecided 0 {}
+      atlantic sperm rise dark       mean  -14.2%, scatter  6.3%, range holds 0 in  66%
+      gulf sperm rise dark           mean  -14.6%, scatter  4.5%, range holds 0 in  19%
+      both sperm rise dark           mean  -14.4%, scatter  4.1%, range holds 0 in  16%
+      both sperm set dark            mean  +15.0%, scatter  5.6%, range holds 0 in  12%
+      atlantic sperm turn dark       mean  -15.7%, scatter  6.2%, range holds 0 in  31%
+      gulf sperm turn dark           mean  -14.3%, scatter  3.7%, range holds 0 in   0%
+      both sperm turn dark           mean  -14.7%, scatter  3.5%, range holds 0 in   0%
+      both sperm turn light          mean   +0.2%, scatter  1.3%, range holds 0 in 100%
+      both clean turn dark           mean  -12.5%, scatter  3.4%, range holds 0 in   6%
+      both sperm rise thin           mean  -13.4%, scatter  7.2%, range holds 0 in  66%
+      atlantic near rise dark        mean   +0.0%, scatter  4.2%, range holds 0 in 100%
+      atlantic near turn dark        mean   +0.6%, scatter  3.7%, range holds 0 in 100%
+      atlantic near turn light       mean   +0.4%, scatter  7.9%, range holds 0 in  94%
+== real:-0.2 (32 sets)
+   sperm whales: yes 28, no 0, undecided 4 {'too wide': 3, 'not seen at moonrise itself': 1}
+   dolphins: yes 0, no 32, undecided 0 {}
+      atlantic sperm rise dark       mean  -18.8%, scatter  6.4%, range holds 0 in  34%
+      gulf sperm rise dark           mean  -19.3%, scatter  4.4%, range holds 0 in   3%
+      both sperm rise dark           mean  -19.1%, scatter  3.8%, range holds 0 in   3%
+      both sperm set dark            mean  +21.8%, scatter  6.1%, range holds 0 in   3%
+      atlantic sperm turn dark       mean  -20.1%, scatter  6.5%, range holds 0 in   9%
+      gulf sperm turn dark           mean  -20.7%, scatter  3.8%, range holds 0 in   0%
+      both sperm turn dark           mean  -20.4%, scatter  3.5%, range holds 0 in   0%
+      both sperm turn light          mean   +0.2%, scatter  1.3%, range holds 0 in 100%
+      both clean turn dark           mean  -18.0%, scatter  3.8%, range holds 0 in   0%
+      both sperm rise thin           mean  -17.4%, scatter  7.5%, range holds 0 in  41%
+      atlantic near rise dark        mean   +0.0%, scatter  4.2%, range holds 0 in 100%
+      atlantic near turn dark        mean   +0.6%, scatter  3.7%, range holds 0 in 100%
+      atlantic near turn light       mean   +0.4%, scatter  7.9%, range holds 0 in  94%
+== real:-0.2:0:grow (32 sets)
+   sperm whales: yes 3, no 7, undecided 22 {'too wide': 17, 'not seen at moonrise itself': 5}
+   dolphins: yes 0, no 32, undecided 0 {}
+      atlantic sperm rise dark       mean  -10.1%, scatter  5.4%, range holds 0 in  84%
+      gulf sperm rise dark           mean  -10.7%, scatter  5.4%, range holds 0 in  53%
+      both sperm rise dark           mean  -10.4%, scatter  4.7%, range holds 0 in  53%
+      both sperm set dark            mean   +9.0%, scatter  4.9%, range holds 0 in  53%
+      atlantic sperm turn dark       mean   -9.2%, scatter  5.4%, range holds 0 in  75%
+      gulf sperm turn dark           mean  -10.1%, scatter  4.2%, range holds 0 in  19%
+      both sperm turn dark           mean   -9.7%, scatter  3.5%, range holds 0 in  19%
+      both sperm turn light          mean   +0.2%, scatter  1.3%, range holds 0 in 100%
+      both clean turn dark           mean   -8.5%, scatter  3.9%, range holds 0 in  38%
+      both sperm rise thin           mean   -1.3%, scatter  8.6%, range holds 0 in  97%
+      atlantic near rise dark        mean   +0.0%, scatter  4.2%, range holds 0 in 100%
+      atlantic near turn dark        mean   +0.6%, scatter  3.7%, range holds 0 in 100%
+      atlantic near turn light       mean   +0.4%, scatter  7.9%, range holds 0 in  94%
+== real:-0.3:0:grow (32 sets)
+   sperm whales: yes 13, no 0, undecided 19 {'too wide': 18, 'not seen at moonrise itself, gone without dolphins': 1}
+   dolphins: yes 0, no 32, undecided 0 {}
+      atlantic sperm rise dark       mean  -13.6%, scatter  6.8%, range holds 0 in  69%
+      gulf sperm rise dark           mean  -15.6%, scatter  4.3%, range holds 0 in  12%
+      both sperm rise dark           mean  -14.9%, scatter  3.9%, range holds 0 in   9%
+      both sperm set dark            mean  +15.0%, scatter  5.4%, range holds 0 in  12%
+      atlantic sperm turn dark       mean  -13.0%, scatter  5.9%, range holds 0 in  56%
+      gulf sperm turn dark           mean  -16.0%, scatter  3.9%, range holds 0 in   0%
+      both sperm turn dark           mean  -14.9%, scatter  3.6%, range holds 0 in   0%
+      both sperm turn light          mean   +0.2%, scatter  1.3%, range holds 0 in 100%
+      both clean turn dark           mean  -13.2%, scatter  4.1%, range holds 0 in   3%
+      both sperm rise thin           mean   -2.7%, scatter  8.6%, range holds 0 in  97%
+      atlantic near rise dark        mean   +0.0%, scatter  4.2%, range holds 0 in 100%
+      atlantic near turn dark        mean   +0.6%, scatter  3.7%, range holds 0 in 100%
+      atlantic near turn light       mean   +0.4%, scatter  7.9%, range holds 0 in  94%
+== real:0.3 (32 sets)
+   sperm whales: yes 26, no 0, undecided 6 {'too wide': 5, 'not seen at moonrise itself': 1}
+   dolphins: yes 0, no 32, undecided 0 {}
+      atlantic sperm rise dark       mean  +16.7%, scatter  7.8%, range holds 0 in  50%
+      gulf sperm rise dark           mean  +14.3%, scatter  4.4%, range holds 0 in  25%
+      both sperm rise dark           mean  +15.2%, scatter  4.4%, range holds 0 in  12%
+      both sperm set dark            mean  -16.9%, scatter  3.4%, range holds 0 in   0%
+      atlantic sperm turn dark       mean  +16.6%, scatter  5.1%, range holds 0 in  16%
+      gulf sperm turn dark           mean  +15.7%, scatter  2.8%, range holds 0 in   0%
+      both sperm turn dark           mean  +16.0%, scatter  2.7%, range holds 0 in   0%
+      both sperm turn light          mean   +0.2%, scatter  1.3%, range holds 0 in 100%
+      both clean turn dark           mean  +15.0%, scatter  2.5%, range holds 0 in   0%
+      both sperm rise thin           mean  +21.5%, scatter  9.3%, range holds 0 in  41%
+      atlantic near rise dark        mean   +0.0%, scatter  4.2%, range holds 0 in 100%
+      atlantic near turn dark        mean   +0.6%, scatter  3.7%, range holds 0 in 100%
+      atlantic near turn light       mean   +0.4%, scatter  7.9%, range holds 0 in  94%
+== real:0:-0.2 (32 sets)
+   sperm whales: yes 1, no 27, undecided 4 {'too wide': 2, 'gone without dolphins': 1, 'not seen at moonrise itself, not in the Gulf, gone without dolphins': 1}
+   dolphins: yes 27, no 0, undecided 5 {'there by day too': 5}
+      atlantic sperm rise dark       mean   -0.6%, scatter  8.4%, range holds 0 in 100%
+      gulf sperm rise dark           mean   -0.9%, scatter  5.7%, range holds 0 in  94%
+      both sperm rise dark           mean   -0.7%, scatter  5.3%, range holds 0 in  91%
+      both sperm set dark            mean   -0.7%, scatter  4.5%, range holds 0 in  97%
+      atlantic sperm turn dark       mean   -0.3%, scatter  6.1%, range holds 0 in  91%
+      gulf sperm turn dark           mean   +0.0%, scatter  3.1%, range holds 0 in  97%
+      both sperm turn dark           mean   -0.0%, scatter  3.3%, range holds 0 in  94%
+      both sperm turn light          mean   +0.2%, scatter  1.3%, range holds 0 in 100%
+      both clean turn dark           mean   +0.4%, scatter  4.0%, range holds 0 in  94%
+      both sperm rise thin           mean   +1.2%, scatter  8.7%, range holds 0 in  97%
+      atlantic near rise dark        mean  -16.3%, scatter  3.3%, range holds 0 in   0%
+      atlantic near turn dark        mean  -16.4%, scatter  3.8%, range holds 0 in   0%
+      atlantic near turn light       mean   +0.4%, scatter  7.9%, range holds 0 in  94%
+== real:0:-0.5:step:0.31 (32 sets)
+   sperm whales: yes 0, no 28, undecided 4 {'not seen at moonrise itself': 2, 'too wide': 2}
+   dolphins: yes 32, no 0, undecided 0 {}
+      atlantic sperm rise dark       mean   +2.6%, scatter  7.8%, range holds 0 in  94%
+      gulf sperm rise dark           mean   +0.3%, scatter  6.4%, range holds 0 in  94%
+      both sperm rise dark           mean   +1.3%, scatter  5.4%, range holds 0 in  94%
+      both sperm set dark            mean   -2.8%, scatter  4.5%, range holds 0 in  94%
+      atlantic sperm turn dark       mean   +2.7%, scatter  6.0%, range holds 0 in  94%
+      gulf sperm turn dark           mean   +1.5%, scatter  3.7%, range holds 0 in  94%
+      both sperm turn dark           mean   +2.0%, scatter  3.7%, range holds 0 in  88%
+      both sperm turn light          mean   +0.1%, scatter  1.3%, range holds 0 in 100%
+      both clean turn dark           mean   +0.7%, scatter  3.6%, range holds 0 in  97%
+      both sperm rise thin           mean   +2.2%, scatter  8.0%, range holds 0 in  94%
+      atlantic near rise dark        mean  -43.5%, scatter  2.1%, range holds 0 in   0%
+      atlantic near turn dark        mean  -51.0%, scatter  5.0%, range holds 0 in   0%
+      atlantic near turn light       mean   +0.4%, scatter  7.9%, range holds 0 in  94%
+== made:0 (32 sets)
+   sperm whales: yes 0, no 32, undecided 0 {}
+   dolphins: yes 0, no 32, undecided 0 {}
+      atlantic sperm rise dark       mean   +0.9%, scatter  3.1%, range holds 0 in 100%
+      gulf sperm rise dark           mean   +0.2%, scatter  3.0%, range holds 0 in 100%
+      both sperm rise dark           mean   +0.5%, scatter  2.2%, range holds 0 in 100%
+      both sperm set dark            mean   +0.2%, scatter  2.3%, range holds 0 in 100%
+      atlantic sperm turn dark       mean   +0.3%, scatter  2.4%, range holds 0 in 100%
+      gulf sperm turn dark           mean   +0.0%, scatter  2.2%, range holds 0 in 100%
+      both sperm turn dark           mean   +0.1%, scatter  1.6%, range holds 0 in 100%
+      both sperm turn light          mean   +0.5%, scatter  2.8%, range holds 0 in  91%
+      both clean turn dark           mean   +0.4%, scatter  2.8%, range holds 0 in 100%
+      both sperm rise thin           mean   -0.9%, scatter  4.3%, range holds 0 in 100%
+      atlantic near rise dark        mean   +0.4%, scatter  1.7%, range holds 0 in 100%
+      atlantic near turn dark        mean   +0.1%, scatter  1.5%, range holds 0 in 100%
+      atlantic near turn light       mean   +0.3%, scatter  5.1%, range holds 0 in 100%
+== made:0:0:step:0:0.5 (32 sets)
+   sperm whales: yes 0, no 7, undecided 25 {'too wide': 25}
+   dolphins: yes 0, no 10, undecided 22 {'too wide': 22}
+      atlantic sperm rise dark       mean  +10.5%, scatter 26.6%, range holds 0 in  41%
+      gulf sperm rise dark           mean   +8.5%, scatter 20.8%, range holds 0 in  25%
+      both sperm rise dark           mean   +9.5%, scatter 23.3%, range holds 0 in  22%
+      both sperm set dark            mean  +10.1%, scatter 23.6%, range holds 0 in  22%
+      atlantic sperm turn dark       mean   -0.9%, scatter  4.3%, range holds 0 in 100%
+      gulf sperm turn dark           mean   +0.1%, scatter  2.4%, range holds 0 in 100%
+      both sperm turn dark           mean   -0.3%, scatter  2.5%, range holds 0 in 100%
+      both sperm turn light          mean   +0.4%, scatter  2.6%, range holds 0 in  94%
+      both clean turn dark           mean   -0.3%, scatter  3.3%, range holds 0 in  97%
+      both sperm rise thin           mean  +10.5%, scatter 22.2%, range holds 0 in  38%
+      atlantic near rise dark        mean   +6.9%, scatter 17.6%, range holds 0 in  25%
+      atlantic near turn dark        mean   -0.4%, scatter  1.7%, range holds 0 in 100%
+      atlantic near turn light       mean   +1.3%, scatter  7.5%, range holds 0 in 100%
+== made:0:0:step:0:0:0.5 (32 sets)
+   sperm whales: yes 0, no 10, undecided 22 {'too wide': 9, 'there by day too': 13}
+   dolphins: yes 0, no 12, undecided 20 {'there by day too': 18, 'not seen at moonrise itself, there by day too': 2}
+      atlantic sperm rise dark       mean   -1.7%, scatter 14.9%, range holds 0 in  59%
+      gulf sperm rise dark           mean   +0.3%, scatter 10.0%, range holds 0 in  66%
+      both sperm rise dark           mean   -0.6%, scatter 11.9%, range holds 0 in  50%
+      both sperm set dark            mean   -3.5%, scatter 12.0%, range holds 0 in  38%
+      atlantic sperm turn dark       mean   +0.6%, scatter 13.5%, range holds 0 in  59%
+      gulf sperm turn dark           mean   +2.1%, scatter 10.7%, range holds 0 in  22%
+      both sperm turn dark           mean   +1.5%, scatter 11.8%, range holds 0 in  28%
+      both sperm turn light          mean   +1.8%, scatter 13.9%, range holds 0 in  16%
+      both clean turn dark           mean   +2.6%, scatter 13.2%, range holds 0 in  22%
+      both sperm rise thin           mean   +0.0%, scatter 12.6%, range holds 0 in  78%
+      atlantic near rise dark        mean   +0.1%, scatter  9.5%, range holds 0 in  44%
+      atlantic near turn dark        mean   +1.3%, scatter  9.8%, range holds 0 in  38%
+      atlantic near turn light       mean   +1.9%, scatter 17.6%, range holds 0 in  53%
+== made:0:-0.5:step:0.31 (32 sets)
+   sperm whales: yes 0, no 30, undecided 2 {'not seen at moonrise itself': 1, 'too wide': 1}
+   dolphins: yes 32, no 0, undecided 0 {}
+      atlantic sperm rise dark       mean   +5.0%, scatter  4.0%, range holds 0 in 100%
+      gulf sperm rise dark           mean   +2.9%, scatter  4.3%, range holds 0 in 100%
+      both sperm rise dark           mean   +3.9%, scatter  3.0%, range holds 0 in 100%
+      both sperm set dark            mean   -3.8%, scatter  2.7%, range holds 0 in 100%
+      atlantic sperm turn dark       mean   +5.3%, scatter  2.9%, range holds 0 in  97%
+      gulf sperm turn dark           mean   +2.6%, scatter  3.0%, range holds 0 in  81%
+      both sperm turn dark           mean   +3.9%, scatter  2.2%, range holds 0 in  88%
+      both sperm turn light          mean   -0.2%, scatter  2.0%, range holds 0 in  94%
+      both clean turn dark           mean   +2.0%, scatter  2.2%, range holds 0 in  97%
+      both sperm rise thin           mean   +2.5%, scatter  6.0%, range holds 0 in 100%
+      atlantic near rise dark        mean  -45.8%, scatter  1.0%, range holds 0 in   0%
+      atlantic near turn dark        mean  -63.9%, scatter  2.5%, range holds 0 in   0%
+      atlantic near turn light       mean   -0.7%, scatter  6.3%, range holds 0 in  97%
+== made:0:-0.9:step:0.6 (32 sets)
+   sperm whales: yes 0, no 0, undecided 32 {'not seen at moonrise itself, gone without dolphins': 3, 'gone without dolphins': 28, 'not seen at moonrise itself': 1}
+   dolphins: yes 32, no 0, undecided 0 {}
+      atlantic sperm rise dark       mean  +21.3%, scatter  5.0%, range holds 0 in  19%
+      gulf sperm rise dark           mean   +8.2%, scatter  3.9%, range holds 0 in  84%
+      both sperm rise dark           mean  +13.9%, scatter  3.5%, range holds 0 in  12%
+      both sperm set dark            mean  -12.4%, scatter  3.1%, range holds 0 in  12%
+      atlantic sperm turn dark       mean  +19.4%, scatter  3.3%, range holds 0 in   0%
+      gulf sperm turn dark           mean   +7.8%, scatter  2.4%, range holds 0 in  28%
+      both sperm turn dark           mean  +13.1%, scatter  2.4%, range holds 0 in   0%
+      both sperm turn light          mean   +0.1%, scatter  1.8%, range holds 0 in 100%
+      both clean turn dark           mean   +3.5%, scatter  2.1%, range holds 0 in  94%
+      both sperm rise thin           mean  +11.7%, scatter  7.3%, range holds 0 in  78%
+      atlantic near rise dark        mean  -87.6%, scatter  0.3%, range holds 0 in   0%
+      atlantic near turn dark        mean -119.9%, scatter 13.9%, range holds 0 in   0%
+      atlantic near turn light       mean   -0.2%, scatter  4.8%, range holds 0 in 100%
+== made:-0.2 (32 sets)
+   sperm whales: yes 32, no 0, undecided 0 {}
+   dolphins: yes 0, no 32, undecided 0 {}
+      atlantic sperm rise dark       mean  -18.1%, scatter  2.8%, range holds 0 in  31%
+      gulf sperm rise dark           mean  -18.0%, scatter  2.5%, range holds 0 in   0%
+      both sperm rise dark           mean  -18.1%, scatter  1.7%, range holds 0 in   0%
+      both sperm set dark            mean  +21.9%, scatter  3.3%, range holds 0 in   0%
+      atlantic sperm turn dark       mean  -20.0%, scatter  3.2%, range holds 0 in   0%
+      gulf sperm turn dark           mean  -19.9%, scatter  2.8%, range holds 0 in   0%
+      both sperm turn dark           mean  -20.0%, scatter  2.1%, range holds 0 in   0%
+      both sperm turn light          mean   -0.5%, scatter  2.2%, range holds 0 in  94%
+      both clean turn dark           mean  -18.0%, scatter  2.9%, range holds 0 in   0%
+      both sperm rise thin           mean  -19.6%, scatter  4.0%, range holds 0 in  28%
+      atlantic near rise dark        mean   -0.1%, scatter  1.4%, range holds 0 in 100%
+      atlantic near turn dark        mean   -0.2%, scatter  0.9%, range holds 0 in 100%
+      atlantic near turn light       mean   -0.1%, scatter  5.6%, range holds 0 in 100%

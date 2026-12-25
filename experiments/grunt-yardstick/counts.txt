@@ -1,0 +1,2 @@
+olive 16784 approaches 2456 grunts 32 callers 32 females 824 directed pairs 440 pairs; same situation with and without: 711 situations 11460 rows 2407 grunts; 1868 x 71 design; two acts -
+chacma 12215 approaches 3386 grunts 61 callers 64 females 1717 directed pairs 987 pairs; same situation with and without: 1025 situations 4707 rows 2283 grunts; 5632 x 143 design; two acts 3871

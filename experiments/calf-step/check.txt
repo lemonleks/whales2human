@@ -1,0 +1,5 @@
+dives 12 inner lunges 87 hits: learned shift 10 | old way 20
+order learned shift chance 0.101, beyond chance +0.015, p 0.3636
+order old way chance 0.139, beyond chance +0.106, p 0.0180
+shape learned shift chance 0.088, beyond chance +0.030, p 0.2727
+shape old way chance 0.151, beyond chance +0.093, p 0.0330

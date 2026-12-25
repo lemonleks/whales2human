@@ -1,0 +1,24 @@
+time with both tags on 19.9 h
+mother lunges 822 in dives 820 | dives 343 with a lunge 277 with 3 or more 154
+calf lunges 102 in dives 102 | dives 341 with a lunge 32 with 3 or more 17
+common dives 170 | both lunge 21 | both lunge 3 times or more 12 [(7, 6), (7, 6), (6, 5), (7, 6), (8, 5), (7, 8), (5, 4), (4, 5), (7, 4), (3, 5), (5, 3), (7, 5)]
+inner lunges 49 of the mother, 38 of the calf
+own pauses in these dives, mother quartiles [42.  46.2 49.2]
+own pauses in these dives, calf quartiles [28.6 39.8 45.8]
+
+best shift up to 5 s: inner lunges 87, real share 0.230, shift s [-1.0]
+  order: chance 0.137, matched beyond chance +0.107 (-0.014 to +0.269), p 0.0142
+  shape: chance 0.152, matched beyond chance +0.092 (-0.029 to +0.256), p 0.0308
+  hits by dive [(0, 9), (1, 9), (0, 7), (2, 9), (0, 9), (2, 11), (3, 5), (2, 5), (4, 7), (3, 4), (3, 4), (0, 8)] 
+  NO (second reading, no vote)
+
+learned shift up to 30 s: inner lunges 87, real share 0.115, shift s [-13.0, 0.5]
+  order: chance 0.103, matched beyond chance +0.013 (-0.084 to +0.134), p 0.3880
+  shape: chance 0.087, matched beyond chance +0.031 (-0.062 to +0.151), p 0.2624
+  hits by dive [(0, 9), (1, 9), (2, 7), (0, 9), (0, 9), (2, 11), (2, 5), (0, 5), (0, 7), (3, 4), (0, 4), (0, 8)] 
+  NO THE VOTE
+
+calf lunges in dives: 102 in 32 dives, 21 of them begun within 30 s of a dive of the mother
+within 20 s and within 5 s of a lunge of the mother: real 0.784 0.294
+  moved by 3 to 30 minutes: mean 0.611 0.156, middle 95% 0.500 to 0.716 and 0.088 to 0.225, p 0.0002 0.0004
+  only the start of each dive kept: mean 0.756 0.203, middle 95% 0.677 to 0.828 and 0.129 to 0.283, p 0.2356 0.0116

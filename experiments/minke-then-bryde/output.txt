@@ -1,0 +1,53 @@
+PART 1. Bryde's whales after a minke whale's call
+VERDICT: no quiet
+  10 to 30 s after arrival, 10-45 km: 237 / 226.6 = 1.05, range 0.89 to 1.11; arrivals 5459, days 18, listeners 36
+  worlds with the link cut that are as low: p = 0.742; their middle 1.00, 2.5% 0.87, 97.5% 1.13
+  without the pair or the day that carries most of the lack: 1.06
+  neither whale has heard the other: 445 / 425.5 = 1.05 (0.96 to 1.18)
+  first 10 s after arrival: 128 / 113.3 = 1.13 (0.96 to 1.31)
+  planned rows that do not decide
+    3-10 km: 16 / 20.1 = 0.80 (0.52 to 1.10)
+    10-20 km: 50 / 49.7 = 1.01 (0.75 to 1.76)
+    20-30 km: 69 / 77.1 = 0.90 (0.59 to 1.06)
+    30-45 km: 118 / 99.8 = 1.18 (0.76 to 1.36)
+    45-80 km: 18 / 14.4 = 1.25 (0.58 to 1.91)
+    fast neighbours, 10-45 km: 139 / 132.2 = 1.05 (0.96 to 1.20)
+    usual level from the whole 300 s either side: 237 / 228.9 = 1.04 (0.90 to 1.09)
+    10 s steps from arrival: -60: 0.90, -50: 1.09, -40: 0.94, -30: 1.01, -20: 1.09, -10: 1.09, 0: 1.13, 10: 0.96, 20: 1.13, 30: 0.99, 40: 1.01, 50: 0.91, 60: 0.99, 70: 0.86, 80: 1.00, 90: 1.04, 100: 1.18, 110: 1.02
+    every day (seen / due): 2014-03-03 3/2.6; 2015-11-21 0/1.1; 2015-11-22 2/1.3; 2015-11-24 19/18.9; 2016-03-02 2/1.3; 2016-11-11 0/1.4; 2017-02-07 10/10.2; 2017-02-08 18/20.9; 2017-03-10 5/5.9; 2017-03-17 9/9.3; 2017-03-20 11/10.8; 2017-03-21 2/2.2; 2017-04-03 60/58.0; 2017-04-04 49/41.3; 2017-04-05 25/20.3; 2017-04-06 9/6.5; 2017-04-15 0/0.6; 2017-04-16 13/13.9
+
+THE REVERSE. slow minke whales after a Bryde's whale's call (does not decide)
+VERDICT: no quiet
+  10 to 30 s after arrival, 10-45 km: 222 / 227.7 = 0.98, range 0.77 to 1.06; arrivals 4753, days 18, listeners 102
+  worlds with the link cut that are as low: p = 0.376; their middle 1.00, 2.5% 0.87, 97.5% 1.13
+  without the pair or the day that carries most of the lack: 1.00
+  neither whale has heard the other: 456 / 429.3 = 1.06 (0.98 to 1.20)
+  first 10 s after arrival: 109 / 113.8 = 0.96 (0.73 to 1.19)
+  planned rows that do not decide
+    3-10 km: 23 / 20.8 = 1.11 (0.64 to 1.49)
+    10-20 km: 42 / 50.6 = 0.83 (0.52 to 1.11)
+    20-30 km: 71 / 74.9 = 0.95 (0.70 to 1.21)
+    30-45 km: 109 / 102.2 = 1.07 (0.81 to 1.30)
+    45-80 km: 12 / 15.7 = 0.76 (0.33 to 1.32)
+    fast neighbours, 10-45 km: no such arrivals
+    usual level from the whole 300 s either side: 222 / 230.0 = 0.97 (0.83 to 1.10)
+    10 s steps from arrival: -60: 1.20, -50: 0.94, -40: 1.00, -30: 1.02, -20: 1.06, -10: 1.15, 0: 0.96, 10: 1.12, 20: 0.83, 30: 0.98, 40: 1.05, 50: 1.05, 60: 1.19, 70: 1.10, 80: 1.05, 90: 0.81, 100: 1.10, 110: 1.07
+    every day (seen / due): 2014-03-03 1/2.1; 2015-11-21 0/0.4; 2015-11-22 3/1.8; 2015-11-24 10/14.7; 2016-03-02 3/1.7; 2016-11-11 3/1.2; 2017-02-07 10/10.8; 2017-02-08 19/21.5; 2017-03-10 3/6.2; 2017-03-17 8/10.2; 2017-03-20 11/10.3; 2017-03-21 1/2.7; 2017-04-03 70/59.7; 2017-04-04 45/41.6; 2017-04-05 20/20.6; 2017-04-06 4/6.7; 2017-04-15 0/0.6; 2017-04-16 11/14.8
+
+the same Bryde's listeners after a call of their OWN kind: 3 / 18.6 = 0.16; all listeners, as in T-2751: 4 / 61.4 = 0.07
+
+PART 2. minke whales, whose clock? the call reaches the recorders at least 20 s before the whale
+VERDICT: whale's clock
+  10 to 30 s after it reached the WHALE: 1883 / 2460.6 = 0.77 (0.70 to 0.82)
+  10 to 30 s after it reached the RECORDERS: 2238 / 2460.6 = 0.91 (0.86 to 0.96)
+  difference -0.14 (-0.21 to -0.09), 57435 arrivals, 291 days
+  planned rows that do not decide: ratio in 10 s steps from the arrival at the whale, by how much earlier the recorders have it
+    0-5 s earlier, due 6663: -50: 0.71, -40: 0.77, -30: 0.80, -20: 0.76, -10: 0.79, 0: 0.83, 10: 0.60, 20: 0.59, 30: 0.73, 40: 0.91, 50: 0.97
+    5-10 s earlier, due 3625: -50: 0.77, -40: 0.85, -30: 0.83, -20: 0.80, -10: 0.86, 0: 0.87, 10: 0.63, 20: 0.64, 30: 0.78, 40: 0.93, 50: 1.04
+    10-15 s earlier, due 2924: -50: 0.80, -40: 0.85, -30: 0.79, -20: 0.77, -10: 0.84, 0: 0.92, 10: 0.67, 20: 0.67, 30: 0.77, 40: 0.95, 50: 1.03
+    15-20 s earlier, due 2211: -50: 0.82, -40: 0.82, -30: 0.77, -20: 0.82, -10: 0.92, 0: 0.89, 10: 0.69, 20: 0.69, 30: 0.87, 40: 0.93, 50: 1.05
+    20-25 s earlier, due 1465: -50: 0.88, -40: 0.80, -30: 0.70, -20: 0.84, -10: 0.88, 0: 0.93, 10: 0.78, 20: 0.71, 30: 0.88, 40: 0.92, 50: 1.12
+    25-60 s earlier, due 996: -50: 0.89, -40: 0.67, -30: 0.61, -20: 0.84, -10: 1.01, 0: 0.93, 10: 0.80, 20: 0.79, 30: 0.88, 40: 1.00, 50: 1.00
+    recorders moved 5 km east: whale 0.78, recorders 0.93, due 2560, whale's clock
+    5 km north: whale 0.75, recorders 0.94, due 2076, whale's clock
+    only the 40 northern ones: whale 0.76, recorders 0.91, due 2976, whale's clock

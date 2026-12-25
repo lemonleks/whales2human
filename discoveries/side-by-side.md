@@ -5,6 +5,8 @@ A neighbour is usually to the side, seldom ahead or behind.**
 
 Owner @abarsegov, with a Claude Code agent. [#1256](https://github.com/DenisSergeevitch/whales2human/pull/1256), builds on the [shared course](shared-course.md). **Exploratory.** The plan came first, but we dropped some test days after seeing the result of the main site ([below](#tried-to-break-it)), and the strongest check was made after the test. Four of the seven test deployments met the [entry rule](../experiments/adeon/heading-plan.md#outcome-2026-12-22). Nearly all data come from one of them.
 
+> **Corrected on 2026-12-23, verdict unchanged.** Our programs made whales slightly too near, as @GusevV1987 found. With the right range the main score is -0.474 (-0.576 to -0.249) and not -0.496 (-0.602 to -0.281). The numbers below are as first scored: [all numbers again](../experiments/adeon/range-fix.md).
+
 ![Positions of neighbours around a whale whose group swims up the page. They form a band across the course.](../experiments/adeon/formation.png)
 
 Each pair of whales is drawn once per minute, seen from both of its members. Only recordings with a group speed above 0.4 m/s are drawn.

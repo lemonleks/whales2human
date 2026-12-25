@@ -1,0 +1,53 @@
+tape,pair,loudness,planted,found whole,openings,clean
+90018,34,steady,279,102,223,59
+90018,34,fading,279,78,178,60
+90040,34,steady,279,77,186,64
+90040,34,fading,279,28,113,51
+81019,23,steady,265,6,22,12
+81019,23,fading,265,1,13,8
+83022,34,steady,289,60,167,41
+83022,34,fading,289,25,116,31
+83031,34,steady,289,209,261,234
+83031,34,fading,289,139,207,192
+84015,34,steady,259,96,226,35
+84015,34,fading,259,39,187,23
+84017,12,steady,279,7,36,24
+84017,12,fading,279,1,16,14
+87005,12,steady,279,29,84,21
+87005,12,fading,279,27,43,23
+87006,34,steady,279,35,98,27
+87006,34,fading,279,25,59,25
+87018,34,steady,279,36,61,27
+87018,34,fading,279,21,45,20
+87019,12,steady,279,43,139,56
+87019,12,fading,279,33,81,38
+87022,34,steady,279,23,84,18
+87022,34,fading,279,19,48,16
+87023,12,steady,279,42,150,27
+87023,12,fading,279,25,100,26
+87024,12,steady,279,40,146,21
+87024,12,fading,279,27,111,20
+90012,12,steady,279,27,155,14
+90012,12,fading,279,10,94,10
+90013,12,steady,279,33,122,14
+90013,12,fading,279,17,91,14
+90026,12,steady,279,50,117,32
+90026,12,fading,279,34,76,32
+94002,34,steady,279,157,225,126
+94002,34,fading,279,86,172,99
+94003,34,steady,279,46,108,31
+94003,34,fading,279,18,75,22
+90019,34,steady,279,36,120,22
+90019,34,fading,279,26,75,23
+90021,34,steady,279,7,104,2
+90021,34,fading,279,2,51,2
+90036,12,steady,279,138,215,86
+90036,12,fading,279,87,170,87
+steady, all openings, planned rule: 602 forecasts, 381 matched on 22 dates, ended within two clicks 215, expected 127.17, excess without possible missed clicks 5.83 on 16: holds
+steady, all openings, rule of #1680: 602 forecasts, 381 matched on 22 dates, ended within two clicks 215, expected 127.17, excess 87.83 on 381: holds
+steady, clean openings, planned rule: 69 forecasts, 33 matched on 14 dates, ended within two clicks 19, expected 13.00, excess without possible missed clicks 0.00 on 0: fails
+steady, clean openings, rule of #1680: 69 forecasts, 33 matched on 14 dates, ended within two clicks 19, expected 13.00, excess 6.00 on 33: holds
+fading, all openings, planned rule: 457 forecasts, 336 matched on 22 dates, ended within two clicks 189, expected 105.83, excess without possible missed clicks 3.33 on 20: holds
+fading, all openings, rule of #1680: 457 forecasts, 336 matched on 22 dates, ended within two clicks 189, expected 105.83, excess 83.17 on 336: holds
+fading, clean openings, planned rule: 84 forecasts, 57 matched on 16 dates, ended within two clicks 38, expected 17.17, excess without possible missed clicks 0.00 on 1: fails
+fading, clean openings, rule of #1680: 84 forecasts, 57 matched on 16 dates, ended within two clicks 38, expected 17.17, excess 20.83 on 57: holds

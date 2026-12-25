@@ -1,0 +1,61 @@
+list,test,page,units,what_is_a_unit,with_cue,with_cue_yes,without_cue,without_cue_yes,note
+24,T-368,buzz-direction,4,tag pairs,258,30,153,21,
+24,F05,fast-listener,4,dates,9,0,28,2,
+24,T-131,matched-reply,7,dates,243,192,223,180,
+24,T-11,overlap,7,dates,24,12,24,12,
+24,T-179,repeated-buzz,4,tag pairs,560,85,272,44,
+24,T-53,resurfacing,7,dates,42,24,9,0,the movement forecast had already put all nine fast cases at its lowest chance
+24,T-420,return-competition,7,dates,115,93,1136,548,"a wrong comparison group: like for like it is 548 of 675 (81%), the same as with the cue"
+24,T-38,sixth-click,9,dates,57,20,289,37,similar calls shuffled within the same recordings give about 21 double sixths
+24,T-403,size-reply,7,dates,41,11,226,94,"fewer yeses with the cue, the other way round than asked; date range -0.477 to +0.098"
+24,T-51,thirdvoice,5,dates,56,29,132,48,one day holds 145 of 188 cases; without it 3 of 14 against 7 of 29
+24,T-156,timing-risk,7,dates,275,94,234,65,
+24,T-372,trio-effort,3,whales of one trio,96,44,96,53,
+24,T-191,surface-buzz,4,tag pairs,84,4,86,9,
+24,T-31,recipient-roll,5,dates,304,148,33,13,
+24,T-335,caller-acceleration,7,dates,45,14,159,41,"the comparison group adds two groups of the page, steady 33 of 117 and slowing 8 of 42"
+24,T-386,voice-reply,6,dates,84,32,74,39,"fewer yeses with the cue, the other way round than asked"
+24,T-426,second-sensor,6,dates,54,7,270,37,
+24,T-500,phase-entry,7,dates,70,3,70,2,
+24,T-641,third-depth,3,whales of one trio,115,65,117,52,one trio; the forecast with the buzz is slightly worse
+24,T-211,long-return,7,dates,9,8,25,3,"the listener's own descent forecast 32 of 34 trips, the sound 30"
+24,T-1317,unanswered,14,dates,772,48,153,21,"the same difference stands before the silence, with time read backwards"
+24,T-1832,type-change-turn,7,dates,18,7,135,66,
+24,T-2637,same-call-again,14,dates,615,492,568,459,
+24,T01,within-tag-listener,12,launch tags (the page does not count dates),58,0,261,5,
+more,T-325,paired-stay,4,dates,8,8,4,0,the listener's own descent already gave 10 of the 12
+more,T-810,restart-repeat,4,tag pairs,66,37,107,45,raw rates mix whales and dive conditions; the forecast gained on two of four pairs
+more,T-508,backtrack,4,tag pairs,553,120,268,70,
+more,T-300,buzz-level,4,tag pairs,546,28,1180,53,
+more,T-300,buzz-mean,3,tag pairs,96,2,525,10,
+more,T-300,buzz-ffi,4,tag pairs,150,10,349,21,
+more,T-613,buzz-order,4,tag pairs,321,147,322,129,
+more,T-1241,buzz-pulse,4,tag pairs,319,37,319,28,
+more,T-1320,peak-transfer,3,tag pairs,157,8,165,14,
+more,T-1265,buzz-retrace,4,tag pairs,318,91,316,80,
+more,T-1197,buzz-slowdown,4,tag pairs,420,33,1026,62,
+more,T-1173,buzz-travel-order,4,tag pairs,318,153,316,178,fewer yeses with the cue; the listener's own history forecast better on all four pairs
+more,T01/#347,buzz-turnback,4,tag pairs,99,20,344,72,
+more,T-515,effort-shift,4,tag pairs,557,91,269,30,the forecast with the cue is worse
+more,T-515/#1154,buzz-maneuver,3,tag pairs,88,12,90,17,
+more,T-1636,layer-landing,4,tag pairs,110,7,131,6,
+more,T-629,layer-pass,4,tag pairs,110,39,131,87,fewer yeses with the cue; the forecast that knows both histories is not helped by it
+more,T-1266,stroke-depth-order,4,tag pairs,907,275,1783,524,
+more,T-495,stroke-transfer,3,tag pairs,91,13,1284,218,
+more,T01/#1114,sustained-strokes,4,tag pairs,95,20,1048,181,
+more,T01/#1495,feeding-start-spacing,4,tag pairs,187,65,179,65,
+more,T-565,click-vowel,14,dates,956,98,2828,217,"the listener's own past explains the raw difference, odds x0.95 after it"
+more,T01/#370,deep-cadence,1,dates,5,2,35,9,
+more,T02/#33,next-role,6,dates,32,14,142,53,
+more,T-80,recipient-latency,7,dates,24,14,103,49,
+more,T-1280,repeat-dose,7,dates,467,66,223,21,repeated types are also the common ones; -3.1 points once that is evened out
+more,T-697,rhythm-bend,10,dates,520,40,336,40,fewer yeses with the cue; the forecast is worse on eight of ten dates
+more,T-135,type-switch,1,encounters (the birth),82,33,237,47,"one encounter; a weaker link appears with the other whale's next coda too, which could not have been heard"
+more,T-73,opening-instability,7,dates,6,1,83,10,
+more,T-604,missed-beat,7,dates,63,27,218,33,the listener's earlier irregularity explains a part; the forecast gained too little and then lost on later dates
+more,T-386/#388,first-voice,5,dates,21,10,24,10,
+more,T-512,repeat-emphasis,6,dates,66,17,64,20,
+more,T02/#302,slower-restatement,7,dates,29,1,118,1,
+more,T-566,gap-sweep,4,dates,778,125,10168,1609,
+more,T-2615,gulf-slowing,14,days,91,24,76,19,
+more,T-2444,faster-side,32,weeks,64,35,58,32,

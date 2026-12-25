@@ -1,0 +1,47 @@
+2023, 2024, georges2022, georges2023, georges2024, jordan2023, wilkinson2024, basin2023
+3309 tracks with 150 clicks or more, 2376 with no other whale within 25 degrees, 1236 of them with one whale on the bearing by the gaps between clicks
+PLANNED, one whale on the bearing
+  time      258 clear in both parts: one whale 231, neither 18, two whales 9; r = 3.9% (1.7% to 6.6%) | loudness differs by 2.2 dB, a tenth by 5.8 or more; 3.3 minutes apart
+              6 dB or more             one 24, neither 1, two 1
+              10 dB or more            one 5, neither 0, two 0
+              4 minutes or more apart  one 73, neither 5, two 3
+              not clear as a whole     one 3, neither 3, two 6
+              entrance                 one 127, neither 11, two 7
+              inside the Gulf          one 104, neither 7, two 2
+  loudness  255 clear in both parts: one whale 242, neither 11, two whales 2; r = 0.8% (0.0% to 2.2%) | loudness differs by 8.5 dB, a tenth by 14.8 or more; 0.2 minutes apart
+              6 dB or more             one 196, neither 8, two 1
+              10 dB or more            one 85, neither 2, two 1
+              not clear as a whole     one 2, neither 3, two 0
+              entrance                 one 136, neither 9, two 1
+              inside the Gulf          one 106, neither 2, two 1
+  mixed     430 clear in both parts: one whale 430, neither 0, two whales 0; r = 0.0% (0.0% to 0.0%) | loudness differs by 0.3 dB, a tenth by 0.9 or more; 0.0 minutes apart
+              not clear as a whole     one 2, neither 0, two 0
+              entrance                 one 257, neither 0, two 0
+              inside the Gulf          one 173, neither 0, two 0
+  -> EXCLUDED (a quarter of the link needs r = 9.9%, half of it 19.6%)
+without looking at the gaps, no vote
+  time      413 clear in both parts: one whale 333, neither 53, two whales 27; r = 8.1% (5.2% to 11.6%) | loudness differs by 1.9 dB, a tenth by 6.2 or more; 3.3 minutes apart
+              6 dB or more             one 37, neither 5, two 2
+              10 dB or more            one 9, neither 1, two 0
+              4 minutes or more apart  one 106, neither 18, two 8
+              not clear as a whole     one 5, neither 10, two 17
+              entrance                 one 183, neither 32, two 20
+              inside the Gulf          one 150, neither 21, two 7
+  loudness  400 clear in both parts: one whale 361, neither 31, two whales 8; r = 2.2% (0.8% to 4.0%) | loudness differs by 8.3 dB, a tenth by 15.2 or more; 0.2 minutes apart
+              6 dB or more             one 288, neither 22, two 6
+              10 dB or more            one 120, neither 10, two 4
+              not clear as a whole     one 3, neither 8, two 0
+              entrance                 one 203, neither 20, two 5
+              inside the Gulf          one 158, neither 11, two 3
+  mixed     714 clear in both parts: one whale 713, neither 1, two whales 0; r = 0.0% (0.0% to 0.0%) | loudness differs by 0.3 dB, a tenth by 0.8 or more; 0.0 minutes apart
+              not clear as a whole     one 5, neither 0, two 0
+              entrance                 one 435, neither 0, two 0
+              inside the Gulf          one 278, neither 1, two 0
+other whales: the first third of one and the last third of another in the same recording, more than 25 degrees apart
+   156 pairs: one whale 6, neither 58, two whales 92
+the next recording, 20 minutes later, both whales alone on their bearing
+   under 3 degrees  113 pairs: one whale 85, neither 12, two whales 16
+   under 6 degrees  168 pairs: one whale 125, neither 22, two whales 21
+   6 to 12          58 pairs: one whale 32, neither 10, two whales 16
+   12 to 25         48 pairs: one whale 17, neither 7, two whales 24
+   more than 25     187 pairs: one whale 15, neither 48, two whales 124

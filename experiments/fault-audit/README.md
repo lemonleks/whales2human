@@ -88,12 +88,13 @@ Two word searches looked for programs that seem to read S06 depth.
 
 - 23 December, 21:50 UTC: 107 of the PRs open then, up to #2408. We used the heads of 24 December, 01:12 UTC. By that time 20 of them were merged.
 - 24 December, 02:10 UTC: 25 more, among the 654 PRs open then, up to #2511, and the 105 merged since 21:22 UTC. We used the heads of that minute, too.
+- Added on 25 December: [#2439](https://github.com/DenisSergeevitch/whales2human/pull/2439), [#2464](https://github.com/DenisSergeevitch/whales2human/pull/2464) and [#2476](https://github.com/DenisSergeevitch/whales2human/pull/2476). Both searches missed them, because they read the depth through the program of [T-1773](../sleeping-heart/README.md). We used the heads that were merged on 24 December.
 
-Our own [#1871](https://github.com/DenisSergeevitch/whales2human/pull/1871), [#1927](https://github.com/DenisSergeevitch/whales2human/pull/1927), [#2118](https://github.com/DenisSergeevitch/whales2human/pull/2118) and [#2403](https://github.com/DenisSergeevitch/whales2human/pull/2403) are left out. Nine of the 132 open no S06 file. We ran the programs of the others as recorded and mended. **[open-prs.csv](open-prs.csv) has the PR, the commit, the command and the result.** Newer PRs are not covered.
+Our own [#1871](https://github.com/DenisSergeevitch/whales2human/pull/1871), [#1927](https://github.com/DenisSergeevitch/whales2human/pull/1927), [#2118](https://github.com/DenisSergeevitch/whales2human/pull/2118) and [#2403](https://github.com/DenisSergeevitch/whales2human/pull/2403) are left out. Nine of the 135 open no S06 file. We ran the programs of the others as recorded and mended. **[open-prs.csv](open-prs.csv) has the PR, the commit, the command and the result.** Newer PRs are not covered.
 
 | | PRs |
 | --- | ---: |
-| Same output | 79 |
+| Same output | 82 |
 | Other numbers, listed below | 38 |
 | Not run, they need the sound of S04 or S07: [#837](https://github.com/DenisSergeevitch/whales2human/pull/837), [#1474](https://github.com/DenisSergeevitch/whales2human/pull/1474), [#1534](https://github.com/DenisSergeevitch/whales2human/pull/1534), [#2015](https://github.com/DenisSergeevitch/whales2human/pull/2015), [#2480](https://github.com/DenisSergeevitch/whales2human/pull/2480) | 5 |
 | Not run, it needs S06 as one ZIP file and a second source: [#1816](https://github.com/DenisSergeevitch/whales2human/pull/1816) | 1 |

@@ -1,0 +1,127 @@
+AMAR384.20181120T090618Z.flac peaks qualified combinations bearing supported assigned 2879 2499 5821 3310 1692 565
+AMAR384.20181120T090618Z.flac total early-fail range-fail near undecided mirror stable 565 109 7 184 33 66 166
+AMAR384.20181125T050618Z.flac peaks qualified combinations bearing supported assigned 6836 6471 31403 6216 3907 1751
+AMAR384.20181125T050618Z.flac total early-fail range-fail near undecided mirror stable 1751 63 7 1377 24 0 280
+AMAR384.20181126T000618Z.flac peaks qualified combinations bearing supported assigned 2618 2543 5742 2778 1309 757
+AMAR384.20181126T000618Z.flac total early-fail range-fail near undecided mirror stable 757 49 0 143 153 323 89
+AMAR509.20181130T050141Z.flac peaks qualified combinations bearing supported assigned 6493 5785 27956 10137 7845 1671
+AMAR509.20181130T050141Z.flac total early-fail range-fail near undecided mirror stable 1671 375 7 793 33 378 85
+AMAR384.20181205T094618Z.flac peaks qualified combinations bearing supported assigned 3107 2692 5201 929 98 86
+AMAR384.20181205T094618Z.flac total early-fail range-fail near undecided mirror stable 86 15 0 2 7 42 20
+AMAR509.20181206T082141Z.flac peaks qualified combinations bearing supported assigned 947 845 828 210 145 143
+AMAR509.20181206T082141Z.flac total early-fail range-fail near undecided mirror stable 143 14 0 115 0 14 0
+AMAR384.20181208T224618Z.flac peaks qualified combinations bearing supported assigned 950 649 311 174 79 79
+AMAR384.20181208T224618Z.flac total early-fail range-fail near undecided mirror stable 79 0 0 79 0 0 0
+AMAR384.20181212T224618Z.flac peaks qualified combinations bearing supported assigned 3768 3661 10979 4195 2145 1041
+AMAR384.20181212T224618Z.flac total early-fail range-fail near undecided mirror stable 1041 15 0 883 3 0 140
+AMAR384.20181219T000618Z.flac peaks qualified combinations bearing supported assigned 6384 6087 28169 6243 3672 1786
+AMAR384.20181219T000618Z.flac total early-fail range-fail near undecided mirror stable 1786 26 2 1636 2 1 119
+AMAR509.20190116T214141Z.flac peaks qualified combinations bearing supported assigned 3413 3190 8407 4925 3805 1085
+AMAR509.20190116T214141Z.flac total early-fail range-fail near undecided mirror stable 1085 229 8 750 21 2 75
+AMAR384.20190208T072618Z.flac peaks qualified combinations bearing supported assigned 3221 3020 12386 2917 1847 969
+AMAR384.20190208T072618Z.flac total early-fail range-fail near undecided mirror stable 969 29 1 880 12 0 47
+AMAR384.20190302T154618Z.flac peaks qualified combinations bearing supported assigned 2321 1965 4268 1717 837 412
+AMAR384.20190302T154618Z.flac total early-fail range-fail near undecided mirror stable 412 22 1 257 14 0 118
+AMAR509.20190330T082141Z.flac peaks qualified combinations bearing supported assigned 3254 2807 12467 5037 3730 746
+AMAR509.20190330T082141Z.flac total early-fail range-fail near undecided mirror stable 746 26 0 74 57 139 450
+AMAR384.20190406T192618Z.flac peaks qualified combinations bearing supported assigned 3377 2641 9956 2221 656 365
+AMAR384.20190406T192618Z.flac total early-fail range-fail near undecided mirror stable 365 18 1 225 10 2 109
+AMAR384.20190410T154618Z.flac peaks qualified combinations bearing supported assigned 3300 2934 7102 2601 1402 618
+AMAR384.20190410T154618Z.flac total early-fail range-fail near undecided mirror stable 618 10 5 475 4 0 124
+AMAR384.20190411T030618Z.flac peaks qualified combinations bearing supported assigned 3901 3484 9537 2762 965 424
+AMAR384.20190411T030618Z.flac total early-fail range-fail near undecided mirror stable 424 11 0 184 9 0 220
+AMAR509.20190424T014141Z.flac peaks qualified combinations bearing supported assigned 2566 2482 5090 4776 4161 948
+AMAR509.20190424T014141Z.flac total early-fail range-fail near undecided mirror stable 948 49 0 591 48 0 260
+AMAR384.20190507T080618Z.flac peaks qualified combinations bearing supported assigned 5952 5259 22829 14444 13002 2043
+AMAR384.20190507T080618Z.flac total early-fail range-fail near undecided mirror stable 2043 161 20 397 115 136 1214
+AMAR384.20190516T190618Z.flac peaks qualified combinations bearing supported assigned 3368 3351 9239 4850 3040 1224
+AMAR384.20190516T190618Z.flac total early-fail range-fail near undecided mirror stable 1224 53 1 799 3 0 368
+AMAR384.20190517T094618Z.flac peaks qualified combinations bearing supported assigned 4720 4362 16603 8648 7372 1516
+AMAR384.20190517T094618Z.flac total early-fail range-fail near undecided mirror stable 1516 21 5 745 48 1 696
+AMAR509.20190521T154141Z.flac peaks qualified combinations bearing supported assigned 4574 3681 13400 3173 1345 606
+AMAR509.20190521T154141Z.flac total early-fail range-fail near undecided mirror stable 606 38 2 29 36 300 201
+AMAR509.20190523T160141Z.flac peaks qualified combinations bearing supported assigned 2860 2633 4256 966 227 110
+AMAR509.20190523T160141Z.flac total early-fail range-fail near undecided mirror stable 110 11 1 62 1 0 35
+AMAR509.20190611T220141Z.flac peaks qualified combinations bearing supported assigned 9671 7457 44426 10276 5912 1678
+AMAR509.20190611T220141Z.flac total early-fail range-fail near undecided mirror stable 1678 142 1 178 183 231 943
+AMAR384.20190617T004618Z.flac peaks qualified combinations bearing supported assigned 4219 3818 11559 2270 846 664
+AMAR384.20190617T004618Z.flac total early-fail range-fail near undecided mirror stable 664 123 2 322 56 105 56
+AMAR384.20190629T072618Z.flac peaks qualified combinations bearing supported assigned 3253 3093 12875 2694 1784 1027
+AMAR384.20190629T072618Z.flac total early-fail range-fail near undecided mirror stable 1027 3 1 930 1 0 92
+AMAR384.20190703T000618Z.flac peaks qualified combinations bearing supported assigned 4076 3127 8926 3635 1530 684
+AMAR384.20190703T000618Z.flac total early-fail range-fail near undecided mirror stable 684 92 8 58 21 270 235
+AMAR384.20190717T150618Z.flac peaks qualified combinations bearing supported assigned 2607 2540 4386 3349 2038 885
+AMAR384.20190717T150618Z.flac total early-fail range-fail near undecided mirror stable 885 3 0 866 0 0 16
+AMAR384.20190728T104618Z.flac peaks qualified combinations bearing supported assigned 7951 5542 28547 6844 3152 1002
+AMAR384.20190728T104618Z.flac total early-fail range-fail near undecided mirror stable 1002 72 2 121 62 71 674
+AMAR509.20190801T030141Z.flac peaks qualified combinations bearing supported assigned 5356 4868 18798 4561 2971 1526
+AMAR509.20190801T030141Z.flac total early-fail range-fail near undecided mirror stable 1526 281 2 946 93 5 199
+AMAR384.20191003T114618Z.flac peaks qualified combinations bearing supported assigned 7370 6351 31061 5891 2652 1292
+AMAR384.20191003T114618Z.flac total early-fail range-fail near undecided mirror stable 1292 130 39 819 69 3 232
+AMAR384.20191004T004618Z.flac peaks qualified combinations bearing supported assigned 8056 7150 39374 3101 908 608
+AMAR384.20191004T004618Z.flac total early-fail range-fail near undecided mirror stable 608 19 0 143 39 297 110
+AMAR384.20191016T004618Z.flac peaks qualified combinations bearing supported assigned 2072 1804 2669 1685 886 439
+AMAR384.20191016T004618Z.flac total early-fail range-fail near undecided mirror stable 439 10 165 209 0 0 55
+AMAR384.20191023T072618Z.flac peaks qualified combinations bearing supported assigned 3782 3526 17055 2910 939 391
+AMAR384.20191023T072618Z.flac total early-fail range-fail near undecided mirror stable 391 35 0 120 51 62 123
+AMAR384.20191028T172618Z.flac peaks qualified combinations bearing supported assigned 1720 1319 2412 717 123 102
+AMAR384.20191028T172618Z.flac total early-fail range-fail near undecided mirror stable 102 6 1 58 6 16 15
+AMAR384.20191031T110618Z.flac peaks qualified combinations bearing supported assigned 8002 6905 36529 5904 3446 1005
+AMAR384.20191031T110618Z.flac total early-fail range-fail near undecided mirror stable 1005 22 1 133 363 77 409
+AMAR384.20191101T210618Z.flac peaks qualified combinations bearing supported assigned 6306 5527 23517 3055 722 563
+AMAR384.20191101T210618Z.flac total early-fail range-fail near undecided mirror stable 563 20 1 79 247 158 58
+AMAR384.20191104T052618Z.flac peaks qualified combinations bearing supported assigned 1623 1451 2779 1019 173 108
+AMAR384.20191104T052618Z.flac total early-fail range-fail near undecided mirror stable 108 4 0 21 3 15 65
+AMAR384.20191106T040618Z.flac peaks qualified combinations bearing supported assigned 4389 3493 10059 3278 2455 750
+AMAR384.20191106T040618Z.flac total early-fail range-fail near undecided mirror stable 750 41 535 95 3 0 76
+AMAR384.20191111T144618Z.flac peaks qualified combinations bearing supported assigned 2451 2212 3911 1185 270 188
+AMAR384.20191111T144618Z.flac total early-fail range-fail near undecided mirror stable 188 4 148 7 3 0 26
+AMAR705.20200113T175956Z.flac peaks qualified combinations bearing supported assigned 3445 2849 6180 1312 494 246
+AMAR705.20200113T175956Z.flac total early-fail range-fail near undecided mirror stable 246 3 2 28 6 71 136
+AMAR705.20200126T123956Z.flac peaks qualified combinations bearing supported assigned 2245 1993 3130 843 396 298
+AMAR705.20200126T123956Z.flac total early-fail range-fail near undecided mirror stable 298 17 0 102 0 175 4
+AMAR705.20200315T121956Z.flac peaks qualified combinations bearing supported assigned 4989 3965 22906 7197 4895 1300
+AMAR705.20200315T121956Z.flac total early-fail range-fail near undecided mirror stable 1300 89 1 183 130 112 785
+AMAR705.20200317T151956Z.flac peaks qualified combinations bearing supported assigned 3759 2897 11370 3157 1328 549
+AMAR705.20200317T151956Z.flac total early-fail range-fail near undecided mirror stable 549 19 0 144 116 161 109
+AMAR705.20200324T045956Z.flac peaks qualified combinations bearing supported assigned 1353 1291 1211 617 298 266
+AMAR705.20200324T045956Z.flac total early-fail range-fail near undecided mirror stable 266 5 1 92 22 135 11
+AMAR705.20200405T031956Z.flac peaks qualified combinations bearing supported assigned 1368 1245 2150 2098 1640 461
+AMAR705.20200405T031956Z.flac total early-fail range-fail near undecided mirror stable 461 11 0 193 210 23 24
+AMAR705.20200415T035958Z.flac peaks qualified combinations bearing supported assigned 3423 3128 6887 1025 261 150
+AMAR705.20200415T035958Z.flac total early-fail range-fail near undecided mirror stable 150 8 0 64 8 52 18
+AMAR705.20200428T035956Z.flac peaks qualified combinations bearing supported assigned 1281 1188 959 530 292 183
+AMAR705.20200428T035956Z.flac total early-fail range-fail near undecided mirror stable 183 9 0 145 0 0 29
+AMAR705.20200518T093956Z.flac peaks qualified combinations bearing supported assigned 998 925 665 303 221 185
+AMAR705.20200518T093956Z.flac total early-fail range-fail near undecided mirror stable 185 10 0 164 0 0 11
+AMAR705.20200520T113956Z.flac peaks qualified combinations bearing supported assigned 6077 4835 18638 2913 588 344
+AMAR705.20200520T113956Z.flac total early-fail range-fail near undecided mirror stable 344 42 2 20 10 76 194
+AMAR705.20200528T051958Z.flac peaks qualified combinations bearing supported assigned 872 794 775 333 319 319
+AMAR705.20200528T051958Z.flac total early-fail range-fail near undecided mirror stable 319 7 0 312 0 0 0
+AMAR705.20200601T093958Z.flac peaks qualified combinations bearing supported assigned 3771 3233 7093 1900 574 390
+AMAR705.20200601T093958Z.flac total early-fail range-fail near undecided mirror stable 390 25 2 307 0 0 56
+AMAR705.20200607T065956Z.flac peaks qualified combinations bearing supported assigned 3677 3448 8472 1421 255 217
+AMAR705.20200607T065956Z.flac total early-fail range-fail near undecided mirror stable 217 3 0 43 5 149 17
+AMAR705.20200609T013956Z.flac peaks qualified combinations bearing supported assigned 8960 7952 49087 6664 3255 1581
+AMAR705.20200609T013956Z.flac total early-fail range-fail near undecided mirror stable 1581 38 1 1415 0 0 127
+AMAR705.20200612T223956Z.flac peaks qualified combinations bearing supported assigned 3715 2470 6249 3402 2455 298
+AMAR705.20200612T223956Z.flac total early-fail range-fail near undecided mirror stable 298 36 2 116 7 0 137
+AMAR705.20200613T013956Z.flac peaks qualified combinations bearing supported assigned 1596 1552 2224 1358 905 443
+AMAR705.20200613T013956Z.flac total early-fail range-fail near undecided mirror stable 443 11 9 381 1 0 41
+AMAR705.20200616T005956Z.flac peaks qualified combinations bearing supported assigned 2307 2042 3064 1334 509 407
+AMAR705.20200616T005956Z.flac total early-fail range-fail near undecided mirror stable 407 8 2 366 0 0 31
+AMAR705.20200621T183956Z.flac peaks qualified combinations bearing supported assigned 2462 2369 4324 2318 1923 822
+AMAR705.20200621T183956Z.flac total early-fail range-fail near undecided mirror stable 822 5 1 795 3 0 18
+AMAR705.20200625T083956Z.flac peaks qualified combinations bearing supported assigned 1800 1602 1480 379 224 196
+AMAR705.20200625T083956Z.flac total early-fail range-fail near undecided mirror stable 196 16 2 178 0 0 0
+AMAR705.20200626T175956Z.flac peaks qualified combinations bearing supported assigned 7225 6898 36509 6378 3526 2194
+AMAR705.20200626T175956Z.flac total early-fail range-fail near undecided mirror stable 2194 194 22 1849 13 3 113
+AMAR705.20200703T225958Z.flac peaks qualified combinations bearing supported assigned 3376 2958 6422 1654 1022 711
+AMAR705.20200703T225958Z.flac total early-fail range-fail near undecided mirror stable 711 1 1 709 0 0 0
+AMAR705.20200704T003958Z.flac peaks qualified combinations bearing supported assigned 5316 4904 18054 7758 5161 1818
+AMAR705.20200704T003958Z.flac total early-fail range-fail near undecided mirror stable 1818 197 5 592 212 735 77
+AMAR705.20200706T063956Z.flac peaks qualified combinations bearing supported assigned 8709 7662 45327 7038 3805 2029
+AMAR705.20200706T063956Z.flac total early-fail range-fail near undecided mirror stable 2029 137 4 937 170 535 246
+AMAR679.20200817T193359Z.flac peaks qualified combinations bearing supported assigned 2212 2021 5361 1773 963 647
+AMAR679.20200817T193359Z.flac total early-fail range-fail near undecided mirror stable 647 166 10 39 8 417 7
+82beffc207a539ee755faa7e1224a47dc5595d6d06e27bfc993d0141db81caea held.csv

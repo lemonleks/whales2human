@@ -1,0 +1,21 @@
+Aligned and short pairs 468 70
+Example, channel, first error ms, strongest secondary template anywhere 10 to 115 ms 23398064 3 0.0 0.5871
+Example, channel, first error ms, strongest secondary template anywhere 10 to 115 ms 23398064 2 -1.4144 0.5216
+Example, channel, first error ms, strongest secondary template anywhere 10 to 115 ms 23398064 1 -2.5414 0.5299
+Example, channel, first error ms, strongest secondary template anywhere 10 to 115 ms 23399861 3 0.0 0.4334
+Example, channel, first error ms, strongest secondary template anywhere 10 to 115 ms 23399861 2 -1.4158 0.4561
+Example, channel, first error ms, strongest secondary template anywhere 10 to 115 ms 23399861 1 -2.5442 0.4801
+all image 70 far hits / median / maximum 0 0.0 4
+all submerged 70 far hits / median / maximum 2 0.0 1
+all fixed 70 far hits / median / maximum 10 0.0 1
+separated image 18 far hits / median / maximum 0 0.0 1
+separated submerged 18 far hits / median / maximum 2 0.0 1
+separated fixed 18 far hits / median / maximum 6 0.0 1
+floor image 35 far hits / median / maximum 0 0.0 3
+floor submerged 35 far hits / median / maximum 0 0.0 1
+floor fixed 35 far hits / median / maximum 4 0.0 0
+floor floor 35 far hits / median / maximum 0 0.0 0
+Free fit channel, checks, mean, maximum control, bins above rotations, lags 4 230 0.399105 0.28227 9 [297, 298, 301, 304, 276, 293, 298, 301, 309]
+Free fit channel, checks, mean, maximum control, bins above rotations, lags 3 230 0.376391 0.290911 9 [346, 353, 357, 430, 429, 431, 430, 432, 973]
+Free fit channel, checks, mean, maximum control, bins above rotations, lags 2 230 0.288947 0.288209 5 [531, 375, 540, 1024, 545, 578, 579, 604, 1096]
+Free fit channel, checks, mean, maximum control, bins above rotations, lags 1 230 0.311317 0.280371 8 [604, 327, 612, 615, 626, 655, 675, 1095, 725]

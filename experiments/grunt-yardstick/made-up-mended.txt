@@ -1,0 +1,17 @@
+200 made-up tables for the same-pair rule, 5 of them with the forecast
+  no link                                      friendly   shown   0.0% (chance test alone   2.0%)  +0.06 points  r +0.001  gain -0.02% (-0.07 to +0.01)  grunts 0.29 acts 0.059
+  no link                                      gives way  shown   0.0% (chance test alone   1.0%)  -0.12 points  r -0.001  gain +0.07% (+0.01 to +0.11)  grunts 0.29 acts 0.441
+  no link, friendly pairs grunt more           friendly   shown   0.0% (chance test alone   0.5%)  +0.03 points  r +0.001  gain +0.14% (-0.02 to +0.33)  grunts 0.29 acts 0.059
+  no link, friendly pairs grunt more           gives way  shown   0.0% (chance test alone   1.0%)  -0.10 points  r -0.001  gain +0.12% (+0.05 to +0.17)  grunts 0.29 acts 0.441
+  no link, grunts and acts in runs             friendly   shown   0.0% (chance test alone   2.0%)  +0.09 points  r +0.002  gain -0.03% (-0.07 to +0.04)  grunts 0.29 acts 0.079
+  no link, grunts and acts in runs             gives way  shown  29.5% (chance test alone  68.0%)  -3.40 points  r -0.041  gain +0.69% (+0.45 to +1.01)  grunts 0.29 acts 0.436
+  trap: giving way comes before a grunt can    friendly   shown   0.0% (chance test alone  54.0%)  +1.86 points  r +0.043  gain +0.12% (+0.01 to +0.28)  grunts 0.21 acts 0.046
+  trap: giving way comes before a grunt can    gives way  shown 100.0% (chance test alone 100.0%)  -18.66 points  r -0.242  gain +4.80% (+4.27 to +5.57)  grunts 0.21 acts 0.560
+  trap: hidden mood of the moment              friendly   shown  51.5% (chance test alone 100.0%)  +4.31 points  r +0.085  gain +0.35% (+0.16 to +0.57)  grunts 0.30 acts 0.076
+  trap: hidden mood of the moment              gives way  shown 100.0% (chance test alone 100.0%)  -10.54 points  r -0.126  gain +1.43% (+1.27 to +1.73)  grunts 0.30 acts 0.439
+  friendly x1.5, giving way x0.67              friendly   shown  45.0% (chance test alone  99.0%)  +3.55 points  r +0.072  gain +0.42% (+0.22 to +0.62)  grunts 0.29 acts 0.069
+  friendly x1.5, giving way x0.67              gives way  shown  99.5% (chance test alone 100.0%)  -7.69 points  r -0.095  gain +1.15% (+0.96 to +1.35)  grunts 0.29 acts 0.421
+  friendly x2, giving way x0.5                 friendly   shown  98.5% (chance test alone 100.0%)  +6.88 points  r +0.128  gain +1.28% (+0.96 to +1.64)  grunts 0.29 acts 0.079
+  friendly x2, giving way x0.5                 gives way  shown 100.0% (chance test alone 100.0%)  -12.97 points  r -0.160  gain +2.64% (+2.30 to +2.90)  grunts 0.29 acts 0.407
+  friendly x3, giving way x0.33                friendly   shown 100.0% (chance test alone 100.0%)  +12.91 points  r +0.215  gain +3.82% (+3.55 to +4.10)  grunts 0.29 acts 0.096
+  friendly x3, giving way x0.33                gives way  shown 100.0% (chance test alone 100.0%)  -19.98 points  r -0.247  gain +5.65% (+5.12 to +6.33)  grunts 0.29 acts 0.389

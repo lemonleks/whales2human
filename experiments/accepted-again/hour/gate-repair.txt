@@ -1,0 +1,71 @@
+The rule of ../amendment.md, 2000 worlds each: G2 must also beat partners from wrong days (p < .05, 199 matchings a world);
+course gets the weaker of two readings, its zero kept and each deployment's steady velocity removed
+Rival A, course: stands 0.0%, weakened 0.7%, undecided 26.2%, falls 73.2%; median G0 +1.3%
+  PASS  "stands" 0.0% (required at most 5%)
+Rival A, depth: stands 0.7%, weakened 0.3%, undecided 75.0%, falls 24.1%; median G0 -0.1%
+  PASS  "stands" 0.7% (required at most 5%)
+Rival A, pace: stands 0.4%, weakened 0.6%, undecided 70.9%, falls 28.1%; median G0 -0.1%
+  PASS  "stands" 0.4% (required at most 5%)
+Rival A, same size, course: stands 0.0%, weakened 0.7%, undecided 5.7%, falls 93.6%; median G0 +2.6%
+  PASS  "stands" 0.0% (required at most 5%)
+Rival A, same size, depth: stands 0.7%, weakened 0.2%, undecided 72.5%, falls 26.7%; median G0 -0.1%
+  PASS  "stands" 0.7% (required at most 5%)
+Rival A, same size, pace: stands 0.2%, weakened 0.3%, undecided 65.5%, falls 34.1%; median G0 -0.0%
+  PASS  "stands" 0.2% (required at most 5%)
+Rival B, course: stands 1.4%, weakened 10.4%, undecided 41.8%, falls 46.5%; median G0 +2.3%
+  PASS  "stands" 1.4% (required at most 5%)
+Rival B, depth: stands 1.8%, weakened 20.6%, undecided 30.4%, falls 47.1%; median G0 +4.3%
+  PASS  "stands" 1.8% (required at most 5%)
+Rival B, pace: stands 0.1%, weakened 18.2%, undecided 4.5%, falls 77.2%; median G0 +5.2%
+  PASS  "stands" 0.1% (required at most 5%)
+Finding, 35% of the variance, course: stands 69.0%, weakened 0.0%, undecided 31.1%, falls 0.0%; median G0 +5.9%
+  FAIL  "stands" 69.0% (required at least 80%)
+  PASS  "falls" 0.0% (required at most 5%)
+Finding, 35% of the variance, depth: stands 85.0%, weakened 0.0%, undecided 14.9%, falls 0.0%; median G0 +9.7%
+  PASS  "stands" 85.0% (required at least 80%)
+  PASS  "falls" 0.0% (required at most 5%)
+Finding, 35% of the variance, pace: stands 94.2%, weakened 0.0%, undecided 5.8%, falls 0.0%; median G0 +10.4%
+  PASS  "stands" 94.2% (required at least 80%)
+  PASS  "falls" 0.0% (required at most 5%)
+Finding, 45% of the variance, course: stands 80.7%, weakened 0.0%, undecided 19.4%, falls 0.0%; median G0 +9.4%
+  PASS  "stands" 80.7% (required at least 80%)
+  PASS  "falls" 0.0% (required at most 5%)
+Finding, 45% of the variance, depth: stands 92.7%, weakened 0.0%, undecided 7.3%, falls 0.0%; median G0 +14.8%
+  PASS  "stands" 92.7% (required at least 80%)
+  PASS  "falls" 0.0% (required at most 5%)
+Finding, 45% of the variance, pace: stands 98.8%, weakened 0.0%, undecided 1.2%, falls 0.0%; median G0 +15.8%
+  PASS  "stands" 98.8% (required at least 80%)
+  PASS  "falls" 0.0% (required at most 5%)
+Finding, 55% of the variance, course: stands 90.3%, weakened 0.0%, undecided 9.7%, falls 0.0%; median G0 +13.6%
+  PASS  "stands" 90.3% (required at least 80%)
+  PASS  "falls" 0.0% (required at most 5%)
+Finding, 55% of the variance, depth: stands 97.2%, weakened 0.1%, undecided 2.7%, falls 0.0%; median G0 +20.9%
+  PASS  "stands" 97.2% (required at least 80%)
+  PASS  "falls" 0.0% (required at most 5%)
+Finding, 55% of the variance, pace: stands 99.9%, weakened 0.0%, undecided 0.1%, falls 0.0%; median G0 +21.5%
+  PASS  "stands" 99.9% (required at least 80%)
+  PASS  "falls" 0.0% (required at most 5%)
+
+Real values, partners from a wrong day. Each matching is ranked among the others for its p, so "stands" and "weakened" together
+cannot pass 5%: this holds by construction and is no evidence (amendment, R3). The requirement of the plan is withdrawn, not passed.
+  course zero kept
+    test: 796 of 865 scored whales have a stand-in on another day (median 3 days to choose from, 185 with only one)
+    development: 540 of 555 scored whales have a stand-in on another day (median 6 days to choose from, 14 with only one)
+  WRONG DAY, course zero kept: stands 1.6%, weakened 0.0%, undecided 80.5%, falls 17.9%; by the first rule: stands 10.8%, weakened 0.0%, undecided 71.3%, falls 17.9%
+  course steady velocity removed
+    test: 796 of 855 scored whales have a stand-in on another day (median 3 days to choose from, 185 with only one)
+    development: 540 of 555 scored whales have a stand-in on another day (median 6 days to choose from, 14 with only one)
+  WRONG DAY, course steady velocity removed: stands 1.8%, weakened 0.0%, undecided 84.4%, falls 13.9%; by the first rule: stands 11.9%, weakened 0.0%, undecided 74.2%, falls 13.9%
+  depth 
+    test: 722 of 787 scored whales have a stand-in on another day (median 3 days to choose from, 192 with only one)
+    development: 491 of 505 scored whales have a stand-in on another day (median 5 days to choose from, 22 with only one)
+  WRONG DAY, depth: stands 0.1%, weakened 0.1%, undecided 36.3%, falls 63.5%; by the first rule: stands 0.1%, weakened 0.1%, undecided 36.3%, falls 63.4%
+  pace 
+    test: 1425 of 1503 scored whales have a stand-in on another day (median 4 days to choose from, 191 with only one)
+    development: 1390 of 1415 scored whales have a stand-in on another day (median 8 days to choose from, 32 with only one)
+  WRONG DAY, pace: stands 0.7%, weakened 0.0%, undecided 89.7%, falls 9.7%; by the first rule: stands 1.9%, weakened 0.2%, undecided 88.3%, falls 9.6%
+
+Why "G2's interval includes 0 in 95% of wrong-day matchings" cannot be met: values that are pure noise, aligned partners
+  course: includes 0 in 88.5%, wholly above 1.3%, wholly below 10.2%
+  depth: includes 0 in 87.4%, wholly above 1.8%, wholly below 10.9%
+  pace: includes 0 in 87.2%, wholly above 2.2%, wholly below 10.6%

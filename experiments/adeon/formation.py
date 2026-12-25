@@ -21,8 +21,7 @@ def place(x, k, depth):
     if m.sum() < 10:
         return None
     r, d, a = np.median(x["r"][m]), np.median(x["dep"][m]), np.radians(np.median(x["az"][m]))
-    h = np.sqrt(max(r * r - (depth - d) ** 2, 0))
-    return h * np.cos(a), h * np.sin(a), d, r
+    return r * np.cos(a), r * np.sin(a), d, r
 
 
 def course(speeds):

@@ -1,0 +1,113 @@
+PASCAL: 11 pages, 10 by their own text
+    discoveries/pacific-pace.md
+    theories/current/blind-audio-w01.md
+    theories/current/california-codas.md
+    theories/current/shared-drift.md
+    theories/failed/adrift-hours.md   (only in a linked file)
+    theories/failed/california-rate-coupling.md
+    theories/failed/late-arrivals.md
+    theories/failed/norway-click-beat.md
+    theories/failed/pace-instability.md
+    theories/failed/paired-drifters.md
+    theories/failed/regular-neighbour.md
+CCES: 15 pages, 11 by their own text
+    discoveries/pacific-pace.md
+    theories/current/beam-pace.md
+    theories/current/california-codas.md
+    theories/current/dclde15-pace-coupling.md   (only in a linked file)
+    theories/current/id-driftvoice.md   (only in a linked file)
+    theories/current/paired-gates.md
+    theories/current/shared-drift.md
+    theories/failed/adrift-hours.md   (only in a linked file)
+    theories/failed/california-rate-coupling.md
+    theories/failed/id-driftsearch.md   (only in a linked file)
+    theories/failed/late-arrivals.md
+    theories/failed/martinique.md
+    theories/failed/norway-click-beat.md
+    theories/failed/pace-instability.md
+    theories/failed/regular-neighbour.md
+PIPAN: 4 pages, 3 by their own text
+    theories/current/pacific-fast-start.md
+    theories/failed/norway-click-beat.md   (only in a linked file)
+    theories/failed/pacific-pace-hour.md
+    theories/failed/quake-silence.md
+ESRF: 2 pages, 2 by their own text
+    discoveries/air-guns.md
+    theories/current/air-gun-beat.md
+DCLDE 2015: 7 pages, 2 by their own text
+    discoveries/who-clicks.md   (only in a linked file)
+    theories/current/click-bandwidth.md   (only in a linked file)
+    theories/current/dclde15-pace-coupling.md
+    theories/current/pacific-fast-start.md
+    theories/failed/harp-clock.md   (only in a linked file)
+    theories/failed/norway-click-beat.md   (only in a linked file)
+    theories/failed/photo-names.md   (only in a linked file)
+DCLDE 2018: 1 pages, 1 by their own text
+    theories/current/blind-audio-w01.md
+DCLDE 2022: 46 pages, 33 by their own text
+    discoveries/who-clicks.md
+    theories/current/arrival-proof.md
+    theories/current/blind-audio-w01.md
+    theories/current/caller-audio.md
+    theories/current/coda-1150.md
+    theories/current/hawaii-coda-effect.md   (only in a linked file)
+    theories/current/hawaii-crowding.md
+    theories/current/hawaii-pace.md
+    theories/current/island-returns.md
+    theories/current/listener-summary.md
+    theories/current/louder.md   (only in a linked file)
+    theories/current/near-join.md   (only in a linked file)
+    theories/current/pacific-arrival.md
+    theories/current/past-phase.md
+    theories/current/prefix-tracks.md
+    theories/current/side-by-side.md   (only in a linked file)
+    theories/current/signed-bearing-overlap.md
+    theories/current/switch-flag.md
+    theories/current/weber-openwhale-audit.md   (only in a linked file)
+    theories/failed/array-shadow.md
+    theories/failed/coda-1127.md
+    theories/failed/coda-hush.md
+    theories/failed/coda-loudness.md
+    theories/failed/distant-groups.md   (only in a linked file)
+    theories/failed/duet-history.md   (only in a linked file)
+    theories/failed/hawaii-error-mode.md   (only in a linked file)
+    theories/failed/hawaii-neighbour.md
+    theories/failed/hawaii-pause.md
+    theories/failed/hawaii-phase.md
+    theories/failed/hawaii-two-voices.md
+    theories/failed/hawaii-within-group-join.md
+    theories/failed/hawaii-witness.md
+    theories/failed/hidden-return.md
+    theories/failed/juvenile-voice.md   (only in a linked file)
+    theories/failed/long-partner.md   (only in a linked file)
+    theories/failed/moving-search-copy.md
+    theories/failed/norway-click-beat.md
+    theories/failed/partner-bearing.md   (only in a linked file)
+    theories/failed/photo-names.md   (only in a linked file)
+    theories/failed/pulse-risk.md
+    theories/failed/rapid-invitation.md
+    theories/failed/spectral-mirror.md
+    theories/failed/spectral-pairs.md
+    theories/failed/stop-or-turn-back.md
+    theories/failed/sustained-lead.md   (only in a linked file)
+    theories/failed/third-hydrophone.md
+DCLDE 2027: 2 pages, 1 by their own text
+    theories/failed/killer-whale-visits.md   (only in a linked file)
+    theories/failed/orca-overlap.md
+FLIP: 10 pages, 2 by their own text
+    theories/current/adeon-click-attribution.md   (only in a linked file)
+    theories/current/adeon-timescale-decay.md   (only in a linked file)
+    theories/current/click-avoidance.md   (only in a linked file)
+    theories/current/dclde15-pace-coupling.md   (only in a linked file)
+    theories/current/playback-size.md   (only in a linked file)
+    theories/current/signed-bearing-overlap.md   (only in a linked file)
+    theories/failed/adeon-3d-listener.md   (only in a linked file)
+    theories/failed/california-rate-coupling.md
+    theories/failed/calls-after-leaving.md   (only in a linked file)
+    theories/failed/mbarc-flip-array.md
+SHRU: 5 pages, 2 by their own text
+    discoveries/pace-of-the-hour.md   (only in a linked file)
+    theories/current/gulf-clock.md
+    theories/failed/gulf-receiver.md   (only in a linked file)
+    theories/failed/gulf-slowing.md   (only in a linked file)
+    theories/failed/norway-click-beat.md

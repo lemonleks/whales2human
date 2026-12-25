@@ -79,7 +79,9 @@ def read(tag, every=True):
 
 def put_right(d, tag, table_=None, whole=False, every=False):
     """A copy of a loaded S06 record with pitch and head from the turns of stays.csv, not to be used beside the published roll.
-    whole=True changes roll, Aw and Mw too. As a repair of the roll it failed its checks, but its fields belong together."""
+    whole=True changes roll, Aw and Mw too. As a repair of the roll it failed its checks, but its fields belong together.
+    The new angles jump where a repaired stay begins or ends, at 45 places on 14 tags and by 26 degrees in the middle case: take no
+    difference across one. experiments/posture-audit/turned.py puts gaps there with +cut."""
     d, t = dict(d), np.arange(len(d["A"])) / float(np.asarray(d["fs"]).item())
     for k in ("Aw", "Mw", "pitch", "roll", "head"):
         d[k] = np.array(d[k], float)

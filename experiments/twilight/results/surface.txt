@@ -1,0 +1,13 @@
+whales [np.str_('2003GoM-Pma-00843'), np.str_('2011GoM-Pma-00823'), np.str_('2013GoM-Pma-00840'), np.str_('2013GoM-Pma-05640'), np.str_('2013GoM-Pma-05701')] whale-days 128 share of slots with a place 0.159
+false sunrises: mean -0%, spread 11%
+error from whale-days drawn anew, at a false sunrise 12 h away 8%
+bottom under the whales, quartiles [ 804.  971. 1129. 1467. 2358.]
+VOTE all                 +4% (-9 to +18) | before 0.160 dawn 0.166 after 0.159 | share of draws at zero or below 0.2855
+bottom under 1,250 m     +4% (-11 to +21) | before 0.171 dawn 0.182 after 0.180 | share of draws at zero or below 0.3330
+bottom over 1,250 m      +2% (-29 to +35) | before 0.135 dawn 0.131 after 0.122 | share of draws at zero or below 0.4540
+2003GoM-Pma-00843        -3% (-31 to +23) | before 0.169 dawn 0.155 after 0.153 | share of draws at zero or below 0.6060
+2011GoM-Pma-00823        +19% (-32 to +73) | before 0.098 dawn 0.115 after 0.097 | share of draws at zero or below 0.2230
+2013GoM-Pma-00840        +35% (-5 to +88) | before 0.126 dawn 0.188 after 0.153 | share of draws at zero or below 0.0450
+2013GoM-Pma-05640        -10% (-22 to +2) | before 0.236 dawn 0.206 after 0.221 | share of draws at zero or below 0.9335
+2013GoM-Pma-05701        -9% (-31 to +15) | before 0.203 dawn 0.184 after 0.204 | share of draws at zero or below 0.7985
+by half hours: -6.0:0.129 -5.5:0.157 -5.0:0.130 -4.5:0.143 -4.0:0.132 -3.5:0.167 -3.0:0.150 -2.5:0.166 -2.0:0.154 -1.5:0.171 -1.0:0.172 -0.5:0.171 +0.0:0.150 +0.5:0.163 +1.0:0.156 +1.5:0.162 +2.0:0.158 +2.5:0.151 +3.0:0.137 +3.5:0.171 +4.0:0.133 +4.5:0.178 +5.0:0.138 +5.5:0.202 +6.0:0.138

@@ -1,0 +1,43 @@
+exposure, expected pairs within 0.15 s by stage of the wearer
+  01-04-2015: ascent 0.29, descent 1.13, surface 0.45
+  02-03-2015: ascent 3.08, descent 2.01, shallow 9.89, surface 9.81
+  07-04-2015: descent 0.44
+  10-04-2015: descent 1.08, surface 0.59
+  12-04-2016: ascent 0.37, descent 1.21
+  12-05-2016: descent 0.73
+  13-05-2016: descent 0.27, surface 0.39
+  16-04-2014: descent 0.65
+  19-03-2015: shallow 1.33, surface 1.79
+  24-04-2014: ascent 0.86
+  24-04-2016: descent 0.40
+  26-03-2015: descent 0.23, shallow 5.29, surface 1.00
+  29-04-2014: shallow 0.51, surface 0.19
+  31-03-2015: ascent 0.43, descent 0.68, shallow 1.50, surface 1.09
+spread 0: limits with no difference 0.48 to 1.78
+  true 1: median 0.98, at least 2.2 in 0.00, at most 0.4 in 0.01, at most 1 in 0.518
+  true 1.5: median 1.50, at least 2.2 in 0.08, at most 0.4 in 0.00, at most 1 in 0.100
+  true 2: median 1.99, at least 2.2 in 0.36, at most 0.4 in 0.00, at most 1 in 0.009
+  true 2.5: median 2.49, at least 2.2 in 0.68, at most 0.4 in 0.00, at most 1 in 0.001
+  true 3: median 2.98, at least 2.2 in 0.88, at most 0.4 in 0.00, at most 1 in 0.000
+  true 4: median 4.00, at least 2.2 in 0.99, at most 0.4 in 0.00, at most 1 in 0.000
+spread 0.25: limits with no difference 0.42 to 2.01
+  true 1: median 0.98, at least 2.2 in 0.01, at most 0.4 in 0.02, at most 1 in 0.520
+  true 1.5: median 1.47, at least 2.2 in 0.12, at most 0.4 in 0.00, at most 1 in 0.148
+  true 2: median 1.99, at least 2.2 in 0.38, at most 0.4 in 0.00, at most 1 in 0.027
+  true 2.5: median 2.47, at least 2.2 in 0.64, at most 0.4 in 0.00, at most 1 in 0.004
+  true 3: median 2.94, at least 2.2 in 0.82, at most 0.4 in 0.00, at most 1 in 0.001
+  true 4: median 3.97, at least 2.2 in 0.96, at most 0.4 in 0.00, at most 1 in 0.000
+spread 0.5: limits with no difference 0.39 to 2.14
+  true 1: median 1.00, at least 2.2 in 0.02, at most 0.4 in 0.03, at most 1 in 0.501
+  true 1.5: median 1.46, at least 2.2 in 0.15, at most 0.4 in 0.00, at most 1 in 0.168
+  true 2: median 1.96, at least 2.2 in 0.38, at most 0.4 in 0.00, at most 1 in 0.050
+  true 2.5: median 2.43, at least 2.2 in 0.60, at most 0.4 in 0.00, at most 1 in 0.012
+  true 3: median 2.93, at least 2.2 in 0.77, at most 0.4 in 0.00, at most 1 in 0.004
+  true 4: median 3.89, at least 2.2 in 0.93, at most 0.4 in 0.00, at most 1 in 0.000
+spread 1: limits with no difference 0.33 to 2.49
+  true 1: median 0.98, at least 2.2 in 0.05, at most 0.4 in 0.05, at most 1 in 0.517
+  true 1.5: median 1.46, at least 2.2 in 0.19, at most 0.4 in 0.01, at most 1 in 0.218
+  true 2: median 1.98, at least 2.2 in 0.41, at most 0.4 in 0.00, at most 1 in 0.078
+  true 2.5: median 2.46, at least 2.2 in 0.60, at most 0.4 in 0.00, at most 1 in 0.028
+  true 3: median 2.92, at least 2.2 in 0.72, at most 0.4 in 0.00, at most 1 in 0.011
+  true 4: median 3.93, at least 2.2 in 0.89, at most 0.4 in 0.00, at most 1 in 0.004

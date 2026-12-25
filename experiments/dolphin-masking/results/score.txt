@@ -1,0 +1,51 @@
+visits scored 24727
+all dolphin pieces                         +0.308  +0.284 to +0.333
+under 200 dolphin clicks                   +0.274  +0.249 to +0.301
+200 to 999                                 +0.293  +0.262 to +0.323
+1,000 or more                              +0.409  +0.369 to +0.449
+last quiet piece before                    +0.048  +0.022 to +0.074
+first quiet piece after                    +0.032  +0.003 to +0.060
+10 to 60 min after against before          -0.015  -0.038 to +0.010
+heavy piece against its light neighbour    +0.111  +0.013 to +0.206
+half the loss minus first quiet piece      +0.122  +0.096 to +0.149
+answer 1: machine    answer 2: stay
+
+left out   loss without it   its own loss   whale pieces in its visits
+HZ       +0.310            +0.297        1960
+OC       +0.315            +0.270        1948
+NC       +0.291            +0.356        2847
+BC       +0.310            +0.295        1725
+WC       +0.314            +0.241        1063
+NFC      +0.297            +0.426        820
+HAT      +0.318            +0.201        1215
+GS       +0.308            +0.313        109
+BP       +0.308            +0.481        11
+BS       +0.307            +0.405        98
+JAX      +0.307            +0.480        46
+
+share of visits' pieces with sperm whale clicks, by distance from the visit (real, usual)
+ -60 min  0.1097 0.1129
+ -55 min  0.1115 0.1131
+ -50 min  0.1110 0.1123
+ -45 min  0.1114 0.1121
+ -40 min  0.1110 0.1124
+ -35 min  0.1141 0.1126
+ -30 min  0.1134 0.1133
+ -25 min  0.1129 0.1133
+ -20 min  0.1109 0.1134
+ -15 min  0.1086 0.1130
+ -10 min  0.1078 0.1133
+  -5 min  0.1070 0.1142
+  during  0.0774 0.1153
+  +5 min  0.1087 0.1127
+ +10 min  0.1127 0.1122
+ +15 min  0.1138 0.1124
+ +20 min  0.1129 0.1122
+ +25 min  0.1114 0.1124
+ +30 min  0.1098 0.1121
+ +35 min  0.1108 0.1126
+ +40 min  0.1138 0.1119
+ +45 min  0.1119 0.1122
+ +50 min  0.1123 0.1123
+ +55 min  0.1118 0.1114
+ +60 min  0.1111 0.1120

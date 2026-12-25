@@ -1,6 +1,8 @@
 # T-2097 · What hunting whales share lasts an hour or two
 
-**Sperm whales that hunt near one seafloor recorder resemble each other in four ways: course, depth, click pace, and whether they are going down or up.** The likeness fades over some six hours and is gone after three days.
+**Sperm whales that hunt near one seafloor recorder resemble each other in four ways: course, depth, click pace, and whether they are going down or up.** The likeness fades over some six hours. For course it is gone after three days.
+
+> **Checked in [#2725](https://github.com/DenisSergeevitch/whales2human/pull/2725).** This page said that all four are gone after three days. For depth, pace and going up or down the site average was taken out, so the likeness of distant days is about zero by the way it is computed. The forecast below also holds against each deployment's own average: 13% for course, 17% for pace, 10% instead of 18% for depth, where a wider interval reaches zero. [Accepted findings, checked again](accepted-again.md).
 
 **So whales heard earlier foretell a little how the next one will hunt.** We foretold a whale from those heard 12 to 90 minutes before it. The squared error fell by 13% for its course, 18% for its depth and 15% for its pace. With only those that are too far away to be the same animal at 2 m/s it fell by 8%, 3% and 6% ([forecast](#a-forecast-that-looks-only-back)). **The forecast tells the hour and not the whale:** one common value for all whales of a recording does as well.
 

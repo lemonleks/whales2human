@@ -1,0 +1,33 @@
+PLANNED T-2706, one passing ship, the hour after: no. scored 365, weeks 44. missing -0.063 (-0.196 to +0.068); mirror -0.032; difference, 5% point -0.213; smallest without one recorder -0.096
+  without one area {'NE': -0.105, 'NW': -0.06, 'SE': -0.103, 'SW': 0.028}
+PLANNED T-2757, a ship comes, hours +1 to +4: fewer, perhaps hidden. scored 634, weeks 43. missing +0.165 (+0.022 to +0.274); quiet hours +0.105 (-0.037 to +0.237), 545 starts; mirror +0.017; difference, 5% point +0.027; smallest without one month +0.065
+  without one area {'SW': 0.198, 'SE': 0.164, 'NW': 0.157, 'NE': 0.154, 'coast': 0.165}
+PLANNED curve: visits 612, weeks 44, half back from: not shown, back from: not shown | visits in each block [612, 586, 553, 531, 414, 274]
+  ship there: missing +0.170 (+0.020 to +0.262)
+  +1: missing +0.029 (-0.117 to +0.164)
+  +2: missing +0.168 (-0.001 to +0.335)
+  +3: missing +0.022 (-0.221 to +0.242)
+  +4 to +6: missing +0.224 (+0.100 to +0.371)
+  +7 to +12: missing +0.151 (+0.048 to +0.257)
+  without one area, ship there and each block {'SW': [0.119, 0.09, 0.286, -0.006, 0.158, 0.119], 'SE': [0.18, -0.011, 0.103, 0.035, 0.246, 0.193], 'NW': [0.171, 0.027, 0.151, 0.047, 0.222, 0.13], 'NE': [0.189, 0.026, 0.165, 0.002, 0.246, 0.157], 'coast': [0.17, 0.029, 0.168, 0.022, 0.224, 0.151]}
+Reported only
+  T-2757 hour +0: 634 starts, 43 weeks, heard 3687, expected 4057, missing +0.091 (+0.007 to +0.172)
+  T-2757 hour +1: 634 starts, 43 weeks, heard 3321, expected 3770, missing +0.119 (-0.051 to +0.244)
+  T-2757 hour +2: 634 starts, 43 weeks, heard 3073, expected 3693, missing +0.168 (+0.020 to +0.312)
+  T-2757 hour +3: 634 starts, 43 weeks, heard 2976, expected 3665, missing +0.188 (+0.019 to +0.345)
+  T-2757 hour +4: 634 starts, 43 weeks, heard 2904, expected 3574, missing +0.187 (+0.056 to +0.305)
+  T-2757 mirror, hour -1: 613 starts, 43 weeks, heard 3778, expected 3608, missing -0.047 (-0.096 to +0.009)
+  T-2757 mirror, hour -2: 613 starts, 43 weeks, heard 3229, expected 3508, missing +0.080 (-0.014 to +0.185)
+  T-2757 mirror, hour -3: 613 starts, 43 weeks, heard 3272, expected 3430, missing +0.046 (-0.029 to +0.139)
+  T-2757 mirror, hour -4: 613 starts, 43 weeks, heard 3406, expected 3372, missing -0.010 (-0.113 to +0.106)
+  hours +1 to +4 with a ship there: 387 starts, 41 weeks, heard 3235, expected 4648, missing +0.304 (+0.154 to +0.413)
+  hours +1 to +4 without one: 545 starts, 41 weeks, heard 8998, expected 10055, missing +0.105 (-0.036 to +0.237)
+  ship at 0 to 1 km in the first hour: 64 starts, 23 weeks, heard 1113, expected 1547, missing +0.280 (+0.029 to +0.485)
+  ship at 1 to 3 km in the first hour: 194 starts, 31 weeks, heard 4560, expected 5017, missing +0.091 (-0.120 to +0.267)
+  ship at 3 to 5 km in the first hour: 376 starts, 43 weeks, heard 6601, expected 8139, missing +0.189 (+0.076 to +0.289)
+  never nearer than 3 km in hours 0 to +4: 274 starts, 40 weeks, heard 4848, expected 5899, missing +0.178 (+0.013 to +0.324)
+  share of hours with any porpoise: 634 starts, 43 weeks, heard 1467, expected 1602, missing +0.084 (+0.032 to +0.138)
+  no porpoises in the hour before: 1423 starts, 45 weeks, heard 9299, expected 10374, missing +0.104 (-0.039 to +0.228)
+  12 h without a ship before: 384 starts, 39 weeks, heard 7787, expected 9588, missing +0.188 (+0.050 to +0.308)
+  arrivals in the same hour at several recorders: 634 arrivals, 398 different hours
+  one recorder an hour: 398 starts, 43 weeks, heard 6891, expected 8272, missing +0.167 (+0.045 to +0.266)

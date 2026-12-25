@@ -5,11 +5,15 @@ We also tried to forecast a whale's next two minutes from the movement of the ot
 
 Owner @abarsegov, with a Claude Code agent. [#1254](https://github.com/DenisSergeevitch/whales2human/pull/1254). The plan was fixed before the test recordings had tracks. We changed it once after scoring the first test site ([below](#weak-points)). Four of the seven test deployments met the entry rule. Nearly all data come from one of them.
 
+> **Corrected on 2026-12-23, verdict unchanged.** Our programs made whales slightly too near, as @GusevV1987 found. With the right range the common velocity is +0.201 (0.076 to 0.308) and not +0.173 (0.062 to 0.263), and the forecast is still not confirmed, +0.056 (-0.009 to 0.102). The numbers below are as first scored: [all numbers again](../experiments/adeon/range-fix.md).
+
 ## How a single lander can see it
 
 A seafloor lander with four hydrophones hears where each click comes from. The direction changes as the whale swims, which gives its sideways speed. Two whales
-on the same side of the lander, swimming the same way, drift the same way round. Two whales on opposite sides drift opposite ways round. A tilting or turning lander would
-move all whales the same way round, so it cannot copy this pattern.
+on the same side of the lander, swimming the same way, drift the same way round. Two whales on opposite sides drift opposite ways round. A turning lander would
+move all whales the same way round, so it cannot copy this pattern. A tilting one could, but it would have to tilt by about 2 degrees a minute ([corrected in #2725](accepted-again.md#two-sentences-we-correct)).
+
+> **Checked from the sound in [#2725](https://github.com/DenisSergeevitch/whales2human/pull/2725).** New tracks by separate code give +0.29 (0.17 to 0.43, or 0.10 to 0.49 when widened for a few heavy days) on a scale where 1 is always the same way, the published ones +0.33, and +0.21 on the same 26 days. It stays undecided whether this is more than whales of other days share at the same hour. [Accepted findings, checked again](accepted-again.md).
 
 ![Whales on one side of the lander drift the same way and on opposite sides opposite ways. The effect fades within hours.](../experiments/adeon/heading.png)
 
@@ -77,6 +81,8 @@ So this is a fact about what whales share, and **not evidence that they listen**
 course, and the recipient swims that course too. Any test of a response in movement has to beat this first.
 
 ## Weak points
+
+**The interval of the planned season is too narrow.** Its 31 days weigh like 5.8 equal ones, and then drawn days hold the truth in 84 to 92% of made-up worlds and not in 95%. Widened to make up for it, +0.173 has (−0.01 to 0.32) in place of (0.06 to 0.26). The later season 2017-2018 stays clear of zero, (0.30 to 0.58) ([T-2716](../experiments/day-intervals/README.md), 24 December 2026).
 
 The gains in this list belong to the planned forecast, with the leak.
 

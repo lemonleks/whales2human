@@ -1,0 +1,76 @@
+tables with a source under five clicks: []
+
+== base reading
+tape   date        role         table     trusted  openings  clean
+81019  1981-11-12  scoring      81019_23  yes            45      3
+83022  1983-11-09  scoring      83022_34  yes             7      0
+83031  1983-11-11  scoring      83031_34  no              2      1
+84015  1984-03-20  scoring      84015_34  yes             7      0
+84017  1984-03-21  scoring      84017_12  no              2      2
+87005  1987-02-01  scoring      87005_12  no             31      1
+87006  1987-02-01  scoring      87006_34  no             15      0
+87018  1987-05-02  scoring      87018_34  no              1      0
+87019  1987-05-02  scoring      87019_12  no              0      0
+87022  1987-05-02  scoring      87022_34  no              3      0
+87023  1987-05-02  scoring      87023_12  no             11      0
+87024  1987-05-02  scoring      87024_12  no              6      0
+90012  1990-04-03  scoring      90012_12  no              6      0
+90013  1990-04-03  scoring      90013_12  no              2      0
+90018  1990-04-05  development  90018_34  yes             0      0
+90019  1990-04-05  development  90019_34  yes             1      0
+90021  1990-04-05  development  90021_34  no              1      0
+90026  1990-04-06  scoring      90026_12  yes            13      0
+90036  1990-10-14  development  90036_12  yes            19      9
+90040  1990-10-14  development  90040_34  yes            39     11
+94002  1994-05-05  scoring      94002_34  yes             2      1
+94003  1994-05-05  scoring      94003_34  yes             1      0
+copies removed: 0
+clean on scoring dates: {'1981-11-12': 3, '1983-11-09': 0, '1983-11-11': 1, '1984-03-20': 0, '1984-03-21': 2, '1987-02-01': 1, '1987-05-02': 0, '1990-04-03': 0, '1990-04-06': 0, '1994-05-05': 1}
+scoring total: openings 154, clean 8 (on tables marked trusted: 4); dates with five or more: 0
+
+== silence must exceed 0.6 s (not equal)
+per tape openings/clean: 81019 45/3  83022 7/0  83031 2/1  84015 7/0  84017 2/2  87005 31/1  87006 15/0  87018 1/0  87022 3/0  87023 11/0  87024 6/0  90012 6/0  90013 2/0  90019 1/0  90021 1/0  90026 13/0  90036 19/9  90040 39/11  94002 2/1  94003 1/0
+copies removed: 0
+clean on scoring dates: {'1981-11-12': 3, '1983-11-09': 0, '1983-11-11': 1, '1984-03-20': 0, '1984-03-21': 2, '1987-02-01': 1, '1987-05-02': 0, '1990-04-03': 0, '1990-04-06': 0, '1994-05-05': 1}
+scoring total: openings 154, clean 8 (on tables marked trusted: 4); dates with five or more: 0
+
+== all limits exclusive
+per tape openings/clean: 81019 45/3  83022 7/0  83031 2/1  84015 7/0  84017 1/1  87005 31/1  87006 15/0  87018 1/0  87022 3/0  87023 11/0  87024 6/0  90012 6/0  90013 2/0  90019 1/0  90021 1/0  90026 13/0  90036 19/9  90040 39/11  94002 2/1  94003 1/0
+copies removed: 0
+clean on scoring dates: {'1981-11-12': 3, '1983-11-09': 0, '1983-11-11': 1, '1984-03-20': 0, '1984-03-21': 1, '1987-02-01': 1, '1987-05-02': 0, '1990-04-03': 0, '1990-04-06': 0, '1994-05-05': 1}
+scoring total: openings 153, clean 7 (on tables marked trusted: 4); dates with five or more: 0
+
+== pace after a long gap = gaps 3-8 always
+per tape openings/clean: 81019 43/3  83022 6/0  83031 2/1  84015 7/0  84017 1/1  87005 31/1  87006 14/0  87018 2/0  87022 3/0  87023 11/0  87024 5/0  90012 6/0  90013 2/0  90019 1/0  90026 13/0  90036 19/9  90040 39/11  94002 2/1
+copies removed: 0
+clean on scoring dates: {'1981-11-12': 3, '1983-11-09': 0, '1983-11-11': 1, '1984-03-20': 0, '1984-03-21': 1, '1987-02-01': 1, '1987-05-02': 0, '1990-04-03': 0, '1990-04-06': 0, '1994-05-05': 1}
+scoring total: openings 148, clean 7 (on tables marked trusted: 4); dates with five or more: 0
+
+== pace always gaps 1-6
+per tape openings/clean: 81019 39/3  83022 6/0  83031 2/1  84015 7/0  84017 1/1  87005 26/1  87006 15/0  87022 3/0  87023 12/0  87024 4/0  90012 5/0  90013 2/0  90019 1/0  90026 10/0  90036 18/9  90040 38/11  94002 2/1
+copies removed: 0
+clean on scoring dates: {'1981-11-12': 3, '1983-11-09': 0, '1983-11-11': 1, '1984-03-20': 0, '1984-03-21': 1, '1987-02-01': 1, '1987-05-02': 0, '1990-04-03': 0, '1990-04-06': 0, '1994-05-05': 1}
+scoring total: openings 134, clean 7 (on tables marked trusted: 4); dates with five or more: 0
+
+== also no gap >= 100 ms in gaps 3-8
+per tape openings/clean: 81019 19/3  83022 4/0  84015 3/0  87006 1/0  87018 1/0  87023 6/0  87024 1/0  90012 3/0  90013 1/0  90026 1/0  90036 15/8  90040 28/11  94002 2/1
+copies removed: 0
+clean on scoring dates: {'1981-11-12': 3, '1983-11-09': 0, '1983-11-11': 0, '1984-03-20': 0, '1984-03-21': 0, '1987-02-01': 0, '1987-05-02': 0, '1990-04-03': 0, '1990-04-06': 0, '1994-05-05': 1}
+scoring total: openings 42, clean 4 (on tables marked trusted: 4); dates with five or more: 0
+
+== clean = nothing within 5 ms of any of the nine clicks
+per tape openings/clean: 81019 45/6  83022 7/2  83031 2/1  84015 7/4  84017 2/2  87005 31/2  87006 15/3  87018 1/0  87022 3/0  87023 11/2  87024 6/2  90012 6/1  90013 2/0  90019 1/0  90021 1/0  90026 13/0  90036 19/16  90040 39/21  94002 2/2  94003 1/1
+copies removed: 0
+clean on scoring dates: {'1981-11-12': 6, '1983-11-09': 2, '1983-11-11': 1, '1984-03-20': 4, '1984-03-21': 2, '1987-02-01': 5, '1987-05-02': 4, '1990-04-03': 1, '1990-04-06': 0, '1994-05-05': 3}
+scoring total: openings 154, clean 28 (on tables marked trusted: 15); dates with five or more: 2
+
+== clean = span without the 5 ms margin
+per tape openings/clean: 81019 45/3  83022 7/0  83031 2/1  84015 7/0  84017 2/2  87005 31/1  87006 15/0  87018 1/0  87022 3/0  87023 11/0  87024 6/0  90012 6/0  90013 2/0  90019 1/0  90021 1/0  90026 13/0  90036 19/9  90040 39/11  94002 2/1  94003 1/0
+copies removed: 0
+clean on scoring dates: {'1981-11-12': 3, '1983-11-09': 0, '1983-11-11': 1, '1984-03-20': 0, '1984-03-21': 2, '1987-02-01': 1, '1987-05-02': 0, '1990-04-03': 0, '1990-04-06': 0, '1994-05-05': 1}
+scoring total: openings 154, clean 8 (on tables marked trusted: 4); dates with five or more: 0
+
+== second_edges.py: openings on an edge, all of 84017, and the loosest reading of clean
+84017 gaps ms [163.39, 32.31, 81.22, 15.0, 59.21, 25.23, 270.54, 118.76] pace 45.76 clean True on an edge
+84017 gaps ms [199.54, 147.92, 25.31, 31.72, 15.77, 336.64, 62.06, 89.21] pace 46.89 clean True 
+clean if a foreign source needs five clicks inside the span: {'scoring': 42, 'development': 44} {'90040': 28, '81019': 11, '83022': 5, '83031': 2, '84015': 2, '84017': 2, '87005': 4, '87006': 4, '87022': 1, '87023': 4, '87024': 1, '90012': 1, '90026': 3, '94002': 2, '90036': 16}

@@ -1,0 +1,35 @@
+one/           planted first        read first
+one-flat       planted first        read first
+two/           planted same         read same
+two-flat       planted same         read same
+three/         planted later        read later
+three-flat     planted later        read later
+four/          planted first        read first
+four-flat      planted first        read first
+five/          planted first        read first
+five-flat      planted first        read first
+six/           planted first        read first
+six-flat       planted first        read first
+seven/         planted first        read first
+seven-flat     planted first        read first
+eight/         planted same         read same
+eight-flat     planted same         read same
+nine/          planted later        read later
+nine-flat      planted later        read later
+renamed/       planted first        read first
+apart/         planted cannot tell  read cannot tell
+pressed/       planted cannot tell  read cannot tell
+rebased/       planted first        read first
+grown/         planted first        read first
+altered/       planted first        read first
+sides/         planted first        read first
+paged/         planted first        read first
+grown/         plan text note, planted note
+altered/       plan text rewritten, planted rewritten
+one/           plan text none, planted none
+sides/         plan text none, planted none
+wrong 0 of 30
+planted extra yes   0 points: plain comparison says "different" 0.36, matched by contributor 0.04  (pairs about 107)
+planted extra yes  10 points: plain comparison says "different" 0.94, matched by contributor 0.33  (pairs about 129)
+planted extra yes  20 points: plain comparison says "different" 1.00, matched by contributor 0.85  (pairs about 119)
+planted extra yes  30 points: plain comparison says "different" 1.00, matched by contributor 0.99  (pairs about 127)

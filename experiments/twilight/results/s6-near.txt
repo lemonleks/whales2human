@@ -1,0 +1,11 @@
+VOTE 3 clicks or more    before 0.267 dawn 0.199 after 0.205, 655 days | both sides -16% (error 4%) p 0.0001; before -26% (error 5%) p 0.0000; after -3% (error 7%) p 0.3252; 
+1 or more                before 0.324 dawn 0.262 after 0.258, 655 days | both sides -10% (error 4%) p 0.0058; before -19% (error 5%) p 0.0000; after +2% (error 6%) p 0.6140; 
+6 or more                before 0.227 dawn 0.164 after 0.169, 655 days | both sides -17% (error 5%) p 0.0001; before -28% (error 5%) p 0.0000; after -3% (error 7%) p 0.3359; 
+dolphins                 before 0.167 dawn 0.108 after 0.049, 655 days | both sides +0% (error 9%) p 0.5164; before -35% (error 8%) p 0.0000; after +122% (error 27%) p 1.0000; 
+noise_low before, dawn, after dB: -70.34 -70.68 -70.85
+noise before, dawn, after dB: -61.23 -61.57 -61.66
+noise_high before, dawn, after dB: -60.74 -60.84 -60.88
+dep01_s6.csv             before 0.409 dawn 0.325 after 0.295, 127 days | both sides -8% (error 6%) p 0.1164; before -21% (error 7%) p 0.0008; after +10% (error 11%) p 0.8219; 
+dep02_s6.csv             before 0.248 dawn 0.169 after 0.193, 127 days | both sides -23% (error 11%) p 0.0211; before -32% (error 10%) p 0.0004; after -12% (error 18%) p 0.2780; 
+dep03_s6.csv             before 0.283 dawn 0.194 after 0.236, 182 days | both sides -25% (error 9%) p 0.0025; before -32% (error 12%) p 0.0033; after -18% (error 11%) p 0.0514; 
+dep04_s6.csv             before 0.183 dawn 0.147 after 0.135, 219 days | both sides -7% (error 10%) p 0.2613; before -19% (error 10%) p 0.0256; after +9% (error 16%) p 0.7365; 

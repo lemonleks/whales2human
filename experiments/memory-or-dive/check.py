@@ -1,6 +1,7 @@
-"""Second calculation of the T-2265 score from the plan, no code shared with score.py. Usage: check.py S19A.csv S06_DIR
+"""Second calculation of the T-2265 score from the plan, no code shared with score.py. Usage: check.py S19A.csv S06_DIR [KINDS]
 
 Works one target at a time with plain dictionaries. Reads the table with pandas.
+KINDS, added after the score: split or listed, as in kinds.py. Without it the kinds are those of the plan.
 """
 import math
 import pathlib
@@ -14,7 +15,7 @@ import scipy.stats
 t = pd.read_csv(sys.argv[1], low_memory=False)
 t = t[(t.Focal == 1) & (t.nClicks >= 3) & ~((t.Tag == "sw106a") & (t.TsTo >= 30625))]
 gaps = [[float(v) for v in r[: min(int(n), 41) - 1]] for r, n in zip(t[[f"ICI{i}" for i in range(1, 41)]].fillna(0).values, t.nClicks)]
-t = t[["Tag", "REC", "Name", "TsTo"]].assign(gaps=gaps)
+t = t[["Tag", "REC", "Name", "TsTo", "guy_coda_type"]].assign(gaps=gaps)
 t = t[[min(g) > 0 for g in t.gaps]].sort_values(["Tag", "TsTo"], kind="stable").reset_index(drop=True)
 t["day"] = t.Tag.str[:5]
 
@@ -28,6 +29,10 @@ def form(g):
 
 
 t["form"] = [form(g) for g in t.gaps]
+if sys.argv[3:] == ["split"]:
+    t["form"] = [("quick", *f) if len(g) == 4 and sum(g) < .55 else f for f, g in zip(t.form, t.gaps)]
+elif sys.argv[3:] == ["listed"]:
+    t["form"] = list(t.guy_coda_type)
 seen = {}
 for f in pathlib.Path(sys.argv[2]).glob("*.mat"):
     m = scipy.io.loadmat(f)

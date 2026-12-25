@@ -1,0 +1,32 @@
+program cannot tell  by hand first                    17
+program later        by hand first                    67
+program same         by hand cannot tell              10
+program same         by hand first                    13
+program same         by hand no result yet            1
+program same         by hand same commit              16
+reasons {'one commit': 16, 'follow-up plan, page of the older parent study': 64, 'result of another study on a parallel branch': 8, 'plan renamed in a merge or later': 11, 'other file taken for the result': 14, 'branch rebuilt as one commit': 10, 'page without a result': 1}
+corrected {'first': 2625, 'same commit': 16, 'cannot tell': 10} first 99.0% of 2651
+every contributor alike, program: 89.99% of 146, contributors redrawn 86.0 to 93.5%, under 90% in 49% of draws
+every contributor alike, after the hand reading: 96.50% of 146, contributors redrawn 93.7 to 98.9%, under 90% in 0% of draws
+contributors with any study outside first, by hand 11
+first in the history, seconds to the result: under 10 s 9 under 60 s 118 an hour or more 120 of 2528
+plans touched after the result 432 of 2528, 17% (16 to 19) {'none': 2096, 'note': 263, 'rewritten': 85, 'added': 3, 'links': 81}
+first | one push | 26
+first | one push, branch was rewritten | 6
+first | plan in an earlier push | 66
+first | plan public before the commit time of the result | 65
+first | plan public only after that time | 33
+later | one push | 4
+later | one push, branch was rewritten | 1
+later | result in an earlier push | 5
+later | result in an earlier push, branch was rewritten | 1
+same | one push | 4
+minutes from the commit time of the plan to its push: middle 0.3, longest 154, under 0: 0, of 113
+minutes between the two pushes, plan first in the history: middle 4.1, of 98
+earlier push 66 of 98, 67% (58 to 76) | contributors 34 largest 22 | every contributor alike 69%
+range when whole contributors are redrawn 46 to 89%
+contributors all earlier 22 none earlier 8
+plan or page says: nothing | plan in an earlier push False | 31
+plan or page says: nothing | plan in an earlier push True | 60
+plan or page says: public before | plan in an earlier push False | 1
+plan or page says: public before | plan in an earlier push True | 6

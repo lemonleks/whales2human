@@ -1,0 +1,39 @@
+709 trains, 290 recordings, 64 dates
+  1st A   2016:   8 recordings,  5 dates,  16 trains, pairs of recordings   4 on one date,  17 on two
+  1st A   2023:  34 recordings, 13 dates,  70 trains, pairs of recordings  27 on one date, 380 on two
+  1st F&U 2015:  11 recordings,  4 dates,  16 trains, pairs of recordings   8 on one date,  23 on two
+  1st F&U 2016:   3 recordings,  2 dates,   3 trains, pairs of recordings   1 on one date,   2 on two
+  1st F&U 2023:  24 recordings,  8 dates,  43 trains, pairs of recordings  29 on one date, 131 on two
+  1st J   2015:  10 recordings,  4 dates,  25 trains, pairs of recordings   7 on one date,  16 on two
+  1st J   2016:   4 recordings,  3 dates,   5 trains, pairs of recordings   1 on one date,   2 on two
+  1st R   2015:  12 recordings,  7 dates,  20 trains, pairs of recordings   3 on one date,  40 on two
+  1st R   2023:  19 recordings,  4 dates,  44 trains, pairs of recordings  48 on one date,  84 on two
+  sys A   2023:  39 recordings, 10 dates, 136 trains, pairs of recordings  62 on one date, 636 on two
+  sys F&U 2015:  19 recordings,  3 dates,  66 trains, pairs of recordings  76 on one date,  81 on two
+  sys F&U 2023:  18 recordings,  6 dates,  44 trains, pairs of recordings  24 on one date, 116 on two
+  sys J   2016:  10 recordings,  3 dates,  19 trains, pairs of recordings   7 on one date,  26 on two
+  sys J   2023:   9 recordings,  2 dates,  24 trains, pairs of recordings  15 on one date,  18 on two
+  sys R   2015:  22 recordings,  4 dates,  62 trains, pairs of recordings  62 on one date, 156 on two
+  sys R   2023:  11 recordings,  3 dates,  31 trains, pairs of recordings  20 on one date,  31 on two
+  sys V   2022:   8 recordings,  4 dates,  15 trains, pairs of recordings   5 on one date,  19 on two
+  all: 399 pairs on one date
+main: score +0.005, likeness 0.01 (0.00 to 0.19), p 0.4375, 399 pairs of recordings, 36 dates
+VERDICT OPEN
+systematic only: score +0.007, likeness 0.01 (0.00 to 0.23), p 0.4050, 271 pairs of recordings, 29 dates
+first clicks only: score -0.001, likeness 0.00 (0.00 to 0.36), p 0.4700, 128 pairs of recordings, 22 dates
+sizes 0.15 ms apart to 0.30: score -0.030, likeness 0.00 (0.00 to 0.21), p 0.6495, 212 pairs of recordings, 32 dates
+sizes 0.30 ms apart to 0.60: score +0.021, likeness 0.03 (0.00 to 0.23), p 0.3210, 259 pairs of recordings, 28 dates
+sizes 0.60 ms apart or more: score +0.064, likeness 0.10 (0.00 to 0.43), p 0.1765, 191 pairs of recordings, 28 dates
+2015: score -0.074, likeness 0.00 (0.00 to 0.09), p 0.8890, 156 pairs of recordings, 8 dates
+2016: score +0.071, likeness 0.22 (0.00 to 0.80), p 0.3675, 13 pairs of recordings, 5 dates
+2022: score +0.061, likeness 0.10 (0.00 to 0.80), p 0.3965, 5 pairs of recordings, 3 dates
+2023: score +0.054, likeness 0.08 (0.00 to 0.31), p 0.1765, 225 pairs of recordings, 20 dates
+without unit A: score -0.029, likeness 0.00 (0.00 to 0.16), p 0.7190, 306 pairs of recordings, 25 dates
+without unit F&U: score +0.028, likeness 0.04 (0.00 to 0.27), p 0.3100, 261 pairs of recordings, 27 dates
+without unit J: score -0.019, likeness 0.00 (0.00 to 0.11), p 0.6470, 369 pairs of recordings, 30 dates
+without unit R: score +0.054, likeness 0.07 (0.00 to 0.32), p 0.1700, 266 pairs of recordings, 29 dates
+without unit S: score +0.005, likeness 0.01 (0.00 to 0.18), p 0.4260, 399 pairs of recordings, 36 dates
+without unit V: score +0.004, likeness 0.01 (0.00 to 0.17), p 0.4630, 394 pairs of recordings, 33 dates
+without unit Z: score +0.005, likeness 0.01 (0.00 to 0.18), p 0.4470, 399 pairs of recordings, 36 dates
+without one date: score -0.018 (without 2023-07-09) to +0.031 (without 2023-03-13)
+ranks of pace: score -0.021, likeness 0.00 (0.00 to 0.15), p 0.6765, 399 pairs of recordings, 36 dates

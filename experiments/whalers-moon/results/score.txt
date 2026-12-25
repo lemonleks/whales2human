@@ -1,0 +1,31 @@
+undated rows 5
+Maury+CoML (754, 442683, {'sperm': 14210, 'baleen': 38206, 'squid': 3856, 'struck': 5928, 'first day': 10716})
+Townsend (627, 393972, {'sperm': 8006, 'baleen': 5526, 'squid': 15, 'struck': 8006, 'first day': 7479})
+Maury (558, 339278, {'sperm': 10594, 'baleen': 27422, 'squid': 0, 'struck': 3912, 'first day': 7860})
+CoML (196, 103405, {'sperm': 3616, 'baleen': 10784, 'squid': 3856, 'struck': 2016, 'first day': 2856})
+sperm, daily logs noise SD of cos, sin, cos2, sin2: [0.0143 0.0143 0.0139 0.0132] mean [ 0.0033  0.0021 -0.0006 -0.0004]
+baleen, daily logs noise SD of cos, sin, cos2, sin2: [0.0111 0.0106 0.0083 0.0087] mean [ 0.0031 -0.0014  0.0005 -0.0004]
+sperm minus baleen noise SD of cos, sin, cos2, sin2: [0.0165 0.0171 0.0159 0.0156] mean [ 0.0002  0.0035 -0.001   0.    ]
+sperm, catch charts noise SD of cos, sin, cos2, sin2: [0.021  0.0176 0.0158 0.0166] mean [ 0.0112  0.0036  0.0032 -0.0015]
+
+VERDICT NO
+step 1, any curve in the daily logs: p 0.3195; largest swing allowed at 95%: 16.8% (limit 20%)
+step 2, same curve in the catch charts: p 0.0701
+step 3, more than in baleen whales: p 0.0782
+CLAIM OF 1959: NOT SUPPORTED, coefficient -0.0015, SD 0.0104, p 0.5585, upper limit +0.0156
+false months with a larger Q than the true one: 0.31833333333333336
+sperm, daily logs          events  13783 months  5184  b [ 0.0081  0.0027 -0.0025 -0.0269]  swing 6.6%, most on moon day 25.8  SD [0.0143 0.0143 0.0139 0.0132] p 0.3195 limit 16.8%
+baleen, daily logs         events  37207 months  6344  b [ 0.0051 -0.008  -0.0053 -0.0059]  swing 2.8%, most on moon day 24.2  SD [0.0111 0.0106 0.0083 0.0087] p 0.7897 limit 10.0%
+sperm, catch charts        events   7479 months  4308  b [ 0.0144  0.0079 -0.0003 -0.0218]  swing 6.5%, most on moon day 26.7  SD [0.021  0.0176 0.0158 0.0166] p 0.6705 limit 21.2%
+baleen, catch charts       events   5262 months  1912  b [-0.028  -0.026   0.0319  0.0076]  swing 12.4%, most on moon day 16.0
+pilot, grampus, killer     events   3627 months  1455  b [-0.0283 -0.0028  0.0398 -0.0291]  swing 13.8%, most on moon day 13.5
+sperm struck               events   5733 months  3029  b [ 0.0261  0.0029  0.0016 -0.0483]  swing 13.5%, most on moon day 26.2
+sperm, first day of a run  events  10362 months  5157  b [ 0.0162 -0.0066 -0.0005 -0.0312]  swing 8.6%, most on moon day 25.8
+sperm, daily logs, SD with the voyage as unit: [0.0127 0.014  0.0127 0.0144]
+sperm, daily logs, SD with the lunar month as unit: [0.014  0.0144 0.0137 0.0133]
+Maury {'sperm': (array([ 0.0099,  0.0148, -0.0094, -0.027 ]), 10378), 'baleen': (array([ 0.0082, -0.0097, -0.0137, -0.0024]), 26709)}
+Census of Marine Life {'sperm': (array([ 0.0026, -0.0337,  0.0185, -0.026 ]), 3405), 'baleen': (array([-0.0027, -0.004 ,  0.0163, -0.015 ]), 10498)}
+first half of the sightings [ 0.005  -0.0115 -0.004  -0.0088] 6972
+second half [ 0.0108  0.0172 -0.0015 -0.0453] 6809
+dates moved by -1 day: [ 0.0071  0.001  -0.0151 -0.0241]
+dates moved by 1 day: [ 0.0096  0.0046  0.0103 -0.0233]

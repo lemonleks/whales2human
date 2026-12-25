@@ -82,6 +82,7 @@ Chosen after the score unless marked, 15 m.
 - **Look after the call as well as before.** A link that is as strong backwards in time is no sign of listening. [T-1416](quorum-descent.md) did look, 15 to 20 minutes later. There the check was spoiled: once a whale has dived, few codas of others are on its record.
 - **Compare with strangers, not with 1.** With no link at all, this count gives 0.72.
 - **Mind where the window ends** *(added 24 December 2026, [T-2682](jackdaw-clock.md))*. On jackdaws, where playbacks show that calls work, a window that ends at the departure can make part of the link by itself. Read by the same clock, 30 mornings were undecided.
+- **Ask the same animal** *(added 24 December 2026, [T-2755](goose-answer.md))*. In geese the nearest neighbour that answered a call to fly went along in 22 of 28 cases, a silent one in 5 of 32 (17 of 23 against 5 of 32 without five mates or kin). That is a link between one animal's answer and its own next move. It does not show that calls move others.
 
 **Follow-up, 24 December 2026, [#2629](https://github.com/DenisSergeevitch/whales2human/pull/2629).** [Voice or mover](../failed/voice-or-mover.md) takes one caller at a time on the same dates and compares each move call with the same walk of the same animal without the call. Companions came towards the caller 1.01 times as often as expected (0.92 to 1.11). With only the walk before the call matched it is 1.14 (0.98 to 1.29), which leaves a small link open. Nothing on this page changes.
 

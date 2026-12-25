@@ -1,0 +1,28 @@
+failed/reversal | real table: full rule False, main comparison False, main number 0.017346
+   size 0.3, full rule: misses 1/2, stopped 0
+   size 0.3, main comparison: misses 2/2, stopped 0
+      main number, plants 0.01774 0.01481 0.02079 0.0109 0.02549 | shams 0.01842 0.01286 0.01582 0.01244 0.001381
+   size 1, full rule: misses 0/1, stopped 0
+   size 1, main comparison: misses 0/0, stopped 0
+      main number, plants 0.006439 0.003338 0.003632 0.003804 0.007267 | shams 0.003521 0.009525 0.004281 0.007201 -0.00542
+current/reply-tempo | real table: full rule False, main comparison False, main number -0.31226
+   size 0.3, full rule: misses 0/0, stopped 0
+   size 0.3, main comparison: misses 1/0, stopped 0
+      main number, plants -0.6227 -0.09417 -0.4387 -0.09417 0.4029 | shams -0.3123 -0.4971 -0.2395 -4.796 -0.09417
+   size 1, full rule: misses 0/0, stopped 0
+   size 1, main comparison: sees 5/1, stopped 0
+      main number, plants 0.4242 1.829 1.829 0.9535 1.829 | shams -1.292 -0.4375 -0.02345 -0.536 0.01448
+failed/even-opening | real table: full rule False, main comparison False, main number 0.0010198
+   size 0.3, full rule: misses 1/0, stopped 0
+   size 0.3, main comparison: misses 1/1, stopped 0
+      main number, plants 0.0001394 0.0003808 0.001409 0.0003467 0.0001625 | shams 0.00117 0.0002707 0.001215 0.001274 0.001158
+   size 1, full rule: misses 0/0, stopped 0
+   size 1, main comparison: misses 0/0, stopped 0
+      main number, plants 0.001102 0.0008975 0.001115 0.0008944 0.0008888 | shams 8.672e-05 0.000581 0.001529 0.001605 0.0001822
+failed/opening-memory | real table: full rule False, main comparison False, main number -0.11475
+   size 0.3, full rule: misses 1/2, stopped 0
+   size 0.3, main comparison: misses 2/5, stopped 0
+      main number, plants 0.05435 -0.3095 -0.03659 0.4177 -0.09091 | shams 0.2738 0.1071 0.2967 0.09091 0.1839
+   size 1, full rule: misses 0/1, stopped 0
+   size 1, main comparison: misses 2/3, stopped 0
+      main number, plants -0.06061 -0.07463 -0.08955 0.04545 0.02985 | shams 0.4222 0.5842 -0.1765 -0.02128 0.6222

@@ -1,0 +1,14 @@
+HZ days recorded 926 smallest count above 0, sperm whale and common dolphin: 47.55 44.1 one table without record where another has one: 0
+OC days recorded 990 smallest count above 0, sperm whale and common dolphin: 46.6 47.35 one table without record where another has one: 1
+NC days recorded 1041 smallest count above 0, sperm whale and common dolphin: 49.6 48.7 one table without record where another has one: 0
+BC days recorded 1075 smallest count above 0, sperm whale and common dolphin: 42.9 47.75 one table without record where another has one: 0
+WC days recorded 1095 smallest count above 0, sperm whale and common dolphin: 45.85 48.9 one table without record where another has one: 0
+NFC days recorded 1094 smallest count above 0, sperm whale and common dolphin: 28.95 49.0 one table without record where another has one: 0
+HAT days recorded 1002 smallest count above 0, sperm whale and common dolphin: 25.844 24.475 one table without record where another has one: 0
+GS days recorded 1092 smallest count above 0, sperm whale and common dolphin: 41.2 47.8 one table without record where another has one: 1
+BP days recorded 1095 smallest count above 0, sperm whale and common dolphin: 37.2 35.262 one table without record where another has one: 0
+BS days recorded 1090 smallest count above 0, sperm whale and common dolphin: 41.05 48.35 one table without record where another has one: 0
+JAX days recorded 854 smallest count above 0, sperm whale and common dolphin: 16.65 47.25 one table without record where another has one: 0
+MC days recorded, sperm whales 1943 Stenella 1783 all dolphins 1783 both 1651 smallest count above 0 1.0 5.0
+GC days recorded, sperm whales 1963 Stenella 1637 all dolphins 1390 both 1291 smallest count above 0 1.0 5.0
+DT days recorded, sperm whales 1692 Stenella 1594 all dolphins 1594 both 1521 smallest count above 0 1.0 5.0

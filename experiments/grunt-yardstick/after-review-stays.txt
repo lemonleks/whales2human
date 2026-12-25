@@ -1,0 +1,23 @@
+1. made-up chacma approaches without any link of the grunt, 200 tables a row: odds of the caller's friendly act with a grunt, same pair and situation
+  steady pace: all approaches x0.99 (0.86 to 1.16), only where the other did not give way x0.99 (0.83 to 1.21)
+  giving way early: all approaches x1.55 (1.29 to 1.88), only where the other did not give way x0.99 (0.79 to 1.25)
+2. real chacma approaches
+  all approaches, friendly: 12215 approaches, 3386 with a grunt; same pair and situation 1.2 to 0.8%, -0.44 points (-1.44 to +0.48), p 0.2246, odds x0.63, 1025 situations, 4707 rows; unseen pairs +0.07% (-0.11 to +0.22)
+  all approaches, caller: 12215 approaches, 3386 with a grunt; same pair and situation 14.8 to 42.7%, +27.88 points (+22.25 to +34.26), p 0.0002, odds x4.53, 1025 situations, 4707 rows; unseen pairs +7.85% (+5.23 to +11.11)
+  all approaches, caller, by draws: noticed in 80% or more by 20 of 24, with at least five units 15
+  all approaches, caller, by draws: noticed in 80% or more by 33 of 36, with at least five units 11
+  only where the other did not give way, friendly: 9578 approaches, 3054 with a grunt; same pair and situation 1.5 to 0.8%, -0.79 points (-2.05 to +0.34), p 0.0548, odds x0.47, 853 situations, 3589 rows; unseen pairs +0.16% (-0.18 to +0.44)
+  only where the other did not give way, caller: 9578 approaches, 3054 with a grunt; same pair and situation 19.2 to 46.8%, +27.57 points (+20.46 to +35.20), p 0.0002, odds x4.09, 853 situations, 3589 rows; unseen pairs +6.95% (+4.27 to +10.41)
+  only where the other did not give way, caller, by draws: noticed in 80% or more by 20 of 24, with at least five units 15
+  only where the other did not give way, caller, by draws: noticed in 80% or more by 32 of 36, with at least five units 10
+3. sizes on the yardstick, at the own base rate of each whale test
+  olive listener, as published, x1.59: 1 of 24, with at least five units 1, median 39%
+  olive listener, as published, x1.59: 7 of 36, with at least five units 1, median 48%
+  olive listener, same pair, rows of the paper, x1.73: 4 of 24, with at least five units 3, median 48%
+  olive listener, same pair, rows of the paper, x1.73: 12 of 36, with at least five units 2, median 60%
+  olive listener, same pair, all rows (table inflates it), x2.89: 17 of 24, with at least five units 12, median 92%
+  olive listener, same pair, all rows (table inflates it), x2.89: 28 of 36, with at least five units 8, median 97%
+  chacma caller, the other did not give way, x4.09: 18 of 24, with at least five units 13, median 99%
+  chacma caller, the other did not give way, x4.09: 31 of 36, with at least five units 9, median 100%
+  chacma caller, all approaches, x4.53: 18 of 24, with at least five units 13, median 100%
+  chacma caller, all approaches, x4.53: 31 of 36, with at least five units 9, median 100%

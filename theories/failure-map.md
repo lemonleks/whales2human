@@ -75,7 +75,7 @@ These are the pages' own next steps, not recommendations drawn from the counts.
 - Do received buzzes differ from buzzes that never arrived? [T-273](failed/buzz-locality.md) asks for new synchronized pairs, with movement tracked before arrival.
 - What happens in the second before two whales start together? [T-1099](failed/last-round.md) asks for a third set of tags with labels checked against audio.
 - Can another voice predict *when* a whale changes rhythm? [T02](failed/recipient-pace.md) asks for independently tracked callers and a forecast fixed before the second start.
-- Would our listener designs detect a response known to exist? [T-89](failed/positive-control.md) could score only 1 of 31 exposures and proposes a design that keeps more.
+- Would our listener designs detect a response known to exist? [T-89](failed/positive-control.md) could score only 1 of 31 exposures and proposes a design that keeps more. [T-2794](failed/porpoise-ships.md) ran two ship rules on harbour porpoises, and the known reaction did not show after single ships, so it could not tell either.
 
 ## Limits
 

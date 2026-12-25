@@ -1,0 +1,8 @@
+goes down: 6963 s at risk before a coda, 2415 of them (35%) are also after a coda
+turns sharply: 10534 s at risk before a coda, 8108 of them (77%) are also after a coda
+swims harder: 10750 s at risk before a coda, 8158 of them (76%) are also after a coda
+33 of 96 bouts of listed codas begin within 120 s after the listener began a dive
+bouts tied to dives: no , mood: none | middle ratio day 0.61, near codas 0.63 | upper limit below the truth: day 4%, near codas 6%, larger of the two 3% | larger limit: middle 2.31, below 2 39%
+bouts tied to dives: no , mood: 3 times rarer | middle ratio day 0.28, near codas 0.70 | upper limit below the truth: day 14%, near codas 2%, larger of the two 2% | larger limit: middle 6.47, below 2 11%
+bouts tied to dives: yes, mood: none | middle ratio day 0.66, near codas 0.59 | upper limit below the truth: day 4%, near codas 7%, larger of the two 4% | larger limit: middle 2.17, below 2 42%
+bouts tied to dives: yes, mood: 3 times rarer | middle ratio day 0.53, near codas 0.59 | upper limit below the truth: day 6%, near codas 5%, larger of the two 4% | larger limit: middle 2.55, below 2 28%

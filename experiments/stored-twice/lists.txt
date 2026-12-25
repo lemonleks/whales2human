@@ -1,0 +1,18 @@
+files	FLAC	GB	SHA-256 of the sorted lines name,size,md5	list
+1283	1283	605.1	f1081940ab256b0889f091780229ecf8318a11aa0e57e373ae3edcc5cbe4232b	boem_audio_boem_ngomexpam_shru_2018.csv.gz
+1830	1830	1036.5	4b92099dcea7e5798b8c03704084242034fbfd70b8af9c5f353f2d234c0871a0	boem_audio_boem_ngomexpam_shru_2019.csv.gz
+5611	5611	1745.9	cdc40e70ad040ac8e22508e4ce33232f7066c060fd10a9f77fd022434d5518e9	dclde_2015.csv.gz
+2861	2861	843.4	9e34a084c1add7a96244bb7d37184d4a6cc12793c25c5c8a33f8393296da0e2a	dclde_2018.csv.gz
+26332	26332	4640.4	8694d0150ab7a47bb3e8327118f4ec7e61cac99946932208e9db1c7bca6fdaa1	dclde_2022.csv.gz
+24340	20766	1673.9	4cd1cff0b4f298d5b982fcaa15f505b479b61ebab033074f352c03fdadad1464	dclde_2027.csv.gz
+850551	850551	7620.3	9dedf435461fab4b8c62113be329dc700b789cab77c7b940c9ce5cb9297aa61f	jasco_audio.csv.gz
+16067	16067	8073.5	4edd9aaf41a5dc3a2a50b40f8cec841a42f0ce651fecb7f93504ba0b2a3e7e97	mbarc_flip.csv.gz
+348265	348265	92858.0	d0d5c901c4f68a35fd2d47df4fe54c3a33f494f9a6be6d2a2b0acd20ca62d1b8	pifsc_audio.csv.gz
+110248	110247	4558.3	7d790407eba98cc543346e8ccee3cda5fcb8fba2a3beef8e7032b55154ce329c	swfsc_audio.csv.gz
+
+Added at the revision of 25 December 2026. Cleared lists, used for the tests only:
+74482	74482	95875.2	b2a6b22e15a5dceaca4bf72d791f10ed62531649254acb4eb3db0e2428a4f9ae	rock.csv.gz (boem/audio/boem_ngomexpam/rockhopper/)
+330282	330282	4984.5	d4c9ecfce6b7ed0e80102b73d1bde3dd2b9e4a9646768ebe1852374da21ca45b	sav.csv.gz (adeon/audio/sav/)
+Second bucket, noaa-pifsc-bioacoustic. 26,332 of its 26,333 FLAC files are those of DCLDE 2022, by name, size and MD5. The other one is 1705_20171201_032145_428.flac:
+13522	13522	2522.2	580ef7b9c885cab0f2e3ad28633a528799f1660a58cf8c6c87e1f95367c56c76	1705_FLAC.csv.gz
+12811	12811	2118.3	5c270c8ced702b04315427b7247a685ca5d69b794172566250f5cb30a2eafe94	1706_FLAC.csv.gz

@@ -1,0 +1,25 @@
+709 trains, 290 recordings, 64 dates
+  1st A   2016:   8 recordings,  5 dates,  16 trains, pairs of recordings   4 on one date,  17 on two
+  1st A   2023:  34 recordings, 13 dates,  70 trains, pairs of recordings  27 on one date, 380 on two
+  1st F&U 2015:  11 recordings,  4 dates,  16 trains, pairs of recordings   8 on one date,  23 on two
+  1st F&U 2016:   3 recordings,  2 dates,   3 trains, pairs of recordings   1 on one date,   2 on two
+  1st F&U 2023:  24 recordings,  8 dates,  43 trains, pairs of recordings  29 on one date, 131 on two
+  1st J   2015:  10 recordings,  4 dates,  25 trains, pairs of recordings   7 on one date,  16 on two
+  1st J   2016:   4 recordings,  3 dates,   5 trains, pairs of recordings   1 on one date,   2 on two
+  1st R   2015:  12 recordings,  7 dates,  20 trains, pairs of recordings   3 on one date,  40 on two
+  1st R   2023:  19 recordings,  4 dates,  44 trains, pairs of recordings  48 on one date,  84 on two
+  sys A   2023:  39 recordings, 10 dates, 136 trains, pairs of recordings  62 on one date, 636 on two
+  sys F&U 2015:  19 recordings,  3 dates,  66 trains, pairs of recordings  76 on one date,  81 on two
+  sys F&U 2023:  18 recordings,  6 dates,  44 trains, pairs of recordings  24 on one date, 116 on two
+  sys J   2016:  10 recordings,  3 dates,  19 trains, pairs of recordings   7 on one date,  26 on two
+  sys J   2023:   9 recordings,  2 dates,  24 trains, pairs of recordings  15 on one date,  18 on two
+  sys R   2015:  22 recordings,  4 dates,  62 trains, pairs of recordings  62 on one date, 156 on two
+  sys R   2023:  11 recordings,  3 dates,  31 trains, pairs of recordings  20 on one date,  31 on two
+  sys V   2022:   8 recordings,  4 dates,  15 trains, pairs of recordings   5 on one date,  19 on two
+  all: 399 pairs on one date
+dates dealt at random, then a likeness planted: share of 400 studies
+  0.00: YES 0.06, NO 0.48, OPEN 0.46
+  0.08: YES 0.37, NO 0.12, OPEN 0.51
+  0.15: YES 0.64, NO 0.04, OPEN 0.33
+  0.25: YES 0.92, NO 0.00, OPEN 0.08
+  0.44: YES 1.00, NO 0.00, OPEN 0.00

@@ -1,0 +1,50 @@
+touches 1035, clips 99, dates 42
+  2014: touches 94, giver and receiver both named 67
+  2015: touches 159, giver and receiver both named 99
+  2016: touches 253, giver and receiver both named 155
+  2017: touches 219, giver and receiver both named 0
+  2018: touches 310, giver and receiver both named 0
+giver and receiver both named 321, dates 27
+touches of a named pair with unknown giver 484
+unbroken runs 58, dates 17, pairs 49, steps 120
+  steps up to 10 s 50, up to 60 s 97, longer 23
+  runs of three or more touches 24, dates 14, pairs 21, steps 86
+  touches per run [9, 9, 8, 7, 6, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+
+row | next touch is the other's | expected | points | p more | p fewer
+PLANNED, steps up to 60 s | 36 of 97 | 37.5 | -1.6 | 0.7727 | 0.3512
+steps up to 10 s | 24 of 50 | 22.3 | +3.4 | 0.2945 | 0.8399
+steps 10 to 60 s | 12 of 47 | 15.2 | -6.9 | 0.9496 | 0.1146
+steps over 60 s | 11 of 23 | 12.0 | -4.3 | 0.8219 | 0.3855
+without the date most for | 33 of 93 | 35.5 | -2.7 | 0.8789 | 0.2165
+without the date most against | 34 of 93 | 34.5 | -0.6 | 0.6556 | 0.4928
+without the pair most for | 33 of 94 | 35.5 | -2.7 | 0.8789 | 0.2165
+without the pair most against | 35 of 94 | 35.5 | -0.6 | 0.6556 | 0.4928
+without the clip most for | 33 of 94 | 35.5 | -2.7 | 0.8789 | 0.2165
+without the clip most against | 34 of 93 | 34.5 | -0.6 | 0.6556 | 0.4928
+only runs with friendly touches alone (23 runs) | 9 of 32 | 10.3 | -4.2 | 0.9630 | 0.2222
+runs with both givers 36, of them three or more touches 18
+excess by date {'2014-07-15': 0.67, '2014-07-24': 0.8, '2014-07-26': 0.0, '2014-07-28': -0.33, '2014-08-16': 1.0, '2015-05-05': -0.89, '2015-06-24': -1.0, '2015-07-13': 0.0, '2015-07-17': -0.19, '2015-07-22': 0.0, '2016-06-09': 0.5, '2016-06-23': -0.27, '2016-06-29': -0.33, '2016-07-03': -0.5, '2016-07-06': 0.0, '2016-07-09': -1.0, '2016-08-20': 0.0}
+VERDICT: undecided
+
+largest habit still possible: share of made-up worlds with an excess (points) as low / as high as seen
+  answer 0.0: as low 0.285, as high 0.715
+  answer 0.1: as low 0.084, as high 0.916
+  answer 0.2: as low 0.020, as high 0.980
+  answer 0.3: as low 0.002, as high 0.998
+  answer 0.4: as low 0.000, as high 1.000
+  answer 0.5: as low 0.000, as high 1.000
+  answer 0.6: as low 0.000, as high 1.000
+  answer 0.7: as low 0.000, as high 1.000
+  answer 0.8: as low 0.000, as high 1.000
+  answer 0.9: as low 0.000, as high 1.000
+  same 0.0: as low 0.285, as high 0.715
+  same 0.1: as low 0.451, as high 0.549
+  same 0.2: as low 0.626, as high 0.374
+  same 0.3: as low 0.757, as high 0.243
+  same 0.4: as low 0.826, as high 0.174
+  same 0.5: as low 0.892, as high 0.108
+  same 0.6: as low 0.922, as high 0.078
+  same 0.7: as low 0.910, as high 0.090
+  same 0.8: as low 0.798, as high 0.202
+  same 0.9: as low 0.571, as high 0.429

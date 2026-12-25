@@ -1,0 +1,8 @@
+slow clicks run into the next hunt, 70% call: 1339 callers with peers, hunt again 0.630, expected 0.600, difference +2.9 points (+0.2 to +5.6)
+    studies of 56 callers: adds 1.5%, not what the finding has 95.0%, undecided 3.5%
+slow clicks run into the next hunt, 35% call: 831 callers with peers, hunt again 0.591, expected 0.596, difference -0.5 points (-4.0 to +3.0)
+    studies of 56 callers: adds 4.2%, not what the finding has 87.2%, undecided 8.5%
+callers 6 dB louder, 70% call: 1495 callers with peers, hunt again 0.591, expected 0.594, difference -0.4 points (-3.0 to +2.0)
+    studies of 56 callers: adds 3.8%, not what the finding has 90.5%, undecided 5.8%
+no link, 70% call: 1339 callers with peers, hunt again 0.603, expected 0.586, difference +1.7 points (-0.9 to +4.3)
+    studies of 56 callers: adds 3.8%, not what the finding has 93.5%, undecided 2.8%

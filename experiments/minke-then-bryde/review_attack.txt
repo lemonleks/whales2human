@@ -1,0 +1,7 @@
+all calls: median distance to the 8th nearest recorder 15 km, to the 20th 25 km
+nearest 8 recorders, loss shaped as the real dip, one recorder failing is enough: 30 runs, {'undecided': 30}; whale's window 0.94, recorders' 0.91, all arrivals 0.91, within 10 s at the recorders 0.96, calls lost 0.03
+nearest 10 recorders, loss shaped as the real dip: 30 runs, {"recorders' clock": 27, 'undecided': 3}; whale's window 0.83, recorders' 0.74, all arrivals 0.76, within 10 s at the recorders 0.91, calls lost 0.08
+nearest 16 recorders, loss shaped as the real dip: 30 runs, {"recorders' clock": 30}; whale's window 0.80, recorders' 0.57, all arrivals 0.61, within 10 s at the recorders 0.90, calls lost 0.12
+all 47 recorders, loss only within 10 s either side at each recorder: 30 runs, {'undecided': 30}; whale's window 1.01, recorders' 1.00, all arrivals 1.00, within 10 s at the recorders 0.70, calls lost 0.03
+nearest 10 recorders, loss only within 10 s either side at each recorder: 30 runs, {'undecided': 30}; whale's window 1.02, recorders' 0.95, all arrivals 1.00, within 10 s at the recorders 0.62, calls lost 0.05
+real table: whale's window 0.77, recorders' 0.91, all arrivals 0.65, within 10 s at the recorders 0.70

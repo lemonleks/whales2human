@@ -1,0 +1,12 @@
+steady pace, as in after.py; true link x1.0: SHOWN up 0%, SHOWN down 0%, median odds seen x1.01, as low as real x0.63 in 1%, friendly 2.1%, grunts 0.29
+steady pace, as in after.py; true link x1.5: SHOWN up 6%, SHOWN down 0%, median odds seen x1.51, as low as real x0.63 in 0%, friendly 2.4%, grunts 0.29
+steady pace, as in after.py; true link x2.0: SHOWN up 50%, SHOWN down 0%, median odds seen x2.00, as low as real x0.63 in 0%, friendly 2.7%, grunts 0.29
+steady pace, as in after.py; true link x3.0: SHOWN up 100%, SHOWN down 0%, median odds seen x2.98, as low as real x0.63 in 0%, friendly 3.3%, grunts 0.29
+friendly acts early (x6, fading by 1/e per unit, the plan rule for giving way); true link x1.0: SHOWN up 0%, SHOWN down 70%, median odds seen x0.31, as low as real x0.63 in 99%, friendly 1.4%, grunts 0.29
+friendly acts early (x6, fading by 1/e per unit, the plan rule for giving way); true link x1.5: SHOWN up 0%, SHOWN down 30%, median odds seen x0.48, as low as real x0.63 in 86%, friendly 1.5%, grunts 0.29
+friendly acts early (x6, fading by 1/e per unit, the plan rule for giving way); true link x2.0: SHOWN up 0%, SHOWN down 4%, median odds seen x0.63, as low as real x0.63 in 50%, friendly 1.6%, grunts 0.29
+friendly acts early (x6, fading by 1/e per unit, the plan rule for giving way); true link x3.0: SHOWN up 0%, SHOWN down 0%, median odds seen x0.97, as low as real x0.63 in 1%, friendly 1.9%, grunts 0.29
+friendly acts and giving way both early; true link x1.0: SHOWN up 0%, SHOWN down 48%, median odds seen x0.34, as low as real x0.63 in 97%, friendly 1.0%, grunts 0.21
+friendly acts and giving way both early; true link x1.5: SHOWN up 0%, SHOWN down 17%, median odds seen x0.52, as low as real x0.63 in 70%, friendly 1.1%, grunts 0.21
+friendly acts and giving way both early; true link x2.0: SHOWN up 0%, SHOWN down 3%, median odds seen x0.69, as low as real x0.63 in 36%, friendly 1.1%, grunts 0.21
+friendly acts and giving way both early; true link x3.0: SHOWN up 0%, SHOWN down 0%, median odds seen x1.08, as low as real x0.63 in 2%, friendly 1.3%, grunts 0.21

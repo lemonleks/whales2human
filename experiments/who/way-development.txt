@@ -1,0 +1,6 @@
+2022
+  its own earlier course                         +0.51 (+0.36 to +0.63)  357 whales, 31 weeks
+  another whale's                                +0.12 (-0.13 to +0.32)  269 whales, 24 weeks
+  its own, where both are known                  +0.40 (+0.15 to +0.63)  125 whales, 19 weeks
+  another whale's, where both are known          +0.20 (-0.11 to +0.43)  125 whales, 19 weeks
+  both together, share of the drift              its own +0.31 (+0.12 to +0.52), another's +0.13 (-0.12 to +0.38), own less other's +0.18 (-0.19 to +0.56)

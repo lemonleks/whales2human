@@ -1,0 +1,127 @@
+atlantic sperm rise dark    cases  230, dates 136, lunar months 36, share after 0.453, expected 0.451
+atlantic sperm rise light   cases  549, dates 299, lunar months 37, share after 0.530, expected 0.528
+atlantic sperm rise thin    cases   29, dates 23, lunar months 15, share after 0.466, expected 0.403
+atlantic sperm set dark     cases  159, dates 100, lunar months 35, share after 0.396, expected 0.415
+atlantic sperm set light    cases  582, dates 312, lunar months 37, share after 0.535, expected 0.534
+atlantic sperm set thin     cases   61, dates 41, lunar months 26, share after 0.494, expected 0.409
+atlantic near rise dark     cases  877, dates 228, lunar months 38, share after 0.497, expected 0.503
+atlantic near rise light    cases  281, dates 187, lunar months 36, share after 0.245, expected 0.248
+atlantic near rise thin     cases  145, dates 48, lunar months 28, share after 0.471, expected 0.457
+atlantic near set dark      cases  641, dates 180, lunar months 37, share after 0.510, expected 0.483
+atlantic near set light     cases  250, dates 179, lunar months 37, share after 0.235, expected 0.244
+atlantic near set thin      cases  331, dates 92, lunar months 37, share after 0.508, expected 0.512
+atlantic clean rise dark    cases  100, dates 77, lunar months 32, share after 0.528, expected 0.442
+atlantic clean rise light   cases  454, dates 275, lunar months 37, share after 0.551, expected 0.552
+atlantic clean rise thin    cases   22, dates 20, lunar months 13, share after 0.550, expected 0.484
+atlantic clean set dark     cases   72, dates 53, lunar months 25, share after 0.426, expected 0.447
+atlantic clean set light    cases  481, dates 286, lunar months 37, share after 0.557, expected 0.551
+atlantic clean set thin     cases   32, dates 24, lunar months 16, share after 0.513, expected 0.498
+gulf     sperm rise dark    cases  245, dates 222, lunar months 73, share after 0.708, expected 0.674
+gulf     sperm rise light   cases  399, dates 351, lunar months 78, share after 0.655, expected 0.678
+gulf     sperm rise thin    cases   53, dates 46, lunar months 34, share after 0.741, expected 0.670
+gulf     sperm set dark     cases  200, dates 175, lunar months 65, share after 0.672, expected 0.668
+gulf     sperm set light    cases  387, dates 327, lunar months 74, share after 0.693, expected 0.693
+gulf     sperm set thin     cases   82, dates 76, lunar months 46, share after 0.763, expected 0.681
+gulf     near rise dark     cases  113, dates 107, lunar months 44, share after 0.272, expected 0.275
+gulf     near rise thin     cases   22, dates 18, lunar months 16, share after 0.172, expected 0.330
+gulf     near set dark      cases  125, dates 106, lunar months 45, share after 0.292, expected 0.300
+gulf     near set thin      cases   40, dates 37, lunar months 28, share after 0.321, expected 0.308
+gulf     clean rise dark    cases  164, dates 155, lunar months 54, share after 0.733, expected 0.706
+gulf     clean rise light   cases  313, dates 284, lunar months 66, share after 0.658, expected 0.695
+gulf     clean rise thin    cases   38, dates 35, lunar months 28, share after 0.764, expected 0.636
+gulf     clean set dark     cases  137, dates 122, lunar months 53, share after 0.707, expected 0.719
+gulf     clean set light    cases  286, dates 255, lunar months 61, share after 0.714, expected 0.721
+gulf     clean set thin     cases   53, dates 50, lunar months 34, share after 0.784, expected 0.722
+Sperm whales
+   atlantic sperm rise dark         +0.4%  (-16.1 to +17.0)   months alone: scatter 5.4%, false moons 8.4%
+   gulf sperm rise dark             +4.9%  (-6.3 to +16.2)   months alone: scatter 2.6%, false moons 5.7%
+   both sperm rise dark             +3.2%  (-7.3 to +13.6)   months alone: scatter 2.6%, false moons 5.3%
+   atlantic sperm set dark          -4.5%  (-22.2 to +13.2)   months alone: scatter 6.2%, false moons 9.0%
+   gulf sperm set dark              +0.6%  (-8.3 to +9.4)   months alone: scatter 3.7%, false moons 4.5%
+   both sperm set dark              -1.1%  (-10.0 to +7.8)   months alone: scatter 3.2%, false moons 4.6%
+   atlantic sperm turn dark         +2.4%  (-9.6 to +14.5)   months alone: scatter 4.2%, false moons 6.2%
+   gulf sperm turn dark             +2.2%  (-4.0 to +8.4)   months alone: scatter 2.3%, false moons 3.1%
+   both sperm turn dark             +2.1%  (-4.3 to +8.6)   months alone: scatter 2.1%, false moons 3.3%
+   atlantic sperm rise light        +0.5%  (-6.0 to +7.0)   months alone: scatter 2.5%, false moons 3.3%
+   gulf sperm rise light            -3.4%  (-9.7 to +2.8)   months alone: scatter 2.8%, false moons 3.2%
+   both sperm rise light            -1.4%  (-5.0 to +2.2)   months alone: scatter 1.9%, false moons 1.8%
+   atlantic sperm set light         +0.2%  (-6.0 to +6.4)   months alone: scatter 2.9%, false moons 3.2%
+   gulf sperm set light             -0.1%  (-5.7 to +5.4)   months alone: scatter 2.3%, false moons 2.8%
+   both sperm set light             +0.1%  (-4.3 to +4.4)   months alone: scatter 1.9%, false moons 2.2%
+   atlantic sperm turn light        +0.2%  (-4.2 to +4.5)   months alone: scatter 2.1%, false moons 2.2%
+   gulf sperm turn light            -1.7%  (-5.4 to +2.1)   months alone: scatter 1.8%, false moons 1.9%
+   both sperm turn light            -0.7%  (-3.4 to +2.0)   months alone: scatter 1.4%, false moons 1.3%
+   atlantic sperm rise thin        +15.5%  (-40.9 to +71.8)   months alone: scatter 15.7%, false moons 28.7%
+   gulf sperm rise thin            +10.6%  (-4.9 to +26.0)   months alone: scatter 7.8%, false moons 7.9%
+   both sperm rise thin            +11.8%  (-5.4 to +29.0)   months alone: scatter 6.8%, false moons 8.8%
+   atlantic sperm set thin         +20.7%  (-5.5 to +47.0)   months alone: scatter 13.4%, false moons 9.7%
+   gulf sperm set thin             +12.2%  (-3.8 to +28.1)   months alone: scatter 5.2%, false moons 8.1%
+   both sperm set thin             +14.8%  (+0.3 to +29.3)   months alone: scatter 5.2%, false moons 7.4%
+   atlantic sperm turn thin         -2.6%  (-35.0 to +29.7)   months alone: scatter 9.8%, false moons 16.5%
+   gulf sperm turn thin             -0.8%  (-13.5 to +11.9)   months alone: scatter 4.7%, false moons 6.5%
+   both sperm turn thin             -1.5%  (-15.1 to +12.0)   months alone: scatter 4.2%, false moons 6.9%
+Dolphins (common dolphin in the Atlantic, Stenella in the Gulf)
+   atlantic near rise dark          -1.2%  (-9.4 to +7.0)   months alone: scatter 2.0%, false moons 4.2%
+   gulf near rise dark              -0.8%  (-31.4 to +29.7)   months alone: scatter 11.7%, false moons 15.6%
+   atlantic near set dark           +5.5%  (-4.8 to +15.7)   months alone: scatter 2.9%, false moons 5.2%
+   gulf near set dark               -2.6%  (-31.3 to +26.2)   months alone: scatter 10.0%, false moons 14.7%
+   atlantic near turn dark          -3.3%  (-10.8 to +4.1)   months alone: scatter 1.7%, false moons 3.8%
+   gulf near turn dark              +0.9%  (-15.5 to +17.2)   months alone: scatter 6.7%, false moons 8.3%
+   atlantic near rise light         -1.3%  (-22.2 to +19.7)   months alone: scatter 7.2%, false moons 10.7%
+   atlantic near set light          -3.6%  (-23.7 to +16.5)   months alone: scatter 7.7%, false moons 10.2%
+   atlantic near turn light         +1.2%  (-14.3 to +16.7)   months alone: scatter 4.9%, false moons 7.9%
+   atlantic near rise thin          +3.1%  (-14.2 to +20.4)   months alone: scatter 4.6%, false moons 8.8%
+   gulf near rise thin             -47.8%  (-100.4 to +4.7)   months alone: scatter 15.2%, false moons 26.8%
+   atlantic near set thin           -0.8%  (-11.9 to +10.2)   months alone: scatter 3.2%, false moons 5.6%
+   gulf near set thin               +4.2%  (-47.2 to +55.5)   months alone: scatter 16.9%, false moons 26.2%
+   atlantic near turn thin          +2.0%  (-9.7 to +13.7)   months alone: scatter 2.5%, false moons 6.0%
+   gulf near turn thin             -26.0%  (-61.6 to +9.6)   months alone: scatter 12.2%, false moons 18.2%
+Sperm whales, only pieces without dolphins
+   atlantic clean rise dark        +19.4%  (-1.2 to +40.1)   months alone: scatter 10.3%, false moons 10.5%
+   gulf clean rise dark             +3.8%  (-8.7 to +16.3)   months alone: scatter 3.7%, false moons 6.4%
+   both clean rise dark             +8.1%  (-3.7 to +19.9)   months alone: scatter 3.8%, false moons 6.0%
+   atlantic clean set dark          -4.7%  (-26.4 to +17.1)   months alone: scatter 9.0%, false moons 11.1%
+   gulf clean set dark              -1.6%  (-14.3 to +11.0)   months alone: scatter 4.0%, false moons 6.5%
+   both clean set dark              -2.4%  (-13.2 to +8.4)   months alone: scatter 3.7%, false moons 5.5%
+   atlantic clean turn dark        +12.1%  (-2.9 to +27.0)   months alone: scatter 6.3%, false moons 7.6%
+   gulf clean turn dark             +2.7%  (-4.3 to +9.7)   months alone: scatter 2.4%, false moons 3.6%
+   both clean turn dark             +5.3%  (-1.8 to +12.3)   months alone: scatter 2.4%, false moons 3.6%
+   atlantic clean rise light        -0.1%  (-7.3 to +7.1)   months alone: scatter 3.1%, false moons 3.7%
+   gulf clean rise light            -5.4%  (-13.7 to +2.9)   months alone: scatter 3.2%, false moons 4.2%
+   both clean rise light            -2.6%  (-6.8 to +1.7)   months alone: scatter 2.2%, false moons 1.9%
+   atlantic clean set light         +1.1%  (-5.6 to +7.9)   months alone: scatter 3.2%, false moons 3.4%
+   gulf clean set light             -0.9%  (-8.3 to +6.4)   months alone: scatter 2.5%, false moons 3.7%
+   both clean set light             +0.2%  (-4.8 to +5.2)   months alone: scatter 2.1%, false moons 2.5%
+   atlantic clean turn light        -0.6%  (-5.8 to +4.5)   months alone: scatter 2.2%, false moons 2.6%
+   gulf clean turn light            -2.2%  (-8.0 to +3.6)   months alone: scatter 1.9%, false moons 2.9%
+   both clean turn light            -1.4%  (-4.3 to +1.5)   months alone: scatter 1.5%, false moons 1.5%
+   atlantic clean rise thin        +13.6%  (-42.7 to +69.8)   months alone: scatter 19.9%, false moons 28.7%
+   gulf clean rise thin            +20.3%  (+3.0 to +37.6)   months alone: scatter 8.8%, false moons 8.5%
+   both clean rise thin            +18.2%  (+2.0 to +34.5)   months alone: scatter 8.1%, false moons 8.3%
+   atlantic clean set thin          +3.1%  (-27.4 to +33.6)   months alone: scatter 14.2%, false moons 15.6%
+   gulf clean set thin              +8.5%  (-7.8 to +24.8)   months alone: scatter 6.3%, false moons 8.3%
+   both clean set thin              +6.9%  (-7.2 to +21.0)   months alone: scatter 6.0%, false moons 7.2%
+   atlantic clean turn thin         +5.3%  (-28.2 to +38.8)   months alone: scatter 11.4%, false moons 17.1%
+   gulf clean turn thin             +5.9%  (-6.8 to +18.6)   months alone: scatter 5.1%, false moons 6.5%
+   both clean turn thin             +5.7%  (-5.7 to +17.0)   months alone: scatter 4.7%, false moons 5.8%
+ANSWER sperm whales: no 
+ANSWER dolphins: no 
+
+Planned checks. Change after a moonrise in the dark, bright moon. Months: error from months drawn anew only
+   as planned                                   sperm rise atlantic +0 (6) | sperm rise gulf +5 (3) | sperm rise both +3 (3) | sperm turn atlantic +2 (4) | sperm turn gulf +2 (2) | sperm turn both +2 (2) | near rise atlantic -1 (2) | near turn atlantic -3 (2)
+   within 10 days, both sides needed            sperm rise atlantic +5 (10) | sperm rise gulf +7 (4) | sperm rise both +7 (4) | sperm turn atlantic +8 (6) | sperm turn gulf +5 (3) | sperm turn both +6 (3) | near rise atlantic +4 (2) | near turn atlantic -3 (3)
+   first hour after                             sperm rise atlantic +2 (5) | sperm rise gulf +2 (3) | sperm rise both +2 (3) | sperm turn atlantic +2 (4) | sperm turn gulf -1 (2) | sperm turn both +0 (2) | near rise atlantic -1 (2) | near turn atlantic -3 (2)
+   second hour after                            sperm rise atlantic -2 (7) | sperm rise gulf +8 (3) | sperm rise both +4 (3) | sperm turn atlantic +3 (5) | sperm turn gulf +5 (3) | sperm turn both +4 (3) | near rise atlantic -1 (3) | near turn atlantic -4 (2)
+   whales there or not (no picking)             sperm rise atlantic +3 (5) | sperm rise gulf +6 (3) | sperm rise both +4 (3) | sperm turn atlantic +5 (3) | sperm turn gulf +1 (3) | sperm turn both +3 (2) | near rise atlantic -0 (2) | near turn atlantic -3 (1)
+   mirror: the same, 3 h before the moon        sperm rise atlantic -1 (6) | sperm rise gulf +2 (4) | sperm rise both +1 (3) | sperm turn atlantic -2 (3) | sperm turn gulf -1 (3) | sperm turn both -1 (2) | near rise atlantic +5 (3) | near turn atlantic +2 (2)
+   20 clicks or more needed                     sperm rise atlantic +0 (6) | sperm rise gulf +1 (4) | sperm rise both +1 (4) | sperm turn atlantic +2 (4) | sperm turn gulf +5 (3) | sperm turn both +4 (3) | near rise atlantic -1 (2) | near turn atlantic -3 (2)
+   without HZ                                   sperm rise atlantic -2 (6) | sperm rise gulf +5 (3) | sperm rise both +3 (3) | sperm turn atlantic -1 (4) | sperm turn gulf +2 (2) | sperm turn both +1 (2) | near rise atlantic -2 (2) | near turn atlantic -4 (2)
+   without OC                                   sperm rise atlantic -0 (7) | sperm rise gulf +5 (3) | sperm rise both +3 (3) | sperm turn atlantic +3 (5) | sperm turn gulf +2 (2) | sperm turn both +2 (2) | near rise atlantic -1 (2) | near turn atlantic -4 (2)
+   without NC                                   sperm rise atlantic -0 (6) | sperm rise gulf +5 (3) | sperm rise both +3 (3) | sperm turn atlantic +1 (5) | sperm turn gulf +2 (2) | sperm turn both +2 (2) | near rise atlantic +0 (2) | near turn atlantic -2 (2)
+   without BC                                   sperm rise atlantic -1 (6) | sperm rise gulf +5 (3) | sperm rise both +3 (3) | sperm turn atlantic +5 (4) | sperm turn gulf +2 (2) | sperm turn both +3 (2) | near rise atlantic -3 (2) | near turn atlantic -4 (2)
+   without WC                                   sperm rise atlantic +5 (6) | sperm rise gulf +5 (3) | sperm rise both +5 (3) | sperm turn atlantic +4 (5) | sperm turn gulf +2 (2) | sperm turn both +3 (2) | near rise atlantic -2 (2) | near turn atlantic -5 (2)
+   without NFC                                  sperm rise atlantic -1 (6) | sperm rise gulf +5 (3) | sperm rise both +3 (3) | sperm turn atlantic +2 (5) | sperm turn gulf +2 (2) | sperm turn both +2 (2) | near rise atlantic +1 (2) | near turn atlantic -1 (2)
+   without HAT                                  sperm rise atlantic +1 (6) | sperm rise gulf +5 (3) | sperm rise both +4 (3) | sperm turn atlantic +4 (4) | sperm turn gulf +2 (2) | sperm turn both +3 (2) | near rise atlantic -2 (2) | near turn atlantic -4 (2)
+   without MC                                   sperm rise atlantic +0 (6) | sperm rise gulf +4 (9) | sperm rise both +2 (5) | sperm turn atlantic +2 (4) | sperm turn gulf +5 (6) | sperm turn both +3 (3) | near rise atlantic -1 (2) | near turn atlantic -3 (2)
+   without GC                                   sperm rise atlantic +0 (6) | sperm rise gulf +7 (3) | sperm rise both +4 (3) | sperm turn atlantic +2 (4) | sperm turn gulf +2 (2) | sperm turn both +2 (2) | near rise atlantic -1 (2) | near turn atlantic -3 (2)
+   without DT                                   sperm rise atlantic +0 (6) | sperm rise gulf +3 (3) | sperm rise both +2 (3) | sperm turn atlantic +2 (4) | sperm turn gulf +1 (2) | sperm turn both +2 (2) | near rise atlantic -1 (2) | near turn atlantic -3 (2)

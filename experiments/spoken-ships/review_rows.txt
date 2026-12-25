@@ -1,0 +1,30 @@
+1. Were finback and blue whales hunted? Entries of the first set, all days
+   {'Sighted': 3900, 'Lowered': 81, 'Strike': 27, 'Dead': 4} all 4012
+
+2. Is the finback fall a step at the talk or a slow fall? Slow fall per day of distance, carried back to days 1 to 3
+   seen on days 1 to 3: -0.211
+   days 15 to 30: -0.340; a steady fall of that size gives -0.030 on days 1 to 3
+   days 31 to 60: -0.454; a steady fall of that size gives -0.020 on days 1 to 3
+
+3. What the main measures tried before the plan give on the real whales, with the limits for 'no' in force at the time (0.25, then 0.14)
+   lone talks, limit 0.25            1019 talks  +0.050 (-0.056 to +0.161)  p 0.4066  NO
+   lone talks, limit 0.14            1019 talks  +0.050 (-0.059 to +0.167)  p 0.4021  undecided
+   as many ships before as after     1376 talks  +0.077 (-0.012 to +0.173)  p 0.1039  undecided
+   every talk, the plan              2972 talks  +0.071 (+0.014 to +0.132)  p 0.0188  after, cause open
+
+4. Power by number of talks, at the seen gain and at the ends of its 95% range (same formula as after.py)
+   gain                0.015    0.071    0.129
+     100 talks            5%       7%      13%
+     300 talks            5%      12%      29%
+    1000 talks            6%      29%      73%
+    3000 talks            8%      68%      99%
+   talks for 80%       94020     3973     1196
+
+5. Rules that stood only in the program, read the other way (second set)
+   voyages of the first set dropped for a span above 3,000 days: 0
+                                               talks voy. before after
+   as in the program                            2972  160  1553  1667  +0.071 (+0.013 to +0.126)  p 0.0214
+   whales without a species left out            2972  160  1323  1428  +0.076 (+0.013 to +0.142)  p 0.0242
+   none harpooned, struck = caught or lost      2972  160  1054  1100  +0.043 (-0.031 to +0.125)  p 0.3088
+   none harpooned, struck = caught alone        2972  160  1081  1133  +0.047 (-0.028 to +0.133)  p 0.2609
+   share of draws with a rise when none harpooned: 0.850, with caught alone 0.876 (0.90 asked)

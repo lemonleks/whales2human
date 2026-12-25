@@ -1,0 +1,12 @@
+first set: talks 2282, whale days before 1205, after 1284, gain +0.0635; finbacks 418, 337
+second set: talks 690, whale days before 348, after 383, gain +0.0958; finbacks 84, 69
+
+voyages in both sources 16, days at sea in both 7888
+  another ship   first   664  second   719  same day in both   504
+                 second moved a day later 150, a day earlier 203
+  talk           first   308  second   548  same day in both   216
+                 second moved a day later 47, a day earlier 77
+  hunted whales  first  1204  second  1328  same day in both  1046
+                 second moved a day later 530, a day earlier 592
+  finbacks       first   566  second   474  same day in both   278
+                 second moved a day later 111, a day earlier 140

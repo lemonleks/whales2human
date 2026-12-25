@@ -1,0 +1,33 @@
+drawn 63 | not run or not read 11
+strict share 1     asks this            sees 2 of 21 (10%, 3 to 29) {'misses': 19, 'stops': 3, 'sees': 2}
+strict share 1     asks near            sees 2 of 16 (12%, 3 to 36) {'misses': 13, 'stops': 2, 'fooled': 1, 'sees': 2}
+strict share 1     asks other           sees 0 of 5 (0%, 0 to 43) {'misses': 5}
+strict share 1     asks this/near/other sees 4 of 42 (10%, 4 to 22) {'misses': 37, 'stops': 5, 'fooled': 1, 'sees': 4}
+strict share 0.6   asks this            sees 0 of 13 (0%, 0 to 23) {'misses': 13}
+strict share 0.6   asks near            sees 0 of 7 (0%, -0 to 35) {'misses': 6, 'fooled': 1}
+strict share 0.6   asks other           sees 0 of 1 (0%, 0 to 79) {'misses': 1}
+strict share 0.6   asks this/near/other sees 0 of 21 (0%, 0 to 15) {'misses': 20, 'fooled': 1}
+strict share 0.3   asks this            sees 0 of 22 (0%, 0 to 15) {'misses': 22, 'stops': 2}
+strict share 0.3   asks near            sees 0 of 16 (0%, 0 to 19) {'misses': 15, 'stops': 2, 'fooled': 1}
+strict share 0.3   asks other           sees 0 of 5 (0%, 0 to 43) {'misses': 5}
+strict share 0.3   asks this/near/other sees 0 of 43 (0%, 0 to 8) {'misses': 42, 'stops': 4, 'fooled': 1}
+strict share 0.1   asks this            sees 0 of 13 (0%, 0 to 23) {'misses': 13}
+strict share 0.1   asks near            sees 0 of 7 (0%, -0 to 35) {'misses': 6, 'fooled': 1}
+strict share 0.1   asks other           sees 0 of 1 (0%, 0 to 79) {'misses': 1}
+strict share 0.1   asks this/near/other sees 0 of 21 (0%, 0 to 15) {'misses': 20, 'fooled': 1}
+loose  share 1     asks this            sees 4 of 19 (21%, 9 to 43) {'misses': 12, 'already yes': 3, 'stops': 2, 'sees': 4, 'fooled': 3}
+loose  share 1     asks near            sees 1 of 15 (7%, 1 to 30) {'misses': 13, 'stops': 2, 'already yes': 1, 'fooled': 1, 'sees': 1}
+loose  share 1     asks other           sees 0 of 5 (0%, 0 to 43) {'misses': 5}
+loose  share 1     asks this/near/other sees 5 of 39 (13%, 6 to 27) {'misses': 30, 'stops': 4, 'already yes': 4, 'fooled': 4, 'sees': 5}
+loose  share 0.6   asks this            sees 2 of 13 (15%, 4 to 42) {'misses': 7, 'fooled': 4, 'sees': 2}
+loose  share 0.6   asks near            sees 0 of 6 (0%, 0 to 39) {'misses': 6, 'already yes': 1}
+loose  share 0.6   asks other           sees 0 of 1 (0%, 0 to 79) {'misses': 1}
+loose  share 0.6   asks this/near/other sees 2 of 20 (10%, 3 to 30) {'misses': 14, 'already yes': 1, 'fooled': 4, 'sees': 2}
+loose  share 0.3   asks this            sees 2 of 20 (10%, 3 to 30) {'sees': 2, 'already yes': 3, 'misses': 17, 'stops': 1, 'fooled': 1}
+loose  share 0.3   asks near            sees 0 of 15 (0%, 0 to 20) {'misses': 15, 'stops': 2, 'already yes': 1}
+loose  share 0.3   asks other           sees 0 of 5 (0%, 0 to 43) {'misses': 5}
+loose  share 0.3   asks this/near/other sees 2 of 40 (5%, 1 to 17) {'sees': 2, 'misses': 37, 'stops': 3, 'already yes': 4, 'fooled': 1}
+loose  share 0.1   asks this            sees 0 of 13 (0%, 0 to 23) {'misses': 11, 'fooled': 2}
+loose  share 0.1   asks near            sees 0 of 6 (0%, 0 to 39) {'misses': 6, 'already yes': 1}
+loose  share 0.1   asks other           sees 0 of 1 (0%, 0 to 79) {'misses': 1}
+loose  share 0.1   asks this/near/other sees 0 of 20 (0%, 0 to 16) {'misses': 18, 'already yes': 1, 'fooled': 2}

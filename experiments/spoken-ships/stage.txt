@@ -1,0 +1,37 @@
+1. The same measure on talk days and on quiet days, by stage of the voyage
+                                   days voy. before after  gain (95%)
+whole voyage: talks                             2972  160  1553  1667  +0.071 (+0.017 to +0.128)  p 0.0212
+whole voyage: quiet days                       65834  204 17138 16771  -0.022 (-0.036 to -0.006)  p 0.0061
+whole voyage: far days                         45335  202  9784  9720  -0.007 (-0.028 to +0.014)  p 0.5492
+first year: talks                               1504  154   751   835  +0.106 (+0.025 to +0.180)  p 0.0142
+first year: quiet days                         32489  203  9018  8851  -0.019 (-0.038 to -0.001)  p 0.0469
+first year: far days                           22392  199  5146  5211  +0.013 (-0.011 to +0.038)  p 0.3287
+later: talks                                    1468   96   802   832  +0.037 (-0.042 to +0.117)  p 0.3885
+later: quiet days                              33345  115  8120  7920  -0.025 (-0.047 to -0.004)  p 0.0326
+later: far days                                22943  114  4638  4509  -0.028 (-0.060 to -0.000)  p 0.0664
+days 0 to 90: talks                              332  102    94   113  +0.184 (-0.117 to +0.432)  p 0.2503
+days 0 to 90: quiet days                       10385  194  1794  1863  +0.038 (-0.011 to +0.086)  p 0.1209
+days 0 to 90: far days                          7620  190  1208  1344  +0.107 (+0.056 to +0.161)  p 0.0001
+days 91 to 180: talks                            478  112   250   271  +0.081 (-0.069 to +0.239)  p 0.3005
+days 91 to 180: quiet days                      8488  181  2839  2732  -0.038 (-0.083 to +0.002)  p 0.0552
+days 91 to 180: far days                        5659  163  1556  1526  -0.019 (-0.073 to +0.032)  p 0.4872
+days 181 to 364: talks                           694  107   407   451  +0.103 (-0.016 to +0.208)  p 0.1073
+days 181 to 364: quiet days                    13616  163  4385  4256  -0.030 (-0.064 to +0.003)  p 0.0800
+days 181 to 364: far days                       9113  154  2382  2341  -0.017 (-0.060 to +0.026)  p 0.4372
+second year: talks                               859   89   514   526  +0.023 (-0.062 to +0.111)  p 0.6278
+second year: quiet days                        17268  115  4986  4848  -0.028 (-0.056 to +0.001)  p 0.0615
+second year: far days                          11379  114  2727  2744  +0.006 (-0.034 to +0.043)  p 0.7582
+third year on: talks                             609   55   288   306  +0.061 (-0.126 to +0.244)  p 0.5651
+third year on: quiet days                      16077   72  3134  3072  -0.020 (-0.049 to +0.010)  p 0.2000
+third year on: far days                        11564   71  1911  1765  -0.079 (-0.142 to -0.032)  p 0.0010
+
+2. Talks less days without a ship at the same stage. Those days weighted to the talks' days of the voyage, in steps of 30 days
+   whole voyage    talks +0.071   quiet days -0.026 (-0.044 to -0.009)   difference +0.096 (+0.030 to +0.164), above 0 in 99.8% of draws
+   first 360 days  talks +0.107   quiet days -0.026 (-0.048 to -0.006)   difference +0.133 (+0.045 to +0.217), above 0 in 99.9% of draws
+   later           talks +0.037   quiet days -0.025 (-0.051 to -0.002)   difference +0.062 (-0.028 to +0.152), above 0 in 90.7% of draws
+   whole voyage    talks +0.071   far days -0.011 (-0.032 to +0.011)   difference +0.082 (+0.017 to +0.146), above 0 in 99.6% of draws
+   first 360 days  talks +0.107   far days -0.001 (-0.028 to +0.026)   difference +0.107 (+0.019 to +0.190), above 0 in 99.1% of draws
+   later           talks +0.037   far days -0.022 (-0.056 to +0.010)   difference +0.060 (-0.027 to +0.156), above 0 in 91.0% of draws
+
+3. Is the first year really different from later? Same voyages drawn together
+   gain in the first year less gain later +0.069 (-0.043 to +0.173)
