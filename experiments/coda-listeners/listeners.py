@@ -212,7 +212,7 @@ def first(events):
 
 def one(job):
     recorder, path = job
-    cal = listen.ARRAYS[recorder]
+    cal = listen.array(recorder, path.stem.split(".")[1])
     with np.load(path) as z:
         d, end = z["d"], float(len(z["noise"]))
         body = [bool(length.spacing(z[k].astype(float))[2]) for k in z.files if k.startswith("pulses")]

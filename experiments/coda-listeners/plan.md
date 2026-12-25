@@ -122,3 +122,15 @@ Each question has its own reading. A "yes" to either is a timing link in one mor
 T-2256 found 10 in 100 more in 69% of its trials of this kind.
 
 **The detector does not make a reaction.** We added the 40 loudest codas of the open part to its sound at moments without a coda, each with a made-up echo, and heard everything again. Of 322 hunting whales just before such a moment 55 paused without the coda and 56 with it. The change of pace of the 182 that could be measured moved by 0.0001 ([output](inject.txt), [program](inject.py)).
+
+## Changed on 25 December 2026, 17:10 UTC, before anything of the test part was searched
+
+**Only the vertical of the recorders.** Rules, limits, readings and the order of work stay as they are.
+
+When this plan was written, the table of whale minutes had one lean for each recorder, measured on 25 to 40 recordings. Since then @abarsegov found that BLE2018-384 tilted in autumn 2019 ([#2968](https://github.com/DenisSergeevitch/whales2human/pull/2968)), and we measured all leans again on all recordings, for each time in which a recorder leaned the same way ([how](../whale-minutes/place.py), [all numbers](../whale-minutes/lean.txt)). This lander leaned by 3 degrees at first, by 11 from 3 October 2019, by 18 from 28 October and by 24 from 5 November. A second recorder confirms the last two within 4 degrees.
+
+**Why it matters here.** Rule 5 takes nobody from the bearing of the caller, because an echo off the surface has the bearing of its whale. With a vertical that is wrong by 15 degrees it has not. Then the echo of the caller itself could pass for a listener, and it falls silent when the caller stops hunting to make a coda: a reaction that nobody made.
+
+So [listeners.py](listeners.py) now asks for the vertical of the day, one line. The tables with the pulses of the hunting whales, rule 4, were made with the vertical of before. It decides there only which clicks are taken for echoes.
+
+**The open part hardly changes:** 189 codas in place of 188, 51 by chance, the same two encounters with 68 and 80 codas, 201 pairs in place of 203, 30 bouts in place of 31, and at moved times 12% of the listeners pause and 6% are lost, as before. The second program gets the same verticals.
