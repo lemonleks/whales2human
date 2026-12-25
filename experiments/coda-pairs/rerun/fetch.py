@@ -14,6 +14,12 @@ for h, name, _, u in csv.reader(open(lines), delimiter="\t"):
 
 def one(h):
     path = D / names[h][0]
+    if path.is_file() and o.digest(path) == h:
+        for n in names[h][1:]:
+            (D / n).parent.mkdir(parents=True, exist_ok=True)
+            if not (D / n).exists():
+                os.link(path, D / n)
+        return h, "", 0
     for wait in (0, 20, 90):
         time.sleep(wait)
         try:

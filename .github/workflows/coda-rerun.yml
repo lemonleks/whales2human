@@ -19,7 +19,7 @@ jobs:
           grep -v archive.org experiments/coda-pairs/rerun/inputs.tsv > /tmp/inputs.tsv
           mkdir -p inputs/D inputs/fixed && python experiments/coda-pairs/rerun/fetch.py /tmp/inputs.tsv inputs/D inputs/fixed && du -sh inputs
       - uses: actions/cache/save@v4
-        with: { path: inputs, key: "coda-rerun-1" }
+        with: { path: inputs, key: "coda-rerun-2" }
   run:
     needs: inputs
     runs-on: ubuntu-latest
@@ -37,9 +37,10 @@ jobs:
           pip install -q uv && uv venv -q --python-preference only-managed -p 3.12 "$HOME/venv"
           uv pip install -q -p "$HOME/venv" numpy==2.2.6 scipy==1.18.1 pandas==3.1.2 scikit-learn==1.10.0 statsmodels==0.15.0 matplotlib==3.11.2 networkx==3.7 h5py==3.16.0 openpyxl==3.1.5 xlrd==2.0.2 soundfile==0.14.0 formulaic==1.2.2
       - uses: actions/cache/restore@v4
-        with: { path: inputs, key: "coda-rerun-1", fail-on-cache-miss: true }
+        with: { path: inputs, key: "coda-rerun-2", fail-on-cache-miss: true }
       - name: Run without a network
         run: |
+          sudo apt-get install -yqq ffmpeg > /dev/null
           df -h / /mnt; W=$HOME/w; if [ "$(df --output=avail /mnt | tail -1)" -gt "$(df --output=avail / | tail -1)" ]; then sudo mkdir -p /mnt/work && sudo chown "$USER" /mnt/work && W=/mnt/work/w; fi
           sudo unshare -n sudo -u "$USER" "$HOME/venv/bin/python" experiments/coda-pairs/rerun/shard.py "$W" inputs/D inputs/fixed ${{ matrix.part }} 10 3
           mkdir out && cp -r "$W/runs" "$W/changed.json" "$W/inputs.json" out/ && tar -czf runs-${{ matrix.part }}.tar.gz out && ls -l runs-*
