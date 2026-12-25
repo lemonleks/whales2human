@@ -1,0 +1,7 @@
+{'A': (2649, 'clicks', 22.8, 'dB'), 'B': (4440, 'clicks', 22.3, 'dB')}
+15.0 dB, stops: 16 copies. Stop within 150 s of the end 14, earlier 2, later 0, goes on 0, never heard 0. Classes: real 16, goes on 0, late 0, cannot tell 0
+15.0 dB, runs: 16 copies. Stop within 150 s of the end 0, earlier 0, later 1, goes on 15, never heard 0. Classes: real 0, goes on 14, late 0, cannot tell 2
+15.0 dB, neighbor: 11 copies. Stop within 150 s of the end 1, earlier 0, later 0, goes on 10, never heard 0. Classes: real 1, goes on 9, late 0, cannot tell 1
+21.5 dB, stops: 16 copies. Stop within 150 s of the end 16, earlier 0, later 0, goes on 0, never heard 0. Classes: real 16, goes on 0, late 0, cannot tell 0
+21.5 dB, runs: 16 copies. Stop within 150 s of the end 0, earlier 0, later 0, goes on 16, never heard 0. Classes: real 0, goes on 16, late 0, cannot tell 0
+21.5 dB, neighbor: 21 copies. Stop within 150 s of the end 0, earlier 0, later 1, goes on 20, never heard 0. Classes: real 0, goes on 20, late 0, cannot tell 1

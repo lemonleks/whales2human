@@ -1,0 +1,190 @@
+early and late pulses passed
+081356 named unique close isolated 381 381 380 364
+081356 b 384 step 8
+n geometry full late early follow then fixed strongLate strongEarly neither 364 218 358 54 88 0 87 53 40 81 243
+lower angle min median max 24.154 24.775 24.964
+late 94 Ali scene3 3.0 base full+ late+ early+ full- late- early-
+  -4.23714 -45.22742 -41.44865
+  3.77482 -53.23158 -57.44406
+  2.99937 -53.16305 -57.05848
+  -4.22540 -45.90874 -41.53197
+  -12.23569 -37.22509 -25.45129
+  -12.21818 -37.90328 -25.54300
+  -5.00505 -45.15378 -41.05494
+early 14 Ali scene1 1.0 base full+ late+ early+ full- late- early-
+  -5.72640 -44.81247 -39.50697
+  2.26995 -52.81936 -55.51534
+  -5.42761 -44.67291 -39.63835
+  1.65166 -52.17021 -55.48313
+  -13.72575 -36.82246 -23.50982
+  -6.28290 -44.16552 -39.51568
+  -13.44178 -36.67506 -23.65835
+neither 12 Ali scene1 1.0 base full+ late+ early+ full- late- early-
+  -5.70573 -46.43459 -39.53110
+  2.31023 -54.43463 -55.52627
+  -5.76063 -45.95365 -39.96389
+  2.31969 -53.11719 -56.06325
+  -13.70089 -38.43673 -23.53537
+  -5.66114 -45.11911 -40.08323
+  -13.73651 -37.95903 -23.99028
+no_scene 4.0 Daren 3 0 0
+scene1 1.0 Ali 67 0 44
+scene2 2.0 Ali 29 0 0
+scene3 3.0 Ali 84 31 0
+scene3 4.0 Daren 50 5 9
+scene4 5.0 Daren 102 0 28
+scene4 6.0 Ali 29 4 0
+min late excluding scene 4
+fixed all, primary late 39 35
+other all, primary late 73 40
+sham all, primary late 290 40
+tail all, primary late 98 39
+front all, primary late 157 0
+front moved all, primary late 207 40
+tail frozen all, primary late 89 38
+front frozen all, primary late 146 0
+joint 35 front moved 35 rows 94 95 96 97 102 104 105 110 112 113 115 117 118 122 124 125 127 131 133 135 137 139 141 143 147 185 189 199 212 217 221 224 246 254 256
+first joint 94 scene3 3.0
+base
+  -4.23714 -45.22742 -41.44865
+main
+  3.77482 -53.23158 -57.44406
+  2.99937 -53.16305 -57.05848
+  -4.22540 -45.90874 -41.53197
+  -12.23569 -37.22509 -25.45129
+  -12.21818 -37.90328 -25.54300
+  -5.00505 -45.15378 -41.05494
+fixed
+  3.77878 -53.23172 -57.43911
+  2.96983 -53.13930 -57.51796
+  -4.20893 -45.97736 -41.35843
+  -12.23173 -37.22508 -25.42622
+  -12.20435 -37.96139 -25.34296
+  -5.04721 -45.12921 -41.50834
+other
+  3.77482 -37.22509 -41.44557
+  2.99937 -37.90328 -41.30597
+  -4.22540 -45.15378 -41.25367
+  -12.23569 -53.23158 -41.45238
+  -12.21818 -53.16305 -41.28223
+  -5.00505 -45.90874 -41.30878
+sham
+  -4.32073 -45.25187 -41.30597
+  -4.25171 -45.22206 -41.28223
+tail front frozen_tail frozen_front
+  -4.62797 -45.33467 -41.40958
+  -0.70202 -41.51168 -40.94584
+  -4.53655 -45.29204 -41.44284
+  -0.49714 -41.55502 -41.18757
+unrestricted
+n geometry full late early follow then fixed strongLate strongEarly neither 381 226 375 60 90 0 89 59 42 82 257
+lower angle min median max 24.154 24.775 24.964
+081356 b 256 step 8
+n geometry full late early follow then fixed strongLate strongEarly neither 364 187 358 66 71 0 71 66 47 65 252
+lower angle min median max 24.270 24.773 25.038
+081356 b 512 step 8
+n geometry full late early follow then fixed strongLate strongEarly neither 364 206 358 23 114 0 114 25 21 106 237
+lower angle min median max 24.017 24.385 24.918
+081356 b 768 step 8
+n geometry full late early follow then fixed strongLate strongEarly neither 364 265 358 1 248 0 250 1 1 211 152
+lower angle min median max 24.828 24.828 24.828
+081356 b 384 step 4
+n geometry full late early follow then fixed strongLate strongEarly neither 364 276 361 71 102 0 102 71 71 102 191
+lower angle min median max 11.734 12.129 12.378
+081356 b 384 step 12
+n geometry full late early follow then fixed strongLate strongEarly neither 364 100 357 48 94 0 94 50 20 47 297
+lower angle min median max 37.205 37.673 37.798
+085452 named unique close isolated 256 256 245 242
+085452 b 384 step 8
+n geometry full late early follow then fixed strongLate strongEarly neither 242 123 236 7 7 0 7 5 5 7 230
+lower angle min median max 24.111 24.329 24.616
+late 1462 Ali scene8 8.0 base full+ late+ early+ full- late- early-
+  -6.98545 -36.62036 -29.49281
+  1.19099 -44.62301 -45.52232
+  0.90828 -44.71598 -45.22984
+  -6.75465 -37.16629 -29.46126
+  -14.97850 -28.62289 -13.49505
+  -14.76237 -29.15083 -13.45156
+  -7.48090 -36.69359 -29.21246
+early 1379 Daren scene8 9.0 base full+ late+ early+ full- late- early-
+  1.43151 -27.84119 -27.11193
+  9.44633 -35.85745 -43.10967
+  1.38066 -28.03028 -28.04492
+  9.63918 -35.99012 -43.49746
+  -6.56624 -19.87237 -11.12116
+  1.62222 -27.97250 -27.65415
+  -6.62108 -20.01987 -11.98841
+neither 1343 Daren scene8 9.0 base full+ late+ early+ full- late- early-
+  -4.59324 -35.19906 -32.44634
+  3.65303 -43.21414 -48.47647
+  -4.17449 -34.01101 -32.34455
+  3.77012 -42.03028 -47.96522
+  -12.46903 -27.21562 -16.40825
+  -4.18370 -34.03068 -31.92030
+  -12.26239 -26.02890 -16.41687
+scene7 7.0 Ali 66 0 0
+scene8 8.0 Ali 62 4 2
+scene8 9.0 Daren 38 0 4
+scene9 10.0 Daren 56 1 0
+scene9 11.0 Ali 20 0 1
+min late excluding scene 1
+fixed all, primary late 6 4
+other all, primary late 10 5
+sham all, primary late 150 4
+tail all, primary late 27 5
+front all, primary late 29 0
+front moved all, primary late 213 5
+tail frozen all, primary late 25 4
+front frozen all, primary late 29 0
+joint 4 front moved 4 rows 1462 1463 1464 1469
+first joint 1462 scene8 8.0
+base
+  -6.98545 -36.62036 -29.49281
+main
+  1.19099 -44.62301 -45.52232
+  0.90828 -44.71598 -45.22984
+  -6.75465 -37.16629 -29.46126
+  -14.97850 -28.62289 -13.49505
+  -14.76237 -29.15083 -13.45156
+  -7.48090 -36.69359 -29.21246
+fixed
+  1.21218 -44.60621 -45.50636
+  0.91447 -44.78181 -45.21850
+  -6.89150 -37.15003 -29.07935
+  -14.97199 -28.61284 -13.51586
+  -14.88408 -29.12834 -13.07488
+  -7.53807 -36.78024 -29.22431
+other
+  1.19099 -28.62289 -29.52978
+  0.90828 -29.15083 -29.59245
+  -6.75465 -36.69359 -29.41624
+  -14.97850 -44.62301 -29.49025
+  -14.76237 -44.71598 -29.42967
+  -7.48090 -37.16629 -29.57761
+sham
+  -6.77842 -36.74855 -29.59245
+  -6.63896 -36.59099 -29.42967
+tail front frozen_tail frozen_front
+  -6.94866 -36.82068 -29.40911
+  -0.13141 -35.60328 -32.11807
+  -7.05203 -36.83590 -29.23824
+  0.04531 -35.70406 -33.42508
+unrestricted
+n geometry full late early follow then fixed strongLate strongEarly neither 256 134 250 7 12 0 12 5 5 12 239
+lower angle min median max 24.111 24.329 24.616
+scene7 isolated
+n geometry full late early follow then fixed strongLate strongEarly neither 66 32 66 0 0 0 0 0 0 0 66
+085452 b 256 step 8
+n geometry full late early follow then fixed strongLate strongEarly neither 242 113 236 8 2 0 2 10 8 2 232
+lower angle min median max 23.620 24.304 24.803
+085452 b 512 step 8
+n geometry full late early follow then fixed strongLate strongEarly neither 242 137 236 3 15 0 15 3 3 13 226
+lower angle min median max 24.006 24.529 24.664
+085452 b 768 step 8
+n geometry full late early follow then fixed strongLate strongEarly neither 242 192 236 0 61 0 60 0 0 57 185
+085452 b 384 step 4
+n geometry full late early follow then fixed strongLate strongEarly neither 242 184 239 8 11 0 11 10 8 11 223
+lower angle min median max 11.416 12.026 12.204
+085452 b 384 step 12
+n geometry full late early follow then fixed strongLate strongEarly neither 242 78 237 4 7 0 7 4 4 7 231
+lower angle min median max 36.615 36.981 37.123

@@ -1,0 +1,55 @@
+                                              pairs dates weeks   alike  other   excess  95% range
+1. Is the ceiling low because time passes, or because of the place?
+same place, starts within 15 min                160   103    80    34.1    24.4    +9.7    +2.0 to +17.5
+same place, 15 to 60 min                         59    43    36    34.1    25.6    +8.5    -2.9 to +21.4
+same place, 60 to 120 min                         9     8     7    18.8    18.1    +0.6   -17.9 to +26.5
+same place, others met within 5 km of it         42    23    21    31.3    17.9   +13.4    -2.6 to +30.7
+same place, resting or socialising or not       228   130    98    59.2    52.1    +7.1    +0.2 to +13.9
+near, others from near pairs only               534   128    75    22.4    27.0    -4.6    -9.2 to  +0.0
+near, others met within 5 km of each place      152    42    25    20.5    21.4    -1.0    -8.8 to  +8.2
+
+2. One firm with itself: two different trips on one day
+one firm, two trips, under 1 km, within 2 h      12     8     7    62.5    44.2   +18.3    -5.6 to +45.9
+one firm, two trips, 3 to 30 km, within 2 h      16     8     8    78.1    47.4   +30.7    +6.8 to +57.1
+one firm, morning and afternoon, 3 to 8 h      3939   474   186    51.8    44.4    +7.5    +4.4 to +10.5
+one trip, two encounters                       2018   346   137    66.6    43.5   +23.1   +19.4 to +26.8
+
+3. Does the sea change what is written? Share of each state, rough minus calm, within firm and month
+   foraging      -1.0 points (-4.1 to +2.1), 110 firm-months
+   travelling    +4.0 points (+0.9 to +6.9), 110 firm-months
+   resting       -2.5 points (-4.6 to -0.5), 110 firm-months
+   socialising   -0.5 points (-2.5 to +1.6), 110 firm-months
+
+4. Counted in other ways: every pair weighs the same, or every date and pair of firms
+   each pair: same place   +7.5 points (+0.1 to +14.8)
+   each pair: near         -1.6 points (-5.4 to +1.8)
+   each pair: far          +2.1 points (-0.4 to +4.8)
+   each pair: far as a share of same place, 95% range -23 to +156%
+   each date and two firms: same place  +11.1 points (+4.4 to +17.7)
+   each date and two firms: near         -4.3 points (-8.1 to -0.1)
+   each date and two firms: far          +0.7 points (-1.9 to +3.3)
+   each date and two firms: far as a share of same place, 95% range -21 to +35%
+
+5. How much common cause could hide behind crews this bad? 400 made-up tables a row.
+   Share of far days = days on which the whales at both places are in one state by a common cause
+   crew writes the true state in 0.25, common cause 0.00 (both places 0.00): same place   5.0, far   0.3 points; as low as seen (-0.9) in  18.2%; verdict no in  16.0%
+   crew writes the true state in 0.25, common cause 0.30 (both places 0.09): same place   4.9, far   0.7 points; as low as seen (-0.9) in  14.5%; verdict no in  12.2%
+   crew writes the true state in 0.25, common cause 0.40 (both places 0.16): same place   4.9, far   0.9 points; as low as seen (-0.9) in   7.8%; verdict no in   8.5%
+   crew writes the true state in 0.25, common cause 0.50 (both places 0.25): same place   4.7, far   1.2 points; as low as seen (-0.9) in   7.8%; verdict no in   6.8%
+   crew writes the true state in 0.25, common cause 0.60 (both places 0.36): same place   4.8, far   1.6 points; as low as seen (-0.9) in   3.5%; verdict no in   7.0%
+   crew writes the true state in 0.25, common cause 0.70 (both places 0.49): same place   4.8, far   2.2 points; as low as seen (-0.9) in   1.5%; verdict no in   3.2%
+   crew writes the true state in 0.25, common cause 1.00 (both places 1.00): same place   4.7, far   4.3 points; as low as seen (-0.9) in   0.0%; verdict no in   0.0%
+   crew writes the true state in 0.35, common cause 0.00 (both places 0.00): same place   9.1, far   0.4 points; as low as seen (-0.9) in  18.0%; verdict no in  44.8%
+   crew writes the true state in 0.35, common cause 0.30 (both places 0.09): same place   8.8, far   1.0 points; as low as seen (-0.9) in   9.2%; verdict no in  27.0%
+   crew writes the true state in 0.35, common cause 0.40 (both places 0.16): same place   8.8, far   1.5 points; as low as seen (-0.9) in   3.8%; verdict no in  21.2%
+   crew writes the true state in 0.35, common cause 0.50 (both places 0.25): same place   8.8, far   2.3 points; as low as seen (-0.9) in   2.8%; verdict no in  12.0%
+   crew writes the true state in 0.35, common cause 0.60 (both places 0.36): same place   8.7, far   3.2 points; as low as seen (-0.9) in   0.0%; verdict no in   3.0%
+   crew writes the true state in 0.35, common cause 0.70 (both places 0.49): same place   8.4, far   4.2 points; as low as seen (-0.9) in   0.0%; verdict no in   1.8%
+   crew writes the true state in 0.35, common cause 1.00 (both places 1.00): same place   8.8, far   8.4 points; as low as seen (-0.9) in   0.0%; verdict no in   0.0%
+   crew writes the true state in 0.42, common cause 0.00 (both places 0.00): same place  13.3, far   0.1 points; as low as seen (-0.9) in  23.2%; verdict no in  75.5%
+   crew writes the true state in 0.42, common cause 0.30 (both places 0.09): same place  12.7, far   1.3 points; as low as seen (-0.9) in   6.2%; verdict no in  43.0%
+   crew writes the true state in 0.42, common cause 0.40 (both places 0.16): same place  12.5, far   2.1 points; as low as seen (-0.9) in   2.5%; verdict no in  28.2%
+   crew writes the true state in 0.42, common cause 0.50 (both places 0.25): same place  12.8, far   3.2 points; as low as seen (-0.9) in   0.5%; verdict no in  10.0%
+   crew writes the true state in 0.42, common cause 0.60 (both places 0.36): same place  12.5, far   4.4 points; as low as seen (-0.9) in   0.0%; verdict no in   2.5%
+   crew writes the true state in 0.42, common cause 0.70 (both places 0.49): same place  12.5, far   6.0 points; as low as seen (-0.9) in   0.0%; verdict no in   0.2%
+   crew writes the true state in 0.42, common cause 1.00 (both places 1.00): same place  11.9, far  11.9 points; as low as seen (-0.9) in   0.0%; verdict no in   0.0%

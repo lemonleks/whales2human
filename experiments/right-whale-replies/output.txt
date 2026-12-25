@@ -1,0 +1,32 @@
+calls 2750 | published count 358, phi 0.320
+1 linked 282
+2 backwards 196, difference 86
+3 noise slope 0.13, error 0.21, 95% range -0.29 to 0.54
+4 decay without the lower limit 0.110 (median answer time 6.3 min), 2 x gain over .151: 50.4 | 0.5: -273.2 0.25: -90.8 0.151: 0.0 0.11: 25.2 0.075: 18.9 0.04: -79.4 0.02: -282.2
+matched bays without answers: shared activity variance 0.87, memory 45 min, reach 12 km
+   linked              5.31 (0.04 to 29.30)   real 282.20, reached in 0 of 100
+   difference         -3.77 (-41.96 to 14.27)   real 85.78, reached in 0 of 100
+   published count   163.56 (140.59 to 189.58)   real 358.16, reached in 0 of 100
+   calls            2742.65 (2484.90 to 3026.60)   real 2750.00, reached in 50 of 100
+   day 1: calls  462  linked forwards  46.0  backwards  32.9
+   day 2: calls  328  linked forwards  36.6  backwards  24.9
+   day 3: calls  389  linked forwards  40.3  backwards  28.6
+   day 4: calls  233  linked forwards  21.7  backwards  15.6
+   day 5: calls  311  linked forwards  28.6  backwards  19.2
+   day 6: calls  233  linked forwards  19.2  backwards  14.5
+   day 7: calls  217  linked forwards  24.0  backwards  15.4
+   day 8: calls  337  linked forwards  37.9  backwards  27.3
+   day 9: calls  240  linked forwards  27.9  backwards  18.1
+   recorder 1: calls  402  linked forwards  23.4  backwards  19.1
+   recorder 2: calls  204  linked forwards  21.8  backwards  15.9
+   recorder 3: calls  212  linked forwards  24.1  backwards  16.7
+   recorder 4: calls  413  linked forwards  28.8  backwards  17.6
+   recorder 5: calls  413  linked forwards  27.1  backwards  19.5
+   recorder 6: calls  122  linked forwards  44.2  backwards  23.8
+   recorder 7: calls  184  linked forwards  48.9  backwards  33.1
+   recorder 8: calls  440  linked forwards  19.1  backwards  16.9
+   recorder 9: calls  165  linked forwards  23.1  backwards  18.3
+   recorder 10: calls  195  linked forwards  21.6  backwards  15.4
+difference by day: mean 9.5, 95% range of the sum 67 to 105
+pairs at neighbours closer than the travel time of sound (cannot be answers): 0, in matched bays 39.7 (26 to 57)
+calls with a call at a neighbour in the 5 minutes before: 1288 of 2750

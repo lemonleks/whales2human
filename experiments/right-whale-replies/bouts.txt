@@ -1,0 +1,23 @@
+bouts with gaps under 5 min, 5 min looked at: real: 1651 bouts, neighbours' calls before 1341, after 1325, difference 16
+     answers as published, local tide 60 min 8 km         difference   29 (  -4 to   62)
+     nobody answers, local tide 60 min 8 km               difference   -1 ( -30 to   29)
+     nobody answers, sudden shared bursts 60 min 8 km     difference    9 ( -24 to   43)
+     one whale, 40% of calls missed at random             difference   -1 ( -28 to   24)
+bouts with gaps under 10 min, 5 min looked at: real: 1204 bouts, neighbours' calls before 895, after 890, difference 5
+     answers as published, local tide 60 min 8 km         difference   33 (  -1 to   65)
+     nobody answers, local tide 60 min 8 km               difference    0 ( -36 to   32)
+     nobody answers, sudden shared bursts 60 min 8 km     difference   12 ( -19 to   49)
+     one whale, 40% of calls missed at random             difference   -2 ( -27 to   28)
+bouts with gaps under 10 min, 10 min looked at: real: 1204 bouts, neighbours' calls before 1785, after 1748, difference 37
+     answers as published, local tide 60 min 8 km         difference   70 (  19 to  129)
+     nobody answers, local tide 60 min 8 km               difference   -3 ( -51 to   50)
+     nobody answers, sudden shared bursts 60 min 8 km     difference   18 ( -46 to   81)
+     one whale, 40% of calls missed at random             difference   -3 ( -51 to   46)
+bouts with gaps under 20 min, 10 min looked at: real: 867 bouts, neighbours' calls before 1195, after 1184, difference 11
+     answers as published, local tide 60 min 8 km         difference   74 (  17 to  132)
+     nobody answers, local tide 60 min 8 km               difference   -2 ( -55 to   49)
+     nobody answers, sudden shared bursts 60 min 8 km     difference   24 ( -48 to   93)
+     one whale, 40% of calls missed at random             difference   -2 ( -54 to   46)
+links up to 8 km: difference in bays with answers 29 (8 to 55), one whale -3 (-21 to 20), real 13
+links up to 10 km: difference in bays with answers 118 (51 to 191), one whale -10 (-69 to 32), real 86
+links up to 12 km: difference in bays with answers 126 (50 to 198), one whale -12 (-98 to 42), real 109

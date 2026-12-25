@@ -1,0 +1,14 @@
+400 made-up sets a row; answers: yes / fewer, perhaps hidden / no / undecided
+nothing: 0.00 / 0.01 / 0.70 / 0.29 | starts 76, missing -0.001 (sd 0.087), quiet hours -0.005, mirror -0.005, range above 0 0.04
+boats come where whales are few: 0.03 / 0.00 / 0.02 / 0.95 | starts 74, missing +0.222 (sd 0.074), quiet hours +0.204, mirror +0.237, range above 0 0.84
+noise hides half of the minutes while it lasts: 0.03 / 0.55 / 0.03 / 0.39 | starts 75, missing +0.198 (sd 0.074), quiet hours -0.015, mirror -0.033, range above 0 0.71
+noise hides all while it lasts: 0.03 / 0.90 / 0.00 / 0.07 | starts 75, missing +0.416 (sd 0.071), quiet hours +0.002, mirror -0.046, range above 0 1.00
+12% of minutes gone for 4 h: 0.14 / 0.07 / 0.17 / 0.61 | starts 76, missing +0.117 (sd 0.073), quiet hours +0.116, mirror -0.008, range above 0 0.33
+20% of minutes gone for 4 h: 0.46 / 0.17 / 0.03 / 0.34 | starts 75, missing +0.197 (sd 0.067), quiet hours +0.201, mirror -0.029, range above 0 0.80
+23% of minutes gone for 4 h: 0.64 / 0.10 / 0.00 / 0.26 | starts 75, missing +0.226 (sd 0.065), quiet hours +0.223, mirror -0.022, range above 0 0.88
+30% of minutes gone for 4 h: 0.91 / 0.06 / 0.00 / 0.03 | starts 75, missing +0.295 (sd 0.057), quiet hours +0.297, mirror -0.042, range above 0 0.99
+40% of minutes gone for 4 h: 1.00 / 0.00 / 0.00 / 0.00 | starts 75, missing +0.397 (sd 0.048), quiet hours +0.397, mirror -0.051, range above 0 1.00
+all silent for 4 h after 20% of starts: 0.30 / 0.15 / 0.03 / 0.52 | starts 75, missing +0.199 (sd 0.090), quiet hours +0.192, mirror -0.017, range above 0 0.60
+all silent for 4 h after 30% of starts: 0.67 / 0.13 / 0.01 / 0.20 | starts 75, missing +0.306 (sd 0.090), quiet hours +0.303, mirror -0.013, range above 0 0.91
+all silent for 4 h after 40% of starts: 0.86 / 0.09 / 0.00 / 0.05 | starts 75, missing +0.396 (sd 0.087), quiet hours +0.391, mirror -0.020, range above 0 0.98
+all silent for 1 h after every start: 0.00 / 0.00 / 0.01 / 0.99 | starts 75, missing +0.219 (sd 0.073), quiet hours +0.118, mirror +nan, range above 0 0.82

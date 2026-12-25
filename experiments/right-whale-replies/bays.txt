@@ -1,0 +1,3 @@
+answers as published, bay-wide tide              20 bays, one start: linked 223, difference 142, "stands" 100% | best of 13: linked 224, difference 147, "stands" 100% | moved by more than 5 in 35% of bays, largest move 39
+answers as published, local tide 60 min 8 km     20 bays, one start: linked 207, difference 113, "stands" 85% | best of 13: linked 210, difference 116, "stands" 90% | moved by more than 5 in 25% of bays, largest move 34
+one whale, 40% of calls missed at random         20 bays, one start: linked 177, difference 1, "stands" 5% | best of 13: linked 177, difference 1, "stands" 5% | moved by more than 5 in 0% of bays, largest move 1

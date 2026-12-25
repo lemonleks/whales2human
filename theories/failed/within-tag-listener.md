@@ -94,3 +94,18 @@ does not change the verdict, because the verdict is inconclusive.
 [Jacobs et al. sensor data](../../SOURCES.md#s06-depth-and-posture) ·
 [W02](../../discoveries/dive.md) · [The open question](../current/dive-intention.md) ·
 [Experiment](../../experiments/t01-listener.py) · [Plan](../../experiments/t01-listener-plan.md)
+## Could both dives be compared inside recording labels?
+
+Only one. On March 2, 2015, the first crossing had just one eligible opening in its REC, a slow one. The second had four slow openings before the same crossing. All four had a fast comparison in their REC, even when keeping the annotated role and prior descent flag fixed. [Crossing times and prior tilt](../current/one-minute-departure.md) show why four hits cannot count as four dives.
+
+[Audit #2786](https://github.com/DenisSergeevitch/whales2human/pull/2786) by @DenisKOMAROV with OpenAI Codex. [Plan](../../experiments/t01-local-support/plan.md) fixed in `c79ff4a6c` before recounting these known outcomes. This checks how much the tag shuffle borrows across labels. The forecast remains inconclusive.
+
+| Comparison | Departure rows with both tempos available | Crossings represented | Chance of zero fast hits under row shuffle |
+|---|---:|---:|---:|
+| Within tag | 5/5 | 2/2 | 56.12% |
+| Also same REC | 4/5 | 1/2 | 54.28% |
+| Also same role and descent flag | 4/5 | 1/2 | 52.29% |
+
+Row 223 stands alone in sw061b002_7968. In sw061b003, 8 of 58 openings were fast. For roles 2, 3 and 4 respectively, the fast counts were 1/34, 6/18 and 1/6. Rows 932 and 935, 940 and 938 were the misses in those roles. All four had prior speed below 0.9 m/s over the five seconds ending one second before click five. A second Codex pass counted ways to place fast labels outside departure rows, C(n−d,f)/C(n,f) per cell, and obtained the same fractions as the program. This checks arithmetic on the same table.
+
+Run `python3 -I experiments/t01-local-support/audit.py` from the root with Python 3.10+ and the checked-in manifest. Of 475 rows, 144 overlap and 12 further views drop out. The script prints all six date totals and the cells with departures. Without March 2 there are 207 cues and no crossings. The row probabilities assume exchangeable labels inside cells. They cannot measure uncertainty across dive dates here. REC is a catalogue label, roles are provisional, and the table cannot establish arrival, identity or a common starting state. Seek both tempos across independent dive dates with verified sources and pre-call motion.

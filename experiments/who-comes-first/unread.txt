@@ -1,0 +1,10 @@
+24151 trains, 5507 with a clear size
+Small whales in 10.4% of the hours and large ones in 2.9% with the sizes filled in
+0% of the large whales come 2 to 8 h after a small one: lead -0.01, seen in 3%
+10% of the large whales come 2 to 8 h after a small one: lead +0.04, seen in 16%
+20% of the large whales come 2 to 8 h after a small one: lead +0.08, seen in 45%
+30% of the large whales come 2 to 8 h after a small one: lead +0.12, seen in 81%
+40% of the large whales come 2 to 8 h after a small one: lead +0.15, seen in 91%
+50% of the large whales come 2 to 8 h after a small one: lead +0.17, seen in 100%
+70% of the large whales come 2 to 8 h after a small one: lead +0.22, seen in 100%
+100% of the large whales come 2 to 8 h after a small one: lead +0.27, seen in 100%

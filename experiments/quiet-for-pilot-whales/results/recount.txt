@@ -1,0 +1,69 @@
+1. Counts from the plan's text
+  pilot whale visits kept 1552, common dolphin visits kept 903, deployments 5
+  pilot whales    after   scored  752  heard 0.215  expected 0.282  missing +0.238
+  pilot whales    mirror  scored  712  heard 0.245  expected 0.270  missing +0.095
+  common dolphins after   scored  370  heard 0.252  expected 0.227  missing -0.107
+  common dolphins mirror  scored  393  heard 0.281  expected 0.209  missing -0.345
+2. The planned comparison, own weekly draws, stretched by 1.25
+  pilot whales, after                                  +0.238 (+0.140 to +0.326); 5% point +0.158
+  pilot whales, mirror                                 +0.095 (-0.005 to +0.194); 5% point +0.011
+  pilot whales, after minus mirror                     +0.143 (+0.033 to +0.253); 5% point +0.049
+  pilot whales, after, alike                           +0.222 (+0.117 to +0.320); 5% point +0.137
+  common dolphins, after, alike                        -0.096 (-0.241 to +0.046); 5% point -0.218
+  alike, pilot whales minus dolphins                   +0.318 (+0.163 to +0.474); 5% point +0.190
+  common dolphins, mirror, alike                       -0.345 (-0.543 to -0.155); 5% point -0.509
+  dolphins, after minus mirror, alike                  +0.249 (+0.006 to +0.495); 5% point +0.051
+  without one deployment: +0.291 +0.221 +0.237 +0.226 +0.210
+3. The withdrawal check: visits pretended some days off
+  -3 days: scored 650, missing +0.187, mirror +0.066; with real pilot whales inside 75 min: 0.56
+  -2 days: scored 675, missing +0.132, mirror +0.099; with real pilot whales inside 75 min: 0.60
+  -1 days: scored 685, missing +0.163, mirror +0.136; with real pilot whales inside 75 min: 0.65
+  +1 days: scored 672, missing +0.173, mirror +0.156; with real pilot whales inside 75 min: 0.64
+  +2 days: scored 663, missing +0.129, mirror +0.117; with real pilot whales inside 75 min: 0.59
+  +3 days: scored 690, missing +0.136, mirror +0.094; with real pilot whales inside 75 min: 0.57
+  real visits                                          +0.238 (+0.143 to +0.330); 5% point +0.157
+  six shifts together                                  +0.153 (+0.093 to +0.211); 5% point +0.103
+  real minus shifted                                   +0.084 (+0.003 to +0.167); 5% point +0.016
+  scored shifted visits 4035: free of real pilot whales 1598, not free 2437
+  shifted, free of real pilot whales within 75 min     -0.030 (-0.102 to +0.042); 5% point -0.092
+  shifted, real pilot whales within 75 min             +0.273 (+0.197 to +0.340); 5% point +0.212
+  real minus shifted and free                          +0.267 (+0.162 to +0.374); 5% point +0.178
+  shifted mirror                                       +0.111 (+0.047 to +0.175); 5% point +0.056
+  shifted mirror, free                                 -0.044 (-0.117 to +0.024); 5% point -0.106
+  a shifted visit that is free meets the same condition as its comparison times
+4. Comparison times with or without pilot whales
+  after                                                +0.107 (+0.011 to +0.205); 5% point +0.026
+  mirror                                               -0.027 (-0.125 to +0.068); 5% point -0.109
+  after minus mirror                                   +0.134 (+0.016 to +0.254); 5% point +0.038
+5. Is the free shifted group just a different sort of visit? Real loss of the same visits, and wider free margins
+  real visits, weighted by their number of free shifts +0.170 (+0.041 to +0.298); 5% point +0.059
+  the free shifts themselves                           -0.030 (-0.103 to +0.040); 5% point -0.092
+  difference                                           +0.200 (+0.066 to +0.338); 5% point +0.085
+  no real pilot whale within 1.2 h: free, 1598 visits  -0.030 (-0.102 to +0.042); 5% point -0.093
+  no real pilot whale within 1.2 h: not free, 2437 visits +0.273 (+0.202 to +0.340); 5% point +0.212
+  no real pilot whale within 3 h: free, 1142 visits    -0.037 (-0.119 to +0.045); 5% point -0.106
+  no real pilot whale within 3 h: not free, 2893 visits +0.229 (+0.160 to +0.293); 5% point +0.172
+  no real pilot whale within 6 h: free, 721 visits     -0.097 (-0.201 to +0.005); 5% point -0.183
+  no real pilot whale within 6 h: not free, 3314 visits +0.208 (+0.144 to +0.271); 5% point +0.155
+6. Unconditional: share of clean pieces with beaked whales, usual = same clock time 2 to 30 days off, pilot-free (75 min) or any
+  usual any, 15 to 75 min before                       -0.078 (-0.199 to +0.037); 5% point -0.181
+  usual any, 15 to 75 min after                        -0.004 (-0.132 to +0.109); 5% point -0.106
+  usual pilot-free, 15 to 75 min before                +0.065 (-0.053 to +0.172); 5% point -0.031
+  usual pilot-free, 15 to 75 min after                 +0.158 (+0.039 to +0.263); 5% point +0.062
+6b. After against before, each against its usual (check 5 of the author), with either usual
+  usual any: after against before                      +0.069 (-0.025 to +0.155); 5% point -0.012
+  usual pilot-free: after against before               +0.100 (+0.007 to +0.191); 5% point +0.021
+6c. Pretended visits on real pilot whales: where are the real clicks, against the scored hour (pieces 4 to 15 after the pretended end)?
+  none from 90 min before to 90 min after the hour: 1608 visits -0.020 (-0.091 to +0.051); 5% point -0.079
+  only in the 90 min before the hour: 429 visits       +0.286 (+0.141 to +0.425); 5% point +0.161
+  only in the 90 min after the hour: 323 visits        +0.044 (-0.116 to +0.194); 5% point -0.088
+  inside the hour: 1377 visits                         +0.314 (+0.213 to +0.401); 5% point +0.233
+  clicks only before the hour minus clicks only after it +0.242 (+0.071 to +0.411); 5% point +0.099
+7. The shift check in 100 made-up worlds a row: visitor tables moved together by 14 to 1,081 days, then a share of pilot
+   whale visits silence beaked whales from the first click to 75 min after the last. Nothing else links the two.
+   'every visit': the same share of all pilot whale visits falls silent, also the single pieces and those of 6 hours or more
+  0% of kept visits silence: real visits -0.015 sd 0.062 | six shifts -0.017 sd 0.036 | shifts free of pilot whales -0.016 sd 0.043 | shifts on real pilot whales -0.018 sd 0.051
+  25% of kept visits silence: real visits +0.227 sd 0.061 | six shifts +0.028 sd 0.044 | shifts free of pilot whales -0.014 sd 0.038 | shifts on real pilot whales +0.055 sd 0.062
+  35% of kept visits silence: real visits +0.330 sd 0.055 | six shifts +0.051 sd 0.032 | shifts free of pilot whales -0.011 sd 0.040 | shifts on real pilot whales +0.092 sd 0.046
+  25% of every visit silence: real visits +0.217 sd 0.061 | six shifts +0.045 sd 0.040 | shifts free of pilot whales -0.019 sd 0.039 | shifts on real pilot whales +0.089 sd 0.058
+  35% of every visit silence: real visits +0.324 sd 0.055 | six shifts +0.080 sd 0.036 | shifts free of pilot whales -0.017 sd 0.036 | shifts on real pilot whales +0.149 sd 0.055

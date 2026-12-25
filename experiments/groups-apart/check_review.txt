@@ -1,0 +1,92 @@
+rule 1: sperm whale events 7949 kept 7411 {'no single state': 537, 'night clock': 1} years 2009 2020
+entered twice 6 {'same': 264, 'near': 826, 'far': 4577}
+main table: alike, expected, excess by date
+  same                                                             228 pairs  130 dates   98 weeks   33.8   24.3  +9.48 (+3.0 to +16.0)
+  near                                                             716 pairs  174 dates  111 weeks   23.2   28.0  -4.83 (-8.8 to -0.6)
+  far                                                             4119 pairs  352 dates  134 weeks   33.7   34.6  -0.87 (-3.6 to +1.9)
+  same, every pair weighs the same                                 228 pairs  130 dates   98 weeks   33.8   24.3  +7.50 (-0.3 to +14.9)
+  near, every pair weighs the same                                 716 pairs  174 dates  111 weeks   23.2   28.0  -1.59 (-5.5 to +1.8)
+  far, every pair weighs the same                                 4119 pairs  352 dates  134 weeks   33.7   34.6  +2.07 (-0.5 to +4.9)
+
+A. Units: different encounters and trips behind the scored pairs
+  same: 375 encounters, 288 trips, one encounter in up to 6 pairs
+  near: 770 encounters, 439 trips, one encounter in up to 11 pairs
+  far: 2686 encounters, 1254 trips, one encounter in up to 14 pairs
+
+B. Are the crews of the ceiling the crews of the far pairs?
+  same: Picos_de_Aventura+Terra_Azul 69, Seacolors+Terra_Azul 27, Picos_de_Aventura+Seacolors 22, Futurismo_São_Miguel+Picos_de_Aventura 9, Futurismo_São_Miguel+Terra_Azul 9, Horta_Cetaceos+Peter_Whale_Watch 9, Seacolors+Terra_do_Pico 2, AquaAçores+Horta_Cetaceos 1
+  far: Horta_Cetaceos+Terra_Azul 178, Horta_Cetaceos+Seacolors 122, AquaAçores+Terra_Azul 74, Horta_Cetaceos+Picos_de_Aventura 50, AquaAçores+Seacolors 42, Horta_Cetaceos+Terra_do_Pico 42, Peter_Whale_Watch+Seacolors 42, Peter_Whale_Watch+Terra_Azul 36, Espaço_Talassa+Seacolors 26, Espaço_Talassa+Terra_Azul 23, AquaAçores+Terra_do_Pico 22, Horta_Cetaceos+Ocean_Emotion 15, Espaço_Talassa+Picos_de_Aventura 14, Ocean_Emotion+Terra_Azul 13, AquaAçores+Picos_de_Aventura 12, Picos_de_Aventura_-_Terceira+Terra_Azul 12, Peter_Whale_Watch+Picos_de_Aventura 12, Picos_de_Aventura_-_Terceira+Seacolors 11, Ocean_Emotion+Picos_de_Aventura 8, Picos_de_Aventura_-_Terceira+Terra_do_Pico 8, Picos_de_Aventura+Picos_de_Aventura_-_Terceira 6, Horta_Cetaceos+Picos_de_Aventura_-_Terceira 5, Ocean_Emotion+Seacolors 2
+  pairs of firms with both classes: 0
+
+C. Words of each firm (foraging, travelling, resting, socialising, %)
+  Horta_Cetaceos                2654    60    33     2     5
+  Terra_Azul                    1794    29    29    29    14
+  Seacolors                      957    43    29    22     7
+  Picos_de_Aventura              757    28    40    23    10
+  AquaAçores                     546    66    20    12     2
+  Futurismo_São_Miguel           172     2    60    20    17
+  Peter_Whale_Watch              172    69    17     2    12
+  Terra_do_Pico                  161    30    48     9    12
+  Ocean_Emotion                   89    45    22     0    33
+  Espaço_Talassa                  70    71     1    11    16
+  Picos_de_Aventura_-_Terceira    39    10    33    54     3
+
+D. The minus at 3 to 30 km. Same pairs, two comparisons: all waters, and within 5 km of each spot
+  near, compared within 5 km                                       152 pairs   42 dates   25 weeks   20.5   21.4  -0.96 (-9.0 to +9.0)
+  the SAME pairs, planned comparison                               152 pairs   42 dates   25 weeks   20.5   22.7  -2.26 (-10.3 to +7.4)
+  all other near pairs, planned comparison                         564 pairs  154 dates  103 weeks   22.7   28.5  -5.86 (-10.3 to -1.5)
+
+E. Far, by the number of pairs on the date
+  dates with 1 to 3 pairs                                          186 pairs   95 dates   76 weeks   26.7   34.0  -7.36 (-14.1 to +0.1)
+  dates with 4 to 10 pairs                                         920 pairs  143 dates   89 weeks   33.5   33.9  -0.49 (-4.3 to +3.4)
+  dates with 11 to 25 pairs                                       1364 pairs   79 dates   55 weeks   42.4   37.0  +5.41 (+0.7 to +10.5)
+  dates with 26 to 999 pairs                                      1649 pairs   35 dates   24 weeks   34.6   33.6  +1.09 (-3.1 to +6.2)
+   the five dates with most pairs: [176, 93, 84, 72, 71]
+
+F. Far, by pair of firms
+  Horta_Cetaceos + Terra_Azul                                     1120 pairs  178 dates   96 weeks   35.4   32.7  +2.68 (-2.0 to +7.1)
+  Horta_Cetaceos + Seacolors                                      1118 pairs  122 dates   55 weeks   36.0   36.6  -0.58 (-6.5 to +4.7)
+  Peter_Whale_Watch + Seacolors                                    300 pairs   42 dates   14 weeks   26.5   31.8  -5.30 (-14.1 to +5.0)
+  Horta_Cetaceos + Picos_de_Aventura                               290 pairs   50 dates   34 weeks   31.9   30.1  +1.82 (-5.5 to +11.7)
+  Horta_Cetaceos + Terra_do_Pico                                   270 pairs   42 dates   14 weeks   28.5   36.4  -7.85 (-20.2 to +1.4)
+  AquaAçores + Terra_Azul                                          174 pairs   74 dates   34 weeks   45.3   37.5  +7.80 (-3.6 to +19.0)
+
+G. Same place, by pair of firms
+  Picos_de_Aventura + Terra_Azul                                    97 pairs   69 dates   58 weeks   34.4   21.4 +13.02 (+3.7 to +22.7)
+  Seacolors + Terra_Azul                                            32 pairs   27 dates   25 weeks   37.0   27.5  +9.54 (-6.6 to +25.8)
+  Picos_de_Aventura + Seacolors                                     30 pairs   22 dates   18 weeks   39.5   25.2 +14.38 (-4.4 to +33.4)
+  Horta_Cetaceos + Peter_Whale_Watch                                26 pairs    9 dates    5 weeks   51.4   26.5 +24.86 (+4.9 to +51.9)
+  Futurismo_São_Miguel + Picos_de_Aventura                          20 pairs    9 dates    6 weeks   38.9   37.4  +1.51 (-18.5 to +19.1)
+
+H. Is the turn from quiet to busy dates more than luck? Firm lists of a year moved against each other, 200 times
+  real: dates with 1 to 3 pairs -7.4, with over 10 pairs +4.1, difference +11.4, all dates -0.9, all pairs +2.1
+  moved, few pairs  : mean -0.3, middle 95% -6.2 to +6.1, as high as real in 197 of 200, as low in 3
+  moved, many pairs : mean -0.2, middle 95% -2.8 to +2.6, as high as real in 0 of 200, as low in 200
+  moved, difference : mean +0.1, middle 95% -6.9 to +6.5, as high as real in 0 of 200, as low in 200
+  moved, all dates  : mean -0.2, middle 95% -2.4 to +2.6, as high as real in 138 of 200, as low in 62
+  moved, all pairs  : mean -0.1, middle 95% -2.2 to +1.8, as high as real in 3 of 200, as low in 197
+
+I. What the busy dates may be. A firm's day with many meetings against its days with few
+  1 to 1 meetings of one firm that day: 998 meetings, foraging 29, travelling 37, resting 20, socialising 15 %
+  2 to 3 meetings of one firm that day: 2422 meetings, foraging 41, travelling 30, resting 18, socialising 11 %
+  4 to 6 meetings of one firm that day: 2242 meetings, foraging 50, travelling 32, resting 13, socialising 6 %
+  7 to 99 meetings of one firm that day: 1749 meetings, foraging 55, travelling 30, resting 9, socialising 6 %
+  far, dates with over 10 pairs                                   3013 pairs  114 dates   62 weeks   40.0   35.9  +4.08 (+0.5 to +8.2)
+  far, dates with 1 to 3 pairs                                     186 pairs   95 dates   76 weeks   26.7   34.0  -7.36 (-14.1 to +0.1)
+  far, over 10 pairs, odd years                                   1780 pairs   62 dates   31 weeks   39.2   35.6  +3.59 (-0.7 to +8.2)
+  far, over 10 pairs, even years                                  1233 pairs   52 dates   31 weeks   41.1   36.4  +4.67 (-1.5 to +11.8)
+  comparison days only with a like number of meetings of that firm (1, 2 to 3, 4 and more):
+  all far                                                         2626 pairs  242 dates   96 weeks   36.4   35.4  +1.05 (-2.5 to +4.8)
+  all far, every pair weighs the same                             2626 pairs  242 dates   96 weeks   36.4   35.4  +2.04 (-1.4 to +5.7)
+  dates with over 10 pairs                                        1982 pairs  100 dates   52 weeks   39.2   37.5  +1.63 (-2.8 to +5.9)
+  dates with 1 to 3 pairs                                           71 pairs   39 dates   32 weeks   29.9   32.5  -2.58 (-15.9 to +11.9)
+  the same pairs with the planned comparison:
+  all far                                                         2626 pairs  242 dates   96 weeks   36.4   35.2  +1.19 (-2.1 to +4.8)
+  all far, every pair weighs the same                             2626 pairs  242 dates   96 weeks   36.4   35.2  +2.85 (-0.6 to +6.4)
+  dates with over 10 pairs                                        1982 pairs  100 dates   52 weeks   39.2   36.8  +2.36 (-2.1 to +6.8)
+  all pairs the same, without the date with most pairs            3943 pairs  351 dates  134 weeks   33.7   34.6  +1.87 (-0.7 to +4.8)
+  Horta Cetaceos is in 2870 of 4119 far pairs and 28 of 228 same-place pairs
+
+J. Picos de Aventura on Sao Miguel and on Terceira are one company (data paper, doi 10.3897/BDJ.11.e106991, Table 1)
+  far pairs of this company with itself                             15 pairs    6 dates    5 weeks   16.7   32.9 -16.20 (-40.6 to +4.2)
+  far without them                                                4104 pairs  352 dates  134 weeks   33.8   34.6  -0.85 (-3.6 to +1.9)

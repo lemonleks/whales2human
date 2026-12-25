@@ -62,12 +62,13 @@ def by_bearing(d, cal, seconds):
 
 def plant(job):
     out, recorder, amar, giver, host, others = job
-    cal = listen.ARRAYS[recorder]
     (d, noise), (e, back) = load(out, recorder, amar, giver), load(out, recorder, amar, host)
+    cal = listen.array(recorder, giver)
     whales = with_height(d, cal, len(noise))
     if len(whales) != 1:
         return None
     own = d[np.isin(d[:, 0], whales[0].astype("f4")) | np.isin(d[:, 0], listen.echoes(d, cal))].copy()
+    cal = listen.array(recorder, host)
     second = np.minimum(own[:, 0].astype(int), len(back) - 1)
     own[:, 1] += own[:, 5] - back[second]
     own[:, 5] = back[second]
@@ -96,11 +97,11 @@ def invent(job):
     out, recorder, amar, stamp = job
     d, noise = load(out, recorder, amar, stamp)
     if not 60 <= len(d) <= listen.MOST:
-        return np.zeros(4, int)
+        return None
     g, dealt, says = np.random.default_rng(int(stamp[9:15])), d.copy(), []
     dealt[:, 0] = np.minimum(d[:, 0] // 20 * 20 + g.uniform(0, 20, len(d)), len(noise) - 0.01)
     for x in d, dealt[np.argsort(dealt[:, 0])]:
-        whales = [t for *_, t in tables.alone(listen.whales(x, listen.ARRAYS[recorder], len(noise)))]
+        whales = [t for *_, t in tables.alone(listen.whales(x, listen.array(recorder, stamp), len(noise)))]
         says += [len(whales), sum(0.5 <= tables.uneven(t, np.median(s)) < 10 for t in whales if len(s := steady(t)) >= pace.LEAST)]
     return np.array(says)
 
@@ -125,9 +126,9 @@ def main(out):
                 jobs.append((out, recorder, about["amar"], giver, host["recording"], int(host["whales"])))
     with multiprocessing.Pool(listen.JOBS) as pool:
         rows = [r for r in pool.imap_unordered(plant, jobs, chunksize=8) if r]
-        dealt = np.array(list(pool.imap_unordered(invent, more, chunksize=8)))
+        dealt = np.array([r for r in pool.imap_unordered(invent, more, chunksize=8) if r is not None])
     print(
-        f"planted: {len({r[:2] for r in rows})} whales of {len({r[0] for r in rows})} recorders, {len(rows)} times. {sum(r[3] is None for r in rows)} times too few of its clicks rose above the background there"
+        f"planted: {len({r[:2] for r in rows})} whales of {len({r[0] for r in rows})} recorders, {len(rows)} times. {sum(r[3] is None for r in rows)} times fewer than 60 steady intervals of it were left there"
     )
     print("whales there | times | in the way of the tables: found, pace within 2% if found, half within | by the bearing alone: the same")
     for a, b in zip(CROWD, (*CROWD[1:], 999)):

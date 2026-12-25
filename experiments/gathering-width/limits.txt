@@ -1,0 +1,6 @@
+plain   near                 median lift 1.04, scatter of its logarithm 0.121, stated error 0.116, lower limit above 1 in 4.7%, upper below 1 in 0.7%, met 248 | real lift 1.43, met 494, reached by 0.7% of trials
+plain   far                  median lift 1.04, scatter of its logarithm 0.104, stated error 0.104, lower limit above 1 in 6.7%, upper below 1 in 1.0%, met 249 | real lift 1.23, met 334, reached by 4.3% of trials
+plain   0-200 km, 4-7 days   median lift 1.05, scatter of its logarithm 0.054, stated error 0.052, lower limit above 1 in 11.7%, upper below 1 in 0.3%, met 1866 | real lift 1.05, met 2508, reached by 49.7% of trials
+patchy  near                 median lift 1.09, scatter of its logarithm 0.088, stated error 0.075, lower limit above 1 in 23.7%, upper below 1 in 0.0%, met 679 | real lift 1.43, met 494, reached by 1.0% of trials
+patchy  far                  median lift 1.09, scatter of its logarithm 0.080, stated error 0.071, lower limit above 1 in 23.0%, upper below 1 in 0.0%, met 643 | real lift 1.23, met 334, reached by 6.3% of trials
+patchy  0-200 km, 4-7 days   median lift 1.10, scatter of its logarithm 0.058, stated error 0.045, lower limit above 1 in 49.7%, upper below 1 in 0.0%, met 4920 | real lift 1.05, met 2508, reached by 82.7% of trials

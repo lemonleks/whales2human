@@ -1,0 +1,7 @@
+40 weeks, likeness +0.30. Second sample 14 weeks, +0.24
+   6 weeks: alone 62%, with the second sample 49% | without a common course: alone 8%, with the second sample 13%
+   8 weeks: alone 68%, with the second sample 63% | without a common course: alone 8%, with the second sample 14%
+  10 weeks: alone 70%, with the second sample 73% | without a common course: alone 6%, with the second sample 15%
+  12 weeks: alone 71%, with the second sample 78% | without a common course: alone 5%, with the second sample 15%
+  15 weeks: alone 71%, with the second sample 82% | without a common course: alone 6%, with the second sample 15%
+  20 weeks: alone 75%, with the second sample 90% | without a common course: alone 3%, with the second sample 16%

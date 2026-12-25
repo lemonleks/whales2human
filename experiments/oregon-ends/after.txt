@@ -1,0 +1,7 @@
+267 tracks left out at random, 2,000 times: middle +1.1, 95% -0.6 to +2.7, at or above +1.1 in 52%
+392 tracks left out at random, 2,000 times: middle +1.1, 95% -1.1 to +3.3, at or above +2.1 in 20%
+547 tracks left out at random, 2,000 times: middle +1.0, 95% -1.9 to +4.1, at or above +2.5 in 18%
+follow 11.3%, false ends 0.0%: looks like +8.1 in 100, upper end at or below 3.2 in 0.0% of 1,000 worlds
+follow 11.3%, false ends 26.5%: looks like +6.1 in 100, upper end at or below 3.2 in 0.0% of 1,000 worlds
+follow 11.3%, false ends 50.0%: looks like +4.6 in 100, upper end at or below 3.2 in 1.4% of 1,000 worlds
+follow 0.0%, false ends 26.5%: looks like -0.0 in 100, upper end at or below 3.2 in 68.8% of 1,000 worlds

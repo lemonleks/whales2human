@@ -1,0 +1,2 @@
+near: joint meetings 268, runs 165, pairs of ships 128, most meetings of one pair of ships 14
+far: joint meetings 180, runs 123, pairs of ships 97, most meetings of one pair of ships 10

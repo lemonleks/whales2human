@@ -1,0 +1,6 @@
+579 trains read as large: one half alone reads as the other size in 15%
+3437 trains read as small: one half alone reads as the other size in 3%
+Both halves within the limits, give or take 0.0 ms             +0.05 (-0.06 to +0.16), 358 hours with a large whale, 136 weeks, small ones in 7.2% of the hours before and 6.5% after
+   446 large and 2794 small trains. Small whales within 12 h 6.9%, 3 to 10 days away 5.0%: ratio 1.37 (0.99 to 1.91)
+Both halves within the limits, give or take 0.1 ms             +0.06 (-0.04 to +0.16), 376 hours with a large whale, 139 weeks, small ones in 7.5% of the hours before and 6.6% after
+   469 large and 2819 small trains. Small whales within 12 h 7.1%, 3 to 10 days away 5.1%: ratio 1.38 (0.98 to 1.92)

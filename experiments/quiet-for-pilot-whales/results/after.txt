@@ -1,0 +1,132 @@
+1. After against before, for both visitors, alike visits (pilot whale visits 752, dolphin visits 370)
+    pilot whales, after                  +0.220 (+0.117 to +0.325)
+    pilot whales, before (mirror)        +0.075 (-0.029 to +0.179)
+    dolphins, after                      -0.098 (-0.247 to +0.053)
+    dolphins, before (mirror)            -0.350 (-0.564 to -0.147)
+    pilot whales, after minus before     +0.145 (+0.017 to +0.273)
+    dolphins, after minus before         +0.253 (+0.010 to +0.499)
+    difference of the two                -0.108 (-0.397 to +0.169)
+    against 1,000 shifted tables: pilot whales, after                  real +0.220, shifted -0.022 sd 0.073, as far from their mean 0.000
+    against 1,000 shifted tables: pilot whales, before (mirror)        real +0.075, shifted -0.025 sd 0.070, as far from their mean 0.139
+    against 1,000 shifted tables: dolphins, after                      real -0.098, shifted -0.020 sd 0.082, as far from their mean 0.326
+    against 1,000 shifted tables: dolphins, before (mirror)            real -0.350, shifted -0.031 sd 0.087, as far from their mean 0.000
+    against 1,000 shifted tables: pilot whales, after minus before     real +0.145, shifted +0.003 sd 0.088, as far from their mean 0.088
+    against 1,000 shifted tables: dolphins, after minus before         real +0.253, shifted +0.012 sd 0.109, as far from their mean 0.032
+    against 1,000 shifted tables: difference of the two                real -0.108, shifted -0.009 sd 0.146, as far from their mean 0.496
+2. Without the first deployment, which lay 30 km farther south and holds most dolphin visits (pilot whale visits 603, dolphin visits 138)
+    pilot whales, after                  +0.291 (+0.185 to +0.396)
+    pilot whales, before (mirror)        +0.175 (+0.069 to +0.281)
+    dolphins, after                      -0.056 (-0.269 to +0.144)
+    dolphins, before (mirror)            -0.221 (-0.514 to +0.047)
+    pilot whales, after minus before     +0.116 (-0.022 to +0.262)
+    dolphins, after minus before         +0.165 (-0.197 to +0.551)
+    difference of the two                -0.049 (-0.460 to +0.353)
+   The first deployment alone (pilot whale visits 149, dolphin visits 232)
+    pilot whales, after                  -0.051 (-0.248 to +0.188)
+    pilot whales, before (mirror)        -0.222 (-0.475 to +0.024)
+    dolphins, after                      -0.149 (-0.332 to +0.072)
+    dolphins, before (mirror)            -0.474 (-0.723 to -0.206)
+    pilot whales, after minus before     +0.171 (-0.108 to +0.492)
+    dolphins, after minus before         +0.325 (-0.003 to +0.646)
+    difference of the two                -0.154 (-0.575 to +0.280)
+3. Hour by hour around all visits of pilot whales, no condition on beaked whales, same hour 2 to 30 days away as the usual
+    before 11 to 12 h: missing +0.038 (-0.073 to +0.146), heard in 0.177 of 12110 pieces, usual 0.184
+    before  8 to  9 h: missing +0.061 (-0.043 to +0.164), heard in 0.172 of 11868 pieces, usual 0.184
+    before  5 to  6 h: missing +0.051 (-0.069 to +0.157), heard in 0.173 of 11864 pieces, usual 0.183
+    before  4 to  5 h: missing +0.041 (-0.070 to +0.155), heard in 0.177 of 12237 pieces, usual 0.185
+    before  3 to  4 h: missing +0.021 (-0.095 to +0.129), heard in 0.182 of 12153 pieces, usual 0.185
+    before  2 to  3 h: missing +0.038 (-0.072 to +0.149), heard in 0.181 of 12255 pieces, usual 0.188
+    before  1 to  2 h: missing -0.014 (-0.128 to +0.100), heard in 0.194 of 13162 pieces, usual 0.191
+    before  0 to  1 h: missing -0.028 (-0.138 to +0.073), heard in 0.198 of 14439 pieces, usual 0.192
+    after   0 to  1 h: missing +0.025 (-0.091 to +0.141), heard in 0.187 of 14099 pieces, usual 0.192
+    after   1 to  2 h: missing -0.010 (-0.116 to +0.094), heard in 0.194 of 13060 pieces, usual 0.192
+    after   2 to  3 h: missing +0.074 (-0.032 to +0.176), heard in 0.174 of 12211 pieces, usual 0.188
+    after   3 to  4 h: missing +0.036 (-0.068 to +0.138), heard in 0.181 of 12221 pieces, usual 0.188
+    after   4 to  5 h: missing +0.055 (-0.059 to +0.155), heard in 0.178 of 11981 pieces, usual 0.188
+    after   5 to  6 h: missing +0.078 (-0.037 to +0.196), heard in 0.172 of 12091 pieces, usual 0.187
+    after   8 to  9 h: missing +0.070 (-0.038 to +0.173), heard in 0.172 of 11820 pieces, usual 0.185
+    after  11 to 12 h: missing -0.004 (-0.117 to +0.101), heard in 0.183 of 11931 pieces, usual 0.182
+3. Hour by hour around all visits of common dolphins, no condition on beaked whales, same hour 2 to 30 days away as the usual
+    before 11 to 12 h: missing -0.101 (-0.278 to +0.070), heard in 0.188 of 8230 pieces, usual 0.171
+    before  8 to  9 h: missing -0.121 (-0.295 to +0.033), heard in 0.195 of 8305 pieces, usual 0.174
+    before  5 to  6 h: missing -0.146 (-0.320 to -0.004), heard in 0.202 of 8647 pieces, usual 0.176
+    before  4 to  5 h: missing -0.160 (-0.331 to -0.002), heard in 0.205 of 8607 pieces, usual 0.176
+    before  3 to  4 h: missing -0.128 (-0.287 to +0.028), heard in 0.200 of 8792 pieces, usual 0.177
+    before  2 to  3 h: missing -0.188 (-0.343 to -0.032), heard in 0.212 of 9028 pieces, usual 0.179
+    before  1 to  2 h: missing -0.164 (-0.331 to -0.006), heard in 0.209 of 9806 pieces, usual 0.179
+    before  0 to  1 h: missing -0.355 (-0.519 to -0.183), heard in 0.242 of 10666 pieces, usual 0.179
+    after   0 to  1 h: missing -0.210 (-0.365 to -0.060), heard in 0.213 of 10730 pieces, usual 0.176
+    after   1 to  2 h: missing -0.265 (-0.416 to -0.120), heard in 0.222 of 9721 pieces, usual 0.176
+    after   2 to  3 h: missing -0.148 (-0.298 to -0.007), heard in 0.202 of 8994 pieces, usual 0.176
+    after   3 to  4 h: missing -0.159 (-0.313 to -0.006), heard in 0.200 of 8838 pieces, usual 0.173
+    after   4 to  5 h: missing -0.161 (-0.309 to -0.027), heard in 0.199 of 8594 pieces, usual 0.171
+    after   5 to  6 h: missing -0.192 (-0.385 to -0.019), heard in 0.203 of 8379 pieces, usual 0.170
+    after   8 to  9 h: missing -0.169 (-0.312 to -0.020), heard in 0.199 of 8384 pieces, usual 0.171
+    after  11 to 12 h: missing -0.098 (-0.255 to +0.060), heard in 0.185 of 8189 pieces, usual 0.169
+4. The same visits pretended earlier or later, planned rule for pilot whales
+    -72 h: after +0.182, before +0.068 (652 visits)
+    -48 h: after +0.136, before +0.099 (677 visits)
+    -24 h: after +0.163, before +0.135 (685 visits)
+    -12 h: after +0.157, before +0.066 (635 visits)
+    +12 h: after +0.179, before +0.183 (641 visits)
+    +24 h: after +0.169, before +0.153 (674 visits)
+    +48 h: after +0.127, before +0.120 (669 visits)
+    +72 h: after +0.138, before +0.096 (691 visits)
+5. Change at the visit itself: 15 to 75 min after against 15 to 75 min before, all visits, no condition on beaked whales, each side against its usual
+    pilot whales, all: missing +0.068 (-0.020 to +0.154); 1552 visits, heard in 2677 of 13879 pieces after (2661 usual), 2931 of 14125 before (2714 usual)
+    pilot whales, no common dolphins near: missing +0.048 (-0.152 to +0.235); 287 visits, heard in 613 of 3437 pieces after (599 usual), 646 of 3424 before (601 usual)
+    pilot whales, louder half: missing +0.106 (-0.036 to +0.227); 776 visits, heard in 1176 of 6553 pieces after (1312 usual), 1335 of 6701 before (1331 usual)
+    pilot whales, quieter half: missing +0.036 (-0.106 to +0.162); 776 visits, heard in 1501 of 7326 pieces after (1349 usual), 1596 of 7424 before (1383 usual)
+    pilot whales, longer half: missing +0.123 (+0.004 to +0.236); 762 visits, heard in 1415 of 7058 pieces after (1401 usual), 1572 of 6990 before (1365 usual)
+    pilot whales, shorter half: missing +0.005 (-0.180 to +0.167); 790 visits, heard in 1262 of 6821 pieces after (1259 usual), 1359 of 7135 before (1349 usual)
+    pilot whales, deployment 1: missing +0.113 (-0.104 to +0.330); 223 visits, heard in 462 of 2390 pieces after (364 usual), 507 of 2384 before (354 usual)
+    pilot whales, deployment 2: missing -0.025 (-0.243 to +0.145); 274 visits, heard in 616 of 2697 pieces after (623 usual), 601 of 2694 before (623 usual)
+    pilot whales, deployment 3: missing +0.033 (-0.130 to +0.192); 386 visits, heard in 744 of 2836 pieces after (750 usual), 813 of 2982 before (793 usual)
+    pilot whales, deployment 4: missing +0.110 (-0.072 to +0.288); 371 visits, heard in 429 of 3727 pieces after (399 usual), 479 of 3767 before (396 usual)
+    pilot whales, deployment 5: missing +0.162 (-0.073 to +0.354); 298 visits, heard in 426 of 2229 pieces after (525 usual), 531 of 2298 before (549 usual)
+    pilot whales, 0 to 15 min after against the same time before: missing +0.055 (-0.123 to +0.218)
+    pilot whales, 15 to 45 min after against the same time before: missing +0.068 (-0.060 to +0.188)
+    pilot whales, 45 to 75 min after against the same time before: missing +0.070 (-0.042 to +0.175)
+    pilot whales, 75 to 120 min after against the same time before: missing -0.043 (-0.179 to +0.082)
+    pilot whales, 120 to 180 min after against the same time before: missing +0.035 (-0.074 to +0.135)
+    common dolphins, all: missing +0.048 (-0.055 to +0.142); 903 visits, heard in 2433 of 10734 pieces after (1886 usual), 2598 of 10709 before (1917 usual)
+    common dolphins, louder half: missing +0.115 (-0.020 to +0.239); 451 visits, heard in 1114 of 5377 pieces after (939 usual), 1277 of 5361 before (953 usual)
+    common dolphins, quieter half: missing -0.017 (-0.174 to +0.117); 452 visits, heard in 1319 of 5357 pieces after (946 usual), 1321 of 5348 before (964 usual)
+    common dolphins, longer half: missing +0.014 (-0.127 to +0.135); 446 visits, heard in 1225 of 5319 pieces after (945 usual), 1267 of 5289 before (964 usual)
+    common dolphins, shorter half: missing +0.081 (-0.064 to +0.215); 457 visits, heard in 1208 of 5415 pieces after (941 usual), 1331 of 5420 before (953 usual)
+    common dolphins, deployment 1: missing +0.088 (-0.075 to +0.223); 396 visits, heard in 839 of 4691 pieces after (693 usual), 935 of 4663 before (704 usual)
+    common dolphins, deployment 2: missing +0.074 (-0.132 to +0.255); 153 visits, heard in 525 of 1833 pieces after (421 usual), 590 of 1834 before (438 usual)
+    common dolphins, deployment 3: missing -0.137 (-0.508 to +0.087); 124 visits, heard in 540 of 1480 pieces after (379 usual), 483 of 1481 before (386 usual)
+    common dolphins, deployment 4: missing +0.170 (-0.093 to +0.406); 161 visits, heard in 254 of 1910 pieces after (191 usual), 307 of 1906 before (191 usual)
+    common dolphins, deployment 5: missing +0.047 (-0.394 to +0.441); 69 visits, heard in 275 of 820 pieces after (202 usual), 283 of 825 before (198 usual)
+    common dolphins, 0 to 15 min after against the same time before: missing +0.124 (-0.027 to +0.261)
+    common dolphins, 15 to 45 min after against the same time before: missing +0.125 (-0.007 to +0.243)
+    common dolphins, 45 to 75 min after against the same time before: missing -0.036 (-0.175 to +0.091)
+    common dolphins, 75 to 120 min after against the same time before: missing -0.059 (-0.193 to +0.063)
+    common dolphins, 120 to 180 min after against the same time before: missing +0.033 (-0.082 to +0.148)
+6. Would check 5 see a reaction? 300 shifted tables a row, seed 8. The silence runs from the first pilot whale click to 75 min after the last
+    0% of visits silence all: found +0.001 sd 0.047; range above 0 in 0.00, below 0 in 0.01; range ends below .15 in 0.78
+    10% of visits silence all: found +0.063 sd 0.046; range above 0 in 0.13, below 0 in 0.00; range ends below .15 in 0.24
+    15% of visits silence all: found +0.101 sd 0.049; range above 0 in 0.37, below 0 in 0.00; range ends below .15 in 0.09
+    20% of visits silence all: found +0.145 sd 0.045; range above 0 in 0.70, below 0 in 0.00; range ends below .15 in 0.01
+    25% of visits silence all: found +0.182 sd 0.048; range above 0 in 0.86, below 0 in 0.00; range ends below .15 in 0.00
+7. The planned rule against itself one to three days off
+    after: real visits +0.238 (+0.149 to +0.328), 1 to 3 days off +0.152 (+0.089 to +0.217), difference +0.085 (+0.005 to +0.163)
+    before: real visits +0.095 (-0.004 to +0.189), 1 to 3 days off +0.112 (+0.035 to +0.185), difference -0.016 (-0.112 to +0.069)
+8. The planned rule with comparison times on like days: also with a pilot whale visit within 12 h, but none within 75 min
+    after +0.221 (+0.127 to +0.314), before +0.073 (-0.032 to +0.178); 730 visits
+9. How often are beaked whales heard, by the time since the last and until the next pilot whale click? Pieces without listed dolphins or pilot whales
+    0.3 to 1.3 h: since 0.180, until 0.188
+    1.3 to 3.0 h: since 0.184, until 0.184
+    3.0 to 6.0 h: since 0.187, until 0.180
+    6.0 to 12.0 h: since 0.189, until 0.185
+    12.0 to 24.0 h: since 0.210, until 0.223
+    24.0 to 72.0 h: since 0.172, until 0.171
+10. The planned rule with other comparison times, pilot whales
+    1 to 4 days away: after +0.229, before +0.080, 386 visits
+    2 to 14 days away: after +0.273, before +0.072, 574 visits
+    15 to 30 days away: after +0.228, before +0.071, 592 visits
+    30 to 60 days away: after +0.216, before +0.061, 728 visits
+    with or without pilot whales: after +0.107, before -0.027, 849 visits
+11. Could the planned rule be fooled by days alone? 300 shifted tables, seed 9: pilot whales come on days with few beaked whales, dolphins on days with many, nobody reacts
+    pilot 0.04, both 0.00, more 0.00, no 0.01, undecided 0.95

@@ -13,7 +13,9 @@ sys.path.insert(0, str(HERE.parent / "adeon"))
 PACE = {"2022": ("sides-pace.csv", "aeon1"), "2023": ("pace.csv", "aeon1-nec"), "2024": ("last-pace.csv", "aeon1-nec"),
         # six recorders inside the Gulf of Maine, see inside-plan.md
         "georges2022": ("inner-pace.csv", "aeon2"), "georges2023": ("sides-pace.csv", "aeon2-ecs"), "georges2024": ("inner-pace.csv", "aeon2-ecs"),
-        "jordan2023": ("inner-pace.csv", "aeon4-job"), "wilkinson2024": ("inner-pace.csv", "aeon5-wib"), "basin2023": ("inner-pace.csv", "aeon3-geb")}
+        "jordan2023": ("inner-pace.csv", "aeon4-job"), "wilkinson2024": ("inner-pace.csv", "aeon5-wib"), "basin2023": ("inner-pace.csv", "aeon3-geb"),
+        # three more, see way-again-plan.md
+        "jordan2022": ("again-pace.csv", "aeon4"), "wilkinson2023": ("again-pace.csv", "aeon5-wib"), "basin2021": ("again-pace.csv", "aeon3")}
 LOW, HIGH = 4.3, 9.0                 # ms. Below it single peaks do not repeat from one recording to the next
 STRONG, LEAD = 12.0, 2.0             # height of the best peak over the scatter, and over the next best
 SAME, OTHER = 0.1, 0.3               # ms: less apart is one whale, more apart are two

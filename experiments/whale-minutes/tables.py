@@ -98,7 +98,8 @@ def pulses(z, clicks):
 
 def one(job):
     recorder, name, path = job
-    stamp, cal = name.split(".")[1], listen.ARRAYS[recorder]
+    stamp = name.split(".")[1]
+    cal = listen.array(recorder, stamp)
     out = {k: [] for k in COLUMNS}
     with np.load(path) as z:
         d, noise, back = z["d"], z["noise"], z["background"]

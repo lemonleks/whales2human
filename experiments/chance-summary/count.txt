@@ -1,0 +1,8 @@
+269 pages listed: 261 by opening, 8 by links an anchor page
+marked: 52 yes, 162 partly, 55 no; marked yes or partly, to be read in full: 214
+kinds among those read: {'null': 173, 'power': 134, 'selection': 124, 'unit': 88, 'range': 59, 'other': 24}
+folders among those read: {'failed': 117, 'current': 91, 'discoveries': 5, 'tools': 1}
+pages of the table linked on the guide: 60, marked yes or partly but not on it: 154
+study pages linked on the guide but not in the table: ['theories/current/alike-control.md', 'theories/current/date-weights.md', 'theories/current/human-control.md', 'theories/current/injected-response.md', 'tools/guide-numbers.md']
+linked on the guide but marked no: none
+marked on_the_guide in the table but not linked: none

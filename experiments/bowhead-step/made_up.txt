@@ -1,0 +1,14 @@
+case | runs | p<=.02 | p<=.03 | p<=.05 | p>.20 | lock true day | lock wrong days | flat stretch, days | wrong days at least as flat
+clock only | 1500 | 0.011 | 0.015 | 0.041 | 0.794 | 0.26 | 0.26 | 8.8 | 0.37
+clock, shared season | 1500 | 0.027 | 0.041 | 0.079 | 0.731 | 0.27 | 0.26 | 9.2 | 0.38
+clock, stricter middle days | 1500 | 0.027 | 0.044 | 0.079 | 0.735 | 0.26 | 0.26 | 9.3 | 0.39
+copies within 4 h | 500 | 0.904 | 0.938 | 0.976 | 0.000 | 0.67 | 0.26 | 10.0 | 0.24
+copies within 2 h | 500 | 0.998 | 1.000 | 1.000 | 0.000 | 0.82 | 0.27 | 10.9 | 0.17
+copies within 1 h | 500 | 1.000 | 1.000 | 1.000 | 0.000 | 0.91 | 0.28 | 11.3 | 0.10
+copies within 2 h, stricter middle | 500 | 0.994 | 0.996 | 0.996 | 0.000 | 0.83 | 0.28 | 11.1 | 0.18
+copies within 1 h, stricter middle | 500 | 0.998 | 0.998 | 0.998 | 0.002 | 0.92 | 0.30 | 12.0 | 0.12
+no link, shared day cause | 500 | 0.032 | 0.046 | 0.086 | 0.742 | 0.27 | 0.25 | 9.1 | 0.34
+no link, strong shared day cause | 500 | 0.438 | 0.496 | 0.590 | 0.202 | 0.52 | 0.28 | 13.7 | 0.20
+one whale copies within 4 h | 500 | 0.462 | 0.544 | 0.668 | 0.136 | 0.52 | 0.26 | 8.7 | 0.36
+copies within 8 h | 500 | 0.456 | 0.568 | 0.716 | 0.074 | 0.51 | 0.26 | 9.7 | 0.31
+copies within 16 h | 500 | 0.118 | 0.178 | 0.276 | 0.424 | 0.37 | 0.25 | 8.9 | 0.39

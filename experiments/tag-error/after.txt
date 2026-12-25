@@ -1,0 +1,23 @@
+1. One whale with two tags in the DIVER file, by the rule of T-2418 (only the distance on each date is needed)
+  tag number 001: 14 dates, 'losses' of itself 1, 'meetings' with itself 0, lasting losses 0
+  tag number 008: 24 dates, 'losses' of itself 1, 'meetings' with itself 1, lasting losses 0
+  tag number 009: 29 dates, 'losses' of itself 0, 'meetings' with itself 0, lasting losses 0
+  tag number 013: 24 dates, 'losses' of itself 0, 'meetings' with itself 0, lasting losses 0
+2. The real tables made as rough as the DIVER file (16 km more on each axis, every position), 40 tables
+  T-2418  as published                                               ratio 1.40 (1.40 to 1.40) lasting 1.17 (1.17 to 1.17) {'UNDECIDED': 1}
+  T-2418  as rough as DIVER                                          ratio 2.10 (1.46 to 2.98) lasting 1.23 (0.28 to 3.43) {'UNDECIDED': 24, 'YES, BUT ONLY SHORT LOSSES': 14, 'YES': 1, 'NO': 1}
+  T-2496  as published                                               strangers 0.59 (0.59 to 0.59) companions 0.86 (0.86 to 0.86) gap 0.27 (0.27 to 0.27) {'UNDECIDED': 1}
+  T-2496  as rough as DIVER                                          strangers 0.41 (0.28 to 0.54) companions 0.52 (0.32 to 0.74) gap 0.10 (-0.14 to 0.40) {'PLACE': 11, 'UNDECIDED': 21, 'COMPANY': 3, 'NOTHING TO EXPLAIN': 5}
+  T-2551  as published                                               average 0.90 (0.90 to 0.90) {'UNDECIDED': 1}
+  T-2551  as rough as DIVER                                          average 0.37 (0.23 to 0.53) {'UNDECIDED': 40}
+3. One more dose, all positions of 2002 to 2005 as bad as class 0, 40 tables
+  T-2418  2002 to 2005 all class 0                                   ratio 1.40 (1.12 to 1.77) lasting 1.34 (0.86 to 2.00) {'UNDECIDED': 31, 'NO': 8, 'YES, BUT ONLY SHORT LOSSES': 1}
+  T-2496  2002 to 2005 all class 0                                   strangers 0.59 (0.45 to 0.71) companions 0.82 (0.78 to 0.86) gap 0.23 (0.08 to 0.39) {'PLACE': 17, 'UNDECIDED': 22, 'COMPANY': 1}
+  T-2551  2002 to 2005 all class 0                                   average 0.85 (0.82 to 0.88) {'GENERAL': 19, 'UNDECIDED': 21}
+4. The real tables without their coarsest positions: Argos class 0 and GPS with 4 satellites left out
+  T-2418  without them                                               ratio 1.30 (1.30 to 1.30) lasting 1.21 (1.21 to 1.21) {'UNDECIDED': 1}
+  T-2496  without them                                               strangers 0.56 (0.56 to 0.56) companions 0.87 (0.87 to 0.87) gap 0.30 (0.30 to 0.30) {'UNDECIDED': 1}
+  T-2551  without them                                               average 0.94 (0.94 to 0.94) {'UNDECIDED': 1}
+5. T-2496: the class of a pair before a step, with and without one more dose. Share of the steps that keep it
+  strangers  strangers 88%, not near, or another start 9%, between 3%, companions 0%, tied 0%
+  companions companions 94%, not near, or another start 5%, between 1%, tied 0%, strangers 0%

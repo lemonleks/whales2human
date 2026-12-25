@@ -1,0 +1,15 @@
+60374 hours, 468 with a large whale, 2347 with a small one, 47 with both
+  dep02_s1    4367 hours, large 14, small 79
+  dep02_s3    4358 hours, large 16, small 213
+  dep02_s6    3037 hours, large 42, small 248
+  dep02_s7    4399 hours, large 3, small 12
+  dep02_s9_2  4490 hours, large 99, small 390
+  dep03_s1    4375 hours, large 33, small 223
+  dep03_s3    4381 hours, large 28, small 193
+  dep03_s6    4360 hours, large 56, small 276
+  dep03_s7    3958 hours, large 8, small 9
+  dep03_s9    4373 hours, large 62, small 134
+  dep04_s3    5041 hours, large 15, small 275
+  dep04_s6    5273 hours, large 39, small 182
+  dep04_s7    2881 hours, large 3, small 27
+  dep04_s9    5081 hours, large 50, small 86

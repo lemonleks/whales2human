@@ -1,0 +1,16 @@
+near: the other ship met sperm whales in 15.0% of pairs when the first did, 3.2% when it did not; pairs with a first ship that did 3289
+far: the other ship met sperm whales in 11.2% of pairs when the first did, 2.7% when it did not; pairs with a first ship that did 2993
+REAL
+all pairs, near                              pairs   92134  met    494  expected   345.1  lift  1.43  (1.23 to 1.66)
+all pairs, far                               pairs  100063  met    334  expected   271.2  lift  1.23  (1.05 to 1.45)
+not 3 days within 100 km, near               pairs    7143  met      8  expected     9.0  lift  0.89  (0.32 to 2.43)
+not 3 days within 100 km, far                pairs   21002  met     12  expected    24.3  lift  0.49  (0.24 to 1.00)
+not 3 days within 25 km, near                pairs   31526  met     86  expected    69.6  lift  1.23  (0.89 to 1.71)
+not 3 days within 25 km, far                 pairs   57745  met    163  expected   126.7  lift  1.29  (1.01 to 1.63)
+not 6 days within 25 km, near                pairs   67602  met    287  expected   201.6  lift  1.42  (1.16 to 1.74)
+not 6 days within 25 km, far                 pairs   87442  met    279  expected   217.7  lift  1.28  (1.07 to 1.53)
+INVENTED none | near, far 10/50/90%: all pairs: 0.91/1.06/1.25, 0.93/1.08/1.22; not 3 days within 100 km: 0.88/1.24/1.66, 0.86/1.09/1.4; not 3 days within 25 km: 0.9/1.09/1.4, 0.91/1.08/1.28; not 6 days within 25 km: 0.92/1.08/1.34, 0.94/1.07/1.23
+INVENTED company 0.3 | near, far 10/50/90%: all pairs: 1.87/2.27/2.69, 0.92/1.06/1.21; not 3 days within 100 km: 1.46/2.14/2.89, 0.83/1.03/1.3; not 3 days within 25 km: 1.71/2.14/2.47, 0.88/1.05/1.26; not 6 days within 25 km: 1.75/2.23/2.57, 0.91/1.06/1.22
+INVENTED patch 1.8 | near, far 10/50/90%: all pairs: 1.03/1.27/1.46, 0.86/1.02/1.2; not 3 days within 100 km: 0.77/1.38/2.14, 0.7/1.03/1.3; not 3 days within 25 km: 0.99/1.25/1.5, 0.82/1.03/1.27; not 6 days within 25 km: 1.0/1.23/1.43, 0.84/0.99/1.2
+INVENTED wide 0.8 | near, far 10/50/90%: all pairs: 1.35/1.61/1.96, 1.11/1.32/1.53; not 3 days within 100 km: 1.13/1.63/2.64, 0.95/1.28/1.64; not 3 days within 25 km: 1.38/1.6/2.04, 1.04/1.26/1.57; not 6 days within 25 km: 1.32/1.6/1.96, 1.11/1.31/1.5
+INVENTED wide 1.0 | near, far 10/50/90%: all pairs: 1.64/1.88/2.13, 1.25/1.46/1.69; not 3 days within 100 km: 1.34/1.9/2.6, 1.02/1.43/1.94; not 3 days within 25 km: 1.52/1.87/2.29, 1.18/1.45/1.7; not 6 days within 25 km: 1.57/1.94/2.15, 1.22/1.44/1.72

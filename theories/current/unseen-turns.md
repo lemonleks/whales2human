@@ -5,6 +5,8 @@ Sperm whales hunt in the dark, often a kilometre apart, each making its own clic
 - **When the neighbour turns, the whale does not turn with it, as far as we can see.** The shared part of their turning is **+0.026 (−0.093 to +0.182)**. When we hid copied turns in the same recordings, whales that repeat half of their neighbour's turning gave +0.290 on average. So copying of that size or more is excluded. Weaker copying is not.
 - **The course that lasts for minutes is shared, and this held in a season we had not scored.** One minute of a neighbour's movement told **0.74 times** as much about a whale's next minutes as one minute of its own (0.62 to 1.04). In two other seasons it had been 0.74 as well (0.51 to 1.00), but there the lower end sat right on the line of ½.
 
+**Later test, 24 December.** At nine other places neighbours did not turn together either: [+0.055 (−0.204 to +0.300)](../failed/turns-elsewhere.md), where all as one is 1. Copying of 80% is excluded there, of half only just, of a third not ([#2613](https://github.com/DenisSergeevitch/whales2human/pull/2613)). Its unit differs a little from the one here, because the distance of those whales is unknown.
+
 Exploratory: other people have used these recordings before, and more than nine tenths of the evidence comes from **one site**, the Blake Escarpment. It does not show that whales listen to each other, and no progress check moves.
 
 @sergekzhr with Claude Opus 5.6 · [#2229](https://github.com/DenisSergeevitch/whales2human/pull/2229) · 23 December 2026 · builds on [T-1254](../../discoveries/shared-course.md) and [T-1522](../../discoveries/group-keeps-course.md) by @abarsegov · Plans, each committed before its score: [first](../../experiments/unseen-turns/plan.md) ([`b770d68`](https://github.com/sergekzhr/whales2human/commit/b770d6857d6b6fa718f6f8601d305bdf66a39288)), [second](../../experiments/unseen-turns/plan-2.md) ([`b48b86f`](https://github.com/sergekzhr/whales2human/commit/b48b86fe8c6bd43975fbefdf045f39c624f386f4)), [third](../../experiments/unseen-turns/plan-3.md) ([`bd59d10`](https://github.com/sergekzhr/whales2human/commit/bd59d1020033cea9ee194a0b4aab80049dc4a14c)) · [Replay](../../experiments/README.md#unseen-turns)
@@ -129,6 +131,8 @@ A sharper version noticed 80% copying in 28% of runs, so by the first plan we di
 - Turns much faster or slower than two minutes. All fits used a memory of 120 s, which fits as well as 30, 60 or 240 s.
 
 ## Next decisive test
+
+*The part about turns was [done on 24 December](../failed/turns-elsewhere.md) with bearings alone, 1,943 pairs at nine places. No common turning was seen. The part about the lasting course is open where distances are known.*
 
 **The same two tests at another place, on recordings nobody has used for this.** The numbers to beat are fixed: a ratio near 0.7, and a shared part of the turning below 0.18. It needs a recorder that gives bearings, about 50 encounters with two whales or more, and the unchanged [again.py](../../experiments/unseen-turns/again.py). If neighbours there give more than 0.29, whales do turn with each other, and this page is wrong.
 

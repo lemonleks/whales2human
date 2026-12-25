@@ -1,0 +1,12 @@
+real: linked 282, difference 86, all days one way True, all recorders one way True
+one whale, 30% at a neighbour, 30 min                  linked  213 ( 150 to  270) difference   -1 ( -41 to   40) | "stands"   2%, difference >= 86   0% | all days one way  68%, all recorders  25%
+one whale, 50% at a neighbour, 30 min                  linked  253 ( 189 to  316) difference    4 ( -44 to   50) | "stands"   3%, difference >= 86   0% | all days one way  68%, all recorders  20%
+one whale, 50% at a neighbour, 180 min                 linked  182 ( 105 to  280) difference    1 ( -47 to   47) | "stands"   2%, difference >= 86   0% | all days one way  73%, all recorders  52%
+one whale, 50%, 180 min, stronger bouts                linked  226 ( 152 to  305) difference   -0 ( -54 to   50) | "stands"   3%, difference >= 86   0% | all days one way  62%, all recorders  25%
+one whale, 50%, 180 min, stronger local activity       linked  259 ( 165 to  353) difference    6 ( -51 to   50) | "stands"   3%, difference >= 86   0% | all days one way  70%, all recorders  28%
+one whale, 50%, 180 min, sudden shared bursts 60 min   linked  210 ( 141 to  299) difference   17 ( -22 to   50) | "stands"   3%, difference >= 86   0% | all days one way  52%, all recorders  17%
+one whale, 50%, 180 min, sudden shared bursts 30 min   linked   96 (  60 to  143) difference    9 (  -8 to   27) | "stands"   0%, difference >= 86   0% | all days one way  30%, all recorders   2%
+all bays with 100 to 180 linked: 100 bays, spread (sd) of the difference 27, >= 55 in 1%, >= 86 in 0%, all days one way in 57%, all recorders in 33%
+all bays with 180 to 240 linked: 147 bays, spread (sd) of the difference 29, >= 55 in 3%, >= 86 in 0%, all days one way in 63%, all recorders in 25%
+all bays with 240 to 330 linked: 117 bays, spread (sd) of the difference 27, >= 55 in 3%, >= 86 in 0%, all days one way in 68%, all recorders in 21%
+bays without answers whose difference is 55 or more in EITHER direction: 14, all days one way in 100%, all recorders in 100%

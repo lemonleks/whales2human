@@ -1,0 +1,209 @@
+window,target,verdict,minute,note
+2024-04-23T0955_2024-04-23T1000,151,goes_on,,
+2024-04-23T0955_2024-04-23T1000,2,goes_on,,fainter dots 0.015 below are parallel
+2024-04-23T0955_2024-04-23T1000,198,stops,7.2,
+2024-04-23T0955_2024-04-23T1000,89,goes_on,,last clicks 9.4
+2024-04-23T1000_2024-04-23T1005,87,goes_on,,
+2024-04-23T1000_2024-04-23T1005,155,goes_on,,fainter dots 0.015 below are parallel
+2024-04-23T1000_2024-04-23T1005,48,goes_on,,silent 4.4-8.0; resumes at 8.0 on the same slope until 9.7
+2024-04-23T1050_2024-04-23T1055,3,goes_on,,three lines within 0.03; both lines near the stroke go on
+2024-04-23T1050_2024-04-23T1055,154,goes_on,,steady until 1.3 then only sparse bunches; silent 3.7-6.5; last 9.6
+2024-04-23T1050_2024-04-23T1100,15,goes_on,,three lines within 0.03; all go on
+2024-04-23T1050_2024-04-23T1100,109,goes_on,,steady until 1.3 then only sparse bunches; silent 3.7-6.5; last 14.7
+2024-04-24T0540_2024-04-24T0550,173,stops,6.8,
+2024-04-24T0540_2024-04-24T0550,168,stops,9.1,steady clicks end 4.9; 6.9-9.1 regular columns of dots every ~9 s at the same delay
+2024-04-24T0540_2024-04-24T0550,94,stops,6.3,dense until 5.9
+2024-05-11T2245_2024-05-11T2250,80,goes_on,,silent 1.3-3.7; long pauses
+2024-05-11T2245_2024-05-11T2250,186,goes_on,,last 9.8
+2024-05-11T2245_2024-05-11T2250,70,stops,4.9,
+2024-05-15T0305_2024-05-15T0315,26,goes_on,,weak: only sparse bunches; last 13.0; neighbor 0.015 below ends 5.6
+2024-05-15T0305_2024-05-15T0315,34,stops,7.3,
+2024-05-15T0305_2024-05-15T0315,120,stops,12.2,
+2024-05-15T0310_2024-05-15T0315,95,goes_on,,last bunches 7.8 and 9.9
+2024-05-15T0310_2024-05-15T0315,203,stops,0.6,lower of two lines; neighbor 0.015 above goes on sparsely until 8.0
+2024-05-15T0310_2024-05-15T0315,146,stops,7.2,
+2024-05-19T1920_2024-05-19T1930,0,goes_on,,sparse; silent 9.3-13.7; resumes at 13.7; neighbor 0.03 above ends 7.3
+2024-06-15T0345_2024-06-15T0355,171,stops,5.3,
+2024-06-15T0345_2024-06-15T0355,84,stops,6.8,two tiny bunches at 13.8 and 14.6 at the same delay
+2024-06-16T0015_2024-06-16T0025,40,stops,12.4,two interleaved lines 0.01 apart; lower one followed; upper has a few dots at 12.9 and 14.0-14.4
+2024-06-16T0015_2024-06-16T0025,78,stops,9.3,upper edge of the machine band; may be hidden in it later
+2024-06-16T0015_2024-06-16T0025,22,stops,6.8,dense until 5.4
+2024-06-16T0015_2024-06-16T0025,13,goes_on,,
+2024-06-16T0015_2024-06-16T0025,29,unclear,,sparse line at stroke ends 6.1; line 0.013 above starts 8.3 and goes on to 13.9; may be the same whale
+2024-06-16T0015_2024-06-16T0025,38,stops,8.1,same line as 39; sparse after 5.5; neighbor 0.03 below ends 6.4
+2024-06-16T0015_2024-06-16T0025,39,stops,8.1,same line as 38; sparse after 5.5; neighbor 0.03 below ends 6.4
+2024-06-16T0020_2024-06-16T0030,123,unclear,,two interleaved lines 0.01 apart; lower ends 7.4; upper ends about 10.1 (stray 10.9)
+2024-06-16T0020_2024-06-16T0030,145,unclear,,stroke on the sonar line; dots just below sonar at 1.5-2.5 and 3.5-3.8; line 0.015 above starts 8.0 and goes on
+2024-06-16T0020_2024-06-16T0030,71,stops,4.3,upper edge of the machine band; may be hidden in it later
+2024-06-16T0020_2024-06-16T0030,11,unclear,,few dots at stroke end 1.1; line 0.013 above starts 3.3 and goes on to 13.6; may be the same whale
+2024-06-16T0020_2024-06-16T0030,135,goes_on,,nothing at the stroke until 3.1; line starts 0.015 below
+2024-06-16T0300_2024-06-16T0310,28,stops,8.5,dense until 5.8
+2024-06-16T0300_2024-06-16T0310,143,goes_on,,
+2024-06-16T0300_2024-06-16T0310,121,goes_on,,sparse after 13.0; last 14.4
+2024-06-16T2010_2024-06-16T2020,111,goes_on,,same line as 197
+2024-06-16T2010_2024-06-16T2020,197,goes_on,,same line as 111
+2024-06-16T2010_2024-06-16T2020,18,goes_on,,same line as 102; silent 4.0-12.1; resumes at 12.1 0.005 lower; neighbor 0.03 above goes on
+2024-06-16T2010_2024-06-16T2020,102,goes_on,,same line as 18; silent 4.0-12.1; resumes at 12.1 0.005 lower; neighbor 0.03 above goes on
+2024-06-16T2010_2024-06-16T2020,164,stops,8.2,
+2024-06-16T2010_2024-06-16T2020,90,goes_on,,two parallel lines 0.01 apart; both go on
+2024-06-16T2010_2024-06-16T2020,163,unclear,,sparse bunches until 10.4; then line of target 90 runs over it
+2024-06-17T0055_2024-06-17T0105,23,stops,9.2,
+2024-06-17T0055_2024-06-17T0105,64,stops,9.9,neighbor line below goes on and reaches the same delay by the end
+2024-06-17T0055_2024-06-17T0105,174,goes_on,,
+2024-06-17T0100_2024-06-17T0105,172,stops,4.2,
+2024-06-17T0100_2024-06-17T0105,184,stops,4.9,upper of two lines; neighbor 0.03 below goes on and reaches the same delay
+2024-06-17T1305_2024-06-17T1315,77,stops,10.7,dense until 8.5
+2024-06-17T1305_2024-06-17T1315,5,stops,9.3,three stray dots at 10.5-11.2
+2024-06-17T1310_2024-06-17T1315,113,stops,5.7,dense until 3.5
+2024-06-23T0030_2024-06-23T0040,98,goes_on,,sparse after 7.2; last 14.3
+2024-06-23T0030_2024-06-23T0040,177,stops,10.1,few dots around 0.01 above and below later
+2024-06-23T0030_2024-06-23T0040,45,goes_on,,first dots 2.3; line starts 0.013 below the stroke; last 14.3
+2024-06-23T0030_2024-06-23T0040,76,goes_on,,sparse bunches; silent 9.3-12.0; last 14.9
+2024-06-23T0030_2024-06-23T0040,1,goes_on,,
+2024-06-23T0030_2024-06-23T0040,108,goes_on,,
+2024-06-23T0030_2024-06-23T0040,93,stops,8.1,two stray dots 8.4 and 8.8
+2024-06-23T0035_2024-06-23T0045,43,stops,5.1,few dots at 9.0-9.4
+2024-06-23T0035_2024-06-23T0045,148,stops,9.3,dense until 8.2
+2024-06-23T0035_2024-06-23T0045,67,stops,3.8,upper of two interleaved lines; line 0.01 below has bunches until 9.8
+2024-06-23T0035_2024-06-23T0045,100,goes_on,,
+2024-06-23T0035_2024-06-23T0045,117,goes_on,,
+2024-06-23T0035_2024-06-23T0045,54,stops,3.1,stray dots until 3.8
+2024-06-23T0035_2024-06-23T0045,137,goes_on,,
+2024-06-23T0040_2024-06-23T0045,47,stops,0.1,few dots 0.005 lower at 0.8-1.5 and 4.0-4.4; neighbor 0.015 above goes on sparsely
+2024-06-23T0040_2024-06-23T0045,51,stops,4.3,dense until 3.2
+2024-06-23T0040_2024-06-23T0045,17,stops,4.9,only bunches; two dots at 7.5
+2024-06-23T0040_2024-06-23T0045,66,goes_on,,
+2024-06-23T0040_2024-06-23T0045,202,goes_on,,
+2024-06-23T0040_2024-06-23T0045,44,goes_on,,
+2024-06-23T0040_2024-06-23T0045,169,goes_on,,line starts 1.8
+2024-06-23T0040_2024-06-23T0050,190,stops,0.1,few dots 0.005 lower at 0.8-1.5 and 4.0-4.4; neighbor 0.015 above goes on sparsely
+2024-06-23T0040_2024-06-23T0050,185,stops,4.3,dense until 3.2
+2024-06-23T0040_2024-06-23T0050,86,goes_on,,weak: only bunches; silent 4.9-7.5 and 7.5-10.4; last bunch 12.7 0.015 lower; if those are not the whale it stops at 4.9
+2024-06-23T0040_2024-06-23T0050,74,goes_on,,
+2024-06-23T0040_2024-06-23T0050,125,goes_on,,
+2024-06-23T0040_2024-06-23T0050,183,stops,12.1,
+2024-06-23T0040_2024-06-23T0050,206,goes_on,,last 13.1
+2024-06-23T0045_2024-06-23T0055,73,goes_on,,
+2024-06-23T0045_2024-06-23T0055,59,goes_on,,
+2024-06-23T0045_2024-06-23T0055,36,goes_on,,
+2024-06-23T0045_2024-06-23T0055,19,stops,7.1,
+2024-06-23T0050_2024-06-23T0100,25,goes_on,,
+2024-06-23T0050_2024-06-23T0100,31,goes_on,,last bunch 13.1
+2024-06-23T0050_2024-06-23T0100,42,stops,2.1,a line 0.015 lower starts at 13.0
+2024-06-23T1935_2024-06-23T1945,128,goes_on,,sparse at the end: 12.8 then few dots 14.4; neighbor 0.02 below starts 11.8 and goes on
+2024-06-23T1935_2024-06-23T1945,72,goes_on,,weak: main clicks end 10.5; only about 4 dots at 12.8-13.4
+2024-06-23T1935_2024-06-23T1945,32,stops,7.0,line drifts toward the sonar line; may be hidden in it later
+2024-06-23T2005_2024-06-23T2010,57,stops,2.2,neighbor 0.02 above goes on
+2024-06-23T2005_2024-06-23T2010,161,goes_on,,
+2024-06-23T2005_2024-06-23T2010,139,goes_on,,
+2024-06-23T2005_2024-06-23T2010,130,stops,7.1,lower of two lines; neighbor 0.015 above goes on to 9.5
+2024-07-05T2300_2024-07-05T2310,126,stops,8.5,dense until 6.5; about 10 dots 7.5-8.5 and 3 at 9.3; neighbor line below goes on
+2024-07-05T2300_2024-07-05T2310,150,goes_on,,line starts only at 3.9
+2024-07-06T0125_2024-07-06T0135,83,goes_on,,pause 11.4-13.6
+2024-07-06T0125_2024-07-06T0135,188,stops,9.8,
+2024-07-06T0125_2024-07-06T0135,149,stops,7.5,
+2024-07-06T0125_2024-07-06T0135,141,goes_on,,same line as 61
+2024-07-06T0125_2024-07-06T0135,61,goes_on,,same line as 141
+2024-07-06T0130_2024-07-06T0135,207,goes_on,,pause 6.5-8.5
+2024-07-06T0130_2024-07-06T0135,136,stops,4.8,
+2024-07-06T0130_2024-07-06T0135,122,stops,2.5,
+2024-07-06T0130_2024-07-06T0135,204,goes_on,,same line as 52
+2024-07-06T0130_2024-07-06T0135,52,goes_on,,same line as 204
+2024-07-17T0230_2024-07-17T0240,182,goes_on,,
+2024-07-17T0230_2024-07-17T0240,199,stops,4.8,
+2024-07-17T0230_2024-07-17T0240,132,goes_on,,last 13.6
+2024-07-17T0230_2024-07-17T0240,7,goes_on,,last bunch 13.3; stray dots until 14.8
+2024-07-17T0230_2024-07-17T0240,50,goes_on,,silent 2.3-5.2 and 5.3-8.2; resumes at 8.2 0.01 higher; last 14.4
+2024-07-17T0230_2024-07-17T0240,158,unclear,,two lines start together at the stroke: flat one ends 4.9; sloping one 0.01-0.05 below goes on
+2024-07-17T0830_2024-07-17T0840,35,stops,9.6,dense until 8.1
+2024-07-17T0835_2024-07-17T0845,201,goes_on,,last 13.1
+2024-07-17T0835_2024-07-17T0845,124,stops,10.7,dense until 8.3; sparse 9.5-10.7
+2024-07-17T0835_2024-07-17T0845,144,goes_on,,silent 4.6-11.2; resumes at 11.2 on the same slope
+2024-07-17T1830_2024-07-17T1835,65,stops,3.1,
+2024-07-17T1830_2024-07-17T1835,58,goes_on,,last clicks 8.1
+2024-07-17T1830_2024-07-17T1835,192,goes_on,,
+2024-07-17T1830_2024-07-17T1835,195,stops,7.2,
+2024-07-17T1830_2024-07-17T1840,131,stops,3.1,
+2024-07-17T1830_2024-07-17T1840,101,stops,8.1,two stray dots at 10.9 and 11.2
+2024-07-17T1830_2024-07-17T1840,189,goes_on,,
+2024-07-17T1830_2024-07-17T1840,88,stops,7.2,
+2024-07-17T2050_2024-07-17T2100,134,goes_on,,second line splits off above at 9.3; both go on
+2024-07-18T1330_2024-07-18T1340,196,goes_on,,
+2024-07-18T1330_2024-07-18T1340,91,unclear,,same place as 49; just under the sonar line; clear dots only 1.7-2.4 and maybe 3.7
+2024-07-18T1330_2024-07-18T1340,49,unclear,,same place as 91; just under the sonar line; clear dots only 1.7-2.4 and maybe 3.7
+2024-07-18T1330_2024-07-18T1340,10,stops,10.7,
+2024-07-18T1330_2024-07-18T1340,205,goes_on,,two lines 0.02 apart; both go on
+2024-07-18T1335_2024-07-18T1340,166,goes_on,,
+2024-07-18T1335_2024-07-18T1340,53,unclear,,on the sonar line; line looks thicker only 0.2-1.0
+2024-07-18T1335_2024-07-18T1340,46,stops,5.7,
+2024-07-18T1335_2024-07-18T1340,159,goes_on,,two lines 0.02 apart; both go on
+2024-07-18T1410_2024-07-18T1420,200,goes_on,,sparse 5.7-10.2 and wanders 0.015 up and back; clicks 12.8-15
+2024-07-18T1410_2024-07-18T1420,178,goes_on,,last 13.4
+2024-07-18T1410_2024-07-18T1420,106,goes_on,,same line as 85
+2024-07-18T1410_2024-07-18T1420,85,goes_on,,same line as 106
+2024-07-18T1430_2024-07-18T1440,160,goes_on,,last 14.1
+2024-07-18T1430_2024-07-18T1440,30,stops,5.9,
+2024-07-18T1430_2024-07-18T1440,191,stops,6.5,only bunches; neighbor 0.02 above goes on
+2024-07-18T1430_2024-07-18T1440,175,stops,10.8,neighbor 0.05 above goes on
+2024-07-18T1540_2024-07-18T1550,142,goes_on,,
+2024-07-18T1540_2024-07-18T1550,156,stops,2.0,
+2024-07-18T1540_2024-07-18T1550,12,goes_on,,
+2024-07-18T1540_2024-07-18T1550,60,goes_on,,
+2024-07-18T1620_2024-07-18T1630,157,stops,9.6,
+2024-07-18T1620_2024-07-18T1630,140,goes_on,,splits into two lines 0.015 apart near the end; both go on
+2024-07-18T1620_2024-07-18T1630,55,stops,11.7,stray dot 12.1
+2024-07-18T1620_2024-07-18T1630,82,stops,10.7,
+2024-07-18T1620_2024-07-18T1630,75,goes_on,,
+2024-07-18T1620_2024-07-18T1630,114,goes_on,,
+2024-07-18T1625_2024-07-18T1630,152,goes_on,,two lines 0.015 apart near the end; both go on
+2024-07-18T1625_2024-07-18T1630,119,stops,6.8,stray dot 7.1
+2024-07-18T1625_2024-07-18T1630,127,stops,5.7,
+2024-07-18T1625_2024-07-18T1630,24,goes_on,,
+2024-07-18T1625_2024-07-18T1630,133,goes_on,,
+2024-07-18T1625_2024-07-18T1635,129,goes_on,,two lines 0.015 apart; upper goes to the end
+2024-07-18T1625_2024-07-18T1635,118,stops,6.8,stray dot 7.1
+2024-07-18T1625_2024-07-18T1635,96,stops,5.7,
+2024-07-18T1625_2024-07-18T1635,176,goes_on,,
+2024-07-18T1625_2024-07-18T1635,112,goes_on,,
+2024-07-18T1645_2024-07-18T1650,27,goes_on,,neighbor 0.02 below goes on too
+2024-07-18T1645_2024-07-18T1650,147,goes_on,,
+2024-07-18T1645_2024-07-18T1650,56,goes_on,,silent 1.5-7.5; resumes at 7.5 0.01 lower; a line 0.045 below clicks exactly in that gap 1.5-7.5
+2024-07-18T1850_2024-07-18T1855,187,goes_on,,sparse; bunches until 7.9; stray dots 9.3 and 9.6
+2024-07-18T1850_2024-07-18T1855,162,goes_on,,
+2024-07-18T1850_2024-07-18T1855,8,stops,3.2,
+2024-07-19T0105_2024-07-19T0115,9,stops,10.6,
+2024-07-19T0105_2024-07-19T0115,33,goes_on,,last 14.6
+2024-07-19T0105_2024-07-19T0115,4,goes_on,,second line splits off below at 2.8; both go on
+2024-07-19T0345_2024-07-19T0350,167,stops,6.7,line 0.01 below the stroke followed; line 0.015 above the stroke ends 1.5
+2024-07-19T0345_2024-07-19T0350,170,stops,0.9,neighbor 0.02 below goes on
+2024-07-19T0345_2024-07-19T0350,110,goes_on,,
+2024-07-19T0345_2024-07-19T0350,138,goes_on,,last 9.5
+2024-07-19T0345_2024-07-19T0350,179,stops,3.6,
+2024-07-19T0450_2024-07-19T0500,194,stops,8.6,lower line; dense until 7.2 then few dots; neighbor 0.025 above goes on
+2024-07-19T0450_2024-07-19T0500,97,stops,8.7,7.9-8.7 regular columns of dots
+2024-07-19T0450_2024-07-19T0500,165,goes_on,,
+2024-07-21T0225_2024-07-21T0235,20,goes_on,,weak: main clicks end 12.4; few dots until 13.6
+2024-07-21T0225_2024-07-21T0235,181,stops,3.9,neighbor 0.02 below goes on and reaches the same delay by 7.5
+2024-07-21T0755_2024-07-21T0805,6,stops,8.4,
+2024-07-22T0100_2024-07-22T0110,21,stops,8.3,
+2024-07-22T0100_2024-07-22T0110,153,goes_on,,silent 6.6-9.2; resumes at 9.2 0.01 higher; two lines 0.01 apart
+2024-07-22T0215_2024-07-22T0225,103,goes_on,,
+2024-07-22T0215_2024-07-22T0225,104,stops,9.8,dense until 8.2; bunch 9.3-9.8
+2024-07-22T1625_2024-07-22T1630,37,goes_on,,
+2024-07-22T1625_2024-07-22T1630,115,stops,2.6,
+2024-07-22T1625_2024-07-22T1630,16,goes_on,,
+2024-07-25T2005_2024-07-25T2015,14,goes_on,,two parallel lines; crosses the lines of 92 at 8-11; followed to 13.3
+2024-07-25T2005_2024-07-25T2015,92,goes_on,,two parallel lines; crosses the lines of 14 at 8-11; both go on
+2024-07-25T2200_2024-07-25T2210,62,goes_on,,
+2024-07-25T2200_2024-07-25T2210,69,goes_on,,
+2024-07-25T2200_2024-07-25T2210,63,goes_on,,
+2024-07-25T2200_2024-07-25T2210,41,goes_on,,two lines 0.01 apart; lower to about 13.3; upper to the end
+2024-08-03T0805_2024-08-03T0815,68,stops,5.7,
+2024-08-04T1430_2024-08-04T1435,105,goes_on,,
+2024-08-04T1430_2024-08-04T1435,79,goes_on,,
+2024-08-04T1430_2024-08-04T1435,81,goes_on,,second line 0.015 above; both go on
+2024-08-04T1430_2024-08-04T1440,99,goes_on,,last 14.1
+2024-08-04T1430_2024-08-04T1440,180,goes_on,,
+2024-08-04T1430_2024-08-04T1440,116,stops,10.6,lower of two lines; neighbor 0.015 above goes on
+2024-08-12T1920_2024-08-12T1930,193,goes_on,,last 14.3
+2024-08-12T1920_2024-08-12T1930,107,goes_on,,

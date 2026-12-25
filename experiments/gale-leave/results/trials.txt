@@ -1,0 +1,26 @@
+336 moves of the record, nothing planted: loss, mean and spread
+  72 h after, against usual (main)       +0.003 0.052
+  72 h before, against usual (mirror)    +0.014 0.068
+  after against before                   -0.016 0.084
+  first 24 h after                       -0.003 0.071
+  24 to 72 h after                       +0.005 0.057
+  last 24 h before                       +0.015 0.094
+  during the gale hours                  +0.003 0.079
+200 a row, seed 7 - columns: fewer after; fewer, but already before the gale; fewer, mostly on the first day; fewer, only faint clicks; more after; no loss of a fifth; undecided
+then main loss, mean and spread; share of ranges that hold this mean; means of: before, after against before, first 24 h, 24 to 72 h, last day before, loud, during
+nothing                                               1    2    0    0    4  192    1 | +0.002 0.052 0.96 | +0.018 -0.022 -0.001 +0.003 +0.022 -0.001 +0.004
+noise hides by the wind of the hour                   4    1    1    0    7  186    1 | +0.008 0.054 0.94 | +0.009 -0.006 +0.002 +0.009 +0.013 +0.003 +0.542
+noise lingers 12 h, faint clicks lost                 2   13   39    0    0  136   10 | +0.072 0.049 0.97 | +0.001 +0.067 +0.251 +0.014 -0.002 +0.054 +0.581
+noise lingers 72 h, faint clicks lost                73   29    1   86    0    8    3 | +0.173 0.043 0.97 | +0.016 +0.155 +0.167 +0.174 +0.023 +0.035 +0.171
+fewer in stormy months                               10    6    0    0    1  175    8 | +0.038 0.053 0.94 | +0.046 -0.013 +0.042 +0.037 +0.060 +0.029 +0.105
+fewer from 72 h before to 72 h after, 25%             0  189    0    0    0    6    5 | +0.177 0.044 0.97 | +0.259 -0.116 +0.168 +0.179 +0.256 +0.171 +0.170
+fewer from the day before to 72 h after, 25%        129   70    0    0    0    1    0 | +0.232 0.041 0.98 | +0.088 +0.153 +0.226 +0.234 +0.264 +0.227 +0.230
+silent hours after 10%                               67   29    1    0    0   91   12 | +0.102 0.047 0.97 | +0.011 +0.087 +0.100 +0.102 +0.010 +0.100 +0.105
+silent hours after 15%                              141   26    5    0    0   20    8 | +0.152 0.042 0.98 | +0.009 +0.140 +0.147 +0.154 +0.011 +0.152 +0.150
+silent hours after 20%                              174   21    0    0    0    3    2 | +0.203 0.041 0.98 | +0.019 +0.184 +0.199 +0.203 +0.023 +0.201 +0.200
+silent hours after 25%                              191    9    0    0    0    0    0 | +0.250 0.040 0.98 | +0.014 +0.236 +0.243 +0.252 +0.013 +0.248 +0.250
+all gone after 10%                                   62   13    2    0    0  101   22 | +0.097 0.062 0.92 | +0.011 +0.084 +0.091 +0.100 +0.014 +0.096 +0.101
+all gone after 20%                                  161   13    1    0    0   10   15 | +0.198 0.066 0.90 | +0.014 +0.184 +0.193 +0.200 +0.018 +0.195 +0.197
+all gone after 30%                                  195    4    0    0    0    0    1 | +0.305 0.065 0.94 | +0.011 +0.295 +0.302 +0.307 +0.006 +0.303 +0.310
+fewer for one day only, 40%                           0   26   79    0    0   89    6 | +0.105 0.049 0.96 | +0.011 +0.092 +0.401 +0.006 +0.012 +0.104 +0.407
+more after, 25% of hours before and usual lost        0    0    0    0  199    1    0 | -0.246 0.065 0.93 | +0.012 -0.268 -0.250 -0.245 +0.004 -0.252 -0.248

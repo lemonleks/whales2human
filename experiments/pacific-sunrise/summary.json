@@ -1,0 +1,1367 @@
+{
+  "verdict": "FAIL",
+  "reason": "No Gulf-like pre-sunrise hole at MARS 891 m: vs mid -8.54% [-18.8, 2.17] (p=0.0553), vs before +1.38% (p=0.58957), vs after -16.70% (p=0.00215).",
+  "effort_meta": {
+    "ct_shape": [
+      51,
+      2640,
+      3
+    ],
+    "dnum_len": 2640,
+    "med_raw_total": 17280.0,
+    "divisor_to_hours": 720.0,
+    "min_hours": 23.0,
+    "n_eligible_days": 2519,
+    "first_day": "2015-08-01",
+    "last_day": "2022-12-31"
+  },
+  "coord_audit": {
+    "n_clicks": 770517,
+    "mae_vs_true_lon_122_1869": 0.4812,
+    "mae_vs_typo_lon_121_1868": 0.1039,
+    "max_abs_vs_true": 0.7794,
+    "max_abs_vs_typo": 0.2235
+  },
+  "primary": {
+    "n_days": 2519,
+    "block_days": 4,
+    "before": 0.03235,
+    "dawn": 0.0328,
+    "after": 0.03938,
+    "mid": 0.03586,
+    "pct_vs_mid": -8.54,
+    "ci_vs_mid": [
+      -18.8,
+      2.17
+    ],
+    "p_vs_mid": 0.0553,
+    "pct_vs_before": 1.38,
+    "ci_vs_before": [
+      -11.32,
+      15.47
+    ],
+    "p_vs_before": 0.58957,
+    "pct_vs_after": -16.7,
+    "ci_vs_after": [
+      -27.47,
+      -5.55
+    ],
+    "p_vs_after": 0.00215
+  },
+  "split_a": {
+    "n_days": 1127,
+    "block_days": 4,
+    "before": 0.03921,
+    "dawn": 0.04259,
+    "after": 0.0478,
+    "mid": 0.04351,
+    "pct_vs_mid": -2.1,
+    "ci_vs_mid": [
+      -15.34,
+      11.45
+    ],
+    "p_vs_mid": 0.38313,
+    "pct_vs_before": 8.63,
+    "ci_vs_before": [
+      -7.32,
+      26.86
+    ],
+    "p_vs_before": 0.84981,
+    "pct_vs_after": -10.9,
+    "ci_vs_after": [
+      -25.36,
+      4.8
+    ],
+    "p_vs_after": 0.09055
+  },
+  "split_b": {
+    "n_days": 1392,
+    "block_days": 4,
+    "before": 0.0268,
+    "dawn": 0.02487,
+    "after": 0.03255,
+    "mid": 0.02968,
+    "pct_vs_mid": -16.19,
+    "ci_vs_mid": [
+      -29.95,
+      -1.16
+    ],
+    "p_vs_mid": 0.01625,
+    "pct_vs_before": -7.2,
+    "ci_vs_before": [
+      -25.64,
+      14.81
+    ],
+    "p_vs_before": 0.25914,
+    "pct_vs_after": -23.59,
+    "ci_vs_after": [
+      -36.49,
+      -8.33
+    ],
+    "p_vs_after": 0.002
+  },
+  "win_2802_1m": {
+    "n_days": 2519,
+    "block_days": 4,
+    "before": 0.01215,
+    "dawn": 0.01273,
+    "after": 0.01536,
+    "mid": 0.01375,
+    "pct_vs_mid": -7.44,
+    "ci_vs_mid": [
+      -19.36,
+      4.63
+    ],
+    "p_vs_mid": 0.11684,
+    "pct_vs_before": 4.82,
+    "ci_vs_before": [
+      -10.41,
+      22.11
+    ],
+    "p_vs_before": 0.72051,
+    "pct_vs_after": -17.13,
+    "ci_vs_after": [
+      -29.59,
+      -3.88
+    ],
+    "p_vs_after": 0.007
+  },
+  "win_30m": {
+    "n_days": 2519,
+    "block_days": 4,
+    "before": 0.0321,
+    "dawn": 0.03295,
+    "after": 0.0392,
+    "mid": 0.03565,
+    "pct_vs_mid": -7.57,
+    "ci_vs_mid": [
+      -18.1,
+      3.15
+    ],
+    "p_vs_mid": 0.0896,
+    "pct_vs_before": 2.64,
+    "ci_vs_before": [
+      -10.68,
+      17.11
+    ],
+    "p_vs_before": 0.63962,
+    "pct_vs_after": -15.94,
+    "ci_vs_after": [
+      -26.52,
+      -4.28
+    ],
+    "p_vs_after": 0.00425
+  },
+  "thr_5_clicks": {
+    "n_days": 2519,
+    "block_days": 4,
+    "before": 0.03196,
+    "dawn": 0.03255,
+    "after": 0.0391,
+    "mid": 0.03553,
+    "pct_vs_mid": -8.38,
+    "ci_vs_mid": [
+      -18.69,
+      2.18
+    ],
+    "p_vs_mid": 0.05825,
+    "pct_vs_before": 1.86,
+    "ci_vs_before": [
+      -11.0,
+      16.29
+    ],
+    "p_vs_before": 0.60932,
+    "pct_vs_after": -16.75,
+    "ci_vs_after": [
+      -27.24,
+      -5.3
+    ],
+    "p_vs_after": 0.0026
+  },
+  "thr_20_clicks": {
+    "n_days": 2519,
+    "block_days": 4,
+    "before": 0.01216,
+    "dawn": 0.01325,
+    "after": 0.01712,
+    "mid": 0.01464,
+    "pct_vs_mid": -9.49,
+    "ci_vs_mid": [
+      -24.84,
+      7.19
+    ],
+    "p_vs_mid": 0.13014,
+    "pct_vs_before": 8.98,
+    "ci_vs_before": [
+      -11.81,
+      34.62
+    ],
+    "p_vs_before": 0.79181,
+    "pct_vs_after": -22.61,
+    "ci_vs_after": [
+      -37.31,
+      -5.78
+    ],
+    "p_vs_after": 0.0055
+  },
+  "mean_clicks_per_bin": {
+    "n_days": 2519,
+    "block_days": 4,
+    "before": 0.79139,
+    "dawn": 0.89867,
+    "after": 1.12093,
+    "mid": 0.95616,
+    "pct_vs_mid": -6.01,
+    "ci_vs_mid": [
+      -22.31,
+      11.41
+    ],
+    "p_vs_mid": 0.24319,
+    "pct_vs_before": 13.56,
+    "ci_vs_before": [
+      -10.86,
+      45.98
+    ],
+    "p_vs_before": 0.82486,
+    "pct_vs_after": -19.83,
+    "ci_vs_after": [
+      -34.74,
+      -3.27
+    ],
+    "p_vs_after": 0.01215
+  },
+  "active_only": {
+    "n_days": 766,
+    "block_days": 4,
+    "before": 0.1064,
+    "dawn": 0.10787,
+    "after": 0.12949,
+    "mid": 0.11794,
+    "pct_vs_mid": -8.54,
+    "ci_vs_mid": [
+      -18.16,
+      1.63
+    ],
+    "p_vs_mid": 0.04945,
+    "pct_vs_before": 1.38,
+    "ci_vs_before": [
+      -12.02,
+      16.93
+    ],
+    "p_vs_before": 0.57617,
+    "pct_vs_after": -16.7,
+    "ci_vs_after": [
+      -26.44,
+      -5.89
+    ],
+    "p_vs_after": 0.00145
+  },
+  "fixed_utc_1400": {
+    "n_days": 2519,
+    "block_days": 4,
+    "before": 0.03355,
+    "dawn": 0.03111,
+    "after": 0.03965,
+    "mid": 0.0366,
+    "pct_vs_mid": -14.98,
+    "ci_vs_mid": [
+      -24.99,
+      -4.81
+    ],
+    "p_vs_mid": 0.00245,
+    "pct_vs_before": -7.25,
+    "ci_vs_before": [
+      -19.37,
+      6.15
+    ],
+    "p_vs_before": 0.14269,
+    "pct_vs_after": -21.53,
+    "ci_vs_after": [
+      -31.85,
+      -10.46
+    ],
+    "p_vs_after": 0.00035
+  },
+  "sunset": {
+    "n_days": 2519,
+    "block_days": 4,
+    "before": 0.03965,
+    "dawn": 0.03652,
+    "after": 0.02888,
+    "mid": 0.03426,
+    "pct_vs_mid": 6.59,
+    "ci_vs_mid": [
+      -4.47,
+      18.23
+    ],
+    "p_vs_mid": 0.87441,
+    "pct_vs_before": -7.88,
+    "ci_vs_before": [
+      -18.18,
+      3.02
+    ],
+    "p_vs_before": 0.0805,
+    "pct_vs_after": 26.46,
+    "ci_vs_after": [
+      9.71,
+      46.62
+    ],
+    "p_vs_after": 0.99965
+  },
+  "typo_lon_121_1868": {
+    "n_days": 2519,
+    "block_days": 4,
+    "before": 0.03146,
+    "dawn": 0.03369,
+    "after": 0.03992,
+    "mid": 0.03569,
+    "pct_vs_mid": -5.6,
+    "ci_vs_mid": [
+      -16.06,
+      5.17
+    ],
+    "p_vs_mid": 0.15844,
+    "pct_vs_before": 7.1,
+    "ci_vs_before": [
+      -6.23,
+      22.7
+    ],
+    "p_vs_before": 0.83756,
+    "pct_vs_after": -15.6,
+    "ci_vs_after": [
+      -26.41,
+      -4.3
+    ],
+    "p_vs_after": 0.0048
+  },
+  "block_7d": {
+    "n_days": 2519,
+    "block_days": 7,
+    "before": 0.03235,
+    "dawn": 0.0328,
+    "after": 0.03938,
+    "mid": 0.03586,
+    "pct_vs_mid": -8.54,
+    "ci_vs_mid": [
+      -18.06,
+      1.94
+    ],
+    "p_vs_mid": 0.0511,
+    "pct_vs_before": 1.38,
+    "ci_vs_before": [
+      -11.02,
+      15.43
+    ],
+    "p_vs_before": 0.58632,
+    "pct_vs_after": -16.7,
+    "ci_vs_after": [
+      -26.57,
+      -5.63
+    ],
+    "p_vs_after": 0.0017
+  },
+  "winter": {
+    "n_days": 1239,
+    "block_days": 4,
+    "before": 0.03793,
+    "dawn": 0.03925,
+    "after": 0.04858,
+    "mid": 0.04326,
+    "pct_vs_mid": -9.27,
+    "ci_vs_mid": [
+      -21.24,
+      3.32
+    ],
+    "p_vs_mid": 0.072,
+    "pct_vs_before": 3.46,
+    "ci_vs_before": [
+      -13.67,
+      23.68
+    ],
+    "p_vs_before": 0.65192,
+    "pct_vs_after": -19.21,
+    "ci_vs_after": [
+      -30.8,
+      -6.28
+    ],
+    "p_vs_after": 0.0024
+  },
+  "summer": {
+    "n_days": 1280,
+    "block_days": 4,
+    "before": 0.02695,
+    "dawn": 0.02656,
+    "after": 0.03047,
+    "mid": 0.02871,
+    "pct_vs_mid": -7.48,
+    "ci_vs_mid": [
+      -23.26,
+      9.35
+    ],
+    "p_vs_mid": 0.19439,
+    "pct_vs_before": -1.45,
+    "ci_vs_before": [
+      -19.11,
+      19.53
+    ],
+    "p_vs_before": 0.44598,
+    "pct_vs_after": -12.82,
+    "ci_vs_after": [
+      -29.56,
+      7.4
+    ],
+    "p_vs_after": 0.10369
+  },
+  "short_ici_le_05s": {
+    "n_days": 2519,
+    "block_days": 4,
+    "before": 0.01479,
+    "dawn": 0.01499,
+    "after": 0.01605,
+    "mid": 0.01542,
+    "pct_vs_mid": -2.82,
+    "ci_vs_mid": [
+      -17.96,
+      13.16
+    ],
+    "p_vs_mid": 0.36463,
+    "pct_vs_before": 1.34,
+    "ci_vs_before": [
+      -16.09,
+      21.5
+    ],
+    "p_vs_before": 0.56327,
+    "pct_vs_after": -6.65,
+    "ci_vs_after": [
+      -23.17,
+      13.24
+    ],
+    "p_vs_after": 0.25109
+  },
+  "long_ici_gt_05s": {
+    "n_days": 2519,
+    "block_days": 4,
+    "before": 0.0296,
+    "dawn": 0.03062,
+    "after": 0.03702,
+    "mid": 0.03331,
+    "pct_vs_mid": -8.08,
+    "ci_vs_mid": [
+      -18.77,
+      2.72
+    ],
+    "p_vs_mid": 0.0727,
+    "pct_vs_before": 3.44,
+    "ci_vs_before": [
+      -10.16,
+      18.35
+    ],
+    "p_vs_before": 0.68652,
+    "pct_vs_after": -17.29,
+    "ci_vs_after": [
+      -27.99,
+      -6.01
+    ],
+    "p_vs_after": 0.00225
+  },
+  "by_year": {
+    "2015": {
+      "n_days": 129,
+      "block_days": 4,
+      "before": 0.03634,
+      "dawn": 0.03004,
+      "after": 0.03198,
+      "mid": 0.03416,
+      "pct_vs_mid": -12.06,
+      "ci_vs_mid": [
+        -53.62,
+        40.63
+      ],
+      "p_vs_mid": 0.31928,
+      "pct_vs_before": -17.33,
+      "ci_vs_before": [
+        -51.73,
+        57.58
+      ],
+      "p_vs_before": 0.27124,
+      "pct_vs_after": -6.06,
+      "ci_vs_after": [
+        -59.26,
+        74.55
+      ],
+      "p_vs_after": 0.44568
+    },
+    "2016": {
+      "n_days": 321,
+      "block_days": 4,
+      "before": 0.04381,
+      "dawn": 0.05841,
+      "after": 0.06347,
+      "mid": 0.05364,
+      "pct_vs_mid": 8.89,
+      "ci_vs_mid": [
+        -13.54,
+        36.06
+      ],
+      "p_vs_mid": 0.76781,
+      "pct_vs_before": 33.33,
+      "ci_vs_before": [
+        2.95,
+        78.34
+      ],
+      "p_vs_before": 0.98385,
+      "pct_vs_after": -7.98,
+      "ci_vs_after": [
+        -28.71,
+        19.69
+      ],
+      "p_vs_after": 0.28119
+    },
+    "2017": {
+      "n_days": 356,
+      "block_days": 4,
+      "before": 0.03283,
+      "dawn": 0.0316,
+      "after": 0.0381,
+      "mid": 0.03546,
+      "pct_vs_mid": -10.89,
+      "ci_vs_mid": [
+        -33.33,
+        12.24
+      ],
+      "p_vs_mid": 0.17709,
+      "pct_vs_before": -3.74,
+      "ci_vs_before": [
+        -31.37,
+        29.27
+      ],
+      "p_vs_before": 0.41388,
+      "pct_vs_after": -17.05,
+      "ci_vs_after": [
+        -40.47,
+        10.79
+      ],
+      "p_vs_after": 0.12259
+    },
+    "2018": {
+      "n_days": 336,
+      "block_days": 4,
+      "before": 0.04167,
+      "dawn": 0.04204,
+      "after": 0.04836,
+      "mid": 0.04501,
+      "pct_vs_mid": -6.61,
+      "ci_vs_mid": [
+        -25.73,
+        14.8
+      ],
+      "p_vs_mid": 0.28049,
+      "pct_vs_before": 0.89,
+      "ci_vs_before": [
+        -24.23,
+        35.92
+      ],
+      "p_vs_before": 0.52872,
+      "pct_vs_after": -13.08,
+      "ci_vs_after": [
+        -32.83,
+        13.12
+      ],
+      "p_vs_after": 0.16474
+    },
+    "2019": {
+      "n_days": 344,
+      "block_days": 4,
+      "before": 0.03252,
+      "dawn": 0.03779,
+      "after": 0.03706,
+      "mid": 0.03479,
+      "pct_vs_mid": 8.62,
+      "ci_vs_mid": [
+        -22.48,
+        42.6
+      ],
+      "p_vs_mid": 0.70171,
+      "pct_vs_before": 16.2,
+      "ci_vs_before": [
+        -21.5,
+        65.47
+      ],
+      "p_vs_before": 0.78376,
+      "pct_vs_after": 1.96,
+      "ci_vs_after": [
+        -29.71,
+        42.15
+      ],
+      "p_vs_after": 0.54957
+    },
+    "2020": {
+      "n_days": 342,
+      "block_days": 4,
+      "before": 0.02412,
+      "dawn": 0.02632,
+      "after": 0.03728,
+      "mid": 0.0307,
+      "pct_vs_mid": -14.29,
+      "ci_vs_mid": [
+        -38.6,
+        13.21
+      ],
+      "p_vs_mid": 0.14864,
+      "pct_vs_before": 9.09,
+      "ci_vs_before": [
+        -28.81,
+        60.44
+      ],
+      "p_vs_before": 0.68147,
+      "pct_vs_after": -29.41,
+      "ci_vs_after": [
+        -48.94,
+        -5.0
+      ],
+      "p_vs_after": 0.01565
+    },
+    "2021": {
+      "n_days": 344,
+      "block_days": 4,
+      "before": 0.02634,
+      "dawn": 0.02108,
+      "after": 0.03034,
+      "mid": 0.02834,
+      "pct_vs_mid": -25.64,
+      "ci_vs_mid": [
+        -57.27,
+        8.22
+      ],
+      "p_vs_mid": 0.0742,
+      "pct_vs_before": -20.0,
+      "ci_vs_before": [
+        -56.72,
+        32.67
+      ],
+      "p_vs_before": 0.20884,
+      "pct_vs_after": -30.54,
+      "ci_vs_after": [
+        -60.39,
+        5.81
+      ],
+      "p_vs_after": 0.0583
+    },
+    "2022": {
+      "n_days": 347,
+      "block_days": 4,
+      "before": 0.02468,
+      "dawn": 0.01549,
+      "after": 0.02576,
+      "mid": 0.02522,
+      "pct_vs_mid": -38.57,
+      "ci_vs_mid": [
+        -64.85,
+        -7.35
+      ],
+      "p_vs_mid": 0.01055,
+      "pct_vs_before": -37.23,
+      "ci_vs_before": [
+        -64.84,
+        4.76
+      ],
+      "p_vs_before": 0.0471,
+      "pct_vs_after": -39.86,
+      "ci_vs_after": [
+        -66.84,
+        -5.98
+      ],
+      "p_vs_after": 0.0161
+    }
+  },
+  "leave_one_year_out": {
+    "2015": {
+      "n_days": 2390,
+      "block_days": 4,
+      "before": 0.03214,
+      "dawn": 0.03295,
+      "after": 0.03978,
+      "mid": 0.03596,
+      "pct_vs_mid": -8.36,
+      "ci_vs_mid": [
+        -18.53,
+        2.07
+      ],
+      "p_vs_mid": 0.055,
+      "pct_vs_before": 2.52,
+      "ci_vs_before": [
+        -11.18,
+        17.81
+      ],
+      "p_vs_before": 0.63937,
+      "pct_vs_after": -17.16,
+      "ci_vs_after": [
+        -27.12,
+        -6.3
+      ],
+      "p_vs_after": 0.00105
+    },
+    "2016": {
+      "n_days": 2198,
+      "block_days": 4,
+      "before": 0.03068,
+      "dawn": 0.02906,
+      "after": 0.03586,
+      "mid": 0.03327,
+      "pct_vs_mid": -12.65,
+      "ci_vs_mid": [
+        -23.37,
+        -1.59
+      ],
+      "p_vs_mid": 0.01335,
+      "pct_vs_before": -5.28,
+      "ci_vs_before": [
+        -19.67,
+        10.82
+      ],
+      "p_vs_before": 0.24774,
+      "pct_vs_after": -18.95,
+      "ci_vs_after": [
+        -29.71,
+        -7.38
+      ],
+      "p_vs_after": 0.00095
+    },
+    "2017": {
+      "n_days": 2163,
+      "block_days": 4,
+      "before": 0.03228,
+      "dawn": 0.033,
+      "after": 0.03959,
+      "mid": 0.03593,
+      "pct_vs_mid": -8.16,
+      "ci_vs_mid": [
+        -19.51,
+        3.4
+      ],
+      "p_vs_mid": 0.0849,
+      "pct_vs_before": 2.24,
+      "ci_vs_before": [
+        -12.23,
+        17.89
+      ],
+      "p_vs_before": 0.61937,
+      "pct_vs_after": -16.64,
+      "ci_vs_after": [
+        -28.08,
+        -4.42
+      ],
+      "p_vs_after": 0.005
+    },
+    "2018": {
+      "n_days": 2183,
+      "block_days": 4,
+      "before": 0.03092,
+      "dawn": 0.03138,
+      "after": 0.03799,
+      "mid": 0.03446,
+      "pct_vs_mid": -8.93,
+      "ci_vs_mid": [
+        -20.2,
+        2.96
+      ],
+      "p_vs_mid": 0.0715,
+      "pct_vs_before": 1.48,
+      "ci_vs_before": [
+        -12.8,
+        17.58
+      ],
+      "p_vs_before": 0.58232,
+      "pct_vs_after": -17.41,
+      "ci_vs_after": [
+        -28.55,
+        -4.93
+      ],
+      "p_vs_after": 0.0036
+    },
+    "2019": {
+      "n_days": 2175,
+      "block_days": 4,
+      "before": 0.03233,
+      "dawn": 0.03201,
+      "after": 0.03974,
+      "mid": 0.03603,
+      "pct_vs_mid": -11.16,
+      "ci_vs_mid": [
+        -21.67,
+        -0.58
+      ],
+      "p_vs_mid": 0.02395,
+      "pct_vs_before": -0.98,
+      "ci_vs_before": [
+        -14.12,
+        13.76
+      ],
+      "p_vs_before": 0.44188,
+      "pct_vs_after": -19.45,
+      "ci_vs_after": [
+        -30.25,
+        -7.48
+      ],
+      "p_vs_after": 0.00115
+    },
+    "2020": {
+      "n_days": 2177,
+      "block_days": 4,
+      "before": 0.03365,
+      "dawn": 0.03382,
+      "after": 0.0397,
+      "mid": 0.03668,
+      "pct_vs_mid": -7.79,
+      "ci_vs_mid": [
+        -18.36,
+        3.07
+      ],
+      "p_vs_mid": 0.0778,
+      "pct_vs_before": 0.51,
+      "ci_vs_before": [
+        -12.88,
+        15.16
+      ],
+      "p_vs_before": 0.53692,
+      "pct_vs_after": -14.82,
+      "ci_vs_after": [
+        -26.2,
+        -2.53
+      ],
+      "p_vs_after": 0.0078
+    },
+    "2021": {
+      "n_days": 2175,
+      "block_days": 4,
+      "before": 0.0333,
+      "dawn": 0.03466,
+      "after": 0.0408,
+      "mid": 0.03705,
+      "pct_vs_mid": -6.48,
+      "ci_vs_mid": [
+        -17.05,
+        4.78
+      ],
+      "p_vs_mid": 0.12324,
+      "pct_vs_before": 4.06,
+      "ci_vs_before": [
+        -9.39,
+        19.43
+      ],
+      "p_vs_before": 0.71776,
+      "pct_vs_after": -15.07,
+      "ci_vs_after": [
+        -26.28,
+        -3.01
+      ],
+      "p_vs_after": 0.0078
+    },
+    "2022": {
+      "n_days": 2172,
+      "block_days": 4,
+      "before": 0.03358,
+      "dawn": 0.03557,
+      "after": 0.04155,
+      "mid": 0.03757,
+      "pct_vs_mid": -5.32,
+      "ci_vs_mid": [
+        -16.05,
+        5.79
+      ],
+      "p_vs_mid": 0.17204,
+      "pct_vs_before": 5.91,
+      "ci_vs_before": [
+        -7.79,
+        21.1
+      ],
+      "p_vs_before": 0.79841,
+      "pct_vs_after": -14.4,
+      "ci_vs_after": [
+        -25.47,
+        -2.61
+      ],
+      "p_vs_after": 0.0113
+    }
+  },
+  "profile_sunrise_30m": [
+    {
+      "start_min": -240.0,
+      "end_min": -210.0,
+      "center_min": -225.0,
+      "rate": 0.03705
+    },
+    {
+      "start_min": -210.0,
+      "end_min": -180.0,
+      "center_min": -195.0,
+      "rate": 0.03877
+    },
+    {
+      "start_min": -180.0,
+      "end_min": -150.0,
+      "center_min": -165.0,
+      "rate": 0.03189
+    },
+    {
+      "start_min": -150.0,
+      "end_min": -120.0,
+      "center_min": -135.0,
+      "rate": 0.03414
+    },
+    {
+      "start_min": -120.0,
+      "end_min": -90.0,
+      "center_min": -105.0,
+      "rate": 0.03044
+    },
+    {
+      "start_min": -90.0,
+      "end_min": -60.0,
+      "center_min": -75.0,
+      "rate": 0.03315
+    },
+    {
+      "start_min": -60.0,
+      "end_min": -30.0,
+      "center_min": -45.0,
+      "rate": 0.0309
+    },
+    {
+      "start_min": -30.0,
+      "end_min": 0.0,
+      "center_min": -15.0,
+      "rate": 0.03295
+    },
+    {
+      "start_min": 0.0,
+      "end_min": 30.0,
+      "center_min": 15.0,
+      "rate": 0.03606
+    },
+    {
+      "start_min": 30.0,
+      "end_min": 60.0,
+      "center_min": 45.0,
+      "rate": 0.03884
+    },
+    {
+      "start_min": 60.0,
+      "end_min": 90.0,
+      "center_min": 75.0,
+      "rate": 0.0393
+    },
+    {
+      "start_min": 90.0,
+      "end_min": 120.0,
+      "center_min": 105.0,
+      "rate": 0.04208
+    },
+    {
+      "start_min": 120.0,
+      "end_min": 150.0,
+      "center_min": 135.0,
+      "rate": 0.04314
+    },
+    {
+      "start_min": 150.0,
+      "end_min": 180.0,
+      "center_min": 165.0,
+      "rate": 0.04268
+    },
+    {
+      "start_min": 180.0,
+      "end_min": 210.0,
+      "center_min": 195.0,
+      "rate": 0.04539
+    },
+    {
+      "start_min": 210.0,
+      "end_min": 240.0,
+      "center_min": 225.0,
+      "rate": 0.05022
+    }
+  ],
+  "profile_sunset_30m": [
+    {
+      "start_min": -240.0,
+      "end_min": -210.0,
+      "center_min": -225.0,
+      "rate": 0.04188
+    },
+    {
+      "start_min": -210.0,
+      "end_min": -180.0,
+      "center_min": -195.0,
+      "rate": 0.04122
+    },
+    {
+      "start_min": -180.0,
+      "end_min": -150.0,
+      "center_min": -165.0,
+      "rate": 0.04268
+    },
+    {
+      "start_min": -150.0,
+      "end_min": -120.0,
+      "center_min": -135.0,
+      "rate": 0.04043
+    },
+    {
+      "start_min": -120.0,
+      "end_min": -90.0,
+      "center_min": -105.0,
+      "rate": 0.0393
+    },
+    {
+      "start_min": -90.0,
+      "end_min": -60.0,
+      "center_min": -75.0,
+      "rate": 0.04023
+    },
+    {
+      "start_min": -60.0,
+      "end_min": -30.0,
+      "center_min": -45.0,
+      "rate": 0.03573
+    },
+    {
+      "start_min": -30.0,
+      "end_min": 0.0,
+      "center_min": -15.0,
+      "rate": 0.03613
+    },
+    {
+      "start_min": 0.0,
+      "end_min": 30.0,
+      "center_min": 15.0,
+      "rate": 0.03355
+    },
+    {
+      "start_min": 30.0,
+      "end_min": 60.0,
+      "center_min": 45.0,
+      "rate": 0.02905
+    },
+    {
+      "start_min": 60.0,
+      "end_min": 90.0,
+      "center_min": 75.0,
+      "rate": 0.02792
+    },
+    {
+      "start_min": 90.0,
+      "end_min": 120.0,
+      "center_min": 105.0,
+      "rate": 0.0305
+    },
+    {
+      "start_min": 120.0,
+      "end_min": 150.0,
+      "center_min": 135.0,
+      "rate": 0.03083
+    },
+    {
+      "start_min": 150.0,
+      "end_min": 180.0,
+      "center_min": 165.0,
+      "rate": 0.03024
+    },
+    {
+      "start_min": 180.0,
+      "end_min": 210.0,
+      "center_min": 195.0,
+      "rate": 0.03341
+    },
+    {
+      "start_min": 210.0,
+      "end_min": 240.0,
+      "center_min": 225.0,
+      "rate": 0.03262
+    }
+  ],
+  "profile_solar_elev_am": [
+    {
+      "lo_deg": -24.0,
+      "hi_deg": -21.0,
+      "center_deg": -22.5,
+      "n_bins": 9762,
+      "rate": 0.03032
+    },
+    {
+      "lo_deg": -21.0,
+      "hi_deg": -18.0,
+      "center_deg": -19.5,
+      "n_bins": 8801,
+      "rate": 0.02988
+    },
+    {
+      "lo_deg": -18.0,
+      "hi_deg": -15.0,
+      "center_deg": -16.5,
+      "n_bins": 8490,
+      "rate": 0.03086
+    },
+    {
+      "lo_deg": -15.0,
+      "hi_deg": -12.0,
+      "center_deg": -13.5,
+      "n_bins": 8334,
+      "rate": 0.03228
+    },
+    {
+      "lo_deg": -12.0,
+      "hi_deg": -9.0,
+      "center_deg": -10.5,
+      "n_bins": 8218,
+      "rate": 0.03042
+    },
+    {
+      "lo_deg": -9.0,
+      "hi_deg": -6.0,
+      "center_deg": -7.5,
+      "n_bins": 8215,
+      "rate": 0.03299
+    },
+    {
+      "lo_deg": -6.0,
+      "hi_deg": -3.0,
+      "center_deg": -4.5,
+      "n_bins": 8087,
+      "rate": 0.03339
+    },
+    {
+      "lo_deg": -3.0,
+      "hi_deg": 0.0,
+      "center_deg": -1.5,
+      "n_bins": 8064,
+      "rate": 0.03187
+    },
+    {
+      "lo_deg": 0.0,
+      "hi_deg": 3.0,
+      "center_deg": 1.5,
+      "n_bins": 8095,
+      "rate": 0.0362
+    },
+    {
+      "lo_deg": 3.0,
+      "hi_deg": 6.0,
+      "center_deg": 4.5,
+      "n_bins": 8140,
+      "rate": 0.03722
+    },
+    {
+      "lo_deg": 6.0,
+      "hi_deg": 9.0,
+      "center_deg": 7.5,
+      "n_bins": 8145,
+      "rate": 0.03867
+    },
+    {
+      "lo_deg": 9.0,
+      "hi_deg": 12.0,
+      "center_deg": 10.5,
+      "n_bins": 8231,
+      "rate": 0.039
+    },
+    {
+      "lo_deg": 12.0,
+      "hi_deg": 15.0,
+      "center_deg": 13.5,
+      "n_bins": 8358,
+      "rate": 0.04128
+    },
+    {
+      "lo_deg": 15.0,
+      "hi_deg": 18.0,
+      "center_deg": 16.5,
+      "n_bins": 8516,
+      "rate": 0.04133
+    },
+    {
+      "lo_deg": 18.0,
+      "hi_deg": 21.0,
+      "center_deg": 19.5,
+      "n_bins": 8846,
+      "rate": 0.04522
+    },
+    {
+      "lo_deg": 21.0,
+      "hi_deg": 24.0,
+      "center_deg": 22.5,
+      "n_bins": 9256,
+      "rate": 0.04365
+    }
+  ],
+  "sdclde15": {
+    "drop_line32": false,
+    "skipped_bad_rows": 3,
+    "n_spans_by_site": {
+      "CINMS-B": 9,
+      "CINMS-C": 14,
+      "DCPP-C": 77,
+      "SOCAL-E": 13,
+      "SOCAL-R": 21
+    },
+    "upper_580_1000m": {
+      "n_days": 10,
+      "block_days": 1,
+      "before": 0.51875,
+      "dawn": 0.475,
+      "after": 0.325,
+      "mid": 0.42188,
+      "pct_vs_mid": 12.59,
+      "ci_vs_mid": [
+        -23.97,
+        46.67
+      ],
+      "p_vs_mid": 0.76216,
+      "pct_vs_before": -8.43,
+      "ci_vs_before": [
+        -34.7,
+        22.5
+      ],
+      "p_vs_before": 0.28309,
+      "pct_vs_after": 46.15,
+      "ci_vs_after": [
+        -31.58,
+        335.29
+      ],
+      "p_vs_after": 0.82971
+    },
+    "deep_1202_1308m": {
+      "n_mornings": 1,
+      "note": "too few active mornings"
+    },
+    "per_site": {
+      "CINMS-B": {
+        "n_mornings": 0,
+        "note": "too few active mornings"
+      },
+      "CINMS-C": {
+        "n_mornings": 2,
+        "note": "too few active mornings"
+      },
+      "DCPP-C": {
+        "n_days": 8,
+        "block_days": 1,
+        "before": 0.53125,
+        "dawn": 0.53125,
+        "after": 0.34375,
+        "mid": 0.4375,
+        "pct_vs_mid": 21.43,
+        "ci_vs_mid": [
+          -15.5,
+          61.54
+        ],
+        "p_vs_mid": 0.81646,
+        "pct_vs_before": 0.0,
+        "ci_vs_before": [
+          -27.27,
+          33.33
+        ],
+        "p_vs_before": 0.53322,
+        "pct_vs_after": 54.55,
+        "ci_vs_after": [
+          -28.57,
+          405.26
+        ],
+        "p_vs_after": 0.81211
+      },
+      "SOCAL-E": {
+        "n_mornings": 1,
+        "note": "too few active mornings"
+      },
+      "SOCAL-R": {
+        "n_mornings": 0,
+        "note": "too few active mornings"
+      }
+    }
+  },
+  "sdclde15_no_line32": {
+    "drop_line32": true,
+    "skipped_bad_rows": 4,
+    "n_spans_by_site": {
+      "CINMS-B": 9,
+      "CINMS-C": 14,
+      "DCPP-C": 76,
+      "SOCAL-E": 13,
+      "SOCAL-R": 21
+    },
+    "upper_580_1000m": {
+      "n_days": 10,
+      "block_days": 1,
+      "before": 0.48125,
+      "dawn": 0.4,
+      "after": 0.175,
+      "mid": 0.32812,
+      "pct_vs_mid": 21.9,
+      "ci_vs_mid": [
+        -27.78,
+        57.48
+      ],
+      "p_vs_mid": 0.80961,
+      "pct_vs_before": -16.88,
+      "ci_vs_before": [
+        -47.54,
+        17.24
+      ],
+      "p_vs_before": 0.17084,
+      "pct_vs_after": 128.57,
+      "ci_vs_after": [
+        -22.59,
+        1200.0
+      ],
+      "p_vs_after": 0.92365
+    },
+    "deep_1202_1308m": {
+      "n_mornings": 1,
+      "note": "too few active mornings"
+    },
+    "per_site": {
+      "CINMS-B": {
+        "n_mornings": 0,
+        "note": "too few active mornings"
+      },
+      "CINMS-C": {
+        "n_mornings": 2,
+        "note": "too few active mornings"
+      },
+      "DCPP-C": {
+        "n_days": 8,
+        "block_days": 1,
+        "before": 0.48438,
+        "dawn": 0.4375,
+        "after": 0.15625,
+        "mid": 0.32031,
+        "pct_vs_mid": 36.59,
+        "ci_vs_mid": [
+          -18.84,
+          72.09
+        ],
+        "p_vs_mid": 0.87776,
+        "pct_vs_before": -9.68,
+        "ci_vs_before": [
+          -47.17,
+          31.92
+        ],
+        "p_vs_before": 0.32998,
+        "pct_vs_after": 180.0,
+        "ci_vs_after": [
+          -6.98,
+          1400.0
+        ],
+        "p_vs_after": 0.9394
+      },
+      "SOCAL-E": {
+        "n_mornings": 1,
+        "note": "too few active mornings"
+      },
+      "SOCAL-R": {
+        "n_mornings": 0,
+        "note": "too few active mornings"
+      }
+    }
+  }
+}

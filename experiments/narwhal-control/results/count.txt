@@ -1,0 +1,12 @@
+Asgeir: record 146.4 h, begins at hour +0.00 of the common clock, seconds in sight of the ship without a distance 0; approaches in sight 5, within 12 km 2, hours within 12 km 5.3, in sight 21.1, far from ships after the first day 85.0; there 43.2 buzzes an hour, 5-minute pieces with one 0.33
+Frederik: record 96.6 h, begins at hour +36.00 of the common clock, seconds in sight of the ship without a distance 0; approaches in sight 5, within 12 km 3, hours within 12 km 8.6, in sight 32.2, far from ships after the first day 27.8; there 27.9 buzzes an hour, 5-minute pieces with one 0.36
+Helge18: record 194.8 h, begins at hour -1.02 of the common clock, seconds in sight of the ship without a distance 0; approaches in sight 5, within 12 km 4, hours within 12 km 11.7, in sight 31.2, far from ships after the first day 119.6; there 47.9 buzzes an hour, 5-minute pieces with one 0.37
+Kyrri: record 186.0 h, begins at hour +0.08 of the common clock, seconds in sight of the ship without a distance 0; approaches in sight 3, within 12 km 1, hours within 12 km 2.1, in sight 11.7, far from ships after the first day 138.3; there 15.6 buzzes an hour, 5-minute pieces with one 0.12
+Nemo: record 111.2 h, begins at hour +22.47 of the common clock, seconds in sight of the ship without a distance 0; approaches in sight 4, within 12 km 3, hours within 12 km 10.4, in sight 16.9, far from ships after the first day 56.3; there 33.3 buzzes an hour, 5-minute pieces with one 0.24
+Siggi: record 102.8 h, begins at hour +22.99 of the common clock, seconds in sight of the ship without a distance 63; approaches in sight 3, within 12 km 3, hours within 12 km 13.1, in sight 33.2, far from ships after the first day 35.6; there 20.7 buzzes an hour, 5-minute pieces with one 0.25
+ship periods, hours of the common clock: ['55.9 to 58.1', '66.0 to 67.8', '73.1 to 85.2', '106.4 to 111.3', '116.4 to 119.8', '128.0 to 135.7', '141.7 to 146.3']
+published loss at the ship's distance, mean over approaches: T-2706 window 45 to 105 min after the closest point 0.40, its mirror 0.67
+T-2752 window 15 to 135 min after the last piece within 12 km 0.14, its mirror 0.09
+T-2757 window, about 1 to 5 h after the start 0.53, its mirror 0.07
+T-478 window, all time within 12 km 0.90
+T-89 window, first 10 min 0.62

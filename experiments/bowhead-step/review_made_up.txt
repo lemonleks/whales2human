@@ -1,0 +1,7 @@
+case | runs | plan's lock p<=.02 | centred lock p<=.02 | pass the plan's rule | of these centred p>=.15 (the real pair: 0.155)
+clock only | 800 | 0.015 | 0.019 | 12 | 1
+no link, strong shared day cause | 200 | 0.450 | 0.445 | 90 | 0
+copies within 2 h | 200 | 1.000 | 0.980 | 200 | 0
+copies within 4 h | 200 | 0.900 | 0.835 | 180 | 2
+copies within 8 h | 200 | 0.480 | 0.415 | 96 | 4
+one whale copies within 4 h | 200 | 0.455 | 0.420 | 91 | 6

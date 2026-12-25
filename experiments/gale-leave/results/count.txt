@@ -1,0 +1,35 @@
+recorder                 HZ     OC     NC     BC     WC    NFC    HAT
+recorded share        0.846  0.904  0.951  0.982  1.000  0.999  0.915
+free of dolphins      0.694  0.691  0.646  0.617  0.571  0.528  0.543
+
+limit 15.0 m/s: gales 588, scored 516, weather events 119, with a scored gale 117
+gales, by recorder      111     97     95     80     74     53     78
+scored, by recorder      87     90     91     75     68     51     54
+usual hours           14021  15066  15346  16627  17297  18896  16356
+  far from any gale   11623  12427  12610  14171  14715  16649  13487
+scored, by winter    184 152 180
+scored gales in one weather event: median 4.0 most 15
+weather events at 1, 2, ... 7 recorders [17 13 21 12  9 11 36]
+scored hours a gale, median: before 18.0 after 24.2, first 24 h 5.6, last 24 h before 4.0, during 4.0
+scored gales with 6 h or more before: 327
+scored pieces: before 111672 after 154736 during 42364
+hours, usual  113609, mean wind 5.82 m/s, under 5, to 7.5, to 10: 0.37 0.34 0.28
+hours, far     95682, mean wind 5.72 m/s, under 5, to 7.5, to 10: 0.39 0.34 0.27
+hours, before  17927, mean wind 6.36 m/s, under 5, to 7.5, to 10: 0.29 0.34 0.38
+hours, after   23388, mean wind 6.58 m/s, under 5, to 7.5, to 10: 0.26 0.32 0.42
+
+limit 17.2 m/s: gales 254, scored 216, weather events 72, with a scored gale 68
+gales, by recorder       57     43     36     31     32     20     35
+scored, by recorder      44     43     33     28     28     16     24
+usual hours           16380  17341  17673  18683  19026  20534  18475
+  far from any gale   14827  15921  16530  17491  17667  19616  17037
+scored, by winter    72 65 79
+scored gales in one weather event: median 3.0 most 8
+weather events at 1, 2, ... 7 recorders [23 10  9  4  9  8  9]
+scored hours a gale, median: before 23.7 after 23.0, first 24 h 3.2, last 24 h before 5.2, during 4.0
+scored gales with 6 h or more before: 175
+scored pieces: before 58576 after 63205 during 15665
+hours, usual  128112, mean wind 5.91 m/s, under 5, to 7.5, to 10: 0.36 0.34 0.30
+hours, far    119089, mean wind 5.87 m/s, under 5, to 7.5, to 10: 0.37 0.34 0.29
+hours, before   9023, mean wind 6.50 m/s, under 5, to 7.5, to 10: 0.28 0.31 0.41
+hours, after    9057, mean wind 6.54 m/s, under 5, to 7.5, to 10: 0.27 0.31 0.42

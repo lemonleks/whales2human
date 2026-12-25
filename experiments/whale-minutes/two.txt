@@ -1,0 +1,9 @@
+clocks 31 s apart: 0 whales on both
+clocks 71 s apart: 0 whales on both
+clocks 51 s apart: 268 whales on both
+How BLE2018-384 leaned, by the directions of the whales on both and the vertical of BLE2019-705, and in our table, which knows nothing of BLE2019-705:
+  from 20191028: 16.5 degrees toward 169, 18.2 degrees toward 170, 1.7 apart, 194 whales
+  from 20191105: 22.8 degrees toward -173, 24.2 degrees toward 178, 3.9 apart, 74 whales
+Depth and range by the minute, BLE2018-384 less BLE2019-705
+  at any range: 148 with a depth in the same minute, +2 m, half within 32 m, 8% more than 100 m apart; range x0.94, half within 11%
+  within 4 km: 120 with a depth in the same minute, -7 m, half within 32 m, 6% more than 100 m apart; range x0.92, half within 12%

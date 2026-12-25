@@ -86,6 +86,37 @@ The half-second rule and the 20-minute horizon were specified after earlier expl
 
 **Caller check.** A later [voice marker audit](../theories/current/voice-marker.md) found that rows 2100 and 2152 (31 March 2015) have a pulse interval closer to another whale's than to the labelled wearer's usual value, in both tag views. This is evidence of a possible caller mismatch, not proof. As a sensitivity analysis, without them the sound forecast is 40/43 and movement 41/43. Eight of the 45 rows could not be checked: six are missing from the IPI table and two come from a tag with too few codas for a signature.
 
+## Hold earlier movement fixed
+
+We reconstructed all 45 decisions from the source files. In an exploratory
+[second comparison](../experiments/dive_conditional.py), we exchanged fast
+labels within each tag **and** prior descent class. Expected sound hits
+rose from 26.24 to **40.80**. Of 80 possible assignments, 32 gave the
+observed 42 hits and 48 gave 40.
+
+Only five trips on one tag could change that score. On `sw061b`, rows
+232, 459, 514, 800 and 942 fell below the speed threshold. Two openings
+were fast. Only row 232 preceded a long absence. Four of ten ways to
+place the two fast labels include that trip. The comparison assumes
+exchangeable trips within each group. It leaves continuous speed and
+shared activity unresolved.
+
+Even with all outcomes visible, the best of 16 binary rules on the two
+flags scored 44 against 43 for descent. Removing March 31 erased the gain.
+We fitted cell majorities on six dates and tested on the seventh in turn.
+Both methods scored 43/45. Movement missed rows 232 and 2472.
+The joint rule missed 514 and 2472.
+
+With equal weight per date, the joint probability forecast reduced mean
+squared error from 0.03190 to 0.01761. The same 32 assignments matched
+that improvement. Removing rows 2100 and 2152 after the
+[voice challenge](https://github.com/DenisSergeevitch/whales2human/pull/71)
+left both methods at 41/43 and the same 32/80 comparison.
+
+We cannot separate an added effect of sound from prior descent with
+these two flags. The [departure check](../theories/failed/fast-departure.md)
+starts from all qualifying trips on these tags, including those without a call.
+
 [Sharma et al. dialogue records](../SOURCES.md#s01-dominica-dialogues) · [Jacobs et al. sensor data](../SOURCES.md#s06-depth-and-posture) · [The posture counterexample](../theories/failed/descent-command.md) · [How to test for a listener response](../theories/current/dive-intention.md)
 
 **How many whales?** The 12 tags were worn by **10 whales**, by the wearer names in [S19A](../SOURCES.md#s19a-retagged-deployment). FORK wore three of them (sw078a, sw085a, sw090b, on three of the seven dates) and supplied 16 of the 45 trips; four whales gave one trip each. Six whales had both fast and slower openings. The within-whale evidence comes mainly from two of them: FORK (15 correct against 8.25 expected, exact p 0.001) and PINCHY (9 against 4.56, p 0.008). On 31 March, though, two of PINCHY's trips and two of FORK's are the same dives: on the published clock offset both tags record one exchange (codas 54 s and 6.7 s apart) and both whales then go down. Counted once, PINCHY gives 7 of 7 against 4.14 (p 0.048), and 6 of 6 against 3.33 (p 0.067) without its two disputed rows, which are also PINCHY's; FORK stays at 14 of 14 against 7.57 (p 0.0005). Under the published within-tag exchange, the other eight whales give 18 of 20 against 12.22 (p 0.017), and without ATWOOD as well 11 of 11 against 7.67 (p 0.083). All six whales with both kinds of opening reach their expected count, a chance of about 0.02 if they were independent; JOCASTA, NALGENE and TWEAK alone are at chance level, and the effective sample is small. Earlier descent behaves the same under every grouping, so none of this separates the sound from movement. The planned within-whale null (42 against 25.03) is looser than the within-tag one and adds no control. Its frozen verdict, "spread over whales", overstates the case (corrected after review; the shared dives were found in a second review). This is an exploratory recount by @aklto of the same trips. [Plan, method and counts](../experiments/w02-whale-plan.md) · [replay](../experiments/README.md#w02-by-whale).

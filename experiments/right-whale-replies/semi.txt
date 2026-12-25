@@ -1,0 +1,9 @@
+made-up: answers as published, blind as the release                linked  216 ( 152 to  279)  difference  116 (  33 to  190)  "stands"  88%  difference >= 86 in  72%
+made-up: nobody answers, blind as the release                      linked    0 (   0 to    0)  difference    0 (  -0 to    0)  "stands"   0%  difference >= 86 in   0%
+made-up: one whale, 20% missed, blind as the release               linked  121 (  67 to  184)  difference    1 ( -56 to   67)  "stands"  12%  difference >= 86 in   0%
+made-up: one whale, 40% missed, blind as the release               linked  173 ( 101 to  260)  difference    7 ( -41 to   51)  "stands"   3%  difference >= 86 in   0%
+real bouts on other days, blind as the release                     linked    0 (   0 to    0)  difference    0 (  -0 to    0)  "stands"   0%  difference >= 86 in   0%
+real bouts on other days, one whale, 20% missed                    linked   16 (   0 to   57)  difference   -1 ( -32 to   37)  "stands"   0%  difference >= 86 in   0%
+real bouts on other days, one whale, 40% missed                    linked   61 (   0 to  129)  difference   -1 ( -40 to   47)  "stands"   3%  difference >= 86 in   0%
+real bouts on other days, one whale, 40% missed, neighbour kept 3 h linked   41 (   0 to  110)  difference   -0 ( -44 to   37)  "stands"   2%  difference >= 86 in   0%
+real bouts on other days, one whale, 50% missed, neighbour kept 12 h linked   40 (   0 to   89)  difference   -4 ( -38 to   27)  "stands"   0%  difference >= 86 in   0%

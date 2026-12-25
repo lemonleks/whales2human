@@ -1,0 +1,13 @@
+  COURSE OF WHALES IN ONE RECORDING            +0.24 (-0.08 to +0.41), 199 pairs, 24 days, 14 weeks
+  whales of other days in their place          +0.01, 95% below +0.16, as high in 0.45%
+  -> not confirmed
+  drifts alone, no angle                       +0.15 (-0.01 to +0.37), 199 pairs, 24 days, 14 weeks
+  bearings less than 90 degrees apart          +0.30 (+0.11 to +0.59), 137 pairs, 23 days, 13 weeks
+  more than 90 degrees apart                   +0.13 (-0.46 to +0.71), 62 pairs, 10 days, 7 weeks
+  25 degrees apart or more                     +0.18 (-0.30 to +0.44), 138 pairs, 17 days, 11 weeks
+  without the heaviest week                    +0.13 (-0.15 to +0.40), 128 pairs, 21 days, 13 weeks
+  every week alike                             +0.28 (-0.02 to +0.55), 199 pairs, 24 days, 14 weeks
+  every day alike                              +0.19 (-0.06 to +0.41), 199 pairs, 24 days, 14 weeks
+  every pair alike                             +0.09 (-0.11 to +0.21), 199 pairs, 24 days, 14 weeks
+  aeon4                                        +0.26 (-0.07 to +0.42), 175 pairs, 19 days, 11 weeks
+  aeon5-wib                                    +0.03 (-0.07 to +1.00), 24 pairs, 5 days, 3 weeks

@@ -1,0 +1,153 @@
+quiet samples 565
+session 081356
+permissive 835 duplicate 0 candidates 1158 hits 835 835 835 max 0 first dropped 0
+gaps edges 1157 576 0 31 59 70 151
+gaps table 834 650 0 1 4 4 17
+gaps adjacent retained 567 650 0 1 4 4 17
+ceiling 835 impossible 0 max 835 regions 1 first [39.997911, 40.003715)
+gaps scene3 196 2048 0 0 0 0 7
+gaps scene4 215 2366 0 0 0 0 2
+clust in permissive 471 of 471
+strict 471 duplicate 0 candidates 834 hits 114 237 461 max 49444 first dropped 0
+gaps edges 833 655 0 22 57 65 92
+gaps table 470 1582 0 0 1 1 5
+gaps adjacent retained 24 4712 0 0 0 0 0
+ceiling 471 impossible 82 max 119 regions 5 first [80.548057, 80.568220)
+empty interval 2 [78.403090, 69.126859)
+best shift 0 hits 114
+fit 82 with/without first 117 117
+strict keys scene3 32 of 145
+loop all 471 field, stored, replay pass 471 471 396 lost, gained 75 0 both, >1 396 39 max change cm 91.1401
+lost row 4 0.2176 to 72.4007 cm
+loop named 381 field, stored, replay pass 381 381 317 lost, gained 64 0 both, >1 317 36 max change cm 91.1401
+lost row 24 0.5146 to 39.6496 cm
+delays loc all 471 0 0 87 114 0
+delays loc scene3 145 0 0 13 36 0
+delays strict all 471 10 0 94 122 0
+stable screen all 221 changes 0 first -
+delays strict scene3 145 0 0 14 36 0
+stable screen scene3 71 changes 0 first -
+delays fit all 471 10 0 96 120 0
+delays fit scene3 145 0 0 14 35 0
+delays clust all 471 20 0 81 112 0
+delays clust scene3 145 0 0 12 34 0
+delays minus all 471 0 0 91 113 0
+delays minus scene3 145 0 0 15 35 0
+delays plus all 471 0 0 89 116 0
+delays plus scene3 145 0 0 13 36 0
+near all 0.0 pass 408 fail 63 first 6 match 0 131 371 both 371
+near all -1e-08 pass 408 fail 63 first 6 match 0 131 371 both 371
+near all 1e-08 pass 408 fail 63 first 6 match 0 131 371 both 371
+near named 0.0 pass 324 fail 57 first 24 match 0 79 290 both 290
+near named -1e-08 pass 324 fail 57 first 24 match 0 79 290 both 290
+near named 1e-08 pass 324 fail 57 first 24 match 0 79 290 both 290
+session 085315
+permissive 1261 duplicate 0 candidates 1445 hits 1261 1261 1261 max 0 first dropped 0
+gaps edges 1444 690 0 9 33 73 144
+gaps table 1260 1255 0 0 4 11 33
+gaps adjacent retained 1111 1255 0 0 4 11 32
+ceiling 1261 impossible 0 max 1261 regions 1 first [39.970453, 40.000703)
+clust in permissive 870 of 870
+strict 870 duplicate 0 candidates 1305 hits 249 462 857 max 7400 first dropped 0
+gaps edges 1304 571 0 12 28 70 111
+gaps table 869 1647 0 0 1 4 18
+gaps adjacent retained 80 4020 0 0 0 0 0
+ceiling 870 impossible 172 max 256 regions 1 first [82.101116, 82.120414)
+empty interval 481 [88.163450, 67.786015)
+best shift 0 hits 249
+fit 82 with/without first 254 254
+loop all 870 field, stored, replay pass 870 870 700 lost, gained 170 0 both, >1 700 93 max change cm 110.7045
+lost row 487 0.2717 to 12.3115 cm
+delays loc all 870 0 0 250 262 0
+delays strict all 870 13 0 246 264 0
+stable screen all 428 changes 0 first -
+delays fit all 870 17 0 249 263 0
+delays clust all 870 27 0 245 261 0
+delays minus all 870 0 0 247 263 0
+delays plus all 870 0 0 246 262 0
+near all 0.0 pass 719 fail 151 first 487 match 0 293 626 both 625
+near all -1e-08 pass 719 fail 151 first 487 match 0 293 626 both 625
+near all 1e-08 pass 719 fail 151 first 487 match 0 293 626 both 625
+session 085452
+permissive 458 duplicate 0 candidates 558 hits 457 457 457 max 20394 first dropped 0
+gaps edges 557 616 0 8 17 22 35
+gaps table 457 1469 0 0 1 1 3
+gaps adjacent retained 423 1469 0 0 1 1 3
+ceiling 458 impossible 1 max 457 regions 1 first [39.983730, 40.012782)
+empty interval 378 [10.224990, 6.936615)
+gaps scene8 134 2209 0 0 0 0 1
+gaps scene9 127 3210 0 0 0 0 0
+clust in permissive 331 of 331
+strict 331 duplicate 0 candidates 466 hits 53 120 293 max 27389 first dropped 0
+gaps edges 465 682 0 6 11 12 14
+gaps table 330 1476 0 0 1 1 2
+gaps adjacent retained 9 9182 0 0 0 0 0
+ceiling 331 impossible 68 max 66 regions 1 first [68.679682, 68.810685)
+empty interval 1347 [75.366518, 65.879459)
+best shift 0 hits 53
+fit 82 with/without first 50 50
+strict keys scene8 13 of 113
+loop all 331 field, stored, replay pass 331 331 216 lost, gained 115 0 both, >1 216 59 max change cm 112.4606
+lost row 1353 6.7216 to 35.1259 cm
+loop named 256 field, stored, replay pass 256 256 155 lost, gained 101 0 both, >1 155 51 max change cm 112.4606
+lost row 1353 6.7216 to 35.1259 cm
+delays loc all 331 0 0 8 171 0
+delays loc scene8 113 0 0 1 55 0
+delays strict all 331 38 0 9 171 0
+stable screen all 60 changes 0 first -
+delays strict scene8 113 14 0 1 55 0
+stable screen scene8 17 changes 0 first -
+delays fit all 331 45 0 9 173 0
+delays fit scene8 113 14 0 1 56 0
+delays clust all 331 44 0 8 169 0
+delays clust scene8 113 22 0 1 56 0
+delays minus all 331 0 0 7 170 0
+delays minus scene8 113 0 0 0 55 0
+delays plus all 331 0 0 8 172 0
+delays plus scene8 113 0 0 1 55 0
+near all 0.0 pass 226 fail 105 first 1353 match 0 20 178 both 175
+near all -1e-08 pass 226 fail 105 first 1353 match 0 20 178 both 175
+near all 1e-08 pass 226 fail 105 first 1353 match 0 20 178 both 175
+near named 0.0 pass 163 fail 93 first 1353 match 0 9 121 both 118
+near named -1e-08 pass 163 fail 93 first 1353 match 0 9 121 both 118
+near named 1e-08 pass 163 fail 93 first 1353 match 0 9 121 both 118
+common strict
+ceiling 1672 impossible 322 max 424 regions 3 first [82.106879, 82.120414)
+3000 Hz 081356
+permissive 1180 validated 213 clust 84
+ceiling 471 impossible 0 max 471 regions 1 first [79.998396, 80.025168)
+strict 846 exact 471 of 471
+supplied lag triplets 471 energy 471 pass loop 471 joint 471
+nearest lag triplets 471 energy 471 pass loop 471 joint 471
+geometry stored matching loop, residual, azimuth, elevation 471 471 471 471
+disk all 471 relation 471 outside 20 need >10 cm 2 baseline >0, >10 cm 20 1
+disk example 144 required cm 15.07346 baseline excess cm 13.16183
+disk named 381 relation 381 outside 2 need >10 cm 2 baseline >0, >10 cm 2 1
+disk example 144 required cm 15.07346 baseline excess cm 13.16183
+geometry rebuilt matching loop, residual, azimuth, elevation 471 471 471 471
+candidates 846 in bounds 846 loop 554 both 554 table matches 471
+3000 Hz 085315
+permissive 1469 validated 283 clust 173
+ceiling 870 impossible 0 max 870 regions 1 first [79.995797, 80.046430)
+strict 1309 exact 870 of 870
+supplied lag triplets 870 energy 870 pass loop 870 joint 870
+nearest lag triplets 870 energy 870 pass loop 870 joint 870
+geometry stored matching loop, residual, azimuth, elevation 870 870 870 870
+disk all 870 relation 870 outside 135 need >10 cm 1 baseline >0, >10 cm 0 0
+disk example 1023 required cm 10.26140 baseline excess cm -0.24055
+geometry rebuilt matching loop, residual, azimuth, elevation 870 870 870 870
+candidates 1309 in bounds 1309 loop 931 both 931 table matches 870
+3000 Hz 085452
+permissive 568 validated 85 clust 63
+ceiling 331 impossible 0 max 331 regions 1 first [79.959495, 80.014900)
+strict 471 exact 331 of 331
+supplied lag triplets 331 energy 331 pass loop 331 joint 331
+nearest lag triplets 331 energy 331 pass loop 331 joint 331
+geometry stored matching loop, residual, azimuth, elevation 331 331 331 331
+disk all 331 relation 331 outside 1 need >10 cm 1 baseline >0, >10 cm 1 1
+disk example 1565 required cm 14.32153 baseline excess cm 10.78086
+disk named 256 relation 256 outside 0 need >10 cm 0 baseline >0, >10 cm 0 0
+geometry rebuilt matching loop, residual, azimuth, elevation 331 331 331 331
+candidates 471 in bounds 471 loop 345 both 345 table matches 331
+common strict at 3000 Hz
+ceiling 1672 impossible 0 max 1672 regions 1 first [79.998396, 80.014900)

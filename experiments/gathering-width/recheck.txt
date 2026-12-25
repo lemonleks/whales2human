@@ -1,0 +1,47 @@
+ship-days 363048 voyages 751 with sperm whales 13042 with other named kinds 13517
+twin pairs of ships 1
+near, same day over month                            pairs   92044 met   492 expected   342.7 lift 1.422 (1.23 to 1.64)
+far, same day over month                             pairs  100036 met   333 expected   248.1 lift 1.227 (1.04 to 1.44)
+near, same day over years                            pairs   93178 met   503 expected   299.2 lift 1.601 (1.34 to 1.93)
+near, month over years                               pairs  664792 met  3506 expected  2935.2 lift 1.102 (1.01 to 1.24)
+far, second met another kind                         pairs  100036 met    54 expected    47.6 lift 0.970 (0.61 to 1.46)
+far excess - half near excess                        +0.016 (-0.20 to +0.24)
+far - far other                                      +0.257 (-0.20 to +0.70)
+month excess - half same-day excess (over years)     -0.199 (-0.33 to -0.05)
+
+CHECKS NOT IN THE PLAN
+near: seen when first did 0.150, expected there 0.105 | first did not 0.032, expected there 0.033
+near: same-day partners whose own ship is also in the comparison window: 0.38
+  near, same ship in the window                      pairs   42346 met   341 expected   226.8 lift 1.490 (1.27 to 1.72)
+  near, other ships only in the window               pairs   49698 met   151 expected   115.9 lift 1.289 (0.95 to 1.68)
+far: same-day partners whose own ship is also in the comparison window: 0.37
+  far, same ship in the window                       pairs   43132 met   242 expected   164.7 lift 1.331 (1.09 to 1.58)
+  far, other ships only in the window                pairs   56904 met    91 expected    83.4 lift 1.012 (0.74 to 1.42)
+0-200 km, 0-0 days                                   pairs   98433 met   477 expected   294.2 lift 1.581 (1.41 to 1.76)
+   the same over two years off                       pairs   99320 met   478 expected   264.4 lift 1.828 (1.60 to 2.09)
+0-200 km, 1-1 days                                   pairs  192573 met   757 expected   585.1 lift 1.247 (1.12 to 1.39)
+   the same over two years off                       pairs  194324 met   740 expected   521.4 lift 1.418 (1.24 to 1.61)
+0-200 km, 2-3 days                                   pairs  368939 met  1318 expected  1129.9 lift 1.147 (1.05 to 1.27)
+   the same over two years off                       pairs  371285 met  1325 expected  1000.1 lift 1.344 (1.18 to 1.52)
+0-200 km, 4-7 days                                   pairs  698484 met  2425 expected  2205.2 lift 1.059 (0.97 to 1.16)
+   the same over two years off                       pairs  698354 met  2406 expected  1947.2 lift 1.239 (1.09 to 1.40)
+0-200 km, 8-14 days                                  pairs 1147155 met  4059 expected  3872.3 lift 0.996 (0.93 to 1.07)
+   the same over two years off                       pairs 1138013 met  3947 expected  3439.8 lift 1.150 (1.04 to 1.27)
+0-200 km, 20-40 days over two years off              pairs 2434274 met 10126 expected  8964.9 lift 1.099 (1.02 to 1.19)
+near: met counted 492, different joint meetings 267, 5-day stretches in one ground and month 160, blocks 118
+far: met counted 333, different joint meetings 180, 5-day stretches in one ground and month 133, blocks 105
+without pairs of ships within 25 km on 3 days of any 11: 963 of 2915 pairs of ships left out
+  near, same day over month                          pairs   31487 met    86 expected    70.6 lift 1.216 (0.86 to 1.64)
+  near, same day over years                          pairs   35955 met    99 expected    74.6 lift 1.327 (0.97 to 1.77)
+  near, month over years                             pairs  383419 met  1400 expected  1219.8 lift 1.112 (0.99 to 1.28)
+  month excess - half same-day excess                -0.051 (-0.28 to +0.17)
+without pairs of ships within 100 km on 3 days of any 11: 2495 of 4601 pairs of ships left out
+  near, same day over month                          pairs    7137 met     8 expected     8.3 lift 0.887 (0.14 to 1.97)
+  near, same day over years                          pairs    9169 met    12 expected     7.6 lift 1.692 (0.51 to 4.47)
+  near, month over years                             pairs  211646 met   600 expected   533.1 lift 1.076 (0.87 to 1.33)
+  month excess - half same-day excess                -0.270 (-1.64 to +0.31)
+all near pairs: both logs Maury 0.91, one 0.08, none 0.01
+near joint meetings: both logs Maury 0.87, one 0.11, none 0.02
+ships that spoke, none of the two logs from Maury: 31, north-south median 9 km, nine tenths within 100 km
+ships that spoke, one of the two logs from Maury: 126, north-south median 19 km, nine tenths within 127 km
+ships that spoke, both of the two logs from Maury: 0

@@ -1,0 +1,30 @@
+none            width {'not wide': 138, 'no answer': 59, 'reaches': 3} | lasting {'no answer': 196, 'short': 4}
+     lifts 10/50/90%: near 0.9/1.04/1.23; far 0.91/1.04/1.19; near, years 0.95/1.14/1.32; near, month over years 0.96/1.09/1.22; far other 0.88/1.01/1.19
+weather 0.3     width {'not wide': 98, 'no answer': 95, 'narrow+not wide': 2, 'reaches': 5} | lasting {'no answer': 195, 'short': 5}
+     lifts 10/50/90%: near 0.97/1.11/1.26; far 0.97/1.1/1.24; near, years 0.99/1.21/1.44; near, month over years 0.97/1.08/1.22; far other 0.92/1.07/1.2
+weather 0.5     width {'no answer': 157, 'reaches': 6, 'not wide': 36, 'narrow+not wide': 1} | lasting {'no answer': 175, 'short': 25}
+     lifts 10/50/90%: near 1.06/1.23/1.43; far 1.06/1.21/1.38; near, years 1.12/1.32/1.57; near, month over years 0.93/1.07/1.21; far other 1.02/1.19/1.38
+uneven 0.6      width {'reaches': 38, 'no answer': 148, 'not wide': 14} | lasting {'short': 51, 'no answer': 149}
+     lifts 10/50/90%: near 1.17/1.31/1.49; far 1.13/1.28/1.49; near, years 1.2/1.41/1.69; near, month over years 0.96/1.07/1.23; far other 0.93/1.09/1.24
+company 0.3     width {'narrow+not wide': 136, 'narrow': 43, 'narrow+reaches': 2, 'no answer': 9, 'not wide': 5, 'reaches': 5} | lasting {'short': 194, 'no answer': 6}
+     lifts 10/50/90%: near 1.83/2.18/2.73; far 0.92/1.05/1.22; near, years 1.96/2.36/2.88; near, month over years 0.95/1.07/1.21; far other 0.87/1.0/1.14
+patch 1.1       width {'no answer': 65, 'not wide': 126, 'narrow+not wide': 5, 'reaches': 4} | lasting {'no answer': 196, 'short': 4}
+     lifts 10/50/90%: near 0.95/1.13/1.29; far 0.91/1.05/1.19; near, years 1.01/1.18/1.41; near, month over years 0.93/1.04/1.2; far other 0.87/1.0/1.15
+patch 1.8       width {'no answer': 61, 'not wide': 117, 'narrow+not wide': 18, 'reaches': 4} | lasting {'no answer': 170, 'short': 30}
+     lifts 10/50/90%: near 1.06/1.22/1.44; far 0.88/1.01/1.2; near, years 1.08/1.29/1.53; near, month over years 0.92/1.04/1.18; far other 0.85/1.01/1.15
+patch 2.4       width {'not wide': 92, 'narrow+not wide': 37, 'no answer': 68, 'reaches': 3} | lasting {'short': 59, 'no answer': 141}
+     lifts 10/50/90%: near 1.19/1.36/1.58; far 0.87/1.01/1.17; near, years 1.19/1.4/1.63; near, month over years 0.92/1.03/1.16; far other 0.87/0.98/1.14
+patchmonth 1.8  width {'not wide': 135, 'no answer': 61, 'narrow+not wide': 3, 'reaches': 1} | lasting {'no answer': 194, 'short': 3, 'lasting': 3}
+     lifts 10/50/90%: near 0.96/1.11/1.26; far 0.88/1.02/1.16; near, years 1.13/1.33/1.57; near, month over years 1.06/1.21/1.4; far other 0.85/0.99/1.13
+wide 0.6        width {'not wide': 42, 'no answer': 127, 'reaches': 29, 'narrow+not wide': 2} | lasting {'no answer': 152, 'short': 48}
+     lifts 10/50/90%: near 1.15/1.32/1.54; far 1.04/1.18/1.37; near, years 1.19/1.39/1.66; near, month over years 0.92/1.05/1.22; far other 0.87/1.01/1.16
+wide 0.8        width {'no answer': 112, 'reaches': 82, 'narrow+not wide': 2, 'not wide': 4} | lasting {'short': 128, 'no answer': 72}
+     lifts 10/50/90%: near 1.33/1.57/1.77; far 1.17/1.35/1.51; near, years 1.41/1.63/1.97; near, month over years 0.94/1.06/1.22; far other 0.86/0.99/1.14
+wide 1.0        width {'reaches': 142, 'no answer': 55, 'narrow': 2, 'not wide': 1} | lasting {'no answer': 30, 'short': 170}
+     lifts 10/50/90%: near 1.58/1.88/2.24; far 1.3/1.48/1.71; near, years 1.64/2.0/2.37; near, month over years 0.92/1.04/1.21; far other 0.86/0.99/1.16
+widemonth 0.8   width {'not wide': 103, 'no answer': 81, 'reaches': 16} | lasting {'no answer': 179, 'lasting': 21}
+     lifts 10/50/90%: near 0.99/1.14/1.3; far 0.99/1.1/1.24; near, years 1.33/1.65/2.06; near, month over years 1.24/1.44/1.72; far other 0.85/1.0/1.16
+widemonth 1.2   width {'no answer': 113, 'not wide': 60, 'reaches': 24, 'narrow+not wide': 2, 'reaches+not wide': 1} | lasting {'no answer': 174, 'lasting': 26}
+     lifts 10/50/90%: near 1.11/1.24/1.39; far 1.02/1.17/1.32; near, years 1.93/2.36/3.1; near, month over years 1.57/1.87/2.38; far other 0.85/1.02/1.16
+both 1.8        width {'no answer': 120, 'not wide': 42, 'narrow+not wide': 24, 'reaches': 13, 'narrow': 1} | lasting {'no answer': 116, 'short': 84}
+     lifts 10/50/90%: near 1.24/1.4/1.7; far 0.96/1.12/1.31; near, years 1.26/1.48/1.75; near, month over years 0.92/1.05/1.2; far other 0.87/1.02/1.19

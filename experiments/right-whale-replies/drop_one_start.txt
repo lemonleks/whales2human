@@ -1,0 +1,40 @@
+without recorder 1: real linked 282, difference 115
+      answers as published, bay-wide tide              linked  169 ( 117 to  222), as low as real in 100%   difference  110 (  51 to  150), as low as real in  57%
+      answers as published, local tide 60 min 8 km     linked  155 (  96 to  216), as low as real in 100%   difference   80 (  34 to  134), as low as real in  82%
+      one whale, 40% of calls missed at random         linked  117 (  67 to  187), as low as real in 100%   difference    5 ( -34 to   52), as low as real in 100%
+without recorder 2: real linked 293, difference 125
+      answers as published, bay-wide tide              linked  185 ( 135 to  241), as low as real in 100%   difference  123 (  55 to  166), as low as real in  45%
+      answers as published, local tide 60 min 8 km     linked  175 ( 107 to  228), as low as real in 100%   difference   97 (  32 to  153), as low as real in  80%
+      one whale, 40% of calls missed at random         linked  144 (  90 to  213), as low as real in 100%   difference    2 ( -34 to   37), as low as real in 100%
+without recorder 3: real linked 233, difference 84
+      answers as published, bay-wide tide              linked  191 ( 138 to  251), as low as real in  88%   difference  123 (  61 to  173), as low as real in  15%
+      answers as published, local tide 60 min 8 km     linked  180 ( 109 to  229), as low as real in  95%   difference   97 (  45 to  148), as low as real in  32%
+      one whale, 40% of calls missed at random         linked  141 (  87 to  195), as low as real in  98%   difference    1 ( -39 to   44), as low as real in 100%
+without recorder 4: real linked 228, difference 108
+      answers as published, bay-wide tide              linked  161 ( 110 to  207), as low as real in  98%   difference  106 (  50 to  160), as low as real in  48%
+      answers as published, local tide 60 min 8 km     linked  147 (  91 to  203), as low as real in 100%   difference   81 (  25 to  129), as low as real in  82%
+      one whale, 40% of calls missed at random         linked  122 (  56 to  175), as low as real in 100%   difference    2 ( -34 to   42), as low as real in 100%
+without recorder 5: real linked 206, difference 70
+      answers as published, bay-wide tide              linked  144 ( 103 to  201), as low as real in  95%   difference   92 (  45 to  140), as low as real in  22%
+      answers as published, local tide 60 min 8 km     linked  129 (  62 to  174), as low as real in  95%   difference   68 (  27 to  107), as low as real in  52%
+      one whale, 40% of calls missed at random         linked  125 (  57 to  196), as low as real in  98%   difference    5 ( -33 to   37), as low as real in  98%
+without recorder 6: real linked 218, difference 34
+      answers as published, bay-wide tide              linked  149 (  78 to  206), as low as real in  95%   difference  101 (  58 to  158), as low as real in   2%
+      answers as published, local tide 60 min 8 km     linked  147 (  86 to  190), as low as real in  98%   difference   76 (  38 to  133), as low as real in   2%
+      one whale, 40% of calls missed at random         linked  150 (  82 to  201), as low as real in  95%   difference    2 ( -28 to   33), as low as real in  98%
+without recorder 7: real linked 248, difference 71
+      answers as published, bay-wide tide              linked  140 (  95 to  200), as low as real in 100%   difference   83 (  31 to  131), as low as real in  35%
+      answers as published, local tide 60 min 8 km     linked  134 (  90 to  188), as low as real in 100%   difference   64 (  16 to  121), as low as real in  62%
+      one whale, 40% of calls missed at random         linked  144 (  94 to  203), as low as real in  98%   difference    2 ( -23 to   35), as low as real in 100%
+without recorder 8: real linked 186, difference 52
+      answers as published, bay-wide tide              linked  156 ( 105 to  208), as low as real in  90%   difference  100 (  31 to  153), as low as real in  10%
+      answers as published, local tide 60 min 8 km     linked  146 (  77 to  192), as low as real in  88%   difference   84 (  37 to  125), as low as real in  12%
+      one whale, 40% of calls missed at random         linked  104 (  36 to  190), as low as real in  92%   difference    4 ( -39 to   43), as low as real in  98%
+without recorder 9: real linked 235, difference 83
+      answers as published, bay-wide tide              linked  195 ( 132 to  264), as low as real in  78%   difference  121 (  44 to  171), as low as real in  12%
+      answers as published, local tide 60 min 8 km     linked  180 ( 101 to  250), as low as real in  90%   difference  101 (  41 to  151), as low as real in  30%
+      one whale, 40% of calls missed at random         linked  148 (  82 to  229), as low as real in  98%   difference    4 ( -38 to   38), as low as real in 100%
+without recorder 10: real linked 235, difference 63
+      answers as published, bay-wide tide              linked  187 ( 110 to  253), as low as real in  82%   difference  121 (  72 to  187), as low as real in   5%
+      answers as published, local tide 60 min 8 km     linked  176 ( 114 to  237), as low as real in  92%   difference  106 (  52 to  160), as low as real in  15%
+      one whale, 40% of calls missed at random         linked  136 (  75 to  204), as low as real in  98%   difference    3 ( -41 to   37), as low as real in 100%

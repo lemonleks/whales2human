@@ -1,0 +1,73 @@
+1. Other limits (loss in the days after; planned: 15 m/s, 72 h, under 10 m/s, 30 days)
+gale from 13 m/s (1010 gales)                              +0.050 (-0.045 to +0.146) 
+gale from 15 m/s (588 gales)                               -0.006 (-0.108 to +0.096) 
+gale from 17.2 m/s (254 gales)                             +0.017 (-0.103 to +0.137) 
+gale from 20 m/s (82 gales)                                +0.152 (-0.117 to +0.421) 
+24 h after instead of 72                                   -0.131 (-0.260 to -0.002) 
+48 h after instead of 72                                   -0.003 (-0.110 to +0.105) 
+120 h after instead of 72                                  -0.017 (-0.125 to +0.090) 
+usual value from 15 days either way                        -0.032 (-0.129 to +0.064) 
+usual value from 45 days either way                        +0.013 (-0.087 to +0.114) 
+usual value from 60 days either way                        +0.028 (-0.077 to +0.133) 
+click table -5 h against the wind                          +0.009 (-0.093 to +0.112) 
+click table +5 h against the wind                          +0.034 (-0.067 to +0.134) 
+hours with a whale in them instead of pieces               -0.014 (-0.108 to +0.079) 
+
+2. Hour by hour after the gale, calm hours
+1 to 12 h after (1561 h)                                   -0.153 (-0.357 to +0.050) 
+13 to 24 h after (4263 h)                                  -0.096 (-0.250 to +0.058) 
+25 to 48 h after (9542 h)                                  +0.056 (-0.078 to +0.191) 
+49 to 72 h after (8022 h)                                  -0.006 (-0.143 to +0.131) 
+
+3. By the wind of the hour, all hours, against calm hours of the same month
+wind 0 to 5 m/s, sperm (48527 h)                           -0.012 (-0.050 to +0.027) 
+wind 0 to 5 m/s, loud (48527 h)                            -0.016 (-0.068 to +0.036) 
+wind 0 to 5 m/s, faint (48527 h)                           -0.008 (-0.045 to +0.029) 
+wind 0 to 5 m/s, beaked (48527 h)                          +0.029 (-0.017 to +0.076) 
+wind 5 to 10 m/s, sperm (88700 h)                          +0.008 (-0.012 to +0.028) 
+wind 5 to 10 m/s, loud (88700 h)                           +0.012 (-0.015 to +0.039) 
+wind 5 to 10 m/s, faint (88700 h)                          +0.004 (-0.017 to +0.025) 
+wind 5 to 10 m/s, beaked (88700 h)                         -0.020 (-0.043 to +0.003) 
+wind 10 to 12.5 m/s, sperm (26663 h)                       +0.069 (+0.007 to +0.130) 
+wind 10 to 12.5 m/s, loud (26663 h)                        +0.099 (+0.013 to +0.186) 
+wind 10 to 12.5 m/s, faint (26663 h)                       +0.036 (-0.024 to +0.097) 
+wind 10 to 12.5 m/s, beaked (26663 h)                      -0.066 (-0.133 to +0.000) 
+wind 12.5 to 15 m/s, sperm (13687 h)                       +0.129 (+0.039 to +0.219) 
+wind 12.5 to 15 m/s, loud (13687 h)                        +0.203 (+0.073 to +0.333) 
+wind 12.5 to 15 m/s, faint (13687 h)                       +0.048 (-0.039 to +0.134) 
+wind 12.5 to 15 m/s, beaked (13687 h)                      +0.014 (-0.080 to +0.108) 
+wind 15 to 17.5 m/s, sperm (4757 h)                        +0.180 (+0.042 to +0.317) 
+wind 15 to 17.5 m/s, loud (4757 h)                         +0.290 (+0.101 to +0.479) 
+wind 15 to 17.5 m/s, faint (4757 h)                        +0.056 (-0.090 to +0.202) 
+wind 15 to 17.5 m/s, beaked (4757 h)                       +0.200 (+0.054 to +0.347) 
+wind 17.5 to 40 m/s, sperm (1626 h)                        +0.012 (-0.250 to +0.275) 
+wind 17.5 to 40 m/s, loud (1626 h)                         +0.243 (-0.100 to +0.587) 
+wind 17.5 to 40 m/s, faint (1626 h)                        -0.234 (-0.494 to +0.027) 
+wind 17.5 to 40 m/s, beaked (1626 h)                       +0.227 (-0.060 to +0.514) 
+
+4. Only gales with whales there beforehand: whales in at least 4 of the hours 12 to 36 h before
+gales 261 (moved records 278); pieces with whales in the 72 h after 0.221, moved records 0.193 (middle 95% 0.158 to 0.223); loss -0.146 +- 0.177
+same against the usual share: 1.13 times usual, moved records 1.07, loss -0.060 +- 0.114
+
+5. Storms by reach: how many of the seven recorders had the gale
+1 to 2 recorders (43 gales)                                -0.087 (-0.398 to +0.223) 
+3 to 5 recorders (164 gales)                               +0.092 (-0.063 to +0.248) 
+6 to 7 recorders (381 gales)                               -0.051 (-0.172 to +0.070) 
+
+6. The hours before: is the lower number before full gales (17.2 m/s) more than chance?
+72 h before gales from 13 m/s                              +0.068 (-0.061 to +0.198) 
+72 h before gales from 15 m/s                              +0.052 (-0.075 to +0.179) 
+72 h before gales from 16 m/s                              +0.135 (+0.004 to +0.265) 
+72 h before gales from 17.2 m/s                            +0.180 (+0.030 to +0.329) 
+72 h before gales from 18 m/s                              +0.153 (-0.014 to +0.320) 
+72 h before gales from 20 m/s                              +0.179 (-0.075 to +0.432) 
+without each recorder HZ +0.255 OC +0.163 NC +0.242 BC +0.159 WC +0.171 NFC +0.193 HAT +0.157
+each winter alone +0.214 +0.176 +0.185
+largest of the 14 sperm whale readings: 2.39 spreads; moved records with one at least as large: 0.15
+
+7. Named tropical storms within 300 km (illustration)
+28 gales: COLIN 2016, FLORENCE 2018, HERMINE 2016, JOSE 2017, MARIA 2017, MATTHEW 2016, MICHAEL 2018
+72 h after                                                 +0.216 (-0.151 to +0.583) 
+
+8. Hours from the last gale hour to the first calm hour
+all 588 gales: median 11, middle 80% 4 to 30

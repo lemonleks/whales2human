@@ -1,0 +1,4 @@
+straight: 200 runs each. 'Seen': 95% range above 0. 'Below': 95% range below 0
+copied               average    sd    seen  below   95% of runs         recorder turning, average
+  0% course        +0.003   0.139    2%    2%   -0.251 to +0.258    +0.0003
+  0% rocking       +0.117   0.167   16%    0%   -0.210 to +0.471    +0.0166

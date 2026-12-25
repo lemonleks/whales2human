@@ -1,0 +1,40 @@
+without recorder 1: real: linked 277, backwards 166, difference 111, gain of the true direction 12.3 | log likelihood with penalties -9428.5 and -9434.4, reached from 1 and 41 of 41 starts
+      answers as published, bay-wide tide              linked  169 ( 117 to  222), as low as real in 100%   difference  110 (  51 to  150), as low as real in  45%
+      answers as published, local tide 60 min 8 km     linked  155 (  96 to  216), as low as real in 100%   difference   80 (  34 to  134), as low as real in  78%
+      one whale, 40% of calls missed at random         linked  117 (  67 to  187), as low as real in 100%   difference    5 ( -34 to   52), as low as real in 100%
+without recorder 2: real: linked 251, backwards 168, difference 83, gain of the true direction 18.1 | log likelihood with penalties -9995.9 and -10008.6, reached from 11 and 41 of 41 starts
+      answers as published, bay-wide tide              linked  185 ( 135 to  241), as low as real in 100%   difference  123 (  55 to  166), as low as real in  15%
+      answers as published, local tide 60 min 8 km     linked  175 ( 107 to  228), as low as real in 100%   difference   97 (  32 to  153), as low as real in  35%
+      one whale, 40% of calls missed at random         linked  144 (  90 to  213), as low as real in  98%   difference    2 ( -34 to   37), as low as real in 100%
+without recorder 3: real: linked 265, backwards 149, difference 116, gain of the true direction 19.2 | log likelihood with penalties -9938.9 and -9951.0, reached from 3 and 41 of 41 starts
+      answers as published, bay-wide tide              linked  191 ( 138 to  251), as low as real in  98%   difference  123 (  61 to  173), as low as real in  38%
+      answers as published, local tide 60 min 8 km     linked  180 ( 109 to  229), as low as real in 100%   difference   97 (  45 to  148), as low as real in  75%
+      one whale, 40% of calls missed at random         linked  141 (  87 to  195), as low as real in 100%   difference    1 ( -39 to   44), as low as real in 100%
+without recorder 4: real: linked 226, backwards 119, difference 107, gain of the true direction 17.1 | log likelihood with penalties -9418.0 and -9427.5, reached from 1 and 41 of 41 starts
+      answers as published, bay-wide tide              linked  161 ( 110 to  207), as low as real in  98%   difference  106 (  50 to  160), as low as real in  48%
+      answers as published, local tide 60 min 8 km     linked  147 (  91 to  203), as low as real in 100%   difference   81 (  25 to  129), as low as real in  78%
+      one whale, 40% of calls missed at random         linked  122 (  56 to  175), as low as real in  98%   difference    2 ( -34 to   42), as low as real in 100%
+without recorder 5: real: linked 206, backwards 137, difference 70, gain of the true direction 9.0 | log likelihood with penalties -9411.3 and -9415.6, reached from 40 and 41 of 41 starts
+      answers as published, bay-wide tide              linked  144 ( 103 to  201), as low as real in  95%   difference   92 (  45 to  140), as low as real in  22%
+      answers as published, local tide 60 min 8 km     linked  129 (  62 to  174), as low as real in  95%   difference   68 (  27 to  107), as low as real in  52%
+      one whale, 40% of calls missed at random         linked  125 (  57 to  196), as low as real in  98%   difference    5 ( -33 to   37), as low as real in  98%
+without recorder 6: real: linked 218, backwards 184, difference 34, gain of the true direction 4.1 | log likelihood with penalties -10354.4 and -10356.5, reached from 41 and 41 of 41 starts
+      answers as published, bay-wide tide              linked  149 (  78 to  206), as low as real in  95%   difference  101 (  58 to  158), as low as real in   2%
+      answers as published, local tide 60 min 8 km     linked  147 (  86 to  190), as low as real in  98%   difference   76 (  38 to  133), as low as real in   2%
+      one whale, 40% of calls missed at random         linked  150 (  82 to  201), as low as real in  95%   difference    2 ( -28 to   33), as low as real in  98%
+without recorder 7: real: linked 230, backwards 177, difference 54, gain of the true direction 10.7 | log likelihood with penalties -10108.9 and -10116.6, reached from 1 and 41 of 41 starts
+      answers as published, bay-wide tide              linked  140 (  95 to  200), as low as real in 100%   difference   83 (  31 to  131), as low as real in  20%
+      answers as published, local tide 60 min 8 km     linked  134 (  90 to  188), as low as real in 100%   difference   64 (  16 to  121), as low as real in  42%
+      one whale, 40% of calls missed at random         linked  144 (  94 to  203), as low as real in  98%   difference    2 ( -23 to   35), as low as real in  98%
+without recorder 8: real: linked 186, backwards 135, difference 52, gain of the true direction 8.8 | log likelihood with penalties -9329.5 and -9334.6, reached from 41 and 41 of 41 starts
+      answers as published, bay-wide tide              linked  156 ( 105 to  208), as low as real in  90%   difference  100 (  31 to  153), as low as real in  10%
+      answers as published, local tide 60 min 8 km     linked  146 (  77 to  192), as low as real in  88%   difference   84 (  37 to  125), as low as real in  12%
+      one whale, 40% of calls missed at random         linked  104 (  36 to  190), as low as real in  92%   difference    4 ( -39 to   43), as low as real in  98%
+without recorder 9: real: linked 284, backwards 152, difference 132, gain of the true direction 16.0 | log likelihood with penalties -10159.6 and -10167.3, reached from 2 and 41 of 41 starts
+      answers as published, bay-wide tide              linked  195 ( 132 to  264), as low as real in  98%   difference  121 (  44 to  171), as low as real in  50%
+      answers as published, local tide 60 min 8 km     linked  180 ( 101 to  250), as low as real in 100%   difference  101 (  41 to  151), as low as real in  82%
+      one whale, 40% of calls missed at random         linked  148 (  82 to  229), as low as real in 100%   difference    4 ( -38 to   38), as low as real in 100%
+without recorder 10: real: linked 242, backwards 172, difference 71, gain of the true direction 14.1 | log likelihood with penalties -10050.8 and -10060.6, reached from 2 and 41 of 41 starts
+      answers as published, bay-wide tide              linked  187 ( 110 to  253), as low as real in  92%   difference  121 (  72 to  187), as low as real in   5%
+      answers as published, local tide 60 min 8 km     linked  176 ( 114 to  237), as low as real in  95%   difference  106 (  52 to  160), as low as real in  15%
+      one whale, 40% of calls missed at random         linked  136 (  75 to  204), as low as real in 100%   difference    3 ( -41 to   37), as low as real in 100%

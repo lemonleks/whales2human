@@ -1,0 +1,36 @@
+2023-10-07 {"files": 251, "no_clock": 1, "wrong_part": 158, "high_floor": 0, "tracks": 23, "kept": 11, "knocking": 6, "goes on": 4, "ends at a gap or in rising noise": 2}
+2023-10-09 {"files": 288, "no_clock": 0, "wrong_part": 17, "high_floor": 0, "tracks": 14, "kept": 9, "knocking": 2, "goes on": 1, "echo": 1, "outside reach": 1}
+2023-11-24 {"files": 109, "no_clock": 0, "wrong_part": 4, "high_floor": 0, "tracks": 22, "goes on": 1, "echo": 6, "kept": 9, "outside reach": 3, "ends at a gap or in rising noise": 3}
+2023-12-25 {"files": 288, "no_clock": 4, "wrong_part": 10, "high_floor": 0, "tracks": 58, "goes on": 6, "kept": 26, "echo": 14, "ends at a gap or in rising noise": 3, "knocking": 5, "begins at a gap": 4}
+2024-04-09 {"files": 264, "no_clock": 0, "wrong_part": 20, "high_floor": 0, "tracks": 37, "begins at a gap": 1, "kept": 9, "knocking": 6, "goes on": 8, "echo": 12, "ends at a gap or in rising noise": 1}
+2024-04-23 {"files": 286, "no_clock": 1, "wrong_part": 34, "high_floor": 0, "tracks": 81, "kept": 67, "goes on": 6, "knocking": 5, "echo": 1, "ends at a gap or in rising noise": 2}
+2024-04-24 {"files": 234, "no_clock": 0, "wrong_part": 11, "high_floor": 0, "tracks": 112, "begins at a gap": 4, "kept": 81, "knocking": 10, "goes on": 9, "echo": 5, "ends at a gap or in rising noise": 3}
+2024-04-25 {"files": 235, "no_clock": 4, "wrong_part": 25, "high_floor": 0, "tracks": 25, "goes on": 1, "kept": 21, "ends at a gap or in rising noise": 2, "knocking": 1}
+2024-04-27 {"files": 288, "no_clock": 1, "wrong_part": 6, "high_floor": 0, "tracks": 50, "kept": 46, "goes on": 3, "begins at a gap": 1}
+2024-05-11 {"files": 288, "no_clock": 0, "wrong_part": 25, "high_floor": 0, "tracks": 65, "kept": 50, "knocking": 2, "echo": 5, "goes on": 6, "ends at a gap or in rising noise": 2}
+2024-05-15 {"files": 255, "no_clock": 0, "wrong_part": 42, "high_floor": 0, "tracks": 46, "kept": 38, "goes on": 3, "knocking": 3, "ends at a gap or in rising noise": 2}
+2024-05-19 {"files": 288, "no_clock": 1, "wrong_part": 39, "high_floor": 0, "tracks": 31, "begins at a gap": 1, "kept": 23, "echo": 2, "goes on": 4, "ends at a gap or in rising noise": 1}
+2024-05-22 {"files": 153, "no_clock": 0, "wrong_part": 11, "high_floor": 0, "tracks": 34, "begins at a gap": 1, "kept": 29, "goes on": 1, "knocking": 3}
+2024-06-02 {"files": 288, "no_clock": 15, "wrong_part": 3, "high_floor": 0, "tracks": 0}
+2024-06-15 {"files": 288, "no_clock": 0, "wrong_part": 6, "high_floor": 0, "tracks": 65, "begins at a gap": 2, "goes on": 13, "kept": 43, "echo": 1, "ends at a gap or in rising noise": 4, "knocking": 2}
+2024-06-16 {"files": 288, "no_clock": 0, "wrong_part": 23, "high_floor": 0, "tracks": 183, "begins at a gap": 2, "kept": 80, "echo": 30, "goes on": 49, "knocking": 19, "ends at a gap or in rising noise": 3}
+2024-06-17 {"files": 288, "no_clock": 3, "wrong_part": 4, "high_floor": 0, "tracks": 131, "begins at a gap": 2, "kept": 77, "goes on": 27, "knocking": 2, "ends at a gap or in rising noise": 8, "echo": 15}
+2024-06-23 {"files": 199, "no_clock": 1, "wrong_part": 0, "high_floor": 0, "tracks": 98, "begins at a gap": 3, "kept": 78, "echo": 3, "goes on": 7, "knocking": 5, "ends at a gap or in rising noise": 2}
+2024-07-05 {"files": 52, "no_clock": 1, "wrong_part": 0, "high_floor": 0, "tracks": 20, "begins at a gap": 1, "kept": 17, "goes on": 1, "ends at a gap or in rising noise": 1}
+2024-07-06 {"files": 287, "no_clock": 64, "wrong_part": 101, "high_floor": 0, "tracks": 80, "begins at a gap": 6, "kept": 39, "goes on": 6, "echo": 9, "ends at a gap or in rising noise": 12, "outside reach": 8}
+2024-07-15 {"files": 216, "no_clock": 13, "wrong_part": 0, "high_floor": 0, "tracks": 10, "kept": 9, "goes on": 1}
+2024-07-16 {"files": 237, "no_clock": 1, "wrong_part": 0, "high_floor": 0, "tracks": 64, "goes on": 19, "kept": 33, "knocking": 4, "echo": 5, "ends at a gap or in rising noise": 3}
+2024-07-17 {"files": 288, "no_clock": 2, "wrong_part": 0, "high_floor": 0, "tracks": 142, "begins at a gap": 3, "knocking": 8, "kept": 102, "goes on": 15, "echo": 6, "uneven": 1, "ends at a gap or in rising noise": 7}
+2024-07-18 {"files": 288, "no_clock": 0, "wrong_part": 24, "high_floor": 0, "tracks": 160, "kept": 98, "goes on": 39, "knocking": 11, "echo": 8, "ends at a gap or in rising noise": 4}
+2024-07-19 {"files": 262, "no_clock": 2, "wrong_part": 107, "high_floor": 0, "tracks": 159, "begins at a gap": 8, "kept": 70, "knocking": 42, "goes on": 23, "ends at a gap or in rising noise": 8, "echo": 8}
+2024-07-20 {"files": 19, "no_clock": 0, "wrong_part": 0, "high_floor": 0, "tracks": 9, "begins at a gap": 1, "kept": 5, "ends at a gap or in rising noise": 3}
+2024-07-21 {"files": 288, "no_clock": 0, "wrong_part": 2, "high_floor": 0, "tracks": 71, "begins at a gap": 2, "echo": 3, "kept": 55, "goes on": 7, "knocking": 1, "ends at a gap or in rising noise": 3}
+2024-07-22 {"files": 261, "no_clock": 0, "wrong_part": 0, "high_floor": 0, "tracks": 85, "begins at a gap": 1, "kept": 58, "goes on": 15, "echo": 8, "knocking": 1, "uneven": 2}
+2024-07-25 {"files": 288, "no_clock": 0, "wrong_part": 6, "high_floor": 0, "tracks": 116, "kept": 51, "goes on": 36, "echo": 14, "knocking": 14, "uneven": 1}
+2024-07-28 {"files": 213, "no_clock": 1, "wrong_part": 41, "high_floor": 0, "tracks": 54, "begins at a gap": 2, "goes on": 13, "echo": 4, "kept": 18, "knocking": 15, "ends at a gap or in rising noise": 2}
+2024-07-31 {"files": 249, "no_clock": 3, "wrong_part": 9, "high_floor": 0, "tracks": 72, "begins at a gap": 3, "knocking": 6, "kept": 41, "ends at a gap or in rising noise": 2, "goes on": 16, "echo": 4}
+2024-08-03 {"files": 288, "no_clock": 2, "wrong_part": 2, "high_floor": 0, "tracks": 92, "begins at a gap": 2, "kept": 70, "echo": 6, "goes on": 13, "knocking": 1}
+2024-08-04 {"files": 288, "no_clock": 0, "wrong_part": 17, "high_floor": 0, "tracks": 74, "begins at a gap": 1, "kept": 52, "goes on": 13, "echo": 8}
+2024-08-08 {"files": 288, "no_clock": 4, "wrong_part": 19, "high_floor": 0, "tracks": 51, "begins at a gap": 3, "knocking": 3, "goes on": 9, "kept": 30, "ends at a gap or in rising noise": 3, "echo": 3}
+2024-08-09 {"files": 288, "no_clock": 20, "wrong_part": 88, "high_floor": 0, "tracks": 48, "ends at a gap or in rising noise": 3, "begins at a gap": 5, "kept": 18, "goes on": 13, "echo": 6, "uneven": 3}
+2024-08-12 {"files": 261, "no_clock": 5, "wrong_part": 83, "high_floor": 0, "tracks": 34, "kept": 15, "goes on": 2, "outside reach": 12, "uneven": 1, "ends at a gap or in rising noise": 2, "knocking": 1, "begins at a gap": 1}

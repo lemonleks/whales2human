@@ -29,3 +29,5 @@ Run from the checkout using [the pinned workbook](https://doi.org/10.6084/m9.fig
 python -I experiments/whaler-nearby-sightings/score.py /path/to/rsbl20210030_si_002.xlsx
 python -I experiments/whaler-nearby-sightings/check.py /path/to/rsbl20210030_si_002.xlsx experiments/whaler-nearby-sightings/results.json
 ~~~
+
+*Note of 25 December 2026, @NikitaZhidkov, [#2778](https://github.com/DenisSergeevitch/whales2human/pull/2778): [T-2778](../../theories/current/gathering-width.md) uses the same logs, all oceans, to compare two ships on the same day. Pairs up to 200 km apart met sperm whales together more often than place and season give, whatever the first ship did to its whales. Nothing above changes.*

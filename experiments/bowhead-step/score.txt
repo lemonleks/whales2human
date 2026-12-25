@@ -1,0 +1,39 @@
+1. MAIN RULE: BW05 held, BW10 moved by whole days, days with the whales within 130 km
+  +0:0.45 +1:0.38 +2:0.23 +3:0.24 +4:0.16 +5:0.20 +6:0.33 +7:0.20 +8:0.05 +9:0.20 +10:0.22 +11:0.07 +12:0.07 +13:0.32 +14:0.34 +15:0.21 +16:0.15
+  -18:0.20 -17:0.20 -16:0.30 -15:0.11 -14:0.19 -13:0.15 -12:0.12 -11:0.38 -10:0.28 -9:0.42 -8:0.33 -7:0.24 -6:0.24 -5:0.29 -4:0.20 -3:0.36 -2:0.32 -1:0.39 +0:0.55
+  near April 1.0 to 8.1: true day 0.45; 16 wrong days 0.05 to 0.38, middle 0.20; place 1 of 17
+  near April 19.3 to 25.0: true day 0.55; 18 wrong days 0.11 to 0.42, middle 0.26; place 1 of 19
+  joint p 0.003
+VERDICT: yes, more in step than on the wrong days
+2. The article's sign: longest stretch with a flat difference (band of two cycles), days
+  printed curve 6.3, true day as read here 9.6
+  -8:7.0 -7:4.9 -6:7.5 -5:5.1 -4:5.7 -3:5.1 -2:6.0 -1:6.9 +0:9.6 +1:6.2 +2:4.9 +3:6.2 +4:4.9 +5:4.6 +6:5.6 +7:6.8 +8:5.8
+  wrong days at least as flat: 0 of 16
+3. Days beyond 130 km
+  far: true day 0.06; 12 wrong days 0.06 to 0.34, middle 0.19; place 12 of 13
+4. Other readings of the main rule
+ within 100 km
+  +0:0.41 +1:0.31 +2:0.34 +3:0.36 +4:0.20 +5:0.16 +6:0.37 +7:0.21 +8:0.12 +9:0.32 +10:0.24 +11:0.14 +12:0.09 +13:0.24 +14:0.34 +15:0.20 +16:0.10 +17:0.23 +18:0.34
+  -19:0.44 -18:0.41 -17:0.34 -16:0.33 -15:0.10 -14:0.33 -13:0.21 -12:0.18 -11:0.26 -10:0.21 -9:0.51 -8:0.33 -7:0.25 -6:0.20 -5:0.24 -4:0.07 -3:0.29 -2:0.27 -1:0.46 +0:0.64
+  near April 1.0 to 6.8: true day 0.41; 18 wrong days 0.09 to 0.37, middle 0.23; place 1 of 19
+  near April 20.8 to 25.0: true day 0.64; 19 wrong days 0.07 to 0.51, middle 0.27; place 1 of 20
+  joint p 0.003
+ BW10 held, BW05 moved
+  +0:0.45 +1:0.56 +2:0.51 +3:0.55 +4:0.56 +5:0.48 +6:0.33 +7:0.25 +8:0.43 +9:0.54 +10:0.46 +11:0.36 +12:0.25 +13:0.27 +14:0.37 +15:0.42 +16:0.24
+  -18:0.38 -17:0.35 -16:0.49 -15:0.34 -14:0.22 -13:0.25 -12:0.33 -11:0.36 -10:0.50 -9:0.35 -8:0.46 -7:0.42 -6:0.41 -5:0.31 -4:0.38 -3:0.21 -2:0.23 -1:0.44 +0:0.55
+  near April 1.0 to 8.1: true day 0.45; 16 wrong days 0.24 to 0.56, middle 0.42; place 8 of 17
+  near April 19.3 to 25.0: true day 0.55; 18 wrong days 0.21 to 0.50, middle 0.36; place 1 of 19
+  joint p 0.062
+5. Strangers of other weeks and years, all whales read from Figure 4
+ April 1.0 to 8.1: BW05 with BW10 on the true day 0.41; place 3 of 22
+  with BW01: 24 placements, middle 0.34, top 0.54, at least as high as the true pair 6
+  with BW08: 1 placements, middle 0.20, top 0.20, at least as high as the true pair 0
+  with BW09: 20 placements, middle 0.41, top 0.66, at least as high as the true pair 11
+ April 19.3 to 25.0: BW05 with BW10 on the true day 0.44; place 4 of 23
+  with BW01: 26 placements, middle 0.43, top 0.61, at least as high as the true pair 11
+  with BW08: 3 placements, middle 0.22, top 0.62, at least as high as the true pair 1
+  with BW09: 21 placements, middle 0.24, top 0.37, at least as high as the true pair 0
+  with BW12: 1 placements, middle 0.37, top 0.37, at least as high as the true pair 0
+6. The other whales tagged at the same time, read from Figure 4 (BW07 held)
+  BW07 with BW05, April 19.9 to 23.7: 0.17, place 13 of 22, middle of wrong days 0.18
+  BW07 with BW10, April 19.9 to 23.7: 0.18, place 13 of 25, middle of wrong days 0.19

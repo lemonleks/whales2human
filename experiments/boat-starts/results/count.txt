@@ -1,0 +1,13 @@
+hours recorded 16390, from 2018-11-19T03 to 2020-10-03T03; with whales 0.515; vessel 1726, echosounder 1882, hull ultrasound 3012; comparison hours 10376
+boat sound begins 464 times; fewer than 4 quiet hours before, or not recorded from -4 to +4 h: 146; left 318; hull ultrasound within 4 h 124; left 194
+whales in the hour before: 106 of 194 on 97 days in 46 weeks and 18 months; with hull ultrasound 37 of 124
+of these with a quiet hour in +1 to +4: 77; quiet hours at +1, +2, +3, +4: [39 57 64 71]
+  with an echosounder in hours 0 to 4: 30 with whales before
+  without an echosounder in hours 0 to 4: 76 with whales before
+  boat sound in one hour only: 39 with whales before
+  boat sound for 2 hours or more: 67 with whales before
+  15 minutes or more in the start hour: 56 with whales before
+  no boat sound for 48 hours before: 26 with whales before
+  without the whale survey dates: 78 with whales before
+planned: scored 106, left out {'no_whales': 88, 'few_days': 0, 'no_quiet_hour': 0}
+quiet hours: scored 77, left out {'no_whales': 88, 'few_days': 0, 'no_quiet_hour': 29}

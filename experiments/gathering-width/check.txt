@@ -1,0 +1,5 @@
+ship-days 363048 with sperm whales 13042
+near same day over month: met 494 expected 345.1 lift 1.4315
+far same day over month: met 334 expected 271.2 lift 1.2315
+near same day over years: met 503 expected 315.0 lift 1.5970
+near month over years: met 3621 expected 3315.8 lift 1.0921

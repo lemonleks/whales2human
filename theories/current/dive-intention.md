@@ -76,6 +76,8 @@ The signal-aligned [phase availability audit](../../experiments/recipient-phase-
 
 The [paired-tag baseline-mask audit](../failed/buzz-target-coverage.md) excluded eight next-minute targets among 1,760 eligible windows. Seven had finite depth with `fitBool_baseline = 0`, and one had no consecutive next row after a buzz on 241b. The matched difference disappeared without 241a/b and was under one percentage point in the depth-only sensitivity. Future paired tests should track prior eligibility, target-mask exclusions and measured-depth gaps.
 
+We found fast calls in the minute before [1 of 87 departures](../failed/fast-departure.md), even with all roles. The two tables share recordings. New encounters need continuous audio before the wearer leaves the surface.
+
 ## Proposed test
 
 - Find independently identifiable callers and listeners with synchronized clocks and movement records. Document the uncertainty in role and propagation time. Use an existing observational recording.

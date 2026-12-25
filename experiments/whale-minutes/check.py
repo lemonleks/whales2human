@@ -2,6 +2,7 @@
 
   python3 check.py              the tables of this folder against published paces, pulses, slow clicks and depths. A minute, needs only this repository
   python3 check.py findings     the shared pace of #1978 and #2022, scored by its own program on the published whales and on ours from the same recordings. Needs numpy, numba, scipy
+  python3 check.py two CLICKS   the same whales on two recorders 280 m apart: do both put them at one depth? CLICKS is a folder with their files of the release. Needs numpy, pyarrow
   python3 check.py clicks OUT   what listen.py kept in OUT, with the arrays of #2069, against its starts and stops: are the clicks the same?
   python3 check.py directions OUT   how far apart are the directions that the arrays of #2069 and ours give for the same clicks of whales?
 
@@ -11,6 +12,7 @@ compared where one of ours in the same recording has the same pace within 2%, de
 
 import collections
 import csv
+import datetime
 import gzip
 import json
 import multiprocessing
@@ -118,7 +120,7 @@ def tables():
             keys = (("begin", 0.1), ("end", 0.1), ("clicks", 0), ("gap", 0.01))
             same_row = sum(any(all(abs(float(r[k]) - float(q[k])) <= d + 1e-6 for k, d in keys) for q in slow.get(r["recording"], ())) for r in every)
             at_once = sum(any(float(q["end"]) > float(r["begin"]) and float(q["begin"]) < float(r["end"]) for q in slow.get(r["recording"], ())) for r in every)
-            here = sum(len(v) for k, v in slow.items() if k.startswith(every[0]["recording"][:7]))
+            here = sum(1 for _ in rows(HERE / f"slow/{y}.csv.gz"))
             print(f"  {y:24s} {len(every)} published, {at_once} found, {same_row} of them with the same begin, end, number and gap, {here} in our tables")
     print("Depth and range of whales in the same direction")
     short = {(name.split(".")[0][-3:], name.split(".")[1][:15]): name for name in whales}
@@ -259,22 +261,21 @@ def clicks(kept):
 
 
 def turned(job):
-    """Heights and bearings of the same clicks with both arrays, up to 300 clicks of whales in a recording. Neither array knows north, and #2069 did not claim to tell up from down
-    or left from right. So the best mirror and turn is taken out before: the nearest rotation or reflection between both shapes, then the shortest turn that makes the verticals one"""
+    """Heights and bearings of the same clicks with both arrays, up to 300 clicks of followed whales in a recording. Neither array knows north, and #2069 did not claim to tell up from
+    down or left from right. So the best mirror and turn is taken out before: the nearest rotation or reflection between both shapes, then the shortest turn that makes the verticals one"""
     import numpy as np
 
     sys.path[:0] = [str(HERE)]
     import listen
-    from listen import far, lander
 
-    recorder, paths, theirs = job
-    ours, rays = listen.ARRAYS[recorder], []
+    label, paths, theirs = job
+    ours, rays = listen.array(label.split("+")[0], paths[0].stem.split(".")[1]), []
     for p in paths:
         with np.load(p) as z:
-            d = z["d"]
-        c, _ = lander.directions(d, ours, 14)
-        c = c[c[:, 8] < far.KHZ]
-        rays.append(c[np.random.default_rng(0).permutation(len(c))[:300], 2:5].astype(float))
+            d, seconds = z["d"], len(z["noise"])
+        if whales := listen.whales(d, ours, seconds):
+            c = d[np.isin(d[:, 0], np.concatenate([t for *_, t in whales]).astype("f4"))]
+            rays.append(c[np.random.default_rng(0).permutation(len(c))[:300], 2:5].astype(float))
     raw = np.concatenate(rays)
     a, b = ((raw @ q["T"].T) for q in (ours, theirs))
     a, b = (v / np.linalg.norm(v, axis=1)[:, None] for v in (a, b))
@@ -291,7 +292,7 @@ def turned(job):
     flat = [v / np.linalg.norm(v, axis=1)[:, None] for v in flat]
     bearing = np.degrees(np.arccos(np.clip((flat[0] * flat[1]).sum(1), -1, 1)))
     low = [100 * np.mean(h < -5) for h in height]
-    return recorder, len(paths), len(raw), down, np.median(abs(height[0] - height[1])), np.median(bearing), low
+    return label, len(paths), len(raw), down, np.median(abs(height[0] - height[1])), np.median(bearing), low
 
 
 def directions(kept):
@@ -301,14 +302,118 @@ def directions(kept):
     arrays = json.loads((OTHER / "start-stop/array.json").read_text()) | json.loads((OTHER / "start-stop/others-array.json").read_text())
     jobs = []
     for r in rows(HERE / "recorders.csv"):
-        paths = sorted((pathlib.Path(kept) / r["recorder"]).glob("*Z.npz"))
-        jobs += [(r["recorder"], paths, {k: np.array(v) for k, v in arrays[r["recorder"]].items()})] if paths else []
+        name, paths = r["recorder"], sorted((pathlib.Path(kept) / r["recorder"]).glob("*Z.npz"))
+        theirs = {k: np.array(v) for k, v in arrays[name].items()}
+        first = ["", *(r["from"] for r in listen.MOVED if r["recorder"] == name)]
+        for a, b in zip(first, [*first[1:], "9"]):
+            if some := [p for p in paths if a <= p.stem.split(".")[1] < b]:
+                jobs.append((f"{name}+{a}" if a else name, some, theirs))
     print(
-        "recorder, recordings, clicks | half of them move by more than, in height and in bearing | clicks more than 5 degrees below the horizon, #2069 and here"
+        "recorder, recordings, clicks of followed whales | half of them move by more than, in height and in bearing | more than 5 degrees below the horizon, #2069 and here"
     )
     with multiprocessing.Pool(listen.JOBS) as pool:
         for recorder, n, clicks_, down, height, bearing, (here, there) in sorted(pool.imap_unordered(turned, jobs), key=lambda v: -v[4] - v[5]):
-            print(f"{recorder:12s} {n:5d} {clicks_:7d} | {height:4.0f} {bearing:4.0f} | {there:3.0f}% {here:3.0f}%{'  upside down' if down else ''}")
+            print(f"{recorder:20s} {n:5d} {clicks_:7d} | {height:4.0f} {bearing:4.0f} | {there:3.0f}% {here:3.0f}%{'  upside down' if down else ''}")
+
+
+# ---------------------------------------------------------------- two recorders
+
+
+def heard_by(recorder, clicks, days, clock):
+    """For every whale the times of its clicks and their directions along the three arms, and depth and range by the minute, on one clock"""
+    import numpy as np
+    import pyarrow.parquet as pq
+
+    begins = lambda name: datetime.datetime.strptime(name + "+0000", "%Y%m%dT%H%M%SZ%z").timestamp() - clock
+    where = [("recording", ">=", days[0]), ("recording", "<", days[1]), ("whale", ">=", 0)]
+    t = pq.read_table(pathlib.Path(clicks) / f"{recorder}.parquet", columns=["recording", "second", "whale", "x", "y", "up"], filters=where)
+    names, seconds, whale, *way = (t[c].to_numpy() for c in ("recording", "second", "whale", "x", "y", "up"))
+    way, out = np.stack(way, 1).astype(float), {}
+    for name in np.unique(names):
+        for i in np.unique(whale[names == name]):
+            k = np.flatnonzero((names == name) & (whale == i))
+            k = k[np.argsort(seconds[k])]
+            out[name, int(i)] = name[:8], seconds[k].astype(float) + begins(name), way[k], {}
+    for m in rows(HERE / f"minutes/{recorder}.csv.gz"):
+        if m["depth"] and (key := (m["recording"], int(m["whale"]))) in out:
+            out[key][3][begins(m["recording"]) + 60 * int(m["minute"])] = float(m["depth"]), float(m["range"])
+    return out
+
+
+def one_delay(a, b):
+    """How many clicks of both fall together within 30 ms at the best delay? None if another delay does half as well. The way of #2968"""
+    import numpy as np
+
+    d = (a[:, None] - b[None]).ravel()
+    d = np.sort(d[abs(d) < 2])
+    if len(d) < 12:
+        return None
+    n = np.searchsorted(d, d + 0.03) - np.arange(len(d))
+    i = n.argmax()
+    return n[i] if n[i] >= 12 and n[i] >= 2 * n[abs(d - d[i]) > 0.1].max(initial=0) else None
+
+
+def on_both(here, there):
+    """Pairs of tracks that are one whale. Those with most common clicks first, and each track once"""
+    found = []
+    for i, a in here.items():
+        for j, b in there.items():
+            if min(a[1][-1], b[1][-1]) - max(a[1][0], b[1][0]) >= 60 and (n := one_delay(a[1], b[1])):
+                found.append((n, i, j))
+    taken, both = set(), []
+    for _, i, j in sorted(found, key=lambda v: -v[0]):
+        if not {(0, *i), (1, *j)} & taken:
+            taken |= {(0, *i), (1, *j)}
+            both.append((here[i], there[j]))
+    return both
+
+
+def rotation(both):
+    """The turn between both arrays: it brings the directions of the same whales in the same half minutes on top of each other. The whales are far away, so both see them nearly alike"""
+    import numpy as np
+
+    middle = lambda u, k: np.median(u[k], 0) / np.linalg.norm(np.median(u[k], 0))
+    pairs, w = [], []
+    for (_, s, u, _), (_, t, v, _) in both:
+        some = [(middle(u, p), middle(v, q)) for m in np.unique(s // 30) if (p := s // 30 == m).sum() >= 5 and (q := t // 30 == m).sum() >= 5]
+        pairs += some
+        w += [1 / len(some)] * len(some)
+    x, y, k = np.array([p[0] for p in pairs]), np.array([p[1] for p in pairs]), np.array(w)
+    for wide in 40, 20, 10, 5, 5, 5, 5:  # degrees. Wrong pairs lose their say
+        a, _, b = np.linalg.svd((y * k[:, None]).T @ x)
+        turn = a @ np.diag([1, 1, np.linalg.det(a @ b)]) @ b
+        k = w / (1 + (np.degrees(np.arccos(np.clip((y * (x @ turn.T)).sum(1), -1, 1))) / wide) ** 2)
+    return turn
+
+
+def two(clicks):
+    import listen
+    import numpy as np
+
+    first, second, days = "BLE2018-384", "BLE2019-705", ("20191028", "20191117")  # both lay there
+    there = heard_by(second, clicks, days, 0)
+    for clock in 31, 71, 51:  # s between both clocks: two wrong ones and that of #2968
+        both = on_both(heard_by(first, clicks, days, clock), there)
+        print(f"clocks {clock} s apart: {len(both)} whales on both")
+    print(f"How {first} leaned, by the directions of the whales on both and the vertical of {second}, and in our table, which knows nothing of {second}:")
+    say = lambda v: f"{np.degrees(np.arccos(v[2])):.1f} degrees toward {np.degrees(np.arctan2(v[1], v[0])):.0f}"
+    starts = sorted({days[0], *(r["from"] for r in listen.MOVED if r["recorder"] == first and days[0] < r["from"] < days[1])})
+    for a, b in zip(starts, [*starts[1:], days[1]]):
+        some = [p for p in both if a <= p[0][0] < b]
+        up, ours = rotation(some).T @ listen.array(second, a)["up"], listen.array(first, a)["up"]
+        print(f"  from {a}: {say(up)}, {say(ours)}, {np.degrees(np.arccos(up @ ours)):.1f} apart, {len(some)} whales")
+    print(f"Depth and range by the minute, {first} less {second}")
+    for most in float("inf"), 4000:
+        pairs = []
+        for (*_, a), (*_, b) in both:
+            same = [(*a[s], *b[t]) for s in a for t in b if abs(s - t) <= 30 and max(a[s][1], b[t][1]) < most]
+            if same:
+                pairs.append(np.median(same, 0))
+        d, r = np.array([(p[0] - p[2], p[1] / p[3]) for p in pairs]).T
+        print(
+            f"  {'at any range' if most > 4000 else 'within 4 km'}: {len(d)} with a depth in the same minute, {np.median(d):+.0f} m, half within {np.median(abs(d)):.0f} m, "
+            f"{np.mean(abs(d) > 100):.0%} more than 100 m apart; range x{np.median(r):.2f}, half within {np.median(abs(r - 1)):.0%}"
+        )
 
 
 if __name__ == "__main__":
@@ -316,7 +421,7 @@ if __name__ == "__main__":
         tables()
     elif sys.argv[1:] == ["findings"]:
         findings()
-    elif sys.argv[1] in ("clicks", "directions") and len(sys.argv) == 3:
-        (clicks if sys.argv[1] == "clicks" else directions)(sys.argv[2])
+    elif len(sys.argv) == 3 and (step := {"two": two, "clicks": clicks, "directions": directions}.get(sys.argv[1])):
+        step(sys.argv[2])
     else:
         sys.exit(__doc__)

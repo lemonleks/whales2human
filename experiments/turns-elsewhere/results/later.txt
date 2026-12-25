@@ -1,0 +1,34 @@
+1. the planned score with 50,000 draws: +0.055 (-0.207 to +0.303)
+   upper end over 200 seeds of 2,000 draws: +0.283 to +0.330
+   jackknife over weeks: standard error 0.130, range -0.200 to +0.310; any one week left out -0.004 to +0.092
+2. single whales by loudness, 7619 whales of the AEON recorders with a level
+    -5.0 dB: drift wanders by 0.35 (0.27 to 0.45) degrees a minute, a bearing is off by 0.60 (0.58 to 0.63) degrees, 1902 whales
+    -1.4 dB: drift wanders by 0.50 (0.41 to 0.57) degrees a minute, a bearing is off by 0.65 (0.63 to 0.67) degrees, 1886 whales
+    +1.4 dB: drift wanders by 0.38 (0.30 to 0.46) degrees a minute, a bearing is off by 0.65 (0.63 to 0.67) degrees, 1911 whales
+    +6.0 dB: drift wanders by 0.51 (0.44 to 0.58) degrees a minute, a bearing is off by 0.56 (0.54 to 0.57) degrees, 1920 whales
+3. size of the wandering against the drift that lasts, (degrees a minute) squared
+   all                          drift of whole tracks 0.465, of it wandering 0.164, error 0.095, lasting 0.206; wandering 0.266, 1.29 times the lasting one
+   Northeast Channel            drift of whole tracks 0.256, of it wandering 0.112, error 0.103, lasting 0.041; wandering 0.180, 4.40 times the lasting one
+   Gulf of Maine, 85 km inside  drift of whole tracks 0.336, of it wandering 0.081, error 0.080, lasting 0.174; wandering 0.132, 0.76 times the lasting one
+   Jordan Basin                 drift of whole tracks 0.390, of it wandering 0.120, error 0.047, lasting 0.223; wandering 0.198, 0.89 times the lasting one
+   Wilkinson Basin              drift of whole tracks 0.309, of it wandering 0.231, error 0.091, lasting -0.012; wandering 0.378, none lasting
+   Virginia canyons             drift of whole tracks 1.134, of it wandering 0.413, error 0.115, lasting 0.606; wandering 0.665, 1.10 times the lasting one
+   Hatteras                     drift of whole tracks 0.753, of it wandering 0.212, error 0.119, lasting 0.422; wandering 0.350, 0.83 times the lasting one
+4. how often a hidden world gives a value as low as the real one (the 400 runs of the plan again)
+   plant  20% copy     average +0.199, as low as +0.055: 14.2%
+   plant  30% copy     average +0.300, as low as +0.055: 5.2%
+   plant  50% copy     average +0.451, as low as +0.055: 0.2%
+   plant  80% copy     average +0.558, as low as +0.055: 0.0%
+   plant 100% together average +1.010, as low as +0.055: 0.0%
+   hide   20% copy     average +0.155, as low as +0.055: 26.8%
+   hide   30% copy     average +0.220, as low as +0.055: 17.0%
+   hide   50% copy     average +0.316, as low as +0.055: 4.2%
+   hide   80% copy     average +0.398, as low as +0.055: 1.8%
+   hide  100% together average +0.741, as low as +0.055: 0.0%
+5. only the four places where the wandering has the size of real turning, against tracks scrambled there, 200 runs
+   real                                              +0.016 (-0.321 to +0.322)  825 pairs, 100 weeks
+   the other places                                  +0.130 (-0.397 to +0.622)  1118 pairs, 85 weeks
+     0% copy     average +0.002, sd 0.188, as low as the real value: 53.5%
+    50% copy     average +0.326, sd 0.208, as low as the real value: 7.0%
+    80% copy     average +0.381, sd 0.209, as low as the real value: 3.0%
+   100% together average +0.747, sd 0.216, as low as the real value: 0.0%

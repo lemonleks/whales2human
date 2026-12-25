@@ -1,0 +1,136 @@
+page,id,scope,reason,move,recordings,found
+discoveries/crowd-pace.md,T-2564,part,"the cue is how many whales are heard around, not what one named neighbour does; the outcome is pace",pace,ADEON recorders; Gulf of Maine recorders; Gulf of Mexico arrays and recorders,first list
+discoveries/dive-phase-session.md,T-373,in,"does the timing of one whale's dives foretell another's, within one episode per tag",timing of dives,Norway tags,named by one of those
+discoveries/group-keeps-course.md,T-1522,in,"a neighbour's course against a whale's next two minutes, with the group's own past as rival",course; depth (planned test B),ADEON recorders,first list
+discoveries/gulf-course.md,T-2233,in,"common course of whales heard in one recording inside the Gulf of Maine, tested against the day and the tide",course,Gulf of Maine recorders,named by a page of the first list
+discoveries/own-pace.md,T-2310,in,does another whale's earlier click pace add to a whale's own earlier pace,pace,Gulf of Maine recorders,named by a page of the first list
+discoveries/pace-hours-apart.md,T-2666,in,"likeness of pace at one place between trains heard hours apart, a test of place and hour without company",pace,Gulf of Mexico arrays and recorders,first list
+discoveries/pace-of-the-hour.md,T-2560,in,"pace of whales that hunt at the same time, with tests of the hour, sound around and following",pace,Gulf of Mexico arrays and recorders,first list
+discoveries/pacific-pace.md,T-1979,in,"likeness of pace among whales heard together, against company and hour",pace,California buoys,first list
+discoveries/shared-course-hatteras.md,T-1976,in,"common course of whales that hunt at the same time, at a second place",course,ADEON recorders,first list
+discoveries/shared-course-leverage.md,T-1254,in,"re-weighting of the shared course, how much rests on few days",course,ADEON recorders,first list
+discoveries/shared-course.md,T-1254,in,"common course of whales that hunt at the same time, and a forecast from neighbours",course; turn,ADEON recorders; Bahamas tags,first list
+discoveries/shared-depth-elsewhere.md,T-2559,in,"shared hunting depth at two more places, with size and sea floor as rivals",depth,ADEON recorders,first list
+discoveries/shared-depth.md,T-1257,in,"likeness of depth in the same minute, and drift towards the neighbours' depth",depth,ADEON recorders,first list
+discoveries/shared-hour.md,T-2097,in,"course, depth, down or up and pace side by side, moment against hour, and a forecast from earlier whales",course; depth; pace; other (going down or up); turn,ADEON recorders,first list
+discoveries/shared-pace-north.md,T-2022,in,"likeness of pace and course at the entrance of the Gulf of Maine, and whether neighbours foretell",pace; course,Gulf of Maine recorders,first list
+discoveries/shared-pace.md,T-1978,in,"likeness of pace among whales at one recorder, with size, food and company as rivals",pace,ADEON recorders,first list
+discoveries/shared-reach.md,T-2150,in,likeness of pace and course of two whales by the distance between them,"pace, course, depth",ADEON recorders; Gulf of Maine recorders,named by a page of the first list
+discoveries/side-by-side.md,,in,where a neighbour is relative to the common course,spacing,ADEON recorders; Bahamas tags,first list
+experiments/course-sound/README.md,T-2659,in,body heading of tagged companions that hunt at the same time (second reading of T-1614),"course, turn",Dominica tags,named by a page of the first list
+theories/current/adeon-onsets.md,T-1152,in,does a speed-up of one whale's clicks come before a speed-up on another track,"pace, feeding buzzes",ADEON recorders,named by a page of the first list
+theories/current/after-tagging.md,T-1546,in,"joint departures, tests the tagging explanation",leaving the surface,Dominica tags,first list
+theories/current/afternoon-gathering.md,T-2543,part,hour of day and time followed as causes of gathering at the surface; no move of one whale set against another's,other (gathering side by side at the surface),Dominica photographs,first list
+theories/current/asleep.md,T-1621,in,"start and end of rests hanging upright under the surface, two tagged whales","resting, coming up",Dominica tags,named by a page of the first list
+theories/current/buzz-lead-lag.md,T01,in,whether one whale's feeding buzz comes before the other's; result unresolved,feeding buzzes,Norway tags,first list
+theories/current/companion-done.md,T-2477,in,end of one whale's hunt against the end of the companion's,hunt timing,Gulf of California tags,first list
+theories/current/companion-stop.md,T-1229,in,end of a hunt against the companion's falling silent,hunt timing,Dominica tags; Gulf trio of 2002; Azores and Mediterranean tags,first list
+theories/current/course-again.md,T-2421,in,agreement of companions' course changes in the same minutes,"course, turn",Dominica tags,first list
+theories/current/day-pace.md,T-2003,in,hunting pace of two whales tagged on one day,"pace, depth",Dominica tags; Azores and Mediterranean tags,first list
+theories/current/depth-refresh.md,T-1789,in,"neighbours' depth and vertical speed as a forecast of a whale's next vertical speed, fresh against two minutes old",depth,ADEON recorders,named by a page of the first list
+theories/current/depth-yield.md,T-2035,in,does one whale change its vertical speed when another heads toward its depth,depth,ADEON recorders,named by a page of the first list
+theories/current/dive-in-step.md,T-1363,in,"deep in the same minutes, read from pressure",hunt timing,Dominica tags,first list
+theories/current/dive-lead.md,T-2531,in,"who leaves the surface first, dive after dive and over years",order of leaving,Dominica photographs,first list
+theories/current/dive-memory-again.md,T-1567,out,"one whale against its own last dive, no second whale (useful only as a rule for chance)","dive timing, depth",,first list
+theories/current/dive-memory.md,T-1376,out,"one whale against its own last dive, no second whale (useful only as a rule for chance in companion tests)","dive timing, depth",,named by a page of the first list
+theories/current/dive-order.md,T-2023,in,"who leaves first in joint dives (the second half, camera clocks and test sizing, is method)",order of leaving,Dominica tags; Dominica photographs,first list
+theories/current/dive-phase.md,T-373,in,does the timing of one whale's dives change the timing of another's,"dive timing, leaving the surface",Norway tags,named by a page of the first list
+theories/current/diver-yardstick.md,T-2750,in,"starts and ends of dives of sperm whales near each other, set against beaked whales",dive timing,Gulf of California tags; Bahamas tags; Dominica tags; other species,first list
+theories/current/far-drift.md,T-1401,in,"shared drift of hunting depth, near against far (second test of T-1401)",depth,Gulf of California tags,first list
+theories/current/first-click-cue.md,T-1362,part,"tests the first click as the cue, but counts joint hunt starts and early departures",hunt timing,Dominica tags; Norway tags; Gulf trio of 2002,first list
+theories/current/gulf-clock.md,T-2567,in,"neighbours' click pace as a forecast of a track's pace about 15 minutes later, right moment against any moment of the hunt",pace,Gulf of Mexico arrays and recorders,named by a page of the first list
+theories/current/gulf-clocks.md,T-1669,in,"joint departures and arrivals at the surface of four tagged whales, tested against a clock error and the first hours","leaving the surface, coming up",Gulf of California tags,named by a page of the first list
+theories/current/gulf-surface-witness.md,T-1669,part,an audit of whether GPS can time joint pauses near the surface; it does not test whether whales pause together,"other (joint shallow pauses, order of coming up)",Gulf of California tags,named by a page of the first list
+theories/current/hunt-clock.md,T-2729,out,"successive hunts of one whale and a question of measure, no companion",depth,,first list
+theories/current/hunt-together.md,T-1351,in,hunting in the same minutes,hunt timing,Dominica tags; Norway tags; Gulf trio of 2002,first list
+theories/current/joint-silence.md,T-2599,in,whether hunts of two whales end at the same time,hunt timing,Gulf of Mexico arrays and recorders,first list
+theories/current/left-before-click.md,T-1384,in,joint departures to the minute and second,leaving the surface,Dominica tags,first list
+theories/current/lost-and-found.md,T-2418,part,"coming back together after parting, not a shared move at one time",spacing,Gulf of Mexico satellite tags,first list
+theories/current/lunge-step.md,T-2749,part,"Antarctic minke whales, a comparison species, no sperm whales",hunt timing,other species,first list
+theories/current/lunge-together.md,T-2494,part,"blue whales, companions against near neighbours; no sperm whales","hunt timing, dive timing",other species,first list
+theories/current/newcomer.md,T-1760,in,do whales already hunting change depth or leave when another starts nearby,"depth, other (no longer located)",ADEON recorders,named by a page of the first list
+theories/current/next-collection.md,T-2551,in,"movement of tagged whales near each other over half a day or a day, by season and distance","course; other (movement over 0.4 to 1.6 days, speed included)",Gulf of California tags; Gulf of Mexico satellite tags; Bahamas tags; Azores and Mediterranean tags,first list
+theories/current/passing-strangers.md,T-2496,in,company against place for a shared course over a day,"course, pace",Gulf of Mexico satellite tags,first list
+theories/current/prey-profiles.md,T-1787,in,is the depth likeness of pairs tied to the same stretch of time,depth,Norway tags,first list
+theories/current/same-depth-again.md,T-1566,in,hunting depth of close companions in the same dive,depth,Gulf of California tags,first list
+theories/current/shared-layer.md,T-1401,in,"shared drift in hunting depth, together against apart",depth,Dominica tags; Norway tags; Gulf trio of 2002; Azores and Mediterranean tags,first list
+theories/current/shared-turn.md,T-1929,in,"the same hour's change of course and speed, by distance","course, turn, pace",Gulf of California tags,first list
+theories/current/side-by-side.md,T-1171,part,does a whale follow another's change of pace (in); the push of one click on the next click is a reaction to sound,pace,Hawaii towed array,first list
+theories/current/silence-course.md,T-2420,part,"the cue is a companion's silence, the outcome is course; also shows a direction shared for hours",course,Dominica tags,first list
+theories/current/silence-or-schedule.md,T-1328,in,silence of the companion against a shared schedule,hunt timing,Dominica tags; Norway tags; Gulf trio of 2002,first list
+theories/current/strangers.md,T-1930,part,"mainly a method test of chance levels, but it re-tests T-1351 and T-1546 against strangers",hunt timing,Dominica tags,first list
+theories/current/surely-other.md,T-2671,part,"an audit of T-2310, whether the 'other' whale that foretells the pace is really another; no new whales",pace,Gulf of Maine recorders,named by a page of the first list
+theories/current/tagged-course.md,T-1614,in,body heading of paired whales in the same minute,"course, turn",Dominica tags,first list
+theories/current/three-more-pairs.md,T-2501,in,end of a hunt after a companion fell silent,hunt timing,Dominica tags,first list
+theories/current/tide-by-pressure.md,T-2620,part,a possible outside cause of a shared depth (the tide); companions were not tested,depth,Gulf of California tags; Bahamas tags,named by a page of the first list
+theories/current/tide-depth.md,T-1977,part,"a possible outside cause of a shared depth (the tide), no pairs compared",depth,ADEON recorders,first list
+theories/current/turn-forecast.md,T-1916,part,audit of the inputs of T-1522 and search for data; no new result on whales,turn; course,ADEON recorders,first list
+theories/current/unheard-control.md,,in,"does a companion's last hunting depth pull the next hunt, and is the companion's next hunt a fair control",depth,Dominica tags; Gulf of California tags,named by a page of the first list
+theories/current/unseen-turns.md,T-2229,in,"whether a whale turns with its neighbour, and how much of the lasting course is shared",turn; course,ADEON recorders,first list
+theories/current/up-together.md,T-2405,in,joint returns to the surface,coming up,Gulf of California tags,first list
+theories/current/who-bends-first.md,T-1428,in,seconds between two joint departures,order of leaving,Dominica tags,first list
+theories/failed/adeon-3d-listener.md,T-1060,in,does a whale's direction bend toward or away from a neighbour after the neighbour's clicks speed up or pause,"course, turn",ADEON recorders,named by a page of the first list
+theories/failed/alignment.md,T-90,part,the cue is a coda opening; useful because it splits which of two whales turned,"course, turn",Dominica tags,first list
+theories/failed/buzz-copy.md,T-339,in,"feeding buzzes of two whales, minute to minute, and who leads",feeding buzzes,Norway tags,first list
+theories/failed/calf-guard.md,T-2511,in,"leaving the surface within a minute, with and without a calf beside them",leaving the surface,Dominica photographs,first list
+theories/failed/california-rate-coupling.md,T-1429,in,does a change of one whale's click rate foretell another's within seconds,pace,California buoys,named by a page of the first list
+theories/failed/closing-range.md,T01,in,does closing with another whale foretell that a whale rises,"spacing, coming up, depth",Gulf trio of 2002,named by a page of the first list
+theories/failed/come-closer.md,T-1710,part,"the cue is a feeding buzz, the outcome is the distance to a companion",spacing,Gulf trio of 2002,first list
+theories/failed/companion-depth.md,T-1369,in,"does a companion's last hunting depth go with the next dive, or a drift both share",depth,Dominica tags; Gulf trio of 2002; Azores and Mediterranean tags,first list
+theories/failed/companion-gain.md,T-2544,in,how much a companion's last move foretells the next one's,leaving the surface,Gulf of California tags; Bahamas tags; Dominica tags; other species,first list
+theories/failed/companion-wait.md,T-1326,in,length of the stay at the surface while the companion still hunts below,leaving the surface,Dominica tags; Gulf trio of 2002; Azores and Mediterranean tags,first list
+theories/failed/company-below.md,T-1642,in,length of a hunt once a companion begins to hunt below,hunt timing,Gulf of California tags; Dominica tags; Gulf trio of 2002; Azores and Mediterranean tags,first list
+theories/failed/concurrent-stroke-change.md,,in,"tail-stroke changes in simultaneous against separate dives (follow-up of T-354, #2364)",stroke,Norway tags,first list
+theories/failed/depth-by-distance.md,T-2559,in,over what distance the shared depth holds,depth,ADEON recorders,first list
+theories/failed/depth-by-month.md,T-2715,part,only why the shared depth differs between seasons (time of year),depth,ADEON recorders,first list
+theories/failed/depth-choice.md,T-2576,part,whether the neighbour closest in depth foretells a whale's sideways speed better; a forecasting rule,course,ADEON recorders,first list
+theories/failed/depth-disagreement.md,T-1692,in,neighbours' present depth against an older layer as a forecast of vertical speed,depth,ADEON recorders,named by a page of the first list
+theories/failed/depth-peer.md,T-792,part,click pace of the neighbour nearest in depth as a cue for the next click pace,pace,Dominica tags,first list
+theories/failed/descent-asymmetry.md,T-2562,part,"a fixed forecasting rule, whether the upper whale's descent pushes the deeper one down",depth,ADEON recorders,first list
+theories/failed/dive-follow-order.md,T-1523,part,which pairs of a silence and a start stay pairs when faint clicks are added; an audit of dive-follow,starts and stops,ADEON recorders,named by one of those
+theories/failed/dive-follow.md,T-1523,in,starts of dives and silences of two whales within two minutes,"leaving the surface, hunt timing",ADEON recorders,named by a page of the first list
+theories/failed/dive-in-step.md,T-2558,in,"leaving the surface within three minutes, any two whales in earshot of one recorder",leaving the surface,ADEON recorders,first list
+theories/failed/dive-in-turns.md,T-1540,in,time both are up together against taking turns,coming up,Gulf of California tags,first list
+theories/failed/down-again.md,T-1643,part,"the cue is the companion's count of feeding buzzes, the outcome is the length of the pause before the next hunt",leaving the surface,Dominica tags; Norway tags; Azores and Mediterranean tags,first list
+theories/failed/end-together.md,T-1434,in,coming up together after going down together,coming up,Dominica tags,first list
+theories/failed/far-depth.md,T-1603,in,depth of the same dive for whales kilometres apart,depth,Gulf of California tags,first list
+theories/failed/feed-near.md,T-1710,in,"feeding of one whale against the companion's, with measured distance",feeding buzzes,Gulf trio of 2002,first list
+theories/failed/gap-keeping.md,T-1999,in,whether a whale steers to keep a sideways gap to its neighbours,spacing,ADEON recorders,first list
+theories/failed/head-start.md,T-2528,in,length of a hunt against how long the companion had already been hunting,hunt timing,Dominica tags; Gulf trio of 2002; Azores and Mediterranean tags,first list
+theories/failed/last-minute-new-pair.md,T-1452,part,planned on codas before joint departures; what counts here is that this pair never left together,leaving the surface,Dominica tags,first list
+theories/failed/last-minute.md,T-1405,out,the cue is only a sound (listed codas); its ten joint departures are those of T-1384,leaving the surface,,first list
+theories/failed/measured-companion.md,T01,part,the cue is a candidate feeding mark; tests whether the nearer companion moves to the feeding depth,"depth, spacing",Gulf trio of 2002,first list
+theories/failed/med-stop.md,T-1629,part,"end of a hunt after a pause in the companion's click list; one date, six cases",hunt timing,Azores and Mediterranean tags,first list
+theories/failed/near-collision.md,T-2655,out,the cue is a single click of the neighbour and the outcome is the timing of the next click,click timing,,named by one of those
+theories/failed/neighbour-clicks.md,T-1255,in,"change of a whale's rhythm, pace, pauses or path after a neighbour's clicks or silences","pace, spacing, other (pauses in clicking)",ADEON recorders,named by a page of the first list
+theories/failed/newcomer-depth.md,T-2559,in,does the depth of whales already hunting foretell where a newcomer stops,depth,ADEON recorders,named by a page of the first list
+theories/failed/norway-pair-separation.md,T-401,part,"an audit of which Norwegian pairs were near at all, with a control for false likeness","spacing, depth",Norway tags,first list
+theories/failed/one-sonar.md,T-1755,part,"silences within joint hunts (own sonar pauses), not a dive move",other (falling silent during a hunt),Dominica tags; Norway tags; Gulf trio of 2002,first list
+theories/failed/pace-transfer.md,T-775,in,does one whale follow the other's latest change of click pace,pace,Dominica tags; Norway tags,first list
+theories/failed/paired-descent-pace.md,T-2126,in,does one whale's early descent or click pace tell the other's hunting depth,"depth, pace",Dominica tags; Azores and Mediterranean tags,first list
+theories/failed/partner-silence.md,,in,end of one whale's clicking against the other's falling silent,hunt timing,Dominica tags; Norway tags; Azores and Mediterranean tags,named by a page of the first list
+theories/failed/range-and-step.md,T-1349,in,is a pair more in step in depth when closer,"depth, dive timing, spacing",Norway tags,first list
+theories/failed/rank-elsewhere.md,T-2593,in,whether whales in other seas are side by side across their course,spacing,ADEON recorders; Gulf of California tags; Gulf of Mexico satellite tags,first list
+theories/failed/rank-spacing.md,T-1954,in,whether a whale moves sideways away from a close neighbour,spacing,ADEON recorders,first list
+theories/failed/s429c-paired-pause-synchrony.md,T-2679,part,"pauses in clicking within hunts, 30 s ahead; not a dive move",other (pause in clicking during a hunt),Dominica tags; Norway tags; Gulf trio of 2002,first list
+theories/failed/same-depth.md,T-1528,in,hunting depth of companions in the same dive,depth,Dominica tags,first list
+theories/failed/sea-floor.md,T-1401,in,is the sea floor the reason for a shared depth (third test of T-1401),depth,Gulf of California tags,first list
+theories/failed/shared-course-elsewhere.md,T-1782,in,common course at four other recorders,course,ADEON recorders,first list
+theories/failed/shared-foraging.md,T-95,in,feeding buzzes of two whales against a third whale's next minute,catching prey,Norway tags,named by one of those
+theories/failed/shorter-rest.md,T-1656,in,length of the rest at the surface while a companion hunts below,leaving the surface,Gulf of California tags; Dominica tags,first list
+theories/failed/size-pace.md,T-1646,out,click pace against body size within a unit and date; no move of one whale is set against another's (useful only because size is a rival cause of a like pace),pace,,named by a page of the first list
+theories/failed/sleepers-face.md,T-1784,part,position to each other while two whales rest; the other half is about magnetic north,other,Dominica tags,first list
+theories/failed/sonar-on.md,T-1284,in,"depth at which a descending whale starts to click, with a companion already clicking or silent","depth, hunt timing",Dominica tags; Gulf trio of 2002; Azores and Mediterranean tags,named by a page of the first list
+theories/failed/start-stop.md,T-2069,in,"starts and stops of clicking of two whales within a minute, and the listener's own clicks after them","hunt timing, pace",ADEON recorders; Gulf of Maine recorders,named by a page of the first list
+theories/failed/stay-for-food.md,T-1445,part,"the cue is the companion's count of feeding buzzes, the outcome is how long the listener stays down",hunt timing,Dominica tags; Norway tags; Azores and Mediterranean tags,first list
+theories/failed/stay-in-step.md,T-1357,in,what explains hunting in the same minutes,hunt timing,Dominica tags; Norway tags; Gulf trio of 2002,first list
+theories/failed/stop-or-turn-back.md,T-1398,part,"two planned tests that were not scored for lack of cases; the first is about a neighbour's silence, the second about a coda","hunt timing, other (breaking off a dive)",Dominica tags; Hawaii towed array,named by a page of the first list
+theories/failed/stroke-matching.md,T-354,part,"the trigger is a feeding buzz, the outcome is the other whale's strokes",stroke,Norway tags,first list
+theories/failed/tide-carries-whales.md,T-1977,in,"the common course of whales heard at the same time, tested against the main tide as its cause",course,ADEON recorders,named by a page of the first list
+theories/failed/together-again.md,T-1565,in,joint departures in a second sea,leaving the surface,Gulf of California tags,first list
+theories/failed/triad-buzz-choice.md,T01,part,which of two peers buzzes next given depth nearness; one encounter,feeding buzzes,Norway tags,first list
+theories/failed/triad-rank.md,T-779,part,"which neighbour in depth stays nearest, with a feeding mark as the cue","depth, spacing",Norway tags; Gulf trio of 2002,first list
+theories/failed/trio-choice.md,T-199,part,"the cue is a feeding mark, the outcome is movement toward the feeding depth",depth,Norway tags; Gulf trio of 2002,first list
+theories/failed/trio-effort.md,T-372,part,the outcome is a rise in body activity (ODBA) after a companion's buzz; one encounter,other (rise in activity),Norway tags,first list
+theories/failed/two-tags.md,T-95,part,a trap for tests of two whales (two tags on one whale); four real pairs serve only as a comparison,feeding buzzes,Norway tags,named by a page of the first list
+theories/failed/who-waits.md,T-1526,in,who changes its rest when two companions come up minutes apart,leaving the surface,Dominica tags,first list

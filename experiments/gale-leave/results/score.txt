@@ -1,0 +1,38 @@
+
+=== wind 15.0 m/s or more: 516 gales, 117 weather events   VERDICT: no loss of a fifth
+before   pieces 111672 with sperm whales 16300 usual 17223.3
+after    pieces 154736 with sperm whales 23621 usual 23414.1
+during   pieces 42364 with sperm whales 5535 usual 6433.8
+72 h after, against usual (main)       loss -0.009 (-0.110 to +0.093)
+72 h before, against usual (mirror)    loss +0.054 (-0.079 to +0.186)
+after against before                   loss -0.066 (-0.230 to +0.098)
+first 24 h after                       loss -0.117 (-0.276 to +0.033)
+24 to 72 h after                       loss +0.025 (-0.086 to +0.136)
+last 24 h before                       loss +0.115 (-0.069 to +0.299)
+during the gale hours                  loss +0.140 (-0.016 to +0.295)
+loud     after -0.005 (-0.120 to +0.105) before +0.051 (-0.095 to +0.185) during +0.285 (+0.127 to +0.428)
+faint    after -0.013 (-0.102 to +0.069) before +0.056 (-0.052 to +0.160) during -0.027 (-0.148 to +0.106)
+beaked   after -0.006 (-0.111 to +0.099) before -0.064 (-0.203 to +0.075) during +0.213 (+0.055 to +0.357)
+dolphins after -0.032 (-0.068 to +0.005) before +0.008 (-0.032 to +0.047) during +0.041 (-0.030 to +0.108)
+without HZ +0.007 OC -0.055 NC +0.024 BC +0.001 WC +0.000 NFC -0.018 HAT -0.018 to June 2017 -0.024 to June 2018 -0.046 from July 2018 +0.051
+main range from weather events alone: -0.096 to +0.077
+moved records (336): mean +0.003, spread 0.052, share as far off as the real one 0.830
+
+=== wind 17.2 m/s or more: 216 gales, 68 weather events   (second reading, no verdict)
+before   pieces 58576 with sperm whales 6549 usual 8085.1
+after    pieces 63205 with sperm whales 8499 usual 8588.5
+during   pieces 15665 with sperm whales 2337 usual 2330.5
+72 h after, against usual (main)       loss +0.010 (-0.124 to +0.140)
+72 h before, against usual (mirror)    loss +0.190 (+0.038 to +0.342)
+after against before                   loss -0.222 (-0.457 to -0.009)
+first 24 h after                       loss -0.080 (-0.357 to +0.180)
+24 to 72 h after                       loss +0.030 (-0.112 to +0.169)
+last 24 h before                       loss +0.194 (-0.053 to +0.441)
+during the gale hours                  loss -0.003 (-0.247 to +0.241)
+loud     after -0.010 (-0.188 to +0.169) before +0.185 (+0.006 to +0.346) during +0.263 (-0.001 to +0.481)
+faint    after +0.032 (-0.097 to +0.156) before +0.195 (+0.044 to +0.310) during -0.297 (-0.546 to -0.006)
+beaked   after +0.041 (-0.089 to +0.165) before +0.083 (-0.112 to +0.251) during +0.226 (-0.036 to +0.459)
+dolphins after -0.021 (-0.078 to +0.036) before +0.058 (-0.006 to +0.121) during +0.173 (+0.091 to +0.248)
+without HZ +0.020 OC -0.033 NC +0.063 BC +0.016 WC +0.021 NFC +0.009 HAT -0.015 to June 2017 +0.007 to June 2018 -0.047 from July 2018 +0.090
+main range from weather events alone: -0.124 to +0.140
+moved records (336): mean +0.009, spread 0.066, share as far off as the real one 0.982

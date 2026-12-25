@@ -142,3 +142,7 @@ them followed two sonar sessions. Sessions on whales tagged together are
 not independent, which the experiment clusters address only in part. The
 placebo windows precede every session and may differ in time of day. The
 matched expectation was built after seeing the planned result.
+
+## The same rule on narwhals
+
+25 December 2026, [#2797](https://github.com/DenisSergeevitch/whales2human/pull/2797). On [narwhals known to stop hunting near a ship](../current/narwhal-control.md) this rule scored 22 of 22 events and said "yes": 50 buzz minutes against 521.7 expected. Without one of the six whales it does not. There was no harmless event, so its control half was not run. The result here does not change.

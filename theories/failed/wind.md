@@ -42,6 +42,7 @@ Before looking we planted changes at the wind of other years. In the Pacific a c
 ## What to preserve
 
 - No link with wind is shown. That is about wind alone and not about weather, and a small influence stays open.
+- Added 25 December 2026: [T-2774](gale-leave.md) asked whether sperm whales are heard *less often* after a gale, at seven Atlantic recorders. In the three days after they are not (−1%, −11 to +9%). While it blows at 12.5 to 17.5 m/s about one 5-minute piece in seven is missing, from noise or silence. It did not look at calls.
 - `wind.csv.gz` holds the wind for all 47 expeditions and eleven other years. It can serve other tests on these dates.
 
 **Next decisive test.** Loudness against noise on the same recording. Calling louder is the first thing animals do in noise, and no catalogue holds it. A calibrated recorder on the bottom hears the wind and the whales together.

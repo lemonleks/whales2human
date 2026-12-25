@@ -1,0 +1,6 @@
+reviewer's program, background free, one strength: linked 277.2 (one start 277.2), backwards 194.7 (194.7), difference 82.5; forwards ahead in 1 of 1 | 82
+reviewer's program, background free, day: linked 266.7 (one start 266.7), backwards 196.6 (196.6), difference 70.1; forwards ahead in 8 of 9 | -0 8 10 10 11 0 10 8 12
+reviewer's program, background free, recorder: linked 274.9 (one start 274.9), backwards 259.7 (259.7), difference 15.2; forwards ahead in 5 of 10 | -45 -2 10 36 3 53 23 -55 -7 -1
+reviewer's program, background held in bounds, one strength: linked 268.2 (one start 268.2), backwards 194.0 (194.0), difference 74.2; forwards ahead in 1 of 1 | 74
+reviewer's program, background held in bounds, day: linked 260.2 (one start 260.2), backwards 196.1 (196.1), difference 64.1; forwards ahead in 8 of 9 | -1 4 10 10 10 0 10 8 13
+reviewer's program, background held in bounds, recorder: linked 256.9 (one start 256.9), backwards 258.6 (258.6), difference -1.8; forwards ahead in 5 of 10 | -45 -3 10 36 3 38 22 -55 -7 -2

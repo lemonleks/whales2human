@@ -1,0 +1,20 @@
+PLANNED: no. starts 106 (quiet hours 77, mirror 94), weeks 46. missing +0.068 (-0.053 to +0.178); quiet hours -0.048 (-0.252 to +0.145); mirror -0.079; difference, 5% point +0.023; smallest without one month +0.046
+left out: {'no_whales': 88, 'few_days': 0, 'no_quiet_hour': 0} quiet: {'no_whales': 88, 'few_days': 0, 'no_quiet_hour': 29}
+reported only:
+  hour +0: 106 starts, 46 weeks, heard 759, expected 768, missing +0.012 (-0.289 to +0.289)
+  hour +1: 106 starts, 46 weeks, heard 445, expected 585, missing +0.239 (-0.082 to +0.501)
+  hour +2: 106 starts, 46 weeks, heard 936, expected 848, missing -0.104 (-0.380 to +0.171)
+  hour +3: 106 starts, 46 weeks, heard 705, expected 792, missing +0.109 (-0.182 to +0.350)
+  hour +4: 106 starts, 46 weeks, heard 531, expected 584, missing +0.090 (-0.349 to +0.433)
+  hours +1 and +2: 106 starts, 46 weeks, heard 1381, expected 1433, missing +0.036 (-0.133 to +0.202)
+  share of hours with any whale: 106 starts, 46 weeks, heard 212, expected 215, missing +0.014 (-0.065 to +0.090)
+  no whales in the hour before: 86 starts, 41 weeks, heard 2488, expected 2261, missing -0.100 (-0.218 to +0.013)
+  mirror, hours -1 to -4: 94 starts, 46 weeks, heard 3094, expected 2866, missing -0.079 (-0.200 to +0.041)
+  hull ultrasound around, start and comparison: 8 starts, 6 weeks, heard 115, expected 67, missing -0.704 (-1.063 to -0.024)
+  with an echosounder in hours 0 to 4: 30 starts, 16 weeks, heard 752, expected 887, missing +0.152 (-0.011 to +0.307)
+  without an echosounder in hours 0 to 4: 76 starts, 40 weeks, heard 1865, expected 1921, missing +0.029 (-0.137 to +0.163)
+  boat sound in one hour only: 39 starts, 31 weeks, heard 924, expected 1014, missing +0.089 (-0.138 to +0.294)
+  boat sound for 2 hours or more: 67 starts, 36 weeks, heard 1694, expected 1794, missing +0.056 (-0.088 to +0.183)
+  15 minutes or more in the start hour: 56 starts, 29 weeks, heard 1154, expected 1413, missing +0.183 (-0.004 to +0.325)
+  no boat sound for 48 hours before: 26 starts, 23 weeks, heard 822, expected 627, missing -0.311 (-0.593 to -0.049)
+  without the whale survey dates: 78 starts, 41 weeks, heard 2076, expected 2102, missing +0.012 (-0.140 to +0.141)

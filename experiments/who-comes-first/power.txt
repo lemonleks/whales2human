@@ -1,0 +1,6 @@
+0% of the large whales come 2 to 8 h after a small one: lead -0.01, seen in 2%, the wrong way round in 3%
+10% of the large whales come 2 to 8 h after a small one: lead +0.09, seen in 54%, the wrong way round in 0%
+20% of the large whales come 2 to 8 h after a small one: lead +0.16, seen in 99%, the wrong way round in 0%
+30% of the large whales come 2 to 8 h after a small one: lead +0.22, seen in 100%, the wrong way round in 0%
+40% of the large whales come 2 to 8 h after a small one: lead +0.27, seen in 100%, the wrong way round in 0%
+50% of the large whales come 2 to 8 h after a small one: lead +0.30, seen in 100%, the wrong way round in 0%

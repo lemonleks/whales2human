@@ -1,0 +1,25 @@
+row 1023 hypothetical nearest cm 1000.18418 error cm 9.81436
+speed 1541
+all 1672 outside 156 max squared 1.745364
+optical 637 outside 2 max squared 1.745364
+name 637 outside 2 max squared 1.745364
+both 637 outside 2 max squared 1.745364
+exclusions 3 named 2
+row 144 named True bound cm 15.06631
+row 301 named True bound cm 11.69725
+row 1565 named False bound cm 12.52944
+speed 1500
+all 1672 outside 107 max squared 1.653725
+optical 637 outside 2 max squared 1.653725
+name 637 outside 2 max squared 1.653725
+both 637 outside 2 max squared 1.653725
+exclusions 2 named 1
+row 144 named True bound cm 13.20391
+row 1565 named False bound cm 10.73061
+speed 1450
+all 1672 outside 35 max squared 1.545314
+optical 637 outside 2 max squared 1.545314
+name 637 outside 2 max squared 1.545314
+both 637 outside 2 max squared 1.545314
+exclusions 1 named 1
+row 144 named True bound cm 10.93618

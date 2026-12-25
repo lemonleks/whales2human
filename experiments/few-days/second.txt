@@ -1,0 +1,22 @@
+T-2332, tempo heard in full            +0.104 (+0.008 to +0.199), 14 units
+T-2332, tempo that cannot be heard     +0.129 (-0.067 to +0.325), 14 units
+T-2332, difference                     -0.025 (-0.229 to +0.178), 14 units
+T-34, following, as marked             -0.124 (-0.360 to +0.111), 6 units
+T-34, 20% following planted           +0.100 (-0.088 to +0.289), 6 units
+T-34, 25% following planted           +0.157 (-0.020 to +0.333), 6 units
+T-34, 30% following planted           +0.213 (+0.048 to +0.377), 6 units
+T-34, 35% following planted           +0.269 (+0.116 to +0.422), 6 units
+T-34, 40% following planted           +0.325 (+0.184 to +0.466), 6 units
+T-34, 50% following planted           +0.438 (+0.320 to +0.555), 6 units
+T-2229, first score, ratio                  +0.736 (+0.421 to +1.051), 30 units
+T-2229, first score, log of the ratio       -0.307 (-0.713 to +0.099), 30 units
+T-2068, S01  0 to 5   s against > 15 s   +0.052 (+0.007 to +0.097), 13 units
+T-2068, S01  5 to 10  s against > 15 s   +0.047 (+0.002 to +0.092), 13 units
+T-2068, S01  10 to 15 s against > 15 s   +0.037 (+0.012 to +0.062), 13 units
+T-2068, S01  5 to 15  s against > 15 s   +0.042 (+0.007 to +0.077), 13 units
+T-2068, S19A 0 to 5   s against > 15 s   +0.045 (+0.005 to +0.086), 14 units
+T-2068, S19A 5 to 10  s against > 15 s   +0.039 (-0.009 to +0.087), 14 units
+T-2068, S19A 10 to 15 s against > 15 s   +0.028 (-0.001 to +0.057), 14 units
+T-2068, S19A 5 to 15  s against > 15 s   +0.035 (-0.002 to +0.072), 14 units
+T-2068, S19A 5 to 15 s: 11 of 14 days above 0, 16384 ways to turn their signs, two-sided p 0.059, skew -0.03
+T-2068, S19A 5 to 15 s: with one day left out the lower end of the t range is above 0 for 1 of 14 days, -0.009 to +0.016

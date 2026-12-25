@@ -66,6 +66,9 @@ The group with the poorest marks gives the most "answers" and nearly half of the
 - The lag at two tags can be read from short cut-out files, though their times are rounded to a tenth of a second. It is then known within 100 ms only.
 - **Not answered:** whether humpbacks answer each other. A later test of leaps and slaps between separate groups, where the sender is certain, found no frequent answer either ([T-2746](leap-follow.md), 24 December 2026). It says nothing about calls or about whales side by side.
 
+- **A way to test it, added 25 December 2026 from [T-2761](../current/right-whale-replies.md):** one whale under two labels gives as many "answers" with time run backwards, a real answer gives fewer. In right whales that comparison leaned one way by day but not by recorder, so give each group or tag its own strength.
+- **Not answered:** whether humpbacks answer each other.
+
 ## What was known
 
 **[T-2408](https://github.com/DenisSergeevitch/whales2human/pull/2408) by @NikitaZhidkov came first** and asks the same of the same record, which we had missed. It counts starts within 5 s after 10 quiet seconds: 141 of 999 against 107.8 with all marks, 13 of 279 against 15.4 with clear callers. Its answer: not shown, and undecided where every whale had a tag. It suspected wrong marks and named arrival times as a next step. What we add is that step: in the group with the least certain marks the sound seldom moves when the mark changes, in mn25_174 it mostly does, and at small margins the lag cannot decide.

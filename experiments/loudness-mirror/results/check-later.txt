@@ -1,0 +1,130 @@
+LOUDNESS MIRROR INDEPENDENT LATER
+Date: May23
+HASHES PASS: 30/30 worksheets; 18/18 primary FLAC; 11 sensor-shape cross-checks
+All 30 worksheets reconstructed: 847 annotation rows
+
+ALL-WORKSHEET ROW COUNTS (duplicate-credit screening):
+sw140a_Coda_15: annotations=17
+sw140a_Coda_16: annotations=23
+sw140a_Coda_2: annotations=32
+sw140a_Coda_3: annotations=16
+sw140b_Coda_11: annotations=34
+sw140b_Coda_12: annotations=28
+sw140b_Coda_13: annotations=20
+sw140b_Coda_14: annotations=10
+sw140b_Coda_19: annotations=13
+sw140b_Coda_21: annotations=19
+sw140b_Coda_25: annotations=79
+sw140b_Coda_26: annotations=57
+sw140b_Coda_27: annotations=84
+sw140b_Coda_28: annotations=62
+sw140b_Coda_30: annotations=26
+sw140b_Coda_31: annotations=23
+sw140b_Coda_33: annotations=22
+sw140b_Coda_36: annotations=68
+sw140b_Coda_38: annotations=8
+sw140b_Coda_7: annotations=22
+sw140b_Coda_8: annotations=12
+sw143a_Coda_1: annotations=8
+sw143a_Coda_2: annotations=18
+sw143a_Coda_3: annotations=25
+sw143a_Coda_4: annotations=6
+sw143a_Coda_5: annotations=15
+sw143a_Coda_6: annotations=9
+sw143a_Coda_7: annotations=54
+sw143a_Coda_8: annotations=32
+sw143a_Coda_9: annotations=5
+
+DUPLICATE SCREEN: focal rows with >=2 clicks=329; flagged rows=18; matching worksheet pairs=9
+PAIR sw140a_Coda_15:ExcelRow3 <> sw140b_Coda_19:ExcelRow3; clicks=5; max_abs_successive_gap_diff=0.000133333s
+PAIR sw140a_Coda_15:ExcelRow4 <> sw140b_Coda_19:ExcelRow5; clicks=5; max_abs_successive_gap_diff=0.000250000s
+PAIR sw140a_Coda_15:ExcelRow5 <> sw140b_Coda_19:ExcelRow4; clicks=5; max_abs_successive_gap_diff=0.000233333s
+PAIR sw140a_Coda_16:ExcelRow13 <> sw140b_Coda_21:ExcelRow10; clicks=4; max_abs_successive_gap_diff=0.000016667s
+PAIR sw140a_Coda_16:ExcelRow14 <> sw140b_Coda_21:ExcelRow9; clicks=4; max_abs_successive_gap_diff=0.000166667s
+PAIR sw140a_Coda_16:ExcelRow15 <> sw140b_Coda_21:ExcelRow12; clicks=4; max_abs_successive_gap_diff=0.000083333s
+PAIR sw140a_Coda_16:ExcelRow16 <> sw140b_Coda_21:ExcelRow11; clicks=4; max_abs_successive_gap_diff=0.000116667s
+PAIR sw140a_Coda_16:ExcelRow17 <> sw140b_Coda_21:ExcelRow13; clicks=4; max_abs_successive_gap_diff=0.000066667s
+PAIR sw140a_Coda_16:ExcelRow18 <> sw140b_Coda_21:ExcelRow14; clicks=5; max_abs_successive_gap_diff=0.000116667s
+
+PER-CLIP ACCOUNTING:
+sw143a_Coda_1: annotations=8; valid_levels=8; focal_triples=0; overlap_failures=0; horizon_failures=0; combined_overlap_or_horizon=0; dual_credit_exclusions=0; insufficient_decoy_abstentions=0; scored=0; skipped_intervening_scored_sum=0
+  focal: clicks=40; usable_tails=40; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=7
+  nonfocal: clicks=0; usable_tails=0; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=0
+  blank: clicks=0; usable_tails=0; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=0
+sw143a_Coda_2: annotations=18; valid_levels=18; focal_triples=2; overlap_failures=1; horizon_failures=0; combined_overlap_or_horizon=1; dual_credit_exclusions=0; insufficient_decoy_abstentions=1; scored=0; skipped_intervening_scored_sum=0
+  focal: clicks=83; usable_tails=83; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=10
+  nonfocal: clicks=10; usable_tails=10; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=0
+  blank: clicks=0; usable_tails=0; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=0
+sw143a_Coda_3: annotations=25; valid_levels=25; focal_triples=6; overlap_failures=1; horizon_failures=0; combined_overlap_or_horizon=1; dual_credit_exclusions=0; insufficient_decoy_abstentions=0; scored=5; skipped_intervening_scored_sum=0
+  focal: clicks=114; usable_tails=114; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=15
+  nonfocal: clicks=29; usable_tails=29; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=1
+  blank: clicks=0; usable_tails=0; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=0
+sw143a_Coda_4: annotations=6; valid_levels=6; focal_triples=2; overlap_failures=1; horizon_failures=0; combined_overlap_or_horizon=1; dual_credit_exclusions=0; insufficient_decoy_abstentions=1; scored=0; skipped_intervening_scored_sum=0
+  focal: clicks=48; usable_tails=48; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=3
+  nonfocal: clicks=10; usable_tails=10; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=1
+  blank: clicks=0; usable_tails=0; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=0
+sw143a_Coda_5: annotations=15; valid_levels=15; focal_triples=2; overlap_failures=0; horizon_failures=0; combined_overlap_or_horizon=0; dual_credit_exclusions=0; insufficient_decoy_abstentions=0; scored=2; skipped_intervening_scored_sum=0
+  focal: clicks=50; usable_tails=50; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=8
+  nonfocal: clicks=24; usable_tails=24; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=0
+  blank: clicks=0; usable_tails=0; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=0
+sw143a_Coda_6: annotations=9; valid_levels=9; focal_triples=0; overlap_failures=0; horizon_failures=0; combined_overlap_or_horizon=0; dual_credit_exclusions=0; insufficient_decoy_abstentions=0; scored=0; skipped_intervening_scored_sum=0
+  focal: clicks=47; usable_tails=47; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=5
+  nonfocal: clicks=0; usable_tails=0; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=0
+  blank: clicks=0; usable_tails=0; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=0
+sw143a_Coda_7: annotations=54; valid_levels=54; focal_triples=14; overlap_failures=7; horizon_failures=0; combined_overlap_or_horizon=7; dual_credit_exclusions=0; insufficient_decoy_abstentions=3; scored=4; skipped_intervening_scored_sum=0
+  focal: clicks=143; usable_tails=143; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=16
+  nonfocal: clicks=168; usable_tails=168; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=0
+  blank: clicks=0; usable_tails=0; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=0
+sw143a_Coda_8: annotations=32; valid_levels=32; focal_triples=10; overlap_failures=7; horizon_failures=0; combined_overlap_or_horizon=7; dual_credit_exclusions=0; insufficient_decoy_abstentions=0; scored=3; skipped_intervening_scored_sum=0
+  focal: clicks=104; usable_tails=104; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=19
+  nonfocal: clicks=55; usable_tails=55; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=1
+  blank: clicks=0; usable_tails=0; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=0
+sw143a_Coda_9: annotations=5; valid_levels=5; focal_triples=0; overlap_failures=0; horizon_failures=0; combined_overlap_or_horizon=0; dual_credit_exclusions=0; insufficient_decoy_abstentions=0; scored=0; skipped_intervening_scored_sum=0
+  focal: clicks=28; usable_tails=28; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=2
+  nonfocal: clicks=0; usable_tails=0; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=0
+  blank: clicks=0; usable_tails=0; skipped_overlap=0; skipped_short=0; skipped_clipped=0; coda_below_2_usable=0; first_peak_unavailable=0
+
+CLIP AGGREGATES (dB; W/T/L=wins/ties/losses):
+clip n raw_I mean_decoy_median_I Delta raw_W/T/L Delta_W/T/L | peak_n peak_raw_I peak_Delta
+sw143a_Coda_1 0 NA NA NA 0/0/0 0/0/0 | 0 NA NA
+sw143a_Coda_2 0 NA NA NA 0/0/0 0/0/0 | 0 NA NA
+sw143a_Coda_3 5 -1.451415908 -1.387743871 -0.063672037 3/0/2 0/4/1 | 0 NA NA
+sw143a_Coda_4 0 NA NA NA 0/0/0 0/0/0 | 0 NA NA
+sw143a_Coda_5 2 0.091746860 0.091746860 0.000000000 1/0/1 0/2/0 | 0 NA NA
+sw143a_Coda_6 0 NA NA NA 0/0/0 0/0/0 | 0 NA NA
+sw143a_Coda_7 4 -0.059326236 -0.059326236 0.000000000 2/0/2 0/4/0 | 0 NA NA
+sw143a_Coda_8 3 1.565312938 1.565312938 0.000000000 2/0/1 0/3/0 | 0 NA NA
+sw143a_Coda_9 0 NA NA NA 0/0/0 0/0/0 | 0 NA NA
+
+DATE AGGREGATE May23: sequences=14; contributing_clips=4; raw_I=0.036579413 dB; mean_decoy_median_I=0.052497423 dB; Delta=-0.015918009 dB; raw_W/T/L=8/0/6; Delta_W/T/L=0/13/1
+REVERSE B1/B2 May23: raw_I=-0.036579413 dB; Delta=0.015918009 dB
+FIRST-PULSE SENSITIVITY May23: sequences=0; contributing_clips=0; raw_I=NA dB; Delta=NA dB
+
+EVERY LEAVE-ONE-CLIP-OUT RESULT (within this date):
+delete sw143a_Coda_1: remaining_clips=4; remaining_sequences=14; raw_I=0.036579413; Delta=-0.015918009 dB
+delete sw143a_Coda_2: remaining_clips=4; remaining_sequences=14; raw_I=0.036579413; Delta=-0.015918009 dB
+delete sw143a_Coda_3: remaining_clips=3; remaining_sequences=9; raw_I=0.532577854; Delta=0.000000000 dB
+delete sw143a_Coda_4: remaining_clips=4; remaining_sequences=14; raw_I=0.036579413; Delta=-0.015918009 dB
+delete sw143a_Coda_5: remaining_clips=3; remaining_sequences=12; raw_I=0.018190265; Delta=-0.021224012 dB
+delete sw143a_Coda_6: remaining_clips=4; remaining_sequences=14; raw_I=0.036579413; Delta=-0.015918009 dB
+delete sw143a_Coda_7: remaining_clips=3; remaining_sequences=10; raw_I=0.068547963; Delta=-0.021224012 dB
+delete sw143a_Coda_8: remaining_clips=3; remaining_sequences=11; raw_I=-0.472998428; Delta=-0.021224012 dB
+delete sw143a_Coda_9: remaining_clips=4; remaining_sequences=14; raw_I=0.036579413; Delta=-0.015918009 dB
+EXTREME SEQUENCE LOCATORS BY DELTA (no coda levels):
+largest_positive: none
+largest_negative: sw143a_Coda_3:B1Row17-ARow18-B2Row19; Delta=-0.318360184 dB; raw_I=1.067304238 dB
+
+Ambiguity resolutions fixed before scoring (no outcome-dependent changes):
+- The merged ToA [sec] heading covers every trailing blank-labelled worksheet column; every numeric cell in that merged span is an annotated click.
+- Duplicate comparison uses successive within-row click gaps np.diff(ToA); corresponding gap differences between different worksheets on one date must all be <=2 ms.
+- Sample centers/radii/offsets use round(seconds*60000); peak search is inclusive at both ends and energy slices are half-open [5 ms,14 ms).
+- The strongest absolute sample is found in the zero-phase-filtered waveform; clipping checks use raw samples in the tail. Primary coda level is the median of click-tail dB values.
+- Sequence sorting is by first/minimum ToA. Skipped intervening annotations are invalid-level rows whose start lies strictly between B1 and B2; counts are summed over scored sequences.
+- Wins/ties/losses are reported separately for raw I and Delta using >0, ==0 and <0. Date means weight contributing clips equally; overall means weight dates equally.
+- First-pulse sensitivity retains the primary scored sequences and decoy row sets, uses filtered first-pulse peak^2, excludes an overlapped/clipped first pulse, and requires the triple plus at least three decoys to have sensitivity levels.
+
+WORKSHEET ANOMALIES / RECONSTRUCTION CORRECTIONS:
+- None: declared Coda size and reconstructed numeric ToA counts agreed in every included annotation row.
+
+This split report is not substituted for the frozen two-date decision.
+Individual sequence values are used for aggregation; this report publishes aggregates and extreme locators.

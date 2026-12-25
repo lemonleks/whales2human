@@ -1,0 +1,52 @@
+1. What could the real 106 starts detect? Weeks drawn again, minutes taken away after the start; the loss that was measured is put back first or not. 500 draws, each with its own range of 400
+  taken from all 0%: range above 0 and loss .08 or more 0.21 / 0.03, "no" 0.74 / 0.95 (as measured / measured loss put back)
+  taken from all 12%: range above 0 and loss .08 or more 0.85 / 0.53, "no" 0.09 / 0.38 (as measured / measured loss put back)
+  silent after 12%: range above 0 and loss .08 or more 0.77 / 0.40, "no" 0.06 / 0.26 (as measured / measured loss put back)
+  taken from all 20%: range above 0 and loss .08 or more 1.00 / 0.94, "no" 0.00 / 0.03 (as measured / measured loss put back)
+  silent after 20%: range above 0 and loss .08 or more 0.95 / 0.75, "no" 0.00 / 0.02 (as measured / measured loss put back)
+  taken from all 23%: range above 0 and loss .08 or more 1.00 / 0.98, "no" 0.00 / 0.00 (as measured / measured loss put back)
+  silent after 23%: range above 0 and loss .08 or more 0.97 / 0.87, "no" 0.00 / 0.01 (as measured / measured loss put back)
+  taken from all 30%: range above 0 and loss .08 or more 1.00 / 1.00, "no" 0.00 / 0.00 (as measured / measured loss put back)
+  silent after 30%: range above 0 and loss .08 or more 0.99 / 0.98, "no" 0.00 / 0.00 (as measured / measured loss put back)
+  taken from all 40%: range above 0 and loss .08 or more 1.00 / 1.00, "no" 0.00 / 0.00 (as measured / measured loss put back)
+  silent after 40%: range above 0 and loss .08 or more 1.00 / 1.00, "no" 0.00 / 0.00 (as measured / measured loss put back)
+   the same for hour +1 alone
+  silent in that hour after 30%: 0.42, "no" 0.00
+  silent in that hour after 40%: 0.61, "no" 0.00
+  silent in that hour after 50%: 0.79, "no" 0.00
+  silent in that hour after 70%: 0.98, "no" 0.00
+2. After against before. Difference between the missing share and the mirror
+  difference +0.147 (+0.007 to +0.280)
+  400 made-up sets with nothing planted: 5% point above 0 in 0.052, difference 0.147 or more in 0.100, missing share 0.068 or more in 0.207
+  all 194 starts, whales before or not: hours -4 to -1 missing -0.012 (-0.119 to +0.086), hours +1 to +4 +0.000 (-0.091 to +0.082), difference +0.012 (-0.093 to +0.115)
+  without whale survey dates, whales before or not: hours -4 to -1 missing +0.012 (-0.115 to +0.129), hours +1 to +4 -0.041 (-0.154 to +0.047), difference -0.053 (-0.169 to +0.057)
+3. The published comparison on this table: hours with a sound against hours without any, no hull ultrasound
+  vessel noise only: 583 hours, 5.89 min; without any sound 11967 hours, 7.57 min, missing +0.221. Against the same time of day 2 to 30 days off (581 hours): +0.074 (-0.060 to +0.190)
+  echosounder only: 529 hours, 5.96 min; without any sound 11967 hours, 7.57 min, missing +0.213. Against the same time of day 2 to 30 days off (527 hours): +0.167 (+0.067 to +0.271)
+  both: 299 hours, 5.90 min; without any sound 11967 hours, 7.57 min, missing +0.221. Against the same time of day 2 to 30 days off (299 hours): +0.097 (-0.034 to +0.229)
+  any: 1411 hours, 5.92 min; without any sound 11967 hours, 7.57 min, missing +0.218. Against the same time of day 2 to 30 days off (1407 hours): +0.116 (+0.045 to +0.183)
+   Can the table show anything? Hull ultrasound, 20 July to 1 October, 2019 with it and 2020 without
+  2019: 2.49 whale minutes per hour, hull ultrasound in 0.98 of hours, boats in 0.41
+  2020: 5.85 whale minutes per hour, hull ultrasound in 0.00 of hours, boats in 0.16
+4. Other settings
+  as planned: 106 starts, 46 weeks, heard 2618, expected 2808, missing +0.068 (-0.057 to +0.172)
+  2 hours: 121 starts, 47 weeks, heard 1575, expected 1652, missing +0.046 (-0.126 to +0.201)
+  3 hours: 111 starts, 46 weeks, heard 2218, expected 2338, missing +0.052 (-0.085 to +0.163)
+  6 hours: 90 starts, 45 weeks, heard 3579, expected 3626, missing +0.013 (-0.113 to +0.123)
+  8 hours: 82 starts, 44 weeks, heard 4449, expected 4322, missing -0.029 (-0.157 to +0.085)
+  comparison days up to 14 off: 83 starts, 43 weeks, heard 2202, expected 2203, missing +0.000 (-0.163 to +0.145)
+  up to 60 off: 106 starts, 46 weeks, heard 2618, expected 2937, missing +0.109 (-0.022 to +0.217)
+  one start counts at most 3 times its expected minutes: 106 starts, 46 weeks, heard 2613, expected 2808, missing +0.069 (-0.049 to +0.175)
+5. Starts with an echosounder, and with 15 minutes or more of sound in the first hour (both picked from 17 lines)
+  echosounder, all four hours: 30 starts, 16 weeks, heard 752, expected 887, missing +0.152 (-0.009 to +0.310)
+  echosounder, hours without boat sound: 14 starts, 8 weeks, heard 246, expected 214, missing -0.152 (-0.791 to +0.238)
+  echosounder, mirror: 24 starts, 11 weeks, heard 825, expected 764, missing -0.080 (-0.374 to +0.123)
+  15 minutes or more, all four hours: 56 starts, 29 weeks, heard 1154, expected 1413, missing +0.183 (-0.007 to +0.322)
+  15 minutes or more, hours without boat sound: 35 starts, 23 weeks, heard 564, expected 646, missing +0.127 (-0.178 to +0.378)
+  15 minutes or more, mirror: 50 starts, 29 weeks, heard 1535, expected 1486, missing -0.033 (-0.235 to +0.164)
+  both, all four hours: 18 starts, 13 weeks, heard 382, expected 467, missing +0.180 (-0.116 to +0.409)
+  both, hours without boat sound: 7 starts, 5 weeks, heard 109, expected 104, missing -0.043 (-0.282 to +0.418)
+  both, mirror: 17 starts, 9 weeks, heard 618, expected 527, missing -0.171 (-0.635 to +0.125)
+  neither, all four hours: 38 starts, 28 weeks, heard 1094, expected 974, missing -0.122 (-0.330 to +0.085)
+  neither, hours without boat sound: 35 starts, 27 weeks, heard 898, expected 770, missing -0.165 (-0.465 to +0.105)
+  neither, mirror: 37 starts, 27 weeks, heard 1351, expected 1143, missing -0.182 (-0.331 to -0.021)

@@ -1,0 +1,17 @@
+N0: 12 ends. real 9, lost 0, late 1, neighbor 0, cannot tell 2
+N1: 10 ends. real 3, lost 4, late 0, neighbor 2, cannot tell 1
+N2: 6 ends. real 0, lost 2, late 1, neighbor 1, cannot tell 2
+B1: 10 ends. real 2, lost 5, late 1, neighbor 2, cannot tell 0
+B0: 15 ends. real 11, lost 1, late 0, neighbor 3, cannot tell 0
+named 2024-07-17T1825: 3 ends. real 2, lost 0, late 1, neighbor 0, cannot tell 0
+named 2024-07-18T1620: 4 ends. real 1, lost 1, late 2, neighbor 0, cannot tell 0
+named 2024-06-16T0015: 2 ends. real 1, lost 1, late 0, neighbor 0, cannot tell 0
+named 2024-06-23T0030: 7 ends. real 3, lost 2, late 1, neighbor 1, cannot tell 0
+everything but real: 43.1% of the ends of pairs, upper 95% limit 55.0%
+lost or late: 22.0% of the ends of pairs, upper 95% limit 33.9%
+near pairs with 0, 1, 2 ends that are not real: [3, 6, 5]
+tracks that run through their window: 79 called stopped: 10
+the reader of the pictures. Not real: 45.3% of the ends of pairs, upper 95% limit 56.6%
+the reader. Goes on, or stopped more than 150 s earlier or later: 43.8% of the ends of pairs, upper 95% limit 55.4%
+not real for the program and not for the reader: 36.5% of the ends of pairs, upper 95% limit 48.6%
+65 different ends. Real for the program and the reader: 22 - for the program only: 8 - for the reader only: 4 - for neither: 31

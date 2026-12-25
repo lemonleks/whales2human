@@ -1,0 +1,35 @@
+
+== pilot or false killer whales (PLANNED SCORE)
+  {'arrivals': 263, 'scored': 160, 'no sperm whale in the three days before': 56, 'under 5 comparison days': 22, 'no trip in the three days before': 19, 'no trip in the three days after': 6}
+  after the arrival                                          visits  160  expected  290.9  seen  266.0  missing +0.086  (+0.018, +0.154)
+  mirror, before the arrival                                 visits  155  expected  274.4  seen  274.0  missing +0.002  (-0.070, +0.059)
+  after minus mirror +0.084 (90% +0.008 to +0.168); without one place or year +0.063 to +0.113; without days on which the visitor was met +0.109
+  ANSWER BY THE RULE: no change by a fifth
+
+== Risso's dolphins (for comparison)
+  {'arrivals': 346, 'under 5 comparison days': 83, 'scored': 77, 'no sperm whale in the three days before': 103, 'no trip in the three days before': 76, 'no trip in the three days after': 7}
+  after the arrival                                          visits   77  expected  118.6  seen  126.0  missing -0.062  (-0.182, +0.047)
+  mirror, before the arrival                                 visits   91  expected  116.6  seen  128.0  missing -0.098  (-0.225, +0.021)
+  after minus mirror +0.036 (90% -0.090 to +0.152); without one place or year -0.081 to -0.036; without days on which the visitor was met -0.079
+  ANSWER BY THE RULE: no change by a fifth
+  main visitors minus these: +0.148 (90% +0.047 to +0.263)
+
+== striped dolphins (for comparison)
+  {'arrivals': 240, 'scored': 87, 'no sperm whale in the three days before': 75, 'no trip in the three days after': 3, 'no trip in the three days before': 35, 'under 5 comparison days': 40}
+  after the arrival                                          visits   87  expected  146.5  seen  145.0  missing +0.010  (-0.135, +0.129)
+  mirror, before the arrival                                 visits   99  expected  144.0  seen  140.0  missing +0.028  (-0.126, +0.166)
+  after minus mirror -0.017 (90% -0.158 to +0.116); without one place or year -0.054 to +0.146; without days on which the visitor was met -0.012
+  ANSWER BY THE RULE: no change by a fifth
+  main visitors minus these: +0.075 (90% -0.039 to +0.208)
+
+== without a verdict
+  pilot whales alone                                         visits  132  expected  250.4  seen  238.0  missing +0.049  (-0.029, +0.131)
+  false killer whales alone                                  visits   65  expected  118.7  seen  111.0  missing +0.065  (-0.036, +0.170)
+  share of trips, not of days                                visits  160  expected  209.5  seen  192.5  missing +0.081  (-0.008, +0.165)
+  all arrivals, with or without sperm whales before          visits  192  expected  319.2  seen  294.0  missing +0.079  (+0.011, +0.146)
+  only arrivals without sperm whales before                  visits   32  expected   28.3  seen   28.0  missing +0.010  (-0.422, +0.364)
+  three days later still (days 4 to 6)                       visits  149  expected  255.9  seen  240.0  missing +0.062  (-0.016, +0.143)
+  Sao Miguel                                                 visits  104  expected  189.4  seen  176.0  missing +0.071  (-0.031, +0.177)
+  Pico and Faial                                             visits   48  expected   96.6  seen   84.0  missing +0.131  (+0.031, +0.244)
+  Terceira                                                   visits    8  expected    4.9  seen    6.0  missing -0.232  (-1.684, +0.809)
+  by year: seen / expected 2008 15/13.4; 2009 6/8.2; 2010 11/16.9; 2011 15/13.0; 2012 14/17.9; 2013 10/11.8; 2014 13/10.4; 2015 30/32.9; 2016 27/32.8; 2017 49/52.9; 2018 40/44.9; 2019 34/33.0; 2020 2/2.8

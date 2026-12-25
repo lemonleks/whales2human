@@ -1,0 +1,19 @@
+12036 whales, 8605 recordings or pieces
+  Northeast Channel             5762 whales: drift wanders by 0.42 degrees a minute (rms), a bearing is off by 0.65 degrees
+  Gulf of Maine, 85 km inside   1207 whales: drift wanders by 0.36 degrees a minute (rms), a bearing is off by 0.58 degrees
+  Jordan Basin                  1466 whales: drift wanders by 0.45 degrees a minute (rms), a bearing is off by 0.48 degrees
+  Wilkinson Basin                511 whales: drift wanders by 0.61 degrees a minute (rms), a bearing is off by 0.65 degrees
+  Virginia canyons              1599 whales: drift wanders by 0.82 degrees a minute (rms), a bearing is off by 0.68 degrees
+  Hatteras                      1004 whales: drift wanders by 0.59 degrees a minute (rms), a bearing is off by 0.74 degrees
+supply, no product looked at
+  all                           1943 pairs, 1306 recordings or pieces, 386 days, 185 weeks
+  Northeast Channel             1050 pairs,  724 recordings or pieces, 206 days,  71 weeks
+  Gulf of Maine, 85 km inside     96 pairs,   80 recordings or pieces,  32 days,  19 weeks
+  Georges Basin                    1 pairs,    1 recordings or pieces,   1 days,   1 weeks
+  Jordan Basin                   363 pairs,  209 recordings or pieces,  36 days,  25 weeks
+  Wilkinson Basin                 28 pairs,   22 recordings or pieces,   8 days,   6 weeks
+  Virginia canyons               258 pairs,  170 recordings or pieces,  64 days,  32 weeks
+  Hatteras                       108 pairs,   76 recordings or pieces,  31 days,  24 weeks
+  Jacksonville                    34 pairs,   20 recordings or pieces,   5 days,   4 weeks
+  Charleston Bump                  0 pairs,    0 recordings or pieces,   0 days,   0 weeks
+  Wilmington                       5 pairs,    4 recordings or pieces,   3 days,   3 weeks

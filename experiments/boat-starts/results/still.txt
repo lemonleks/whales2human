@@ -1,0 +1,11 @@
+boat still heard: 74 starts, 38 weeks, heard 1019, expected 1283, missing +0.206 (-0.003 to +0.371)
+boat no longer heard: 77 starts, missing -0.048 (-0.246 to +0.144); difference +0.254 (-0.073 to +0.539)
+boat heard in all four hours: 29 starts, missing +0.260 (+0.043 to +0.455)
+1000 made-up sets with nothing planted, as in the plan, all 194 starts moved, with or without whales before: 57 starts with the boat still heard
+  still heard: +0.206 or more in 0.066 (mean -0.001, sd 0.139)
+  still heard minus no longer heard: +0.254 or more in 0.088 (mean +0.007, sd 0.178)
+  all four hours: +0.260 or more in 0.120 (mean +0.050, sd 0.180)
+1000 made-up sets with nothing planted, the 106 scored starts moved to hours with whales before: 67 starts with the boat still heard
+  still heard: +0.206 or more in 0.017 (mean -0.023, sd 0.118)
+  still heard minus no longer heard: +0.254 or more in 0.026 (mean -0.023, sd 0.148)
+  all four hours: +0.260 or more in 0.032 (mean +0.013, sd 0.144)

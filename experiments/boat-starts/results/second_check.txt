@@ -1,0 +1,11 @@
+hours 16390, 2018-11-19 03:00:00 to 2020-10-03 03:00:00; whales in 0.515; boat sound begins 464; 4 quiet recorded hours 318; no hull ultrasound 194; comparison hours 10376
+whales before 106, on 97 days; cuts 5.0 15.0, median 10.0; hours exactly on the lowest cut 476
+PLANNED, +1 to +4: 106 starts, 46 weeks, heard 2618, expected 2808, missing +0.068 (-0.049 to +0.174)
+quiet hours: 77 starts, 41 weeks, heard 1599, expected 1525, missing -0.048 (-0.232 to +0.117)
+mirror: 94 starts, 48 weeks, heard 3094, expected 2866, missing -0.079 (-0.206 to +0.048)
+difference +0.147, 5% point +0.028; smallest without one month +0.046
+hour +0: 106 starts, 46 weeks, heard 759, expected 768, missing +0.012 (-0.340 to +0.347)
+hour +1: 106 starts, 46 weeks, heard 445, expected 585, missing +0.239 (-0.059 to +0.491)
+hour +2: 106 starts, 46 weeks, heard 936, expected 848, missing -0.104 (-0.379 to +0.198)
+hour +3: 106 starts, 46 weeks, heard 705, expected 792, missing +0.109 (-0.216 to +0.363)
+hour +4: 106 starts, 46 weeks, heard 531, expected 584, missing +0.090 (-0.330 to +0.404)

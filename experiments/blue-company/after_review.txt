@@ -1,0 +1,68 @@
+before 2004: 3798 sightings with a time | minutes 10, 20, 30, 40, 50: [0, 0, 0, 0, 0] | minutes 01 to 05: [190, 199, 250, 200, 248] | mean of the other minutes that are no multiple of five: 45
+2004: 166 sightings with a time | minutes 10, 20, 30, 40, 50: [4, 4, 4, 7, 3] | minutes 01 to 05: [2, 2, 0, 0, 9] | mean of the other minutes that are no multiple of five: 2
+
+===== clock as it stands
+days: whale-days 414, first dates 130, near 0.233, far 0.072, near minus far +0.161 (+0.057 to +0.210), names exchanged +0.000, p 0.0010, near minus twice far +0.089 (+0.007 to +0.169)
+   beyond own rate: near +0.180, far +0.025, difference +0.156 (+0.010 to +0.216)
+   only when A is 8 km or more from its first place: whale-days 226, dates 102, near 0.211, far 0.073, difference +0.137 (+0.050 to +0.199)
+   VERDICT days: yes
+years: whale-days 1177, first dates 213, near 0.020, far 0.020, near minus far +0.000 (-0.014 to +0.010), names exchanged +0.000, p 0.4580, near minus twice far -0.020 (-0.038 to -0.002)
+   beyond own rate: near +0.011, far +0.016, difference -0.006 (-0.018 to +0.007)
+   only when A is 8 km or more from its first place: whale-days 1134, dates 213, near 0.019, far 0.019, difference +0.000 (-0.014 to +0.010)
+   VERDICT years: no
+     largest family of whales A, cases within days 220
+     within days the condition "beyond own rate" with five other seeds, lower end: +0.012 +0.009 +0.010 +0.014 +0.013
+  days, 97.5%: 414 cases, 130 dates, near 0.233, far 0.072, +0.161 (+0.055 to +0.209, by families), near over far 2.97
+     rule of T-2799: yes | less three quarters of the sperm whale points -13.3 to +9.9 | READING CANNOT TELL
+  days, own sighting against neighbours, 99%: 302 cases, 105 dates, near 0.225, far 0.117, +0.108 (-0.054 to +0.180, by families), near over far 1.85
+     TEST OF COMPANY NOT SHOWN
+  years, 97.5%: 1177 cases, 213 dates, near 0.020, far 0.020, +0.000 (-0.011 to +0.013, by months), near over far 1.01
+     rule of T-2799: no | less three quarters of the sperm whale points -13.9 to -5.7 | READING CLEARLY LESS
+  years, own sighting against neighbours, 99%: 789 cases, 181 dates, near 0.017, far 0.018, -0.001 (-0.016 to +0.013, by families), near over far 0.96
+     TEST OF COMPANY NOT SHOWN
+  days, in one sighting again, own sighting against neighbours, 99%: 289 cases, 100 dates, near 0.167, far 0.010, +0.156 (+0.009 to +0.232, by families), near over far 8.72
+  days, in one sighting again, own sighting against far, 95%: 304 cases, 112 dates, near 0.230, far 0.009, +0.221 (+0.064 to +0.293, by families), near over far 12.71
+
+===== clock tens
+days: whale-days 417, first dates 132, near 0.236, far 0.075, near minus far +0.161 (+0.028 to +0.224), names exchanged -0.001, p 0.0010, near minus twice far +0.086 (-0.047 to +0.143)
+   beyond own rate: near +0.185, far +0.028, difference +0.157 (-0.010 to +0.236)
+   only when A is 8 km or more from its first place: whale-days 228, dates 103, near 0.206, far 0.078, difference +0.128 (+0.017 to +0.179)
+   VERDICT days: undecided
+years: whale-days 1176, first dates 212, near 0.021, far 0.019, near minus far +0.001 (-0.009 to +0.012), names exchanged +0.000, p 0.4050, near minus twice far -0.018 (-0.035 to -0.002)
+   beyond own rate: near +0.014, far +0.017, difference -0.003 (-0.017 to +0.010)
+   only when A is 8 km or more from its first place: whale-days 1132, dates 212, near 0.019, far 0.018, difference +0.001 (-0.010 to +0.011)
+   VERDICT years: no
+     largest family of whales A, cases within days 225
+     within days the condition "beyond own rate" with five other seeds, lower end: -0.010 -0.013 -0.010 -0.012 -0.014
+  days, 97.5%: 417 cases, 132 dates, near 0.236, far 0.075, +0.161 (+0.027 to +0.224, by families), near over far 2.89
+     rule of T-2799: undecided | less three quarters of the sperm whale points -16.7 to +10.4 | READING CANNOT TELL
+  days, own sighting against neighbours, 99%: 285 cases, 105 dates, near 0.222, far 0.121, +0.101 (-0.063 to +0.163, by families), near over far 1.77
+     TEST OF COMPANY NOT SHOWN
+  years, 97.5%: 1176 cases, 212 dates, near 0.021, far 0.019, +0.001 (-0.009 to +0.013, by months), near over far 1.04
+     rule of T-2799: no | less three quarters of the sperm whale points -13.8 to -5.7 | READING CLEARLY LESS
+  years, own sighting against neighbours, 99%: 758 cases, 180 dates, near 0.017, far 0.018, -0.002 (-0.016 to +0.016, by families), near over far 0.94
+     TEST OF COMPANY NOT SHOWN
+  days, in one sighting again, own sighting against neighbours, 99%: 274 cases, 100 dates, near 0.172, far 0.012, +0.160 (+0.012 to +0.230, by families), near over far 8.45
+  days, in one sighting again, own sighting against far, 95%: 304 cases, 112 dates, near 0.230, far 0.009, +0.221 (+0.045 to +0.305, by families), near over far 12.71
+
+===== clock drop
+days: whale-days 386, first dates 126, near 0.250, far 0.074, near minus far +0.176 (+0.095 to +0.231), names exchanged -0.000, p 0.0010, near minus twice far +0.102 (+0.024 to +0.181)
+   beyond own rate: near +0.206, far +0.026, difference +0.180 (+0.094 to +0.271)
+   only when A is 8 km or more from its first place: whale-days 210, dates 98, near 0.235, far 0.075, difference +0.160 (+0.075 to +0.230)
+   VERDICT days: yes
+years: whale-days 1078, first dates 209, near 0.019, far 0.019, near minus far +0.000 (-0.011 to +0.013), names exchanged -0.000, p 0.4650, near minus twice far -0.019 (-0.038 to -0.001)
+   beyond own rate: near +0.011, far +0.016, difference -0.005 (-0.017 to +0.010)
+   only when A is 8 km or more from its first place: whale-days 1039, dates 209, near 0.018, far 0.018, difference +0.000 (-0.011 to +0.013)
+   VERDICT years: no
+     largest family of whales A, cases within days 126
+     within days the condition "beyond own rate" with five other seeds, lower end: +0.094 +0.094 +0.092 +0.069 +0.093
+  days, 97.5%: 386 cases, 126 dates, near 0.250, far 0.074, +0.176 (+0.103 to +0.252, by months), near over far 3.09
+     rule of T-2799: yes | less three quarters of the sperm whale points -8.7 to +13.3 | READING CANNOT TELL
+  days, own sighting against neighbours, 99%: 188 cases, 73 dates, near 0.230, far 0.140, +0.090 (-0.080 to +0.189, by families), near over far 1.60
+     TEST OF COMPANY NOT SHOWN
+  years, 97.5%: 1078 cases, 209 dates, near 0.019, far 0.019, +0.000 (-0.012 to +0.013, by weeks), near over far 1.01
+     rule of T-2799: no | less three quarters of the sperm whale points -13.9 to -5.6 | READING CLEARLY LESS
+  years, own sighting against neighbours, 99%: 506 cases, 127 dates, near 0.022, far 0.022, +0.000 (-0.020 to +0.020, by months), near over far 1.01
+     TEST OF COMPANY NOT SHOWN
+  days, in one sighting again, own sighting against neighbours, 99%: 182 cases, 70 dates, near 0.175, far 0.016, +0.159 (-0.016 to +0.270, by families), near over far 7.24
+  days, in one sighting again, own sighting against far, 95%: 304 cases, 112 dates, near 0.230, far 0.009, +0.221 (+0.098 to +0.301, by families), near over far 12.71

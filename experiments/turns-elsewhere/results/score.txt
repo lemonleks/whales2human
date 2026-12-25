@@ -1,0 +1,58 @@
+all places (the planned score)                       +0.055 (-0.204 to +0.300)  1943 pairs, 185 weeks
+  tracks mirrored by a coin, 1,000 times: 95% within -0.289 to +0.280, 34.6% as high as the real one
+  common bearing error -0.0066 of its size, recorder turning -0.00285 (degrees a minute) squared
+planned attempts to break it
+  bearings at least 25 degrees apart                 -0.083 (-0.490 to +0.245)  1395 pairs, 153 weeks
+  bearings at least 45 degrees apart                 -0.027 (-0.451 to +0.319)  936 pairs, 118 weeks
+  without the 1 heaviest week(s)                     +0.066 (-0.209 to +0.331)  1865 pairs, 184 weeks
+  without the 2 heaviest week(s)                     +0.076 (-0.241 to +0.358)  1797 pairs, 183 weeks
+  without the 5 heaviest week(s)                     -0.036 (-0.340 to +0.268)  1682 pairs, 180 weeks
+  Northeast Channel alone                            +0.003 (-0.615 to +0.510)  1050 pairs, 71 weeks
+  Gulf of Maine, 85 km inside alone                  +0.018 (-2.238 to +2.176)  96 pairs, 19 weeks
+  Georges Basin alone                                1 pairs in 1 weeks, not computed
+  Jordan Basin alone                                 -0.036 (-0.483 to +0.374)  363 pairs, 25 weeks
+  Wilkinson Basin alone                              +1.064 (-3.682 to +20.628)  28 pairs, 6 weeks
+  Virginia canyons alone                             +0.211 (-0.445 to +0.886)  258 pairs, 32 weeks
+  Hatteras alone                                     -0.731 (-1.336 to +0.147)  108 pairs, 24 weeks
+  Jacksonville alone                                 34 pairs in 4 weeks, not computed
+  Charleston Bump alone                              0 pairs in 0 weeks, not computed
+  Wilmington alone                                   5 pairs in 3 weeks, not computed
+  AEON recorders                                     -0.011 (-0.333 to +0.309)  1538 pairs, 122 weeks
+  ADEON recorders and Wilmington                     +0.137 (-0.407 to +0.598)  405 pairs, 63 weeks
+    aeon1 AMAR511 2022-2022                          -0.005 (-0.718 to +0.618)  437 pairs, 28 weeks
+    aeon1-nec AMAR370 2024-2024                      -0.579 (-1.840 to +0.757)  217 pairs, 19 weeks
+    aeon1-nec AMAR700 2023-2024                      +0.557 (-0.483 to +1.334)  396 pairs, 24 weeks
+    aeon2 AMAR507 2022-2022                          -0.078 (-3.576 to +2.808)  37 pairs, 5 weeks
+    aeon2-ecs AMAR507 2024-2024                      +2.424 (-0.392 to +6.838)  43 pairs, 9 weeks
+    aeon2-ecs AMAR705 2023-2023                      -3.319 (-4.705 to -0.359)  16 pairs, 5 weeks
+    aeon3-geb AMAR679 2023-2023                      1 pairs in 1 weeks, not computed
+    aeon4 AMAR504 2022-2022                          +0.149 (-0.466 to +1.336)  175 pairs, 11 weeks
+    aeon4 AMAR509 2021-2021                          13 pairs in 4 weeks, not computed
+    aeon4 AMAR679 2021-2021                          22 pairs in 1 weeks, not computed
+    aeon4-job AMAR929 2023-2023                      -0.225 (-2.076 to +0.173)  153 pairs, 9 weeks
+    aeon5-wib AMAR504 2024-2024                      4 pairs in 3 weeks, not computed
+    aeon5-wib AMAR696 2023-2023                      24 pairs in 3 weeks, not computed
+    hat AMAR378 2019-2020                            +0.399 (-4.936 to +1.693)  32 pairs, 10 weeks
+    hat AMAR381 2018-2018                            -0.408 (-1.913 to +1.376)  57 pairs, 5 weeks
+    hat AMAR501 2018-2019                            -1.534 (-12.457 to +10.497)  13 pairs, 5 weeks
+    hat AMAR509 2017-2018                            6 pairs in 4 weeks, not computed
+    jax AMAR495 2020-2020                            28 pairs in 3 weeks, not computed
+    jax AMAR504 2018-2018                            6 pairs in 1 weeks, not computed
+    vac AMAR510 2019-2020                            +0.211 (-0.445 to +0.886)  258 pairs, 32 weeks
+    wil AMAR371 2021-2021                            5 pairs in 3 weeks, not computed
+  same side of the recorder (under 90 degrees)       +0.109 (-0.276 to +0.508)  1393 pairs, 180 weeks
+  opposite sides (90 degrees and more)               -0.337 (-1.335 to +0.297)  550 pairs, 79 weeks
+  recordings with exactly two whales                 +0.123 (-0.355 to +0.599)  961 pairs, 179 weeks
+  encounters instead of weeks (days up to 3 apart)   +0.055 (-0.203 to +0.300)  1943 pairs, 145 weeks
+described, not judged
+  a turn copied 60 s later, by either                +0.031 (-0.349 to +0.388)  1943 pairs, 185 weeks
+  a turn copied 120 s later, by either               +0.187 (-0.416 to +0.797)  1943 pairs, 185 weeks
+  a turn copied 240 s later, by either               -0.406 (-1.064 to +0.289)  1943 pairs, 185 weeks
+  vertical of the recorder wrong by 10 degrees, way 1: +0.280
+  vertical of the recorder wrong by 10 degrees, way 2: +0.131
+  vertical of the recorder wrong by 10 degrees, way 3: +0.130
+  vertical of the recorder wrong by 10 degrees, way 4: +0.556
+  vertical of the recorder wrong by 10 degrees, way 5: +0.177
+  vertical of the recorder wrong by 10 degrees, way 6: +0.074
+  without allowing for a common error or a turning recorder +0.022
+  weight of the heaviest week 8% aeon4-2729

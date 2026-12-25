@@ -1,0 +1,12 @@
+calls 2750  recorders 10  minutes 12930.0
+model i   -2logL 24406   published: mean 24483, at the mean of the parameters 24408
+model iii -2logL 22024   eta 0.150   phi 0.263   published: mean 22130, at the mean of the parameters 22064
+model iv, one delta 0.4, eta .151: marginal logL -10994.2   -2logL 21822   phi 0.298
+model iv, one delta 0.6, eta .151: marginal logL -10986.5   -2logL 21683   phi 0.316
+model iv, one delta 0.8, eta .151: marginal logL -10987.3   -2logL 21585   phi 0.327
+model iv, one delta 1.0, eta .151: marginal logL -10994.8   -2logL 21511   phi 0.334
+model iv, one delta 1.3, eta .151: marginal logL -11013.3   -2logL 21430   phi 0.340
+model iv, one delta 1.6, eta .151: marginal logL -11033.7   -2logL 21312   phi 0.421
+model iv, best: delta 0.6  -2logL 21683  published at the mean of the parameters 21516   phi 0.316, published .32 (.29 to .35)
+expected calls: background 1168, own recorder 1214, other recorders 371
+a per recorder [0.082 0.05  0.034 0.079 0.082 0.069 0.054 0.076 0.052 0.031]

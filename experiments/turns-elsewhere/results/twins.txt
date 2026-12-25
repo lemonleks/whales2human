@@ -1,0 +1,13 @@
+1943 pairs in 1297 files, 1306 pieces of up to 17 marks
+the tables name the same tracks: bearings agree within 0.6 degrees in 99% of tracks
+click test: 881 pairs tested, 46 suspicious (one delay above 0.36 or one train above 0.76)
+pace: known for 1440 pairs, 57 within 1%, 173 within 3%
+neither known: 503 pairs
+all pairs, as planned                                +0.055 (-0.204 to +0.300)  1943 pairs, 185 weeks
+click test passed                                    -0.121 (-0.520 to +0.312)  835 pairs, 101 weeks
+paces more than 1% apart                             -0.045 (-0.324 to +0.241)  1383 pairs, 157 weeks
+paces more than 3% apart                             -0.096 (-0.381 to +0.191)  1267 pairs, 152 weeks
+click test passed, or untested with paces 3% apart   -0.088 (-0.362 to +0.197)  1336 pairs, 152 weeks
+both: test passed and paces 3% apart                 -0.075 (-0.543 to +0.380)  730 pairs, 99 weeks
+the ones that could be one whale                     +0.099 (-0.956 to +1.455)  209 pairs, 79 weeks
+nothing known                                        +0.348 (-0.280 to +0.861)  503 pairs, 102 weeks

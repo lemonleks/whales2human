@@ -1,0 +1,8 @@
+1478 tracks, 35 days, 15 stays, v 0.68
+follow 0%, one cause 0%: together 3.4%, upper end below 5.4 98.1%, middle +0.0, width 4.3, pairs 1307; score 2 below 0 in 0% of those together; worlds 2000
+follow 10%, one cause 0%: together 89.7%, upper end below 5.4 13.8%, middle +4.8, width 5.2, pairs 1228; score 2 below 0 in 0% of those together; worlds 2000
+1478 tracks, 35 days, 15 stays, v 0.68
+follow 5%, one cause 0%: together 44.5%, upper end below 5.4 65.5%, middle +2.4, width 4.9, pairs 1265; score 2 below 0 in 0% of those together; worlds 200
+follow 20%, one cause 0%: together 100.0%, upper end below 5.4 0.0%, middle +9.5, width 6.0, pairs 1167; score 2 below 0 in 0% of those together; worlds 200
+follow 0%, one cause 10%: together 78.5%, upper end below 5.4 26.5%, middle +4.0, width 5.0, pairs 1205; score 2 below 0 in 17% of those together; worlds 200
+follow 0%, one cause 20%: together 99.5%, upper end below 5.4 0.5%, middle +7.8, width 5.8, pairs 1133; score 2 below 0 in 32% of those together; worlds 200

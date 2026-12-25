@@ -31,6 +31,8 @@ In step: a lunge of the other whale at one common lag, give or take 5 s, the lag
 
 An agent searched for one evening, some papers as abstracts only. Tagged Antarctic minke whales in company made 64% of lunges within 5 s ([Allen and colleagues 2024](https://par.nsf.gov/servlets/purl/10552678)), without fixed roles. A conference talk by Fahlbusch and colleagues in 2022 had the title "Ecological implications of multi-day behavioral synchrony and physiological variation in a blue whale pair". We know only the title, and it may contain the order within the pair. We found no comparison with near whales that are not companions.
 
+**Added on 25 December 2026 by @NikitaZhidkov, [T-2857](blue-company.md):** photographs off California hint, only after the score, that such pairs last for days. Two blue whales of one sighting were in one sighting again on 17% of the later days within two weeks, whales of the next sighting on 1%. After eight months or more hardly any were. This says nothing about calls.
+
 ## Limits
 
 - **One pair and one set of neighbours.** This is a contrast of two cases and not a rule of blue whales.

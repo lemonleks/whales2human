@@ -1,0 +1,11 @@
+6530 rows 1796 whales 1005 dates
+days near: 414 cases, 130 dates, near 0.2328, far 0.0717
+days one sighting: 314 cases, 117 dates, near 0.2738, far 0.0753
+days neighbours: 268 cases, 80 dates, near 0.1444, far 0.0821
+days A away: 226 cases, 102 dates, near 0.2107, far 0.0733
+days mirror: 430 cases, 132 dates, near 0.2328, far 0.0955
+years near: 1177 cases, 213 dates, near 0.0200, far 0.0198
+years one sighting: 901 cases, 197 dates, near 0.0187, far 0.0200
+years neighbours: 719 cases, 136 dates, near 0.0193, far 0.0163
+years A away: 1134 cases, 213 dates, near 0.0190, far 0.0189
+years mirror: 1195 cases, 225 dates, near 0.0266, far 0.0137

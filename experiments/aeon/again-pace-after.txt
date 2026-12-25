@@ -1,0 +1,17 @@
+  as planned                                                 +0.40 (+0.25 to +0.52), 179 pairs, 24 days, 14 weeks
+  without any one week: +0.37 to +0.43. Share of the heaviest week 26%
+  every pair alike                                           +0.31 (+0.14 to +0.48), 179 pairs, 24 days, 14 weeks
+  every day alike                                            +0.46 (+0.28 to +0.61), 179 pairs, 24 days, 14 weeks
+  every week alike                                           +0.45 (+0.18 to +0.65), 179 pairs, 24 days, 14 weeks
+  20 degrees apart or more                                   +0.42 (+0.25 to +0.57), 143 pairs, 19 days, 11 weeks
+  30 degrees apart or more                                   +0.28 (+0.08 to +0.42), 112 pairs, 14 days, 9 weeks
+  60 degrees apart or more                                   +0.33 (+0.14 to +0.45), 74 pairs, 11 days, 7 weeks
+  exactly two whales in the recording                        +0.36 (+0.18 to +0.51), 55 pairs, 21 days, 13 weeks
+  three or more                                              +0.39 (+0.18 to +0.54), 124 pairs, 15 days, 9 weeks
+  loudness and noise taken out too                           +0.39 (+0.24 to +0.52), 179 pairs, 24 days, 14 weeks
+  bearing taken out too                                      +0.34 (+0.21 to +0.48), 179 pairs, 24 days, 14 weeks
+  pace less that of whales 1 to 7 days away                  +0.24 (+0.07 to +0.41), 177 pairs, 23 days, 13 weeks
+  pace less that of whales 2 to 24 hours away                +0.06 (-0.13 to +0.27), 170 pairs, 18 days, 10 weeks
+EVERYTHING INSIDE THE GULF TOGETHER, each recorder with its own middle. No confirmation
+  eleven recorders                                           +0.30 (+0.09 to +0.45), 405 pairs, 63 days, 35 weeks
+  without any one week: +0.26 to +0.35

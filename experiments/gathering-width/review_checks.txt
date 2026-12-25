@@ -1,0 +1,42 @@
+1. SHORT, by the frozen rule
+all pairs (the planned verdict): same day over years 1.60 (lower limit 1.30), met 503; month over years 1.09; month - half of the day -0.21 (-0.35 to -0.06): short
+logged meetings dropped at every number of days apart: same day over years 1.60 (lower limit 1.31), met 503; month over years 1.10; month - half of the day -0.20 (-0.34 to -0.05): short
+without ships within 25 km on 6 days of any 11: same day over years 1.48 (lower limit 1.16), met 291; month over years 1.03; month - half of the day -0.21 (-0.38 to -0.05): short
+without ships within 25 km on 3 days of any 11: same day over years 1.31 (lower limit 0.94), met 99; month over years 1.09; month - half of the day -0.06 (-0.27 to +0.15): no answer
+without ships within 100 km on 3 days of any 11: same day over years 1.69 (lower limit 0.65), met 12; month over years 1.07; month - half of the day -0.27 (-1.09 to +0.54): no answer
+  the second reading, near                                         pairs   92044  met    492  expected   346.0  lift  1.42  (1.22 to 1.65)
+  the second reading, far                                          pairs  100036  met    333  expected   271.4  lift  1.23  (1.04 to 1.44)
+  the second reading, near, month over years                       pairs  664792  met   3506  expected  3182.1  lift  1.10  (0.96 to 1.26)
+
+2. DAYS APART, 0-200 km, over two years off
+0-0 days, all                                pairs   99325  met    478  expected   261.9  lift  1.83  (1.59 to 2.10)
+1-1 days, all                                pairs  194336  met    741  expected   523.1  lift  1.42  (1.22 to 1.64)
+2-3 days, all                                pairs  371307  met   1325  expected   986.7  lift  1.34  (1.17 to 1.54)
+4-7 days, all                                pairs  706108  met   2476  expected  2019.6  lift  1.23  (1.08 to 1.40)
+8-14 days, all                               pairs 1149602  met   4076  expected  3569.2  lift  1.14  (0.98 to 1.33)
+20-40 days, all                              pairs 2454906  met  10427  expected  9497.9  lift  1.10  (0.97 to 1.24)
+0-0 days, without 25 km company              pairs   49139  met    152  expected    98.7  lift  1.54  (1.25 to 1.90)
+1-1 days, without 25 km company              pairs   97986  met    265  expected   200.9  lift  1.32  (1.09 to 1.59)
+2-3 days, without 25 km company              pairs  191450  met    500  expected   393.0  lift  1.27  (1.08 to 1.50)
+4-7 days, without 25 km company              pairs  374654  met    967  expected   794.4  lift  1.22  (1.05 to 1.41)
+8-14 days, without 25 km company             pairs  636197  met   1648  expected  1536.9  lift  1.07  (0.95 to 1.21)
+20-40 days, without 25 km company            pairs 1514384  met   4720  expected  4454.1  lift  1.06  (0.94 to 1.20)
+
+4. DIFFERENT JOINT MEETINGS
+near: counted 494, different 268, in 124 months and grounds
+far: counted 334, different 180, in 118 months and grounds
+
+5. COMPILATIONS
+near pairs: both logs from Maury 91%, one 8%, none 1%
+near joint meetings: both logs from Maury 87%, one 11%, none 2%
+ships that spoke, 0 of the two logs from Maury: 31, north-south median 9 km, nine tenths within 100
+ships that spoke, 1 of the two logs from Maury: 126, north-south median 19 km, nine tenths within 127
+ships that spoke, 2 of the two logs from Maury: 0
+
+3. MADE-UP SIGHTINGS, nothing shared but ground, season and year; 0-200 km over two years off, 10/50/90%
+0-0 days: 0.99/1.13/1.28; reached the real 1.83 in 0%
+1-1 days: 1.0/1.13/1.3; reached the real 1.42 in 2%
+2-3 days: 1.0/1.12/1.26; reached the real 1.34 in 4%
+4-7 days: 1.02/1.12/1.23; reached the real 1.23 in 10%
+8-14 days: 1.01/1.11/1.21; reached the real 1.14 in 32%
+20-40 days: 0.97/1.06/1.19; reached the real 1.10 in 36%

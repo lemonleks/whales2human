@@ -123,3 +123,7 @@ Notice also the baseline buzz persistence differs across collections: raw `Basel
 - **Next decisive test:** Dose dilution is a post hoc hypothesis, and **these three datasets (`S23`, `S148M` 2016–2017, `S160W`) cannot serve as fresh evidence for a dose-gated test**. Confirming a dose-gated positive control requires independent exposure recordings not already examined here, frozen before scoring, with `MDE80` reported on both the `O/E` and buzz-deletion scales alongside window length.
 
 [Plan](../../experiments/continuous-pos-control-plan.md) · [Replay](../../experiments/README.md#continuous-positive-control) · [Log](../../LOG.md) · [S23](../../SOURCES.md#s23-norway-sonar-states) · [S148M](../../SOURCES.md#s148m-norwegian-minute-records) · [S160W](../../SOURCES.md#s160w-norway-2019-paired-tags)
+
+## Two parent rules on narwhals
+
+25 December 2026, [#2797](https://github.com/DenisSergeevitch/whales2human/pull/2797). [Narwhals known to stop hunting near a ship](../current/narwhal-control.md) were given to the rules of T-478 and T-89. T-478 says "yes", but without its control half and not without one of the six whales. So this is no firm pass of a positive control. The rule of this page needs depth and could not be run.

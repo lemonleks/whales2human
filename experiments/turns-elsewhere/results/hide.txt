@@ -1,0 +1,9 @@
+hide: 400 runs each. 'Seen': 95% range above 0. 'Below': 95% range below 0
+copied               average    sd    seen  below   95% of runs         recorder turning, average
+  0% copy          -0.007   0.138    3%    3%   -0.266 to +0.266    -0.0000
+ 10% copy          +0.085   0.167    7%    1%   -0.227 to +0.394    -0.0009
+ 20% copy          +0.155   0.154   16%    0%   -0.156 to +0.430    -0.0012
+ 30% copy          +0.220   0.167   28%    0%   -0.105 to +0.538    -0.0021
+ 50% copy          +0.316   0.168   48%    0%   -0.003 to +0.673    -0.0025
+ 80% copy          +0.398   0.169   66%    0%   +0.080 to +0.735    -0.0042
+100% together      +0.741   0.173   99%    0%   +0.410 to +1.066    -0.0079

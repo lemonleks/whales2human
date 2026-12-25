@@ -1,0 +1,33 @@
+A. Leave out days after the common tagging (31 March, evening) and before the common end
+  first 0 days out: 0.45 (place 1 of 17) and 0.55 (place 1 of 19), joint p 0.003
+  first 1 days out: 0.58 (place 2 of 18) and 0.55 (place 1 of 19), joint p 0.009
+  first 2 days out: 0.60 (place 3 of 19) and 0.55 (place 1 of 19), joint p 0.014
+  first 3 days out: 0.63 (place 2 of 20) and 0.55 (place 1 of 19), joint p 0.008
+  last day out: 0.45 (place 1 of 17) and 0.52 (place 3 of 20), joint p 0.015
+B. Leave out one day at a time
+  1 April 0.58 place 1/17; 2 April 0.43 place 1/17; 3 April 0.47 place 2/17; 4 April 0.48 place 1/17; 5 April 0.39 place 1/17; 6 April 0.44 place 1/17; 7 April 0.42 place 1/17
+  19 April 0.58 place 1/19; 20 April 0.59 place 1/19; 21 April 0.53 place 1/19; 22 April 0.59 place 1/19; 23 April 0.54 place 1/19; 24 April 0.53 place 1/19
+C. The authors' printed difference: lock 0.37 and 0.52
+D. By distance, near days only, all clear columns
+  0-40 km, April 1.0 to 5.0, 3.8 days: lock 0.28
+  0-40 km, April 23.1 to 24.5, 1.4 days: lock 0.72
+  40-80 km, April 5.1 to 5.7, 0.7 days: lock 0.87
+  40-80 km, April 21.8 to 24.9, 1.4 days: lock 0.69
+  80-131 km, April 5.7 to 8.1, 2.2 days: lock 0.67
+  80-131 km, April 19.3 to 25.0, 2.3 days: lock 0.56
+  80 km or more: 0.65 (place 4 of 21) and 0.56 (place 2 of 22), joint p 0.043 distance ['85-129', '82-130']
+E. Same two whales from Figure 4, where neither curve hides the other
+  phases: 0.41 (place 2 of 17) and 0.45 (place 3 of 19), joint p 0.043
+  phases, BW10 held: 0.41 (place 7 of 17) and 0.45 (place 7 of 19), joint p 0.393
+F. Depth itself instead of phase (Figure 4, rank correlation inside each stretch)
+  BW05 held: true day -0.27, wrong days -0.07 to +0.51, place 17 of 17
+  BW05 held: true day +0.40, wrong days -0.03 to +0.56, place 3 of 19
+  joint p 0.406
+  BW10 held: true day -0.27, wrong days -0.09 to +0.58, place 17 of 17
+  BW10 held: true day +0.40, wrong days -0.27 to +0.43, place 2 of 19
+  joint p 0.294
+G. Cycles each whale completes inside the stretches
+  BW05 [4.8, 4.2] in [np.float64(7.1), np.float64(5.7)] days
+  BW10 [5.0, 3.9] in [np.float64(7.1), np.float64(5.7)] days
+H. Best delay between the whales, mean direction of the difference in cycles: [-0.16, -0.04]
+I. Printed difference on the columns that are clear for both whales: lock [0.4, 0.55]

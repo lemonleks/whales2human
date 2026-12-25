@@ -1,0 +1,22 @@
+named rows 6530 whales 1796 dates 1005 whale-days with own place and time 4596
+pairs of one day, same source: {'near': 7542, None: 15670, 'far': 9074} dates {'near': 552, None: 408, 'far': 278}
+later days whale-days 414 first dates 130 whales A 271
+later months whale-days 303 first dates 113 whales A 200
+later years whale-days 1177 first dates 213 whales A 532
+earlier days whale-days 430 first dates 132 whales A 298
+earlier months whale-days 319 first dates 131 whales A 208
+earlier years whale-days 1195 first dates 225 whales A 524
+near pairs {'neighbours': 4687, 'one sighting': 2855} dates {'neighbours': 271, 'one sighting': 521}
+animals on one date only 909
+days 414 cases, 130 dates, 47 months, 271 whales A
+  areas [('Santa Barbara Channel', 194), ('Farallones', 144), ('Monterey', 49), ('San Diego', 13), ('north', 12), ('south 8 -14', 2)] years [(1986, 3), (1987, 21), (1988, 20), (1989, 15), (1990, 33), (1991, 5), (1992, 71), (1993, 13), (1994, 48), (1995, 11), (1996, 1), (1997, 6), (1998, 23), (1999, 31), (2000, 9), (2001, 46), (2002, 34), (2003, 16), (2004, 8)]
+  A 8 km or more away 226 cases, 102 dates, 40 months, 168 whales A | own rate 352 cases, 111 dates, 41 months, 235 whales A | A's second place 152 cases, 60 dates, 31 months, 118 whales A
+  own sighting against neighbours 302 cases, 105 dates, 48 months, 235 whales A
+  near = one sighting: 314 cases, 117 dates, 45 months, 218 whales A
+  near = neighbours: 268 cases, 80 dates, 35 months, 201 whales A
+years 1177 cases, 213 dates, 67 months, 532 whales A
+  areas [('Santa Barbara Channel', 535), ('Farallones', 444), ('Monterey', 76), ('north', 61), ('San Diego', 49), ('Big Sur', 4), ('south 8 -14', 3), ('south 3 -11', 3), ('south 10 -14', 2)] years [(1986, 9), (1987, 51), (1988, 63), (1989, 48), (1990, 88), (1991, 15), (1992, 199), (1993, 36), (1994, 115), (1995, 66), (1996, 38), (1997, 75), (1998, 64), (1999, 69), (2000, 55), (2001, 95), (2002, 77), (2003, 14)]
+  A 8 km or more away 1134 cases, 213 dates, 67 months, 510 whales A | own rate 817 cases, 171 dates, 55 months, 384 whales A | A's second place 686 cases, 154 dates, 52 months, 328 whales A
+  own sighting against neighbours 789 cases, 181 dates, 68 months, 393 whales A
+  near = one sighting: 901 cases, 197 dates, 65 months, 437 whales A
+  near = neighbours: 719 cases, 136 dates, 56 months, 403 whales A

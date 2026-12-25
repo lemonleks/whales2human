@@ -1,0 +1,10 @@
+same click on two hydrophones
+  SADEON old: 0.72 (beyond chance 0.63), 2470 clicks, 59 files
+  SADEON new: 0.82 (beyond chance 0.75), 2470 clicks, 59 files
+  S08    old: 0.49 (beyond chance 0.32), 1427 clicks, 31 files
+  S08    new: 0.59 (beyond chance 0.43), 1427 clicks, 31 files
+loud clicks with water noise added
+  30 dB below, old: 0.64 (beyond chance 0.48), 858 clicks
+  30 dB below, new: 0.81 (beyond chance 0.67), 858 clicks
+  20 dB below, old: 0.55 (beyond chance 0.35), 858 clicks
+  20 dB below, new: 0.75 (beyond chance 0.58), 858 clicks

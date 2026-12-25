@@ -1,0 +1,20 @@
+PART 1. The loss
+  Asgeir    near   5.3 h, buzzes  80, expected  229.2, missing 0.65; approaches in sight 5, within 12 km 2
+  Frederik  near   8.6 h, buzzes  12, expected  240.2, missing 0.95; approaches in sight 5, within 12 km 3
+  Kyrri     near   2.1 h, buzzes   0, expected   32.5, missing 1.00; approaches in sight 3, within 12 km 1
+  Nemo      near  10.4 h, buzzes   0, expected  346.0, missing 1.00; approaches in sight 4, within 12 km 3
+  Siggi     near  13.1 h, buzzes   6, expected  272.2, missing 0.98; approaches in sight 3, within 12 km 3
+  Helge18   near  11.7 h, buzzes  12, expected  560.2, missing 0.98; approaches in sight 5, within 12 km 4
+  all: 110 buzzes in 51.2 h, expected 1680, missing 0.935
+  ship periods 7 ['55.9-58.1', '66.0-67.8', '73.1-85.2', '106.4-111.3', '116.4-119.8', '128.0-135.7', '141.7-146.3']
+PART 2. What each rule scores
+  45 to 105 min before 0.81 missing, after 0.62; after minus before, 95% over ship periods -0.66 to +0.39; share of draws with the larger loss after 0.28
+  T-89: 22 events, buzz just before 4, scored 2 [('Asgeir', True, 0.38), ('Asgeir', False, 0.42)]
+  T-2757: 18 starts, buzz in the hour before 7, scored 2: Helge18 period 5, 0 minutes against 35.7; Helge18 period 6, 0 minutes against 46.0; missing 1.00
+  T-2706: 16 passages, any buzz 45 to 105 min before 6
+  T-2752: 18 visits, any buzz in the 2 h before 13; after scored 6, missing 0.639, mirror scored 5, missing 0.638
+PART 3. Share of moments FAR FROM SHIPS that have a buzz "just before", so that the rule could score them; weighted by each whale's events
+  T-2706: without a ship 0.62, so 10.0 of 16 events expected; at the ships 6 of 16 (0.38)
+  T-2757: without a ship 0.65, so 11.7 of 18 events expected; at the ships 7 of 18 (0.39)
+  T-89: without a ship 0.30, so 6.6 of 22 events expected; at the ships 4 of 22 (0.18)
+  T-2752: without a ship 0.77, so 13.8 of 18 events expected; at the ships 13 of 18 (0.72)

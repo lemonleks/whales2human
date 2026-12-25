@@ -1,0 +1,38 @@
+1000 made-up sets a row, seed 21
+                                                         pilot      both      more        no undecided | missing, sd; mirror; dolphins, sd; range off 0: pilot, dolphins; visits
+nothing                                                   0.00      0.00      0.01      0.82      0.17 | -0.024 0.069; -0.026; -0.027 0.083; 0.04 0.02; 606 335
+300 made-up sets a row, seed 31
+                                                         pilot      both      more        no undecided | missing, sd; mirror; dolphins, sd; range off 0: pilot, dolphins; visits
+nothing                                                   0.00      0.00      0.00      0.85      0.14 | -0.012 0.070; -0.024; -0.022 0.080; 0.03 0.01; 606 337
+visitors hide all clicks while they click                 0.00      0.00      0.00      0.50      0.50 | -0.017 0.082; -0.076; -0.030 0.082; 0.02 0.02; 407 325
+and for 30 min after their last click heard               0.06      0.47      0.00      0.00      0.48 | +0.264 0.079; -0.075; +0.218 0.077; 0.80 0.68; 331 300
+both visitors come on days with few beaked whales         0.01      0.03      0.00      0.01      0.96 | +0.243 0.065; +0.244; +0.220 0.063; 0.84 0.77; 311 298
+both come on days with many                               0.00      0.00      0.03      0.00      0.97 | -0.340 0.083; -0.337; -0.458 0.127; 0.99 0.99; 493 383
+pilot whales alone come on days with few                  0.03      0.00      0.00      0.01      0.97 | +0.251 0.069; +0.247; -0.020 0.067; 0.85 0.03; 274 630
+pilot whales alone come on days with many                 0.00      0.00      0.04      0.00      0.96 | -0.318 0.085; -0.325; -0.002 0.079; 0.97 0.02; 470 474
+both come as beaked whales fade over 6 h                  0.01      0.99      0.00      0.00      0.00 | +0.317 0.048; -0.412; +0.326 0.048; 1.00 1.00; 441 380
+pilot whales alone come as they fade                      0.98      0.00      0.00      0.00      0.02 | +0.316 0.050; -0.405; -0.039 0.068; 1.00 0.04; 405 532
+beaked whale clicks taken for pilot whales                0.00      0.00      0.03      0.06      0.91 | -0.195 0.080; -0.196; -0.012 0.073; 0.53 0.02; 371 543
+30% of pilot visits: hidden before and after alike        0.00      0.00      0.00      0.49      0.51 | +0.063 0.081; +0.195; -0.023 0.085; 0.11 0.01; 390 325
+10% of pilot visits silence all                           0.07      0.00      0.00      0.68      0.25 | +0.083 0.066; -0.017; -0.027 0.084; 0.22 0.02; 595 333
+15% of pilot visits silence all                           0.16      0.00      0.00      0.38      0.46 | +0.126 0.059; -0.025; -0.023 0.087; 0.45 0.01; 584 332
+20% of pilot visits silence all                           0.39      0.00      0.00      0.14      0.47 | +0.175 0.061; -0.019; -0.029 0.085; 0.72 0.03; 578 331
+25% of pilot visits silence all                           0.63      0.00      0.00      0.04      0.33 | +0.228 0.065; -0.007; -0.018 0.079; 0.88 0.01; 569 327
+35% of pilot visits silence all                           0.95      0.00      0.00      0.00      0.05 | +0.324 0.058; -0.021; -0.028 0.083; 1.00 0.02; 556 329
+50% of pilot visits, clicks back after 30 min             0.10      0.00      0.00      0.59      0.32 | +0.100 0.061; -0.048; -0.023 0.079; 0.30 0.03; 580 333
+30% of visits of both kinds silence all                   0.04      0.69      0.00      0.00      0.27 | +0.291 0.065; -0.004; +0.272 0.077; 0.97 0.80; 477 299
+25% of pilot visits bring clicking beaked whales          0.00      0.00      1.00      0.00      0.00 | -0.455 0.088; +0.010; -0.019 0.083; 1.00 0.02; 655 346
+
+With the last condition added: no 'quiet' if the mirror's range lies below 0
+200 made-up sets a row, seed 32
+                                                         pilot      both      more        no undecided | missing, sd; mirror; dolphins, sd; range off 0: pilot, dolphins; visits
+both come as beaked whales fade over 6 h                  0.00      0.00      0.00      0.00      1.00 | +0.317 0.049; -0.422; +0.324 0.053; 1.00 1.00; 442 382
+200 made-up sets a row, seed 32
+                                                         pilot      both      more        no undecided | missing, sd; mirror; dolphins, sd; range off 0: pilot, dolphins; visits
+pilot whales alone come as they fade                      0.01      0.00      0.00      0.00      0.99 | +0.317 0.046; -0.410; -0.040 0.078; 1.00 0.07; 407 532
+200 made-up sets a row, seed 32
+                                                         pilot      both      more        no undecided | missing, sd; mirror; dolphins, sd; range off 0: pilot, dolphins; visits
+25% of pilot visits silence all                           0.54      0.01      0.00      0.02      0.44 | +0.227 0.060; -0.021; -0.022 0.085; 0.89 0.01; 565 329
+200 made-up sets a row, seed 32
+                                                         pilot      both      more        no undecided | missing, sd; mirror; dolphins, sd; range off 0: pilot, dolphins; visits
+30% of visits of both kinds silence all                   0.04      0.71      0.00      0.00      0.26 | +0.291 0.066; -0.007; +0.272 0.078; 0.98 0.81; 477 300

@@ -1,0 +1,26 @@
+sperm days later days with a place 372 km from first place: median 12, quartiles 6 19 share within 8 km 0.33, 30 km 0.93, 100 km 1.00 names that day median 5.0
+sperm years later days with a place 4767 km from first place: median 17, quartiles 9 27 share within 8 km 0.21, 30 km 0.79, 100 km 0.98 names that day median 4.0
+  sperm years, A next seen 0-8 km: 232 cases, 119 dates, near 0.194, far 0.115, +0.079 (+0.015 to +0.140, by months), near over far 1.64
+  sperm years, A next seen 8-30 km: 327 cases, 138 dates, near 0.258, far 0.102, +0.156 (+0.093 to +0.220, by months), near over far 2.39
+  sperm years, A next seen 30-100 km: 271 cases, 124 dates, near 0.208, far 0.093, +0.115 (+0.060 to +0.177, by months), near over far 2.12
+  sperm years, A next seen 100-9999 km: 65 cases, 47 dates, near 0.000, far 0.004, -0.004 (-0.016 to +0.000, by families), near over far 0.71
+blue days later days with a place 520 km from first place: median 9, quartiles 4 17 share within 8 km 0.47, 30 km 0.89, 100 km 0.98 names that day median 14.0
+blue years later days with a place 4715 km from first place: median 167, quartiles 41 464 share within 8 km 0.04, 30 km 0.19, 100 km 0.42 names that day median 10.0
+  blue years, A next seen 0-8 km: 150 cases, 83 dates, near 0.045, far 0.042, +0.003 (-0.027 to +0.056, by families), near over far 1.06
+  blue years, A next seen 0-30 km: 430 cases, 135 dates, near 0.024, far 0.027, -0.003 (-0.019 to +0.014, by weeks), near over far 0.93
+  days, one sighting again own-nb, all: 289 cases, 100 dates, near 0.167, far 0.010, +0.156 (+0.022 to +0.220, by families), near over far 8.72
+     there again own-nb, all: 302 cases, 105 dates, near 0.225, far 0.117, +0.108 (-0.034 to +0.169, by families), near over far 1.85
+  days, one sighting again own-nb, two names in first sighting: 200 cases, 86 dates, near 0.210, far 0.013, +0.197 (+0.028 to +0.279, by families), near over far 9.64
+     there again own-nb, two names in first sighting: 203 cases, 87 dates, near 0.247, far 0.135, +0.112 (-0.070 to +0.192, by families), near over far 1.77
+  days, one sighting again own-nb, three or more: 124 cases, 42 dates, near 0.043, far 0.003, +0.040 (+0.011 to +0.083, by months), near over far 4.12
+     there again own-nb, three or more: 134 cases, 47 dates, near 0.171, far 0.063, +0.108 (+0.047 to +0.173, by weeks), near over far 2.49
+made-up corners one sighting again: mean [0.0048 0.0315 0.0267] max diff 0.039 99% range above zero 0 of 40
+made-up corners with regulars one sighting again: mean [0.0011 0.0271 0.0261] max diff 0.036 99% range above zero 1 of 40
+made-up corners for a stay one sighting again: mean [0.0011 0.0311 0.03  ] max diff 0.033 99% range above zero 0 of 40
+made-up pairs of a year one sighting again: mean [0.0534 0.0893 0.036 ] max diff 0.111 99% range above zero 15 of 40
+  sperm years, only later days with A within 8 km of its first place: 232 cases, 119 dates, near 0.194, far 0.115, +0.079 (+0.004 to +0.150, by months), near over far 1.64
+  blue years, only later days with A within 8 km of its first place: 150 cases, 83 dates, near 0.045, far 0.042, +0.003 (-0.032 to +0.074, by families), near over far 1.06
+   READING of the plan on these days: ('CANNOT TELL', array([-0.12057255,  0.0293989 ]), array([-0.08290169,  0.03747552]))
+  sperm years, only later days with A within 30 km of its first place: 344 cases, 144 dates, near 0.247, far 0.102, +0.144 (+0.077 to +0.213, by months), near over far 2.29
+  blue years, only later days with A within 30 km of its first place: 430 cases, 135 dates, near 0.024, far 0.027, -0.003 (-0.022 to +0.015, by months), near over far 0.93
+   READING of the plan on these days: ('CLEARLY LESS', array([-0.16653531, -0.05863226]), array([-0.11363388, -0.0360037 ]))

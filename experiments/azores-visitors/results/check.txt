@@ -1,0 +1,2 @@
+after: arrivals 160, seen 266, expected 290.9, missing +0.0856
+mirror: arrivals 155, seen 274, expected 274.4, missing +0.0016

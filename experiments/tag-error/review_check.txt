@@ -1,0 +1,70 @@
+ERRORS
+  MK10 classes 0 to 3: 979, median 3.0, 95% 11.2, over 16 km 1.9%, over 40 km 0.1%
+  ST15 classes 0 to 3: 35, median 1.1, 95% 14.4, over 16 km 0.0%, over 40 km 0.0%
+  pool for 2002 to 2005, the half drawn from classes 1 to 3: {'MK10': 663, 'ST15': 22}, so ST15 makes 3% of it
+  pool for 2002 to 2005, the half drawn from class 0: {'MK10': 315, 'ST15': 13}, so ST15 makes 4% of it
+  two tags on one whale: 86 days, median 4.8 km, over 16 km 9.3%, over 40 km 1.2%
+  T-2418 as published: ratio 1.39, losses, meetings, watched, days together [117, 38, 719, 889]
+  no false loss in 86 days: up to 3.4% of days are possible (95%). On 889 days together that would be up to 30 of the 117 losses
+  2002 to 2005, two positions of one whale within 3 hours: 68 pairs, 0 over 16 km. This says nothing about the rough classes:
+    the team kept only one of two positions within 4 hours if one was below class 1 (report of 2008, page 103, step 3)
+  all positions of the ST15 tags of 2011 by class: {'0': 72, '1': 51, '2': 40, '3': 40, 'A': 21, 'B': 59, 'Z': 3} - of those below class 1, class 0 is 47%, A 14%, B 39%
+ONE MORE DOSE, 100 tables, other seed
+  T-2418 as published                            ratio 1.39 (1.39 to 1.39) {'UNDECIDED': 1}
+  T-2418 one more dose                           ratio 1.41 (1.15 to 1.71) {'NO': 23, 'UNDECIDED': 74, 'ONLY SHORT': 3}
+  T-2496 as published                            strangers 0.59 (0.59 to 0.59); companions 0.86 (0.86 to 0.86); gap 0.27 (0.27 to 0.27) {'UNDECIDED': 1}
+  T-2496 one more dose                           strangers 0.57 (0.43 to 0.71); companions 0.83 (0.77 to 0.87); gap 0.25 (0.12 to 0.39) {'UNDECIDED': 81, 'PLACE': 16, 'COMPANY': 3}
+  T-2551 as published                            average 0.90 (0.90 to 0.90) {'UNDECIDED': 1}
+  T-2551 one more dose                           average 0.85 (0.80 to 0.88) {'UNDECIDED': 60, 'GENERAL': 40}
+2002 TO 2005 FROM THE 35 ST15 POSITIONS ALONE, 60 tables
+  T-2418                                         ratio 1.39 (1.14 to 1.71) {'NO': 11, 'UNDECIDED': 48, 'ONLY SHORT': 1}
+  T-2496                                         strangers 0.60 (0.49 to 0.69); companions 0.83 (0.77 to 0.87); gap 0.23 (0.13 to 0.36) {'UNDECIDED': 43, 'PLACE': 17}
+IF THE POSITIONS OF 2002 TO 2005 BELOW CLASS 1 WERE CLASSES 0, A AND B IN THE SHARES OF THE ST15 TAGS OF 2011 (72, 21, 59)
+  class B errors from the ST15 tags. Drawn errors: median 3.4 km, over 16 km 14%, over 40 km 3.5%
+  made up, groups never part, exact              ratio 0.76 (0.00 to 2.02) {'NO': 13, 'UNDECIDED': 44, 'ONLY SHORT': 2, 'YES': 1}
+    the same with one dose                       ratio 2.18 (0.88 to 4.16) {'UNDECIDED': 31, 'ONLY SHORT': 21, 'NO': 6, 'YES': 2}
+     losses 40, with one dose 50
+  made up, whales part and meet by accident, exact ratio 1.00 (0.57 to 1.61) {'NO': 44, 'UNDECIDED': 16}
+    the same with one dose                       ratio 0.97 (0.56 to 1.50) {'NO': 50, 'UNDECIDED': 10}
+     losses 94, with one dose 92
+  T-2418, real table, one more dose              ratio 1.55 (1.19 to 1.99) {'UNDECIDED': 46, 'ONLY SHORT': 8, 'NO': 6}
+  T-2496, real table, one more dose              strangers 0.55 (0.38 to 0.69); companions 0.82 (0.76 to 0.87); gap 0.27 (0.13 to 0.44) {'UNDECIDED': 38, 'PLACE': 16, 'COMPANY': 6}
+  T-2551, real table, one more dose              average 0.85 (0.81 to 0.88) {'UNDECIDED': 36, 'GENERAL': 24}
+  class B errors from the MK10 tags. Drawn errors: median 3.3 km, over 16 km 4%, over 40 km 0.3%
+  made up, groups never part, exact              ratio 0.76 (0.00 to 2.02) {'NO': 13, 'UNDECIDED': 44, 'ONLY SHORT': 2, 'YES': 1}
+    the same with one dose                       ratio 0.76 (0.15 to 1.99) {'NO': 12, 'UNDECIDED': 47, 'ONLY SHORT': 1}
+     losses 40, with one dose 40
+  made up, whales part and meet by accident, exact ratio 1.00 (0.57 to 1.61) {'NO': 44, 'UNDECIDED': 16}
+    the same with one dose                       ratio 0.95 (0.52 to 1.64) {'NO': 45, 'UNDECIDED': 15}
+     losses 94, with one dose 94
+  T-2418, real table, one more dose              ratio 1.41 (1.15 to 1.68) {'NO': 10, 'UNDECIDED': 50}
+  T-2496, real table, one more dose              strangers 0.57 (0.45 to 0.73); companions 0.83 (0.78 to 0.87); gap 0.25 (0.10 to 0.39) {'UNDECIDED': 46, 'PLACE': 13, 'COMPANY': 1}
+  T-2551, real table, one more dose              average 0.85 (0.81 to 0.88) {'UNDECIDED': 36, 'GENERAL': 24}
+BAHAMAS: ERRORS FROM THE SATELLITE COMPANY'S OWN ELLIPSES, beside the same ellipses in the Gulf of Mexico
+  Bahamas, all classes: over 16 km 20%, over 40 km 10%
+  class 3, median size of the ellipse: Bahamas 0.4 km, Gulf 0.4 km. True error in the Gulf against GPS: 0.5 km
+  class 2, median size of the ellipse: Bahamas 1.0 km, Gulf 0.9 km. True error in the Gulf against GPS: 1.2 km
+  class 1, median size of the ellipse: Bahamas 3.5 km, Gulf 2.8 km. True error in the Gulf against GPS: 3.0 km
+  class 0, median size of the ellipse: Bahamas 23.3 km, Gulf 18.6 km. True error in the Gulf against GPS: 5.2 km
+  T-2551, one more dose, ellipses as given       average 0.78 (0.71 to 0.84) {'UNDECIDED': 64, 'GENERAL': 36}
+  T-2551, one more dose, ellipses shrunk to the true errors of their class in the Gulf average 0.81 (0.76 to 0.87) {'GENERAL': 52, 'UNDECIDED': 48}
+HOW MANY WILD POSITIONS (50 km on each axis) DOES IT TAKE?  60 made-up tables each, ratio of T-2418
+  groups never part, 0% wild                     ratio 0.82 (0.09 to 1.90) {'NO': 16, 'UNDECIDED': 42, 'ONLY SHORT': 2}
+  groups never part, 1% wild                     ratio 0.89 (0.00 to 2.14) {'NO': 12, 'UNDECIDED': 46, 'ONLY SHORT': 1, 'YES': 1}
+  groups never part, 2% wild                     ratio 1.04 (0.25 to 1.95) {'NO': 14, 'UNDECIDED': 45, 'ONLY SHORT': 1}
+  groups never part, 5% wild                     ratio 2.24 (1.01 to 4.65) {'NO': 6, 'UNDECIDED': 31, 'ONLY SHORT': 22, 'YES': 1}
+     the planned rule (one more dose changes the ratio by 0.15 at most) calls the number good in 19 of 60
+  whales part and meet by accident, 0% wild      ratio 0.95 (0.49 to 1.44) {'UNDECIDED': 8, 'NO': 52}
+  whales part and meet by accident, 1% wild      ratio 0.98 (0.47 to 1.89) {'NO': 48, 'UNDECIDED': 12}
+  whales part and meet by accident, 2% wild      ratio 1.00 (0.62 to 1.40) {'NO': 49, 'UNDECIDED': 11}
+  whales part and meet by accident, 5% wild      ratio 1.01 (0.64 to 1.57) {'NO': 46, 'UNDECIDED': 14}
+     the planned rule (one more dose changes the ratio by 0.15 at most) calls the number good in 43 of 60
+DIVER: IS ONE OF THE TWO TAGS FAIR AND THE OTHER ROUGH?
+  008, 21 dates: nearer 6, farther 31 km. The same distances dealt into pairs at random: nearer 7 (5 to 9), farther 29 (26 to 33)
+  009, 24 dates: nearer 8, farther 23 km. The same distances dealt into pairs at random: nearer 8 (7 to 9), farther 25 (20 to 29)
+  013, 10 dates: nearer 7, farther 20 km. The same distances dealt into pairs at random: nearer 7 (7 to 10), farther 18 (15 to 20)
+  009, told apart by number 039: the tag also listed as 039 is off by a median of 9 km (24 dates)
+  009, told apart by number 039: the other tag is off by a median of 19 km (24 dates)
+  one whale by GPS, two moments of one date drawn at random: 336 dates, median 11 km apart, over 16 km 36%
+  T-2418, 14 km more on each axis (two tags then lie 23 km apart) ratio 1.80 (1.32 to 2.60) {'ONLY SHORT': 8, 'UNDECIDED': 32}
+  T-2418, 16 km more on each axis (two tags then lie 27 km apart) ratio 2.19 (1.47 to 3.35) {'ONLY SHORT': 22, 'UNDECIDED': 17, 'NO': 1}

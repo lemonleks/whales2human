@@ -1,0 +1,100 @@
+
+T-2418 PLANNED
+  as published: {'ratio': 1.394, 'lasting': 1.143, 'losses': 117, 'meetings': 38, 'accident': 27.255, 'p': 0.145, 'word': 'UNDECIDED'}
+  0 more doses says {'UNDECIDED': 1}
+  1 more dose  says {'UNDECIDED': 79, 'NO': 20, 'YES, BUT ONLY SHORT LOSSES': 1}
+  2 more doses says {'NO': 21, 'YES, BUT ONLY SHORT LOSSES': 11, 'UNDECIDED': 67, 'YES': 1}
+  3 more doses says {'NO': 14, 'UNDECIDED': 77, 'YES, BUT ONLY SHORT LOSSES': 9}
+  ratio      with 0 to 3 more doses 1.39 1.40 1.47 1.50   one more dose, 90% of tables 1.16 to 1.71   carried back to no error: line 1.35, line through 1/x 1.35
+  lasting    with 0 to 3 more doses 1.14 1.38 1.41 1.42   one more dose, 90% of tables 0.96 to 1.91   carried back to no error: line 1.12, line through 1/x 1.13
+  losses     with 0 to 3 more doses 117.00 110.95 108.61 104.99   one more dose, 90% of tables 103.00 to 119.00   carried back to no error: line 119.98, line through 1/x 120.61
+  meetings   with 0 to 3 more doses 38.00 37.11 35.89 34.06   one more dose, 90% of tables 31.00 to 43.00   carried back to no error: line 39.53, line through 1/x 39.83
+  accident   with 0 to 3 more doses 27.25 26.64 24.78 22.92   one more dose, 90% of tables 23.60 to 30.85   carried back to no error: line 29.12, line through 1/x 29.73
+  p          with 0 to 3 more doses 0.14 0.16 0.15 0.13   one more dose, 90% of tables 0.04 to 0.32   carried back to no error: line 0.16, line through 1/x 0.16
+  RULE ratio      made-up -0.03, one more dose +0.01, limit 0.15: STANDS
+  RULE the page's own word stays the same in 79% of tables with one more dose: SHAKY
+
+T-2418 variant: errors stay the same for a day
+  as published: {'ratio': 1.394, 'lasting': 1.143, 'losses': 117, 'meetings': 38, 'accident': 27.255, 'p': 0.145, 'word': 'UNDECIDED'}
+  0 more doses says {'UNDECIDED': 1}
+  1 more dose  says {'NO': 24, 'UNDECIDED': 74, 'YES, BUT ONLY SHORT LOSSES': 2}
+  2 more doses says {'UNDECIDED': 79, 'NO': 16, 'YES, BUT ONLY SHORT LOSSES': 5}
+  3 more doses says {'UNDECIDED': 82, 'NO': 11, 'YES, BUT ONLY SHORT LOSSES': 5, 'YES': 2}
+  ratio      with 0 to 3 more doses 1.39 1.40 1.47 1.50   one more dose, 90% of tables 1.13 to 1.68   carried back to no error: line 1.34, line through 1/x 1.35
+  lasting    with 0 to 3 more doses 1.14 1.35 1.37 1.36   one more dose, 90% of tables 0.95 to 1.90   carried back to no error: line 1.14, line through 1/x 1.14
+  losses     with 0 to 3 more doses 117.00 111.11 108.04 104.89   one more dose, 90% of tables 103.00 to 121.00   carried back to no error: line 120.11, line through 1/x 120.77
+  meetings   with 0 to 3 more doses 38.00 36.88 35.83 33.90   one more dose, 90% of tables 31.00 to 43.00   carried back to no error: line 39.49, line through 1/x 39.80
+  accident   with 0 to 3 more doses 27.25 26.61 24.56 22.87   one more dose, 90% of tables 23.02 to 30.57   carried back to no error: line 29.12, line through 1/x 29.74
+  p          with 0 to 3 more doses 0.14 0.16 0.14 0.14   one more dose, 90% of tables 0.04 to 0.35   carried back to no error: line 0.16, line through 1/x 0.16
+  RULE ratio      made-up -0.03, one more dose +0.00, limit 0.15: STANDS
+  RULE the page's own word stays the same in 74% of tables with one more dose: SHAKY
+
+T-2496 PLANNED
+  as published: {'strangers': 0.591, 'companions': 0.857, 'gap': 0.266, 'days': 21, 'word': 'UNDECIDED'}
+  0 more doses says {'UNDECIDED': 1}
+  1 more dose  says {'UNDECIDED': 79, 'PLACE': 21}
+  2 more doses says {'UNDECIDED': 76, 'PLACE': 21, 'COMPANY': 3}
+  3 more doses says {'PLACE': 23, 'UNDECIDED': 68, 'COMPANY': 9}
+  strangers  with 0 to 3 more doses 0.59 0.60 0.56 0.53   one more dose, 90% of tables 0.50 to 0.71   carried back to no error: line 0.63, line through 1/x 0.63
+  companions with 0 to 3 more doses 0.86 0.83 0.80 0.78   one more dose, 90% of tables 0.78 to 0.87   carried back to no error: line 0.88, line through 1/x 0.88
+  gap        with 0 to 3 more doses 0.27 0.23 0.24 0.26   one more dose, 90% of tables 0.11 to 0.35   carried back to no error: line 0.25, line through 1/x 0.25
+  days       with 0 to 3 more doses 21.00 23.37 24.85 26.31   one more dose, 90% of tables 20.00 to 28.00   carried back to no error: line 19.53, line through 1/x 20.00
+  RULE strangers  made-up -0.07, one more dose +0.00, limit 0.10: STANDS
+  RULE gap        made-up -0.02, one more dose -0.03, limit 0.10: STANDS
+  RULE the page's own word stays the same in 79% of tables with one more dose: SHAKY
+
+T-2496 variant: errors stay the same for a day
+  as published: {'strangers': 0.591, 'companions': 0.857, 'gap': 0.266, 'days': 21, 'word': 'UNDECIDED'}
+  0 more doses says {'UNDECIDED': 1}
+  1 more dose  says {'UNDECIDED': 79, 'PLACE': 20, 'COMPANY': 1}
+  2 more doses says {'PLACE': 16, 'UNDECIDED': 77, 'COMPANY': 7}
+  3 more doses says {'COMPANY': 6, 'UNDECIDED': 76, 'PLACE': 18}
+  strangers  with 0 to 3 more doses 0.59 0.59 0.54 0.54   one more dose, 90% of tables 0.47 to 0.72   carried back to no error: line 0.62, line through 1/x 0.62
+  companions with 0 to 3 more doses 0.86 0.84 0.82 0.81   one more dose, 90% of tables 0.78 to 0.88   carried back to no error: line 0.87, line through 1/x 0.87
+  gap        with 0 to 3 more doses 0.27 0.25 0.28 0.27   one more dose, 90% of tables 0.12 to 0.39   carried back to no error: line 0.25, line through 1/x 0.25
+  days       with 0 to 3 more doses 21.00 22.26 23.55 25.51   one more dose, 90% of tables 19.00 to 26.00   carried back to no error: line 19.38, line through 1/x 19.81
+  RULE strangers  made-up -0.07, one more dose +0.00, limit 0.10: STANDS
+  RULE gap        made-up -0.02, one more dose -0.02, limit 0.10: STANDS
+  RULE the page's own word stays the same in 79% of tables with one more dose: SHAKY
+
+T-2551 PLANNED
+  as published: {'average': 0.901, 'lower': -0.084, 'word': 'UNDECIDED', 'A2024': 0.542, 'B2009': 0.975, 'B2012': 0.973, 'B2013': 0.931, 'C2007': 0.878, 'C2008': 0.847, 'M2002': 0.833, 'M2003': 0.666, 'M2011': 0.87, 'M2013': 0.969}
+  0 more doses says {'UNDECIDED': 1}
+  1 more dose  says {'UNDECIDED': 64, 'GENERAL': 36}
+  2 more doses says {'GENERAL': 45, 'UNDECIDED': 55}
+  3 more doses says {'UNDECIDED': 66, 'GENERAL': 34}
+  average    with 0 to 3 more doses 0.90 0.84 0.82 0.78   one more dose, 90% of tables 0.79 to 0.88   carried back to no error: line 0.93, line through 1/x 0.94
+  lower      with 0 to 3 more doses -0.08 -0.10 -0.04 -0.15   one more dose, 90% of tables -0.67 to 0.32   carried back to no error: line -0.06, line through 1/x nan
+  A2024      with 0 to 3 more doses 0.54 0.44 0.37 0.31   one more dose, 90% of tables 0.26 to 0.59   carried back to no error: line 0.60, line through 1/x 0.72
+  B2009      with 0 to 3 more doses 0.98 0.92 0.86 0.79   one more dose, 90% of tables 0.84 to 0.96   carried back to no error: line 1.04, line through 1/x 1.06
+  B2012      with 0 to 3 more doses 0.97 0.96 0.94 0.92   one more dose, 90% of tables 0.94 to 0.97   carried back to no error: line 0.99, line through 1/x 0.99
+  B2013      with 0 to 3 more doses 0.93 0.88 0.85 0.80   one more dose, 90% of tables 0.84 to 0.92   carried back to no error: line 0.97, line through 1/x 0.98
+  C2007      with 0 to 3 more doses 0.88 0.88 0.87 0.87   one more dose, 90% of tables 0.87 to 0.88   carried back to no error: line 0.88, line through 1/x 0.88
+  C2008      with 0 to 3 more doses 0.85 0.84 0.84 0.84   one more dose, 90% of tables 0.83 to 0.85   carried back to no error: line 0.85, line through 1/x 0.85
+  M2002      with 0 to 3 more doses 0.83 0.76 0.72 0.68   one more dose, 90% of tables 0.66 to 0.83   carried back to no error: line 0.87, line through 1/x 0.89
+  M2003      with 0 to 3 more doses 0.67 0.60 0.56 0.54   one more dose, 90% of tables 0.49 to 0.69   carried back to no error: line 0.70, line through 1/x 0.71
+  M2011      with 0 to 3 more doses 0.87 0.84 0.81 0.79   one more dose, 90% of tables 0.82 to 0.86   carried back to no error: line 0.89, line through 1/x 0.90
+  M2013      with 0 to 3 more doses 0.97 0.95 0.94 0.93   one more dose, 90% of tables 0.94 to 0.97   carried back to no error: line 0.98, line through 1/x 0.98
+  RULE average    made-up -0.12, one more dose -0.06, limit 0.05: WEAKENED BY ERROR
+  RULE the page's own word stays the same in 64% of tables with one more dose: SHAKY
+
+T-2551 variant: errors stay the same for a day
+  as published: {'average': 0.901, 'lower': -0.084, 'word': 'UNDECIDED', 'A2024': 0.542, 'B2009': 0.975, 'B2012': 0.973, 'B2013': 0.931, 'C2007': 0.878, 'C2008': 0.847, 'M2002': 0.833, 'M2003': 0.666, 'M2011': 0.87, 'M2013': 0.969}
+  0 more doses says {'UNDECIDED': 1}
+  1 more dose  says {'UNDECIDED': 63, 'GENERAL': 37}
+  2 more doses says {'UNDECIDED': 48, 'GENERAL': 52}
+  3 more doses says {'GENERAL': 44, 'UNDECIDED': 56}
+  average    with 0 to 3 more doses 0.90 0.87 0.85 0.83   one more dose, 90% of tables 0.83 to 0.89   carried back to no error: line 0.92, line through 1/x 0.92
+  lower      with 0 to 3 more doses -0.08 -0.10 -0.01 -0.04   one more dose, 90% of tables -0.49 to 0.23   carried back to no error: line -0.12, line through 1/x nan
+  A2024      with 0 to 3 more doses 0.54 0.46 0.44 0.41   one more dose, 90% of tables 0.30 to 0.60   carried back to no error: line 0.57, line through 1/x 0.59
+  B2009      with 0 to 3 more doses 0.98 0.95 0.92 0.91   one more dose, 90% of tables 0.89 to 0.98   carried back to no error: line 1.00, line through 1/x 1.00
+  B2012      with 0 to 3 more doses 0.97 0.96 0.95 0.95   one more dose, 90% of tables 0.95 to 0.98   carried back to no error: line 0.98, line through 1/x 0.98
+  B2013      with 0 to 3 more doses 0.93 0.90 0.88 0.86   one more dose, 90% of tables 0.88 to 0.92   carried back to no error: line 0.95, line through 1/x 0.95
+  C2007      with 0 to 3 more doses 0.88 0.88 0.88 0.88   one more dose, 90% of tables 0.88 to 0.88   carried back to no error: line 0.88, line through 1/x 0.88
+  C2008      with 0 to 3 more doses 0.85 0.85 0.85 0.84   one more dose, 90% of tables 0.85 to 0.85   carried back to no error: line 0.85, line through 1/x 0.85
+  M2002      with 0 to 3 more doses 0.83 0.78 0.74 0.73   one more dose, 90% of tables 0.67 to 0.84   carried back to no error: line 0.86, line through 1/x 0.87
+  M2003      with 0 to 3 more doses 0.67 0.61 0.57 0.54   one more dose, 90% of tables 0.52 to 0.69   carried back to no error: line 0.71, line through 1/x 0.72
+  M2011      with 0 to 3 more doses 0.87 0.85 0.83 0.81   one more dose, 90% of tables 0.83 to 0.87   carried back to no error: line 0.89, line through 1/x 0.89
+  M2013      with 0 to 3 more doses 0.97 0.96 0.96 0.96   one more dose, 90% of tables 0.94 to 0.97   carried back to no error: line 0.97, line through 1/x 0.97
+  RULE average    made-up -0.12, one more dose -0.03, limit 0.05: WEAKENED BY ERROR
+  RULE the page's own word stays the same in 63% of tables with one more dose: SHAKY

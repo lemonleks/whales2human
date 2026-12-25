@@ -131,6 +131,8 @@ Without the Bahamas only three new seasons are left, too few for the rule. In th
 - **Blocks of three days** instead of single days: every new season still surely above 0, the range for a new one -0.04 to +0.99.
 - **The rule was hard to pass.** In made-up worlds where seasons differ as much as these seem to, it says "general" in only 56% of tries, although the link is there in every season.
 
+**Rough positions make the average too low, not too high.** *Added on 25 December 2026.* [T-2766](tag-error.md) gave every position one more error of the measured kind, and the average fell from +0.90 to +0.84. Without any error it would be about +0.92 to +0.94, perhaps more, and Azores 2024 between +0.57 and +0.72 instead of +0.54. With the larger errors that the satellite company itself states for the Bahamas it fell to +0.79, a point raised by @DenisSergeevitch. Azores 2024 stays the lowest of the six. "Undecided" held in 64 of 100 such tables, the other 36 said "general". In the Gulf of Mexico two whales placed by one satellite at the same time shared no error (+0.01, 269 pairs).
+
 **Not one shared satellite error.** Two whales placed by the same satellite pass could share its error and so look alike. Off the Bahamas the agreement is +0.98 when both ends of a step lie within five minutes of each other (20 steps) and +0.93 in the rest (122 steps). After the score, first done by @siriusfreak.
 
 **Clocks.** The Bahamas file names no time zone. Read as local time (+5 hours) the lower end is -0.10 instead of -0.08. The Gulf of Mexico table of 2002 to 2005 holds local times that we read as UTC. Moving them by 6 hours changes no verdict and no average.

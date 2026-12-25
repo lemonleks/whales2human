@@ -1,0 +1,3 @@
+same  228 pairs, 130 dates, excess +9.48 points
+near  716 pairs, 174 dates, excess -4.83 points
+far   4119 pairs, 352 dates, excess -0.87 points

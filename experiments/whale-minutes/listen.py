@@ -48,18 +48,26 @@ def shape(recorder):
     return np.stack([lander.VERT[h] - lander.VERT[corner] for h in ends])
 
 
+def vertical(r):
+    lean, toward = np.radians([float(r["lean"]), float(r["toward"])])
+    return np.array([np.sin(lean) * np.cos(toward), np.sin(lean) * np.sin(toward), np.cos(lean)])
+
+
 def arrays():
     """For each recorder the matrix that makes a direction of the delays, the vertical, and the depth. Lengths of the arms and lean of the mast come from the clicks (place.py)"""
     out = {}
     for name, r in recorders().items():
         arms = np.array([float(r[k]) / 100 for k in ("x_cm", "y_cm", "up_cm")])  # at 1500 m/s
-        lean, toward = np.radians([float(r["lean"]), float(r["toward"])])
-        out[name] = {
-            "T": shape(name) / arms[:, None],
-            "up": np.array([np.sin(lean) * np.cos(toward), np.sin(lean) * np.sin(toward), np.cos(lean)]),
-            "depth": float(r["depth_m"]),
-        } | (lander.LOW_TRACK if r["samples_per_s"] == "8000" else {})
+        out[name] = {"T": shape(name) / arms[:, None], "up": vertical(r), "depth": float(r["depth_m"])}
+        if r["samples_per_s"] == "8000":
+            out[name] |= lander.LOW_TRACK
     return out
+
+
+def array(recorder, stamp):
+    """The array as it stood when a recording began. Some recorders leaned another way from a day on (moved.csv)"""
+    late = [r for r in MOVED if r["recorder"] == recorder and r["from"] <= stamp]
+    return ARRAYS[recorder] | ({"up": vertical(late[-1])} if late else {})
 
 
 def files(out):
@@ -79,12 +87,14 @@ def files(out):
         use = sorted(x for w in wanted[r["recorder"]] for x in listing[w])
         same = hashlib.sha256("\n".join(f"{n} {m} {s}" for n, m, s in use).encode()).hexdigest() == r["sha256_of_name_md5_size"]
         print(r["recorder"], len(wanted[r["recorder"]]), "recordings", len(use), "files", "as in #2069" if same else "CHANGED", flush=True)
+        folders = lambda k: {f[0].split("/")[3] for f in listing[k]}  # one for each hydrophone in 2017 and 2018, one for all four later
         for w in wanted[r["recorder"]]:
             pick = {}  # one file for each folder. Some recordings are there twice, as FLAC and as WAV
             for f in sorted(listing[w], key=lambda f: (not f[0].endswith(".flac"), len(f[0]))):
                 pick.setdefault(f[0].split("/")[3], f)
             every.append([r["recorder"], w, sorted(pick.values())])
-        rest += [[r["recorder"], k] for k in sorted(set(listing) - set(wanted[r["recorder"]]))]
+        whole = max(len(folders(w)) for w in wanted[r["recorder"]])
+        rest += [[r["recorder"], k] for k in sorted(set(listing) - set(wanted[r["recorder"]])) if len(folders(k)) == whole]  # with all four hydrophones
     print(len(every), "recordings,", round(sum(f[2] for *_, v in every for f in v) / 1e12, 2), "TB,", len(rest), "others left out by #2069")
     pathlib.Path(out).write_text(json.dumps({"take": every, "leave": rest}))
 
@@ -188,7 +198,7 @@ def one(job):
         keep |= {"d": d, "noise": (10 * np.log10(noise + 1e-20)).astype("f4")}
         if not low:  # at 8 kHz the pulses inside a click cannot be told apart
             y = None
-            for i, (*_, clicks) in enumerate(whales(d, ARRAYS[recorder], len(noise))):
+            for i, (*_, clicks) in enumerate(whales(d, array(recorder, name.split(".")[1]), len(noise))):
                 if len(clicks) >= 60:
                     y = np.stack([signal.sosfiltfilt(length.SOS, h).astype("f4") for h in x]) if y is None else y
                     c = length.cepstra(y, clicks)
@@ -201,7 +211,7 @@ def one(job):
         return f"{recorder} {name} {e!r}"
 
 
-ARRAYS = arrays()
+ARRAYS, MOVED = arrays(), list(csv.DictReader((HERE / "moved.csv").open()))
 
 if __name__ == "__main__":
     step, *rest = sys.argv[1:] or [""]

@@ -1,0 +1,10 @@
+BW05 depth, Figure 6(a) against Figure 4: rank correlation [0.9, 0.82]
+BW10 depth, Figure 6(a) against Figure 4: rank correlation [0.75, 0.75]
+Figure 4, delay up to 0 h, BW05 held: -0.27 place 17 of 17; +0.40 place 3 of 19; joint p 0.406
+Figure 4, delay up to 0 h, BW10 held: -0.27 place 17 of 17; +0.40 place 2 of 19; joint p 0.294
+Figure 4, delay up to 6 h, BW05 held: -0.27 place 17 of 17; +0.40 place 3 of 19; joint p 0.406
+Figure 4, delay up to 6 h, BW10 held: -0.12 place 17 of 17; +0.40 place 2 of 19; joint p 0.294
+Figure 6(a), delay up to 0 h, BW05 held: -0.14 place 17 of 17; +0.28 place 2 of 19; joint p 0.294
+Figure 6(a), delay up to 0 h, BW10 held: -0.14 place 16 of 17; +0.28 place 2 of 19; joint p 0.282
+Figure 6(a), delay up to 6 h, BW05 held: -0.10 place 17 of 17; +0.31 place 4 of 19; joint p 0.495
+Figure 6(a), delay up to 6 h, BW10 held: -0.01 place 15 of 17; +0.32 place 1 of 19; joint p 0.139

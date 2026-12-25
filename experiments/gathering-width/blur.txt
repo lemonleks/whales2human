@@ -1,0 +1,6 @@
+ships that met, both latitudes written down that day: 157
+all: 151; km apart in the logs, quarter/half/three quarters/nine tenths: north-south [  8.  17.  57. 117.] east-west [ 19.  50. 103. 167.]
+   share north-south under 50, 50-100, 100-200 km, given east-west under 150: [0.76, 0.13, 0.07] | east-west under 150: 0.86
+both ships sailing under 120 km a day: 105; km apart in the logs, quarter/half/three quarters/nine tenths: north-south [ 6. 16. 38. 75.] east-west [ 19.  48.  93. 130.]
+   share north-south under 50, 50-100, 100-200 km, given east-west under 150: [0.79, 0.14, 0.06] | east-west under 150: 0.91
+meetings logged by both ships, days between the two dates: {0: 18, 1: 7, 2: 6, 3: 3}

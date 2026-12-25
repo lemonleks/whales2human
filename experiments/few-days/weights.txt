@@ -1,0 +1,12 @@
+test 1, Blake Escarpment: +0.24, usual band -0.17 to +0.60, 31 days worth 13.6 equal ones, 20 above 0
+    each day left out in turn, t with 12.6 degrees of freedom: -0.27 to +0.76
+    random signs for the days, two-sided p 0.332
+    without the two fullest days: +0.25, usual band -0.04 to +0.52
+test 2, other sites: +0.63, usual band +0.21 to +0.88, 15 days worth 8.8 equal ones, 12 above 0
+    each day left out in turn, t with 7.8 degrees of freedom: +0.21 to +1.05
+    random signs for the days, two-sided p 0.030
+    without the two fullest days: +0.43, usual band -0.06 to +0.81
+test 3, other recorders: +0.59, usual band +0.36 to +0.76, 30 days worth 17.3 equal ones, 26 above 0
+    each day left out in turn, t with 16.3 degrees of freedom: +0.37 to +0.82
+    random signs for the days, two-sided p 0.000
+    without the two fullest days: +0.50, usual band +0.29 to +0.70

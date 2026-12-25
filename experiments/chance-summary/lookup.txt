@@ -1,0 +1,20 @@
+# python3 -I tools/check_guide_numbers.py theories/current/chance-summary.md --all --chance
+# run on this branch after the merge of main at 8e2e750d5
+# the guide links this file, so the tool reads it too: the output was written to a file outside the repository and copied here until it no longer changed
+theories/current/chance-summary.md
+  259 numbers on 40 lines with a linked file: 259 found, 0 found rounded, 0 not found
+  not looked up: 0 years or days of a date, 7 numbers on lines without a linked file
+  93 links to files and folders here: 0 do not lead where they say, 0 lead to a folder or to a file that is not read, 1 lead to a file with more than 1000 different numbers, which is not used
+  line 1: 214 has no linked file on its line
+  line 3: 5.2 has no linked file on its line
+  line 11: .05 has no linked file on its line
+  line 82: .05 has no linked file on its line
+  line 82: 57 has no linked file on its line
+  line 83: 269 has no linked file on its line
+  line 85: 214 has no linked file on its line
+
+What a found number is worth
+  numbers of one or two digits: on a file linked on another line of the guide 5005 of 11769 (43%); still found with the last digit raised by one 106 of 163 (65%)
+  numbers of three digits or more: on a file linked on another line of the guide 710 of 6987 (10%); still found with the last digit raised by one 16 of 96 (17%)
+
+1 pages, 0 numbers or links to look at by hand.

@@ -1,0 +1,44 @@
+PLANNED, 15 to 75 min after the last visitor click: pilot
+    pilot whales: 752 visits in 129 weeks, clicks in 0.215 of the pieces, 0.282 expected. Missing +0.238 (+0.150 to +0.327); mirror +0.095 (-0.005 to +0.193, 713 visits); forward minus mirror, 5 and 95% points +0.053 +0.233; without one deployment +0.210 to +0.292
+    common dolphins: 370 visits (mirror 393). With length and loudness made alike: after pilot whales +0.220 (+0.120 to +0.323), after dolphins -0.098 (-0.250 to +0.052), dolphin mirror -0.350
+    pilot whales minus dolphins +0.317, 5 and 95% points +0.183 +0.461
+  pilot whale visits left out {'not recorded, or other dolphins in more than half of the scored time': 322, 'no beaked whale in the 2 h before': 380, 'too few comparison days': 98}  mirror {'not recorded, or other dolphins in more than half of the scored time': 300, 'no beaked whale in the 2 h before': 443, 'too few comparison days': 96}
+  dolphin visits left out {'not recorded, or other dolphins in more than half of the scored time': 2, 'no beaked whale in the 2 h before': 237, 'too few comparison days': 294}  mirror {'not recorded, or other dolphins in more than half of the scored time': 8, 'no beaked whale in the 2 h before': 244, 'too few comparison days': 258}
+  deployment 1: pilot whales 149 visits, missing -0.045, mirror 144 visits, missing -0.204, dolphins, not matched 232 visits, missing -0.158
+  deployment 2: pilot whales 171 visits, missing +0.285, mirror 163 visits, missing +0.278, dolphins, not matched 65 visits, missing +0.022
+  deployment 3: pilot whales 168 visits, missing +0.239, mirror 158 visits, missing +0.079, dolphins, not matched 24 visits, missing -0.405
+  deployment 4: pilot whales 134 visits, missing +0.334, mirror 125 visits, missing +0.043, dolphins, not matched 27 visits, missing -0.201
+  deployment 5: pilot whales 130 visits, missing +0.350, mirror 123 visits, missing +0.131, dolphins, not matched 22 visits, missing +0.112
+Reported only; the word is what the same rule would print
+  number of clicks instead of pieces: pilot
+    pilot whales: 752 visits in 129 weeks, clicks in 50.324 of the pieces, 71.696 expected. Missing +0.298 (+0.173 to +0.417); mirror +0.017 (-0.159 to +0.187, 713 visits); forward minus mirror, 5 and 95% points +0.144 +0.427; without one deployment +0.235 to +0.348
+    common dolphins: 370 visits (mirror 393). With length and loudness made alike: after pilot whales +0.307 (+0.168 to +0.435), after dolphins -0.111 (-0.351 to +0.096), dolphin mirror -0.480
+    pilot whales minus dolphins +0.419, 5 and 95% points +0.219 +0.622
+  0 to 15 min after: undecided
+    pilot whales: 745 visits in 130 weeks, clicks in 0.191 of the pieces, 0.284 expected. Missing +0.326 (+0.199 to +0.446); mirror +0.244 (+0.118 to +0.368, 738 visits); forward minus mirror, 5 and 95% points -0.050 +0.208; without one deployment +0.298 to +0.380
+    common dolphins: 369 visits (mirror 388). With length and loudness made alike: after pilot whales +0.319 (+0.178 to +0.457), after dolphins +0.124 (-0.073 to +0.326), dolphin mirror -0.166
+    pilot whales minus dolphins +0.196, 5 and 95% points +0.004 +0.375
+  15 to 45 min after: pilot
+    pilot whales: 752 visits in 129 weeks, clicks in 0.208 of the pieces, 0.283 expected. Missing +0.267 (+0.162 to +0.368); mirror +0.143 (+0.030 to +0.248, 721 visits); forward minus mirror, 5 and 95% points +0.008 +0.246; without one deployment +0.223 to +0.323
+    common dolphins: 370 visits (mirror 393). With length and loudness made alike: after pilot whales +0.249 (+0.127 to +0.365), after dolphins -0.086 (-0.264 to +0.094), dolphin mirror -0.446
+    pilot whales minus dolphins +0.335, 5 and 95% points +0.169 +0.506
+  45 to 75 min after: undecided
+    pilot whales: 738 visits in 129 weeks, clicks in 0.225 of the pieces, 0.277 expected. Missing +0.187 (+0.084 to +0.293); mirror +0.091 (-0.026 to +0.207, 700 visits); forward minus mirror, 5 and 95% points -0.011 +0.203; without one deployment +0.152 to +0.239
+    common dolphins: 371 visits (mirror 393). With length and loudness made alike: after pilot whales +0.161 (+0.042 to +0.284), after dolphins -0.108 (-0.300 to +0.082), dolphin mirror -0.260
+    pilot whales minus dolphins +0.269, 5 and 95% points +0.088 +0.463
+  no beaked whale in the 2 h before: do fewer arrive?: undecided
+    pilot whales: 351 visits in 115 weeks, clicks in 0.124 of the pieces, 0.121 expected. Missing -0.023 (-0.344 to +0.229); mirror -0.088 (-0.406 to +0.170, 394 visits); forward minus mirror, 5 and 95% points -0.181 +0.322; without one deployment -0.164 to +0.063
+    common dolphins: 192 visits (mirror 189). With length and loudness made alike: after pilot whales -0.176 (-0.555 to +0.144), after dolphins -1.285 (-2.316 to -0.470), dolphin mirror -0.947
+    pilot whales minus dolphins +1.109, 5 and 95% points +0.392 +1.937
+  pilot whale visits without common dolphins: undecided
+    pilot whales: 165 visits in 73 weeks, clicks in 0.216 of the pieces, 0.282 expected. Missing +0.233 (+0.058 to +0.408); mirror +0.069 (-0.090 to +0.222, 165 visits); forward minus mirror, 5 and 95% points -0.010 +0.348; without one deployment +0.148 to +0.335
+    common dolphins: 370 visits (mirror 393). With length and loudness made alike: after pilot whales +0.232 (+0.049 to +0.413), after dolphins -0.108 (-0.266 to +0.046), dolphin mirror -0.324
+    pilot whales minus dolphins +0.341, 5 and 95% points +0.147 +0.533
+  against 1,000 shifts of the visitor tables, pilot whales: real +0.238, shifted -0.021 sd 0.067, at least as far from their mean in 0.000
+  against 1,000 shifts of the visitor tables, mirror: real +0.095, shifted -0.023 sd 0.065, at least as far from their mean in 0.053
+  against 1,000 shifts of the visitor tables, forward minus mirror: real +0.142, shifted +0.002 sd 0.075, at least as far from their mean in 0.057
+  against 1,000 shifts of the visitor tables, pilot whales minus dolphins: real +0.317, shifted -0.002 sd 0.109, at least as far from their mean in 0.003
+  Gervais' beaked whales at the Gulf Stream site: undecided
+    pilot whales: 157 visits in 69 weeks, clicks in 0.097 of the pieces, 0.105 expected. Missing +0.072 (-0.269 to +0.399); mirror +0.212 (-0.050 to +0.467, 183 visits); forward minus mirror, 5 and 95% points -0.447 +0.167; without one deployment -0.019 to +0.135
+    common dolphins: 241 visits (mirror 251). With length and loudness made alike: after pilot whales +0.077 (-0.276 to +0.399), after dolphins -0.186 (-0.457 to +0.072), dolphin mirror +0.014
+    pilot whales minus dolphins +0.263, 5 and 95% points -0.107 +0.622

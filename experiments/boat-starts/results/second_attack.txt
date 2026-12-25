@@ -1,0 +1,35 @@
+1. Does the way of drawing matter? Starts share comparison hours over 30 days, so weeks are not fully apart
+  single starts: 106 blocks, -0.058 to +0.192
+  weeks: 46 blocks, -0.049 to +0.174
+  two weeks: 32 blocks, -0.073 to +0.177
+  30 days: 19 blocks, -0.059 to +0.173
+  calendar months: 18 blocks, -0.052 to +0.175
+2. Does one date carry it? Missing share without any one
+  start: +0.057 to +0.086
+  week: +0.046 to +0.086
+  month: +0.046 to +0.089
+3. Each start weighs the same: mean of heard minus expected over mean expected is the planned score; median heard and expected minutes per start 22.5 25.1 ; starts with no whale minute in +1 to +4: 2
+4. Expected share of silent four-hour windows, from the comparison hours of each start
+  expected 3.6 of 106
+5. First half and second half, and the two seasons
+  deployment 1: 54 starts, 21 weeks, heard 1385, expected 1493, missing +0.072 (-0.089 to +0.204)
+  deployment 2: 52 starts, 25 weeks, heard 1232, expected 1315, missing +0.063 (-0.115 to +0.230)
+  July to December: 44 starts, 19 weeks, heard 870, expected 1092, missing +0.203 (+0.005 to +0.355)
+  January to June: 62 starts, 27 weeks, heard 1748, expected 1716, missing -0.018 (-0.163 to +0.101)
+6. Boats that pass and boats that stay (hours +1 to +4 with boat sound)
+  none of the four hours: 32 starts, 24 weeks, heard 782, expected 834, missing +0.062 (-0.214 to +0.310)
+  1 to 3: 45 starts, 30 weeks, heard 1270, expected 1210, missing -0.049 (-0.198 to +0.087)
+  all four: 29 starts, 19 weeks, heard 565, expected 764, missing +0.260 (+0.038 to +0.456)
+7. The rest of the planned table: hours +1 to +4 in which the boat IS still heard (planned minus quiet hours)
+  boat still heard: 74 starts, 38 weeks, heard 1019, expected 1283, missing +0.206 (+0.004 to +0.387)
+  boat no longer heard: 77 starts, 41 weeks, heard 1599, expected 1525, missing -0.048 (-0.232 to +0.117)
+  difference +0.254 (-0.058 to +0.543)
+  made-up starts with nothing planted, same patterns of boat sound:
+   still heard: +0.206 or more in 0.022 of 400 (mean -0.017)
+   still heard minus no longer heard: +0.254 or more in 0.058 of 400 (mean +0.008)
+   all four hours with boat sound: +0.260 or more in 0.040 of 400 (mean +0.001)
+8. The same split with only echosounder, only engine, in the hours still heard
+  echosounder in the hour: 27 starts, 17 weeks, heard 381, expected 562, missing +0.321 (+0.031 to +0.552)
+  engine only in the hour: 56 starts, 31 weeks, heard 638, expected 721, missing +0.116 (-0.212 to +0.334)
+9. The plan does not say whether each comparison hour or each comparison day counts the same. Each day the same:
+  planned: 106 starts, 46 weeks, heard 2618, expected 2806, missing +0.067 (-0.049 to +0.172)

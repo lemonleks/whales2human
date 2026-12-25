@@ -1,0 +1,35 @@
+impulses 0 -35 -35
+impulses 1 0.000000 69.922243
+impulses -1 0.000000 0.812419
+forward 1 0.000000 70.734663
+forward -1 0.000000 0.000000
+normal 1 0.000000 35.367331
+normal -1 0.000000 35.367331
+max scale errors 1E-13 4E-13
+file group n present angle display eligible replay toward back both neither first
+081356 all 471 381 14 381 379 12 366 0 0 1 12
+081356 named 381 381 14 381 379 12 366 0 0 1 12
+085315 all 870 204 3 201 204 3 201 0 0 0 478
+085452 all 331 256 0 256 256 0 255 0 0 1 1343
+085452 named 256 256 0 256 256 0 255 0 0 1 1343
+neither 109 1554
+081356 all rectilinear 12 366
+081356 all equidistant 13 367
+081356 all narrow 11 359
+081356 all wide 13 370
+081356 named rectilinear 12 366
+081356 named equidistant 13 367
+081356 named narrow 11 359
+081356 named wide 13 370
+085315 all rectilinear 3 201
+085315 all equidistant 3 201
+085315 all narrow 1 167
+085315 all wide 4 203
+085452 all rectilinear 0 255
+085452 all equidistant 0 256
+085452 all narrow 0 255
+085452 all wide 0 256
+085452 named rectilinear 0 255
+085452 named equidistant 0 256
+085452 named narrow 0 255
+085452 named wide 0 256

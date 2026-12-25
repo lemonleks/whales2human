@@ -1,0 +1,11 @@
+pause  -0.050 SD per whale, 534 minutes, 1 SD = 4.43
+depth  +0.026 SD per whale, 534 minutes, 1 SD = 30.49
+level  -0.054 SD per whale, 534 minutes, 1 SD = 3.11
+
+After the score, no verdict
+nobody else heard, against somebody          pause +0.017  depth -0.025  level -0.158
+change of the count from the minute before   pause -0.063  depth -0.046  level +0.006
+mean count of two minutes                    pause -0.019  depth +0.078  level -0.084
+without the stage of the hunt                pause -0.028  depth +0.036  level -0.039
+two minutes ahead                            pause +0.010  depth +0.068  level -0.061
+number of pauses instead of their length     pauses -0.055

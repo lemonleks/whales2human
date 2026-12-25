@@ -1,0 +1,143 @@
+Made-up blue whales in the real dates, places, clock times and numbers of names per sighting. 40 runs, ranges from 400 draws, 99 exchanges of names.
+A | B | ...: A is the society of the blue whales. B 'real': read against the real sperm whale result (T-2799), else against made-up sperm whales of society B.
+Command: blue.py worlds BLUE SPERM A B 40 SEED, seed 1 with 'real', else 2.
+
+alone | real | blue days | {'no': 40} | near 0.106 far 0.106 cases 514 dates 134 animals 1963 on two dates 1088 away -0.002 | one sighting 0.101 against 0.101, neighbours 0.132 against 0.131
+alone | real | reading of near days | {'CLEARLY LESS': 40}
+alone | real | reading of one sighting days | {'CLEARLY LESS': 40}
+alone | real | reading of neighbours days | {'CLEARLY LESS': 40}
+alone | real | blue years | {'no': 28, 'undecided': 12} | near 0.030 far 0.027 cases 997 dates 205 animals 1963 on two dates 1088 away +0.003 | one sighting 0.030 against 0.026, neighbours 0.028 against 0.028
+alone | real | reading of near years | {'CLEARLY LESS': 40}
+alone | real | reading of one sighting years | {'CLEARLY LESS': 40}
+alone | real | reading of neighbours years | {'CLEARLY LESS': 40}
+corners | real | blue days | {'no': 15, 'undecided': 23, 'yes': 2} | near 0.178 far 0.120 cases 506 dates 146 animals 2291 on two dates 908 away +0.041 | one sighting 0.179 against 0.122, neighbours 0.193 against 0.130
+corners | real | reading of near days | {'CANNOT TELL': 20, 'CLEARLY LESS': 20}
+corners | real | reading of one sighting days | {'CLEARLY LESS': 17, 'CANNOT TELL': 23}
+corners | real | reading of neighbours days | {'CLEARLY LESS': 17, 'CANNOT TELL': 23}
+corners | real | blue years | {'no': 18, 'undecided': 22} | near 0.038 far 0.030 cases 816 dates 198 animals 2291 on two dates 908 away +0.007 | one sighting 0.038 against 0.030, neighbours 0.036 against 0.029
+corners | real | reading of near years | {'CLEARLY LESS': 40}
+corners | real | reading of one sighting years | {'CLEARLY LESS': 40}
+corners | real | reading of neighbours years | {'CLEARLY LESS': 40}
+corners with regulars | real | blue days | {'undecided': 26, 'no': 13, 'yes': 1} | near 0.152 far 0.102 cases 449 dates 142 animals 2360 on two dates 914 away +0.033 | one sighting 0.155 against 0.102, neighbours 0.157 against 0.110
+corners with regulars | real | reading of near days | {'CANNOT TELL': 12, 'CLEARLY LESS': 28}
+corners with regulars | real | reading of one sighting days | {'CANNOT TELL': 15, 'CLEARLY LESS': 25}
+corners with regulars | real | reading of neighbours days | {'CANNOT TELL': 16, 'CLEARLY LESS': 24}
+corners with regulars | real | blue years | {'undecided': 21, 'no': 19} | near 0.033 far 0.027 cases 801 dates 195 animals 2360 on two dates 914 away +0.005 | one sighting 0.032 against 0.026, neighbours 0.033 against 0.027
+corners with regulars | real | reading of near years | {'CLEARLY LESS': 40}
+corners with regulars | real | reading of one sighting years | {'CLEARLY LESS': 40}
+corners with regulars | real | reading of neighbours years | {'CLEARLY LESS': 40}
+corners for a stay | real | blue days | {'no': 16, 'undecided': 23, 'yes': 1} | near 0.174 far 0.118 cases 500 dates 145 animals 2329 on two dates 945 away +0.040 | one sighting 0.175 against 0.122, neighbours 0.186 against 0.124
+corners for a stay | real | reading of near days | {'CLEARLY LESS': 27, 'CANNOT TELL': 13}
+corners for a stay | real | reading of one sighting days | {'CLEARLY LESS': 26, 'CANNOT TELL': 14}
+corners for a stay | real | reading of neighbours days | {'CLEARLY LESS': 10, 'CANNOT TELL': 30}
+corners for a stay | real | blue years | {'undecided': 18, 'no': 21, 'yes': 1} | near 0.018 far 0.018 cases 770 dates 195 animals 2329 on two dates 945 away -0.000 | one sighting 0.018 against 0.018, neighbours 0.017 against 0.017
+corners for a stay | real | reading of near years | {'CLEARLY LESS': 40}
+corners for a stay | real | reading of one sighting years | {'CLEARLY LESS': 40}
+corners for a stay | real | reading of neighbours years | {'CLEARLY LESS': 40}
+passing threes in corners | real | blue days | {'undecided': 13, 'no': 27} | near 0.095 far 0.080 cases 402 dates 135 animals 2479 on two dates 949 away -0.000 | one sighting 0.097 against 0.080, neighbours 0.102 against 0.088
+passing threes in corners | real | reading of near days | {'CLEARLY LESS': 40}
+passing threes in corners | real | reading of one sighting days | {'CLEARLY LESS': 39, 'CANNOT TELL': 1}
+passing threes in corners | real | reading of neighbours days | {'CLEARLY LESS': 38, 'CANNOT TELL': 2}
+passing threes in corners | real | blue years | {'undecided': 18, 'no': 22} | near 0.017 far 0.017 cases 770 dates 193 animals 2479 on two dates 949 away +0.000 | one sighting 0.017 against 0.016, neighbours 0.017 against 0.018
+passing threes in corners | real | reading of near years | {'CLEARLY LESS': 40}
+passing threes in corners | real | reading of one sighting years | {'CLEARLY LESS': 40}
+passing threes in corners | real | reading of neighbours years | {'CLEARLY LESS': 40}
+pairs of a year | real | blue days | {'yes': 14, 'undecided': 25, 'no': 1} | near 0.197 far 0.103 cases 515 dates 132 animals 2155 on two dates 1143 away +0.087 | one sighting 0.208 against 0.099, neighbours 0.190 against 0.127
+pairs of a year | real | reading of near days | {'CANNOT TELL': 35, 'CLEARLY LESS': 5}
+pairs of a year | real | reading of one sighting days | {'CANNOT TELL': 39, 'CLEARLY LESS': 1}
+pairs of a year | real | reading of neighbours days | {'CANNOT TELL': 26, 'CLEARLY LESS': 14}
+pairs of a year | real | blue years | {'no': 30, 'undecided': 10} | near 0.021 far 0.022 cases 870 dates 201 animals 2155 on two dates 1143 away -0.002 | one sighting 0.021 against 0.023, neighbours 0.022 against 0.022
+pairs of a year | real | reading of near years | {'CLEARLY LESS': 40}
+pairs of a year | real | reading of one sighting years | {'CLEARLY LESS': 40}
+pairs of a year | real | reading of neighbours years | {'CLEARLY LESS': 40}
+pairs of a year in corners | real | blue days | {'undecided': 27, 'no': 12, 'yes': 1} | near 0.180 far 0.121 cases 506 dates 146 animals 2503 on two dates 1027 away +0.043 | one sighting 0.180 against 0.124, neighbours 0.190 against 0.126
+pairs of a year in corners | real | reading of near days | {'CLEARLY LESS': 25, 'CANNOT TELL': 15}
+pairs of a year in corners | real | reading of one sighting days | {'CLEARLY LESS': 21, 'CANNOT TELL': 19}
+pairs of a year in corners | real | reading of neighbours days | {'CANNOT TELL': 27, 'CLEARLY LESS': 13}
+pairs of a year in corners | real | blue years | {'undecided': 28, 'no': 12} | near 0.012 far 0.012 cases 656 dates 184 animals 2503 on two dates 1027 away +0.000 | one sighting 0.013 against 0.012, neighbours 0.010 against 0.011
+pairs of a year in corners | real | reading of near years | {'CLEARLY LESS': 40}
+pairs of a year in corners | real | reading of one sighting years | {'CLEARLY LESS': 40}
+pairs of a year in corners | real | reading of neighbours years | {'CLEARLY LESS': 40}
+pairs | real | blue days | {'yes': 14, 'undecided': 24, 'no': 2} | near 0.197 far 0.103 cases 515 dates 132 animals 1986 on two dates 1065 away +0.087 | one sighting 0.208 against 0.099, neighbours 0.190 against 0.127
+pairs | real | reading of near days | {'CANNOT TELL': 35, 'CLEARLY LESS': 5}
+pairs | real | reading of one sighting days | {'CANNOT TELL': 38, 'CLEARLY LESS': 2}
+pairs | real | reading of neighbours days | {'CANNOT TELL': 26, 'CLEARLY LESS': 14}
+pairs | real | blue years | {'yes': 40} | near 0.176 far 0.026 cases 989 dates 199 animals 1986 on two dates 1065 away +0.150 | one sighting 0.202 against 0.026, neighbours 0.115 against 0.026
+pairs | real | reading of near years | {'AS IN SPERM WHALES': 40}
+pairs | real | reading of one sighting years | {'AS IN SPERM WHALES': 40}
+pairs | real | reading of neighbours years | {'CANNOT TELL': 34, 'AS IN SPERM WHALES': 5, 'CLEARLY LESS': 1}
+groups | real | blue days | {'yes': 40} | near 0.313 far 0.099 cases 585 dates 154 animals 2083 on two dates 825 away +0.198 | one sighting 0.337 against 0.099, neighbours 0.291 against 0.109
+groups | real | reading of near days | {'CANNOT TELL': 5, 'AS IN SPERM WHALES': 35}
+groups | real | reading of one sighting days | {'CANNOT TELL': 5, 'AS IN SPERM WHALES': 35}
+groups | real | reading of neighbours days | {'CANNOT TELL': 30, 'AS IN SPERM WHALES': 10}
+groups | real | blue years | {'yes': 40} | near 0.347 far 0.029 cases 908 dates 190 animals 2083 on two dates 825 away +0.315 | one sighting 0.368 against 0.029, neighbours 0.305 against 0.029
+groups | real | reading of near years | {'AS IN SPERM WHALES': 40}
+groups | real | reading of one sighting years | {'AS IN SPERM WHALES': 40}
+groups | real | reading of neighbours years | {'AS IN SPERM WHALES': 40}
+groups half | real | blue days | {'no': 27, 'undecided': 13} | near 0.145 far 0.110 cases 541 dates 140 animals 2045 on two dates 1140 away +0.032 | one sighting 0.144 against 0.107, neighbours 0.170 against 0.133
+groups half | real | reading of near days | {'CLEARLY LESS': 37, 'CANNOT TELL': 3}
+groups half | real | reading of one sighting days | {'CLEARLY LESS': 32, 'CANNOT TELL': 8}
+groups half | real | reading of neighbours days | {'CLEARLY LESS': 30, 'CANNOT TELL': 10}
+groups half | real | blue years | {'yes': 20, 'no': 1, 'undecided': 18, 'yes, place not excluded': 1} | near 0.042 far 0.021 cases 922 dates 200 animals 2045 on two dates 1140 away +0.020 | one sighting 0.044 against 0.021, neighbours 0.041 against 0.020
+groups half | real | reading of near years | {'CLEARLY LESS': 40}
+groups half | real | reading of one sighting years | {'CLEARLY LESS': 40}
+groups half | real | reading of neighbours years | {'CLEARLY LESS': 39, 'CANNOT TELL': 1}
+groups third | real | blue days | {'no': 32, 'undecided': 8} | near 0.130 far 0.110 cases 535 dates 140 animals 2022 on two dates 1132 away +0.016 | one sighting 0.126 against 0.104, neighbours 0.154 against 0.138
+groups third | real | reading of near days | {'CLEARLY LESS': 40}
+groups third | real | reading of one sighting days | {'CLEARLY LESS': 37, 'CANNOT TELL': 3}
+groups third | real | reading of neighbours days | {'CLEARLY LESS': 36, 'CANNOT TELL': 4}
+groups third | real | blue years | {'undecided': 28, 'no': 11, 'yes': 1} | near 0.033 far 0.024 cases 946 dates 204 animals 2022 on two dates 1132 away +0.009 | one sighting 0.033 against 0.025, neighbours 0.034 against 0.023
+groups third | real | reading of near years | {'CLEARLY LESS': 40}
+groups third | real | reading of one sighting years | {'CLEARLY LESS': 40}
+groups third | real | reading of neighbours years | {'CLEARLY LESS': 39, 'CANNOT TELL': 1}
+groups | groups | sperm days | {'yes': 40} | near 0.191 far 0.049 cases 290 dates 147 animals 2362 on two dates 691 away +0.126
+groups | groups | sperm years | {'yes': 40} | near 0.224 far 0.007 cases 426 dates 159 animals 2362 on two dates 691 away +0.221
+groups | groups | blue days | {'yes': 40} | near 0.316 far 0.095 cases 581 dates 152 animals 2049 on two dates 824 away +0.211 | one sighting 0.340 against 0.093, neighbours 0.292 against 0.107
+groups | groups | reading of near days | {'AS IN SPERM WHALES': 40}
+groups | groups | reading of one sighting days | {'AS IN SPERM WHALES': 39, 'CANNOT TELL': 1}
+groups | groups | reading of neighbours days | {'AS IN SPERM WHALES': 32, 'CANNOT TELL': 8}
+groups | groups | blue years | {'yes': 40} | near 0.339 far 0.027 cases 930 dates 195 animals 2049 on two dates 824 away +0.311 | one sighting 0.362 against 0.027, neighbours 0.298 against 0.026
+groups | groups | reading of near years | {'AS IN SPERM WHALES': 40}
+groups | groups | reading of one sighting years | {'AS IN SPERM WHALES': 40}
+groups | groups | reading of neighbours years | {'AS IN SPERM WHALES': 39, 'CANNOT TELL': 1}
+groups half | groups half | sperm days | {'undecided': 30, 'no': 6, 'yes': 1, 'yes, place not excluded': 3} | near 0.078 far 0.055 cases 278 dates 148 animals 2128 on two dates 989 away +0.019
+groups half | groups half | sperm years | {'yes': 12, 'yes, place not excluded': 2, 'undecided': 26} | near 0.019 far 0.003 cases 432 dates 188 animals 2128 on two dates 989 away +0.015
+groups half | groups half | blue days | {'undecided': 14, 'no': 26} | near 0.144 far 0.111 cases 549 dates 143 animals 2040 on two dates 1139 away +0.028 | one sighting 0.146 against 0.108, neighbours 0.164 against 0.133
+groups half | groups half | reading of near days | {'CANNOT TELL': 37, 'AS IN SPERM WHALES': 3}
+groups half | groups half | reading of one sighting days | {'CANNOT TELL': 38, 'AS IN SPERM WHALES': 2}
+groups half | groups half | reading of neighbours days | {'CANNOT TELL': 38, 'AS IN SPERM WHALES': 2}
+groups half | groups half | blue years | {'yes': 16, 'undecided': 21, 'yes, place not excluded': 2, 'no': 1} | near 0.041 far 0.021 cases 924 dates 201 animals 2040 on two dates 1139 away +0.020 | one sighting 0.043 against 0.021, neighbours 0.040 against 0.021
+groups half | groups half | reading of near years | {'CANNOT TELL': 33, 'AS IN SPERM WHALES': 7}
+groups half | groups half | reading of one sighting years | {'CANNOT TELL': 37, 'AS IN SPERM WHALES': 3}
+groups half | groups half | reading of neighbours years | {'CANNOT TELL': 35, 'AS IN SPERM WHALES': 4, 'CLEARLY LESS': 1}
+groups third | groups third | sperm days | {'undecided': 28, 'no': 12} | near 0.058 far 0.050 cases 266 dates 142 animals 2155 on two dates 978 away +0.005
+groups third | groups third | sperm years | {'undecided': 39, 'yes': 1} | near 0.011 far 0.004 cases 442 dates 193 animals 2155 on two dates 978 away +0.007
+groups third | groups third | blue days | {'no': 33, 'undecided': 7} | near 0.130 far 0.109 cases 535 dates 139 animals 2021 on two dates 1127 away +0.015 | one sighting 0.129 against 0.105, neighbours 0.152 against 0.134
+groups third | groups third | reading of near days | {'CANNOT TELL': 36, 'AS IN SPERM WHALES': 4}
+groups third | groups third | reading of one sighting days | {'CANNOT TELL': 36, 'AS IN SPERM WHALES': 4}
+groups third | groups third | reading of neighbours days | {'CANNOT TELL': 35, 'AS IN SPERM WHALES': 4, 'CLEARLY LESS': 1}
+groups third | groups third | blue years | {'undecided': 25, 'no': 12, 'yes': 3} | near 0.031 far 0.023 cases 943 dates 203 animals 2021 on two dates 1127 away +0.008 | one sighting 0.033 against 0.023, neighbours 0.030 against 0.023
+groups third | groups third | reading of near years | {'CANNOT TELL': 38, 'AS IN SPERM WHALES': 2}
+groups third | groups third | reading of one sighting years | {'CANNOT TELL': 38, 'AS IN SPERM WHALES': 2}
+groups third | groups third | reading of neighbours years | {'CANNOT TELL': 40}
+
+The test of company alone, 100 runs. Command: blue.py company BLUE 100 A ... The plan uses the 99% range.
+
+corners | days | own sighting less neighbours: mean +0.016, spread 0.029 | range above zero, of 100 runs: {'97.5%': 3, '99.0%': 3, '99.5%': 2}
+corners | years | own sighting less neighbours: mean -0.001, spread 0.013 | range above zero, of 100 runs: {'97.5%': 1, '99.0%': 1, '99.5%': 0}
+corners with regulars | days | own sighting less neighbours: mean +0.013, spread 0.028 | range above zero, of 100 runs: {'97.5%': 4, '99.0%': 0, '99.5%': 0}
+corners with regulars | years | own sighting less neighbours: mean +0.002, spread 0.009 | range above zero, of 100 runs: {'97.5%': 1, '99.0%': 0, '99.5%': 0}
+corners for a stay | days | own sighting less neighbours: mean +0.014, spread 0.028 | range above zero, of 100 runs: {'97.5%': 3, '99.0%': 2, '99.5%': 3}
+corners for a stay | years | own sighting less neighbours: mean +0.000, spread 0.008 | range above zero, of 100 runs: {'97.5%': 2, '99.0%': 1, '99.5%': 1}
+alone | days | own sighting less neighbours: mean -0.002, spread 0.027 | range above zero, of 100 runs: {'97.5%': 1, '99.0%': 1, '99.5%': 0}
+alone | years | own sighting less neighbours: mean +0.001, spread 0.009 | range above zero, of 100 runs: {'97.5%': 1, '99.0%': 1, '99.5%': 0}
+pairs of a year | days | own sighting less neighbours: mean +0.064, spread 0.031 | range above zero, of 100 runs: {'97.5%': 35, '99.0%': 21, '99.5%': 19}
+pairs of a year | years | own sighting less neighbours: mean -0.002, spread 0.009 | range above zero, of 100 runs: {'97.5%': 0, '99.0%': 0, '99.5%': 0}
+pairs of a year in corners | days | own sighting less neighbours: mean +0.020, spread 0.028 | range above zero, of 100 runs: {'97.5%': 6, '99.0%': 1, '99.5%': 2}
+pairs of a year in corners | years | own sighting less neighbours: mean +0.000, spread 0.008 | range above zero, of 100 runs: {'97.5%': 2, '99.0%': 0, '99.5%': 0}
+pairs | days | own sighting less neighbours: mean +0.064, spread 0.031 | range above zero, of 100 runs: {'97.5%': 34, '99.0%': 23, '99.5%': 15}
+pairs | years | own sighting less neighbours: mean +0.094, spread 0.024 | range above zero, of 100 runs: {'97.5%': 93, '99.0%': 87, '99.5%': 79}
+groups | days | own sighting less neighbours: mean +0.086, spread 0.037 | range above zero, of 100 runs: {'97.5%': 49, '99.0%': 32, '99.5%': 22}
+groups | years | own sighting less neighbours: mean +0.104, spread 0.020 | range above zero, of 100 runs: {'97.5%': 95, '99.0%': 88, '99.5%': 78}
+groups half | days | own sighting less neighbours: mean +0.027, spread 0.029 | range above zero, of 100 runs: {'97.5%': 5, '99.0%': 2, '99.5%': 1}
+groups half | years | own sighting less neighbours: mean +0.010, spread 0.013 | range above zero, of 100 runs: {'97.5%': 7, '99.0%': 4, '99.5%': 2}

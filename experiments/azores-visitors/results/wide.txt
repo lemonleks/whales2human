@@ -1,0 +1,8 @@
+expected numbers raised by 3.5%, as planned
+  comparison days 7 to 30 days away: 160 arrivals, missing +0.086 (+0.018, +0.156), mirror +0.002, after minus mirror 5% point +0.008, without one place or year at least +0.063, without days with the visitor +0.109: the rule would read 'no change by a fifth'
+  comparison days 7 to 45 days away: 173 arrivals, missing +0.105 (+0.029, +0.186), mirror -0.003, after minus mirror 5% point +0.030, without one place or year at least +0.079, without days with the visitor +0.122: the rule would read 'fewer'
+  comparison days 7 to 60 days away: 173 arrivals, missing +0.107 (+0.031, +0.184), mirror +0.005, after minus mirror 5% point +0.025, without one place or year at least +0.078, without days with the visitor +0.124: the rule would read 'fewer'
+not raised
+  comparison days 7 to 30 days away: 160 arrivals, missing +0.054 (-0.016, +0.126), mirror -0.033, after minus mirror 5% point +0.008, without one place or year at least +0.030, without days with the visitor +0.078: the rule would read 'no change by a fifth'
+  comparison days 7 to 45 days away: 173 arrivals, missing +0.074 (-0.005, +0.158), mirror -0.038, after minus mirror 5% point +0.031, without one place or year at least +0.047, without days with the visitor +0.091: the rule would read 'no change by a fifth'
+  comparison days 7 to 60 days away: 173 arrivals, missing +0.075 (-0.003, +0.156), mirror -0.030, after minus mirror 5% point +0.026, without one place or year at least +0.046, without days with the visitor +0.093: the rule would read 'no change by a fifth'

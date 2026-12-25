@@ -1,0 +1,39 @@
+ship-days with an unnamed whale and no sperm whale 13255
+
+1. WEATHER: does the other ship meet anything else more often on such days?
+sperm, then sperm, 0-200 km                  pairs  291110  met   1235  expected   908.4  lift  1.36  (1.20 to 1.54)
+sperm, then another kind, 0-200 km           pairs  291110  met    159  expected   151.6  lift  1.05  (0.82 to 1.33)
+sperm, then an unnamed whale, 0-200 km       pairs  291110  met    389  expected   310.6  lift  1.25  (1.01 to 1.55)
+another kind, then sperm, 0-200 km           pairs  291110  met    163  expected   172.6  lift  0.94  (0.70 to 1.28)
+   sperm against anything else (named or not): 1.18, ratio 1.15 (0.95 to 1.41)
+
+2. ONE SPOT: far excess less the 8% of the near excess that position errors would carry there
+   +0.20 (+0.00 to +0.39)
+
+3. SHIPS IN COMPANY: without pairs of ships within 100 km of each other on 3 or more days in any 11
+   pairs of ships left out 2495 of 4601
+no company, near                             pairs    7143  met      8  expected     9.0  lift  0.89  (0.32 to 2.43)
+no company, far                              pairs   21002  met     12  expected    24.3  lift  0.49  (0.24 to 1.00)
+
+4. OTHER COMPARISON DAYS: 8 to 14 days off
+over 8-14 days off, near                     pairs   89101  met    502  expected   326.9  lift  1.54  (1.29 to 1.82)
+over 8-14 days off, far                      pairs   93105  met    334  expected   273.5  lift  1.22  (0.99 to 1.51)
+
+5. LEAVE ONE OUT
+   near, one ground left out: lowest lift 1.4 (lower limit 1.19), highest 1.58; biggest shares of joint meetings: [('-10..10N -120..-90E', 156), ('10..30N 150..180E', 85), ('-10..10N -90..-60E', 49), ('30..50N 150..180E', 38)] without the lowest: 403
+   near, one year left out: lowest lift 1.38 (lower limit 1.16), highest 1.46; biggest shares of joint meetings: [(1833, 72), (1832, 69), (1842, 49), (1841, 46)] without the lowest: 1833
+   near: ships with a joint meeting 123, largest share of one ship 0.05, dates 276
+   far, one ground left out: lowest lift 1.16 (lower limit 0.96), highest 1.34; biggest shares of joint meetings: [('-10..10N -120..-90E', 91), ('30..50N 150..180E', 83), ('10..30N 150..180E', 56), ('-10..10N -150..-120E', 19)] without the lowest: 611
+   far, one year left out: lowest lift 1.18 (lower limit 1.0), highest 1.25; biggest shares of joint meetings: [(1832, 48), (1833, 42), (1841, 40), (1842, 37)] without the lowest: 1835
+   far: ships with a joint meeting 113, largest share of one ship 0.05, dates 210
+
+6. BOTH SHIPS MEET NOTHING AT ALL
+nothing, then nothing, near                  pairs   92134  met  56859  expected 54611.3  lift  1.04  (1.03 to 1.05)
+nothing, then nothing, far                   pairs  100063  met  65898  expected 64370.3  lift  1.02  (1.01 to 1.03)
+
+7. NO DISTANCE CUT: 0-200 km by days apart, over 20-40 days off
+0-0 days, 0-200 km                           pairs   98468  met    477  expected   301.4  lift  1.58  (1.38 to 1.81)
+1-1 days, 0-200 km                           pairs  192642  met    758  expected   607.1  lift  1.25  (1.10 to 1.41)
+2-3 days, 0-200 km                           pairs  369083  met   1322  expected  1149.7  lift  1.15  (1.02 to 1.30)
+4-7 days, 0-200 km                           pairs  706822  met   2508  expected  2396.3  lift  1.05  (0.96 to 1.14)
+8-14 days, 0-200 km                          pairs 1159915  met   4201  expected  4252.1  lift  0.99  (0.91 to 1.07)

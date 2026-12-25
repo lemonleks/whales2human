@@ -1,0 +1,3 @@
+pause  -0.050  leave-one-out with t: -0.153 to +0.053  | planted 0.15 lies inside: planned interval 85%, leave-one-out 92%; wrongly 'smaller': 8%, 4%
+depth  +0.026  leave-one-out with t: -0.044 to +0.097  | planted 0.15 lies inside: planned interval 87%, leave-one-out 96%; wrongly 'smaller': 6%, 2%
+level  -0.054  leave-one-out with t: -0.188 to +0.080  | planted 0.15 lies inside: planned interval 83%, leave-one-out 94%; wrongly 'smaller': 9%, 4%

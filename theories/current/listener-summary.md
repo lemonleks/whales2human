@@ -12,7 +12,7 @@
 
 | The other whale … | Does the listener … | Best answer so far | Page |
 | --- | --- | --- | --- |
-| **makes a coda** | leave the surface? | **Open.** Whales rarely left within a minute of a coda (planned, p = .023, own codas included). For other whales' codas alone, with the listener silent, it is not shown (p = .15 to .27). A later count gave 0 of 18 rests against 4.4, but the quiet begins minutes earlier. Among alike moments little is left to explain. Two repeats did not pass: one had too few codas, one, on the whales' own codas only, gave p = .08 | [T-1577](next-move.md), [T-1606](../failed/silence-before-leaving.md), [T-1593](../failed/next-move-again.md), [T-2139](../failed/coda-then-stays.md) |
+| **makes a coda** | leave the surface? | **Open.** Whales rarely left within a minute of a coda (planned, p = .023, own codas included). For other whales' codas alone, with the listener silent, it is not shown (p = .15 to .27). A later count gave 0 of 18 rests against 4.4, but the quiet begins minutes earlier. Among alike moments little is left to explain. Two repeats did not pass: one had too few codas, one, on the whales' own codas only, gave p = .08. In T-1577, 457 ticks already under water depend on how the dive ends. Issuing from prior observations gives no stable gain for deep departures | [T-2863](dive-risk.md), [T-1577](next-move.md), [T-1606](../failed/silence-before-leaving.md), [T-1593](../failed/next-move-again.md), [T-2139](../failed/coda-then-stays.md) |
 | | turn less? | **Open.** Slightly less 2 to 4 s after a call, but a similar dip comes before it, and a test inside single exchanges failed. With a sensor fault repaired one of the two passes became inconclusive | [stillness](stillness.md), [T-551](../failed/turn-timing.md) |
 | | move suddenly? | No sign. 0.348 after, 0.361 before, 391 codas. A startle after 30 in 100 would have been found | [T-286](../failed/sudden-move.md), [T-2374](nod-control.md) |
 | | swim harder? | No rise seen, 154 calls. After a silence undecided | [new tags](../failed/other-voice-strokes.md), [T-1493](woken.md) |
@@ -44,6 +44,8 @@ Most near companions hunt in the same minutes (+.39, [T-1351](hunt-together.md))
 | Whales feed less during sonar and killer whale sounds, p = 0.0006, 13 of 31 exposures scored ([matched moments](../failed/partner-strokes.md)) | Known sonar effects in three sets of whales: 0.93 times the expected buzz minutes, a range up to 1.02, with all 97 observable starts scored ([rate over time](../failed/continuous-pos-control.md)) |
 | A planted startle after 30 of 100 remarks of people, in 87% ([sudden move](nod-control.md)) | People who nod: found in only 1% of samples ([the same test](nod-control.md)) and in 6 of 100 ([alike moves](alike-control.md)) |
 | A planted 40° turn after codas with a slow opening ([turn](injected-response.md)) | A planted 20° turn after every such coda: found in 0 of 200 ([the same test](injected-response.md)) |
+
+**A control where hearing is certain.** *Added 25 December 2026 in [#2814](https://github.com/DenisSergeevitch/whales2human/pull/2814):* for hunting beaked whales the companions were counted on the listener's own tag. One more of them foretells less than 0.15 SD of change in the listener's depth in the next minute. For its pauses that holds only just, and its click level is undecided ([T-2814](../failed/heard-company.md)).
 
 ## These are not hundreds of separate answers
 

@@ -1,0 +1,493 @@
+{
+  "clip_counts": {
+    "sw143a_Coda_3": 5,
+    "sw143a_Coda_5": 2,
+    "sw143a_Coda_7": 4,
+    "sw143a_Coda_8": 3
+  },
+  "clip_delta": {
+    "sw143a_Coda_3": -0.0636720366853524,
+    "sw143a_Coda_5": 0.0,
+    "sw143a_Coda_7": 0.0,
+    "sw143a_Coda_8": 0.0
+  },
+  "clip_raw": {
+    "sw143a_Coda_3": -1.451415906790261,
+    "sw143a_Coda_5": 0.09174685980339703,
+    "sw143a_Coda_7": -0.059326235303075237,
+    "sw143a_Coda_8": 1.5653129374164283
+  },
+  "clips": [
+    "sw143a_Coda_3",
+    "sw143a_Coda_5",
+    "sw143a_Coda_7",
+    "sw143a_Coda_8"
+  ],
+  "dates": [
+    "2018-05-23"
+  ],
+  "deletions": {
+    "sw143a_Coda_3": 0.0,
+    "sw143a_Coda_5": -0.0212240122284508,
+    "sw143a_Coda_7": -0.0212240122284508,
+    "sw143a_Coda_8": -0.0212240122284508
+  },
+  "delta": -0.0159180091713381,
+  "dual_credit_screen": {
+    "cross_tag_comparisons": 1307,
+    "flagged_rows": 18
+  },
+  "effect_threshold": 1.0,
+  "funnels": {
+    "sw143a_Coda_1": {
+      "annotations": 8,
+      "valid_levels": 8
+    },
+    "sw143a_Coda_2": {
+      "annotations": 18,
+      "focal_triples": 2,
+      "insufficient_decoys": 1,
+      "overlap_or_tied_boundary": 1,
+      "skipped_intervening": 0,
+      "valid_levels": 18
+    },
+    "sw143a_Coda_3": {
+      "annotations": 25,
+      "focal_triples": 6,
+      "overlap_or_tied_boundary": 1,
+      "scored": 5,
+      "skipped_intervening": 0,
+      "valid_levels": 25
+    },
+    "sw143a_Coda_4": {
+      "annotations": 6,
+      "focal_triples": 2,
+      "insufficient_decoys": 1,
+      "overlap_or_tied_boundary": 1,
+      "skipped_intervening": 0,
+      "valid_levels": 6
+    },
+    "sw143a_Coda_5": {
+      "annotations": 15,
+      "focal_triples": 2,
+      "scored": 2,
+      "skipped_intervening": 0,
+      "valid_levels": 15
+    },
+    "sw143a_Coda_6": {
+      "annotations": 9,
+      "valid_levels": 9
+    },
+    "sw143a_Coda_7": {
+      "annotations": 54,
+      "focal_triples": 14,
+      "insufficient_decoys": 3,
+      "overlap_or_tied_boundary": 7,
+      "scored": 4,
+      "skipped_intervening": 0,
+      "valid_levels": 54
+    },
+    "sw143a_Coda_8": {
+      "annotations": 32,
+      "focal_triples": 10,
+      "overlap_or_tied_boundary": 7,
+      "scored": 3,
+      "skipped_intervening": 0,
+      "valid_levels": 32
+    },
+    "sw143a_Coda_9": {
+      "annotations": 5,
+      "valid_levels": 5
+    }
+  },
+  "largest_negative": [
+    {
+      "clip": "sw143a_Coda_3",
+      "delta": -0.318360183426762,
+      "rows": [
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "clip": "sw143a_Coda_3",
+      "delta": 0.0,
+      "rows": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "clip": "sw143a_Coda_3",
+      "delta": 0.0,
+      "rows": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "clip": "sw143a_Coda_3",
+      "delta": 0.0,
+      "rows": [
+        14,
+        13,
+        15
+      ]
+    },
+    {
+      "clip": "sw143a_Coda_3",
+      "delta": 0.0,
+      "rows": [
+        15,
+        16,
+        17
+      ]
+    }
+  ],
+  "largest_positive": [
+    {
+      "clip": "sw143a_Coda_3",
+      "delta": 0.0,
+      "rows": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "clip": "sw143a_Coda_3",
+      "delta": 0.0,
+      "rows": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "clip": "sw143a_Coda_3",
+      "delta": 0.0,
+      "rows": [
+        14,
+        13,
+        15
+      ]
+    },
+    {
+      "clip": "sw143a_Coda_3",
+      "delta": 0.0,
+      "rows": [
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "clip": "sw143a_Coda_5",
+      "delta": 0.0,
+      "rows": [
+        2,
+        5,
+        4
+      ]
+    }
+  ],
+  "measurement": "level",
+  "measurement_funnels": {
+    "sw140a_Coda_15": {
+      "clipped_or_short_peak": 24,
+      "overlap_click": 12,
+      "usable_peak_clicks": 75,
+      "usable_tail_clicks": 99
+    },
+    "sw140a_Coda_16": {
+      "clipped_or_short_peak": 27,
+      "usable_peak_clicks": 91,
+      "usable_tail_clicks": 118
+    },
+    "sw140a_Coda_2": {
+      "clipped_or_short_peak": 53,
+      "overlap_click": 10,
+      "usable_peak_clicks": 97,
+      "usable_tail_clicks": 150
+    },
+    "sw140a_Coda_3": {
+      "clipped_or_short_peak": 14,
+      "overlap_click": 2,
+      "usable_peak_clicks": 64,
+      "usable_tail_clicks": 78
+    },
+    "sw140b_Coda_11": {
+      "clipped_or_short_peak": 18,
+      "overlap_click": 14,
+      "usable_peak_clicks": 184,
+      "usable_tail_clicks": 202
+    },
+    "sw140b_Coda_12": {
+      "clipped_or_short_peak": 25,
+      "overlap_click": 2,
+      "usable_peak_clicks": 94,
+      "usable_tail_clicks": 119
+    },
+    "sw140b_Coda_13": {
+      "clipped_or_short_peak": 2,
+      "overlap_click": 14,
+      "usable_peak_clicks": 107,
+      "usable_tail_clicks": 109
+    },
+    "sw140b_Coda_14": {
+      "clipped_or_short_peak": 3,
+      "usable_peak_clicks": 37,
+      "usable_tail_clicks": 40
+    },
+    "sw140b_Coda_25": {
+      "clipped_or_short_peak": 88,
+      "coda_without_two_tails": 1,
+      "overlap_click": 25,
+      "usable_peak_clicks": 367,
+      "usable_tail_clicks": 455
+    },
+    "sw143a_Coda_1": {
+      "clipped_or_short_peak": 31,
+      "usable_peak_clicks": 9,
+      "usable_tail_clicks": 40
+    },
+    "sw143a_Coda_2": {
+      "clipped_or_short_peak": 63,
+      "usable_peak_clicks": 30,
+      "usable_tail_clicks": 93
+    },
+    "sw143a_Coda_3": {
+      "clipped_or_short_peak": 91,
+      "usable_peak_clicks": 52,
+      "usable_tail_clicks": 143
+    },
+    "sw143a_Coda_4": {
+      "clipped_or_short_peak": 28,
+      "usable_peak_clicks": 30,
+      "usable_tail_clicks": 58
+    },
+    "sw143a_Coda_5": {
+      "clipped_or_short_peak": 44,
+      "usable_peak_clicks": 30,
+      "usable_tail_clicks": 74
+    },
+    "sw143a_Coda_6": {
+      "clipped_or_short_peak": 15,
+      "usable_peak_clicks": 32,
+      "usable_tail_clicks": 47
+    },
+    "sw143a_Coda_7": {
+      "clipped_or_short_peak": 78,
+      "usable_peak_clicks": 233,
+      "usable_tail_clicks": 311
+    },
+    "sw143a_Coda_8": {
+      "clipped_or_short_peak": 81,
+      "usable_peak_clicks": 78,
+      "usable_tail_clicks": 159
+    },
+    "sw143a_Coda_9": {
+      "clipped_or_short_peak": 10,
+      "usable_peak_clicks": 18,
+      "usable_tail_clicks": 28
+    }
+  },
+  "outcomes": {
+    "actual_negative": 6,
+    "actual_positive": 8,
+    "actual_zero": 0,
+    "delta_negative": 1,
+    "delta_positive": 0,
+    "delta_zero": 13
+  },
+  "peak_sensitivity": {
+    "clip_counts": {
+      "sw143a_Coda_7": 2,
+      "sw143a_Coda_8": 1
+    },
+    "clip_delta": {
+      "sw143a_Coda_7": 0.0,
+      "sw143a_Coda_8": 0.0
+    },
+    "clip_raw": {
+      "sw143a_Coda_7": -1.7166203489135672,
+      "sw143a_Coda_8": 0.7405373142281668
+    },
+    "clips": [
+      "sw143a_Coda_7",
+      "sw143a_Coda_8"
+    ],
+    "dates": [
+      "2018-05-23"
+    ],
+    "deletions": {
+      "sw143a_Coda_7": 0.0,
+      "sw143a_Coda_8": 0.0
+    },
+    "delta": 0.0,
+    "dual_credit_screen": {
+      "cross_tag_comparisons": 1307,
+      "flagged_rows": 18
+    },
+    "effect_threshold": 1.0,
+    "funnels": {
+      "sw143a_Coda_1": {
+        "annotations": 8,
+        "valid_levels": 2
+      },
+      "sw143a_Coda_2": {
+        "annotations": 18,
+        "valid_levels": 6
+      },
+      "sw143a_Coda_3": {
+        "annotations": 25,
+        "valid_levels": 12
+      },
+      "sw143a_Coda_4": {
+        "annotations": 6,
+        "valid_levels": 4
+      },
+      "sw143a_Coda_5": {
+        "annotations": 15,
+        "valid_levels": 6
+      },
+      "sw143a_Coda_6": {
+        "annotations": 9,
+        "valid_levels": 8
+      },
+      "sw143a_Coda_7": {
+        "annotations": 54,
+        "focal_triples": 6,
+        "insufficient_decoys": 1,
+        "overlap_or_tied_boundary": 3,
+        "scored": 2,
+        "skipped_intervening": 1,
+        "valid_levels": 43
+      },
+      "sw143a_Coda_8": {
+        "annotations": 32,
+        "focal_triples": 1,
+        "scored": 1,
+        "skipped_intervening": 1,
+        "valid_levels": 17
+      },
+      "sw143a_Coda_9": {
+        "annotations": 5,
+        "valid_levels": 4
+      }
+    },
+    "largest_negative": [
+      {
+        "clip": "sw143a_Coda_7",
+        "delta": 0.0,
+        "rows": [
+          18,
+          20,
+          19
+        ]
+      },
+      {
+        "clip": "sw143a_Coda_7",
+        "delta": 0.0,
+        "rows": [
+          26,
+          28,
+          29
+        ]
+      },
+      {
+        "clip": "sw143a_Coda_8",
+        "delta": 0.0,
+        "rows": [
+          22,
+          24,
+          25
+        ]
+      }
+    ],
+    "largest_positive": [
+      {
+        "clip": "sw143a_Coda_7",
+        "delta": 0.0,
+        "rows": [
+          18,
+          20,
+          19
+        ]
+      },
+      {
+        "clip": "sw143a_Coda_7",
+        "delta": 0.0,
+        "rows": [
+          26,
+          28,
+          29
+        ]
+      },
+      {
+        "clip": "sw143a_Coda_8",
+        "delta": 0.0,
+        "rows": [
+          22,
+          24,
+          25
+        ]
+      }
+    ],
+    "measurement": "peak",
+    "outcomes": {
+      "actual_negative": 2,
+      "actual_positive": 1,
+      "actual_zero": 0,
+      "delta_negative": 0,
+      "delta_positive": 0,
+      "delta_zero": 3
+    },
+    "raw": -0.4880415173427002,
+    "sequences": 3,
+    "split": "later"
+  },
+  "raw": 0.03657941378162227,
+  "reverse_control": {
+    "clip_counts": {
+      "sw143a_Coda_3": 5,
+      "sw143a_Coda_5": 2,
+      "sw143a_Coda_7": 4,
+      "sw143a_Coda_8": 3
+    },
+    "clip_delta": {
+      "sw143a_Coda_3": 0.0636720366853524,
+      "sw143a_Coda_5": 0.0,
+      "sw143a_Coda_7": 0.0,
+      "sw143a_Coda_8": 0.0
+    },
+    "clip_raw": {
+      "sw143a_Coda_3": 1.451415906790261,
+      "sw143a_Coda_5": -0.09174685980339703,
+      "sw143a_Coda_7": 0.059326235303075237,
+      "sw143a_Coda_8": -1.5653129374164283
+    },
+    "clips": [
+      "sw143a_Coda_3",
+      "sw143a_Coda_5",
+      "sw143a_Coda_7",
+      "sw143a_Coda_8"
+    ],
+    "dates": [
+      "2018-05-23"
+    ],
+    "deletions": {
+      "sw143a_Coda_3": 0.0,
+      "sw143a_Coda_5": 0.0212240122284508,
+      "sw143a_Coda_7": 0.0212240122284508,
+      "sw143a_Coda_8": 0.0212240122284508
+    },
+    "delta": 0.0159180091713381,
+    "raw": -0.03657941378162227
+  },
+  "sequences": 14,
+  "split": "later"
+}

@@ -6,6 +6,8 @@
 
 The [other-voyage sighting comparison](../../experiments/whaler-nearby-sightings/README.md) found a near-zero short-term association after recorded strikes. It uses the same logbooks and considers possible local displacement through reports from nearby vessels. [#2425](https://github.com/DenisSergeevitch/whales2human/pull/2425)
 
+The same logs were later used to ask [how often two ships met sperm whales on the same day](gathering-width.md). That is about where whales were, not about how well they escaped. [#2778](https://github.com/DenisSergeevitch/whales2human/pull/2778)
+
 A second published hint of learning from map and dates alone, sperm whales robbing fishing lines off Alaska, was tested on 13 later years in [T-2624](line-robbing-spread.md). The shift lasts, only just, and learning is not shown there either.
 
 ## The question

@@ -1,0 +1,44 @@
+trips: MONICET 8455, Futurismo 4219; MONICET trips of the firm Futurismo 325, doubles 300
+left out for two dates or places 41; days with trips {'Sao Miguel': 2992, 'Pico and Faial': 1051, 'Terceira': 364}
+pilot or false killer whales, after            arrivals 160 expected  290.9 seen 266 missing +0.086 (+0.017, +0.152)
+    {'arrivals': 263, 'no sperm whale before': 56, 'no trip after': 6, 'no trip before': 19, 'scored': 160, 'under 5 comparison days': 22}
+    by place {'Pico and Faial': 48, 'Sao Miguel': 104, 'Terceira': 8} months 65 days looked at 418
+  mirror, before                               arrivals 155 expected  274.3 seen 274 missing +0.001 (-0.066, +0.063)
+    {'arrivals': 263, 'no sperm whale before': 59, 'no trip after': 11, 'no trip before': 18, 'scored': 155, 'under 5 comparison days': 20}
+    after minus mirror +0.085 (90% +0.010, +0.167)
+    without one place or year +0.063 to +0.113
+  visitor days not counted                     arrivals 146 expected  227.3 seen 202 missing +0.111 (+0.039, +0.186)
+  without the 3.5% zero point                  arrivals 160 expected  281.0 seen 266 missing +0.054 (-0.017, +0.122)
+pilot whales alone                             arrivals 132 expected  250.3 seen 238 missing +0.049 (-0.032, +0.133)
+false killer whales alone                      arrivals  65 expected  118.7 seen 111 missing +0.065 (-0.037, +0.174)
+last days of visits, before them (first version) arrivals 150 expected  285.0 seen 288 missing -0.010 (-0.088, +0.061)
+Risso's dolphins, after                        arrivals  77 expected  118.6 seen 126 missing -0.062 (-0.184, +0.046)
+    {'arrivals': 346, 'no sperm whale before': 103, 'no trip after': 7, 'no trip before': 76, 'scored': 77, 'under 5 comparison days': 83}
+  mirror, before                               arrivals  91 expected  116.5 seen 128 missing -0.098 (-0.230, +0.029)
+    main visitors minus Risso's +0.148 (90% +0.043, +0.261)
+striped dolphins, after                        arrivals  87 expected  146.5 seen 145 missing +0.010 (-0.131, +0.134)
+fin, blue or sei whales, after                 arrivals  66 expected  115.8 seen 107 missing +0.076 (-0.014, +0.170)
+
+ADDED AFTER THE SCORE WAS KNOWN
+last trip numbers not joined (plan as written) arrivals 160 expected  290.9 seen 266 missing +0.085 (+0.017, +0.152)
+main minus Risso's, before the arrival         +0.099 (90% -0.010, +0.208)
+main minus Risso's, after less before          +0.048 (90% -0.081, +0.192)
+main minus fin, blue or sei whales, after      +0.010 (90% -0.087, +0.108)
+
+THE ZERO POINT (added after the score was known)
+  pilot or false killer whales after  any   sets of  145  mean missing -0.033 sd 0.039; real +0.054, less the mean +0.087; as far from the mean, either side 0.023; 95% range leaves out 0 in 0.12
+  pilot or false killer whales after  alike sets of  149  mean missing -0.015 sd 0.036; real +0.054, less the mean +0.068; as far from the mean, either side 0.054; 95% range leaves out 0 in 0.02
+  pilot or false killer whales mirror any   sets of  152  mean missing -0.023 sd 0.040; real -0.034, less the mean -0.011; as far from the mean, either side 0.794; 95% range leaves out 0 in 0.06
+  pilot or false killer whales mirror alike sets of  144  mean missing -0.013 sd 0.036; real -0.034, less the mean -0.021; as far from the mean, either side 0.559; 95% range leaves out 0 in 0.03
+  Risso's dolphins             after  any   sets of   58  mean missing -0.053 sd 0.063; real -0.099, less the mean -0.046; as far from the mean, either side 0.467; 95% range leaves out 0 in 0.11
+  Risso's dolphins             after  alike sets of   57  mean missing -0.047 sd 0.054; real -0.099, less the mean -0.052; as far from the mean, either side 0.325; 95% range leaves out 0 in 0.02
+  Risso's dolphins             mirror any   sets of   66  mean missing +0.009 sd 0.065; real -0.137, less the mean -0.146; as far from the mean, either side 0.022; 95% range leaves out 0 in 0.02
+  Risso's dolphins             mirror alike sets of   66  mean missing -0.028 sd 0.052; real -0.137, less the mean -0.108; as far from the mean, either side 0.035; 95% range leaves out 0 in 0.05
+  striped dolphins             after  any   sets of   86  mean missing -0.057 sd 0.052; real -0.024, less the mean +0.033; as far from the mean, either side 0.535; 95% range leaves out 0 in 0.12
+  striped dolphins             after  alike sets of   76  mean missing -0.032 sd 0.048; real -0.024, less the mean +0.008; as far from the mean, either side 0.868; 95% range leaves out 0 in 0.01
+  striped dolphins             mirror any   sets of   90  mean missing -0.024 sd 0.053; real -0.006, less the mean +0.018; as far from the mean, either side 0.735; 95% range leaves out 0 in 0.01
+  striped dolphins             mirror alike sets of   85  mean missing -0.012 sd 0.048; real -0.006, less the mean +0.006; as far from the mean, either side 0.901; 95% range leaves out 0 in 0.01
+  fin, blue or sei whales      after  any   sets of   57  mean missing -0.058 sd 0.055; real +0.043, less the mean +0.102; as far from the mean, either side 0.070; 95% range leaves out 0 in 0.09
+  fin, blue or sei whales      after  alike sets of   54  mean missing -0.030 sd 0.052; real +0.043, less the mean +0.074; as far from the mean, either side 0.154; 95% range leaves out 0 in 0.03
+  fin, blue or sei whales      mirror any   sets of   62  mean missing -0.042 sd 0.058; real -0.054, less the mean -0.012; as far from the mean, either side 0.836; 95% range leaves out 0 in 0.09
+  fin, blue or sei whales      mirror alike sets of   54  mean missing -0.002 sd 0.058; real -0.054, less the mean -0.052; as far from the mean, either side 0.372; 95% range leaves out 0 in 0.01

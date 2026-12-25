@@ -1,0 +1,10 @@
+9 of 18447 quiet moments have no shape (nothing above the background) and get no letter
+18438 quiet moments in 410 recordings; share by letter, %
+                    A     O     U     E     I   smallest, in the clicks
+   S04             50     5    32     4     9   5   (5287 moments)
+   S62R            38    15    24     9    14   9   (3300 moments)
+   S07             41    14    27     6    12   11   (3715 moments)
+   S08             37    14    27     7    15   4   (1542 moments)
+   SanctSound      32    12    31    12    14   7   (666 moments)
+   SADEON          41    19    24     6    10   6   (3928 moments)
+quiet letter with the mark of a real click: symbols used at least five times in all three areas: 27 of 30

@@ -1,0 +1,5 @@
+Hatteras: 1002 days recorded, pieces with clicks: beaked whales 0.133, pilot whales 0.087, common dolphins 0.213
+pilot whales: visits 2517, one piece only 733, 6 h or longer 232, pilot whales near 0, left 1552 | 2 h before not recorded 2, no beaked whale before 525, beaked whale before 1025; of these time after not recorded 0, other dolphins in more than half of it 175, left 850 on 509 days in 131 weeks | length in minutes, quarters [45, 85, 160] | by deployment [151, 184, 198, 174, 143] | no common dolphin from 75 min before to 75 min after 190
+  with enough comparison days, so scored: 752 on 467 days in 129 weeks (by deployment [149, 171, 168, 134, 130]); mirror 713
+common dolphins: visits 3249, one piece only 716, 6 h or longer 483, pilot whales near 1147, left 903 | 2 h before not recorded 0, no beaked whale before 237, beaked whale before 666; of these time after not recorded 0, other dolphins in more than half of it 2, left 664 on 418 days in 130 weeks | length in minutes, quarters [25, 60, 116] | by deployment [265, 129, 110, 97, 63]
+  with enough comparison days, so scored: 370 on 266 days in 103 weeks (by deployment [232, 65, 24, 27, 22]); mirror 393

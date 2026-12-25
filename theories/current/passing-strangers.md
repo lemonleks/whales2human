@@ -131,6 +131,10 @@ So a coast, a season or a lasting current is not the reason. Something in the wa
 
 **Rules that were left to the program.** The plan does not say which whale of a pair is "the first" (the earlier name), whether "1 day before" is by the clock or by date (the clock), and how a day's weight joins the weight for distance (inside each distance band). A reviewer tried the other readings of the first two: strangers +0.55 to +0.57 instead of +0.59, always undecided. @siriusfreak named three more. Days are UTC days of the first whale's position. If every day begins six hours later, strangers fall to +0.51 (+0.27 to +0.71) and to +0.29 without 2011, still undecided. If a day of companions counts one over all distances, and not in each band, they have +0.854 instead of +0.857. The longest meeting is the one with most days. There was no tie.
 
+### How far off are the positions?
+
+*Added on 25 December 2026.* [T-2766](tag-error.md) measured it on whales of 2011 and 2013: two tags on one whale lie 4.8 km apart, and one whale's movement agrees with itself at +0.95. With one more dose of that error strangers stay at +0.60 and the surplus of companions goes from +0.27 to +0.23. The class of the positions of 2002 to 2005 is not public. If they are rougher, as their tracks suggest, strangers fall to +0.55 and the surplus is +0.25. **So error does not make these two numbers, and the one for strangers may be a little too low.** Error almost never turns companions into "strangers". The word "undecided" held in 73 to 81 of 100 such tables, in most others it became "place".
+
 ## What it does not show
 
 - **"Strangers alike" is not the same as "place".** Two groups that meet may join and keep company from the first day. Then strangers are alike for the same reason as companions. The test cannot see this, and the plan should have said so.

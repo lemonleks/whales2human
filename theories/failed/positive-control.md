@@ -145,3 +145,7 @@ floor would not provide that evidence.
 ## Early fluking follow-up in #2520
 
 [An independently replayed movement comparison](sonar-fluke-onset.md) on the 2016–2017 S148M passes found −0.217 strokes/minute in active versus silent approaches after accounting for prior strokes and depth, against −0.270 four minutes before onset. The registered early movement prediction was unsupported on six encounter groups.
+
+## The same rule on narwhals
+
+25 December 2026, [#2797](https://github.com/DenisSergeevitch/whales2human/pull/2797). On [narwhals known to stop hunting near a ship](../current/narwhal-control.md) this rule scored 2 of 22 events and did not see the loss. In made-up records with no effect it would score about 3 of 22, so the shortage of events comes mostly from the rule. The control half was not run there.

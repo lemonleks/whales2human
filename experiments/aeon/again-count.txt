@@ -1,0 +1,4 @@
+  together     712 recordings, 1014 whales, 218 with two or more, 199 pairs on 24 days, 14 weeks
+  aeon3        3 recordings, 3 whales, 0 with two or more, 0 pairs on 0 days, 0 weeks
+  aeon4        470 recordings, 701 whales, 159 with two or more, 175 pairs on 19 days, 11 weeks
+  aeon5-wib    239 recordings, 310 whales, 59 with two or more, 24 pairs on 5 days, 3 weeks

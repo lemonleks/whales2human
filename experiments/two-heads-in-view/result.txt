@@ -1,0 +1,76 @@
+081356 validated 835
+085315 validated 1261
+unresolved session excluded 1261
+085452 validated 458
+other first exclusion or eligible {'outside': 482}
+scene3 first exclusion or eligible {'eligible': 145, 'no unique link': 49, 'not focal pair': 5, 'label or subset': 3}
+scene4 first exclusion or eligible {'eligible': 135, 'no unique link': 80, 'not focal pair': 73, 'clock': 1}
+scene8 first exclusion or eligible {'not focal pair': 22, 'eligible': 102, 'no unique link': 22, 'clock': 11}
+scene9 first exclusion or eligible {'no unique link': 51, 'eligible': 77, 'not focal pair': 35}
+two resolved sessions {'outside': 482, 'eligible': 459, 'no unique link': 202, 'not focal pair': 135, 'label or subset': 3, 'clock': 12}
+max age 1.00 s
+group | eligible | missing own | missing rival | missing both | n | near | recent | side n | side | issued | correct | wrong | masked
+scene3 Ali | 90 | 0 | 11 | 1 | 78 | 52 | 48 | 78 | 32 | 6 | 6 | 0 | 16
+scene3 Daren | 55 | 2 | 5 | 0 | 48 | 31 | 21 | 48 | 29 | 3 | 2 | 1 | 14
+scene3 | 145 | 2 | 16 | 1 | 126 | 83 | 69 | 126 | 61 | 9 | 8 | 1 | 30
+scene4 Ali | 30 | 1 | 7 | 1 | 21 | 3 | 14 | 21 | 7 | 6 | 2 | 4 | 7
+scene4 Daren | 105 | 2 | 64 | 0 | 39 | 38 | 31 | 39 | 35 | 10 | 10 | 0 | 0
+scene4 | 135 | 3 | 71 | 1 | 60 | 41 | 45 | 60 | 42 | 16 | 12 | 4 | 7
+scene8 Ali | 64 | 1 | 34 | 0 | 29 | 18 | 25 | 29 | 25 | 2 | 2 | 0 | 26
+scene8 Daren | 38 | 2 | 29 | 1 | 6 | 0 | 0 | 6 | 0 | 3 | 0 | 3 | 5
+scene8 | 102 | 3 | 63 | 1 | 35 | 18 | 25 | 35 | 25 | 5 | 2 | 3 | 31
+scene9 Ali | 20 | 0 | 4 | 2 | 14 | 5 | 3 | 14 | 7 | 8 | 5 | 3 | 3
+scene9 Daren | 57 | 1 | 32 | 0 | 24 | 12 | 15 | 24 | 6 | 14 | 10 | 4 | 4
+scene9 | 77 | 1 | 36 | 2 | 38 | 17 | 18 | 38 | 13 | 22 | 15 | 7 | 7
+pooled | 459 | 9 | 186 | 5 | 259 | 159 | 157 | 259 | 141 | 52 | 37 | 15 | 75
+at least five each ['scene3', 'scene4', 'scene8', 'scene9']
+macro: near recent side near-minus-recent
+omit None 0.488444 0.526972 0.482158 -0.038529
+omit scene3 0.432508 0.527149 0.473806 -0.094641
+omit scene4 0.465055 0.459040 0.437749 0.006016
+omit scene8 0.547810 0.558951 0.499199 -0.011142
+omit scene9 0.508401 0.562749 0.517877 -0.054348
+max age 0.50 s
+group | eligible | missing own | missing rival | missing both | n | near | recent | side n | side | issued | correct | wrong | masked
+scene3 Ali | 90 | 1 | 21 | 1 | 67 | 45 | 38 | 67 | 26 | 6 | 6 | 0 | 15
+scene3 Daren | 55 | 7 | 6 | 1 | 41 | 27 | 19 | 41 | 24 | 2 | 2 | 0 | 13
+scene3 | 145 | 8 | 27 | 2 | 108 | 72 | 57 | 108 | 50 | 8 | 8 | 0 | 28
+scene4 Ali | 30 | 2 | 10 | 2 | 16 | 1 | 10 | 16 | 5 | 5 | 1 | 4 | 6
+scene4 Daren | 105 | 2 | 75 | 2 | 26 | 25 | 19 | 26 | 22 | 9 | 9 | 0 | 0
+scene4 | 135 | 4 | 85 | 4 | 42 | 26 | 29 | 42 | 27 | 14 | 10 | 4 | 6
+scene8 Ali | 64 | 1 | 40 | 1 | 22 | 13 | 18 | 22 | 20 | 2 | 2 | 0 | 19
+scene8 Daren | 38 | 3 | 23 | 7 | 5 | 0 | 0 | 5 | 0 | 2 | 0 | 2 | 4
+scene8 | 102 | 4 | 63 | 8 | 27 | 13 | 18 | 27 | 20 | 4 | 2 | 2 | 23
+scene9 Ali | 20 | 2 | 4 | 3 | 11 | 3 | 2 | 11 | 5 | 5 | 3 | 2 | 2
+scene9 Daren | 57 | 1 | 33 | 2 | 21 | 11 | 12 | 21 | 5 | 11 | 9 | 2 | 2
+scene9 | 77 | 3 | 37 | 5 | 32 | 14 | 14 | 32 | 10 | 16 | 12 | 4 | 4
+pooled | 459 | 19 | 212 | 19 | 209 | 125 | 118 | 209 | 107 | 42 | 32 | 10 | 61
+at least five each ['scene3', 'scene4', 'scene8', 'scene9']
+macro: near recent side near-minus-recent
+omit None 0.467708 0.494722 0.466726 -0.027014
+omit scene3 0.401914 0.487866 0.460064 -0.085952
+omit scene4 0.452937 0.433668 0.429193 0.019269
+omit scene8 0.525126 0.523266 0.470787 0.001860
+omit scene9 0.490854 0.534088 0.506862 -0.043234
+max age 2.00 s
+group | eligible | missing own | missing rival | missing both | n | near | recent | side n | side | issued | correct | wrong | masked
+scene3 Ali | 90 | 0 | 8 | 1 | 81 | 55 | 51 | 81 | 32 | 6 | 6 | 0 | 16
+scene3 Daren | 55 | 1 | 0 | 0 | 54 | 36 | 26 | 54 | 35 | 7 | 6 | 1 | 14
+scene3 | 145 | 1 | 8 | 1 | 135 | 91 | 77 | 135 | 67 | 13 | 12 | 1 | 30
+scene4 Ali | 30 | 1 | 7 | 1 | 21 | 3 | 14 | 21 | 7 | 6 | 2 | 4 | 7
+scene4 Daren | 105 | 1 | 52 | 0 | 52 | 50 | 43 | 52 | 47 | 11 | 10 | 1 | 1
+scene4 | 135 | 2 | 59 | 1 | 73 | 53 | 57 | 73 | 54 | 17 | 12 | 5 | 8
+scene8 Ali | 64 | 1 | 20 | 0 | 43 | 28 | 39 | 43 | 32 | 2 | 2 | 0 | 40
+scene8 Daren | 38 | 0 | 29 | 1 | 8 | 0 | 0 | 8 | 0 | 3 | 0 | 3 | 6
+scene8 | 102 | 1 | 49 | 1 | 51 | 28 | 39 | 51 | 32 | 5 | 2 | 3 | 46
+scene9 Ali | 20 | 0 | 5 | 1 | 14 | 5 | 3 | 14 | 7 | 8 | 5 | 3 | 3
+scene9 Daren | 57 | 1 | 23 | 0 | 33 | 14 | 24 | 33 | 9 | 18 | 11 | 7 | 7
+scene9 | 77 | 1 | 28 | 1 | 47 | 19 | 27 | 47 | 16 | 26 | 16 | 10 | 10
+pooled | 459 | 5 | 144 | 4 | 306 | 191 | 200 | 306 | 169 | 61 | 42 | 19 | 94
+at least five each ['scene3', 'scene4', 'scene8', 'scene9']
+macro: near recent side near-minus-recent
+omit None 0.485328 0.556655 0.474663 -0.071327
+omit scene3 0.422824 0.557021 0.459015 -0.134197
+omit scene4 0.463038 0.493274 0.426687 -0.030237
+omit scene8 0.538577 0.591043 0.508853 -0.052467
+omit scene9 0.516873 0.585280 0.504096 -0.068407

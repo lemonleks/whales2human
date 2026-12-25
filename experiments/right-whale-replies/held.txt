@@ -1,0 +1,24 @@
+as planned                         linked 268.2  backwards 194.0  difference  74.2 | the same from 9 and 9 of 9 starts | log likelihood with penalties -10907.5 and -10914.5
+links up to 8 km                   linked 110.8  backwards  97.4  difference  13.4 | the same from 9 and 9 of 9 starts | log likelihood with penalties -10921.3 and -10918.0
+links up to 12 km                  linked 309.3  backwards 218.9  difference  90.5 | the same from 9 and 9 of 9 starts | log likelihood with penalties -10904.2 and -10911.1
+links up to 30 km                  linked 336.8  backwards 119.2  difference 217.6 | the same from 9 and 9 of 9 starts | log likelihood with penalties -10922.4 and -10925.7
+shared curve 0.4                   linked 368.6  backwards 309.5  difference  59.1 | the same from 9 and 9 of 9 starts | log likelihood with penalties -10963.4 and -10976.4
+shared curve 0.8                   linked 200.0  backwards 119.7  difference  80.3 | the same from 9 and 9 of 9 starts | log likelihood with penalties -10859.7 and -10862.0
+shared curve 1.2                   linked 111.6  backwards  39.7  difference  71.9 | the same from 9 and 9 of 9 starts | log likelihood with penalties -10788.3 and -10785.9
+decay 0.050 for bouts and links    linked 179.0  backwards  80.0  difference  99.1 | the same from 9 and 9 of 9 starts | log likelihood with penalties -10954.2 and -10949.7
+decay 0.075 for bouts and links    linked 246.6  backwards 159.3  difference  87.4 | the same from 9 and 9 of 9 starts | log likelihood with penalties -10901.6 and -10902.9
+decay 0.110 for bouts and links    linked 269.2  backwards 189.5  difference  79.7 | the same from 9 and 9 of 9 starts | log likelihood with penalties -10889.8 and -10894.9
+decay 0.250 for bouts and links    linked 240.0  backwards 171.2  difference  68.9 | the same from 9 and 9 of 9 starts | log likelihood with penalties -10980.0 and -10989.8
+decay 0.500 for bouts and links    linked 154.6  backwards  97.2  difference  57.4 | the same from 9 and 9 of 9 starts | log likelihood with penalties -11132.4 and -11141.3
+decay 1.000 for bouts and links    linked  69.5  backwards  34.9  difference  34.5 | the same from 9 and 9 of 9 starts | log likelihood with penalties -11291.8 and -11294.5
+without recorder 1                 linked 228.6  backwards 164.5  difference  64.1 | the same from 9 and 9 of 9 starts | log likelihood with penalties -9429.6 and -9435.0
+without recorder 2                 linked 238.6  backwards 165.5  difference  73.1 | the same from 9 and 9 of 9 starts | log likelihood with penalties -9999.4 and -10008.7
+without recorder 3                 linked 219.2  backwards 146.8  difference  72.4 | the same from 9 and 9 of 9 starts | log likelihood with penalties -9944.4 and -9951.4
+without recorder 4                 linked 188.7  backwards 117.0  difference  71.7 | the same from 9 and 9 of 9 starts | log likelihood with penalties -9419.7 and -9427.6
+without recorder 5                 linked 202.0  backwards 134.1  difference  67.9 | the same from 9 and 9 of 9 starts | log likelihood with penalties -9412.9 and -9415.6
+without recorder 6                 linked 214.7  backwards 181.2  difference  33.4 | the same from 9 and 9 of 9 starts | log likelihood with penalties -10355.5 and -10356.6
+without recorder 7                 linked 219.9  backwards 175.5  difference  44.4 | the same from 9 and 9 of 9 starts | log likelihood with penalties -10112.1 and -10116.7
+without recorder 8                 linked 183.4  backwards 132.6  difference  50.8 | the same from 9 and 9 of 9 starts | log likelihood with penalties -9330.6 and -9334.8
+without recorder 9                 linked 219.8  backwards 150.2  difference  69.6 | the same from 9 and 9 of 9 starts | log likelihood with penalties -10163.2 and -10167.9
+without recorder 10                linked 229.6  backwards 169.5  difference  60.1 | the same from 9 and 9 of 9 starts | log likelihood with penalties -10053.4 and -10060.6
+one recorder left out: linked 183 to 239; difference under 55 without recorder 6 (33), 7 (44), 8 (51)

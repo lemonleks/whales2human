@@ -1,0 +1,18 @@
+
+pause: 534 minutes, 1 SD = 4.43
+  heard in the minute before  -0.050 SD per whale (-0.129 to +0.018), p shifted 0.2530, p swapped 0.3810
+  heard in the same minute    +0.019
+  heard in the minute after   +0.039, before less after -0.089, p 0.1108
+  without one encounter       md03_284: -0.046  md03_298: -0.059  md04_287: -0.023  md05_277: -0.059  md05_285: -0.040  md05_294: -0.045  md08_136: -0.049  md08_289: -0.084
+
+depth: 534 minutes, 1 SD = 30.49
+  heard in the minute before  +0.026 SD per whale (-0.036 to +0.089), p shifted 0.5474, p swapped 0.6052
+  heard in the same minute    +0.086
+  heard in the minute after   +0.037, before less after -0.010, p 0.8566
+  without one encounter       md03_284: +0.017  md03_298: +0.025  md04_287: +0.014  md05_277: +0.029  md05_285: +0.010  md05_294: +0.041  md08_136: +0.038  md08_289: +0.039
+
+level: 534 minutes, 1 SD = 3.11
+  heard in the minute before  -0.054 SD per whale (-0.151 to +0.092), p shifted 0.1990, p swapped 0.3922
+  heard in the same minute    -0.002
+  heard in the minute after   -0.046, before less after -0.007, p 0.8900
+  without one encounter       md03_284: -0.019  md03_298: -0.085  md04_287: -0.021  md05_277: -0.055  md05_285: -0.053  md05_294: -0.072  md08_136: -0.058  md08_289: -0.062

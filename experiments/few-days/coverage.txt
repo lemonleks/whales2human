@@ -1,0 +1,37 @@
+95% band holds the truth in % of 4,000 worlds, usual / moved outward; t interval
+normal
+  n  4: 81.2 / 87.4; 94.9; the ends move to the 0.012% point
+  n  5: 82.9 / 91.1; 94.6; the ends move to the 0.095% point
+  n  6: 86.1 / 93.3; 95.0; the ends move to the 0.243% point
+  n  7: 87.0 / 93.5; 94.6; the ends move to the 0.411% point
+  n  9: 89.4 / 94.2; 94.9; the ends move to the 0.722% point
+  n 12: 92.2 / 95.5; 96.1; the ends move to the 1.076% point
+  n 15: 92.3 / 94.7; 95.0; the ends move to the 1.321% point
+  n 20: 92.5 / 94.6; 94.8; the ends move to the 1.588% point
+  n 30: 93.7 / 95.0; 95.2; the ends move to the 1.875% point
+lopsided (exponential)
+  n  4: 73.0 / 80.9; 86.5; the ends move to the 0.012% point
+  n  5: 78.4 / 86.5; 88.4; the ends move to the 0.095% point
+  n  6: 81.2 / 88.8; 88.8; the ends move to the 0.243% point
+  n  7: 83.1 / 89.1; 89.0; the ends move to the 0.411% point
+  n  9: 86.8 / 91.8; 91.1; the ends move to the 0.722% point
+  n 12: 87.5 / 91.4; 90.7; the ends move to the 1.076% point
+  n 15: 88.8 / 92.0; 91.4; the ends move to the 1.321% point
+  n 20: 90.5 / 92.8; 92.3; the ends move to the 1.588% point
+  n 30: 91.2 / 93.0; 92.5; the ends move to the 1.875% point
+uneven (one day in five spreads 4 times as wide)
+  n  4: 79.9 / 88.0; 97.0; the ends move to the 0.012% point
+  n  5: 83.0 / 91.7; 97.0; the ends move to the 0.095% point
+  n  6: 85.4 / 92.7; 96.5; the ends move to the 0.243% point
+  n  7: 86.9 / 93.6; 96.7; the ends move to the 0.411% point
+  n  9: 88.6 / 94.0; 96.7; the ends move to the 0.722% point
+  n 12: 88.7 / 93.2; 96.2; the ends move to the 1.076% point
+  n 15: 90.3 / 93.5; 96.3; the ends move to the 1.321% point
+  n 20: 91.6 / 93.8; 96.0; the ends move to the 1.588% point
+  n 30: 92.1 / 93.8; 95.9; the ends move to the 1.875% point
+a few days far larger than the rest (lognormal, spread 1), t interval
+  n  5: 81.9
+  n  9: 83.3
+  n 14: 85.4
+  n 20: 86.7
+  n 50: 90.0

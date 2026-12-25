@@ -1,0 +1,53 @@
+ship-days 363048 ships 751 with sperm whales 13042 with other named kinds 13517
+left out {'catch lists and single logs': 17617, 'latitude not written down that day': 44978, 'beyond 50 degrees': 35119}
+{'ordered pairs': 15438692, 'pairs from twin logs': 1718, 'twin ship pairs': 1, 'pairs of ships that met': 8570}
+Every pair is counted from both ships, so 'met' is twice the number of joint meetings.
+
+PLANNED
+near                                         pairs   92134  met    494  expected   345.1  lift  1.43  (1.23 to 1.66)
+far                                          pairs  100063  met    334  expected   271.2  lift  1.23  (1.05 to 1.45)
+near, years                                  pairs   93189  met    503  expected   315.0  lift  1.60  (1.30 to 1.96)
+near, month over years                       pairs  672746  met   3621  expected  3315.8  lift  1.09  (0.95 to 1.26)
+far, partner met another kind                pairs  100063  met     54  expected    57.0  lift  0.95  (0.66 to 1.36)
+far - half near                              +0.02  (-0.21 to +0.24)
+far - far, other kinds                       +0.28  (-0.13 to +0.70)
+month - half of all                          -0.21  (-0.35 to -0.06)
+VERDICT  width: no answer | lasting: short
+
+PLANNED CURVES, no verdict
+0-1 day, 0-50 km, sperm, over 20-40 days off pairs   92134  met    494  expected   345.1  lift  1.43  (1.23 to 1.66)
+0-1 day, 0-50 km, other kinds, over 20-40 days off pairs   92134  met     46  expected    61.7  lift  0.75  (0.52 to 1.06)
+0-1 day, 50-100 km, sperm, over 20-40 days off pairs   71805  met    300  expected   238.9  lift  1.26  (0.99 to 1.59)
+0-1 day, 50-100 km, other kinds, over 20-40 days off pairs   71805  met     49  expected    37.5  lift  1.31  (0.87 to 1.97)
+0-1 day, 100-200 km, sperm, over 20-40 days off pairs  100063  met    334  expected   271.2  lift  1.23  (1.05 to 1.45)
+0-1 day, 100-200 km, other kinds, over 20-40 days off pairs  100063  met     54  expected    57.0  lift  0.95  (0.66 to 1.36)
+0-1 day, 200-400 km, sperm, over 20-40 days off pairs  105400  met    162  expected   170.3  lift  0.95  (0.74 to 1.22)
+0-1 day, 200-400 km, other kinds, over 20-40 days off pairs  105400  met     53  expected    40.1  lift  1.32  (0.66 to 2.63)
+0-1 day, 0-50 km, sperm, over two years off  pairs   93189  met    503  expected   315.0  lift  1.60  (1.30 to 1.96)
+0-1 day, 0-50 km, other kinds, over two years off pairs   93189  met     38  expected    62.6  lift  0.61  (0.31 to 1.19)
+20-40 days, 0-50 km, over two years off      pairs  672746  met   3621  expected  3315.8  lift  1.09  (0.95 to 1.26)
+0-1 day, 50-100 km, sperm, over two years off pairs   72983  met    301  expected   207.3  lift  1.45  (1.21 to 1.75)
+0-1 day, 50-100 km, other kinds, over two years off pairs   72983  met     39  expected    44.8  lift  0.87  (0.54 to 1.40)
+20-40 days, 50-100 km, over two years off    pairs  601081  met   2805  expected  2628.2  lift  1.07  (0.94 to 1.21)
+0-1 day, 100-200 km, sperm, over two years off pairs  103078  met    342  expected   240.5  lift  1.42  (1.18 to 1.72)
+0-1 day, 100-200 km, other kinds, over two years off pairs  103078  met     48  expected    67.7  lift  0.71  (0.42 to 1.19)
+20-40 days, 100-200 km, over two years off   pairs  971288  met   3239  expected  2961.5  lift  1.09  (0.97 to 1.24)
+0-1 day, 200-400 km, sperm, over two years off pairs  108281  met    154  expected   162.5  lift  0.95  (0.70 to 1.29)
+0-1 day, 200-400 km, other kinds, over two years off pairs  108281  met     47  expected    55.7  lift  0.84  (0.45 to 1.58)
+20-40 days, 200-400 km, over two years off   pairs 1246857  met   2320  expected  2241.8  lift  1.03  (0.91 to 1.17)
+0-0 days, 0-50 km                            pairs   31837  met    206  expected   119.4  lift  1.73  (1.44 to 2.07)
+0-0 days, 100-200 km                         pairs   33095  met    119  expected    90.0  lift  1.32  (1.06 to 1.65)
+1-1 days, 0-50 km                            pairs   60297  met    288  expected   225.7  lift  1.28  (1.06 to 1.54)
+1-1 days, 100-200 km                         pairs   66968  met    215  expected   181.2  lift  1.19  (0.98 to 1.43)
+2-3 days, 0-50 km                            pairs  111507  met    450  expected   395.3  lift  1.14  (0.94 to 1.38)
+2-3 days, 100-200 km                         pairs  132101  met    428  expected   352.1  lift  1.22  (1.01 to 1.46)
+4-7 days, 0-50 km                            pairs  212350  met    859  expected   821.1  lift  1.05  (0.91 to 1.21)
+4-7 days, 100-200 km                         pairs  256339  met    784  expected   735.5  lift  1.07  (0.94 to 1.21)
+8-14 days, 0-50 km                           pairs  341398  met   1471  expected  1506.3  lift  0.98  (0.89 to 1.07)
+8-14 days, 100-200 km                        pairs  436008  met   1351  expected  1304.9  lift  1.04  (0.93 to 1.16)
+other kinds with other kinds, 0-50 km        pairs   92134  met   1880  expected  1554.2  lift  1.21  (1.05 to 1.39)
+other kinds with other kinds, 100-200 km     pairs  100063  met   2061  expected  1597.7  lift  1.29  (1.14 to 1.46)
+even years, 0-50 km                          pairs   41828  met    227  expected   153.6  lift  1.48  (1.15 to 1.89)
+even years, 100-200 km                       pairs   44141  met    142  expected   129.9  lift  1.09  (0.82 to 1.45)
+odd years, 0-50 km                           pairs   45841  met    241  expected   180.9  lift  1.33  (1.10 to 1.62)
+odd years, 100-200 km                        pairs   51323  met    187  expected   141.8  lift  1.32  (1.09 to 1.59)

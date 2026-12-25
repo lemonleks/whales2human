@@ -1,0 +1,60 @@
+CLOCK asis | rows by minute, (minutes, is 2004): {('10,20..50', True): 36, ('01..05', True): 16, ('01..05', False): 1626}
+6530 rows 1796 whales 1005 dates; whales on one date 909
+pairs {'nb': 4689, 'own': 2855, None: 15667, 'far': 9075}
+days near-far: 414 cases 130 dates | 23.28% 7.17% diff +16.11 | 97.5% month/week/family/whale (+8.9,+23.6) (+10.4,+22.1) (+5.8,+20.8) (+11.6,+20.6)
+days own-far: 314 cases 117 dates | 27.38% 7.53% diff +19.84 | 97.5% month/week/family/whale (+11.1,+29.1) (+12.8,+27.1) (+6.9,+25.5) (+14.2,+25.7)
+days nb-far: 268 cases 80 dates | 14.44% 8.21% diff +6.24 | 97.5% month/week/family/whale (-2.0,+14.0) (-1.8,+13.4) (-2.1,+10.6) (+1.5,+11.3)
+days own-nb: 302 cases 105 dates | 22.51% 11.68% diff +10.83 | 99% month/week/family/whale (+1.6,+21.3) (+1.5,+21.3) (-5.6,+18.0) (+4.0,+18.2)
+days A away: 226 cases 102 dates | 21.07% 7.33% diff +13.73 | 97.5% month/week/family/whale (+6.4,+21.6) (+6.6,+21.1) (+5.1,+20.0) (+8.7,+19.6)
+days mirror: 430 cases 132 dates | 23.28% 9.55% diff +13.73 | 95% month/week/family/whale (+8.3,+19.1) (+8.3,+19.5) (+4.0,+17.8) (+8.7,+18.7)
+days NOT IN THE PLAN one sighting again own-nb: 289 cases 100 dates | 16.66% 1.03% diff +15.63 | 99% month/week/family/whale (+7.0,+26.6) (+7.0,+25.2) (+0.8,+23.2) (+9.4,+22.8)
+days NOT IN THE PLAN one sighting again own-far: 304 cases 112 dates | 23.04% 0.89% diff +22.15 | 95% month/week/family/whale (+15.0,+29.4) (+15.7,+28.8) (+6.4,+29.2) (+16.4,+28.1)
+years near-far: 1177 cases 213 dates | 2.00% 1.98% diff +0.03 | 97.5% month/week/family/whale (-1.0,+1.3) (-1.0,+1.2) (-1.3,+1.0) (-0.9,+1.0)
+years own-far: 901 cases 197 dates | 1.87% 2.00% diff -0.13 | 97.5% month/week/family/whale (-1.5,+1.4) (-1.5,+1.4) (-1.9,+1.1) (-1.3,+1.1)
+years nb-far: 719 cases 136 dates | 1.93% 1.63% diff +0.31 | 97.5% month/week/family/whale (-0.5,+1.3) (-0.5,+1.3) (-0.2,+1.2) (-0.6,+1.3)
+years own-nb: 789 cases 181 dates | 1.67% 1.79% diff -0.12 | 99% month/week/family/whale (-1.5,+1.1) (-1.3,+1.1) (-1.6,+1.3) (-1.2,+1.1)
+years A away: 1134 cases 213 dates | 1.90% 1.89% diff +0.01 | 97.5% month/week/family/whale (-1.1,+1.3) (-1.1,+1.2) (-1.3,+1.0) (-1.0,+1.0)
+years mirror: 1195 cases 225 dates | 2.66% 1.37% diff +1.29 | 95% month/week/family/whale (+0.3,+2.4) (+0.3,+2.4) (-0.1,+2.0) (+0.5,+2.2)
+years NOT IN THE PLAN one sighting again own-nb: 778 cases 181 dates | 0.11% 0.18% diff -0.06 | 99% month/week/family/whale (-0.3,+0.1) (-0.3,+0.2) (-0.2,+0.0) (-0.3,+0.1)
+years NOT IN THE PLAN one sighting again own-far: 887 cases 197 dates | 0.37% 0.21% diff +0.16 | 95% month/week/family/whale (-0.2,+0.8) (-0.2,+0.7) (-0.1,+0.3) (-0.2,+0.6)
+
+CLOCK tens | rows by minute, (minutes, is 2004): {('10,20..50', True): 36, ('01..05', True): 16, ('01..05', False): 1626}
+6530 rows 1796 whales 1005 dates; whales on one date 909
+pairs {'nb': 4702, 'own': 2855, None: 15654, 'far': 9075}
+days near-far: 417 cases 132 dates | 23.58% 7.51% diff +16.07 | 97.5% month/week/family/whale (+8.7,+24.0) (+10.3,+22.1) (+3.0,+22.4) (+11.1,+21.1)
+days own-far: 314 cases 117 dates | 27.38% 7.53% diff +19.84 | 97.5% month/week/family/whale (+11.2,+28.9) (+12.9,+27.0) (+5.1,+26.5) (+14.2,+26.4)
+days nb-far: 259 cases 84 dates | 14.56% 8.09% diff +6.47 | 97.5% month/week/family/whale (-1.4,+15.3) (-1.4,+14.4) (-4.5,+11.6) (+1.1,+12.2)
+days own-nb: 285 cases 105 dates | 22.22% 12.11% diff +10.10 | 99% month/week/family/whale (+1.0,+21.1) (+1.0,+20.1) (-6.0,+16.3) (+3.4,+17.0)
+days A away: 228 cases 103 dates | 20.64% 7.80% diff +12.85 | 97.5% month/week/family/whale (+5.4,+20.5) (+6.0,+20.0) (+1.8,+17.9) (+7.6,+18.4)
+days mirror: 432 cases 132 dates | 23.21% 9.79% diff +13.42 | 95% month/week/family/whale (+7.8,+18.8) (+7.8,+19.1) (+0.7,+18.2) (+8.5,+18.4)
+days NOT IN THE PLAN one sighting again own-nb: 274 cases 100 dates | 17.16% 1.15% diff +16.01 | 99% month/week/family/whale (+7.4,+27.7) (+7.4,+26.3) (+1.2,+23.0) (+9.7,+23.6)
+days NOT IN THE PLAN one sighting again own-far: 304 cases 112 dates | 23.04% 0.89% diff +22.15 | 95% month/week/family/whale (+14.9,+29.9) (+15.6,+28.9) (+4.3,+30.5) (+16.6,+28.1)
+years near-far: 1176 cases 212 dates | 2.05% 1.93% diff +0.12 | 97.5% month/week/family/whale (-0.9,+1.2) (-0.9,+1.2) (-0.5,+1.3) (-0.9,+1.1)
+years own-far: 901 cases 197 dates | 1.87% 2.00% diff -0.13 | 97.5% month/week/family/whale (-1.4,+1.4) (-1.5,+1.4) (-1.0,+1.7) (-1.3,+1.1)
+years nb-far: 707 cases 134 dates | 2.04% 1.50% diff +0.54 | 97.5% month/week/family/whale (-0.4,+1.6) (-0.3,+1.5) (-0.1,+1.1) (-0.3,+1.4)
+years own-nb: 758 cases 180 dates | 1.66% 1.83% diff -0.17 | 99% month/week/family/whale (-1.7,+1.4) (-1.5,+1.3) (-1.7,+1.6) (-1.4,+1.1)
+years A away: 1132 cases 212 dates | 1.91% 1.85% diff +0.06 | 97.5% month/week/family/whale (-1.0,+1.3) (-1.0,+1.2) (-0.6,+1.1) (-0.9,+1.0)
+years mirror: 1196 cases 225 dates | 2.61% 1.39% diff +1.22 | 95% month/week/family/whale (+0.3,+2.3) (+0.2,+2.4) (-0.4,+1.8) (+0.4,+2.1)
+years NOT IN THE PLAN one sighting again own-nb: 748 cases 180 dates | 0.11% 0.19% diff -0.08 | 99% month/week/family/whale (-0.3,+0.2) (-0.3,+0.1) (-0.2,+0.0) (-0.3,+0.1)
+years NOT IN THE PLAN one sighting again own-far: 887 cases 197 dates | 0.37% 0.21% diff +0.16 | 95% month/week/family/whale (-0.2,+0.8) (-0.2,+0.8) (-0.2,+0.3) (-0.2,+0.6)
+
+CLOCK drop | rows by minute, (minutes, is 2004): {('10,20..50', True): 36, ('01..05', True): 16, ('01..05', False): 1626}
+6530 rows 1796 whales 1005 dates; whales on one date 909
+pairs {'nb': 2908, 'own': 2855, None: 17448, 'far': 9075}
+days near-far: 386 cases 126 dates | 25.05% 7.43% diff +17.61 | 97.5% month/week/family/whale (+10.1,+25.2) (+11.6,+23.8) (+9.9,+23.0) (+13.0,+22.7)
+days own-far: 314 cases 117 dates | 27.38% 7.53% diff +19.84 | 97.5% month/week/family/whale (+11.0,+29.1) (+13.0,+27.1) (+9.0,+26.4) (+14.3,+26.2)
+days nb-far: 167 cases 55 dates | 16.40% 6.72% diff +9.68 | 97.5% month/week/family/whale (+0.0,+19.5) (+0.0,+19.6) (+3.1,+17.8) (+3.7,+16.3)
+days own-nb: 188 cases 73 dates | 22.98% 14.01% diff +8.97 | 99% month/week/family/whale (-2.2,+23.0) (-3.3,+22.0) (-7.9,+19.0) (-0.4,+18.9)
+days A away: 210 cases 98 dates | 23.51% 7.48% diff +16.03 | 97.5% month/week/family/whale (+8.1,+24.3) (+8.5,+23.6) (+7.6,+23.2) (+10.7,+22.3)
+days mirror: 406 cases 126 dates | 25.20% 9.80% diff +15.40 | 95% month/week/family/whale (+9.4,+21.5) (+9.4,+21.4) (+6.2,+21.1) (+10.4,+20.8)
+days NOT IN THE PLAN one sighting again own-nb: 182 cases 70 dates | 17.48% 1.55% diff +15.93 | 99% month/week/family/whale (+4.4,+30.8) (+4.0,+29.2) (-1.6,+27.2) (+7.4,+26.2)
+days NOT IN THE PLAN one sighting again own-far: 304 cases 112 dates | 23.04% 0.89% diff +22.15 | 95% month/week/family/whale (+15.0,+30.2) (+15.8,+28.8) (+9.8,+29.8) (+16.4,+27.9)
+years near-far: 1078 cases 209 dates | 1.91% 1.88% diff +0.03 | 97.5% month/week/family/whale (-1.2,+1.3) (-1.1,+1.3) (-1.2,+1.1) (-1.0,+1.0)
+years own-far: 901 cases 197 dates | 1.87% 2.00% diff -0.13 | 97.5% month/week/family/whale (-1.5,+1.4) (-1.4,+1.4) (-1.6,+1.0) (-1.4,+1.1)
+years nb-far: 465 cases 102 dates | 1.90% 1.38% diff +0.52 | 97.5% month/week/family/whale (-0.6,+1.7) (-0.5,+1.7) (-0.5,+1.8) (-0.4,+1.5)
+years own-nb: 506 cases 127 dates | 2.22% 2.19% diff +0.04 | 99% month/week/family/whale (-1.9,+2.1) (-1.8,+2.2) (-2.0,+1.6) (-1.7,+2.0)
+years A away: 1039 cases 209 dates | 1.78% 1.76% diff +0.03 | 97.5% month/week/family/whale (-1.1,+1.4) (-1.1,+1.3) (-1.3,+1.0) (-1.0,+1.1)
+years mirror: 1117 cases 221 dates | 2.75% 1.37% diff +1.38 | 95% month/week/family/whale (+0.3,+2.6) (+0.2,+2.7) (+0.4,+2.5) (+0.5,+2.4)
+years NOT IN THE PLAN one sighting again own-nb: 498 cases 127 dates | 0.18% 0.31% diff -0.13 | 99% month/week/family/whale (-0.6,+0.2) (-0.5,+0.2) (-0.6,+0.3) (-0.5,+0.2)
+years NOT IN THE PLAN one sighting again own-far: 887 cases 197 dates | 0.37% 0.21% diff +0.16 | 95% month/week/family/whale (-0.2,+0.7) (-0.2,+0.7) (-0.2,+0.4) (-0.2,+0.6)
+

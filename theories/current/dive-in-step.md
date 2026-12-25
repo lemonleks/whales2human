@@ -76,3 +76,5 @@ A listener test on these tags should not assume that two whales tagged on one da
 pairs without any as a comparison group from the same sea and season. #1351 had only far-apart Norwegian males for that.
 
 **What would settle it.** Positions for both whales, or a verified clock for 106a/b, 114a/b and 100a/b.
+
+**A caution from another species (25 December 2026).** [T-2792](bowhead-step.md) ([#2792](https://github.com/DenisSergeevitch/whales2human/pull/2792)) compared two bowhead whales up to 130 km apart with the same pair on wrong days. Their slow diving cycles were steadier against each other on the true day, but part of that comes from each whale lingering at one point of its own cycle. A score of being in step over days should take such habits off first. The score on this page counts deep minutes and was not tested for it.

@@ -1,11 +1,11 @@
 """Where is a whale? From three things that one recorder hears: how high its clicks come in, how high their echoes off the surface come in, and the delay between the two.
 
   python3 place.py arms OUT [RECORDER ...]    from what listen.py kept: the lengths of the three arms, for the columns x_cm, y_cm and up_cm of recorders.csv
-  python3 place.py lean OUT [RECORDER ...]    then: how far each recorder leans, for the columns lean and toward
+  python3 place.py lean OUT [RECORDER ...]    then: how far each recorder leans, for the columns lean and toward. One more line for each day from which it leaned another way (moved.csv)
   python3 place.py trial                      how far off are the places of made-up whales?
 
-Depth and range are two unknowns, so one of the three things is left over to check the place. The lean is the one with which click, echo and delay fit best over all whales
-of a recorder. Trains of clicks with their echoes: lander.whales of @abarsegov. That echoes can be checked by their height is his idea too (#2272)."""
+Depth and range are two unknowns, so one of the three things is left over to check the place. Trains of clicks with their echoes: lander.whales of @abarsegov. That echoes can be
+checked by their height is his idea too (#2272), and so is a search for the day on which a recorder tilted (#2968)."""
 
 import collections
 import multiprocessing
@@ -20,6 +20,7 @@ from scipy import optimize
 LEAST = 8  # echoes in a minute
 LOWEST = 9.5  # degrees, middle height of clicks and echoes. Below it the whale is more than six times as far away as the recorder is deep, and its range would be a guess
 DEEPEST = 1500  # m. Some recorders stand on a slope, and the whales beside them can be deeper than they are
+MAST = np.array([0, 0, 1.0])
 
 
 def fits(low, high, delay, bottom):
@@ -53,66 +54,115 @@ def echoes(d, cal):
         yield heard[i[k], 0], u[i[k]], u[j[k]], t[j[k]] - t[i[k]]
 
 
-def minutes(d, cal):
-    """The same in the middle for each train and minute: 3 numbers for the direction of the clicks, 3 for the echoes, the delay"""
-    out = []
-    for t, a, b, delay in echoes(d, cal):
+def minutes(job):
+    """When a recording begins, and for each train and minute in it the same in the middle: 3 numbers for the direction of the clicks, 3 for the echoes, the delay"""
+    path, cal = job
+    d, out = clicks(path), []
+    for t, a, b, delay in echoes(d, cal) if len(d) else ():
         for m in np.unique(t // 60):
             k = t // 60 == m
             if k.sum() >= LEAST:
                 out.append([*np.median(a[k], 0), *np.median(b[k], 0), np.median(delay[k])])
-    return out
+    return begins(path), out
 
 
-def misses(up, x, bottom):
-    """Degrees by which heights and planes are missed. A click and its echo come in one upright plane"""
-    a, b = (v / np.linalg.norm(v, axis=1)[:, None] for v in (x[:, :3], x[:, 3:6]))
-    low, high = (np.degrees(np.arcsin(np.clip(v @ up, -1, 1))) for v in (a, b))
-    side = np.cross(a, b)
-    return np.concatenate([np.clip(fits(low, high, x[:, 6], bottom)[2], -60, 60).ravel(), np.degrees(side @ up)])
+def directions(job):
+    """The direction of every whale that is followed in a recording, by the half minute"""
+    path, cal = job
+    with np.load(path) as z:
+        found = listen.whales(z["d"], cal, len(z["noise"]))
+    return np.concatenate([np.zeros((0, 3)), *(g for _, g, _ in found)])
 
 
-def upright(p):
-    return np.array([*p, 1]) / np.sqrt(1 + p[0] ** 2 + p[1] ** 2)
-
-
-def lean(x, recording, bottom, start=None):
-    """The vertical that fits best. A recording counts as much as five minutes at most, and the mast has one weak vote. With a start only the planes count, near that start:
-    layers of water bend a ray up or down, but not out of its plane"""
-    n = collections.Counter(recording)
-    w = np.tile([min(1, (5 / n[k]) ** 0.5) for k in recording], 3) * np.repeat([start is None, start is None, True], len(x))
-    miss = lambda p: np.r_[misses(upright(p), x, bottom) * w, np.degrees(np.arctan(p)) / 10]
-    starts = ((0, 0), (0.2, 0), (-0.2, 0), (0, 0.2), (0, -0.2)) if start is None else (start[:2] / start[2],)
-    return upright(min((optimize.least_squares(miss, s, loss="soft_l1", f_scale=2, diff_step=0.01) for s in starts), key=lambda f: f.cost).x)
+def clicks(path):
+    """Those that can be a sperm whale's. None if there are too few or too many"""
+    with np.load(path) as z:
+        d = z["d"]
+    return d[d[:, 8] < far.KHZ] if 60 <= len(d) <= listen.MOST else d[:0]
 
 
 def apart(a, b):
     return np.degrees(np.arccos(np.clip(a @ b, -1, 1)))
 
 
-def leaning(job):
-    folder, name = job
-    cal, rows = listen.ARRAYS[name], []
-    for n, p in enumerate(kept(folder, name)):
-        with np.load(p) as z:
-            d = z["d"]
-        if 60 <= len(d) <= listen.MOST:
-            rows += [[n, *m] for m in minutes(d[d[:, 8] < far.KHZ], cal)]
-    many = len({r[0] for r in rows})
-    if many < 8 or len(rows) < 20:
-        return f"{name:12s} the mast: only {len(rows)} minutes with echoes in {many} recordings"
-    rows = np.array(rows)
-    say = lambda v: f"{np.degrees(np.arccos(v[2])):.1f} toward {np.degrees(np.arctan2(v[1], v[0])):.0f}"
-    of = lambda k, **more: lean(rows[k, 1:], rows[k, 0], cal["depth"], **more)
-    mast, every, odd = np.array([0, 0, 1.0]), np.ones(len(rows), bool), np.unique(rows[:, 0], return_inverse=True)[1] % 2 == 1
-    v, a, b = of(every), of(odd), of(~odd)
-    plane = of(every, start=v)
-    use = apart(v, mast) >= 3 and apart(a, b) <= 4 and apart(v, plane) <= 4
-    off = [np.median(abs(misses(u, rows[:, 1:], cal["depth"])[: 2 * len(rows)])) for u in (mast, v)]
-    return (
-        f"{name:12s} {say(v) if use else 'the mast'}: all {say(v)}, halves {say(a)} and {say(b)}, planes alone {say(plane)}; "
-        f"heights missed by {off[0]:.1f} with the mast, {off[1]:.1f} with the lean; {len(rows)} minutes, {many} recordings"
-    )
+def upright(side, w):
+    """The true vertical, and how badly the planes miss it. A click and its echo off the surface come down in one upright plane, so the vertical is what their cross products
+    (side, in degrees) lack. Layers of water bend sound up and down, but not out of its plane"""
+    v = MAST
+    for wide in 30, 15, 8, 4, 2, 2, 2, 2, 2, 2:  # degrees. Wrong echoes lose their say little by little
+        k = w / (1 + (side @ v / wide) ** 2)
+        v = np.linalg.eigh((side * k[:, None]).T @ side + np.diag([30, 30, 0]))[1][:, 0]  # the mast has one weak vote
+        v = v * np.sign(v[2])
+    return v, (w * np.minimum(abs(side @ v), 6) ** 2).sum()
+
+
+def planes(rows, stamps):
+    """The cross product for each minute, and its weight. A recording counts as much as five minutes at most"""
+    a, b = (v / np.linalg.norm(v, axis=1)[:, None] for v in (rows[:, :3], rows[:, 3:6]))
+    n = collections.Counter(stamps)
+    return np.degrees(np.cross(a, b)), np.array([min(1, 5 / n[k]) for k in stamps])
+
+
+def step(side, w, day, order):
+    """Two verticals in place of one: the largest gain, and before which of the days"""
+    whole, gains = upright(side, w)[1], [(0, 0)]
+    for i in range(1, len(order)):
+        k = np.isin(day, order[:i])
+        if min(w[k].sum(), w[~k].sum()) >= 40:  # as much as 8 recordings with 5 minutes
+            gains.append((whole - upright(side[k], w[k])[1] - upright(side[~k], w[~k])[1], i))
+    return max(gains)
+
+
+def moved(rows, stamps):
+    """The day from which on a recorder leaned another way, if there is one. Two verticals must gain more than they do in any of 40 random orders of the days"""
+    side, w = planes(rows, stamps)
+    day, rng = stamps.astype("U8"), np.random.default_rng(0)
+    days = sorted(set(day))
+    gain, i = step(side, w, day, days)
+    return days[i] if i and gain > max(step(side, w, day, rng.permutation(days))[0] for _ in range(40)) else ""
+
+
+def settled(pool, paths, cal):
+    """The vertical of these recordings, their minutes with echoes, and when the recording of each begins. Which sound passes for an echo depends on the vertical, and with the mast
+    alone a lean comes out too small. So the echoes are looked for again with the vertical that came out, until it stays"""
+    up = MAST
+    for _ in range(9):
+        found = pool.map(minutes, [(p, cal | {"up": up}) for p in paths], chunksize=4)
+        rows = np.array([r for _, some in found for r in some]).reshape(-1, 7)
+        stamps = np.array([stamp for stamp, some in found for _ in some], dtype="U16")
+        if len(rows) < 20:
+            break
+        last, up = up, upright(*planes(rows, stamps))[0]
+        if apart(up, last) < 0.3:
+            break
+    return up, rows, stamps
+
+
+def times(pool, paths, cal, first=""):
+    """The times in which a recorder leaned the same way: the day on which each began, its recordings, and what settled() says of them"""
+    found = settled(pool, paths, cal)
+    day = moved(*found[1:]) if len(found[1]) >= 20 else ""
+    if not day:
+        return [(first, paths, *found)]
+    early = [p for p in paths if begins(p) < day]
+    return times(pool, early, cal, first) + times(pool, paths[len(early) :], cal, day)
+
+
+def leaning(pool, folder, name):
+    """One line for a recorder, and one more for each day from which it leaned another way. A lean of 1 degree or more counts if there are 20 minutes with echoes in 8 recordings or
+    more, if two halves, every second recording and the others, each worked out alone, lie nearer to each other than this lean to the mast, and if the horizon does not speak
+    against it: whales more than 5 degrees below it may not become more, by more than 1 in 100, than with the mast"""
+    cal = listen.ARRAYS[name]
+    say = lambda v: f"{np.degrees(np.arccos(v[2])):.1f} toward {round(np.degrees(np.arctan2(v[1], v[0])))}"
+    for day, paths, up, rows, stamps in times(pool, kept(folder, name), cal):
+        many, use, text = len(set(stamps)), False, say(up)
+        if apart(up, MAST) >= 1 and many >= 8:
+            a, b = (settled(pool, paths[i::2], cal)[0] for i in (0, 1))
+            seen = np.concatenate(pool.map(directions, [(p, cal | {"up": up}) for p in paths], chunksize=4))
+            before, now = (100 * np.mean(seen @ v < np.sin(np.radians(-5))) for v in (MAST, up))
+            use = apart(a, b) < apart(up, MAST) and now <= before + 1
+            text += f", halves {say(a)} and {say(b)}, below the horizon {before:.0f}% with the mast and {now:.0f}% with the lean"
+        yield f"{f'{name}+{day}' if day else name:20s} {say(up) if use else 'the mast'}: {text}; {len(rows)} minutes with echoes in {many} recordings"
 
 
 def fit_arms(tables, shape):
@@ -171,14 +221,19 @@ def kept(folder, name):
     return sorted((pathlib.Path(folder) / name).glob("*Z.npz"))
 
 
+def begins(path):
+    return path.stem.split(".")[1]
+
+
 if __name__ == "__main__":
-    if sys.argv[1:] == ["trial"]:
+    what, *rest = sys.argv[1:] or [""]
+    if what == "trial" and not rest:
         for bottom in (868.0, 460.0, 240.0):
             trial(bottom)
-        sys.exit()
-    step = {"arms": arms, "lean": leaning}.get((sys.argv[1:] or [""])[0])
-    if not step or len(sys.argv) < 3:
+    elif what in ("arms", "lean") and rest:
+        folder, names = rest[0], rest[1:] or listen.ARRAYS
+        with multiprocessing.Pool(listen.JOBS) as pool:
+            for line in pool.imap(arms, [(folder, r) for r in names]) if what == "arms" else (line for r in names for line in leaning(pool, folder, r)):
+                print(line, flush=True)
+    else:
         sys.exit(__doc__)
-    with multiprocessing.Pool(listen.JOBS) as pool:
-        for line in pool.imap(step, [(sys.argv[2], r) for r in sys.argv[3:] or listen.ARRAYS]):
-            print(line, flush=True)

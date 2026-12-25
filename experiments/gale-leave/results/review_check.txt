@@ -1,0 +1,53 @@
+pieces 315360 first 01-May-2016 00:00:00 last 30-Apr-2019 23:55:00 missing wind 0
+
+15 m/s: gales 588 scored 516 events 119 with scored 117
+after: pieces 154736 heard 23621 usual 23414.1 loss -0.0088
+events range -0.097 +0.079; moved 336: mean +0.003 spread 0.052; wider -0.110 +0.093
+1 to 24 h: loss -0.1174
+25 to 72 h: loss +0.0251
+without recorder HZ +0.007 OC -0.055 NC +0.024 BC +0.001 WC +0.000 NFC -0.018 HAT -0.018
+per recorder HZ -0.078 OC +0.167 NC -0.099 BC -0.083 WC -0.110 NFC +0.101 HAT +0.118
+share heard after 0.1527 top 5 events hold 0.137 of the usual number
+
+17.2 m/s: gales 254 scored 216 events 72 with scored 68
+after: pieces 63205 heard 8499 usual 8588.5 loss +0.0104
+events range -0.127 +0.143; moved 336: mean +0.009 spread 0.066; wider -0.127 +0.143
+1 to 24 h: loss -0.0800
+25 to 72 h: loss +0.0296
+without recorder HZ +0.020 OC -0.033 NC +0.063 BC +0.016 WC +0.021 NFC +0.009 HAT -0.015
+per recorder HZ -0.018 OC +0.195 NC -0.145 BC -0.040 WC -0.093 NFC +0.060 HAT +0.297
+share heard after 0.1345 top 5 events hold 0.243 of the usual number
+
+A. each recorder: loss, spread over moved records, and in spreads from their mean
+HZ   -0.078 +- 0.231  -0.67
+OC   +0.167 +- 0.237  +1.37
+NC   -0.099 +- 0.216  -0.84
+BC   -0.083 +- 0.312  -0.44
+WC   -0.110 +- 0.315  -0.71
+NFC  +0.101 +- 0.348  +0.50
+HAT  +0.118 +- 0.273  +0.75
+sum of squares 4.5; moved records at least as large 0.70
+
+B. absence that lasts longer than the 72 h scored: mean loss found, share with upper end (1.96 x .052) under .20; 100 moves
+ 3 days, a fifth of hours silent            +0.201   0.00
+ 3 days, all gone after a fifth of events   +0.210   0.05
+ 7 days, a fifth of hours silent            +0.120   0.33
+ 7 days, all gone after a fifth of events   +0.183   0.11
+14 days, a fifth of hours silent            +0.054   0.81
+14 days, all gone after a fifth of events   +0.167   0.19
+share of calm hours in the usual set that lie 73 to 168 h after a gale, by recorder: [0.22 0.23 0.23 0.19 0.19 0.17 0.25]
+
+C. single gales: whales in at least 4 of the hours 12 to 36 h before, 72 scored pieces after, and none heard after
+gales with whales before             247   moved: mean 258.8, middle 95% 232 to 287
+of these, none after                 20   moved: mean 17.7, middle 95% 10 to 27
+of these, under a quarter of usual   52   moved: mean 55.6, middle 95% 42 to 70
+
+D. usual value only from calm hours more than 168 h after any gale, 45 days either way
+1 to 72 h    21816 h  loss +0.034 +- 0.133  (moved mean +0.025)
+73 to 168 h  22920 h  loss +0.029 +- 0.134  (moved mean +0.021)
+
+E. would count D see a longer absence? mean loss found at 1 to 72 h, share with upper end under .20, share with lower end above 0; 60 moves
+ 7 days, a fifth of hours  silent  +0.211   0.00   0.93
+14 days, a fifth of hours  silent  +0.099   0.30   0.28
+ 7 days, a fifth of events silent  +0.258   0.02   0.93
+14 days, a fifth of events silent  +0.248   0.02   0.92

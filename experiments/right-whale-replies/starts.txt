@@ -1,0 +1,25 @@
+as planned                         linked 282.2  backwards 196.4  difference 85.8  published count 358.2 (phi 0.320, -2logL 21669) | log likelihood with penalties -10903.842 -10914.162 -10904.057
+tight stop                         linked 281.7  backwards 196.3  difference 85.4  published count 358.1 (phi 0.320, -2logL 21669) | log likelihood with penalties -10903.840 -10914.162 -10904.055
+tight, other links and curve 1     linked 281.7  backwards 196.3  difference 85.4  published count 358.1 (phi 0.320, -2logL 21669) | log likelihood with penalties -10903.840 -10914.162 -10904.055
+tight, other links and curve 2     linked 281.7  backwards 196.3  difference 85.4  published count 358.1 (phi 0.320, -2logL 21669) | log likelihood with penalties -10903.840 -10914.162 -10904.055
+tight, other links and curve 3     linked 281.8  backwards 196.3  difference 85.4  published count 358.1 (phi 0.320, -2logL 21669) | log likelihood with penalties -10903.840 -10914.162 -10904.055
+tight, other links and curve 4     linked 281.7  backwards 196.3  difference 85.4  published count 358.1 (phi 0.320, -2logL 21669) | log likelihood with penalties -10903.840 -10914.162 -10904.055
+tight, other links and curve 5     linked 281.7  backwards 196.3  difference 85.4  published count 358.1 (phi 0.320, -2logL 21669) | log likelihood with penalties -10903.840 -10914.162 -10904.055
+tight, every parameter moved 1     linked 318.0  backwards 196.3  difference 121.7  published count 370.9 (phi 0.316, -2logL 21683) | log likelihood with penalties -10907.437 -10914.162 -10910.552
+tight, every parameter moved 2     linked 301.7  backwards 196.3  difference 105.4  published count 757.2 (phi 0.304, -2logL 2399258) | log likelihood with penalties -10904.803 -10914.162 -1199819.934
+tight, every parameter moved 3     linked 329.3  backwards 196.3  difference 133.0  published count 768.3 (phi 0.320, -2logL 2639142) | log likelihood with penalties -10910.182 -10914.162 -1319748.428
+tight, every parameter moved 4     linked 345.5  backwards 196.3  difference 149.2  published count 370.9 (phi 0.316, -2logL 21683) | log likelihood with penalties -10915.307 -10914.162 -10910.552
+tight, every parameter moved 5     linked 348.0  backwards 196.3  difference 151.7  published count 370.9 (phi 0.316, -2logL 21683) | log likelihood with penalties -10912.310 -10914.162 -10910.552
+slopes held, start 0: linked 268.2  backwards 194.0  difference 74.2 | log likelihood with penalties -10907.474 -10914.452
+slopes held, start 1: linked 268.2  backwards 194.0  difference 74.2 | log likelihood with penalties -10907.474 -10914.452
+slopes held, start 2: linked 268.2  backwards 194.0  difference 74.2 | log likelihood with penalties -10907.474 -10914.452
+slopes held, start 3: linked 268.2  backwards 194.0  difference 74.2 | log likelihood with penalties -10907.474 -10914.452
+slopes held, start 4: linked 268.2  backwards 194.0  difference 74.2 | log likelihood with penalties -10907.474 -10914.452
+slopes held, start 5: linked 268.2  backwards 194.0  difference 74.2 | log likelihood with penalties -10907.474 -10914.452
+slopes held, start 6: linked 268.2  backwards 194.0  difference 74.2 | log likelihood with penalties -10907.474 -10914.452
+slopes held, start 7: linked 268.2  backwards 194.0  difference 74.2 | log likelihood with penalties -10907.474 -10914.452
+slopes held, start 8: linked 268.2  backwards 194.0  difference 74.2 | log likelihood with penalties -10907.474 -10914.452
+slopes held, decay .110: linked 269.2  backwards 189.5  difference 79.7
+nobody answers, shared activity 60 min             40 bays: best decay .110 or slower in 35% | 2 x gain over .151: mean 3 (0 to 15), as large as the real 50.4 in 0%
+nobody answers, shared activity 120 min            40 bays: best decay .110 or slower in 80% | 2 x gain over .151: mean 15 (0 to 37), as large as the real 50.4 in 2%
+answers with decay .151, shared activity 120 min   40 bays: best decay .110 or slower in 10% | 2 x gain over .151: mean 1 (0 to 6), as large as the real 50.4 in 0%

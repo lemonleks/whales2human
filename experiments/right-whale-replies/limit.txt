@@ -1,0 +1,8 @@
+published model, decay 0.020: published count 162, log likelihood with the curve summed out -11268.8, with penalties -11190.8, reached from 41 of 41 starts
+published model, decay 0.040: published count 183, log likelihood with the curve summed out -11066.3, with penalties -10999.0, reached from 41 of 41 starts
+published model, decay 0.075: published count 306, log likelihood with the curve summed out -10962.2, with penalties -10896.7, reached from 1 of 41 starts
+published model, decay 0.110: published count 353, log likelihood with the curve summed out -10955.8, with penalties -10885.8, reached from 1 of 41 starts
+published model, decay 0.151: published count 358, log likelihood with the curve summed out -10981.1, with penalties -10904.1, reached from 1 of 41 starts
+published model, decay 0.250: published count 254, log likelihood with the curve summed out -11076.5, with penalties -10979.7, reached from 41 of 41 starts
+published model, decay 0.500: published count 135, log likelihood with the curve summed out -11256.3, with penalties -11133.6, reached from 25 of 41 starts
+best decay 0.110, 2 x gain over .151: 50.6

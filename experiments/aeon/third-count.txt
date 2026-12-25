@@ -1,0 +1,3 @@
+  together     66 recordings, 90 whales, 18 with two or more, 13 pairs on 4 days, 3 weeks
+  aeon4        63 recordings, 87 whales, 18 with two or more, 13 pairs on 4 days, 3 weeks
+  aeon5        3 recordings, 3 whales, 0 with two or more, 0 pairs on 0 days, 0 weeks

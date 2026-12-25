@@ -1,0 +1,28 @@
+1. Usual value only from hours more than 7 days after any gale, within 45 days
+1 to 72 h after      +0.0340 (-0.0987 to +0.1666)  moved records: mean +0.025
+73 to 168 h after    +0.0295 (-0.1047 to +0.1637)  moved records: mean +0.021
+
+2. Whales away for longer than the three days scored: loss found, share of 100 moved records whose range ends below .20
+   planned usual value | usual value of check 1
+ 3 days, a fifth of the hours after every gale       +0.198 0.01 | +0.214 0.00
+ 3 days, all whales after a fifth of weather events  +0.191 0.07 | +0.208 0.03
+ 7 days, a fifth of the hours after every gale       +0.117 0.36 | +0.214 0.00
+ 7 days, all whales after a fifth of weather events  +0.161 0.17 | +0.254 0.00
+14 days, a fifth of the hours after every gale       +0.051 0.82 | +0.105 0.23
+14 days, all whales after a fifth of weather events  +0.154 0.23 | +0.247 0.04
+
+3. Emptied gales: whales in at least 4 of the hours 12 to 36 h before, at least 72 scored pieces after, none with a sperm whale
+20 of 247 gales; moved records 17.7 of 259 (middle 95% 10 to 27)
+with some gales emptied on purpose, all 336 moves: mean count, share of records with 20 or fewer
+  2% of gales            22.2  0.36
+  4% of gales            27.0  0.09
+  5% of gales            29.2  0.04
+  6% of gales            31.6  0.01
+  8% of gales            36.1  0.00
+ 10% of gales            40.6  0.00
+  2% of weather events   22.1  0.43
+  4% of weather events   26.4  0.18
+  5% of weather events   28.4  0.10
+  6% of weather events   30.3  0.07
+  8% of weather events   34.9  0.03
+ 10% of weather events   39.4  0.01

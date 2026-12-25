@@ -1,0 +1,61 @@
+discovery,rule,program,arguments,units,value,low,high,fairer_low,fairer_high,unit,rule_asks,page_says,meets_as_published,meets_with_fairer_band
+shared-course,1. shared velocity,experiments/adeon/heading_tables.py,replay,31 station-days,0.1733,0.0623,0.263,0.0542,0.2722,,above 0,held,yes,yes
+shared-course,"1. whales on opposite sides, mean product",experiments/adeon/heading_tables.py,replay,8 station-days,-0.2587,-0.3405,-0.0982,-0.3752,-0.0564,,below 0,held,yes,yes
+shared-course,"2. forecast, as planned, looks a few seconds ahead",experiments/adeon/heading_tables.py,replay,22 station-days,0.0726,0.0313,0.0972,0.0278,0.0989,,above 0,taken back,yes,yes
+shared-course,"2. forecast, nothing from the future",experiments/adeon/heading_tables.py,replay,22 station-days,0.0479,-0.0028,0.0824,-0.0095,0.0837,,above 0,not confirmed,no,no
+shared-course,3. still there at 0 to 1.5 h,experiments/adeon/heading_tables.py,replay,53 station-days,0.1214,0.0837,0.1482,0.082,0.1489,,above 0,held,yes,yes
+shared-course-hatteras,"first test at other sites, 2018-2019",experiments/adeon/far_first.py,far-first-test.csv.gz,29 station-days,0.06,-0.12,0.32,-0.14,0.34,,above 0,not confirmed,no,no
+shared-course-hatteras,"second test at other sites, 2017-2018",experiments/adeon/far_first.py,far-first-test.csv.gz,15 station-days,0.56,0.22,0.88,0.17,0.9,,above 0,held,yes,yes
+shared-depth,1. depth in the same minute,experiments/adeon/vertical_tables.py,replay,30 station-days,0.3567,0.1524,0.7941,0.1441,0.833,,above 0,held,yes,yes
+shared-depth,"1. the same, range removed",experiments/adeon/vertical_tables.py,replay,30 station-days,0.1868,0.0424,0.5447,0.0374,0.5815,,above 0,held,yes,yes
+shared-depth,"3b. neighbours' depth and the next two minutes, nothing from the future",experiments/adeon/vertical_tables.py,replay,16 station-days,0.1311,0.0631,0.2453,0.0528,0.2724,,above 0,held,yes,yes
+shared-depth-elsewhere,"two whales of one recording, less strangers at the place",experiments/depth-elsewhere/elsewhere.py,score elsewhere.csv,43 days,0.37,0.18,0.54,0.18,0.54,,above 0,held,yes,yes
+group-keeps-course,A. neighbours given the older course,experiments/adeon/season_tables.py,replay,16 station-days,0.1135,0.0446,0.2853,0.0306,0.3399,,above 0,held,yes,yes
+group-keeps-course,B. neighbours' depth given the older depth,experiments/adeon/season_tables.py,replay,15 station-days,0.0448,-0.0322,0.2649,-0.0388,0.3257,,above 0,not confirmed,no,no
+group-keeps-course,C. shared velocity,experiments/adeon/season_tables.py,replay,26 station-days,0.4217,0.3481,0.518,0.3403,0.5311,,above 0,held,yes,yes
+group-keeps-course,C. shared depth,experiments/adeon/season_tables.py,replay,24 station-days,0.2372,0.1625,0.5884,0.1551,0.6211,,above 0,held,yes,yes
+group-keeps-course,C. neighbours given the own movement,experiments/adeon/season_tables.py,replay,16 station-days,0.2786,0.1664,0.4663,0.1502,0.4851,,above 0,held,yes,yes
+shared-pace,"1. likeness at Blake Escarpment, the main test",experiments/adeon/pace.py,score pace-test-ble.csv,31 station-days,0.24,-0.17,0.6,-0.2,0.61,,above 0,not confirmed,no,no
+shared-pace,2. likeness at other sites,experiments/adeon/pace.py,score pace-test-other.csv,15 station-days,0.63,0.21,0.88,0.15,0.9,,above 0,held,yes,yes
+shared-pace,"3. forecast against the season, test 1",experiments/adeon/pace.py,score pace-test-ble.csv,29 station-days,-28.7,-66.0,-2.7,-69.5,-1.7,%,above 0,not confirmed,no,no
+shared-pace,"3. forecast beyond the own pace, test 1",experiments/adeon/pace.py,score pace-test-ble.csv,29 station-days,3.9,-4.5,9.9,-4.9,10.2,%,above 0,not confirmed,no,no
+shared-pace,"third test, other recorders",experiments/adeon/pace.py,score pace-test-third.csv,30 station-days,0.59,0.36,0.76,0.34,0.77,,above 0,held,yes,yes
+shared-pace,length 1. whales of one company are of similar length,experiments/adeon/length.py,score length-test.csv pace-development.csv pace-test-third.csv pace-late.csv,46 station-days,0.29,-0.03,0.61,-0.04,0.62,,above 0,not confirmed,no,no
+shared-pace,length 2. longer whales click more slowly,experiments/adeon/length.py,score length-test.csv pace-development.csv pace-test-third.csv pace-late.csv,46 station-days,0.3,-1.8,3.0,-1.9,3.0,%,above 0,not confirmed,no,no
+shared-pace,length 3. pace with length taken out,experiments/adeon/length.py,score length-test.csv pace-development.csv pace-test-third.csv pace-late.csv,46 station-days,0.37,0.11,0.6,0.1,0.6,,above 0,held,yes,yes
+shared-pace-north,"2023, 1. course",experiments/aeon/aeon.py,score tracks.csv.gz pace.csv,24 weeks,0.01,-0.14,0.24,-0.15,0.26,,above 0,not confirmed,no,no
+shared-pace-north,"2023, 2. pace",experiments/aeon/aeon.py,score tracks.csv.gz pace.csv,22 weeks,0.26,0.15,0.4,0.15,0.42,,above 0,held,yes,yes
+shared-pace-north,"2023, 3. neighbours tell the pace ahead",experiments/aeon/aeon.py,score tracks.csv.gz pace.csv,17 weeks,-11.1,-20.1,0.7,-21.6,2.3,%,above 0,not confirmed,no,no
+shared-pace-north,"2022, near minus far side",experiments/aeon/sides.py,score sides-pace.csv,23 weeks,0.26,-0.01,0.55,-0.02,0.58,,above 0,not confirmed,no,no
+shared-pace-north,"2022, pace on one side",experiments/aeon/sides.py,score sides-pace.csv,31 weeks,0.41,0.23,0.59,0.22,0.61,,above 0,held,yes,yes
+shared-pace-north,"2024-2025, near minus far side",experiments/aeon/sides.py,score last-pace.csv,12 weeks,0.05,-0.26,0.31,-0.3,0.33,,above 0,not confirmed,no,no
+shared-pace-north,"2024-2025, pace on one side",experiments/aeon/sides.py,score last-pace.csv,16 weeks,0.37,0.12,0.58,0.09,0.6,,above 0,held,yes,yes
+shared-pace-north,"inside the Gulf of Maine, 1. pace",experiments/aeon/inner.py,inner-tracks.csv.gz inner-pace.csv,22 weeks,0.24,-0.08,0.46,-0.1,0.47,,above 0,not confirmed,no,no
+shared-pace-north,"inside the Gulf of Maine, 2. course",experiments/aeon/inner.py,inner-tracks.csv.gz inner-pace.csv,25 weeks,0.37,0.24,0.56,0.23,0.57,,above 0,held,yes,yes
+pacific-pace,1. whales heard together,experiments/pacific-pace/score.py,held-out.csv,10 encounters,0.53,0.32,0.74,0.29,0.78,,above 0,held,yes,yes
+pacific-pace,2. neighbours beyond length,experiments/pacific-pace/score.py,held-out.csv,10 encounters,0.42,0.14,0.56,0.08,0.59,,above 0,held,yes,yes
+pacific-pace,3. longer whales click more slowly,experiments/pacific-pace/score.py,held-out.csv,10 encounters,0.36,0.21,0.67,0.19,0.75,,above 0,held,yes,yes
+pace-of-the-hour,A. heard at once,experiments/gulf-pace/more.py,score .,30 days,0.52,0.3,0.69,0.28,0.7,,above 0,held,yes,yes
+pace-of-the-hour,A. the same without the heaviest day,experiments/gulf-pace/more.py,score .,29 days,0.55,0.33,0.72,0.32,0.73,,above 0,held,yes,yes
+pace-of-the-hour,B. changes within five minutes are not taken up,experiments/gulf-pace/more.py,score .,15 days,0.09,-0.02,0.19,-0.04,0.21,,below .15,not confirmed,no,no
+pace-of-the-hour,"C. the others, 15 minutes ahead",experiments/gulf-pace/more.py,score .,19 days,0.3,0.06,0.44,0.04,0.45,,above 0,held,yes,yes
+pace-of-the-hour,sound 1. what goes of A with the sound taken out,experiments/gulf-pace/sound.py,score rest2018 canyon2019 slope2019,30 days,-0.03,-0.07,0.01,-0.07,0.01,,below half of .52,held,yes,yes
+shared-hour,going down or up in the same three minutes,experiments/moves-together/replay.py,,45 station-days,0.165,0.067,0.323,0.065,0.33,,above 0,held,yes,yes
+shared-hour,1. deeper whales click faster,experiments/moves-together/cause.py,test-whales.csv,107 station-days,-0.151,-0.276,-0.021,-0.277,-0.017,,below 0,held,yes,yes
+shared-hour,"2. pace at 0.2 to 1.5 h, depth taken out",experiments/moves-together/cause.py,test-whales.csv,66 station-days,0.503,0.356,0.686,0.349,0.691,,above 0,held,yes,yes
+shared-hour,"3. not the clock, depth",experiments/moves-together/cause.py,test-whales.csv,106 station-days,-0.032,-0.077,0.013,-0.077,0.014,,below .12,held,yes,yes
+shared-hour,"3. not the clock, pace",experiments/moves-together/cause.py,test-whales.csv,106 station-days,0.065,-0.001,0.138,-0.001,0.139,,below .12,not confirmed,no,no
+slow-click-listeners,1. listeners go on hunting,experiments/slow-listeners/slow.py,score 2022 2024,54 weeks,-0.01,-0.027,0.005,-0.028,0.005,,within .04 of 0,held,yes,yes
+slow-click-listeners,"2. not answered, another slow clicker less the next recording",experiments/slow-listeners/slow.py,score 2022 2024,63 weeks,-0.012,-0.049,0.026,-0.05,0.027,,below half of .143,held,yes,yes
+slow-click-listeners,no strong steering,experiments/slow-listeners/steer.py,score 2022 2024,47 weeks,0.0,-0.13,0.13,-0.14,0.14,,within .25 of 0,held,yes,yes
+slow-click-audience,odds of slow clicks for each other whale,experiments/slow-audience/audience.py,score 2023 2024,47 weeks,1.02,0.87,1.21,0.87,1.22,,between /1.25 and x1.25,held,yes,yes
+slow-click-audience,"other whales 1 to 3 h after less before, share",experiments/slow-audience/hours.py,score 2023 2024,56 weeks,-3.0,-13.0,9.0,-14.0,9.0,%,within 25% of 0,held,yes,yes
+drifting-posture,"the tag itself moves, nose to the side",experiments/nose-axis/slide.py,$D/S06,9 tags,-0.0,-0.06,0.04,-0.08,0.05,,below .34,held,yes,yes
+crowd-pace,"Gulf of Mexico, interval for each doubling",experiments/crowd-pace/crowd.py,score,99 days,-3.2,-4.5,-2.1,-4.5,-2.1,%,below 0,held,yes,yes
+crowd-pace,Northeast Channel,experiments/crowd-pace/crowd.py,score,437 days,0.2,-1.5,2.1,-1.5,2.1,%,below 0,not confirmed,no,no
+crowd-pace,inside the Gulf of Maine,experiments/crowd-pace/crowd.py,score,280 days,-0.9,-7.3,5.0,-7.3,5.0,%,below 0,not confirmed,no,no
+crowd-pace,off Virginia to Florida,experiments/crowd-pace/crowd.py,score,714 days,-2.3,-3.6,-1.2,-3.6,-1.2,%,below 0,held,yes,yes
+whales-or-instruments,"course, 1. earlier whales beyond the instruments",experiments/instruments/forecast.py,hours-other.csv pace-other.csv course-other.csv,64 weeks,-16.0,-26.0,-5.5,-26.3,-5.1,%,below 0,held,yes,yes
+whales-or-instruments,"course, 2. all instruments",experiments/instruments/forecast.py,hours-other.csv pace-other.csv course-other.csv,64 weeks,-0.2,-2.8,2.9,-2.8,3.0,%,end above -15%,held,yes,yes
+whales-or-instruments,"pace, 1. earlier whales beyond the instruments",experiments/instruments/forecast.py,hours-other.csv pace-other.csv course-other.csv,58 weeks,-24.8,-48.2,10.6,-48.7,11.6,%,below 0,not confirmed,no,no
+whales-or-instruments,"pace, 2. all instruments",experiments/instruments/forecast.py,hours-other.csv pace-other.csv course-other.csv,58 weeks,1.5,0.2,3.9,0.1,4.0,%,end above -15%,held,yes,yes

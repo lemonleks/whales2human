@@ -1,0 +1,9 @@
+plant: 400 runs each. 'Seen': 95% range above 0. 'Below': 95% range below 0
+copied               average    sd    seen  below   95% of runs         recorder turning, average
+  0% copy          +0.003   0.136    2%    3%   -0.271 to +0.241    +0.0000
+ 10% copy          +0.105   0.143   12%    0%   -0.150 to +0.391    -0.0007
+ 20% copy          +0.199   0.139   30%    0%   -0.082 to +0.466    -0.0011
+ 30% copy          +0.300   0.150   57%    0%   -0.004 to +0.604    -0.0020
+ 50% copy          +0.451   0.148   87%    0%   +0.189 to +0.756    -0.0025
+ 80% copy          +0.558   0.156   98%    0%   +0.269 to +0.878    -0.0037
+100% together      +1.010   0.147  100%    0%   +0.730 to +1.293    -0.0081

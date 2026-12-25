@@ -1,0 +1,106 @@
+program,test,usual end → fairer end,answer,reason
+tempo-news/score.py,T-2332,"deaf share +.016 → −.002, upper end of the difference +.092 → +.112",changes,Planned verdict: hearing not needed → inconclusive. The page already calls the question undetermined and the rule met narrowly
+tempo-news/review.py,T-2332,deaf share +.016 → −.002,changes,"The same verdict, counted by the reviewer's program"
+tempo-news/check.py,T-2332,deaf share +.014 → −.017,changes,"The same verdict, counted by the second program"
+tempo-news/after.py,T-2332,deaf share without one date +.007 to +.015 → −.016 to −.001,changes,Five of the ten dates whose removal kept the verdict no longer keep it
+rubato_bound.py,T-34,25% following planted +.021 → −.004,changes,"Smallest following that passes: 25% → 30%. Upper end of the real difference +.014 → +.352. The verdict, no detectable following, stays"
+rubato-consistency/run.py,T-34,the same end,changes,Stops at its own check that 25% passes. In its table the targets-only row at 25% turns from yes to no
+unseen-turns/check.py,T-2229,ratio of the first score .51 → .49,changes,Planned reading of the first score: mostly shared → undetermined. The page took this back after review. The third score stays above ½ (.61)
+unseen-turns/score.py,T-2229,"the same ratio .51 → .50, on the line",changes,"Too slow for the sieve, its two steps with a verdict were run by hand. The planned reading asks for the whole band above ½"
+heard_call.py,T-429,further minus nearer moments before the call +.040 → −.028,side result,"The page calls this gap clear. Added after review, no part in the verdict (inconclusive)"
+phase_response.py,T-178,"real minus placebo, late cues −.0027 → +.0250",side result,The page says that this one difference excludes zero and claims nothing from it
+answer-or-together/elsewhere.py,T-2357,"ratio on 2014–2016 1.02 → .98, 1.04 → 1.00",side result,"The dates on which the measure was set up, not judged"
+role_clocks.py,#1294,gain +.000317 → −.000075,side result,"Called descriptive. The rule asks for the mean, the days won and each day left out"
+opening_contour.py,"T02, #364",gain +.000059 → −.000732,side result,"Called descriptive, the test failed on other grounds"
+stroke_high.py,T-495,gain +.00032 → −.00025,side result,Four pairs. The page calls it a sensitivity range
+backtrack.py,T-508,gain −.0004 → +.0011,side result,Four pairs. The cue made the forecast worse and failed by its mean
+half-second/score.py,T-1028,gain +.0005 → −.0075,side result,"Three clicks and six dates, the test is inconclusive"
+step_radius.py,T-916,future minus earlier gap +.000016 → −.00046,side result,The page's own gain already includes zero
+step_radius_check.py,T-916,the same end,side result,Second program of the same test
+rank-spacing/score.py,T-1954,ADEON4 column −.003 → +.004,side result,One of three data sets (sign flips p = .077). The pooled verdict fails with both bands
+rank-spacing/recount.py,T-1954,the same end,side result,Second program of the same test
+bearing-reversal/score.py,T-2577,context against own +.0016 → −.0029,side result,Added after the score. The planned gain failed
+two-animals-tempo/score.py,T-2307,"all pairs, other sample +.0027 → −.0034",side result,"The planned row stays above zero (+.006), the verdict stays undecided"
+two-animals-tempo/posthoc.py,T-2307,+.001 to +.005 → −.018 to −.003,side result,After the score
+two-animals-tempo/scale.py,T-2307,+.001 to +.002 → −.009 to −.001,side result,After the score
+sequence_heldout.py,T-314,error of the sequence model +.0002 → −.0005,side result,"The error was higher with the sequence in any case, the test failed"
+personal_pause.py,T-1268,gain −.0002 → +.0007,side result,"Called descriptive, the test failed"
+shorter-rest/old_dates.py,T-1656,minutes −.1 → +.3,side result,One of four readings of the old dates. The vote on the new dates is not touched
+rubato.py,T-473,slope on the heard coda alone +.0015 → −.031,side result,"The candidate rule needs the difference too, and that one includes zero with both bands"
+joiner_tempo.py,T-1164,upper end of the difference +.78 → +1.02,side result,"Crosses 1, which is no limit there. The interval includes zero with both bands"
+joiner_tempo_check.py,T-1164,advantage while continuing −.0005 → +.0006,side result,"A comparison of the second program, not judged"
+labels-use/budget.py,T-1666,"night minus day +4.3 → −3.6 points, −.5 → +3.6",side result,Five whales. The page says that there is hardly any night in these data
+missed_scores.py,T-1045,"share restored .083 → 0, saving −.0005 → +.0009",side result,Small groups. The excess that the rule asks for stays above zero in the pooled rows
+covered/score.py,T-1512,after against free +2 → +1 points,side result,"Crosses nothing that the rule names. The planned difference still excludes 20 points, now only just (−19)"
+still_time.py,T-709,gain at .05 m +.0007 → −.0027,side result,"The main row had a lower end below zero before, inconclusive with both bands"
+matched_start.py,T-1282,upper end +.79 → +1.01,side result,"Crosses 1, which is no limit there"
+fifth_rank.py,T-1044,upper end +.7% → +2.6%,side result,"Crosses 1, which is no limit there"
+reply_gap_anchor.py,T-138,upper end +.84 → +1.08,side result,"Crosses 1, which is no limit there. Inconclusive with both bands"
+search-irregularity-coupling/score.py,T-2446,lower end +1.05% → +.78%,side result,"Crosses 1, which is no limit there. The test failed at its placebo"
+coda-contour-contagion/score.py,T-2434,+.0002 to +.0011 → −.0007 to −.0001,side result,"Rows of subsets. The main gain stays above zero (+1.5%), and the page explains it by the kind of coda"
+coda-echolocation-pause/score.py,T-2415,+.0007 → −.020,side result,"A row of a subset, the test failed"
+companion-pause-vertical-response/score.py,T-2579,−.00001 → +.00001,side result,"After the score, not supported with both bands"
+adeon-company-straightness/score.py,T-2445,"+.14 → −.04, +.01 → −.08",side result,"Subsets of a table with a known fault, inconclusive with both bands"
+sonar-rate/check.py,T-478,placebo .98 → 1.02,side result,A placebo that looked like an effect no longer does
+swing.py,T-572,gain +.08 → −.15 degrees,side result,"Nine pairs on four dates, below the planned minimum, inconclusive with both bands"
+motion_context.py,T-921,+.0003 to +.0059 → −.0016 to −.0010,side result,Comparisons with the median or in a subset. No planned lower end against history crosses
+motion_transfer_test.py,T-936,+.00003 to +.0007 → −.0006 to −.0001,side result,The two lower ends that the rule asks for were below zero before
+tilt_side.py,T-940,+.0015 → −.0006,side result,"A subset against the donor, the transfer claim is retired"
+motion_links.py,T-966,ends of side comparisons,side result,The test failed
+path_rivals.py,T-976,ends of side comparisons,side result,The test failed
+gap_position_motion.py,T-524,error −.0001 → +.0001,side result,The cue made the forecast worse in any case
+compass-audit/repaired.py,T-921 on repaired files,as motion_context.py,side result,The same rows with a repaired compass
+posture-audit/turned.py,T-921 on repaired files,as motion_context.py,side result,The same rows with turned axes
+blind_audio_w01_replay_table.py,T-1564,"−.001 → +.008, +.004 → −.006",side result,"Three to six groups, inconclusive with both bands"
+blind_audio_w01_r2_replay.py,T-1564,four rows of 3 or 4 groups,side result,Inconclusive with both bands
+shared-turn/shared_turn.py,"T-1929, ours",whales 80 to 300 km apart −.01 → +.01,side result,A row of far whales from one encounter. The planned rows stay
+up-together/up_together.py,T-2405,chance range of one pair 2 to 10 → 1 to 13,does not count,"The range of a shuffle, not of redrawn days"
+voice_reply.py,T-386,95% point of a shuffle −.001 → +.0003,does not count,"The point of a shuffle, not of redrawn days"
+s09_3of4_pace_replay_table.py,T-1469,share of made-up sets that pass .002 → 0,does not count,Made-up data
+rubato-consistency/history_check.py,T-34,stops,does not count,"Compares its band with the published one and stops, as it should"
+coda_819_revise.py,T-819,"second question, later dates +.072 → −.103",side result,"Not started by the runner, run by hand. Added after a review"
+opening_pause_invites.py,T-259,95% point of moved cues −.00007 → +.00009,side result,"p .64 as before, the test had failed"
+agreement_scale.py,T-1560,"counts of made-up worlds, NO AGREEMENT 7 → 13 of 40 in one mix",does not count,"Made-up data. The verdict on real calls, upper end below .5, stays: .27 → .30"
+call_memory.py,T-1530,"WEAR +.0004 → −.0003, PULL +.0000 → +.0002",side result,"Both stay not shown, p .09 and .25 decide too"
+call_memory_check.py,T-1530,direct count +.003 → −.003,side result,Added count with the other sign. The page does not claim it
+coda_context.py,T-1111,partner against unheard future −.0008 → +.0027,side result,The test had failed
+pacific-pace/score.py,T-1979,"PASCAL alone +.15 → −.24, development data",side result,"The three rules of the plan hold, one row without a vote and the data used to build the rules cross"
+moves-together/hour.py,T-2097,vertical speed of one recording +.011 → +.000,side result,Stays above 0
+moves-together/review.py,T-2097,one recording less neighbours in time +.01 → .00,side result,"Asked for in the review, no vote"
+instruments/forecast.py,T-2135,"Hatteras 2017, earlier whales −5% → +3% and −.2% → +2.7%",side result,One site in one season. The planned rows of all sites stay
+instruments/after.py,T-2135,single rows of one site or one instrument,side result,Added after the score
+adeon/season_tables.py,T-1522,4 to 12 h apart −.001 → +.007,side result,The planned rows hold
+slow-listeners/steer.py,T-2038,15 to 45 minutes before +.01 → .00,side result,"Control row, stays above 0"
+aeon/aeon.py,T-2022,"one side only +.01 → −.00, 12 to 45 degrees +.02 → −.01",side result,"The planned rows of pace hold, those of course stay not confirmed"
+aeon/sides.py,T-2022,12 to 25 degrees +.06 → −.01,side result,No vote. Near whales hold in both years
+aeon/after.py,T-2022,names of temporary files,does not count,No number changes its side
+aeon/inner.py,T-2022,"opposite sides +.03 → −.17, 12 to 45 degrees +.04 → −.00, a subset of 4 weeks",side result,The planned course holds and pace stays not confirmed
+aeon/inner_after.py,T-2022,45 degrees or more +.04 → +.00,side result,Added after the score
+adeon/pace.py,T-1978,"12 to 45 degrees +.02 → +.00, 95% point of other days",side result,The planned rows of tests 2 and 3 hold
+adeon/pace_after.py,T-1978,depths 200 to 900 m apart +.03 → +.00,side result,Added after the score
+adeon/length.py,T-1978,both spacings short +.01 → +.00,side result,Development data
+adeon/far_after.py,T-1976,days used by an earlier study +.07 → +.00,side result,Added after the score
+adeon/far_first_after.py,T-1976,20 to 30 degrees apart +.05 → −.06,side result,Added after the score. The page quotes it
+adeon/far_first_review.py,T-1976,"24 to 72 h, 4 days, .00 → +.04",side result,Added in the review
+adeon/far_tilts.py,T-1976,95% point of whales of other days +.24 → +.39,does not count,"A percentile of shuffled whales, not a band from redrawn days"
+adeon/tide.py,T-1977,"11.4 to 13.4 h, 4 runs of days, −.043 → +.025",side result,One lag of many
+crowd-pace/crowd.py,T-2564,three others or more −.0 → +.1,side result,No vote. The planned rows hold
+crowd-pace/even.py,T-2564,nobody else at the same time +.7 → +1.1,side result,Crossed 0 as published
+gulf-pace/more.py,T-2560,5 minutes ahead on 9 new days +.01 → −.17,side result,"No vote. The rules on the new hours hold, the new days had no vote on C"
+gulf-pace/selves.py,T-2560,"itself and companion where angles never cross +.03 → −.03, +.06 → +.01",side result,A subset of 11 days. The page quotes it
+gulf-pace/atlantic.py,T-2560,"Blake Escarpment, itself +.18 → −.08, 7 days",side result,The page says may be so
+gulf-pace/day.py,T-2560,evening against day +0% → +1%,side result,Stays not confirmed
+gulf-pace/breaks.py,T-2560,rule C on whales heard for 12 and 16 minutes +.05 → −.01,side result,Subsets. Rule C itself holds
+gulf-pace/heard.py,T-2560,rule C with lost clicks +.01 → −.02,side result,A subset of 14 days. Rule C itself holds
+gulf-pace/after.py,T-2560,rule C without the heaviest day +.02 → −.01,side result,Leaving out each day in turn gives +.07 to +.54 for all days
+gulf-pace/dolphins.py,T-2560,rule C on even tracks only +.02 → −.00,side result,A check of the page. Rule C itself holds
+tempo-agreement-windows/score.py,T-2068,"5 to 15 s on S19A +.0027 → −.0011, 5 to 10 s +.0004 → −.0064, 10 to 15 s +.0007 → −.0027",changes,Planned verdict: BROAD_15S_LOCAL → INCONCLUSIVE. It asks for a lower end above 0 on both tables. The shuffles (p .005) and the other table stay
+tempo-agreement-windows/check.py,T-2068,stops,does not count,"Compares its band with the published one and stops, as it should"
+adeon/heading_tables.py,T-1254,neighbours beside the earlier course +.005 → −.007,side result,Exploratory by the page's own words. The planned rows hold
+dive-starts/late.py,T-1523,ratio of 14 pairs .44 → .00,does not count,"1 lies inside both bands, only the lower end reaches 0"
+companion-wait/after_score.py,T-1326,"stays 5 to 15 min from one, 7 cases, +.1 → −15.0 min",side result,"Added after the score. The two planned comparisons decide by p, and the page calls shorter stays a lead"
+lull-timing/origins.py,T-931,"rows for single clock settings +.0001 → −.003, phase average −.0004 → +.0013",side result,Follow-up of a test that is inconclusive by its rule. The page claims no gain
+whose-warning/score.py,T-1785,upper end of the gain +.80 → +1.32,side result,"The forecast was already retired, its gain is −.28"
+company-below/company_below.py,T-1642,range of shuffled hunts −.80 → −1.60,does not count,"A range of shuffles, not a band from redrawn days"
+newcomer/score.py,T-1760,leaving after a nearer newcomer 1.00 → 1.02,side result,The page calls leaving undetermined and says that most of this row comes from its definition
+newcomer/heard.py,T-1760,the same row,side result,As above

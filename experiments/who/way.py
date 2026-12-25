@@ -15,7 +15,7 @@ import who as W
 import far as F
 
 TWO = 0.5                            # ms: here two whales are more than this apart. who.py takes 0.3
-TRACKS = {"pace.csv": "tracks.csv.gz", "sides-pace.csv": "sides-tracks.csv.gz", "last-pace.csv": "last-tracks.csv.gz", "inner-pace.csv": "inner-tracks.csv.gz"}
+TRACKS = {"pace.csv": "tracks.csv.gz", "sides-pace.csv": "sides-tracks.csv.gz", "last-pace.csv": "last-tracks.csv.gz", "inner-pace.csv": "inner-tracks.csv.gz", "again-pace.csv": "again-tracks.csv.gz"}
 
 
 def load(name):

@@ -1,0 +1,19 @@
+columns clear for both whales: 1337 of 1460
+first column beyond 130 km 432, last 1112 (plan: 432 and 1112)
+1. THE PLAN'S RULE
+  BW05 held: +0.45 place 1 of 17 (wrong days: middle +0.20, best +0.38); +0.55 place 1 of 19 (wrong days: middle +0.26, best +0.42); joint p 0.003
+  BW10 held: +0.45 place 8 of 17 (wrong days: middle +0.42, best +0.56); +0.55 place 1 of 19 (wrong days: middle +0.36, best +0.50); joint p 0.062
+  days beyond 130 km: +0.06 place 12 of 13 (wrong days: middle +0.19, best +0.34)
+2. Lock less the part that each whale's own favourite phase gives
+  BW05 held: +0.29 place 8 of 17 (wrong days: middle +0.20, best +0.41); +0.36 place 2 of 19 (wrong days: middle +0.18, best +0.36); joint p 0.155
+  BW10 held: +0.29 place 6 of 17 (wrong days: middle +0.21, best +0.42); +0.36 place 2 of 19 (wrong days: middle +0.18, best +0.37); joint p 0.108
+3. Which days carry the lock (stretches cut by the reviewer after looking at Figure 6b)
+  1.0 to 4.0 April: lock 0.36, place 13 of 21; cycles a day BW05 0.84, BW10 0.89; how strongly each whale keeps to one phase 0.49, 0.48
+  4.0 to 8.1 April: lock 0.63, place 2 of 20; cycles a day BW05 0.57, BW10 0.55; how strongly each whale keeps to one phase 0.64, 0.72
+  19.3 to 21.4 April: lock 0.53, place 7 of 22; cycles a day BW05 0.92, BW10 1.22; how strongly each whale keeps to one phase 0.24, 0.33
+  21.4 to 25.0 April: lock 0.62, place 1 of 21; cycles a day BW05 0.56, BW10 0.37; how strongly each whale keeps to one phase 0.73, 0.69
+4. Depth in Figure 4, rank correlation, split into the level from day to day and the rise and fall within a day
+  as the page has it: -0.27 place 17 of 17 (wrong days: middle +0.21, best +0.51); +0.40 place 3 of 19 (wrong days: middle +0.14, best +0.56); joint p 0.406
+  rise and fall within a day (running mean of 24 h taken off): +0.21 place 16 of 17 (wrong days: middle +0.37, best +0.61); +0.55 place 2 of 19 (wrong days: middle +0.27, best +0.65); joint p 0.282
+  running mean of 24 h alone: -0.82 and +0.20
+  mean of each 24 h from 1 April, BW05: [189, 158, 178, 291, 296, 265, 192, 85] BW10: [171, 279, 202, 106, 122, 115, 140, 128]

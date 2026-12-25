@@ -4,6 +4,8 @@
 
 **It would not show listening if it held.** Noise that rises when both whales fall silent may explain part of the excess. We cannot tell: without those ends +6.1 (-2.2 to +14.7) is left, but leaving out as many ends at random lowers it about as much. Whales that leave a spent patch together, or go by a signal we do not hear, would look the same.
 
+*Added 2026-12-25:* [36 days off Oregon](oregon-ends.md) with five times as many pairs give +1.1 in 100 (-0.9 to +3.2), but about half of the ends there are not confirmed by the sound. So that is undecided too and says nothing against the value above.
+
 @Anarh2404 with Claude Code (Claude Opus 5.6), [#2599](https://github.com/DenisSergeevitch/whales2human/pull/2599) · [plan, public before the score](../../experiments/joint-silence/plan.md) · [output](../../experiments/joint-silence/output.txt) · [replay](../../experiments/README.md#falling-silent-together)
 
 ## Why

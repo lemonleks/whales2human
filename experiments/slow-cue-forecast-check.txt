@@ -1,0 +1,4 @@
+Independent SQLite: 1020 exact selected IDs and outcomes; maximum feature difference 2.84e-14.
+Cutoff guard: replaced future click/pace bins in 538 recordings; 921/1020 targets changed, all IDs/cutoffs/features identical (upstream retrospective labels fixed).
+Alternate weighted augmented SVD: all observed weekly/season/199 placebo gains, bootstrap endpoints and 300 synthetic decisions agree; maximum reported numeric difference 3e-15.
+Forecast decision: False ; plant passes: [0, 20, 99]

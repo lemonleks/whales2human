@@ -36,11 +36,11 @@ def published():
 
 
 def apart(recorder, theirs):
-    """Degrees between two verticals: where does theirs point in our directions?"""
+    """Degrees between two verticals: where does theirs point in our directions? For a recorder that moved the farthest of ours"""
     ours = listen.ARRAYS[recorder]
     up = ours["T"] @ np.linalg.solve(theirs["T"], theirs["up"])
-    a = np.degrees(np.arccos(np.clip(up @ ours["up"] / np.linalg.norm(up), -1, 1)))
-    return min(a, 180 - a)
+    every = [ours["up"], *(listen.vertical(r) for r in listen.MOVED if r["recorder"] == recorder)]
+    return max(min(a, 180 - a) for v in every for a in [np.degrees(np.arccos(np.clip(up @ v / np.linalg.norm(up), -1, 1)))])
 
 
 def bearings(job):
@@ -65,10 +65,10 @@ def make(out, jobs):
     rows = ["recording,station_day,tilt,whale,second,bearing"]
     with multiprocessing.Pool(jobs) as pool:
         for r in COURSE:
-            cal, paths = listen.ARRAYS[r], kept(out, r)
+            paths = kept(out, r)
             for tilt in range(TILTS + 1):
                 many = []
-                for path, (name, whales) in zip(paths, pool.imap(bearings, [(p, cal, tilt) for p in paths], chunksize=20)):
+                for path, (name, whales) in zip(paths, pool.imap(bearings, [(p, listen.array(r, p.stem.split(".")[1]), tilt) for p in paths], chunksize=20)):
                     if len(whales) > 1:
                         many.append(path)
                     if tilt == 0 or len(whales) > 1:
@@ -81,7 +81,7 @@ def make(out, jobs):
         for r, theirs in published().items():
             if r in listen.ARRAYS and (off := apart(r, theirs)) > WRONG:
                 print(r, f"vertical {off:.0f} degrees off, events made again", flush=True)
-                for name, steps, n, e in pool.imap(others.recording, [(p, listen.ARRAYS[r]) for p in kept(out, r)], chunksize=20):
+                for name, steps, n, e in pool.imap(others.recording, [(p, listen.array(r, p.stem.split(".")[1])) for p in kept(out, r)], chunksize=20):
                     if n > 1 and e:
                         rows.append(f"{r},{name},{steps},{n},{' '.join(f'{i}:{c:.0f}:{kind}:{k}:{h:.0f}' for i, c, kind, k, h in e)}")
         EVENTS.write_bytes(gzip.compress("\n".join([*rows, ""]).encode(), 9, mtime=0))
@@ -122,7 +122,7 @@ def score():
     print("\n#1782 with our directions")
     far.score(TRACKS, ADEON / "far-spent.csv", LAST)
     again = gzip.decompress(EVENTS.read_bytes()).decode().splitlines()[1:]
-    names = {r for r, theirs in published().items() if r in listen.ARRAYS and apart(r, theirs) > WRONG}
+    names = {x.split(",")[0] for x in again}
     old = gzip.decompress((STARTS / "others.csv.gz").read_bytes()).decode().splitlines()
     print("\n#2069, second test, as published")
     others.score()

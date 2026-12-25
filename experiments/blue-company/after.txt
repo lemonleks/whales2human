@@ -1,0 +1,35 @@
+Blue whale less sperm whale, points, 97.5%, all near
+  days: -4.5 (-20.7 to +7.4)
+  days, mirror in time against the mirror of sperm whales +16.3: ('CANNOT TELL', array([-0.12458246,  0.09258649]), array([-0.06202177,  0.11996593]))
+  years: -13.0 (-18.4 to -7.7)
+  years, mirror in time against the mirror of sperm whales +12.2: ('CLEARLY LESS', array([-0.11459288, -0.04450347]), array([-0.07342077, -0.02170138]))
+Years, both whales had to be seen again in the window
+  blue whales: 950 cases, 148 dates, near 0.036, far 0.033, +0.002 (-0.018 to +0.013, by families), near over far 1.06
+  sperm whales: 279 cases, 103 dates, near 0.277, far 0.177, +0.101 (+0.047 to +0.166, by months), near over far 1.54
+   ('CLEARLY LESS', array([-0.13241477, -0.02422119]), array([-0.08932537, -0.0138071 ]))
+  sperm whales, 251 to 800 days: 310 cases, 134 dates, near 0.256, far 0.119, +0.137 (+0.071 to +0.200, by families), near over far 2.06
+  blue whales, 251 to 800 days: 669 cases, 191 dates, near 0.025, far 0.018, +0.007 (-0.007 to +0.025, by months), near over far 1.26
+In one sighting with A again: whales of A's own first sighting (as near) against neighbours (as far)
+  days: 289 cases, 100 dates, near 0.167, far 0.010, +0.156 (+0.021 to +0.220, by families), near over far 8.72
+  days, own sighting against far whales: 304 cases, 112 dates, near 0.230, far 0.009, +0.221 (+0.066 to +0.291, by families), near over far 12.71
+  1 day: 144 cases, 48 dates, near 0.244, far 0.019, +0.225 (+0.015 to +0.301, by families), near over far 8.69
+  1 day, own sighting against far whales: 114 cases, 49 dates, near 0.239, far 0.014, +0.225 (+0.043 to +0.333, by families), near over far 10.38
+  2 to 3: 87 cases, 36 dates, near 0.213, far 0.027, +0.187 (+0.048 to +0.336, by months), near over far 6.11
+  2 to 3, own sighting against far whales: 106 cases, 43 dates, near 0.395, far 0.002, +0.393 (+0.113 to +0.477, by families), near over far 32.75
+  4 to 7: 67 cases, 39 dates, near 0.134, far 0.000, +0.134 (+0.026 to +0.278, by months), near over far 14.12
+  4 to 7, own sighting against far whales: 76 cases, 37 dates, near 0.289, far 0.002, +0.288 (+0.044 to +0.404, by families), near over far 25.95
+  8 to 14: 47 cases, 32 dates, near 0.053, far 0.000, +0.053 (+0.000 to +0.164, by months), near over far 6.28
+  8 to 14, own sighting against far whales: 69 cases, 45 dates, near 0.096, far 0.006, +0.091 (+0.012 to +0.192, by months), near over far 6.77
+  15 to 60: 134 cases, 81 dates, near 0.023, far 0.002, +0.021 (+0.004 to +0.062, by families), near over far 2.83
+  15 to 60, own sighting against far whales: 169 cases, 79 dates, near 0.057, far 0.001, +0.056 (+0.014 to +0.109, by weeks), near over far 6.10
+  years: 778 cases, 181 dates, near 0.001, far 0.002, -0.001 (-0.002 to +0.001, by weeks), near over far 0.94
+  years, own sighting against far whales: 887 cases, 197 dates, near 0.004, far 0.002, +0.002 (-0.002 to +0.007, by months), near over far 1.13
+  days, 99% range by the widest unit (array([0.00962716, 0.22920719]), 'families')
+  days, A 8 km or more away: 133 cases, 71 dates, near 0.155, far 0.010, +0.145 (+0.064 to +0.234, by weeks), near over far 8.44
+Own sightings only where at least as many whales were counted as named
+  days: 256 cases, 104 dates, near 0.289, far 0.074, +0.215 (+0.090 to +0.271, by families), near over far 3.56
+  years: 725 cases, 190 dates, near 0.020, far 0.020, -0.000 (-0.020 to +0.011, by families), near over far 0.99
+Pairs ever in one sighting 2721 of them again in one sighting after 1 to 14 days 83 after 15 to 60 13 after 251 or more 14 first and last date of one season farthest apart, days [69, 68, 62, 50, 49, 47, 36, 28]
+Days, own sighting: cases with at least one near whale there again 177 far 131 of 314
+Years, all near: cases near 245 far 328 of 1177
+Days: cases of the largest family 220 families 125

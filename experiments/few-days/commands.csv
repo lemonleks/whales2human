@@ -1,0 +1,422 @@
+page,program,arguments,units,result
+experiments/README.md,experiments/adeon-company-speed/score.py,--json-out $O/t2443.json,12 14 19 20 23 24 25 26 28 35 38,moved
+experiments/README.md,experiments/adeon-company-straightness/score.py,--json-out $O/t2445.json,3 5 7 9 12 16 17 18 19 21 23 25 26 28 29 31,sign
+experiments/README.md,experiments/adeon/far.py,score far-development.csv.gz,3 5 9 13 17 27 31 34 40,moved
+experiments/README.md,experiments/adeon/far.py,score far-first-test.csv.gz --until vac=20181112 hat=20181111 jax=20181107 chb=20181030,12 13 14 15,moved
+experiments/README.md,experiments/adeon/far.py,score far-test.csv.gz --spent far-codas.csv --until hat=20191019 chb=20191031 jax=20200112,3 4 5 8 13 14 15 16 18,moved
+experiments/README.md,experiments/adeon/far.py,score far-test.csv.gz --spent far-spent.csv --until hat=20191019 chb=20191031 jax=20200112,3 5 6 13 22 24 25 26 27 29,moved
+experiments/README.md,experiments/adeon/far_after.py,compare,11 14 15 17 18 29 37 38,sign
+experiments/README.md,experiments/adeon/far_first.py,far-first-test.csv.gz,15 29,moved
+experiments/README.md,experiments/adeon/far_first_after.py,tables,3 5 7 8 9 11 13 15 27 31 37,sign
+experiments/README.md,experiments/adeon/far_first_review.py,,4 5 7 9 10 13 14 17 18 21 23 24 27 29 33 34 36 37 40,sign
+experiments/README.md,experiments/adeon/far_tilts.py,far-first-test.csv.gz --until vac=20181112 hat=20181111 jax=20181107 chb=20181030,4 15 16,word
+experiments/README.md,experiments/adeon/far_tilts.py,far-test.csv.gz --spent far-spent.csv --until hat=20191019 chb=20191031 jax=20200112,4 27 28 29 30,moved
+experiments/README.md,experiments/adeon/heading_tables.py,replay,8 9 12 17 18 20 22 23 24 28 29 30 31,sign
+experiments/README.md,experiments/adeon/length.py,score length-development.csv pace-development.csv,32,sign
+experiments/README.md,experiments/adeon/length.py,score length-test.csv pace-development.csv pace-test-third.csv pace-late.csv,5,moved
+experiments/README.md,experiments/adeon/neighbours_checks.py,--days neighbours-days.csv --bins neighbours-bins.csv,37,moved
+experiments/README.md,experiments/adeon/pace.py,score pace-development.csv,4 12 26,moved
+experiments/README.md,experiments/adeon/pace.py,score pace-test-ble.csv,20 29 31,moved
+experiments/README.md,experiments/adeon/pace.py,score pace-test-other.csv,3 12 13 15,sign
+experiments/README.md,experiments/adeon/pace.py,score pace-test-third.csv,11 19 23 24 28 30,moved
+experiments/README.md,experiments/adeon/pace.py,score pace-wording-ble.csv,19 29 30 31,sign
+experiments/README.md,experiments/adeon/pace_after.py,depth pace-ranged-2017-2018.csv,12 17 19 24,sign
+experiments/README.md,experiments/adeon/pace_after.py,last pace-test-ble.csv pace-test-other.csv pace-test-third.csv,16 24 29,moved
+experiments/README.md,experiments/adeon/pace_after.py,report pace-twins.csv pace-test-ble.csv pace-test-other.csv pace-test-third.csv,25 27,moved
+experiments/README.md,experiments/adeon/same_range.py,,25 26,moved
+experiments/README.md,experiments/adeon/same_range.py,first,36 37,moved
+experiments/README.md,experiments/adeon/season_tables.py,replay,3 6 8 14 15 16 19 21 22 23 24 25 26 38,sign
+experiments/README.md,experiments/adeon/tide.py,lags heading-windows.csv season-windows.csv,3 4 5 6 7 12 14 24 26,sign
+experiments/README.md,experiments/adeon/tide.py,same heading-windows.csv heading-pairs.csv,24,moved
+experiments/README.md,experiments/adeon/tide.py,same season-windows.csv season-pairs.csv,23,moved
+experiments/README.md,experiments/adeon/vertical_tables.py,replay,15 16 29 30,moved
+experiments/README.md,experiments/aeon/aeon.py,score last-tracks.csv.gz last-pace.csv,13 16 17 18,sign
+experiments/README.md,experiments/aeon/aeon.py,score sides-tracks.csv.gz sides-pace.csv,3 4 5 23 25 26 27 28,sign
+experiments/README.md,experiments/aeon/aeon.py,score tracks.csv.gz pace.csv,3 4 13 16 17 19 22 23 24,one
+experiments/README.md,experiments/aeon/after.py,,31 37,length
+experiments/README.md,experiments/aeon/inner.py,inner-tracks.csv.gz inner-pace.csv,4 5 6 7 8 10 11 16 17 19 21 22 24 25,sign
+experiments/README.md,experiments/aeon/inner_after.py,inner-tracks.csv.gz inner-pace.csv,5 7 11 13 15 18 20 21 22 24 25 30,sign
+experiments/README.md,experiments/aeon/sides.py,score last-pace.csv,5 8 9 12 15 16 17,sign
+experiments/README.md,experiments/aeon/sides.py,score sides-pace.csv,9 15 21 23 24 28 30 31 33,moved
+experiments/README.md,experiments/agreement_scale.py,--dialogues $D/S01/sperm-whale-dialogues.csv,10 11,moved
+experiments/README.md,experiments/agreement_scale.py,--dialogues $D/S01/sperm-whale-dialogues.csv --simulate 40,11,word
+experiments/README.md,experiments/agreement_scale_check.py,$D/S01/sperm-whale-dialogues.csv,10 11,moved
+experiments/README.md,experiments/answer-or-together/elsewhere.py,$D --develop,14,one
+experiments/README.md,experiments/answer-or-together/elsewhere.py,$D --same-selection,14,one
+experiments/README.md,experiments/answer-or-together/posthoc.py,$D --procs 8,14,too slow
+experiments/README.md,experiments/axis_order.py,$D,11,moved
+experiments/README.md,experiments/backtrack.py,$D --details,4,sign
+experiments/README.md,experiments/bearing-reversal/score.py,,9,sign
+experiments/before-speaking/README.md,experiments/before-speaking/score.py,$D/retagged/codas.csv $D/S06 --planted,16 16 20 20 32 32,same
+experiments/before-speaking/README.md,experiments/before-speaking/score.py,$D/retagged/codas.csv $D/S06 --real,40,same
+experiments/README.md,experiments/blind_audio_w01_r2_replay.py,--r1-rows experiments/blind-audio-w01-rows.tsv --r2-rows experiments/blind-audio-w01-r2-rows.tsv,3 4,sign
+experiments/README.md,experiments/blind_audio_w01_replay_table.py,--rows experiments/blind-audio-w01-rows.tsv,3 4 5 6,sign
+experiments/breath-ahead/README.md,experiments/breath-ahead/more.py,$D/clall.txt ListOfTagsUsed.txt,39,moved
+experiments/README.md,experiments/buzz-retrace/score.py,$D/Supplementary_data.Rdata $O/cases.csv,4,moved
+experiments/README.md,experiments/buzz_ceiling.py,$D $O/windows.csv,4,moved
+experiments/README.md,experiments/buzz_tempo_transfer.py,--test,20,same
+experiments/README.md,experiments/buzz_velocity.py,$D --details,4,moved
+experiments/README.md,experiments/call_memory.py,--dialogues $D/S01/sperm-whale-dialogues.csv --turns 200 --kinds count,13 13,sign
+experiments/README.md,experiments/call_memory.py,--dialogues $D/S01/sperm-whale-dialogues.csv --turns 200 --kinds fine,13 13,moved
+experiments/README.md,experiments/call_memory.py,--dialogues $D/S01/sperm-whale-dialogues.csv --turns 400,13 13,sign
+experiments/README.md,experiments/call_memory_check.py,$D/S01/sperm-whale-dialogues.csv,13,sign
+experiments/README.md,experiments/caller_ascent_replay_table.py,,4 5 7 9 13 19 26,moved
+experiments/README.md,experiments/caller_dive.py,$D/S01/retag.csv $D/S06 experiments/w02-later.sha256 --held,12 13 18,moved
+experiments/README.md,experiments/caller_dive.py,$D/S01/retag.csv $D/S06 experiments/w02-later.sha256 --held --no-exclusions,12 13 18,moved
+experiments/README.md,experiments/caller_dive_recount.py,$D/S01/retag.csv $D/S06,18,moved
+experiments/README.md,experiments/caller_dive_review.py,$D/S01/retag.csv $D/S06 experiments/w02-later.sha256,6 18,moved
+experiments/README.md,experiments/change_following.py,$D/S01/sperm-whale-dialogues.csv,3,moved
+experiments/README.md,experiments/chorus_dive.py,$D/retagged/codas.csv $D/S06 --details,14,moved
+experiments/README.md,experiments/chorus_join.py,$D --details --cases cases.tsv,6,moved
+experiments/README.md,experiments/chorus_join.py,$D --details --diagnostics --positive-gaps --cases cases_pg.tsv,6,moved
+experiments/README.md,experiments/clan_change.py,$D --all --details,5 7,moved
+experiments/README.md,experiments/clan_pause.py,$D --all --details,5 7,moved
+experiments/README.md,experiments/click-gaps/norway.py,$D/clall.txt $D/Supplementary_data.Rdata,9 12,moved
+experiments/README.md,experiments/coda-contour-contagion/score.py,--data-dir $D --json-out $O/t2434.json,10 11 12 13,sign
+experiments/README.md,experiments/coda-contour-contagion/score.py,--self-test,10,same
+experiments/README.md,experiments/coda-echolocation-pause/score.py,--data-dir $D --json-out $O/t2415.json,6 7,sign
+experiments/README.md,experiments/coda_context.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv,9 13 14,sign
+experiments/README.md,experiments/companion-pause-vertical-response/score.py,--data-dir $D --out $O/t2579.json,7 8,sign
+experiments/README.md,experiments/companion-pause-vertical-response/score.py,--self-test,8,same
+experiments/README.md,experiments/companion-vertical-click-pace/score.py,--data-dir $D --json-out $O/t2454.json,7 8,moved
+experiments/README.md,experiments/companion-vertical-click-pace/score.py,--self-test,8,same
+experiments/README.md,experiments/companion-wait/after_score.py,$D/S429C/clall.txt $D/S06,8,sign
+experiments/README.md,experiments/company-below/company_below.py,$D/clall.txt,3,one
+experiments/README.md,experiments/compass-audit/repaired.py,acc experiments/motion_context.py $D,6 9,sign
+experiments/README.md,experiments/compass-audit/repaired.py,mag experiments/motion_context.py $D,6 9,sign
+experiments/README.md,experiments/continuous_pos_control.py,--selftest,5,same
+experiments/README.md,experiments/count_order_release.py,$D/S01/sperm-whale-dialogues.csv $D/retagged.csv,3,moved
+experiments/README.md,experiments/course-again/course_again.py,$D/S06 --plan,4,same
+experiments/covered/README.md,experiments/covered/runs.py,$D/retagged/codas.csv $D/S06,4 6 7,moved
+experiments/covered/README.md,experiments/covered/score.py,$D/retagged/codas.csv $D/S06,4 6 7,one
+experiments/README.md,experiments/crest.py,$D,11,moved
+experiments/README.md,experiments/cross-ocean-gap-elasticity/score.py,--self-test,15,same
+experiments/README.md,experiments/crowd-pace/after.py,,30,moved
+experiments/README.md,experiments/crowd-pace/crowd.py,score,18 36 37,sign
+experiments/README.md,experiments/crowd-pace/even.py,,31 36,one
+experiments/README.md,experiments/crowd-pace/shared_days.py,,27,moved
+experiments/README.md,experiments/crowd_pause.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv,6 7,moved
+experiments/README.md,experiments/crowd_pause_check.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv,7,moved
+experiments/README.md,experiments/dclde15_pace_coupling_replay_table.py,--rows experiments/dclde15-pace-coupling-rows.tsv --bins experiments/dclde15-pace-coupling-bins.tsv --posthoc-l32-rows experiments/dclde15-pace-coupling-posthoc-l32-rows.tsv --json-out /tmp/dclde15_replay.json,3,error
+experiments/README.md,experiments/depth-by-distance/same_time.py,,28 29 33 35 38,moved
+experiments/depth-disagreement/README.md,experiments/depth-disagreement/earlier.py,$D,13 14,input missing
+experiments/README.md,experiments/depth-elsewhere/after.py,escarpment.csv elsewhere.csv unchecked.csv,20 27 39,moved
+experiments/README.md,experiments/depth-elsewhere/elsewhere.py,score elsewhere.csv,3 4 8 9 11 15 30 37,moved
+experiments/README.md,experiments/depth-elsewhere/elsewhere.py,score escarpment.csv,11 15 30 32,moved
+experiments/README.md,experiments/depth-elsewhere/size.py,check size-escarpment.csv,26 32 35,moved
+experiments/README.md,experiments/depth-refresh/continuity.py,,14,moved
+experiments/README.md,experiments/depth-refresh/score.py,,13,moved
+experiments/README.md,experiments/depth-yield/score.py,--rows $O/directions.csv,12,moved
+experiments/README.md,experiments/descent-asymmetry/score.py,--rows $O/directions.csv,10,moved
+experiments/README.md,experiments/dive-starts/late.py,plant events.csv onsets.csv,4 5 8,too slow
+experiments/README.md,experiments/dive-starts/late.py,score events.csv onsets.csv,4,sign
+experiments/README.md,experiments/dive-starts/starts.py,--replay events.csv --part test --odd-weeks --plant,4 5 8,too slow
+experiments/README.md,experiments/dive-starts/starts.py,--replay events.csv --plant,4,too slow
+experiments/README.md,experiments/dive-step/after.py,test.csv.gz development.csv.gz,14 24 31,moved
+experiments/README.md,experiments/dive-step/step.py,score test.csv.gz,11 18 27,moved
+experiments/README.md,experiments/echo-range-click-pace/score.py,--self-test,24,same
+experiments/README.md,experiments/edge_types.py,$D/DominicaCodas.csv --out $O/out,39,moved
+experiments/README.md,experiments/effort_shift.py,$D,4,moved
+experiments/README.md,experiments/effort_shift.py,$D --details,4,moved
+experiments/README.md,experiments/ending_following.py,$D/S01/sperm-whale-dialogues.csv,5,moved
+experiments/exchange-state/README.md,experiments/exchange-state/activity.py,$D,6,same
+experiments/exchange-state/README.md,experiments/exchange-state/checks.py,$D,3 3 4,same
+experiments/exchange-state/README.md,experiments/exchange-state/score.py,$D --open,4,moved
+experiments/exchange-state/README.md,experiments/exchange-state/states.py,$D --variants,4,same
+experiments/README.md,experiments/extra_gap.py,$D --rows,30,input missing
+experiments/README.md,experiments/far-depth/checks.py,$D/GOC,9,moved
+experiments/README.md,experiments/fast_invites.py,$D/S01/sperm-whale-dialogues.csv,5,moved
+experiments/README.md,experiments/fifth-uncertainty/score.py,$D/S01/sperm-whale-dialogues.csv,6 7,moved
+experiments/fifth-uncertainty/plan.md,experiments/fifth-uncertainty/score.py,$D/S01/sperm-whale-dialogues.csv --cases,6 7,moved
+experiments/README.md,experiments/fifth_rank.py,$D --details,5 6,one
+experiments/README.md,experiments/first-click-cue/first_click_cue.py,$D/clall.txt,6 9,moved
+experiments/README.md,experiments/fixed_starts.py,$D/S01/sperm-whale-dialogues.csv --details,4,moved
+experiments/README.md,experiments/floor_holding.py,$D/S01/sperm-whale-dialogues.csv,5,moved
+experiments/README.md,experiments/gap-reordering/check.py,$D/sperm-whale-dialogues.csv,7,same
+experiments/README.md,experiments/gap-reordering/score.py,$D/sperm-whale-dialogues.csv,7,moved
+experiments/README.md,experiments/gap_position.py,$D/S01/sperm-whale-dialogues.csv,6 7,moved
+experiments/README.md,experiments/gap_position_motion.py,$D/S01/sperm-whale-dialogues.csv $D/S06,7,sign
+experiments/README.md,experiments/global-train-acceleration-pause/score.py,--self-test,7,same
+experiments/README.md,experiments/gulf-pace/after.py,. rest2018 canyon2019 slope2019,4 9 15 18 23 25 26 27 28 29 30,sign
+experiments/README.md,experiments/gulf-pace/atlantic.py,score ble508,7 7 8 8 21 22 24 26,sign
+experiments/README.md,experiments/gulf-pace/breaks.py,. rest2018 canyon2019 slope2019,5 8 9 11 12 14 15 17 18 19 21 26,sign
+experiments/README.md,experiments/gulf-pace/day.py,score,16 19 33 35,sign
+experiments/README.md,experiments/gulf-pace/dolphins.py,score . unfiltered,3 5 6 11 12 15 16 19 20 21 22 23 25 29 30 33 34 36 37,sign
+experiments/README.md,experiments/gulf-pace/heard.py,score . rest2018 canyon2019 slope2019,14 19 25 30,sign
+experiments/README.md,experiments/gulf-pace/hours.py,. rest2018 canyon2019 slope2019,16 22 26 29 30 31 37 39,moved
+experiments/README.md,experiments/gulf-pace/more.py,score .,3 5 6 9 11 12 13 15 17 19 21 25 29 30,sign
+experiments/README.md,experiments/gulf-pace/pace.py,score . canyon2019 slope2019,3 4 5 8 9 11,moved
+experiments/README.md,experiments/gulf-pace/review.py,,7 8 11 13 16 18 29 30 31,moved
+experiments/README.md,experiments/gulf-pace/selves.py,. rest2018 canyon2019 slope2019,11 12 14 16 17 18 19 21,sign
+experiments/README.md,experiments/gulf-pace/sound.py,score rest2018 canyon2019 slope2019,15 30,moved
+experiments/README.md,experiments/half-second/score.py,$D/retagged.csv --details,3 6,sign
+experiments/README.md,experiments/half-second/score.py,$D/retagged.csv --dev --details,7,moved
+experiments/hawaii-codas-second-plan.md,experiments/hawaii_codas_second.py,,15,moved
+experiments/README.md,experiments/head-start/after.py,$D/S429C/clall.txt,12,moved
+experiments/head-start/amendment.md,experiments/head-start/amended.py,$D/S429C/clall.txt,12,too slow
+experiments/README.md,experiments/head-start/head_start.py,$D/S429C/clall.txt,12,moved
+experiments/README.md,experiments/head-start/head_start.py,$D/S429C/clall.txt --shift 5000,11,moved
+experiments/README.md,experiments/hear_catalogue.py,--dominica $D/S01/DominicaCodas.csv --retag $D/S01/retag.csv --pacific $O/pacific_coda_data.csv,14,input missing
+experiments/README.md,experiments/hear_catalogue_check.py,$D/S01/DominicaCodas.csv $D/S01/retag.csv,14,moved
+experiments/hear-catalogue/README.md,experiments/hear_catalogue_posthoc.py,$D/S01/DominicaCodas.csv $D/S01/retag.csv,14,moved
+experiments/README.md,experiments/heard_call.py,$D --details,14,moved
+experiments/README.md,experiments/heard_call.py,$D --followup,10 14,sign
+experiments/README.md,experiments/heard_call.py,$D --review,6 8,sign
+experiments/README.md,experiments/identified_floor.py,$D,7,moved
+experiments/README.md,experiments/instruments/after.py,hours-other.csv pace-other.csv course-other.csv,6 7 9 10 12 13 14 17 18 19 21 31 32 35 36 39,sign
+experiments/README.md,experiments/instruments/again.py,hours-other.csv pace-other.csv course-other.csv,38,moved
+experiments/README.md,experiments/instruments/forecast.py,hours-2018-2019.csv pace-2018-2019.csv course-2018-2019.csv planted,36,moved
+experiments/README.md,experiments/instruments/forecast.py,hours-other.csv pace-other.csv course-other.csv,17 18 19 21 22 25,sign
+experiments/README.md,experiments/intervening.py,$D --panel later --details,3,moved
+experiments/README.md,experiments/join_pulse.py,$D --calibrate --order --cases,7,moved
+experiments/README.md,experiments/joiner_tempo.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv --details,6 7,one
+experiments/README.md,experiments/joiner_tempo_check.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv,5 6,sign
+experiments/joint-quiet-recheck.md,experiments/joint_quiet_posthoc2.py,$D/retagged.csv $D/S06,6,moved
+experiments/README.md,experiments/joint_quiet_recheck.py,$D/retagged.csv $D/S06,5,moved
+experiments/README.md,experiments/joint_quiet_recheck.py,$D/retagged.csv $D/S06 1.5,9,moved
+experiments/README.md,experiments/joint_switch.py,--dialogues $D/S01/sperm-whale-dialogues.csv,8,moved
+experiments/README.md,experiments/joint_switch_check.py,$D/S01/sperm-whale-dialogues.csv,3,moved
+experiments/README.md,experiments/labels-use/budget.py,,3 4 5 6 7 12 13 15 16 17 18 19,sign
+experiments/last-word/README.md,experiments/last-word/score.py,$D/S19A.csv --real,4 5 5 8,moved
+experiments/late-click/README.md,experiments/late-click/move_check.py,$D/clall.txt $D/S06,21,moved
+experiments/README.md,experiments/left-before-click/left_before_click.py,$D/clall.txt $D/S06,5,moved
+experiments/long-hello/README.md,experiments/long-hello/same_whale.py,$D/S19A.csv,4 14,moved
+experiments/README.md,experiments/lost-and-found/lost.py,test 200,7,too slow
+experiments/README.md,experiments/lull-timing/origins.py,$D --table $O/origins.csv,6,sign
+experiments/README.md,experiments/lull-timing/score.py,$D dev --rows,6,moved
+experiments/README.md,experiments/lull-timing/score.py,$D later --rows,6,moved
+experiments/README.md,experiments/male_slow_clicks_posthoc.py,,3,same
+experiments/README.md,experiments/male_slow_clicks_replay_table.py,experiments/male-slow-clicks-rows.tsv,3,same
+experiments/README.md,experiments/male_slow_clicks_replay_table.py,experiments/male-slow-clicks-rows.tsv --check-report $O/report.json,3,input missing
+experiments/README.md,experiments/matched_start.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv,6 7,one
+experiments/README.md,experiments/matched_start_check.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv,7,moved
+experiments/README.md,experiments/meerkat-control/score.py,--test,4 5 6 7 23,too slow
+experiments/README.md,experiments/missed-codas/count.py,,28,moved
+experiments/README.md,experiments/missed_scores.py,,4 6 7 12 14 16 23 24 28,sign
+experiments/README.md,experiments/monterey_accuracy.py,$D score,16 27 28 30 31 33 35,moved
+experiments/README.md,experiments/motion_context.py,$D,6 9,sign
+experiments/README.md,experiments/motion_links.py,$D,9,sign
+experiments/README.md,experiments/motion_links.py,$D --omit-maximum,9,sign
+experiments/README.md,experiments/motion_links_check.py,$D,9,same
+experiments/README.md,experiments/motion_links_check.py,$D --omit-maximum,9,same
+experiments/README.md,experiments/motion_transfer_test.py,$D $D/S01/sperm-whale-dialogues.csv,6 9,sign
+experiments/README.md,experiments/moves-together/cause.py,development-whales.csv,22 33,moved
+experiments/README.md,experiments/moves-together/cause.py,test-whales.csv,33,moved
+experiments/README.md,experiments/moves-together/hour.py,score development-whales.csv,21 22 23 25 30 31 33 34 37,moved
+experiments/README.md,experiments/moves-together/hour.py,score development-whales.csv --other,13 14 15 16 26 27 33,moved
+experiments/README.md,experiments/moves-together/hour.py,score test-whales.csv,28 30 31 33 35,sign
+experiments/README.md,experiments/moves-together/hour.py,score test-whales.csv --other,3 14 15 16 21 26 28 38,moved
+experiments/README.md,experiments/moves-together/replay.py,,11 14 16 19 20 27 31 32 38,moved
+experiments/README.md,experiments/moves-together/review.py,,24 25 34 40,sign
+experiments/README.md,experiments/newcomer-depth/after.py,development.csv test.csv,18,moved
+experiments/README.md,experiments/newcomer-depth/newcomer.py,score test.csv,24,moved
+experiments/newcomer/README.md,experiments/newcomer/score.py,--selftest,40,same
+experiments/README.md,experiments/next-approach/late_check.py,,4,too slow
+experiments/README.md,experiments/next-approach/next_approach.py,--self-test,8 29,same
+experiments/README.md,experiments/next-approach/next_approach.py,--simulate,4,too slow
+experiments/README.md,experiments/next-approach/pooled.py,,4,too slow
+experiments/README.md,experiments/nose-axis/slide.py,$D/S06,8 9,moved
+experiments/README.md,experiments/nose-axis/slide.py,$D/S06 --planted,11 13,moved
+experiments/README.md,experiments/omnibus_granger.py,$D/S19A/retag.csv --review --nulls 200,7,too slow
+experiments/README.md,experiments/onset_race.py,$D,11,moved
+experiments/README.md,experiments/opener_invites.py,$D/S01/sperm-whale-dialogues.csv,5,moved
+experiments/README.md,experiments/opening_contour.py,$D/dialogues.csv --s19a $D/retag.csv --details --verify,6,sign
+experiments/README.md,experiments/opening_pause_invites.py,$D/S01/sperm-whale-dialogues.csv,5,sign
+experiments/README.md,experiments/oregon-pair/table.py,,16 32,moved
+experiments/overlap-suite/iter11/plan.md,experiments/overlap-suite/iter11/score.py,$D --details,6,same
+experiments/README.md,experiments/overlap_tempo.py,$D --test --cases scorer.tsv,14,too slow
+experiments/README.md,experiments/own_cycle.py,$D --rotations 0 --posthoc-review,14,too slow
+experiments/README.md,experiments/own_tag_reply.py,$D --f04,3,same
+experiments/README.md,experiments/own_tag_reply.py,$D --f04 --review,3,same
+experiments/README.md,experiments/own_tag_reply_check.py,$D --f04,3,same
+experiments/README.md,experiments/own_tag_reply_check.py,$D --f04 --review,3,same
+experiments/README.md,experiments/pacific-pace-hour/score.py,score,8,moved
+experiments/README.md,experiments/pacific-pace/review.py,scores held-out.csv files.csv,3 5 7 8 10,moved
+experiments/README.md,experiments/pacific-pace/score.py,development.csv,4 5 6,sign
+experiments/README.md,experiments/pacific-pace/score.py,held-out.csv,4 5 6 10,sign
+experiments/README.md,experiments/pair_voice.py,$D --checks,15 17 18,same
+theories/failed/paired-changes.md,experiments/paired-changes/check.py,$D $O/out,5,moved
+experiments/README.md,experiments/partner-loss.py,$D/S01/sperm-whale-dialogues.csv,3,moved
+experiments/README.md,experiments/path_rivals.py,$D,9,sign
+experiments/README.md,experiments/path_rivals_check.py,$D,9,same
+experiments/README.md,experiments/personal_pause.py,$D/S01/sperm-whale-dialogues.csv,6 7,sign
+experiments/README.md,experiments/phase_geometry.py,$D,12,moved
+theories/failed/phase-response.md,experiments/phase_response.py,$D --sample dev,7,moved
+experiments/README.md,experiments/phase_response.py,$D --sample dev --contrast,7,sign
+experiments/README.md,experiments/phase_response.py,$D --sample dev --details,7,moved
+theories/failed/phase-response.md,experiments/phase_response.py,$D --sample dev --placebo,7,moved
+theories/failed/phase-response.md,experiments/phase_response.py,$D --sample dev --power,7,sign
+experiments/README.md,experiments/phase_response_check.py,$D,7,moved
+experiments/plan-gaps/readers.md,experiments/plan-gaps/readers_check.py,$D,7,input missing
+experiments/README.md,experiments/posture-audit/turned.py,raw experiments/motion_context.py $D,6 9,sign
+experiments/README.md,experiments/posture-audit/turned.py,whole experiments/motion_context.py $D,6 9,sign
+experiments/README.md,experiments/posture-audit/turned.py,whole+cut experiments/motion_context.py $D,6 9,moved
+experiments/promised-power/README.md,experiments/promised-power/after.py,,5 8 9 10 11 15 17 18 21 28 30,moved
+experiments/README.md,experiments/quiet_recruit.py,$D --as-released --dump main-raw.csv,4,moved
+experiments/README.md,experiments/quiet_recruit.py,$D --dump main.csv,4,moved
+experiments/README.md,experiments/quorum_descent_replay_table.py,,8 14,moved
+experiments/README.md,experiments/rank-spacing/check.py,--root .,9 14 17 18 22 23 26 28 34,moved
+experiments/README.md,experiments/rank-spacing/check.py,--root . --raw-audio,9 14 17 18 22 23 26 28 34,error
+experiments/README.md,experiments/rank-spacing/power.py,,23,too slow
+experiments/README.md,experiments/rank-spacing/power.py,--by-season,23,moved
+experiments/README.md,experiments/rank-spacing/recount.py,,9 14 22 23,sign
+experiments/rank-spacing/plan.md,experiments/rank-spacing/score.py,--inject,3 4 5 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 32 33 34 35 36,sign
+experiments/README.md,experiments/rank-spacing/score.py,--root . --inject,3 4 5 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 32 33 34 35 36,sign
+experiments/README.md,experiments/rank-spacing/score.py,--self-test,11 12 13 22 23 24,same
+experiments/README.md,experiments/rare_invites.py,$D/S01/sperm-whale-dialogues.csv,5,moved
+experiments/README.md,experiments/recipient_side.py,$D --rows,26,moved
+experiments/README.md,experiments/regular_invites.py,$D/S01/sperm-whale-dialogues.csv,5,moved
+experiments/README.md,experiments/regularity_following.py,$D/S01/sperm-whale-dialogues.csv,5,moved
+experiments/README.md,experiments/repeat_dose.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv,6 7,moved
+experiments/README.md,experiments/repeat_dose_check.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv,7,moved
+experiments/README.md,experiments/reply_direction.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv,9 10 11,moved
+theories/current/reply-gap-anchor.md,experiments/reply_gap_anchor.py,$D --sample dev,7,one
+theories/current/reply-gap-anchor.md,experiments/reply_gap_anchor.py,$D --sample s01,12 13,one
+experiments/README.md,experiments/reply_gap_anchor.py,$D --sample s01 --details,12 13,one
+theories/current/reply-gap-anchor.md,experiments/reply_gap_anchor.py,$D --sample s01 --power 100,13,too slow
+experiments/README.md,experiments/reply_gap_anchor.py,$D --sample s01 --v1,12 13,moved
+experiments/README.md,experiments/reply_shortening.py,--self-test --calibrate 200,3,too slow
+experiments/README.md,experiments/residual-profile-tempo-coupling/score.py,--self-test,20,same
+experiments/README.md,experiments/role_clocks.py,$D/retagged.csv,13,sign
+experiments/README.md,experiments/role_delta/compare.py,$D/retagged.csv --dialogues $D/dialogues.csv,13,moved
+experiments/README.md,experiments/rubato-consistency/history_check.py,$D/S01/sperm-whale-dialogues.csv,6,stops
+experiments/README.md,experiments/rubato-consistency/run.py,$D/S01/sperm-whale-dialogues.csv,6,stops
+experiments/README.md,experiments/rubato.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv,6 7,sign
+experiments/README.md,experiments/rubato.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv --details,6 7,sign
+experiments/README.md,experiments/rubato_bound.py,$D/S01/sperm-whale-dialogues.csv,6,word
+experiments/README.md,experiments/rubato_overlap.py,--dominica $D/S01/sperm-whale-dialogues.csv --split all --csv experiments/rubato-overlap-by-tag.csv,10 15,moved
+experiments/README.md,experiments/rubato_overlap.py,--dominica $D/S01/sperm-whale-dialogues.csv --split dev,6 9,moved
+experiments/README.md,experiments/rubato_overlap.py,--dominica $D/S01/sperm-whale-dialogues.csv --split reserved,4 6,moved
+experiments/README.md,experiments/s03-spectral-tempo-coupling/score.py,--self-test,20,same
+experiments/README.md,experiments/s03-tempo-rhythm-transfer/score.py,--self-test,20,same
+experiments/README.md,experiments/s09_3of4_pace_replay_table.py,,4,moved
+experiments/README.md,experiments/s09_3of4_pace_replay_table.py,--power,4,sign
+experiments/README.md,experiments/s299r-post-buzz-recovery/score.py,--self-test,12,same
+experiments/README.md,experiments/s299r-search-to-buzz/score.py,--self-test,15,same
+experiments/README.md,experiments/s744a-search-to-buzz-transfer/score.py,--self-test,20,same
+experiments/README.md,experiments/search-irregularity-coupling/score.py,--data-dir $D --json-out $O/t2446.json,7 8,one
+experiments/README.md,experiments/search-irregularity-coupling/score.py,--self-test,8,same
+experiments/search-return/README.md,experiments/search-return/score.py,$D --out $O/dev.csv,4,moved
+experiments/README.md,experiments/second_call.py,$D,3 7,moved
+experiments/README.md,experiments/sequence_heldout.py,$D/Assayag/roles.csv,14,sign
+experiments/README.md,experiments/sequence_heldout.py,$D/Assayag/roles.csv --details,14,sign
+experiments/README.md,experiments/shared-layer/checks.py,$D/S429C/clall.txt,5 13,moved
+experiments/README.md,experiments/shared-layer/no_sonar.py,$D/S429C/clall.txt,10,moved
+experiments/README.md,experiments/shared-layer/shared_layer.py,$D/S429C/clall.txt,4,moved
+experiments/README.md,experiments/shared-layer/shared_layer.py,$D/S429C/clall.txt --plan,4,moved
+experiments/README.md,experiments/shared-turn/attack_turn.py,$D/GOC/gps.csv,7 10 17 19 23,moved
+experiments/README.md,experiments/shared-turn/recount_turn.py,$D/GOC/gps.csv,3,moved
+experiments/README.md,experiments/shared-turn/shared_turn.py,$D/GOC/gps.csv --extra,9 10 12 14 16 20 23 28 29 30 31 32 35 38 39,sign
+experiments/README.md,experiments/shared_overlap.py,$D --posthoc --cases scorer.tsv,14,moved
+experiments/README.md,experiments/shared_overlap.py,--test,6,same
+experiments/README.md,experiments/shared_overlap_check.py,$D --cases check.tsv,14,moved
+experiments/README.md,experiments/shorter-rest/old_dates.py,$D/clall.txt,8,sign
+experiments/README.md,experiments/size_reply.py,$D,6,moved
+experiments/README.md,experiments/size_reply.py,$D --coverage any,6,moved
+experiments/README.md,experiments/size_reply.py,$D --end-rule columns,6,moved
+experiments/README.md,experiments/size_reply.py,$D --ipi decimal,6,moved
+experiments/README.md,experiments/size_reply.py,$D --ipi float,6,moved
+experiments/README.md,experiments/size_reply.py,$D --strict,6,moved
+experiments/README.md,experiments/size_reply.py,$D --wearer-ipi all,6,moved
+experiments/sleeping-heart/README.md,experiments/sleeping-heart/score.py,$D/S06 --real,21,too slow
+experiments/README.md,experiments/slow-listeners/after.py,2022 2024,24 30,moved
+experiments/README.md,experiments/slow-listeners/match.py,score 2022 2024,10 16 17 20 25 39,moved
+experiments/README.md,experiments/slow-listeners/slow.py,plant 2023,25,moved
+experiments/README.md,experiments/slow-listeners/slow.py,score 2023,17 22 23 24 25 26 28 29,moved
+experiments/README.md,experiments/slow-listeners/steer.py,score 2022 2024,31,sign
+experiments/slow-groups-plan.md,experiments/slow_groups_power.py,200 6,3,too slow
+experiments/README.md,experiments/sonar-rate/check.py,$D/S160W/Supplementary_data.Rdata,3 9,one
+experiments/README.md,experiments/speedup_invites.py,$D/S01/sperm-whale-dialogues.csv,3,moved
+experiments/README.md,experiments/splice-slot.py,$D,10,moved
+experiments/README.md,experiments/start-before-turn/forecast.py,$D --rows $O/race.csv,5 7,moved
+experiments/README.md,experiments/start-stop/gaps.py,,35,same
+experiments/README.md,experiments/start-stop/others.py,score,17 18 20 22 25 30 34 35 38 39,moved
+experiments/README.md,experiments/start-stop/react.py,score react-test.csv.gz,10 22 26 34 39,moved
+experiments/README.md,experiments/start-stop/react_dates.py,react-development.csv react-test.csv.gz,10 22 26 31 39,moved
+experiments/README.md,experiments/step_radius.py,$D,9,sign
+experiments/README.md,experiments/step_radius_check.py,$D,9,sign
+experiments/README.md,experiments/stereotyped_run.py,$D/S01/sperm-whale-dialogues.csv,5,moved
+experiments/README.md,experiments/still_time.py,$D,11,sign
+experiments/README.md,experiments/stroke_high.py,$D/Supplementary_data.Rdata --cases,4,sign
+experiments/README.md,experiments/stroke_pause.py,$D --details,7,moved
+experiments/README.md,experiments/stroke_pause.py,$D --diagnostics --perms 0,7,moved
+experiments/README.md,experiments/stroke_pause.py,$D --zero-ici-unknown,7,moved
+experiments/README.md,experiments/sudden_move.py,$D --details,27 30,moved
+experiments/README.md,experiments/sudden_move_check.py,$D,30,moved
+experiments/README.md,experiments/surely-other/parts.py,DATA,38,moved
+experiments/README.md,experiments/swing.py,$D,3 4,sign
+experiments/README.md,experiments/tagged-course/course.py,score $D,4,too slow
+theories/current/tempo-agreement-windows.md,experiments/tempo-agreement-windows/check.py,--s01 $D/S01/sperm-whale-dialogues.csv --s19a $D/S19A/dswp-2014-2016-retagged-maor-2025.csv,13 14,stops
+theories/current/tempo-agreement-windows.md,experiments/tempo-agreement-windows/score.py,--s01 $D/S01/sperm-whale-dialogues.csv --s19a $D/S19A/dswp-2014-2016-retagged-maor-2025.csv --out experiments/tempo-agreement-windows/results.json,13 14,word
+experiments/README.md,experiments/tempo-news/after.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv,13 14,word
+experiments/README.md,experiments/tempo-news/check.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv,14,sign
+experiments/README.md,experiments/tempo-news/review.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv,9 14,word
+experiments/README.md,experiments/tempo-news/score.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S01/sperm-whale-dialogues.csv,13 14,word
+experiments/README.md,experiments/tempo-news/score.py,--plant $D/S19A/dswp-2014-2016-retagged-maor-2025.csv,14,word
+experiments/README.md,experiments/tempo-rhythm-invariance/score.py,--self-test,25,same
+experiments/README.md,experiments/tempo-weights/run.py,$D,13,input missing
+experiments/README.md,experiments/tempo_controls.py,$D/S01/sperm-whale-dialogues.csv --precision --details,3,moved
+experiments/README.md,experiments/three_click_acceleration.py,$D/dialogues.csv --details $O/details.csv,12,moved
+experiments/README.md,experiments/tilt-or-travel/earlier.py,$D/S01/sperm-whale-dialogues.csv $D/S06 $D/S19A.csv,4,moved
+experiments/README.md,experiments/tilt-or-travel/magnitude.py,$D/S01/sperm-whale-dialogues.csv $D/S06 $D/S19A.csv,4,moved
+experiments/README.md,experiments/tilt_side.py,$D,6 9,sign
+experiments/README.md,experiments/time_budget.py,$D --rows,19 23,input missing
+experiments/turn-audit/README.md,experiments/turn-audit/replay.py,experiments/adeon,4 15 16 22,moved
+experiments/turn-audit/README.md,experiments/turn-audit/support.py,,15,moved
+experiments/README.md,experiments/turn_timing.py,$D --details,6,moved
+experiments/README.md,experiments/turn_timing.py,$D --tag-join --details,6,moved
+experiments/README.md,experiments/turn_window_check.py,$D $O/all.log --april,21,moved
+experiments/README.md,experiments/two-animals-tempo/posthoc.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv,3 6 9 12 13 14,sign
+experiments/README.md,experiments/two-animals-tempo/scale.py,controls $D/S19A/dswp-2014-2016-retagged-maor-2025.csv,11,moved
+experiments/README.md,experiments/two-animals-tempo/scale.py,posthoc $D/S19A/dswp-2014-2016-retagged-maor-2025.csv,11,sign
+experiments/README.md,experiments/two-animals-tempo/scale.py,score $D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S01/sperm-whale-dialogues.csv,7 10 11,sign
+experiments/README.md,experiments/two-animals-tempo/score.py,controls $D/S19A/dswp-2014-2016-retagged-maor-2025.csv,4 5 6 13 14,too slow
+experiments/README.md,experiments/two-animals-tempo/score.py,score $D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S01/sperm-whale-dialogues.csv,4 5 6 13 14,sign
+experiments/README.md,experiments/two-tags-one-whale/power.py,$D,6 22 23,moved
+experiments/README.md,experiments/two-tags-one-whale/same_whale.py,$D,6 7 22 23,moved
+experiments/README.md,experiments/unanswered_turn.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,4 5,moved
+experiments/README.md,experiments/unanswered_turn_check.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,4 5,moved
+experiments/README.md,experiments/unanswered_turn_latency.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,5,moved
+experiments/README.md,experiments/unit_transfer.py,$D,13 14 19,moved
+experiments/README.md,experiments/unit_transfer.py,$D --rows,13 14 19,moved
+experiments/README.md,experiments/unseen-turns/again.py,score,14 15 19 21 39,moved
+experiments/README.md,experiments/unseen-turns/check.py,,12 18 26 30,one
+experiments/README.md,experiments/unseen-turns/check2.py,,26,moved
+experiments/README.md,experiments/unseen-turns/later.py,,9 26 27 29 30,too slow
+experiments/README.md,experiments/unseen-turns/later3.py,,22 25 26 29 30 35,too slow
+experiments/unseen-turns/plan.md,experiments/unseen-turns/score.py,calibrate 200,30,moved
+experiments/README.md,experiments/unseen-turns/score.py,plant 400,30,too slow
+experiments/unseen-turns/plan.md,experiments/unseen-turns/score.py,share,12 18 26 28 29 30,one
+experiments/README.md,experiments/unseen-turns/season.py,calibrate 200,26,moved
+experiments/README.md,experiments/unseen-turns/season.py,share,11 21 22 24 25 26 40,moved
+experiments/README.md,experiments/up-together/up_together.py,score,4 6,one
+experiments/README.md,experiments/variety_next.py,$D --details,4 6,moved
+experiments/README.md,experiments/voice_reply.py,$D --coverage any,3 6,moved
+experiments/README.md,experiments/voice_reply.py,$D --details,3 6,sign
+experiments/README.md,experiments/voice_reply.py,$D --ipi tick,3 6,sign
+experiments/README.md,experiments/voice_reply.py,$D --ipi tolerance,3 6,sign
+experiments/README.md,experiments/voice_reply.py,$D --strict,3 6,sign
+experiments/README.md,experiments/voice_reply.py,$D --zero-ici gap,4 6,moved
+experiments/README.md,experiments/voice_reply.py,$D --zero-ici gap --coverage any,4 6,moved
+experiments/README.md,experiments/w01_rhythm_template.py,--dominica $D/S01/sperm-whale-dialogues.csv --groups,5,moved
+experiments/README.md,experiments/w02_later_review2.py,--dialogues $D/S01/sperm-whale-dialogues.csv --retag $D/S01/retag.csv --tags $D/S06,5 6,moved
+experiments/w02-whale-plan.md,experiments/w02_whale.py,--retag $D/S01/retag.csv,10,moved
+experiments/README.md,experiments/w02_whale.py,--retag $D/S01/retag.csv --drop-disputed,10,moved
+experiments/README.md,experiments/w02_whale_check.py,--retag $D/S01/retag.csv,10,moved
+experiments/README.md,experiments/w02_whale_review.py,--retag $D/S01/retag.csv,7,moved
+experiments/README.md,experiments/w03_onset_grid.py,--s01 $D/S01/sperm-whale-dialogues.csv,4,moved
+experiments/README.md,experiments/w03_onset_grid.py,--s01 $D/S01/sperm-whale-dialogues.csv --canonical,3,moved
+discoveries/fourth-click-birth-robust.md,experiments/w04_birth_robust.py,--birth $O/Haifa_annotations.csv --csv experiments/w04-birth-robust-by-date.csv --boot 10000 --seed 197,5 6 10 13 14,input missing
+experiments/README.md,experiments/w04_recent_lengths.py,$D/S01/sperm-whale-dialogues.csv --cases,6,moved
+experiments/README.md,experiments/w04_two_prior_sequence.py,$D/S01/sperm-whale-dialogues.csv --cases,6,moved
+experiments/w04-two-prior-sequence-plan.md,experiments/w04_two_prior_sequence_check.py,$D/S01/sperm-whale-dialogues.csv,6,moved
+experiments/README.md,experiments/w04_two_prior_sequence_check.py,$D/S01/sperm-whale-dialogues.csv --cases,6,moved
+experiments/README.md,experiments/wearer_physics_check.py,--tsv experiments/wearer-physics-rows.tsv --raw-sample 0,8 9,moved
+experiments/README.md,experiments/wearer_physics_check.py,--tsv experiments/wearer-physics-rows.tsv --s19a $D/dswp-2014-2016-retagged-maor-2025.csv --work-dir $D --raw-sample 12,8 9,error
+experiments/README.md,experiments/wearer_physics_replay_table.py,--tsv experiments/wearer-physics-rows.tsv --sha experiments/wearer-physics-archives.sha256,9,moved
+experiments/README.md,experiments/whale-accent/run.py,$D/DominicaCodas.csv $O/Results.xlsx gate,7,moved
+experiments/README.md,experiments/whale-accent/run.py,$D/DominicaCodas.csv $O/Results.xlsx score,7 7,error
+experiments/README.md,experiments/whose-warning/score.py,$D/clall.txt $O/warnings.csv,6,one
+experiments/README.md,experiments/width-library.py,$D --misses,10,moved
+experiments/README.md,experiments/width_library_repair.py,$D $D,10,input missing
+experiments/woken/README.md,experiments/woken/score.py,$D/retagged/codas.csv $D/S06 --planted,20 20 25,same

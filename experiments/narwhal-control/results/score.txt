@@ -1,0 +1,28 @@
+STEP 1, is the loss there? Buzzes missing within 12 km +0.935. In 1,000 records without a link -0.018 sd 0.271, as large in 0.000
+  by whale {'Asgeir': 0.65, 'Frederik': 0.95, 'Helge18': 0.98, 'Kyrri': 1.0, 'Nemo': 1.0, 'Siggi': 0.98} 
+  without one whale {'Asgeir': 0.98, 'Frederik': 0.93, 'Helge18': 0.91, 'Kyrri': 0.93, 'Nemo': 0.92, 'Siggi': 0.93} 
+  by ship period [1.0, 1.0, 1.0, 0.91, 0.7, 1.0, 0.95]
+  by distance {'0 to 8 km': 0.99, '8 to 12 km': 0.85, '12 to 16 km': 0.84, '16 to 40 km': 0.47, '40 to 70 km': -0.75}
+  against the same time of day +0.919 (102 of 635 pieces without a like time) 
+  against the same time since release +0.909 (0 of 635 pieces without a like time)
+  by minutes from the closest approach {'-225 to -165': 0.88, '-165 to -105': 0.73, '-105 to -45': 0.81, '45 to 105': 0.62, '105 to 165': 0.88, '165 to 225': 0.76}
+STEP 2, the rules on one table a whale
+T-2706 ship    undecided              scored   4 of  16  missing +0.386 (+0.091 to +1.000), mirror +0.953
+T-2752 visit   undecided              scored   6 of  18  missing +0.639 (+0.373 to +1.000), mirror +0.638; only the mirror condition stops a yes
+T-2757 start   nothing scored         scored   2 of  18  missing +nan (+nan to +nan), mirror +nan
+T-478 rate     yes                    scored  22 of  22  missing +0.904 (+0.823 to +0.984), mirror +nan
+T-89 stop      not seen               scored   2 of  22  missing +nan (+nan to +nan), mirror +nan
+  without one whale
+  Asgeir    {'T-2706 ship': 'undecided', 'T-2752 visit': 'undecided', 'T-2757 start': 'nothing scored', 'T-478 rate': 'yes', 'T-89 stop': 'nothing scored'}
+  Frederik  {'T-2706 ship': 'undecided', 'T-2752 visit': 'undecided', 'T-2757 start': 'nothing scored', 'T-478 rate': 'yes', 'T-89 stop': 'not seen'}
+  Helge18   {'T-2706 ship': 'undecided', 'T-2752 visit': 'undecided', 'T-2757 start': 'nothing scored', 'T-478 rate': 'yes', 'T-89 stop': 'not seen'}
+  Kyrri     {'T-2706 ship': 'undecided', 'T-2752 visit': 'undecided', 'T-2757 start': 'nothing scored', 'T-478 rate': 'yes', 'T-89 stop': 'not seen'}
+  Nemo      {'T-2706 ship': 'undecided', 'T-2752 visit': 'undecided', 'T-2757 start': 'nothing scored', 'T-478 rate': 'yes', 'T-89 stop': 'not seen'}
+  Siggi     {'T-2706 ship': 'undecided', 'T-2752 visit': 'undecided', 'T-2757 start': 'nothing scored', 'T-478 rate': 'not seen', 'T-89 stop': 'not seen'}
+STEP 3, a table with more whales, none of the added ones near a ship, 200 draws
+  3 whales, T-2706 ship: no 12, undecided 173, yes 15; only the mirror stops a yes 32; scored 10.1, missing +0.190, mirror +0.211
+  3 whales, T-2752 visit: fewer 7, more 1, no 31, undecided 161; only the mirror stops a yes 32; scored 7.8, missing +0.129, mirror +0.150
+  3 whales, T-2757 start: fewer, perhaps hidden 13, no 25, undecided 158, yes 4; only the mirror stops a yes 63; scored 6.4, missing +0.196, mirror +0.124
+  6 whales, T-2706 ship: no 39, undecided 153, yes 8; only the mirror stops a yes 25; scored 11.2, missing +0.089, mirror +0.115
+  6 whales, T-2752 visit: fewer 3, more 1, no 168, undecided 28; only the mirror stops a yes 5; scored 8.3, missing +0.029, mirror +0.042
+  6 whales, T-2757 start: fewer, perhaps hidden 10, no 100, undecided 86, yes 4; only the mirror stops a yes 27; scored 7.0, missing +0.069, mirror +0.058

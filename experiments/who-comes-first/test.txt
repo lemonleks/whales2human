@@ -1,0 +1,18 @@
+Small whales 1 to 12 h before a large one less after           +0.04 (-0.06 to +0.13), 461 hours with a large whale, 155 weeks, small ones in 9.2% of the hours before and 8.6% after
+   NEITHER SHOWN
+Small whales within 12 h of a large one 8.9% of the hours, 3 to 10 days away 6.4%: ratio 1.40 (0.98 to 2.02)
+Without a vote
+  1 to 3 h                                                     +0.08 (-0.02 to +0.19), 463 hours with a large whale, 156 weeks, small ones in 12.2% of the hours before and 10.3% after
+  1 to 6 h                                                     +0.06 (-0.05 to +0.16), 463 hours with a large whale, 156 weeks, small ones in 10.5% of the hours before and 9.4% after
+  1 to 24 h                                                    +0.03 (-0.04 to +0.11), 458 hours with a large whale, 154 weeks, small ones in 8.6% of the hours before and 8.0% after
+  13 to 24 h                                                   +0.02 (-0.11 to +0.15), 458 hours with a large whale, 154 weeks, small ones in 7.9% of the hours before and 7.5% after
+  25 to 72 h                                                   +0.00 (-0.11 to +0.12), 448 hours with a large whale, 153 weeks, small ones in 7.1% of the hours before and 7.0% after
+  large ones of 4.4 ms or more                                 -0.03 (-0.18 to +0.10), 229 hours with a large whale, 114 weeks, small ones in 8.4% of the hours before and 9.0% after
+  large ones that click every 0.6 s or slower                  +0.12 (-0.03 to +0.28), 280 hours with a large whale, 113 weeks, small ones in 6.4% of the hours before and 5.0% after
+  small ones up to 3.0 ms                                      +0.05 (-0.07 to +0.15), 461 hours with a large whale, 155 weeks, small ones in 4.7% of the hours before and 4.3% after
+  up to 3.8 ms                                                 +0.04 (-0.05 to +0.13), 461 hours with a large whale, 155 weeks, small ones in 10.0% of the hours before and 9.2% after
+  S1                                                           +0.33 (-0.25 to +0.83), 46 hours with a large whale, 20 weeks, small ones in 5.4% of the hours before and 2.7% after
+  S3                                                           +0.07 (-0.25 to +0.36), 59 hours with a large whale, 36 weeks, small ones in 8.1% of the hours before and 7.1% after
+  S6                                                           +0.03 (-0.12 to +0.16), 135 hours with a large whale, 38 weeks, small ones in 13.8% of the hours before and 13.0% after
+  S7                                                           -0.25 (-1.00 to +0.59), 14 hours with a large whale, 12 weeks, small ones in 1.8% of the hours before and 3.0% after
+  S9                                                           +0.01 (-0.13 to +0.14), 207 hours with a large whale, 49 weeks, small ones in 7.9% of the hours before and 7.8% after

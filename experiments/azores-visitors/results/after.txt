@@ -1,0 +1,35 @@
+1. The zero point
+  as planned, expected numbers raised by 3.5%                        visits  160  expected  290.9  seen  266.0  missing +0.086 (+0.019, +0.154)  mirror +0.002  after minus mirror 90% +0.006 to +0.169
+  not raised                                                         visits  160  expected  281.1  seen  266.0  missing +0.054 (-0.015, +0.125)  mirror -0.033  after minus mirror 90% +0.007 to +0.171
+  2,000 made-up sets: mean missing -0.001, sd 0.042, mirror +0.007; at least as much missing as seen 0.018; at least as far from their mean on either side 0.035; after minus mirror at least as large 0.052
+  2,000 made-up sets, only days with the same class of before: mean missing +0.033, sd 0.041, mirror -0.163 (not meaningful: these days were picked for having sperm whales in the same three days); at least as much missing as seen 0.100; at least as far from their mean on either side 0.201; after minus mirror at least as large 0.992 (not meaningful either)
+2. Other settings
+  NEAR, FAR = 7, 21                                                  visits  138  expected  258.4  seen  237.0  missing +0.083 (+0.008, +0.152)  mirror +0.009  after minus mirror 90% -0.009 to +0.156
+  NEAR, FAR = 7, 45                                                  visits  173  expected  315.2  seen  282.0  missing +0.105 (+0.027, +0.182)  mirror -0.003  after minus mirror 90% +0.029 to +0.191
+  NEAR, FAR = 7, 60                                                  visits  173  expected  315.6  seen  282.0  missing +0.107 (+0.031, +0.184)  mirror +0.005  after minus mirror 90% +0.027 to +0.184
+  NEAR, FAR = 10, 30                                                 visits  155  expected  280.2  seen  260.0  missing +0.072 (-0.003, +0.141)  mirror -0.007  after minus mirror 90% -0.000 to +0.160
+  1 days before without the visitor, 1 days looked at                visits   98  expected   76.7  seen   71.0  missing +0.074 (-0.021, +0.173)  mirror +0.014  after minus mirror 90% -0.040 to +0.168
+  2 days before without the visitor, 2 days looked at                visits  138  expected  181.5  seen  166.0  missing +0.086 (+0.013, +0.155)  mirror +0.014  after minus mirror 90% -0.023 to +0.177
+  5 days before without the visitor, 5 days looked at                visits  191  expected  541.5  seen  498.0  missing +0.080 (+0.024, +0.141)  mirror -0.000  after minus mirror 90% +0.001 to +0.170
+  7 days before without the visitor, 7 days looked at                visits  203  expected  772.6  seen  728.0  missing +0.058 (-0.000, +0.113)  mirror +0.001  after minus mirror 90% -0.021 to +0.140
+3. Single days after the arrival
+  day 1                                                              visits  142  expected  102.6  seen   96.0  missing +0.064 (-0.036, +0.159)
+  day 2                                                              visits  131  expected   91.1  seen   85.0  missing +0.067 (-0.030, +0.171)
+  day 3                                                              visits  134  expected   89.8  seen   80.0  missing +0.109 (-0.020, +0.236)
+4. Was the visitor still about? Were sperm whales met on the day of the arrival?
+  days with the visitor not counted                                  visits  144  expected  223.4  seen  199.0  missing +0.109 (+0.039, +0.181)  mirror +0.002  after minus mirror 90% +0.028 to +0.194
+  sperm whales met on the day of the arrival                         visits  112  expected  211.2  seen  196.0  missing +0.072 (-0.003, +0.153)
+  not met on the day of the arrival                                  visits   48  expected   79.7  seen   70.0  missing +0.122 (-0.037, +0.276)
+  before: up to half of the days                                     visits   37  expected   51.9  seen   46.0  missing +0.114 (-0.124, +0.343)
+  before: more than half of the days                                 visits  123  expected  239.0  seen  220.0  missing +0.079 (+0.004, +0.156)
+5. Other kinds as visitors, no pilot or false killer whale that day or in the three days before
+  Risso's dolphins                                                   visits   77  expected  118.6  seen  126.0  missing -0.062 (-0.192, +0.043)  mirror -0.098  after minus mirror 90% -0.086 to +0.153
+  striped dolphins                                                   visits   87  expected  146.5  seen  145.0  missing +0.010 (-0.132, +0.130)  mirror +0.028  after minus mirror 90% -0.159 to +0.115
+  bottlenose dolphins                                                visits   23  expected   40.8  seen   38.0  missing +0.069 (-0.083, +0.240)  mirror -0.184  after minus mirror 90% -0.009 to +0.562
+  spotted dolphins                                                   visits   22  expected   38.0  seen   43.0  missing -0.130 (-0.359, +0.110)  mirror -0.172  after minus mirror 90% -0.129 to +0.221
+  common dolphins                                                    visits    8  expected   20.2  seen   18.0  missing +0.110 (+0.034, +0.167)  mirror +0.077  after minus mirror 90% -0.026 to +0.141
+  fin, blue or sei whales                                            visits   66  expected  115.8  seen  107.0  missing +0.076 (-0.021, +0.171)  mirror -0.018  after minus mirror 90% -0.040 to +0.240
+  beaked whales                                                      visits   74  expected  134.7  seen  144.0  missing -0.069 (-0.236, +0.072)  mirror +0.003  after minus mirror 90% -0.247 to +0.077
+  killer whales                                                      visits    5  expected    7.2  seen    5.0  missing +0.303 (-1.262, +0.694)  mirror +0.222  after minus mirror 90% -1.655 to +1.378
+6. The trials with a loss of a tenth of the days: how often each answer
+   {'fewer': 0.32, 'no change by a fifth': 0.56, 'undecided': 0.12}

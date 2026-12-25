@@ -1,0 +1,18 @@
+pause: 534 minutes, 8 encounters
+  planted 0.00 SD per whale: found 0%, 'smaller than 0.15' 82%
+  planted 0.10 SD per whale: found 28%, 'smaller than 0.15' 24%
+  planted 0.15 SD per whale: found 70%, 'smaller than 0.15' 6%
+  planted 0.20 SD per whale: found 96%, 'smaller than 0.15' 2%
+  planted 0.30 SD per whale: found 100%, 'smaller than 0.15' 0%
+depth: 534 minutes, 8 encounters
+  planted 0.00 SD per whale: found 0%, 'smaller than 0.15' 80%
+  planted 0.10 SD per whale: found 30%, 'smaller than 0.15' 28%
+  planted 0.15 SD per whale: found 66%, 'smaller than 0.15' 10%
+  planted 0.20 SD per whale: found 96%, 'smaller than 0.15' 0%
+  planted 0.30 SD per whale: found 100%, 'smaller than 0.15' 0%
+level: 534 minutes, 8 encounters
+  planted 0.00 SD per whale: found 0%, 'smaller than 0.15' 82%
+  planted 0.10 SD per whale: found 20%, 'smaller than 0.15' 29%
+  planted 0.15 SD per whale: found 58%, 'smaller than 0.15' 8%
+  planted 0.20 SD per whale: found 92%, 'smaller than 0.15' 0%
+  planted 0.30 SD per whale: found 100%, 'smaller than 0.15' 0%

@@ -1,0 +1,7 @@
+case | runs | pass main rule | of these: other whale held p<=.02 | other whale held p>.05 | depth p<=.02 | depth p>.20 | depth opposite in first stretch | opposite and other whale p>.05 | lock at 1 day off, share of true
+clock only | 1500 | 28 | 11 | 9 | 3 | 18 | 10 | 6 | 0.61
+strong shared day cause | 250 | 120 | 95 | 10 | 56 | 31 | 22 | 3 | 0.52
+copies within 2 h | 250 | 249 | 249 | 0 | 244 | 0 | 0 | 0 | 0.38
+copies within 4 h | 250 | 225 | 214 | 2 | 213 | 1 | 0 | 0 | 0.45
+copies within 8 h | 250 | 108 | 73 | 9 | 72 | 2 | 0 | 0 | 0.53
+one whale copies within 4 h | 250 | 118 | 94 | 10 | 82 | 3 | 0 | 0 | 0.48

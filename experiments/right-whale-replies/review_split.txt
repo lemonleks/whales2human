@@ -1,0 +1,19 @@
+REAL one strength: difference 74 | own strength per day: 64, ahead on 8 of 9 | own strength per recorder: -2, ahead at 5 of 10
+answers as published, local activity
+   one strength: difference          101.5 (40 to 164) | real 74, as low as real in 22%, as high in 78%
+   per day: sum                       88.6 (42 to 136) | real 64, as low as real in 32%, as high in 68%
+   per day: days ahead                 8.3 (7 to 9) | real 8, as low as real in 45%, as high in 85%
+   per recorder: sum                  50.6 (7 to 80) | real -2, as low as real in 2%, as high in 98%
+   per recorder: recorders ahead       6.0 (4 to 8) | real 5, as low as real in 35%, as high in 90%
+answers as published, bay-wide activity
+   one strength: difference          108.1 (36 to 182) | real 74, as low as real in 18%, as high in 82%
+   per day: sum                       92.5 (29 to 161) | real 64, as low as real in 20%, as high in 80%
+   per day: days ahead                 8.1 (6 to 9) | real 8, as low as real in 55%, as high in 75%
+   per recorder: sum                  47.7 (-10 to 89) | real -2, as low as real in 10%, as high in 90%
+   per recorder: recorders ahead       5.8 (3 to 8) | real 5, as low as real in 40%, as high in 85%
+one whale, 50% at a neighbour
+   one strength: difference            2.2 (-44 to 56) | real 74, as low as real in 98%, as high in 2%
+   per day: sum                        4.3 (-42 to 63) | real 64, as low as real in 95%, as high in 5%
+   per day: days ahead                 4.4 (2 to 8) | real 8, as low as real in 98%, as high in 8%
+   per recorder: sum                   4.6 (-55 to 80) | real -2, as low as real in 48%, as high in 52%
+   per recorder: recorders ahead       5.0 (3 to 7) | real 5, as low as real in 70%, as high in 72%

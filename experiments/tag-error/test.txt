@@ -1,0 +1,63 @@
+
+T-2418 60 made-up worlds each
+ lost whales meet by accident only
+    says without error {'NO': 42, 'UNDECIDED': 18} | with error {'NO': 50, 'UNDECIDED': 10} | same word in 80% of tables with one more dose: 38
+    ratio       true +1.07, seen +1.03: error changes it by -0.05 (-0.47 to +0.42), error of the mean 0.03 | one more dose by +0.03 (-0.16 to +0.31) | carried back, miss by line -0.05 (-0.50 to +0.50), by line through 1/x -0.00 (-0.49 to +0.57)
+    lasting     true +1.03, seen +0.99: error changes it by -0.04 (-0.72 to +0.59), error of the mean 0.06 | one more dose by +0.02 (-0.47 to +0.54) | carried back, miss by line -0.06 (-0.74 to +0.88), by line through 1/x +0.02 (-0.74 to +1.76)
+ on 1 day in 20 a lost whale turns back to its group
+    says without error {'YES': 17, 'UNDECIDED': 32, 'YES, BUT ONLY SHORT LOSSES': 9, 'NO': 2} | with error {'YES': 16, 'UNDECIDED': 33, 'YES, BUT ONLY SHORT LOSSES': 10, 'NO': 1} | same word in 80% of tables with one more dose: 23
+    ratio       true +2.07, seen +2.05: error changes it by -0.02 (-0.58 to +0.78), error of the mean 0.05 | one more dose by -0.09 (-0.56 to +0.25) | carried back, miss by line +0.05 (-0.50 to +0.81), by line through 1/x +0.11 (-0.47 to +0.89)
+    lasting     true +2.32, seen +2.39: error changes it by +0.07 (-0.82 to +1.21), error of the mean 0.09 | one more dose by -0.21 (-1.34 to +0.47) | carried back, miss by line +0.20 (-0.72 to +1.47), by line through 1/x +0.37 (-0.57 to +2.34)
+ groups never part, every loss is an error
+    says without error {'UNDECIDED': 44, 'YES, BUT ONLY SHORT LOSSES': 2, 'NO': 13, 'YES': 1} | with error {'UNDECIDED': 49, 'NO': 10, 'YES, BUT ONLY SHORT LOSSES': 1} | same word in 80% of tables with one more dose: 50
+    ratio       true +0.81, seen +0.74: error changes it by -0.06 (-0.60 to +0.63), error of the mean 0.06 | one more dose by +0.07 (-0.36 to +0.54) | carried back, miss by line -0.18 (-0.76 to +0.61), by line through 1/x -0.02 (-0.67 to +0.59)
+    lasting     true +0.89, seen +0.72: error changes it by -0.17 (-1.17 to +0.53), error of the mean 0.09 | one more dose by +0.04 (-0.52 to +0.53) | carried back, miss by line -0.16 (-1.11 to +0.56), by line through 1/x +0.00 (-0.97 to +0.92)
+ ARTEFACT groups never part, and 5% of positions are 50 km off, which we did not measure
+    says without error {'UNDECIDED': 45, 'NO': 10, 'YES, BUT ONLY SHORT LOSSES': 5} | with error {'YES, BUT ONLY SHORT LOSSES': 20, 'UNDECIDED': 35, 'YES': 2, 'NO': 3} | same word in 80% of tables with one more dose: 35
+    ratio       true +0.86, seen +2.09: error changes it by +1.23 (+0.06 to +3.19), error of the mean 0.12 | one more dose by +0.23 (-0.61 to +1.08) | carried back, miss by line +1.01 (-0.21 to +2.89), by line through 1/x +1.12 (-0.05 to +2.98)
+    lasting     true +0.68, seen +0.79: error changes it by +0.10 (-1.15 to +1.23), error of the mean 0.09 | one more dose by +0.02 (-0.77 to +0.93) | carried back, miss by line +0.12 (-0.94 to +1.27), by line through 1/x +0.10 (-1.13 to +1.46)
+ ARTEFACT accident only, errors stay the same for three days
+    says without error {'NO': 47, 'UNDECIDED': 13} | with error {'NO': 46, 'UNDECIDED': 14} | same word in 80% of tables with one more dose: 44
+    ratio       true +1.02, seen +1.08: error changes it by +0.06 (-0.36 to +0.49), error of the mean 0.04 | one more dose by -0.08 (-0.41 to +0.25) | carried back, miss by line +0.06 (-0.34 to +0.61), by line through 1/x +0.08 (-0.35 to +0.79)
+    lasting     true +1.05, seen +1.09: error changes it by +0.04 (-0.55 to +0.85), error of the mean 0.06 | one more dose by -0.06 (-0.47 to +0.43) | carried back, miss by line +0.04 (-0.61 to +0.93), by line through 1/x +0.12 (-0.59 to +1.26)
+
+T-2496 40 made-up worlds each
+ no link at all
+    says without error {'NOTHING TO EXPLAIN': 40} | with error {'NOTHING TO EXPLAIN': 39, 'UNDECIDED': 1} | same word in 80% of tables with one more dose: 39
+    strangers   true +0.01, seen +0.03: error changes it by +0.01 (-0.09 to +0.13), error of the mean 0.01 | one more dose by +0.00 (-0.06 to +0.07) | carried back, miss by line +0.01 (-0.11 to +0.14), by line through 1/x +0.05 (-0.02 to +0.17)
+    companions  true +0.02, seen +0.04: error changes it by +0.02 (-0.10 to +0.25), error of the mean 0.02 | one more dose by +0.00 (-0.12 to +0.19) | carried back, miss by line +0.02 (-0.21 to +0.29), by line through 1/x +0.50 (-0.10 to +3.76)
+    gap         true +0.00, seen +0.01: error changes it by +0.01 (-0.17 to +0.31), error of the mean 0.02 | one more dose by -0.00 (-0.13 to +0.23) | carried back, miss by line +0.01 (-0.21 to +0.38), by line through 1/x +0.53 (+0.05 to +1.86)
+ company only
+    says without error {'COMPANY': 40} | with error {'COMPANY': 39, 'UNDECIDED': 1} | same word in 80% of tables with one more dose: 38
+    strangers   true -0.00, seen +0.02: error changes it by +0.02 (-0.15 to +0.28), error of the mean 0.02 | one more dose by +0.01 (-0.15 to +0.16) | carried back, miss by line +0.00 (-0.17 to +0.35), by line through 1/x +0.06 (-0.49 to +0.83)
+    companions  true +0.98, seen +0.89: error changes it by -0.09 (-0.12 to -0.06), error of the mean 0.00 | one more dose by -0.06 (-0.09 to -0.04) | carried back, miss by line -0.06 (-0.08 to -0.02), by line through 1/x -0.04 (-0.08 to -0.01)
+    gap         true +0.99, seen +0.87: error changes it by -0.11 (-0.32 to +0.08), error of the mean 0.02 | one more dose by -0.07 (-0.16 to +0.14) | carried back, miss by line -0.06 (-0.35 to +0.14), by line through 1/x -0.01 (-0.36 to +0.32)
+ place only
+    says without error {'PLACE': 38, 'NOTHING TO EXPLAIN': 1, 'TOO FEW': 1} | with error {'PLACE': 37, 'TOO FEW': 2, 'NOTHING TO EXPLAIN': 1} | same word in 80% of tables with one more dose: 35
+    strangers   true +0.69, seen +0.62: error changes it by -0.07 (-0.13 to -0.02), error of the mean 0.01 | one more dose by -0.05 (-0.09 to +0.01) | carried back, miss by line -0.03 (-0.10 to +0.02), by line through 1/x -0.01 (-0.10 to +0.06)
+    companions  true +0.69, seen +0.65: error changes it by -0.05 (-0.23 to +0.18), error of the mean 0.02 | one more dose by -0.03 (-0.13 to +0.07) | carried back, miss by line -0.01 (-0.25 to +0.23), by line through 1/x +0.01 (-0.24 to +0.24)
+    gap         true +0.00, seen +0.02: error changes it by +0.02 (-0.13 to +0.20), error of the mean 0.02 | one more dose by +0.02 (-0.07 to +0.12) | carried back, miss by line +0.02 (-0.20 to +0.22), by line through 1/x +0.12 (-0.05 to +0.36)
+ company and place
+    says without error {'PLACE': 10, 'COMPANY': 9, 'UNDECIDED': 21} | with error {'UNDECIDED': 23, 'COMPANY': 11, 'PLACE': 6} | same word in 80% of tables with one more dose: 22
+    strangers   true +0.57, seen +0.49: error changes it by -0.07 (-0.21 to +0.05), error of the mean 0.01 | one more dose by -0.04 (-0.11 to +0.04) | carried back, miss by line -0.05 (-0.18 to +0.08), by line through 1/x -0.03 (-0.18 to +0.17)
+    companions  true +0.97, seen +0.89: error changes it by -0.09 (-0.12 to -0.07), error of the mean 0.00 | one more dose by -0.06 (-0.09 to -0.04) | carried back, miss by line -0.05 (-0.09 to -0.02), by line through 1/x -0.04 (-0.09 to -0.01)
+    gap         true +0.41, seen +0.39: error changes it by -0.02 (-0.13 to +0.14), error of the mean 0.01 | one more dose by -0.02 (-0.09 to +0.06) | carried back, miss by line -0.01 (-0.13 to +0.16), by line through 1/x +0.00 (-0.13 to +0.17)
+ ARTEFACT no link, all whales share an error of 8 km each hour
+    says without error {'NOTHING TO EXPLAIN': 40} | with error {'PLACE': 25, 'NOTHING TO EXPLAIN': 9, 'UNDECIDED': 6} | same word in 80% of tables with one more dose: 17
+    strangers   true +0.04, seen +0.43: error changes it by +0.39 (+0.27 to +0.54), error of the mean 0.01 | one more dose by -0.04 (-0.10 to +0.02) | carried back, miss by line +0.41 (+0.27 to +0.57), by line through 1/x +0.43 (+0.27 to +0.60)
+    companions  true +0.02, seen +0.39: error changes it by +0.37 (+0.16 to +0.64), error of the mean 0.02 | one more dose by -0.02 (-0.11 to +0.10) | carried back, miss by line +0.39 (+0.15 to +0.64), by line through 1/x +0.39 (+0.03 to +0.78)
+    gap         true -0.02, seen -0.04: error changes it by -0.02 (-0.25 to +0.25), error of the mean 0.03 | one more dose by +0.01 (-0.10 to +0.13) | carried back, miss by line -0.03 (-0.29 to +0.26), by line through 1/x +0.11 (-0.14 to +0.28)
+
+T-2551 40 made-up worlds each
+ no link at all
+    says without error {'UNDECIDED': 40} | with error {'UNDECIDED': 40} | same word in 80% of tables with one more dose: 40
+    average     true -0.02, seen -0.01: error changes it by +0.01 (-0.09 to +0.10), error of the mean 0.01 | one more dose by -0.00 (-0.07 to +0.06) | carried back, miss by line +0.02 (-0.09 to +0.13), by line through 1/x -
+ near whales move alike, strongly
+    says without error {'GENERAL': 35, 'UNDECIDED': 5} | with error {'GENERAL': 40} | same word in 80% of tables with one more dose: 32
+    average     true +0.96, seen +0.84: error changes it by -0.13 (-0.17 to -0.08), error of the mean 0.00 | one more dose by -0.07 (-0.10 to -0.05) | carried back, miss by line -0.08 (-0.12 to -0.04), by line through 1/x -0.06 (-0.10 to -0.02)
+ near whales move alike, less
+    says without error {'GENERAL': 37, 'UNDECIDED': 3} | with error {'GENERAL': 38, 'UNDECIDED': 2} | same word in 80% of tables with one more dose: 37
+    average     true +0.88, seen +0.76: error changes it by -0.12 (-0.16 to -0.08), error of the mean 0.00 | one more dose by -0.07 (-0.10 to -0.03) | carried back, miss by line -0.08 (-0.12 to -0.03), by line through 1/x -0.06 (-0.11 to +0.02)
+ ARTEFACT no link, all whales share an error of 8 km each hour
+    says without error {'UNDECIDED': 40} | with error {'UNDECIDED': 40} | same word in 80% of tables with one more dose: 40
+    average     true -0.01, seen +0.24: error changes it by +0.24 (+0.09 to +0.42), error of the mean 0.02 | one more dose by -0.02 (-0.07 to +0.03) | carried back, miss by line +0.25 (+0.10 to +0.43), by line through 1/x +0.26 (+0.10 to +0.44)

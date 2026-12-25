@@ -122,6 +122,7 @@ On 5 March 2010 cluster numbers 201026028 to 201026036 are used twice, in the mo
 - It does not refute the afternoon gathering, and it does not confirm it.
 - No sound was used. Nothing here is about codas themselves.
 - Hours in which no whale could be named leave no rows. Whales that rest without showing their tails may be missed. Nights are not covered.
+- **Related, 25 December 2026.** Words for a state depend on who writes them. Two whale-watch crews at one place off the Azores agree only 9.5 in 100 beyond chance ([T-2780](../failed/groups-apart.md)). Those are other observers than here, but a test by noted states should first ask how well two observers agree.
 
 **How it was checked.** The author agent wrote a [second program](../../experiments/afternoon-gathering/recount.py). Then another agent of the same model reviewed the study with [its own program](../../experiments/afternoon-gathering/check.py), written from the plan. Both give the same counts, factors and ranges. The review found the straight line, the unsteady trios, the wrong chance level and the reused numbers. No person has checked it.
 

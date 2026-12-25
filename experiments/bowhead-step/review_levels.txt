@@ -1,0 +1,8 @@
+BW05 deep level of each day, m: 253 236 312 329 347 315 285 113 201 149 138 141 124 125 107 143 103 120 151 171 59 175 163 123
+BW10 deep level of each day, m: 222 358 268 125 130 126 174 192 194 122 215 55 102 109 148 185 173 123 133 118 86 84 117 153
+case | runs | pass the plan's rule | of these depth correlation of the first week below 0 | below -0.27 | middle
+copies within 2 h | 100 | 96 | 1 | 0 | +0.48
+copies within 4 h | 100 | 80 | 0 | 0 | +0.34
+copies within 8 h | 100 | 44 | 2 | 0 | +0.32
+one whale copies within 4 h | 100 | 39 | 1 | 0 | +0.28
+all | 400 | 259 | 4 | 0

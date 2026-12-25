@@ -1,0 +1,8 @@
+hours on a cut go to the lower class
+planned: starts 106 of 194, weeks 46, heard 2618, expected 2808, missing +0.0678 (-0.051 to +0.173)
+quiet hours: starts 77 of 194, weeks 41, heard 1599, expected 1525, missing -0.0481 (-0.244 to +0.140)
+mirror: starts 94 of 194, weeks 46, heard 3094, expected 2866, missing -0.0793 (-0.201 to +0.035)
+hours on a cut go to the upper class
+planned: starts 106 of 194, weeks 46, heard 2618, expected 2761, missing +0.0521 (-0.074 to +0.164)
+quiet hours: starts 77 of 194, weeks 41, heard 1599, expected 1508, missing -0.0603 (-0.265 to +0.124)
+mirror: starts 94 of 194, weeks 45, heard 3098, expected 2927, missing -0.0581 (-0.178 to +0.060)

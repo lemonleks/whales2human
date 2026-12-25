@@ -1,0 +1,3 @@
+Independent SQL: exact selected row IDs and all date support match.
+{"disjoint_cases": 89, "eligible_cases": 42, "eligible_dates": 1, "reused_row_rejected": 26, "valid_candidates": 115}
+Coverage gate failed in both implementations; no simulation was run.

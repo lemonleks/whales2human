@@ -1,0 +1,27 @@
+23 blocks
+{'files': 207, 'no_clock': 0, 'wrong_part': 41, 'high_floor': 0, 'tracks': 157, 'begins at a gap': 3, 'kept': 78, 'knocking': 24, 'goes on': 24, 'echo': 16, 'ends at a gap or in rising noise': 11, 'uneven': 1}
+0 joint [(True, -33, '', 0.8, 38), (True, 0, '', 0.11, 30)]
+9 apart [(True, -117, '', 0.64, 36), (True, 0, '', -0.35, 48)]
+18 joint [(True, -97, '', 0.1, 37), (True, 0, '', -0.09, 30)]
+27 apart [(True, -97, '', 0.7, 36), (True, 0, '', -0.33, 28)]
+36 joint [(True, -92, '', 0.08, 37), (True, 0, '', 0.45, 30)]
+45 apart [(True, -97, '', -0.18, 36), (True, 0, '', 0.71, 24)]
+54 joint [(True, -93, '', 0.1, 37), (True, 0, '', 0.53, 30)]
+63 apart [(True, -114, '', 0.9, 35), (True, -3, '', -0.23, 22)]
+72 joint [(True, -105, '', 0.46, 36), (True, 0, '', 0.73, 30)]
+81 apart [(True, -114, 'ends at a gap or in rising noise', 0.02, 38), (True, 0, '', -0.17, 30)]
+126 joint [(True, -93, '', 0.46, 37), (False, 344, 'begins at a gap', 0.75, 49)]
+135 apart [(True, -112, 'ends at a gap or in rising noise', -0.16, 36), (True, -1, '', 0.01, 33)]
+144 joint [(False, 413, '', 0.42, 45), (False, -293, 'ends at a gap or in rising noise', -0.31, 32)]
+153 apart [(True, -97, '', 0.06, 37), (True, 113, '', 0.75, 31)]
+162 joint [(True, 84, 'goes on', 0.22, 39), (True, 0, '', -0.33, 30)]
+171 apart [(False, 572, '', 0.44, 47), (True, 0, '', 0.05, 26)]
+180 joint [(True, -97, '', 0.24, 31), (True, 0, '', -0.19, 29)]
+189 apart [(True, -1, '', 0.82, 49), (False, 392, 'goes on', 0.49, 36)]
+198 joint [(False, -727, '', 0.02, 26), (False, -159, '', -0.15, 27)]
+207 apart [(True, 129, '', 0.4, 40), (True, 0, '', 0.21, 30)]
+216 joint [(True, -97, '', -0.16, 40), (False, 3708, '', 0.79, 92)]
+225 apart [(True, -114, '', 0.46, 36), (True, 0, '', 0.09, 64)]
+234 joint [(True, 15, 'ends at a gap or in rising noise', 0.74, 41), (True, -42, 'ends at a gap or in rising noise', -0.39, 21)]
+A followed 0.8695652173913043 B followed 0.782608695652174 apart/joint B 0.9090909090909091 0.6666666666666666
+pairs with both kept: joint 8 both ends right 6 | apart 8 right 7

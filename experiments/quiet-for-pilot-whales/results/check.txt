@@ -1,0 +1,5 @@
+pilot whales after visits 1552, scored 752, missing +0.238 (dolphins: not weighted)
+pilot whales before visits 1552, scored 713, missing +0.095 (dolphins: not weighted)
+common dolphins after visits 903, scored 370, missing -0.107 (dolphins: not weighted)
+common dolphins before visits 903, scored 393, missing -0.346 (dolphins: not weighted)
+change at the visit, pilot whales: heard 2677, usual 2661 after; heard 2931, usual 2714 before; missing +0.068

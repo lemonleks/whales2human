@@ -1,0 +1,27 @@
+1. Pretended visits, split by whether real pilot whales are there
+    after: real visits                                             +0.238 (+0.146 to +0.324) 752 visits
+    after: pretended, free                                         -0.033 (-0.113 to +0.044) 1603 visits
+    after: pretended, not free                                     +0.273 (+0.191 to +0.356) 2445 visits
+    after: pretended, all                                          +0.152 (+0.089 to +0.219) 4048 visits
+    first minus second                                             +0.270 (+0.159 to +0.384)
+    before (mirror): real visits                                   +0.095 (-0.005 to +0.190) 713 visits
+    before (mirror): pretended, free                               -0.045 (-0.125 to +0.037) 1552 visits
+    before (mirror): pretended, not free                           +0.217 (+0.121 to +0.315) 2345 visits
+    before (mirror): pretended, all                                +0.112 (+0.037 to +0.188) 3897 visits
+    first minus second                                             +0.140 (+0.025 to +0.255)
+2. Pretended visits: real clicks only in the 90 min before the scored hour, or only in the 90 min after it (clock time, in both rows)
+    scored hour after the visit: clicks only earlier               +0.286 (+0.132 to +0.433) 429 visits
+    scored hour after the visit: clicks only later                 +0.045 (-0.114 to +0.207) 323 visits
+    scored hour after the visit: none in either                    -0.021 (-0.101 to +0.058) 1615 visits
+    first minus second                                             +0.241 (+0.072 to +0.423)
+    scored hour before the visit (mirror): clicks only earlier     +0.081 (-0.068 to +0.216) 296 visits
+    scored hour before the visit (mirror): clicks only later       +0.165 (+0.012 to +0.320) 440 visits
+    scored hour before the visit (mirror): none in either          -0.024 (-0.108 to +0.059) 1602 visits
+    first minus second                                             -0.084 (-0.285 to +0.115)
+    mean of the two: only earlier minus only later                 +0.079 (-0.064 to +0.227). A reaction to a visit that is over would make this positive
+3. By deployment: visits, after, before; dolphins not matched
+    1: 149 visits -0.045 | 144 visits -0.204 | 232 visits -0.158 | 229 visits -0.453
+    2: 171 visits +0.285 | 163 visits +0.278 | 65 visits +0.022 | 66 visits -0.425
+    3: 168 visits +0.239 | 158 visits +0.079 | 24 visits -0.405 | 34 visits +0.207
+    4: 134 visits +0.334 | 125 visits +0.043 | 27 visits -0.201 | 45 visits -0.989
+    5: 130 visits +0.350 | 123 visits +0.131 | 22 visits +0.112 | 19 visits +0.039

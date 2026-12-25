@@ -1,0 +1,90 @@
+1. Argos positions against GPS on the same whale at the same time, Gulf of Mexico 2011 and 2013
+  MK10 tag, class 3                              n   48  median   0.5  68%   1.0  95%   2.0  99%   2.4  largest    2 km   over 16 km  0.0%, over 40 km  0.0%
+  MK10 tag, class 2                              n  171  median   1.2  68%   1.9  95%   3.7  99%   5.1  largest    7 km   over 16 km  0.0%, over 40 km  0.0%
+  MK10 tag, class 1                              n  445  median   3.1  68%   3.9  95%   6.8  99%   8.9  largest  664 km   over 16 km  0.4%, over 40 km  0.2%
+  MK10 tag, class 0                              n  315  median   5.2  68%   7.3  95%  17.3  99%  35.1  largest   38 km   over 16 km  5.4%, over 40 km  0.0%
+  MK10 tag, class A (not used by the pages)      n  173  median   3.7  68%   6.1  95%  14.9  99%  27.5  largest   45 km   over 16 km  4.0%, over 40 km  0.6%
+  MK10 tag, class B (not used by the pages)      n  354  median   6.1  68%  10.2  95%  26.8  99%  81.0  largest  641 km   over 16 km 14.7%, over 40 km  2.3%
+  MK10 tag, classes 0 to 3, as the pages use them n  979  median   3.0  68%   4.3  95%  11.2  99%  22.7  largest  664 km   over 16 km  1.9%, over 40 km  0.1%
+  ST15 tag, class 3                              n    9  median   0.5  68%   0.9  95%   2.0  99%   2.0  largest    2 km   over 16 km  0.0%, over 40 km  0.0%
+  ST15 tag, class 2                              n    7  median   0.6  68%   0.7  95%   0.9  99%   0.9  largest    1 km   over 16 km  0.0%, over 40 km  0.0%
+  ST15 tag, class 1                              n    6  median   2.0  68%   2.4  95%   3.3  99%   3.3  largest    3 km   over 16 km  0.0%, over 40 km  0.0%
+  ST15 tag, class 0                              n   13  median   3.2  68%   4.4  95%  15.9  99%  15.9  largest   16 km   over 16 km  0.0%, over 40 km  0.0%
+  ST15 tag, class A (not used by the pages)      n 0
+  ST15 tag, class B (not used by the pages)      n   17  median  24.3  68%  34.4  95%  63.8  99%  63.8  largest   64 km   over 16 km 64.7%, over 40 km 17.6%
+  ST15 tag, classes 0 to 3, as the pages use them n   35  median   1.1  68%   2.4  95%  14.4  99%  15.9  largest   16 km   over 16 km  0.0%, over 40 km  0.0%
+  root mean square per axis, classes 0 to 3: east 5.0, north 2.8 km (without 1 beyond 100 km)
+  GPS against GPS less than 20 minutes apart, what is left after 6 km/h of swimming
+  4 to 4 satellites                              n  855  median   0.0  68%   0.0  95%   0.7  99%  22.6  largest   65 km   over 16 km  1.1%, over 40 km  0.6%
+  5 to 5 satellites                              n  775  median   0.0  68%   0.0  95%   0.0  99%   2.8  largest   34 km   over 16 km  0.4%, over 40 km  0.0%
+  6 to 12 satellites                             n 1397  median   0.0  68%   0.0  95%   0.0  99%   0.4  largest    1 km   over 16 km  0.0%, over 40 km  0.0%
+2. One whale, two instruments, put through the programs of T-2418 and T-2496 as if it were two whales
+  00823 2011 second tag     35 joint days, apart median  5.5 km, over 16 km 6, over 40 km 0; 'losses' of itself 0, lasting 0; 36 steps, agreement with itself +0.94
+  00845 2011 second tag      8 joint days, apart median  4.0 km, over 16 km 0, over 40 km 0; 'losses' of itself 0, lasting 0; 4 steps, agreement with itself +0.98
+  05655 2011 second tag     13 joint days, apart median  6.1 km, over 16 km 2, over 40 km 1; 'losses' of itself 0, lasting 0; 7 steps, agreement with itself +0.96
+  05910 2011 second tag     17 joint days, apart median  4.1 km, over 16 km 0, over 40 km 0; 'losses' of itself 0, lasting 0; 10 steps, agreement with itself +0.98
+  05921 2011 second tag     13 joint days, apart median  3.8 km, over 16 km 0, over 40 km 0; 'losses' of itself 0, lasting 0; 5 steps, agreement with itself +0.99
+  all five whales with two tags                  n   86  median   4.8  68%   6.8  95%  20.6  99%  50.6  largest   51 km   over 16 km  9.3%, over 40 km  1.2%
+  'losses' 0, lasting 0; agreement with itself +0.95 in 62 steps
+  Argos beside GPS on one tag, 17 whales         n  390  median   3.2  68%   4.8  95%  12.5  99%  27.1  largest  713 km   over 16 km  2.3%, over 40 km  0.3%
+  'losses' 0, lasting 0; agreement with itself +0.95 in 519 steps
+3. Do errors last? Likeness of two errors of one tag, by the time between them (classes 0 to 3, errors below 100 km)
+   0.0 to  0.5 hours: +0.17, 147 pairs
+   0.5 to  2.0 hours: +0.30, 275 pairs
+   2.0 to  6.0 hours: -0.07, 536 pairs
+   6.0 to 24.0 hours: +0.02, 2656 pairs
+  24.0 to 96.0 hours: +0.02, 9357 pairs
+4. Do two whales placed by the same satellite at the same time share an error? Likeness of their errors
+  another satellite    +0.01 (-0.11 to +0.10), 131 pairs at most 15 minutes apart
+  same satellite       +0.01 (-0.20 to +0.19), 269 pairs at most 15 minutes apart
+5. The other tables
+  Gulf of Mexico 2002 to 2005, way in 0 to 1 h   n   26  median   1.6  68%   2.3  95%   3.5  99%   4.6  largest    5 km   over 16 km  0.0%, over 40 km  0.0%
+  Gulf of Mexico 2002 to 2005, way in 1 to 3 h   n   42  median   5.4  68%   8.0  95%  11.1  99%  15.8  largest   16 km   over 16 km  0.0%, over 40 km  0.0%
+  Gulf of Mexico 2002 to 2005, way in 3 to 8 h   n  181  median  13.6  68%  19.7  95%  34.2  99%  52.2  largest   57 km   over 16 km 41.4%, over 40 km  3.3%
+  Bahamas, way in 0 to 1 h                       n  198  median   2.2  68%   3.3  95%   9.0  99%  17.3  largest   24 km   over 16 km  1.0%, over 40 km  0.0%
+  Bahamas, way in 1 to 3 h                       n  345  median   5.7  68%   7.6  95%  16.9  99%  22.5  largest   32 km   over 16 km  5.5%, over 40 km  0.0%
+  Bahamas, way in 3 to 8 h                       n  874  median  12.9  68%  17.0  95%  31.0  99%  40.8  largest   60 km   over 16 km 37.1%, over 40 km  1.4%
+  Gulf of California, way in 0 to 1 h            n 6718  median   2.2  68%   2.8  95%   4.6  99%   6.0  largest   22 km   over 16 km  0.0%, over 40 km  0.0%
+  Gulf of California, way in 1 to 3 h            n 15836  median   5.9  68%   7.6  95%  13.2  99%  16.6  largest   23 km   over 16 km  1.3%, over 40 km  0.0%
+  Gulf of California, way in 3 to 8 h            n 37180  median  11.8  68%  15.7  95%  29.9  99%  38.7  largest   51 km   over 16 km 31.0%, over 40 km  0.8%
+  for comparison: GPS of 2011 and 2013, 0 to 1 h n 10232  median   1.3  68%   2.1  95%   3.6  99%   4.8  largest   72 km   over 16 km  0.5%, over 40 km  0.2%
+  for comparison: GPS of 2011 and 2013, 1 to 3 h n 25701  median   4.6  68%   5.9  95%   9.3  99%  11.9  largest  108 km   over 16 km  0.7%, over 40 km  0.3%
+  for comparison: GPS of 2011 and 2013, 3 to 8 h n 60754  median  11.8  68%  14.9  95%  22.9  99%  28.0  largest  135 km   over 16 km 26.3%, over 40 km  0.5%
+  Azores 2023, the model's own error, both axes  n  458  median   6.4  68%   8.1  95%  13.2  99%  14.6  largest   15 km   over 16 km  0.0%, over 40 km  0.0%
+  Azores 2024, the model's own error, both axes  n 1387  median   5.0  68%   6.9  95%  12.3  99%  14.4  largest   15 km   over 16 km  0.0%, over 40 km  0.0%
+  Bahamas, the satellite company's error ellipse n  920  median   2.9  68%   8.1  95%  80.9  99% 280.5  largest  888 km   over 16 km 20.3%, over 40 km 10.1%
+6. The DIVER file of 2011: one position a day, no hour. Tag and hour are those that fit the GPS best, so the distances are too small rather than too large
+  tag number 001 gives two places on one date, apart n   14  median  44.0  68%  64.6  95% 112.0  99% 112.0  largest  112 km   over 16 km 85.7%, over 40 km 64.3%
+  tag number 008 gives two places on one date, apart n   24  median  30.0  68%  40.1  95%  71.5  99%  88.4  largest   88 km   over 16 km 79.2%, over 40 km 33.3%
+  tag number 009 gives two places on one date, apart n   29  median  18.3  68%  26.0  95%  66.1  99%  79.5  largest   80 km   over 16 km 58.6%, over 40 km 17.2%
+  tag number 013 gives two places on one date, apart n   24  median  24.4  68%  31.4  95% 102.3  99% 169.4  largest  169 km   over 16 km 66.7%, over 40 km 16.7%
+  all of these                                   n   91  median  26.7  68%  34.8  95%  85.9  99% 169.4  largest  169 km   over 16 km 70.3%, over 40 km 28.6%
+  008, 009 and 013, two tags by the Movebank archive too n   77  median  23.3  68%  32.4  95%  79.5  99% 169.4  largest  169 km   over 16 km 67.5%, over 40 km 22.1%
+  tag number 008 against GPS and good Argos of whale 00845 2011, best hour +3, 21 dates: the nearer place is off by a median of 6.1 km, the farther by 31.2 km
+  tag number 009 against GPS and good Argos of whale 05921 2011, best hour +0, 24 dates: the nearer place is off by a median of 7.7 km, the farther by 23.1 km
+  tag number 013 against GPS and good Argos of whale 05655 2011, best hour -6, 10 dates: the nearer place is off by a median of 7.5 km, the farther by 20.1 km
+  whale 00823 2011, DIVER tag 006, best hour +0
+      DIVER against GPS                          n   16  median  13.5  68%  23.2  95% 107.8  99% 107.8  largest  108 km   over 16 km 50.0%, over 40 km 18.8%
+  whale 00832 2011, DIVER tag 003, best hour +0
+      DIVER against GPS                          n   11  median   4.1  68%   7.1  95%   9.4  99%   9.4  largest    9 km   over 16 km  0.0%, over 40 km  0.0%
+  whale 00838 2011, DIVER tag 007, best hour +3
+      DIVER against GPS                          n   15  median   9.6  68%  17.8  95%  38.2  99%  38.2  largest   38 km   over 16 km 33.3%, over 40 km  0.0%
+  whale 00845 2011, DIVER tag 039, best hour -3
+      DIVER against GPS                          n    9  median  11.5  68%  23.7  95%  48.0  99%  48.0  largest   48 km   over 16 km 44.4%, over 40 km 11.1%
+  whale 00849 2011, DIVER tag 011, best hour +3
+      DIVER against GPS                          n    5  median   6.2  68%  14.4  95%  25.2  99%  25.2  largest   25 km   over 16 km 20.0%, over 40 km  0.0%
+  whale 05640 2011, DIVER tag 001, best hour +24
+      DIVER against GPS                          n    5  median  19.7  68%  83.9  95%  93.8  99%  93.8  largest   94 km   over 16 km 60.0%, over 40 km 40.0%
+  whale 05654 2011, DIVER tag 007, best hour +3
+      DIVER against GPS                          n   15  median   8.8  68%   9.6  95%  26.6  99%  26.6  largest   27 km   over 16 km 26.7%, over 40 km  0.0%
+  whale 05655 2011, DIVER tag 011, best hour +0
+      DIVER against GPS                          n   14  median   5.6  68%   9.1  95%  40.3  99%  40.3  largest   40 km   over 16 km 21.4%, over 40 km  7.1%
+  whale 05826 2011, DIVER tag 001, best hour +0
+      DIVER against GPS                          n   10  median  15.2  68%  17.8  95%  64.3  99%  64.3  largest   64 km   over 16 km 50.0%, over 40 km 30.0%
+  whale 05910 2011, DIVER tag 014, best hour +0
+      DIVER against GPS                          n    5  median   4.5  68%   4.9  95%  20.3  99%  20.3  largest   20 km   over 16 km 20.0%, over 40 km  0.0%
+  whale 05921 2011, DIVER tag 039, best hour +0
+      DIVER against GPS                          n   14  median   8.8  68%  11.5  95%  25.5  99%  25.5  largest   25 km   over 16 km 21.4%, over 40 km  0.0%
+  all of these below a median of 30 km           n  119  median   8.9  68%  14.4  95%  48.0  99%  93.8  largest  108 km   over 16 km 31.1%, over 40 km  8.4%
+  one whale by GPS, its own way in 6 hours       n 2732  median  14.2  68%  16.7  95%  22.1  99%  24.9  largest   50 km   over 16 km 36.8%, over 40 km  0.1%
+  one whale by GPS, its own way in 12 hours      n 2821  median  22.9  68%  28.5  95%  39.4  99%  44.2  largest   53 km   over 16 km 68.6%, over 40 km  4.4%
