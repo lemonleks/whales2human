@@ -1,0 +1,48 @@
+Moved moments only. 129 recordings, 445 rows, 27 encounters
+silent  336.2 cases in 20 encounters, 20 or more in 7; largest 20181129 62, 20191003 51, 20180910 48, 20190416 45; after callers with pulses 280; usual +0.167, SD of the moves 0.0206; limit 0.100; before the coda 184 and 602 cases
+pace     58.3 cases in 16 encounters, 20 or more in 0; largest 20180910 13, 20191028 7, 20181129 7, 20190416 6; after callers with pulses 43; usual -0.011, SD of the moves 0.0140; limit 0.060; before the coda 55 cases
+head    308.1 cases in 19 encounters, 20 or more in 6; largest 20181129 56, 20191003 47, 20180910 44, 20190416 40; after callers with pulses 257; usual +2.416, SD of the moves 0.1318; limit 0.700; before the coda 130 and 464 cases
+course  122.6 cases in 18 encounters, 20 or more in 2; largest 20180910 21, 20181129 21, 20191028 14, 20200609 12; after callers with pulses 98; usual +0.003, SD of the moves 0.0510; limit 0.237; before the coda 95 and 123 cases
+pause   336.2 cases in 20 encounters, 20 or more in 7; largest 20181129 62, 20191003 51, 20180910 48, 20190416 45; after callers with pulses 280; usual +0.124, SD of the moves 0.0185
+If nothing happens, one of the four corrected p is .05 or less at 4.7% of 999 moves, and a change is read at 4.6%
+
+Planted answers, 200 tries each, p counted four times. Callers known by the place and the hour are real in 70%. The sound needs 1.9 s more in the middle case
+                                                      on average | a change is read | and its interval leaves out 0 | no change larger than the limit | a change, callers with pulses alone
+  silent 0% of listeners fall silent for 4 to 30 s        +0.002 |   0% |   0% |  93% |   1%
+  silent 5% of listeners fall silent for 4 to 30 s        +0.041 |  26% |  23% |  49% |  28%
+  silent 10% of listeners fall silent for 4 to 30 s       +0.079 |  85% |  76% |   4% |  84%
+  silent 12% of listeners fall silent for 4 to 30 s       +0.093 |  92% |  88% |   2% |  90%
+  silent 15% of listeners fall silent for 4 to 30 s       +0.114 |  98% |  96% |   0% |  98%
+  head   0% of listeners 0 dB louder or fainter           -0.004 |   1% |   1% |  94% |   1%
+  head   10% of listeners 6 dB louder or fainter          +0.325 |  43% |  30% |  30% |  42%
+  head   20% of listeners 6 dB louder or fainter          +0.638 |  91% |  82% |   0% |  90%
+  head   10% of listeners 10 dB louder or fainter         +0.642 |  84% |  72% |   5% |  82%
+  head   15% of listeners 10 dB louder or fainter         +0.944 |  96% |  93% |   0% |  96%
+  pace   all listeners 0% slower                          -0.002 |   0% |   0% |  90% |   1%
+  pace   all listeners 4% slower                          +0.022 |  22% |  20% |  56% |  18%
+  pace   all listeners 6% slower                          +0.033 |  46% |  42% |  31% |  39%
+  pace   all listeners 8% slower                          +0.045 |  76% |  68% |   8% |  64%
+  pace   all listeners 10% slower                         +0.055 |  86% |  82% |   2% |  82%
+  course 0% of whales turn straight to the caller         -0.004 |   0% |   0% |  96% |   2%
+  course 10% of whales turn straight to the caller        +0.087 |  20% |  18% |  54% |  22%
+  course 20% of whales turn straight to the caller        +0.176 |  78% |  71% |   8% |  78%
+  course 25% of whales turn straight to the caller        +0.221 |  92% |  88% |   1% |  92%
+  course 30% of whales turn straight to the caller        +0.265 |  98% |  95% |   0% |  98%
+
+Nothing planted and no change is read: the interval after callers with pulses alone goes beyond the limit all the same in: silent 4%, head 2%, pace 18%, course 9%
+
+If six in ten listeners fall silent in one encounter and none in the others, a change is read in: 20181129 2%, 20191003 4%, 20180910 6%, 20190416 6%
+
+If both whales share a change of the size of the limit and nobody answers, it is read as an answer all the same in so many of 999 moves
+  silent there for hours             0%
+  silent growing over 5 minutes      1%
+  silent over 2 minutes              5%
+  silent over 1 minute              21%
+  silent over half a minute         58%
+  pace   there for hours             4%
+  head   there for hours             1%
+  head   growing over 5 minutes      1%
+  head   over 2 minutes              6%
+  head   over 1 minute              21%
+  head   over half a minute         61%
+  course there for hours             1%

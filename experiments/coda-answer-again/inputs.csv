@@ -1,0 +1,9 @@
+file,sha256,from,what
+BLE2018-384.parquet,25e5e0070b5186a761e2e917a7b77800d824b531a34e4dfaf346671e39d05fd4,https://github.com/lemonleks/whales2human/releases/download/whale-minutes/BLE2018-384.parquet,"clicks, T-2986"
+BLE2018-508.parquet,85b678e7cf53485e5ae762612dd8cd792e5ae351fb4079a4af18bf26c3cd1d8b,https://github.com/lemonleks/whales2human/releases/download/whale-minutes/BLE2018-508.parquet,"clicks, T-2986"
+BLE2019-705.parquet,52991c7b17f5306b5c2b410b2bf3e795e2d6cd0e6f0ef7e3a60a7ad6afec94e8,https://github.com/lemonleks/whales2human/releases/download/whale-minutes/BLE2019-705.parquet,"clicks, T-2986"
+blake-codas-clicks.parquet,4e2c3fa7792784182948fd8977171f9cc84c3de634b2e8c2e3783493bb7dec61,https://github.com/lemonleks/whales2human/releases/download/coda-clicks-2/blake-codas-clicks.parquet,"clicks of the recordings that are not in T-2986, T-3099"
+blake-codas.csv,895dad5c426d9754e39c0481355297c676f804b0722680de140f21a0119c61ac,https://github.com/lemonleks/whales2human/raw/6fb92ad54015b101af55d2df8da97397a849c105/experiments/coda-listeners/blake-codas.csv,"rows like a coda with the pulses of the caller, T-3099"
+callers.csv.gz,037c998805e7be5e5d27b1b17ffa6f2aa55e61ef1eb2c35774348779a88d6b1f,https://github.com/lemonleks/whales2human/raw/6fb92ad54015b101af55d2df8da97397a849c105/experiments/coda-listeners/callers.csv.gz,rows that T-3099 scored
+codas.csv,13f9e95db7d6345ff53c27d8525798e5bd152a39b5af7345caa64cf0ea1468e6,https://github.com/sergey-nechaev/whales2human/raw/9183f6636e0162574dcf8cdd0300be979df8fd15/experiments/coda-hunters/codas.csv,"rows like a coda, #3090"
+HourlyPresenceSpreadsheets.zip,468ddafe40ceea8dbdb20c94afcf1bf998b71e360183671fa82860efe82f6e59,https://ndownloader.figshare.com/files/30718901,"hours in which JASCO marked sperm whales, SADEONP"
