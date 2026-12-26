@@ -247,7 +247,7 @@ def main(passes, images, target, picture=None):
             )
             a.title.set_fontsize(10)
         for a in axes[:, 0]:
-            a.set_ylabel("ms after the direct sound")
+            a.set_ylabel("ms after the first sound")
         for a in axes[1]:
             a.set_xlabel("minutes")
         fig.tight_layout()

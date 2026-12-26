@@ -1,0 +1,15 @@
+155 passes, 110 with the ship heard from its side, 72 with an echo
+distance by echoes / by AIS: 0.99 in the middle, 0.61 to 1.38 in all, within 5, 10, 15%: 67% 82% 83%
+  the first ones, seen before the rules: 28 passes, 24 ships, 1.01 in the middle, 0.76 to 1.38 in all, within 5, 10, 15%: 86% 93% 93%
+  later passes of the same ships: 24 passes, 10 ships, 0.96 in the middle, 0.61 to 1.03 in all, within 5, 10, 15%: 54% 79% 79%
+  ships never seen before: 20 passes, 18 ships, 0.98 in the middle, 0.63 to 1.21 in all, within 5, 10, 15%: 55% 70% 75%
+with the ways of other ships 2200 tries, 591 score as much: 0.98 in the middle, 0.61 to 1.63 in all, within 5, 10, 15%: 12% 23% 31%
+  2022          depth 241 m, 6 passes, times 0.98 (0.61 to 1.08); from 155 to 5882 m
+  2023          depth 241 m, 1 passes, times 1.01 (1.01 to 1.01); from 3037 to 3445 m
+  2024          depth 241 m, 2 passes, times 0.99 (0.98 to 1.01); from 2182 to 3642 m
+  AE22023-705   depth 231 m, 1 passes, times 0.97 (0.97 to 0.97); from 1110 to 2622 m
+  AEON2-507     depth 231 m, 4 passes, times 1.02 (0.97 to 1.07); from 285 to 4732 m
+  AEON2ECS-507  depth 231 m, 3 passes, times 1.03 (1.01 to 1.04); from 1424 to 4484 m
+  AEON4-504     depth 224 m, 14 passes, times 0.97 (0.92 to 1.05); from 269 to 5554 m
+  AEON4JOB-929  depth 224 m, 11 passes, times 0.99 (0.93 to 1.02); from 1242 to 5446 m
+  AEON5WIB-696  depth 136 m, 30 passes, times 0.99 (0.64 to 1.38); from 71 to 6703 m

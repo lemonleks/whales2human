@@ -15,11 +15,12 @@ import rays
 HERE = pathlib.Path(__file__).resolve().parent
 FILE, DEEP = HERE / "water" / "M01.csv.gz", HERE / "water" / "deep.csv"
 DEPTHS = [10, 50, 100, 200, 250]
-# m, from pressure gauges on the landers: 224.1 and 224.2 in Jordan Basin, 135.9 in Wilkinson Basin, 230.7 at the place 85 km inside, 241.2 at the entrance. The archive says 238, 160, 231 to 236
-# and 239 to 244. GEBCO: 223, 133, 229, 238
+# Depths (m) from pressure gauges on five of the landers: 224 in Jordan Basin (2022 and 2023), 136 in Wilkinson Basin, 231 at the place 85 km inside and 241 at the entrance (2022). The four
+# recorders that lay at these last two places later had no gauge and get the same depth. The archive says 238, 160, 231 to 236 and 239 to 244, GEBCO 223, 133, 229 and 238
 with (HERE / "recorders.csv").open() as f:
-    FLOOR = {r["recorder"]: int(r["depth_m"]) for r in csv.DictReader(f)}
-# m. In Jordan Basin the echoes of ships and of near whales come later than from the floor itself, as if turned back this much deeper, under the mud. At the other places they do not (ships_echo.py, floors.py)
+    ROWS = {r["recorder"]: r for r in csv.DictReader(f)}
+FLOOR = {name: int(r["depth_m"]) for name, r in ROWS.items()}
+# m. In Jordan Basin the echoes of ships come later than from the floor itself, as if turned back this much deeper, perhaps under the mud. At the other places they do not (ships_echo.py)
 BELOW = {"AEON4-504": 9, "AEON4JOB-929": 9}
 
 

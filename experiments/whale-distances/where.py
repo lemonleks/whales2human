@@ -1,11 +1,8 @@
-"""The table of distances: python3 where.py OUT.csv BEARINGS.csv DISTANCE.csv ... Joins what distance.py and bearings.py found, and puts right that the floor is not level
-
-distance.py takes the floor for level. In truth the paths touch the floor more often where the water is shallower: what the arrivals tell is the sum of the way divided by the square of
-the depth. With the depths of GEBCO 2020 along the bearing of the whale that gives the distance. Without a bearing from true north the middle of all sides is taken."""
+"""The floor is not level. distance.py takes it for level, but the paths touch the floor more often where the water is shallower: what the arrivals tell is the sum of the way divided by the
+square of the depth. With the depths of GEBCO 2020 (water/floor.csv.gz) along the bearing that gives the distance"""
 
 import math
 import pathlib
-import sys
 
 import numpy as np
 import pandas as pd
@@ -46,22 +43,7 @@ SEA = {s: sea(s) for s in PLACE}
 
 
 def true(site, compass, flat):
-    if not flat or np.isnan(flat):
-        return np.nan
-    way = SEA[site]
+    """Metres over the real floor for metres over a level one, inf where that is beyond the map of 45 km"""
     if np.isnan(compass):
-        return float(np.median([np.interp(flat, w, WAY) for w in way]))
-    return float(np.interp(flat, way[round(compass / 5) % 72], WAY))
-
-
-if __name__ == "__main__":
-    d = pd.concat([pd.read_csv(f, dtype={"recorder": str}) for f in sys.argv[3:]])
-    b = pd.read_csv(sys.argv[2], dtype={"recorder": str})
-    t = d.merge(b.drop(columns="clicks"), on=["recorder", "recording", "whale"], how="left")
-    for k in ("distance", "low", "high", "first", "last"):
-        t[k] = [true(SITE[r], c, v) for r, c, v in zip(t.recorder, t.compass, t[k])]
-        t[k] = t[k].round(-1)
-    t.sort_values(["recorder", "recording", "whale"]).to_csv(sys.argv[1], index=False)
-    print(len(t), "whales,", t.distance.notna().sum(), "with arrivals,", t.compass.notna().sum(), "with a bearing from true north")
-    for s in SEA:
-        print(s, "a level floor says 5 km, true by side:", [round(true(s, c, 5000) / 1000, 1) for c in range(0, 360, 45)])
+        return float(np.median([np.interp(flat, w, WAY, right=np.inf) for w in SEA[site]]))
+    return float(np.interp(flat, SEA[site][round(compass / 5) % 72], WAY, right=np.inf))

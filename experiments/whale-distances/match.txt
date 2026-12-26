@@ -1,0 +1,10 @@
+AEON2-507: 390 whales of his in 320 recordings, 358 found, 0.2 degrees apart in the middle; his bearing = -ours -0.0
+AEON2ECS-507: 568 whales of his in 421 recordings, 507 found, 0.1 degrees apart in the middle; his bearing = -ours +0.0
+AEON4-504: 694 whales of his in 466 recordings, 603 found, 0.1 degrees apart in the middle; his bearing = -ours +0.4
+AEON4JOB-929: 525 whales of his in 336 recordings, 473 found, 0.2 degrees apart in the middle; his bearing = ours -90.1
+AEON5WIB-696: 304 whales of his in 229 recordings, 255 found, 1.0 degrees apart in the middle; his bearing = ours -88.6
+2022: 395 whales of his in 249 recordings, 370 found, 0.5 degrees apart in the middle; his bearing = -ours +0.3
+2023: 357 whales of his in 245 recordings, 333 found, 0.3 degrees apart in the middle; his bearing = -ours -0.2
+2024: 355 whales of his in 242 recordings, 338 found, 0.4 degrees apart in the middle; his bearing = -ours +0.0
+3588 whales of his, 3237 found, 3020 with a distance, 825 with limits less than a factor of two apart
+{'not among our whales': 204, 'nothing heard after the first arrival': 184, 'our program follows no whale in this recording': 147, 'farther than can be told': 33}

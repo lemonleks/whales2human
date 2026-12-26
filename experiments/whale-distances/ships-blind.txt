@@ -1,0 +1,112 @@
+2022 20220717T050110Z 3482 to 5829 m, found: 3.9 above chance; echoes / AIS 0.16, 0% of the steps within 20%
+2022 20220717T052110Z 155 to 1640 m, found: 8.6 above chance; echoes / AIS 1.15, 57% of the steps within 20%
+2022 20220822T072110Z 3469 to 5272 m, not found: 1.2 above chance; echoes / AIS 0.39, 0% of the steps within 20%
+2022 20220822T082110Z 1878 to 3882 m, found: 5.3 above chance; echoes / AIS 0.34, 0% of the steps within 20%
+2022 20220822T084110Z 651 to 1582 m, found: 15.2 above chance; echoes / AIS 1.15, 83% of the steps within 20%
+2022 20220829T202110Z 2489 to 3376 m, not found: 2.0 above chance; echoes / AIS 0.51, 0% of the steps within 20%
+2023 20230601T080138Z 3036 to 3483 m, found: 10.2 above chance; echoes / AIS 1.02, 100% of the steps within 20%
+2024 20240722T214124Z 2987 to 3638 m, found: 14.9 above chance; echoes / AIS 1.01, 100% of the steps within 20%
+2024 20240728T174124Z 2193 to 2230 m, not found: -0.5 above chance; echoes / AIS 0.51, 0% of the steps within 20%
+AE22023-705 20230602T044128Z 1081 to 2589 m, found: 17.6 above chance; echoes / AIS 0.98, 100% of the steps within 20%
+AE22023-705 20230629T200128Z 2565 to 3817 m, not found: 0.7 above chance; echoes / AIS 0.23, 0% of the steps within 20%
+AEON2-507 20220409T010110Z 3418 to 4040 m, not found: -1.0 above chance; echoes / AIS 0.21, 0% of the steps within 20%
+AEON2-507 20220426T182110Z 3356 to 4714 m, found: 8.7 above chance; echoes / AIS 0.62, 38% of the steps within 20%
+AEON2-507 20220502T172110Z 2325 to 4447 m, found: 9.4 above chance; echoes / AIS 0.66, 42% of the steps within 20%
+AEON2-507 20221026T040110Z 285 to 2116 m, found: 6.6 above chance; echoes / AIS 1.01, 66% of the steps within 20%
+AEON2-507 20221103T014110Z 3144 to 4154 m, found: 7.5 above chance; echoes / AIS 0.99, 100% of the steps within 20%
+AEON2ECS-507 20240918T080135Z 1562 to 4066 m, found: 15.8 above chance; echoes / AIS 0.48, 0% of the steps within 20%
+AEON2ECS-507 20240920T064135Z 1424 to 2261 m, found: 8.2 above chance; echoes / AIS 1.06, 100% of the steps within 20%
+AEON2ECS-507 20240926T152135Z 1587 to 2263 m, not found: 1.3 above chance; echoes / AIS 0.43, 0% of the steps within 20%
+AEON2ECS-507 20240930T140135Z 1632 to 4394 m, found: 2.3 above chance; echoes / AIS 0.27, 23% of the steps within 20%
+AEON2ECS-507 20240930T142135Z 2795 to 5798 m, found: 5.9 above chance; echoes / AIS 0.53, 0% of the steps within 20%
+AEON4-504 20220427T030110Z 1039 to 2836 m, found: 9.1 above chance; echoes / AIS 0.98, 100% of the steps within 20%
+AEON4-504 20220522T092110Z 3735 to 6337 m, not found: -1.8 above chance; echoes / AIS 0.14, 0% of the steps within 20%
+AEON4-504 20220522T094110Z 2503 to 3382 m, not found: 0.5 above chance; echoes / AIS 0.18, 0% of the steps within 20%
+AEON4-504 20220526T114110Z 2678 to 3325 m, not found: -0.1 above chance; echoes / AIS 0.22, 0% of the steps within 20%
+AEON4-504 20220526T120110Z 2693 to 4050 m, not found: 0.9 above chance; echoes / AIS 0.27, 0% of the steps within 20%
+AEON4-504 20220527T004110Z 1342 to 2436 m, found: 3.8 above chance; echoes / AIS 0.97, 66% of the steps within 20%
+AEON4-504 20220528T124110Z 1816 to 3271 m, not found: 0.2 above chance; echoes / AIS 0.36, 0% of the steps within 20%
+AEON4-504 20220531T122110Z 269 to 2328 m, found: 4.7 above chance; echoes / AIS 0.99, 70% of the steps within 20%
+AEON4-504 20220531T220110Z 1971 to 5539 m, found: 18.6 above chance; echoes / AIS 0.96, 66% of the steps within 20%
+AEON4-504 20220601T032110Z 2818 to 3809 m, not found: -0.2 above chance; echoes / AIS 0.17, 0% of the steps within 20%
+AEON4-504 20220601T034110Z 1773 to 1875 m, found: 2.4 above chance; echoes / AIS 0.94, 100% of the steps within 20%
+AEON4-504 20220601T132110Z 2657 to 3625 m, found: 13.8 above chance; echoes / AIS 0.95, 100% of the steps within 20%
+AEON4-504 20220601T134110Z 3332 to 4070 m, not found: -0.4 above chance; echoes / AIS 0.15, 0% of the steps within 20%
+AEON4-504 20220602T020110Z 2085 to 5261 m, not found: 0.0 above chance; echoes / AIS 0.20, 0% of the steps within 20%
+AEON4-504 20220604T110110Z 42 to 2615 m, not found: -1.1 above chance; echoes / AIS 0.50, 9% of the steps within 20%
+AEON4-504 20220619T152110Z 1960 to 3399 m, not found: -0.5 above chance; echoes / AIS 0.38, 0% of the steps within 20%
+AEON4-504 20220815T052110Z 1239 to 2916 m, found: 3.9 above chance; echoes / AIS 0.79, 43% of the steps within 20%
+AEON4-504 20220816T004110Z 3485 to 5097 m, not found: -1.0 above chance; echoes / AIS 0.17, 0% of the steps within 20%
+AEON4-504 20220822T130110Z 1091 to 2586 m, found: 8.5 above chance; echoes / AIS 0.96, 74% of the steps within 20%
+AEON4-504 20220823T160110Z 474 to 3645 m, not found: 1.4 above chance; echoes / AIS 0.38, 38% of the steps within 20%
+AEON4-504 20220825T040110Z 558 to 2834 m, not found: 0.4 above chance; echoes / AIS 0.50, 15% of the steps within 20%
+AEON4-504 20220825T192110Z 3036 to 3494 m, found: 5.3 above chance; echoes / AIS 0.48, 0% of the steps within 20%
+AEON4-504 20220907T034110Z 2497 to 4682 m, not found: -1.1 above chance; echoes / AIS 0.16, 0% of the steps within 20%
+AEON4JOB-929 20230409T174100Z 2628 to 3990 m, not found: 0.3 above chance; echoes / AIS 0.17, 0% of the steps within 20%
+AEON4JOB-929 20230411T104100Z 2438 to 4100 m, not found: -0.1 above chance; echoes / AIS 0.17, 0% of the steps within 20%
+AEON4JOB-929 20230414T084100Z 1280 to 2561 m, found: 5.6 above chance; echoes / AIS 0.98, 100% of the steps within 20%
+AEON4JOB-929 20230611T022100Z 1835 to 3101 m, found: 14.3 above chance; echoes / AIS 0.95, 100% of the steps within 20%
+AEON4JOB-929 20230611T024100Z 3126 to 4084 m, found: 2.9 above chance; echoes / AIS 0.18, 0% of the steps within 20%
+AEON4JOB-929 20230611T232100Z 2515 to 3159 m, not found: -0.3 above chance; echoes / AIS 0.27, 0% of the steps within 20%
+AEON4JOB-929 20230614T054100Z 2228 to 3961 m, found: 2.3 above chance; echoes / AIS 0.27, 0% of the steps within 20%
+AEON4JOB-929 20230615T222100Z 1401 to 3533 m, found: 19.8 above chance; echoes / AIS 0.98, 100% of the steps within 20%
+AEON4JOB-929 20230620T224100Z 4305 to 5781 m, not found: 0.7 above chance; echoes / AIS 0.12, 0% of the steps within 20%
+AEON4JOB-929 20230620T230100Z 2166 to 4606 m, found: 2.1 above chance; echoes / AIS 0.31, 13% of the steps within 20%
+AEON4JOB-929 20230623T102100Z 2668 to 4540 m, found: 10.2 above chance; echoes / AIS 0.70, 38% of the steps within 20%
+AEON4JOB-929 20230708T150100Z 1485 to 2802 m, not found: 0.1 above chance; echoes / AIS 0.82, 47% of the steps within 20%
+AEON4JOB-929 20230708T222100Z 2458 to 2919 m, found: 4.0 above chance; echoes / AIS 0.48, 0% of the steps within 20%
+AEON4JOB-929 20230710T052100Z 3776 to 7009 m, not found: 0.2 above chance; echoes / AIS 0.12, 0% of the steps within 20%
+AEON4JOB-929 20230710T054100Z 446 to 2158 m, not found: -1.2 above chance; echoes / AIS 0.64, 34% of the steps within 20%
+AEON4JOB-929 20230714T070100Z 1615 to 2556 m, not found: -1.3 above chance; echoes / AIS 0.39, 0% of the steps within 20%
+AEON4JOB-929 20230723T024100Z 1645 to 2099 m, not found: 0.4 above chance; echoes / AIS 0.43, 0% of the steps within 20%
+AEON4JOB-929 20230724T002100Z 1802 to 4983 m, not found: -1.4 above chance; echoes / AIS 0.17, 0% of the steps within 20%
+AEON4JOB-929 20230724T154100Z 4384 to 6149 m, not found: -1.3 above chance; echoes / AIS 0.12, 0% of the steps within 20%
+AEON4JOB-929 20230724T160100Z 1540 to 4822 m, not found: 1.5 above chance; echoes / AIS 0.46, 0% of the steps within 20%
+AEON4JOB-929 20230913T054100Z 2004 to 4835 m, not found: -0.4 above chance; echoes / AIS 0.18, 0% of the steps within 20%
+AEON4JOB-929 20230923T110100Z 2656 to 5362 m, found: 3.9 above chance; echoes / AIS 0.48, 0% of the steps within 20%
+AEON4JOB-929 20230927T060100Z 2152 to 7924 m, not found: -0.3 above chance; echoes / AIS 0.13, 0% of the steps within 20%
+AEON4JOB-929 20230928T054100Z 1313 to 4469 m, not found: -2.0 above chance; echoes / AIS 0.21, 0% of the steps within 20%
+AEON5WIB-696 20230319T234117Z 316 to 740 m, not found: 0.9 above chance; echoes / AIS 1.02, 69% of the steps within 20%
+AEON5WIB-696 20230329T192117Z 3655 to 5123 m, found: 9.0 above chance; echoes / AIS 0.48, 0% of the steps within 20%
+AEON5WIB-696 20230329T194117Z 2917 to 3289 m, found: 4.6 above chance; echoes / AIS 1.02, 100% of the steps within 20%
+AEON5WIB-696 20230609T192117Z 2879 to 3717 m, found: 10.6 above chance; echoes / AIS 0.96, 100% of the steps within 20%
+AEON5WIB-696 20230611T032117Z 360 to 1594 m, found: 2.2 above chance; echoes / AIS 0.49, 47% of the steps within 20%
+AEON5WIB-696 20230611T194117Z 1060 to 1412 m, found: 1.9 above chance; echoes / AIS 0.50, 0% of the steps within 20%
+AEON5WIB-696 20230629T200117Z 2383 to 4239 m, found: 6.4 above chance; echoes / AIS 0.72, 8% of the steps within 20%
+AEON5WIB-696 20230629T202117Z 2235 to 3997 m, found: 20.9 above chance; echoes / AIS 0.53, 0% of the steps within 20%
+AEON5WIB-696 20230629T234117Z 2443 to 3550 m, found: 3.3 above chance; echoes / AIS 0.40, 0% of the steps within 20%
+AEON5WIB-696 20230723T000117Z 437 to 2761 m, found: 6.8 above chance; echoes / AIS 0.47, 11% of the steps within 20%
+AEON5WIB-696 20230723T002117Z 2871 to 5294 m, found: 3.7 above chance; echoes / AIS 0.25, 0% of the steps within 20%
+AEON5WIB-696 20230723T044117Z 4469 to 5558 m, found: 2.6 above chance; echoes / AIS 0.16, 0% of the steps within 20%
+AEON5WIB-696 20230723T050117Z 1896 to 2955 m, found: 4.1 above chance; echoes / AIS 0.44, 0% of the steps within 20%
+AEON5WIB-696 20230729T000117Z 1017 to 3295 m, found: 11.7 above chance; echoes / AIS 0.44, 0% of the steps within 20%
+AEON5WIB-696 20230731T170117Z 1498 to 3986 m, found: 2.8 above chance; echoes / AIS 0.29, 0% of the steps within 20%
+AEON5WIB-696 20230810T220117Z 3099 to 4544 m, not found: -3.6 above chance; echoes / AIS 0.15, 0% of the steps within 20%
+AEON5WIB-696 20230811T180117Z 3422 to 5513 m, not found: 0.2 above chance; echoes / AIS 0.14, 0% of the steps within 20%
+AEON5WIB-696 20230811T182117Z 473 to 1594 m, found: 7.7 above chance; echoes / AIS 1.01, 68% of the steps within 20%
+AEON5WIB-696 20230813T002117Z 1236 to 3042 m, found: 3.3 above chance; echoes / AIS 0.49, 0% of the steps within 20%
+AEON5WIB-696 20230813T162117Z 2566 to 4540 m, not found: 1.5 above chance; echoes / AIS 0.17, 0% of the steps within 20%
+AEON5WIB-696 20230813T230117Z 426 to 1943 m, found: 11.2 above chance; echoes / AIS 0.99, 100% of the steps within 20%
+AEON5WIB-696 20230813T232117Z 3270 to 5414 m, not found: -0.5 above chance; echoes / AIS 0.12, 0% of the steps within 20%
+AEON5WIB-696 20230814T014117Z 1857 to 3107 m, found: 5.1 above chance; echoes / AIS 0.45, 0% of the steps within 20%
+AEON5WIB-696 20230814T030117Z 1983 to 3964 m, found: 9.2 above chance; echoes / AIS 0.81, 40% of the steps within 20%
+AEON5WIB-696 20230814T214117Z 4322 to 5407 m, not found: 1.0 above chance; echoes / AIS 0.09, 0% of the steps within 20%
+AEON5WIB-696 20230814T220117Z 2201 to 3083 m, found: 3.3 above chance; echoes / AIS 0.20, 0% of the steps within 20%
+AEON5WIB-696 20230906T000117Z 2575 to 2737 m, not found: -2.2 above chance; echoes / AIS 0.15, 0% of the steps within 20%
+AEON5WIB-696 20230906T040117Z 926 to 2982 m, not found: 1.3 above chance; echoes / AIS 0.44, 0% of the steps within 20%
+AEON5WIB-696 20230906T214117Z 1189 to 2075 m, found: 8.5 above chance; echoes / AIS 0.51, 0% of the steps within 20%
+AEON5WIB-696 20230909T020117Z 3081 to 3842 m, found: 6.2 above chance; echoes / AIS 0.59, 0% of the steps within 20%
+AEON5WIB-696 20230909T190117Z 511 to 2452 m, found: 6.7 above chance; echoes / AIS 0.51, 11% of the steps within 20%
+AEON5WIB-696 20230909T212117Z 3236 to 4149 m, found: 15.4 above chance; echoes / AIS 0.67, 0% of the steps within 20%
+AEON5WIB-696 20230909T224117Z 2743 to 3111 m, not found: 2.3 above chance; echoes / AIS 0.36, 0% of the steps within 20%
+AEON5WIB-696 20230914T070117Z 1314 to 1868 m, not found: 1.9 above chance; echoes / AIS 0.48, 0% of the steps within 20%
+AEON5WIB-696 20230914T210117Z 2896 to 3184 m, found: 3.6 above chance; echoes / AIS 0.20, 0% of the steps within 20%
+AEON5WIB-696 20230914T212117Z 2742 to 6550 m, found: 10.5 above chance; echoes / AIS 0.73, 8% of the steps within 20%
+AEON5WIB-696 20230922T224117Z 2314 to 3186 m, not found: 1.8 above chance; echoes / AIS 0.19, 0% of the steps within 20%
+AEON5WIB-696 20230927T004117Z 1114 to 1712 m, found: 4.0 above chance; echoes / AIS 0.54, 0% of the steps within 20%
+AEON5WIB-696 20230927T044117Z 3366 to 3561 m, found: 5.1 above chance; echoes / AIS 0.27, 0% of the steps within 20%
+AEON5WIB-696 20230927T120117Z 1325 to 2634 m, found: 9.3 above chance; echoes / AIS 0.53, 0% of the steps within 20%
+AEON5WIB-696 20230929T210117Z 981 to 2214 m, found: 9.4 above chance; echoes / AIS 0.59, 43% of the steps within 20%
+AEON5WIB-696 20231017T010117Z 66 to 1972 m, found: 3.0 above chance; echoes / AIS 1.01, 28% of the steps within 20%
+passes used to make the rules: 37, found 28; middle within 20% of AIS in 13; of all their steps 42% within 20%
+the others: 73, found 36; middle within 20% of AIS in 10; of all their steps 32% within 20%

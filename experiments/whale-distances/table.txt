@@ -1,0 +1,13 @@
+3547 whales, 3316 with a distance, 939 with limits less than a factor of two apart, 725 without an upper limit
+{'nothing heard after the first arrival': 197, 'farther than can be told': 34} | 30 lines left out that are no whales | 0 whales without a bearing
+              whales  days  distance  sure
+recorder                                  
+2022             387   115       322   112
+2023             348    89       326    84
+2024             353    80       327    87
+AE22023-705      185    43       183    83
+AEON2-507        362    56       352   147
+AEON2ECS-507     524    67       499   127
+AEON4-504        634    63       625   199
+AEON4JOB-929     481    51       458   100
+AEON5WIB-696     273    41       224     0

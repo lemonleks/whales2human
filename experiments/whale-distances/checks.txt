@@ -1,0 +1,26 @@
+
+limits less than a factor of two apart: 939 whales
+                whales  loud  turn_deg_min  sideways
+distance                                            
+(0, 2000]           68  25.8          1.28      0.53
+(2000, 4000]       216  23.3          0.46      0.41
+(4000, 6000]       253  18.4          0.24      0.34
+(6000, 9000]       199  17.3          0.23      0.49
+(9000, 14000]      144  16.0          0.16      0.53
+(14000, 45000]      59  15.0          0.16      0.73
+loudness and distance, rank correlation within recorders -0.32; dealt out anew +0.00 ± 0.03
+turning and distance -0.42; dealt out anew -0.14 ± 0.03
+neighbouring recordings, same side: 145 pairs, limits allow one whale in 99% (dealt out anew 77% ± 4%); distances differ by a factor of 1.21 in the middle (anew 1.64)
+
+all with a distance: 3316 whales
+                whales  loud  turn_deg_min  sideways
+distance                                            
+(0, 2000]          241  18.1          0.34      0.12
+(2000, 4000]       692  17.8          0.27      0.23
+(4000, 6000]       731  17.1          0.21      0.30
+(6000, 9000]       700  16.2          0.20      0.45
+(9000, 14000]      553  15.6          0.18      0.57
+(14000, 45000]     399  15.1          0.20      1.07
+loudness and distance, rank correlation within recorders -0.20; dealt out anew +0.00 ± 0.02
+turning and distance -0.15; dealt out anew -0.05 ± 0.01
+neighbouring recordings, same side: 853 pairs, limits allow one whale in 100% (dealt out anew 94% ± 1%); distances differ by a factor of 1.35 in the middle (anew 1.81)
