@@ -2,7 +2,8 @@
 
 FOLDER holds heard.csv.gz and pulses.csv.gz (heard.py), whales.csv.gz (../whale-distances/table.py for all recordings of sample.csv.gz and again.csv), and mixed.csv, mixed-whales.csv.gz and
 mixed-heard.csv.gz (mixed.py, then the same table and heard.py). The rules are in plan.md, their test on made-up tables in test_count.py.
-python3 count.py FOLDER --if-the-map-were-right: how often would the rules say "does not fit" in seas where it does?"""
+python3 count.py FOLDER --if-the-map-were-right: how often would the rules say "does not fit" in seas where it does?
+python3 count.py FOLDER --if-the-map-were-off: and in seas where it is wrong by a factor of 2, 4 or 8 either way?"""
 
 import itertools
 import pathlib
@@ -338,15 +339,16 @@ def made(known, few, need, run, rng, long=7.0):
     return known.assign(near=near, surely=known.surely.where(before, near), maybe=known.maybe.where(before, near), pulsed=known.pulsed.where(before, near))
 
 
-def if_right(s, m, rng, seas=int((sys.argv[3:] or [200])[0])):
-    """Seas in which the map is right. What was known before stays. For each comparison so many whales are added to the recordings that nobody had heard that both sides together have the
-    ratio of the map. Then the lot is drawn from them as it was, and the rules are asked"""
+def if_right(s, m, rng, seas=int((sys.argv[3:] or [200])[0]), off=1.0):
+    """Seas in which the map is right, or wrong by a factor. What was known before stays. For each comparison so many whales are added to the recordings that nobody had heard that both sides
+    together have the ratio of the map (times off). Then the lot is drawn from them as it was, and the rules are asked"""
     known = s.assign(**{k: s[k].where(s.why == "before", 0.0) for k in KINDS})
-    print(f"If the map were right: how often do the rules say that it does not fit? {seas} seas each, whales in runs of 1 and of 6 recordings")
+    what = "right" if off == 1 else f"wrong and the true ratio {off:g} times that of the map"
+    print(f"If the map were {what}: how often do the rules say that it does not fit? {seas} seas each, whales in runs of 1 and of 6 recordings")
     for c, (name, one, other, part) in enumerate(COMPARE):
         d = known if part == "recorder" else together(known, one[0], other[0])
         x, y = rows(d, one), rows(d, other)
-        want = on_map(x, m).density / on_map(y, m).density
+        want = off * on_map(x, m).density / on_map(y, m).density
         few = x if ratio(x, y) < want else y  # the side to which whales must be added
         need = want * minutes(y) * x.time.sum() / y.time.sum() - minutes(x) if few is x else minutes(x) * y.time.sum() / x.time.sum() / want - minutes(y)
         wrong, first = [], []
@@ -355,7 +357,7 @@ def if_right(s, m, rng, seas=int((sys.argv[3:] or [200])[0])):
             wrong.append(np.mean([all(v is not False for v in g.values()) for g in got]))
             first.append(np.mean([g["outside the span of the map"] for g in got]))
         print(
-            f"  {name}: {need / 60:.0f} more hours of whales needed; wrongly 'does not fit' in {wrong[0]:.1%} and {wrong[1]:.1%}, by the limits alone {first[0]:.1%} and {first[1]:.1%}"
+            f"  {name}: {need / 60:.0f} more hours of whales needed; 'does not fit' in {wrong[0]:.1%} and {wrong[1]:.1%}, by the limits alone {first[0]:.1%} and {first[1]:.1%}"
         )
 
 
@@ -365,6 +367,10 @@ if __name__ == "__main__":
     s, lost, empty = table(folder, w)
     if "--if-the-map-were-right" in sys.argv:
         if_right(s, m, rng)
+        sys.exit()
+    if "--if-the-map-were-off" in sys.argv:
+        for off in (1 / 8, 1 / 4, 1 / 2, 2, 4, 8):
+            if_right(s, m, rng, off=off)
         sys.exit()
     print(f"{len(s)} recordings, {lost} more could not be heard, {empty} times six hours for which nothing stands")
     for r, k in s.groupby("recorder", sort=False):
@@ -378,7 +384,7 @@ if __name__ == "__main__":
         mix = mixtures(folder)
         share = shares(mix, rng)
         print(
-            "\nReal near whales, their sound added to drawn recordings: share of their minutes followed again; followed and nearer than 5 km (95% limits); distance over the true one; whales"
+            "\nReal near whales, their sound added to drawn recordings: share of their minutes followed again; followed and nearer than 5 km (95% limits); distance over the one estimated in the original recording; whales"
         )
         for k, g in mix.groupby(["place", "season"]):
             lo, hi = limits(share[k])

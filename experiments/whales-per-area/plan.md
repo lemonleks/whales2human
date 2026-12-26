@@ -54,6 +54,17 @@ In each of these "outside" means: on the side on which the count itself is. If o
 
 **If the map were right,** how often would these rules say that it does not fit? In 500 made-up seas for each comparison, twice, whales were added to the recordings that nobody had heard until the ratio was that of the map, singly or six recordings in a row. Then the lot was drawn from them as it was. Not once in 4,000, and again not once with the program as it is now (all rules but the last, which needs the recordings).
 
+**If the map were wrong,** how often would the rules see it? The same made-up seas, with a true ratio that is so many times that of the map, 60 for each number and each length of run ([output](if-the-map-were-off.txt), worked out at 22:38 UTC, before the count, and no rule was changed after it):
+
+| "Does not fit", single recordings / runs of six | 1/8 | 1/4 | 1/2 | 2 | 4 | 8 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Entrance, December to May over June to November | 0 / 0% | 0 / 0% | 0 / 0% | 0 / 0% | 3 / 0% | 100 / 100% |
+| 85 km inside, the same | 33 / 15% | 3 / 2% | 0 / 0% | 0 / 0% | 0 / 0% | 100 / 100% |
+| Jordan Basin over 85 km inside | 100 / 100% | 0 / 0% | 0 / 0% | 0 / 0% | 0 / 0% | 5 / 2% |
+| 85 km inside over the entrance | 100 / 100% | 0 / 0% | 0 / 0% | 0 / 0% | 0 / 0% | 0 / 0% |
+
+So **"no contradiction shown" would also come out if the map were wrong by a factor of four.** The rules ask for much and see only a gross error.
+
 The absolute numbers stand beside, without a verdict.
 
 ## Readings without a vote
@@ -96,3 +107,5 @@ A fourth reading at 21:55 UTC, again by the adviser and from the program alone. 
 
 - **The strongest week was left out at one place only,** and the map was still taken with its month. In a made-up sea with one week in September and one in November this gave "does not fit" for a count that lies inside the span of the map for November. Now the days go at both places and the map follows. The sea is one of the tests
 - **The reading that takes the noisy days as days without whales** had left them out all the same where two places are compared
+
+At 22:40 UTC, still before the count: the table of what the rules can see, and the word "true" is gone from the output about distances of whales that were mixed in, because their distance was estimated, too. Before the count [a program](complete.py) asks whether everything was heard.

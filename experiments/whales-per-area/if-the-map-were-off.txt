@@ -1,0 +1,30 @@
+If the map were wrong and the true ratio 0.125 times that of the map: how often do the rules say that it does not fit? 60 seas each, whales in runs of 1 and of 6 recordings
+  entrance, December to May over June to November: 1 more hours of whales needed; 'does not fit' in 0.0% and 0.0%, by the limits alone 3.3% and 6.7%
+  85 km inside, December to May over June to November: 0 more hours of whales needed; 'does not fit' in 33.3% and 15.0%, by the limits alone 33.3% and 15.0%
+  Jordan Basin over 85 km inside: 5781 more hours of whales needed; 'does not fit' in 100.0% and 100.0%, by the limits alone 100.0% and 100.0%
+  85 km inside over the entrance: 549 more hours of whales needed; 'does not fit' in 100.0% and 100.0%, by the limits alone 100.0% and 100.0%
+If the map were wrong and the true ratio 0.25 times that of the map: how often do the rules say that it does not fit? 60 seas each, whales in runs of 1 and of 6 recordings
+  entrance, December to May over June to November: 1 more hours of whales needed; 'does not fit' in 0.0% and 0.0%, by the limits alone 0.0% and 0.0%
+  85 km inside, December to May over June to November: 1 more hours of whales needed; 'does not fit' in 3.3% and 1.7%, by the limits alone 3.3% and 1.7%
+  Jordan Basin over 85 km inside: 2883 more hours of whales needed; 'does not fit' in 0.0% and 0.0%, by the limits alone 0.0% and 0.0%
+  85 km inside over the entrance: 266 more hours of whales needed; 'does not fit' in 0.0% and 0.0%, by the limits alone 18.3% and 5.0%
+If the map were wrong and the true ratio 0.5 times that of the map: how often do the rules say that it does not fit? 60 seas each, whales in runs of 1 and of 6 recordings
+  entrance, December to May over June to November: 3 more hours of whales needed; 'does not fit' in 0.0% and 0.0%, by the limits alone 0.0% and 0.0%
+  85 km inside, December to May over June to November: 3 more hours of whales needed; 'does not fit' in 0.0% and 0.0%, by the limits alone 0.0% and 0.0%
+  Jordan Basin over 85 km inside: 1433 more hours of whales needed; 'does not fit' in 0.0% and 0.0%, by the limits alone 0.0% and 0.0%
+  85 km inside over the entrance: 125 more hours of whales needed; 'does not fit' in 0.0% and 0.0%, by the limits alone 0.0% and 0.0%
+If the map were wrong and the true ratio 2 times that of the map: how often do the rules say that it does not fit? 60 seas each, whales in runs of 1 and of 6 recordings
+  entrance, December to May over June to November: 14 more hours of whales needed; 'does not fit' in 0.0% and 0.0%, by the limits alone 0.0% and 0.0%
+  85 km inside, December to May over June to November: 11 more hours of whales needed; 'does not fit' in 0.0% and 0.0%, by the limits alone 0.0% and 0.0%
+  Jordan Basin over 85 km inside: 346 more hours of whales needed; 'does not fit' in 0.0% and 0.0%, by the limits alone 0.0% and 0.0%
+  85 km inside over the entrance: 19 more hours of whales needed; 'does not fit' in 0.0% and 0.0%, by the limits alone 0.0% and 0.0%
+If the map were wrong and the true ratio 4 times that of the map: how often do the rules say that it does not fit? 60 seas each, whales in runs of 1 and of 6 recordings
+  entrance, December to May over June to November: 29 more hours of whales needed; 'does not fit' in 3.3% and 0.0%, by the limits alone 10.0% and 1.7%
+  85 km inside, December to May over June to November: 22 more hours of whales needed; 'does not fit' in 0.0% and 0.0%, by the limits alone 0.0% and 0.0%
+  Jordan Basin over 85 km inside: 165 more hours of whales needed; 'does not fit' in 0.0% and 0.0%, by the limits alone 0.0% and 0.0%
+  85 km inside over the entrance: 1 more hours of whales needed; 'does not fit' in 0.0% and 0.0%, by the limits alone 0.0% and 0.0%
+If the map were wrong and the true ratio 8 times that of the map: how often do the rules say that it does not fit? 60 seas each, whales in runs of 1 and of 6 recordings
+  entrance, December to May over June to November: 60 more hours of whales needed; 'does not fit' in 100.0% and 100.0%, by the limits alone 100.0% and 100.0%
+  85 km inside, December to May over June to November: 44 more hours of whales needed; 'does not fit' in 100.0% and 100.0%, by the limits alone 100.0% and 100.0%
+  Jordan Basin over 85 km inside: 74 more hours of whales needed; 'does not fit' in 5.0% and 1.7%, by the limits alone 100.0% and 100.0%
+  85 km inside over the entrance: 21 more hours of whales needed; 'does not fit' in 0.0% and 0.0%, by the limits alone 100.0% and 100.0%
