@@ -1,0 +1,9 @@
+1. Ships with an echo, distance within a factor of 1.1
+   Wilkinson Basin, 136 m: first echo 20 ms late or more (up to 2483 to 2483 m) 13 of 14, less 6 of 16
+   the other recorders, 224 to 241 m: first echo 20 ms late or more (up to 6735 to 7796 m) 40 of 42, less 0 of 0
+2. The same passes with and without the first echo
+   all echoes: Wilkinson Basin 19 of 30 within 1.1, the other recorders 40 of 42
+   without the first: Wilkinson Basin 15 of 27 within 1.1, the other recorders 18 of 21
+3. 601 whales with sure = yes and five echoes or more from 12 degrees on: distance from late and steep over that of the table
+   1.08 in the middle, half of them 0.91 to 1.25
+   0 to 2 km 1.20, 2 to 4 km 1.14, 4 to 6 km 1.06, 6 to 8 km 1.15, 8 to 10 km 0.97, 10 to 14 km 0.87

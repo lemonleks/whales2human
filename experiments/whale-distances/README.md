@@ -27,7 +27,7 @@ With the ways of other ships 23% of those that score as high come so near to 1.
 
 *The six clearest passes, red not multiplied by anything. Lines between the red ones can be echoes compared with each other, level ones the rhythm of an engine.*
 
-- **Where it fails.** Seen after the score, the 44 by place: Jordan Basin 17 of 17, 85 km inside 5 of 5, the entrance 5 of 7, **Wilkinson Basin 6 of 15**. So no whale in Wilkinson Basin is called `sure`
+- **Where it fails.** Seen after the score, the 44 by place: Jordan Basin 17 of 17, 85 km inside 5 of 5, the entrance 5 of 7, **Wilkinson Basin 6 of 15**. So no whale in Wilkinson Basin is called `sure`. [Near it fits there, far away it does not](#before-you-use-them)
 - **Held out from what?** The rules and the list were public in [c148e5556](https://github.com/lemonleks/whales2human/commit/c148e5556dcee59db4b7b3dc83d290b94ca4417a) before the other 110 passes were scored, once ([output](ships.txt), [each pass](ships.csv)). We had listened to most of them before to find north. 24 of the 44 are ships that also pass among the first 45. Of the 20 others 14 are within the factor
 - **It is a test of the scale along a known way,** up to 6.7 km. To find an unknown distance is harder. In a second look, made up afterwards, the program did not know the distances of AIS. In 36 of 73 new passes it found a way that stands out from chance, and in 10 of these the distance was right within a factor of 1.2. The others were too near, about half as far in the middle ([output](ships-blind.txt)). One echo alone fits more than one distance. This is why each whale has limits
 - **9 m in Jordan Basin.** There the echoes come later than from the floor, as if from 9 m below it, perhaps from under the mud. We took this from the first ships. On the 17 new passes all are within the factor with it, 6 of the same 17 without ([output](ships-floor.txt))
@@ -45,7 +45,9 @@ These are signs, no proof. Each for the 939 ([output](checks.txt)):
 ## Before you use them
 
 - `sure` is `yes` if the limits lie less than a factor of two apart. For 725 whales nothing sets an upper limit
+- **Trust them to 2.5 km in Wilkinson Basin and to about 7 km elsewhere.** Seen after the score ([after.py](after.py), [output](after.txt)): in Wilkinson Basin 13 of 14 passes up to 2.5 km are within a factor of 1.1, and 6 of 16 farther away. From there on the first echo of a ship comes less than 20 ms after the first sound, and we use none that is so close. The deeper a recorder lies, the farther out this point: 6.7 to 7.8 km for the others. Up to it 40 of 42 passes fit, beyond it there was no ship. The lost echo is not the whole reason: the other recorders do without it, too, in 18 of 21
 - 345 of the 939 are farther away than any ship of the test
+- **Late and steep alone** give a distance as well, whatever way an echo came. For 601 `sure` whales it is 1.08 times ours in the middle, half of them 0.91 to 1.25. Nearer than 2 km it is 1.20 times, from 10 to 14 km 0.87. These are the same echoes, so this shows how well the method agrees with itself, no more
 - How deep a whale is we do not give. Depth and distance are looked for together, and depth comes out badly
 - **The depth of the water decides.** At two places the archive and the pressure gauge on the same lander disagree: 238 m against 224 in Jordan Basin, 160 against 136 in Wilkinson Basin. The sea chart (GEBCO) says 223 and 133. We take the gauges. 5% more depth makes about 10% more distance. Five recorders had a gauge, the other four get the depth measured at the same place in 2022
 
@@ -66,6 +68,8 @@ These are signs, no proof. Each for the 939 ([output](checks.txt)):
 | `water/` | `deep.csv`: speed of sound on the floor by month, from sensors beside the recorders. `M01.csv.gz`: the water above, from a buoy in Jordan Basin. `floor.csv.gz`: depths around. `M01-currents.csv.gz`: the current at that buoy every hour, cm/s to true east and north, not used here |
 | `ships.json.gz`, `recordings.json.gz` | 155 passes of 64 ships by AIS, without names. The 2,850 recordings with their files |
 | `north-2022/` | North of the recorder of 2022, 85 km inside |
+| `one_file.py` | One recording in, its whales out: `python3 one_file.py AEON4-504 AMAR504.20220227T000110Z.flac`. Half a minute, needs `soundfile` as well |
+| `their-ship/` | A blind test with AEON's own survey ship. It told us nothing, the ship is too quiet |
 
 The recordings: 1,802 in which @abarsegov had followed a whale, 298 more that we had heard before, and at the entrance 250 for each of three deployments, drawn from those with a whale. In 2,540 our program follows one.
 

@@ -1,0 +1,17 @@
+AEON4-504 GPS as it is: 19 steps with a side and the ship 300 to 3000 m away; within 5 degrees 16%, within 15 79%; heard minus GPS -10.7 in the middle, quarters -13.8 to -8.2
+  the ship is 536 to 5840 m away; all steps with a side: within 15 degrees 22%
+  distance by steepness over GPS: 0.18 in the middle, quarters 0.17 to 0.20, 15 steps
+    1500 to 9000 m: 0.18 in the middle, quarters 0.17 to 0.20, 15 steps
+  distance by echoes over GPS: none, 0 steps
+AEON4-504 +1 hours: 1 steps with a side and the ship 300 to 3000 m away; within 5 degrees 0%, within 15 0%; heard minus GPS -144.0 in the middle, quarters -144.0 to -144.0
+AEON4-504 +2 hours: 0 steps with a side and the ship 300 to 3000 m away
+AEON4-504 -1 hours: 19 steps with a side and the ship 300 to 3000 m away; within 5 degrees 0%, within 15 0%; heard minus GPS -111.5 in the middle, quarters -112.7 to -110.4
+AEON4-504 -2 hours: 0 steps with a side and the ship 300 to 3000 m away
+2024 GPS as it is: 345 steps with a side and the ship 300 to 3000 m away; within 5 degrees 3%, within 15 13%; heard minus GPS -21.4 in the middle, quarters -89.0 to +80.8
+  the ship is 803 to 3570 m away; all steps with a side: within 15 degrees 14%
+  distance by steepness over GPS: none, 0 steps
+  distance by echoes over GPS: none, 0 steps
+2024 +1 hours: 251 steps with a side and the ship 300 to 3000 m away; within 5 degrees 0%, within 15 5%; heard minus GPS -62.5 in the middle, quarters -114.9 to +125.0
+2024 +2 hours: 116 steps with a side and the ship 300 to 3000 m away; within 5 degrees 0%, within 15 0%; heard minus GPS -119.5 in the middle, quarters -133.0 to -39.7
+2024 -1 hours: 309 steps with a side and the ship 300 to 3000 m away; within 5 degrees 10%, within 15 25%; heard minus GPS -13.8 in the middle, quarters -93.7 to +15.4
+2024 -2 hours: 174 steps with a side and the ship 300 to 3000 m away; within 5 degrees 10%, within 15 28%; heard minus GPS +11.8 in the middle, quarters -35.2 to +29.8

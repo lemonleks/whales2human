@@ -21,3 +21,11 @@
 4. **Distance by echoes** is given for the recordings in which echoes were found, without a verdict: there are two of 26
 
 Whatever comes out is published.
+
+## Outcome, 26 December 2026, 19:25 UTC
+
+**The test told us nothing: the survey ship is too quiet.** Plan, answers and program were public in [1c2d51bf1e](https://github.com/lemonleks/whales2human/commit/1c2d51bf1e) before the tracks ([tracks.py](tracks.py)) were opened. [Output](output.txt).
+
+- **2024, Northeast Channel:** by rule 1 it is another ship. 13% of the steps lie within 15° of the GPS. While the survey ship went round the recorder, the loudest sound came from 199 to 267°
+- **AEON4-504, Jordan Basin: by the letter of our rules north fails here.** In 12 of 15 recordings no sound has a clear side, not even while the ship passed at 536 m. One recording has 19 steps, 15 of them within 15° of the GPS, so rule 1 says yes, and their middle is 10.7° off, so rule 2 says no. We do not believe it, because all of it hangs on five minutes of weak sound, whose steepness does not fit the ship either (it would be five times nearer than it was). But the rule should have asked for more steps, and we did not think of it. 18 other ships with AIS, in 49 recordings, gave this recorder its north, 12.9° (± 0.6)
+- **Local time** (`answers-local.csv`, [output](output-local.txt)) does not fit either. It shows that the hours are UTC: at 21:01 UTC on 10 April a ship stands straight above the recorder, steepness 86°, where the cruise report has the next recorder dropped at 21:18 UTC

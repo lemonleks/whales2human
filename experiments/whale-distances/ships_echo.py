@@ -19,6 +19,7 @@ import pathlib
 import sys
 
 import numpy as np
+
 import rays
 import water
 import where
@@ -26,6 +27,7 @@ from places import listen, ships
 
 FAR = np.geomspace(100, 12000, 241)  # m, steps of 2%
 MOST = 4  # touches of the floor
+USED = range(MOST)  # after.py leaves the first out
 LAGS = np.arange(-60, 181, 2.0)
 CLOCK, UNSURE = 45, 40  # s. The clocks of these recorders lag by 16 to 76 s (tools/whale-north.md)
 SCALE = np.exp(np.arange(-0.5, 0.501, 0.01))
@@ -77,7 +79,7 @@ def score(g, high, r, tab, ends=np.inf):
     """What the image shows at the foretold delays and steepnesses. By chance about 0 with a standard deviation of 1. Paths less than 7 degrees above the ship cannot be told from it. ends:
     from this distance on (m) the direct sound is gone, and all is later than the sound that touched the floor once"""
     total, many, gone, once = 0.0, 0, r >= ends, np.interp(r, FAR, tab[:, 0, 0])
-    for n in range(MOST):
+    for n in USED:
         t, h = np.interp(r, FAR, tab[:, n, 0]) - gone * once, np.interp(r, FAR, tab[:, n, 1])
         i = np.flatnonzero(np.isfinite(t) & (t > 20) & (t < 445) & (h < 58) & (h > np.maximum(high, 0) + 7) & (r > FAR[0]) & (r < FAR[-1]))
         total += np.clip(g[i, np.round(t[i]).astype(int), np.round((h[i] - 6) / 3).astype(int).clip(1, g.shape[2] - 2)], -3, 8).sum()
