@@ -1,4 +1,4 @@
-"""Blind, matched-date test of tagged sperm whale directions. See plan.md."""
+"""Blind, visit-blocked test of tagged sperm whale directions. See plan.md."""
 
 import argparse
 import bisect
@@ -15,6 +15,7 @@ import time
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, datetime, timedelta
+from itertools import product
 from pathlib import Path
 from statistics import mean
 from typing import NamedTuple
@@ -33,9 +34,9 @@ WINDOW = timedelta(minutes=40)
 CADENCE = timedelta(minutes=20)
 LOT_SEED = 5102019
 DRAW_SEED = 5102020
-SWAP_SEED = 5102021
+MAX_RECORDINGS = 4000
 DRAWS = 10_000
-VERDICT_P = 0.032
+VERDICT_P = 0.006
 
 
 def rows(path):
@@ -93,8 +94,22 @@ def window(starts, ends, t):
     return past + starts[bisect.bisect_left(starts, edge) : bisect.bisect_right(starts, t + WINDOW)]
 
 
-def date_lot(days, focal):
-    return [focal + i * DAY for i in range(-25, 26) if abs(i) >= 4 and not any(focal + (i + j) * DAY in days for j in (-1, 0, 1))]
+def visit_groups(fixtures):
+    visits = []
+    for r, day in sorted(fixtures):
+        if not visits or visits[-1][0] != r or day - visits[-1][1][-1] > 2 * DAY:
+            visits.append((r, []))
+        visits[-1][1].append(day)
+    return visits
+
+
+def shift_lot(days, visit):
+    excluded = {day + i * DAY for day in days for i in (-1, 0, 1)}
+    return [i for i in range(-28, 29) if abs(i) >= 4 and all(day + i * DAY not in excluded for day in visit)]
+
+
+def clock_offsets(table_dir):
+    return {row["recorder"]: timedelta(seconds=float(row["clock"])) for row in rows(table_dir / "ships.csv") if row["recorder"] in RECORDERS}
 
 
 def make_files(minutes_path, out):
@@ -113,12 +128,16 @@ def make_files(minutes_path, out):
     folders = {r["recorder"]: r["folder"] for r in rows(HERE.parent / "start-stop/inputs.csv") if r["recorder"] in RECORDERS}
     recordings = {r: dict(archive_files(folders[r])) for r in RECORDERS}
     starts = {r: sorted(rs) for r, rs in recordings.items()}
-    dates = {key: [key[1], *date_lot(all_days, key[1])] for key in fixtures}
+    clocks = clock_offsets(LISTEN)
+    visits = [
+        (r, days, [fixtures[r, day] for day in days], [0, *shift_lot(all_days, days)])
+        for r, days in visit_groups(fixtures)
+    ]
     edges = {
         (r, s)
-        for (r, day), times in fixtures.items()
-        for d in dates[r, day]
-        for s in before(starts[r], (t + (d - day) for t in times))
+        for r, _, groups, shifts in visits
+        for i in shifts
+        for s in before(starts[r], (t + i * DAY + clocks[r] for group in groups for t in group))
         if (r, s) not in known_ends
     }
     edges = sorted(edges)
@@ -126,29 +145,41 @@ def make_files(minutes_path, out):
         durations = pool.map(flac_duration, (recordings[r][s] for r, s in edges))
         known_ends.update(((r, s), s + duration) for (r, s), duration in zip(edges, durations, strict=True))
     lot = random.Random(LOT_SEED)
-    take, focal, blocks = set(), set(), []
-    for (r, day), groups in sorted(fixtures.items()):
-        times = sorted(groups)
+    focal, blocks, alternatives = set(), [], []
+    for r, days, groups, shifts in visits:
+        times = [sorted(group) for group in groups]
         ends = {s: known_ends[r, s] for s in starts[r] if (r, s) in known_ends}
-        eligible, windows = [], {}
-        for d in dates[r, day]:
-            clips = [window(starts[r], ends, t + (d - day)) for t in times]
-            if d == day or all(clips):
-                windows[d] = clips
-                if d != day:
-                    eligible.append(d)
-        others = sorted(lot.sample(eligible, min(8, len(eligible))))
-        use = {}
-        for d in [day, *others]:
-            rs = {(r, start) for clips in windows[d] for start in clips}
-            take.update(rs)
-            if d == day:
-                focal.update(rs)
-            use[d.isoformat()] = [[s.strftime(STAMP) for s in clips] for clips in windows[d]]
-        blocks.append({"recorder": r, "day": day.isoformat(), "fixes": [[t.isoformat(), groups[t]] for t in times], "windows": use})
-        print(r, day, len(times), "times,", len(others), "control dates", flush=True)
+        options = {}
+        for i in shifts:
+            clips = [[window(starts[r], ends, t + i * DAY + clocks[r]) for t in date_times] for date_times in times]
+            if i and not all(parts for day in clips for parts in day):
+                continue
+            names = {(r, start) for day in clips for parts in day for start in parts}
+            slots = [[[s.strftime(STAMP) for s in parts] for parts in day] for day in clips]
+            options[str(i)] = (names, slots)
+        home, slots = options.pop("0")
+        focal.update(home)
+        blocks.append({
+            "recorder": r,
+            "days": [day.isoformat() for day in days],
+            "fixes": [[[t.isoformat(), group[t]] for t in date_times] for group, date_times in zip(groups, times, strict=True)],
+            "windows": {"0": slots},
+        })
+        alternatives.append(iter(lot.sample(list(options.items()), len(options))))
+    take = focal.copy()
+    for _ in range(16):
+        for visit, options in zip(blocks, alternatives, strict=True):
+            for i, (names, slots) in options:
+                if len(take | names) <= MAX_RECORDINGS:
+                    take.update(names)
+                    visit["windows"][i] = slots
+                    break
+    for visit in blocks:
+        days = visit["days"]
+        shifts = sorted(map(int, visit["windows"]))
+        print(f'{visit["recorder"]} {days[0]}–{days[-1]}: {len(shifts) - 1} shifts {shifts}', flush=True)
     take_rows = [[r, Path(recordings[r][s][0]).name, [recordings[r][s]]] for r, s in sorted(take)]
-    out.write_text(json.dumps({"take": take_rows, "leave": [], "dates": blocks}, separators=(",", ":")) + "\n", encoding="utf-8")
+    out.write_text(json.dumps({"take": take_rows, "leave": [], "visits": blocks}, separators=(",", ":")) + "\n", encoding="utf-8")
     size = sum(part[2] for _, _, [part] in take_rows)
     print(f"{len(take)} distinct recordings: {len(focal)} focal, {len(take - focal)} control only; {size / 1e9:.2f} GB")
 
@@ -164,18 +195,19 @@ class Track(NamedTuple):
     utc: datetime
     bearing: float
     metres: float | None = None
+    pulses: float | None = None
+    uneven: float | None = None
+
+
+class Effect(NamedTuple):
+    excess: float
+    raw: float
 
 
 class Match(NamedTuple):
     nearest: float | None
-    expected: float | None
+    effect: Effect | None
     hits: tuple[Track, ...]
-
-
-class Window(NamedTuple):
-    utc: datetime
-    tracks: list[Track]
-    fixes: list[Fix]
 
 
 def compass(bearing, north):
@@ -192,7 +224,7 @@ def angle(error, seconds, metres):
 
 
 def assess(fix, t, tracks):
-    nearest, no_hit, hits = None, 1.0, []
+    nearest, n, expected, hits = None, 0, 0.0, []
     for tr in tracks:
         seconds = abs((tr.utc - t).total_seconds())
         if seconds > WINDOW.total_seconds():
@@ -200,10 +232,12 @@ def assess(fix, t, tracks):
         miss = gap(tr.bearing, fix.bearing)
         nearest = miss if nearest is None else min(nearest, miss)
         if fix.error is not None and (limit := angle(fix.error, seconds, fix.metres)) <= 45:
-            no_hit *= 1 - limit / 180
+            n += 1
+            expected += limit / 180
             if miss <= limit:
                 hits.append(tr)
-    return Match(nearest, 1 - no_hit if no_hit < 1 else None, tuple(hits))
+    effect = Effect((len(hits) - expected) / n, len(hits) / n) if n else None
+    return Match(nearest, effect, tuple(hits))
 
 
 def usable(row, other):
@@ -217,6 +251,7 @@ def usable(row, other):
 
 def make_tracks(manifest, table_dir, out):
     recs = {row["recorder"]: row for row in rows(table_dir / "recorders.csv")}
+    clocks = clock_offsets(table_dir)
     other = defaultdict(set)
     for row in rows(table_dir / "days.csv"):
         if row["kind"] == "other":
@@ -239,8 +274,9 @@ def make_tracks(manifest, table_dir, out):
             recording = row["recording"]
             if (tracks := got.get(recording)) is None or not row["bearing"]:
                 continue
-            t = stamp(recording) + timedelta(seconds=(float(row["first"]) + float(row["last"])) / 2)
-            tracks.append([t.isoformat(), compass(float(row["bearing"]), north), float(row["range"]) if row["range"] else None])
+            t = stamp(recording) + timedelta(seconds=(float(row["first"]) + float(row["last"])) / 2) - clocks[r]
+            measurements = [float(row[k]) if row[k] else None for k in ("range", "pulses", "uneven")]
+            tracks.append([t.isoformat(), compass(float(row["bearing"]), north), *measurements])
         by_recorder[r] = got
         count = sum(len(at) for at in got.values() if at is not None)
         print(f"{r}: {count} tracks in {len(got)} processed recordings, {sum(at is None for at in got.values())} excluded recordings")
@@ -266,77 +302,50 @@ def load_fixes(path, wanted):
     return fixes
 
 
-def time_score(matches):
-    residuals = [bool(m.hits) - m.expected for m in matches if m.expected is not None]
-    return mean(residuals) if residuals else None
-
-
-def day_score(groups):
-    scores = [value for matches in groups if (value := time_score(matches)) is not None]
-    return mean(scores) if scores else None
-
-
-def profile_score(windows, donor):
-    """Split each receiver time's rank interval across the donor's time intervals."""
-    n, m = len(windows), len(donor)
-    total, weight = 0.0, 0
-    for i, (t, tracks, _) in enumerate(windows):
-        if not tracks:
-            continue
-        left, right = i * m, (i + 1) * m
-        for j in range(left // n, (right - 1) // n + 1):
-            part = min(right, (j + 1) * n) - max(left, j * n)
-            value = time_score(assess(fix, t, tracks) for fix in donor[j].fixes)
-            if value is not None:
-                total += value * part
-                weight += part
-    return total / weight if weight else None
-
-
-def donor_lot(recorders, draws=DRAWS, seed=SWAP_SEED):
-    strata = defaultdict(list)
-    n = len(recorders)
-    for i, r in enumerate(recorders):
-        strata[r].append(i)
-    rng = random.Random(seed)
-    orders = []
-    for _ in range(draws):
-        order = list(range(n))
-        for s in strata.values():
-            for i, j in zip(s, rng.sample(s, len(s)), strict=True):
-                order[i] = n * i + j
-        orders.append(tuple(order))
-    return orders, math.prod(math.factorial(len(s)) for s in strata.values())
-
-
-def profile_randomization(recorders, days, orders):
-    """Keep receiving times and tracks fixed; exchange whole fix profiles within recorder."""
-    table = [
-        (profile_score(window, donor) or 0.0) if r == rd else 0.0
-        for r, window in zip(recorders, days, strict=True)
-        for rd, donor in zip(recorders, days, strict=True)
-    ]
-    n = len(days)
-    observed = sum(table[:: n + 1])
-    p = (1 + sum(sum(map(table.__getitem__, order)) >= observed - 1e-12 for order in orders)) / (len(orders) + 1)
-    return observed / n, p
-
-
-def passes(n, acoustic_p, profile_p):
-    return n >= 5 and acoustic_p <= VERDICT_P and profile_p <= VERDICT_P
+def average(effects):
+    scored = [e for e in effects if e is not None]
+    return Effect(mean(e.excess for e in scored), mean(e.raw for e in scored)) if scored else None
 
 
 def randomization(blocks, draws=DRAWS, seed=DRAW_SEED):
-    """Each block starts with its actual score, followed by its eligible control scores."""
+    """Each visit starts with its actual score, followed by its scored shifts."""
+    rows = [[e.excess for e in visit] for visit in blocks]
+    arrangements = math.prod(map(len, rows))
+    threshold = sum(row[0] for row in rows) - 1e-12
+    if arrangements <= draws:
+        last = sorted(rows[-1])
+        ge = sum(len(last) - bisect.bisect_left(last, threshold - sum(others)) for others in product(*rows[:-1]))
+        draws = arrangements
+    else:
+        rng = random.Random(seed)
+        lots = zip(*(rng.choices(row, k=draws) for row in rows), strict=True)
+        ge = sum(sum(values) >= threshold for values in lots)
+    return (ge + 1) / (draws + 1), arrangements
+
+
+def raw_contrasts(blocks):
+    differences = [row[0].raw - mean(e.raw for e in row[1:]) for row in blocks]
+    return mean(differences), [mean(differences[:i] + differences[i + 1:]) for i in range(len(differences))] if len(differences) > 1 else []
+
+
+def report(blocks, label):
     if not blocks:
-        return None, None, None
-    observed = sum(row[0] for row in blocks)
-    rng = random.Random(seed)
-    totals = [0.0] * draws
-    for row in blocks:
-        totals = [a + b for a, b in zip(totals, rng.choices(row, k=draws), strict=True)]
-    p = (1 + sum(t >= observed - 1e-12 for t in totals)) / (draws + 1)
-    return observed / len(blocks), mean(mean(row[1:]) for row in blocks), p
+        print(f"{label}: no scored visits with a scored shift")
+        return None
+    focal = average(visit[0] for visit in blocks)
+    shifted = average(average(visit[1:]) for visit in blocks)
+    gain, left_out = raw_contrasts(blocks)
+    p, arrangements = randomization(blocks)
+    print(f"{label}: {len(blocks)} visits; focal/shift excess {focal.excess:.4f}/{shifted.excess:.4f}; p={p:.5f} ({arrangements:,} assignments)")
+    print(f"{label}: focal/shift raw {focal.raw:.4f}/{shifted.raw:.4f}; gain {gain:+.4f}; leave-one-visit-out gains {', '.join(f'{v:+.4f}' for v in left_out)}")
+    return p
+
+
+def supports_agreement(blocks, p, limit=VERDICT_P):
+    if len(blocks) != 3 or p is None or p > limit:
+        return False
+    gain, left_out = raw_contrasts(blocks)
+    return gain > 0 and min(left_out) > 0
 
 
 def load_tracks(manifest, path):
@@ -345,7 +354,7 @@ def load_tracks(manifest, path):
     if {(r, n) for r, rs in raw.items() for n in rs} != expected:
         raise ValueError("Tracks do not cover exactly this recording list")
     return {
-        r: {n: [Track(utc(t), b, m) for t, b, m in v] if v is not None else None for n, v in rs.items()}
+        r: {n: [Track(utc(t), b, m, p, u) for t, b, m, p, u in v] if v is not None else None for n, v in rs.items()}
         for r, rs in raw.items()
     }
 
@@ -355,131 +364,139 @@ def band(metres):
     return next((label for edge, label in edges if metres < edge), "20–30" if metres <= 30_000 else ">30")
 
 
+def classify(match, available):
+    if not available:
+        return "unavailable"
+    if match.nearest is None:
+        return "silent"
+    if match.effect is None:
+        return "uninformative"
+    return "hit" if match.hits else "miss"
+
+
+def score_shift(fix_days, windows, tracks, offset, tally, times):
+    who = "focal" if offset == 0 else "control"
+    daily, pulse_daily = [], []
+    for fixes, clips in zip(fix_days, windows, strict=True):
+        every, clear = [], []
+        for (t, tags), names in zip(fixes, clips, strict=True):
+            at = t + offset * DAY
+            available = [tracks[n] for n in names if tracks[n] is not None]
+            candidates = [tr for group in available for tr in group]
+            pulses = [tr for tr in candidates if tr.pulses is not None and tr.pulses > 0]
+            states, effects, pulse_effects = [], [], []
+            for fix in tags:
+                match = assess(fix, at, candidates)
+                state = classify(match, available)
+                states.append(state)
+                tally[who, band(fix.metres)][state] += 1
+                effects.append(match.effect)
+                pulse_effects.append(assess(fix, at, pulses).effect)
+                if offset == 0:
+                    if match.nearest is not None and not match.hits:
+                        print(f"{fix.id} {state}: nearest {match.nearest:.1f}°")
+                    for tr in match.hits:
+                        if tr.metres is not None:
+                            print(f"{fix.id} range: {tr.utc.isoformat()} track {tr.metres:.0f} m, tag {fix.metres:.0f} m")
+            value = average(effects)
+            every.append(value)
+            clear.append(average(pulse_effects))
+            times[who]["counted" if value is not None else states[0]] += 1
+        daily.append(average(every))
+        pulse_daily.append(average(clear))
+    return average(daily), average(pulse_daily)
+
+
 def score(manifest, tracks, sealed):
-    fixes = load_fixes(sealed, {i for b in manifest["dates"] for _, ids in b["fixes"] for i in ids})
-    tally = defaultdict(Counter)
-    paired, actual, counts, recorders, focal_windows = [], [], Counter(), [], []
-    for block in manifest["dates"]:
-        r, day = block["recorder"], block["day"]
-        rs = tracks[r]
-        values = {}
-        focal = []
-        for d, windows in block["windows"].items():
-            shift = utc(d + "T00:00:00Z") - utc(day + "T00:00:00Z")
-            who, groups = ("focal" if d == day else "control"), []
-            for (t, ids), names in zip(block["fixes"], windows, strict=True):
-                shifted = utc(t) + shift
-                available = [rs[n] for n in names if rs[n] is not None]
-                candidates = [tr for at in available for tr in at]
-                time_fixes = [fixes[id_] for id_ in ids]
-                if d == day:
-                    focal.append(Window(shifted, candidates, time_fixes))
-                group = []
-                for fix in time_fixes:
-                    match = assess(fix, shifted, candidates)
-                    state = ("unavailable" if not available else "silent") if match.nearest is None else (
-                        "uninformative" if match.expected is None else "hit" if match.hits else "miss"
-                    )
-                    tally[who, band(fix.metres)][state] += 1
-                    group.append(match)
-                    if d == day:
-                        counts[state] += 1
-                        if match.nearest is not None and not match.hits:
-                            print(f"{fix.id} {state}: nearest {match.nearest:.1f}°")
-                        for tr in match.hits:
-                            if tr.metres is not None:
-                                print(f"{fix.id} range: {tr.utc.isoformat()} track {tr.metres:.0f} m, tag {fix.metres:.0f} m")
-                groups.append(group)
-            values[d] = day_score(groups)
-        recorders.append(r)
-        focal_windows.append(focal)
-        observed = values.pop(day)
-        controls = [v for v in values.values() if v is not None]
-        if observed is not None:
-            actual.append(observed)
-            if controls:
-                paired.append([observed, *controls])
-        text = f"{observed:.3f}" if observed is not None else "not scored"
-        print(f"{r} {day}: focal {text}; {len(controls)}/{len(values)} control dates with a count")
-    print("Focal fix rows:", ", ".join(f"{key} {counts[key]}" for key in ("hit", "miss", "uninformative", "silent", "unavailable")))
-    for label in ("0–5", "5–10", "10–20", "20–30", ">30"):
-        for who in ("focal", "control"):
+    fixes = load_fixes(sealed, {i for visit in manifest["visits"] for day in visit["fixes"] for _, ids in day for i in ids})
+    tally, times = defaultdict(Counter), defaultdict(Counter)
+    paired, pulse_paired = [], []
+    for visit in manifest["visits"]:
+        r, days = visit["recorder"], visit["days"]
+        fix_days = [[(utc(t), [fixes[i] for i in ids]) for t, ids in day] for day in visit["fixes"]]
+        labeled = {i: score_shift(fix_days, clips, tracks[r], int(i), tally, times) for i, clips in visit["windows"].items()}
+        focal, focal_pulse = labeled.pop("0")
+        others = [v for v, _ in labeled.values() if v is not None]
+        pulse_others = [p for _, p in labeled.values() if p is not None]
+        if focal is not None and others:
+            paired.append([focal, *others])
+        if focal_pulse is not None and pulse_others:
+            pulse_paired.append([focal_pulse, *pulse_others])
+        description = f"focal excess {focal.excess:.4f}, raw {focal.raw:.4f}" if focal is not None else "focal not scored"
+        print(f"{r} {days[0]}–{days[-1]}: {description}; {len(others)}/{len(labeled)} shifts with a score")
+    for who in ("focal", "control"):
+        counts = times[who]
+        print(f"{who.capitalize()} times: counted {counts['counted']}, uninformative {counts['uninformative']}, "
+              f"silent {counts['silent']}, unavailable {counts['unavailable']}")
+        for label in ("0–5", "5–10", "10–20", "20–30", ">30"):
             c = tally[who, label]
             heard = c["hit"] + c["miss"] + c["uninformative"]
             print(f"{label} km {who}: heard {heard}/{heard + c['silent']} covered fix windows; {c['unavailable']} unavailable")
-    print(f"Focal mean over all {len(actual)} counted dates: {mean(actual):.4f}" if actual else "No counted focal dates.")
-    observed, chance, p = randomization(paired)
-    if p is not None:
-        print(f"Paired dates {len(paired)}; focal excess {observed:.4f}; controls-only excess {chance:.4f}; other-day p={p:.5f}")
-    orders, arrangements = donor_lot(recorders)
-    fitted, profile_p = profile_randomization(recorders, focal_windows, orders)
-    print(f"Fix-profile shuffle: focal excess {fitted:.4f}; p={profile_p:.5f}; {arrangements:,} within-recorder label arrangements")
-    if len(paired) < 5:
-        print("No verdict: fewer than five scored dates with a scored control.")
-    elif passes(len(paired), p, profile_p):
-        print("The directions fit the tagged whales.")
+    p = report(paired, "All tracks")
+    report(pulse_paired, "Clear pulses (descriptive)")
+    if supports_agreement(paired, p):
+        print("Near Virginia Canyons the recorded click directions agreed with the bearings of satellite-tagged sperm whales more often than on other days.")
     else:
-        print("The test does not establish that the directions fit the tagged whales.")
-    print("A surface fix is not an identification of an acoustic track.")
+        print("This test did not establish agreement.")
 
 
-def simulated_sea(shapes, rng, fraction, distance, shelf):
+def simulated_sea(shapes, rng, fraction, distance, regime, focal_count, control_count):
     def direction():
-        return rng.choice((60, 240)) + rng.gauss(0, 12) if shelf else rng.uniform(0, 360)
+        return rng.uniform(0, 360) if regime == "uniform" else rng.choice((60, 240)) + rng.gauss(0, 12)
 
-    t = utc("2020-01-01T00:00:00Z")
-    days, blocks = [], []
-    for n_times, n_days in shapes:
-        centre = direction()
-        fixes = [Fix(str(j), centre + rng.gauss(0, 8), distance, 500) for j in range(n_times)]
-        scores = []
-        for j in range(n_days):
-            groups, windows = [], []
-            for fix in fixes:
-                tracks = [Track(t + timedelta(minutes=rng.uniform(-20, 20)), direction()) for _ in range(1 if j else 4)]
-                if j == 0 and rng.random() < fraction:
-                    tracks[0] = Track(t + timedelta(minutes=5), fix.bearing + rng.uniform(-3, 3))
-                groups.append([assess(fix, t, tracks)])
-                if j == 0:
-                    windows.append(Window(t, tracks, [fix]))
-            if j == 0:
-                days.append(windows)
-            scores.append(day_score(groups))
-        if len(scores) >= 2:
-            blocks.append(scores)
-    return blocks, days
+    t = datetime(2020, 1, 1, tzinfo=UTC)
+    blocks = []
+    for day_counts, labels in shapes:
+        fix = Fix("synthetic", direction(), distance, 500)
+        values = []
+        for i in range(labels):
+            headings = [direction() for _ in range(control_count if i else focal_count)]
+            if regime in ("none", "all"):
+                headings = [fix.bearing + (120 if regime == "none" else 0)] * len(headings)
+            tracks = [Track(t + timedelta(seconds=rng.uniform(-1200, 1200)), b) for b in headings]
+            background = assess(fix, t, tracks).effect
+            if i or not fraction:
+                values.append(background)
+                continue
+            # With headings fixed throughout a label, only the daily share of planted times changes its mean.
+            share = mean(sum(rng.random() < fraction for _ in range(n)) / n for n in day_counts)
+            tracks[0] = Track(t + timedelta(minutes=5), fix.bearing + rng.uniform(-3, 3))
+            seen = assess(fix, t, tracks).effect
+            values.append(Effect(background.excess + share * (seen.excess - background.excess), background.raw + share * (seen.raw - background.raw)))
+        blocks.append(values)
+    return blocks
 
 
-def simulation(manifest, trials=100, null_trials=200):
-    recorders = [b["recorder"] for b in manifest["dates"]]
-    shapes = [(len(b["fixes"]), len(b["windows"])) for b in manifest["dates"]]
-    orders, arrangements = donor_lot(recorders)
+def simulation(manifest, trials=2000):
+    shapes = [([len(day) for day in visit["fixes"]], len(visit["windows"])) for visit in manifest["visits"]]
     rng = random.Random(20261226)
 
-    def max_p_values(n, fraction, distance, shelf, lot=orders):
-        for _ in range(n):
-            blocks, days = simulated_sea(shapes, rng, fraction, distance, shelf)
-            _, _, p = randomization(blocks, draws=len(lot), seed=rng.getrandbits(64))
-            _, other_p = profile_randomization(recorders, days, lot)
-            yield max(p, other_p) if len(blocks) >= 5 else 1.0
+    def run(fraction, distance, regime, focal_count, control_count):
+        for _ in range(trials):
+            blocks = simulated_sea(shapes, rng, fraction, distance, regime, focal_count, control_count)
+            yield randomization(blocks)[0] if supports_agreement(blocks, 0) else 1.0
 
-    print(f"Fix-profile shuffle: {arrangements:,} within-recorder label arrangements", flush=True)
-    for shelf, label in ((False, "uniform"), (True, "shelf")):
-        pilot = list(max_p_values(null_trials, 0, 10_000, shelf))
-        pilot_count = sum(p <= VERDICT_P for p in pilot)
-        nominal = sum(p <= 0.05 for p in pilot)
-        print(f"Null {label}: {pilot_count}/{null_trials} positive tests at {VERDICT_P:g}; {nominal}/{null_trials} at 0.05", flush=True)
-    calibration = list(max_p_values(2000, 0, 10_000, True, orders[:999]))
-    count = sum(p <= 0.05 for p in calibration)
-    limit = 0.05
-    if count > 110:
-        limit = next(k / 1000 for k in range(49, -1, -1) if sum(p <= k / 1000 for p in calibration) <= 100)
-    print(f"Shelf calibration (999 draws): {count}/2000 at 0.05; {sum(p <= limit for p in calibration)}/2000 at {limit:g}", flush=True)
+    cases = (
+        ("uniform, visit-constant", "uniform", 1, 1),
+        ("shelf, visit-constant", "shelf", 1, 1),
+        ("shelf, four times the tracks", "shelf", 4, 1),
+        ("shelf, one quarter the tracks", "shelf", 1, 4),
+        ("no hits", "none", 1, 4),
+        ("all hits", "all", 4, 1),
+    )
+    null = {}
+    for label, regime, focal_count, control_count in cases:
+        values = null[label] = sorted(run(0, 10_000, regime, focal_count, control_count))
+        print(f"Null {label}: {bisect.bisect_right(values, 0.05)}/{trials} at 0.05", flush=True)
+    limit = next(k / 1000 for k in range(50, -1, -1) if all(bisect.bisect_right(v, k / 1000) <= trials / 20 for v in null.values()))
+    print(f"Calibrated cutoff: {limit:g}", flush=True)
     if limit != VERDICT_P:
-        raise ValueError(f"Shelf calibration suggests {limit:g}, but the frozen cutoff is {VERDICT_P:g}")
+        raise ValueError(f"Synthetic calibration suggests {limit:g}; the frozen cutoff is {VERDICT_P:g}")
+    for label, values in null.items():
+        print(f"Null {label}: {bisect.bisect_right(values, limit)}/{trials} at {limit:g}", flush=True)
     for distance in (5000, 10_000, 20_000):
         for fraction in (1.0, 0.5, 0.25):
-            result = sum(p <= limit for p in max_p_values(trials, fraction, distance, True))
+            result = sum(p <= limit for p in run(fraction, distance, "shelf", 4, 1))
             print(f"{distance / 1000:g} km, {fraction:.0%} tagged: {result}/{trials} positive tests", flush=True)
 
 
