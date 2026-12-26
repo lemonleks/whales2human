@@ -9,6 +9,8 @@ from compass import BASE, D, YEARS, compass, wrap
 EXP = BASE
 TIDES = json.loads((EXP/'tide/tides.json').read_text())
 M2 = np.array([TIDES[k]['M2'] for k in ('u','v')])
+GRID = 31.99*D  # put in on 26 December, after both scores: the table counts along the axes of the model's grid, which lie turned by this at the station (@abarsegov)
+M2 = np.array([[np.cos(GRID),-np.sin(GRID)],[np.sin(GRID),np.cos(GRID)]])@M2
 
 
 def tracks(year, mirror):
