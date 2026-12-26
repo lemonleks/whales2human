@@ -64,6 +64,8 @@ Whales per area in rings around the recorder. Circles of 3, 4, 6 and 8 km. Each 
 
 This is a count, no blind test. We knew the distances of 3,547 whales in recordings heard before, most from days that were chosen for their whales. If there were no whale at all in the drawn recordings, comparison 2 would give 0.010 (0.002 to 0.050) and 3 would give 3.2 (1.3 to 8.3), and by the rules so far the map would not fit in both. At the entrance the distances of most known whales are still to be worked out, so 1 and 4 are open. What the drawn recordings add, we do not know.
 
+**Looked at on 26 December, 19:35 UTC, after the rules and before the count:** the daily table that NOAA shows for the same recorders, made by JASCO and the University of New Hampshire with other programs ([noaa_days.py](noaa_days.py), [output](noaa-days.txt)). 85 km inside it has sperm whales on 1 of 376 days from December to May and on 98 of 448 from June to November. In Jordan Basin on 39 of 379 and 54 of 490. Days with whales are not whales per area, and the table [misses days](../aeon-season/README.md#a-trap-in-noaas-table). No rule was changed after it.
+
 @yesetsissenov found the season at the entrance first in [#1675](https://github.com/DenisSergeevitch/whales2human/pull/1675): trains of clicks on 111 of 145 days from June to December and on 16 of 153 from January to May. Counting whales per area with fixed recorders is known for deeper water, for example [Solsona-Berga and others 2024](https://doi.org/10.3354/meps14693) and [Ward and others 2012](https://doi.org/10.1111/j.1748-7692.2011.00560.x). There the distance to which whales are heard comes from a model. Here each whale has its own.
 
 ## Changed before anything was counted
