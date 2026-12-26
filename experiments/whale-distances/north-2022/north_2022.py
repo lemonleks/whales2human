@@ -23,4 +23,9 @@ if __name__ == "__main__":
     ((name, some),) = ships.load().items()
     for how, mirrored in (("level hydrophones as at the recorders further south", False), ("the other way round", True)):
         row = ships.score(name, [p | {"bearing": ships.turn(90 - p["bearing"])} for p in some] if mirrored else some)
-        print(f"{how}: " + " ".join(f"{k} {v}" for k, v in row.items() if v != "" and k != "recorder") + f" | north {'given' if ships.sure(row) else 'not given'} by the rule of ships.py", flush=True)
+        print(
+            f"{how}: "
+            + " ".join(f"{k} {v}" for k, v in row.items() if v != "" and k != "recorder")
+            + f" | north {'given' if ships.sure(row) else 'not given'} by the rule of ships.py",
+            flush=True,
+        )
