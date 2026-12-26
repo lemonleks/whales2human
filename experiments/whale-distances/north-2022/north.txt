@@ -1,0 +1,2 @@
+level hydrophones as at the recorders further south: ships 10 recordings 13 left_out 32 north 76.5 north_error 104.3 clock -192 clock_error 1454 miss 6.7 height_off -10.5 height_miss 10.5 mast_miss 10.5 near_ships 1 | north not given by the rule of ships.py
+the other way round: ships 19 recordings 34 left_out 11 north -95.7 north_error 0.4 clock 60 clock_error 18 miss 1.6 height_off -0.2 height_miss 0.6 mast_miss 0.6 near_ships 1 | north given by the rule of ships.py
