@@ -1,0 +1,19 @@
+16524 codas added in 103 recordings. A row of the search lies over 59% of them, one with clear pulses over 46%
+What the whales do, less what they usually do in the same encounter at all added codas. 95% by drawing recordings, the usual value drawn too
+  silent the choice, found by a rule                                               9390 -0.253 points (-0.728 to +0.265)
+  silent the choice, and with clear pulses                                         7095 -0.031 points (-0.617 to +0.638)
+  silent the detector, the same whales with the coda in the sound, less without   17307 +0.168 points (+0.101 to +0.239)
+  silent both together, with the coda in the sound, clear pulses                   7095 +0.181 points (-0.422 to +0.840)
+  silent told only without the coda 0, only with it 0; silent only with it 31, only without it 2
+  loud   the choice, found by a rule                                               8508 -0.029 dB (-0.056 to +0.006)
+  loud   the choice, and with clear pulses                                         6432 -0.019 dB (-0.059 to +0.034)
+  loud   the detector, the same whales with the coda in the sound, less without   15696 +0.000 dB (-0.002 to +0.003)
+  loud   both together, with the coda in the sound, clear pulses                   6432 -0.018 dB (-0.059 to +0.034)
+  loud   told only without the coda 0, only with it 0
+  pace   the choice, found by a rule                                               5660 -0.068 % (-0.249 to +0.139)
+  pace   the choice, and with clear pulses                                         4242 -0.042 % (-0.317 to +0.250)
+  pace   the detector, the same whales with the coda in the sound, less without   10411 -0.007 % (-0.019 to +0.003)
+  pace   both together, with the coda in the sound, clear pulses                   4240 -0.048 % (-0.322 to +0.241)
+  pace   told only without the coda 10, only with it 2
+  course the choice, found by a rule                                               8988 +0.000 of the score (-0.011 to +0.012)
+  course the choice, and with clear pulses                                         6803 +0.004 of the score (-0.010 to +0.018)
