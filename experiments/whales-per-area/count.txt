@@ -1,0 +1,59 @@
+33647 recordings, 0 more could not be heard, 0 times six hours for which nothing stands
+  2022            151 days of sound; near whales in  605 of  3654 heard before and in  56 of  2445 drawn
+  2023            139 days of sound; near whales in  197 of  3030 heard before and in  16 of  2227 drawn
+  2024            139 days of sound; near whales in  213 of  2652 heard before and in  19 of  2212 drawn
+  AEON2-507       151 days of sound; near whales in  135 of   439 heard before and in   9 of  4188 drawn
+  AE22023-705     136 days of sound; near whales in   45 of  1185 heard before and in   8 of  3636 drawn
+  AEON2ECS-507    139 days of sound; near whales in   87 of   522 heard before and in   1 of  3644 drawn
+  AEON4-504       127 days of sound; near whales in  299 of   547 heard before and in  18 of  1336 drawn
+  AEON4JOB-929    140 days of sound; near whales in  181 of   439 heard before and in  12 of  1491 drawn
+
+Real near whales, their sound added to drawn recordings: share of their minutes followed again; followed and nearer than 5 km (95% limits); distance over the one estimated in the original recording; whales
+  85 km inside  December to May   0.16 0.12 (0.06 to 0.19) 0.97 (0.90 to 1.06) 104
+  85 km inside  June to November  0.39 0.31 (0.22 to 0.41) 1.00 (0.94 to 1.20) 101
+  Jordan Basin  December to May   0.24 0.21 (0.12 to 0.31) 0.97 (0.90 to 1.08) 73
+  Jordan Basin  June to November  0.47 0.30 (0.19 to 0.41) 1.22 (1.00 to 1.70) 69
+  entrance      December to May   0.22 0.18 (0.10 to 0.28) 0.94 (0.85 to 1.21) 74
+  entrance      June to November  0.33 0.22 (0.13 to 0.31) 1.03 (0.94 to 1.26) 71
+
+A lone whale nearer than 4 km is followed again, or another one at such a place: 20 minutes away 25% of 254, on other days 0.9%; 40 minutes away 43% of 254, on other days 1.6%; 60 minutes away 41% of 254, on other days 2.0%
+
+Whales per 100 km2. Followed: nearer than 5 km by the best distance (95% limits; by its upper limit; by its lower limit). Then the map (its limits), and by how much it is higher.
+Last: the same if whales are silent, missed or gone as often as those looked for 20 minutes away (25% found)
+  entrance      December to May   0.0037 (0.0020 to 0.0062; 0.0018; 0.0091) | map 0.2029 (0.1262 to 0.3264), 54.1 times | 13.4 times
+  entrance      June to November  0.0384 (0.0286 to 0.0492; 0.0096; 0.1023) | map 0.4500 (0.2903 to 0.6980), 11.7 times | 2.9 times
+  entrance      all year          0.0204 (0.0148 to 0.0267; 0.0055; 0.0539) | map 0.3216 (0.2050 to 0.5049), 15.8 times | 3.9 times
+  85 km inside  December to May   0.0001 (0.0000 to 0.0002; 0.0000; 0.0001) | map 0.0397 (0.0238 to 0.0666), 635.4 times | 157.6 times
+  85 km inside  June to November  0.0115 (0.0070 to 0.0174; 0.0037; 0.0234) | map 0.1762 (0.1109 to 0.2800), 15.3 times | 3.8 times
+  85 km inside  all year          0.0056 (0.0033 to 0.0087; 0.0018; 0.0114) | map 0.1060 (0.0661 to 0.1703), 18.8 times | 4.7 times
+  Jordan Basin  December to May   0.0128 (0.0048 to 0.0232; 0.0060; 0.0180) | map 0.0047 (0.0026 to 0.0087), 0.4 times | 0.1 times
+  Jordan Basin  June to November  0.0190 (0.0102 to 0.0302; 0.0040; 0.0345) | map 0.0109 (0.0061 to 0.0195), 0.6 times | 0.1 times
+  Jordan Basin  all year          0.0160 (0.0098 to 0.0239; 0.0050; 0.0265) | map 0.0079 (0.0044 to 0.0143), 0.5 times | 0.1 times
+
+The four comparisons, 98.75% limits. All conditions must be met
+  entrance, December to May over June to November: 0.098 (0.041 to 0.205), with clear pulses 0.107, put right for whales that are missed 0.035 to 0.355, with all errors of distance against it 0.951
+    on the map 0.451 (at most 0.181 to 1.125). Alone, and the map for it: 2022 0.096 (0.448), 2023 0.106 (0.463), 2024 0.073 (0.442)
+    outside the span of the map: NO; each alone on the same side: yes; without the strongest week: NO; with clear pulses only: yes; put right for whales that are missed: NO
+    no contradiction shown
+  85 km inside, December to May over June to November: 0.005 (0.001 to 0.026), with clear pulses 0.002, put right for whales that are missed 0.003 to 0.093, with all errors of distance against it 0.024
+    on the map 0.225 (at most 0.085 to 0.600). Alone, and the map for it: AE22023-705 0.004 (0.222), AEON2-507 0.004 (0.220), AEON2ECS-507 0.011 (0.235)
+    outside the span of the map: yes; each alone on the same side: yes; without the strongest week: yes; with clear pulses only: yes; put right for whales that are missed: NO
+    no contradiction shown
+  Jordan Basin over 85 km inside: 2.229 (0.898 to 6.049), with clear pulses 2.515, put right for whales that are missed 0.926 to 7.733, with all errors of distance against it 0.399
+    on the map 0.071 (at most 0.025 to 0.204). Alone, and the map for it: 2022 2.079 (0.071), 2023 2.518 (0.070)
+    outside the span of the map: yes; each alone on the same side: yes; without the strongest week: yes; with clear pulses only: yes; with all errors of distance against it: yes; put right for whales that are missed: yes
+    THE MAP DOES NOT FIT
+  85 km inside over the entrance: 0.273 (0.130 to 0.552), with clear pulses 0.247, put right for whales that are missed 0.072 to 0.434, with all errors of distance against it 2.043
+    on the map 0.329 (at most 0.131 to 0.829). Alone, and the map for it: 2022 0.232 (0.334), 2023 0.411 (0.339), 2024 0.280 (0.339)
+    outside the span of the map: NO; each alone on the same side: NO; without the strongest week: NO; with clear pulses only: NO; with all errors of distance against it: NO; put right for whales that are missed: NO
+    no contradiction shown
+
+Readings without a vote
+  the nine noisy days taken as days without whales: 0.098; 0.005; 2.232; 0.273
+  entrance, per 100 km2 in rings: 0 to 2 km 0.0298, 2 to 3 km 0.0143, 3 to 4 km 0.0201, 4 to 5 km 0.0198, 5 to 6 km 0.0161, 6 to 8 km 0.0119, 8 to 10 km 0.0064
+  85 km inside, per 100 km2 in rings: 0 to 2 km 0.0055, 2 to 3 km 0.0066, 3 to 4 km 0.0068, 4 to 5 km 0.0042, 5 to 6 km 0.0042, 6 to 8 km 0.0034, 8 to 10 km 0.0020
+  Jordan Basin, per 100 km2 in rings: 0 to 2 km 0.0152, 2 to 3 km 0.0166, 3 to 4 km 0.0185, 4 to 5 km 0.0142, 5 to 6 km 0.0082, 6 to 8 km 0.0033, 8 to 10 km 0.0014
+  circle of 3 km: 0.151; 0.011; 1.953; 0.284
+  circle of 4 km: 0.117; 0.007; 2.064; 0.306
+  circle of 6 km: 0.093; 0.004; 2.226; 0.269
+  circle of 8 km: 0.098; 0.003; 1.913; 0.274

@@ -1,0 +1,11 @@
+ok      sample as planned 33647 recordings, weight 214128
+ok      no recording twice in heard.csv.gz 
+ok      recordings of the sample heard 33647 of 33647, lost by recorder {}
+ok      recordings of again.csv heard 747 of 747
+ok      count: each followed whale has a line in both tables {'both': 8660, 'left_only': 0, 'right_only': 0}
+ok      mixtures: each followed whale has a line in both tables {'both': 153, 'left_only': 0, 'right_only': 0}
+ok      as many whales in the table as heard.py says 0 recordings differ
+ok      all mixtures heard 554 of 554
+ok      second lot 9403 asked for
+
+COMPLETE

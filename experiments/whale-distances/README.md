@@ -59,6 +59,8 @@ These are signs, no proof. Each for the 939 ([output](checks.txt)):
 
 ## Files
 
+**Since 26 December 2026:** [5,113 more whales](new/README.md) from 32,060 more recordings, among them 13 dates on which nobody had one before, and [whales per area](../whales-per-area/README.md) against the map of Duke University.
+
 | File | What |
 | --- | --- |
 | `distances.csv` | One line for each whale in each recording. `from`, `to`: minutes. `bearing`: as the recorder counts, `compass`: degrees from north, `turn_deg_min`: change of bearing. `loud`: clicks over the background, dB. `arrivals`: most echoes in a minute. `distance`, `low`, `high`: m. With a distance but no `high` there is no upper limit. Without a distance see `why` |
