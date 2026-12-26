@@ -1,5 +1,5 @@
 name: Coda commands, one part once more
-# Part 6 of the first pass was cut off after an hour, probably for lack of memory. It runs once more, two commands at a time and none with more than 7 GB,
+# Parts 6 and 7 of the first pass were cut off, probably for lack of memory. They run once more, two commands at a time and none with more than 7 GB,
 # on the published tables and on tables in which both rows of one coda look alike, now also in their type (#3074).
 # The programs run without a network. The inputs are fetched once from their owners, compared with their checksums and kept in the cache of this branch only.
 on:
@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [6]
+        part: [7]
     steps:
       - uses: actions/checkout@v4
         with: { persist-credentials: false }
