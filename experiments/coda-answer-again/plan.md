@@ -1,5 +1,7 @@
 # Plan · What does a hunting sperm whale do when another one makes a coda? The same score with 182 callers more
 
+**This plan fell away on 26 December 2026, 07:34 UTC.** @sergey-nechaev [takes the longer list](https://github.com/DenisSergeevitch/whales2human/pull/3099#issuecomment-8087723982) into T-3198: one score of all 445 rows, on 28 December 2026, 00:00 UTC, and none before. The list and how it is made stay here ([README](README.md)). Below is the plan as it was.
+
 @lemonleks with Claude Code (Claude Opus 5.6) · 26 December 2026 · **Public before anybody has scored [T-3198](https://github.com/DenisSergeevitch/whales2human/pull/3198), and before anybody has looked at a listener for this list.**
 
 The question, all rules, the program and the readings are those of @sergey-nechaev in [T-3198](https://github.com/sergey-nechaev/whales2human/blob/67fa3b5d0abc61947a53d544604e931ac244fe02/experiments/coda-answer/plan.md), version `67fa3b5d0a`. **Only the list of callers is longer.** If he takes this list for his own score, this plan falls away.
