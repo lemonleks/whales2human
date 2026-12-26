@@ -13,6 +13,9 @@ import pandas as pd
 from draw import STAY
 
 HERE = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent / "whale-distances"))
+from table import NO_WHALE  # noqa: E402  days of mechanical pulses, all tracks of them are dropped there
+
 NEAR = 5000  # m
 PLACE = {
     "2022": "entrance",
@@ -50,6 +53,11 @@ def block(s):
     return s.recorder + "." + s.recording.str[:8] + "." + (s.recording.str[9:11].astype(int) // 6).astype(str)
 
 
+def noisy(recorder, recording):
+    """Days on which nobody can say whether a whale was there"""
+    return np.array([n[:8] in NO_WHALE.get(r, ()) for r, n in zip(recorder, recording)], bool)
+
+
 def whales(folder):
     """Minutes of each whale nearer than NEAR, by the four ways to tell"""
     w = pd.read_csv(folder / "whales.csv.gz", dtype={"recorder": str})
@@ -67,9 +75,11 @@ def measure(w, near):
     )
 
 
-def table(folder, w, sample=HERE / "sample.csv.gz"):
-    """One line for each recording that could be heard: how much time it stands for and the minutes of near whales in it. What is lost of a lot is stood for by the rest of its six hours"""
+def table(folder, w, sample=HERE / "sample.csv.gz", noise_too=False):
+    """One line for each recording that could be heard: how much time it stands for and the minutes of near whales in it. What is lost of a lot is stood for by the rest of its six hours.
+    Noisy days count neither as time nor as sea without whales"""
     s = pd.read_csv(sample, dtype={"recorder": str}).merge(pd.read_csv(folder / "heard.csv.gz", dtype={"recorder": str}), on=KEY, how="left")
+    s = s if noise_too else s[~noisy(s.recorder, s.recording)].reset_index(drop=True)
     lot, s["block"] = s.why != "before", block(s)
     have = s[lot].groupby("block").seconds
     s.loc[lot, "weight"] *= have.transform("size") / have.transform("count").replace(0, np.nan)
@@ -83,8 +93,8 @@ def table(folder, w, sample=HERE / "sample.csv.gz"):
 
 
 def together(s, a, b):
-    """The days on which both places had a recorder on the floor"""
-    days = [set().union(*(pd.date_range(*STAY[r][1:]) for r, p in PLACE.items() if p == q)) for q in (a, b)]
+    """The days on which both places had a recorder on the floor that could tell"""
+    days = [set().union(*(set(pd.date_range(*STAY[r][1:])) - set(map(pd.Timestamp, NO_WHALE.get(r, ()))) for r, p in PLACE.items() if p == q)) for q in (a, b)]
     return s[s.day.isin(days[0] & days[1])]
 
 
@@ -127,13 +137,15 @@ def draws(x, rng, kind="near", near=NEAR):
 
 
 def righted(x, share, rng):
-    """The same, each season put right by the share of whales that is found again, with the error of this share"""
-    return sum(draws(q, rng) * q.time.sum() / x.time.sum() / share[k] for k, q in x.groupby(["place", "season"]))
+    """The same, each season put right by the share of whales that is found again, with the error of this share. A share of nothing leaves room for any number"""
+    with np.errstate(divide="ignore", invalid="ignore"):
+        return sum(draws(q, rng) * q.time.sum() / x.time.sum() / share[k] for k, q in x.groupby(["place", "season"]))
 
 
 def limits(v, wide=95.0):
-    v = v[np.isfinite(v)]
-    return np.percentile(v, [50 - wide / 2, 50 + wide / 2]) if len(v) else (np.nan, np.nan)
+    """Draws without bound stay in, and one that cannot be told counts at both ends"""
+    unknown, k = np.isnan(v), int(len(v) * (50 - wide / 2) / 100)
+    return (np.nan, np.nan) if unknown.all() else (np.sort(np.where(unknown, 0.0, v))[k], np.sort(np.where(unknown, np.inf, v))[-1 - k])
 
 
 def chart():
@@ -175,7 +187,8 @@ def compare(s, m, rng, share=None, only=None):
             return bool(high < span[0] if side < 0 else low > span[1])
 
         def spread(a, b):
-            return limits(a / np.maximum(b, 1e-12), WIDE)
+            with np.errstate(invalid="ignore"):
+                return limits(a / np.maximum(b, 1e-12), WIDE)
 
         low, high = spread(draws(x, rng), draws(y, rng))
         alone = {}
@@ -191,15 +204,15 @@ def compare(s, m, rng, share=None, only=None):
             "without the strongest week": beyond(*spread(*(draws(q, rng) for q in less))),
             "with clear pulses only": beyond(pulsed, pulsed) if np.isfinite(pulsed) else None,
         }
-        if part == "year":  # two places may differ in how well distances are told
-            most = over(rate(x, "maybe"), rate(y, "surely")) if side < 0 else over(rate(x, "surely"), rate(y, "maybe"))
+        most = over(rate(x, "maybe"), rate(y, "surely")) if side < 0 else over(rate(x, "surely"), rate(y, "maybe"))
+        if part == "year":  # two places may differ in how well distances are told, two seasons of one place less: there it is shown and has no vote
             met["with all errors of distance against it"] = beyond(most, most) if not np.isnan(most) else None
         right = (np.nan, np.nan)
         if share is not None:
             have = all(k in share and np.median(share[k]) > 0 for q in (x, y) for k in q.groupby(["place", "season"]).groups)
             right = spread(righted(x, share, rng), righted(y, share, rng)) if have else right
             met["put right for whales that are missed"] = beyond(*right) if have else None
-        out.append((name, ours, low, high, alone, value, span, pulsed, right, met))
+        out.append((name, ours, low, high, alone, value, span, pulsed, right, most, met))
     return out
 
 
@@ -221,6 +234,7 @@ def union(spans):
 def mixtures(folder):
     """Whales whose sound was added to drawn recordings: minutes there, minutes followed again, those nearer than NEAR, and the distance over the true one"""
     a = pd.read_csv(folder / "mixed.csv", dtype={"recorder": str})
+    a = a[~noisy(a.recorder, a.host)]
     w = pd.read_csv(folder / "mixed-whales.csv.gz", dtype={"recorder": str})
     heard = pd.read_csv(folder / "mixed-heard.csv.gz", dtype={"recorder": str}).rename(columns={"recording": "host"})
     a = a.merge(heard[["recorder", "host", "seconds"]], on=["recorder", "host"]).rename(columns={"from": "start", "to": "stop"})
@@ -258,6 +272,7 @@ def shares(mix, rng):
 def returns(folder, w, s, rng):
     """How often is a whale that is there followed again? And how often does a whale stand at such a place on another day of the season?"""
     a = pd.read_csv(HERE / "again.csv", dtype={"recorder": str})
+    a = a[~noisy(a.recorder, a.other)]
     heard = pd.read_csv(folder / "heard.csv.gz", dtype={"recorder": str})
     a = a.merge(heard.rename(columns={"recording": "other"})[["recorder", "other", "seconds"]], on=["recorder", "other"])
     first, by = w.set_index([*KEY, "whale"]), dict(tuple(w.groupby(KEY)))
@@ -282,9 +297,10 @@ def returns(folder, w, s, rng):
 
 
 def say(found):
-    for name, ours, low, high, alone, value, span, pulsed, right, met in found:
+    for name, ours, low, high, alone, value, span, pulsed, right, most, met in found:
         print(
-            f"  {name}: {ours:.3f} ({low:.3f} to {high:.3f}), with clear pulses {pulsed:.3f}, put right for whales that are missed {right[0]:.3f} to {right[1]:.3f}"
+            f"  {name}: {ours:.3f} ({low:.3f} to {high:.3f}), with clear pulses {pulsed:.3f}, put right for whales that are missed {right[0]:.3f} to {right[1]:.3f},"
+            f" with all errors of distance against it {most:.3f}"
         )
         print(
             f"    on the map {value:.3f} (at most {span[0]:.3f} to {span[1]:.3f}). Alone, and the map for it: "
@@ -389,6 +405,11 @@ if __name__ == "__main__":
     say(compare(s, m, rng, share))
 
     print("\nReadings without a vote")
+    z = table(folder, w, noise_too=True)[0]
+    print(
+        "  the nine noisy days taken as days without whales: "
+        + "; ".join(f"{ratio(rows(d, one), rows(d, other)):.3f}" for _, one, other, part in COMPARE for d in (z if part == "recorder" else together(z, one[0], other[0]),))
+    )
     edges = [0, 2000, 3000, 4000, 5000, 6000, 8000, 10000]
     k = w.merge(s[[*KEY, "weight", "place", "season", "noise"]], on=KEY)
     for place in PLACES:

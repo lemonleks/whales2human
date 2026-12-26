@@ -99,6 +99,27 @@ class Count(unittest.TestCase):
                 if lost < 2:
                     self.assertAlmostEqual(count.rate(s), 54 / 360 / count.area(5000))
 
+    def test_a_noisy_day_is_neither_time_nor_a_sea_without_whales(self):
+        """At AE22023-705 all tracks of 22 February 2023 are dropped because of mechanical pulses. The day after has a whale for 3 of 10 minutes"""
+        with tempfile.TemporaryDirectory() as t:
+            t, inside, jordan = pathlib.Path(t), "AE22023-705", "AEON4JOB-929"
+            names = ["20230222T000000Z", "20230223T000000Z"]
+            pd.DataFrame([(r, n, 1, "before") for r in (inside, jordan) for n in names], columns=["recorder", "recording", "weight", "why"]).to_csv(t / "sample.csv", index=False)
+            pd.DataFrame([(r, n, 600, -60) for r in (inside, jordan) for n in names], columns=["recorder", "recording", "seconds", "noise"]).to_csv(t / "heard.csv.gz", index=False)
+            w = pd.DataFrame([(inside, names[1], 0, *[3.0] * 4)], columns=["recorder", "recording", "whale", *count.KINDS])
+            s = count.table(t, w, t / "sample.csv")[0]
+            self.assertAlmostEqual(count.rate(s[s.recorder == inside]), 0.3 / count.area(5000))
+            both = count.together(s, "Jordan Basin", "85 km inside")
+            self.assertEqual(sorted(both.recording), [names[1]] * 2)  # the day counts at neither place
+            self.assertAlmostEqual(count.rate(count.table(t, w, t / "sample.csv", noise_too=True)[0].query("recorder == @inside")), 0.15 / count.area(5000))
+
+    def test_draws_without_bound_are_not_forgotten(self):
+        """4 of 40 whales found again: in 1.5% of the draws none is. Then nobody knows how many there are at most"""
+        v = np.r_[np.linspace(1, 2, 3940), np.full(60, np.inf)]
+        self.assertEqual(count.limits(v, count.WIDE)[1], np.inf)
+        self.assertLess(count.limits(v)[1], 2.001)
+        self.assertEqual(tuple(count.limits(np.r_[np.ones(3940), np.full(60, np.nan)], count.WIDE)), (0.0, np.inf))
+
     def test_one_whale_found_twice_at_once_counts_once(self):
         with tempfile.TemporaryDirectory() as t:
             t = pathlib.Path(t)

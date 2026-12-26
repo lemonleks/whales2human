@@ -14,7 +14,7 @@ LOW = 1.2e-5  # whales per 100 km2, the lower edge
 
 if __name__ == "__main__":
     folder, rng, m = pathlib.Path(sys.argv[1]), np.random.default_rng(26), count.chart()
-    s, _ = count.table(folder, count.whales(folder))
+    s = count.table(folder, count.whales(folder))[0]
     fig, axes = plt.subplots(1, 3, figsize=(12, 4.6), sharey=True, gridspec_kw={"wspace": 0.06})
     for ax, place in zip(axes, count.PLACES):
         c, x = m.loc[place], s[s.place == place]
