@@ -1,8 +1,10 @@
 """How many sperm whales are there near three places, and does the map fit? python3 count.py FOLDER > count.txt
 
-FOLDER holds heard.csv.gz and pulses.csv.gz (heard.py), whales.csv.gz (../whale-distances/table.py for all recordings of sample.csv.gz and again.csv), mixed.csv and mixed-whales.csv.gz (mixed.py,
-then the same table). The rules are in plan.md. python3 count.py FOLDER --if-the-map-were-right: how often would the rules say "does not fit" in seas where it does?"""
+FOLDER holds heard.csv.gz and pulses.csv.gz (heard.py), whales.csv.gz (../whale-distances/table.py for all recordings of sample.csv.gz and again.csv), and mixed.csv, mixed-whales.csv.gz and
+mixed-heard.csv.gz (mixed.py, then the same table and heard.py). The rules are in plan.md, their test on made-up tables in test_count.py.
+python3 count.py FOLDER --if-the-map-were-right: how often would the rules say "does not fit" in seas where it does?"""
 
+import itertools
 import pathlib
 import sys
 
@@ -40,14 +42,19 @@ def area(near):
     return np.pi * (near / 1e4) ** 2  # in 100 km2
 
 
+def season(recording):
+    return np.where(recording.str[4:6].astype(int).between(6, 11), SUMMER, WINTER)
+
+
+def block(s):
+    return s.recorder + "." + s.recording.str[:8] + "." + (s.recording.str[9:11].astype(int) // 6).astype(str)
+
+
 def whales(folder):
     """Minutes of each whale nearer than NEAR, by the four ways to tell"""
     w = pd.read_csv(folder / "whales.csv.gz", dtype={"recorder": str})
     w["long"] = w["to"] - w["from"] + 1  # minutes, each window of the finder is one minute long
-    if (folder / "pulses.csv.gz").exists():
-        w = w.merge(pd.read_csv(folder / "pulses.csv.gz", dtype={"recorder": str}), on=[*KEY, "whale"], how="left")
-    else:
-        w["pulses"] = 1.0
+    w = w.merge(pd.read_csv(folder / "pulses.csv.gz", dtype={"recorder": str}), on=[*KEY, "whale"], how="left")
     return measure(w, NEAR)
 
 
@@ -60,17 +67,19 @@ def measure(w, near):
     )
 
 
-def table(folder, w):
-    """One line for each recording: how much time it stands for and the minutes of near whales in it"""
-    s = pd.read_csv(HERE / "sample.csv.gz", dtype={"recorder": str}).merge(pd.read_csv(folder / "heard.csv.gz", dtype={"recorder": str}), on=KEY, how="left")
-    lost = s.seconds.isna()
+def table(folder, w, sample=HERE / "sample.csv.gz"):
+    """One line for each recording that could be heard: how much time it stands for and the minutes of near whales in it. What is lost of a lot is stood for by the rest of its six hours"""
+    s = pd.read_csv(sample, dtype={"recorder": str}).merge(pd.read_csv(folder / "heard.csv.gz", dtype={"recorder": str}), on=KEY, how="left")
+    lot, s["block"] = s.why != "before", block(s)
+    have = s[lot].groupby("block").seconds
+    s.loc[lot, "weight"] *= have.transform("size") / have.transform("count").replace(0, np.nan)
+    lost, empty = s.seconds.isna(), int((have.count() == 0).sum())
     s = s[~lost].merge(w.groupby(KEY)[list(KINDS)].sum().reset_index(), on=KEY, how="left").fillna(dict.fromkeys(KINDS, 0.0))
     s["day"] = pd.to_datetime(s.recording.str[:8])
-    s["place"], s["month"], s["year"] = s.recorder.map(PLACE), s.day.dt.month, s.day.dt.year
-    s["season"] = np.where(s.month.between(6, 11), SUMMER, WINTER)
+    s["place"], s["month"], s["year"], s["season"] = s.recorder.map(PLACE), s.day.dt.month, s.day.dt.year, season(s.recording)
     s["week"] = (s.day - s.recorder.map({r: pd.Timestamp(a) for r, (_, a, _) in STAY.items()})).dt.days // 7
     s["time"] = s.weight * s.seconds / 60
-    return s, int(lost.sum())
+    return s, int(lost.sum()), empty
 
 
 def together(s, a, b):
@@ -80,31 +89,46 @@ def together(s, a, b):
 
 
 def rows(s, which):
-    place, season = which
-    return s[(s.place == place) & ((s.season == season) if season else True)]
+    place, when = which
+    return s[(s.place == place) & ((s.season == when) if when else True)]
+
+
+def minutes(x, kind="near"):
+    return (x[kind] * x.weight).sum()
 
 
 def rate(x, kind="near", near=NEAR):
-    return (x[kind] * x.weight).sum() / x.time.sum() / area(near)
+    return minutes(x, kind) / x.time.sum() / area(near)
 
 
 def draws(x, rng, kind="near", near=NEAR):
-    """The density DRAWS times. Weeks are drawn again within their recorder. And the lot may have missed whales: as many recordings with one as a lot that found k of them allows (Gamma
-    of k + 1/2) in place of the k that it found"""
+    """The density DRAWS times. Weeks are drawn again within their recorder. A lot in which k recordings with near whales were found could as well have had another number of them: a number
+    drawn from a gamma distribution of k + 1/2 takes the place of k. If k is 0, each is taken to be as long as such whales are in x"""
+    lot, hit = x.why != "before", x[kind] > 0
     g = (
-        x.assign(sure=x[kind] * (x.why == "before"), lot=x[kind] * x.weight * (x.why != "before"))
-        .groupby(["recorder", "week"])[["time", "sure", "lot"]]
+        x.assign(known=x[kind] * ~lot, drawn=x[kind] * x.weight * lot, found=1.0 * (lot & hit))
+        .groupby(["recorder", "week"])[["time", "known", "drawn", "found"]]
         .sum()
         .reset_index()
     )
     times = np.zeros((DRAWS, len(g)))
     for k in g.groupby("recorder").indices.values():
         times[:, k] = rng.multinomial(len(k), np.full(len(k), 1 / len(k)), DRAWS)
-    lot, hit = x[x.why != "before"], x[x[kind] > 0]
-    found = lot[lot[kind] > 0]
-    each = (found[kind] * found.weight).mean() if len(found) else (hit[kind].mean() if len(hit) else 7.0) * (lot.weight.mean() if len(lot) else 0)
-    missed = rng.gamma(0.5, 1, DRAWS) * (each if len(lot) else 0)
-    return (times @ (g.sure + g.lot).to_numpy() + missed) / np.maximum(times @ g.time.to_numpy(), 1e-9) / area(near)
+    drawn, k = times @ g.drawn.to_numpy(), times @ g.found.to_numpy()
+    each = (
+        (x[kind] * x.weight)[lot & hit].mean()
+        if (lot & hit).any()
+        else (x[kind][hit].mean() if hit.any() else 7.0) * x.weight[lot].mean()
+        if lot.any()
+        else 0.0
+    )
+    drawn = np.where(k > 0, drawn / np.maximum(k, 1), each) * rng.gamma(k + 0.5)
+    return (times @ g.known.to_numpy() + drawn) / np.maximum(times @ g.time.to_numpy(), 1e-9) / area(near)
+
+
+def righted(x, share, rng):
+    """The same, each season put right by the share of whales that is found again, with the error of this share"""
+    return sum(draws(q, rng) * q.time.sum() / x.time.sum() / share[k] for k, q in x.groupby(["place", "season"]))
 
 
 def limits(v, wide=95.0):
@@ -122,12 +146,12 @@ def on_map(x, m):
     return m.loc[t.index].mul(t, axis=0).sum() / t.sum()
 
 
+def over(a, b):
+    return a / b if b > 0 else np.inf if a > 0 else np.nan
+
+
 def ratio(x, y, kind="near"):
-    return rate(x, kind) / rate(y, kind) if rate(y, kind) > 0 else np.inf
-
-
-def minutes(x):
-    return (x.near * x.weight).sum()
+    return over(rate(x, kind), rate(y, kind)) if len(x) and len(y) else np.nan
 
 
 def strongest_out(x):
@@ -137,68 +161,98 @@ def strongest_out(x):
     return x[~((x.recorder == r) & (x.week == k))]
 
 
-def compare(s, m, rng, again=None, only=None):
-    """The four comparisons. For each: what is shown and which of the conditions for "the map does not fit" are met"""
+def compare(s, m, rng, share=None, only=None):
+    """The four comparisons. For each: what is shown, and which of the conditions for "the map does not fit" are met. None: this condition could not be looked at"""
     out = []
     for name, one, other, part in COMPARE if only is None else [COMPARE[only]]:
         d = s if part == "recorder" else together(s, one[0], other[0])
         x, y = rows(d, one), rows(d, other)
         cx, cy = on_map(x, m), on_map(y, m)
         ours, value, span = ratio(x, y), cx.density / cy.density, (cx.lower / cy.upper, cx.upper / cy.lower)
-        spread = lambda a, b: limits(draws(a, rng) / np.maximum(draws(b, rng), 1e-12), WIDE)
-        far = lambda lo, hi: hi < span[0] or lo > span[1]
-        low, high = spread(x, y)
-        alone = {
-            k: ratio(x[x[part] == k], y[y[part] == k])
-            for k in sorted(set(x[part]) & set(y[part]))
-            if minutes(x[x[part] == k]) + minutes(y[y[part] == k]) >= ENOUGH
-        }
         side = np.sign(ours - value)
+
+        def beyond(low, high, side=side, span=span):  # outside the span, and on the side on which the count is
+            return bool(high < span[0] if side < 0 else low > span[1])
+
+        def spread(a, b):
+            return limits(a / np.maximum(b, 1e-12), WIDE)
+
+        low, high = spread(draws(x, rng), draws(y, rng))
+        alone = {}
+        for k in sorted(set(x[part]) & set(y[part])):
+            a, b = x[x[part] == k], y[y[part] == k]
+            if minutes(a) + minutes(b) >= ENOUGH:
+                alone[k] = ratio(a, b), on_map(a, m).density / on_map(b, m).density  # the map for just these months
         less = (x, strongest_out(y)) if side < 0 else (strongest_out(x), y)
-        met = {
-            "outside the span of the map": far(low, high),
-            "each alone on the same side": all(np.sign(v - value) == side for v in alone.values()),
-            "without the strongest week": far(*spread(*less)),
-        }
         pulsed = ratio(x, y, "pulsed")
-        met["with clear pulses only"] = pulsed < span[0] if side < 0 else pulsed > span[1]
+        met = {
+            "outside the span of the map": beyond(low, high),
+            "each alone on the same side": all(np.sign(v - c) == side for v, c in alone.values()) if alone else None,
+            "without the strongest week": beyond(*spread(*(draws(q, rng) for q in less))),
+            "with clear pulses only": beyond(pulsed, pulsed) if np.isfinite(pulsed) else None,
+        }
         if part == "year":  # two places may differ in how well distances are told
-            most = rate(x, "maybe") / max(rate(y, "surely"), 1e-12) if side < 0 else rate(x, "surely") / max(rate(y, "maybe"), 1e-12)
-            met["with all errors of distance against it"] = most < span[0] if side < 0 else most > span[1]
-        if again is not None:
-            f = np.mean([again[p, q] for p, q in again if p == other[0] and other[1] in (None, q)]) / np.mean(
-                [again[p, q] for p, q in again if p == one[0] and one[1] in (None, q)]
-            )
-            met["put right for whales that are missed"] = far(low * f, high * f)
-        out.append((name, ours, low, high, alone, value, span, pulsed, met))
+            most = over(rate(x, "maybe"), rate(y, "surely")) if side < 0 else over(rate(x, "surely"), rate(y, "maybe"))
+            met["with all errors of distance against it"] = beyond(most, most) if not np.isnan(most) else None
+        right = (np.nan, np.nan)
+        if share is not None:
+            have = all(k in share and np.median(share[k]) > 0 for q in (x, y) for k in q.groupby(["place", "season"]).groups)
+            right = spread(righted(x, share, rng), righted(y, share, rng)) if have else right
+            met["put right for whales that are missed"] = beyond(*right) if have else None
+        out.append((name, ours, low, high, alone, value, span, pulsed, right, met))
+    return out
+
+
+def verdict(met):
+    if any(v is None for v in met.values()):
+        return "CANNOT BE JUDGED: " + ", ".join(k for k, v in met.items() if v is None)
+    return "THE MAP DOES NOT FIT" if all(met.values()) else "no contradiction shown"
+
+
+def union(spans):
+    """Minutes that are covered by one or more of these stretches"""
+    out, end = 0.0, -np.inf
+    for a, b in sorted(spans):
+        out += max(b - max(a, end), 0.0)
+        end = max(end, b)
     return out
 
 
 def mixtures(folder):
-    """Whales whose sound was added to drawn recordings: share of their minutes that is found again nearer than NEAR, by place and season, and the distances"""
+    """Whales whose sound was added to drawn recordings: minutes there, minutes followed again, those nearer than NEAR, and the distance over the true one"""
     a = pd.read_csv(folder / "mixed.csv", dtype={"recorder": str})
-    w = pd.read_csv(folder / "mixed-whales.csv.gz", dtype={"recorder": str}).rename(columns={"recording": "host"})
+    w = pd.read_csv(folder / "mixed-whales.csv.gz", dtype={"recorder": str})
     heard = pd.read_csv(folder / "mixed-heard.csv.gz", dtype={"recorder": str}).rename(columns={"recording": "host"})
-    a = a.merge(heard[["recorder", "host", "seconds"]], on=["recorder", "host"])
-    lines = []
+    a = a.merge(heard[["recorder", "host", "seconds"]], on=["recorder", "host"]).rename(columns={"from": "start", "to": "stop"})
+    by, lines = dict(tuple(w.groupby(KEY))), []
     for r in a.itertuples():
-        start, stop = getattr(r, "_7"), min(r.to, r.seconds / 60 - 0.5)
-        g = w[(w.recorder == r.recorder) & (w.host == r.host)]
-        off = np.abs((g.bearing - r.bearing + 180) % 360 - 180)
-        g = g[(off < 6) & (g["from"] <= stop) & (g["to"] >= start)]
-        long = np.minimum(g["to"], stop) - np.maximum(g["from"], start) + 1
-        if stop - start >= 2:
-            lines.append(
-                (
-                    PLACE[r.recorder],
-                    r.season,
-                    stop - start + 1,
-                    long.sum(),
-                    long[g.distance < NEAR].sum(),
-                    g.distance.min() / r.distance if g.distance.notna().any() else np.nan,
-                )
+        a0, a1 = r.start - 0.5, min(r.stop + 0.5, r.seconds / 60)  # the windows are one minute long
+        if a1 - a0 < 3:
+            continue
+        g = by.get((r.recorder, r.host), w.iloc[:0])
+        g = g[abs((g.bearing - r.bearing + 180) % 360 - 180) < 6]
+        spans = [(max(f - 0.5, a0), min(t + 0.5, a1), d) for f, t, d in zip(g["from"], g["to"], g.distance) if f - 0.5 < a1 and t + 0.5 > a0]
+        far = [d for *_, d in spans if np.isfinite(d)]
+        lines.append(
+            (
+                PLACE[r.recorder],
+                r.season,
+                a1 - a0,
+                union([q[:2] for q in spans]),
+                union([q[:2] for q in spans if q[2] < NEAR]),
+                min(far) / r.distance if far else np.nan,
             )
+        )
     return pd.DataFrame(lines, columns=["place", "season", "there", "followed", "near", "times"])
+
+
+def shares(mix, rng):
+    """Share of the minutes that is found again nearer than NEAR, DRAWS times with the whales drawn again"""
+    out = {}
+    for k, g in mix.groupby(["place", "season"]):
+        n = rng.multinomial(len(g), np.full(len(g), 1 / len(g)), DRAWS)
+        out[k] = (n @ g.near.to_numpy()) / (n @ g.there.to_numpy())
+    return out
 
 
 def returns(folder, w, s, rng):
@@ -206,8 +260,8 @@ def returns(folder, w, s, rng):
     a = pd.read_csv(HERE / "again.csv", dtype={"recorder": str})
     heard = pd.read_csv(folder / "heard.csv.gz", dtype={"recorder": str})
     a = a.merge(heard.rename(columns={"recording": "other"})[["recorder", "other", "seconds"]], on=["recorder", "other"])
-    first, by = w.set_index([*KEY, "whale"]), {k: g for k, g in w.groupby(KEY)}
-    lots = {k: g.recording.to_numpy() for k, g in s[s.why != "before"].groupby(["recorder", "season"])}
+    first, by = w.set_index([*KEY, "whale"]), dict(tuple(w.groupby(KEY)))
+    lots = {k: g for k, g in s[s.why != "before"].groupby(["recorder", "season"])}
 
     def there(x, recorder, other, lag):
         g = by.get((recorder, other))
@@ -218,81 +272,97 @@ def returns(folder, w, s, rng):
         return bool((apart <= 2 * 60 * lag + 1500).any())  # 2 m/s, and the error of both distances
 
     seen, chance = [], []
-    for r in a.itertuples():
+    for r, when in zip(a.itertuples(), season(a.recording)):
         x, lag = first.loc[(r.recorder, r.recording, r.whale)], abs(r.lag)
         seen.append(there(x, r.recorder, r.other, lag))
-        pool = lots.get((r.recorder, SUMMER if 6 <= int(r.recording[4:6]) <= 11 else WINTER), [])
+        g = lots.get((r.recorder, when))
+        pool = g[abs(g.day - pd.Timestamp(r.recording[:8])).dt.days > 3].recording.to_numpy() if g is not None else []
         chance.append(np.mean([there(x, r.recorder, o, lag) for o in rng.choice(pool, min(40, len(pool)), replace=False)]) if len(pool) else np.nan)
     return a.assign(seen=seen, chance=chance, lag=a.lag.abs())
 
 
 def say(found):
-    for name, ours, low, high, alone, value, span, pulsed, met in found:
-        print(f"  {name}: {ours:.3f} ({low:.3f} to {high:.3f}), with clear pulses {pulsed:.3f}; alone " + ", ".join(f"{k} {v:.3f}" for k, v in alone.items()))
-        print(f"    on the map {value:.3f} (at most {span[0]:.3f} to {span[1]:.3f}). " + "; ".join(f"{k}: {'yes' if v else 'NO'}" for k, v in met.items()))
-        print("    " + ("THE MAP DOES NOT FIT" if all(met.values()) else "no contradiction shown"))
+    for name, ours, low, high, alone, value, span, pulsed, right, met in found:
+        print(
+            f"  {name}: {ours:.3f} ({low:.3f} to {high:.3f}), with clear pulses {pulsed:.3f}, put right for whales that are missed {right[0]:.3f} to {right[1]:.3f}"
+        )
+        print(
+            f"    on the map {value:.3f} (at most {span[0]:.3f} to {span[1]:.3f}). Alone, and the map for it: "
+            + ", ".join(f"{k} {v:.3f} ({c:.3f})" for k, (v, c) in alone.items())
+        )
+        print("    " + "; ".join(f"{k}: {'?' if v is None else 'yes' if v else 'NO'}" for k, v in met.items()))
+        print("    " + verdict(met))
 
 
-def if_right(s, m, rng, seas=200):
-    """Seas in which the map is right. What was known before stays. For each comparison so many whales are added to the recordings that nobody had heard, on days by lot and several
-    recordings in a row, that both sides together have the ratio of the map. Then the lot is drawn from them as it was. Only comparisons that the known whales contradict can be tested"""
-    global DRAWS
-    DRAWS, known = 600, s.assign(**{k: s[k].where(s.why == "before", 0.0) for k in KINDS})
-    print(f"\nIf the map were right: how often do the rules say that it does not fit? {seas} seas each, whales in runs of 1 and of 6 recordings")
+def made(known, few, need, run, rng, long=7.0):
+    """A sea with need more whale-minutes on the side few. A whale is there for run recordings in a row of a block of six hours, long minutes in each, on days by lot. Then the lot is drawn
+    from the block as it was: so many of all its recordings that nobody had heard"""
+    lot = few[few.why != "before"]
+    b = lot.groupby("block").agg(all=("weight", "sum"), drawn=("weight", "size"))
+    size, taken, full = b["all"].round().astype(int).to_numpy(), b.drawn.to_numpy(), np.zeros(len(b), int)
+    put = 0.0
+    while put < need:
+        at = rng.choice(len(b), p=size / size.sum())
+        more = min(run, size[at] - full[at])
+        full[at] += more
+        put += long * more
+        if full.sum() >= size.sum():
+            break
+    hits = dict(zip(b.index, rng.hypergeometric(full, size - full, taken)))
+    order = lot.groupby("block").cumcount()
+    near = known.near.copy()
+    near.loc[lot.index] = np.where(order < lot.block.map(hits), long, 0.0)
+    before = known.why == "before"
+    return known.assign(near=near, surely=known.surely.where(before, near), maybe=known.maybe.where(before, near), pulsed=known.pulsed.where(before, near))
+
+
+def if_right(s, m, rng, seas=int((sys.argv[3:] or [200])[0])):
+    """Seas in which the map is right. What was known before stays. For each comparison so many whales are added to the recordings that nobody had heard that both sides together have the
+    ratio of the map. Then the lot is drawn from them as it was, and the rules are asked"""
+    known = s.assign(**{k: s[k].where(s.why == "before", 0.0) for k in KINDS})
+    print(f"If the map were right: how often do the rules say that it does not fit? {seas} seas each, whales in runs of 1 and of 6 recordings")
     for c, (name, one, other, part) in enumerate(COMPARE):
         d = known if part == "recorder" else together(known, one[0], other[0])
         x, y = rows(d, one), rows(d, other)
-        cx, cy = on_map(x, m), on_map(y, m)
-        want = cx.density / cy.density
+        want = on_map(x, m).density / on_map(y, m).density
         few = x if ratio(x, y) < want else y  # the side to which whales must be added
         need = want * minutes(y) * x.time.sum() / y.time.sum() - minutes(x) if few is x else minutes(x) * y.time.sum() / x.time.sum() / want - minutes(y)
-        lot = few[few.why != "before"]
-        wrong = []
+        wrong, first = [], []
         for run in (1, 6):
-            count = 0
-            for _ in range(seas):
-                t = known.near.copy()
-                added = 0.0
-                while (
-                    added < need
-                ):  # a run of recordings, 7 minutes of a whale in each, in one block of six hours; the lot holds each of them with the chance 1 / weight
-                    at = lot.index[rng.choice(len(lot), p=(lot.weight / lot.weight.sum()).to_numpy())]
-                    added += 7.0 * run
-                    if rng.random() < min(run / known.weight[at], 1.0):
-                        t[at] = 7.0
-                sea = known.assign(
-                    near=t, surely=np.where(known.why == "before", known.surely, t), maybe=np.where(known.why == "before", known.maybe, t), pulsed=t
-                )
-                got = compare(sea, m, rng, only=c)[0][-1]
-                count += all(got.values())
-            wrong.append(count / seas)
-        print(f"  {name}: {need / 60:.0f} more hours of whales needed; wrongly 'does not fit' in {wrong[0]:.1%} and {wrong[1]:.1%}")
+            got = [compare(made(known, few, need, run, rng), m, rng, only=c)[0][-1] for _ in range(seas)]
+            wrong.append(np.mean([all(v is not False for v in g.values()) for g in got]))
+            first.append(np.mean([g["outside the span of the map"] for g in got]))
+        print(
+            f"  {name}: {need / 60:.0f} more hours of whales needed; wrongly 'does not fit' in {wrong[0]:.1%} and {wrong[1]:.1%}, by the limits alone {first[0]:.1%} and {first[1]:.1%}"
+        )
 
 
 if __name__ == "__main__":
     folder, rng, m = pathlib.Path(sys.argv[1]), np.random.default_rng(26), chart()
     w = whales(folder)
-    s, lost = table(folder, w)
+    s, lost, empty = table(folder, w)
     if "--if-the-map-were-right" in sys.argv:
         if_right(s, m, rng)
         sys.exit()
-    print(f"{len(s)} recordings, {lost} more could not be heard")
+    print(f"{len(s)} recordings, {lost} more could not be heard, {empty} times six hours for which nothing stands")
     for r, k in s.groupby("recorder", sort=False):
         d = k[k.why != "before"]
         print(
             f"  {r:13s} {k.time.sum() / 1440:5.0f} days of sound; near whales in {(k[k.why == 'before'].near > 0).sum():4d} of {(k.why == 'before').sum():5d} heard before"
             f" and in {(d.near > 0).sum():3d} of {len(d):5d} drawn"
         )
-    mix = again = None
+    share = {}
     if (folder / "mixed.csv").exists():
         mix = mixtures(folder)
-        again = {k: g.near.sum() / g.there.sum() for k, g in mix.groupby(["place", "season"])}
+        share = shares(mix, rng)
         print(
-            "\nReal near whales, their sound added to drawn recordings: share of their minutes followed again; followed and nearer than 5 km; distance over the true one; whales"
+            "\nReal near whales, their sound added to drawn recordings: share of their minutes followed again; followed and nearer than 5 km (95% limits); distance over the true one; whales"
         )
         for k, g in mix.groupby(["place", "season"]):
+            lo, hi = limits(share[k])
             print(
-                f"  {k[0]:13s} {k[1]:17s} {g.followed.sum() / g.there.sum():.2f} {g.near.sum() / g.there.sum():.2f} {g.times.median():.2f} ({g.times.quantile(0.25):.2f} to {g.times.quantile(0.75):.2f}) {len(g)}"
+                f"  {k[0]:13s} {k[1]:17s} {g.followed.sum() / g.there.sum():.2f} {g.near.sum() / g.there.sum():.2f} ({lo:.2f} to {hi:.2f})"
+                f" {g.times.median():.2f} ({g.times.quantile(0.25):.2f} to {g.times.quantile(0.75):.2f}) {len(g)}"
             )
     a = returns(folder, w, s, rng)
     print(
@@ -306,17 +376,17 @@ if __name__ == "__main__":
     )
     print(f"Last: the same if whales are silent, missed or gone as often as those looked for 20 minutes away ({back:.0%} found)")
     for place in PLACES:
-        for season in (*SEASONS, None):
-            x = rows(s, (place, season))
+        for when in (*SEASONS, None):
+            x = rows(s, (place, when))
             v, c = rate(x), on_map(x, m)
             lo, hi = limits(draws(x, rng))
             print(
-                f"  {place:13s} {season or 'all year':17s} {v:.4f} ({lo:.4f} to {hi:.4f}; {rate(x, 'surely'):.4f}; {rate(x, 'maybe'):.4f}) | map {c.density:.4f} ({c.lower:.4f} to {c.upper:.4f}),"
-                f" {c.density / max(v, 1e-9):.1f} times | {c.density * back / max(v, 1e-9):.1f} times"
+                f"  {place:13s} {when or 'all year':17s} {v:.4f} ({lo:.4f} to {hi:.4f}; {rate(x, 'surely'):.4f}; {rate(x, 'maybe'):.4f}) | map {c.density:.4f} ({c.lower:.4f} to {c.upper:.4f}),"
+                f" {over(c.density, v):.1f} times | {over(c.density * back, v):.1f} times"
             )
 
     print(f"\nThe four comparisons, {WIDE}% limits. All conditions must be met")
-    say(compare(s, m, rng, again))
+    say(compare(s, m, rng, share))
 
     print("\nReadings without a vote")
     edges = [0, 2000, 3000, 4000, 5000, 6000, 8000, 10000]
@@ -326,12 +396,12 @@ if __name__ == "__main__":
         print(
             f"  {place}, per 100 km2 in rings: "
             + ", ".join(
-                f"{a / 1000:.0f} to {b / 1000:.0f} km {(q.long * q.weight)[(q.distance >= a) & (q.distance < b)].sum() / t / (area(b) - area(a)):.4f}"
-                for a, b in zip(edges, edges[1:])
+                f"{a / 1000:.0f} to {b / 1000:.0f} km {minutes(q[(q.distance >= a) & (q.distance < b)], 'long') / t / (area(b) - area(a)):.4f}"
+                for a, b in itertools.pairwise(edges)
             )
         )
     for near in (3000, 4000, 6000, 8000):
-        z, _ = table(folder, measure(w, near))
+        z = table(folder, measure(w, near))[0]
         print(
             f"  circle of {near / 1000:.0f} km: "
             + "; ".join(

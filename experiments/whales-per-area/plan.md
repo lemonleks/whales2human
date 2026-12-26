@@ -1,6 +1,6 @@
 # Plan: how many sperm whales are there near three recorders of the Gulf of Maine, and does the map used for permits fit?
 
-@lemonleks with Claude Code (Opus 5.6). First version 26 December 2026, 18:30 UTC. Changed the same day at 19:10 UTC, see [the end](#changed-before-anything-was-counted). At that time about 5,000 of the drawn recordings had been listened to, and nobody had looked at what is in them.
+@lemonleks with Claude Code (Opus 5.6). First version 26 December 2026, 18:30 UTC. Changed the same day at 19:10 and 19:35 UTC, see [the end](#changed-before-anything-was-counted). At that time about 6,000 of the drawn recordings had been listened to, and nobody had looked at what is in them.
 
 ## Question
 
@@ -22,7 +22,7 @@ Eight stays of recorders with four hydrophones, 2022 to 2025, 214,776 recordings
 - **Drawn:** one recording by lot in every six hours of every day from those that we had not heard, 11,896. Each stands for all others of its six hours.
 - **Drawn again:** from December to May one more in every six hours at the entrance and three more 85 km inside, 9,403 ([draw_more.py](draw_more.py)).
 
-So hours with and without clicks are in it with their true share. Programs: those of [whale-distances](../whale-distances/) at 8a664b59, unchanged. If some recordings cannot be fetched, the rest of the lot stands for them.
+So hours with and without clicks are in it with their true share. Programs: those of [whale-distances](../whale-distances/) at 8a664b59, unchanged. If a drawn recording cannot be fetched, the others drawn from its six hours stand for it.
 
 ## The count
 
@@ -43,14 +43,16 @@ The map is taken for the same months in the same shares. Its span goes from one 
 
 **"The map does not fit"** only if all of this holds. Otherwise: no contradiction shown, which is not the same as "it fits".
 
-- **Limits.** Our 98.75% limits lie outside the whole span of the map (so all four together are right in 95%). Weeks are drawn again within each recorder, 4,000 times. To this comes what a thin lot may have missed: a lot that found *k* recordings with whales could as well have found a number drawn from a gamma distribution of *k* + ½
-- **Each recorder** (1, 2) or **each calendar year** (3, 4) alone lies on the same side of the map's value, if it has an hour of near whales or more
+- **Limits.** Our 98.75% limits lie outside the whole span of the map (so all four together are right in 95%). Weeks are drawn again within each recorder, 4,000 times. A lot that found *k* recordings with near whales could as well have found another number: in each try one drawn from a gamma distribution of *k* + ½ takes its place. So a lot without a whale does not count as a sea without one
+- **Each recorder** (1, 2) or **each calendar year** (3, 4) alone lies on the same side of what the map says for just its months, if it has an hour of near whales or more
 - **Without the strongest week** of the side that carries the difference the limits are still outside
 - **Whales with clear pulses only,** as only sperm whales have them: still outside the span
 - **Two places** (3, 4): still outside if every distance is wrong by its whole limit against us
-- **Put right for whales that are missed.** [mixed.py](mixed.py) adds the sound of up to 40 real near whales of each recorder to drawn recordings of both seasons and lets all programs run on the sum. The share of their minutes that is found again nearer than 5 km corrects each side. The limits are still outside
+- **Put right for whales that are missed.** [mixed.py](mixed.py) adds the sound of up to 40 real near whales of each recorder to drawn recordings of both seasons and lets all programs run on the sum. The share of their minutes that is found again nearer than 5 km corrects each season of each place, with the error of this share. The limits are still outside
 
-**If the map were right,** how often would these rules say that it does not fit? In 200 made-up seas for each comparison, twice, whales were added to the recordings that nobody had heard until the ratio was that of the map, singly or six recordings in a row, and the lot was drawn from them. Not once in 1,600 (without the last condition, which needs the recordings).
+In each of these "outside" means: on the side on which the count itself is. If one of them cannot be looked at, because something is missing, the comparison is not judged at all.
+
+**If the map were right,** how often would these rules say that it does not fit? In 500 made-up seas for each comparison, twice, whales were added to the recordings that nobody had heard until the ratio was that of the map, singly or six recordings in a row. Then the lot was drawn from them as it was. Not once in 4,000 (all rules but the last, which needs the recordings).
 
 The absolute numbers stand beside, without a verdict.
 
@@ -73,3 +75,11 @@ An adviser (GPT-6.3 Astra) read the first version ([a7e16beb56](https://github.c
 - **"Years" were stays of a recorder.** Now they are calendar years, and two places are compared on common days
 - **"At most 1/*a* times as many" was too much.** Whales that never click cannot be counted. The sentence is gone
 - **The test with planted clicks did not test distances.** Now whole recordings are added up
+
+A second reading of the program at 19:15 UTC, with small made-up tables, found that it did not do all that the plan said. Repaired, and the tables are now its test ([test_count.py](test_count.py)):
+
+- **The gamma distribution was only added** to what a lot had found, for *k* = 0. Now it takes the place of *k*
+- **Missed whales were put right with the mean of two seasons.** Now each season by itself. A whale found on two tracks at once counted twice, now once
+- **Each year was held against the map of all years together.** Now against the map of its own months
+- **A check that could not be made counted as passed.** Now there is no verdict without it
+- **The made-up seas always gave the lot one hit for a run of whales.** Now the lot is drawn from them
