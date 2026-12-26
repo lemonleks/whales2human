@@ -4,8 +4,8 @@
   python3 known.py moved KNOWN.pkl                                 numbers at moved times only
   python3 known.py real KNOWN.pkl                                  the real times, once
 
-KNOWN.csv has the 186 rows of results/blake.csv of #3170 with the times of their clicks. 111 show pulses of their own, 15 stand beside such a row. These count as codas here if a sperm whale was followed
-within two hours, as @crimeacs asked there. Listeners, moves, pause, pace and their limits are those of listeners.py, unchanged. A bout begins with a coda if none of the 186 came in the 30 s before it."""
+KNOWN.csv is known.csv, the 186 rows of results/blake.csv of #3170 with the times of their clicks, or the longer blake-codas.csv. Rows with pulses of their own (111 of the 186) or beside such a row (15)
+count as codas here if a sperm whale was followed within two hours, as @crimeacs asked there. Listeners, moves, pause, pace and their limits are those of listeners.py, unchanged. A bout begins with a coda if none of the rows came in the 30 s before it."""
 
 import collections
 import csv
