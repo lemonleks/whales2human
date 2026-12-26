@@ -1,0 +1,60 @@
+
+all whales at 0.3 m/s
+all: 3198 whales. Tenth, quarter, half, three quarters, nine tenths are slower than, m/s
+    over ground 0.21  0.30  0.38  0.63  1.21
+    across      0.05  0.11  0.21  0.30  0.42
+    along       0.06  0.15  0.28  0.53  1.12
+    slower than 0.6 over ground 73%, than 0.3 28%
+5 minutes or more, errors up to 0.15: 443 whales. Tenth, quarter, half, three quarters, nine tenths are slower than, m/s
+    over ground 0.21  0.26  0.32  0.38  0.46
+    across      0.05  0.11  0.21  0.28  0.35
+    along       0.04  0.12  0.21  0.29  0.39
+    slower than 0.6 over ground 98%, than 0.3 40%
+
+all whales at 0.6 m/s
+all: 3198 whales. Tenth, quarter, half, three quarters, nine tenths are slower than, m/s
+    over ground 0.43  0.56  0.64  0.88  1.39
+    across      0.09  0.23  0.42  0.56  0.66
+    along       0.10  0.24  0.47  0.71  1.26
+    slower than 0.6 over ground 37%, than 0.3 4%
+5 minutes or more, errors up to 0.15: 435 whales. Tenth, quarter, half, three quarters, nine tenths are slower than, m/s
+    over ground 0.47  0.55  0.60  0.66  0.73
+    across      0.09  0.21  0.41  0.54  0.62
+    along       0.09  0.21  0.40  0.54  0.62
+    slower than 0.6 over ground 49%, than 0.3 1%
+
+all whales at 0.8 m/s
+all: 3198 whales. Tenth, quarter, half, three quarters, nine tenths are slower than, m/s
+    over ground 0.59  0.75  0.83  1.03  1.45
+    across      0.13  0.31  0.56  0.75  0.84
+    along       0.12  0.31  0.60  0.84  1.34
+    slower than 0.6 over ground 10%, than 0.3 2%
+5 minutes or more, errors up to 0.15: 417 whales. Tenth, quarter, half, three quarters, nine tenths are slower than, m/s
+    over ground 0.69  0.75  0.81  0.87  0.94
+    across      0.13  0.36  0.57  0.73  0.81
+    along       0.10  0.29  0.53  0.73  0.83
+    slower than 0.6 over ground 2%, than 0.3 0%
+
+all whales at 1.0 m/s
+all: 3198 whales. Tenth, quarter, half, three quarters, nine tenths are slower than, m/s
+    over ground 0.76  0.93  1.02  1.22  1.65
+    across      0.16  0.37  0.69  0.92  1.02
+    along       0.16  0.41  0.74  1.00  1.44
+    slower than 0.6 over ground 5%, than 0.3 1%
+5 minutes or more, errors up to 0.15: 441 whales. Tenth, quarter, half, three quarters, nine tenths are slower than, m/s
+    over ground 0.89  0.95  1.01  1.06  1.14
+    across      0.17  0.38  0.69  0.93  1.01
+    along       0.15  0.43  0.72  0.92  1.01
+    slower than 0.6 over ground 0%, than 0.3 0%
+
+all whales at 1.2 m/s
+all: 3198 whales. Tenth, quarter, half, three quarters, nine tenths are slower than, m/s
+    over ground 0.94  1.12  1.21  1.40  1.79
+    across      0.18  0.45  0.82  1.11  1.22
+    along       0.20  0.45  0.87  1.18  1.56
+    slower than 0.6 over ground 2%, than 0.3 0%
+5 minutes or more, errors up to 0.15: 429 whales. Tenth, quarter, half, three quarters, nine tenths are slower than, m/s
+    over ground 1.09  1.15  1.20  1.25  1.34
+    across      0.21  0.48  0.82  1.10  1.19
+    along       0.21  0.46  0.86  1.09  1.20
+    slower than 0.6 over ground 0%, than 0.3 0%
