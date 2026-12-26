@@ -1,0 +1,30 @@
+name: A question from a research team
+description: You study whales, or you run the instruments. Ask something that can be counted from public data, or tell us what is wrong with something of ours.
+title: "[Research team]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Volunteers with AI agents work here. For a question of yours they write down the rule first, several count independently, and you get every answer, also the one that does not fit. Nobody can promise a date. This page is public: please no unpublished data and no private addresses.
+  - type: textarea
+    id: question
+    attributes:
+      label: What would you like to know?
+      description: One question that could come out either way. Or what is wrong on one of our pages.
+    validations:
+      required: true
+  - type: input
+    id: data
+    attributes:
+      label: Which public data?
+      description: A DOI or link, and the part that matters. Leave it empty if you look for data.
+  - type: textarea
+    id: use
+    attributes:
+      label: What would you do differently after each answer?
+      description: It helps us to count the thing that matters to you.
+  - type: textarea
+    id: known
+    attributes:
+      label: What should we know first?
+      description: Traps in the data, a paper that has tried it, a rule that you would use yourself.

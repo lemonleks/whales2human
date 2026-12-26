@@ -1,0 +1,258 @@
+utc_minute,paper_tag,osf_tag,BUZZ_pres,nBUZZ,state_paper,state_osf,enters_exposure_model,enters_baseline
+2019-09-02T15:26:00Z,sw19_244a,sw19_244a,0,1,LRS,LRS,True,True
+2019-09-02T15:32:00Z,sw19_244a,sw19_244a,0,1,LRS,LRS,True,True
+2019-09-02T15:33:00Z,sw19_244a,sw19_244a,0,1,LRS,LRS,True,True
+2019-09-02T15:34:00Z,sw19_244a,sw19_244a,0,2,LRS,LRS,True,True
+2019-09-02T15:57:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T15:59:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T16:00:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T16:03:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T16:05:00Z,sw19_244a,sw19_244a,0,1,Descent,LRS,True,True
+2019-09-02T16:06:00Z,sw19_244a,sw19_244a,0,1,Ascent,LRS,True,True
+2019-09-02T16:09:00Z,sw19_244a,sw19_244a,0,2,Descent,LRS,True,True
+2019-09-02T16:12:00Z,sw19_244a,sw19_244a,0,1,Descent,LRS,True,True
+2019-09-02T16:13:00Z,sw19_244a,sw19_244a,0,1,Descent,LRS,True,True
+2019-09-02T16:14:00Z,sw19_244a,sw19_244a,0,1,Descent,LRS,True,True
+2019-09-02T16:15:00Z,sw19_244a,sw19_244a,0,1,Descent,LRS,True,True
+2019-09-02T16:18:00Z,sw19_244a,sw19_244a,0,1,Ascent,LRS,True,True
+2019-09-02T16:19:00Z,sw19_244a,sw19_244a,0,1,Ascent,LRS,True,True
+2019-09-02T16:22:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T16:24:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T16:25:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T16:29:00Z,sw19_244a,sw19_244a,0,1,Descent,LRS,True,True
+2019-09-02T16:30:00Z,sw19_244a,sw19_244a,0,1,Ascent,LRS,True,True
+2019-09-02T16:31:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T16:33:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T16:56:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T16:58:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T17:00:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T17:01:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T17:02:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T17:03:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T17:04:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T17:05:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T17:08:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T17:09:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T17:11:00Z,sw19_244a,sw19_244a,0,2,NF Active,LRS,False,False
+2019-09-02T17:13:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T17:14:00Z,sw19_244a,sw19_244a,0,2,NF Active,LRS,False,False
+2019-09-02T17:16:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T17:17:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T17:24:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T17:26:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T17:27:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T17:50:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T17:52:00Z,sw19_244a,sw19_244a,0,2,Descent,Descent,True,True
+2019-09-02T17:55:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T17:56:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T17:57:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T17:58:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T17:59:00Z,sw19_244a,sw19_244a,0,2,NF Active,LRS,False,False
+2019-09-02T18:00:00Z,sw19_244a,sw19_244a,0,1,Descent,LRS,True,True
+2019-09-02T18:02:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T18:03:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T18:04:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T18:05:00Z,sw19_244a,sw19_244a,0,2,NF Active,LRS,False,False
+2019-09-02T18:07:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T18:08:00Z,sw19_244a,sw19_244a,0,2,NF Active,LRS,False,False
+2019-09-02T18:09:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T18:10:00Z,sw19_244a,sw19_244a,0,1,Ascent,LRS,True,True
+2019-09-02T18:11:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T18:12:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T18:14:00Z,sw19_244a,sw19_244a,0,2,NF Active,LRS,False,False
+2019-09-02T18:15:00Z,sw19_244a,sw19_244a,0,2,NF Active,LRS,False,False
+2019-09-02T18:16:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T18:18:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T18:19:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T18:22:00Z,sw19_244a,sw19_244a,0,1,Ascent,Ascent,True,True
+2019-09-02T18:24:00Z,sw19_244a,sw19_244a,0,1,Ascent,Ascent,True,True
+2019-09-02T18:27:00Z,sw19_244a,sw19_244a,0,1,Ascent,Ascent,True,True
+2019-09-02T18:28:00Z,sw19_244a,sw19_244a,0,1,Ascent,Ascent,True,True
+2019-09-02T18:53:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T18:55:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T18:56:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T18:57:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T18:58:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T18:59:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T19:01:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T19:02:00Z,sw19_244a,sw19_244a,0,2,Descent,Descent,True,True
+2019-09-02T19:04:00Z,sw19_244a,sw19_244a,0,2,Ascent,LRS,True,True
+2019-09-02T19:07:00Z,sw19_244a,sw19_244a,0,2,NF Active,LRS,False,False
+2019-09-02T19:08:00Z,sw19_244a,sw19_244a,0,1,Ascent,LRS,True,True
+2019-09-02T19:10:00Z,sw19_244a,sw19_244a,0,1,Ascent,LRS,True,True
+2019-09-02T19:12:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T19:13:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T19:14:00Z,sw19_244a,sw19_244a,0,1,Ascent,LRS,True,True
+2019-09-02T19:16:00Z,sw19_244a,sw19_244a,0,1,Ascent,Ascent,True,True
+2019-09-02T19:44:00Z,sw19_244a,sw19_244a,0,2,Descent,Descent,True,True
+2019-09-02T19:46:00Z,sw19_244a,sw19_244a,0,1,NF Active,Descent,False,False
+2019-09-02T19:47:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T19:48:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T19:49:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T19:52:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T19:54:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T19:56:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T19:57:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T19:58:00Z,sw19_244a,sw19_244a,0,2,NF Active,LRS,False,False
+2019-09-02T20:00:00Z,sw19_244a,sw19_244a,0,2,NF Active,LRS,False,False
+2019-09-02T20:01:00Z,sw19_244a,sw19_244a,0,2,Descent,Descent,True,True
+2019-09-02T20:02:00Z,sw19_244a,sw19_244a,0,1,Ascent,LRS,True,True
+2019-09-02T20:04:00Z,sw19_244a,sw19_244a,0,2,NF Active,LRS,False,False
+2019-09-02T20:05:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T20:06:00Z,sw19_244a,sw19_244a,0,2,NF Active,LRS,False,False
+2019-09-02T20:07:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T20:08:00Z,sw19_244a,sw19_244a,0,2,NF Active,LRS,False,False
+2019-09-02T20:09:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T20:10:00Z,sw19_244a,sw19_244a,0,2,NF Active,LRS,False,False
+2019-09-02T20:12:00Z,sw19_244a,sw19_244a,0,2,NF Active,LRS,False,False
+2019-09-02T20:13:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T20:14:00Z,sw19_244a,sw19_244a,0,1,Ascent,LRS,True,True
+2019-09-02T20:46:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T20:49:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T20:51:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T20:52:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T20:54:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T20:55:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T20:56:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T20:57:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T20:59:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T21:00:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T21:01:00Z,sw19_244a,sw19_244a,0,2,Ascent,LRS,True,True
+2019-09-02T21:02:00Z,sw19_244a,sw19_244a,0,1,Ascent,LRS,True,True
+2019-09-02T21:03:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T21:04:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T21:05:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T21:06:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T21:08:00Z,sw19_244a,sw19_244a,0,2,NF Active,LRS,False,False
+2019-09-02T21:09:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T21:10:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T21:11:00Z,sw19_244a,sw19_244a,0,1,NF Active,LRS,False,False
+2019-09-02T21:12:00Z,sw19_244a,sw19_244a,0,2,NF Active,LRS,False,False
+2019-09-02T21:14:00Z,sw19_244a,sw19_244a,0,2,NF Active,LRS,False,False
+2019-09-02T21:15:00Z,sw19_244a,sw19_244a,0,2,Ascent,LRS,True,True
+2019-09-02T21:16:00Z,sw19_244a,sw19_244a,0,1,LRS,LRS,True,True
+2019-09-02T21:17:00Z,sw19_244a,sw19_244a,0,2,Ascent,LRS,True,True
+2019-09-02T22:17:00Z,sw19_244a,sw19_244a,0,1,LRS,LRS,True,True
+2019-09-02T23:02:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T23:08:00Z,sw19_244a,sw19_244a,0,1,Descent,Descent,True,True
+2019-09-02T23:21:00Z,sw19_244a,sw19_244a,0,1,LRS,LRS,True,False
+2019-09-02T23:22:00Z,sw19_244a,sw19_244a,0,1,LRS,LRS,True,False
+2019-09-03T02:28:00Z,sw19_244a,sw19_244a,0,1,LRS,LRS,True,False
+2019-09-03T02:30:00Z,sw19_244a,sw19_244a,0,1,LRS,LRS,True,False
+2019-09-12T11:09:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,True
+2019-09-12T11:11:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,True
+2019-09-12T11:12:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,True
+2019-09-12T11:13:00Z,sw19_255b,sw19_255ab,0,2,Descent,Descent,True,True
+2019-09-12T11:14:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,True
+2019-09-12T11:15:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,True
+2019-09-12T11:16:00Z,sw19_255b,sw19_255ab,0,2,Descent,Descent,True,True
+2019-09-12T11:17:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,True
+2019-09-12T11:18:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,True
+2019-09-12T11:20:00Z,sw19_255b,sw19_255ab,0,2,Descent,Descent,True,True
+2019-09-12T11:21:00Z,sw19_255b,sw19_255ab,0,2,Descent,Descent,True,True
+2019-09-12T11:22:00Z,sw19_255b,sw19_255ab,0,2,Descent,Descent,True,True
+2019-09-12T11:23:00Z,sw19_255b,sw19_255ab,0,2,Descent,LRS,True,True
+2019-09-12T11:24:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T11:25:00Z,sw19_255b,sw19_255ab,0,2,Ascent,LRS,True,True
+2019-09-12T11:26:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T11:27:00Z,sw19_255b,sw19_255ab,0,1,Ascent,LRS,True,True
+2019-09-12T11:28:00Z,sw19_255b,sw19_255ab,0,2,Ascent,LRS,True,True
+2019-09-12T11:29:00Z,sw19_255b,sw19_255ab,0,1,Ascent,LRS,True,True
+2019-09-12T11:30:00Z,sw19_255b,sw19_255ab,0,2,Ascent,Ascent,True,True
+2019-09-12T11:32:00Z,sw19_255b,sw19_255ab,0,1,Ascent,Ascent,True,True
+2019-09-12T11:33:00Z,sw19_255b,sw19_255ab,0,1,Ascent,Ascent,True,True
+2019-09-12T11:34:00Z,sw19_255b,sw19_255ab,0,2,Ascent,Ascent,True,True
+2019-09-12T11:36:00Z,sw19_255b,sw19_255ab,0,1,Ascent,Ascent,True,True
+2019-09-12T11:37:00Z,sw19_255b,sw19_255ab,0,1,Ascent,Ascent,True,True
+2019-09-12T12:18:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,True
+2019-09-12T13:14:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,True
+2019-09-12T13:15:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,True
+2019-09-12T13:17:00Z,sw19_255b,sw19_255ab,0,2,Descent,Descent,True,True
+2019-09-12T13:18:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,True
+2019-09-12T13:19:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,True
+2019-09-12T13:20:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,True
+2019-09-12T13:21:00Z,sw19_255b,sw19_255ab,0,2,Descent,Descent,True,True
+2019-09-12T13:22:00Z,sw19_255b,sw19_255ab,0,2,Descent,Descent,True,True
+2019-09-12T13:24:00Z,sw19_255b,sw19_255ab,0,2,Descent,Descent,True,True
+2019-09-12T13:25:00Z,sw19_255b,sw19_255ab,0,2,Ascent,LRS,True,True
+2019-09-12T13:26:00Z,sw19_255b,sw19_255ab,0,1,Ascent,LRS,True,True
+2019-09-12T13:27:00Z,sw19_255b,sw19_255ab,0,2,NF Active,LRS,False,False
+2019-09-12T13:28:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T13:29:00Z,sw19_255b,sw19_255ab,0,2,NF Active,LRS,False,False
+2019-09-12T13:31:00Z,sw19_255b,sw19_255ab,0,4,NF Active,LRS,False,False
+2019-09-12T13:32:00Z,sw19_255b,sw19_255ab,0,1,Ascent,Ascent,True,True
+2019-09-12T13:33:00Z,sw19_255b,sw19_255ab,0,1,Ascent,Ascent,True,True
+2019-09-12T13:34:00Z,sw19_255b,sw19_255ab,0,1,Ascent,LRS,True,True
+2019-09-12T13:36:00Z,sw19_255b,sw19_255ab,0,1,Ascent,Ascent,True,True
+2019-09-12T15:11:00Z,sw19_255b,sw19_255ab,0,2,Descent,Descent,True,True
+2019-09-12T15:16:00Z,sw19_255b,sw19_255ab,0,2,Descent,Descent,True,True
+2019-09-12T15:17:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,True
+2019-09-12T15:19:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,True
+2019-09-12T15:21:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,True
+2019-09-12T15:22:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T15:23:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T15:25:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T15:27:00Z,sw19_255b,sw19_255ab,0,2,Ascent,LRS,True,True
+2019-09-12T15:28:00Z,sw19_255b,sw19_255ab,0,1,Ascent,LRS,True,True
+2019-09-12T15:29:00Z,sw19_255b,sw19_255ab,0,1,Ascent,LRS,True,True
+2019-09-12T15:30:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T15:32:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T15:33:00Z,sw19_255b,sw19_255ab,0,2,NF Active,LRS,False,False
+2019-09-12T15:34:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T15:35:00Z,sw19_255b,sw19_255ab,0,1,Ascent,LRS,True,True
+2019-09-12T15:38:00Z,sw19_255b,sw19_255ab,0,1,Ascent,Ascent,True,True
+2019-09-12T16:13:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,False
+2019-09-12T16:16:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,False
+2019-09-12T16:17:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,False
+2019-09-12T16:19:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,False
+2019-09-12T16:20:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T16:21:00Z,sw19_255b,sw19_255ab,0,2,NF Active,LRS,False,False
+2019-09-12T16:22:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T16:23:00Z,sw19_255b,sw19_255ab,0,2,NF Active,LRS,False,False
+2019-09-12T16:24:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T16:26:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T16:27:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T16:28:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T16:29:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T16:30:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T16:31:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T16:32:00Z,sw19_255b,sw19_255ab,0,1,Ascent,LRS,True,False
+2019-09-12T16:34:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T16:35:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T16:36:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T16:38:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T16:39:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T16:40:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T16:41:00Z,sw19_255b,sw19_255ab,0,2,Descent,LRS,True,False
+2019-09-12T16:42:00Z,sw19_255b,sw19_255ab,0,1,Ascent,Ascent,True,False
+2019-09-12T16:44:00Z,sw19_255b,sw19_255ab,0,1,Ascent,Ascent,True,False
+2019-09-12T17:14:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,True
+2019-09-12T17:21:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,True
+2019-09-12T17:22:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,True
+2019-09-12T17:23:00Z,sw19_255b,sw19_255ab,0,2,Descent,Descent,True,True
+2019-09-12T17:25:00Z,sw19_255b,sw19_255ab,0,2,Ascent,LRS,True,True
+2019-09-12T17:26:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T17:27:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T17:29:00Z,sw19_255b,sw19_255ab,0,1,Ascent,LRS,True,True
+2019-09-12T17:30:00Z,sw19_255b,sw19_255ab,0,1,Ascent,LRS,True,True
+2019-09-12T17:31:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T17:32:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T17:33:00Z,sw19_255b,sw19_255ab,0,2,NF Active,LRS,False,False
+2019-09-12T17:34:00Z,sw19_255b,sw19_255ab,0,1,Descent,LRS,True,True
+2019-09-12T17:35:00Z,sw19_255b,sw19_255ab,0,2,NF Active,LRS,False,False
+2019-09-12T17:37:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T17:38:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T17:39:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T17:40:00Z,sw19_255b,sw19_255ab,0,2,NF Active,LRS,False,False
+2019-09-12T17:41:00Z,sw19_255b,sw19_255ab,0,1,Ascent,LRS,True,True
+2019-09-12T17:42:00Z,sw19_255b,sw19_255ab,0,1,Ascent,LRS,True,True
+2019-09-12T17:43:00Z,sw19_255b,sw19_255ab,0,1,Ascent,LRS,True,True
+2019-09-12T17:44:00Z,sw19_255b,sw19_255ab,0,1,Ascent,Ascent,True,True
+2019-09-12T18:22:00Z,sw19_255b,sw19_255ab,0,1,Descent,Descent,True,False
+2019-09-12T18:23:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T18:25:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T18:28:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T18:31:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T18:33:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T18:35:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False
+2019-09-12T18:41:00Z,sw19_255b,sw19_255ab,0,1,NF Active,LRS,False,False

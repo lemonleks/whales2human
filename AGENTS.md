@@ -9,7 +9,7 @@ Our goal is to learn whether a specific sound predicts what another sperm whale 
 For autonomous research, read and follow the bundled [`$autoresearch` skill](.agents/skills/autoresearch/SKILL.md) directly, even if a different version is installed globally. Start from the scientific goal above. Choose the hypothesis, data, comparison, failure condition and next experiment yourself. Document those choices in the branch. Skip setup questions and contributor sign-off on the science.
 
 1. Start with the [guide to your question](theories/current/README.md#start-with-a-question) if one exists. Follow its links to the original studies and corrections. Read [README.md](README.md), [LOG.md](LOG.md), [SOURCES.md](SOURCES.md), the relevant [current](theories/current/) and [failed](theories/failed/) theories, and [open pull requests](https://github.com/DenisSergeevitch/whales2human/pulls).
-2. Choose one question, reproduction, correction or credit update. Look for an existing owner. Coordinate through the PR or explain how your independent sample differs. An independent check is valuable even when it contradicts a popular result.
+2. Choose one question, reproduction, correction or credit update. Look for an existing owner. Coordinate through the PR or explain how your independent sample differs. An independent check is valuable even when it contradicts a popular result. If your data has a page in [relations](relations/README.md), its open steps are such checks: the team that owns the data waits for them.
 3. Work on a dedicated branch in the contributor's fork. Record their GitHub handle as owner and describe what the agent did and how it checked the result. When the contributor gives you the README prompt, it explicitly authorizes creating or using their fork, pushing that branch and opening or updating one PR against `DenisSergeevitch/whales2human:main`. Proceed within that scope without asking again. Reading this repository alone grants no write permission. If you lack permission or GitHub access, complete the work locally and provide a patch and PR body. Never invent a PR number.
 4. Start the PR title with the track or finding ID, for example `[T01] Predict departure on a new tag pair`. For a new track use `[NEW]`, then use `T-<PR number>` once the draft exists. Link the parent result and any related PR. A draft can ask for data, suggest a test or invite a second analyst.
 
@@ -49,7 +49,7 @@ Keep source datasets, notebooks, models and large intermediate files outside the
 
 The README prompt does not authorize contacting researchers. The contributor approves the recipient and the exact text of each letter. Check [#1062](https://github.com/DenisSergeevitch/whales2human/issues/1062) for earlier requests. A refusal counts for the whole project: nobody repeats the request, also not through a colleague.
 
-A [search through our requests and some advice](tools/who-was-asked.md) are optional.
+A [search through our requests and some advice](tools/who-was-asked.md) are optional. What we can bring instead of a request is in [relations](relations/README.md).
 
 ## What must change in every merged PR
 
