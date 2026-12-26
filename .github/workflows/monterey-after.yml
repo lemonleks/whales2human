@@ -1,0 +1,123 @@
+name: Monterey, after the score
+# What was left of https://github.com/lemonleks/whales2human/actions/runs/51912853854. The score of T-2734 ran there once and stands.
+# That run then stopped at a control: the open months are not digit for digit those of 24 December 2026, because the scan of all days uses the detector in full precision
+# and counts a laid whale only by its own clicks. Here: the score from the tables, the sample from the sound, and the pictures. Question 2 is no yes, so its check falls away.
+on:
+  push:
+    paths: [".github/workflows/monterey-after.yml"]
+permissions:
+  contents: read
+  actions: read
+env:
+  GH_TOKEN: ${{ github.token }}
+defaults:
+  run:
+    shell: bash
+    working-directory: experiments/killer-whales-monterey
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with: &folders
+          persist-credentials: false
+          sparse-checkout: |
+            experiments/killer-whales-monterey
+            experiments/monterey-accuracy-reserved.csv
+            experiments/air-gun-pause
+            experiments/air-gun-beat
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install -q numpy==2.5.5 scipy==1.18.1
+      - name: All lines of the scan
+        run: |
+          for i in 1 2 3 4 5; do rm -rf lines; gh run download 51660303246 -R ${{ github.repository }} -D lines && break; sleep 60; done
+          find lines -name '*.gz' | sort -V | xargs sha256sum > lines.sha256; wc -l lines.sha256
+          python silence.py pack lines days-test.txt test.npz
+          python silence.py pack lines days-development.txt development.npz
+          sha256sum test.npz development.npz
+      - name: The score of the run before, not computed again
+        run: |
+          mkdir before && gh run download 51912853854 -R ${{ github.repository }} -n score -D before
+          cmp lines.sha256 before/lines.sha256 && cmp test.npz before/test.npz && echo 'the same lines and the same minutes' || echo 'NOT the same lines or minutes'
+          cp before/score.txt before/second.txt .
+      - name: The open months again, from this scan
+        run: |
+          python tables.py write development.npz again
+          python tables.py again > again.txt
+          diff again.txt development.txt > again.diff || true
+          wc -l again.diff
+      - name: The score from the tables
+        run: |
+          python tables.py write test.npz minutes && ls -la minutes
+          python tables.py minutes > from-tables.txt
+          cmp from-tables.txt score.txt && echo 'the same as score.txt' || echo 'NOT the same as score.txt'
+      - name: The sample to be made again from the sound
+        run: python sample.py test.npz lines sample-test.jsonl.gz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: score
+          retention-days: 90
+          path: |
+            experiments/killer-whales-monterey/score.txt
+            experiments/killer-whales-monterey/second.txt
+            experiments/killer-whales-monterey/from-tables.txt
+            experiments/killer-whales-monterey/again.txt
+            experiments/killer-whales-monterey/again.diff
+            experiments/killer-whales-monterey/again
+            experiments/killer-whales-monterey/lines.sha256
+            experiments/killer-whales-monterey/test.npz
+            experiments/killer-whales-monterey/development.npz
+            experiments/killer-whales-monterey/minutes
+            experiments/killer-whales-monterey/sample-test.jsonl.gz
+
+  sound:
+    # The second program makes a sample again from the sound
+    needs: score
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: *folders
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - &detector
+        name: The detector, as in the guide
+        run: |
+          pip install -q torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu && pip install -q numpy==2.5.5 scipy==1.18.1 openvino==2026.5.1 onnx huggingface_hub
+          git clone -q https://github.com/duane-edgington/perch2-pytorch-port port && git -C port checkout -q 761abac5d
+          git clone -q https://github.com/mbari-org/perch-hoplite-orcas-MBNMS mbari && git -C mbari checkout -q 7b4359070 && cp mbari/models/orca_v10.pt mbari/
+          for i in 1 2 3 4 5 6; do python -W ignore port/extract_weights.py | tail -1 && test -s port/perch_weights/weights.npz && break; sleep 120; done
+          grep -v clicks_soldeg inputs.sha256 | sha256sum -c
+      - &result
+        uses: actions/download-artifact@v4
+        with: { name: score, path: experiments/killer-whales-monterey }
+      - run: python -W ignore second/scan.py port mbari/orca_v10.pt sample-test.jsonl.gz | tee sound.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: sound, retention-days: 90, path: experiments/killer-whales-monterey/sound.txt }
+
+  pictures:
+    # For the two blind readers. The key is stored apart from the pages
+    needs: score
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: *folders
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: |
+          pip install -q numpy==2.5.5 scipy==1.18.1 matplotlib==3.11.2
+          git clone -q https://github.com/mbari-org/perch-hoplite-orcas-MBNMS mbari && git -C mbari checkout -q 7b4359070
+          for i in 1 2 3 4 5; do rm -rf dev-lines; gh run download 51601701861 -R ${{ github.repository }} -D dev-lines && break; sleep 60; done
+      - *result
+      - run: |
+          python look.py draw test.npz dev-lines mbari/labels/labels_2018_04_orca_call.json pictures
+          mkdir key && mv pictures/key.csv key/ && cp look.txt pictures/
+      - uses: actions/upload-artifact@v4
+        with: { name: pictures, retention-days: 90, path: experiments/killer-whales-monterey/pictures }
+      - uses: actions/upload-artifact@v4
+        with: { name: key, retention-days: 90, path: experiments/killer-whales-monterey/key }
