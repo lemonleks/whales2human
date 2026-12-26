@@ -49,6 +49,7 @@ for name, distance, bearing in (("count", ["../final/distance.csv", "../final/di
     ask(f"{name}: each followed whale has a line in both tables", both.get("left_only", 0) + both.get("right_only", 0) == 0, both)
 
 whales = read("whales.csv.gz")
+whales = whales[whales.recorder.isin(sample.recorder)]  # the table also has a recorder that is not counted here
 per = whales[~noisy(whales.recorder, whales.recording)].groupby(["recorder", "recording"]).size()
 said = heard[~noisy(heard.recorder, heard.recording)].set_index(["recorder", "recording"]).whales
 both = pd.concat([said.rename("said"), per.rename("found")], axis=1).fillna(0)

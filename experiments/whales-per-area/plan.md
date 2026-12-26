@@ -108,4 +108,4 @@ A fourth reading at 21:55 UTC, again by the adviser and from the program alone. 
 - **The strongest week was left out at one place only,** and the map was still taken with its month. In a made-up sea with one week in September and one in November this gave "does not fit" for a count that lies inside the span of the map for November. Now the days go at both places and the map follows. The sea is one of the tests
 - **The reading that takes the noisy days as days without whales** had left them out all the same where two places are compared
 
-At 22:40 UTC, still before the count: the table of what the rules can see, and the word "true" is gone from the output about distances of whales that were mixed in, because their distance was estimated, too. Before the count [a program](complete.py) asks whether everything was heard.
+At 22:38 UTC, still before the count: the table of what the rules can see, and the word "true" is gone from the output about distances of whales that were mixed in, because their distance was estimated, too. Before the count [a program](complete.py) asks whether everything was heard.
