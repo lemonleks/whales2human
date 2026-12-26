@@ -72,6 +72,15 @@ class Count(unittest.TestCase):
         self.assertAlmostEqual(alone[2023][0], 3)
         self.assertAlmostEqual(alone[2023][1], want)
 
+    def test_a_week_is_left_out_at_both_places_and_on_the_map(self):
+        """One week in September and one in November, Jordan Basin with 7 and then 3 minutes of whales in each recording, 85 km inside with 8. Without September the count is 0.375. That is
+        outside the map of both months together (up to 0.15) and inside that of November (up to 1.06)"""
+        s = sea([(r, d, h, 1, "before", n) for first, jordan in (("2022-09-03", 7), ("2022-11-05", 3)) for d in days(first, 7) for h in range(24) for r, n in ((A, jordan), (B, 8))])
+        good = {(p, q): np.ones(count.DRAWS) for p in count.PLACES for q in count.SEASONS}
+        met = count.compare(s, self.map, self.rng, share=good, only=2)[0][-1]
+        self.assertTrue(met["outside the span of the map"])
+        self.assertFalse(met["without the strongest week"])
+
     def test_no_verdict_without_all_that_it_needs(self):
         s = sea([(r, d, 0, 1, "before", n) for r, n in ((A, 60), (B, 1)) for d in days("2022-06-05", 150)])
         by = lambda **k: count.verdict(count.compare(s.assign(**k.pop("change", {})), self.map, self.rng, only=2, **k)[0][-1])

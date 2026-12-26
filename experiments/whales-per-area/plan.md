@@ -1,6 +1,6 @@
 # Plan: how many sperm whales are there near three recorders of the Gulf of Maine, and does the map used for permits fit?
 
-@lemonleks with Claude Code (Opus 5.6). First version 26 December 2026, 18:30 UTC. Changed the same day at 19:10, 19:35 and 21:37 UTC, see [the end](#changed-before-anything-was-counted). At 21:37 UTC the first lot had been listened to (done at 20:28 UTC) and the second was running, and nobody had looked at what is in them.
+@lemonleks with Claude Code (Opus 5.6). First version 26 December 2026, 18:30 UTC. Changed the same day at 19:10, 19:35, 21:37 and 22:10 UTC, see [the end](#changed-before-anything-was-counted). At 21:37 UTC the first lot had been listened to (done at 20:28 UTC) and the second was running, and nobody had looked at what is in them.
 
 ## Question
 
@@ -45,7 +45,7 @@ The map is taken for the same months in the same shares. Its span goes from one 
 
 - **Limits.** Our 98.75% limits lie outside the whole span of the map (so all four together are right in 95%). Weeks are drawn again within each recorder, 4,000 times. A lot that found *k* recordings with near whales could as well have found another number: in each try one drawn from a gamma distribution of *k* + ½ takes its place. So a lot without a whale does not count as a sea without one. Draws without any bound stay in
 - **Each recorder** (1, 2) or **each calendar year** (3, 4) alone lies on the same side of what the map says for just its months, if it has an hour of near whales or more
-- **Without the strongest week** of the side that carries the difference the limits are still outside
+- **Without the strongest week** of the side that carries the difference the limits are still outside. The days of this week are left out at both places, and the map is taken for the months that are left
 - **Whales with clear pulses only,** as only sperm whales have them: still outside the span
 - **Two places** (3, 4): still outside if every distance is wrong by its whole limit against us. For two seasons at one place (1, 2) the same number is shown and has no vote, because an error of distance is much the same in both. If it is not outside, the first sentence of the result says that it leans on this
 - **Put right for whales that are missed.** [mixed.py](mixed.py) adds the sound of up to 40 real near whales of each recorder to drawn recordings of both seasons and lets all programs run on the sum. The share of their minutes that is found again nearer than 5 km corrects each season of each place, with the error of this share. The limits are still outside
@@ -91,3 +91,8 @@ A third reading at 21:25 UTC, by the same adviser, again from the program alone.
 - **Nine noisy days counted as days without whales.** `table.py` drops all tracks of them, and their time stayed in the count: 267 recordings that stand for 648, of which 504 lie between December and May. That would have made the winter 85 km inside too empty. Now the days are out on both sides, also of the comparison with another place and of the recordings to which whales are added. The reading with them is printed beside it
 - **Draws without a bound were thrown away.** If few of the added whales are found again, in some draws none is, and then nobody can say how many there are at most. With 4 of 40 this happens in 1.5% of draws, more than the 0.6% that the limits leave at one end. Now they stay
 - **The figure could not be drawn,** a slip in [figure.py](figure.py)
+
+A fourth reading at 21:55 UTC, again by the adviser and from the program alone. Repaired at 22:10 UTC:
+
+- **The strongest week was left out at one place only,** and the map was still taken with its month. In a made-up sea with one week in September and one in November this gave "does not fit" for a count that lies inside the span of the map for November. Now the days go at both places and the map follows. The sea is one of the tests
+- **The reading that takes the noisy days as days without whales** had left them out all the same where two places are compared

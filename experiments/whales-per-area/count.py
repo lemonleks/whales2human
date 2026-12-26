@@ -92,9 +92,10 @@ def table(folder, w, sample=HERE / "sample.csv.gz", noise_too=False):
     return s, int(lost.sum()), empty
 
 
-def together(s, a, b):
+def together(s, a, b, noise_too=False):
     """The days on which both places had a recorder on the floor that could tell"""
-    days = [set().union(*(set(pd.date_range(*STAY[r][1:])) - set(map(pd.Timestamp, NO_WHALE.get(r, ()))) for r, p in PLACE.items() if p == q)) for q in (a, b)]
+    out = {} if noise_too else NO_WHALE
+    days = [set().union(*(set(pd.date_range(*STAY[r][1:])) - set(map(pd.Timestamp, out.get(r, ()))) for r, p in PLACE.items() if p == q)) for q in (a, b)]
     return s[s.day.isin(days[0] & days[1])]
 
 
@@ -166,11 +167,16 @@ def ratio(x, y, kind="near"):
     return over(rate(x, kind), rate(y, kind)) if len(x) and len(y) else np.nan
 
 
-def strongest_out(x):
-    """Without the week that has most minutes of near whales"""
-    w = (x.near * x.weight).groupby([x.recorder, x.week]).sum()
-    r, k = w.idxmax()
-    return x[~((x.recorder == r) & (x.week == k))]
+def strongest(x):
+    """The days of the week that has most minutes of near whales"""
+    r, k = (x.near * x.weight).groupby([x.recorder, x.week]).sum().idxmax()
+    return x.day[(x.recorder == r) & (x.week == k)].unique()
+
+
+def map_ratio(x, y, m):
+    """What the map says for the months of x over those of y, and its span"""
+    a, b = on_map(x, m), on_map(y, m)
+    return a.density / b.density, (a.lower / b.upper, a.upper / b.lower)
 
 
 def compare(s, m, rng, share=None, only=None):
@@ -179,8 +185,7 @@ def compare(s, m, rng, share=None, only=None):
     for name, one, other, part in COMPARE if only is None else [COMPARE[only]]:
         d = s if part == "recorder" else together(s, one[0], other[0])
         x, y = rows(d, one), rows(d, other)
-        cx, cy = on_map(x, m), on_map(y, m)
-        ours, value, span = ratio(x, y), cx.density / cy.density, (cx.lower / cy.upper, cx.upper / cy.lower)
+        ours, (value, span) = ratio(x, y), map_ratio(x, y, m)
         side = np.sign(ours - value)
 
         def beyond(low, high, side=side, span=span):  # outside the span, and on the side on which the count is
@@ -196,12 +201,13 @@ def compare(s, m, rng, share=None, only=None):
             a, b = x[x[part] == k], y[y[part] == k]
             if minutes(a) + minutes(b) >= ENOUGH:
                 alone[k] = ratio(a, b), on_map(a, m).density / on_map(b, m).density  # the map for just these months
-        less = (x, strongest_out(y)) if side < 0 else (strongest_out(x), y)
+        gone = strongest(y if side < 0 else x)  # these days go at both places, and the map is taken for what is left
+        less = [q[~q.day.isin(gone)] for q in (x, y)]
         pulsed = ratio(x, y, "pulsed")
         met = {
             "outside the span of the map": beyond(low, high),
             "each alone on the same side": all(np.sign(v - c) == side for v, c in alone.values()) if alone else None,
-            "without the strongest week": beyond(*spread(*(draws(q, rng) for q in less))),
+            "without the strongest week": beyond(*spread(*(draws(q, rng) for q in less)), span=map_ratio(*less, m)[1]) if all(map(len, less)) else None,
             "with clear pulses only": beyond(pulsed, pulsed) if np.isfinite(pulsed) else None,
         }
         most = over(rate(x, "maybe"), rate(y, "surely")) if side < 0 else over(rate(x, "surely"), rate(y, "maybe"))
@@ -408,7 +414,7 @@ if __name__ == "__main__":
     z = table(folder, w, noise_too=True)[0]
     print(
         "  the nine noisy days taken as days without whales: "
-        + "; ".join(f"{ratio(rows(d, one), rows(d, other)):.3f}" for _, one, other, part in COMPARE for d in (z if part == "recorder" else together(z, one[0], other[0]),))
+        + "; ".join(f"{ratio(rows(d, one), rows(d, other)):.3f}" for _, one, other, part in COMPARE for d in (z if part == "recorder" else together(z, one[0], other[0], noise_too=True),))
     )
     edges = [0, 2000, 3000, 4000, 5000, 6000, 8000, 10000]
     k = w.merge(s[[*KEY, "weight", "place", "season", "noise"]], on=KEY)
