@@ -1,0 +1,2 @@
+  2022         north at  -141.8, 20 of 28 passages,  24 stretches, root mean square 0.81 degrees a minute
+  2023         north at  +123.0,  9 of 14 passages,  18 stretches, root mean square 0.61 degrees a minute
