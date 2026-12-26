@@ -45,7 +45,7 @@ These are signs, no proof. Each for the 939 ([output](checks.txt)):
 ## Before you use them
 
 - `sure` is `yes` if the limits lie less than a factor of two apart. For 725 whales nothing sets an upper limit
-- **Trust them to 2.5 km in Wilkinson Basin and to about 7 km elsewhere.** Seen after the score ([after.py](after.py), [output](after.txt)): in Wilkinson Basin 13 of 14 passes up to 2.5 km are within a factor of 1.1, and 6 of 16 farther away. From there on the first echo of a ship comes less than 20 ms after the first sound, and we use none that is so close. The deeper a recorder lies, the farther out this point: 6.7 to 7.8 km for the others. Up to it 40 of 42 passes fit, beyond it there was no ship. The lost echo is not the whole reason: the other recorders do without it, too, in 18 of 21
+- **Tested with ships to 2.5 km in Wilkinson Basin and to 4.6 km elsewhere.** Seen after the score ([after.py](after.py), [output](after.txt)): in Wilkinson Basin 13 of 14 passes up to 2.5 km, taken at the middle of a pass, are within a factor of 1.1, and 6 of 16 farther away. From there on the first echo of a ship comes less than 20 ms after the first sound, and we use none that is so close. The deeper a recorder lies, the farther out this point: 6.7 to 7.8 km for the others. There 40 of 42 passes fit, but the farthest is 4.6 km away in its middle and 5.9 km at its end. What happens beyond is not tested. The lost echo is not the whole reason: the other recorders do without it, too, in 18 of 21
 - 345 of the 939 are farther away than any ship of the test
 - **Late and steep alone** give a distance as well, whatever way an echo came. For 601 `sure` whales it is 1.08 times ours in the middle, half of them 0.91 to 1.25. Nearer than 2 km it is 1.20 times, from 10 to 14 km 0.87. These are the same echoes, so this shows how well the method agrees with itself, no more
 - How deep a whale is we do not give. Depth and distance are looked for together, and depth comes out badly
@@ -69,7 +69,7 @@ These are signs, no proof. Each for the 939 ([output](checks.txt)):
 | `ships.json.gz`, `recordings.json.gz` | 155 passes of 64 ships by AIS, without names. The 2,850 recordings with their files |
 | `north-2022/` | North of the recorder of 2022, 85 km inside |
 | `one_file.py` | One recording in, its whales out: `python3 one_file.py AEON4-504 AMAR504.20220227T000110Z.flac`. Half a minute, needs `soundfile` as well |
-| `their-ship/` | A blind test with AEON's own survey ship. It told us nothing, the ship is too quiet |
+| `their-ship/` | A blind test with AEON's own survey ship. It failed: at one recorder the ship was not recognised, at the other five minutes of weak sound gave a wrong north and distance |
 
 The recordings: 1,802 in which @abarsegov had followed a whale, 298 more that we had heard before, and at the entrance 250 for each of three deployments, drawn from those with a whale. In 2,540 our program follows one.
 

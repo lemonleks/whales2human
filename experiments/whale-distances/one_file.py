@@ -46,12 +46,12 @@ if __name__ == "__main__":
             if len(f.readlines()) < 2:
                 sys.exit("no whale is followed for three minutes")
         run("table.py", t / "whales.csv", t / "distance.csv", t / "bearings.csv")
-        trust = 4 * water.FLOOR[recorder] ** 2 / (1490 * 0.02)  # m, as in after.py
+        trust = min(4 * water.FLOOR[recorder] ** 2 / (1490 * 0.02), 5900)  # m, as in after.py, and the farthest ship of the test
         with open(t / "whales.csv") as f:
             for r in csv.DictReader(f):
                 far = f"{int(r['distance']) / 1000:.1f} km away" if r["distance"] else r["why"]
                 if r["distance"]:
                     far += f" ({int(r['low']) / 1000:.1f} to " + (f"{int(r['high']) / 1000:.1f}" if r["high"] else "no upper limit") + ")"
                 if r["distance"] and int(r["distance"]) > trust:
-                    far += f", beyond the {trust / 1000:.1f} km up to which ships fit (README.md)"
+                    far += f", farther than ships were tested ({trust / 1000:.1f} km, README.md)"
                 print(f"whale {r['whale']}: minutes {r['from']} to {r['to']}, {r['compass'] or '?'} degrees from true north, {far}, {r['clicks']} clicks")
