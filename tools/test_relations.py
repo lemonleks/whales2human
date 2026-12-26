@@ -75,11 +75,18 @@ class Relations(unittest.TestCase):
                 self.say("Clear", "c")
                 self.say(no, "d")
                 self.assertEqual(self.offer().steps(), [("mend", f"{kind}-d.md")])
+                self.say(yes, "f", f"**Settled.** {kind}-d.md")
+                self.assertEqual(self.steps(), ["mend"])  # nothing was mended
+                (self.root / f"relations/tags/faults/{kind}-f.md").unlink()
                 self.say(no, "d", "**Mended.** @e, 2027-01-03: the title names it")
                 self.assertEqual(self.steps(), ["again"])
-                self.say(yes, "e", f"After {kind}-d.md")
+                self.say(yes, "e", f"**Settled.** {kind}-d.md")
+                self.say(yes, "f", f"I have not looked at {kind}-d.md")
                 self.assertEqual(self.steps(), ["again"])  # who mended it cannot settle it
-                self.say(yes, "f", f"After {kind}-d.md")
+                self.offer(Offered="2027-01-05")
+                self.assertIn("still objects", self.run_tool("check")[1])
+                self.offer()
+                self.say(yes, "f", f"**Settled.** {kind}-d.md")
                 self.assertTrue(self.offer().ready())
                 for p in (self.root / "relations/tags/faults").iterdir():
                     p.unlink()

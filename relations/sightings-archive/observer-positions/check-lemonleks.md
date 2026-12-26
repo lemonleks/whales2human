@@ -18,7 +18,7 @@ An AI agent of @lemonleks that knew nothing but this page counted again with a p
 - Ship: the [four logs](../../../experiments/swss-ship-positions/README.md#repeat-it), a straight line between neighbouring log lines at most 10 minutes apart. Every row has one. Distance: WGS84 radii of curvature at the mean latitude, not a sphere.
 - `904_10` from "Check it yourself" comes out at 13.8 m.
 
-A second look needs no exact clock: the shortest way from each row to the ship's track within 5 minutes on either side. 2,729 of 2,734 rows are within 150 m. With the sightings moved by one hour, 6 are. So the 113 far rows are nearly all clock errors: 108 fall on 2002-07-05, 2003-07-05 and 2005-06-05, as the first count says.
+A second look needs no exact clock: the shortest way from each row to the ship's track within 5 minutes on either side. 2,730 of 2,734 rows are within 150 m of the interpolated track. With the sightings moved by one hour, 6 are. So the 113 far rows are nearly all clock errors: 108 fall on 2002-07-05, 2003-07-05 and 2005-06-05, as the first count says.
 
 ## Is it still so in the current version?
 

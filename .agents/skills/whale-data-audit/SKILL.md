@@ -10,7 +10,7 @@ license: MIT
 
 Start with the [source ledger](../../../SOURCES.md), [recording rules](../../../experiments/README.md#which-recordings-count), the log and active drafts. Record one row per view with source ID, public release and digest, annotation version, encounter, date, tag or channel, covered interval, exclusions, prior uses and split. Keep private joins outside the public tree. If rights are unclear, link to the original and publish only permitted results.
 
-Look each source up in the [list of known faults](../../../tools/known-faults.md) and write into the plan what you do about each one that touches your fields. `python3 -I tools/relations.py YOUR/plan.md` shows whether the team that owns the source could use a number that you count on the way. If so, add your count to this pull request, it is [one small file](../../../relations/README.md#take-a-step).
+Look each source up in the [list of known faults](../../../tools/known-faults.md) and write into the plan what you do about each one that touches your fields. `python3 -I tools/relations.py YOUR/plan.md` shows whether a number that you count on the way could help the team that owns the source. If so, add your count to this pull request, it is [one small file](../../../relations/README.md#take-a-step).
 
 Work from physical encounters to files. Equal bytes establish reuse. Different bytes can be another encoding, overlapping excerpt or another sensor. Compare offsets, clock drift, ordered inter-click intervals and waveform evidence where available. Use shifted offsets to check accidental matches. Flag plausible shared events conservatively before splitting. A signal used to establish a match cannot also serve as independent evidence of synchrony.
 

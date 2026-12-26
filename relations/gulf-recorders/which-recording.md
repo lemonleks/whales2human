@@ -20,7 +20,6 @@
 
 ## Small steps for others
 
-- [ ] 5 min: Count S7 and S9 names in the pair CSV by month. Return monthly counts and any filename that appears twice in one column.
 - [ ] 5 min: Compare the pair CSV with Table 2 in the [Rockhopper report](https://storage.googleapis.com/noaa-passive-bioacoustic/boem/audio/boem_ngomexpam/rockhopper/dep04_s9/docs/GOM%20PAM%202019%20MP_Rockhopper_Final%20Report_15Feb2021.pdf#page=13). Draft a note distinguishing the matched hours from the reported S9 effort.
 
 ## What is not sure

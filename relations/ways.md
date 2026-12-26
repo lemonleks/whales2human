@@ -10,7 +10,7 @@ Every date and rule was opened on 26 December 2026. Nobody is written to without
 | 2027-01-25 | [Acoustics ’27, Brussels](https://acousticalsociety.org/acoustics27/): abstracts. Nonmembers are welcome, [880 to 1,040 euros](https://acoustics27.com/index.php/registration-and_fees/) |
 | 2027-02-14 | [DCLDE, Ithaca](https://www.dclde.org/event-details), the meeting on finding and counting whales by sound: abstracts and workshops, open to anyone, speakers come in person |
 | 2027-02-19 | [All OSF projects become read-only](https://help.osf.io/article/759-details-of-osf-projects-transition). Until then owners can still put a corrected version or a note beside their file. Registrations are not concerned |
-| 2027-02-23 | [Recordings at Risk](https://grants.clir.org/recordings-at-risk/apply-for-an-award/): 10,000 to 60,000 dollars for US keepers of old tapes. Proof of use helps them |
+| 2027-02-23 | [Recordings at Risk](https://grants.clir.org/recordings-at-risk/apply-for-an-award/): 10,000 to 60,000 dollars for eligible cultural heritage organizations in the US, to have audio and video digitized by a vendor |
 | 2027-02-28 | [Bio-Logging Symposium, Seville](https://bls9sevilla.com/call-for-workshop-proposals/): workshops on animal tags, open to working groups |
 
 ## Where a correction is handled
@@ -29,19 +29,10 @@ Bring the DOI, the version, the file and rows, one way to repeat it, and what to
 | GitHub, Hugging Face | Issue or pull request | Public at once, final when merged |
 | Royal Society | [Editor-in-Chief](https://royalsociety.org/journals/ethics-policies/correcting-the-literature/) | A linked correction. Reports are acknowledged |
 | Journal of Experimental Biology | [Managing Editor](https://www.biologists.com/publishing-policies/) | A linked correction |
-| PLOS | [Publication ethics](https://journals.plos.org/plosone/s/corrections-expressions-of-concern-and-retractions) | A notice, also with a corrected supplement |
+| PLOS | [Authors to the journal, doubts about integrity to Publication Ethics](https://journals.plos.org/plosone/s/corrections-expressions-of-concern-and-retractions) | A notice, also with a corrected supplement |
 
 A corrected copy of your own gets its own DOI and names its source with [`IsDerivedFrom`](https://support.datacite.org/docs/connecting-to-works). It needs a license that allows it. Without one, share the program and not the table.
 
-## Programs that take functions from strangers
+## Programs that take additions
 
-Issues and pull requests of outsiders from 26 December 2024 to 26 December 2026, and how many got an answer by a person of the team.
-
-| Program | For | Answered | Median |
-| --- | --- | ---: | ---: |
-| [echopype](https://github.com/echostack-org/echopype) | echo sounders | 63 of 74 | 1.8 days |
-| [OpenSoundscape](https://github.com/kitzeslab/opensoundscape) | finding calls | 15 of 20 | 1.7 days |
-| [PAMGuard](https://github.com/PAMGuard/PAMGuard) | listening live, [plug-ins](https://www.pamguard.org/devplugins.html) | 37 of 71 | 7.6 days |
-| [Triton](https://github.com/MarineBioAcousticsRC/Triton) | long recordings | 7 of 19 | 70 days |
-| [PAMpal](https://github.com/TaikiSan21/PAMpal) | clicks and whistles in R | 2 of 2 | 48 days |
-| [tagtools](https://github.com/animaltags/tagtools_r) | tags on animals in R | 1 of 3 | 2.1 hours |
+[tagtools](https://github.com/animaltags/tagtools_r) (tags on animals, in R), [PAMGuard](https://www.pamguard.org/devplugins.html) (listening live, plug-ins), [PAMpal](https://github.com/TaikiSan21/PAMpal) (clicks and whistles, in R), [Triton](https://github.com/MarineBioAcousticsRC/Triton) (long recordings, in MATLAB), [OpenSoundscape](https://github.com/kitzeslab/opensoundscape) (finding calls, in Python), [echopype](https://github.com/echostack-org/echopype) (echo sounders, in Python). A function in a program that a team uses anyway needs no letter.

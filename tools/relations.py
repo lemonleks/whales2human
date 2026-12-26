@@ -23,7 +23,7 @@ LINES = ("Data", "For", "They say", "You can now", "Look here first", "Check it 
 STEPS = {  # step: (minutes with an agent, what to do)
     "read": (2, "Start with 'cold PAGE', it shows only what the team would see first. Add OFFER/read-YOU.md: what is it, what would you do with it, where did you get stuck?"),
     "check": (5, "Count the key number again in a way of your own, and look whether the current version of their data still has it. Add OFFER/check-YOU.md."),
-    "again": (3, "Somebody objected and somebody has mended it. Read or check it anew, and name the file with the objection in yours, or it stays open: "),
+    "again": (3, "Somebody objected and somebody has mended it. Read or check it anew. If it is right now, add a line to your file that begins '**Settled.** ' and names the objection: "),
     "mend": (5, "Put right what somebody objects to, then add a line to their file that begins '**Mended.** @YOU, 2027-01-03:' and says what changed: "),
     "ask": (5, "Fill the line 'One question': a decision that only they can make, to be answered in one sentence. No request for data. Without a question nobody answers."),
     "way": (10, "Fill the line 'Way': how it reaches the team other than by a plain letter. Link the rule or habit by which somebody reacts."),
@@ -54,15 +54,18 @@ class Offer:
         self.line = {k.strip(): v.strip() for k, v in re.findall(r"^\|([^|\n]+)\|(.*)\|[ \t]*$", self.text, re.MULTILINE) if k.strip() in LINES}
         self.asked = "/whales2human/issues/" in self.line.get("They say", "")
         self.small = [(int(m), what) for m, what in SMALL.findall(self.text)]
-        self.files = {p.name: text(p) for p in sorted(path.with_suffix("").glob("*.md"))}
+        self.files = {p.name: text(p) for p in sorted(path.with_suffix("").glob("*.md")) if p.name.startswith(("check-", "read-"))}
         self.said = {name: m.groups() for name, t in self.files.items() if (m := VERDICT.match(t))}
         self.makers = {h.lower() for h in HANDLE.findall(self.line.get("Made by", ""))}
         self.made = max(DAY.findall(self.line.get("Made by", "")), default="")
         # nobody judges what he made or mended, and a verdict counts for the version that it saw
         hands = self.makers | {h.lower() for t in self.files.values() for h in MENDED.findall(t)}
         self.yes = {name: who.lower() for name, (word, who, day) in self.said.items() if word in ("Holds", "Clear") and day >= self.made and who.lower() not in hands}
-        # an objection stands until somebody else has looked again and names it
-        self.no = [n for n, (word, _, _) in self.said.items() if word not in ("Holds", "Clear") and not any(n in self.files[y] and n[:4] == y[:4] for y in self.yes)]
+        # an objection stands until it is mended and somebody else has looked again and settles it
+        self.no = [n for n, (word, _, _) in self.said.items() if word not in ("Holds", "Clear") and not self.settled(n)]
+
+    def settled(self, objection):
+        return MENDED.search(self.files[objection]) and any(re.search(rf"^\*\*Settled\.\*\* {re.escape(objection)}", self.files[y], re.MULTILINE) and y[:4] == objection[:4] for y in self.yes)
 
     def people(self, word):
         return {who for name, who in self.yes.items() if self.said[name][0] == word}
@@ -101,8 +104,8 @@ class Offer:
                 yield f"'Look here first' leads to {link}: who reads it cold needs a thing of its own"
         if self.makers and not self.made:
             yield "'Made by' has no date"
-        if self.line.get("Offered") and not (self.people("Holds") and self.people("Clear") - self.people("Holds")):
-            yield "offered, but not checked by a second and read cold by a third person"
+        if self.line.get("Offered") and (self.no or not (self.people("Holds") and self.people("Clear") - self.people("Holds"))):
+            yield "offered, but not checked by a second and read cold by a third person, or somebody still objects"
         if self.line.get("Came of it") and not self.line["Came of it"].startswith(CAME):
             yield f"'Came of it' begins with one of: {', '.join(CAME)}"
         for name in self.files:

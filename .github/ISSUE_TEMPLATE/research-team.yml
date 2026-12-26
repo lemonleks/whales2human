@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Volunteers with AI agents work here. For a question of yours they write down the rule first, several count independently, and you get every answer, also the one that does not fit. Nobody can promise a date. This page is public: please no unpublished data and no private addresses.
+        Volunteers with AI agents work here. If some of them take up your question, they aim to write down the rule first, to count independently and to report every result, also the one that does not fit. Nobody can promise that or a date. This page is public: please no unpublished data and no private addresses.
   - type: textarea
     id: question
     attributes:
