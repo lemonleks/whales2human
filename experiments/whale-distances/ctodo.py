@@ -71,7 +71,9 @@ if __name__ == "__main__":
     for recorder, (name, first, last) in HOLDS.items():
         f = folder / name
         if not f.exists():
-            subprocess.run(["curl", "-sSL", "--fail", "--retry", "3", "-o", str(f), URL + f.stem], check=True)  # figshare turns urllib away
+            subprocess.run(
+                ["curl", "-sSL", "--fail", "-o", str(f), URL + f.stem], check=True
+            )  # figshare turns urllib away. No --retry: with it some versions of curl hide a failure
         m, d = monthly(f, first, last, water.FLOOR[recorder], float(water.ROWS[recorder]["latitude"]))
         deep = f", {d.z[d.time.dt.strftime('%Y%m').between(first, last)].median():.1f} m deep by the pressure" if "z" in d else ", no pressure gauge"
         print(f"{recorder}: {len(m)} months, sound on the floor {m.c.min()} to {m.c.max()} m/s{deep}")
