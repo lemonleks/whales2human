@@ -1,0 +1,28 @@
+W0026 miss: nearest 57.1°
+W0105 miss: nearest 50.0°
+VAC2018-510 2019-03-08–2019-03-12: focal excess -0.0745, raw 0.0000; 15/16 shifts with a score
+VAC2018-510 2019-03-15–2019-03-20: focal not scored; 14/16 shifts with a score
+W0121 uninformative: nearest 37.7°
+W0147 uninformative: nearest 47.7°
+W0224 miss: nearest 91.4°
+W0277 miss: nearest 16.8°
+W0033 miss: nearest 89.3°
+W0135 miss: nearest 19.7°
+VAC2019-510 2020-05-13–2020-05-16: focal excess -0.0138, raw 0.0556; 5/16 shifts with a score
+Focal times: counted 4, uninformative 2, silent 61, unavailable 0
+0–5 km focal: heard 0/4 covered fix windows; 0 unavailable
+5–10 km focal: heard 0/4 covered fix windows; 0 unavailable
+10–20 km focal: heard 2/51 covered fix windows; 0 unavailable
+20–30 km focal: heard 7/51 covered fix windows; 0 unavailable
+>30 km focal: heard 0/0 covered fix windows; 0 unavailable
+Control times: counted 222, uninformative 6, silent 830, unavailable 14
+0–5 km control: heard 9/64 covered fix windows; 0 unavailable
+5–10 km control: heard 11/61 covered fix windows; 3 unavailable
+10–20 km control: heard 133/799 covered fix windows; 17 unavailable
+20–30 km control: heard 100/790 covered fix windows; 26 unavailable
+>30 km control: heard 0/0 covered fix windows; 0 unavailable
+All tracks: 2 visits; focal/shift excess -0.0441/-0.0023; p=0.67010 (96 assignments)
+All tracks: focal/shift raw 0.0278/0.0743; gain -0.0466; leave-one-visit-out gains -0.0069, -0.0862
+Clear pulses (descriptive): 2 visits; focal/shift excess -0.0441/0.0135; p=0.76316 (75 assignments)
+Clear pulses (descriptive): focal/shift raw 0.0278/0.0924; gain -0.0646; leave-one-visit-out gains -0.0226, -0.1067
+This test did not establish agreement.
