@@ -1,6 +1,6 @@
 # Plan: how many sperm whales are there near three recorders of the Gulf of Maine, and does the map used for permits fit?
 
-26 December 2026, 18:30 UTC, @lemonleks with Claude Code (Opus 5.6). Written while the drawn recordings were being listened to. About 1,500 of 11,896 were done, and nobody had looked at what is in them.
+@lemonleks with Claude Code (Opus 5.6). First version 26 December 2026, 18:30 UTC. Changed the same day at 19:10 UTC, see [the end](#changed-before-anything-was-counted). At that time about 5,000 of the drawn recordings had been listened to, and nobody had looked at what is in them.
 
 ## Question
 
@@ -16,43 +16,60 @@ The two halves of the year are those of [Nolan and others 2025](https://doi.org/
 
 ## Recordings
 
-Eight stays of three-dimensional recorders, 2022 to 2025, about 214,800 recordings of 5 or 9 minutes, three an hour ([draw.py](draw.py)).
+Eight stays of recorders with four hydrophones, 2022 to 2025, 214,776 recordings of 5 or 9 minutes, three an hour ([draw.py](draw.py)).
 
 - **Heard before:** 12,615, chosen because somebody had heard clicks near that hour, or for ships. They count as they are.
 - **Drawn:** one recording by lot in every six hours of every day from those that we had not heard, 11,896. Each stands for all others of its six hours.
+- **Drawn again:** from December to May one more in every six hours at the entrance and three more 85 km inside, 9,403 ([draw_more.py](draw_more.py)).
 
-So hours with and without clicks are in it with their true share. Programs: those of [whale-distances](../whale-distances/) at 8a664b59, unchanged. If some drawn recordings cannot be fetched, the rest of the lot stands for them.
+So hours with and without clicks are in it with their true share. Programs: those of [whale-distances](../whale-distances/) at 8a664b59, unchanged. If some recordings cannot be fetched, the rest of the lot stands for them.
 
 ## The count
 
-[count.py](count.py). A whale is a row of steady clicks from one direction that lasts three minutes or more. Its minutes nearer than 5 km, over all minutes recorded, over the area: that is the number of whales **that click and are followed** at any moment. All whales that are there are more. How many more, we measure: lone whales nearer than 4 km are looked for again 20, 40 and 60 minutes away, in 762 recordings of the hour before or after (`again.csv`). If they are followed again in a share *a* of them, there are at most 1/*a* times as many. That contains whales that are silent, that the program misses, and that swam away.
+[count.py](count.py). A whale is a row of steady clicks from one direction that lasts three minutes or more. Its minutes nearer than 5 km, over all minutes recorded, over the area: that is the number of whales **that click and are followed** at any moment. There are more whales than that. Some are silent, some are missed, and nobody can count here how many never click.
 
-Beside the best distance: the same count with the upper limit of each distance under 5 km (fewest whales) and with the lower limit (most).
+Lone whales nearer than 4 km are looked for again 20, 40 and 60 minutes away, in 762 recordings of the hour before or after (`again.csv`), and at the same place on other days. This tells how often a whale that clicked a moment ago is followed again. It is printed beside the count and corrects nothing.
 
 ## Four comparisons
 
-How many whales there are hangs on three things that we know only roughly: distances (the area goes with the square), silent whales, missed whales. In a ratio of two places or seasons they cancel, as long as they are the same in both. So the map is judged by ratios:
+How many whales there are hangs on three things that we know only roughly: distances (the area goes with the square), silent whales, missed whales. In a ratio of two seasons or places they cancel, as far as they are the same in both. So the map is judged by ratios:
 
 1. Entrance: December to May over June to November
 2. 85 km inside: the same
-3. Jordan Basin over 85 km inside, all year
-4. 85 km inside over the entrance, all year
+3. Jordan Basin over 85 km inside, on the days on which both had a recorder
+4. 85 km inside over the entrance, on the days on which both had one
 
-Limits: weeks drawn again within each recorder, 4,000 times, 98.75% each, so that all four together are right in 95%. The map is taken for the same months in the same shares. **"The map does not fit"** if its whole span (one lower limit over the other upper limit, and the reverse) lies outside ours, and every recorder (1, 2) or every year (3, 4) alone lies on the same side of the map's value. Otherwise: no contradiction shown. That is not the same as "it fits".
+The map is taken for the same months in the same shares. Its span goes from one lower limit over the other upper limit to the reverse. This is wider than its own error.
+
+**"The map does not fit"** only if all of this holds. Otherwise: no contradiction shown, which is not the same as "it fits".
+
+- **Limits.** Our 98.75% limits lie outside the whole span of the map (so all four together are right in 95%). Weeks are drawn again within each recorder, 4,000 times. To this comes what a thin lot may have missed: a lot that found *k* recordings with whales could as well have found a number drawn from a gamma distribution of *k* + ½
+- **Each recorder** (1, 2) or **each calendar year** (3, 4) alone lies on the same side of the map's value, if it has an hour of near whales or more
+- **Without the strongest week** of the side that carries the difference the limits are still outside
+- **Whales with clear pulses only,** as only sperm whales have them: still outside the span
+- **Two places** (3, 4): still outside if every distance is wrong by its whole limit against us
+- **Put right for whales that are missed.** [mixed.py](mixed.py) adds the sound of up to 40 real near whales of each recorder to drawn recordings of both seasons and lets all programs run on the sum. The share of their minutes that is found again nearer than 5 km corrects each side. The limits are still outside
+
+**If the map were right,** how often would these rules say that it does not fit? In 200 made-up seas for each comparison, twice, whales were added to the recordings that nobody had heard until the ratio was that of the map, singly or six recordings in a row, and the lot was drawn from them. Not once in 1,600 (without the last condition, which needs the recordings).
 
 The absolute numbers stand beside, without a verdict.
 
-## What could spoil it, and what we look at
+## Readings without a vote
 
-- **Noise in winter hides whales.** [planted.py](planted.py): the clicks of real near whales are put into drawn recordings of both seasons. If the share of minutes found again differs, comparisons 1 and 2 are divided by it as well, and count only if they stand
-- **One long visit.** Each comparison without its strongest week
-- **Distances wrong at one place.** Circles of 3, 4, 6 and 8 km. The number per area in rings, which should not depend on the ring
-- **Other animals.** The days that [days.csv](../whale-minutes/days.csv) gives to pilot whales or dolphins, and rows without clear pulses, left out
-- **Whales come back or stay for days:** weeks as units, each recorder shown alone
-- **The circle is small.** We speak of three circles of 78.5 km², not of the Gulf. The map is a mean of 22 years before ours. A difference can be a mistake of the map, a change since then, or a feature of the place
+Whales per area in rings around the recorder. Circles of 3, 4, 6 and 8 km. Each month. The circle is small: we speak of three circles of 78.5 km², not of the Gulf. The map is a mean of 22 years before ours. A difference can be a mistake of the map, a change since then, or a feature of the place.
 
 ## What was known before
 
-This is a count, no blind test. We knew the distances of 3,547 whales in recordings heard before, most from days that were chosen for their whales. If there were no whale at all in the drawn recordings, comparison 1 would give 0.06, 2 would give 0.01, 3 would give 3.5. At the entrance the distances of most known whales are still to be worked out, so 4 is open. What the drawn recordings add, we do not know.
+This is a count, no blind test. We knew the distances of 3,547 whales in recordings heard before, most from days that were chosen for their whales. If there were no whale at all in the drawn recordings, comparison 2 would give 0.010 (0.002 to 0.050) and 3 would give 3.2 (1.3 to 8.3), and by the rules so far the map would not fit in both. At the entrance the distances of most known whales are still to be worked out, so 1 and 4 are open. What the drawn recordings add, we do not know.
 
 @yesetsissenov found the season at the entrance first in [#1675](https://github.com/DenisSergeevitch/whales2human/pull/1675): trains of clicks on 111 of 145 days from June to December and on 16 of 153 from January to May. Counting whales per area with fixed recorders is known for deeper water, for example [Solsona-Berga and others 2024](https://doi.org/10.3354/meps14693) and [Ward and others 2012](https://doi.org/10.1111/j.1748-7692.2011.00560.x). There the distance to which whales are heard comes from a model. Here each whale has its own.
+
+## Changed before anything was counted
+
+An adviser (GPT-6.3 Astra) read the first version ([a7e16beb56](https://github.com/lemonleks/whales2human/blob/a7e16beb56/experiments/whales-per-area/plan.md)) and showed from the known numbers alone:
+
+- **The winter lot was too thin.** One recording stood for 18. With whales on few days, 41 recordings with a whale could all have been missed in one of ten lots, and drawing weeks again would not have shown it. Now there is a second lot, and the limits contain what a lot can miss
+- **Some checks stood in the text and not in the rule.** Now they are conditions
+- **"Years" were stays of a recorder.** Now they are calendar years, and two places are compared on common days
+- **"At most 1/*a* times as many" was too much.** Whales that never click cannot be counted. The sentence is gone
+- **The test with planted clicks did not test distances.** Now whole recordings are added up
