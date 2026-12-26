@@ -154,3 +154,13 @@ In [listeners.py](listeners.py) this is `encounters()` alone. The open part has 
 
 - **"At 8,000 two thirds of the codas are lost".** The two encounters of the open part, thinned to 8,000 samples a second and heard with the settings for the 8 kHz recorders: of 148 codas 51 are found again, 34%, and 49 with the lower threshold of hear.py ([output](eight.txt), [program](eight.py)).
 - **"9 to 15% false alarms" without the first minute.** The program of that night was not kept, so we wrote a [new one](circle.py) with made-up whales of its own. Without the first minute it gives 5.2 to 10.4% false alarms at a limit of 5%, the more the slower and stronger a habit changes. With the full circle it gives 4.2 to 5.3% ([output](circle.txt)). The reason for the full circle stays, but the numbers above are too high for these made-up whales.
+
+## Once more with codas that are probably real, 26 December 2026, 03:25 UTC
+
+**Explorative, planned after the score and before anybody here has seen a number of it.** The idea is @sergey-nechaev's ([#3099](https://github.com/DenisSergeevitch/whales2human/pull/3099#issuecomment-8082245085)). In [#3170](https://github.com/DenisSergeevitch/whales2human/pull/3170) he lists 186 rows of clicks at Blake Escarpment that look like codas. 111 show the pulses of a sperm whale, and 15 stand beside such a row, from the same direction and with the same spacing.
+
+- **Codas:** these 126, less 3 with no sperm whale followed within two hours, as @crimeacs asked, and less those that `BLE2018-384` heard while `BLE2019-705` lay beside it. That leaves 101 in 38 recordings on 14 days ([known.csv](known.csv)). Rules 1 to 3 for codas and encounters fall away. Rule 4 stays: clear pulses in a quarter of the hunting whales of an encounter.
+- **Listeners, moves, pause, pace, intervals and limits** are those above, unchanged, at all distances. A bout for the pace begins with a coda if none of the 186 rows came in the 30 s before it.
+- **Program:** [known.py](known.py). First `moved`: how many pairs there are and how often whales pause, at moved times only. We write these numbers here before `real` runs, once.
+- **Readings,** the same limits: "a change" if p is at most .05 and the interval leaves out zero. "No change larger than the limit" if the whole interval lies within 8 points (pause) or 4% (pace). Otherwise open.
+- **What it cannot be:** a planned test. 70 of the pairs scored before came from Blake Escarpment, some at the same codas, and we know their result: 9 pauses in 70 pairs, +1.3 points.

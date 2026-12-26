@@ -5,8 +5,7 @@
   python3 callers.py read CALLERS.csv.gz PULSES.csv.gz                             prints callers.txt. Needs moves-after.csv.gz too
 
 The pulse test is that of rule 4, on the 5 to 14 clicks of one run. Of each encounter up to four recordings at random, the more runs the likelier. They were drawn before the echoes of runs were taken
-out. Beside them: in the same recordings four windows of each hunting whale, with as many clicks as a run drawn at random. The recordings in callers-closed.txt are not opened: @sergey-nechaev keeps
-them closed for his test in #3170."""
+out. Beside them: in the same recordings four windows of each hunting whale, with as many clicks as a run drawn at random."""
 
 import collections
 import csv
@@ -113,13 +112,11 @@ def pulses(callers, out, lists, jobs, *kept):
         parts |= {(r, n.split(".")[1]): p for r, n, p in (some["take"] if isinstance(some, dict) else some)}
     for r in rows_of(callers):
         by[int(r["encounter"])][r["recorder"], r["recording"]].append(r)
-    closed = {tuple(x.split()) for x in (HERE / "callers-closed.txt").read_text().splitlines()}
     files, rng, work = kept_files(kept), np.random.default_rng(0), []
     for _, g in sorted(by.items()):
         keys = sorted(g)
         w = np.array([len(g[k]) for k in keys], float)
         work += [(keys[i], parts[keys[i]], g[keys[i]], files[keys[i]]) for i in rng.choice(len(keys), min(4, len(keys)), replace=False, p=w / w.sum())]
-    work = [w for w in work if w[0] not in closed]
     with multiprocessing.Pool(int(jobs)) as pool:
         rows = [r for some in pool.map(one, work, chunksize=1) for r in some]
     write(out, "encounter recorder recording what echo clicks loud ms peak clear", rows)
