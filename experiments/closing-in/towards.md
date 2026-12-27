@@ -36,4 +36,15 @@ It is mostly one place, 94% of the cases, in the autumns of 2018 and 2019 and in
 
 ## Use the table
 
-[towards-cases.csv](towards-cases.csv) has each case: recorder, recording, the buzzing whale `a` and the neighbour `b` by their bearings, the second at which the buzz begins, how many degrees A is beside B, and how many metres where known. [buzz-sides.csv](buzz-sides.csv) has all 1,336 rows with a side, [look-south.csv](look-south.csv) what two blind readers say of 386 of them: 225 certain for both.
+**[towards-ways.csv](towards-ways.csv) has what each neighbour did** ([program](towards_ways.py)), the nearest pairs first:
+
+| | |
+| --- | --- |
+| `buzz`, `recording`, `second` | the name of the buzz in [buzzes.csv](buzzes.md), the link to the sound, the second |
+| `a`, `b`, `a_minus_b_deg` | the whale that buzzes and its neighbour, by their sides, and how many degrees A stands beside B seen from the recorder |
+| `metres` | between the two, where the distance of both is known: 491 cases, 82 up to 1,000 m, 9 up to 500 m |
+| `both_say_buzz`, `a_stops`, `first_heard` | whether both blind readers see a buzz, whether A's usual clicks stop in it, whether no other buzz was heard in the 95 s before |
+| `before_deg_min`, `after_deg_min` | how B's bearing moves in the minute and a half before and after, degrees a minute, plus is towards A |
+| `had_it_turned_deg_min` | the same after the buzz if B had turned to A at once and swum at 1.4 m/s |
+
+[towards-cases.csv](towards-cases.csv) is the list as it was before the count, with a distance by lot where none is known. [buzzes.csv](buzzes.md) has all 1,337 rows with what both readers say.
