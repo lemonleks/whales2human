@@ -50,5 +50,11 @@ for word, keep in (("12 m or longer", lambda ms: ms >= 5), ("shorter", lambda ms
 print("Every recording of twelve days in July 2022, 85 km inside the Gulf of Maine")
 v = [o for b in days.values() if (o := own(b))]
 line("12 m or longer", [o for o in v if o[0] >= 5])
+large = [g for _, ms, g in read if ms >= 5]
+pair = [((g <= 0.6).sum(), (g >= 0.8).sum()) for g in large if (g <= 0.6).any() and (g >= 0.8).any()]
+both = lambda g: (g <= 0.6).any() and (g >= 0.8).any()
+print("How firm is that? Of the large whales by lot who are at both paces")
+print(f"  {sum(min(p) == 1 for p in pair)} of {len(pair)} have only a single block on one of the two sides. Two blocks or more on each: {sum(min(p) > 1 for p in pair)} of the {sum(len(g) > 3 for g in large)} whales with four blocks or more")
+print(f"  A whale with more blocks has more chances. If only the first three count: {sum(both(g[:3]) for g in large)} of {len(large)}, the last three: {sum(both(g[-3:]) for g in large)}")
 gap = np.array([g for b in days.values() for ms, g in [B.whale(b)] if abs(ms - 7.96) <= 0.05 and np.isfinite(g)])
-print(f"The male of 7.96 ms, whole recordings: {len(gap)} readings, 0.6 s or less in {sum(gap <= 0.6)}, 0.8 s or more in {sum(gap >= 0.8)}, between in {sum((gap > 0.6) & (gap < 0.8))}. {gap.min():.2f} to {gap.max():.2f} s")
+print(f"The whale of 7.96 ms in these days, whole tracks: {len(gap)} readings, 0.6 s or less in {sum(gap <= 0.6)}, 0.8 s or more in {sum(gap >= 0.8)}, between in {sum((gap > 0.6) & (gap < 0.8))}. {gap.min():.2f} to {gap.max():.2f} s")

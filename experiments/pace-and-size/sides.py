@@ -1,4 +1,4 @@
-"""From which side large whales are heard, and how fast they click there. Then the same for one male against himself
+"""From which side large whales are heard, and how fast they click there. Then the same for whales with the same pulses, on both sides within 24 hours
 
     python3 sides.py seen.csv inside.csv lots.csv [sides.png]
 
@@ -48,14 +48,20 @@ for place, (recorders, arcs) in PLACES.items():
         days[x[:2]][0 if s else 1].append(x[5])
     d = np.array([np.mean(a) - np.mean(b) for a, b in days.values() if a and b])
     print(f"   from {' and '.join(f'{a} to {b}°' for a, b in arcs)} {np.median(gap[slow]):.2f} s ({slow.sum()}), from elsewhere {np.median(gap[~slow]):.2f} ({(~slow).sum()}). On the same day {times(d)}, slower on {np.sum(d > 0)} of {len(d)} days")
-    own = collections.defaultdict(list)  # the same recorder and spacing within 0.03 ms and 24 hours: taken for the same male
-    for x, s in zip(v, slow):
-        if s:
-            e = [y[5] for y, s2 in zip(v, slow) if not s2 and y[0] == x[0] and abs(y[2] - x[2]) <= 24 and abs(y[4] - x[4]) <= 0.03]
-            if e:
-                own[x[0], x[1], round(x[4], 2)].append(x[5] - np.mean(e))
-    d = np.array([np.mean(e) for e in own.values()])
-    print(f"   a male against himself on the other side within 24 hours: {times(d)}, slower {np.sum(d > 0)} times of {len(d)}, on {len({k[:2] for k in own})} days")
+    for name, alike, but in (
+        ("pulses within 0.03 ms, perhaps the same whale", lambda d: d <= 0.03, None),
+        ("the same without the whale of 7.96 ms", lambda d: d <= 0.03, 7.96),
+        ("pulses 0.30 ms apart or more, certainly another whale", lambda d: d >= 0.3, None),
+    ):
+        dates, n = collections.defaultdict(list), 0
+        for x, s in zip(v, slow):
+            if s and not (but and abs(x[4] - but) <= 0.1):
+                e = [y[5] for y, s2 in zip(v, slow) if not s2 and y[0] == x[0] and abs(y[2] - x[2]) <= 24 and alike(abs(y[4] - x[4]))]
+                if e:
+                    dates[x[:2]].append(x[5] - np.mean(e))
+                    n += 1
+        d = np.array([np.mean(e) for e in dates.values()])
+        print(f"   against readings from elsewhere within 24 hours, {name}: {n} readings on {len(d)} dates, {times(d)}, slower on {np.sum(d > 0)}")
 if sys.argv[4:]:
     import matplotlib
 

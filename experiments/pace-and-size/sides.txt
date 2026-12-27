@@ -1,10 +1,14 @@
 Entrance of the Gulf of Maine: 2086 readings of large whales. Middle pace by the side they are heard from, s
    0°: 0.54 (192)  30°: 0.52 (434)  60°: 0.52 (606)  90°: 0.53 (119)  120°: 0.91 (19)  150°: 0.86 (19)  180°: 0.53 (160)  210°: 0.55 (341)  240°: 0.66 (71)  270°: 0.92 (19)  300°: 0.95 (14)  330°: 0.50 (92)
    from 120 to 180° and 240 to 330° 0.80 s (142), from elsewhere 0.53 (1944). On the same day 1.29 times (1.18 to 1.41), slower on 41 of 51 days
-   a male against himself on the other side within 24 hours: 1.18 times (1.08 to 1.28), slower 40 times of 50, on 30 days
+   against readings from elsewhere within 24 hours, pulses within 0.03 ms, perhaps the same whale: 53 readings on 30 dates, 1.14 times (1.02 to 1.28), slower on 24
+   against readings from elsewhere within 24 hours, the same without the whale of 7.96 ms: 49 readings on 28 dates, 1.15 times (1.01 to 1.29), slower on 22
+   against readings from elsewhere within 24 hours, pulses 0.30 ms apart or more, certainly another whale: 120 readings on 55 dates, 1.27 times (1.17 to 1.38), slower on 43
 85 km inside: 558 readings of large whales. Middle pace by the side they are heard from, s
    0°: 1.19 (16)  30°: 0.60 (25)  60°: 0.57 (40)  90°: 0.58 (111)  120°: 0.68 (112)  150°: 0.63 (65)  180°: 0.61 (84)  210°: 0.56 (43)  270°: 1.08 (17)  300°: 1.11 (19)  330°: 1.03 (23)
-   from 270 to 360° and 0 to 30° 1.11 s (75), from elsewhere 0.61 (483). On the same day 1.61 times (1.39 to 1.87), slower on 13 of 14 days
-   a male against himself on the other side within 24 hours: 1.64 times (1.41 to 1.90), slower 26 times of 31, on 10 days
+   from 270 to 360° and 0 to 30° 1.11 s (75), from elsewhere 0.61 (483). On the same day 1.61 times (1.38 to 1.87), slower on 13 of 14 days
+   against readings from elsewhere within 24 hours, pulses within 0.03 ms, perhaps the same whale: 34 readings on 10 dates, 1.65 times (1.31 to 2.09), slower on 8
+   against readings from elsewhere within 24 hours, the same without the whale of 7.96 ms: 8 readings on 5 dates, 1.17 times (0.88 to 1.78), slower on 2
+   against readings from elsewhere within 24 hours, pulses 0.30 ms apart or more, certainly another whale: 60 readings on 18 dates, 1.77 times (1.54 to 2.03), slower on 17
 Jordan Basin: 679 readings of large whales. Middle pace by the side they are heard from, s
    0°: 1.17 (15)  30°: 1.01 (46)  60°: 1.07 (72)  90°: 1.11 (92)  120°: 1.08 (117)  150°: 1.08 (135)  180°: 1.11 (90)  210°: 1.15 (39)  240°: 1.15 (30)  270°: 0.96 (25)  300°: 1.07 (13)  330°: 0.79 (5)

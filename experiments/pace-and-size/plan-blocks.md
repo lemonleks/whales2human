@@ -53,4 +53,4 @@ python3 blocks.py read LOT.json OUT 7 && python3 blocks.py join OUT blocks.csv &
 
 - Whales without a size stay without one. At the entrance that will be more than half
 - A day is no whale: some males come for weeks
-- Whether a peak that three blocks agree on is the body. A reflector fixed to the recorder would do the same. Against that speak [two males at once](README.md#look-for-yourself) and that the common spacings of a recorder are others in another year
+- Whether a peak that three blocks agree on is the body. A reflector fixed to the recorder would do the same. Against that speak [two males at once](stations.md#how-the-length-is-read) and that the common spacings of a recorder are others in another year

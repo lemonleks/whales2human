@@ -1,0 +1,10 @@
+16 of 17 males have a class somewhere, 41% of their windows. Of these: social group 38% (17% to 60%), midsize 50% (28% to 72%), adult male 12% (0% to 28%)
+   whales with such a row: social group 8, midsize 9, adult male 3; both “social group” and “adult male” 1
+   rows: social group 28, midsize 38, adult male 8. Class of most of the decided windows: social group 6, midsize 8, adult male 2
+38 of 38 females have a class somewhere, 92% of their windows. Of these: social group 97% (91% to 100%), midsize 3% (0% to 9%), adult male 0% (0% to 0%)
+   whales with such a row: social group 37, midsize 1, adult male 0; both “social group” and “adult male” 0
+   rows: social group 238, midsize 1, adult male 0. Class of most of the decided windows: social group 37, midsize 1, adult male 0
+VERDICT, of the windows with a class
+   1. Does the method find the males, in more than half?: no
+   2. Does it take them for a social group, in more than a tenth?: yes
+   3. Does it take females for adult males, in more than a tenth?: no

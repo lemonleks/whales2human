@@ -4,7 +4,7 @@ Written on 27 December 2026, 05:32 UTC, by @lemonleks with Claude Code (Claude O
 
 ## Why
 
-A [rule in use](README.md#the-rule) takes 0.6 s or less from click to click for a social group of females and young and 0.8 s or more for an adult male. So far we have asked it of whales whose length we had read ourselves, from the same sound. **Whales that wore a recorder are a harder test: one knows which clicks are theirs, and who they are.**
+A [rule in use](README.md) takes 0.6 s or less from click to click for a social group of females and young and 0.8 s or more for an adult male. So far we have asked it of whales whose length we had read ourselves, from the same sound. **Whales that wore a recorder are a harder test: one knows which clicks are theirs, and who they are.**
 
 ## The whales
 
