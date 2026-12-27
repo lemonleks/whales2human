@@ -1,0 +1,64 @@
+
+2022,2023,2024: 3274 whales with a clear spacing. From one side 10 to 65 minutes apart 608 of 1645 pairs agree within 0.1 ms, 3 to 30 days apart 6127 of 66679
+  'social group' by the pace: 12 m or longer are 87% (80% to 93%) of 211 visits in 58 weeks
+  'midsize' by the pace: 12 m or longer are 66% (53% to 78%) of 73 visits in 44 weeks
+  'adult male' by the pace: 12 m or longer are 80% (62% to 95%) of 41 visits in 26 weeks
+  the same with 0.65 s as the limit of a social group: 85% (79% to 91%) of 240 visits in 62 weeks
+  the 264 large whales: 69% 'social group', 18% 'midsize', 12% 'adult male'
+  spacing, 10, 50 and 90%: 4.71, 6.30, 7.53 ms, length 11.7, 13.7, 15.2 m
+
+AE22023-705: 106 whales with a clear spacing. From one side 10 to 65 minutes apart 41 of 68 pairs agree within 0.1 ms, 3 to 30 days apart 3 of 148
+  'social group' by the pace: 12 m or longer are 100% (100% to 100%) of 5 visits in 3 weeks
+  'midsize' by the pace: 12 m or longer are 60% (25% to 100%) of 5 visits in 4 weeks
+  'adult male' by the pace: 12 m or longer are 83% (67% to 100%) of 6 visits in 3 weeks
+  the same with 0.65 s as the limit of a social group: 83% (40% to 100%) of 6 visits in 4 weeks
+  the 13 large whales: 38% 'social group', 23% 'midsize', 38% 'adult male'
+  spacing, 10, 50 and 90%: 4.91, 6.74, 7.97 ms, length 11.9, 14.2, 15.8 m
+
+VAC2018-510,VAC2019-510: 826 whales with a clear spacing. From one side 10 to 65 minutes apart 113 of 228 pairs agree within 0.1 ms, 3 to 30 days apart 552 of 6622
+  'social group' by the pace: 12 m or longer are 43% (28% to 56%) of 56 visits in 21 weeks
+  'midsize' by the pace: 12 m or longer are 71% (40% to 100%) of 7 visits in 5 weeks
+  'adult male' by the pace: 12 m or longer are 33% (0% to 80%) of 6 visits in 5 weeks
+  the same with 0.65 s as the limit of a social group: 42% (28% to 55%) of 59 visits in 21 weeks
+  the 31 large whales: 77% 'social group', 16% 'midsize', 6% 'adult male'
+  spacing, 10, 50 and 90%: 4.03, 4.85, 6.54 ms, length 10.8, 11.8, 14.0 m
+
+HAT2018-501,HAT2019-378: 162 whales with a clear spacing. From one side 10 to 65 minutes apart 14 of 23 pairs agree within 0.1 ms, 3 to 30 days apart 9 of 103
+  'social group' by the pace: 12 m or longer are 0% (0% to 0%) of 3 visits in 3 weeks
+  'midsize' by the pace: 12 m or longer are 20% (0% to 43%) of 5 visits in 4 weeks
+  'adult male' by the pace: 12 m or longer are 50% (0% to 100%) of 2 visits in 2 weeks
+  the same with 0.65 s as the limit of a social group: 0% (0% to 0%) of 5 visits in 5 weeks
+  the 2 large whales: 0% 'social group', 50% 'midsize', 50% 'adult male'
+  spacing, 10, 50 and 90%: 3.78, 4.46, 5.76 ms, length 10.5, 11.3, 13.0 m
+
+JAX2018-511,JAX2020-495: 166 whales with a clear spacing. From one side 10 to 65 minutes apart 45 of 97 pairs agree within 0.1 ms, 3 to 30 days apart 11 of 88
+  'social group' by the pace: 12 m or longer are 0% (0% to 0%) of 14 visits in 6 weeks
+  'midsize' by the pace: 12 m or longer are 0% (0% to 0%) of 6 visits in 5 weeks
+  'adult male' by the pace: 12 m or longer are 50% (0% to 100%) of 2 visits in 2 weeks
+  the same with 0.65 s as the limit of a social group: 0% (0% to 0%) of 17 visits in 6 weeks
+  the 1 large whales: 0% 'social group', 0% 'midsize', 100% 'adult male'
+  spacing, 10, 50 and 90%: 3.41, 3.63, 4.18 ms, length 10.0, 10.3, 11.0 m
+
+WIL2018-504,WIL2019-532,WIL2020-371: 152 whales with a clear spacing. From one side 10 to 65 minutes apart 17 of 29 pairs agree within 0.1 ms, 3 to 30 days apart 8 of 41
+  'social group' by the pace: 12 m or longer are 0% (0% to 0%) of 2 visits in 2 weeks
+  'midsize' by the pace: 12 m or longer are 12% (0% to 38%) of 8 visits in 8 weeks
+  'adult male' by the pace: 12 m or longer are 0% (0% to 0%) of 1 visits in 1 weeks
+  the same with 0.65 s as the limit of a social group: 0% (0% to 0%) of 5 visits in 5 weeks
+  the 1 large whales: 0% 'social group', 100% 'midsize', 0% 'adult male'
+  spacing, 10, 50 and 90%: 4.14, 4.47, 4.83 ms, length 10.9, 11.4, 11.8 m
+
+SAV2018-509,SAV2019-679: 265 whales with a clear spacing. From one side 10 to 65 minutes apart 74 of 177 pairs agree within 0.1 ms, 3 to 30 days apart 7 of 98
+  'social group' by the pace: 12 m or longer are 0% (0% to 0%) of 7 visits in 4 weeks
+  'midsize' by the pace: 12 m or longer are 0% (0% to 0%) of 20 visits in 8 weeks
+  'adult male' by the pace: 12 m or longer are 67% (0% to 100%) of 3 visits in 3 weeks
+  the same with 0.65 s as the limit of a social group: 0% (0% to 0%) of 12 visits in 7 weeks
+  the 2 large whales: 0% 'social group', 0% 'midsize', 100% 'adult male'
+  spacing, 10, 50 and 90%: 2.90, 3.78, 4.53 ms, length 9.4, 10.5, 11.4 m
+
+BLE2018-384,BLE2019-705: 1858 whales with a clear spacing. From one side 10 to 65 minutes apart 499 of 1419 pairs agree within 0.1 ms, 3 to 30 days apart 1038 of 9687
+  'social group' by the pace: 12 m or longer are 0% (0% to 0%) of 116 visits in 21 weeks
+  'midsize' by the pace: 12 m or longer are 13% (4% to 22%) of 84 visits in 27 weeks
+  'adult male' by the pace: 12 m or longer are 67% (36% to 90%) of 12 visits in 8 weeks
+  the same with 0.65 s as the limit of a social group: 1% (0% to 2%) of 158 visits in 25 weeks
+  the 19 large whales: 0% 'social group', 58% 'midsize', 42% 'adult male'
+  spacing, 10, 50 and 90%: 2.46, 2.88, 4.80 ms, length 8.8, 9.3, 11.8 m
