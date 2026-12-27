@@ -27,7 +27,7 @@ The range comes from 2,000 draws of whole dates, for the real recordings and the
 2. How many hours of following are lost
 3. How many rows of the copies are a buzz for both readers where nothing was found in the original
 4. The question once more among whales at a like depth, for each level alone, and with all rows of the rule whatever the readers say
-5. The question once more with nothing in common: only recordings of the second set as the real ones, and as copies only those of whales whose clicks had 25 dB or more in the middle of their own track. For a recording was taken into the first set if one of its whales was loud, and others in it were not
+5. The question once more with no recording in common: only recordings of the second set as the real ones, and as copies only those of whales whose clicks had 25 dB or more in the middle of their own track. For a recording was taken into the first set if one of its whales was loud, and others in it were not
 
 ## What it will not say
 

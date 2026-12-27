@@ -63,6 +63,8 @@ out, _ = F.found_again(copy)
 for name, a, b in (("under 11", 0, 11), ("11 to 13", 11, 13), ("13 to 16", 13, 16), ("16 or more", 16, 99)):
     print(f"   {name}: " + ", ".join(f"{db} dB less {out['both'][m].sum()} of {m.sum()}, {out['both'][m].mean():.0%}" for db in F.LEVELS for m in [(out["db"] == db) & (out["strong"] >= a) & (out["strong"] < b)]))
 d, _ = F.together()
+print("The question of the plan with other recordings as the real ones and copies of whales that were loud themselves (number 5 of the plan), once more")
+F.tell("only real ones of dates from which nothing was copied", F.ratio(d, d["apart"] & ~(d["real"] & np.isin(d["date"], days))))
 _, at, w = night.draws(d["date"], 5, 2000)
 fig, (a, b) = plt.subplots(1, 2, figsize=(11.5, 4.4), gridspec_kw={"width_ratios": [1, 1.35]}, layout="constrained")
 a.bar(range(5), np.r_[100, 100 * v[:, 0]], color=["#9aa5ad", *["#2b7a9e"] * 4], width=.72)

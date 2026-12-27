@@ -17,7 +17,8 @@ Whales that are faint for us are seldom heard to buzz. Is that because they hunt
 | Buzzes heard in an hour of following | Real whales for one from the copies |
 | --- | ---: |
 | **Planned: like recorder and loudness, under 27 dB** | **0.96** (0.71 to 1.50) |
-| Nothing in common: other recordings, and copies only of whales that were loud themselves | 0.77 (0.53 to 1.42) |
+| Other recordings as the real ones, and copies only of whales that were loud themselves | 0.77 (0.53 to 1.42) |
+| The same, only real ones of dates from which nothing was copied, 40 buzzes | 1.25 (0.50 to 2.92) |
 | Like depth of the whale as well | 1.32 (1.02 to 2.01) |
 | Without copies to which a recording with quick clicks of its own was added | 0.91 (0.66 to 1.46) |
 | All rows of our rule, whatever the readers say | 1.29 (1.03 to 1.77) |
@@ -47,7 +48,7 @@ Whales that are faint for us are seldom heard to buzz. Is that because they hunt
 
 ## How it was made sure
 
-- **Another model counted it again** from the words of the plan and the tables alone: 0.96 (0.72 to 1.42), with nothing in common 0.77 (0.53 to 1.32), and the same number of buzzes found again at every step ([program](recount/fainter.py), [output](recount/fainter.txt))
+- **Another model counted it again** from the words of the plan and the tables alone: 0.96 (0.72 to 1.42), with other recordings as the real ones 0.77 (0.53 to 1.32), and the same number of buzzes found again at every step ([program](recount/fainter.py), [output](recount/fainter.txt))
 - **With nothing taken the whole chain gives the first tables again,** for 12 recordings, minute by minute and row by row
 - **The background of the copies** is within 0.3 dB of the original in the middle, 1 dB at most
 - **The readers** judged 1,000 pictures. Of 30 buzzes read before both saw 29 again, of 30 that neither had seen 1, of 80 empty moments none
