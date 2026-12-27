@@ -35,6 +35,7 @@
 ## What is not sure
 
 - **It does not test the sketch.** That is a few hundred metres wide. Of 491 cases with both distances known 82 are within 1,000 m, and there nothing can be told. Of the 9 within 500 m both blind readers see a buzz in 6, and in 3 of these A's usual clicks stop as well
+- **Some neighbours are one and the same,** heard once more by an echo. 720 of the 808 cases are different, and with these the answer is the same
 - **Not each of the 387 is a buzz for certain.** A rule found them. In 493 of the 808 cases both readers agree that it is one
 - **A turn is seen only across the line to the recorder.** A neighbour that comes straight along it keeps its bearing
 - **Late or slow turns:** if all turned after 60 s in place of 10, it would read as a third of a full turn
