@@ -1,0 +1,7 @@
+Tags whose click lists hold buzzes. Share of the silences that were run into, less the same 17 clicks earlier, mean of the tags; the same with a tenth of the clicks lost
+   Azores: 7 tags, 1135 silences, 22% less 7%, +15 points (+0 to +25); +11 points
+   Dominica: 4 tags, 624 silences, 10% less 3%, +8 points (+3 to +12); +9 points
+   Dominica, 13.7 m: 1 tags, 77 silences, 30% less 3%, +27 points (+27 to +27); +29 points
+   Kaikoura: 3 tags, 288 silences, 20% less 7%, +13 points (+8 to +22); +11 points
+   Mediterranean: 6 tags, 641 silences, 58% less 24%, +35 points (+28 to +52); +28 points
+   Norway: 36 tags, 10795 silences, 30% less 8%, +22 points (-3 to +56); +21 points
