@@ -1,4 +1,5 @@
 Loudness of the minute before one with a buzz less that of the other minutes of the same recording
-   dB at one hydrophone, mean of the four taken singly: +1.13 (+0.42 to +1.94), 100 recordings on 31 dates, more in 60% of them, each hydrophone +1.12, +1.15, +1.15, +1.09
+   dB at one hydrophone, mean of the four taken singly: +1.13 (+0.42 to +1.94), 100 recordings on 31 dates, more in 59 of them, each hydrophone +1.12, +1.15, +1.15, +1.09
+   the same, only minutes that have no buzz themselves: +1.63 (+0.31 to +3.00), 68 recordings on 29 dates, more in 43 of them, each hydrophone +1.59, +1.67, +1.65, +1.60
 Number of whales followed in that minute, the same way
-   whales: +0.13 (-0.00 to +0.27), 100 recordings on 31 dates, more in 40% of them
+   whales: +0.13 (-0.00 to +0.27), 100 recordings on 31 dates, more in 40 of them

@@ -43,21 +43,22 @@ def main(sound):
         for r in table(HERE.parent / "whale-minutes" / "minutes" / f"{rec}.csv.gz"):
             if int(r["clicks"]):
                 crowd[f"{rec}_{r['recording']}", int(r["minute"])].add(side[r["recording"], r["whale"]])
-    rows = [(n, m, v[m], (n, m + 1) in buzz, len(crowd[n, m])) for n, v in zip(names, got) for m in range(0, len(v) - 1, 2)]
+    rows = [(n, m, v[m], (n, m + 1) in buzz, len(crowd[n, m]), (n, m) in buzz) for n, v in zip(names, got) for m in range(0, len(v) - 1, 2)]
 
-    def tell(text, use):
+    def tell(text, use, ok=lambda r: True):
         d, day = [], []
         for n in names:
-            a, b = ([use(r) for r in rows if r[0] == n and r[3] is q] for q in (True, False))
+            a, b = ([use(r) for r in rows if r[0] == n and r[3] is q and ok(r)] for q in (True, False))
             if a and b:
                 d.append(np.mean(a, axis=0) - np.mean(b, axis=0))
                 day.append(n.split("_")[1][:8])
         d, take = np.array(d).reshape(len(d), -1), drawn(np.array(day))
         m = (take[:, :, None] * d[:, None]).sum(0) / take.sum(0)[:, None]
         each = m.mean(1)
-        print(f"   {text}: {each[0]:+.2f} ({np.percentile(each[1:], 2.5):+.2f} to {np.percentile(each[1:], 97.5):+.2f}), {len(d)} recordings on {len(set(day))} dates, more in {np.mean(d > 0):.0%} of them" + (", each hydrophone " + ", ".join(f"{q:+.2f}" for q in m[0]) if d.shape[1] > 1 else ""))
+        print(f"   {text}: {each[0]:+.2f} ({np.percentile(each[1:], 2.5):+.2f} to {np.percentile(each[1:], 97.5):+.2f}), {len(d)} recordings on {len(set(day))} dates, more in {np.sum(d.mean(1) > 0)} of them" + (", each hydrophone " + ", ".join(f"{q:+.2f}" for q in m[0]) if d.shape[1] > 1 else ""))
     print("Loudness of the minute before one with a buzz less that of the other minutes of the same recording")
     tell("dB at one hydrophone, mean of the four taken singly", lambda r: r[2])
+    tell("the same, only minutes that have no buzz themselves", lambda r: r[2], lambda r: not r[5])
     print("Number of whales followed in that minute, the same way")
     tell("whales", lambda r: float(r[4]))
 
