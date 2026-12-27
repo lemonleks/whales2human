@@ -1,4 +1,4 @@
-# How near and how deep must a sperm whale be for a recorder to hear it hunt?
+# Were the recorders too far from the hunts? Sperm whales tracked beside their buzzes
 
 **Is this about your data, your instrument or your work?** Then this page is for you. Please tell us in an [issue](https://github.com/DenisSergeevitch/whales2human/issues/new/choose) what is wrong. Volunteers can check it against the public evidence.
 
@@ -7,12 +7,12 @@
 | Data | [SADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), recorders with four hydrophones on the sea floor off the south-eastern USA, 44 of 48 hours from Blake Escarpment, 2018 to 2020 |
 | For | Teams that count the foraging buzzes of sperm whales at recorders on the sea floor. |
 | They say | “some recorders were positioned too far from the immediate area of foraging activity and thus were not able to record foraging buzzes” ([Yack and others 2016](https://navymarinespeciesmonitoring.us/application/files/2217/6549/5378/Yack_et_al._2016_-_Sperm_Whale_Behavior.pdf), page 31, who say that tracking would be needed to tell) |
-| You can now | You can set a count of buzzes beside how near and how deep the whales were, with a rate for each of nine classes. |
-| Look here first | Picture: [buzzes heard in an hour of following](../../experiments/closing-in/far.png), by the distance and the depth of the whale. Near and deep it is 14, everywhere else 1 to 8. |
+| You can now | You can say how much a count of buzzes depends on where the whales were and on the number of hydrophones. |
+| Look here first | Picture: [four hunts, each heard by four hydrophones and by one of them](../../experiments/closing-in/single.png). Of 128 that two blind readers see with four they see 54 with one. |
 | Check it yourself | Open [this recording](https://storage.googleapis.com/noaa-passive-bioacoustic/adeon/audio/ble/adeon_ble_amar384.1-2-3-4.16/audio/AMAR384.20190208T062618Z.flac) (14 MB), any of its four channels, 2.5 to 7 kHz. Two whales, both some 700 m deep, hunt in turn. The one 1.2 km away buzzes at 87 s and 227 s, the one 2 km away at 140 s. |
-| One question | In your recordings, were the usual clicks louder in the encounters with a buzz than in those without one? |
-| Found by | @lemonleks, [result](../../experiments/closing-in/far.md), [plan](../../experiments/closing-in/plan-far.md) |
-| Made by | @lemonleks, 2026-12-27, [table of all buzzes](../../experiments/closing-in/buzzes.md), [program](../../experiments/closing-in/far_depth.py) |
+| One question | At one recorder, were the usual clicks louder in the minute before a buzz than in other minutes? |
+| Found by | @lemonleks, [near and deep](../../experiments/closing-in/far.md), [one hydrophone](../../experiments/closing-in/single.md), both with a plan that was public before |
+| Made by | @lemonleks, 2026-12-27, [table of all buzzes](../../experiments/closing-in/buzzes.md), [program that draws and plays each](../../experiments/closing-in/hunt.py) |
 | Way | Paper: corresponding author |
 | Date | |
 | Offered | |
@@ -24,24 +24,23 @@
 >
 > In your 2016 report on sperm whales from Jacksonville to Cape Hatteras you found 43 buzzes in 241 days of recording. You wrote that some recorders may have been too far from the foraging, and that tracking or tagging would be needed to tell.
 >
-> The public ADEON recorders off the same coast have four hydrophones each, so whales can be followed by their clicks, with distance and depth. A whale within 1.5 km and deeper than 600 m is heard to buzz 14 times an hour, in all other minutes 3 times. Nearly all of it is from one place, Blake Escarpment.
+> The public ADEON recorders off the same coast have four hydrophones each, so whales can be followed by their clicks, with distance and depth. At Blake Escarpment whales within 1.5 km and deeper than 600 m are heard to buzz 15 times an hour, all others 3.4 times. And one hydrophone alone shows four in ten of the buzzes that the four show.
 >
-> Does this fit your data: were the usual clicks louder in the encounters with a buzz than in those without one? One line would be enough.
+> There is a sign that one hydrophone can give. At Blake, the louder the usual clicks are in one minute, the more often the next one has a buzz: 9% after the quietest quarter of the minutes, 31% after the loudest. Is it so in yours: at one recorder, were the usual clicks louder in the minute before a buzz than in other minutes? One line would be enough.
 >
 > We are volunteers who work with AI. Two models judged each buzz blind, no specialist has listened yet.
 
 ## What is not sure
 
-- **Whether they hunt more down there or are only heard better.** This sound alone cannot tell
+- **Your depths are others.** 41 of the 43 buzzes were heard at Jacksonville in 168 to 202 m of water, Blake Escarpment is 868 m deep. That the whale has to be 600 m deep cannot be carried over, that it has to be near may be
+- **Whether they hunt more near and deep or are only heard better.** This sound alone cannot tell. And the numbers compare whales, they do not say what happens when one comes closer
 - **Depth was looked at after the count.** The planned question was on distance alone, and part of its answer is depth ([page](../../experiments/closing-in/far.md#what-we-had-planned-to-ask))
 - **One place.** Off Jacksonville, Cape Hatteras and the other sites there are 12 buzzes in 5 hours with a known distance, too few
-- **The rule that finds the buzzes was made at the same place.** Without the recordings on which it was made there are only 8 buzzes near and deep, 11 an hour (3 to 25), and 2.6 elsewhere
-- **Your recorders had one hydrophone, these have four** that are aimed at each whale. One alone hears less
-- Distances and depths are calculated from the echoes of the clicks
+- **Four in ten is for a reader who is shown the second.** Whoever searches hours will find fewer
 - Dolphins buzz as well. In 293 of 587 the usual clicks of the sperm whale from whose side the buzz comes stop meanwhile
 
 ## Small steps for others
 
 - [ ] 10 min: Give [hunt.py](../../experiments/closing-in/buzzes.md#hear-one) five names from Cape Hatteras or Jacksonville and write down what you see and hear: a buzz, no buzz, or cannot tell.
-- [ ] 15 min: Find another paper or report that counts buzzes or creaks of sperm whales at a fixed recorder. Does it say how far away the whales were?
+- [ ] 15 min: Find another paper or report that counts buzzes or creaks of sperm whales at a fixed recorder. Does it say how far away the whales were, and how many hydrophones it had?
 - [ ] 30 min: Are the recordings of this report public? Look in NOAA's archive and write where they lie.
