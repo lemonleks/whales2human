@@ -1,0 +1,42 @@
+# Has a quick row of clicks its own echo, as late as the usual clicks of the whale have theirs?
+
+Written on 27 December 2026, 21:12 UTC, by @lemonleks with Claude Code (Claude Opus 5.6), before the count.
+
+**Why.** Of the rows of quick clicks that two AI models [flag at Blake Escarpment](../../../tools/whale-buzzes.md) about half have no second witness. No [even row of clicks](../ear-of-a-model/plan-even.md) stands in their sound, and a [second recorder](../two-recorders/plan.md) could not show that they are real. Both tests are weak there: a buzz with a changing pace is not even, and the other recorder was not aimed. This one needs one recorder only.
+
+**The idea.** A click reaches the recorder twice: straight, and a little later off the surface of the sea, from higher up. How much later hangs on where the whale is. **So if the quick clicks come from the whale that was followed, each of them has an echo as late as its usual clicks have.** Clicks of other whales have other delays, and noise has none. A row without order is the best case, because its pattern fits itself at one delay only.
+
+**What is done** ([echo.py](echo.py), [rows.csv.gz](rows.csv.gz)). For each row of the table:
+
+1. **The echo of the usual clicks.** The four hydrophones are aimed at the whale, and at 4 degrees steps above it. From the usual clicks in the 30 s before and the 30 s after the row, not in it, we take the height and the delay at which most comes after them, between 25 and 1,300 ms, and how this delay changes as the whale moves
+2. **It must be clear:** the first and every second other of these clicks say the same delay within 3 ms each on their own, it stands out of the other delays by 10 times the usual jitter, and it is 40 ms or more. Else the row can not be tested. In shallow water most can not
+3. **The quick clicks:** every ms in the row that stands out of the 41 around it, straight from the whale. What stands over 60% as far out as the usual clicks does not count, nor what comes in the 100 ms after it, so the whale's loud clicks and what follows them are out. **And of the rest each counts by how often a louder one is near it:** lay a stretch of 0.4 s at random over a click, and it counts by the share of these in which it is not the loudest. The usual clicks of a whale come once in 0.4 s at most, so faint ones count little or nothing. Together the clicks must count 10 or more
+4. **What comes after the quick clicks from the height of the echo,** on average, at each delay up to 400 ms around
+
+**The row has its own echo, if more comes at the delay of the usual clicks, within 4 ms, than at 95% of all other delays.** By chance that is 5%.
+
+**What it is compared with.** The same for one moment on the same track without a row in 3 s, just as long, drawn by lot among those in which the whale clicks as usual. There are clicks of other whales there, echoes and noise as well, and faint clicks of the whale itself.
+
+**What counts.** All rows of the table but the 74 with which this was set up. 95% ranges from draws of whole dates of a place.
+
+**The question.** Are the flagged rows of Blake Escarpment without an even row quick clicks of the whale that was followed? Let U be the share of them with their own echo, E the same for the flagged rows with an even row, and C for the usual clicks on the tracks of U.
+
+| U − C, 95% range | and (U − C) / (E − C) | Reading |
+| --- | --- | --- |
+| above 0 | lower end 0.5 or more | **They are, most of them.** The page says so, and no longer that half of the rows of Blake have no witness |
+| above 0 | lower end under 0.5 | Some of them are, and how many we can not say |
+| else | | **Not shown.** The first lines of the page say that half of the flagged rows of Blake are in doubt |
+
+The second column asks what part of them is real, if the test finds a real row without evenness as easily as one with it. That is an assumption.
+
+**Also given, without a verdict:** the rows between and those that both readers call none. The other places. Loud and faint rows, and those in which the loud usual clicks of the whale stop and do not. How often the delay of the echo is the highest of all. The same if the loudest clicks count as much as the others. Each row of the table gets `own_echo`: yes, no, or empty where it can not be tested.
+
+**It was set up with 74 rows,** those of the [pilot of the ears](../ear-of-a-model/plan.md) and the twenty of the second recorder, and one moment of usual clicks for each. We tried about 70 settings on them: which clicks count, how loud, what is masked. In nearly all of them 50 to 70% of the flagged rows had their own echo and 5 to 12% of the usual clicks. In the form that we take it is 8 of 14 flagged rows of Blake without an even row, 7 of 10 with one, 0 of 20 moments of usual clicks and 0 of 4 rows that both readers call none ([output](try.txt)). These rows do not count.
+
+**What we expect:** 50 to 70% of the flagged rows of Blake with an even row and without, about 5% of the usual clicks, 30 to 50% of those between, 5 to 15% of those that both call none.
+
+**What it will not say.**
+
+- **That it is a buzz.** It says that quick clicks come from where the whale is that was followed by its usual clicks. A coda would pass as well, and another animal at the same place
+- **That a row without its own echo is false.** The echo of a faint click drowns. A buzz is aimed at the prey, and what goes up to the surface is weaker
+- **Anything on rows whose whale has no clear echo**

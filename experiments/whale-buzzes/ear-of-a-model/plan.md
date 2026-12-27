@@ -62,3 +62,9 @@ It gets the same sounds, the same question and the same rule, and its answers ar
 *Changed at 19:09 UTC, before anybody had looked at an answer to the count: "the marks of the others" leaves out the mark of the sound itself, as the words say. The program had counted it as well, which makes the lift smaller by one part in 778. "At least 25 points" means that the lower end of the range is 25 or more. Found by our adviser.*
 
 *Fixed at 19:17 UTC, before anybody had looked at an answer to the count: what "the two hear the same" means (`ear.py both`). In an empty moment both hear a buzz, and what one names overlaps what the other names. Each empty moment counts once. Chance: the answers of Gemini exchanged among the empty moments of the same recorder, a thousand times. And the likely buzzes that both, one or none of them hears at the place are given for Blake Escarpment and the other places, and for those with an even row and without ([pilot](pilot-both.txt)).*
+
+*Added at 21:10 UTC, before anybody had looked at an answer to the count, after the [review of @siriusfreak](https://github.com/DenisSergeevitch/whales2human/pull/4066) and a round with our adviser:*
+
+- *We report where the witnesses agree, and no estimate of how many rows are real. All of them hear loud and dense rows better, so they err together. Each comparison has its own denominator, by place, loudness and density of clicks, and whole dates are drawn together. What was not measured or served for the set-up is no vote against a row*
+- *Four rows were cut towards the wrong one of two tracks with the same rounded side: `AEON4JOB-929_20230623T132100Z_276.98_-140.1` (by a millionth of a second), `BLE2018-384_20190826T080618Z_199.37_-145.8` and `_220.99_-145.8` (30) and `BLE2019-705_20200626T195956Z_408.86_+173.0` (63). None is a likely buzz. The sounds stay as the models hear them*
+- *The table has lost the word "likely" from its title. "Likely buzzes" here are its flagged rows*

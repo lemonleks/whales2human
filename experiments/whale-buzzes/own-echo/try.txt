@@ -1,0 +1,30 @@
+146 rows and moments: tested 76, echo too near 30, no clear echo of the usual clicks 19, few quick clicks 15, few usual clicks 6
+
+Blake Escarpment
+Both flag it, no even row: 8 of 14 have their own echo, 57% (25% to 75%), on 8 dates, the highest of all delays 29%. If the loudest clicks count as much as the others: 64%
+Both flag it, with an even row: 7 of 10 have their own echo, 70% (36% to 100%), on 9 dates, the highest of all delays 60%. If the loudest clicks count as much as the others: 70%
+Usual clicks on the tracks of those without an even row: 0 of 12 have their own echo, 0% (0% to 0%), on 6 dates, the highest of all delays 0%. If the loudest clicks count as much as the others: 0%
+Usual clicks on the tracks of all flagged ones: 0 of 20 have their own echo, 0% (0% to 0%), on 9 dates, the highest of all delays 0%. If the loudest clicks count as much as the others: 0%
+Without an even row less usual clicks: +57% (+25% to +75%). As a part of what the even ones have over usual clicks: 0.82 (0.40 to 1.50)
+Both none: 0 of 4 have their own echo, 0% (0% to 0%), on 4 dates, the highest of all delays 0%. If the loudest clicks count as much as the others: 25%
+   Flagged, its loud usual clicks stop: 8 of 14 have their own echo, 57% (27% to 79%), on 9 dates, the highest of all delays 43%. If the loudest clicks count as much as the others: 57%
+   Flagged, they do not: 4 of 7 have their own echo, 57% (17% to 100%), on 7 dates, the highest of all delays 29%. If the loudest clicks count as much as the others: 71%
+   Flagged, not known: 3 of 3 have their own echo, 100% (0% to 100%), on 3 dates, the highest of all delays 67%. If the loudest clicks count as much as the others: 100%
+   Flagged, under 12 dB: 4 of 5 have their own echo, 80% (0% to 100%), on 4 dates, the highest of all delays 80%. If the loudest clicks count as much as the others: 80%
+   Flagged, 12 to 14 dB: 8 of 14 have their own echo, 57% (33% to 75%), on 9 dates, the highest of all delays 36%. If the loudest clicks count as much as the others: 57%
+   Flagged, 14 dB or more: 3 of 5 have their own echo, 60% (0% to 100%), on 5 dates, the highest of all delays 20%. If the loudest clicks count as much as the others: 80%
+
+the other places
+Both flag it, no even row: 1 of 1 have their own echo, 100% (0% to 100%), on 1 dates, the highest of all delays 0%. If the loudest clicks count as much as the others: 100%
+Both flag it, with an even row: 3 of 7 have their own echo, 43% (0% to 83%), on 7 dates, the highest of all delays 29%. If the loudest clicks count as much as the others: 57%
+Usual clicks on the tracks of those without an even row: 0 of 1 have their own echo, 0% (0% to 0%), on 1 dates, the highest of all delays 0%. If the loudest clicks count as much as the others: 0%
+Usual clicks on the tracks of all flagged ones: 0 of 6 have their own echo, 0% (0% to 0%), on 6 dates, the highest of all delays 0%. If the loudest clicks count as much as the others: 0%
+Without an even row less usual clicks: +100% (+0% to +100%). As a part of what the even ones have over usual clicks: 2.33 (0.00 to 100.00)
+Between: 0 of 1 have their own echo, 0% (0% to 0%), on 1 dates, the highest of all delays 0%. If the loudest clicks count as much as the others: 0%
+Both none: 0 of 1 have their own echo, 0% (0% to 0%), on 1 dates, the highest of all delays 0%. If the loudest clicks count as much as the others: 0%
+   Flagged, its loud usual clicks stop: 1 of 2 have their own echo, 50% (0% to 100%), on 2 dates, the highest of all delays 50%. If the loudest clicks count as much as the others: 50%
+   Flagged, they do not: 0 of 2 have their own echo, 0% (0% to 0%), on 2 dates, the highest of all delays 0%. If the loudest clicks count as much as the others: 50%
+   Flagged, not known: 3 of 4 have their own echo, 75% (0% to 100%), on 4 dates, the highest of all delays 25%. If the loudest clicks count as much as the others: 75%
+   Flagged, under 12 dB: 1 of 3 have their own echo, 33% (0% to 100%), on 3 dates, the highest of all delays 33%. If the loudest clicks count as much as the others: 33%
+   Flagged, 12 to 14 dB: 1 of 1 have their own echo, 100% (0% to 100%), on 1 dates, the highest of all delays 0%. If the loudest clicks count as much as the others: 100%
+   Flagged, 14 dB or more: 2 of 4 have their own echo, 50% (0% to 100%), on 4 dates, the highest of all delays 25%. If the loudest clicks count as much as the others: 75%

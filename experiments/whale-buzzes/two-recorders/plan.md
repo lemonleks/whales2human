@@ -45,3 +45,9 @@ Written on 27 December 2026, 20:26 UTC, by @lemonleks with Claude Code (Claude O
 - **Usual clicks pass more often than chance,** because two or three whales click at once, each with echoes, and both recorders hear them. Most of these runs are short. But six of the longest, 39 to 71 pulses, come from one recording, of 28 October 2019, 23:40 UTC, in which both recorders hear something quick for minutes
 - **The test is weak for faint rows.** The other recorder is not aimed, so a row that it does not have is not refuted. The ten buzzes on which it was set up are those that both had in the table, the louder ones
 - **The rows between do better than the flagged ones, 55 against 42%.** The ranges are wide and overlap. It does not speak for the words of the two readers as a measure of what is real there
+
+*Corrections, 21:10 UTC. Our adviser (GPT-6.3 Astra) went through both recordings:*
+
+- *One of the five passes is not its own. The row of 5 November at 353.92 s lies wholly inside another row, at 350.42 s, with which the test was set up, and 48 of the 51 pulses of its run are the same. Without it 4 of 18 pass*
+- *A pass means a longer common run of energy peaks than at the shifts. It does not say that these are the clicks which our program had picked, nor that they belong to one animal. Usual clicks with echoes at equal distances can pass: one run of 14 is made of clicks 0.4 s apart, each with peaks some 119 and 268 ms later*
+- *All five even rows come from the dates of the set-up*
