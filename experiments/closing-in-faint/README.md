@@ -15,12 +15,12 @@ By the rules of the plan the first "holds, but less than twice may be", and the 
 
 ![Bars that climb from 0.2 buzzes in an hour of following for whales under 15 dB to 0.7 at 18 to 21 dB, 1.9 at 21 to 24, 4.2 at 24 to 27, 5.7 at 27 to 30, 9.6 at 30 to 35 and 13.1 from 35 dB on.](loud.png)
 
-*490 buzzes in 366 hours, both sets together, looked at after the count ([program](loud.py), [output](loud.txt), [table](loud.csv)). Lines: 95% from whole dates.*
+*490 buzzes in 367 hours, both sets together, looked at after the count ([program](loud.py), [output](loud.txt), [table](loud.csv)). Lines: 95% from whole dates.*
 
 **27% of the hours hold 79% of the buzzes: those of whales whose usual clicks stand 21 dB or more over the noise.** So whoever counts buzzes should give the loudness of the whales beside the count, and compare only whales that are equally loud.
 
 - **It is not the buzz that makes the minute loud.** By the loudness of the minute before, in which our rule finds nothing, it climbs in the same way, from 0.2 to 10
-- **It is more the whale than the moment.** Within the same ten minutes of the same whale, minutes over 21 dB hold 1.9 times as many buzzes as the others (1.4 to 2.7), not 10 times. Of the whales over 30 dB half are 600 m deep or deeper, of those under 21 dB 6%
+- **It is more the whale than the moment.** Within the same ten minutes of the same whale, minutes over 21 dB hold 1.9 times as many buzzes as the others (1.4 to 2.7), not 10 times. Where the depth is known, the whale is 600 m deep or deeper in half of the minutes over 30 dB and in 6% of those under 21
 - **So this is not yet a curve of hearing.** Faint whales may buzz less, or we may miss it. We are trying it now with the same whales, made fainter ([plan](plan-fainter.md))
 - **The decibels are of our program:** the sum of the four hydrophones at 2 to 7.6 kHz, against the middle of the same second ([how](../../tools/whale-minutes.md))
 
@@ -30,7 +30,7 @@ By the rules of the plan the first "holds, but less than twice may be", and the 
 - **It hangs on the readers.** By night they call 26% of the rows of our rule a buzz, by day 45%. With all rows it is 0.77 (0.58 to 1.23). By night it is some 2 dB noisier, and with faint whales a picture is harder to read
 - **Nights and days of the same date** give 0.72 (0.45 to 1.28) here and 1.09 (0.67 to 1.75) in both sets ([all checks](after.txt))
 
-What was known: at a site of like depth in Onslow Bay clicks came as often by night as by day, at Georges Bank in 27% of the hours by day and 18% by night ([Stanistreet and others 2018](https://doi.org/10.3354/esr00867)). That is how often whales are heard at all, not how often they hunt.
+What was known: at a site of like depth in Onslow Bay no difference between night and day was found, at Georges Bank clicks were there in 27% of the hours by day and 18% by night ([Stanistreet and others 2018](https://doi.org/10.3354/esr00867)). That is how often whales are heard at all, not how often they hunt.
 
 ## What makes the first answer weaker
 
