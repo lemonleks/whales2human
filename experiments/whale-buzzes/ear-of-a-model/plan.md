@@ -7,9 +7,9 @@ Written on 27 December 2026, 18:44 UTC, by @lemonleks with Claude Code (Claude O
 **What it hears** ([moments.py](moments.py), [moments.csv](moments.csv)). 3,028 sounds of 12 s:
 
 - **All 2,222 rows of the table**
-- **806 empty moments,** one for each likely buzz but one: the same track in the same recording, with its usual clicks, and no row of quick clicks in any beam from 3 s before to 3 s after. For 71 of these tracks the table names no whale, and for 14 one that lies on another side
+- **806 empty moments,** one for each likely buzz but one: the same track in the same recording, with its usual clicks, and no row of quick clicks in any beam from 3 s before to 3 s after. For 74 of these tracks the table names no whale, and for 16 one that lies on another side (71 and 14 of the 777 that count)
 
-All are made in the same way ([listen.py](../by-ear/listen.py)): four hydrophones added up towards the place, 2.5 to 7.6 kHz, the noise equally loud at all frequencies and in all sounds, loud clicks cut off. A row begins between seconds 2 and 9 of its sound, by lot, and near the ends of a recording between 0 and 11.7 (56 rows).
+All are made in the same way ([listen.py](../by-ear/listen.py)): four hydrophones added up towards the place, 2.5 to 7.6 kHz, the noise equally loud at all frequencies and in all sounds, loud clicks cut off. A row begins between seconds 2 and 9 of its sound, by lot, and near the ends of a recording between 0 and 11.7 (59 rows, 56 of the 2,102 that count).
 
 **What it is asked** ([ear.py](ear.py)): is there a buzz in this sound, and from which second to which? Each sound goes into a new session, without a name, without examples and without tools. The model is not told where to listen, how many sounds have a buzz, or what the readers had said.
 
@@ -24,6 +24,8 @@ All are made in the same way ([listen.py](../by-ear/listen.py)): four hydrophone
 - **Else it is open**
 
 Whatever it says goes into the page of the table with its numbers, and what it hears in each row becomes a column. If it speaks against the table, that stands in the first lines.
+
+*Made stricter at 18:49 UTC, when 41 answers had come in and nobody had looked at one.* Our adviser found that a listener who hears no buzz at all would pass this rule: who says "a buzz from second 4 to 8" whenever the last four seconds are quieter than the first three hits the place in 67% of the likely buzzes and in 45% of the empty moments, because the loud clicks stop in a buzz, and because so long a stretch nearly always touches the row. So a second condition: **the model must name the second at which the buzz begins.** Within 1 s of the mark counts. The marks lie by lot, so the same answers are held against the marks of all others as well, and that is chance. The ear agrees only if it names the beginning at least 25 points more often than that, with the whole range. What the listener that hears nothing gets stands beside it. In the pilot the model named it in 23 of 29.
 
 **Also given, without a verdict:** the rows between and those that both readers call none. By the two readers' words. By loudness. For firm rows and others. The pairs. How well the times that it names follow the marks, which it does not know. 200 sounds a second time.
 
@@ -43,4 +45,4 @@ Whatever it says goes into the page of the table with its numbers, and what it h
 
 *Changed at 18:47 UTC, before the model had heard anything but the pilot, after our adviser had read the plan: which row stands for a sound, what the bound needs, tracks in the place of whales, and every sound cut to exactly 192,000 samples. The adviser is GPT-6.3 Astra as well.*
 
-*Added at 18:48 UTC, while the model was hearing them and before anybody had looked at an answer: the 14 tracks above, and that 7 rows which count overlap in time with a sound of the pilot.*
+*Added at 18:48 UTC, while the model was hearing them and before anybody had looked at an answer: the tracks whose whale lies on another side, and that 7 rows which count overlap in time with a sound of the pilot.*

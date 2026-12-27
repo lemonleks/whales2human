@@ -26,7 +26,7 @@ ASK = """You get a sound of 12 seconds from a recorder on the sea floor.
 A sperm whale hunts in the dark by sound. It clicks about once a second or somewhat faster. When it closes in on prey, the clicks run together into a buzz, like a creaking door: clicks so quick that they rattle, for about a second or longer. Several whales can click at the same time, each at its own pace: that is no buzz. A gap or a fade alone is no buzz. The hiss is the background, the sea and the recorder.
 Is there a buzz in this sound, and when? In some sounds there is one or more, in others there is none.
 Answer with one line of JSON and nothing else: {"answer": "buzz" or "no buzz" or "cannot tell", "chance": your chance in percent that there is a buzz in it, "buzzes": a list of [second at which it begins, second at which it ends] for each buzz that you hear, or [], "heard": what you hear, in at most 20 words}"""
-WORDS, SLACK = ("buzz", "no buzz", "cannot tell"), 0.5  # s by which a heard buzz may miss the row
+WORDS, SLACK, NEAR = ("buzz", "no buzz", "cannot tell"), 0.5, 1  # s by which a heard buzz may miss the row, and its beginning the mark
 LONG = 192000  # samples, 12 s
 
 
@@ -96,13 +96,19 @@ def ask(folder, which):
 
 
 def keep(folder):
+    import soundfile
+
+    def fades(name):
+        """How much louder the last 4 s are than the first 3, dB: what a listener could go by that does not hear a buzz"""
+        x, fs = soundfile.read(folder / f"{name}.flac")
+        return 10 * np.log10(np.mean(x[8 * fs:] ** 2) / np.mean(x[:3 * fs] ** 2))
     with open(HERE / "heard.csv", "w", newline="") as f:
         o = csv.writer(f, lineterminator="\n")
-        o.writerow("which moment asked tokens answer chance buzzes_s heard".split())
+        o.writerow("which moment asked tokens end_to_start_db answer chance buzzes_s heard".split())
         for which in ("pilot", "all", "again"):
             log = folder / f"{which}.jsonl"
             for a in sorted(map(json.loads, log.read_text().splitlines() if log.exists() else []), key=lambda a: int(a["moment"])):
-                o.writerow([which, a["moment"], a["asked"], a["tokens"], a["answer"], a["chance"], " ".join(f"{b}-{e}" for b, e in a["buzzes"]), a.get("heard", "")])
+                o.writerow([which, a["moment"], a["asked"], a["tokens"], f"{fades(a['moment']):.2f}", a["answer"], a["chance"], " ".join(f"{b}-{e}" for b, e in a["buzzes"]), a.get("heard", "")])
 
 
 def hit(r):
@@ -133,6 +139,7 @@ def count(pilot):
             continue
         b = readers[r["buzz"]]
         r |= heard[r["moment"]]
+        r["end_to_start_db"] = float(r["end_to_start_db"])
         r["buzzes"] = [tuple(map(float, q.split("-"))) for q in r["buzzes_s"].split()]
         word = b["reader_one"] + b["reader_two"]
         r |= dict(word=word, over=hit(r), any=r["answer"] == "buzz", date=b["place"] + b["start_utc"][:10], db=float(b["db_over_noise"] or 0), firm=b["firm"],
@@ -146,10 +153,27 @@ def count(pilot):
             out[name] = share(np.array([r["over"] is not None for r in k], float), dates, rng)
             print(f"{name}: a buzz at the place of the row in {out[name][0]}; a buzz anywhere in {share(np.array([r['any'] for r in k], float), dates, rng)[0]}; cannot tell {sum(r['answer'] == 'cannot tell' for r in k)}")
     of = lambda what: [r for r in rows if r["what"] == what]
+    starts = lambda r, mark: r["answer"] == "buzz" and any(abs(b - float(mark)) <= NEAR for b, _ in r["buzzes"])
+
+    def begins(name, k):
+        """Is the second named at which the buzz begins, and how often would the same answers do for the marks of the others: these are by lot"""
+        dates, marks = [r["date"] for r in k], [r["mark_s"] for r in k]
+        chance = np.array([np.mean([starts(r, m) for m in marks]) for r in k])
+        true = np.array([starts(r, r["mark_s"]) for r in k], float)
+        more = share(true - chance, dates, rng)
+        print(f"{name}: a buzz that begins within {NEAR} s of the mark in {share(true, dates, rng)[0]}, for the marks of the others in {chance.mean():.0%}. More by {more[1]:.0%} ({more[2]:.0%} to {more[3]:.0%})")
+        return more
     for what in ("both a buzz", "between", "both none", "empty"):
         tell(what, of(what))
+    more = begins("both a buzz", of("both a buzz"))
+    begins("empty", of("empty"))
+    print("A listener that hears no buzz and says one from second 4 to 8 whenever the end is quieter than the beginning:")
+    deaf = {what: [r | dict(answer="buzz" if r["end_to_start_db"] < 0 else "no buzz", buzzes=[(4., 8.)] if r["end_to_start_db"] < 0 else []) for r in of(what)] for what in ("both a buzz", "empty")}
+    for what, k in deaf.items():
+        print(f"  {what}: at the place in {share(np.array([hit(r) is not None for r in k], float), [r['date'] for r in k], rng)[0]}")
+        begins(f"  {what}", k)
     print("By what reader one, GPT-6.3 Astra, and reader two, Claude Fable 5.2, had said of the clicks (B a buzz, P perhaps, N none):")
-    for word in ("BB", "BP", "PB", "PP", "PN", "NP", "NN"):
+    for word in ("BB", "BP", "PB", "NB", "PP", "PN", "NP", "NN"):
         tell(f"  {word}", [r for r in rows if r["kind"] == "row" and r["word"] == word])
     sure = of("both a buzz")
     print("Of those that both call a buzz:")
@@ -175,7 +199,7 @@ def count(pilot):
         print(f"The same sound a second time: the same answer in {sum(a == b for a, b in twice)} of {len(twice)}")
     if {"both a buzz", "empty", "both none"} <= set(out) and not pilot:
         h, e = out["both a buzz"], out["empty"]
-        print("By the rule:", "THE EAR AGREES" if h[2] > .5 and h[2] > e[3] else "THE EAR SPEAKS AGAINST IT" if h[3] < .5 else "OPEN")
+        print("By the rule:", "THE EAR AGREES" if h[2] > .5 and h[2] > e[3] and more[2] > .25 else "THE EAR SPEAKS AGAINST IT" if h[3] < .5 else "OPEN")
         for name in ("empty", "both none"):
             print(f"  If it called what is no buzz one as often as in \"{name}\", at least {(h[1] - out[name][1]) / (1 - out[name][1]):.0%} of the sounds that both call a buzz would hold one")
 
