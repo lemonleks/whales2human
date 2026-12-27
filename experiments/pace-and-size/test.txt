@@ -1,0 +1,98 @@
+
+AEON2-507,AEON2ECS-507,AEON4-504,AEON4JOB-929,AEON5WIB-696: 1435 whales with a clear spacing. From one side 10 to 65 minutes apart 512 of 1056 pairs agree within 0.1 ms, 3 to 30 days apart 1040 of 6874
+  'social group' by the pace: 12 m or longer are 89% (70% to 100%) of 27 visits in 14 weeks
+  'midsize' by the pace: 12 m or longer are 85% (73% to 96%) of 54 visits in 26 weeks
+  'adult male' by the pace: 12 m or longer are 96% (88% to 100%) of 135 visits in 44 weeks
+  the same with 0.65 s as the limit of a social group: 88% (70% to 97%) of 40 visits in 17 weeks
+  the 199 large whales: 12% 'social group', 23% 'midsize', 65% 'adult male'
+  spacing, 10, 50 and 90%: 5.01, 7.03, 7.93 ms, length 12.0, 14.6, 15.7 m
+
+AEON2-507: 240 whales with a clear spacing. From one side 10 to 65 minutes apart 105 of 177 pairs agree within 0.1 ms, 3 to 30 days apart 199 of 906
+  'social group' by the pace: 12 m or longer are 89% (25% to 100%) of 9 visits in 4 weeks
+  'midsize' by the pace: 12 m or longer are 100% (100% to 100%) of 12 visits in 6 weeks
+  'adult male' by the pace: 12 m or longer are 100% (100% to 100%) of 17 visits in 7 weeks
+  the same with 0.65 s as the limit of a social group: 92% (50% to 100%) of 13 visits in 6 weeks
+  the 37 large whales: 22% 'social group', 32% 'midsize', 46% 'adult male'
+  spacing, 10, 50 and 90%: 5.04, 7.73, 7.96 ms, length 12.1, 15.4, 15.7 m
+
+AEON2ECS-507: 282 whales with a clear spacing. From one side 10 to 65 minutes apart 73 of 167 pairs agree within 0.1 ms, 3 to 30 days apart 263 of 2324
+  'social group' by the pace: 12 m or longer are 93% (70% to 100%) of 14 visits in 7 weeks
+  'midsize' by the pace: 12 m or longer are 87% (56% to 100%) of 15 visits in 7 weeks
+  'adult male' by the pace: 12 m or longer are 100% (100% to 100%) of 12 visits in 5 weeks
+  the same with 0.65 s as the limit of a social group: 85% (55% to 100%) of 20 visits in 8 weeks
+  the 38 large whales: 34% 'social group', 34% 'midsize', 32% 'adult male'
+  spacing, 10, 50 and 90%: 5.26, 6.79, 8.08 ms, length 12.3, 14.3, 15.9 m
+
+AEON4-504: 435 whales with a clear spacing. From one side 10 to 65 minutes apart 152 of 294 pairs agree within 0.1 ms, 3 to 30 days apart 309 of 1763
+  'social group' by the pace: 12 m or longer are 100% (100% to 100%) of 1 visits in 1 weeks
+  'midsize' by the pace: 12 m or longer are 100% (100% to 100%) of 7 visits in 5 weeks
+  'adult male' by the pace: 12 m or longer are 100% (100% to 100%) of 62 visits in 16 weeks
+  the same with 0.65 s as the limit of a social group: 100% (100% to 100%) of 1 visits in 1 weeks
+  the 70 large whales: 1% 'social group', 10% 'midsize', 89% 'adult male'
+  spacing, 10, 50 and 90%: 6.17, 7.04, 7.75 ms, length 13.5, 14.6, 15.5 m
+
+AEON4JOB-929: 341 whales with a clear spacing. From one side 10 to 65 minutes apart 139 of 253 pairs agree within 0.1 ms, 3 to 30 days apart 150 of 1107
+  'social group' by the pace: 12 m or longer are 100% (100% to 100%) of 2 visits in 1 weeks
+  'midsize' by the pace: 12 m or longer are 64% (31% to 100%) of 11 visits in 4 weeks
+  'adult male' by the pace: 12 m or longer are 82% (69% to 100%) of 34 visits in 12 weeks
+  the same with 0.65 s as the limit of a social group: 100% (100% to 100%) of 4 visits in 1 weeks
+  the 37 large whales: 5% 'social group', 19% 'midsize', 76% 'adult male'
+  spacing, 10, 50 and 90%: 4.44, 7.25, 7.90 ms, length 11.3, 14.8, 15.7 m
+
+AEON5WIB-696: 137 whales with a clear spacing. From one side 10 to 65 minutes apart 43 of 165 pairs agree within 0.1 ms, 3 to 30 days apart 119 of 774
+  'social group' by the pace: 12 m or longer are 0% (0% to 0%) of 1 visits in 1 weeks
+  'midsize' by the pace: 12 m or longer are 78% (68% to 100%) of 9 visits in 4 weeks
+  'adult male' by the pace: 12 m or longer are 100% (100% to 100%) of 10 visits in 4 weeks
+  the same with 0.65 s as the limit of a social group: 50% (50% to 50%) of 2 visits in 1 weeks
+  the 17 large whales: 0% 'social group', 41% 'midsize', 59% 'adult male'
+  spacing, 10, 50 and 90%: 4.89, 5.23, 5.86 ms, length 11.9, 12.3, 13.1 m
+
+STRICT
+
+AEON2-507,AEON2ECS-507,AEON4-504,AEON4JOB-929,AEON5WIB-696: 1326 whales with a clear spacing. From one side 10 to 65 minutes apart 467 of 910 pairs agree within 0.1 ms, 3 to 30 days apart 915 of 5624
+  'social group' by the pace: 12 m or longer are 92% (75% to 100%) of 25 visits in 12 weeks
+  'midsize' by the pace: 12 m or longer are 84% (71% to 96%) of 50 visits in 25 weeks
+  'adult male' by the pace: 12 m or longer are 95% (87% to 100%) of 124 visits in 40 weeks
+  the same with 0.65 s as the limit of a social group: 86% (68% to 96%) of 37 visits in 16 weeks
+  the 183 large whales: 13% 'social group', 23% 'midsize', 64% 'adult male'
+  spacing, 10, 50 and 90%: 5.01, 7.01, 7.92 ms, length 12.0, 14.5, 15.7 m
+
+AEON2-507: 224 whales with a clear spacing. From one side 10 to 65 minutes apart 96 of 156 pairs agree within 0.1 ms, 3 to 30 days apart 183 of 773
+  'social group' by the pace: 12 m or longer are 88% (0% to 100%) of 8 visits in 3 weeks
+  'midsize' by the pace: 12 m or longer are 100% (100% to 100%) of 12 visits in 6 weeks
+  'adult male' by the pace: 12 m or longer are 100% (100% to 100%) of 15 visits in 6 weeks
+  the same with 0.65 s as the limit of a social group: 92% (40% to 100%) of 12 visits in 5 weeks
+  the 34 large whales: 21% 'social group', 35% 'midsize', 44% 'adult male'
+  spacing, 10, 50 and 90%: 5.04, 7.72, 7.96 ms, length 12.1, 15.4, 15.7 m
+
+AEON2ECS-507: 242 whales with a clear spacing. From one side 10 to 65 minutes apart 59 of 124 pairs agree within 0.1 ms, 3 to 30 days apart 199 of 1633
+  'social group' by the pace: 12 m or longer are 100% (100% to 100%) of 13 visits in 6 weeks
+  'midsize' by the pace: 12 m or longer are 85% (55% to 100%) of 13 visits in 7 weeks
+  'adult male' by the pace: 12 m or longer are 100% (100% to 100%) of 8 visits in 4 weeks
+  the same with 0.65 s as the limit of a social group: 88% (64% to 100%) of 17 visits in 7 weeks
+  the 32 large whales: 41% 'social group', 34% 'midsize', 25% 'adult male'
+  spacing, 10, 50 and 90%: 5.48, 6.86, 8.08 ms, length 12.6, 14.4, 15.9 m
+
+AEON4-504: 415 whales with a clear spacing. From one side 10 to 65 minutes apart 147 of 279 pairs agree within 0.1 ms, 3 to 30 days apart 288 of 1590
+  'social group' by the pace: 12 m or longer are 100% (100% to 100%) of 1 visits in 1 weeks
+  'midsize' by the pace: 12 m or longer are 100% (100% to 100%) of 7 visits in 5 weeks
+  'adult male' by the pace: 12 m or longer are 100% (100% to 100%) of 60 visits in 16 weeks
+  the same with 0.65 s as the limit of a social group: 100% (100% to 100%) of 1 visits in 1 weeks
+  the 68 large whales: 1% 'social group', 10% 'midsize', 88% 'adult male'
+  spacing, 10, 50 and 90%: 6.16, 7.04, 7.75 ms, length 13.5, 14.6, 15.5 m
+
+AEON4JOB-929: 322 whales with a clear spacing. From one side 10 to 65 minutes apart 124 of 222 pairs agree within 0.1 ms, 3 to 30 days apart 132 of 993
+  'social group' by the pace: 12 m or longer are 100% (100% to 100%) of 2 visits in 1 weeks
+  'midsize' by the pace: 12 m or longer are 60% (25% to 100%) of 10 visits in 3 weeks
+  'adult male' by the pace: 12 m or longer are 81% (68% to 100%) of 32 visits in 11 weeks
+  the same with 0.65 s as the limit of a social group: 80% (0% to 100%) of 5 visits in 2 weeks
+  the 34 large whales: 6% 'social group', 18% 'midsize', 76% 'adult male'
+  spacing, 10, 50 and 90%: 4.43, 6.71, 7.86 ms, length 11.3, 14.2, 15.6 m
+
+AEON5WIB-696: 123 whales with a clear spacing. From one side 10 to 65 minutes apart 41 of 129 pairs agree within 0.1 ms, 3 to 30 days apart 113 of 635
+  'social group' by the pace: 12 m or longer are 0% (0% to 0%) of 1 visits in 1 weeks
+  'midsize' by the pace: 12 m or longer are 75% (62% to 100%) of 8 visits in 4 weeks
+  'adult male' by the pace: 12 m or longer are 100% (100% to 100%) of 9 visits in 3 weeks
+  the same with 0.65 s as the limit of a social group: 50% (50% to 50%) of 2 visits in 1 weeks
+  the 15 large whales: 0% 'social group', 40% 'midsize', 60% 'adult male'
+  spacing, 10, 50 and 90%: 4.88, 5.23, 6.15 ms, length 11.9, 12.3, 13.5 m
