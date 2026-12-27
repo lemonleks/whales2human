@@ -147,6 +147,8 @@ def one(job):
     # The echo of the usual clicks: from which height, after how many ms, and how much sooner or later it comes each second as the whale moves
     for wide, some, rates in ((9, heights[::2], np.arange(-1.6, 1.61, .2) / 1000), (3, None, None)):
         if some is None:
+            if len(best) < 4:  # nowhere anything after the usual clicks that could be compared
+                return dict(why="no clear echo of the usual clicks", usual_clicks=len(k))
             _, h, rate, _ = best
             some, rates, best = heights[np.abs(heights - h) <= 8], rate + np.arange(-.2, .21, .05) / 1000, (0,)
         for h in some:
@@ -154,6 +156,8 @@ def one(job):
             for rate in rates:
                 score, j = far_out(stack(e, rate, k, lags))
                 best = max(best, (score, h, rate, int(lags[j])))
+    if len(best) < 4:
+        return dict(why="no clear echo of the usual clicks", usual_clicks=len(k))
     score, h, rate, lag = best
     halves = [int(lags[far_out(stack(smooth(L[h], 3), rate, q, lags))[1]]) for q in (k[::2], k[1::2])]
     out = dict(usual_clicks=len(k), echo_ms=lag, echo_height=round(float(h)), ms_in_a_second=round(rate * 1000, 2), stands_out=round(score, 1), halves=" ".join(map(str, halves)))
@@ -190,6 +194,14 @@ def one(job):
     return out | dict(why="", rank=own, highest="yes" if highest else "", rank_of_all=rank(None)[0])
 
 
+def safely(job):
+    """A row that breaks the program is named and does not count. It does not stop the others"""
+    try:
+        return one(job)
+    except Exception as e:
+        return dict(why=f"failed: {e!r}")
+
+
 def main(what, sound, processes):
     readers, even = {r["buzz"]: r for r in table(HERE.parent / "buzzes.csv")}, {r["buzz"]: float(r["more_even_than"]) for r in table(HERE.parent / "ear-of-a-model" / "even.csv")}
     rows = [r for r in table(HERE / "rows.csv.gz") if (r["set_up"] == "yes") == (what == "try")]
@@ -198,7 +210,7 @@ def main(what, sound, processes):
         jobs = [j for j in jobs if j[1].exists()]
         rows = [r for r, _ in jobs]
     with multiprocessing.Pool(int(processes)) as pool:
-        got = list(pool.imap(one, jobs, 4))
+        got = list(pool.imap(safely, jobs, 4))
     for r, g in zip(rows, got):
         b = readers[r["buzz"]]
         r |= g | dict(what=r["kind"] if r["kind"] != "row" else {"BB": "flagged", "NN": "both none"}.get(b["reader_one"] + b["reader_two"], "between"), even="yes" if even.get(r["buzz"], 0) >= EVEN else "",

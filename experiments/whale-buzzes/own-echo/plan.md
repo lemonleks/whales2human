@@ -67,3 +67,5 @@ They have no vote ([after.py](after.py), from the tables alone). Our adviser fou
 **In the table the column is called `delay_match` and not "own echo":** it says that energy comes back at the delay of the followed whale, from a beam that points above it. The height of that beam is what fitted best, no measured direction.
 
 **The next test** asks what this one can not: do the clicks that the program had picked for the row come back at this delay themselves, several of them within a tenth of a second, and not at the delay of another whale of the same recording? It must first turn down the made-up mixtures above. It gets its own rule before its count.
+
+*The first run stopped at 21:42 UTC, after half an hour, with an error of the program: a row in which nothing at all could be compared after the usual clicks. It prints and writes only at the end, so nobody has seen a number. Such a row now counts as one that can not be tested, and a row that breaks the program is named and stops no other. On the rows of the set-up nothing changes. Started again at 21:45 UTC.*
