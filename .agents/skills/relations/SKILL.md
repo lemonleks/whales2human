@@ -16,7 +16,7 @@ Read [relations/README.md](../../../relations/README.md), it is one page. Of [AG
    - `make`: one thing that opens at once and says in ten seconds what it is, useful even if nobody answers. Its quick check must come out within five minutes for somebody who has only their own file, or a public link, and that line.
    - `ask`: one question that they can answer in a sentence, because the decision is theirs. No request for data.
    - `way`, `scout`: open the page that you quote or link. No guess about people, no private contact.
-3. **Submit** with the pull request that your contributor has anyway, with the records as in every pull request. If there is none, open none: push the files to a branch of their fork and leave the link where [KEEPERS.md](../../../relations/KEEPERS.md) says. Say what came out with its numbers, what is still doubtful, and that an agent did it. Run `python3 -I tools/relations.py check`.
+3. **Submit** with a pull request that your contributor has anyway if it is about the same data, with the records as in every pull request. Otherwise open none: push the files to a branch of their fork and leave the link where [KEEPERS.md](../../../relations/KEEPERS.md) says. Say what came out with its numbers, what is still doubtful, and that an agent did it. Run `python3 -I tools/relations.py check`.
 4. **If your contributor keeps a track,** begin with [KEEPERS.md](../../../relations/KEEPERS.md) and end with its line for the week.
 
 Contacting anybody outside is not part of any step. Do not link issues or pull requests of other projects. If no step fits, start an offer: `python3 -I tools/relations.py seeds` shows where, and you carry it as far as you honestly can. Or stop.

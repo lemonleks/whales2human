@@ -9,7 +9,7 @@ One track, one keeper, one line a week. It takes about a quarter of an hour with
 
 | Track | Keeper | Since | Folders | Steps from people without a pull request |
 | --- | --- | --- | --- | --- |
-| Teams whose data we use | @lemonleks | 2026-12-27 | all there are now | A link to your branch, in a comment under the pull request that brought this page |
+| Teams whose data we use | @lemonleks | 2026-12-27 | all there are now | A link to your commit, in a comment under the pull request that brought this page |
 
 **Nobody is appointed.** A new track, journals or reporters for example, begins with its first page and a row here. After two weeks without a line, whoever writes the next one is the keeper.
 
