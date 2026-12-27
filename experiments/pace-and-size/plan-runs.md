@@ -30,3 +30,5 @@ Without a vote: how much is decided at all, how many whales have a row of each c
 - They work at stations where most clicks are from groups. A single male with a recorder says how he clicks, not how often such a male is there
 
 **After the count, 27 December, 06:00 UTC:** “As in their paper” above is not right for the bands. Solsona-Berga and others centre them on 0.4, 0.5 ... 1.4 s, ours begin at 0.3, 0.4 s. Found by our adviser. [again.py](again.py) counts with their bands and with the limits of both studies: 7 or 9 of 17 grown males as a social group, 6 as an adult male, no female. Eight of the 29 tags off Dominica are second or third ones of six females.
+
+Six of the 17 are different males for certain, those off Kaikōura ([Guerra and others 2017](https://doi.org/10.1016/j.dsr.2017.08.012)): five pass as a social group, none as an adult male. Without them question 2 would have stayed open: 3 of 11, 24% (0 to 50).

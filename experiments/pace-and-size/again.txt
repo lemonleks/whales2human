@@ -1,49 +1,73 @@
 ROWS OF FIVE WINDOWS. Tags with such a row as a social group / midsize / an adult male. In brackets: the same if the windows begin one, two, three and four minutes earlier
 Posdaljian 2024 and Westell 2024: centred bands, up to 0.6 and from 0.8
-   17 on grown males: 17 tags, 9/4/6 (12/4/6, 11/5/8, 10/7/8, 9/5/6). Of the windows with a class 54% (27% to 77%) social group, 32% (11% to 58%) adult male
-      without two short lists: 15 tags, 9/4/5 (11/4/5, 10/5/6, 9/7/6, 9/5/5). Of the windows with a class 58% (30% to 82%) social group, 27% (7% to 52%) adult male
-   30 more on males off Norway that met sonar: 30 tags, 22/9/17 (23/10/18, 23/11/18, 22/8/16, 23/11/16). Of the windows with a class 61% (41% to 77%) social group, 32% (18% to 48%) adult male
-      without the short lists: 21 tags, 14/6/14 (14/7/14, 14/8/14, 14/7/13, 15/7/13). Of the windows with a class 53% (33% to 73%) social group, 42% (24% to 60%) adult male
+   6 on six different grown males off Kaikoura: 6 tags, 5/2/0 (5/2/1, 5/2/1, 5/3/1, 5/2/1). Of the windows with a class 76% (40% to 100%) social group, 0% (0% to 0%) adult male
+   9 on males off Norway: 9 tags, 4/2/6 (6/2/5, 6/2/7, 5/3/7, 4/2/5). Of the windows with a class 36% (9% to 68%) social group, 56% (25% to 85%) adult male
+   2 on males south of Georges Bank: 2 tags, 0/0/0 (1/0/0, 0/1/0, 0/1/0, 0/1/0)
+   all these 17: 17 tags, 9/4/6 (12/4/6, 11/5/8, 10/7/8, 9/5/6). Of the windows with a class 54% (27% to 77%) social group, 32% (11% to 57%) adult male
+      without the 6 of Kaikoura: 11 tags, 4/2/6 (7/2/5, 6/3/7, 5/4/7, 4/3/5). Of the windows with a class 36% (9% to 68%) social group, 56% (26% to 85%) adult male
+      without two short lists: 15 tags, 9/4/5 (11/4/5, 10/5/6, 9/7/6, 9/5/5). Of the windows with a class 58% (31% to 81%) social group, 27% (7% to 51%) adult male
+   29 more on males off Norway that met sonar: 29 tags, 21/9/17 (22/10/18, 22/10/18, 21/8/16, 22/11/16). Of the windows with a class 60% (40% to 77%) social group, 33% (18% to 50%) adult male
+      without the short lists: 20 tags, 13/6/14 (13/7/14, 13/7/14, 13/7/13, 14/7/13). Of the windows with a class 51% (30% to 70%) social group, 44% (26% to 62%) adult male
    38 on females: 38 tags, 38/0/0 (38/0/0, 38/0/0, 38/0/0, 38/0/0). Of the windows with a class 100% (100% to 100%) social group, 0% (0% to 0%) adult male
       each known animal once: 30 tags, 30/0/0 (30/0/0, 30/0/0, 30/0/0, 30/0/0). Of the windows with a class 100% (100% to 100%) social group, 0% (0% to 0%) adult male
    22 on small whales of unknown sex, Azores and Gulf of Mexico: 22 tags, 22/0/0 (22/0/0, 22/0/0, 22/0/0, 22/0/0). Of the windows with a class 100% (100% to 100%) social group, 0% (0% to 0%) adult male
    8 in the Mediterranean, sex unknown: 8 tags, 3/0/2 (3/0/2, 3/0/2, 3/0/2, 4/0/3). Of the windows with a class 60% (0% to 100%) social group, 40% (0% to 100%) adult male
 Solsona-Berga 2022: centred bands, below 0.6 and from 0.8
-   17 on grown males: 17 tags, 7/7/6 (6/9/6, 7/9/8, 7/9/8, 7/9/6). Of the windows with a class 40% (18% to 62%) social group, 30% (10% to 54%) adult male
-      without two short lists: 15 tags, 7/6/5 (6/8/5, 7/8/6, 7/7/6, 7/7/5). Of the windows with a class 43% (20% to 67%) social group, 26% (7% to 50%) adult male
-   30 more on males off Norway that met sonar: 30 tags, 15/22/17 (15/23/18, 14/24/18, 14/23/16, 14/24/16). Of the windows with a class 30% (14% to 45%) social group, 32% (18% to 47%) adult male
-      without the short lists: 21 tags, 9/16/14 (9/17/14, 9/18/14, 9/18/13, 9/18/13). Of the windows with a class 24% (9% to 41%) social group, 41% (23% to 58%) adult male
+   6 on six different grown males off Kaikoura: 6 tags, 4/3/0 (4/3/1, 4/3/1, 4/3/1, 4/3/1). Of the windows with a class 59% (31% to 91%) social group, 0% (0% to 0%) adult male
+   9 on males off Norway: 9 tags, 3/4/6 (2/5/5, 3/4/7, 3/5/7, 3/5/5). Of the windows with a class 26% (1% to 62%) social group, 53% (23% to 81%) adult male
+   2 on males south of Georges Bank: 2 tags, 0/0/0 (0/1/0, 0/2/0, 0/1/0, 0/1/0)
+   all these 17: 17 tags, 7/7/6 (6/9/6, 7/9/8, 7/9/8, 7/9/6). Of the windows with a class 40% (17% to 62%) social group, 30% (10% to 54%) adult male
+      without the 6 of Kaikoura: 11 tags, 3/4/6 (2/6/5, 3/6/7, 3/6/7, 3/6/5). Of the windows with a class 26% (1% to 62%) social group, 53% (23% to 81%) adult male
+      without two short lists: 15 tags, 7/6/5 (6/8/5, 7/8/6, 7/7/6, 7/7/5). Of the windows with a class 43% (19% to 67%) social group, 26% (7% to 50%) adult male
+   29 more on males off Norway that met sonar: 29 tags, 14/21/17 (14/22/18, 13/23/18, 13/22/16, 13/23/16). Of the windows with a class 29% (13% to 44%) social group, 33% (18% to 49%) adult male
+      without the short lists: 20 tags, 8/15/14 (8/16/14, 8/17/14, 8/17/13, 8/17/13). Of the windows with a class 22% (7% to 39%) social group, 43% (25% to 60%) adult male
    38 on females: 38 tags, 37/4/0 (37/4/0, 37/4/0, 37/4/0, 36/5/0). Of the windows with a class 94% (88% to 100%) social group, 0% (0% to 0%) adult male
       each known animal once: 30 tags, 29/3/0 (29/3/0, 29/3/0, 29/3/0, 28/4/0). Of the windows with a class 94% (86% to 100%) social group, 0% (0% to 0%) adult male
    22 on small whales of unknown sex, Azores and Gulf of Mexico: 22 tags, 18/11/0 (17/11/0, 18/10/0, 17/10/0, 18/11/0). Of the windows with a class 64% (45% to 81%) social group, 0% (0% to 0%) adult male
    8 in the Mediterranean, sex unknown: 8 tags, 3/1/2 (3/1/2, 3/1/2, 3/1/2, 3/1/3). Of the windows with a class 58% (0% to 96%) social group, 40% (0% to 100%) adult male
 as planned: bands from 0.3 to 0.4 s and so on, up to 0.6 and from 0.8
-   17 on grown males: 17 tags, 8/9/3 (8/9/6, 8/8/5, 8/9/5, 8/8/4). Of the windows with a class 38% (17% to 60%) social group, 12% (0% to 28%) adult male
+   6 on six different grown males off Kaikoura: 6 tags, 5/3/0 (5/3/1, 5/3/0, 5/3/0, 5/3/0). Of the windows with a class 63% (30% to 90%) social group, 0% (0% to 0%) adult male
+   9 on males off Norway: 9 tags, 3/5/3 (3/5/5, 3/4/5, 3/5/5, 3/4/4). Of the windows with a class 26% (4% to 56%) social group, 21% (0% to 46%) adult male
+   2 on males south of Georges Bank: 2 tags, 0/1/0 (0/1/0, 0/1/0, 0/1/0, 0/1/0). Of the windows with a class 0% (0% to 0%) social group, 0% (0% to 0%) adult male
+   all these 17: 17 tags, 8/9/3 (8/9/6, 8/8/5, 8/9/5, 8/8/4). Of the windows with a class 38% (17% to 59%) social group, 12% (0% to 28%) adult male
+      without the 6 of Kaikoura: 11 tags, 3/6/3 (3/6/5, 3/5/5, 3/6/5, 3/5/4). Of the windows with a class 24% (0% to 50%) social group, 19% (0% to 42%) adult male
       without two short lists: 15 tags, 8/7/2 (8/7/5, 8/6/4, 8/7/4, 8/6/3). Of the windows with a class 44% (21% to 66%) social group, 12% (0% to 30%) adult male
-   30 more on males off Norway that met sonar: 30 tags, 20/21/15 (20/21/14, 19/21/16, 20/21/13, 21/22/12). Of the windows with a class 47% (27% to 64%) social group, 17% (8% to 28%) adult male
-      without the short lists: 21 tags, 12/16/12 (12/16/12, 11/16/13, 12/16/10, 13/17/10). Of the windows with a class 38% (20% to 57%) social group, 23% (11% to 36%) adult male
+   29 more on males off Norway that met sonar: 29 tags, 19/20/15 (19/20/14, 18/20/16, 19/20/13, 20/21/12). Of the windows with a class 45% (25% to 62%) social group, 18% (9% to 29%) adult male
+      without the short lists: 20 tags, 11/15/12 (11/15/12, 10/15/13, 11/15/10, 12/16/10). Of the windows with a class 35% (17% to 54%) social group, 24% (12% to 38%) adult male
    38 on females: 38 tags, 37/1/0 (37/1/0, 37/0/0, 37/0/0, 37/0/0). Of the windows with a class 97% (91% to 100%) social group, 0% (0% to 0%) adult male
       each known animal once: 30 tags, 29/1/0 (29/1/0, 29/0/0, 29/0/0, 29/0/0). Of the windows with a class 97% (89% to 100%) social group, 0% (0% to 0%) adult male
    22 on small whales of unknown sex, Azores and Gulf of Mexico: 22 tags, 21/4/0 (21/4/0, 20/5/0, 20/5/0, 21/5/0). Of the windows with a class 89% (76% to 100%) social group, 0% (0% to 0%) adult male
    8 in the Mediterranean, sex unknown: 8 tags, 3/1/1 (3/1/1, 3/2/0, 3/0/1, 3/2/0). Of the windows with a class 72% (0% to 96%) social group, 25% (0% to 100%) adult male
 Without the gaps within 30 s of a catch, ten or more gaps in a row under 0.22 s
-   Posdaljian 2024 and Westell 2024: centred bands, up to 0.6 and from 0.8: 17 on grown males 9/4/6, 30 more on males off Norway that met sonar 20/10/17, 38 on females 38/0/0, 22 on small whales of unknown sex, Azores and Gulf of Mexico 22/0/0, 8 in the Mediterranean, sex unknown 3/0/4
-   Solsona-Berga 2022: centred bands, below 0.6 and from 0.8: 17 on grown males 6/8/6, 30 more on males off Norway that met sonar 12/22/17, 38 on females 37/4/0, 22 on small whales of unknown sex, Azores and Gulf of Mexico 18/11/0, 8 in the Mediterranean, sex unknown 3/1/4
-   as planned: bands from 0.3 to 0.4 s and so on, up to 0.6 and from 0.8: 17 on grown males 7/8/5, 30 more on males off Norway that met sonar 17/21/16, 38 on females 37/1/0, 22 on small whales of unknown sex, Azores and Gulf of Mexico 21/5/0, 8 in the Mediterranean, sex unknown 3/1/3
+   Posdaljian 2024 and Westell 2024: centred bands, up to 0.6 and from 0.8: 6 on six different grown males off Kaikoura 5/2/0, 9 on males off Norway 4/2/6, 2 on males south of Georges Bank 0/0/0, all these 17 9/4/6, 29 more on males off Norway that met sonar 19/10/17, 38 on females 38/0/0, 22 on small whales of unknown sex, Azores and Gulf of Mexico 22/0/0, 8 in the Mediterranean, sex unknown 3/0/4
+   Solsona-Berga 2022: centred bands, below 0.6 and from 0.8: 6 on six different grown males off Kaikoura 4/3/0, 9 on males off Norway 2/5/6, 2 on males south of Georges Bank 0/0/0, all these 17 6/8/6, 29 more on males off Norway that met sonar 11/21/17, 38 on females 37/4/0, 22 on small whales of unknown sex, Azores and Gulf of Mexico 18/11/0, 8 in the Mediterranean, sex unknown 3/1/4
+   as planned: bands from 0.3 to 0.4 s and so on, up to 0.6 and from 0.8: 6 on six different grown males off Kaikoura 5/3/0, 9 on males off Norway 2/4/5, 2 on males south of Georges Bank 0/1/0, all these 17 7/8/5, 29 more on males off Norway that met sonar 16/20/16, 38 on females 37/1/0, 22 on small whales of unknown sex, Azores and Gulf of Mexico 21/5/0, 8 in the Mediterranean, sex unknown 3/1/3
 No row of an adult male on any of the 26 days of the 38 tags on females: up to 10.9% of such days may still have one (95%)
 No row of an adult male on any of the 43 days of the these and the 22 small whales: up to 6.7% of such days may still have one (95%)
 
+ONE ROW OF CLICKS OR TWO LAID OVER EACH OTHER, in the windows of 0.6 s or less
+   6 on six different grown males off Kaikoura: 5 tags. A gap is within a fifth of the one before in 99% (98% to 100%), nearer to the one before that in 36% (at most 39%)
+   9 on males off Norway: 9 tags. A gap is within a fifth of the one before in 96% (94% to 98%), nearer to the one before that in 30% (at most 39%)
+   2 on males south of Georges Bank: 1 tags. A gap is within a fifth of the one before in 98% (98% to 98%), nearer to the one before that in 28% (at most 28%)
+   all these 17: 15 tags. A gap is within a fifth of the one before in 97% (94% to 100%), nearer to the one before that in 31% (at most 39%)
+   29 more on males off Norway that met sonar: 29 tags. A gap is within a fifth of the one before in 96% (75% to 98%), nearer to the one before that in 31% (at most 40%)
+   38 on females: 38 tags. A gap is within a fifth of the one before in 96% (93% to 99%), nearer to the one before that in 29% (at most 32%)
+   22 on small whales of unknown sex, Azores and Gulf of Mexico: 22 tags. A gap is within a fifth of the one before in 93% (78% to 100%), nearer to the one before that in 29% (at most 37%)
+   8 in the Mediterranean, sex unknown: 8 tags. A gap is within a fifth of the one before in 95% (93% to 98%), nearer to the one before that in 26% (at most 28%)
+
 THE RULE OF SLOW ROWS on tags that had no part in it
-30 on males off Norway: 30 of 30 whales, 480 hours. The rule says male in 85% (75% to 94%). By the most common window: adult male 20%, social group 43%
+29 on males off Norway: 29 of 29 whales, 463 hours. The rule says male in 86% (75% to 94%). By the most common window: adult male 21%, social group 41%
    without days of the 55: 27 of 27 whales, 425 hours. The rule says male in 86% (74% to 95%). By the most common window: adult male 20%, social group 42%
-   without the short lists: 21 of 21 whales, 368 hours. The rule says male in 85% (73% to 94%). By the most common window: adult male 26%, social group 37%
+   without the short lists: 20 of 20 whales, 351 hours. The rule says male in 86% (74% to 95%). By the most common window: adult male 28%, social group 34%
 22 on small whales: 22 of 22 whales, 205 hours. The rule says male in 23% (9% to 38%). By the most common window: adult male 0%, social group 92%
    without days of the 55: 20 of 20 whales, 194 hours. The rule says male in 25% (10% to 41%). By the most common window: adult male 0%, social group 91%
 
 The same rule without the first minutes after a silence of five minutes, the way down of a dive. Found on all these tags, so not tested
-17 on grown males: 0 minutes 91% (81% to 97%), 5 minutes 82% (70% to 92%), 10 minutes 75% (61% to 88%)
-30 more on males off Norway: 0 minutes 85% (75% to 93%), 5 minutes 80% (69% to 89%), 10 minutes 74% (62% to 84%)
+17 on grown males: 0 minutes 91% (81% to 97%), 5 minutes 82% (70% to 92%), 10 minutes 75% (60% to 88%)
+29 more on males off Norway: 0 minutes 86% (75% to 94%), 5 minutes 81% (69% to 90%), 10 minutes 75% (64% to 85%)
 38 on females: 0 minutes 5% (1% to 11%), 5 minutes 0% (0% to 0%), 10 minutes 0% (0% to 0%)
 22 on small whales: 0 minutes 23% (9% to 38%), 5 minutes 11% (3% to 19%), 10 minutes 9% (4% to 14%)
+   without days of the 55, 27 of the 29 on males off Norway: 0 minutes 86% (74% to 95%), 5 minutes 80% (68% to 90%), 10 minutes 75% (63% to 86%)
+   without days of the 55, 20 of the 22 on small whales: 0 minutes 25% (11% to 41%), 5 minutes 12% (4% to 21%), 10 minutes 10% (4% to 15%)
    three of these, females by Oliveira 2014: 0 minutes 17% (0% to 50%), 5 minutes 6% (0% to 17%), 10 minutes 6% (0% to 17%)
 8 in the Mediterranean: 0 minutes 81% (55% to 100%), 5 minutes 71% (31% to 100%), 10 minutes 73% (36% to 100%)

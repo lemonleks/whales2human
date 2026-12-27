@@ -37,3 +37,13 @@ for place, recorders in H.PLACES.items():
         m = np.array([np.mean(d, axis=0) for d in days.values()])
         low, high = np.percentile([m[draw.integers(len(m), size=len(m))].mean(0) for _ in range(10000)], [2.5, 97.5], axis=0)
         print(f"   {name}: {len(k)} on {len(m)} days. Slow rows say male in {a[:, 0].mean():.0%}, each day once {m[:, 0].mean():.0%} ({low[0]:.0%} to {high[0]:.0%}). Usual gap 0.8 s or more in {a[:, 1].mean():.0%}, each day once {m[:, 1].mean():.0%}. 0.6 s or less in {a[:, 2].mean():.0%}, each day once {m[:, 2].mean():.0%} ({low[2]:.0%} to {high[2]:.0%})")
+
+print("The same days: slow rows say male, large minus small, each day once")
+for place, recorders in H.PLACES.items():
+    days = {}
+    for r in rows:
+        if r[0] in recorders and (r[2] >= H.LARGE or r[2] < H.SMALL):
+            days.setdefault(r[:2], ([], []))[int(r[2] < H.SMALL)].append(r[3])
+    d = np.array([np.mean(large) - np.mean(small) for large, small in days.values() if large and small])
+    low, high = np.percentile([d[draw.integers(len(d), size=len(d))].mean() for _ in range(10000)], [2.5, 97.5])
+    print(f"   {place}: {len(d)} days, {100 * d.mean():+.1f} points ({100 * low:+.1f} to {100 * high:+.1f})")

@@ -36,3 +36,5 @@ Without a vote: eight whales of the Mediterranean, the others of unknown sex, sh
 - A small whale may be a young male. Then the rule is not wrong to call it a male, and here it counts as wrong
 
 **After the count, 27 December, 05:55 UTC:** the list sw19_243a is a copy of sw19_241a, and sw19_248a sat on the same whale as sw19_248b ([known here](../buzz-marks/README.md) before, we had missed it). So 32 should read 30. Five of the 54 new tags are from days of the 55. [again.py](again.py) counts without them. Found by our adviser.
+
+**After the count, 27 December, 06:12 UTC:** one of the 32 lists is a copy of another (`sw19_243a`), and two tags sat on a male that had another tag as well: `sw19_248a`, and `sw19_253c`, whose other tag is one of the 17 this rule was made on ([Wensveen and others 2025](https://doi.org/10.1016/j.marpolbul.2025.117742), table 1). 29 are left, 27 of them from days of their own: 86% (74 to 95). Found by our adviser. [again.py](again.py) counts it.
