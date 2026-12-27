@@ -1,0 +1,5 @@
+277 hours of 3252 whales in 1327 recordings on 146 dates, 156 by night
+   600 m and deeper: 0.8 h within 1.5 km, 4.9 h from there to 2.5 km, 3.0 h farther
+   400 m and deeper, less than 600: 0.5 h within 1.5 km, 8.4 h from there to 2.5 km, 16.0 h farther
+   0 m and deeper, less than 400: 0.4 h within 1.5 km, 6.0 h from there to 2.5 km, 85.0 h farther
+   without a depth 152 h
