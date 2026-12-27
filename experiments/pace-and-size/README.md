@@ -26,10 +26,10 @@
 - **Five windows in a row at 0.8 s or more: a male, as far as these tags can tell.** None of the 38 on females has it, and none of the 22 on small whales. They are from 43 days, so up to 7% of such days could still have one (95%). A single window is not enough, females have some as well. And one warning: in the Mediterranean eight tagged whales of unknown sex, six of them 10.1 to 10.9 m by their pulses, are at 0.8 s or more in 30% of their windows. Those who tagged in the Ligurian Sea in these months met “dispersed single animals (some known to be males)” there ([Watwood and others 2006](https://doi.org/10.1111/j.1365-2656.2006.01101.x)). If the eight are females, this does not hold there
 - **At 0.6 s or less it can be either.** If males and females click for as long, every fourth window at 0.6 s or less is a male's. Where many males are, more
 - **Males are fast when they hunt deep.** In windows in which they went below 600 m 51% are at 0.6 s or less, at 250 to 600 m 16%, up to 250 m 4%. And they are fast around their catches. Without windows in which more than a tenth of all gaps is under 0.3 s only 1 of 17 and 3 of 30 pass as a social group, but still 34 of 38 females. A recorder on the sea floor hears few of these faint quick clicks, and the lists may differ in how well they hold them
-- **It depends on the place.** At the entrance of the Gulf of Maine, in 244 m of water, we read the length of 1,518 whales of 12.5 m or longer on 327 days: 74% of them are at 0.6 s or less. In Jordan Basin, 216 km away and about as deep, it is 6% of 433: **[eleven stations](stations.md)**. Off Alaska only 3% of 2,387 whales at 0.6 s or less were longer than 12 m by their pulses ([Posdaljian and others 2024](https://doi.org/10.1371/journal.pone.0285068))
+- **It depends on the place.** At the entrance of the Gulf of Maine, in 244 m of water, we followed a whale of 12.5 m or longer 1,528 times on 329 days, and in 76% it was at 0.6 s or less. In Jordan Basin, 216 km away and about as deep, it is 8% of 457 ([output](heard-again.txt), some whales come many times). More in **[eleven stations](stations.md)**. Off Alaska only 3% of 2,387 whales at 0.6 s or less were longer than 12 m by their pulses ([Posdaljian and others 2024](https://doi.org/10.1371/journal.pone.0285068))
 - **The pulses inside a click tell the length** and do not change with the pace. [stations.md](stations.md) has them for 792 visits of whales from Florida to the Gulf of Maine
 
-## A better rule? Good on tags, useless on the sea floor
+## A better rule? Good on tags, poor on the sea floor
 
 Females are hardly ever slow. So we asked not for the usual pace but whether slow clicks occur at all, in steady rows: three or more gaps one after the other, each 0.8 s or more and within a fifth of the one before. If one gap in twenty or more of an hour stands in such rows, a male. We made this rule on the 55 tags and asked it of others:
 
@@ -38,12 +38,13 @@ Females are hardly ever slow. So we asked not for the usual pace but whether slo
 | By the usual window, 0.8 s or more | 20% | 20% | 0% | 0% |
 | By slow rows | 91% | **85%** (75 to 94) | 5% | **23%** (9 to 38) |
 
-| On the sea floor, by the length of the pulses | 12.5 m or longer, entrance of the Gulf of Maine | 12.5 m or longer, Blake Escarpment | **Under 11 m, Blake Escarpment** |
+| On the sea floor, by the length of the pulses | Entrance of the Gulf of Maine, 12.5 m or longer | Blake Escarpment, 12.5 m or longer | **Blake Escarpment, under 11 m** |
 | --- | ---: | ---: | ---: |
-| By the usual gap, 0.8 s or more | 11% | 24% | 9% |
-| By slow rows | 35% (31 to 39) | 48% (34 to 62) | **42%** (34 to 50) |
+| By the usual gap, 0.8 s or more, each day once | 11% | 24% | 10% |
+| By slow rows, each day once | 35% (31 to 39) | 48% (34 to 62) | **42%** (34 to 50) |
+| By slow rows, each time a whale was followed | 33% | 65% | **29%** |
 
-**On the sea floor it fails** ([plan](plan-heard.md), [program](slow-heard.py), [output](slow-heard.txt)). At Blake Escarpment it calls the small whales male as often as the large ones. We had asked for fewer than one in five. Recorders there miss clicks, and a gap over a missed click looks slow. **So we know no rule by the pace alone that finds the males there. The pulses do.**
+**On the sea floor it fails** ([plan](plan-heard.md), [program](slow-heard.py), [output](slow-heard.txt)). We had asked that it call fewer than one in five of the small whales at Blake Escarpment male. Recorders there miss clicks, and a gap over a missed click looks slow. **So we know no rule by the pace alone that finds the males there. The pulses do.** The planned program joined lengths and gaps within 3 degrees, which can mix two whales. The table has the exact match, our adviser asked for it ([program](heard-again.py), [output](heard-again.txt)), and the verdicts stay.
 
 On tags by the [plan](plan-slow.md) neither was shown: the males were to be found in more than 75% of their hours and the small whales called male in fewer than 20%, with their margins. Counted as planned, on 32 tags, it was 84% (74 to 92) for the males ([program](slow.py), [output](slow.txt)). Then our adviser found that one of the 32 lists is a copy of another and that two tags sat on one animal, both known in [this project](../buzz-marks/README.md). The table has the 30 that are left. Five of the new tags are from days of the 55, without them it is 86% (74 to 95) and 25% (10 to 41) ([output](again.txt)). The small whales are under 11 m by their pulses, of unknown sex, 15 off the Azores and seven in the Gulf of Mexico.
 
@@ -85,7 +86,7 @@ python3 runs.py count clall.txt ListOfTagsUsed.txt runs.csv
 python3 slow.py known clall.txt ListOfTagsUsed.txt && python3 slow.py new clall.txt ListOfTagsUsed.txt slow.csv
 python3 again.py clall.txt ListOfTagsUsed.txt      # each animal once, windows moved, short lists out
 python3 strips.py clall.txt ListOfTagsUsed.txt strips.png
-gunzip -k seen.csv.gz inside.csv.gz lots.csv.gz slow-heard.csv.gz && python3 slow-heard.py count seen.csv inside.csv lots.csv slow-heard.csv
+gunzip -k seen.csv.gz inside.csv.gz lots.csv.gz slow-heard.csv.gz && python3 slow-heard.py count seen.csv inside.csv lots.csv slow-heard.csv && python3 heard-again.py seen.csv inside.csv lots.csv slow-heard.csv
 uv run --no-project --with numpy==2.5.5 --with scipy==1.18.0 --with soundfile==0.14.0 --with matplotlib==3.11.2 python -B both-paces.py one both-paces-one.png   # and: two
 ```
 

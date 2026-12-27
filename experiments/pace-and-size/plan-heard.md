@@ -33,3 +33,5 @@ Without a vote: all other places, small and large.
 - These are whales with clear pulses, about half of those that we follow, and they are followed by their direction. With one hydrophone the clicks of several whales mix
 
 **Corrected before the count, 05:52 UTC:** 12.5 m is the length of the longest females in print ([stations.md](stations.md)), so “longer than any female” above should read “as long as the longest females”. The test is not changed. Found by our adviser.
+
+**After the count, 27 December, 06:02 UTC:** the program joined a length and a whale if they lay within 3 degrees, and 198 of 6,373 pairs were not of one bearing. [heard-again.py](heard-again.py) takes only exact ones. No number of the verdict moves by more than a point. Found by our adviser.
