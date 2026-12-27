@@ -115,7 +115,7 @@ def keep(folder):
         for who, which in itertools.product(MODELS, ("pilot", "all", "again")):
             log = log_of(folder, who, which)
             for a in sorted(map(json.loads, log.read_text().splitlines() if log.exists() else []), key=lambda a: int(a["moment"])):
-                o.writerow([who, which, a["moment"], a["asked"], a["tokens"], f"{fades(a['moment']):.2f}", a["answer"], a["chance"], " ".join(f"{max(b, 0)}-{min(e, 12)}" for b, e in a["buzzes"] if b < e and b < 12 and e > 0), a.get("heard", "")])
+                o.writerow([who, which, a["moment"], a["asked"][:16] + "Z", a["tokens"], f"{fades(a['moment']):.2f}", a["answer"], a["chance"], " ".join(f"{max(b, 0)}-{min(e, 12)}" for b, e in a["buzzes"] if b < e and b < 12 and e > 0), a.get("heard", "")])
 
 
 def hit(r):
