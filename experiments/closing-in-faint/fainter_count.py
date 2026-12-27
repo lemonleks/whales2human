@@ -1,0 +1,211 @@
+"""Real faint whales against loud ones made as faint. plan-fainter.md
+
+    python3 fainter_count.py hours     hours of following by loudness, real and copies. Looks at no buzz
+    python3 fainter_count.py try       made-up buzzes put into these minutes: does the rule find what was put in?
+    python3 fainter_count.py count     the answers, once, after the plan is public
+
+Reads the folder fainter/: minutes.csv.gz and copies.csv of fainter.py, tracks.csv and buzzes.csv made of its outputs by the programs in ../closing-in"""
+
+import collections
+import csv
+import datetime as dt
+import gzip
+import pathlib
+import sys
+
+import numpy as np
+
+import after_tables
+import again
+import night
+
+HERE = pathlib.Path(__file__).resolve().parent
+COPIES = HERE / "fainter"
+CUTS = (15, 18, 21, 24, 27)
+NAMES = ("under 15 dB", "15 to 18", "18 to 21", "21 to 24", "24 to 27", "27 or more")
+LEVELS, ASKED = (3, 6, 9, 12), (6, 12)  # dB taken; those that the question is about
+NEAR, SIDE, FEW = 3, 6, 20  # s, degrees, buzzes
+
+
+def turn(a, b):
+    return abs((float(a) - float(b) + 180) % 360 - 180)
+
+
+def stamp_of(copy, db):
+    """The recording of which this is a copy"""
+    return f"{night.start(copy) - dt.timedelta(seconds=db):%Y%m%dT%H%M%SZ}"
+
+
+def read(name):
+    path = COPIES / name
+    with (gzip.open(path, "rt") if name.endswith(".gz") else open(path)) as f:
+        return list(csv.DictReader(f))
+
+
+def copies():
+    """The minutes of the copies like those of the real recordings: each whale once, no days of other animals, no recordings in which the array does not fit. n: buzzes for both readers, all: rows of the rule"""
+    level = {}
+    for r in read("copies.csv"):
+        for db in (int(r["db_taken"]),):
+            level[r["recorder"], f"{night.start(r['recording'].split('.')[1]) + dt.timedelta(seconds=db):%Y%m%dT%H%M%SZ}"] = db
+    other = {(r["recorder"], r["day"]) for r in night.table(night.TABLES / "days.csv") if r["kind"] == "other"}
+    fit = {(rec, r["recording"]) for rec in {k[0] for k in level} for r in night.table(night.TABLES / "recordings" / f"{rec}.csv.gz") if float(r["fit"] or 0) >= night.FIT}
+    echo, count = {}, collections.Counter()
+    for r in read("tracks.csv"):  # in the order of the numbers of the whales
+        k = r["recorder"], r["recording"]
+        echo[*k, str(count[k])] = r["same_whale_as"]
+        count[k] += 1
+    placed = {}
+    for rec in {k[0] for k in level}:
+        for r in night.table(night.TABLES / "minutes" / f"{rec}.csv.gz"):
+            if r["depth"]:
+                placed.setdefault((rec, r["recording"], int(r["minute"])), []).append((float(r["bearing"]), float(r["depth"])))
+    out, where = collections.defaultdict(list), {}
+    for r in read("minutes.csv.gz"):
+        rec, copy = r["recorder"], r["recording"]
+        db = level[rec, copy]
+        first = stamp_of(copy, db)
+        if not int(r["clicks"]) or echo[rec, copy, r["whale"]] or (rec, first[:8]) in other or (rec, first) not in fit:
+            continue
+        m = int(r["minute"])
+        where[rec, copy, r["bearing"], m] = len(out["h"])
+        deep = [z for b, z in placed.get((rec, first, m), []) if turn(b, r["bearing"]) <= 3]
+        for name, v in dict(recorder=rec, recording=copy, first=first, whale=f"{rec}_{copy}_{r['bearing']}", minute=m, h=1 / 60, db=float(r["loud"]), date=f"{night.start(first) + dt.timedelta(minutes=m + .5):%Y%m%d}", level=db,
+                            depth=deep[0] if len(deep) == 1 else np.nan, n=0., all=0.).items():
+            out[name].append(v)
+    d, counted = {k: np.array(v) for k, v in out.items()}, set()
+    for word in ("n", "all"):
+        counted.clear()
+        for r in read("buzzes.csv") if (COPIES / "buzzes.csv").exists() else []:
+            i = where.get((r["recorder"], r["buzz"].split("_")[1], r["same_whale_as"] or r["whale"], int(float(r["second_in_recording"]) // 60)))
+            if i is not None and (word == "all" or r["both_say_buzz"] == "yes") and not set(r["same_sound"].split()) & counted:
+                counted.add(r["buzz"])
+                d[word][i] += 1
+    return d
+
+
+def together():
+    """Real minutes and those of the copies in one table"""
+    real, copy = after_tables.both(), copies()
+    d = {k: np.concatenate([real[k], copy[k]]) for k in ("recorder", "date", "h", "n", "all", "db", "depth", "whale")}
+    d["real"] = np.arange(len(d["h"])) < len(real["h"])
+    d["level"] = np.r_[np.zeros(len(real["h"])), copy["level"]]
+    d["class"] = np.searchsorted(CUTS, d["db"], side="right")
+    d["asked"] = d["real"] | np.isin(d["level"], ASKED)
+    return d, copy
+
+
+def ratio(d, k, of="n", more=None):
+    group = np.char.add(np.char.add(d["recorder"], " "), d["class"].astype(str))
+    if more is not None:
+        group = np.char.add(np.char.add(group, " "), more)
+    k = k & (d["class"] < len(CUTS))
+    real, n, h = d["real"], d[of], d["h"]
+    return *night.ratio(real[k], h[k], n[k], d["date"][k], group[k]), n[k & real].sum(), h[k & real].sum(), n[k & ~real].sum(), h[k & ~real].sum()
+
+
+def verdict(q):
+    if min(q[3], q[5]) < FEW:
+        return "too few buzzes, open"
+    out = ["hearing is enough"] if q[1] > .5 and q[2] < 2 else []
+    out += ["faint whales buzz less than loud ones made as faint"] if q[2] < 1 else ["more than loud ones made as faint"] if q[1] > 1 else []
+    return ", but ".join(out) or "open"
+
+
+def tell(text, q, end=""):
+    print(f"   {text}: {q[0]:.2f} ({q[1]:.2f} to {q[2]:.2f}), real {q[3]:.0f} in {q[4]:.0f} h, copies {q[5]:.0f} in {q[6]:.0f} h{end}")
+
+
+def hours():
+    d, copy = together()
+    for c, name in enumerate(NAMES):
+        k = d["class"] == c
+        print(f"{name}: real {d['h'][k & d['real']].sum():.1f} h, " + ", ".join(f"copies less {db} dB {d['h'][k & (d['level'] == db)].sum():.1f} h" for db in LEVELS))
+    first = again.load(again.FIRST)
+    print(f"all: real {d['h'][d['real']].sum():.0f} h, of these the originals of the copies {first['h'].sum():.0f} h; " + ", ".join(f"copies less {db} dB {d['h'][d['level'] == db].sum():.0f} h" for db in LEVELS))
+
+
+def try_():
+    d, _ = together()
+    rng = np.random.default_rng(1)
+    _, at = np.unique(d["date"], return_inverse=True)
+    animals, who = np.unique(np.char.add(d["whale"], d["level"].astype(str)), return_inverse=True)
+    rate = np.array([.16, .27, .74, 1.9, 4.2, 8])[d["class"]]  # as in loud.txt
+    for true in (1, .5, .25):
+        said = collections.Counter()
+        for _ in range(200):
+            m = d["h"] * rate * np.where(d["real"], 1, 1 / true) * rng.gamma(2, .5, at.max() + 1)[at] * rng.gamma(1, 1, len(animals))[who]
+            d["made"] = rng.poisson(m).astype(float)
+            said[verdict(ratio(d, d["asked"], "made"))] += 1
+        print(f"real whales buzz {true:g} times as often as copies: " + ", ".join(f"{q} {v}" for q, v in said.most_common()) + " of 200")
+
+
+def found_again(copy):
+    """Of the buzzes of the first count: is there a row in the copy, and a buzz for both readers?"""
+    first = night.table(HERE.parent / "closing-in" / "buzzes.csv")
+    d = again.load(again.FIRST)
+    minutes = {(w, int((t - night.start(s)).total_seconds() // 60)): v for w, t, s, v in zip(d["whale"], d["when"], d["recording"], d["db"])}
+    rows, old, seen, out = collections.defaultdict(list), collections.defaultdict(list), set(), []
+    for r in read("buzzes.csv"):
+        rows[r["recorder"], r["buzz"].split("_")[1]].append(r)
+    loud = collections.defaultdict(list)
+    for w, m, v, rec, s in zip(copy["whale"], copy["minute"], copy["db"], copy["recorder"], copy["recording"]):
+        loud[rec, s, m].append((float(w.split("_")[2]), v))
+    side = lambda r: r["side_deg"] or r["buzz"].split("_")[3]
+    for r in first:
+        old[r["recorder"], r["buzz"].split("_")[1]].append(float(r["second_in_recording"]))
+        rec, stamp, second = r["recorder"], r["buzz"].split("_")[1], float(r["second_in_recording"])
+        whale = r["same_whale_as"] or r["whale"]
+        if r["both_say_buzz"] != "yes" or (f"{rec}_{stamp}_{whale}", int(second // 60)) not in minutes or set(r["same_sound"].split()) & seen:
+            continue
+        seen.add(r["buzz"])
+        for db in LEVELS:
+            name = f"{night.start(stamp) + dt.timedelta(seconds=db):%Y%m%dT%H%M%SZ}"
+            here = [q for q in rows[rec, name] if abs(float(q["second_in_recording"]) - second) <= NEAR and turn(side(q), side(r)) <= SIDE]
+            follow = [v for b, v in loud[rec, name, int(second // 60)] if turn(b, whale) <= 3]
+            out.append((db, minutes[f"{rec}_{stamp}_{whale}", int(second // 60)], max(follow, default=np.nan), bool(here), any(q["both_say_buzz"] == "yes" for q in here), stamp[:8]))
+    fresh = collections.Counter()
+    for (rec, name), k in rows.items():
+        for db in LEVELS:
+            for q in k:
+                if q["both_say_buzz"] == "yes" and (rec, stamp_of(name, db)) in old and not any(abs(float(q["second_in_recording"]) - s) <= NEAR for s in old[rec, stamp_of(name, db)]):
+                    fresh[db] += 1
+    return np.array(out, dtype=[("db", int), ("was", float), ("loud", float), ("rule", bool), ("both", bool), ("date", "U8")]), fresh
+
+
+def count():
+    said = (COPIES / "look-rest-said.txt").read_text()
+    if "none counts as a buzz for both" in said or "The readers cannot tell" in said:
+        sys.exit("NO COUNT: the readers do not meet the conditions of the plan")
+    d, copy = together()
+    every = d["asked"]
+    print("Buzzes heard in an hour from real whales for each one from loud whales made as faint, like recorder and loudness, under 27 dB")
+    q = ratio(d, every)
+    tell("PLANNED", q, f". VERDICT: {verdict(q)}")
+    deep = np.where(np.isnan(d["depth"]), "?", np.searchsorted((400, 600), d["depth"], side="right").astype(str))
+    tell("like depth as well (under 400 m, to 600, deeper, unknown)", ratio(d, every, more=deep))
+    for db in LEVELS:
+        tell(f"only the copies with {db} dB less", ratio(d, d["real"] | (d["level"] == db)))
+    tell("all rows of the rule, whatever the readers say", ratio(d, every, "all"))
+    print("By loudness: buzzes in an hour, real | " + " | ".join(f"less {db} dB" for db in LEVELS))
+    for c, name in enumerate(NAMES):
+        k = d["class"] == c
+        print(f"   {name}: " + " | ".join(f"{d['n'][k & s].sum() / max(d['h'][k & s].sum(), 1e-9):.2f} ({d['n'][k & s].sum():.0f} in {d['h'][k & s].sum():.1f} h)" for s in (d["real"], *(d["level"] == db for db in LEVELS))))
+    out, fresh = found_again(copy)
+    rng = np.random.default_rng(5)
+    print("Buzzes of the first count found again: by the rule, by both readers as well")
+    days, at = np.unique(out["date"], return_inverse=True)
+    w = np.stack([np.bincount(rng.integers(0, len(days), len(days)), minlength=len(days)) for _ in range(2000)], 1)[at]
+    for db in LEVELS:
+        k = out["db"] == db
+        both = (w[k] * out["both"][k][:, None]).sum(0) / w[k].sum(0)
+        print(f"   {db} dB less: of {k.sum()} the rule {out['rule'][k].sum()}, {out['rule'][k].mean():.0%}, both readers {out['both'][k].sum()}, {out['both'][k].mean():.0%} ({np.percentile(both, 2.5):.0%} to {np.percentile(both, 97.5):.0%}). "
+              f"The whale is no longer followed in that minute for {np.isnan(out['loud'][k]).sum()}. A buzz for both where the original had no row: {fresh[db]}")
+        for c, name in enumerate(NAMES):
+            m = k & (np.searchsorted(CUTS, out["loud"], side="right") == c) & np.isfinite(out["loud"])
+            if m.sum():
+                print(f"      whale then {name}: {out['both'][m].sum()} of {m.sum()}, by the rule {out['rule'][m].sum()}")
+
+
+if __name__ == "__main__":
+    {"hours": hours, "try": try_, "count": count}[sys.argv[1]]()

@@ -32,4 +32,6 @@ The range comes from 2,000 draws of whole dates, for the real recordings and the
 - **Anything about whales that point away.** A copy is fainter in all it does. A whale that turns away may lose more of its buzz than of its usual clicks
 - **Other places and other programs.** The numbers are for four hydrophones and this rule. The way to get them can be used anywhere
 
+*Amended at 15:25 UTC, before anybody had seen a row: copies with 3 and with 9 dB less are made as well. In the first 160 recordings the rule had found 110 rows at 6 and 12 dB together, fewer than we had thought, and two more steps give a better curve. They serve only for "found again" (1 to 3 above) and are read in the same go. The question itself stays with 6 and 12 dB: a copy that is hardly fainter says little about it.*
+
 *The idea to run the whole chain on real loud recordings made fainter, with the readers at the end, is also that of our adviser (GPT-6.3 Astra).*
