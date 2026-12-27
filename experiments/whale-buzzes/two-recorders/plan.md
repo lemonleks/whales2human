@@ -23,3 +23,25 @@ Written on 27 December 2026, 20:26 UTC, by @lemonleks with Claude Code (Claude O
 **What we expect:** 50 to 80% of the likely ones, 30 to 60% of those between, fewer than 15% of the usual clicks.
 
 **What it will not say.** That a row is a buzz of a sperm whale: any animal with quick clicks passes. That a row which the other does not have is none: without aim it hears faint rows worse, and a buzz points away from most places. And nothing on the likely buzzes of Blake from other times.
+
+## Outcome, 27 December, 20:41 UTC
+
+([output](both.txt), one line for each row and moment: [both.csv](both.csv))
+
+| | The other recorder has the same quick row | |
+| --- | ---: | ---: |
+| **Both readers flag it, no even row** | **5 of 19** | **26%** (11 to 50) |
+| Both flag it, with an even row | 5 of 5 | |
+| Between | 24 of 44 | 55% (41 to 82) |
+| Both call it none | 0 of 5 | |
+| **Usual clicks on the same tracks** | **30 of 210** | **14%** (8 to 26) |
+| By chance | 1 of 29 | 3% |
+
+**By the rule it is not shown that the flagged rows without evenness are real quick rows.** The other recorder has more of them than of usual clicks, but the ranges touch. We had expected 50 to 80% of all flagged ones, it is 10 of 24, 42% (20 to 69). So about half of the flagged rows of Blake Escarpment have the word of the two models and nothing else, and the page of the table says so in its first lines.
+
+**Looked at afterwards, no verdict:**
+
+- **Four of these five are no chance find.** Their runs have 79, 73, 51 and 22 pulses, where the best of the 28 shifts has 18, 15, 12 and 12. So single rows without evenness are real. The measure of evenness misses some
+- **Usual clicks pass more often than chance,** because two or three whales click at once, each with echoes, and both recorders hear them. Most of these runs are short. But six of the longest, 39 to 71 pulses, come from one recording, of 28 October 2019, 23:40 UTC, in which both recorders hear something quick for minutes
+- **The test is weak for faint rows.** The other recorder is not aimed, so a row that it does not have is not refuted. The ten buzzes on which it was set up are those that both had in the table, the louder ones
+- **The rows between do better than the flagged ones, 55 against 42%.** The ranges are wide and overlap. It does not speak for the words of the two readers as a measure of what is real there
