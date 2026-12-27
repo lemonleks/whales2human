@@ -8,7 +8,7 @@
 
 *85 km inside the Gulf of Maine, 6 September 2023. Nobody else clicks there. [both-paces.py](both-paces.py) fetches the open recording (55 MB) and draws this ([output](both-paces.txt)).*
 
-It begins to click, the time between clicks falls from 1.3 to 0.6 s in half a minute, no click is missing, and it stays there. The pulses do not change: 7.20 ms in the slow part, 7.19 in the fast one. So a whale clicks on its way down, by the distance to the floor or to its prey ([Fais 2015](https://doi.org/10.1007/s00265-015-1877-1)). How deep this one is we do not see. In another recording two males of 15 and 16 m do the same at once, each on its own side of the recorder ([picture](both-paces-two.png)).
+It begins to click, the time between clicks falls from 1.3 to 0.6 s in half a minute, no click is missing, and it stays there. The pulses do not change: 7.20 ms in the slow part, 7.19 in the fast one. They are no echo of the sea: the clicks come again off the surface and the floor, some 35 and 90 ms later, and there the pulses are 7.20 ms apart as well. Whales are known to click faster and faster on their way down, by the distance to the floor or to their prey ([Fais 2015](https://doi.org/10.1007/s00265-015-1877-1)). Whether this one goes down we have not shown. In another recording two males of 15 and 16 m do the same at once, each on its own side of the recorder ([picture](both-paces-two.png)).
 
 **The rule looks at five minutes at a time.** By it this lone whale is a social group both times: most of its gaps are between 0.4 and 0.5 s in the first five minutes and in the rest. The male of 16 m is an adult male in the first five minutes and a social group in the rest.
 

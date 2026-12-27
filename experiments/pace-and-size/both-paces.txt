@@ -2,6 +2,7 @@ alone
 One whale, nobody else: 680 clicks
    0.6 s or less after the last: 542 clicks. In the 30 loudest together the pulses are 7.19 ms apart, 14.8 m. One by one within 0.15 ms of it in 20
    0.8 s or more after the last: 52 clicks. In the 30 loudest together the pulses are 7.20 ms apart, 14.8 m. One by one within 0.15 ms of it in 26
+   56 clicks from 56 to 130 s: pulses 7.20 ms apart in the first sound, 7.20 in the first echo, 7.20 in the second
    0 to 300 s: of 289 gaps from 0.3 to 2 s most, 129, between 0.4 and 0.5 s
    300 to 600 s: of 371 gaps from 0.3 to 2 s most, 193, between 0.4 and 0.5 s
    minute 1:   0 steady gaps

@@ -73,6 +73,10 @@ if __name__ == "__main__":
         for word, k in parts.items():
             ms, single, _ = found[name][2][word]
             print(f"   {word} after the last: {len(k)} clicks. In the {len(single)} loudest together the pulses are {ms:.2f} ms apart, {1.257 * ms + 5.736:.1f} m. One by one within 0.15 ms of it in {np.sum(abs(single - ms) <= 0.15)}")
+        if sys.argv[1] == "alone":  # its clicks come again off the surface and the floor, after 32 to 36 ms and after 87 to 92
+            slow = own[(own > 56 * rate) & (own < 130 * rate)]
+            echoes = [spacing(np.hstack([x[k + int(a * rate) : k + int(b * rate)] / np.linalg.norm(x[k + int(a * rate) : k + int(b * rate)]) for k in slow]), rate)[0] for a, b in ((-0.002, 0.025), (0.031, 0.058), (0.085, 0.112))]
+            print(f"   {len(slow)} clicks from 56 to 130 s: pulses {echoes[0]:.2f} ms apart in the first sound, {echoes[1]:.2f} in the first echo, {echoes[2]:.2f} in the second")
         for a, b in ((0, 300), (300, 600)):  # as the rule looks: which step of 0.1 s is the fullest in five minutes
             h = np.histogram(gap[(own[1:] >= a * rate) & (own[1:] < b * rate)], np.arange(3, 21) / 10)[0]
             print(f"   {a} to {b} s: of {h.sum()} gaps from 0.3 to 2 s most, {h.max()}, between {0.3 + 0.1 * h.argmax():.1f} and {0.4 + 0.1 * h.argmax():.1f} s")
