@@ -25,6 +25,7 @@ KINDS = {  # gaps, levels, dB less at the first click of the buzz, dB more that 
     "pace step by step, level at once": (WAY, (0,) * 6, 15, 8),
     "level stays, pace at once": ((), (), 0, 0),
     "only 9 dB less, at once": ((), (), 9, 0),
+    "25 dB less at once, 10 more later": ((), (), 25, 10),
 }
 NONE = "usual clicks, no buzz"
 
@@ -43,6 +44,15 @@ def row(kind, usual, draw):
     t = np.cumsum(np.r_[0, gap * draw.uniform(0.95, 1.05, len(gap)), quick * draw.uniform(0.95, 1.05, len(quick))])
     level = np.r_[np.zeros(30), -np.array(less, float), -first - more * np.minimum(inside / 2, 1)]
     return t, level + draw.normal(0, 2, len(t)), 30 + len(less)
+
+
+def as_listen(b):
+    """The usual clicks as listen.py may have them: every click of 18 dB or more in the beam that comes 0.12 s after the last one taken, strong echoes among them"""
+    out = [-1.0]
+    for t in b[b[:, 1] >= 18, 0]:
+        if t - out[-1] > 0.12:
+            out.append(float(t))
+    return np.array(out[1:])
 
 
 def cut(sound, name, start, length):
@@ -80,7 +90,8 @@ def planted(sound, heard, place, length, louds, kinds, draw, whales, minutes):
             table = lambda b: {"heard": np.c_[np.zeros(len(b)), b]}
             before = hear.beams(x, aim, cal)[0]
             floor = np.median(before[:, 2])  # dB, the noise in this beam
-            there = len(list(way.buzzes(way.beam(table(before), 0, np.zeros(0))[0])))
+            t0 = way.beam(table(before), 0, as_listen(before))[0]
+            there = np.array([(t0[i], t0[j]) for i, j in way.buzzes(t0)]).reshape(-1, 2)
             for loud in louds:
                 for kind in kinds:
                     t, d, i = row(kind, draw.uniform(0.4, 0.8), draw)
@@ -90,9 +101,13 @@ def planted(sound, heard, place, length, louds, kinds, draw, whales, minutes):
                         y[:, int(s * hear.FS) : int(s * hear.FS) + length] += click * 10 ** ((loud + less + floor) / 20) / np.sqrt(power)
                     b = hear.beams(y, aim, cal)[0]
                     if kind == NONE:
-                        got[kind, loud].append(len(list(way.buzzes(way.beam(table(b), 0, t + 0.001)[0]))) - there)
+                        known = as_listen(b)
+                        t1, v1, _ = way.beam(table(b), 0, known)
+                        new = [way.goes_on(t1, v1, known, i, j) for i, j in way.buzzes(t1) if not np.any((there[:, 0] < t1[j]) & (there[:, 1] > t1[i]))]
+                        got[kind, loud].append((len(new), sum(not x >= 0.5 for x in new)))
                         continue
-                    r = [r for r in way.ways(*way.beam(table(b), 0, t[:30] + 0.001)) if abs(r[0] - t[i]) < 1.5]
+                    known = as_listen(b)
+                    r = [r for r in way.ways(*way.beam(table(b), 0, known[known < t[29] + 0.1])) if abs(r[0] - t[i]) < 1.5]
                     got[kind, loud].append((r[0][0] - t[i], *r[0][2:]) if r else None)
     return got
 
@@ -101,7 +116,7 @@ def say(got):
     for kind, loud in got:
         g = got[kind, loud]
         if kind == NONE:
-            print(f"   {kind}, {loud} dB: {sum(g)} found in {len(g)} minutes")
+            print(f"   {kind}, {loud} dB: {sum(x for x, _ in g)} new rows in {len(g)} minutes, {sum(x for _, x in g)} of them without loud usual clicks going on")
             continue
         r = np.array([x for x in g if x is not None], float).reshape(-1, 8)
         r = r[np.isfinite(r[:, 1])]

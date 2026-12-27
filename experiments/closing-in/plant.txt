@@ -1,62 +1,66 @@
 WAYS, a click of 5 ms
-   both at once, usual clicks 32 dB: 4 of 24 found, 3 with a steady row before. Read as 3 at once, 0 step by step, 0 never 12 dB less; begins +0.00 s late
-   both step by step, usual clicks 32 dB: 8 of 24 found, 7 with a steady row before. Read as 1 at once, 6 step by step, 0 never 12 dB less; begins -0.54 s late
-   level step by step, pace at once, usual clicks 32 dB: 8 of 24 found, 7 with a steady row before. Read as 1 at once, 6 step by step, 0 never 12 dB less; begins +0.00 s late
-   pace step by step, level at once, usual clicks 32 dB: 7 of 24 found, 3 with a steady row before. Read as 3 at once, 0 step by step, 0 never 12 dB less; begins +0.53 s late
-   level stays, pace at once, usual clicks 32 dB: 24 of 24 found, 14 with a steady row before. Read as 1 at once, 0 step by step, 13 never 12 dB less; begins +0.00 s late
-   only 9 dB less, at once, usual clicks 32 dB: 24 of 24 found, 16 with a steady row before. Read as 2 at once, 0 step by step, 14 never 12 dB less; begins +0.00 s late
-   both at once, usual clicks 36 dB: 20 of 24 found, 20 with a steady row before. Read as 20 at once, 0 step by step, 0 never 12 dB less; begins +0.00 s late
-   both step by step, usual clicks 36 dB: 22 of 24 found, 20 with a steady row before. Read as 1 at once, 19 step by step, 0 never 12 dB less; begins +0.29 s late
-   level step by step, pace at once, usual clicks 36 dB: 18 of 24 found, 15 with a steady row before. Read as 0 at once, 15 step by step, 0 never 12 dB less; begins +0.00 s late
-   pace step by step, level at once, usual clicks 36 dB: 19 of 24 found, 18 with a steady row before. Read as 18 at once, 0 step by step, 0 never 12 dB less; begins +0.00 s late
-   level stays, pace at once, usual clicks 36 dB: 24 of 24 found, 16 with a steady row before. Read as 0 at once, 0 step by step, 16 never 12 dB less; begins +0.00 s late
-   only 9 dB less, at once, usual clicks 36 dB: 24 of 24 found, 17 with a steady row before. Read as 0 at once, 3 step by step, 14 never 12 dB less; begins +0.00 s late
-   both at once, usual clicks 40 dB: 23 of 24 found, 17 with a steady row before. Read as 17 at once, 0 step by step, 0 never 12 dB less; begins +0.00 s late
-   both step by step, usual clicks 40 dB: 24 of 24 found, 19 with a steady row before. Read as 0 at once, 19 step by step, 0 never 12 dB less; begins +0.00 s late
-   level step by step, pace at once, usual clicks 40 dB: 23 of 24 found, 20 with a steady row before. Read as 0 at once, 20 step by step, 0 never 12 dB less; begins +0.00 s late
-   pace step by step, level at once, usual clicks 40 dB: 23 of 24 found, 20 with a steady row before. Read as 20 at once, 0 step by step, 0 never 12 dB less; begins +0.00 s late
-   level stays, pace at once, usual clicks 40 dB: 24 of 24 found, 17 with a steady row before. Read as 0 at once, 0 step by step, 17 never 12 dB less; begins +0.00 s late
-   only 9 dB less, at once, usual clicks 40 dB: 24 of 24 found, 18 with a steady row before. Read as 1 at once, 0 step by step, 17 never 12 dB less; begins +0.00 s late
-   both at once, usual clicks 50 dB: 24 of 24 found, 17 with a steady row before. Read as 17 at once, 0 step by step, 0 never 12 dB less; begins +0.00 s late
-   both step by step, usual clicks 50 dB: 24 of 24 found, 22 with a steady row before. Read as 2 at once, 20 step by step, 0 never 12 dB less; begins -0.10 s late
-   level step by step, pace at once, usual clicks 50 dB: 24 of 24 found, 21 with a steady row before. Read as 0 at once, 21 step by step, 0 never 12 dB less; begins +0.00 s late
-   pace step by step, level at once, usual clicks 50 dB: 23 of 24 found, 23 with a steady row before. Read as 23 at once, 0 step by step, 0 never 12 dB less; begins +0.00 s late
-   level stays, pace at once, usual clicks 50 dB: 24 of 24 found, 17 with a steady row before. Read as 0 at once, 0 step by step, 17 never 12 dB less; begins +0.00 s late
-   only 9 dB less, at once, usual clicks 50 dB: 24 of 24 found, 21 with a steady row before. Read as 1 at once, 2 step by step, 18 never 12 dB less; begins +0.00 s late
+   both at once, usual clicks 32 dB: 8 of 24 found, 6 with a steady row before. Read as 6 at once, 0 step by step, 0 never 12 dB less; begins +0.00 s late
+   both step by step, usual clicks 32 dB: 9 of 24 found, 6 with a steady row before. Read as 1 at once, 5 step by step, 0 never 12 dB less; begins +0.00 s late
+   level step by step, pace at once, usual clicks 32 dB: 3 of 24 found, 3 with a steady row before. Read as 0 at once, 3 step by step, 0 never 12 dB less; begins +0.15 s late
+   pace step by step, level at once, usual clicks 32 dB: 8 of 24 found, 5 with a steady row before. Read as 5 at once, 0 step by step, 0 never 12 dB less; begins +0.00 s late
+   level stays, pace at once, usual clicks 32 dB: 24 of 24 found, 17 with a steady row before. Read as 0 at once, 0 step by step, 17 never 12 dB less; begins +0.00 s late
+   only 9 dB less, at once, usual clicks 32 dB: 24 of 24 found, 18 with a steady row before. Read as 1 at once, 1 step by step, 16 never 12 dB less; begins +0.00 s late
+   25 dB less at once, 10 more later, usual clicks 32 dB: 0 of 24 found, 0 with a steady row before. Read as 
+   both at once, usual clicks 36 dB: 20 of 24 found, 14 with a steady row before. Read as 13 at once, 1 step by step, 0 never 12 dB less; begins +0.00 s late
+   both step by step, usual clicks 36 dB: 24 of 24 found, 22 with a steady row before. Read as 3 at once, 19 step by step, 0 never 12 dB less; begins +0.00 s late
+   level step by step, pace at once, usual clicks 36 dB: 20 of 24 found, 19 with a steady row before. Read as 2 at once, 17 step by step, 0 never 12 dB less; begins +0.00 s late
+   pace step by step, level at once, usual clicks 36 dB: 20 of 24 found, 16 with a steady row before. Read as 15 at once, 1 step by step, 0 never 12 dB less; begins +0.41 s late
+   level stays, pace at once, usual clicks 36 dB: 24 of 24 found, 17 with a steady row before. Read as 0 at once, 0 step by step, 17 never 12 dB less; begins +0.00 s late
+   only 9 dB less, at once, usual clicks 36 dB: 24 of 24 found, 19 with a steady row before. Read as 0 at once, 0 step by step, 19 never 12 dB less; begins +0.00 s late
+   25 dB less at once, 10 more later, usual clicks 36 dB: 0 of 24 found, 0 with a steady row before. Read as 
+   both at once, usual clicks 40 dB: 23 of 24 found, 16 with a steady row before. Read as 16 at once, 0 step by step, 0 never 12 dB less; begins +0.00 s late
+   both step by step, usual clicks 40 dB: 24 of 24 found, 19 with a steady row before. Read as 1 at once, 18 step by step, 0 never 12 dB less; begins +0.00 s late
+   level step by step, pace at once, usual clicks 40 dB: 24 of 24 found, 22 with a steady row before. Read as 1 at once, 21 step by step, 0 never 12 dB less; begins +0.00 s late
+   pace step by step, level at once, usual clicks 40 dB: 24 of 24 found, 20 with a steady row before. Read as 20 at once, 0 step by step, 0 never 12 dB less; begins +0.00 s late
+   level stays, pace at once, usual clicks 40 dB: 24 of 24 found, 18 with a steady row before. Read as 0 at once, 0 step by step, 18 never 12 dB less; begins +0.00 s late
+   only 9 dB less, at once, usual clicks 40 dB: 24 of 24 found, 14 with a steady row before. Read as 0 at once, 1 step by step, 13 never 12 dB less; begins +0.00 s late
+   25 dB less at once, 10 more later, usual clicks 40 dB: 1 of 24 found, 1 with a steady row before. Read as 1 at once, 0 step by step, 0 never 12 dB less; begins +0.00 s late
+   both at once, usual clicks 50 dB: 24 of 24 found, 20 with a steady row before. Read as 20 at once, 0 step by step, 0 never 12 dB less; begins +0.00 s late
+   both step by step, usual clicks 50 dB: 24 of 24 found, 23 with a steady row before. Read as 0 at once, 23 step by step, 0 never 12 dB less; begins -0.40 s late
+   level step by step, pace at once, usual clicks 50 dB: 24 of 24 found, 23 with a steady row before. Read as 0 at once, 23 step by step, 0 never 12 dB less; begins +0.00 s late
+   pace step by step, level at once, usual clicks 50 dB: 24 of 24 found, 20 with a steady row before. Read as 20 at once, 0 step by step, 0 never 12 dB less; begins +0.00 s late
+   level stays, pace at once, usual clicks 50 dB: 24 of 24 found, 18 with a steady row before. Read as 0 at once, 0 step by step, 18 never 12 dB less; begins +0.00 s late
+   only 9 dB less, at once, usual clicks 50 dB: 24 of 24 found, 18 with a steady row before. Read as 0 at once, 1 step by step, 17 never 12 dB less; begins +0.00 s late
+   25 dB less at once, 10 more later, usual clicks 50 dB: 24 of 24 found, 21 with a steady row before. Read as 21 at once, 0 step by step, 0 never 12 dB less; begins +0.00 s late
 
 PLACES, a click with 0.35 s of its echoes
 Blake Escarpment
    both at once, usual clicks 36 dB: 20 of 24 found, 16 with a steady row before. Read as 16 at once, 0 step by step, 0 never 12 dB less; begins +0.00 s late
    both step by step, usual clicks 36 dB: 21 of 24 found, 16 with a steady row before. Read as 2 at once, 14 step by step, 0 never 12 dB less; begins +0.00 s late
-   usual clicks, no buzz, 36 dB: 0 found in 24 minutes
+   usual clicks, no buzz, 36 dB: 0 new rows in 24 minutes, 0 of them without loud usual clicks going on
    both at once, usual clicks 42 dB: 24 of 24 found, 20 with a steady row before. Read as 19 at once, 1 step by step, 0 never 12 dB less; begins +0.00 s late
    both step by step, usual clicks 42 dB: 24 of 24 found, 24 with a steady row before. Read as 4 at once, 20 step by step, 0 never 12 dB less; begins -0.10 s late
-   usual clicks, no buzz, 42 dB: 0 found in 24 minutes
+   usual clicks, no buzz, 42 dB: 0 new rows in 24 minutes, 0 of them without loud usual clicks going on
 Savannah, Jacksonville, Hatteras, Wilmington
    both at once, usual clicks 36 dB: 22 of 24 found, 17 with a steady row before. Read as 17 at once, 0 step by step, 0 never 12 dB less; begins +0.00 s late
-   both step by step, usual clicks 36 dB: 20 of 24 found, 18 with a steady row before. Read as 1 at once, 17 step by step, 0 never 12 dB less; begins +0.00 s late
-   usual clicks, no buzz, 36 dB: 0 found in 24 minutes
+   both step by step, usual clicks 36 dB: 20 of 24 found, 17 with a steady row before. Read as 1 at once, 16 step by step, 0 never 12 dB less; begins +0.00 s late
+   usual clicks, no buzz, 36 dB: 0 new rows in 24 minutes, 0 of them without loud usual clicks going on
    both at once, usual clicks 42 dB: 23 of 24 found, 20 with a steady row before. Read as 19 at once, 1 step by step, 0 never 12 dB less; begins +0.00 s late
    both step by step, usual clicks 42 dB: 23 of 24 found, 23 with a steady row before. Read as 2 at once, 21 step by step, 0 never 12 dB less; begins -0.38 s late
-   usual clicks, no buzz, 42 dB: 0 found in 24 minutes
+   usual clicks, no buzz, 42 dB: 0 new rows in 24 minutes, 0 of them without loud usual clicks going on
 Entrance of the Gulf of Maine
    both at once, usual clicks 36 dB: 17 of 18 found, 15 with a steady row before. Read as 15 at once, 0 step by step, 0 never 12 dB less; begins +0.30 s late
    both step by step, usual clicks 36 dB: 18 of 18 found, 16 with a steady row before. Read as 2 at once, 14 step by step, 0 never 12 dB less; begins -0.21 s late
-   usual clicks, no buzz, 36 dB: 0 found in 18 minutes
+   usual clicks, no buzz, 36 dB: 0 new rows in 18 minutes, 0 of them without loud usual clicks going on
    both at once, usual clicks 42 dB: 18 of 18 found, 15 with a steady row before. Read as 14 at once, 1 step by step, 0 never 12 dB less; begins +0.00 s late
    both step by step, usual clicks 42 dB: 18 of 18 found, 17 with a steady row before. Read as 1 at once, 16 step by step, 0 never 12 dB less; begins +0.00 s late
-   usual clicks, no buzz, 42 dB: 0 found in 18 minutes
+   usual clicks, no buzz, 42 dB: 0 new rows in 18 minutes, 0 of them without loud usual clicks going on
 85 km inside the Gulf of Maine
    both at once, usual clicks 36 dB: 19 of 21 found, 10 with a steady row before. Read as 9 at once, 1 step by step, 0 never 12 dB less; begins +0.00 s late
    both step by step, usual clicks 36 dB: 20 of 21 found, 12 with a steady row before. Read as 0 at once, 12 step by step, 0 never 12 dB less; begins -0.39 s late
-   usual clicks, no buzz, 36 dB: 0 found in 21 minutes
+   usual clicks, no buzz, 36 dB: 0 new rows in 21 minutes, 0 of them without loud usual clicks going on
    both at once, usual clicks 42 dB: 21 of 21 found, 12 with a steady row before. Read as 12 at once, 0 step by step, 0 never 12 dB less; begins +0.00 s late
    both step by step, usual clicks 42 dB: 20 of 21 found, 16 with a steady row before. Read as 6 at once, 10 step by step, 0 never 12 dB less; begins -0.41 s late
-   usual clicks, no buzz, 42 dB: 0 found in 21 minutes
+   usual clicks, no buzz, 42 dB: 0 new rows in 21 minutes, 0 of them without loud usual clicks going on
 Jordan Basin
    both at once, usual clicks 36 dB: 22 of 24 found, 17 with a steady row before. Read as 17 at once, 0 step by step, 0 never 12 dB less; begins +0.00 s late
    both step by step, usual clicks 36 dB: 23 of 24 found, 19 with a steady row before. Read as 5 at once, 14 step by step, 0 never 12 dB less; begins +0.00 s late
-   usual clicks, no buzz, 36 dB: 0 found in 24 minutes
+   usual clicks, no buzz, 36 dB: 0 new rows in 24 minutes, 0 of them without loud usual clicks going on
    both at once, usual clicks 42 dB: 23 of 24 found, 17 with a steady row before. Read as 17 at once, 0 step by step, 0 never 12 dB less; begins +0.00 s late
    both step by step, usual clicks 42 dB: 23 of 24 found, 23 with a steady row before. Read as 3 at once, 20 step by step, 0 never 12 dB less; begins -0.15 s late
-   usual clicks, no buzz, 42 dB: 0 found in 24 minutes
+   usual clicks, no buzz, 42 dB: 0 new rows in 24 minutes, 0 of them without loud usual clicks going on

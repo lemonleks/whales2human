@@ -40,12 +40,35 @@ def beam(z, k, usual):
     if len(t) and len(usual):
         own = np.abs(t[:, None] - usual[None]).argmin(0)
         own = np.unique(own[np.abs(t[own] - usual) < 0.004])
-        own = own[np.diff(t[own], prepend=-9) > LATE]
+        own = apart(t, own)
         for q, i in enumerate(own):
             around = t[np.r_[own[max(q - 3, 0) : q], own[q + 1 : q + 4]]]
             for j in range(i + 1, np.searchsorted(t, t[i] + LATE)):
                 keep[j] &= sum(np.abs(t - (a + t[j] - t[i])).min() < 0.003 for a in around if abs(a - t[i]) < 10) < 3
     return t[keep], v[keep], n[keep]
+
+
+def apart(t, own):
+    """Of the clicks that listen.py knows those that come more than 0.3 s after the last one taken. It may have taken a strong echo for a click"""
+    out = []
+    for i in own:
+        if not out or t[i] - t[out[-1]] > LATE:
+            out.append(i)
+    return np.array(out, int)
+
+
+def goes_on(t, v, usual, i, j):
+    """Do the loud usual clicks go on in a buzz? Those no more than 6 dB weaker than the middle one of the 20 s before, from half a second after its first click on, as a share of what the usual gap
+    before it would give"""
+    c = usual[(usual > t[i] - AROUND) & (usual < t[i] - 0.5)]
+    if len(c) < ENOUGH or t[j] - t[i] < 1:
+        return np.nan
+    known = np.abs(t[:, None] - c[None]).argmin(0)
+    known = apart(t, np.unique(known[np.abs(t[known] - c) < 0.004]))
+    if len(known) < ENOUGH:
+        return np.nan
+    loud = np.flatnonzero((v >= np.median(v[known]) - 6) & (t > t[i] + 0.5) & (t <= t[j]))
+    return len(apart(t, loud)) * np.median(np.diff(t[known])) / (t[j] - t[i] - 0.5)
 
 
 def loudness(z, k, usual, first, last):
@@ -73,8 +96,8 @@ def buzzes(t):
         if len(gap) < CORE - 1:
             continue
         alike = np.convolve(np.abs(np.diff(np.log(gap))) < NEXT, np.ones(CORE - 2), "valid") / (CORE - 2)
-        k = int(alike.argmax())
-        if alike[k] >= LIKE and np.median(gap[k : k + CORE - 1]) <= MIDDLE:
+        middle = np.median(np.lib.stride_tricks.sliding_window_view(gap, CORE - 1), axis=1)
+        if np.any((alike >= LIKE) & (middle <= MIDDLE)):
             if out and t[i] - t[out[-1][1]] < JOIN:
                 out[-1] = out[-1][0], int(j)
             else:
@@ -141,7 +164,7 @@ def ways(t, v, n):
         yield t[i], j - i + 1, u, level - np.median(n[q[-FIRST:-LAST]]), short, between, seconds, after / u, np.median(d[inside]) if inside.any() else np.nan
 
 
-COLUMNS = "recorder recording bearing pulses here second clicks usual loud short between seconds next inside".split()
+COLUMNS = "recorder recording bearing pulses here goes_on second clicks usual loud short between seconds next inside".split()
 
 
 def find(heard, *given):
@@ -170,9 +193,9 @@ def find(heard, *given):
                 w[3] += bool(side)
                 t, v, n = beam(z, k, usual)
                 for (i, j), r in zip(buzzes(t), ways(t, v, n)):
-                    here.append((np.median(v[i : j + 1]), t[i : j + 1], whale, side, w[2][np.abs(w[1] - r[0]).argmin()], r))
+                    here.append((np.median(v[i : j + 1]), t[i : j + 1], whale, side, w[2][np.abs(w[1] - r[0]).argmin()], goes_on(t, v, usual, i, j), r))
         kept = []  # a buzz that several beams have heard stays with the one in which it is loudest
-        for _, t, whale, side, loud, r in sorted(here, key=lambda x: -x[0]):
+        for _, t, whale, side, loud, on, r in sorted(here, key=lambda x: -x[0]):
             if any(np.mean(np.abs(t[:, None] - x[None]).min(1) < 0.002) > 0.3 for x in kept):
                 twice += 1
                 continue
@@ -180,7 +203,7 @@ def find(heard, *given):
             if side:
                 mine[whale][4] += loud >= LOUD
             else:
-                rows.append([*mine[whale][0][:4], f"{loud:.3g}", *(f"{x:.5g}" for x in r)])
+                rows.append([*mine[whale][0][:4], f"{loud:.2f}", f"{on:.2f}", *(f"{x:.5g}" for x in r)])
         whales += [[*w[0], w[3], w[4]] for w in mine.values()]
     for file, head, lines in ((target_whales, ["recorder", "recording", "bearing", "pulses", "followed", *(f"over{x}" for x in LEVELS), "beams_aside", "buzzes_aside"], whales), (target, COLUMNS, rows)):
         with open(file, "w", newline="") as f:
@@ -214,7 +237,7 @@ def drawn(days, draw):
 
 
 def rates(name, whales, ways, draw):
-    """Buzzes an hour of the time in which the usual clicks are loud enough, less those of the beams aside"""
+    """Buzzes in an hour of the time in which the usual clicks are loud enough, less those of the beams aside"""
     days = defaultdict(lambda: np.zeros(4))
     for w in whales:
         hours = float(w[f"over{LOUD}"]) / 3600
@@ -223,7 +246,8 @@ def rates(name, whales, ways, draw):
         days[b["recorder"], b["recording"][:8]] += float(b["here"]) >= LOUD, 0, 0, 0
     days = {k: v for k, v in days.items() if v[1]}
     if len(days) < 3:
-        return print(f"   {name}: fewer than three days")
+        print(f"   {name}: fewer than three days")
+        return np.nan, np.nan
     (n, hours, aside, more), b = drawn(days, draw)
     with np.errstate(invalid="ignore", divide="ignore"):
         low, high = np.nanpercentile(b[:, 0] / b[:, 1] - np.nan_to_num(b[:, 2] / b[:, 3]), [2.5, 97.5])
@@ -239,11 +263,12 @@ def at_once(name, ways, draw):
         days[b["recorder"], b["recording"][:8]].append(float(b["between"]) <= 1)
     v = np.array([np.mean(x) for x in days.values()])
     if len(v) < 3:
-        return print(f"   {name}: fewer than three days")
+        print(f"   {name}: fewer than three days")
+        return np.nan, np.nan
     low, high = np.percentile(v[draw.integers(len(v), size=(TWICE, len(v)))].mean(1), [2.5, 97.5])
     clicks, seconds = (np.array([float(b[k]) for b in some]) for k in ("between", "seconds"))
     fell, quick = np.isfinite(clicks), clicks <= 1
-    print(f"   {name}: {len(some)} buzzes on {len(v)} days, at once {v.mean():.0%} ({low:.0%} to {high:.0%}). Clicks on the way, 0 to 5 and more: " + " ".join(map(str, np.bincount(np.minimum(clicks[fell], 6).astype(int), minlength=7))) + f", never 12 dB less {np.sum(~fell)}. At once takes " + (" to ".join(f"{x:.1f}" for x in np.percentile(seconds[quick], [10, 90])) if quick.any() else "-") + " s, eight in ten")
+    print(f"   {name}: {len(some)} buzzes on {len(v)} days, at once {v.mean():.0%} ({low:.0%} to {high:.0%}). Clicks on the way, 0 to 5 and more: " + " ".join(map(str, np.bincount(np.minimum(clicks[fell], 6).astype(int), minlength=7))) + f", never 12 dB less {np.sum(~fell)}. With no click on the way {np.mean(clicks == 0):.0%} of all. At once takes " + (" to ".join(f"{x:.1f}" for x in np.percentile(seconds[quick], [10, 90])) if quick.any() else "-") + " s, eight in ten")
     return low, high
 
 
@@ -255,15 +280,21 @@ def count(whales, ways):
     place = lambda names: [[r for r in table if any(r["recorder"] in PLACES[p] for p in names)] for table in fresh]
     length = lambda r: float(r["pulses"] or "nan")
     print(f"1. Buzzes heard in an hour of whales with usual clicks of {LOUD} dB or more, on days that T-3287 has not used")
-    low, high = rates("Gulf of Maine, all three places", *place(GULF), draw)
+    stops = lambda rows: [b for b in rows if not float(b["goes_on"]) >= 0.5]
+    gulf = place(GULF)
+    got = rates("Gulf of Maine, all three places", *gulf, draw), rates("the same without buzzes in which loud usual clicks go on", gulf[0], stops(gulf[1]), draw)
+    low, high = min(g[0] for g in got), max(g[1] for g in got)
     print(f"   VERDICT: {'they hunt there' if low > MARK else f'fewer than {MARK} an hour' if high < MARK else 'cannot be told'}")
     for p in PLACES:
         rates(p, *place([p]), draw)
+    for p in GULF:
+        rates(f"Gulf of Maine without {p}", *place([x for x in GULF if x != p]), draw)
     for name, keep in (("Gulf of Maine, 12.5 m or longer", lambda r: length(r) >= 5.4), ("Gulf of Maine, under 12.5 m", lambda r: length(r) < 5.4)):
         rates(name, *([r for r in table if keep(r)] for table in place(GULF)), draw)
     print("2. How the level falls from 4 to 12 dB under the usual one")
     sure = [b for b in fresh[1] if b["recorder"][:3] not in ("JAX", "WIL")]
-    low, high = at_once("all places but Jacksonville and Wilmington", sure, draw)
+    got = at_once("all places but Jacksonville and Wilmington", sure, draw), at_once("the same without buzzes in which loud usual clicks go on", stops(sure), draw)
+    low, high = min(g[0] for g in got), max(g[1] for g in got)
     print(f"   VERDICT: {'as a rule at once' if low > 0.6 else 'as a rule not' if high < 0.5 else 'cannot be told'}")
     for p in PLACES:
         at_once(p, place([p])[1], draw)

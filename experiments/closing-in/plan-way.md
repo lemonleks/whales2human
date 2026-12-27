@@ -1,6 +1,6 @@
 # Third plan · Do sperm whales hunt in the Gulf of Maine, and how suddenly do they lower their voice?
 
-Written on 27 December 2026 by @lemonleks with Claude Code (Claude Opus 5.6), before any buzz of these recordings was looked for.
+Written on 27 December 2026 by @lemonleks with Claude Code (Claude Opus 5.6), before any buzz of these recordings was looked for. **Public since 08:03 UTC (3a6a2880eb), changed once before the count, see the [end](#what-was-changed-before-the-count).**
 
 ## What was wrong before
 
@@ -27,28 +27,30 @@ All in which [listen.py](../whale-minutes/listen.py) followed a whale with usual
 - **Loud time** is the time in which the usual clicks of the whale have 36 dB or more in the beam, middle of 20 s before and after
 - **The fall.** Usual is the middle level of the nine clicks before the last eight, itself 36 dB or more over the noise, after 17 steady gaps. From the last click less than 4 dB under it to the first one 12 dB or more under it whose next 0.7 s stay there in the middle: **at once,** if one click or none lies between
 
-**Does the program do that?** We planted buzzes with a known way into the sound of the sea floor, at their true side and with their true usual clicks known ([plant.py](plant.py), [output](plant.txt)):
+**Does the program do that?** We planted buzzes with a known way into the sound of the sea floor, at their true side, with the usual clicks as listen.py may have them, strong echoes among them ([plant.py](plant.py), [output](plant.txt)):
 
-- Usual clicks of 36 dB: 281 of 318 are found, although they are 15 to 23 dB weaker. At 40 dB and more 405 of 414. At 32 dB only 27 of 96, so whales weaker than 36 dB do not count
-- **In the Gulf, with 0.35 s of the real echoes of each click, 242 of 252.** Usual clicks with all their echoes and no buzz make none in 222 minutes, 126 of them in the Gulf
-- A fall within one click is read as at once in 270 of 274, one over six clicks in 29 of 301, whatever the pace does. **With the echoes of the place it is 26 of 184, in the Gulf 17 of 103.** So if half the falls were sudden, some 56% would be read as sudden. Without a fall it reads none in 50 of 50
+- Usual clicks of 36 dB: 286 of 318 buzzes are found that are 15 to 23 dB weaker. At 40 dB and more 408 of 414. At 32 dB only 28 of 96, so whales weaker than 36 dB do not count. **Buzzes that are 25 to 35 dB weaker are missed even at 40 dB,** 1 of 24. So what we hear is less than what there is
+- **In the Gulf, with 0.35 s of the real echoes of each click, 242 of 252.** Usual clicks with all their echoes and no buzz make no new one in 222 minutes, 126 of them in the Gulf
+- A fall within one click is read as at once in 259 of 265, one over six clicks in 33 of 311, whatever the pace does. **With the echoes of the place it is 26 of 183, in the Gulf 17 of 103.** So if half the falls were sudden, some 56% would be read as sudden. Without a fall it reads none in 53 of 53
 
-On the days of T-3287 it hears 19 buzzes in an hour of loud time (11 from 30 to 33 dB, 15 from 33 to 36, then 17, 18 and 24), 1 to 2 in the beams aside, 77% of the listed ones that lie on the side of a whale of any loudness, and reads 65% of the falls as at once (49 to 80).
+On the days of T-3287 it hears 20 buzzes in an hour of loud time, 18 without those in which loud usual clicks go on, one in the beams aside, 77% of the listed ones that lie on the side of a whale of any loudness, and reads 68% of the falls as at once (52 to 83), 39% with no click on the way.
 
 ## The questions
 
 Days at a recorder are drawn whole, 95%.
 
-1. **Do they hunt in the Gulf of Maine?** Buzzes heard in an hour of loud time at its entrance, 85 km inside and in Jordan Basin together, less those in the beams aside. **Lower end over 10: yes. Upper end under 10: fewer than 10 an hour.** Otherwise, or with less than two hours or ten days, it cannot be told. The mark is about half of what males off Norway have: 19 in an hour of clicking, the middle of 40 tags on which people marked the buzzes ([S2648R](../../SOURCES.md#s2648r-norwegian-sound-intervals)), half of these tags 10 to 32
+1. **Do they hunt in the Gulf of Maine?** Buzzes heard in an hour of loud time at its entrance, 85 km inside and in Jordan Basin together, less those in the beams aside. **Lower end over 10: yes. Upper end under 10: fewer than 10 an hour are heard,** which is not the same as no hunting. Otherwise, or with less than two hours or ten days, it cannot be told. The mark is about half of what males off Norway have: 19 in an hour of clicking, the middle of 40 tags on which people marked the buzzes ([S2648R](../../SOURCES.md#s2648r-norwegian-sound-intervals)), half of these tags 10 to 32
 2. **Is the voice lowered at once?** Share among the buzzes with a steady loud row before them, a buzz that never falls by 12 dB counts as no. Every day one vote. **Lower end over 60%: as a rule at once,** 60 and not 50 because of the slow falls that are read as sudden. **Upper end under 50%: as a rule not.** Otherwise it cannot be told
 
-Without a vote: each place, the length of the whale, how long the fall takes, level against pace, how deep it falls.
+**Each answer must hold twice,** with all buzzes and without those in which the loud usual clicks go on: from half a second after its start on, clicks no more than 6 dB under those of the 20 s before come at half their pace or more. That can be a neighbour on the same side, or echoes that fooled the rule. The worse one of the two decides.
+
+Without a vote: each place, the Gulf without each of its places, the length of the whale, how long the fall takes, level against pace, how deep it falls.
 
 **We expect** 12 an hour in the Gulf and 65% at once.
 
 **What we know already:** which whales were followed, how long, how loud and how large, and the count of the [silences](silences.txt) of some of them. For the planting we took loud usual clicks out of 27 recordings of the Gulf. Nothing about buzzes there.
 
-**It is counted once.** SHA-256 of hear.py `3f1ad06ecd347137a8e9c7e3c2593803016734eccaf2921fe43b1bbcf89ad0a0`, of way.py `32acf36aeeefc4593f25698f47afdd286f28c332adbd8bf13e0a10af872b18a0`.
+**It is counted once.** SHA-256 of hear.py `3f1ad06ecd347137a8e9c7e3c2593803016734eccaf2921fe43b1bbcf89ad0a0`, of way.py `8da3ee51c50098bee692dd00897cdfb58be2607849b1884cf4f035bedc79a37e`.
 
 ## What it cannot say
 
@@ -56,3 +58,12 @@ Without a vote: each place, the length of the whale, how long the fall takes, le
 - **How many whales hunt there.** We hear the loud ones, perhaps the same few males on several days
 - **How loud the whale is itself.** One hydrophone hears a narrow beam from one side, and Madsen saw more than 20 dB between two platforms for the same click. A whale that turns its head away is a fall as well. "At once" takes up to a second, the time from one usual click to the next
 - That two rows are two attempts, or one row one
+
+## What was changed before the count
+
+At 08:12 UTC, after the last points of our adviser, a second model (GPT-6.3 Astra). Nobody had looked for a buzz in these recordings yet.
+
+- Each answer must hold twice, see above. Before, a buzz counted even if the loud usual clicks went on through it, as in C017 of the pilot, where 15 of them come in the time of the buzz
+- An echo is also known if listen.py itself had taken a strong one for a click. Before, that switched the rule for echoes off
+- Any twelve clicks that fit the rule make a buzz, not only the most regular twelve
+- The planted buzzes are read with the usual clicks as listen.py would have them, not as they were planted, and deeper falls were planted, too
