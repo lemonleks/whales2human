@@ -16,7 +16,7 @@
 | Like noise in place of like loudness | 0.80 (0.42 to 1.88) | 121 in 45 h | 117 in 33 h |
 | Only buzzes in which the usual clicks of the whale stop | 0.75 (0.37 to 1.38) | 89 in 48 h | 86 in 40 h |
 | Only nights and days of the same date | 1.34 (0.61 to 2.70) | 90 in 28 h | 71 in 24 h |
-| Without the second recorder where both ran at once | 0.79 (0.45 to 1.36) | 129 in 41 h | 132 in 36 h |
+| Without the second recorder where both began within ten minutes | 0.79 (0.45 to 1.36) | 129 in 41 h | 132 in 36 h |
 | Without twilight | 0.86 (0.49 to 1.41) | 128 in 41 h | 129 in 36 h |
 | Without the date with the most | 0.79 (0.48 to 1.37) | 139 in 47 h | 123 in 36 h |
 
@@ -25,7 +25,7 @@
 ## What it says and what not
 
 - **A doubling is ruled out, a smaller difference is not.** A third fewer or a third more by night still fits. With made-up buzzes a doubling is recognised in 169 of 200 tries, one and a half times in 98
-- **Heard to hunt.** It is noisier there by night, by 3.5 dB in the middle, and [how much one hears depends on where the whale is](far.md). That is why only minutes of like loudness are compared
+- **Heard to hunt. It is noisier there by night,** by some 4 dB where a buzz lies, and that matters. With 3.6 dB more noise in the sound of the day our rule would lose 35% of its buzzes, with 6.2 dB 52% ([program](night_noise.py), [output](night-noise.txt)). So the planned number compares only whales whose clicks stand equally high over the noise, and with 20 classes in place of 3 it is the same, 0.90 (0.53 to 1.42). If one takes the second line of the table and corrects it for the lost ones instead, it is 1.2 to 1.3, with 95% up to 2.2 ([output](night-after.txt)). By that way a doubling by night is not quite ruled out
 - **One place, 47 dates,** mostly October, November, June and July. Off Jacksonville and in Onslow Bay, at the edge of the shelf in 168 to 366 m, a [report for the U.S. Navy](https://navymarinespeciesmonitoring.us/application/files/2217/6549/5378/Yack_et_al._2016_-_Sperm_Whale_Behavior.pdf) found that sperm whales forage "primarily at night". That is by how often they click there. Whales that come to the edge by night and hunt in deep water at all hours would fit both
 - **Only whales that click.** How many of them are at the surface and silent is not counted
 

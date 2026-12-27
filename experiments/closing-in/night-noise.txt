@@ -1,0 +1,5 @@
+200 buzzes for both readers in recordings of the day
+   0 dB of noise added: the floor of the beam rises by 0.0 dB, the rule still finds 198, 100% of the 198 that it finds in this short piece of sound without
+   2 dB of noise added: the floor of the beam rises by 3.6 dB, the rule still finds 128, 65% of the 198 that it finds in this short piece of sound without
+   4 dB of noise added: the floor of the beam rises by 6.2 dB, the rule still finds 96, 48% of the 198 that it finds in this short piece of sound without
+   6 dB of noise added: the floor of the beam rises by 8.5 dB, the rule still finds 58, 29% of the 198 that it finds in this short piece of sound without

@@ -24,7 +24,7 @@ Near and deep against all other minutes: 4.5 times as many (3.4 to 5.9) ([progra
 
 - **Compare days, months or places only among whales at a like distance and depth.** Else a month in which they stay nearer looks like a month of more hunting
 - **A day without a buzz means little** if no whale was near and deep. Here that was so in 43 of 48 hours
-- **With one hydrophone you have no distance, but you have the loudness.** The louder the loudest whale is in one minute, the more often the next has a buzz: 9% after the quietest quarter of the minutes at Blake Escarpment, 31% after the loudest ([program](louder.py), [output](louder.txt))
+- **With one hydrophone you have no distance, but you have the loudness.** In 100 recordings from Blake Escarpment the clicks at a single hydrophone stand 1.1 dB higher over the noise in the minute before one with a buzz than in the other minutes of the same recording (0.4 to 1.9). That is little, but each of the four hydrophones says it by itself ([program](louder.py), [output](louder.txt))
 - **Give the hours of following beside the buzzes.** [whales.csv](whales.csv) has them for each whale here, and the [tables of whales](../../tools/whale-minutes.md) have distance and depth for each minute
 
 ## What we had planned to ask
