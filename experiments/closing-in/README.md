@@ -8,9 +8,9 @@
 
 *Three of the 45. Above the sound, in the middle how loud each click arrives, below the time since the click before. All 45: [firm.png](firm.png).*
 
-**Few buzzes do not mean little hunting.** On tags off Norway 35% of the pauses in the usual clicks hold a buzz, by chance 10% would ([output](pauses-after.txt)). On the sea floor, from Florida to the Gulf of Maine, we hear one in 8% of the pauses of loud whales (5 to 12%). Whoever counts hunting with a recorder should look at this share first, and at how near and how deep the whales are: **[a hunt is heard mostly from near and deep](far.md)**.
+**Few buzzes do not mean little hunting.** On tags off Norway 35% of the pauses in the usual clicks hold a buzz, by chance 10% would ([output](pauses-after.txt)). On the sea floor, from Florida to the Gulf of Maine, we hear one in 8% of the pauses of loud whales (5 to 12%). Whoever counts hunting with a recorder should look at this share first, and at how near and how deep the whales are: **[whales that are near and deep are heard to hunt four times as often as the others](far.md)**.
 
-**The same for all recorders:** [587 buzzes from Florida to the Gulf of Maine](buzzes.md), each to be heard with one command.
+**The same for all recorders:** [587 buzzes from Florida to the Gulf of Maine](buzzes.md), each to be heard with one command. Most recorders have a single hydrophone: [it shows four in ten of what these four show](single.md).
 
 ## Why it matters
 

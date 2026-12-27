@@ -1,0 +1,14 @@
+empty, four: 60 pictures, a buzz for both 0, for the first 0, for the second 1, for neither 59
+empty, one: 60 pictures, a buzz for both 0, for the first 1, for the second 0, for neither 59
+buzz, four: 180 pictures, a buzz for both 128, for the first 141, for the second 133, for neither 34
+buzz, one: 180 pictures, a buzz for both 55, for the first 70, for the second 60, for neither 105
+With one hydrophone, of those seen with four
+   all: 180 buzzes, seen with four 128, of these with one as well 54, 42% (33% to 51%)
+   Gulf of Maine: 47 buzzes, seen with four 39, of these with one as well 20, 51% (35% to 66%)
+   south: 133 buzzes, seen with four 89, of these with one as well 34, 38% (28% to 49%)
+   firm: 93 buzzes, seen with four 63, of these with one as well 23, 37% (23% to 49%)
+   0 to 12 dB in the sum: 66 buzzes, seen with four 46, of these with one as well 16, 35% (14% to 53%)
+   12 to 16 dB in the sum: 87 buzzes, seen with four 62, of these with one as well 23, 37% (26% to 49%)
+   16 to 99 dB in the sum: 27 buzzes, seen with four 20, of these with one as well 15, 75% (53% to 93%)
+   seen with both, with four only, with one only, with neither: 54 74 1 51
+VERDICT: open

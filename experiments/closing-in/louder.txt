@@ -1,0 +1,7 @@
+830 pairs of minutes, none used twice. The second one has a buzz for both readers in 156
+The loudest whale in the first minute, middle: 29.4 dB before a buzz, 27.1 dB else
+Within the same recording (98): 1.1 dB louder (0.5 to 1.7)
+   first minute of 14 to 25 dB: 18 of 200 second minutes have a buzz, 9%
+   first minute of 25 to 28 dB: 26 of 213 second minutes have a buzz, 12%
+   first minute of 28 to 30 dB: 47 of 206 second minutes have a buzz, 23%
+   first minute of 30 to 50 dB: 65 of 211 second minutes have a buzz, 31%

@@ -15,7 +15,7 @@ import numpy as np
 HERE = pathlib.Path(__file__).resolve().parent
 BUZZES, EMPTY = 180, 60  # pictures of each, twice
 AROUND, AWAY = 12, 20  # s to each side of a picture; s from any row of the rule to a moment without a buzz
-PER = 12
+PER, STEP = 6, 12  # pictures on a sheet; each point of a picture is the mean energy of so many windows of 2 ms
 GULF = "Gulf of Maine"
 
 
@@ -73,7 +73,10 @@ def draw(folder, sound, out, key):
     for x in chosen(folder, rng):
         for one in (None, int(rng.integers(4))):
             items.append(dict(x, hydrophones="four" if one is None else "one", channel="" if one is None else one + 1))
-    order = rng.permutation(len(items))
+    first = rng.integers(2, size=len(items) // 2) + 2 * np.arange(len(items) // 2)  # one picture of each moment, by lot, for the first half, the other for the second: nobody sees a moment twice
+    second = 2 * (first // 2) + 1 - first % 2
+    order = np.r_[rng.permutation(first), rng.permutation(second)]
+    assert len(set(order)) == len(items)
     out = pathlib.Path(out)
     with open(key, "w", newline="") as f:
         o = csv.writer(f, lineterminator="\n")
@@ -81,7 +84,7 @@ def draw(folder, sound, out, key):
         for n, k in enumerate(order, 1):
             o.writerow([n, *(items[k][c] for c in ("kind", "hydrophones", "channel", "buzz"))])
     for s in range(0, len(order), PER):
-        f, ax = plt.subplots(4, 3, figsize=(21, 14), layout="constrained")
+        f, ax = plt.subplots(3, 2, figsize=(24, 15), layout="constrained")
         for a in ax.flat:
             a.set_visible(False)
         for q, k in enumerate(order[s:s + PER]):
@@ -89,14 +92,15 @@ def draw(folder, sound, out, key):
             row = dict(recording=str(pathlib.Path(sound) / x["recording"].rsplit("/", 1)[1]), second_in_recording=x["second"], lasts_s=0, **{f"late{c + 1}_us": x["late"][c] for c in range(4)})
             y, begins = hunt.beam(row, before=AROUND, after=AROUND, one=None if x["hydrophones"] == "four" else x["channel"] - 1)
             p = mlab.specgram(y, NFFT=128, Fs=hunt.FS, noverlap=96)[0]
+            p = p[:, :p.shape[1] // STEP * STEP].reshape(len(p), -1, STEP).mean(2)  # a buzz is many faint clicks: a point that shows one of them only would lose it
             v = 10 * np.log10(p + 1e-12)
             v -= np.median(v, axis=1, keepdims=True)
             a.set_visible(True)
-            a.imshow(v, origin="lower", aspect="auto", cmap="magma", vmin=0, vmax=22, extent=(begins, begins + len(y) / hunt.FS, 0, hunt.FS / 2000), interpolation="nearest")
+            a.imshow(v, origin="lower", aspect="auto", cmap="magma", vmin=0, vmax=14, extent=(begins, begins + len(y) / hunt.FS, 0, hunt.FS / 2000), interpolation="antialiased")
             a.set(ylim=(2.5, 7.4), xlim=(-AROUND, AROUND))
             a.set_title(f"No. {s + q + 1}", fontsize=14, loc="left")
             a.axvline(0, ymax=.05, color="cyan", lw=3)
-        plt.savefig(out / f"sheet-{s // PER + 1:02d}.png", dpi=52)
+        plt.savefig(out / f"sheet-{s // PER + 1:02d}.png", dpi=60)
         plt.close(f)
     print(collections.Counter((x["kind"], x["hydrophones"]) for x in items), len(order), "pictures")
 
@@ -134,10 +138,10 @@ def say(key, one, two, target):
     def tell(text, k):
         if k.sum() < 10:
             return print(f"   {text}: {k.sum()}, too few")
-        a, b = (take[k] * four[k, None]).sum(0), (take[k] * single[k, None]).sum(0)
+        a, b = (take[k] * four[k, None]).sum(0), (take[k] * (four * single)[k, None]).sum(0)
         with np.errstate(divide="ignore", invalid="ignore"):
             q = b / a
-        print(f"   {text}: {k.sum()} buzzes, seen with four {a[0]:.0f}, with one {b[0]:.0f}, {q[0]:.0%} ({np.nanpercentile(q[1:], 2.5):.0%} to {np.nanpercentile(q[1:], 97.5):.0%})")
+        print(f"   {text}: {k.sum()} buzzes, seen with four {a[0]:.0f}, of these with one as well {b[0]:.0f}, {q[0]:.0%} ({np.nanpercentile(q[1:], 2.5):.0%} to {np.nanpercentile(q[1:], 97.5):.0%})")
 
     print("With one hydrophone, of those seen with four")
     r = [known[b] for b in names]
@@ -149,7 +153,13 @@ def say(key, one, two, target):
     level = np.array([float(x["db_over_noise"] or "nan") for x in r])
     for a, b in ((0, 12), (12, 16), (16, 99)):
         tell(f"{a} to {b} dB in the sum", (level >= a) & (level < b))
-    print("   both ways: only with four", int(np.sum((four == 1) & (single == 0))), ", only with one", int(np.sum((four == 0) & (single == 1))))
+    print("   seen with both, with four only, with one only, with neither:", *(int(np.sum((four == x) & (single == y))) for x, y in ((1, 1), (1, 0), (0, 1), (0, 0))))
+    empty = {h: sum(r["one"] + r["two"] == "BB" for r in rows if r["kind"] == "empty" and r["hydrophones"] == h) for h in ("four", "one")}
+    if max(empty.values()) > 3 or four.sum() < 90:
+        return print("NO VERDICT: the readers or the pictures cannot be trusted")
+    a, b = (take * four[:, None]).sum(0), (take * (four * single)[:, None]).sum(0)
+    low, high = np.percentile(b[1:] / a[1:], (2.5, 97.5))
+    print("VERDICT:", "one hydrophone shows less than half of them" if high < .5 else "one hydrophone shows more than half of them" if low > .5 else "open")
 
 
 if __name__ == "__main__":
