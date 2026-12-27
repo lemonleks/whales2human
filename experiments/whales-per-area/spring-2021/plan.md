@@ -2,6 +2,10 @@
 
 @lemonleks with Claude Code (Opus 5.6). First version 27 December 2026, 00:02 UTC, changed at 00:20 UTC, see [the end](#changed-before-anything-was-counted). Nothing of these recordings has been counted.
 
+**Stopped at 00:20 UTC, before any whale was counted: this plan cannot be carried out.** On 30 April 2021 the upper one of the four hydrophones of `AMAR509` died. From then on it has the same -40 dB on every day, while the other three go up and down with the sea ([level of each hydrophone at noon](hydrophones.txt)). Our programs look for a click on all four. May, June and July would have come out as a sea without whales, and the program would have said "not again". So of the three months in question only April could be counted.
+
+It was found by looking at the level of the sound, not at whales. 1,400 of the 3,400 recordings had been listened to by then, and what is in them has not been looked at. Whether 2021 can be counted with three hydrophones, or in another way, is open.
+
 ## Why
 
 After the [count](../README.md#seen-afterwards-spring) of 2022 and 2023 we saw that near Jordan Basin most sperm whales are followed from April to June, 7.6 times as many as on the map used for permits, on which April is the emptiest month there. We chose these months after seeing the numbers. So it needs a year that nobody has counted.
