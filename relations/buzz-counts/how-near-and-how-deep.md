@@ -35,10 +35,11 @@
 - **Your depths are others.** 41 of the 43 buzzes were heard at Jacksonville in 168 to 202 m of water, Blake Escarpment is 868 m deep. That the whale has to be 600 m deep cannot be carried over, that it has to be near may be
 - **Whether they hunt more near and deep or are only heard better.** This sound alone cannot tell. And the numbers compare whales, they do not say what happens when one comes closer
 - **Depth was looked at after the count.** The planned question was on distance alone, and part of its answer is depth ([page](../../experiments/closing-in/far.md#what-we-had-planned-to-ask)). Then it was planned and counted on 269 hours of other sound from the same place: 3.8 times as often from 600 m or deeper as from less than 400 m, 1.9 to 7.0 ([page](../../experiments/closing-in-faint/README.md))
+- **How loud the sea was matters as much.** With the whales made 3 dB fainter against the noise we count 55% as many buzzes at Blake Escarpment, at 6 dB 31% ([page](../../experiments/closing-in-faint/fainter.md)). So recorders in louder places hear fewer, wherever the whales are
 - **One place.** Off Jacksonville, Cape Hatteras and the other sites there are 12 buzzes in 5 hours with a known distance, too few
 - **Four in ten is for a reader who is shown the second.** Whoever searches hours will find fewer
 - **1.1 dB is little** (0.4 to 1.9), and it holds in 59 of 100 recordings only. It may be the nearness of the whale, the way it points, or a hunt that goes on. Without minutes that have a buzz themselves it is 1.6 dB (0.3 to 3.0)
-- Dolphins buzz as well. In 293 of 587 the usual clicks of the sperm whale from whose side the buzz comes stop meanwhile
+- Dolphins buzz as well. In 293 of 587 the loud usual clicks of the sperm whale from whose side the buzz comes fall to a quarter of their pace or less meanwhile
 
 ## Small steps for others
 
