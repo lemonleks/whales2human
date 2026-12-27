@@ -43,4 +43,6 @@ The range comes from 2,000 draws of whole dates, for the real recordings and the
 
 **Ready at 16:00 UTC.** 1,052 copies, their background within 0.3 dB of the original in the middle and 1 dB at most. The rule finds 800 rows in them. 1,000 pictures on 84 sheets, controls as before. Each maker's part is read by three agents, one maker forwards, the other backwards. SHA-256 of the key `da41f9167c4fd4bcde616fca731a732a68bfe9e32123a758924986234719e959`, of the sheets one after the other `f20ab26474eb0fc4315e2ee04fd6529c9d3e1cf672ec02ea1c124e3057addfd2`.
 
+**The readers meet all conditions** ([output](fainter/look-rest-said.txt)): of 30 buzzes read before 29 are one again, of 30 that were none for both 1 is one now, of the 80 empty moments none. 392 of the 800 rows are a buzz for both ([table](fainter/buzzes.csv)). The question is asked after this commit.
+
 *The idea to run the whole chain on real loud recordings made fainter, with the readers at the end, is also that of our adviser (GPT-6.3 Astra).*
