@@ -1,0 +1,32 @@
+1. Do buzzes of far whales lose their owner? Buzzes for both readers in the beam at a whale that is alone on its side, by the distance of that whale
+   0 to 1.5 km: {'that whale': 108, 'nobody': 3}
+   1.5 to 2 km: {'that whale': 25, 'nobody': 1}
+   2 to 2.5 km: {'that whale': 26}
+   2.5 to 3 km: {'that whale': 11, 'nobody': 1}
+   3 to 3.5 km: {'that whale': 13}
+   3.5 to 9 km: {'nobody': 1, 'another': 1, 'that whale': 9}
+   The ratio by the beam, whoever is the owner: 0.23 (0.11 to 0.39), 199 buzzes
+
+2. Are far whales drowned by near ones? Whales 2 km away or farther, by the nearest other whale of the same ten minutes whose distance is known
+   one within 1.5 km: 5 in 4.6 h, 1.1 an hour (0.2 to 1.9)
+   none within 1.5 km: 55 in 22.5 h, 2.4 an hour (1.5 to 3.6)
+   recordings with whales on both sides of 1.5 km: 47, near ones 52 in 6.0 h, 8.6 an hour (5.7 to 11.8), far ones 9 in 6.8 h, 1.3 an hour (0.5 to 2.1)
+
+3. Distance or loudness? Buzzes in an hour, whales with usual clicks of 33 dB or more at some time, and the others
+   0 to 1.5 km: loud 93 in 9.6 h, 9.7 an hour (7.0 to 12.3); others 15 in 3.5 h, 4.3 an hour (1.9 to 6.3)
+   1.5 to 2.5 km: loud 35 in 7.2 h, 4.9 an hour (2.4 to 8.2); others 17 in 8.0 h, 2.1 an hour (0.9 to 4.2)
+   2.5 to 9 km: loud 27 in 6.3 h, 4.3 an hour (2.0 to 7.6); others 6 in 13.7 h, 0.4 an hour (0.2 to 0.8)
+
+4. The farthest ones
+   4.8 km: BLE2019-705_20200625T091956Z_146.69_-141.4, 13 dB, lasts 5.8 s, firm yes
+   4.8 km: BLE2019-705_20200625T091956Z_247.38_-141.4, 10 dB, lasts 4.0 s, firm yes
+   4.0 km: BLE2019-705_20200608T195956Z_147.20_-175.6, 11 dB, lasts 3.5 s, firm yes
+   3.8 km: SAV2018-509_20190731T200141Z_519.08_-146.8, 17 dB, lasts 5.1 s, firm no
+   3.7 km: SAV2018-509_20181130T040141Z_84.57_-118.4, 11 dB, lasts 7.1 s, firm no
+   3.7 km: SAV2018-509_20181130T040141Z_106.53_-118.4, 12 dB, lasts 5.9 s, firm no
+   middle distance of the whales heard to buzz 1.3 km, of the hours of following 2.22
+
+5. Shape: buzzes in an hour = a / km ** p
+   twice the distance: 0.41 times as many (0.30 to 0.53)
+   the same within the same ten minutes: 0.14 (0.06 to 0.24)
+   depth of the whales, middle, m: 0 to 1.5 km 562, 1.5 to 2 km 508, 2 to 2.5 km 474, 2.5 to 3 km 307, 3 to 3.5 km 352, 3.5 to 9 km 232

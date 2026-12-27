@@ -1,4 +1,5 @@
-"""Hear a hunt: python3 hunt.py 208 [more numbers of pictures from gulf-buzzes.csv]
+"""Hear a hunt: python3 hunt.py 208                                                  numbers of pictures from gulf-buzzes.csv, one or more
+             python3 hunt.py BLE2018-384_20190208T062618Z_227.34_-52.1            or names from buzzes.csv
 
 Fetches the recording from NOAA's public archive (some 50 MB), adds up its four hydrophones as the sound of this whale reaches them, and writes hunt-208.wav and hunt-208.png, from 20 s before the buzz
 to 15 s after it. On a single hydrophone most of these buzzes drown in the noise. Loud clicks are cut off, or the buzz could not be heard beside them. Needs numpy, soundfile and matplotlib"""
@@ -22,7 +23,7 @@ def beam(row, before=20, after=15, one=None):
     """The sum of the four hydrophones, 2.5 to 7.6 kHz, in units of its noise. one: a single hydrophone instead"""
     data = row["recording"]
     data = pathlib.Path(data).read_bytes() if pathlib.Path(data).exists() else urllib.request.urlopen(data, timeout=300).read()
-    start, lasts = float(row["second_in_recording"]), float(row["lasts_s"])
+    start, lasts = float(row["second_in_recording"]), float(row["lasts_s"] or 2)
     first = max(int((start - before) * FS), 0)
     x, rate = soundfile.read(io.BytesIO(data), start=first, frames=int((before + lasts + after) * FS), always_2d=True)
     assert rate == FS and x.shape[1] == 4, (rate, x.shape)
@@ -35,14 +36,18 @@ def beam(row, before=20, after=15, one=None):
 
 
 def main(numbers):
-    rows = {r["picture"]: r for r in csv.DictReader(open(pathlib.Path(__file__).with_name("gulf-buzzes.csv")))}
+    rows = {}
+    for file, name in (("gulf-buzzes.csv", "picture"), ("buzzes.csv", "buzz")):
+        path = pathlib.Path(__file__).with_name(file)
+        if path.exists():
+            rows |= {r[name]: r for r in csv.DictReader(open(path))}
     for n in numbers:
         r = rows[n]
         y, begins = beam(r)
         soundfile.write(f"hunt-{n}.wav", np.clip(y * .05, -.9, .9), FS)
         f, a = plt.subplots(figsize=(14, 4), layout="constrained")
         a.specgram(y, NFFT=128, Fs=FS, noverlap=96, xextent=(begins, begins + len(y) / FS), cmap="magma", vmin=-42, vmax=-22)
-        a.set(ylim=(2500, 7600), xlabel="seconds from the start of the buzz", ylabel="Hz", title=f"{r['start_utc']}, {r['place']}, buzz of {float(r['lasts_s']):.0f} s, whale of {r['whale_m'] or '?'} m")
+        a.set(ylim=(2500, 7600), xlabel="seconds from the start of the buzz", ylabel="Hz", title=f"{r['start_utc']}, {r['place']}, buzz of {float(r['lasts_s'] or 2):.0f} s" + (f", whale of {r['whale_m']} m" if r.get("whale_m") else ""))
         plt.savefig(f"hunt-{n}.png", dpi=100)
         plt.close(f)
         print(f"hunt-{n}.wav, hunt-{n}.png: the buzz begins at {-begins:.1f} s and lasts {r['lasts_s']} s")

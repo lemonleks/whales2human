@@ -1,0 +1,25 @@
+2216 minutes of 502 whales on 92 days, 159 buzzes for both readers
+Middle depth by distance: 0 to 1.5 km 584 m, 1.5 to 2.5 km 520 m, 2.5 to 6 km 302 m
+
+Buzzes heard in an hour, by depth of the whale (lines) and its distance
+   0 to 200 m: 0 to 1.5 km 1 in 0.6 h, 1.7 (0.0 to 5.5); 1.5 to 2.5 km 0 in 1.1 h, 0.0 (0.0 to 0.0); 2.5 to 6 km 0 in 3.9 h, 0.0 (0.0 to 0.0)
+   200 to 400 m: 0 to 1.5 km 3 in 1.6 h, 1.9 (0.0 to 4.5); 1.5 to 2.5 km 1 in 2.4 h, 0.4 (0.0 to 1.6); 2.5 to 6 km 8 in 6.4 h, 1.3 (0.3 to 2.7)
+   400 to 600 m: 0 to 1.5 km 14 in 3.0 h, 4.6 (1.6 to 7.4); 1.5 to 2.5 km 21 in 4.9 h, 4.3 (1.5 to 8.5); 2.5 to 6 km 10 in 3.4 h, 2.9 (1.6 to 4.6)
+   600 to 900 m: 0 to 1.5 km 67 in 4.4 h, 15.1 (11.4 to 18.8); 1.5 to 2.5 km 23 in 3.7 h, 6.3 (3.5 to 9.6); 2.5 to 6 km 4 in 1.1 h, 3.7 (0.0 to 7.2)
+   deeper than 600 m and within 1.5 km: 69 in 4.6 h, 15.1 (11.5 to 18.7). All other minutes: 90 in 32.4 h, 2.8 (2.0 to 3.6). 5.4 times (3.9 to 7.6) as many
+
+How often a whale 3.5 km away is heard to buzz for each time that one 1.5 km away is
+   as planned, but minute by minute: 0.19 (0.10 to 0.31), 159 buzzes in 37 h
+   within the same 200 m of depth: 0.39 (0.20 to 0.68), 159 buzzes in 37 h
+   within the same 100 m of depth: 0.42 (0.22 to 0.75), 159 buzzes in 37 h
+   within the same 50 m of depth: 0.42 (0.22 to 0.74), 159 buzzes in 37 h
+   whales 400 m deep or deeper: 0.26 (0.12 to 0.47), 146 buzzes in 21 h
+   whales 400 m deep or deeper, within the same 100 m: 0.35 (0.17 to 0.67), 146 buzzes in 21 h
+   Blake Escarpment, within the same 100 m: 0.38 (0.20 to 0.70), 150 buzzes in 33 h
+   without the recordings that T-3287 lists because a buzz is heard in them: 0.25 (0.10 to 0.56), 67 buzzes in 24 h
+   the same within the same 100 m: 0.67 (0.25 to 1.71), 67 buzzes in 24 h
+      there deeper than 600 m and within 1.5 km: 21 in 2.1 h, 10.0 (5.4 to 16.0). All other minutes: 46 in 21.8 h, 2.1 (1.3 to 3.1). 4.7 times (2.2 to 9.3) as many
+      600 to 900 m: 0 to 1.5 km 21 in 2.1 h, 10.0 (5.4 to 16.0); 1.5 to 2.5 km 10 in 2.4 h, 4.2 (1.5 to 8.1); 2.5 to 6 km 3 in 0.6 h, 4.7 (0.0 to 8.8)
+      400 to 600 m: 0 to 1.5 km 6 in 1.8 h, 3.3 (0.0 to 6.5); 1.5 to 2.5 km 16 in 3.4 h, 4.6 (1.4 to 9.5); 2.5 to 6 km 2 in 1.9 h, 1.1 (0.0 to 3.4)
+      0 to 400 m: 0 to 1.5 km 3 in 1.9 h, 1.6 (0.0 to 3.3); 1.5 to 2.5 km 1 in 3.0 h, 0.3 (0.0 to 1.2); 2.5 to 6 km 5 in 6.7 h, 0.7 (0.2 to 1.6)
+   all other places: 9 buzzes in 4 h, too few

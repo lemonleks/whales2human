@@ -1,6 +1,6 @@
 # Sperm whales hunt in the Gulf of Maine, and recorders on the sea floor can hear it
 
-27 December 2026, @lemonleks with Claude Code (Claude Opus 5.6). Exploratory. Each of six plans was public before its count. No specialist has listened to these buzzes yet.
+27 December 2026, @lemonleks with Claude Code (Claude Opus 5.6). Exploratory. Each of eight plans was public before its count. No specialist has listened to these buzzes yet.
 
 **When a sperm whale closes in on prey, its clicks run together into a buzz. In NOAA's public recordings from the Gulf of Maine we list 113 of them** ([gulf-buzzes.csv](gulf-buzzes.csv)), each with its time, its direction and a link to the recording. Two AI models judged them blind, among pictures without a buzz, and both call every one of them certain. **In 45 the buzz comes from the side of one whale that we follow, and its loud usual clicks stop meanwhile.** 43 of these 45 were heard in Jordan Basin, on 12 days between March and August.
 
@@ -8,11 +8,13 @@
 
 *Three of the 45. Above the sound, in the middle how loud each click arrives, below the time since the click before. All 45: [firm.png](firm.png).*
 
-**Few buzzes do not mean little hunting.** On tags off Norway 34% of the pauses in the usual clicks hold a buzz. On the sea floor, from Florida to the Gulf of Maine, we hear one in 8% of the pauses of loud whales (5 to 12%). Whoever counts hunting with a recorder should look at this share first.
+**Few buzzes do not mean little hunting.** On tags off Norway 35% of the pauses in the usual clicks hold a buzz, by chance 10% would ([output](pauses-after.txt)). On the sea floor, from Florida to the Gulf of Maine, we hear one in 8% of the pauses of loud whales (5 to 12%). Whoever counts hunting with a recorder should look at this share first, and at how near and how deep the whales are: **[a hunt is heard mostly from near and deep](far.md)**.
+
+**The same for all recorders:** [587 buzzes from Florida to the Gulf of Maine](buzzes.md), each to be heard with one command.
 
 ## Why it matters
 
-- **It was assumed, not shown.** "Within the Gulf of Maine, sperm whales likely feed on" two kinds of squid, wrote [Hubbard and others in 1988](https://www.govinfo.gov/content/pkg/CZIC-td763-h8-1988/html/CZIC-td763-h8-1988.htm). In one recording from there the clicks "could be transitioning from clicks to creaks" ([Tran and others 2014](https://doi.org/10.1121/1.4874601)). We found no earlier count of buzzes in the Gulf (web searches of 27 December and the papers named here)
+- **It was assumed, not shown.** "Within the Gulf of Maine, sperm whales likely feed on" two kinds of squid, wrote [Hubbard and others in 1988](https://www.govinfo.gov/content/pkg/CZIC-td763-h8-1988/html/CZIC-td763-h8-1988.htm). In one recording from there the clicks "could be transitioning from clicks to creaks" ([Tran and others 2014](https://doi.org/10.1121/1.4874601), a whale of about 9.3 m in 160 m of water, May 2013). We found no earlier count of buzzes in the Gulf (web searches of 27 December and the papers named here)
 - **NOAA's team in Woods Hole knows that they are there.** In Georges Basin they were heard with "a mean percent presence of 87%" from June to November 2023, so the area "may be an important habitat" ([Nolan and others 2025](https://doi.org/10.1121/10.0037993)). What they do there, usual clicks alone do not tell
 - **Wind farms are planned in the Gulf.** The [federal assessment](https://www.boem.gov/sites/default/files/documents/renewable-energy/GOMe%20Commercial%20NMFS%20Biological%20Assessment.pdf) of September 2024 calls the species "uncommon within the Gulf of Maine", possible all year and most numerous from summer to fall. It does not say whether they feed there. 15 of the 45 are from March to May
 
@@ -72,14 +74,14 @@ Another model wrote [its own program](recount/recount.py) from the words of the 
 
 - **That anything was caught.** A buzz is an attempt
 - **How many whales hunt there.** Perhaps a few, heard again and again
-- **How often.** Only recordings with loud whales were read, and most buzzes are missed
+- **How often.** Only recordings with loud whales were read, and how many buzzes are heard [depends on where the whale is](far.md)
 - **Where the whale is.** It can be kilometres from the recorder, and at another depth
 - **How long it is, exactly.** `whale_m` comes from the pulses inside the usual clicks. Lengths under 11 m are not given: at four of the six buzzes that had one, the first and the second half of the clicks gave two answers, as our adviser found
 - That it is new to the people who work there. They may know it from sound that is not public
 
 ## Files
 
-[hear.py](hear.py) aims at each whale and keeps every faint click, [way.py](way.py) finds buzzes, [pauses.py](pauses.py) reads the pauses, [look.py](look.py) draws for the readers, [buzz_sides.py](buzz_sides.py) finds the side of a buzz and its whale, [gulf-buzzes.py](gulf-buzzes.py) writes the table, [figure.py](figure.py) draws, [after.py](after.py) has what was looked at afterwards, [towards.py](towards.py) is for the neighbours. [buzz-sides.csv](buzz-sides.csv) has a side and, where there is no doubt, a whale for the rows of all recorders. [ways.csv](ways.csv) has all 1,337 rows that the program calls a buzz, at 22 of the 24 recorders. In the Gulf only a third of them are certain, so do not count them as they are.
+[hear.py](hear.py) aims at each whale and keeps every faint click, [way.py](way.py) finds buzzes, [pauses.py](pauses.py) reads the pauses, [look.py](look.py) draws for the readers, [buzz_sides.py](buzz_sides.py) finds the side of a buzz and its whale, [gulf-buzzes.py](gulf-buzzes.py) writes the table, [figure.py](figure.py) draws, [after.py](after.py) has what was looked at afterwards, [towards.py](towards.py) is for the neighbours. [buzz-sides.csv](buzz-sides.csv) has a side and, where there is no doubt, a whale for the rows of all recorders. **[buzzes.csv](buzzes.csv) has all 1,337 rows that the program calls a buzz, at 22 of the 24 recorders, with what both readers say** ([columns](buzzes.md#columns)). Less than half are certain, so do not count them as they are.
 
 In [gulf-buzzes.csv](gulf-buzzes.csv): `bearing` in degrees from north by ships that passed ([T-3158](../../tools/whale-north.md)), `height` over the horizon, `gap_s` the time between clicks that a fifth of them stays under, `db_over_noise` the middle level of the buzz in the sum of the four hydrophones, `nearest_whale_deg` and `next_whale_deg` how far beside it the followed whales are, `late1_us` to `late4_us` how much later its sound comes to each hydrophone, `picture` its number for hunt.py.
 

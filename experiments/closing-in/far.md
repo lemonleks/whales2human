@@ -1,0 +1,60 @@
+# A recorder on the sea floor hears the hunts of whales that are near and deep
+
+27 December 2026, @lemonleks with Claude Code (Claude Opus 5.6). Exploratory. [Plan](plan-far.md) public before the count, the part on depth looked at afterwards.
+
+**A sperm whale that closes in on prey makes a buzz. At Blake Escarpment, off the south-eastern USA, a whale deeper than 600 m and within 1.5 km of the recorder is heard to buzz 15 times an hour. In all other minutes in which we follow a whale it is 3 times.** So whoever counts buzzes at a recorder counts first where the whales are, and only then how much they hunt.
+
+![Bars for three distances and three depths. Up to 1.5 km: 15.1 buzzes heard in an hour of following from whales deeper than 600 m, 4.6 from 400 to 600 m, 1.8 from less than 400 m. From 1.5 to 2.5 km: 6.3, 4.3 and 0.3. From 2.5 to 5 km: 3.7, 2.9 and 0.8.](far.png)
+
+*37 hours of 502 whales on 92 days, 33 of the hours at Blake Escarpment, where the recorder lies 868 m deep. 159 buzzes, each called one by two blind readers ([table](buzzes.md)). Lines: 95% from whole days.*
+
+**Some of these recordings had been chosen because a buzz is heard in them.** Without them it is 10 an hour (5 to 16) near and deep and 2.1 (1.3 to 3.1) elsewhere, 4.7 times as many (2.2 to 9.3).
+
+| Buzzes in an hour, without the chosen recordings | Up to 1.5 km | 1.5 to 2.5 km | 2.5 to 5 km |
+| --- | ---: | ---: | ---: |
+| Deeper than 600 m | **10.0** (5.4 to 16.0) | 4.2 (1.5 to 8.1) | 4.7 (0 to 8.8) |
+| 400 to 600 m | 3.3 (0 to 6.5) | 4.6 (1.4 to 9.5) | 1.1 (0 to 3.4) |
+| Less than 400 m | 1.6 (0 to 3.3) | 0.3 (0 to 1.2) | 0.7 (0.2 to 1.6) |
+
+## If you count hunting by sound
+
+- **Compare days, months or places only among whales at a like distance and depth.** Else a month in which they stay nearer looks like a month of more hunting
+- **A day without a buzz means little** if no whale was near and deep. Here that was so in 32 of 37 hours
+- **Give the hours of following beside the buzzes.** [whales.csv](whales.csv) has them for each whale here, and the [tables of whales](../../tools/whale-minutes.md) have distance and depth for each minute
+
+## What we had planned to ask
+
+How often is a whale 3.5 km away heard to buzz, for each time that one at 1.5 km is? **0.22 times** (0.11 to 0.37), 193 buzzes in 48 hours ([program](far.py), [output](far.txt)). By our rule: far whales are heard less than half as often. Another model wrote its own program from the words of the plan and got the same, 0.22 (0.11 to 0.37).
+
+**We do not take this for the work of the distance alone.** Two things came up after the count:
+
+1. **Depth.** Far whales are followed higher up, 302 m in the middle against 584 m, and higher up fewer buzzes are heard at any distance. Within the same 100 m of depth it is 0.42 (0.22 to 0.75) ([program](far_depth.py), [output](far-depth.txt)). The other model found this
+2. **The choice.** Without the recordings chosen for a buzz it is 0.25 (0.10 to 0.56), and within the same 100 m of depth 0.67 (0.25 to 1.71)
+
+So whether the distance alone halves it stays open.
+
+## What it is not
+
+| Could it be that | Looked at afterwards ([program](far_after.py), [output](far-after.txt)) |
+| --- | --- |
+| buzzes of far whales go to no whale or to another? | No. By the beam in which they are found, whosoever they are: 0.23 (0.11 to 0.39) |
+| the readers are less sure of far ones? | Hardly. With all rows of the rule: 0.30 (0.20 to 0.42) |
+| one day makes it? | No. Without any one of the 92 days it is 0.17 to 0.25 |
+| near whales drown the far ones? | Perhaps. Whales 2 km away or farther: 1.1 an hour (0.2 to 1.9) if another is within 1.5 km, 2.4 (1.5 to 3.6) if not |
+
+## Do they hunt more down there, or are they only heard better?
+
+This sound alone cannot tell. Whales may hunt more near the floor, or be heard better there because the recorder lies there too. Whales with tags in the Atlantic, the Gulf of Mexico and the Ligurian Sea made 18 buzzes in a dive, in the 28 minutes of their foraging phase ([Watwood and others 2006](https://doi.org/10.1111/j.1365-2656.2006.01101.x)). If those here do the same, the recorder hears a quarter to four in ten of them near and deep.
+
+## What was known
+
+A buzz was worked out to be heard at 6 km ([Madsen and others 2002](https://doi.org/10.1007/s00265-002-0548-1)) or at "between 3.3 and 10 km, depending on sea state and animal orientation" ([Mathias and others 2012](https://doi.org/10.1121/1.4726005)). That is the farthest. Ours came from 4.8 km. How many are heard at which distance and depth we have not found. We searched the full texts of these two and of [Mathias and others 2013](https://doi.org/10.1121/1.4816565) for it, and the web once.
+
+## What it does not say
+
+- **Other places.** Outside of Blake Escarpment there are 9 buzzes in 4 hours, too few
+- **One hydrophone.** This is a sum of four, aimed at each whale, 16,000 samples a second. One alone hears less
+- **Exact distances.** They are calculated from the echoes of the clicks. In a trial the middle error was 6% and 20 m of depth for near whales, 11% and 43 m for far ones
+- **Whales too faint to be followed** are not in it at any distance
+
+Sound: University of New Hampshire and JASCO, [ADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), kept by NOAA.

@@ -1,0 +1,25 @@
+598 found by way.py: certain for both 249, for one of them 54, no buzz for both 61. First reader 293, second 259
+60 found in the beams aside: certain for both 8, for one of them 2, no buzz for both 4. First reader 10, second 8
+40 moments of loud whales at which nothing is found: certain for both 0, for one of them 0, no buzz for both 40. First reader 0, second 0
+   pictures 1 to 192: of 147 new ones the first reader calls 78 a buzz, the second 65, both 64
+   pictures 193 to 384: of 153 new ones the first reader calls 64 a buzz, the second 59, both 57
+   pictures 385 to 571: of 144 new ones the first reader calls 73 a buzz, the second 65, both 62
+   pictures 572 to 758: of 154 new ones the first reader calls 78 a buzz, the second 70, both 66
+30 again, both said B: certain for both this time 28
+30 again, neither said B: certain for both this time 1
+The two agree on 88% of all pictures
+Certain: 249, on 67 days at 11 recorders. Whose they are: buzz-sides.csv
+   AEON5WIB-696: 0 of 1 on 0 days
+   BLE2018-384: 79 of 190 on 16 days
+   BLE2019-705: 101 of 182 on 21 days
+   CHB2019-706: 0 of 1 on 0 days
+   HAT2018-501: 9 of 18 on 5 days
+   HAT2019-378: 1 of 11 on 1 days
+   JAX2018-511: 1 of 4 on 1 days
+   JAX2020-495: 2 of 49 on 1 days
+   SAV2018-509: 32 of 44 on 6 days
+   SAV2019-679: 3 of 6 on 2 days
+   VAC2018-510: 17 of 55 on 10 days
+   VAC2019-510: 3 of 13 on 3 days
+   WIL2018-504: 1 of 21 on 1 days
+   WIL2020-371: 0 of 3 on 0 days
