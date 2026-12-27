@@ -25,6 +25,7 @@ The range comes from 2,000 draws of whole dates, for the real recordings and the
 2. How many hours of following are lost
 3. How many rows of the copies are a buzz for both readers where nothing was found in the original
 4. The question once more among whales at a like depth, for each level alone, and with all rows of the rule whatever the readers say
+5. The question once more with nothing in common: only recordings of the second set as the real ones, and as copies only those of whales whose clicks had 25 dB or more in the middle of their own track. For a recording was taken into the first set if one of its whales was loud, and others in it were not
 
 ## What it will not say
 
@@ -36,6 +37,6 @@ The range comes from 2,000 draws of whole dates, for the real recordings and the
 
 *At 15:30 UTC: the first run was broken. From the second recording on each copy was made of the copy before it and not of a recording. We saw it by its speed and by the few whales in it, before anybody had looked at a buzz. All copies are made anew. The trial with 0 dB is repeated with twice as many recordings as processes, so that such a thing would show.*
 
-*At 15:45 UTC, still before anybody had seen a row, two things in the count program were mended after our adviser had read it: a whale of a copy gets the depth of the whale of the original with which it shares at least half of its clicks ([program](fainter_whose.py)), and new buzzes are looked for over originals without any row as well. With 0 dB taken the program gives the first count again, for 12 recordings.*
+*At 15:45 UTC, still before anybody had seen a row, two things in the count program were mended after our adviser had read it: a whale of a copy gets the depth of the whale of the original with which it shares at least half of its clicks ([program](fainter_whose.py)), and new buzzes are looked for over originals without any row as well. With 0 dB taken the program gives the first count again, for 12 recordings. At 15:50 UTC number 5 of the list was added, also his thought.*
 
 *The idea to run the whole chain on real loud recordings made fainter, with the readers at the end, is also that of our adviser (GPT-6.3 Astra).*

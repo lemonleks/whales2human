@@ -25,6 +25,7 @@ CUTS = (15, 18, 21, 24, 27)
 NAMES = ("under 15 dB", "15 to 18", "18 to 21", "21 to 24", "24 to 27", "27 or more")
 LEVELS, ASKED = (3, 6, 9, 12), (6, 12)  # dB taken; those that the question is about
 NEAR, SIDE, FEW = 3, 6, 20  # s, degrees, buzzes
+LOUD = 25  # dB, the middle of a whole track: such a whale was loud, not only another one in its recording
 
 
 def turn(a, b):
@@ -66,6 +67,7 @@ def copies():
     first_set = again.load(again.FIRST)  # depths, filled in between two known ones as there
     placed = {(w, int((t - night.start(s)).total_seconds() // 60)): z for w, t, s, z in zip(first_set["whale"], first_set["when"], first_set["recording"], first_set["depth"])}
     stays = {(r["recorder"], r["recording"], r["bearing"]): r["same_whale_as"] or r["bearing"] for r in night.table(again.FIRST / "tracks.csv")}
+    middle = {(rec, r["recording"], r["bearing"]): float(r["loud"]) for rec in {k[0] for k in level} for r in night.table(night.TABLES / "whales" / f"{rec}.csv.gz") if r["loud"]}
     out, where = collections.defaultdict(list), {}
     for r in read("minutes.csv.gz"):
         rec, copy = r["recorder"], r["recording"]
@@ -77,7 +79,7 @@ def copies():
         where[rec, copy, r["bearing"], m] = len(out["h"])
         whale = stays.get((rec, first, r["original"]), "")
         for name, v in dict(recorder=rec, recording=copy, first=first, whale=f"{rec}_{copy}_{r['bearing']}", minute=m, h=1 / 60, db=float(r["loud"]), date=f"{night.start(first) + dt.timedelta(minutes=m + .5):%Y%m%d}", level=db,
-                            depth=placed.get((f"{rec}_{first}_{whale}", m), np.nan), n=0., all=0.).items():
+                            depth=placed.get((f"{rec}_{first}_{whale}", m), np.nan), was=middle.get((rec, first, whale), np.nan), n=0., all=0.).items():
             out[name].append(v)
     d, counted = {k: np.array(v) for k, v in out.items()}, set()
     for word in ("n", "all"):
@@ -98,6 +100,8 @@ def together():
     d["level"] = np.r_[np.zeros(len(real["h"])), copy["level"]]
     d["class"] = np.searchsorted(CUTS, d["db"], side="right")
     d["asked"] = d["real"] | np.isin(d["level"], ASKED)
+    first = len(again.load(again.FIRST)["h"])
+    d["apart"] = np.r_[np.arange(len(real["h"])) >= first, (copy["was"] >= LOUD) & np.isin(copy["level"], ASKED)]
     return d, copy
 
 
@@ -190,6 +194,7 @@ def count():
     tell("PLANNED", q, f". VERDICT: {verdict(q)}")
     deep = np.where(np.isnan(d["depth"]), "?", np.searchsorted((400, 600), d["depth"], side="right").astype(str))
     tell("like depth as well (under 400 m, to 600, deeper, unknown)", ratio(d, every, more=deep))
+    tell(f"only recordings of the second set against copies of whales that had {LOUD} dB or more themselves", ratio(d, d["apart"]))
     for db in LEVELS:
         tell(f"only the copies with {db} dB less", ratio(d, d["real"] | (d["level"] == db)))
     tell("all rows of the rule, whatever the readers say", ratio(d, every, "all"))
