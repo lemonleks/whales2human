@@ -36,4 +36,6 @@ Found again means as before: a row that both readers call a buzz, begins within 
 
 **Ready at 16:50 UTC.** 170 copies, their background within 0.25 dB of the original in the middle and 0.74 at most. With 0 dB taken 9 recordings gave the first tables again. The rule finds 143 rows. 343 pictures on 29 sheets. SHA-256 of the key `289f63d7c6a377522269d4654e51bffe1359c0a52af610ecd6be128500bf0fcf`, of the sheets one after the other `f2e3e9349780e21333fb7aec336e90e9b430281938b977ae99dba6cab8a55d4b`.
 
+**The readers meet all conditions** ([output](jordan/look-rest-said.txt)): of 30 buzzes read before 30 are one again, of 30 that were none for both 2 are one now, of the 80 empty moments none. 50 of the 143 rows are a buzz for both ([table](jordan/buzzes.csv)). The question is asked after this commit.
+
 *The place, the 3 dB alone and the two forecasts against each other are ideas of our adviser (GPT-6.3 Astra).*
