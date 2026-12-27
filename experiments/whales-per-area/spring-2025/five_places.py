@@ -21,7 +21,7 @@ MAP = "https://coastwatch.pfeg.noaa.gov/erddap/griddap/ECMM_Sperm_whale.csv?dens
 PLACES = {
     "AEON1": ("Entrance (Northeast Channel)", 42.3037, -65.9878),
     "AEON2": ("85 km inside", 42.8409, -66.7313),
-    "AEON3": ("Georges Basin", 42.6214, -68.1435),
+    "AEON3": ("Georges Basin, west", 42.6214, -68.1435),
     "AEON4": ("Jordan Basin", 43.8063, -67.6801),
     "AEON5": ("Wilkinson Basin", 42.8664, -70.0636),
 }

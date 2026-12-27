@@ -1,6 +1,8 @@
 """python3 test_georges.py: made-up tables of Georges Basin, for which the answer is known"""
 
 import pathlib
+import subprocess
+import sys
 import tempfile
 import unittest
 
@@ -19,6 +21,7 @@ def sea(folder, days):
     key = [*c.KEY, "whale"]
     w[[*key, "from", "to"]].to_csv(folder / "bearings.csv", index=False)
     w[key].assign(pulses=5.0).to_csv(folder / "pulses.csv.gz", index=False)
+    w[key].assign(clicks=300, interval=1.0, uneven=4.0, moved=5.0, khz=3.0, pulses=5.0).to_csv(folder / "machines.csv", index=False)
     s[c.KEY].assign(seconds=540, noise=-70.0, clicks=0, whales=hit.astype(int)).to_csv(folder / "heard.csv.gz", index=False)
 
 
@@ -39,6 +42,13 @@ class Georges(unittest.TestCase):
 
     def test_one_year_alone_is_not_enough(self):
         self.assertEqual(self.said(lambda d: 6 * (d.month in SPRING and d.year == 2022 and d.day % 2 == 0) + (d.month in LATE and d.year == 2024 and d.day % 9 == 0)), "CANNOT TELL")
+
+    def test_what_stands_beside_the_verdict_runs(self):
+        with tempfile.TemporaryDirectory() as t:
+            sea(pathlib.Path(t), lambda d: 3 * (d.month in SPRING and d.day % 9 == 0) + (d.day == 9 and d.month in LATE))
+            said = subprocess.run([sys.executable, "-W", "ignore", "beside.py", t], cwd=HERE, capture_output=True, text=True, check=True).stdout
+        self.assertIn("weeks begin 6 days later: INSIDE IN SPRING", said)
+        self.assertIn("without the strongest visit", said)
 
     def test_a_lost_recording_stops_the_count(self):
         with tempfile.TemporaryDirectory() as t:

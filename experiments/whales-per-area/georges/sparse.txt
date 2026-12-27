@@ -1,0 +1,6 @@
+whales on 28% of days in spring and 2% from July to October, one can be followed in 1 of 72 recordings of such a day: {'INSIDE IN SPRING': 94, 'CANNOT TELL': 106} of 200, recordings with a whale in the lot 11
+whales on 28% of days in spring and 10% from July to October, one can be followed in 1 of 72 recordings of such a day: {'CANNOT TELL': 161, 'INSIDE IN SPRING': 39} of 200, recordings with a whale in the lot 14
+whales on 28% of days in spring and 2% from July to October, one can be followed in 3 of 72 recordings of such a day: {'INSIDE IN SPRING': 196, 'CANNOT TELL': 4} of 200, recordings with a whale in the lot 33
+whales on 28% of days in spring and 10% from July to October, one can be followed in 3 of 72 recordings of such a day: {'CANNOT TELL': 112, 'INSIDE IN SPRING': 88} of 200, recordings with a whale in the lot 41
+whales on 28% of days in spring and 2% from July to October, one can be followed in 6 of 72 recordings of such a day: {'INSIDE IN SPRING': 200} of 200, recordings with a whale in the lot 64
+whales on 28% of days in spring and 10% from July to October, one can be followed in 6 of 72 recordings of such a day: {'CANNOT TELL': 41, 'INSIDE IN SPRING': 159} of 200, recordings with a whale in the lot 80

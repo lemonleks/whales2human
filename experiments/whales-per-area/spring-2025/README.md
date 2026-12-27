@@ -23,21 +23,23 @@ The [rule](plan.md) was committed at 00:22:54 UTC on 27 December 2026 ([2f4016c7
 
 Chosen after seeing the numbers, so this is a question and no result.
 
-![Five places from the mouth of the Gulf of Maine inwards. Bars: share of days with sperm whales by month, all years together. Line: the map. At the entrance and 85 km inside both are high in summer. In Georges Basin the bars are highest in March and April, in Jordan Basin from April to June, and the map is highest in September.](five-places.png)
+![Five places from the mouth of the Gulf of Maine inwards. Bars: share of days with sperm whales by month, all years together. Line: the map. At the entrance and 85 km inside both are high in summer. At the western end of Georges Basin the bars are highest in March and April, in Jordan Basin from April to June, and the map is highest in September.](five-places.png)
 
 *Bars: share of the days in the table, whales at any distance. Line: the map within 5 km. Each panel has its own scales, and the years are not the same everywhere.*
 
 On the 231 days of these months in 2023 that all five recorders have:
 
-| 2023 | Entrance | 85 km inside | Georges Basin | Jordan Basin | Wilkinson Basin |
+| 2023 | Entrance | 85 km inside | Georges Basin, western end | Jordan Basin | Wilkinson Basin |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | February to May | 13 of 108 | 0 of 108 | **44 of 108** | 6 of 108 | 0 of 108 |
 | July to October | 73 of 123 | 40 of 123 | **0 of 123** | 17 of 123 | 6 of 123 |
 | Month with most whales on the map | August | September | September | September | September |
 
-So Georges Basin was the other way round in 2023, and Jordan Basin in 2024 and 2025 but not in 2023 ([every place, month and year](five-places.txt)). Recorders and analyses changed between the years: one minute in five was analysed at the University of New Hampshire for 2023, one in nine by JASCO for the others.
+So the western end of Georges Basin was the other way round in 2023, and Jordan Basin in 2024 and 2025 but not in 2023 ([every place, month and year](five-places.txt)). Recorders and analyses changed between the years: one minute in five was analysed at the University of New Hampshire for 2023, one in nine by JASCO for the others.
 
-**The next test** is on its way: [Georges Basin in 2022 and 2024](../georges/plan.md), which NOAA's table does not have, counted by our own programs.
+**Not the whole basin.** [Nolan and others, 2025](https://doi.org/10.1121/10.0037993) analysed one of NOAA's own recorders "in Georges Basin, west of the Northeast Channel" and found sperm whales "with a mean percent presence of 87%" from June to November 2023 and 8.6% in the half year before. NOAA's eleven recorders there lay 40 to 94 km from this one, and at all of them the map has 3 to 5 times as many whales in these six months as in the others. So there the map seems right. At our place the table has no whale on any of the 183 days. So the season of the entrance seems to reach into the basin and to end somewhere before its western end.
+
+**The next test** is on its way: [the western end of Georges Basin in 2022 and 2024](../georges/plan.md), which NOAA's table does not have, counted by our own programs.
 
 ## Run it again
 
