@@ -4,16 +4,20 @@
 
 **When a sperm whale closes in on prey, its clicks run together into a buzz. This table has every such place that our rule finds in 735 public recordings of 24 recorders on the sea floor, 2018 to 2024: [buzzes.csv](buzzes.csv), 1,337 rows. Two AI models looked at each of them blind. In 587 both see a buzz, and in 293 of these the usual clicks of the sperm whale from whose side it comes stop as well.** Those are called `firm`.
 
-| | Recordings with whales | Hours of whales followed | Rows | A buzz for both | Firm | Days |
+| | Recordings with whales | Hours of whales followed, each whale once | Rows | A buzz for both | Firm | Days |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Blake Escarpment, 868 m deep | 263 | 129 | 726 | **388** | **204** | 42 |
-| Jordan Basin, Gulf of Maine | 170 | 30 | 278 | **106** | **43** | 19 |
-| Savannah Deep | 51 | 14 | 72 | **52** | **26** | 8 |
-| Virginia Canyons | 73 | 9 | 69 | 20 | 12 | 13 |
+| Blake Escarpment, 868 m deep | 263 | 108 | 726 | **388** | **204** | 42 |
+| Jordan Basin, Gulf of Maine | 170 | 29 | 278 | **106** | **43** | 19 |
+| Savannah Deep | 51 | 11 | 72 | **52** | **26** | 8 |
+| Virginia Canyons | 73 | 8 | 69 | 20 | 12 | 13 |
 | Cape Hatteras | 28 | 4 | 29 | 10 | 5 | 6 |
-| Six other sites | 150 | 25 | 163 | 11 | 3 | 9 |
+| Six other sites | 150 | 23 | 163 | 11 | 3 | 9 |
 
 *The days are those with a buzz for both.*
+
+![Three spectrograms of half a minute, from Jordan Basin, Blake Escarpment and Savannah Deep. Single clicks stand as bright lines, then they melt into a patch of 15, 6 and 5 seconds whose bright bands move up and down, and after a silence the single lines come back.](three-hunts.png)
+
+*Three of them. The single lines are usual clicks, at Blake Escarpment of two whales. The patch is the buzz.*
 
 ## Hear one
 
@@ -61,6 +65,7 @@ One of the two read the last lot from the end. Neither changed on the way ([outp
 | `db_over_noise` | middle level of its clicks in the sum of the four hydrophones |
 | `side_deg`, `side_halves_deg` | from which side of the recorder it comes, and how far the two halves of its clicks disagree. Not degrees from north: for that see [T-3158](../../tools/whale-north.md) |
 | `whale` | the side of the whale it belongs to, if there is no doubt: 3 degrees or less away, every other one farther. The same number as `bearing` in [whales.csv](whales.csv) and in the [tables of whales](../../tools/whale-minutes.md) |
+| `same_whale_as` | if that whale is only the echo of another off the surface, or a second track of it: the side of the one it belongs to. So it is with 43 of the 587. [tracks.csv](tracks.csv) says it for all 2,332 tracks, 330 of them are such |
 | `whale_distance_m`, `whale_depth_m` | of that whale, calculated from the echoes of its clicks, distance on the map |
 | `usual_clicks_stop` | whether its loud usual clicks come at a quarter of their pace or less in the buzz |
 | `reader_one`, `reader_two` | B a buzz for certain, P perhaps, N none. One is GPT-6.3 Astra, two Claude Fable 5.2 |
@@ -69,6 +74,6 @@ One of the two read the last lot from the end. Neither changed on the way ([outp
 | `reading` | in which of the three lots it was read |
 | `same_sound` | the name of the same sound in the beam of another whale. Counted once, the 587 are 576 |
 
-[whales.csv](whales.csv) says for how many seconds each whale was followed, with a buzz or without. Programs: [hear.py](hear.py), [way.py](way.py), [buzz_sides.py](buzz_sides.py), [look.py](look.py), [buzzes.py](buzzes.py) ([output](buzzes.txt)).
+[whales.csv](whales.csv) says for how many seconds each whale was followed, with a buzz or without. Leave out those that tracks.csv calls the same as another. Programs: [hear.py](hear.py), [way.py](way.py), [buzz_sides.py](buzz_sides.py), [look.py](look.py), [buzzes.py](buzzes.py) ([output](buzzes.txt)).
 
 Sound: University of New Hampshire and JASCO, [ADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) and [AEON](../../SOURCES.md#s-aeon-aeon-recordings), kept by NOAA. The rule was made on the buzzes that @maksim201242 had found for [T-3287](../../theories/current/buzz-ends-in-sound.md), and whales are followed as @abarsegov showed.

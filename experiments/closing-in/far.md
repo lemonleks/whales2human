@@ -2,31 +2,33 @@
 
 27 December 2026, @lemonleks with Claude Code (Claude Opus 5.6). Exploratory. [Plan](plan-far.md) public before the count, the part on depth looked at afterwards.
 
-**A sperm whale that closes in on prey makes a buzz. At Blake Escarpment, off the south-eastern USA, a whale deeper than 600 m and within 1.5 km of the recorder is heard to buzz 15 times an hour. In all other minutes in which we follow a whale it is 3 times.** So whoever counts buzzes at a recorder counts first where the whales are, and only then how much they hunt.
+**A sperm whale that closes in on prey makes a buzz. At Blake Escarpment, off the south-eastern USA, a whale deeper than 600 m and within 1.5 km of the recorder is heard to buzz 14 times an hour. In all other minutes in which we follow a whale it is 3 times.** So whoever counts buzzes at a recorder counts first where the whales are, and only then how much they hunt.
 
-![Bars for three distances and three depths. Up to 1.5 km: 15.1 buzzes heard in an hour of following from whales deeper than 600 m, 4.6 from 400 to 600 m, 1.8 from less than 400 m. From 1.5 to 2.5 km: 6.3, 4.3 and 0.3. From 2.5 to 5 km: 3.7, 2.9 and 0.8.](far.png)
+![Bars for three distances and three depths. Up to 1.5 km: 14.4 buzzes heard in an hour of following from whales deeper than 600 m, 5.0 from 400 to 600 m, 2.1 from less than 400 m. From 1.5 to 2.5 km: 7.7, 4.2 and 0.7. From 2.5 to 5 km: 4.0, 3.9 and 1.2.](far.png)
 
-*37 hours of 502 whales on 92 days, 33 of the hours at Blake Escarpment, where the recorder lies 868 m deep. 159 buzzes, each called one by two blind readers ([table](buzzes.md)). Lines: 95% from whole days.*
+*48 hours of 629 whales on 98 days, 44 of the hours at Blake Escarpment, where the recorder lies 868 m deep. 220 buzzes, each called one by two blind readers ([table](buzzes.md)). Lines: 95% from whole days.*
 
 | Buzzes heard in an hour of following | Up to 1.5 km | 1.5 to 2.5 km | 2.5 to 5 km |
 | --- | ---: | ---: | ---: |
-| Deeper than 600 m | **15.1** (11.4 to 18.8) | 6.3 (3.5 to 9.6) | 3.7 (0 to 7.2) |
-| 400 to 600 m | 4.6 (1.6 to 7.4) | 4.3 (1.5 to 8.5) | 2.9 (1.6 to 4.6) |
-| Less than 400 m | 1.8 (0.4 to 3.7) | 0.3 (0 to 1.0) | 0.8 (0.2 to 1.7) |
+| Deeper than 600 m | **14.4** (11.0 to 17.7) | 7.7 (4.5 to 11.8) | 4.0 (0.8 to 7.7) |
+| 400 to 600 m | 5.0 (2.1 to 7.8) | 4.2 (1.8 to 7.7) | 3.9 (1.7 to 6.2) |
+| Less than 400 m | 2.1 (0.5 to 4.0) | 0.7 (0 to 2.0) | 1.2 (0.6 to 2.1) |
 
-**Which recordings.** All of these recorders in which the usual clicks of a whale come at 25 dB or more over the noise at some time, and in them every whale with a known distance that has no other within 8 degrees. The rule that finds the buzzes was made on some of them, at the same place ([T-3287](../../theories/current/buzz-ends-in-sound.md)). Without all that were searched there it is 11 near and deep (2 to 27, only 7 buzzes) and 3.0 elsewhere (1.7 to 4.5). So it should be tried at another place.
+Near and deep against all other minutes: 4.5 times as many (3.4 to 5.9).
+
+**Which recordings.** All of these recorders in which the usual clicks of a whale come at 25 dB or more over the noise at some time, and in them every whale with a known distance that has no other within 8 degrees. The echo of a whale off the surface, or a second track of it, is no other whale ([list](tracks.csv)). The rule that finds the buzzes was made on some of them, at the same place ([T-3287](../../theories/current/buzz-ends-in-sound.md)). Without all that were searched there it is 11 near and deep (3 to 25, only 8 buzzes) and 2.6 elsewhere (1.6 to 3.9). So it should be tried at another place.
 
 ## If you count hunting by sound
 
 - **Compare days, months or places only among whales at a like distance and depth.** Else a month in which they stay nearer looks like a month of more hunting
-- **A day without a buzz means little** if no whale was near and deep. Here that was so in 32 of 37 hours
+- **A day without a buzz means little** if no whale was near and deep. Here that was so in 43 of 48 hours
 - **Give the hours of following beside the buzzes.** [whales.csv](whales.csv) has them for each whale here, and the [tables of whales](../../tools/whale-minutes.md) have distance and depth for each minute
 
 ## What we had planned to ask
 
 How often is a whale 3.5 km away heard to buzz, for each time that one at 1.5 km is? **0.22 times** (0.11 to 0.37), 193 buzzes in 48 hours ([program](far.py), [output](far.txt)). By our rule: far whales are heard less than half as often. Another model wrote its own program from the words of the plan and got the same, 0.22 (0.11 to 0.37).
 
-**We do not take this for the work of the distance alone.** Far whales are followed higher up, 302 m in the middle against 584 m, and higher up fewer buzzes are heard at any distance. Within the same 100 m of depth it is 0.42 (0.22 to 0.75) ([program](far_depth.py), [output](far-depth.txt)). The other model found this after the count. So whether the distance alone halves it stays open.
+**We do not take this for the work of the distance alone.** Far whales are followed higher up, 326 m in the middle against 596 m, and higher up fewer buzzes are heard at any distance. Within the same 100 m of depth it is 0.51 (0.28 to 0.79) ([program](far_depth.py), [output](far-depth.txt)). The other model found this after the count. So whether the distance alone halves it stays open.
 
 ## What it is not
 
@@ -49,11 +51,11 @@ A buzz was worked out to be heard at 6 km ([Madsen and others 2002](https://doi.
 
 ## What it does not say
 
-- **Other places.** Outside of Blake Escarpment there are 9 buzzes in 4 hours, too few
+- **Other places.** Outside of Blake Escarpment there are 12 buzzes in 5 hours, too few
 - **One hydrophone.** This is a sum of four, aimed at each whale, 16,000 samples a second. One alone hears less
 - **Exact distances.** They are calculated from the echoes of the clicks. In a trial the middle error was 6% and 20 m of depth for near whales, 11% and 43 m for far ones
 - **Whales too faint to be followed** are not in it at any distance
 
 Sound: University of New Hampshire and JASCO, [ADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), kept by NOAA.
 
-*Corrected on 27 December, 13:15 UTC. For an hour this page said that some of the recordings had been chosen because a buzz is heard in them, and gave lower numbers without those. That was our mistake. All were taken by the loudness of the whales alone, as our adviser (GPT-6.3 Astra) showed.*
+*Corrected on 27 December, 13:30 UTC, after our adviser (GPT-6.3 Astra). For half an hour this page said that some of the recordings had been chosen because a buzz is heard in them. That was wrong, all were taken by the loudness of the whales alone. And it took echoes of a whale for other whales, so it left out many that were alone. With them the 15 became 14.*

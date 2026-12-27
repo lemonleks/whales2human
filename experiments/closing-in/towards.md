@@ -34,6 +34,8 @@ By the plan: **no prompt turning towards it on balance,** the upper ends lie und
 
 It is mostly one place, 94% of the cases, in the autumns of 2018 and 2019 and in June and July 2020.
 
+**Some of these neighbours are one and the same.** A whale can stand twice in our lists, by its echo off the surface or by a second track ([list](tracks.csv)). Of the 808 cases 720 are different. With each animal once B turns by -3.5% of a full turn (-31% to +8%), so nothing changes. Our adviser found this after the count.
+
 ## Use the table
 
 **[towards-ways.csv](towards-ways.csv) has what each neighbour did** ([program](towards_ways.py)), the nearest pairs first:
