@@ -7,7 +7,8 @@ import sys
 import numpy as np
 import pandas as pd
 from bands import BANDS, rows
-from slow import SMALL, say
+from slow import LEAST as LEAST_SHARE
+from slow import SMALL, hours, say, slow_share
 from tags import MALES, share
 
 # sw19_243a holds the clicks of sw19_241a, sw19_248a sat on the same animal as sw19_248b (../buzz-marks/README.md, SOURCES.md S164F)
@@ -42,9 +43,9 @@ for name, bands in BANDS.items():
         v = [(t, n) for t in tags if (n := rows(times[t], bands)[0]).sum()]
         m, low, high = share([n / n.sum() for _, n in v], [t[:8] for t, _ in v], draw)
         print(f"   {group}: {len(tags)} tags, {found[0]} ({', '.join(found[1:])}). Of the windows with a class {m[0]:.0%} ({low[0]:.0%} to {high[0]:.0%}) social group, {m[2]:.0%} ({low[2]:.0%} to {high[2]:.0%}) adult male")
-print("Without windows in which more than a tenth of all gaps is under 0.3 s, as around a catch")
+print("Without the gaps within 30 s of a catch, ten or more gaps in a row under 0.22 s")
 for name, bands in BANDS.items():
-    print(f"   {name}: " + ", ".join(f"{group} " + "/".join(map(str, np.sum([rows(times[t], bands, catches=False)[1] > 0 for t in tags], axis=0))) for group, tags in GROUPS if not group.startswith("  ")))
+    print(f"   {name}: " + ", ".join(f"{group} " + "/".join(map(str, np.sum([rows(times[t], bands, away=30)[1] > 0 for t in tags], axis=0))) for group, tags in GROUPS if not group.startswith("  ")))
 for name, tags in (("38 tags on females", females), ("these and the 22 small whales", [*females, *SMALL])):
     n = len({t[:8] for t in tags})
     print(f"No row of an adult male on any of the {n} days of the {name}: up to {1 - 0.05 ** (1 / n):.1%} of such days may still have one (95%)")
@@ -56,3 +57,25 @@ for name, tags in ((f"{len(more)} on males off Norway", more), ("22 on small wha
     say("   without days of the 55", {t: times[t] for t in tags if t[:8] not in made_on}, draw)
     if set(tags) & SHORT:
         say("   without the short lists", {t: times[t] for t in tags if t not in SHORT}, draw)
+
+
+def late(t, skip):
+    """The hours of a whale, and whether the rule says male if the first seconds after a silence of five minutes are left out. An hour with 100 gaps or more left"""
+    begins, out = np.r_[t[0], t[1:][np.diff(t) > 300]], []
+    for q in hours(t):
+        gap = np.diff(q)
+        keep = q[1:] - begins[np.searchsorted(begins, q[1:], side="right") - 1] >= skip
+        if np.sum(keep & (gap >= 0.3) & (gap < 2.5)) >= 100:
+            out.append(slow_share(np.cumsum(np.r_[0, np.where(keep, gap, 0)])) >= LEAST_SHARE)
+    return out
+
+
+print("\nThe same rule without the first minutes after a silence of five minutes, the way down of a dive. Found on all these tags, so not tested")
+suckled = ["pm10_222a", "pm10_226a", "pm10_230a"]  # females by table II.I of Oliveira 2014 (SOURCES.md, S300Z), of unknown sex in S429C
+for name, tags in (("17 on grown males", MALES), ("30 more on males off Norway", more), ("38 on females", females), ("22 on small whales", SMALL), ("   three of these, females by Oliveira 2014", suckled), ("8 in the Mediterranean", list(sex.index[sex.place == "Mediterranean"]))):
+    found = []
+    for skip in (0, 300, 600):
+        v = [(t[:8], [np.mean(x)]) for t in tags if (x := late(times[t], skip))]
+        m, low, high = share([x for _, x in v], [d for d, _ in v], draw)
+        found.append(f"{skip // 60} minutes {m[0]:.0%} ({low[0]:.0%} to {high[0]:.0%})")
+    print(f"{name}: {', '.join(found)}")

@@ -38,3 +38,5 @@ On [made-up whales](tags.py) the program says yes, no, no when the rule holds, a
 - One tagged whale is not what a recorder on the floor hears: there several whales click at once, and an analyst looks at a whole encounter
 - The males are from Norway, Kaikōura and Delaware, none is from the stations where the rule is used
 - The tables have no license. We publish shares, no clicks, times or depths
+
+**After the count, 27 December, 06:05 UTC:** “Delaware” in the table is the ship R/V Delaware. The two large males were tagged on 16 July 2003 on the southern edge of Georges Bank, between Hydrographer and Munson canyons ([cruise report](https://www.govinfo.gov/content/pkg/GOVPUB-I-a6b92aba1d3237ca937264ce7c4cc6b5/pdf/GOVPUB-I-a6b92aba1d3237ca937264ce7c4cc6b5.pdf), page 6 and table 2), the shorter ones off New Jersey and Virginia. Our adviser found it. And the 38 tags on females are from 30 animals at most.

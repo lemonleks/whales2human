@@ -12,16 +12,27 @@ BANDS = {  # edges in s, the first band of midsize, the first of an adult male
 }
 
 
-def windows(t, bands, earlier=0, catches=True):
-    """The class of each window, 0 to 2, or -1. earlier: begin so many seconds before the first click. catches=False: leave out windows in which more than a tenth of all gaps is under 0.3 s"""
+def catches(t, by):
+    """Which gaps lie within so many seconds of a catch: ten or more gaps in a row under 0.22 s, the limit of Teloni 2008 for a buzz"""
+    edge = np.flatnonzero(np.diff(np.r_[False, np.diff(t) < 0.22, False].astype(int)))
+    near = np.zeros(len(t) - 1, bool)
+    for i, j in zip(edge[::2], edge[1::2]):
+        if j - i >= 10:
+            near |= (t[1:] >= t[i] - by) & (t[:-1] <= t[j] + by)
+    return near
+
+
+def windows(t, bands, earlier=0, away=None):
+    """The class of each window, 0 to 2, or -1. earlier: begin so many seconds before the first click. away: leave out the gaps within so many seconds of a catch"""
     edges, middle, slow = bands
     t = np.r_[t[0] - earlier, t] if earlier else t
     gap, at = np.diff(t), t[1:] - t[0]
+    if away is not None:
+        gap = np.where(catches(t, away), 0, gap)
     c = np.full(int(at[-1] // WINDOW) + 1, -1)
     for w in range(len(c)):
-        g = gap[(at >= w * WINDOW) & (at < (w + 1) * WINDOW)]
-        h = np.histogram(g, edges)[0]
-        if h.sum() >= LEAST and (catches or np.mean(g < 0.3) <= 0.1):
+        h = np.histogram(gap[(at >= w * WINDOW) & (at < (w + 1) * WINDOW)], edges)[0]
+        if h.sum() >= LEAST:
             c[w] = 0 if h.argmax() < middle else 1 if h.argmax() < slow else 2
     return c
 
