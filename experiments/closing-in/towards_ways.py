@@ -19,11 +19,11 @@ def main(out, folder):
         names.setdefault((r["recorder"], r["buzz"].split("_")[1], r["whale"]), []).append((float(r["buzz"].split("_")[2]), r))
     rows = []
     for c in cases:
-        apart, buzz = min(((abs(t - c["t"]), r) for t, r in names[c["recorder"], c["recording"], c["a"]]), key=lambda q: q[0])
+        apart, buzz = min(((abs(t - c["t"]), r) for t, r in names[c["day"].split()[0], c["recording"], c["a"]]), key=lambda q: q[0])
         assert apart < .02, (c, apart)
         sign = np.sign(c["side"])
         rows.append(dict(
-            buzz=buzz["buzz"], start_utc=buzz["start_utc"], place=buzz["place"], a=c["a"], b=c["b"], b_beside_a_deg=f"{c['side']:.0f}", metres=f"{c['metres']:.0f}" if c["sure"] else "",
+            buzz=buzz["buzz"], start_utc=buzz["start_utc"], place=buzz["place"], a=c["a"], b=c["b"], a_minus_b_deg=f"{c['side']:.0f}", metres=f"{c['metres']:.0f}" if c["sure"] else "",
             both_say_buzz=buzz["both_say_buzz"], a_stops=buzz["usual_clicks_stop"], first_heard="yes" if c["first"] else "no", before_deg_min=f"{sign * c['one']:.2f}", after_deg_min=f"{sign * c['two']:.2f}",
             had_it_turned_deg_min=f"{sign * c['turned']:.2f}", recording=buzz["recording"], second=buzz["second_in_recording"]))
     rows.sort(key=lambda r: (float(r["metres"] or 1e9), r["buzz"], r["b"]))
