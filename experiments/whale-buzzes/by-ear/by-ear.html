@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buzz or no buzz?</title>
+<style>
+:root { --paper: #ece6d6; --lamp: #ffb14a; --down: 0; }
+* { box-sizing: border-box; }
+html { min-height: 100%; background: color-mix(in oklab, #17505a calc((1 - var(--down)) * 100%), #03080b); transition: background 1.2s; color: var(--paper); font: 1.15rem/1.5 "Iowan Old Style", "Palatino Linotype", Palatino, P052, "URW Palladio L", Georgia, serif; }
+body { margin: 0; padding: clamp(1.5rem, 6vh, 5rem) 1.25rem 4rem clamp(4rem, 14vw, 13rem); }
+main { max-width: 44rem; }
+h1 { margin: 0 0 1.5rem; font-size: clamp(2.4rem, 7vw, 4.6rem); font-weight: 500; line-height: 1; letter-spacing: -0.03em; }
+h2 { margin: 0 0 1.5rem; font-size: clamp(1.6rem, 4vw, 2.4rem); font-weight: 500; line-height: 1.15; letter-spacing: -0.015em; }
+p { margin: 0 0 1rem; }
+a { color: inherit; text-underline-offset: 0.2em; }
+fieldset { margin: 2rem 0; padding: 0; border: 0; }
+legend { margin-bottom: 0.4rem; padding: 0; }
+label { display: block; padding: 0.3rem 0; cursor: pointer; }
+input { accent-color: var(--lamp); margin-right: 0.6rem; }
+input[type=text] { width: min(100%, 22rem); margin: 0.3rem 0 0; }
+input[type=text], textarea { padding: 0.6rem 0.8rem; border: 1px solid rgb(236 230 214 / 0.45); border-radius: 0; background: rgb(0 0 0 / 0.25); color: inherit; font: inherit; }
+textarea, .small { font: 0.85rem/1.5 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+textarea { width: 100%; height: 16rem; }
+button { min-height: 3rem; padding: 0.6rem 1.2rem; border: 1px solid rgb(236 230 214 / 0.55); background: none; color: inherit; font: inherit; cursor: pointer; transition: background 0.15s, color 0.15s, opacity 0.3s; }
+button:hover:enabled { background: var(--paper); color: #0a1d22; }
+button:disabled { opacity: 0.35; cursor: default; }
+:focus-visible { outline: 3px solid var(--lamp); outline-offset: 3px; }
+.row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0 0 1rem; }
+.main { border-color: var(--lamp); color: var(--lamp); }
+.main:hover:enabled { background: var(--lamp); }
+.answers button { flex: 1 1 9rem; min-height: 5rem; font-size: 1.4rem; }
+kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+#dive { position: fixed; top: 6vh; bottom: 6vh; left: clamp(1rem, 5vw, 5rem); width: 1.6rem; border-left: 1px solid rgb(236 230 214 / 0.4); background: repeating-linear-gradient(to bottom, rgb(236 230 214 / 0.4) 0 1px, transparent 1px calc((88vh - 1px) / 30)); background-size: 0.6rem 100%; background-repeat: no-repeat; }
+#dive i { position: absolute; left: -0.45rem; top: calc(var(--down) * 100%); width: 0.9rem; height: 0.9rem; margin-top: -0.45rem; border-radius: 50%; background: var(--lamp); transition: top 1.2s; }
+#dive span { position: absolute; left: 1rem; white-space: nowrap; }
+#time { position: relative; height: 9rem; margin: 0 0 0.4rem; border: solid rgb(236 230 214 / 0.4); border-width: 1px 0; }
+#time canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+#judge { position: absolute; inset: 0 33.333% 0 25%; background: rgb(255 177 74 / 0.16); border: solid var(--lamp); border-width: 0 1px; }
+.drawn #judge { background: none; border-width: 0 2px; }
+#now { position: absolute; top: 0; bottom: 0; left: 0; width: 2px; background: var(--paper); }
+.seconds { display: flex; justify-content: space-between; margin-bottom: 1.5rem; opacity: 0.75; }
+[hidden] { display: none !important; }
+@media (max-width: 40rem) { body { padding-left: 3.4rem; } #dive { left: 1rem; } #dive span { display: none; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<div id="dive" aria-hidden="true"><span class="small" style="top: -0.7rem">surface</span><i></i><span class="small" style="bottom: -0.7rem">sea floor</span></div>
+<main>
+
+<form id="start">
+  <h1>Buzz or no buzz?</h1>
+  <p>A sperm whale hunts in the dark by sound. It clicks about once a second. When it closes in on prey, the clicks run together into a <b>buzz</b>, like a creaking door.</p>
+  <p>Recorders on the sea floor heard these whales. Two AI models have said where they buzz, but they looked at lists of clicks and did not listen. Now people say what they hear.</p>
+  <p>You hear 30 sounds of 12 seconds, about ten minutes in all. <b>Is there a buzz in the amber part?</b> In some there is, in others not. How many, we do not tell you.</p>
+  <p>Take headphones or good speakers. The hiss is the sea. Set the volume so that you hear it well.</p>
+  <h2 style="margin-top: 2.5rem">Three examples first</h2>
+  <div class="row" id="examples"></div>
+  <p class="small">The two models call them so. If you know this sound better than they do, go by what you know.</p>
+  <fieldset>
+    <legend>How well do you know the sound of sperm whales?</legend>
+    <label><input type="radio" name="knows" value="works with it" required>I work with it</label>
+    <label><input type="radio" name="knows" value="has heard it">I have heard it before</label>
+    <label><input type="radio" name="knows" value="first time">This is my first time</label>
+  </fieldset>
+  <fieldset>
+    <label for="who">Your name for the list of listeners, if you like</label>
+    <input type="text" id="who" maxlength="60" autocomplete="nickname">
+  </fieldset>
+  <fieldset>
+    <label><input type="checkbox" id="pictures">After each answer show me the picture of the sound and ask again. For those who read spectrograms.</label>
+  </fieldset>
+  <div class="row"><button class="main">Begin</button><button type="button" id="resume" hidden>Go on where I stopped</button></div>
+</form>
+
+<section id="listen" hidden>
+  <p class="small" id="count"></p>
+  <h2 id="question" role="status"></h2>
+  <div id="time"><canvas width="500" height="42" hidden></canvas><div id="judge"></div><div id="now"></div></div>
+  <div class="seconds small" aria-hidden="true"><span>0 s</span><span>12 s</span></div>
+  <div class="row answers" id="answers">
+    <button value="buzz" disabled>Buzz<kbd>1</kbd></button>
+    <button value="no buzz" disabled>No buzz<kbd>2</kbd></button>
+    <button value="cannot tell" disabled>Cannot tell<kbd>3</kbd></button>
+  </div>
+  <div class="row"><button id="again">Hear it again<kbd>4</kbd></button><button id="undo">Undo the last answer</button></div>
+</section>
+
+<section id="end" hidden>
+  <h1>You are on the sea floor.</h1>
+  <p>Thank you. Your answers are only on this page so far. <b>Copy them into a comment under <a href="https://github.com/DenisSergeevitch/whales2human/pull/4066">#4066</a></b>, or send them to whoever gave you this page.</p>
+  <textarea id="text" readonly aria-label="Your answers"></textarea>
+  <div class="row" style="margin-top: 1rem"><button class="main" id="copy">Copy</button><button id="save">Save as a file</button></div>
+  <p id="more">Would you like to do <a href="index.html">another set</a>? Then do not look into the table before.</p>
+</section>
+
+<p class="small" style="margin-top: 4rem; opacity: 0.75">Sound: University of New Hampshire and JASCO Applied Sciences, <a href="https://doi.org/10.25921/0ysj-0c90">ADEON</a> and <a href="https://doi.org/10.25921/3xxc-dy12">AEON</a>, kept by NOAA. Changed by us: four hydrophones added up towards the whale, 2.5 to 7.6 kHz, loud clicks cut off.</p>
+</main>
+
+<script>
+const SET = /*SET*/, EXAMPLES = /*EXAMPLES*/, SOUNDS = /*SOUNDS*/;  // [number or words, FLAC in base64]
+const FROM = 3, TO = 8, LONG = 12, KEY = `by-ear-${SET}`;  // s: the part to judge, and the whole sound
+const $ = id => document.getElementById(id), buttons = [...$("answers").children];
+let audio, source, me, order, answers, plays, since, looking;  // looking: the ear has answered, now the picture is asked
+
+async function play(data, heard) {
+  audio ??= new AudioContext();
+  await audio.resume();
+  const sound = await audio.decodeAudioData(Uint8Array.from(atob(data), c => c.charCodeAt(0)).buffer);
+  source?.stop();
+  const mine = source = audio.createBufferSource();
+  mine.buffer = sound;
+  mine.connect(audio.destination);
+  mine.start();
+  const began = audio.currentTime;
+  (function move() {
+    if (source !== mine) return;
+    const s = audio.currentTime - began;
+    heard?.(Math.min(s, LONG));
+    if (s < LONG) requestAnimationFrame(move);
+  })();
+}
+
+function hear() {
+  plays++;
+  play(order[answers.length - looking][1], s => {
+    $("now").style.left = `${s / LONG * 100}%`;
+    if (s >= TO) buttons.forEach(b => b.disabled = false);
+  });
+}
+
+function next() {
+  const n = answers.length;
+  document.documentElement.style.setProperty("--down", n / order.length);
+  if (n === order.length) return end();
+  plays = looking = 0;
+  since = Date.now();
+  buttons.forEach(b => b.disabled = true);
+  $("time").classList.remove("drawn");
+  $("time").firstChild.hidden = true;
+  $("count").textContent = `Set ${SET}, sound ${n + 1} of ${order.length}`;
+  $("question").textContent = "Is there a buzz in the amber part?";
+  $("undo").hidden = me.pictures || !n;
+  hear();
+}
+
+function answer(word) {
+  if (looking) {
+    answers.at(-1).picture = word;
+  } else {
+    answers.push({sound: order[answers.length][0], ear: word, picture: "", plays, seconds: Math.round((Date.now() - since) / 1000)});
+    if (me.pictures) {
+      looking = 1;
+      draw(order[answers.length - 1][1]);
+      $("question").textContent = "And now that you see it?";
+      return;
+    }
+  }
+  keep();
+  next();
+}
+
+function keep() {
+  try { localStorage.setItem(KEY, JSON.stringify({me, order: order.map(s => s[0]), answers})); } catch { /* a page opened as a file may not be allowed to */ }
+}
+
+/** The picture of hunt.py: how much louder each point is than the middle of its frequency, each the mean of 24 ms */
+async function draw(data) {
+  const x = (await new OfflineAudioContext(1, 1, 16000).decodeAudioData(Uint8Array.from(atob(data), c => c.charCodeAt(0)).buffer)).getChannelData(0);
+  const N = 128, STEP = 32, MEAN = 12, LOW = 20, HIGH = 61, wide = Math.floor((x.length - N) / STEP / MEAN), rows = [];
+  for (let k = LOW; k <= HIGH; k++) {
+    const c = [], s = [], row = new Float32Array(wide);
+    for (let i = 0; i < N; i++) {
+      const w = 0.5 - 0.5 * Math.cos(2 * Math.PI * i / N);
+      c.push(w * Math.cos(2 * Math.PI * k * i / N));
+      s.push(w * Math.sin(2 * Math.PI * k * i / N));
+    }
+    for (let t = 0; t < wide; t++) {
+      let sum = 1e-12;
+      for (let m = 0; m < MEAN; m++) {
+        let re = 0, im = 0;
+        for (let i = 0, a = (t * MEAN + m) * STEP; i < N; i++) { re += x[a + i] * c[i]; im += x[a + i] * s[i]; }
+        sum += re * re + im * im;
+      }
+      row[t] = 10 * Math.log10(sum);
+    }
+    const middle = row.toSorted()[wide >> 1];
+    rows.push(row.map(v => v - middle));
+  }
+  const canvas = $("time").firstChild, ink = canvas.getContext("2d");
+  canvas.width = wide;
+  canvas.height = rows.length;
+  const image = ink.createImageData(wide, rows.length), MAGMA = [[0, 0, 4], [28, 16, 68], [79, 18, 123], [129, 37, 129], [181, 54, 122], [229, 80, 100], [251, 135, 97], [254, 194, 135], [252, 253, 191]];
+  rows.forEach((row, k) => row.forEach((v, t) => {
+    const q = Math.max(0, Math.min(7.999, v / 14 * 8)), i = q | 0, p = ((rows.length - 1 - k) * wide + t) * 4;
+    MAGMA[i].forEach((a, j) => image.data[p + j] = a + (MAGMA[i + 1][j] - a) * (q - i));
+    image.data[p + 3] = 255;
+  }));
+  ink.putImageData(image, 0, 0);
+  canvas.hidden = false;
+  $("time").classList.add("drawn");
+}
+
+function show(id) {
+  for (const s of ["start", "listen", "end"]) $(s).hidden = s !== id;
+}
+
+function end() {
+  source?.stop();
+  source = null;
+  $("text").value = [`by ear, set ${SET}, ${new Date().toISOString().slice(0, 16)}Z, name: ${me.who.replace(/[\n,]/g, " ") || "none given"}, knows the sound: ${me.knows}`,
+    "sound,ear,picture,plays,seconds", ...answers.map(a => [a.sound, a.ear, a.picture, a.plays, a.seconds].join(","))].join("\n") + "\n";
+  $("more").hidden = location.protocol === "file:";
+  show("end");
+  $("text").focus();
+}
+
+for (const [words, data] of EXAMPLES) {
+  const b = Object.assign(document.createElement("button"), {type: "button", textContent: words});
+  b.onclick = () => play(data);
+  $("examples").append(b);
+}
+let old;
+try { old = JSON.parse(localStorage.getItem(KEY)); } catch { /* nothing kept */ }
+$("resume").hidden = !old;
+$("resume").onclick = () => {
+  me = old.me;
+  answers = old.answers;
+  order = old.order.map(n => SOUNDS.find(s => s[0] === n));
+  show("listen");
+  next();
+};
+$("start").onsubmit = e => {
+  e.preventDefault();
+  me = {who: $("who").value.trim(), knows: new FormData(e.target).get("knows"), pictures: $("pictures").checked};
+  answers = [];
+  order = [...SOUNDS];
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  show("listen");
+  next();
+};
+buttons.forEach(b => b.onclick = () => answer(b.value));
+$("again").onclick = hear;
+$("undo").onclick = () => { answers.pop(); keep(); next(); };
+addEventListener("keydown", e => {
+  if ($("listen").hidden || e.repeat || e.metaKey || e.ctrlKey || e.altKey) return;
+  const b = [...buttons, $("again")]["1234".indexOf(e.key)];
+  if (b && !b.disabled) b.click();
+});
+$("copy").onclick = async () => {
+  try { await navigator.clipboard.writeText($("text").value); } catch { $("text").select(); document.execCommand("copy"); }
+  $("copy").textContent = "Copied";
+};
+$("save").onclick = () => {
+  const a = Object.assign(document.createElement("a"), {href: URL.createObjectURL(new Blob([$("text").value], {type: "text/plain"})), download: `by-ear-set-${SET}.txt`});
+  a.click();
+  URL.revokeObjectURL(a.href);
+};
+</script>
+</body>
+</html>
