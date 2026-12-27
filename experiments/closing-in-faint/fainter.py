@@ -29,6 +29,7 @@ import way  # noqa: E402
 lander, listen, FS = hear.lander, hear.listen, hear.FS
 CLOSE = 5  # quiet recordings, those nearest in loudness, of which one is taken
 silences.lengths = lambda tables: {}  # the length of a whale is not needed here
+from_file = hear.sound  # hear.sound itself is replaced below, so that hear.py and buzz_sides.py get the copy
 kept = {}
 
 
@@ -52,6 +53,10 @@ def floor(x):
     return float(np.median([np.median(e[k * FS:(k + 1) * FS][::8]) for k in range(len(e) // FS)]))
 
 
+def loudness(path):
+    return floor(from_file([path]))
+
+
 def later(name, seconds):
     """AMAR384.20181107T114618Z and 6 give AMAR384.20181107T114624Z"""
     device, stamp = name.split(".")
@@ -73,11 +78,11 @@ def minutes(rec, name):
 
 def one(job):
     rec, name, file, quiet, out, levels = job
-    x, answers = hear.sound([file]), []
+    x, answers = from_file([file]), []
     here = floor(x)
     near = sorted(quiet, key=lambda q: abs(np.log(q[1] / here)))[:CLOSE]
     path, there = near[zlib.crc32(name.encode()) % len(near)]
-    sea = np.sqrt(here / there) * hear.sound([path])
+    sea = np.sqrt(here / there) * from_file([path])
     sea = np.tile(sea, -(-x.shape[1] // sea.shape[1]))[:, :x.shape[1]]
     for db in levels:
         a, new = 10 ** (-db / 20), later(name, db)
@@ -104,10 +109,10 @@ def one(job):
 def main(listed, sound, quiet, out, processes, *levels):
     sound, quiet, out = pathlib.Path(sound).resolve(), pathlib.Path(quiet).resolve(), pathlib.Path(out).resolve()
     out.mkdir(exist_ok=True)
-    chosen, original = json.loads((quiet / "chosen.json").read_text()), hear.sound
+    chosen = json.loads((quiet / "chosen.json").read_text())
     with multiprocessing.Pool(int(processes)) as pool:
         names = {rec: [p for r, stamp, _ in chosen if r == rec for p in quiet.glob(f"*.{stamp}.flac")] for rec in {c[0] for c in chosen}}
-        sea = {rec: list(zip(map(str, paths), pool.map(floor, [original([p]) for p in paths]))) for rec, paths in names.items()}
+        sea = {rec: list(zip(map(str, paths), pool.map(loudness, paths))) for rec, paths in names.items()}
         jobs = [(rec, name, str(sound / files[0].rsplit("/", 1)[1]), sea[rec], str(out), [int(v) for v in levels]) for rec, name, files in json.loads(pathlib.Path(listed).read_text())]
         files = {k: open(out / f"{k}.csv", "w", newline="") for k in ("whales", "ways", "buzz-sides", "minutes", "copies")}
         heads = [["recorder", "recording", "bearing", "pulses", "followed", *(f"over{v}" for v in way.LEVELS), "beams_aside", "buzzes_aside"], way.COLUMNS,
