@@ -16,11 +16,13 @@ import sys
 import numpy as np
 
 import buzz_sides
+import way
 
 HERE = pathlib.Path(__file__).resolve().parent
 ARCHIVE = "https://storage.googleapis.com/noaa-passive-bioacoustic/"
 READINGS = {"gulf": "look.csv", "south": "look-south.csv", "rest": "look-rest.csv"}
 PLACES = {q: f"Gulf of Maine: {q}" for q in ("Northeast Channel", "Jordan Basin", "Wilkinson Basin")} | {"Gulf of Maine, second site": "Gulf of Maine: 85 km inside"}
+AROUND = 45  # s before and after its track in which a whale can own a row, as in hear.py
 STOPS = .25  # as in buzz_sides.py: this share of the whale's usual clicks at most goes on in the buzz
 
 
@@ -30,24 +32,33 @@ def table(name):
 
 
 def whales(recorders):
-    """Calculated distance and depth of every whale followed, m, where its echoes gave them"""
-    out = {}
+    """Calculated distance and depth of every whale followed, m, where its echoes gave them, and from when to when it was followed. Two whales of a recording can have the same rounded bearing"""
+    out = collections.defaultdict(list)
     for rec in recorders:
         path = HERE.parent / "whale-minutes" / "whales" / f"{rec}.csv.gz"
         if path.exists():
             for r in csv.DictReader(gzip.open(path, "rt")):
-                out[rec, r["recording"], r["bearing"]] = r["range"], r["depth"]
+                out[rec, r["recording"], r["bearing"]].append((float(r["first"]) - AROUND, float(r["last"]) + AROUND, r["range"], r["depth"]))
     return out
 
 
 def delays(folder, rec, stamp, rows):
     """For each buzz of a recording: when the sound from its beam comes to the four hydrophones, in millionths of a second after the first"""
-    cal = buzz_sides.listen.array(rec, stamp)
+    cal, tracks = buzz_sides.listen.array(rec, stamp), collections.defaultdict(list)
     with np.load(next((pathlib.Path(folder) / rec).glob(f"*.{stamp}.npz"))) as z:
-        where = z["where"]
-    tracks = {buzz_sides.bearing({"where": where}, k, cal): where[where[:, 0] == k] for k in np.unique(where[:, 0])}
+        z = {n: z[n] for n in z.files if n in ("where", "clicks", "aims", "heard")}
+    for k in np.unique(z["where"][:, 0]):
+        tracks[buzz_sides.bearing(z, k, cal)].append(k)
+
+    def fits(k, second):
+        """Two tracks can have the same rounded bearing: the one in whose beam a quick row begins then, else the one that was followed nearest to it"""
+        w, beam = z["where"][z["where"][:, 0] == k, 1], np.flatnonzero((z["aims"][:, 0] == k) & (z["aims"][:, 1] == 0))[0]
+        t = way.beam(z, beam, z["clicks"][z["clicks"][:, 0] == k, 1])[0]
+        return not any(abs(t[i] - second) < .011 for i, _ in way.buzzes(t)), max(w[0] - second, second - w[-1], 0)
     for r in rows:
-        w, t = tracks[r["bearing"]], float(r["second"]) + float(r["lasts"] or 0) / 2
+        t, k = float(r["second"]) + float(r["lasts"] or 0) / 2, tracks[r["bearing"]]
+        k = min(k, key=lambda q: fits(q, float(r["second"]))) if len(k) > 1 else k[0]
+        w = z["where"][z["where"][:, 0] == k]
         late = buzz_sides.late(np.array([np.interp(t, w[:, 1], w[:, q]) for q in (2, 3, 4)]), cal)[0]
         r["late"] = (late - late.min()) * 1e6
 
@@ -97,7 +108,9 @@ def main(jobs, folder):
         site = sites[rec]
         start = dt.datetime.strptime(stamp, "%Y%m%dT%H%M%SZ") + dt.timedelta(seconds=second)
         same_whale = copy_of.get((rec, stamp, r["owner"]), "")
-        far, deep = known.get((rec, stamp, same_whale or r["owner"]), ("", ""))
+        k = known.get((rec, stamp, same_whale or r["owner"]), [])
+        k = k if len(k) < 2 else [q for q in k if q[0] <= second <= q[1]]
+        far, deep = k[0][2:] if len(k) == 1 else ("", "")
         twin = same(r)
         link = files[rec, stamp][0]
         written.append(dict(
