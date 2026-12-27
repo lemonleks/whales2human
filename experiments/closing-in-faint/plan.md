@@ -6,7 +6,7 @@ Written on 27 December 2026 by @lemonleks with Claude Code (Claude Opus 5.6), wh
 
 **The new sound.** All 1,327 recordings of the same two recorders, November 2018 to October 2020, in which whales were followed and none came at 25 dB or more over the noise. We had left them out because their whales are faint. 277 hours of 3,252 whales on 146 dates, against 98 hours before. Days of other animals are left out as before.
 
-**Nothing is changed.** The programs that listen, that find a buzz by its rhythm, its side and its whale, that draw the pictures, the words for the readers and the limits are those of [../closing-in](../closing-in/README.md), to the byte ([list](programs.sha256)). Again GPT-6.3 Astra and Claude Fable 5.2 read each row blind, with 60 beams aside, 40 moments without a row and 60 that were read before hidden among them, and [the same three conditions](../closing-in/plan-look-rest.md) for believing them. A buzz counts if both say B and its whale is known.
+**Nothing is changed.** The programs that listen, that find a buzz by its rhythm, its side and its whale, that draw the pictures, the words for the readers and the limits are those of [../closing-in](../closing-in/README.md), to the byte ([that version](https://github.com/lemonleks/whales2human/tree/4ba88fb9c3db3e827ec7f09246251c529dd085e9/experiments/closing-in)). Again GPT-6.3 Astra and Claude Fable 5.2 read each row blind, with 60 beams aside, 40 moments without a row and 60 that were read before hidden among them, and [the same three conditions](../closing-in/plan-look-rest.md) for believing them. A buzz counts if both say B and its whale is known.
 
 ## Two questions
 
