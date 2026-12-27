@@ -29,7 +29,7 @@ Nobody knows how many whales are silent or missed. If their share is the same at
 - **"No contradiction shown" does not mean that the map fits.** In made-up seas, without the check for missed whales, a map that was wrong by a factor of four was caught in at most 3% of tries
 - **It was no blind test.** From the whales known before we knew that this ratio would be 3.2 if the new recordings had no whale at all. They could have undone it. On the common days a near whale is in 30 of 2,775 recordings drawn by lot in Jordan Basin and in 17 of 6,736 at the other place, where more were drawn in winter
 
-The programs listened to 33,647 recordings, 177 days of sound. They stand for 1,122 days of eight deployments, 267 of them in Jordan Basin. [None was lost](counted/complete.txt).
+The programs listened to 33,647 recordings, 177 days of sound. They stand for 1,122 days of eight deployments, 267 of them in Jordan Basin. [None was lost](counted/complete.txt), and all 32 hydrophones lived to the end ([level of each every fifth day](hydrophones.csv)).
 
 ## Could it be something else?
 
@@ -46,7 +46,7 @@ The programs listened to 33,647 recordings, 177 days of sound. They stand for 1,
 
 ## Seen afterwards: spring
 
-We chose these months after seeing the count, so this is a question and no result.
+We chose these months after seeing the count, so this table is a question and no result.
 
 | Jordan Basin, per 100 km² | Followed (95% limits) | On the map (its limits) |
 | --- | --- | --- |
@@ -58,7 +58,7 @@ We chose these months after seeing the count, so this is a question and no resul
 - April is the emptiest month of the map in Jordan Basin. In its assessment of wind leases in the Gulf, for a wider area with cable and ship routes, BOEM read from the same map: the highest density in September and "the lowest in April" ([2024, p. 5-13](https://www.boem.gov/sites/default/files/documents/renewable-energy/GOMe%20Commercial%20NMFS%20Biological%20Assessment.pdf#page=77)). Maine's research lease is 142 km from our recorder. What holds there we did not measure
 - **NOAA's table helps only in part** ([by month](noaa-months.txt)). In April and May of all years it has whales on 33 of 191 days in Jordan Basin and on none of 131 at the other place, on common days on 6 and on none of 121. But a spring richer than the rest of the year stands out only in 2024, which we have not counted: 31 of 91 days against 11 of 129. In 2022 it is 8 of 91 against 10 of 195, in 2023 7 of 91 against 20 of 264
 
-The next step is to count years that nobody has looked at, by a rule written down first.
+**Tested since, by a rule written down first: [spring came again in 2025](spring-2025/README.md).** In NOAA's table, which we had not opened for that time, sperm whales are heard near Jordan Basin on 49 of 77 days from 15 April to 30 June 2025 and on 6 of 273 days after that. This is about days with whales and not about whales per area. 2021 [could not be counted](spring-2021/plan.md), because a hydrophone had died.
 
 ## For the makers of the map
 
