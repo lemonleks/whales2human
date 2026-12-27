@@ -1,4 +1,4 @@
-"""55 tags on whales, five minutes by five minutes: the class that the time between clicks gives them. A picture of tests 6 and 7
+"""55 tags on whales, five minutes by five minutes: the class that the time between clicks gives them, by the limits of Posdaljian 2024 and Westell 2024
 
     python3 strips.py clall.txt ListOfTagsUsed.txt strips.png"""
 
@@ -10,17 +10,18 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from bands import BANDS, windows
 from matplotlib.colors import ListedColormap
 from matplotlib.patches import Patch
-from runs import classes, decided
+from runs import decided
 from tags import MALES
 
-HOURS = 16
+HOURS, HERE = 16, next(iter(BANDS.values()))  # the limits of Posdaljian 2024 and Westell 2024
 times = {tag: np.unique(v) for tag, v in pd.read_csv(sys.argv[1], sep=" ", header=None, skiprows=1, names=["row", "t", "tag", "z"], usecols=["t", "tag"]).groupby("tag").t}
 sex = pd.read_csv(sys.argv[2], sep=" ", header=None, skiprows=1, names=["row", "tag", "place", "year", "sex", "duration", "clicks", "rate", "dives"]).set_index("tag")
 f, axes = plt.subplots(2, 1, figsize=(12, 9), height_ratios=(38, 17), sharex=True)
 for a, name, tags in ((axes[0], "38 tags on females", sex.index[sex.sex.isin(["F", "AF"])]), (axes[1], "17 tags on grown males", MALES)):
-    c = sorted((classes(times[t]) for t in tags), key=lambda c: np.mean(c[c >= 0] == 0) - np.mean(c[c >= 0] == 2))
+    c = sorted((windows(times[t], HERE) for t in tags), key=lambda c: np.mean(c[c >= 0] == 0) - np.mean(c[c >= 0] == 2))
     image = np.full((len(c), HOURS * 12), -1)
     for row, v in zip(image, c):
         row[: len(v)] = v[: len(row)]
@@ -28,7 +29,7 @@ for a, name, tags in ((axes[0], "38 tags on females", sex.index[sex.sex.isin(["F
     for y in range(1, len(c)):
         a.axhline(y, color="white", lw=1.5)
     n = [decided(v)[1] > 0 for v in c]
-    a.set_title(f"{name}. At some time 25 minutes or more on end of one colour: orange {sum(x[0] for x in n)}, blue {sum(x[2] for x in n)}", loc="left", fontsize=11)
+    a.set_title(f"{name}. Lines with five windows or more in a row of one colour: orange {sum(x[0] for x in n)}, blue {sum(x[2] for x in n)}", loc="left", fontsize=11)
     a.set_yticks([])
     a.set_ylabel("one line, one tag")
 axes[1].set_xlabel(f"hours after the first click, up to {HOURS}. White: hardly any clicks, mostly at the surface, or the tag is off")

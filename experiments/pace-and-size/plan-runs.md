@@ -28,3 +28,5 @@ Without a vote: how much is decided at all, how many whales have a row of each c
 
 - The authors decide by eye and see the clicks of all whales at once. This is a program that sees one whale
 - They work at stations where most clicks are from groups. A single male with a recorder says how he clicks, not how often such a male is there
+
+**After the count, 27 December, 06:00 UTC:** “As in their paper” above is not right for the bands. Solsona-Berga and others centre them on 0.4, 0.5 ... 1.4 s, ours begin at 0.3, 0.4 s. Found by our adviser. [again.py](again.py) counts with their bands and with the limits of both studies: 7 or 9 of 17 grown males as a social group, 6 as an adult male, no female. Eight of the 29 tags off Dominica are second or third ones of six females.

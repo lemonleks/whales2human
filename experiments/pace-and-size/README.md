@@ -1,27 +1,31 @@
 # A sperm whale that clicks slowly for long is a male. One that clicks fast can be either
 
-**A method in use sorts sperm whales by the time from click to click: 0.6 s or less a social group of females and young, 0.8 s or more an adult male. We asked it of 55 tags, recorders that whales wore on their backs, so that one knows who clicks and who it is.** No tag on a female passes as an adult male. **But 8 of 17 tags on grown males pass as a social group for 25 minutes or more on end, and 3 as an adult male.** Of 30 more on males off Norway it is 20 and 15.
+**A method in use sorts sperm whales by the time from click to click: 0.6 s or less a social group of females and young, 0.8 s or more an adult male. It gives a class where five windows of five minutes in a row agree. We asked it of tags, recorders that whales wore on their backs, so that one knows who clicks and who it is.** No tag on a female passes as an adult male. **But of 17 tags on grown males 9 pass as a social group and 6 as an adult male. Of 30 more on males off Norway it is 22 and 17.**
 
-![55 lines, one for each tag, in steps of five minutes. The 38 lines of females are orange almost everywhere, that is 0.6 s or less from click to click. The 17 lines of grown males are orange, grey and blue in long stretches, some of them mostly orange, some mostly grey, few mostly blue.](strips.png)
+![55 lines, one for each tag, in steps of five minutes. The 38 lines of females are orange almost everywhere, that is 0.6 s or less from click to click. The 17 lines of grown males change between orange, grey and blue, some mostly orange, some mostly blue.](strips.png)
 
-| | Time that gets a class | “Social group”, up to 0.6 s | “Midsize”, between | “Adult male”, from 0.8 s |
+| Tags with five windows in a row as | 17 on grown males | 30 more on males off Norway | 38 on females | 22 on small whales |
 | --- | ---: | ---: | ---: | ---: |
-| **As the authors do it: five windows of five minutes in a row, or undecided** | | | | |
-| 38 tags on females | 92% | 97% (91 to 100) | 3% (0 to 9) | **0%** |
-| 17 on grown males | 41% | **38%** (17 to 60) | 50% (28 to 72) | 12% (0 to 28) |
-| **Every window of five minutes by itself** | | | | |
-| 38 tags on females | all | 93% (89 to 96) | 5% (3 to 9) | 1% (1 to 2) |
-| 17 on grown males | all | **29%** (18 to 41) | 46% (34 to 59) | 24% (16 to 34) |
+| **a social group**, by the limits of Posdaljian 2024 and Westell 2024 | **9** | **22** | 38 | 22 |
+| the same, by those of Solsona-Berga 2022 | 7 | 15 | 37 | 18 |
+| the same, as we had planned it | 8 | 20 | 37 | 21 |
+| **an adult male**, by the limits of Posdaljian 2024 and Westell 2024 | 6 | 17 | **0** | **0** |
+| the same, by those of Solsona-Berga 2022 | 6 | 17 | **0** | **0** |
+| the same, as we had planned it | 3 | 15 | **0** | **0** |
 
-*Females: 29 off Dominica, eight in the Gulf of Mexico, one off the Azores. Males: nine off Norway, six off Kaikōura, two off Delaware, 11 m or longer by the pulses of their clicks. Each tag one vote, 95% by drawing days. At least two of the females wore a tag twice. Wherever the windows begin it stays 8 males as a social group and 3 to 6 as an adult male, and no female and none of 22 tags on small whales as an adult male ([program](again.py), [output](again.txt)). Both plans were public before the count: [rows](plan-runs.md) ([program](runs.py), [output](runs.txt), [each tag](runs.csv)) and [windows](plan-tags.md) ([program](tags.py), [output](tags.txt), [each tag](tags.csv)).*
+*One tag can have rows of both. Grown males: nine tags off Norway, six off Kaikōura, two off Delaware, 11 m or longer by the pulses of their clicks. Females: 29 off Dominica, eight in the Gulf of Mexico, one off the Azores, 30 animals at most. Small whales: under 11 m by their pulses, sex unknown, 15 off the Azores, seven in the Gulf of Mexico.*
 
-@lemonleks with Claude Code (Claude Opus 5.6), 27 December 2026. The clicks are from the tables of Tiago A. Marques and the tag teams ([S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)). A second agent (GPT-6.3 Astra) wrote its own programs from the text of these two plans and got the same shares and the same tags. Nothing here is checked by another team yet.
+**How it was counted.** [Our plan](plan-runs.md) was public before the count ([program](runs.py), [output](runs.txt), [each tag](runs.csv)). A second agent (GPT-6.3 Astra) wrote its own program from its text and found the same tags. Then our adviser saw that our bands of 0.1 s begin at 0.3, 0.4 s, and those of the authors have their middle there. The table has both ([program](again.py), [output](again.txt)). If the windows begin some minutes earlier, 9 to 12 and 6 to 8 of the 17 pass.
+
+**Window by window** ([plan](plan-tags.md), public before, [output](tags.txt), [each tag](tags.csv)) the females are at 0.6 s or less in 93% of their time and at 0.8 s or more in 1%. The 17 grown males are at 0.6 s or less in 29% (18 to 41) and at 0.8 s or more in 24% (16 to 34).
+
+@lemonleks with Claude Code (Claude Opus 5.6), 27 December 2026. The clicks are from the tables of Tiago A. Marques and the tag teams ([S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)). Nothing here is checked by another team yet.
 
 ## If you use the method
 
-- **25 minutes at 0.8 s or more: a male, as far as these whales can tell.** None of the 38 tags on females has it, and none of the 22 on small whales. They are from 43 days, so up to 7% of such days could still have one (95%). A single window of five minutes is not enough, females have some as well. And one warning: in the Mediterranean eight tagged whales of unknown sex, six of them 10.1 to 10.9 m by their pulses, are at 0.8 s or more in 30% of their windows. Those who tagged in the Ligurian Sea in these months met “dispersed single animals (some known to be males)” there ([Watwood and others 2006](https://doi.org/10.1111/j.1365-2656.2006.01101.x)). If the eight are females, this does not hold there
-- **At 0.6 s or less it can be either.** If males and females click for as long, every fourth window at 0.6 s or less is a male's, and every sixth of those that stand in rows of 25 minutes. Where many males are, more
-- **Males are fast when they hunt deep.** In windows in which they went below 600 m 51% are at 0.6 s or less, at 250 to 600 m 16%, up to 250 m 4%. And they are fast around their catches: without windows in which more than a tenth of all gaps is shorter than 0.3 s it is 13% instead of 29
+- **Five windows in a row at 0.8 s or more: a male, as far as these tags can tell.** None of the 38 on females has it, and none of the 22 on small whales. They are from 43 days, so up to 7% of such days could still have one (95%). A single window is not enough, females have some as well. And one warning: in the Mediterranean eight tagged whales of unknown sex, six of them 10.1 to 10.9 m by their pulses, are at 0.8 s or more in 30% of their windows. Those who tagged in the Ligurian Sea in these months met “dispersed single animals (some known to be males)” there ([Watwood and others 2006](https://doi.org/10.1111/j.1365-2656.2006.01101.x)). If the eight are females, this does not hold there
+- **At 0.6 s or less it can be either.** If males and females click for as long, every fourth window at 0.6 s or less is a male's. Where many males are, more
+- **Males are fast when they hunt deep.** In windows in which they went below 600 m 51% are at 0.6 s or less, at 250 to 600 m 16%, up to 250 m 4%. And they are fast around their catches. Without windows in which more than a tenth of all gaps is under 0.3 s only 1 of 17 and 3 of 30 pass as a social group, but still 34 of 38 females. A recorder on the sea floor hears few of these faint quick clicks, and the lists may differ in how well they hold them
 - **It depends on the place.** At the entrance of the Gulf of Maine, in 244 m of water, we read the length of 1,518 whales of 12.5 m or longer on 327 days: 74% of them are at 0.6 s or less. In Jordan Basin, 216 km away and about as deep, it is 6% of 433: **[eleven stations](stations.md)**. Off Alaska only 3% of 2,387 whales at 0.6 s or less were longer than 12 m by their pulses ([Posdaljian and others 2024](https://doi.org/10.1371/journal.pone.0285068))
 - **The pulses inside a click tell the length** and do not change with the pace. [stations.md](stations.md) has them for 792 visits of whales from Florida to the Gulf of Maine
 
@@ -65,9 +69,11 @@ In another recording [two males](both-paces-two.png) of 15 and 16 m do the same 
 
 - **No class in a paper is shown to be wrong.** The authors decide by eye, over whole encounters, and see the clicks of all whales at once. Ours is a program that sees one whale
 - **The males are from Norway, Kaikōura and Delaware.** Whether males elsewhere are fast as often is another question
-- The second plan was written after the first count, by the advice of our adviser. How the windows of a male follow each other we had not looked at
+- The plan for rows was written after the count window by window, by the advice of our adviser. How the windows of a male follow each other we had not looked at
 - Five tags on males off Delaware that are shorter or have no length, two on young ones off Dominica and one in the Gulf of Mexico do not count. Those off Delaware are mostly fast. The 30 more males off Norway met sonar at some time while they wore the tag
-- **A tag is not a whale.** Which tags were on the same animal is known for some only. Lists that miss many of the catches that a person marked are among them: without them it is 8 and 2 of 15, and 12 and 12 of 21
+- **A tag is not a whale.** Off Dominica eight of the 29 tags are second or third ones of six females. For the males we know it of two tags only, and have dropped one
+- **Some lists of clicks are short.** They miss more than a fifth of the catches that a person marked. Without them 9 and 4 of 15 grown males pass, and 14 and 14 of 21 more off Norway
+- **Five windows in a row are not 25 minutes of clicks without a break.** Pauses of some minutes can lie between
 
 ## Count it again
 

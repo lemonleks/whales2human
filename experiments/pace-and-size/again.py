@@ -1,4 +1,4 @@
-"""Tests 7 and 8 once more, after the count: windows that begin earlier, more tags, each animal once, without lists known to be short
+"""Tests 7 and 8 once more, after the count: the bands of the authors, windows that begin earlier, more tags, each animal once, without lists known to be short
 
     python3 again.py clall.txt ListOfTagsUsed.txt"""
 
@@ -6,7 +6,7 @@ import sys
 
 import numpy as np
 import pandas as pd
-from runs import classes, decided
+from bands import BANDS, rows
 from slow import SMALL, say
 from tags import MALES, share
 
@@ -14,8 +14,8 @@ from tags import MALES, share
 TWICE = {"sw19_243a", "sw19_248a"}
 # lists that miss more than a fifth of the buzzes that a person marked (../buzz-marks/README.md)
 SHORT = set("sw05_199a sw05_199b sw05_199c sw08_152a sw09_141a sw10_147a sw10_149a sw17_186a sw19_241b sw19_243a sw19_245a sw19_248a sw19_259b".split())
-# Fork and TBB wore a tag twice (../recipient-sex-plan.md): their second one
-WORN_AGAIN = {"sw15_090b", "sw15_091a"}
+# Fork and TBB wore three tags, Sam, Soph, Jocasta and Laius two: the later ones (names in S19A of SOURCES.md, and in table 1 of Tonnesen and others 2018)
+WORN_AGAIN = set("sw15_085a sw15_090b sw15_091a sw15_097a sw15_091b sw15_100b sw16_133a sw16_134ad".split())
 
 times = {tag: np.unique(v) for tag, v in pd.read_csv(sys.argv[1], sep=" ", header=None, skiprows=1, names=["row", "t", "tag", "z"], usecols=["t", "tag"]).groupby("tag").t}
 sex = pd.read_csv(sys.argv[2], sep=" ", header=None, skiprows=1, names=["row", "tag", "place", "year", "sex", "duration", "clicks", "rate", "dives"]).set_index("tag")
@@ -23,25 +23,28 @@ females = list(sex.index[sex.sex.isin(["F", "AF"])])
 more = [t for t in times if t not in sex.index and t not in TWICE]
 draw = np.random.default_rng(1)
 
-print("ROWS OF FIVE WINDOWS. Tags with such a row as a social group / midsize / an adult male; the same if the windows begin one, two, three and four minutes earlier")
-for name, tags in (
+
+print("ROWS OF FIVE WINDOWS. Tags with such a row as a social group / midsize / an adult male. In brackets: the same if the windows begin one, two, three and four minutes earlier")
+GROUPS = (
     ("17 on grown males", MALES),
     ("   without two short lists", [t for t in MALES if t not in SHORT]),
     (f"{len(more)} more on males off Norway that met sonar", more),
     ("   without the short lists", [t for t in more if t not in SHORT]),
     ("38 on females", females),
-    ("   without the second tag of two of them", [t for t in females if t not in WORN_AGAIN]),
+    ("   each known animal once", [t for t in females if t not in WORN_AGAIN]),
     ("22 on small whales of unknown sex, Azores and Gulf of Mexico", SMALL),
     ("8 in the Mediterranean, sex unknown", list(sex.index[sex.place == "Mediterranean"])),
-):
-    found = []
-    for earlier in (0, 60, 120, 180, 240):
-        n = [decided(classes(np.r_[times[t][0] - earlier, times[t]] if earlier else times[t]))[1] > 0 for t in tags]
-        found.append("/".join(map(str, np.sum(n, axis=0))))
-    print(f"{name}: {len(tags)} tags on {len({t[:8] for t in tags})} days: {found[0]}; {', '.join(found[1:])}")
-v = [(t, decided(classes(times[t]))[0]) for t in more]
-m, low, high = share([n / n.sum() for t, n in v if n.sum()], [t[:8] for t, n in v if n.sum()], draw)
-print(f"The {len(more)} more males, of the windows with a class: " + ", ".join(f"{c} {a:.0%} ({b:.0%} to {d:.0%})" for c, a, b, d in zip(("social group", "midsize", "adult male"), m, low, high)))
+)
+for name, bands in BANDS.items():
+    print(name)
+    for group, tags in GROUPS:
+        found = ["/".join(map(str, np.sum([rows(times[t], bands, e)[1] > 0 for t in tags], axis=0))) for e in (0, 60, 120, 180, 240)]
+        v = [(t, n) for t in tags if (n := rows(times[t], bands)[0]).sum()]
+        m, low, high = share([n / n.sum() for _, n in v], [t[:8] for t, _ in v], draw)
+        print(f"   {group}: {len(tags)} tags, {found[0]} ({', '.join(found[1:])}). Of the windows with a class {m[0]:.0%} ({low[0]:.0%} to {high[0]:.0%}) social group, {m[2]:.0%} ({low[2]:.0%} to {high[2]:.0%}) adult male")
+print("Without windows in which more than a tenth of all gaps is under 0.3 s, as around a catch")
+for name, bands in BANDS.items():
+    print(f"   {name}: " + ", ".join(f"{group} " + "/".join(map(str, np.sum([rows(times[t], bands, catches=False)[1] > 0 for t in tags], axis=0))) for group, tags in GROUPS if not group.startswith("  ")))
 for name, tags in (("38 tags on females", females), ("these and the 22 small whales", [*females, *SMALL])):
     n = len({t[:8] for t in tags})
     print(f"No row of an adult male on any of the {n} days of the {name}: up to {1 - 0.05 ** (1 / n):.1%} of such days may still have one (95%)")
