@@ -1,0 +1,9 @@
+Usual clicks over the noise, middle: night 22.2 dB, day 22.4 dB
+within the classes of the plan night less day, middle of the classes: +0.2 dB
+   3 classes of loudness: 0.88 (0.52 to 1.41)
+   5 classes of loudness: 0.89 (0.54 to 1.42)
+   10 classes of loudness: 0.89 (0.54 to 1.44)
+   20 classes of loudness: 0.90 (0.53 to 1.42)
+   like recorder and month only, if the night's noise lets 65% through: 1.17 (0.63 to 2.01)
+   like recorder and month only, if the night's noise lets 60% through: 1.27 (0.69 to 2.18)
+   like recorder and month only, if the night's noise lets 50% through: 1.52 (0.82 to 2.61)

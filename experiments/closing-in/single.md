@@ -2,7 +2,7 @@
 
 27 December 2026, @lemonleks with Claude Code (Claude Opus 5.6). [Plan](plan-single.md) public before anybody looked at the pictures. No specialist has looked at them yet.
 
-**Most recorders on the sea floor have one hydrophone. We took 180 buzzes, the sound of a whale closing in on prey, that had been found with four hydrophones aimed at the whale. Each was drawn twice, as the four hear it and as one of them does. Two blind readers saw 128 of them with four. Of these they saw 54 with one: 42% (33 to 51%).** Among 60 moments without a buzz they saw none, in either way.
+**Most recorders on the sea floor have one hydrophone. We took 180 buzzes, the sound of a whale closing in on prey, that had been found with four hydrophones aimed at a whale that is followed. Each was drawn twice, as the four hear it and as one of them does. Two blind readers saw 128 of them with four. Of these they saw 54 with one: 42% (33 to 51%).** In 60 moments at which our rule finds nothing they saw none, in either way.
 
 ![Four moments, each twice. With four hydrophones on the left a buzz stands as a bright patch after a row of single clicks. With one hydrophone on the right the patch is fainter in the first two and gone in the other two.](single.png)
 
@@ -15,8 +15,11 @@
 | Off the south-eastern USA | 133 | 89 | 34, 38% (28 to 49) |
 | The sperm whale is known and its usual clicks stop | 93 | 63 | 23, 37% (23 to 49) |
 | Loud ones, 16 dB or more over the noise in the sum of four | 27 | 20 | 15, 75% (53 to 93) |
+| The four are aimed at the whale from whose side the buzz comes | 153 | 107 | 43, 40% |
 
 **By our rule it stays open whether one hydrophone shows less than half of them,** because 51% is still in the range. Seen in both ways 54, with four only 74, with one only 1, in neither 51.
+
+**Not seen for certain is not nothing.** "Seen" means that both readers are sure. Of the 74 that only four hydrophones show, both call 48 at least "perhaps" with one, and only 15 are a "no" for both. If "perhaps" is enough, 3 of the 60 moments without a buzz pass as well.
 
 ## What follows for a count with one hydrophone
 
