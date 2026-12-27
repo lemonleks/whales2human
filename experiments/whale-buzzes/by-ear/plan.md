@@ -19,6 +19,8 @@ Written on 27 December 2026 by @lemonleks with Claude Code (Claude Opus 5.6), be
 
 *Changed on 27 December, 18:27 UTC, before anybody had handed in an answer: @lemonleks had tried the page and missed two things. The three examples can now be heard again at every step. And before the 30 there are four sounds to try out, which do not count: after each the page tells what the two models say, and why. They come from recordings of other dates than those of the sets at the same place ([listen.py](listen.py), `TRIAL`). Who knows the sound can leave them out, and the answers say who did. The 30 sounds, the question and the rule are the same. Also mended: after "Undo" the answers opened before second 8. So people now learn a little more from us what a buzz is than in the first plan.*
 
+*And at 18:35 UTC, also wishes of @lemonleks and still before the first answer: seconds 3 and 8 stand under the bar, and a click on the bar plays the sound from there. So "cannot answer before second 8" now means: before seconds 3 to 8 have been heard without a gap. The number of plays that is handed in counts such jumps as well.*
+
 **What is counted** ([count.py](count.py)): in how many of the 12 sounds that both models call a buzz a person says buzz, in how many no buzz, and how much more often buzz than in the pairs. Each person counts once, with their first set. Who calls more than one of its four empty moments a buzz does not count, and we say how many these are. All 95% ranges allow for both, that people differ and that sounds or pairs differ, and are rather too wide than too narrow.
 
 **Everybody:** the numbers with their ranges, no verdict. A buzz that is too faint for untrained ears can be one all the same.

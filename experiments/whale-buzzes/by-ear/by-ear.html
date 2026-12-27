@@ -41,7 +41,7 @@ kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo
 #dive { position: fixed; top: 6vh; bottom: 6vh; left: clamp(1rem, 5vw, 5rem); width: 1.6rem; border-left: 1px solid rgb(236 230 214 / 0.4); background: repeating-linear-gradient(to bottom, rgb(236 230 214 / 0.4) 0 1px, transparent 1px calc((88vh - 1px) / 30)); background-size: 0.6rem 100%; background-repeat: no-repeat; }
 #dive i { position: absolute; left: -0.45rem; top: calc(var(--down) * 100%); width: 0.9rem; height: 0.9rem; margin-top: -0.45rem; border-radius: 50%; background: var(--lamp); transition: top 1.2s; }
 #dive span { position: absolute; left: 1rem; white-space: nowrap; }
-#time { position: relative; height: 9rem; margin: 0 0 0.4rem; border: solid rgb(236 230 214 / 0.4); border-width: 1px 0; }
+#time { position: relative; height: 9rem; margin: 0 0 0.4rem; border: solid rgb(236 230 214 / 0.4); border-width: 1px 0; cursor: pointer; }
 #time canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 #judge { position: absolute; inset: 0 33.333% 0 25%; background: rgb(255 177 74 / 0.16); border: solid var(--lamp); border-width: 0 1px; }
 .drawn #judge { background: none; border-width: 0 2px; }
@@ -67,7 +67,7 @@ kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo
   <p>Take headphones or good speakers. The hiss is the background, the sea and the recorder. Set the volume so that you hear it well.</p>
   <h2 style="margin-top: 2.5rem">Three examples first</h2>
   <div class="row examples"></div>
-  <p class="small">The two models call them so. If you know this sound better than they do, go by what you know. The examples stay at hand at every step, and you can hear each sound as often as you like.</p>
+  <p class="small">The two models call them so. If you know this sound better than they do, go by what you know. The examples stay at hand at every step, and you can hear each sound as often as you like: click on the bar to hear it from there, or jump with the arrow keys. The answers open once you have heard the amber part.</p>
   <fieldset>
     <legend>How well do you know the sound of sperm whales?</legend>
     <label><input type="radio" name="knows" value="works with it" required>I work with it</label>
@@ -113,25 +113,31 @@ kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo
 const SET = /*SET*/, EXAMPLES = /*EXAMPLES*/, TRIAL = /*TRIAL*/, SOUNDS = /*SOUNDS*/;  // [words, sound], [what the two models say, why, sound], [number, sound]. A sound is a FLAC file in base64
 const FROM = 3, TO = 8, LONG = 12, KEY = `by-ear-${SET}`;  // s: the part to judge, and the whole sound
 const $ = id => document.getElementById(id), buttons = [...$("answers").children];
-let audio, source, me, order, answers, tried, plays, since;
+let audio, source, me, order, answers, tried, plays, since, far;  // far: up to which second the amber part has been heard without a gap
 const trying = () => tried < TRIAL.length;  // before anything counts
 const seen = () => answers.filter(a => a.picture).length;
 const looking = () => answers.length === order.length;  // first all by ear, then who wants with pictures
 const at = () => looking() ? seen() : answers.length;
 const lock = yes => buttons.forEach(b => b.disabled = yes);
 
-async function play(data, heard, button) {
+function stop() {
+  source?.stop();
+  source = null;
+  document.querySelector(".on")?.classList.remove("on");
+}
+
+async function play(data, heard, button, from = 0) {
+  stop();
   audio ??= new AudioContext();
   await audio.resume();
   const sound = await audio.decodeAudioData(Uint8Array.from(atob(data), c => c.charCodeAt(0)).buffer);
-  source?.stop();
+  stop();  // another one may have begun meanwhile
   const mine = source = audio.createBufferSource();
   mine.buffer = sound;
   mine.connect(audio.destination);
-  mine.start();
-  document.querySelector(".on")?.classList.remove("on");
+  mine.start(0, from);
   button?.classList.add("on");
-  const began = audio.currentTime;
+  const began = audio.currentTime - from;
   (function move() {
     if (source !== mine) return;
     const s = audio.currentTime - began;
@@ -141,12 +147,15 @@ async function play(data, heard, button) {
   })();
 }
 
-function hear() {
+function hear(from = 0) {
+  const on = from <= far, bar = s => $("now").style.left = `${s / LONG * 100}%`;
   plays++;
+  bar(from);  // at once, so that two quick jumps add up
   play(trying() ? TRIAL[tried][2] : order[at()][1], s => {
-    $("now").style.left = `${s / LONG * 100}%`;
-    if (s >= TO && !looking() && $("verdict").hidden) lock(false);
-  });
+    bar(s);
+    if (on) far = Math.max(far, s);
+    if (far >= TO && !looking() && $("verdict").hidden) lock(false);
+  }, null, from);
 }
 
 /** A new question comes into view and is read aloud */
@@ -159,13 +168,14 @@ function ask(words) {
 }
 
 function next() {
-  source?.stop();  // else the sound before would unlock the answers to this one
-  source = null;
+  stop();  // else the sound before would unlock the answers to this one
   document.documentElement.style.setProperty("--down", answers.length / order.length);
   if (looking() && (!me.pictures || seen() === order.length)) return end();
   show("listen");
   plays = 0;
+  far = FROM;
   since = Date.now();
+  $("now").style.left = 0;
   $("time").classList.remove("drawn");
   $("time").firstChild.hidden = true;
   $("undo").hidden = trying() || looking() || !answers.length;
@@ -282,13 +292,18 @@ $("start").onsubmit = e => {
   next();
 };
 buttons.forEach(b => b.onclick = () => answer(b.value));
-$("again").onclick = hear;
+$("again").onclick = () => hear();
+$("time").onclick = e => {
+  const bar = $("time").getBoundingClientRect();
+  hear(Math.max(0, (e.clientX - bar.left) / bar.width * LONG));
+};
 $("onward").onclick = () => { tried++; next(); };
 $("undo").onclick = () => { answers.pop(); keep(); next(); };
 addEventListener("keydown", e => {
   if ($("listen").hidden || e.repeat || e.metaKey || e.ctrlKey || e.altKey) return;
-  const b = [...buttons, $("again")]["1234".indexOf(e.key)];
+  const b = [...buttons, $("again")]["1234".indexOf(e.key)], jump = {ArrowLeft: -2, ArrowRight: 2}[e.key];  // s
   if (b && !b.disabled) b.click();
+  if (jump) hear(Math.min(LONG, Math.max(0, parseFloat($("now").style.left) / 100 * LONG + jump)));
 });
 $("copy").onclick = async () => {
   try { await navigator.clipboard.writeText($("text").value); } catch { $("text").select(); document.execCommand("copy"); }
