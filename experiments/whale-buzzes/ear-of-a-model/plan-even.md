@@ -28,3 +28,18 @@ Written on 27 December 2026, 18:58 UTC, by @lemonleks with Claude Code (Claude O
 **What we have seen before.** The 84 sounds of the pilot. We tried 18 settings on them: windows of 0.4, 0.7 and 1 s, three limits for loud clicks, two shortest steps. In all of them a likely buzz was more even than an empty moment in 91 to 96% of the comparisons. We took the one with 96%. We have looked at no other sound of the list in this way. So we expect that about 70 to 80% of the likely buzzes are even.
 
 **What it will not say.** That it is a buzz of a sperm whale: dolphins and some machines are even too. That a row which is not even is none: a faint one drowns in the noise, one with a changing pace blurs, and steps under 15 ms are not asked for.
+
+## Outcome, 27 December, 19:02 UTC
+
+([output](even.txt), one line for each row of the table: [even.csv](even.csv))
+
+| | Even | More even than so many empty moments, on average |
+| --- | ---: | ---: |
+| **778 likely buzzes** | **57%** (48 to 66) | 83% |
+| 944 rows between | 31% (25 to 38) | 67% |
+| 380 that both readers call none | 7% (4 to 9) | 51% |
+| By chance | 5% | 50% |
+
+In 82% (79 to 86) of the 777 pairs the row is more even than the empty moment on the same track. From click to click it is 24 ms in the middle of the even ones, a tenth lies under 16 and a tenth over 65.
+
+**Less than we had expected** (70 to 80%), and it is one place that makes the difference: **away from Blake Escarpment 91% of 174 are even (85 to 96), there 47% of 604.** Looked at afterwards ([output](crowd.txt)): against the empty moments of the same places it is 88 and 49%, so this is not the reason. At Blake many whales click at once. With the clicks of an empty moment of Blake over them, 71% of the likely buzzes of the other places stay even in the place of 93%. So the crowd hides a part of it. The rest can be that these buzzes are fainter or of another pace, or that more of the rows there are none. This measure can not tell.

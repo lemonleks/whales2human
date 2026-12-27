@@ -2,7 +2,8 @@
 
     python3 even.py measure FOLDER      FOLDER/even.npz: how even each sound of moments.csv is, window by window. FOLDER: the sounds of `ear.py cut`
     python3 even.py count FOLDER        even.csv, one line for each row of the table, and what it says of the likely buzzes
-    python3 even.py ear FOLDER          the same for what GPT-6.3 Astra hears (heard.csv)
+    python3 even.py crowd FOLDER        after the count: why are the likely buzzes of Blake Escarpment less even?
+    python3 even.py ear FOLDER WHO      the same for what a model hears (heard.csv), astra or neon
     python3 even.py try                 made-up sounds: an even row, as many clicks without order, clicks with an echo, noise
 
 Needs numpy and soundfile"""
@@ -123,10 +124,40 @@ def count(folder):
     print(f"{len(pairs)} pairs on the same track, the same seconds: the row is the more even one in {share(np.array([a['even'] > b['even'] for a, b in pairs], float), [a['date'] for a, _ in pairs], rng)}")
 
 
-def ear(folder):
+def crowd(folder):
+    """The even rows of the other places again, with the clicks of an empty moment of Blake Escarpment over them: what stands more than 3 times over its noise, so the noise stays as it is"""
+    import soundfile
+
+    rng = np.random.default_rng(7)
+    rows, best, step = load(folder)
+    at_blake = lambda r: r["date"].startswith("Blake")
+    empty, sure = [r for r in rows if r["what"] == "empty" and r["counts"]], [r for r in rows if r["what"] == "both a buzz" and r["counts"]]
+    for name, inside in (("Blake Escarpment", at_blake), ("the other places", lambda r: not at_blake(r))):
+        null, k = np.array([r["i"] for r in empty if inside(r)]), [r for r in sure if inside(r)]
+        print(f"{name}: of {len(k)} likely buzzes even against the {len(null)} empty moments of the same places {share(np.array([judge(r, best, step, null)[2] >= HIGH for r in k], float), [r['date'] for r in k], rng)}")
+    many, away = [r for r in empty if at_blake(r)], [r for r in sure if not at_blake(r)]
+    null = np.array([r["i"] for r in many])
+
+    def sound(r):
+        x = soundfile.read(folder / f"{r['moment']}.flac")[0][:LONG * 16]
+        return np.pad(x, (0, LONG * 16 - len(x)))
+
+    def is_even(b, r):
+        k = where(r["a"], r["z"])
+        return np.mean(best[np.ix_(null, k)].max(1) < b[k].max()) >= HIGH
+    got = []
+    for r in away:
+        x = sound(r)
+        for _ in range(3):
+            c = sound(many[rng.integers(len(many))])
+            got.append(is_even(even(x + np.sign(c) * np.maximum(np.abs(c) - 3 * np.median(np.abs(c)) / .6745, 0))[0], r))
+    print(f"The likely buzzes of the other places against the empty moments of Blake: even {np.mean([is_even(best[r['i']], r) for r in away]):.0%}. With the clicks of an empty moment of Blake over them {np.mean(got):.0%}")
+
+
+def ear(folder, who):
     rng = np.random.default_rng(1)
     rows, best, step = load(folder)
-    heard = {r["moment"]: r for r in table(HERE / "heard.csv") if r["which"] == "all"}
+    heard = {r["moment"]: r for r in table(HERE / "heard.csv") if r["which"] == "all" and r["who"] == who}
     empty = [r for r in rows if r["what"] == "empty" and r["counts"]]
     null = np.array([r["i"] for r in empty if heard[r["moment"]]["answer"] == "no buzz"])
     said = [(r, *map(float, q.split("-"))) for r in empty for q in heard[r["moment"]]["buzzes_s"].split() if heard[r["moment"]]["answer"] == "buzz"]
@@ -156,6 +187,6 @@ def try_out():
 if __name__ == "__main__":
     if sys.argv[1:] == ["try"]:
         sys.exit(try_out())
-    if len(sys.argv) != 3 or sys.argv[1] not in ("measure", "count", "ear"):
+    if len(sys.argv) != 3 + (sys.argv[1:2] == ["ear"]) or sys.argv[1] not in ("measure", "count", "crowd", "ear"):
         sys.exit(__doc__)
-    {"measure": measure, "count": count, "ear": ear}[sys.argv[1]](pathlib.Path(sys.argv[2]))
+    {"measure": measure, "count": count, "crowd": crowd, "ear": ear}[sys.argv[1]](pathlib.Path(sys.argv[2]), *sys.argv[3:])

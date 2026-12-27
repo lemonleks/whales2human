@@ -31,7 +31,7 @@ Whatever it says goes into the page of the table with its numbers, and what it h
 
 **A reckoning, no proof.** If a share p of the likely buzzes are real, the model hears at most p of them and as many of the rest as it hears where there is none. So p is at least (heard − false) / (1 − false), with the false ones from the empty moments, and from the rows that both readers call none, which are more alike. This holds only if what is no buzz among the likely ones is taken for one no more often than there. Neither comparison shows that.
 
-**The pilot** had 84 of these sounds in this form, which do not count, most of them drawn from dates that the [page for people](../by-ear/plan.md) does not use. It heard a buzz at the place in 25 of 29 likely buzzes, 2 of 19 rows that both readers call none, and 4 of 28 empty moments ([output](pilot.txt)). Before, we had tried three other forms on 48 of these rows: with three examples and little or more thinking, and without examples, each time with the question of the page for people, "between seconds 3 and 8". They gave 18, 19 and 19 of 24 likely buzzes and 2, 1 and 3 of 16 rows that both call none. We took the form that tells the model least.
+**The pilot** had 84 of these sounds in this form, which do not count, most of them drawn from dates that the [page for people](../by-ear/plan.md) does not use. It heard a buzz at the place in 25 of 29 likely buzzes, 2 of 19 rows that both readers call none, and 4 of 28 empty moments ([output](pilot-astra.txt)). Before, we had tried three other forms on 48 of these rows: with three examples and little or more thinking, and without examples, each time with the question of the page for people, "between seconds 3 and 8". They gave 18, 19 and 19 of 24 likely buzzes and 2, 1 and 3 of 16 rows that both call none. We took the form that tells the model least. In these three trials we had not checked which model had answered: the program that asks takes another one, without a word, if the one that it should ask is busy. In the 84 and in the count each answer carries the name of the model, and others are thrown away.
 
 **An empty moment is not surely empty.** In the pilot we looked at the pictures of the five in which the model hears a buzz. In two there is a faint one where it says, and our program had missed it. So what counts as false here is partly right, and the empty moments make the table look worse than it is. The buzzes that it hears in empty moments are listed, as places where the table may lack one.
 
@@ -40,7 +40,7 @@ Whatever it says goes into the page of the table with its numbers, and what it h
 **What it will not say.**
 
 - **That a person would hear the same.** Nobody knows how well this model knows whales. The page for people stays, and only people who work with the sound decide on the word "likely" there
-- **It is no third pair of eyes from outside.** GPT-6.3 Astra was reader one as well. It hears now what it had read as a list, and does not know what it said then, but it is the same model with the same idea of a buzz. So the rows on which only reader two was certain are told apart. A model of another maker that takes sound was not at hand
+- **It is no third pair of eyes from outside.** GPT-6.3 Astra was reader one as well. It hears now what it had read as a list, and does not know what it said then, but it is the same model with the same idea of a buzz. So the rows on which only reader two was certain are told apart. Gemini hears as well, see below
 - **Whether it was a sperm whale,** how many buzzes the table lacks, or whether the whale caught anything
 
 *Changed at 18:47 UTC, before the model had heard anything but the pilot, after our adviser had read the plan: which row stands for a sound, what the bound needs, tracks in the place of whales, and every sound cut to exactly 192,000 samples. The adviser is GPT-6.3 Astra as well.*
@@ -48,3 +48,13 @@ Whatever it says goes into the page of the table with its numbers, and what it h
 *Added at 18:48 UTC, while the model was hearing them and before anybody had looked at an answer: the tracks whose whale lies on another side, and that 7 rows which count overlap in time with a sound of the pilot.*
 
 *And at 18:52 UTC, 75 answers in and none looked at: "cannot tell" does not speak against the table, only "no buzz" does, and the reckoning above is no bound that is proven.*
+
+## A second ear of another maker
+
+Written at 19:07 UTC, before Gemini 4 Neon had heard anything but the pilot, and before anybody had looked at an answer of GPT-6.3 Astra to the count. @lemonleks had asked for Gemini at the beginning, and now it is at hand.
+
+It gets the same sounds, the same question and the same rule, and its answers are counted in the same way. It has not judged these rows before in any form, so it is the more independent ear. It is also the weaker one: in the 84 sounds of the pilot it hears a buzz at the place in 20 of 29 likely buzzes, 4 of 19 rows that both readers call none and 5 of 28 empty moments, and names the beginning in 13 of 29, 27 points more often than for the marks of the others ([output](pilot-neon.txt)). For Astra these are 25, 2, 4 and 23, and 56 points.
+
+**What we expect:** a buzz at the place in 55 to 70% of the likely buzzes. By the rule it will most likely stay open, because the beginning must be named at least 25 points more often with the whole range.
+
+**Also given, without a verdict:** of the likely buzzes, how many both ears hear at the place, how many one of them, how many none. And whether the two hear the same in empty moments, that is a buzz that overlaps, more often than for two empty moments by lot.

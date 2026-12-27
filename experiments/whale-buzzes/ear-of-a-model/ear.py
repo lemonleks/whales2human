@@ -1,13 +1,14 @@
-"""Lets GPT-6.3 Astra hear the sounds of moments.csv, each alone, and counts. The rule is in plan.md, public before the count
+"""Lets GPT-6.3 Astra (astra) or Gemini 4 Neon (neon) hear the sounds of moments.csv, each alone, and counts. The rule is in plan.md, public before the count
 
     python3 ear.py cut FOLDER            12 s for each moment, as ../by-ear/listen.py makes them. Fetches 801 recordings from NOAA's archive
-    python3 ear.py ask FOLDER WHICH      asks through omp (https://omp.sh), a new session for each sound, no tools, no examples. WHICH: pilot, all (the others) or again (200 of these a second time). Goes on where it stopped
+    python3 ear.py ask FOLDER WHO WHICH  asks through omp (https://omp.sh), a new session for each sound, no tools, no examples. WHICH: pilot, all (the others) or again (200 of these a second time). Goes on where it stopped
     python3 ear.py table FOLDER          heard.csv from what was said
-    python3 ear.py count [pilot]         what it heard
+    python3 ear.py count WHO [pilot]     what it heard
 
 Needs numpy and soundfile; count needs only numpy"""
 
 import csv
+import itertools
 import json
 import pathlib
 import re
@@ -20,7 +21,8 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 
 HERE = pathlib.Path(__file__).resolve().parent
-MODEL, EFFORT, AT_ONCE, AGAIN = "openai-codex/gpt-6.3-astra", "medium", 8, 200
+MODELS = {"astra": "openai-codex/gpt-6.3-astra", "neon": "antigravity-cli/gemini-4-neon"}
+EFFORT, AT_ONCE, AGAIN = "medium", {"astra": 5, "neon": 3}, 200
 SYSTEM = "You are a careful listener. You judge by what you hear in the sound that is given to you, and you answer in the form that is asked for."
 ASK = """You get a sound of 12 seconds from a recorder on the sea floor.
 A sperm whale hunts in the dark by sound. It clicks about once a second or somewhat faster. When it closes in on prey, the clicks run together into a buzz, like a creaking door: clicks so quick that they rattle, for about a second or longer. Several whales can click at the same time, each at its own pace: that is no buzz. A gap or a fade alone is no buzz. The hiss is the background, the sea and the recorder.
@@ -48,17 +50,18 @@ def good(a):
     return a.get("answer") in WORDS and isinstance(a.get("chance"), (int, float)) and isinstance(a.get("buzzes"), list) and all(len(b) == 2 and all(isinstance(v, (int, float)) for v in b) for b in a["buzzes"])
 
 
-def one(clip):
+def one(clip, model):
     import soundfile
 
     with tempfile.TemporaryDirectory() as d:
         x, fs = soundfile.read(clip)
         assert fs == 16000 and abs(len(x) - LONG) < 100, clip  # rounding, and one recording that ends 4 ms early
         soundfile.write(f"{d}/sound.wav", np.pad(x[:LONG], (0, max(0, LONG - len(x)))), fs, subtype="PCM_16")  # all equally long, and nothing in the name tells what it is
+        pathlib.Path(d, "alone.yml").write_text("retry:\n  modelFallback: false\n")  # else another model answers when this one is busy, and does not say so
         for wait in (5, 30, 120, 600, None):
-            r = subprocess.run(["omp", "-p", "--mode", "json", "--model", MODEL, "--thinking", EFFORT, "--no-tools", "--no-session", "--no-skills", "--no-rules", "--no-context-files", "--no-extensions", "--no-title", "--no-lsp", "--offline",
+            r = subprocess.run(["omp", "-p", "--config", "alone.yml", "--mode", "json", "--model", model, "--thinking", EFFORT, "--no-tools", "--no-session", "--no-skills", "--no-rules", "--no-context-files", "--no-extensions", "--no-title", "--no-lsp", "--offline",
                                 "--system-prompt", SYSTEM, "@sound.wav", ASK], capture_output=True, text=True, cwd=d, stdin=subprocess.DEVNULL)
-            a, tokens = said(r.stdout)
+            a, tokens = said(r.stdout, model)
             if good(a):
                 return a | {"tokens": tokens}
             if wait is None:
@@ -66,12 +69,11 @@ def one(clip):
             time.sleep(wait)
 
 
-def said(lines):
+def said(lines, model):
     """The answer, and how many tokens went in: they are always the same if the sound has reached the model"""
     for q in lines.splitlines():
         m = json.loads(q).get("message", {}) if q.startswith('{"type":"message_end"') else {}
-        if m.get("role") == "assistant":
-            assert f"{m['provider']}/{m['model']}" == MODEL, f"{m['model']} has answered"  # omp takes another model if it does not know the one asked for
+        if m.get("role") == "assistant" and f"{m['provider']}/{m['model']}" == model:
             words = re.search(r"\{.*\}", "".join(c.get("text", "") for c in m["content"]), re.S)
             try:
                 return json.loads(words[0]) if words else {}, m["usage"]["input"] + m["usage"]["cacheRead"]
@@ -80,18 +82,22 @@ def said(lines):
     return {}, 0
 
 
-def ask(folder, which):
-    log = folder / f"{which}.jsonl"
+def log_of(folder, who, which):
+    return folder / f"{who}-{which}.jsonl"
+
+
+def ask(folder, who, which):
+    log = log_of(folder, who, which)
     done = {json.loads(q)["moment"] for q in log.read_text().splitlines()} if log.exists() else set()
     rows = [r for r in table(HERE / "moments.csv") if (r["pilot"] == "yes") == (which == "pilot")]
     if which == "again":
         rows = rows[:AGAIN]  # moments.csv is in an order by lot
 
     def hear(r):
-        a = one(folder / f"{r['moment']}.flac")
+        a = one(folder / f"{r['moment']}.flac", MODELS[who])
         with open(log, "a") as f:
             f.write(json.dumps({"moment": r["moment"], "asked": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())} | a) + "\n")
-    with ThreadPoolExecutor(AT_ONCE) as pool:
+    with ThreadPoolExecutor(AT_ONCE[who]) as pool:
         list(pool.map(hear, [r for r in rows if r["moment"] not in done]))
 
 
@@ -104,11 +110,11 @@ def keep(folder):
         return 10 * np.log10(np.mean(x[8 * fs:] ** 2) / np.mean(x[:3 * fs] ** 2))
     with open(HERE / "heard.csv", "w", newline="") as f:
         o = csv.writer(f, lineterminator="\n")
-        o.writerow("which moment asked tokens end_to_start_db answer chance buzzes_s heard".split())
-        for which in ("pilot", "all", "again"):
-            log = folder / f"{which}.jsonl"
+        o.writerow("who which moment asked tokens end_to_start_db answer chance buzzes_s heard".split())
+        for who, which in itertools.product(MODELS, ("pilot", "all", "again")):
+            log = log_of(folder, who, which)
             for a in sorted(map(json.loads, log.read_text().splitlines() if log.exists() else []), key=lambda a: int(a["moment"])):
-                o.writerow([which, a["moment"], a["asked"], a["tokens"], f"{fades(a['moment']):.2f}", a["answer"], a["chance"], " ".join(f"{max(b, 0)}-{min(e, 12)}" for b, e in a["buzzes"] if b < e and b < 12 and e > 0), a.get("heard", "")])
+                o.writerow([who, which, a["moment"], a["asked"], a["tokens"], f"{fades(a['moment']):.2f}", a["answer"], a["chance"], " ".join(f"{max(b, 0)}-{min(e, 12)}" for b, e in a["buzzes"] if b < e and b < 12 and e > 0), a.get("heard", "")])
 
 
 def hit(r):
@@ -128,10 +134,10 @@ def share(values, dates, rng):
     return f"{np.mean(values):.0%} ({low:.0%} to {high:.0%}), {int(np.sum(values))} of {len(values)}", np.mean(values), low, high
 
 
-def count(pilot):
+def count(who, pilot):
     rng = np.random.default_rng(1)
     readers = {r["buzz"]: r for r in table(HERE.parent / "buzzes.csv")}
-    said_ = table(HERE / "heard.csv")
+    said_ = [r for r in table(HERE / "heard.csv") if r["who"] == who]
     heard = {r["moment"]: r for r in said_ if r["which"] == ("pilot" if pilot else "all")}
     rows = []
     for r in table(HERE / "moments.csv"):
@@ -213,10 +219,10 @@ if __name__ == "__main__":
     if what == "cut":
         cut(pathlib.Path(rest[0]))
     elif what == "ask":
-        ask(pathlib.Path(rest[0]), rest[1])
+        ask(pathlib.Path(rest[0]), *rest[1:])
     elif what == "table":
         keep(pathlib.Path(rest[0]))
     elif what == "count":
-        count("pilot" in rest)
+        count(rest[0], "pilot" in rest)
     else:
         sys.exit(__doc__)

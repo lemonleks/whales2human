@@ -1,0 +1,9 @@
+An even row of clicks: more even than 95% of 777 empty moments at the same seconds. By chance 5%, and in the middle more even than 50%
+both a buzz, 778: even 57% (48% to 66%), more even than 83% of the empty moments on average, from click to click [16. 24. 65.] ms (tenth, middle, ninth tenth of the even ones)
+between, 944: even 31% (25% to 38%), more even than 67% of the empty moments on average, from click to click [18. 41. 92.] ms (tenth, middle, ninth tenth of the even ones)
+both none, 380: even 7% (4% to 9%), more even than 51% of the empty moments on average, from click to click [15. 32. 68.] ms (tenth, middle, ninth tenth of the even ones)
+   both a buzz, 0 to 11 dB over the noise, 133: even 65% (53% to 77%)
+   both a buzz, 11 to 14 dB over the noise, 414: even 56% (46% to 66%)
+   both a buzz, 14 to 99 dB over the noise, 231: even 54% (46% to 63%)
+   both a buzz, away from Blake Escarpment, 174: even 91% (85% to 96%)
+777 pairs on the same track, the same seconds: the row is the more even one in 82% (79% to 86%)
