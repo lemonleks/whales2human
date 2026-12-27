@@ -8,6 +8,8 @@ import pathlib
 import shutil
 import sys
 
+from draw_2021 import STAY
+
 HERE = pathlib.Path(__file__).resolve().parent
 FROM = HERE.parent.parent
 NEEDS = ("whale-distances", "whale-minutes", "whales-per-area", "adeon", "gulf-far", "slow-listeners", "start-stop", "water")
@@ -32,4 +34,9 @@ if __name__ == "__main__":
         assert w.count(a) == 1
         w = w.replace(a, b)
     (d / "water.py").write_text(w)
+    draw = work / "whales-per-area/draw.py"  # heard.py asks there which recorders there are
+    a = '    "AEON4JOB-929": ("aeon4-job/aeon_aeon4-job_amar929", "20221213", "20231220"),\n'
+    text = draw.read_text()
+    assert text.count(a) == 1
+    draw.write_text(text.replace(a, a + "".join(f"    {r!r}: {v!r},\n" for r, v in STAY.items())))
     print("ready:", d)

@@ -1,6 +1,6 @@
 # Plan: were there again many sperm whales near Jordan Basin in the spring of 2021?
 
-@lemonleks with Claude Code (Opus 5.6). 27 December 2026, 00:10 UTC. Nothing of these recordings has been counted.
+@lemonleks with Claude Code (Opus 5.6). First version 27 December 2026, 00:02 UTC, changed at 00:20 UTC, see [the end](#changed-before-anything-was-counted). Nothing of these recordings has been counted.
 
 ## Why
 
@@ -16,7 +16,8 @@ After the [count](../README.md#seen-afterwards-spring) of 2022 and 2023 we saw t
 
 As in the [first plan](../plan.md): minutes of whales that click steadily, are followed for three minutes or more and are nearer than 5 km by their echoes, over all minutes recorded, over 78.5 km². Programs of [whale-distances](../../whale-distances/), unchanged, on a copy with these two recorders ([setup_2021.py](setup_2021.py)):
 
-- **Shape and lean of each recorder** come from loud clicks and from ships, before any whale is counted. If the ships do not tell the lean, it is taken as upright, and the count is made again with a lean of 6 degrees to each of four sides (no recorder in the Gulf leaned more than 6.5)
+- **Shape and lean of each recorder** come from loud clicks and from ships, before any whale is counted. The lean of the ships is used by the rule of [ships_lean.py](../../whale-minutes/ships_lean.py): five ships, an error of 4 degrees or less, and at least twice its error. Otherwise the recorder counts as upright, and the count is made again with a lean of 6 degrees to each of four sides (no recorder in the Gulf leaned more than 6.5)
+- **A shape is good enough** if eight recordings have loud clicks, if two halves of them agree within 3.5 cm on each arm, and if the loud clicks of one half miss the speed of sound by 3% or less with the shape of the other. The other eight recorders of the Gulf had 1.8 to 2.3% where we wrote it down. **If the first recorder fails this, the answer is "5 km could not be measured" and nothing else.** If only the second one fails, its months are left out, and the second rule is asked of the first recorder alone ([shape_2021.py](shape_2021.py))
 - **Depth of the water** 224 m at the first (the pressure gauge of the next two years, 0.6 km away, read 224) and 221 m at the second (the sea chart has it 3 m shallower than there). Echoes as if from 9 m below the floor, as at the two recorders of 2022 and 2023
 - **Water** from the buoy M01 in the same basin. For April and May 2021 it has none, so the mean of these months in 2022 to 2024
 - **Level floor.** At the other recorders each distance is put right for the shape of the floor along the bearing. That needs north. In 2022 and 2023 it changes the numbers of these months by 4% or less, so here it is left out
@@ -30,12 +31,23 @@ The map has 0.0054 whales per 100 km² from April to June within 5 km (its limit
 
 **Both: "Spring again."** If the upper limit of the ratio lies below 1 or that of April to June below 0.0054: **"Not again."** Otherwise: **"Cannot tell."**
 
+**If a line of distance or a recording is missing, [spring.py](spring.py) counts nothing.** A whale that got lost would pass for no whale.
+
 Limits as in the first count: weeks are drawn again within each recorder, 4,000 times, with a gamma distribution for what a lot can miss.
 
 **How often would it say so?** Weeks drawn from 2022 and 2023, 400 made-up years each: a spring like these two years together passes both in 80%, one like 2022 in 96%, one like 2023 in 42%. A spring like the rest of the year passes the first rule in 2% and the second in 3%.
 
+## What will be said
+
+- **Again:** "In 2021, too, more whales were followed from April to June than the map has, and more than in the other months." The map's upper limit, 0.0098, may still lie above ours
+- **Not again:** "What we saw in 2022 and 2023 did not come back in 2021", with the limit that says so. That would not mean that there were no whales
+- **Cannot tell:** "2021 decides nothing", with the limit that is crossed, and that a year like 2023 would have passed in 42% only
+
+In each case the first paragraph also says how the months compare **within the first recorder alone**. 177 of the 243 days of the other months come from the second one. If that one simply hears less, both rules can be met without any spring: with the same whales all year at the first and none at the second, the program says "spring again" (ratio 3.7), and within the first alone it is 1.0. If the difference is not there within the first recorder, we do not call it spring.
+
 ## Shown, without a vote
 
+- How many of the followed minutes have a distance and clear pulses, at each recorder
 - By the strictest count: only whales with clear pulses whose upper limit of distance is nearer than 5 km as well. In 2022 this gave 0.015 for April to June, in 2023 0.0033
 - Each month. Within the first recorder alone, because the second may hear better or worse. Circles of 3, 4, 6 and 8 km. How loud the sea was
 - Whales are followed, not counted: silent and missed ones are not in it. It is one circle of 78.5 km²
@@ -47,3 +59,14 @@ Limits as in the first count: weeks are drawn again within each recorder, 4,000 
 - On 26 December we began to listen to the days from 22 July to 24 August 2021, by mistake: we took files of `AMAR509` for a second recorder in the sea, but it lay in a laboratory. Of 246 recordings of `AMAR679` from 22 to 25 July we saw the noise and how many clicks they have (7 to 25 in the middle of a day), not whales
 
 Whatever comes out is published.
+
+## Changed before anything was counted
+
+At 00:20 UTC, while the clicks were being listened to, after an adviser (GPT-6.3 Astra) had attacked plan and program:
+
+- **A lost whale would have passed for none.** With the distances deleted, the program said "not again" and that nothing was missing. Now it counts nothing then
+- **0.0054 stood in the plan and 0.00534 in the program.** The number of the plan holds
+- **The rule for the shape was missing,** and what is said if it fails
+- **Another recorder can look like a season.** The comparison within the first one now stands in the first paragraph
+- **Pulses** are measured again with the final shape, together with the echoes ([second_2021.py](second_2021.py) says which recordings are heard once more)
+- `heard.py` did not know the two recorders ([setup_2021.py](setup_2021.py))

@@ -20,7 +20,7 @@ def sea(folder, days, metres=3000, pulses=True):
     w[[*key, "from", "to"]].to_csv(folder / "bearings.csv", index=False)
     w[key].assign(distance=metres, low=metres * 0.8, high=metres * 1.2).to_csv(folder / "distance.csv", index=False)
     w[key].assign(pulses=5.0)[: None if pulses else 0].to_csv(folder / "pulses.csv.gz", index=False)
-    s[c.KEY].assign(seconds=540, noise=-70.0, clicks=0, whales=0).to_csv(folder / "heard.csv.gz", index=False)
+    s[c.KEY].assign(seconds=540, noise=-70.0, clicks=0, whales=hit.astype(int)).to_csv(folder / "heard.csv.gz", index=False)
 
 
 class Spring(unittest.TestCase):
@@ -36,9 +36,19 @@ class Spring(unittest.TestCase):
     def test_a_rich_spring(self):
         self.assertEqual(self.said(lambda d: 2 * (d.month in SPRING and d.day % 3 == 0) + (d.day == 5))[0], "SPRING AGAIN")
 
+    def test_nothing_is_counted_if_something_is_missing(self):
+        for name in ("distance.csv", "heard.csv.gz"):
+            with tempfile.TemporaryDirectory() as t:
+                folder = pathlib.Path(t)
+                sea(folder, lambda d: int(d.day % 3 == 0))
+                spring.complete(folder, spring.whales(folder))
+                pd.read_csv(folder / name)[:-1].to_csv(folder / name, index=False)
+                with self.assertRaises(SystemExit):
+                    spring.complete(folder, spring.whales(folder))
+
     def test_many_whales_all_year_are_no_spring(self):
-        said, here, ratio, foretold = self.said(lambda d: int(d.day % 3 == 0) * (2 if d.month in SPRING else 1))
-        self.assertGreater(here[0], foretold)
+        said, here, ratio = self.said(lambda d: int(d.day % 3 == 0) * (2 if d.month in SPRING else 1))
+        self.assertGreater(here[0], spring.MAP)
         self.assertEqual(said, "CANNOT TELL")
         self.assertTrue(ratio[0] < 1 < ratio[1])
 
