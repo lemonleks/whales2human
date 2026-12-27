@@ -19,6 +19,7 @@ import far_depth  # noqa: E402
 import night  # noqa: E402
 
 DEEP, HIGH, KM = 600, 400, (0, 1.5, 2.5)
+FEW = 20  # buzzes: with fewer nothing is said
 
 
 def load(folder):
@@ -41,7 +42,7 @@ def only(d, k):
 
 
 def unread():
-    """The new minutes, without the recordings made while the other recorder, 89 m away, made one that had been read: the same whales may be in both. A minute to spare, the clocks differ by 51 s"""
+    """The new minutes, without the recordings made while the other recorder, some 280 m away, made one that had been read: the same whales may be in both. A minute to spare, the clocks differ by 51 s"""
     d = load(HERE)
     lasts = {(rec, r["recording"]): float(r["seconds"]) for rec in set(d["recorder"]) for r in night.table(night.TABLES / "recordings" / f"{rec}.csv.gz")}
 
@@ -104,12 +105,16 @@ def try_():
 
 
 def count():
+    said = (HERE / "look-rest-said.txt").read_text()
+    if "none counts as a buzz for both" in said or "The readers cannot tell" in said:
+        sys.exit("NO COUNT: the readers do not meet the conditions of the plan")
     old, new = load(FIRST), unread()
     both, fresh = join(old, new), only(new, ~np.isin(new["date"], old["date"]))
     print("1. DEPTH. Whales 600 m deep or deeper for one less than 400 m deep, same recorder and like distance")
     for text, d in (("first recordings", old), ("NEW", new), ("both", both)):
         q = depth(d)
-        print(f"   {text}: {q[0]:.1f} times ({q[1]:.1f} to {q[2]:.1f}), {q[3]:.0f} buzzes in {q[4]:.1f} h deep, {q[5]:.0f} in {q[6]:.1f} h high" + (f". VERDICT: {holds(q[1])}" if d is new else ""))
+        few = q[3] + q[5] < FEW
+        print(f"   {text}: " + ("" if few else f"{q[0]:.1f} times ({q[1]:.1f} to {q[2]:.1f}), ") + f"{q[3]:.0f} buzzes in {q[4]:.1f} h deep, {q[5]:.0f} in {q[6]:.1f} h high" + ((". VERDICT: " + ("too few buzzes, open" if few else holds(q[1]))) if d is new else ""))
     q = depth(fresh)
     print(f"   new, only dates from which nothing had been read: {q[0]:.1f} times ({q[1]:.1f} to {q[2]:.1f}), {q[3]:.0f} and {q[5]:.0f}")
     for text, q in (("distance alike to 250 m", depth(new, km=np.arange(0, 9, .25))), ("whales alone on their side", depth(only(new, new["alone"]))), ("all rows of the rule, whatever the readers say", depth(new, "all")),
@@ -118,7 +123,7 @@ def count():
     print("2. NIGHT. Buzzes in an hour by night for each one by day, like recorder, month and loudness")
     for text, d in (("first recordings", old), ("NEW", new), ("both", both)):
         q = dark(d)
-        print(f"   {text}: {q[0]:.2f} ({q[1]:.2f} to {q[2]:.2f}), {d['n'][d['night']].sum():.0f} in {d['h'][d['night']].sum():.0f} h by night, {d['n'][~d['night']].sum():.0f} in {d['h'][~d['night']].sum():.0f} h by day" + (f". VERDICT: {night.verdict(*q[1:])}" if d is new else ""))
+        print(f"   {text}: {q[0]:.2f} ({q[1]:.2f} to {q[2]:.2f}), {d['n'][d['night']].sum():.0f} in {d['h'][d['night']].sum():.0f} h by night, {d['n'][~d['night']].sum():.0f} in {d['h'][~d['night']].sum():.0f} h by day" + ((". VERDICT: " + ("too few buzzes, open" if d["n"].sum() < FEW else night.verdict(*q[1:]))) if d is new else ""))
     q = dark(fresh)
     print(f"   new, only dates from which nothing had been read: {q[0]:.2f} ({q[1]:.2f} to {q[2]:.2f})")
     print("3. NEAR AND DEEP, no vote")

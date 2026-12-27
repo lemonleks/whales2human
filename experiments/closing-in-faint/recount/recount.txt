@@ -1,0 +1,86 @@
+First, faint, excluded overlaps, retained faint: 263 1327 16 1311
+Overlaps: BLE2018-384_20191030T094618Z BLE2018-384_20191030T104618Z BLE2018-384_20191031T114618Z BLE2018-384_20191031T130618Z BLE2018-384_20191101T210618Z BLE2018-384_20191102T134618Z BLE2018-384_20191104T064618Z BLE2018-384_20191105T194618Z BLE2018-384_20191106T004618Z BLE2019-705_20191101T195956Z BLE2019-705_20191102T085956Z BLE2019-705_20191102T095956Z BLE2019-705_20191102T145956Z BLE2019-705_20191102T163958Z BLE2019-705_20191102T183956Z BLE2019-705_20191105T165958Z
+Set, dates, whales, clicking hours, deep track hours, deep minute hours: 0 48 1141 98.05 21.683333333333334 18.316666666666666
+Set, dates, whales, clicking hours, deep track hours, deep minute hours: 1 146 3175 268.5833333333333 10.0 7.033333333333333
+Set, (B/B rows per sound, has side, unique whales, exact minute): 0 Counter({(1, True, 1, True): 309, (1, True, 1, False): 35, (1, False, 0, False): 30, (2, True, 1, True): 7}) total 381
+Set, (B/B rows per sound, has side, unique whales, exact minute): 1 Counter({(1, True, 1, True): 169, (1, False, 0, False): 18, (1, True, 1, False): 17, (2, True, 1, True): 5, (2, True, 1, False): 1}) total 210
+Mantel-Haenszel; matched and all: deep vs high, night vs day. Third cuts: [array([15.8, 18.5])]
+track position                 7.0909 [2.5993,18.6517] 24/10.000h vs 49/117.550h matched 6/6; all 24/10.000h vs 49/117.550h
+minute position                6.1346 [2.2712,15.8832] 17/7.033h vs 36/82.683h matched 6/6; all 17/7.033h vs 36/82.683h
+minute else track              7.1394 [2.9476,17.2743] 26/10.217h vs 50/117.567h matched 6/6; all 26/10.217h vs 50/117.567h
+track if minute measured       5.9997 [1.9650,17.4936] 15/6.817h vs 35/82.667h matched 6/6; all 15/6.817h vs 35/82.667h
+track MLE                      4.0569 [2.0617,7.5289] 24/10.000h vs 49/117.550h matched 6/6; all 24/10.000h vs 49/117.550h
+minute MLE                     3.8438 [1.9151,7.1574] 17/7.033h vs 36/82.683h matched 6/6; all 17/7.033h vs 36/82.683h
+track recording dates          7.0909 [2.5436,18.6279] 24/10.000h vs 49/117.550h matched 6/6; all 24/10.000h vs 49/117.550h
+track eligible dates           7.0909 [2.5914,18.6125] 24/10.000h vs 49/117.550h matched 6/6; all 24/10.000h vs 49/117.550h
+track upper inclusive          7.0909 [2.5993,18.6517] 24/10.000h vs 49/117.550h matched 6/6; all 24/10.000h vs 49/117.550h
+night                          0.4747 [0.3017,0.8795] 60/151.883h vs 113/115.183h matched 66/75; all 61/152.767h vs 113/115.817h
+night MLE                      0.4871 [0.3339,0.8809] 60/151.883h vs 113/115.183h matched 66/75; all 61/152.767h vs 113/115.817h
+night recording dates          0.4745 [0.3041,0.8749] 60/151.883h vs 113/115.183h matched 66/75; all 61/152.767h vs 113/115.817h
+month across years             0.4701 [0.2987,0.8866] 60/151.883h vs 113/115.300h matched 60/68; all 61/152.767h vs 113/115.817h
+third per recorder             0.4756 [0.3055,0.8781] 60/151.583h vs 113/115.200h matched 65/75; all 61/152.767h vs 113/115.817h
+third per recorder-month       0.4846 [0.3159,0.8940] 60/151.883h vs 113/114.600h matched 67/80; all 61/152.767h vs 113/115.817h
+third boundary lower           0.4748 [0.3020,0.8803] 60/151.583h vs 113/115.217h matched 65/75; all 61/152.767h vs 113/115.817h
+track loudness                 0.4977 [0.3115,0.9034] 58/147.817h vs 113/115.067h matched 61/73; all 61/152.767h vs 113/115.817h
+sun at minute start            0.4750 [0.3022,0.8800] 60/152.033h vs 113/115.033h matched 66/75; all 61/152.917h vs 113/115.667h
+apparent sunrise               0.4899 [0.3180,0.9134] 60/150.817h vs 113/116.250h matched 66/75; all 61/151.700h vs 113/116.883h
+whale mid changed minute counts 17
+track whale mid                7.1160 [2.8112,18.7639] 23/10.000h vs 48/117.550h matched 6/6; all 23/10.000h vs 48/117.550h
+minute whale mid               6.4130 [2.3985,16.6793] 17/7.033h vs 34/82.683h matched 6/6; all 17/7.033h vs 34/82.683h
+night whale mid                0.4710 [0.3083,0.8705] 59/151.883h vs 111/115.183h matched 66/75; all 60/152.767h vs 111/115.817h
+whale nearest changed minute counts 18
+track whale nearest            8.9653 [3.7194,21.6354] 31/10.000h vs 55/117.550h matched 6/6; all 31/10.000h vs 55/117.550h
+minute whale nearest           6.8618 [2.7626,16.9466] 20/7.033h vs 40/82.683h matched 6/6; all 20/7.033h vs 40/82.683h
+night whale nearest            0.5092 [0.3368,0.9138] 69/151.883h vs 122/115.183h matched 66/75; all 70/152.767h vs 122/115.817h
+whale later changed minute counts 0
+whale precise changed minute counts 0
+fallback start changed minute counts 17
+track fallback start           5.3508 [2.2209,13.4034] 24/10.000h vs 55/117.550h matched 6/6; all 24/10.000h vs 55/117.550h
+minute fallback start          4.5873 [2.1062,10.1162] 18/7.033h vs 42/82.683h matched 6/6; all 18/7.033h vs 42/82.683h
+night fallback start           0.5198 [0.3276,0.9517] 69/151.883h vs 121/115.183h matched 66/75; all 70/152.767h vs 121/115.817h
+beam start changed minute counts 25
+track beam start               4.3738 [1.7849,10.5180] 24/10.000h vs 57/117.550h matched 6/6; all 24/10.000h vs 57/117.550h
+minute beam start              4.5487 [2.0922,10.1162] 18/7.033h vs 43/82.683h matched 6/6; all 18/7.033h vs 43/82.683h
+night beam start               0.5198 [0.3276,0.9517] 69/151.883h vs 121/115.183h matched 66/75; all 70/152.767h vs 121/115.817h
+Combined, minute loudness
+<15       10   62.217 h   0.161/h
+15-18     33  123.217 h   0.268/h
+18-21     60   81.250 h   0.738/h
+21-25    129   59.550 h   2.166/h
+25-30    158   30.617 h   5.161/h
+30+      100    9.783 h  10.221/h
+Combined, track loudness
+<15        5   40.933 h   0.122/h
+15-18     35  140.917 h   0.248/h
+18-21     72   92.283 h   0.780/h
+21-25    138   56.683 h   2.435/h
+25-30    150   28.367 h   5.288/h
+30+       90    7.450 h  12.081/h
+Plan wording and choices (other readings below or above):
+“That leaves 1,311 recordings and 269 hours, in which whales were followed 3,167 times on 146 dates, against 98 hours before.”
+Tracks identified by recording, bearing AND clicks, not rounded bearing alone. Count only the original whale, never an echo.
+Faint: unique rounded bearings, tracks, same-bearing minute collisions: 3167 3175 18
+first per rounded side-minute  7.0822 [2.5958,18.6165] 24/10.000h vs 49/117.383h matched 6/6; all 24/10.000h vs 49/117.383h
+first per rounded side-minute  0.4748 [0.3019,0.8791] 60/151.700h vs 113/115.067h matched 66/75; all 61/152.583h vs 113/115.700h
+“All 1,327 recordings of the same two recorders, November 2018 to October 2020, in which whales were followed and none came at 25 dB or more over the noise.”
+Use tracks.csv cohort: all whale medians <25. Literal exclusion of even a single clicking minute >=25 would also remove:
+214
+no minute at 25+               7.7390 [1.0253,19.5888] 6/5.083h vs 20/76.400h matched 6/6; all 6/5.083h vs 20/76.400h
+no minute at 25+               0.3042 [0.1086,0.7464] 19/114.183h vs 47/73.650h matched 66/76; all 20/115.067h vs 47/74.333h
+“How often are whales 600 m deep or deeper heard to buzz, for each time that whales less than 400 m deep are, at the same recorder and a like distance (up to 1.5 km, to 2.5 km, farther)?”
+Track position primary, minute position alternative; no missing positions in a comparison. Straight slant range, boundaries in upper class. MH vs common Poisson MLE.
+“A buzz counts if both readers say B ([plan](plan-look-rest.md)) and it comes from the side of that whale.”
+Primary uses whale, resolved to non-echo, exact onset in a clicking minute. Also compared using midpoint, nearest, beam fallback or beam alone, and reversing duplicate order.
+“So night and day are compared only among minutes of the same recorder, the same month and the same third of the loudness of the whale over the noise.”
+Use year-month, clicking-minute loudness pooled across new recordings, ties upward, thresholds fixed. Alternatives above. Full minute exposure vs clipping to track and file boundaries:
+clipped track                  7.0058 [2.5602,18.5084] 24/9.840h vs 49/115.322h matched 6/6; all 24/9.840h vs 49/115.322h
+clipped minute                 6.1313 [2.2819,15.8202] 17/7.009h vs 36/82.175h matched 6/6; all 17/7.009h vs 36/82.175h
+clipped night                  0.4757 [0.3036,0.8770] 60/148.384h vs 113/112.847h matched 66/75; all 61/149.241h vs 113/113.454h
+“98 hours of 1,141 whales on 47 dates, 54.5 by night, that is with the sun under the horizon, and 43.6 by day.”
+Sun centre below zero, at minute midpoint; alternatives at start, or apparent upper limb. Old night hours: 54.483
+“The range comes from 2,000 draws of whole dates.”
+UTC minute dates pooled over both recorders, sorted, replacement, percentile bounds; also recording-start dates, dates with depth data, and local solar dates.
+local solar dates              7.0909 [2.4534,17.9293] 24/10.000h vs 49/117.550h matched 6/6; all 24/10.000h vs 49/117.550h
+local solar dates              0.4769 [0.2727,0.7819] 60/151.950h vs 113/115.183h matched 66/75; all 61/152.767h vs 113/115.817h
+Summary of sampled dates, overlap with old: 146 46
+Night with thirds recalculated at each draw, 95%: [0.30377085 0.8731628 ]

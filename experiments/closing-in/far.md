@@ -2,11 +2,11 @@
 
 27 December 2026, @lemonleks with Claude Code (Claude Opus 5.6). Exploratory. [Plan](plan-far.md) public before the count, the part on depth looked at afterwards.
 
-**A sperm whale that closes in on prey makes a buzz. At Blake Escarpment, off the south-eastern USA, whales deeper than 600 m and within 1.5 km of the recorder are heard to buzz 15 times an hour (11 to 18), all others that we follow 3.4 times (2.6 to 4.2).** So a count of buzzes at one recorder tells first where the whales were, and only then how much they hunt.
+**A sperm whale that closes in on prey makes a buzz. At Blake Escarpment, off the south-eastern USA, whales deeper than 600 m and within 1.5 km of the recorder are heard to buzz 15 times an hour (11 to 18), all others that we follow 3.4 times (2.6 to 4.2).** So a count of buzzes at one recorder tells first where the whales were, and only then how much they hunt. [On 269 hours of other sound](../closing-in-faint/README.md) from there, with fainter whales, the depth counts again: 600 m or deeper 3.8 times as often as less than 400 m (1.9 to 7.0).
 
 ![Bars for three distances and three depths. Up to 1.5 km: 14.4 buzzes heard in an hour of following from whales deeper than 600 m, 5.0 from 400 to 600 m, 2.1 from less than 400 m. From 1.5 to 2.5 km: 8.2, 4.2 and 0.7. From 2.5 km on: 4.1, 3.9 and 1.2.](far.png)
 
-*48 hours of 629 whales on 98 recorder-days at 14 recorders, 44 of the hours at Blake Escarpment, where the recorder lies 868 m deep. 220 buzzes, each called one by two blind readers ([table](buzzes.md)). Lines: 95% from whole days.*
+*48 hours in which whales were followed 629 times, on 98 recorder-days at 14 recorders, 44 of the hours at Blake Escarpment, where the recorder lies 868 m deep. 220 buzzes, each called one by two blind readers ([table](buzzes.md)). Lines: 95% from whole days.*
 
 | Buzzes heard in an hour of following | Up to 1.5 km | 1.5 to 2.5 km | 2.5 km or more |
 | --- | ---: | ---: | ---: |
@@ -16,7 +16,7 @@
 
 Near and deep against all other minutes: 4.5 times as many (3.4 to 5.9) ([program](far_depth.py), [output](far-depth.txt)).
 
-**It compares whales. It does not say what happens if one comes closer.** Within the same recording it is 3.1 times (1.8 to 6.2). Only 44 of the 629 are on both sides of these limits within their ten minutes, and there it makes no difference: 1.0 times (0.5 to 2.0). They cross the limits by little, so this cannot decide.
+**It compares whales. It does not say what happens if one comes closer.** Within the same recording it is 3.1 times (1.8 to 6.2). Only in 44 of the 629 cases is a whale on both sides of these limits within its ten minutes, and there it makes no difference: 1.0 times (0.5 to 2.0). They cross the limits by little, so this cannot decide.
 
 **Which recordings.** All of these recorders in which the usual clicks of a whale come at 25 dB or more over the noise at some time, and in them every whale with a known distance that has no other within 8 degrees. The echo of a whale off the surface, or a second track of it, is no other whale ([list](tracks.csv)). The rule that finds the buzzes was made on some of them, at the same place ([T-3287](../../theories/current/buzz-ends-in-sound.md)). Without all that were searched there it is 11 near and deep (3 to 25, only 8 buzzes) and 2.6 elsewhere (1.6 to 3.9). So it should be tried at another place.
 

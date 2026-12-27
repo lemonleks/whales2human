@@ -1,8 +1,8 @@
-# 587 buzzes of diving whales, from Florida to the Gulf of Maine, each with its second and its sound
+# 576 buzzes of diving whales, from Florida to the Gulf of Maine, each with its second and its sound
 
 27 December 2026, @lemonleks with Claude Code (Claude Opus 5.6). [Plan](plan-look-rest.md) public before the reading. No specialist has listened yet.
 
-**When a sperm whale closes in on prey, its clicks run together into a buzz. This table has every such place that our rule finds in 735 public recordings of 24 recorders on the sea floor, 2018 to 2024: [buzzes.csv](buzzes.csv), 1,337 rows. Two AI models looked at each of them blind. In 587 both see a buzz, and in 293 of these the usual clicks of the sperm whale from whose side it comes stop as well.** Those are called `firm`.
+**When a sperm whale closes in on prey, its clicks run together into a buzz. This table has every such place that our rule finds in 735 public recordings of 24 recorders on the sea floor, 2018 to 2024: [buzzes.csv](buzzes.csv), 1,337 rows. Two AI models looked at each of them blind. In 587 rows both see a buzz. That is 576 different sounds, because some were heard in the beams of two whales. In 293 of these rows the usual clicks of the sperm whale from whose side it comes stop as well.** Those are called `firm`.
 
 | | Recordings with whales | Hours of whales followed, each whale once | Rows | A buzz for both | Firm | Days |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -30,10 +30,12 @@ python3 hunt.py BLE2018-384_20190208T062618Z_227.34_-52.1
 
 It fetches the recording (this one 14 MB), adds up its four hydrophones as the sound of that whale reaches them, and writes a picture and a sound file from 20 s before the buzz to 15 s after it. In this recording two whales 1.6 km apart hunt in turn. The names of the other two buzzes begin with the same recording, at 87 and 140 s.
 
+**237 more** from 1,327 recordings of Blake Escarpment with fainter whales are in [a table of their own](../closing-in-faint/README.md).
+
 ## What it is good for
 
-- **To train or test a program that finds buzzes.** The 750 other rows are the hard cases: dense clicks in which one of the readers or both do not see a buzz for certain
-- **To know when to listen.** Day, hour and second are there, so depth of the sea, moon, currents or ships can be put beside them. A first use: [by night as by day](night.md)
+- **To compare what another reader or program says of the same places.** The 750 other rows are no proven silence: in 121 of them both readers say no, in the rest one or both say perhaps. If you train or test a program, keep all rows of one sound (`same_sound`) and of one date together. 19 sounds have a row with a buzz for both and one without
+- **To know when to listen.** Day, hour and second are there, so depth of the sea, moon, currents or ships can be put beside them. A first use: [by night and by day](night.md)
 - **To hear how a buzz sounds at a recorder far from the whale.** Tags have it from the whale's own back
 
 ## What it is not good for

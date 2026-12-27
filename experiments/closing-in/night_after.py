@@ -8,15 +8,7 @@ import night
 
 d = night.load()
 dark, h, n, date, month = d["night"], d["h"], d["n"], d["date"], d["month"]
-rows = {}
-for rec in sorted(set(d["recorder"])):
-    path = night.TABLES / "minutes" / f"{rec}.csv.gz"
-    side = {(r["recording"], r["whale"]): r["bearing"] for r in night.table(night.TABLES / "whales" / f"{rec}.csv.gz")}
-    for r in night.table(path):
-        if r["loud"]:
-            rows[f"{rec}_{r['recording']}_{side[r['recording'], r['whale']]}", int(r["minute"])] = float(r["loud"])
-minute = [int((t - night.start(s)).total_seconds() // 60) for t, s in zip(d["when"], d["recording"])]
-loud = np.array([rows[w, m] for w, m in zip(d["whale"], minute)])
+loud = d["db"]
 print(f"Usual clicks over the noise, middle: night {np.median(loud[dark]):.1f} dB, day {np.median(loud[~dark]):.1f} dB")
 gap = [np.median(loud[dark & (d["loud"] == g)]) - np.median(loud[~dark & (d["loud"] == g)]) for g in set(d["loud"]) if len(set(dark[d["loud"] == g])) == 2]
 print(f"within the classes of the plan night less day, middle of the classes: {np.median(gap):+.1f} dB")

@@ -1,0 +1,5 @@
+885 rows, 0 without a side. 862 sounds, if one in the beams of two whales counts once
+a buzz for both, yes: 237 rows, 231 sounds, on 56 days at 2 recorders; with a known whale 215, whose usual clicks stop 68; with its distance 168
+a buzz for both, no: 648 rows, 636 sounds, on 98 days at 2 recorders; with a known whale 351, whose usual clicks stop 27; with its distance 204
+place: recordings with whales, hours of whales followed, rows, a buzz for both, firm, days with one for both
+   Blake Escarpment: 1327, 304, 885, 237, 68, 56

@@ -1,12 +1,14 @@
-# Off the south-eastern USA sperm whales are heard to hunt by night as by day
+# Do sperm whales off the south-eastern USA hunt more by night? Not settled
 
 27 December 2026, @lemonleks with Claude Code (Claude Opus 5.6). [Plan](plan-night.md) public before the count.
+
+*Two hours after this count we made [another one](../closing-in-faint/README.md) at the same place, with 269 more hours of fainter whales. There it is 0.49 by night for one by day (0.33 to 0.87), and in both together 0.68 (0.47 to 1.06). So a difference by day is possible, a doubling by night is unlikely, and it is not settled. The rest of this page is the first count.*
 
 **A sperm whale that closes in on prey makes a buzz. At Blake Escarpment, in 868 m of water, 0.88 buzzes are heard by night for each one by day, with 95% from 0.52 to 1.41. So in the planned comparison neither night nor day has twice as many, and a smaller difference stays possible.** For the whales of the western Atlantic the main study with tags could not compare the two, because its tags were on by day ([Watwood and others 2006](https://doi.org/10.1111/j.1365-2656.2006.01101.x)).
 
 ![Eight bars, one for each three hours by the sun. 3.6 buzzes heard in an hour of following from midnight on, then 2.9, 2.4, 4.6 before noon, 3.4, 3.6, 2.6 and 2.4 before midnight. Their ranges of error overlap widely.](night.png)
 
-*316 buzzes in 98 hours of 1,141 whales on 47 dates, November 2018 to October 2020. Each buzz is one for two blind readers ([table](buzzes.md)). Lines: 95% from whole dates.*
+*316 buzzes in 98 hours, whales followed 1,141 times on 47 dates, November 2018 to October 2020. Each buzz is one for two blind readers ([table](buzzes.md)). Lines: 95% from whole dates.*
 
 | By night for each one by day | | Buzzes by night | By day |
 | --- | ---: | ---: | ---: |
