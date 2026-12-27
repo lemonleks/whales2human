@@ -40,3 +40,16 @@ The second column asks what part of them is real, if the test finds a real row w
 - **That it is a buzz.** It says that quick clicks come from where the whale is that was followed by its usual clicks. A coda would pass as well, and another animal at the same place
 - **That a row without its own echo is false.** The echo of a faint click drowns. A buzz is aimed at the prey, and what goes up to the surface is weaker
 - **Anything on rows whose whale has no clear echo**
+
+## Changed at 21:22 UTC, while the count runs and before anybody has seen a number of it
+
+**The first line of the table above does not hold any more.** Our adviser (GPT-6.3 Astra) made up sounds with the four hydrophones: a dense row of *another* source with an echo of its own, and only eight faint usual clicks of the followed whale among them, some 650 ms apart. The row then "has its own echo" in 16 of 24 tries, and in all 24 if each usual click has three pulses. With the other source alone it is 1 of 24. So a few faint usual clicks are enough, because among dense clicks they are not the loudest and count in full. Our moments of usual clicks do not show this, since there the usual clicks are loud and are left out.
+
+So whatever comes out, we do not say that most of these rows are quick clicks of the whale that was followed, and we name no share. What the count can say:
+
+| U − C, 95% range | Reading |
+| --- | --- |
+| above 0 | Clicks with the echo of the followed whale are in these rows more often than in moments of its usual clicks. **Whether they are the quick ones stays open** |
+| else | Not shown, as above |
+
+Which of the two it is needs another test, with a control as dense as the rows. It gets a plan of its own before it is counted.
