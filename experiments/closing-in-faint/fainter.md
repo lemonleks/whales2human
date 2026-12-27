@@ -1,12 +1,12 @@
-# Every 3 decibels cost half: how many hunts of sperm whales a recorder misses
+# A sea 3 decibels louder, and nearly half of the hunts of sperm whales go unheard
 
 27 December 2026, @lemonleks with Claude Code (Claude Opus 5.6). [Plan](plan-fainter.md) public before anybody saw a row. No specialist has listened yet.
 
-**A sperm whale that closes in on prey makes a buzz, a row of quick weak clicks. If the whale is 3 dB fainter against the noise, we count 55% of its buzzes (47 to 64%). At 6 dB less it is 31%, at 9 dB 11%, at 12 dB 7%.** Three decibels more is a sea that is twice as loud. So a count of hunts at a fixed recorder can fall by half while the whales hunt on as before.
+**A sperm whale that closes in on prey makes a buzz, a row of quick weak clicks. If the whale is 3 dB fainter against the noise, we count 55% of its buzzes (47 to 64%). At 6 dB less it is 31%, at 9 dB 11%, at 12 dB 7%. The weak ones go first.** Three decibels more is twice the energy of the noise. So a count of hunts at a fixed recorder can fall by nearly half while the whales hunt on as before.
 
 ![Left: buzzes counted, 100 as it was, 55 with the whale 3 dB fainter, 31 at 6, 11 at 9 and 7 at 12 dB. Right: buzzes heard in an hour of following climb with the loudness of the whale from 0.2 to 4.2, for real whales and for louder ones made as faint nearly alike.](fainter.png)
 
-*Left: 316 buzzes in 263 recordings of Blake Escarpment, off the south-eastern USA, and what is left of the count in copies of the same recordings. Right: the question of the plan, 311 buzzes of real whales and 93 of the copies with 6 and 12 dB less. Lines: 95% from whole dates.*
+*Left: 316 buzzes in 257 recordings of Blake Escarpment, off the south-eastern USA, and what is left of the count in copies of the same recordings. Right: the question of the plan, 311 buzzes of real whales and 93 of the copies with 6 and 12 dB less. Lines: 95% from whole dates.*
 
 ## The question that we had planned
 
@@ -24,11 +24,25 @@ Whales that are faint for us are seldom heard to buzz. Is that because they hunt
 
 *The planned number is one for all loudnesses together. In the lowest class, under 15 dB, there are 5 buzzes of the copies on three dates, too few to say anything ([output](fainter/count.txt), where 403 means no upper limit).*
 
+## What is lost at each step
+
+| Whale made fainter by | 3 dB | 6 dB | 9 dB | 12 dB |
+| --- | ---: | ---: | ---: | ---: |
+| **Buzzes counted, of the original** | **55%** (47 to 64) | **31%** (23 to 40) | **11%** (7 to 16) | **7%** (3 to 11) |
+| Buzzes in an hour of following | 64% (54 to 74) | 45% (32 to 57) | 22% (13 to 32) | 19% (9 to 31) |
+| *Single buzzes found again, by how far they stood over the noise in the original* | | | | |
+| 16 dB or more, 53 of them | 91% | 72% | 40% | 21% |
+| 13 to 16 dB, 91 | 59% | 34% | 13% | 5% |
+| 11 to 13 dB, 125 | 39% | 12% | 3% | 2% |
+| under 11 dB, 47 | 4% | 4% | 0% | 0% |
+
+*In the second line less is lost, because a whale that is too faint is no longer followed, and its hours are gone too. Looked at after the count ([program](fainter_after.py), [output](fainter/after.txt), [table](fainter/left.csv)).*
+
 ## If you count buzzes, creaks or feeding at a recorder
 
-- **Compare only what is equally loud.** Two months, two places or the time before and after a building site differ in noise. If one of them is 3 dB louder, half of the hunts are missing there for no other reason
-- **Or put the count right.** For our programs and readers the count halves with each 3.1 dB ([output](fainter/after.txt), [table](fainter/left.csv)). At Blake Escarpment it is 2 to 4 dB louder by night. That alone would take a third to six in ten of the hunts away
-- **Make your own curve, it takes an hour of computing.** Yours will differ, as it hangs on the number of hydrophones, on the program and on who looks. Take recordings in which you have found buzzes, turn them down, add sound without whales until the background is as loud as before, and run your program over them as if they were new. [fainter.py](fainter.py) does it for ours
+- **Compare only what is equally loud.** Two months, two places or the time before and after a building site differ in noise. If one of them is 3 dB louder, a third to a half of the hunts can be missing there for no other reason. At Blake Escarpment the nights are 2 to 4 dB louder than the days
+- **Do not take our numbers as a factor for yours.** What is lost hangs on how strong the buzzes arrive. A recorder close to its whales loses less, one hydrophone alone probably more
+- **Make your own curve, it takes an hour of computing.** Take recordings in which you have found buzzes, turn them down, add sound without whales until the background is as loud as before, and run your program over them as if they were new. [fainter.py](fainter.py) does it for ours
 - **Say how loud the whales were.** 27% of our hours hold 79% of the buzzes ([how loud a whale must be](README.md#how-loud-must-a-whale-be-so-that-its-buzzes-are-heard))
 
 ## How it was made sure
@@ -38,14 +52,14 @@ Whales that are faint for us are seldom heard to buzz. Is that because they hunt
 - **The background of the copies** is within 0.3 dB of the original in the middle, 1 dB at most
 - **The readers** judged 1,000 pictures. Of 30 buzzes read before both saw 29 again, of 30 that neither had seen 1, of 80 empty moments none
 - **The added sound brings no buzzes of its own:** 1 of the 392 lies within 3 s of quick clicks in it
-- **Single buzzes followed:** of the 316 both readers find 48% again at 3 dB less, 27% at 6, 12% at 9 and 6% at 12. In return some others appear, so the sums above are a little higher
+- **Single buzzes followed:** of the 316 both readers find 48% again at 3 dB less, 27% at 6, 12% at 9 and 6% at 12. Others appear in return, that is why the count of all is not the same
 - **A first run was broken** and thrown away before anybody had looked: each copy had been made of the copy before it. This and three more mendings stand in the [plan](plan-fainter.md) with their times
 
 ## What it does not say
 
 - **How many hunts there are.** It says how many of those that we hear from a loud whale are still heard if it is fainter. What we miss at a loud one stays unknown
 - **What happens when a whale turns away.** A copy is fainter in all it does. A whale that points elsewhere may lose more of its buzz than of its usual clicks
-- **Other places, other programs, one hydrophone.** 263 recordings of two recorders on 47 dates, four hydrophones aimed at each whale
+- **Other places, other programs, one hydrophone.** 257 recordings of two recorders on 47 dates, four hydrophones aimed at each whale
 
 ## What was known
 

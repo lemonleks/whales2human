@@ -44,8 +44,10 @@ for db in F.LEVELS:
     k = copy["level"] == db
     q, hours = share(by_day(copy, k, copy["n"]), base), share(by_day(copy, k, copy["h"]), by_day(first, every, first["h"]))
     firm = share(by_day(copy, k, copy["all"]), by_day(first, every, first["all"]))
-    rows.append(dict(db_taken=db, buzzes=f"{copy['n'][k].sum():.0f}", share=f"{q[0]:.3f}", low=f"{q[1]:.3f}", high=f"{q[2]:.3f}", share_of_hours_followed=f"{hours[0]:.3f}", share_of_rows_of_the_rule=f"{firm[0]:.3f}"))
-    print(f"   {db} dB less: {copy['n'][k].sum():.0f} buzzes, {q[0]:.0%} ({q[1]:.0%} to {q[2]:.0%}). Hours of following {hours[0]:.0%}. All rows of the rule {firm[0]:.0%} ({firm[1]:.0%} to {firm[2]:.0%})")
+    top, low = (by_day(copy, k, copy["n"]) @ take) / (by_day(copy, k, copy["h"]) @ take), (base @ take) / (by_day(first, every, first["h"]) @ take)
+    an_hour = (top / low)[0], *np.percentile((top / low)[1:], (2.5, 97.5))
+    rows.append(dict(db_taken=db, buzzes=f"{copy['n'][k].sum():.0f}", share=f"{q[0]:.3f}", low=f"{q[1]:.3f}", high=f"{q[2]:.3f}", share_in_an_hour_of_following=f"{an_hour[0]:.3f}", an_hour_low=f"{an_hour[1]:.3f}", an_hour_high=f"{an_hour[2]:.3f}", share_of_hours_followed=f"{hours[0]:.3f}", share_of_rows_of_the_rule=f"{firm[0]:.3f}"))
+    print(f"   {db} dB less: {copy['n'][k].sum():.0f} buzzes, {q[0]:.0%} ({q[1]:.0%} to {q[2]:.0%}). In an hour of following {an_hour[0]:.0%} ({an_hour[1]:.0%} to {an_hour[2]:.0%}). Hours of following {hours[0]:.0%}. All rows of the rule {firm[0]:.0%} ({firm[1]:.0%} to {firm[2]:.0%})")
     print("      by the depth of the whale: " + ", ".join(f"{name} {copy['n'][kinds(copy, k)[name]].sum():.0f} of {first['n'][v].sum():.0f}" for name, v in kinds(first, every).items()))
 with open(F.COPIES / "left.csv", "w", newline="") as f:
     o = csv.DictWriter(f, list(rows[0]), lineterminator="\n")
@@ -56,6 +58,10 @@ x = np.array(F.LEVELS, float)
 slope = (x @ np.log(v[:, 0])) / (x @ x)
 print(f"One rate for all four: {np.exp(3 * slope):.0%} are left for each 3 dB, half for each {np.log(.5) / slope:.1f} dB")
 
+print("Of the single buzzes both readers find again, by the level of the buzz itself in the original, dB over the noise (as in ../closing-in/single.md)")
+out, _ = F.found_again(copy)
+for name, a, b in (("under 11", 0, 11), ("11 to 13", 11, 13), ("13 to 16", 13, 16), ("16 or more", 16, 99)):
+    print(f"   {name}: " + ", ".join(f"{db} dB less {out['both'][m].sum()} of {m.sum()}, {out['both'][m].mean():.0%}" for db in F.LEVELS for m in [(out["db"] == db) & (out["strong"] >= a) & (out["strong"] < b)]))
 d, _ = F.together()
 _, at, w = night.draws(d["date"], 5, 2000)
 fig, (a, b) = plt.subplots(1, 2, figsize=(11.5, 4.4), gridspec_kw={"width_ratios": [1, 1.35]}, layout="constrained")

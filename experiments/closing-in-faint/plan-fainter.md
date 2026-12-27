@@ -45,4 +45,6 @@ The range comes from 2,000 draws of whole dates, for the real recordings and the
 
 **The readers meet all conditions** ([output](fainter/look-rest-said.txt)): of 30 buzzes read before 29 are one again, of 30 that were none for both 1 is one now, of the 80 empty moments none. 392 of the 800 rows are a buzz for both ([table](fainter/buzzes.csv)). The question is asked after this commit.
 
+*After the count, 16:25 UTC: in the lines "whale then" of the [output](fainter/count.txt) 7 of 1,264 cases have the loudness of the wrong one of two tracks. They are on no page. Four of the added recordings are from the same day as the original, the others from other days.*
+
 *The idea to run the whole chain on real loud recordings made fainter, with the readers at the end, is also that of our adviser (GPT-6.3 Astra).*
