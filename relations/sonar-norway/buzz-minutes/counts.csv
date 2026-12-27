@@ -1,0 +1,13 @@
+Tag,State of behaviour in the paper's table,State in the table at OSF,Minutes without a buzz in the paper's table and with one at OSF,of these in the exposure model,of these in its baseline,of all these minutes in a sonar exposure
+sw19_244a,Ascent,Ascent,5,5,5,0
+sw19_244a,Ascent,LRS,15,15,15,0
+sw19_244a,Descent,Descent,36,36,36,0
+sw19_244a,Descent,LRS,8,8,8,0
+sw19_244a,LRS,LRS,10,10,6,4
+sw19_244a,NF Active,Descent,1,0,0,0
+sw19_244a,NF Active,LRS,65,0,0,0
+sw19_255b,Ascent,Ascent,13,13,11,1
+sw19_255b,Ascent,LRS,18,18,17,1
+sw19_255b,Descent,Descent,36,36,31,5
+sw19_255b,Descent,LRS,3,3,2,1
+sw19_255b,NF Active,LRS,47,0,0,24
