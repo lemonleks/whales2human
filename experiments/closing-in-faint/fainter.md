@@ -12,14 +12,16 @@
 
 Whales that are faint for us are seldom heard to buzz. Is that because they hunt less, or because we miss it? We took recordings with loud whales, turned them down by 3, 6, 9 and 12 dB, and added sound of the sea from another recording of the same recorder until the background was as loud as before. Then everything ran anew, from finding the whales to two blind readers.
 
-**Real faint whales are heard to buzz 0.96 times as often as louder ones made as faint (0.71 to 1.50).** By the rule of the plan "hearing is enough": nothing speaks for faint whales that hunt less.
+**Real faint whales are heard to buzz 0.96 times as often as louder ones made as faint (0.71 to 1.50).** The rule of the plan calls that "hearing is enough". It speaks against a twofold difference and leaves a smaller one open. It says nothing on what the whales do.
 
 | Buzzes heard in an hour of following | Real whales for one from the copies |
 | --- | ---: |
 | **Planned: like recorder and loudness, under 27 dB** | **0.96** (0.71 to 1.50) |
 | Other recordings as the real ones, and copies only of whales that were loud themselves | 0.77 (0.53 to 1.42) |
-| The same, only real ones of dates from which nothing was copied, 40 buzzes | 1.25 (0.50 to 2.92) |
-| Like depth of the whale as well | 1.32 (1.02 to 2.01) |
+| The same, only real ones of dates without a counted minute of the originals, 40 buzzes | 1.25 (0.50 to 2.92) |
+| The same, and without the first and last date of every recording that was copied, 34 buzzes | 1.15 (0.35 to 2.82) |
+| Like depth of the whale as well, unknown depth as a class of its own | 1.32 (1.02 to 2.01) |
+| Like depth, only minutes in which it is known | 1.44 (1.06 to 2.44) |
 | Without copies to which a recording with quick clicks of its own was added | 0.91 (0.66 to 1.46) |
 | All rows of our rule, whatever the readers say | 1.29 (1.03 to 1.77) |
 
@@ -45,7 +47,7 @@ Jordan Basin in the Gulf of Maine is 224 m deep, and large males hunt there. We 
 
 | 3 dB less | Blake Escarpment | Jordan Basin |
 | --- | ---: | ---: |
-| **Buzzes counted, of the original** | **55%** | **47%**, 50 of 106 |
+| **Buzzes counted, every sound once** | **55%** (48 to 63), 210 for 381 | **47%** (32 to 62), 50 for 106 |
 | Single buzzes found again | 48% | 34% (24 to 41), 33 of 97 |
 
 **From what was lost at Blake we had foretold 38 to 57 of the 97, by the level of each buzz and its number of clicks. It was 33.** The level alone would have told it, 35. The buzzes there are longer, and we had thought that this helps. Whether it does at all stays open. How far a buzz stands over the noise counts more, and here most are weak: half of them 11 dB or less.
@@ -68,7 +70,7 @@ python3 fade.py found quiet copies 2500 7600 3 6 9 12    # copies/3dB, copies/6d
 
 - **Another model counted it again** from the words of the plan and the tables alone: 0.96 (0.72 to 1.42), with other recordings as the real ones 0.77 (0.53 to 1.32), and the same number of buzzes found again at every step ([program](recount/fainter.py), [output](recount/fainter.txt))
 - **With nothing taken the whole chain gives the first tables again,** for 12 recordings, minute by minute and row by row
-- **The background of the copies** is within 0.3 dB of the original in the middle, 1 dB at most. Against the noise in the seconds around it a buzz lost 3.2 dB in the middle where we took 3, nine in ten 2.3 to 4.3 ([output](fainter/local.txt))
+- **The background of the copies** is within 0.3 dB of the original in the middle, 1 dB at most. Reckoned from the two recordings that went into a copy, a buzz lost 3.2 dB against the noise in the seconds around it in the middle where we took 3, nine in ten 2.3 to 4.3, at Jordan Basin 2.1 to 4.7 ([output](fainter/local.txt))
 - **The readers** judged 1,000 pictures. Of 30 buzzes read before both saw 29 again, of 30 of which neither had been certain 1, of 80 empty moments none. 19 of these 30 buzzes were originals of copies in the same lot, which a reader could have noticed. In [the next step](plan-jordan.md) there are none
 - **Quick clicks in the added sound do not make the result.** 6 of the 25 recordings of the sea have some. Of the 392 buzzes 1 lies within 3 s of them, and without these copies it is 0.91
 - **Single buzzes followed:** of the 316 both readers find 48% again at 3 dB less, 27% at 6, 12% at 9 and 6% at 12. Others appear in return, that is why the count of all is not the same
@@ -97,3 +99,5 @@ python3 fade.py found quiet copies 2500 7600 3 6 9 12    # copies/3dB, copies/6d
 For the calls of humpback whales [Helble and others 2013](https://doi.org/10.1121/1.4816581) did both, sound put into recordings and a model of its way: "just a few decibels can easily change the probability of detection by a factor of 2". At recorders for harbour porpoises [Todd and others 2025](https://doi.org/10.1371/journal.pone.0320925) played clicks and buzzes: with one of three kinds of recorders the buzzes were heard clearly less far than the clicks.
 
 Programs for our own chain: [fainter.py](fainter.py), [fainter_whose.py](fainter_whose.py), [fainter_count.py](fainter_count.py), [fainter_after.py](fainter_after.py). Tables in [fainter](fainter/). Sound: University of New Hampshire and JASCO, [ADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), kept by NOAA. Our adviser (GPT-6.3 Astra) had the same idea for the trial, and found three mistakes in the count program before it was used.
+
+*Corrected on 27 December, 18:45 UTC, found by our adviser (GPT-6.3 Astra): this page had taken a difference that is not seen for a sign of what whales do, had compared the two places by unlike counts (174 for 316 in counted minutes, 50 for 106 of all), and had called dates untouched on which a copied recording begins. The numbers of the plan are the same.*
