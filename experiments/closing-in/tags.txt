@@ -1,0 +1,21 @@
+0% of the clicks lost
+   Azores: 5 tags, 441 buzzes, run into 65% (18% to 86%), eight clicks earlier 8%
+   Dominica: 4 tags, 454 buzzes, run into 30% (20% to 36%), eight clicks earlier 4%
+   Dominica, 13.7 m: 1 tags, 28 buzzes, run into 86% (86% to 86%), eight clicks earlier 30%
+   Kaikoura: 1 tags, 44 buzzes, run into 68% (68% to 68%), eight clicks earlier 7%
+   Mediterranean: 6 tags, 221 buzzes, run into 78% (61% to 90%), eight clicks earlier 35%
+   Norway: 34 tags, 4563 buzzes, run into 83% (40% to 100%), eight clicks earlier 19%
+10% of the clicks lost
+   Azores: 5 tags, 373 buzzes, run into 58% (17% to 83%), eight clicks earlier 10%
+   Dominica: 4 tags, 417 buzzes, run into 32% (21% to 43%), eight clicks earlier 2%
+   Dominica, 13.7 m: 1 tags, 24 buzzes, run into 75% (75% to 75%), eight clicks earlier 32%
+   Kaikoura: 1 tags, 41 buzzes, run into 66% (66% to 66%), eight clicks earlier 9%
+   Mediterranean: 6 tags, 206 buzzes, run into 74% (60% to 89%), eight clicks earlier 39%
+   Norway: 34 tags, 4090 buzzes, run into 76% (30% to 93%), eight clicks earlier 16%
+25% of the clicks lost
+   Azores: 5 tags, 203 buzzes, run into 46% (17% to 80%), eight clicks earlier 3%
+   Dominica: 4 tags, 286 buzzes, run into 31% (21% to 37%), eight clicks earlier 1%
+   Dominica, 13.7 m: 1 tags, 14 buzzes, run into 57% (57% to 57%), eight clicks earlier 17%
+   Kaikoura: 1 tags, 26 buzzes, run into 73% (73% to 73%), eight clicks earlier 7%
+   Mediterranean: 5 tags, 101 buzzes, run into 66% (54% to 86%), eight clicks earlier 27%
+   Norway: 31 tags, 2384 buzzes, run into 65% (38% to 81%), eight clicks earlier 15%
