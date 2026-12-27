@@ -109,8 +109,11 @@ def ratio(d, k, of="n", more=None):
     group = np.char.add(np.char.add(d["recorder"], " "), d["class"].astype(str))
     if more is not None:
         group = np.char.add(np.char.add(group, " "), more)
-    k = k & (d["class"] < len(CUTS))
     real, n, h = d["real"], d[of], d["h"]
+    k = k & (d["class"] < len(CUTS))
+    k &= np.isin(group, np.intersect1d(group[k & real], group[k & ~real]))  # only classes that have both
+    if not k.any():
+        return np.nan, 0, np.inf, 0, 0, 0, 0
     return *night.ratio(real[k], h[k], n[k], d["date"][k], group[k]), n[k & real].sum(), h[k & real].sum(), n[k & ~real].sum(), h[k & ~real].sum()
 
 
@@ -198,6 +201,9 @@ def count():
     for db in LEVELS:
         tell(f"only the copies with {db} dB less", ratio(d, d["real"] | (d["level"] == db)))
     tell("all rows of the rule, whatever the readers say", ratio(d, every, "all"))
+    print("By class of loudness, no vote. The planned number is one for all of them")
+    for c, name in enumerate(NAMES[:-1]):
+        tell(name, ratio(d, every & (d["class"] == c)))
     print("By loudness: buzzes in an hour, real | " + " | ".join(f"less {db} dB" for db in LEVELS))
     for c, name in enumerate(NAMES):
         k = d["class"] == c
