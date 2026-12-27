@@ -1,0 +1,33 @@
+# Third step · Is as much lost at another place?
+
+Written on 27 December 2026 by @lemonleks with Claude Code (Claude Opus 5.6), before any copy of a recording from Jordan Basin was made.
+
+**Why.** At Blake Escarpment [55% of the buzzes are left when the whale is 3 dB fainter](fainter.md), and the weak ones go first. Whoever has other whales at another recorder wants to know: what decides how much is lost, and can it be foretold? Jordan Basin in the Gulf of Maine is another place, 224 m deep instead of 868, with large males. Its buzzes are weaker (middle 11 dB over the noise, at Blake 12) and longer (middle 111 clicks, at Blake 72). The first should cost more there, the second less.
+
+**The forecast.** [Four guesses](jordan/forecast.csv) for each of the 97 buzzes that belong to a whale there, made only from what became of the 316 at Blake at 3 dB less ([program](jordan.py), [output](jordan/forecast.txt)):
+
+| Which will be found again by both readers? | Of 97 | 95% |
+| --- | ---: | ---: |
+| One share for all, 48% | 47 | 36 to 59 |
+| By the level of the buzz over the noise | 35 | 25 to 45 |
+| By its number of clicks | 59 | 50 to 69 |
+| **By both** | **48** | **38 to 57** |
+
+**What is done.** As in [the second step](plan-fainter.md): all 170 recordings of the two recorders there in which we follow whales, 111 and 59, are turned down by 3 dB. Sound from 23 recordings of the same recorders in which no whale is followed is added, until the background is as loud as before. The whole chain runs anew, and every row is read blind by two models among the same controls, with the same four conditions. If they miss one, nothing is counted.
+
+## The rules
+
+1. **The loss can be foretold at another place,** if the number found again lies between 38 and 57, the range of the forecast by both
+2. **Level and clicks say which ones,** if the forecast by both beats one share for all: more bits for each buzz, with the whole 95% range over 0 (2,000 draws of whole dates). If the range lies under 0 they mislead. Else it is open
+3. **Which of the two counts more there,** level or clicks, by the same measure
+
+Found again means as before: a row that both readers call a buzz, begins within 3 s and comes from a side within 6 degrees.
+
+**Also given, without a verdict:** how many buzzes both readers see in all copies against all originals, whosever they are (at Blake 55%).
+
+## What it will not say
+
+- **That it is so everywhere.** Two places, the same kind of recorder with four hydrophones, the same rule and readers
+- **How many hunts there are**
+
+*The place, the 3 dB alone and the two forecasts against each other are ideas of our adviser (GPT-6.3 Astra).*

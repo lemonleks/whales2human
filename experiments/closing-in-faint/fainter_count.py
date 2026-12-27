@@ -184,12 +184,12 @@ def found_again(copy):
             if (rec, name) not in taken:
                 continue
             here = [q for q in rows.get((rec, name), ()) if abs(float(q["second_in_recording"]) - second) <= NEAR and turn(side(q), side(r)) <= SIDE]
-            out.append((db, minutes[f"{rec}_{stamp}_{whale}", int(second // 60)], loud.get((f"{rec}_{stamp}_{whale}", int(second // 60), db), np.nan), bool(here), any(q["both_say_buzz"] == "yes" for q in here), stamp[:8], float(r["db_over_noise"])))
+            out.append((db, minutes[f"{rec}_{stamp}_{whale}", int(second // 60)], loud.get((f"{rec}_{stamp}_{whale}", int(second // 60), db), np.nan), bool(here), any(q["both_say_buzz"] == "yes" for q in here), stamp[:8], float(r["db_over_noise"]), r["buzz"]))
     fresh = collections.Counter()
     for (rec, name), k in rows.items():
         db = taken[rec, name]
         fresh[db] += sum(q["both_say_buzz"] == "yes" and not any(abs(float(q["second_in_recording"]) - s) <= NEAR for s in old.get((rec, stamp_of(name, db)), ())) for q in k)
-    return np.array(out, dtype=[("db", int), ("was", float), ("loud", float), ("rule", bool), ("both", bool), ("date", "U8"), ("strong", float)]), fresh
+    return np.array(out, dtype=[("db", int), ("was", float), ("loud", float), ("rule", bool), ("both", bool), ("date", "U8"), ("strong", float), ("buzz", "U64")]), fresh
 
 
 def readers(rows):

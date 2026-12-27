@@ -1,0 +1,5 @@
+Blake Escarpment, 3 dB less: 153 of 316 found again. Middle level 12 dB, clicks 72. Jordan Basin: 97 buzzes, 11 dB, 111 clicks
+   one share for all: 47 of 97, 95% of draws 36 to 59. Weights [-0.063]. At Blake itself it gets -0.999 bits a buzz
+   by the level of the buzz: 35 of 97, 95% of draws 25 to 45. Weights [-0.482  0.518]. At Blake itself it gets -0.798 bits a buzz
+   by its number of clicks: 59 of 97, 95% of draws 50 to 69. Weights [-0.243  0.943]. At Blake itself it gets -0.870 bits a buzz
+   by level and clicks: 48 of 97, 95% of draws 38 to 57. Weights [-0.659  0.576  1.106]. At Blake itself it gets -0.677 bits a buzz

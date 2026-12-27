@@ -111,7 +111,7 @@ def main(listed, sound, quiet, out, processes, *levels):
     out.mkdir(exist_ok=True)
     chosen = json.loads((quiet / "chosen.json").read_text())
     with multiprocessing.Pool(int(processes)) as pool:
-        names = {rec: [p for r, stamp, _ in chosen if r == rec for p in quiet.glob(f"*.{stamp}.flac")] for rec in {c[0] for c in chosen}}
+        names = {rec: [p for r, stamp, _ in chosen if r == rec for p in quiet.glob(f"*.{stamp}.*")] for rec in {c[0] for c in chosen}}
         sea = {rec: list(zip(map(str, paths), pool.map(loudness, paths))) for rec, paths in names.items()}
         jobs = [(rec, name, str(sound / files[0].rsplit("/", 1)[1]), sea[rec], str(out), [int(v) for v in levels]) for rec, name, files in json.loads(pathlib.Path(listed).read_text())]
         files = {k: open(out / f"{k}.csv", "w", newline="") for k in ("whales", "ways", "buzz-sides", "minutes", "copies")}
