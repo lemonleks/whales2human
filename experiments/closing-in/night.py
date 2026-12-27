@@ -4,7 +4,7 @@
     python3 night.py try       made-up buzzes put into these minutes: does the count find what was put in?
     python3 night.py count     the answer, once, after the plan is public
 
-Night: the sun is under the horizon. The two are compared only among like minutes, and the range of error comes from whole dates: the two recorders there lay 89 m apart and hear the same whales"""
+Night: the sun is under the horizon. The two are compared only among like minutes, and the range of error comes from whole dates: the two recorders there lay some 280 m apart and hear the same whales"""
 
 import collections
 import datetime as dt

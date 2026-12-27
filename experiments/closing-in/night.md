@@ -6,7 +6,7 @@
 
 ![Eight bars, one for each three hours by the sun. 3.6 buzzes heard in an hour of following from midnight on, then 2.9, 2.4, 4.6 before noon, 3.4, 3.6, 2.6 and 2.4 before midnight. Their ranges of error overlap widely.](night.png)
 
-*316 buzzes in 98 hours of 1,141 whales on 47 dates, November 2018 to October 2020. Each buzz is one for two blind readers ([table](buzzes.md)). Lines: 95% from whole dates.*
+*316 buzzes in 98 hours, whales followed 1,141 times on 47 dates, November 2018 to October 2020. Each buzz is one for two blind readers ([table](buzzes.md)). Lines: 95% from whole dates.*
 
 | By night for each one by day | | Buzzes by night | By day |
 | --- | ---: | ---: | ---: |
