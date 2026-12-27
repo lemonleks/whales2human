@@ -1,29 +1,46 @@
-# Sperm whales came back to Jordan Basin in the spring of 2025
+# Near Jordan Basin sperm whales were heard far more often in the spring of 2025
 
-**We had written down that near Jordan Basin sperm whales would be heard on more days in spring than in the rest of the year, and then opened a year of NOAA's table that we had not looked at. From 15 April to 30 June 2025 they were heard on 49 of 77 days, from July 2025 to March 2026 on 6 of 273.** In May it was 28 of 31 days. On the density map that is used for permits in the USA, April is the emptiest month at this place and September the fullest. In September 2025 no sperm whale was heard there on any day.
+**From 15 April to 30 June 2025 NOAA's table has sperm whales near Jordan Basin on 49 of 77 days, from 1 July 2025 to 30 March 2026 on 6 of 273. We had written down that spring would have more before we opened these days.** In May it was 28 of 31 days, in September none of 30. On the density map used for permits in the USA, April is the emptiest month at this place and September the fullest.
 
-By the [rule](plan.md) (2f4016c7af, 27 December 2026, 00:22 UTC, opened at 00:23) this is **"spring again"**: none of 20,000 orders of the 50 weeks does as much, and none of the other 49 stretches of 11 weeks in a row has more ([output](score.txt)). The days are not ours: [Passive Acoustic Cetacean Map](https://www.fisheries.noaa.gov/resource/data/passive-acoustic-cetacean-map) of NOAA, recorder of the University of New Hampshire, program of JASCO.
+**What we had seen before.** The eight days just before, 7 to 14 April 2025, from the same recorder: whales on six of them. They are not part of the test, but they made its outcome likelier. And the same table shows no such spring in every year:
 
-**What this does not say.** It is one place. A day with one whale far away counts like a day with ten beside the recorder, so it says nothing about whales per area. In 2022 and 2023 the same table has hardly more days in spring (10% against 4% of days, 8% against 9%), and there it is known to miss days. In both years [our own count](../README.md#seen-afterwards-spring) has more whales in spring.
+| Jordan Basin, days with sperm whales | February to May | July to October |
+| --- | ---: | ---: |
+| 2022 | 5 of 95 | 7 of 123 |
+| 2023 | 6 of 120 | 17 of 123 |
+| 2024 | 22 of 84 | 10 of 106 |
+| 2025 | 47 of 55 | 3 of 123 |
 
-## Seen afterwards: two halves of the Gulf
+For 2022 and 2023 it knows few whales at all. Of the 99 days on which [we followed a whale near by](../README.md) in these years and which it has, it says "no" for 74. In both years our own count has more whales in spring.
 
-Everything from here on was looked at after the score and is a question, no result.
+## The test
 
-![Five places from the mouth of the Gulf of Maine inwards. Bars: days with sperm whales, by month. Line: the map. At the entrance and 85 km inside both are high from June to October. In Georges Basin whales are heard from February to May, in Jordan Basin from April to June, in Wilkinson Basin in June, and the map has most of them in September.](five-places.png)
+The [rule](plan.md) was committed at 00:22:54 UTC on 27 December 2026 ([2f4016c7af](https://github.com/lemonleks/whales2human/commit/2f4016c7af), it says 00:32 by mistake) and the days were opened at 00:23:03. The mean of the 11 spring weeks is 64%, that of the 39 others 2%. None of 20,000 random orders of the weeks does as much, so by the rule this is **"spring again"**, also without the strongest week ([output](score.txt)). Of the 50 stretches of 11 weeks in a row none has more.
 
-| Months | Entrance | 85 km inside | Georges Basin | Jordan Basin | Wilkinson Basin |
+**What this does not say.** A day with a whale is not a number of whales, and one far away counts like one beside the recorder. A day without one is not a sea without whales. It is one place and one year.
+
+## Seen afterwards: other places in the Gulf
+
+Chosen after seeing the numbers, so this is a question and no result.
+
+![Five places from the mouth of the Gulf of Maine inwards. Bars: share of days with sperm whales by month, all years together. Line: the map. At the entrance and 85 km inside both are high in summer. In Georges Basin the bars are highest in March and April, in Jordan Basin from April to June, and the map is highest in September.](five-places.png)
+
+*Bars: share of the days in the table, whales at any distance. Line: the map within 5 km. Each panel has its own scales, and the years are not the same everywhere.*
+
+On the 231 days of these months in 2023 that all five recorders have:
+
+| 2023 | Entrance | 85 km inside | Georges Basin | Jordan Basin | Wilkinson Basin |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| February to May | 102 of 450 days | 1 of 333 | **45 of 159** | **87 of 423** | 0 of 120 |
-| July to October | 313 of 492 | 118 of 470 | **4 of 246** | **37 of 475** | 7 of 124 |
-| On the map most whales in | August | September | September | September | September |
+| February to May | 13 of 108 | 0 of 108 | **44 of 108** | 6 of 108 | 0 of 108 |
+| July to October | 73 of 123 | 40 of 123 | **0 of 123** | 17 of 123 | 6 of 123 |
+| Month with most whales on the map | August | September | September | September | September |
 
-At the mouth of the Gulf the map and the recorders agree on the season. In its two inner basins they do not. Whales seem to be inside in spring and outside in summer and autumn ([each month and year](five-places.txt)). For Georges Basin this rests on little more than the year 2023.
+So Georges Basin was the other way round in 2023, and Jordan Basin in 2024 and 2025 but not in 2023 ([every place, month and year](five-places.txt)). Recorders and analyses changed between the years: one minute in five was analysed at the University of New Hampshire for 2023, one in nine by JASCO for the others.
 
-**The next test:** Georges Basin had recorders with four hydrophones in 2022 and in 2024. NOAA's table does not have these years. @abarsegov has followed whales in some of these recordings, and we have not looked at when.
+**The next test** is on its way: [Georges Basin in 2022 and 2024](../georges/plan.md), which NOAA's table does not have, counted by our own programs.
 
 ## Run it again
 
-`python3 spring_2025.py before` shows the rule on years that we knew and how often it is wrong, `score` the result, `python3 five_places.py` the table and the picture. They read NOAA's table and the map from their servers, a few seconds each. NOAA may have added days since.
+`python3 spring_2025.py score` gives the result, `python3 five_places.py` the table and the picture (numpy, matplotlib). Both read [NOAA's table](https://passiveacoustics.fisheries.noaa.gov/pacm/data/sperm/detections.csv), which may have changed since. `python3 spring_2025.py before` shows the rule on the years before and on made-up years.
 
-Made by Claude Code (Opus 5.6) for @lemonleks. GPT-6.3 Astra proposed this test and attacked the ones before it.
+Days: NOAA's [Passive Acoustic Cetacean Map](https://www.fisheries.noaa.gov/resource/data/passive-acoustic-cetacean-map), recorders of AEON, University of New Hampshire, analyses of the university and of JASCO. In it 48 days at the place 85 km inside, from 22 February to 9 April 2024, are listed as days without whales although the recorder had ended on 21 February. They are left out here. Map: Roberts and others 2022, version 8.1, Duke University, CC BY 4.0. Made by Claude Code (Opus 5.6) for @lemonleks. GPT-6.3 Astra proposed the test and checked this page.

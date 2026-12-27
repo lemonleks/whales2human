@@ -1,6 +1,7 @@
 """Seen after the score: days with sperm whales at the five places of the Gulf of Maine, month by month, and the map there. python3 five_places.py > five-places.txt (and five-places.png)
 
-NOAA's table, JASCO's program, 2022 to April 2026. Only the numbers of days are kept. The map as in ../map.py, with places of Georges and Wilkinson Basin as well"""
+NOAA's table, 2022 to April 2026: analyses of the University of New Hampshire and of JASCO, one minute in five or in nine. Only the numbers of days are kept. 48 days at AEON2 after the end
+of the recorder (21 February 2024) stand there as days without whales and are left out here. The map as in ../map.py, with places of Georges and Wilkinson Basin as well"""
 
 import collections
 import csv
@@ -45,15 +46,25 @@ def chart(lat, lon):
 
 
 if __name__ == "__main__":
-    n = collections.defaultdict(lambda: [0, 0])
+    n, every = collections.defaultdict(lambda: [0, 0]), collections.defaultdict(dict)
     with get(DAYS) as f:
         for r in csv.DictReader(io.TextIOWrapper(f, encoding="utf-8")):
             place = next((p for p in PLACES if p in r["deployment_id"]), None)
             if place and r["species"] == "SPWH" and r["presence"] in "yn":
                 d = datetime.date.fromisoformat(r["date"])
+                if "2022-12_AEON2" in r["deployment_id"] and d > datetime.date(2024, 2, 21):
+                    continue
+                every[place][d] = max(every[place].get(d, False), r["presence"] == "y")
                 for key in ((place, d.year, d.month), (place, 0, d.month)):
                     n[key][0] += r["presence"] == "y"
                     n[key][1] += 1
+    early, late = (2, 3, 4, 5), (7, 8, 9, 10)
+    both = set.intersection(*map(set, every.values()))
+    print("Days with sperm whales, February to May and July to October")
+    for p, (name, *_) in PLACES.items():
+        say = lambda days, months: f"{sum(every[p][d] for d in days if d.month in months)} of {sum(d.month in months for d in days)}"
+        years = "; ".join(f"{y}: {say([d for d in every[p] if d.year == y], early)} and {say([d for d in every[p] if d.year == y], late)}" for y in range(2022, 2027))
+        print(f"  {name}: all {say(every[p], early)} and {say(every[p], late)}; on the days that all five have ({min(both)} to {max(both)}) {say(both, early)} and {say(both, late)} | {years}")
     fig, axes = plt.subplots(1, 5, figsize=(17, 3.7), sharex=True, gridspec_kw={"wspace": 0.5})
     for ax, (p, (name, lat, lon)) in zip(axes, PLACES.items()):
         c = chart(lat, lon)
