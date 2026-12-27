@@ -1,14 +1,16 @@
 # One male sperm whale clicks now like an adult male, now like a family
 
-**By a rule in use, 0.6 s or less from click to click means a social group of females and young, 0.8 s or more an adult male. Two males of 15 and 16 m were both within the same nine minutes.** The place matters too: at the entrance of the Gulf of Maine large males click every 0.55 s, in Jordan Basin, 216 km away and about as deep, every 1.2 s. The time between the pulses inside a click stays. It tells the length, and we read it for 792 visits of whales at eleven places from Florida to the Gulf of Maine: [visits.csv](visits.csv).
+**By a rule in use, 0.6 s or less from click to click means a social group of females and young, 0.8 s or more an adult male. This whale of 15 m, alone in its recording, is first one and then the other, within a minute.** The place matters too: at the entrance of the Gulf of Maine large males click every 0.55 s, in Jordan Basin, 216 km away and about as deep, every 1.2 s. The time between the pulses inside a click stays. It tells the length, and we read it for 792 visits of whales at eleven places from Florida to the Gulf of Maine: [visits.csv](visits.csv).
 
 @lemonleks with Claude Code (Claude Opus 5.6), 27 December 2026. Places and lengths were counted again from the sound by a second agent. Nothing here is checked by another team yet. The way to follow a whale and to read the pulses is the work of @abarsegov ([shared pace](../../discoveries/shared-pace.md), [own pace](../../discoveries/own-pace.md)).
 
-![Two males in one recording of nine minutes. The time between their clicks goes from 1.5 to 2 s down to under 0.5 s in both, in one of them twice up and down. On the right the clicks of the slow and of the fast parts laid on each other: in both parts the second pulse comes after the same time, 7.9 ms in one male and 7.4 in the other.](both-paces.png)
+![One whale in one recording of nine minutes. It begins with a click every 2 s, then every 1.5 s. Between the second 113 and the second 145 the time falls to 0.5 s and stays there for the other six minutes. On the right the clicks of the slow and of the fast part laid on each other: the second pulse comes after 7.2 and 7.0 ms.](both-paces-alone.png)
 
-*85 km inside the Gulf of Maine, 21 July 2022. The clicks are sorted by the side they come from and by nothing else. [both-paces.py](both-paces.py) fetches the open recording (55 MB) and draws this ([output](both-paces.txt)).*
+*85 km inside the Gulf of Maine, 6 September 2023. Nobody else clicks there. [both-paces.py](both-paces.py) fetches the open recording (55 MB) and draws this ([output](both-paces.txt)).*
 
-In the upper row the time between clicks falls from 1.65 to 0.58 s within 45 seconds, and no click is missing. So a whale clicks on its way down, by the distance to the floor or to its prey ([Fais 2015](https://doi.org/10.1007/s00265-015-1877-1)). We do not see how deep these two are.
+It begins to click, the time between clicks falls from 1.3 to 0.6 s in half a minute, no click is missing, and it stays there. So a whale clicks on its way down, by the distance to the floor or to its prey ([Fais 2015](https://doi.org/10.1007/s00265-015-1877-1)). How deep this one is we do not see. In another recording two males of 15 and 16 m do the same at once, each on its own side of the recorder ([picture](both-paces-two.png)).
+
+**The rule looks at five minutes at a time.** By it this lone whale is a social group both times: most of its gaps are between 0.4 and 0.5 s in the first five minutes and in the rest. The male of 16 m is an adult male in the first five minutes and a social group in the rest.
 
 **It is not rare.** Of 111 large whales drawn by lot, one a day and place, 17 (15%) were at both paces within nine minutes. In twelve days of every recording at this place it was 18 of 78 ([program](within.py), [output](within.txt)). We counted this after we had seen it, not by a plan.
 
@@ -114,7 +116,7 @@ It is also in use on the shelf off southern New England, 32 to 58 m deep, where 
 cd experiments/pace-and-size && gunzip -k seen.csv.gz inside.csv.gz lots.csv.gz blocks.csv.gz diary-blocks.csv.gz
 P=(uv run --no-project --with numpy==2.5.5 --with scipy==1.18.0 --with matplotlib==3.11.2 python -B)
 "${P[@]}" look.py                                                                # two males, from the sound
-uv run --no-project --with numpy==2.5.5 --with scipy==1.18.0 --with soundfile==0.14.0 --with matplotlib==3.11.2 python -B both-paces.py both-paces.png
+uv run --no-project --with numpy==2.5.5 --with scipy==1.18.0 --with soundfile==0.14.0 --with matplotlib==3.11.2 python -B both-paces.py alone both-paces-alone.png   # and: two
 "${P[@]}" lengths.py seen.csv inside.csv visits.csv                              # the table of places
 "${P[@]}" count.py seen.csv strict 2022,2023,2024 BLE2018-384,BLE2019-705        # the table of the rule, all places in seen.txt
 I=AEON2-507,AEON2ECS-507,AEON4-504,AEON4JOB-929,AEON5WIB-696
