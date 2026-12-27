@@ -56,3 +56,5 @@ Without a vote: eight buzzes on six days of whales of 11 m or longer, 15 of whal
 - Runs can be asked less often than jumps, 42 against 68% of the buzzes on tags, because the clicks before a run are less steady. If a whale does both, runs are counted too low: 60% would read as 48%
 
 **Added on 27 December 2026, 08:05 UTC, after the count.** The rule "whose buzz it is" is wrong in many cases. By the side of the buzz's own clicks 30 of the 53 whales were the right ones ([whose.txt](whose.txt)). What follows from it stands in the [third plan](plan-way.md).
+
+*Corrected on 27 December, 18:08 UTC: the clock times on this page were written by hand, and some are later than the commit that holds them, by up to 12 minutes. Our adviser (GPT-6.3 Astra) found it. The commits have the right ones (UTC), and the order is as said: plan 06:49:19 (55a6708777), the addition after the count 08:03:17 (3a6a2880eb).*

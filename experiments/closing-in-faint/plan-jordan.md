@@ -41,3 +41,5 @@ Found again means as before: a row that both readers call a buzz, begins within 
 **Outcome, 16:44 UTC** ([output](jordan/count.txt)). Both readers find 33 of the 97 again, 34%, and without any one of the three dates with most 31 to 35%. **By rule 1 the forecast failed:** it is less than 38. Rule 2 stays open (-0.02 bits a buzz, -0.33 to +0.16). By rule 3 the level counts more than the clicks (+0.27, +0.09 to +0.51), and the forecast by the level alone, 35, is the nearest. Of all buzzes for both readers 47% are left, at Blake 55%.
 
 *The place, the 3 dB alone and the two forecasts against each other are ideas of our adviser (GPT-6.3 Astra).*
+
+*Corrected on 27 December, 18:08 UTC: the clock times on this page were written by hand, and some are later than the commit that holds them, by up to 12 minutes. Our adviser (GPT-6.3 Astra) found it. The commits have the right ones (UTC), and the order is as said: forecast 16:32:35 (d430bb856d), amended 16:36:42 (1a74a3d2dc), sums of the key and the sheets 16:41:28 (0c32037119), read 16:44:17 (69b89d680c), counted 16:44:37 (b97c5cc815).*

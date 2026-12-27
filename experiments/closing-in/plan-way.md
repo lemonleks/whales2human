@@ -71,3 +71,5 @@ At 08:12 UTC, after the last points of our adviser, a second model (GPT-6.3 Astr
 ## Added after the count
 
 27 December, 08:34 UTC. **The pilot hears 18 buzzes in an hour of loud time, 17 without those in which loud usual clicks go on,** not 20 and 18 as it says above. Those came from a trial that left out one of the four recorders. Nothing in the count depends on it. And the pilot was made of recordings that T-3287 lists because there is a buzz in them, so its rate is too high for any other day.
+
+*Corrected on 27 December, 18:08 UTC: the clock times on this page were written by hand, and some are later than the commit that holds them, by up to 12 minutes. Our adviser (GPT-6.3 Astra) found it. The commits have the right ones (UTC), and the order is as said: plan 08:03:17 (3a6a2880eb), changed 08:10:15 (e72e503a9c).*

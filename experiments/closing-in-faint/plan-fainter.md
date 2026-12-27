@@ -48,3 +48,5 @@ The range comes from 2,000 draws of whole dates, for the real recordings and the
 *After the count, 16:25 UTC: in the lines "whale then" of the [output](fainter/count.txt) 7 of 1,264 cases have the loudness of the wrong one of two tracks. They are on no page. 25 of the 28 recordings of the sea were used, 6 of them with quick clicks, in the copies of 52 originals. Four of the added recordings are from the same day as the original, the others from other days.*
 
 *The idea to run the whole chain on real loud recordings made fainter, with the readers at the end, is also that of our adviser (GPT-6.3 Astra).*
+
+*Corrected on 27 December, 18:08 UTC: the clock times on this page were written by hand, and some are later than the commit that holds them, by up to 12 minutes. Our adviser (GPT-6.3 Astra) found it. The commits have the right ones (UTC), and the order is as said: copies with 3 and 9 dB and the broken first run 15:24:06 (2a95266237), count program mended 15:38:47 (2093e88a95), 15:40:23 (6c362c7d9e), 15:42:58 (9c798c1e56) and 15:50:59 (e5f7a4102a), sums of the key and the sheets 16:01:38 (0b1e296cea), read 16:04:51 (1afd7221a3), counted 16:06:07 (f9a99903d4).*

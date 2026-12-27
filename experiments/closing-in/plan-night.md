@@ -30,3 +30,5 @@ The range comes from 2,000 draws of whole dates, for both recorders together, be
 Program: [night.py](night.py). Our adviser (GPT-6.3 Astra) read the plan before it was public and asked for whole dates, for the depth to stay in the answer, and for the checks of the noise.
 
 *Put right on 27 December, 14:50 UTC, after the count: the two recorders lay 281 m apart and not 89, as [T-3512](https://github.com/DenisSergeevitch/whales2human/blob/main/discoveries/two-landers.md) by @abarsegov shows from the arrival times of clicks. The 89 m are from the archive. And 1,141 is how often a whale was followed, not how many whales there were. Nothing in the count depends on either.*
+
+*Corrected on 27 December, 18:08 UTC: the clock times on this page were written by hand, and some are later than the commit that holds them, by up to 12 minutes. Our adviser (GPT-6.3 Astra) found it. The commits have the right ones (UTC), and the order is as said: plan 13:34:00 (67aa8f3d76), the distance of the two recorders put right 14:45:05 (241c73be0c).*
