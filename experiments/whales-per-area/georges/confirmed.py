@@ -33,12 +33,19 @@ if __name__ == "__main__":
     heard = heard.merge(pulses.groupby(["recorder", "recording"]).size().rename("clear").reset_index(), how="left").fillna({"clear": 0})
     heard["day"] = heard.recording.str[:8]
     print("Days on which we listened. A whale followed on ... of the days on which the table says yes, and on ... of those on which it says no (and with the pulses inside its clicks that only sperm whales have)")
-    total = pd.Series(0, ["yes", "whale", "clear", "no", "whale at no", "clear at no"])
+    total, seasons = pd.Series(0, ["yes", "whale", "clear", "no", "whale at no", "clear at no"]), []
     for place, year, ours, row, who in ALL:
         mine = heard[heard.recorder == ours].groupby("day").agg(max=("whales", "max"), size=("whales", "size"), clear=("clear", "max"))
         said = d[d.row == row].drop_duplicates("day").set_index("day").presence.reindex(mine.index)
         yes, no, whale, clear = said == "y", said == "n", mine["max"] > 0, mine.clear > 0
         n = [x.sum() for x in (yes, yes & whale, yes & clear, no, no & whale, no & clear)]
         total += n
+        spring = mine.index.str[4:6].isin(["02", "03", "04", "05"])
+        seasons.append((place, year, who, *(x.sum() for x in (yes & whale & spring, yes & spring, yes & whale & ~spring, yes & ~spring))))
         print(f"  {place} {year} ({who}, {mine['size'].mean():.0f} recordings a day): yes {n[1]} of {n[0]} ({n[1] / n[0]:.0%}, clear {n[2]}), no {n[4]} of {n[3]} ({n[4] / n[3]:.0%}, clear {n[5]})")
     print("  all:", ", ".join(f"{k} {v}" for k, v in total.items()))
+    print("\nThe same by season, because in spring the sea is louder. Days with yes on which we follow a whale")
+    for place, year, who, a, b, c, e in seasons:
+        print(f"  {place} {year} ({who}): February to May {a} of {b}, the other months {c} of {e}")
+    print("  together, without Georges Basin: February to May {} of {}, the other months {} of {}".format(*(sum(x[k] for x in seasons if "Georges" not in x[0]) for k in (3, 4, 5, 6))))
+    print("  2023 alone, the same analysis: February to May {} of {}, the other months {} of {}".format(*(sum(x[k] for x in seasons if "Georges" not in x[0] and x[1] == 2023) for k in (3, 4, 5, 6))))

@@ -19,14 +19,15 @@ NOAA's table has sperm whales here on 44 of 108 days from February to May 2023 a
 
 **By the [rule](year_2023.py) (6945de95d3, counted once at 01:51 UTC): "cannot tell"** ([output](year-2023.txt)). On these days we followed no whale in any of 344 recordings. The upper limit is 1.07%, and that would still allow 9 recordings with a whale in the other two springs.
 
-**Seen afterwards, and it says more than the rule: the table's spring at this place is not confirmed by the sound.** We asked the same of all recorders on which our programs had listened ([program](confirmed.py), [output](confirmed.txt)):
+**Seen afterwards, and it says more than the rule: the table's spring at this place is not confirmed by the sound.** We asked the same of all recorders on which our programs had listened ([program](confirmed.py), [output](confirmed.txt)). The fair comparison is the same year, the same analysis and the same months, because the sea is louder in spring:
 
-| Days with sperm whales in NOAA's table | Of these, days on which we follow one |
-| --- | ---: |
-| Entrance of the Gulf, 2022, 2023, 2024 | 72%, 79%, 50% |
-| 85 km inside, 2022, 2023, 2024 | 71%, 51%, 67% |
-| Jordan Basin, 2022, 2023 | 67%, 63% |
-| **Western end of Georges Basin, 2023** | **none of 43** |
+| February to May 2023, days with sperm whales in NOAA's table | Days on which we follow one | Recordings a day |
+| --- | ---: | ---: |
+| Entrance of the Gulf | 8 of 13 | 14 |
+| Jordan Basin | 3 of 6 | 5 |
+| **Western end of Georges Basin** | **0 of 43** | 8 |
+
+In other years it is less clear. Over all eight other recorders and years we follow a whale on 356 of 524 such days from June to January, but only on 22 of 88 from February to May, and at the entrance in spring 2024 on 4 of 54. There the table marks many days on which we can follow nobody.
 
 - We follow a whale on six days of 2023, all after 13 June, and the table says "no" on each. Two of them (14 June, 5 July) come from directions that stand still all year, so they are something on the recorder. The rest is five recordings on four days: 22 July, 10 September, 26 and 27 October. Three of these have the pulses inside their clicks that only sperm whales have ([bearings](bearings-2023.csv), [pulses](pulses-2023.csv.gz))
 - If a steady row of one minute is enough, not three, there are 26 recordings on 13 days, 12 of them from 22 July to 27 October. In the 344 recordings of the table's days there is one, and it is hardly a whale: its clicks come without any beat ([program](minutes_2023.py), [rows](minutes-2023.csv))

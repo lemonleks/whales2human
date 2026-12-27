@@ -9,3 +9,16 @@ Days on which we listened. A whale followed on ... of the days on which the tabl
   Jordan Basin 2023 (UNH, 5 recordings a day): yes 17 of 27 (63%, clear 16), no 36 of 346 (10%, clear 32)
   Georges Basin, western end 2023 (UNH, 7 recordings a day): yes 0 of 43 (0%, clear 0), no 6 of 330 (2%, clear 3)
   all: yes 655, whale 378, clear 350, no 2261, whale at no 386, clear at no 327
+
+The same by season, because in spring the sea is louder. Days with yes on which we follow a whale
+  Entrance 2022 (JASCO): February to May 4 of 10, the other months 69 of 91
+  Entrance 2023 (UNH): February to May 8 of 13, the other months 85 of 105
+  Entrance 2024 (JASCO): February to May 4 of 54, the other months 120 of 195
+  85 km inside 2022 (JASCO): February to May 0 of 0, the other months 10 of 14
+  85 km inside 2023 (UNH): February to May 0 of 0, the other months 25 of 49
+  85 km inside 2024 (JASCO): February to May 0 of 0, the other months 24 of 36
+  Jordan Basin 2022 (JASCO): February to May 3 of 5, the other months 9 of 13
+  Jordan Basin 2023 (UNH): February to May 3 of 6, the other months 14 of 21
+  Georges Basin, western end 2023 (UNH): February to May 0 of 43, the other months 0 of 0
+  together, without Georges Basin: February to May 22 of 88, the other months 356 of 524
+  2023 alone, the same analysis: February to May 11 of 19, the other months 124 of 175
