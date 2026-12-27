@@ -46,7 +46,9 @@ kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo
 #judge { position: absolute; inset: 0 33.333% 0 25%; background: rgb(255 177 74 / 0.16); border: solid var(--lamp); border-width: 0 1px; }
 .drawn #judge { background: none; border-width: 0 2px; }
 #now { position: absolute; top: 0; bottom: 0; left: 0; width: 2px; background: var(--paper); }
-.seconds { display: flex; justify-content: space-between; margin-bottom: 1.5rem; opacity: 0.75; }
+.seconds { position: relative; display: flex; justify-content: space-between; margin-bottom: 1.5rem; color: rgb(236 230 214 / 0.75); }
+.seconds b { position: absolute; left: 25%; transform: translateX(-50%); color: var(--lamp); }
+.seconds b + b { left: 66.667%; }
 [hidden] { display: none !important; }
 @media (max-width: 40rem) { body { padding: 1.2rem 1rem 3rem 3.2rem; } h2 { font-size: 1.45rem; margin-bottom: 1rem; } #dive { left: 1rem; } #dive span { display: none; } #time { height: 6.5rem; } .seconds { margin-bottom: 1rem; } .answers, .examples { flex-wrap: nowrap; } .answers button { flex: 1 1 0; min-height: 4.5rem; padding: 0.4rem; font-size: 1.1rem; line-height: 1.2; } .examples button { flex: 1 1 0; padding: 0.3rem; font-size: 0.85rem; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
@@ -82,7 +84,7 @@ kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo
 <section id="listen" hidden>
   <h2 id="question" tabindex="-1"><span class="small" id="count"></span><span id="ask"></span></h2>
   <div id="time"><canvas width="500" height="42" hidden></canvas><div id="judge"></div><div id="now"></div></div>
-  <div class="seconds small" aria-hidden="true"><span>0 s</span><span>12 s</span></div>
+  <div class="seconds small" aria-hidden="true"><span>0 s</span><b>3 s</b><b>8 s</b><span>12 s</span></div>
   <div class="row answers" id="answers">
     <button value="buzz" disabled>Buzz<kbd>1</kbd></button>
     <button value="no buzz" disabled>No buzz<kbd>2</kbd></button>
