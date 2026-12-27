@@ -68,3 +68,12 @@ It gets the same sounds, the same question and the same rule, and its answers ar
 - *We report where the witnesses agree, and no estimate of how many rows are real. All of them hear loud and dense rows better, so they err together. Each comparison has its own denominator, by place, loudness and density of clicks, and whole dates are drawn together. What was not measured or served for the set-up is no vote against a row*
 - *Four rows were cut towards the wrong one of two tracks with the same rounded side: `AEON4JOB-929_20230623T132100Z_276.98_-140.1` (by a millionth of a second), `BLE2018-384_20190826T080618Z_199.37_-145.8` and `_220.99_-145.8` (30) and `BLE2019-705_20200626T195956Z_408.86_+173.0` (63). None is a likely buzz. The sounds stay as the models hear them*
 - *The table has lost the word "likely" from its title. "Likely buzzes" here are its flagged rows*
+
+**What "the ear agrees" can mean.** *Added at 22:37 UTC, before anybody had looked at an answer to the count.* Our adviser (GPT-6.3 Astra) made a rule that always says "a buzz of 1.5 s" and never "no buzz". It sees how many milliseconds of each quarter of a second are loud, and not in which order, so it knows nothing of a rhythm. Trained at the other places, it passes the rule above ([program](coarse.py), [output](coarse.txt)):
+
+| | Flagged rows, at the place | Empty moments | The beginning within 1 s, more often than for the marks of the others |
+| --- | ---: | ---: | ---: |
+| It must always name a buzz | 85% (83 to 88) | 55% (52 to 57) | 32 points (28 to 36) |
+| It may also say no | 53% (47 to 61) | 6% (4 to 8) | 22 points (19 to 27) |
+
+The rule stays as it is. But if a model agrees, that says only that **it finds the marked sound, where clicks grow dense. It does not say that it recognizes a buzz.** The page of the table will say so in these words.

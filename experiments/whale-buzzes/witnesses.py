@@ -39,7 +39,7 @@ with open(HERE / "buzzes.csv", "w", newline="") as f:
     o = csv.DictWriter(f, order, lineterminator="\n")
     o.writeheader()
     o.writerows(rows)
-controls = [dict(kind="no row, for the ears", buzz=m["buzz"], set_up=m["pilot"]) | ears(m) for m in moments if m["kind"] == "empty"]
+controls = [dict(kind="no row, for the ears", buzz=m["buzz"], set_up=m["pilot"]) | ears(m) for m in moments if m["kind"] == "empty" and m["stands"]]
 controls += [dict(kind="usual clicks, for the echo", buzz=r["buzz"], set_up=r["set_up"], delay_match=r["own"]) for r in echoes if r["kind"] != "row" and r["own"]]
 controls += [dict(kind="usual clicks, for the other recorder", buzz=r["buzz"], set_up=r["set_up"], other_recorder=r["both"] or "no") for r in both if r["kind"] != "row"]
 with open(HERE / "controls.csv", "w", newline="") as f:

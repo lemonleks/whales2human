@@ -1,0 +1,10 @@
+Five date-place folds
+Cut -inf flagged hits 674 86.6 (84.1 to 89.4) control hits 416 53.5 (50.3 to 56.9) onset 434 55.8 (51.9 to 60.2) marks of others 22.3 onset lift 33.5 (29.9 to 37.6)
+Cut 0 flagged hits 672 86.4 (83.8 to 89.2) control hits 404 52.0 (48.9 to 55.1) onset 434 55.8 (51.9 to 60.2) marks of others 22.2 onset lift 33.5 (30.0 to 37.7)
+Cut 0.1 flagged hits 433 55.7 (49.7 to 62.4) control hits 34 4.4 (3.0 to 6.0) onset 280 36.0 (31.1 to 41.8) marks of others 13.9 onset lift 22.0 (18.5 to 26.6)
+Cut 0.15 flagged hits 219 28.1 (22.8 to 35.3) control hits 6 0.8 (0.3 to 1.4) onset 154 19.8 (15.4 to 25.6) marks of others 6.9 onset lift 12.9 (9.7 to 17.0)
+Blake vs elsewhere
+Cut -inf flagged hits 663 85.2 (83.0 to 87.8) control hits 425 54.7 (51.9 to 57.3) onset 421 54.1 (50.2 to 58.8) marks of others 22.1 onset lift 32.0 (28.4 to 36.3)
+Cut 0 flagged hits 663 85.2 (83.0 to 87.8) control hits 413 53.2 (50.4 to 55.9) onset 421 54.1 (50.2 to 58.8) marks of others 22.1 onset lift 32.0 (28.4 to 36.3)
+Cut 0.1 flagged hits 415 53.3 (47.0 to 60.5) control hits 43 5.5 (3.8 to 7.6) onset 278 35.7 (30.6 to 42.0) marks of others 13.5 onset lift 22.2 (18.5 to 26.9)
+Cut 0.15 flagged hits 217 27.9 (22.3 to 35.1) control hits 9 1.2 (0.4 to 2.0) onset 155 19.9 (15.4 to 25.7) marks of others 7.0 onset lift 12.9 (9.8 to 17.0)
