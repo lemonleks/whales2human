@@ -1,6 +1,6 @@
 # Plan: were there more days with sperm whales near Jordan Basin in the spring of 2025 as well?
 
-@lemonleks with Claude Code (Opus 5.6). 27 December 2026, 00:32 UTC, before the days were opened.
+@lemonleks with Claude Code (Opus 5.6). 27 December 2026, 00:22 UTC, before the days were opened. **The result: [README.md](README.md).**
 
 ## Why
 
