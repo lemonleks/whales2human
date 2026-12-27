@@ -27,6 +27,7 @@ A sperm whale hunts in the dark by sound. It clicks about once a second or somew
 Is there a buzz in this sound, and when? In some sounds there is one or more, in others there is none.
 Answer with one line of JSON and nothing else: {"answer": "buzz" or "no buzz" or "cannot tell", "chance": your chance in percent that there is a buzz in it, "buzzes": a list of [second at which it begins, second at which it ends] for each buzz that you hear, or [], "heard": what you hear, in at most 20 words}"""
 WORDS, SLACK = ("buzz", "no buzz", "cannot tell"), 0.5  # s by which a heard buzz may miss the row
+LONG = 192000  # samples, 12 s
 
 
 def table(path):
@@ -52,8 +53,8 @@ def one(clip):
 
     with tempfile.TemporaryDirectory() as d:
         x, fs = soundfile.read(clip)
-        assert (len(x), fs) == (192000, 16000), clip
-        soundfile.write(f"{d}/sound.wav", x, fs, subtype="PCM_16")  # nothing in the name or the file tells what it is
+        assert fs == 16000 and abs(len(x) - LONG) < 100, clip  # rounding, and one recording that ends 4 ms early
+        soundfile.write(f"{d}/sound.wav", np.pad(x[:LONG], (0, max(0, LONG - len(x)))), fs, subtype="PCM_16")  # all equally long, and nothing in the name tells what it is
         for wait in (5, 30, 120, 600, None):
             r = subprocess.run(["omp", "-p", "--mode", "json", "--model", MODEL, "--thinking", EFFORT, "--no-tools", "--no-session", "--no-skills", "--no-rules", "--no-context-files", "--no-extensions", "--no-title", "--no-lsp", "--offline",
                                 "--system-prompt", SYSTEM, "@sound.wav", ASK], capture_output=True, text=True, cwd=d, stdin=subprocess.DEVNULL)
