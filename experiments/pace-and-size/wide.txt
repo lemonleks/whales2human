@@ -1,0 +1,16 @@
+200 short recordings, 178 with 10 clicks or more
+1.8 to 7.4 kHz: the peak at the whale's own spacing is higher than at 9 of 10 spacings of other whales of that place. By chance 10%
+  all: 54% (47% to 61%) of 178. The highest peak of all in 31%
+  entrance: 52% (43% to 61%) of 123. The highest peak of all in 31%
+  Jordan Basin: 58% (45% to 71%) of 55. The highest peak of all in 33%
+  a click every 0.6 s or faster, 5 ms or more: 42% (28% to 56%) of 50. The highest peak of all in 18%
+  0.8 s or slower, 5 ms or more: 65% (55% to 76%) of 75. The highest peak of all in 44%
+  under 4.5 ms: 38% (19% to 57%) of 21. The highest peak of all in 14%
+8 to 20 kHz: the peak at the whale's own spacing is higher than at 9 of 10 spacings of other whales of that place. By chance 10%
+  all: 28% (21% to 35%) of 178. The highest peak of all in 8%
+  entrance: 28% (20% to 37%) of 123. The highest peak of all in 9%
+  Jordan Basin: 27% (16% to 40%) of 55. The highest peak of all in 7%
+  a click every 0.6 s or faster, 5 ms or more: 20% (10% to 32%) of 50. The highest peak of all in 4%
+  VERDICT: CANNOT TELL
+  0.8 s or slower, 5 ms or more: 31% (20% to 41%) of 75. The highest peak of all in 7%
+  under 4.5 ms: 29% (10% to 48%) of 21. The highest peak of all in 19%

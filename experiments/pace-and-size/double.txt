@@ -1,0 +1,10 @@
+Entrance, 5 ms or more, looked at half: 2458 prints. Height there over that at the spacing: middle +0.000, beside it +0.000. Over a half: 1.1%, beside it 1.1%
+Entrance, 2.4 to 4.4 ms, looked at the double: 619 prints. Height there over that at the spacing: middle +0.002, beside it +0.000. Over a half: 3.2%, beside it 3.2%
+Jordan Basin, 5 ms or more, looked at half: 747 prints. Height there over that at the spacing: middle +0.000, beside it +0.000. Over a half: 0.3%, beside it 0.7%
+Jordan Basin, 2.4 to 4.4 ms, looked at the double: 79 prints. Height there over that at the spacing: middle +0.000, beside it +0.000. Over a half: 2.5%, beside it 1.3%
+85 km inside, 5 ms or more, looked at half: 604 prints. Height there over that at the spacing: middle -0.012, beside it -0.003. Over a half: 0.2%, beside it 1.0%
+85 km inside, 2.4 to 4.4 ms, looked at the double: 41 prints. Height there over that at the spacing: middle +0.000, beside it +0.000. Over a half: 0.0%, beside it 1.2%
+Virginia Canyons, 5 ms or more, looked at half: 318 prints. Height there over that at the spacing: middle -0.001, beside it +0.000. Over a half: 0.0%, beside it 0.5%
+Virginia Canyons, 2.4 to 4.4 ms, looked at the double: 371 prints. Height there over that at the spacing: middle +0.008, beside it +0.000. Over a half: 0.0%, beside it 0.1%
+Blake Escarpment, 5 ms or more, looked at half: 246 prints. Height there over that at the spacing: middle +0.000, beside it +0.000. Over a half: 2.0%, beside it 0.6%
+Blake Escarpment, 2.4 to 4.4 ms, looked at the double: 1629 prints. Height there over that at the spacing: middle +0.000, beside it +0.000. Over a half: 0.2%, beside it 0.1%

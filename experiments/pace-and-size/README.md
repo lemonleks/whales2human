@@ -4,9 +4,9 @@
 
 @lemonleks with Claude Code (Claude Opus 5.6), 27 December 2026. Counted again from the sound by a second agent, not checked by another team yet. The way to follow a whale and to read the pulses is the work of @abarsegov ([shared pace](../../discoveries/shared-pace.md), [own pace](../../discoveries/own-pace.md)).
 
-![Lengths of whales at ten places, from the south at the bottom to the north at the top, coloured by the time from click to click. At Blake Escarpment fast clicks are those of whales of 8 to 10 m. At Virginia Canyons and at the entrance of the Gulf of Maine they are those of whales up to 15 m. In Jordan Basin whales of 12 to 16 m click slowly.](lengths.png)
+![Three days. On the left the time from click to click through the day, on the right the lengths of the whales by the pulses of their clicks. Blake Escarpment: 0.6 s or faster all day, whales of 8.7 m. Entrance of the Gulf of Maine: 0.6 s or faster all day, whales of 14 m. Jordan Basin: about 1.1 s, a whale of 15.7 m.](days.png)
 
-*One point is one visit of a whale whose length was read twice. The colours are the classes of a [rule in use](#the-rule). Points in a column are mostly one whale that came back.*
+*Three days. By a [rule in use](#the-rule) the pace on the left makes A and B social groups of females and young, and C an adult male. The pulses on the right say that B are males of 14 m. White crosses: the usual time between clicks in five minutes ([program](days.py), [output](days.txt)).*
 
 ## Look for yourself
 
@@ -15,6 +15,10 @@
 Two males at once at the entrance of the Gulf of Maine. The size is in every single click, and it is not an echo of the recorder: that would be the same for both. `look.py` fetches these 24 seconds of open sound (5 MB) and prints it click by click.
 
 ## How long they are, and how many click at the pace of a family
+
+![Lengths of whales at ten places, from the south at the bottom to the north at the top, coloured by the time from click to click. At Blake Escarpment fast clicks are those of whales of 8 to 10 m. At Virginia Canyons and at the entrance of the Gulf of Maine they are those of whales up to 15 m. In Jordan Basin whales of 12 to 16 m click slowly.](lengths.png)
+
+*One point is one visit of a whale whose length was read twice. Points in a column are mostly one whale that came back.*
 
 | Place | Latitude, depth | Visits, days | Middle length | Under 11 m | 12.5 m or longer | A click every 0.6 s or faster |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -31,24 +35,26 @@ Two males at once at the entrance of the Gulf of Maine. The size is in every sin
 
 [Program](lengths.py), [output](lengths.txt) with one more visit at Charleston Bump, 2018 to 2025. @rskvazh read the spacing at three of these places before us, in another channel of the same landers and with another program: 3.08, 3.99 and 4.31 ms at Blake Escarpment, Savannah Deep and Wilmington ([T-2222](../../theories/current/adeon-wideband-ipi.md)). Ours are 2.90, 3.81 and 4.47.
 
-These are the whales that can be read, not all whales. Small ones are harder to read, large ones are heard from farther away, a whale that stays counts at every visit, and only hours with many clicks were listened to. Nobody has measured these whales, the lengths are those of the formulas of Gordon 1991 and Growcott 2011. **One reading is not enough:** at the entrance readings under 3.2 ms look like calves, and come back within the hour no more often than by chance.
+These are the whales that can be read, not all whales. Large ones are heard from farther away, a whale that stays counts at every visit, and only hours with many clicks were listened to. It matters how one counts: a day with a single whale is more often the day of a large one. One whale a day by lot gives 10.7 m at Blake Escarpment (28 whales), 11.4 at Virginia Canyons (53), 12.8 at the entrance (39), 15.0 85 km inside (24) and 14.9 in Jordan Basin (42). Nobody has measured these whales, the lengths are those of the formulas of Gordon 1991 and Growcott 2011. **One reading is not enough:** at the entrance readings under 3.2 ms look like calves, and come back within the hour no more often than by chance.
 
-## Two planned tests
+## Four planned tests
 
 | | Plan, public before the count | What came out |
 | --- | --- | --- |
 | **1.** Do large whales click fast because the water is shallow? Five recorders inside the Gulf | [plan.md](plan.md), 03:48 UTC | **No verdict.** 27 visits at 0.6 s or less, 30 were needed. 89% of them are 12 m or longer (70 to 100). But most large whales there click slowly. **What we had expected was wrong** ([output](test.txt)) |
 | **2.** Do large whales click more slowly in Jordan Basin than at the entrance? Recordings chosen by lot | [plan-places.md](plan-places.md), 03:52 UTC | **Held.** 0.55 s (146 whales on 115 days) against 1.20 s (30 whales on 26 days), 2.17 times (1.95 to 2.33). A quarter more was asked for ([output](places.txt)) |
+| **3.** The same with size and pace from the same clicks, one whale a day by lot, no need to come back | [plan-blocks.md](plan-blocks.md), 04:31 UTC | **Held.** 0.57 s (22 whales) against 1.10 s (40), 1.95 times (1.68 to 2.27). **Whether most fast whales at the entrance are large cannot be told:** 13 of 22, 59% (38 to 78). We had expected 70 to 90% ([output](blocks.txt)) |
+| **4.** Is the spacing there in the next minute of sound, also between 8 and 20 kHz, where we had never looked? | [plan-wide.md](plan-wide.md), 04:43 UTC | **Cannot be told** for the 50 fast large whales that decide: found in 20% (10 to 32), by chance 10. For all 178 whales it is 28% (21 to 35), and 54% (47 to 61) in the band that we use ([output](wide.txt)) |
 
-The place 85 km inside, between the two, gives 0.67 s, 1.21 times (1.02 to 1.47). The second test was thought of after the first had shown the difference in other recordings.
+The place 85 km inside, between the two, gives 0.67 s in test 2 and 0.73 in test 3. Test 2 was thought of after test 1 had shown the difference in other recordings. Tests 2 and 3 ask new recordings, not new whales: some males come for weeks.
 
 ## Tried to break it
 
 After the counts, without a vote ([output](after.txt)).
 
 - **Counted again from the sound.** A second agent (GPT-6.3 Astra) wrote its own programs without seeing ours. We gave it the recording and the direction of 80 whales, not our numbers. Forty from the lots: spacing within 0.2 ms in 36, middle paces 0.59 and 1.24 s, 2.11 times. Virginia Canyons: spacing the same in 25 of 26. Blake Escarpment, small whales: in 9 of 14 only ([reports and tables](second-count))
-- **Only whales that come back?** To be read twice favours whales that stay. Of 251 whales at 0.6 s or less in the recordings chosen by lot at the entrance 128 have a spacing at all, and 95 of these are 12 m or longer: 74% of those read, and still 38% if every other one were small. At Blake Escarpment it is 5% and 2%
-- **Size and pace from other clicks?** It happens. In one recording of Jordan Basin (20 July 2023, 21:41 UTC) a slow part gave the size and a fast one the pace, our adviser found. So we [read again block by block](plan-blocks.md)
+- **A small whale read double?** Then its print would have a peak at half of the spacing. In 2,458 prints of large whales at the entrance there is none: it is more than half as high there in 1.1%, and in 1.1% beside it ([program](double.py), [output](double.txt))
+- **Size and pace from other clicks?** It happens. In a recording of Jordan Basin (20 July 2023, 21:41 UTC) a slow part gave the size and a fast one the pace, our adviser found. Test 3 was made for that
 - **One recorder?** Entrance 0.54, 0.53 and 0.54 s in 2022, 2023 and 2024. Jordan Basin 1.09 and 1.07 s in 2022 and 2023
 - **The season?** In all 36 weeks in which both places have large whales they are slower in Jordan Basin
 - **Faint whales?** Between 16 and 18 dB over the noise 0.53 against 1.10 s, above 25 dB 0.94 against 1.15. Near the entrance the few loud whales are slower, too
@@ -62,14 +68,16 @@ The pace alone is used to sort whales: 0.6 s or less a social group of females a
 
 **It was checked in deep water, and there it holds.** In the Gulf of Mexico ([Solsona-Berga and others 2022](https://doi.org/10.1002/rse2.278)) and off Alaska ([Posdaljian and others 2024](https://doi.org/10.1371/journal.pone.0285068)) the authors read the pulses as well, at recorders 777 to 1,300 m deep. Off Alaska 3% of 2,387 whales at 0.6 s or less were longer than 12 m. At our five places from 291 to 868 m it is none of 128 visits.
 
-**At the shelf edge it does not hold everywhere:**
+**At the shelf edge it does not hold everywhere.** Whales at 0.6 s or less, and how many of them are 12 m or longer, counted in three ways:
 
-| Visits at 0.6 s or less, read twice, strictly | Visits | 12 m or longer |
-| --- | ---: | ---: |
-| Blake Escarpment, Savannah Deep, Jacksonville, Cape Hatteras, Wilmington | 128 | 0% |
-| Virginia Canyons | 54 | 41% (28 to 53) |
-| **Entrance of the Gulf of Maine** | **171** | **88% (81 to 94)** |
-| Inside the Gulf of Maine, five recorders | 25 | 92% (75 to 100) |
+| | One whale a day by lot, size and pace from the same clicks | Every whale whose size could be read | Only whales read twice |
+| --- | ---: | ---: | ---: |
+| Blake Escarpment, Savannah Deep, Jacksonville, Cape Hatteras, Wilmington | 0 of 19 | 5% of 1,287 | 0% of 128 |
+| Virginia Canyons | 11 of 38, 29% (13 to 46) | 30% of 597 | 41% (28 to 53) of 54 |
+| **Entrance of the Gulf of Maine** | **13 of 22, 59%** (38 to 78) | **72% of 1,889** | **88%** (81 to 94) of 171 |
+| Inside the Gulf of Maine | 6 of 8 | 84% of 293 | 92% (75 to 100) of 25 |
+
+Many whales have no size. At the entrance 251 whales at 0.6 s or less were in the recordings chosen by lot, 128 of them could be read and 95 are large: 38% even if every other one were small.
 
 It is also in use on the shelf off southern New England, 32 to 58 m deep, where wind farms are built ([Westell and others 2024](https://doi.org/10.1093/icesjms/fsae012)). There the pulses were not read: “this analysis uses only ICI”. The authors say themselves that it does not tell the size of a single whale. The only whale over the shelf of this region whose pulses we found in print was small and slow, 3.0 ms and a click every 0.7 s ([Tran and others 2014](https://doi.org/10.1121/1.4874601), 160 m).
 
