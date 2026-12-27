@@ -1,0 +1,20 @@
+from the northeast: 432 clicks. 0.6 s or less after the last: 197 clicks, pulses 7.91 ms apart, 15.7 m. 0.8 s or more after the last: 127 clicks, pulses 7.95 ms apart, 15.7 m
+   minute 1:  35 steady gaps, 0.33 to 1.59 s, middle 1.27
+   minute 2:  38 steady gaps, 1.42 to 1.74 s, middle 1.56
+   minute 3:  14 steady gaps, 1.39 to 1.77 s, middle 1.62
+   minute 4:  42 steady gaps, 1.11 to 1.68 s, middle 1.42
+   minute 5:  14 steady gaps, 0.66 to 0.98 s, middle 0.84
+   minute 6:  71 steady gaps, 0.26 to 0.56 s, middle 0.41
+   minute 7:  59 steady gaps, 0.46 to 0.71 s, middle 0.55
+   minute 8:  35 steady gaps, 0.32 to 0.44 s, middle 0.36
+   minute 9:  43 steady gaps, 0.43 to 0.56 s, middle 0.48
+from the south: 447 clicks. 0.6 s or less after the last: 186 clicks, pulses 7.44 ms apart, 15.1 m. 0.8 s or more after the last: 71 clicks, pulses 7.32 ms apart, 14.9 m
+   minute 1:  12 steady gaps, 0.80 to 1.83 s, middle 1.25
+   minute 2:  39 steady gaps, 0.64 to 1.87 s, middle 0.71
+   minute 3:  30 steady gaps, 0.81 to 1.58 s, middle 1.14
+   minute 4:  59 steady gaps, 0.51 to 0.88 s, middle 0.55
+   minute 5:  71 steady gaps, 0.42 to 0.79 s, middle 0.59
+   minute 6:  65 steady gaps, 0.43 to 0.46 s, middle 0.44
+   minute 7:  49 steady gaps, 0.35 to 0.72 s, middle 0.51
+   minute 8:   9 steady gaps, 0.23 to 0.28 s, middle 0.25
+   minute 9:   0 steady gaps

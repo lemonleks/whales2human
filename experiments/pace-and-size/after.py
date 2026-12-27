@@ -19,6 +19,8 @@ ENTRANCE, JORDAN = places.PLACES["entrance"], places.PLACES["jordan"]
 def paced(path):
     """All whales with an even pace, 60 steady intervals or more: the row, and whether the strict reading gave a spacing"""
     for r in csv.DictReader(open(path)):
+        if r["recorder"] == "BLE2019-705" and r["recording"] < "20191113":  # until then BLE2018-384 lay 89 m away and heard the same whales
+            continue
         if r["fit"] and float(r["fit"]) >= 70 and float(r["steady"] or 0) >= 60 and r["uneven"] and 0.5 <= float(r["uneven"]) < 10:
             v = [float(r[k] or "nan") for k in ("pulses", "upper", "level", "beyond")]
             yield r, abs(v[1] - v[0]) <= 0.12 and abs(v[2] - v[0]) <= 0.08 and v[3] < 1
@@ -81,7 +83,9 @@ if __name__ == "__main__":
         ("Jordan Basin, drawn by lot", JORDAN, sys.argv[3], True),
         ("entrance", ENTRANCE, sys.argv[1], False),
         ("Virginia Canyons", ("VAC2018-510", "VAC2019-510"), sys.argv[1], False),
+        ("inside the Gulf, five recorders of plan.md", tuple(places.PLACES["jordan"] + places.PLACES["second"]) + ("AEON5WIB-696",), sys.argv[2], False),
         ("Blake Escarpment", ("BLE2018-384", "BLE2019-705"), sys.argv[1], False),
+        ("Savannah, Jacksonville, Hatteras, Wilmington", ("SAV2018-509", "SAV2019-679", "JAX2018-511", "JAX2020-495", "HAT2018-501", "HAT2019-378", "WIL2018-504", "WIL2019-532", "WIL2020-371"), sys.argv[1], False),
     ):
         v = [(ok, ok and float(r["pulses"]) >= C.LARGE) for r, ok in paced(path) if r["recorder"] in place and float(r["interval"]) <= C.FAST and (not by_lot or chosen.get((r["recorder"], r["recording"])) == "drawn by lot")]
         read, large = sum(a for a, _ in v), sum(b for _, b in v)

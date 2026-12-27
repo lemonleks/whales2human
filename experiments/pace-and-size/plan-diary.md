@@ -48,3 +48,5 @@ python3 diary.py join OUT diary.csv && python3 diary.py count diary.csv diary-us
 
 - It is one male, and the days are the best of his that we know. How many males do this is another question
 - Why. North of the recorder and south of it are different grounds. We do not know what he hunts there or how deep
+
+**Corrected after the count:** the time at the top was a guess. The commit that made this plan public is of 04:55:40 UTC.

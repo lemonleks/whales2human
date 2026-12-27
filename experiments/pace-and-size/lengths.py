@@ -3,7 +3,8 @@
     python3 lengths.py SEEN.csv INSIDE.csv visits.csv [lengths.png]        tables from rows.py. visits.csv: one line for each visit of a whale
 
 Only visits count: the spacing of the pulses was read twice or more within 65 minutes from the same side, strictly (count.py). One reading alone can be a slip: at the entrance
-of the Gulf of Maine readings under 3.2 ms do not come back more often than by chance"""
+of the Gulf of Maine readings under 3.2 ms do not come back more often than by chance. At Blake Escarpment two recorders lay 89 m apart for two weeks and heard the same whales. From
+those weeks only the first one counts"""
 
 import csv
 import datetime
@@ -19,6 +20,7 @@ PLACES = {}
 for path in (HERE.parent / "whale-minutes" / "recorders.csv", HERE / "recorders.csv"):
     with path.open() as f:
         PLACES |= {r["recorder"]: r for r in csv.DictReader(f)}
+TWICE = "BLE2019-705", datetime.datetime(2019, 11, 13, tzinfo=datetime.timezone.utc).timestamp()  # until then BLE2018-384 was still there
 NAMES = {"Northeast Channel": "Entrance of the Gulf of Maine", "Gulf of Maine, second site": "85 km inside the Gulf of Maine"}
 
 
@@ -43,6 +45,8 @@ if __name__ == "__main__":
     for r, a in data.items():
         p = PLACES[r]
         for t, pace, ms, n in C.visits(a):
+            if r == TWICE[0] and t < TWICE[1]:
+                continue
             rows.append((float(p["latitude"] or "nan"), NAMES.get(p["place"], p["place"]), p["depth_m"], r, t, int(n), pace, ms, float(metres(ms))))
     rows.sort(key=lambda r: (r[1], r[4]))
     with open(sys.argv[3], "w", newline="") as f:
@@ -55,12 +59,13 @@ if __name__ == "__main__":
     print(f"{len(rows)} visits. Length in m: middle half, [middle, 95%], share under 11 m and of 12.5 m or more. By the pace alone: share called a social group, an adult male")
     for name in names:
         v = [r for r in rows if r[1] == name]
-        m, pace, week = np.array([r[8] for r in v]), np.array([r[6] for r in v]), np.array([f"{r[3]} {r[4] // 604800}" for r in v])
-        days, kinds = len({(r[3], r[4] // 86400) for r in v}), sum(np.count_nonzero(np.diff(np.sort([r[7] for r in v if r[3] == q])) > 0.05) + 1 for q in {r[3] for r in v})
+        m, pace, week = np.array([r[8] for r in v]), np.array([r[6] for r in v]), np.array([r[4] // 604800 for r in v])
+        days, kinds = len({r[4] // 86400 for r in v}), sum(np.count_nonzero(np.diff(np.sort([r[7] for r in v if r[3] == q])) > 0.05) + 1 for q in {r[3] for r in v})
         q = np.percentile(m, [25, 50, 75])
         print(
             f"{np.nanmean([r[0] for r in v]):5.1f} N {name:31s} {v[0][2]:>3s} m deep: {len(v):3d} visits on {days:3d} days, {kinds:2d} spacings | {q[0]:4.1f} [{q[1]:4.1f}, {middle(m, week)}] {q[2]:4.1f} | "
-            f"{np.mean(m < 11):4.0%} {np.mean(m >= 12.5):4.0%} | {np.mean(pace <= C.FAST):4.0%} {np.mean(pace >= C.SLOW):4.0%}"
+            f"{np.mean(m < 11):4.0%} {np.mean(m >= 12.5):4.0%} | {np.mean(pace <= C.FAST):4.0%} {np.mean(pace >= C.SLOW):4.0%} | "
+            f"of {np.sum(pace <= C.FAST)} at 0.6 s or less {np.sum(m[pace <= C.FAST] >= 12)} are 12 m or longer, {np.sum(m[pace <= C.FAST] >= 13)} 13 m"
         )
     if sys.argv[4:]:
         import matplotlib

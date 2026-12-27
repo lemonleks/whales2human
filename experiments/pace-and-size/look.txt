@@ -1,40 +1,44 @@
- 300.10 s  33 dB  pulses 7.49 ms apart, by each hydrophone alone 7.49 7.49 7.49 7.49
- 300.73 s  31 dB  pulses 7.49 ms apart, by each hydrophone alone 7.49 7.49 7.49 7.49
- 301.36 s  28 dB  pulses 7.49 ms apart, by each hydrophone alone 7.49 7.49 7.49 7.49
- 301.99 s  32 dB  pulses 7.49 ms apart, by each hydrophone alone 7.49 7.49 7.48 7.49
- 302.58 s  36 dB  pulses 7.49 ms apart, by each hydrophone alone 7.49 7.48 7.48 7.59
- 303.20 s  35 dB  pulses 7.49 ms apart, by each hydrophone alone 7.49 7.48 7.48 7.59
- 303.88 s  36 dB  pulses 7.48 ms apart, by each hydrophone alone 7.48 7.48 7.48 7.59
- 304.59 s  34 dB  pulses 7.48 ms apart, by each hydrophone alone 7.48 7.48 7.48 7.48
- 305.30 s  31 dB  pulses 7.49 ms apart, by each hydrophone alone 7.49 7.49 7.49 7.49
- 306.02 s  28 dB  pulses 7.49 ms apart, by each hydrophone alone 7.49 7.49 7.49 7.50
- 306.73 s  31 dB  pulses 7.49 ms apart, by each hydrophone alone 7.49 7.49 7.49 7.49
- 307.42 s  35 dB  pulses 7.48 ms apart, by each hydrophone alone 7.49 7.48 7.48 7.48
- 308.08 s  36 dB  pulses 7.48 ms apart, by each hydrophone alone 7.49 7.48 7.48 7.58
- 308.74 s  35 dB  pulses 7.48 ms apart, by each hydrophone alone 7.48 7.48 7.48 7.58
- 309.43 s  33 dB  pulses 7.48 ms apart, by each hydrophone alone 7.48 7.48 7.48 7.48
- 310.12 s  29 dB  pulses 7.49 ms apart, by each hydrophone alone 7.49 7.59 7.49 7.49
- 310.81 s  25 dB  pulses 5.24 ms apart, by each hydrophone alone 5.24 5.24 5.24 5.24
- 314.12 s  28 dB  pulses 7.49 ms apart, by each hydrophone alone 7.49 7.49 7.49 7.49
- 314.79 s  33 dB  pulses 7.49 ms apart, by each hydrophone alone 7.49 7.59 7.59 7.49
- 315.50 s  35 dB  pulses 7.48 ms apart, by each hydrophone alone 7.48 7.48 7.48 7.48
- 316.21 s  34 dB  pulses 7.58 ms apart, by each hydrophone alone 7.59 7.58 7.58 7.58
- 316.94 s  34 dB  pulses 7.58 ms apart, by each hydrophone alone 7.48 7.58 7.58 7.58
- 317.33 s  25 dB  pulses 7.05 ms apart, by each hydrophone alone 7.05 7.05 7.05 7.11
- 317.68 s  32 dB  pulses 7.48 ms apart, by each hydrophone alone 7.48 7.48 7.48 7.48
- 317.85 s  30 dB  pulses 7.10 ms apart, by each hydrophone alone 7.10 7.10 7.11 7.09
- 318.34 s  34 dB  pulses 7.11 ms apart, by each hydrophone alone 7.17 7.10 7.11 7.10
- 318.84 s  35 dB  pulses 7.10 ms apart, by each hydrophone alone 7.09 7.10 7.10 7.09
- 319.34 s  36 dB  pulses 7.10 ms apart, by each hydrophone alone 7.10 7.10 7.10 7.10
- 319.85 s  36 dB  pulses 7.10 ms apart, by each hydrophone alone 7.10 7.10 7.10 7.10
- 319.96 s  28 dB  pulses 7.49 ms apart, by each hydrophone alone 7.49 7.59 7.49 7.49
- 320.38 s  34 dB  pulses 7.10 ms apart, by each hydrophone alone 7.10 7.10 7.10 7.10
- 320.59 s  28 dB  pulses 7.49 ms apart, by each hydrophone alone 7.49 7.59 7.49 7.60
- 320.91 s  30 dB  pulses 7.10 ms apart, by each hydrophone alone 7.09 7.10 7.10 7.09
- 321.27 s  30 dB  pulses 7.49 ms apart, by each hydrophone alone 7.48 7.48 7.48 7.49
- 321.46 s  25 dB  pulses 7.05 ms apart, by each hydrophone alone 7.06 7.05 7.15 7.09
- 321.98 s  32 dB  pulses 7.48 ms apart, by each hydrophone alone 7.48 7.48 7.48 7.48
- 322.70 s  30 dB  pulses 7.48 ms apart, by each hydrophone alone 7.48 7.58 7.48 7.58
- 323.42 s  29 dB  pulses 7.57 ms apart, by each hydrophone alone 5.06 7.57 5.07 7.57
-one male: 28 clicks, pulses 7.49 ms apart, half of them within 0.01, length 15.2 m, one click every 0.69 s
-the other: 9 clicks, pulses 7.10 ms apart, half of them within 0.00, length 14.7 m, one click every 0.51 s
+ 300.10 s  33 dB   +6 microseconds, one        pulses 7.49 ms apart, by each hydrophone alone 7.49 7.49 7.49 7.49
+ 300.73 s  31 dB   +8 microseconds, one        pulses 7.49 ms apart, by each hydrophone alone 7.49 7.49 7.49 7.49
+ 301.36 s  28 dB   +8 microseconds, one        pulses 7.49 ms apart, by each hydrophone alone 7.49 7.49 7.49 7.49
+ 301.99 s  32 dB   +8 microseconds, one        pulses 7.49 ms apart, by each hydrophone alone 7.49 7.49 7.48 7.49
+ 302.58 s  36 dB   +6 microseconds, one        pulses 7.49 ms apart, by each hydrophone alone 7.49 7.48 7.48 7.59
+ 303.20 s  35 dB   +6 microseconds, one        pulses 7.49 ms apart, by each hydrophone alone 7.49 7.48 7.48 7.59
+ 303.88 s  36 dB   +6 microseconds, one        pulses 7.48 ms apart, by each hydrophone alone 7.48 7.48 7.48 7.59
+ 304.59 s  34 dB   +6 microseconds, one        pulses 7.48 ms apart, by each hydrophone alone 7.48 7.48 7.48 7.48
+ 305.30 s  31 dB   +6 microseconds, one        pulses 7.49 ms apart, by each hydrophone alone 7.49 7.49 7.49 7.49
+ 306.02 s  28 dB   +6 microseconds, one        pulses 7.49 ms apart, by each hydrophone alone 7.49 7.49 7.49 7.50
+ 306.73 s  31 dB   +6 microseconds, one        pulses 7.49 ms apart, by each hydrophone alone 7.49 7.49 7.49 7.49
+ 307.42 s  35 dB   +6 microseconds, one        pulses 7.48 ms apart, by each hydrophone alone 7.49 7.48 7.48 7.48
+ 308.08 s  36 dB   +6 microseconds, one        pulses 7.48 ms apart, by each hydrophone alone 7.49 7.48 7.48 7.58
+ 308.74 s  35 dB   +4 microseconds, one        pulses 7.48 ms apart, by each hydrophone alone 7.48 7.48 7.48 7.58
+ 309.43 s  33 dB   +4 microseconds, one        pulses 7.48 ms apart, by each hydrophone alone 7.48 7.48 7.48 7.48
+ 310.12 s  29 dB   +6 microseconds, one        pulses 7.49 ms apart, by each hydrophone alone 7.49 7.59 7.49 7.49
+ 310.81 s  25 dB   +6 microseconds, one        pulses 5.24 ms apart, by each hydrophone alone 5.24 5.24 5.24 5.24
+ 313.46 s  22 dB   +6 microseconds, one        pulses 7.48 ms apart, by each hydrophone alone 5.00 7.48 5.38 5.39
+ 314.12 s  28 dB   +6 microseconds, one        pulses 7.49 ms apart, by each hydrophone alone 7.49 7.49 7.49 7.49
+ 314.79 s  33 dB   +4 microseconds, one        pulses 7.49 ms apart, by each hydrophone alone 7.49 7.59 7.59 7.49
+ 315.50 s  35 dB   +4 microseconds, one        pulses 7.48 ms apart, by each hydrophone alone 7.48 7.48 7.48 7.48
+ 316.21 s  34 dB   +4 microseconds, one        pulses 7.58 ms apart, by each hydrophone alone 7.59 7.58 7.58 7.58
+ 316.94 s  34 dB   +4 microseconds, one        pulses 7.58 ms apart, by each hydrophone alone 7.48 7.58 7.58 7.58
+ 317.33 s  25 dB  +62 microseconds, the other  pulses 7.05 ms apart, by each hydrophone alone 7.05 7.05 7.05 7.11
+ 317.68 s  32 dB   +4 microseconds, one        pulses 7.48 ms apart, by each hydrophone alone 7.48 7.48 7.48 7.48
+ 317.85 s  30 dB  +62 microseconds, the other  pulses 7.10 ms apart, by each hydrophone alone 7.10 7.10 7.11 7.09
+ 318.34 s  34 dB  +61 microseconds, the other  pulses 7.11 ms apart, by each hydrophone alone 7.17 7.10 7.11 7.10
+ 318.84 s  35 dB  +64 microseconds, the other  pulses 7.10 ms apart, by each hydrophone alone 7.09 7.10 7.10 7.09
+ 318.87 s  28 dB   +2 microseconds, one        pulses 7.49 ms apart, by each hydrophone alone 7.49 7.49 7.48 7.60
+ 319.34 s  36 dB  +64 microseconds, the other  pulses 7.10 ms apart, by each hydrophone alone 7.10 7.10 7.10 7.10
+ 319.39 s  28 dB   +6 microseconds, one        pulses 7.49 ms apart, by each hydrophone alone 7.49 7.48 7.48 7.49
+ 319.85 s  36 dB  +64 microseconds, the other  pulses 7.10 ms apart, by each hydrophone alone 7.10 7.10 7.10 7.10
+ 319.96 s  28 dB   +4 microseconds, one        pulses 7.49 ms apart, by each hydrophone alone 7.49 7.59 7.49 7.49
+ 320.38 s  34 dB  +64 microseconds, the other  pulses 7.10 ms apart, by each hydrophone alone 7.10 7.10 7.10 7.10
+ 320.59 s  28 dB   +4 microseconds, one        pulses 7.49 ms apart, by each hydrophone alone 7.49 7.59 7.49 7.60
+ 320.91 s  30 dB  +62 microseconds, the other  pulses 7.10 ms apart, by each hydrophone alone 7.09 7.10 7.10 7.09
+ 321.27 s  30 dB   +4 microseconds, one        pulses 7.49 ms apart, by each hydrophone alone 7.48 7.48 7.48 7.49
+ 321.46 s  25 dB  +61 microseconds, the other  pulses 7.05 ms apart, by each hydrophone alone 7.06 7.05 7.15 7.09
+ 321.98 s  32 dB   +4 microseconds, one        pulses 7.48 ms apart, by each hydrophone alone 7.48 7.48 7.48 7.48
+ 322.00 s  24 dB  +72 microseconds, the other  pulses 7.48 ms apart, by each hydrophone alone 7.00 7.02 5.95 7.79
+ 322.70 s  30 dB   +6 microseconds, one        pulses 7.48 ms apart, by each hydrophone alone 7.48 7.58 7.48 7.58
+ 323.42 s  29 dB   +6 microseconds, one        pulses 7.57 ms apart, by each hydrophone alone 5.06 7.57 5.07 7.57
+one: 32 clicks, pulses 7.49 ms apart in the middle, within 0.1 of it in 31. That is 15.2 m. One click every 0.69 s
+the other: 10 clicks, pulses 7.10 ms apart in the middle, within 0.1 of it in 9. That is 14.7 m. One click every 0.51 s

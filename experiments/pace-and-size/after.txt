@@ -42,4 +42,6 @@ Every whale at 0.6 s or less, not only those whose spacing came back
   Jordan Basin, drawn by lot: 0, spacing read once in 0, 12 m or longer 0: 0% of those read, 0% of all
   entrance: 3544, spacing read once in 1889, 12 m or longer 1358: 72% of those read, 38% of all
   Virginia Canyons: 800, spacing read once in 597, 12 m or longer 182: 30% of those read, 23% of all
-  Blake Escarpment: 2793, spacing read once in 1019, 12 m or longer 53: 5% of those read, 2% of all
+  inside the Gulf, five recorders of plan.md: 420, spacing read once in 248, 12 m or longer 212: 85% of those read, 50% of all
+  Blake Escarpment: 2109, spacing read once in 784, 12 m or longer 48: 6% of those read, 2% of all
+  Savannah, Jacksonville, Hatteras, Wilmington: 514, spacing read once in 268, 12 m or longer 13: 5% of those read, 3% of all
