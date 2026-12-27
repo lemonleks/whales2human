@@ -76,7 +76,7 @@ python3 fade.py found quiet copies 2500 7600 3 6 9 12    # copies/3dB, copies/6d
 
 ## What it does not say
 
-- **How many hunts there are.** It says how many of those that we hear from a loud whale are still heard if it is fainter. What we miss at a loud one stays unknown
+- **How many hunts there are.** It says how many of those that we hear from a loud whale are still heard if it is fainter. What we miss at a loud one the copies cannot tell. Two neighbours can: in the 8.4 hours of autumn 2019 in which two recorders 281 m apart both followed whales, one has 24 buzzes and the other 20, and only 10 are the same ([program](neighbours.py), [output](neighbours.txt)). So each misses about half of what the other hears, and perhaps more of what neither does
 - **What happens when a whale turns away.** A copy is fainter in all it does. A whale that points elsewhere may lose more of its buzz than of its usual clicks
 - **Other programs, one hydrophone.** Two places, four hydrophones aimed at each whale, one rule and two readers
 
