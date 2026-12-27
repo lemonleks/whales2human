@@ -34,3 +34,5 @@ Without a vote: eight whales of the Mediterranean, the others of unknown sex, sh
 - Tags hear every click of one whale. A recorder on the floor misses some, and hears several whales at once. Whether the rule holds there has to be asked there, of whales whose length is known by their pulses
 - The 32 males are from the same place as nine of the 17. That it holds in another sea is not shown by them
 - A small whale may be a young male. Then the rule is not wrong to call it a male, and here it counts as wrong
+
+**After the count, 27 December, 05:55 UTC:** the list sw19_243a is a copy of sw19_241a, and sw19_248a sat on the same whale as sw19_248b ([known here](../buzz-marks/README.md) before, we had missed it). So 32 should read 30. Five of the 54 new tags are from days of the 55. [again.py](again.py) counts without them. Found by our adviser.
