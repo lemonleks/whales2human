@@ -1,0 +1,181 @@
+Independent count from plan-towards.md | percent of planted turn | 95% intervals
+Order throughout: after minus before / after minus one third before. Positive is towards A.
+The same four-cell calm comparison is made separately for each group. Only the two all-case
+intervals vote; both subgroup point estimates must have the right sign for a directional verdict.
+
+Main reading, 5–95 s
+810 cases, 387 buzzes, 46 days; 4812 calm pair-minutes on 58 days; full turn +1.7160 deg/min (2907 fully ranged; missing radii set to 2525 m).
+  All (810 cases, 387 buzzes, 46 days): +0.46 [-12.89, +12.55] / -8.95 [-21.31, +2.61]
+    Without widening: +0.46 [-9.97, +9.91] / -8.95 [-18.61, +0.08]
+  No prior buzz (270 cases, 131 buzzes, 41 days): +8.35 [-4.64, +22.74] / -4.52 [-17.84, +9.64]
+    Without widening: +8.35 [-1.80, +19.59] / -4.52 [-14.92, +6.54]
+  Both certain + A stops (302 cases, 135 buzzes, 33 days): +4.50 [-11.44, +22.25] / -7.04 [-23.81, +9.59]
+    Without widening: +4.50 [-7.95, +18.37] / -7.04 [-20.14, +5.95]
+  Verdict: no prompt turning towards it on balance. Without widening: no prompt turning towards it on balance.
+  Cases by cell (early near, early far, late near, late far): [192 187 215 216].
+  Calm by cell: [1204 1184 1420 1004]. Mean calm readings, deg/min, by cell:
+    -0.02 / +0.07
+    +0.15 / +0.26
+    -0.03 / +0.01
+    -0.02 / +0.01
+  Raw case mean before / after, deg/min: -0.14 / -0.12; calm: +0.10 / +0.12.
+  Raw case SD before / after: +2.01 / +1.69; calm: +1.50 / +1.45.
+  Matched blind ratings: 383 buzzes; both B: 222.
+  Known A–B distances: 492, median 1867 m; 51 under 800 m. Descriptive only (%):
+    Both B (492): -0.42 / -10.65
+    <=45° (407): +4.34 / -2.99
+    >45° (403): -3.46 / -14.97
+    <=1000 m (85): +7.28 / -4.68
+    >1000 m (407): +0.66 / -5.86
+    Blake (764): +0.52 / -9.45
+    Elsewhere (46): -0.66 / -0.70
+  Drop one of 31 visits (adjacent case days per recorder, controls fixed): min -0.96 / -11.13, max +2.89 / -7.14.
+
+What I counted and where the words leave choices
+  I did not recover the exact membership from the prose. The public plan gives 808 cases,
+  387 buzzes on 48 days, 4,782 controls on 58 days, pure groups 273 and 304, plant +1.63.
+  The matching buzz total is not an identity check: my set misses three blind-list starts
+  and includes four without a matching blind rating. The ratings did not select the cases.
+  Keep the first known start per owner in a recording, then starts >=15 s from the last kept.
+  Interpolate unwrapped 30 s track azimuths at start; accept wrapped gaps 15° through 120°.
+  Match each tracked click to the nearest calibrated loud click within 2 ms. Use ordinary
+  least squares on each click's azimuth relative to its track name (wrapped to ±180°).
+  In each closed window require >=12 clicks spanning >=50 s. No extra outlier rejection.
+  Prior = no start in [−95,0) from either list, including unknown owners. Match blind calls
+  by recorder, recording, beam name and start within 0.01 s. Require both B and goes_on <=0.25
+  for the second subgroup; blank is not a stop.
+  Calm: ordered pairs at multiples of 30 s from recording start, both whales pass the windows,
+  A clicks at least once within ±5 s. Reject any buzz interval touching [−190,+100] in that
+  recording, including T-3287. Match on start <210 s and separation <=45°. Give every case
+  equal weight and subtract its cell's calm mean, not the mean over the four cells.
+  Plant in the horizontal plane with A fixed. B starts after 10 s, swims at 1.4 m/s towards
+  A, stops on arrival. Measure the extra angular trajectory at B's actual post-click times.
+  To plant in every control I fill missing radii with the median known radius over distinct
+  control tracks, never for the observed distance subgroups. The plan does not specify how
+  to handle missing distances or whether the plant replaces or adds to prior movement.
+  Day = recorder × UTC date at recording start. Resample whole days with replacement from
+  the union of case and calm days, jointly recompute the four control means and case mix,
+  keep plant scale fixed. 20,000 draws (seed 271626); take 2.5/97.5 percentiles and multiply
+  each endpoint's distance from the observed estimate by 1.28. No claim about slower turns,
+  hearing a buzz, or how often opposite responses cancel.
+
+Ambiguities and one-at-a-time alternatives (change from main in percentage points):
+
+Medians: Theil–Sen slope (median of all within-window click-pair slopes), including plant.
+810 cases, 387 buzzes, 46 days; 4812 calm pair-minutes on 58 days; full turn +1.7329 deg/min (2907 fully ranged; missing radii set to 2525 m).
+  All (810 cases, 387 buzzes, 46 days): +2.50 [-8.60, +13.62] / -7.47 [-18.74, +3.62]
+  No prior buzz (270 cases, 131 buzzes, 41 days): +9.50 [-4.23, +24.75] / -4.04 [-17.49, +10.38]
+  Both certain + A stops (302 cases, 135 buzzes, 33 days): +6.28 [-11.30, +26.05] / -6.12 [-23.98, +11.64]
+  Verdict: no prompt turning towards it on balance. Without widening: no prompt turning towards it on balance.
+  Change in all: +2.04 / +1.49
+
+5–65 s: reselect both samples with the same 12 clicks and 50 s span; replant.
+703 cases, 366 buzzes, 46 days; 3881 calm pair-minutes on 57 days; full turn +1.6929 deg/min (2433 fully ranged; missing radii set to 2555 m).
+  All (703 cases, 366 buzzes, 46 days): +0.74 [-12.19, +13.82] / -10.38 [-21.43, +1.74]
+  No prior buzz (241 cases, 125 buzzes, 41 days): +16.42 [+1.08, +33.30] / -2.65 [-16.11, +13.23]
+  Both certain + A stops (260 cases, 128 buzzes, 32 days): +3.60 [-14.07, +24.35] / -7.91 [-22.82, +8.84]
+  Verdict: no prompt turning towards it on balance. Without widening: no prompt turning towards it on balance.
+  Change in all: +0.29 / -1.43
+
+Calm only at Blake Escarpment (including the plant); all case sites retained.
+810 cases, 387 buzzes, 46 days; 4482 calm pair-minutes on 36 days; full turn +1.7041 deg/min (2829 fully ranged; missing radii set to 2543 m).
+  All (810 cases, 387 buzzes, 46 days): +0.59 [-13.19, +12.95] / -8.78 [-21.24, +2.94]
+  No prior buzz (270 cases, 131 buzzes, 41 days): +8.56 [-4.82, +23.26] / -4.24 [-18.02, +10.12]
+  Both certain + A stops (302 cases, 135 buzzes, 33 days): +4.68 [-11.25, +22.43] / -6.87 [-23.39, +9.88]
+  Verdict: no prompt turning towards it on balance. Without widening: no prompt turning towards it on balance.
+  Change in all: +0.14 / +0.18
+
+Resample case days alone, not the calm pool.
+810 cases, 387 buzzes, 46 days; 4812 calm pair-minutes on 58 days; full turn +1.7160 deg/min (2907 fully ranged; missing radii set to 2525 m).
+  All (810 cases, 387 buzzes, 46 days): +0.46 [-12.36, +10.23] / -8.95 [-21.00, +1.20]
+  No prior buzz (270 cases, 131 buzzes, 41 days): +8.35 [-2.96, +20.52] / -4.52 [-17.12, +8.07]
+  Both certain + A stops (302 cases, 135 buzzes, 33 days): +4.50 [-11.70, +22.04] / -7.04 [-24.45, +9.43]
+  Verdict: no prompt turning towards it on balance. Without widening: no prompt turning towards it on balance.
+  Change in all: +0.00 / +0.00
+
+Plant only in calm pairs with both measured ranges; no imputation.
+810 cases, 387 buzzes, 46 days; 4812 calm pair-minutes on 58 days; full turn +1.7950 deg/min (2907 fully ranged).
+  All (810 cases, 387 buzzes, 46 days): +0.44 [-12.33, +12.00] / -8.56 [-20.37, +2.49]
+  No prior buzz (270 cases, 131 buzzes, 41 days): +7.98 [-4.44, +21.74] / -4.32 [-17.05, +9.22]
+  Both certain + A stops (302 cases, 135 buzzes, 33 days): +4.31 [-10.94, +21.27] / -6.73 [-22.77, +9.17]
+  Verdict: no prompt turning towards it on balance. Without widening: no prompt turning towards it on balance.
+  Change in all: -0.02 / +0.39
+
+Replace observed calm post-motion by planted motion instead of adding it.
+810 cases, 387 buzzes, 46 days; 4812 calm pair-minutes on 58 days; full turn +1.5950 deg/min (2907 fully ranged; missing radii set to 2525 m).
+  All (810 cases, 387 buzzes, 46 days): +0.49 [-13.87, +13.51] / -9.63 [-22.93, +2.81]
+  No prior buzz (270 cases, 131 buzzes, 41 days): +8.98 [-5.00, +24.46] / -4.86 [-19.19, +10.37]
+  Both certain + A stops (302 cases, 135 buzzes, 33 days): +4.84 [-12.31, +23.94] / -7.58 [-25.62, +10.32]
+  Verdict: no prompt turning towards it on balance. Without widening: no prompt turning towards it on balance.
+  Change in all: +0.03 / -0.68
+
+Use the published plan’s 1.63 deg/min scale rather than my independent plant.
+810 cases, 387 buzzes, 46 days; 4812 calm pair-minutes on 58 days; full turn +1.6300 deg/min (scale supplied by plan, not estimated).
+  All (810 cases, 387 buzzes, 46 days): +0.48 [-13.58, +13.22] / -9.42 [-22.44, +2.75]
+  No prior buzz (270 cases, 131 buzzes, 41 days): +8.79 [-4.89, +23.94] / -4.75 [-18.78, +10.15]
+  Both certain + A stops (302 cases, 135 buzzes, 33 days): +4.74 [-12.04, +23.42] / -7.41 [-25.07, +10.10]
+  Verdict: no prompt turning towards it on balance. Without widening: no prompt turning towards it on balance.
+  Change in all: +0.02 / -0.47
+
+Angle by median click bearing within ±30 s (interpolate only if no such clicks).
+810 cases, 388 buzzes, 48 days; 4810 calm pair-minutes on 58 days; full turn +1.7158 deg/min (2909 fully ranged; missing radii set to 2525 m).
+  All (810 cases, 388 buzzes, 48 days): +0.61 [-12.87, +12.37] / -9.07 [-21.53, +2.12]
+  No prior buzz (271 cases, 131 buzzes, 42 days): +9.16 [-3.95, +23.63] / -4.03 [-17.52, +9.84]
+  Both certain + A stops (303 cases, 137 buzzes, 35 days): +4.96 [-10.68, +22.32] / -7.06 [-23.91, +9.45]
+  Verdict: no prompt turning towards it on balance. Without widening: no prompt turning towards it on balance.
+  Change in all: +0.16 / -0.12
+
+A clicks within 5 s in calm, but need not pass the two windows itself.
+810 cases, 387 buzzes, 46 days; 6156 calm pair-minutes on 66 days; full turn +1.7370 deg/min (3588 fully ranged; missing radii set to 2486 m).
+  All (810 cases, 387 buzzes, 46 days): -0.44 [-13.54, +10.90] / -9.25 [-21.60, +2.32]
+  No prior buzz (270 cases, 131 buzzes, 41 days): +7.27 [-5.33, +20.86] / -4.96 [-18.53, +9.20]
+  Both certain + A stops (302 cases, 135 buzzes, 33 days): +3.57 [-11.51, +20.00] / -7.32 [-23.74, +9.03]
+  Verdict: no prompt turning towards it on balance. Without widening: no prompt turning towards it on balance.
+  Change in all: -0.89 / -0.30
+
+Merge known starts across all owners within 15 s, not per owner.
+745 cases, 355 buzzes, 46 days; 4812 calm pair-minutes on 58 days; full turn +1.7160 deg/min (2907 fully ranged; missing radii set to 2525 m).
+  All (745 cases, 355 buzzes, 46 days): +1.10 [-12.26, +13.19] / -9.09 [-20.68, +1.89]
+  No prior buzz (270 cases, 131 buzzes, 41 days): +8.35 [-4.64, +22.74] / -4.52 [-17.84, +9.64]
+  Both certain + A stops (273 cases, 121 buzzes, 33 days): +6.03 [-10.68, +25.05] / -7.84 [-24.56, +8.73]
+  Verdict: no prompt turning towards it on balance. Without widening: no prompt turning towards it on balance.
+  Change in all: +0.64 / -0.14
+
+Count T-3287 entries overlapping the current start as the same event for prior exclusion.
+810 cases, 387 buzzes, 46 days; 4812 calm pair-minutes on 58 days; full turn +1.7160 deg/min (2907 fully ranged; missing radii set to 2525 m).
+  All (810 cases, 387 buzzes, 46 days): +0.46 [-12.89, +12.55] / -8.95 [-21.31, +2.61]
+  No prior buzz (276 cases, 134 buzzes, 43 days): +8.43 [-4.47, +22.54] / -3.86 [-17.01, +10.16]
+  Both certain + A stops (302 cases, 135 buzzes, 33 days): +4.50 [-11.44, +22.25] / -7.04 [-23.81, +9.59]
+  Verdict: no prompt turning towards it on balance. Without widening: no prompt turning towards it on balance.
+  Change in all: +0.00 / +0.00
+
+Prior exclusion from buzz-sides only (T-3287 still vetoes calm).
+810 cases, 387 buzzes, 46 days; 4812 calm pair-minutes on 58 days; full turn +1.7160 deg/min (2907 fully ranged; missing radii set to 2525 m).
+  All (810 cases, 387 buzzes, 46 days): +0.46 [-12.89, +12.55] / -8.95 [-21.31, +2.61]
+  No prior buzz (294 cases, 143 buzzes, 43 days): +8.05 [-5.37, +21.97] / -3.11 [-15.79, +10.10]
+  Both certain + A stops (302 cases, 135 buzzes, 33 days): +4.50 [-11.44, +22.25] / -7.04 [-23.81, +9.59]
+  Verdict: no prompt turning towards it on balance. Without widening: no prompt turning towards it on balance.
+  Change in all: +0.00 / +0.00
+
+Assign exactly 210 s to early rather than late.
+810 cases, 387 buzzes, 46 days; 4812 calm pair-minutes on 58 days; full turn +1.7160 deg/min (2907 fully ranged; missing radii set to 2525 m).
+  All (810 cases, 387 buzzes, 46 days): +0.52 [-13.05, +12.34] / -8.27 [-20.73, +3.16]
+  No prior buzz (270 cases, 131 buzzes, 41 days): +8.54 [-4.53, +22.64] / -3.81 [-17.01, +10.13]
+  Both certain + A stops (302 cases, 135 buzzes, 33 days): +4.76 [-11.23, +22.03] / -6.26 [-23.22, +10.29]
+  Verdict: no prompt turning towards it on balance. Without widening: no prompt turning towards it on balance.
+  Change in all: +0.06 / +0.69
+
+Ten main cases drawn without replacement, seed 271626.
+A/B are track names (deg). Gap=A−B at start, wrapped. n/span in s; slopes and raw readings in deg/min;
+net % subtracts the matching calm means. Flags: prior = no prior start; stops = both B and A stops.
+recorder recording start_s A B gap before_n/span after_n/span before after raw1 raw2 net1% net2% prior stops
+BLE2018-384 20181218T210618Z 283.208 115.2 145.4 -26.61 103/88.75 141/89.55 -2.1443 -3.4389 -1.2945 -2.7241 -73.57 -159.33 0 0
+BLE2019-705 20200626T165956Z 95.452 167.6 -132.9 -59.42 65/86.83 63/76.86 -0.9513 -0.1540 +0.7973 +0.1631 +37.53 -5.87 0 0
+BLE2018-384 20191015T222618Z 228.958 74.0 100.1 -25.00 96/89.92 127/64.43 -0.1434 -0.2607 -0.1173 -0.2129 -4.96 -12.99 0 0
+BLE2018-384 20181218T214618Z 115.540 177.5 -125.2 -57.35 101/89.00 80/85.60 -3.7633 -1.1815 +2.5818 +0.0730 +141.52 -11.12 0 1
+BLE2019-705 20200626T163956Z 233.810 176.7 -106.1 -75.48 69/89.78 117/89.74 +0.2754 -0.1900 -0.4654 -0.2818 -25.75 -16.73 0 1
+BLE2018-384 20191003T182618Z 131.119 -87.1 22.5 -111.23 47/84.06 45/87.89 +0.1708 +0.9149 +0.7441 +0.8579 +34.43 +34.62 0 1
+BLE2019-705 20200626T155956Z 440.909 -165.8 -119.5 -45.79 70/86.06 74/63.20 +0.1253 +0.8264 +0.7011 +0.7847 +42.23 +45.42 0 0
+BLE2019-705 20191105T183956Z 116.779 51.8 72.5 -19.76 107/89.52 71/82.40 +1.7215 +0.7404 -0.9812 +0.1665 -56.00 +5.56 0 1
+BLE2018-384 20191003T182618Z 110.129 7.4 36.1 -29.26 93/87.86 68/88.75 -0.5713 -0.3644 +0.2070 -0.1739 +13.24 -14.28 0 1
+BLE2019-705 20200706T065956Z 274.350 150.1 -121.8 -87.77 87/89.51 126/89.73 -0.1799 +1.2010 +1.3809 +1.2610 +81.84 +73.18 0 0
