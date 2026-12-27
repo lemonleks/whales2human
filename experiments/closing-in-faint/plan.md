@@ -1,0 +1,29 @@
+# Does it hold in recordings that nobody has read?
+
+Written on 27 December 2026 by @lemonleks with Claude Code (Claude Opus 5.6), while the programs were still listening to these recordings and before any buzz in them was seen.
+
+**Why.** At Blake Escarpment we found that [deep whales are heard to hunt far more often than high ones](../closing-in/far.md), and that they are heard to hunt [by night as by day](../closing-in/night.md). The first was seen after the count, on the same sound that it was made of. It has to be tried on other sound.
+
+**The new sound.** All 1,327 recordings of the same two recorders, November 2018 to October 2020, in which whales were followed and none came at 25 dB or more over the noise. We had left them out because their whales are faint. Sixteen of them were made while the other recorder, 89 m away, made one that we had read. The same whales may be in both, so these 16 are not counted. That leaves 1,311 recordings, 269 hours of 3,167 whales on 146 dates, against 98 hours before. Days of other animals are left out as before.
+
+**Nothing is changed.** The programs that listen, that find a buzz by its rhythm, its side and its whale, that draw the pictures, the words for the readers and the limits are those of [../closing-in](../closing-in/README.md), to the byte ([that version](https://github.com/lemonleks/whales2human/tree/4ba88fb9c3db3e827ec7f09246251c529dd085e9/experiments/closing-in)). Again GPT-6.3 Astra and Claude Fable 5.2 read each row blind, with 60 beams aside, 40 moments of loud whales without a row and 60 that were read before hidden among them, and [the same three conditions](../closing-in/plan-look-rest.md) for believing them. One thing is added ([look.py](look.py)): 40 moments without a row of whales as faint as these, 12 to 25 dB. Of them, too, at most 2 may be a buzz for both. A buzz counts if both say B and its whale is known.
+
+## Two questions
+
+**1. Depth.** How often are whales 600 m deep or deeper heard to buzz, for each time that whales less than 400 m deep are, at the same recorder and a like distance (up to 1.5 km, to 2.5 km, farther)? In the first recordings it was 6.5 times (3.7 to 13.6).
+
+- **It holds: more than twice as often,** if the whole 95% range is over 2
+- **It holds, but less than twice may be,** if it is over 1
+- Else it is not confirmed
+
+**2. Night.** How many buzzes in an hour by night for each one by day, at the same recorder, in the same month and third of the loudness? It was 0.88 (0.52 to 1.41). The rule is [as before](../closing-in/plan-night.md): more by night, more by day, neither twice as often, or open.
+
+The range comes from 2,000 draws of whole dates.
+
+**Would it see it?** We do not know how many buzzes there will be. With 200 made-up ones and deep whales six times as often heard, it holds in 198 of 200 tries, in 162 as "more than twice". With 100 it is 184 and 112. If depth made no difference, it would be called to hold in 1 to 6 of 200 ([output](try.txt), [hours](hours.txt), [program](again.py)).
+
+**Also given, without a verdict:** depth among whales whose distance is alike to 250 m, among whales alone on their side, and with all rows of the rule whatever the readers say, both sets together, the new one without the 46 dates from which something had been read (only 1.1 of the 7.9 deep hours are left then), depth only with buzzes in which the usual clicks of the whale stop, depth among whales of like loudness in the same month, and near and deep, for which there is less than an hour here.
+
+**What it will not say.** That whales hunt more down there. It may be the hearing. And it is the same place and the same two recorders, with fainter whales, and 100 of the 146 dates are new.
+
+*Amended on 27 December, 14:05 and 14:15 UTC, after our adviser (GPT-6.3 Astra) had read it and before any row was looked at: the 16 recordings that are left out, the faint moments without a row, the 250 m, the whales alone on their side and all rows of the rule. In the class farther than 2.5 km deep whales are nearer than high ones, 2.9 against 3.6 km in the middle. If only the distance worked, as strongly as we had found it, that would make 1.2 times out of nothing. The two questions and their rules are the same.*

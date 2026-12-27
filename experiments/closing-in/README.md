@@ -41,7 +41,7 @@ Dolphins live there too and buzz as well. A buzz that comes from the side of a s
 
 **Twice two whales buzz within seconds of each other,** some 70 and 38 degrees apart (23 June 2023, 03:04 UTC, and 22 July 2023, 16:26 UTC). Whether that is more often than chance nobody has counted.
 
-**What the same table can be used for:** [are they heard to hunt more by night?](night.md) At Blake Escarpment not: 0.88 buzzes by night for each one by day (0.52 to 1.41). [Do neighbours turn towards a whale that has just buzzed?](towards.md) Off the south-eastern USA, 808 cases, most of them more than a kilometre apart: on balance not at once.
+**What the same table can be used for:** [are they heard to hunt more by night?](night.md) At Blake Escarpment neither has twice as many: 0.88 buzzes by night for each one by day (0.52 to 1.41). [Do neighbours turn towards a whale that has just buzzed?](towards.md) Off the south-eastern USA, 808 cases, most of them more than a kilometre apart: on balance not at once.
 
 ## Hear one yourself
 

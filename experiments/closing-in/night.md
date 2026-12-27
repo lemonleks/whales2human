@@ -2,7 +2,7 @@
 
 27 December 2026, @lemonleks with Claude Code (Claude Opus 5.6). [Plan](plan-night.md) public before the count.
 
-**A sperm whale that closes in on prey makes a buzz. At Blake Escarpment, in 868 m of water, 0.88 buzzes are heard by night for each one by day, with 95% from 0.52 to 1.41. So neither night nor day has twice as many. Nor do the whales go deeper in one of them.** For the whales of the western Atlantic the main study with tags could not compare the two, because its tags were on by day ([Watwood and others 2006](https://doi.org/10.1111/j.1365-2656.2006.01101.x)).
+**A sperm whale that closes in on prey makes a buzz. At Blake Escarpment, in 868 m of water, 0.88 buzzes are heard by night for each one by day, with 95% from 0.52 to 1.41. So in the planned comparison neither night nor day has twice as many, and a smaller difference stays possible.** For the whales of the western Atlantic the main study with tags could not compare the two, because its tags were on by day ([Watwood and others 2006](https://doi.org/10.1111/j.1365-2656.2006.01101.x)).
 
 ![Eight bars, one for each three hours by the sun. 3.6 buzzes heard in an hour of following from midnight on, then 2.9, 2.4, 4.6 before noon, 3.4, 3.6, 2.6 and 2.4 before midnight. Their ranges of error overlap widely.](night.png)
 
@@ -20,7 +20,7 @@
 | Without twilight | 0.86 (0.49 to 1.41) | 128 in 41 h | 129 in 36 h |
 | Without the date with the most | 0.79 (0.48 to 1.37) | 139 in 47 h | 123 in 36 h |
 
-**Depth:** by night 29 m less than by day in the same month, with 95% from 153 m less to 94 m more.
+**Depth:** no clear difference. By night 29 m less than by day in the same month, with 95% from 153 m less to 94 m more. A depth is known in three of four minutes by night and in two of three by day.
 
 ## What it says and what not
 

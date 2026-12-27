@@ -1,0 +1,6 @@
+100 buzzes, deep whales 1 times as often, night as day: holds, but less than twice may be 6, not confirmed 194 of 200. Night: more by day 5, more by night 5, neither twice as often 82, open 108
+100 buzzes, deep whales 3 times as often, night as day: holds, but less than twice may be 59, holds: more than twice as often 22, not confirmed 119 of 200. Night: more by day 7, more by night 2, neither twice as often 73, open 118
+100 buzzes, deep whales 6 times as often, night as day: holds, but less than twice may be 72, holds: more than twice as often 112, not confirmed 16 of 200. Night: more by day 11, more by night 7, neither twice as often 70, open 112
+200 buzzes, deep whales 1 times as often, night as day: holds, but less than twice may be 1, not confirmed 199 of 200. Night: more by day 7, more by night 3, neither twice as often 149, open 41
+200 buzzes, deep whales 3 times as often, night as day: holds, but less than twice may be 90, holds: more than twice as often 33, not confirmed 77 of 200. Night: more by day 7, more by night 5, neither twice as often 142, open 46
+200 buzzes, deep whales 6 times as often, night as day: holds, but less than twice may be 36, holds: more than twice as often 162, not confirmed 2 of 200. Night: more by day 7, more by night 1, neither twice as often 143, open 49
