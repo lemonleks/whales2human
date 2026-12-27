@@ -127,15 +127,11 @@ def count(pilot):
     readers = {r["buzz"]: r for r in table(HERE.parent / "buzzes.csv")}
     said_ = table(HERE / "heard.csv")
     heard = {r["moment"]: r for r in said_ if r["which"] == ("pilot" if pilot else "all")}
-    rows, seen = [], set()
+    rows = []
     for r in table(HERE / "moments.csv"):
-        if (r["pilot"] == "yes") != pilot or r["moment"] not in heard:
+        if (r["pilot"] == "yes") != pilot or r["stands"] != "yes":  # the same sound in another beam does not stand
             continue
         b = readers[r["buzz"]]
-        first = min([r["buzz"], *b["same_sound"].split()])
-        if (r["kind"], first) in seen:  # the same sound in another beam
-            continue
-        seen.add((r["kind"], first))
         r |= heard[r["moment"]]
         r["buzzes"] = [tuple(map(float, q.split("-"))) for q in r["buzzes_s"].split()]
         word = b["reader_one"] + b["reader_two"]
@@ -165,7 +161,7 @@ def count(pilot):
     pairs = [(r, twin[r["buzz"]]) for r in sure if r["buzz"] in twin]
     if pairs:
         less = np.array([(a["over"] is not None) - (b["over"] is not None) for a, b in pairs], float)
-        print(f"{len(pairs)} pairs of a row and an empty moment of the same whale: only in the row {int((less > 0).sum())}, only in the empty moment {int((less < 0).sum())}, in both {sum(a['over'] is not None and b['over'] is not None for a, b in pairs)}")
+        print(f"{len(pairs)} pairs of a row and an empty moment on the same track: only in the row {int((less > 0).sum())}, only in the empty moment {int((less < 0).sum())}, in both {sum(a['over'] is not None and b['over'] is not None for a, b in pairs)}")
     k = [r for r in sure if r["any"] and r["buzzes"]]
     if len(k) > 2:
         mark = np.array([float(r["mark_s"]) for r in k])

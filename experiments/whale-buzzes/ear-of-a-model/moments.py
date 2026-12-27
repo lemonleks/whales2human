@@ -1,4 +1,4 @@
-"""Draws what the listening model hears: every row of ../buzzes.csv, and for each sound that both readers call a buzz an empty moment of the same whale in the same recording. plan.md
+"""Draws what the listening model hears: every row of ../buzzes.csv, and for each sound that both readers call a buzz an empty moment on the same track in the same recording. plan.md
 
     python3 moments.py CLOSING-IN TRIED.txt FOLDER... > moments.csv
 
@@ -65,11 +65,23 @@ def main(programs, tried, *folders):
         buzzes.delays(folder, rec, stamp, [aim])
         out.append(row | dict(kind="empty", starts_s=s) | {f"late{k}_us": round(float(v)) for k, v in enumerate(aim["late"], 1)})
     out = [out[i] for i in rng.permutation(len(out))]
+    # One row stands for each sound in the count, whatever the model will say: the one with the empty moment, else one that both call a buzz, else the first. If a beam of it was in the pilot, no other
+    same, twins, both, sounds = {r["buzz"]: r["same_sound"].split() for r in rows}, {r["buzz"] for r in out if r["kind"] == "empty"}, {r["buzz"] for r in rows if r["both_say_buzz"] == "yes"}, collections.defaultdict(list)
+    for r in out:
+        if r["kind"] == "row":
+            beams, new = set(), {r["buzz"]}
+            while new:
+                beams |= new
+                new = {q for b in new for q in same[b]} - beams
+            sounds[min(beams)].append(r)
+    stands = {min(k, key=lambda r: (r["pilot"] != "yes", r["buzz"] not in twins, r["buzz"] not in both))["buzz"] for k in sounds.values()}
+    for r in out:
+        r["stands"] = "yes" if r["buzz"] in stands else ""
     o = csv.DictWriter(sys.stdout, ["moment", *out[0]], lineterminator="\n")
     o.writeheader()
     for n, r in enumerate(out, 1):
         o.writerow({"moment": n} | r)
-    print(collections.Counter((r["kind"], r["pilot"]) for r in out), f"{len(seen)} sounds that both call a buzz, {without} have no empty moment of their whale", file=sys.stderr)
+    print(collections.Counter((r["kind"], r["pilot"]) for r in out), f"{len(seen)} sounds that both call a buzz, {without} have no empty moment on their track", file=sys.stderr)
 
 
 if __name__ == "__main__":

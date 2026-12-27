@@ -13,5 +13,5 @@ Of those that both call a buzz:
   0 to 11 dB over the noise: a buzz at the place of the row in 33% (0% to 100%), 1 of 3; a buzz anywhere in 33% (0% to 100%), 1 of 3; cannot tell 0
   11 to 14 dB over the noise: a buzz at the place of the row in 92% (75% to 100%), 11 of 12; a buzz anywhere in 92% (75% to 100%), 11 of 12; cannot tell 0
   14 to 99 dB over the noise: a buzz at the place of the row in 93% (80% to 100%), 13 of 14; a buzz anywhere in 93% (80% to 100%), 13 of 14; cannot tell 0
-28 pairs of a row and an empty moment of the same whale: only in the row 20, only in the empty moment 0, in both 4
+28 pairs of a row and an empty moment on the same track: only in the row 20, only in the empty moment 0, in both 4
 When: the row begins between seconds 2.4 and 10.6, by lot. The model says so many s later: +0.2 in the middle, half of them -0.1 to +0.7. Of 23 with a single buzz heard, rank correlation of the two times 0.91

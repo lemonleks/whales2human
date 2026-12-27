@@ -7,15 +7,17 @@ Written on 27 December 2026, 18:44 UTC, by @lemonleks with Claude Code (Claude O
 **What it hears** ([moments.py](moments.py), [moments.csv](moments.csv)). 3,028 sounds of 12 s:
 
 - **All 2,222 rows of the table**
-- **806 empty moments,** one for each likely buzz but one: the same whale in the same recording, followed by its usual clicks, and no row of quick clicks in any beam from 3 s before to 3 s after
+- **806 empty moments,** one for each likely buzz but one: the same track in the same recording, with its usual clicks, and no row of quick clicks in any beam from 3 s before to 3 s after. For 71 of these tracks the table names no whale
 
-All are made in the same way ([listen.py](../by-ear/listen.py)): four hydrophones added up towards the place, 2.5 to 7.6 kHz, the noise equally loud at all frequencies and in all sounds, loud clicks cut off. A row begins between seconds 2 and 9 of its sound, by lot.
+All are made in the same way ([listen.py](../by-ear/listen.py)): four hydrophones added up towards the place, 2.5 to 7.6 kHz, the noise equally loud at all frequencies and in all sounds, loud clicks cut off. A row begins between seconds 2 and 9 of its sound, by lot, and near the ends of a recording between 0 and 11.7 (56 rows).
 
 **What it is asked** ([ear.py](ear.py)): is there a buzz in this sound, and from which second to which? Each sound goes into a new session, without a name, without examples and without tools. The model is not told where to listen, how many sounds have a buzz, or what the readers had said.
 
 **A buzz is heard at the place** if one that the model names overlaps the row, half a second more on both sides. In an empty moment the same seconds count as in the row of its pair. So the empty moments show how often it hits the place by chance.
 
-**The rule,** for the likely buzzes, each sound once, without those of the pilot. 95% ranges from draws of whole dates of a place:
+**What counts.** One row stands for each sound, also if it is in the table in two beams, and which one is fixed here before any answer (column `stands`): 778 likely buzzes, 777 of them with their empty moment, 944 rows between, 380 that both readers call none. If a sound was in the pilot, none of its beams counts. The likely buzzes come from 91 dates of a place.
+
+**The rule,** for the likely buzzes. 95% ranges from draws of whole dates of a place:
 
 - **The ear agrees,** if it hears a buzz at the place in more than half of them, with the whole range, and the range lies above that of the empty moments
 - **It speaks against the table,** if it hears one in less than half, with the whole range
@@ -25,9 +27,9 @@ Whatever it says goes into the page of the table with its numbers, and what it h
 
 **Also given, without a verdict:** the rows between and those that both readers call none. By the two readers' words. By loudness. For firm rows and others. The pairs. How well the times that it names follow the marks, which it does not know. 200 sounds a second time.
 
-**A lower bound.** If a share p of the likely buzzes are real, the model hears at most p of them and as many of the rest as it hears where there is none. So p is at least (heard − false) / (1 − false), with the false ones from the empty moments, and from the rows that both readers call none, which are more alike.
+**A lower bound.** If a share p of the likely buzzes are real, the model hears at most p of them and as many of the rest as it hears where there is none. So p is at least (heard − false) / (1 − false), with the false ones from the empty moments, and from the rows that both readers call none, which are more alike. This holds only if what is no buzz among the likely ones is taken for one no more often than there. Neither comparison shows that.
 
-**The pilot** had 84 other sounds in this form, drawn from dates that the [page for people](../by-ear/plan.md) does not use. It heard a buzz at the place in 25 of 29 likely buzzes, 2 of 19 rows that both readers call none, and 4 of 28 empty moments ([output](pilot.txt)). Before, we had tried three other forms on 48 of these rows: with three examples and little or more thinking, and without examples, each time with the question of the page for people, "between seconds 3 and 8". They gave 18, 19 and 19 of 24 likely buzzes and 2, 1 and 3 of 16 rows that both call none. We took the form that tells the model least.
+**The pilot** had 84 of these sounds in this form, which do not count, most of them drawn from dates that the [page for people](../by-ear/plan.md) does not use. It heard a buzz at the place in 25 of 29 likely buzzes, 2 of 19 rows that both readers call none, and 4 of 28 empty moments ([output](pilot.txt)). Before, we had tried three other forms on 48 of these rows: with three examples and little or more thinking, and without examples, each time with the question of the page for people, "between seconds 3 and 8". They gave 18, 19 and 19 of 24 likely buzzes and 2, 1 and 3 of 16 rows that both call none. We took the form that tells the model least.
 
 **An empty moment is not surely empty.** In the pilot we looked at the pictures of the five in which the model hears a buzz. In two there is a faint one where it says, and our program had missed it. So what counts as false here is partly right, the empty moments make the table look worse than it is, and the lower bound stays one. The buzzes that it hears in empty moments are listed, as places where the table may lack one.
 
@@ -38,3 +40,5 @@ Whatever it says goes into the page of the table with its numbers, and what it h
 - **That a person would hear the same.** Nobody knows how well this model knows whales. The page for people stays, and only people who work with the sound decide on the word "likely" there
 - **It is no third pair of eyes from outside.** GPT-6.3 Astra was reader one as well. It hears now what it had read as a list, and does not know what it said then, but it is the same model with the same idea of a buzz. So the rows on which only reader two was certain are told apart. A model of another maker that takes sound was not at hand
 - **Whether it was a sperm whale,** how many buzzes the table lacks, or whether the whale caught anything
+
+*Changed at 18:47 UTC, before the model had heard anything but the pilot, after our adviser had read the plan: which row stands for a sound, what the bound needs, tracks in the place of whales, and every sound cut to exactly 192,000 samples. The adviser is GPT-6.3 Astra as well.*
