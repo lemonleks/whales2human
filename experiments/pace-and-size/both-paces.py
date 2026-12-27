@@ -31,15 +31,16 @@ def later(click, rate, zoom=32):
     return (r[middle - 9 * zoom : middle + 9 * zoom].argmax() - 9 * zoom) / zoom / rate * 1e6
 
 
-def together(x, clicks, rate):
-    """The pulses of many clicks laid on each other: their spacing in ms, and the mean loudness after the first pulse in dB"""
-    ms = spacing(np.hstack([x[k - 40 : k + 260] / np.linalg.norm(x[k - 40 : k + 260]) for k in clicks]), rate)[0]
-    p = []
+def loudest(x, clicks, rate, many=30):
+    """The loudest clicks: the time between their pulses in ms taken together, the same one by one, and their mean loudness after the first pulse in dB"""
+    clicks = sorted(clicks, key=lambda k: -abs(x[k - 5 : k + 30]).max())[:many]
+    cut = [x[k - 40 : k + 260] for k in clicks]
+    mean = 0
     for k in clicks:
         e = (abs(hilbert(x[k - 60 : k + 300], axis=0)) ** 2).sum(1)
         top = e[30:100].argmax() + 30
-        p.append(e[top - 25 : top + 195] / e[top])
-    return ms, 10 * np.log10(np.convolve(np.mean(p, axis=0), np.ones(5) / 5, "same"))
+        mean = mean + e[top - 25 : top + 195] / e[top] / len(clicks)
+    return spacing(np.hstack([c / np.linalg.norm(c) for c in cut]), rate)[0], np.array([spacing(c, rate)[0] for c in cut]), 10 * np.log10(np.convolve(mean, np.ones(5) / 5, "same"))
 
 
 if __name__ == "__main__":
@@ -67,8 +68,11 @@ if __name__ == "__main__":
         gap = np.diff(own) / rate
         steady = np.r_[False, abs(np.diff(np.log(gap))) < 0.2]  # as long as the one before, within a fifth
         parts = {word: own[1:][steady & k] for word, k in (("0.6 s or less", gap <= FAST), ("0.8 s or more", (gap >= SLOW) & (gap < 2.5)))}
-        found[name] = own / rate, gap, {word: (len(k), *together(x, k, rate)) for word, k in parts.items()}
-        print(f"{name}: {len(own)} clicks. " + ". ".join(f"{word} after the last: {n} clicks, pulses {ms:.2f} ms apart, {1.257 * ms + 5.736:.1f} m" for word, (n, ms, _) in found[name][2].items()))
+        found[name] = own / rate, gap, {word: loudest(x, k, rate) for word, k in parts.items()}
+        print(f"{name}: {len(own)} clicks")
+        for word, k in parts.items():
+            ms, single, _ = found[name][2][word]
+            print(f"   {word} after the last: {len(k)} clicks. In the {len(single)} loudest together the pulses are {ms:.2f} ms apart, {1.257 * ms + 5.736:.1f} m. One by one within 0.15 ms of it in {np.sum(abs(single - ms) <= 0.15)}")
         for a, b in ((0, 300), (300, 600)):  # as the rule looks: which step of 0.1 s is the fullest in five minutes
             h = np.histogram(gap[(own[1:] >= a * rate) & (own[1:] < b * rate)], np.arange(3, 21) / 10)[0]
             print(f"   {a} to {b} s: of {h.sum()} gaps from 0.3 to 2 s most, {h.max()}, between {0.3 + 0.1 * h.argmax():.1f} and {0.4 + 0.1 * h.argmax():.1f} s")
@@ -92,14 +96,14 @@ if __name__ == "__main__":
             a.set_title(name, loc="left", fontsize=11)
             a.text(len(x) / rate - 6, 2.27, "by the rule an adult male", color="#1f5f99", ha="right", va="top", fontsize=9)
             a.text(len(x) / rate - 6, 0.06, "by the rule a social group", color="#c8641e", ha="right", va="bottom", fontsize=9)
-            for (word, (n, ms, p)), colour in zip(parts.items(), ("#c8641e", "#1f5f99")):
-                b.plot((np.arange(len(p)) - 25) / rate * 1e3, p, color=colour, lw=1.4, label=f"{n} clicks, {word}: second pulse after {ms:.2f} ms")
+            for (word, (ms, _, mean)), colour, up in zip(parts.items(), ("#c8641e", "#1f5f99"), (0, 21)):
+                b.plot((np.arange(len(mean)) - 25) / rate * 1e3, up + mean, color=colour, lw=1.6)
                 b.axvline(ms, color=colour, lw=0.8, ls=":")
+                b.text(11.3, up + 0.5, f"{word}: second pulse after {ms:.2f} ms", color=colour, ha="right", va="top", fontsize=9)
             b.set_xlim(-1.5, 11.5)
-            b.set_ylim(top=9)
-            b.legend(fontsize=8, frameon=False, loc="upper right")
+            b.set_ylim(-24, 24)
             b.set_yticks([])
         axes[-1, 0].set_xlabel(f"seconds of the recording that begins at {begins:%H:%M:%S} UTC on {begins.day} {begins:%B %Y}")
-        axes[-1, 1].set_xlabel("ms after the first pulse. Mean loudness in dB")
+        axes[-1, 1].set_xlabel("ms after the first pulse. Mean of the 30 loudest clicks, dB")
         plt.tight_layout()
         plt.savefig(sys.argv[2], dpi=100)
