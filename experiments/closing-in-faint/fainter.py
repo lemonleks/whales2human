@@ -2,7 +2,7 @@
 
     python3 fainter.py LIST.json SOUND QUIET OUT PROCESSES dB [dB ...]     LIST as for hear.py, SOUND: these recordings, QUIET: recordings of the same recorders in which no whale was followed
 
-Each recording is turned down by so many dB, and the sound of the bare sea from another day is added, all four hydrophones at once, until the background is as loud as it was. Then everything runs as on
+Each recording is turned down by so many dB, and the sound of the sea from another recording is added, all four hydrophones at once, until the background is as loud as it was. Then everything runs as on
 a new recording: hear.py finds the whales and aims at them, way.py looks for buzzes, buzz_sides.py for their side. Nothing is told to them. The copy gets the name of the recording with as many seconds more
 as dB were taken. Writes OUT/heard, and in OUT whales.csv, ways.csv, buzz-sides.csv and minutes.csv: clicks and loudness of each whale in each minute, as ../whale-minutes/tables.py has them"""
 
