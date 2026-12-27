@@ -8,11 +8,13 @@
 
 *85 km inside the Gulf of Maine, 6 September 2023. Nobody else clicks there. [both-paces.py](both-paces.py) fetches the open recording (55 MB) and draws this ([output](both-paces.txt)).*
 
-It begins to click, the time between clicks falls from 1.3 to 0.6 s in half a minute, no click is missing, and it stays there. The pulses do not change: 7.20 ms in the slow part, 7.19 in the fast one. They are no echo of the sea: the clicks come again off the surface and the floor, some 35 and 90 ms later, and there the pulses are 7.20 ms apart as well. Whales are known to click faster and faster on their way down, by the distance to the floor or to their prey ([Fais 2015](https://doi.org/10.1007/s00265-015-1877-1)). Whether this one goes down we have not shown. In another recording two males of 15 and 16 m do the same at once, each on its own side of the recorder ([picture](both-paces-two.png)).
+It begins to click, the time between clicks falls from 1.3 to 0.6 s in half a minute, no click is missing, and it stays there. The pulses do not change: 7.20 ms in the slow part, 7.19 in the fast one. They are no echo of the sea: the clicks come again off the surface and the floor, some 35 and 90 ms later, and there the pulses are 7.20 ms apart as well. How deep it is we have not shown. In another recording two males of 15 and 16 m do the same at once, each on its own side of the recorder ([picture](both-paces-two.png)).
 
 **The rule looks at five minutes at a time.** By it this lone whale is a social group both times: most of its gaps are between 0.4 and 0.5 s in the first five minutes and in the rest. The male of 16 m is an adult male in the first five minutes and a social group in the rest.
 
-**It is not rare.** Of 111 large whales drawn by lot, one a day and place, 17 (15%) were at both paces within nine minutes. In twelve days of every recording at this place it was 18 of 78 ([program](within.py), [output](within.txt)). We counted this after we had seen it, not by a plan.
+**Tags had shown it before.** Four males off Norway, measured at 14.3 to 16.3 m, made most of their usual clicks 0.4 to 0.8 s apart ([Teloni and others 2008](https://doi.org/10.1016/j.jembe.2007.10.010), figure 1). By the rule none of them is an adult male most of the time.
+
+**It is not rare here.** Of 111 large whales drawn by lot, one a day and place, 17 (15%) were at both paces within nine minutes. In twelve days of every recording at this place it was 18 of 78 ([program](within.py), [output](within.txt)). We counted this after we had seen it, not by a plan.
 
 ## The pace goes with the place
 
@@ -104,8 +106,8 @@ It is also in use on the shelf off southern New England, 32 to 58 m deep, where 
 
 ## What we do not know
 
-- **Why the grounds differ.** We looked at three things ([program](why.py), [output](why.txt)). The entrance is some 15 dB noisier, and the echo sounder of the lander sees 16 times more there than in Jordan Basin. But at one place the pace follows neither, from day to day or from hour to hour. By day the whales click 9 to 11% faster at both
-- How deep a whale is when it clicks slowly, and how far the floor or the prey is from it then
+- **Why the grounds differ. Perhaps the pace tells how sparse the prey is.** In 0.55 s sound runs to something 410 m away and back, in 1.2 s 890 m. The floor is at most 0.32 s there and back, so it does not set this pace. Off Norway it did not either in dives of less than 1,200 m, but there males clicked the more slowly after a catch, the longer it took to the next one ([Fais and others 2015](https://doi.org/10.1007/s00265-015-1877-1), rank correlation 0.58, eight whales). If it is so here, males in Jordan Basin should catch less often than at the entrance. That can be tested
+- What it is not, as far as we see. We looked at three things ([program](why.py), [output](why.txt)). The entrance is some 15 dB noisier, and the echo sounder of the lander sees 16 times more there than in Jordan Basin. But at one place the pace follows neither, from day to day or from hour to hour. By day the whales click 9 to 11% faster at both
 - Whether two whales of one size are taken for one. Within one recording that would need the same side as well
 - Whether it stays so. The sound of April 2025 to April 2026 from both places is not open yet. **We expect it there again:** large whales at the entrance under 0.7 s, in Jordan Basin over 0.9, middle of the days
 - Only whales with a clear spacing count, about half of those that we follow
