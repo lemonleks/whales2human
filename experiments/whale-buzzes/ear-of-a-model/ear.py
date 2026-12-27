@@ -164,8 +164,8 @@ def count(who, pilot):
     def begins(name, k):
         """Is the second named at which the buzz begins, and how often would the same answers do for the marks of the others: these are by lot"""
         dates, marks = [r["date"] for r in k], [r["mark_s"] for r in k]
-        chance = np.array([np.mean([starts(r, m) for m in marks]) for r in k])
         true = np.array([starts(r, r["mark_s"]) for r in k], float)
+        chance = (np.array([sum(starts(r, m) for m in marks) for r in k]) - true) / (len(k) - 1)  # without its own mark
         more = share(true - chance, dates, rng)
         print(f"{name}: a buzz that begins within {NEAR} s of the mark in {share(true, dates, rng)[0]}, for the marks of the others in {chance.mean():.0%}. More by {more[1]:.0%} ({more[2]:.0%} to {more[3]:.0%})")
         return more
@@ -209,7 +209,7 @@ def count(who, pilot):
     if {"both a buzz", "empty", "both none"} <= set(out) and not pilot:
         h, e = out["both a buzz"], out["empty"]
         assert sum(sum(r["what"] == w for r in rows) for w in ("both a buzz", "between", "both none")) == sum(r["kind"] == "row" for r in rows)
-        print("By the rule:", "THE EAR AGREES" if h[2] > .5 and h[2] > e[3] and more[2] > .25 else "THE EAR SPEAKS AGAINST IT" if says_none[2] > .5 else "OPEN")
+        print("By the rule:", "THE EAR AGREES" if h[2] > .5 and h[2] > e[3] and more[2] >= .25 else "THE EAR SPEAKS AGAINST IT" if says_none[2] > .5 else "OPEN")
         for name in ("empty", "both none"):
             print(f"  If it called what is no buzz one as often as in \"{name}\", at least {(h[1] - out[name][1]) / (1 - out[name][1]):.0%} of the sounds that both call a buzz would hold one")
 

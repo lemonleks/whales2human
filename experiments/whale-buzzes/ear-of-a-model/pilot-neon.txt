@@ -2,14 +2,14 @@ both a buzz: a buzz at the place of the row in 69% (52% to 84%), 20 of 29; a buz
 between: a buzz at the place of the row in 38% (12% to 75%), 3 of 8; a buzz anywhere in 50% (12% to 88%), 4 of 8; cannot tell 0
 both none: a buzz at the place of the row in 21% (5% to 41%), 4 of 19; a buzz anywhere in 21% (5% to 41%), 4 of 19; cannot tell 0
 empty: a buzz at the place of the row in 18% (4% to 35%), 5 of 28; a buzz anywhere in 18% (4% to 34%), 5 of 28; cannot tell 0
-both a buzz: a buzz that begins within 1 s of the mark in 45% (29% to 62%), 13 of 29, for the marks of the others in 18%. More by 27% (14% to 40%)
-  of them away from Blake Escarpment: a buzz that begins within 1 s of the mark in 48% (30% to 67%), 10 of 21, for the marks of the others in 22%. More by 26% (10% to 42%)
+both a buzz: a buzz that begins within 1 s of the mark in 45% (29% to 62%), 13 of 29, for the marks of the others in 17%. More by 28% (14% to 42%)
+  of them away from Blake Escarpment: a buzz that begins within 1 s of the mark in 48% (30% to 67%), 10 of 21, for the marks of the others in 20%. More by 27% (11% to 44%)
 empty: a buzz that begins within 1 s of the mark in 4% (0% to 12%), 1 of 28, for the marks of the others in 3%. More by 1% (-5% to 8%)
 A listener that hears no buzz and says one from second 4 to 8 whenever the end is quieter than the beginning:
   both a buzz: at the place in 66% (50% to 81%), 19 of 29
   both a buzz: a buzz that begins within 1 s of the mark in 17% (4% to 33%), 5 of 29, for the marks of the others in 16%. More by 2% (-11% to 17%)
   empty: at the place in 39% (23% to 56%), 11 of 28
-  empty: a buzz that begins within 1 s of the mark in 4% (0% to 12%), 1 of 28, for the marks of the others in 11%. More by -7% (-13% to 1%)
+  empty: a buzz that begins within 1 s of the mark in 4% (0% to 12%), 1 of 28, for the marks of the others in 11%. More by -7% (-14% to 1%)
 By what reader one, GPT-6.3 Astra, and reader two, Claude Fable 5.2, had said of the clicks (B a buzz, P perhaps, N none):
   BB: a buzz at the place of the row in 69% (52% to 84%), 20 of 29; a buzz anywhere in 69% (52% to 85%), 20 of 29; cannot tell 0
   BP: a buzz at the place of the row in 50% (0% to 100%), 1 of 2; a buzz anywhere in 50% (0% to 100%), 1 of 2; cannot tell 0
