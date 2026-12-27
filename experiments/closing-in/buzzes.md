@@ -33,7 +33,7 @@ It fetches the recording (this one 14 MB), adds up its four hydrophones as the s
 ## What it is good for
 
 - **To train or test a program that finds buzzes.** The 750 other rows are the hard cases: dense clicks in which one of the readers or both do not see a buzz for certain
-- **To know when to listen.** Day, hour and second are there, so depth of the sea, moon, currents or ships can be put beside them
+- **To know when to listen.** Day, hour and second are there, so depth of the sea, moon, currents or ships can be put beside them. A first use: [by night as by day](night.md)
 - **To hear how a buzz sounds at a recorder far from the whale.** Tags have it from the whale's own back
 
 ## What it is not good for

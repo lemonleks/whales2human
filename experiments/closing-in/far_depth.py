@@ -17,8 +17,8 @@ DEPTHS = (0, 200, 400, 600, 9000)
 KM = (0, 1.5, 2.5, 6)
 
 
-def minutes():
-    """One line for each minute of a whale that is alone on its side: recorder, recording, side, minute, km, depth"""
+def minutes(alone=True):
+    """One line for each minute of a whale that is alone on its side (or of every whale): recorder, recording, side, minute, km, depth"""
     rows = [r for r in table(HERE / "tracks.csv") if not r["same_whale_as"]]  # far.py counts echoes and second tracks as other whales, so it leaves out many that are alone
     deep = {r["recorder"]: float(r["depth_m"]) for r in table(HERE.parent / "whale-minutes" / "recorders.csv")}
     there = collections.defaultdict(list)
@@ -35,7 +35,7 @@ def minutes():
                 if (rec, r["recording"]) in there and r["range"]:
                     known[r["recording"], names[r["recording"], r["whale"]]].append((int(r["minute"]), float(r["range"]), float(r["depth"])))
         for (stamp, side), k in known.items():
-            if side not in there[rec, stamp] or any(turn(side, q) < ALONE for q in there[rec, stamp] if q != side):
+            if side not in there[rec, stamp] or alone and any(turn(side, q) < ALONE for q in there[rec, stamp] if q != side):
                 continue
             k.sort()
             at = {m: (far, down) for m, far, down in k}
