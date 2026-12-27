@@ -58,7 +58,7 @@ python3 fade.py found quiet copies 2500 7600 3 6 9 12    # copies/3dB, copies/6d
 - **Another model counted it again** from the words of the plan and the tables alone: 0.96 (0.72 to 1.42), with other recordings as the real ones 0.77 (0.53 to 1.32), and the same number of buzzes found again at every step ([program](recount/fainter.py), [output](recount/fainter.txt))
 - **With nothing taken the whole chain gives the first tables again,** for 12 recordings, minute by minute and row by row
 - **The background of the copies** is within 0.3 dB of the original in the middle, 1 dB at most
-- **The readers** judged 1,000 pictures. Of 30 buzzes read before both saw 29 again, of 30 that neither had seen 1, of 80 empty moments none
+- **The readers** judged 1,000 pictures. Of 30 buzzes read before both saw 29 again, of 30 that neither had seen 1, of 80 empty moments none. 19 of these 30 buzzes were originals of copies in the same lot, which a reader could have noticed. In [the next step](plan-jordan.md) there are none
 - **Quick clicks in the added sound do not make the result.** 6 of the 25 recordings of the sea have some. Of the 392 buzzes 1 lies within 3 s of them, and without these copies it is 0.91
 - **Single buzzes followed:** of the 316 both readers find 48% again at 3 dB less, 27% at 6, 12% at 9 and 6% at 12. Others appear in return, that is why the count of all is not the same
 - **A first run was broken** and thrown away before anybody had looked: each copy had been made of the copy before it. This and three more mendings stand in the [plan](plan-fainter.md) with their times

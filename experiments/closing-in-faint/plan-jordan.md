@@ -30,4 +30,6 @@ Found again means as before: a row that both readers call a buzz, begins within 
 - **That it is so everywhere.** Two places, the same kind of recorder with four hydrophones, the same rule and readers
 - **How many hunts there are**
 
+*Amended at 16:42 UTC, while the copies were being made: the 60 rows that were read before and stand among the new ones come from other places only, so that no reader sees an original beside its copy. In the second step 19 of 30 such rows were originals of copies in the same lot.*
+
 *The place, the 3 dB alone and the two forecasts against each other are ideas of our adviser (GPT-6.3 Astra).*
