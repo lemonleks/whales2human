@@ -1,0 +1,48 @@
+Blake Escarpment and Virginia Canyons: a second blind count
+
+Virginia Canyons: 25 of the 26 supplied rows had a measured interval of 0.60 s or less. Of those, 12/25 (48%) had a primary spacing of at least 5 ms: #44, 51, 52, 53, 56, 59, 60, 66, 73, 78, 79, 80. Requiring the two halves to agree within 0.20 ms leaves 10/18 (56%); all ten also clear 5 ms in both halves. Of the original 25 fast rows, ten pass both checks. #55 lies on the boundary: 4.990 ms on four phones, 5.002 on the first alone with the same clicks, 5.00 in the reference. I kept it below 5. This is a count in the supplied draw, not a population fraction.
+
+Blake: 1/12 fast rows appeared to be at least 5 ms (1/8 with agreeing halves). That one, #47, does NOT survive the first-channel check. Both halves alone can repeat the wrong peak. I would not claim a large fast whale at Blake on this evidence.
+
+Agreement with reference                   Blake (14)    Virginia (26)   All (40)
+Pace within 0.05 s                         14            22              36
+Pace within 0.10 s                         14            25              39
+Median absolute pace error, seconds        0.00925       0.0115          0.01025
+Spacing within 0.20 ms                      9            25              34
+Median absolute spacing error, ms          0.113         0.019           0.031
+Both 0.05 s and 0.20 ms                     9            22              31
+Primary or runner-up within 0.20 ms         11            26              37
+Halves agree with one another, 0.20 ms       9            19              28
+First phone, same clicks, vs reference     10            25              35
+First phone, no direction, vs reference     9            12              21
+First phone, same clicks, vs my array      12            26              38
+First phone, no direction, vs my array      8            11              19
+
+The difference is mainly in WHICH clicks one measures. With the array's chosen clicks, one phone agreed with my four-phone spacing on 38/40; choosing a loud regular row independently on that phone gave 19/40. Those numbers use the same 0.20 ms tolerance. They are per target row, not per independent file. The 40 rows come from 38 recordings; #50/51 and #54/66 ask for different directions in the same file. The direction-free reading was made only once per file. It cannot identify both targets. Agreement in spacing need not even mean agreement on the train: for 25 targets fewer than 10% of the single-channel clicks were within 4 ms of my directional clicks, yet 10/25 spacings agreed. For the other 15 at least half the clicks coincided, and 9/15 spacings agreed. These are descriptive comparisons, not a validation of every possible single-phone detector.
+
+Blind procedure
+I fetched the public ADEON four-channel 16 kHz FLAC files sequentially, removed the sound after feature extraction, and reused the first lot's filtering, delay estimation, triplet timing, spacing scan and scoring. I tested axis swaps and reflections against the provided bearings; all four deployments favoured the original axes. The unchanged program found 36/40 within two degrees. Its outputs are preserved in second-shallow.csv. Before opening the reference I checked the four larger misses (#51, #55, #69, #76). In #76 the nearest accepted cluster was 34.76 degrees off: essentially all the right arrivals were steep, with a vertical delay around 3.9 samples, beyond my 2.6-sample shallow-water cut. In the other three the nearest modes were 2.75, 4.14 and 3.41 degrees away despite many triplets at the requested bearing. For these four only I accepted a consistent three-dimensional delay length instead of requiring a nearly horizontal path, looked within 1.9 degrees of the requested bearing and selected the best-supported vertical delay among the louder triplets. I kept the original pace and spacing calculations. These rows have regated=1. All 40 final matches are within 1.95 degrees, with at least 25 retained triplets. The unchanged run alone gives the same Virginia count of 12/25. The calibration is a disclosed change, not a measurement made after seeing the answers.
+
+The array and first-channel readings use exactly the same 40 ms windows around chosen arrivals. I also detected clicks again from the first channel alone without using direction, the array clicks, pace or spacing to select them. I kept stronger arrivals within 0.215 s, tried progressively higher level cutoffs, and chose a sustained even run by median level plus 12 log10(number of clicks), preferring at least 10 clicks. The runs had 8–34 clicks at Blake (median 15.5) and 11–66 in Virginia (median 31.5), usually fewer than the directional measurement, so duration as well as source selection differs. All used the same 2–12 ms lag scoring. Halves split elapsed time between the first and last selected arrivals, as before, not equal click counts. I did not replace any primary with a runner-up. Before looking at /tmp/size/second-draw-ours.csv I saved second-result.csv, SHA-256 961b0edf23c616d449ea542e1c90258704c98ae6eb3094b8db39c09be2c4277a. second-comparison.csv adds the reference and errors. The intervals are seconds and spacings milliseconds. second-all.csv holds the initial direction candidates.
+
+Every primary discrepancy above 0.05 s or 0.20 ms (my value first)
+Blake:
+#42: 3.000 vs 2.52 ms. Both halves favour about 3.0. Another, louder track at 104.59 degrees gave 2.438 ms; my nearest was 100.67 for a requested 101.6. Source assignment is uncertain.
+#45: 2.668 vs 2.46 ms (0.208 apart). Only 25 steady triplets. The second half gave 2.505, the first 2.681. The spacing shifts with the chosen time and level.
+#47: 5.193 vs 2.63 ms. Both halves picked the longer lag (5.165, 5.203), but the runner-up was 2.737, the first channel with the same clicks 2.727 and the independent single-channel train 2.712. The long lag is nearly twice the reference. This could be a repeated-pulse multiple or mixing; I have not established which. A second nearby direction also gave a short lag.
+#62: 3.673 vs 2.89 ms. The halves disagree badly (8.617 and 2.799), runner-up 2.807. A strong train is visible alongside the selected one. I cannot assign a reliable spacing.
+#69: 2.996 vs 2.74 ms. Re-gated between two original angular modes. The halves agree on about 3.0 and first channel gives 2.966; I cannot explain the difference conclusively.
+Virginia:
+#44: 0.3095 vs 0.410 s. I see a genuine fast run: the first two minutes have triplet medians 0.305 and 0.302, 180–240 s gives 0.369. The estimate changes with which part is timed. The spacing agrees (6.639 vs 6.62).
+#48: 0.658 vs 0.607 s. The loudest quarter had a median 0.749, the quietest 0.560. Both estimates are above 0.6 s.
+#67: 0.336 vs 0.406 s and 2.564 vs 4.51 ms. The runner-up was 4.502 and the two halves picked 2.574 and 4.511. Median triplets changed from 0.363 at 240–300 s to 0.278 at 300–360 s; neighbouring directions also show 4.5 ms. A reliable unique assignment is not possible here.
+#78: 0.396 vs 0.484 s. Most of my retained triplets were concentrated in 300–420 s, with medians 0.385 and 0.406. Time-ordered quarters ranged from 0.337 to 0.585. The spacing agrees but not in both halves.
+These are sensitivities observed in the sound, not claims about which clicks the reference used. Smaller differences cross the pace threshold at Blake #65 and #76, both faster by my count. Only #47 and #55 cross the 5 ms threshold.
+
+Other failures by ID
+Halves over 0.20 ms apart: Blake #43, 57, 62, 74, 76; Virginia #46, 50, 54, 63, 67, 73, 78.
+First phone with array clicks vs array: Blake #47, 58; Virginia none. Versus reference: Blake #42, 58, 62, 69; Virginia #67.
+First phone without direction vs array: Blake #43, 47, 62, 64, 71, 74; Virginia #44, 46, 48, 49, 51, 52, 54, 55, 59, 63, 66, 67, 70, 73, 80.
+First phone without direction vs reference: Blake #42, 58, 62, 64, 71; Virginia #44, 46, 48, 49, 51, 52, 54, 55, 59, 63, 66, 70, 73, 80.
+
+I inspected four 20 s plots of filtered 1 ms RMS amplitude. The circles mark gated arrivals, ticks mark triplet members. In view44.png (25–45 s) a clear rapid row has 68 circles and 67 ticks, one click not used for timing, no obvious regular doubling. In view67.png (289–309 s) 61 marked peaks form a changing but continuous train despite much other sound. In view47.png (16–36 s) there are 37 ticks and louder interleaved peaks; a 1.04 s gap may hide a missed click. In view62.png (29–49 s) the marked train is often quieter than competing peaks; gaps of 1.85 and 2.11 s make completeness doubtful. These are dense examples picked for inspection, not random evidence of detector sensitivity.

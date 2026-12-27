@@ -37,3 +37,9 @@ By month
   11: entrance 0.59 s (122), Jordan Basin (3)
   12: entrance 0.67 s (40), Jordan Basin (0)
 The same weeks: 36 weeks with large whales at both, slower in Jordan Basin in 36, middle of the ratios 1.77
+Every whale at 0.6 s or less, not only those whose spacing came back
+  entrance, drawn by lot: 251, spacing read once in 128, 12 m or longer 95: 74% of those read, 38% of all
+  Jordan Basin, drawn by lot: 0, spacing read once in 0, 12 m or longer 0: 0% of those read, 0% of all
+  entrance: 3544, spacing read once in 1889, 12 m or longer 1358: 72% of those read, 38% of all
+  Virginia Canyons: 800, spacing read once in 597, 12 m or longer 182: 30% of those read, 23% of all
+  Blake Escarpment: 2793, spacing read once in 1019, 12 m or longer 53: 5% of those read, 2% of all

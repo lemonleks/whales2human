@@ -16,6 +16,14 @@ import places
 ENTRANCE, JORDAN = places.PLACES["entrance"], places.PLACES["jordan"]
 
 
+def paced(path):
+    """All whales with an even pace, 60 steady intervals or more: the row, and whether the strict reading gave a spacing"""
+    for r in csv.DictReader(open(path)):
+        if r["fit"] and float(r["fit"]) >= 70 and float(r["steady"] or 0) >= 60 and r["uneven"] and 0.5 <= float(r["uneven"]) < 10:
+            v = [float(r[k] or "nan") for k in ("pulses", "upper", "level", "beyond")]
+            yield r, abs(v[1] - v[0]) <= 0.12 and abs(v[2] - v[0]) <= 0.08 and v[3] < 1
+
+
 def rows(path):
     """Large whales of the strict reading: recorder, time, pace, spacing, loudness"""
     for r in csv.DictReader(open(path)):
@@ -67,3 +75,14 @@ if __name__ == "__main__":
     both = sorted(set(x) & set(y))
     d = [np.median(y[k]) / np.median(x[k]) for k in both]
     print(f"The same weeks: {len(both)} weeks with large whales at both, slower in Jordan Basin in {sum(v > 1 for v in d)}, middle of the ratios {np.median(d):.2f}")
+    print("Every whale at 0.6 s or less, not only those whose spacing came back")
+    for name, place, path, by_lot in (
+        ("entrance, drawn by lot", ENTRANCE, sys.argv[3], True),
+        ("Jordan Basin, drawn by lot", JORDAN, sys.argv[3], True),
+        ("entrance", ENTRANCE, sys.argv[1], False),
+        ("Virginia Canyons", ("VAC2018-510", "VAC2019-510"), sys.argv[1], False),
+        ("Blake Escarpment", ("BLE2018-384", "BLE2019-705"), sys.argv[1], False),
+    ):
+        v = [(ok, ok and float(r["pulses"]) >= C.LARGE) for r, ok in paced(path) if r["recorder"] in place and float(r["interval"]) <= C.FAST and (not by_lot or chosen.get((r["recorder"], r["recording"])) == "drawn by lot")]
+        read, large = sum(a for a, _ in v), sum(b for _, b in v)
+        print(f"  {name}: {len(v)}, spacing read once in {read}, 12 m or longer {large}: {large / max(read, 1):.0%} of those read, {large / max(len(v), 1):.0%} of all")
