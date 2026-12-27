@@ -43,7 +43,14 @@ Whales that are faint for us are seldom heard to buzz. Is that because they hunt
 
 - **Compare only what is equally loud.** Two months, two places or the time before and after a building site differ in noise. If one of them is 3 dB louder, a third to a half of the hunts can be missing there for no other reason. At Blake Escarpment the nights are 2 to 4 dB louder than the days
 - **Do not take our numbers as a factor for yours.** What is lost hangs on how strong the buzzes arrive. At 9 dB less we count 19% in recordings whose loudest whale stood 30 dB or more over the noise, and 5% in the others. One hydrophone alone probably loses more than four
-- **Make your own curve, it takes an hour of computing.** Take recordings in which you have found buzzes, turn them down, add sound without whales until the background is as loud as before, and run your program over them as if they were new. [fainter.py](fainter.py) does it for ours
+- **Make your own curve.** [fade.py](fade.py) needs nothing of ours. Give it a folder with recordings, a folder with quiet ones of the same recorder, and the band of your sounds. It writes copies in which the animals are fainter and the background is as loud as before. Then run your own program over them as if they were new, and see how many of your finds come again. It works for any animal, any number of channels, WAV or FLAC
+
+```sh
+pip install numpy soundfile
+python3 fade.py check                                    # tries itself
+python3 fade.py found quiet copies 2500 7600 3 6 9 12    # copies/3dB, copies/6dB and so on, and copies.csv
+```
+
 - **Say how loud the whales were.** 27% of our hours hold 79% of the buzzes ([how loud a whale must be](README.md#how-loud-must-a-whale-be-so-that-its-buzzes-are-heard))
 
 ## How it was made sure
@@ -78,4 +85,4 @@ Whales that are faint for us are seldom heard to buzz. Is that because they hunt
 
 For the calls of humpback whales [Helble and others 2013](https://doi.org/10.1121/1.4816581) did both, sound put into recordings and a model of its way: "just a few decibels can easily change the probability of detection by a factor of 2". At recorders for harbour porpoises [Todd and others 2025](https://doi.org/10.1371/journal.pone.0320925) played clicks and buzzes: with one of three kinds of recorders the buzzes were heard clearly less far than the clicks.
 
-Programs: [fainter.py](fainter.py), [fainter_whose.py](fainter_whose.py), [fainter_count.py](fainter_count.py), [fainter_after.py](fainter_after.py). Tables in [fainter](fainter/). Sound: University of New Hampshire and JASCO, [ADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), kept by NOAA. Our adviser (GPT-6.3 Astra) had the same idea for the trial, and found three mistakes in the count program before it was used.
+Programs for our own chain: [fainter.py](fainter.py), [fainter_whose.py](fainter_whose.py), [fainter_count.py](fainter_count.py), [fainter_after.py](fainter_after.py). Tables in [fainter](fainter/). Sound: University of New Hampshire and JASCO, [ADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), kept by NOAA. Our adviser (GPT-6.3 Astra) had the same idea for the trial, and found three mistakes in the count program before it was used.
