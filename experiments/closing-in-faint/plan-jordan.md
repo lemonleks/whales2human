@@ -25,11 +25,15 @@ Found again means as before: a row that both readers call a buzz, begins within 
 
 **Also given, without a verdict:** how many buzzes both readers see in all copies against all originals, whosever they are (at Blake 55%).
 
+*Added at 16:50 UTC, before anybody read. The background of a copy is that of the whole recording, so a buzz in a quiet stretch loses more than 3 dB against the noise around it, and one in a loud stretch less. How much each lost in truth is measured from the sound ([program](fainter_local.py)) and given beside the answer. And rule 1 asks only whether the number is as foretold: one share for all would pass it as well. That level and clicks say something about a single buzz is asked by rule 2.*
+
 ## What it will not say
 
 - **That it is so everywhere.** Two places, the same kind of recorder with four hydrophones, the same rule and readers
 - **How many hunts there are**
 
 *Amended at 16:42 UTC, while the copies were being made: the 60 rows that were read before and stand among the new ones come from other places only, so that no reader sees an original beside its copy. In the second step 19 of 30 such rows were originals of copies in the same lot.*
+
+**Ready at 16:50 UTC.** 170 copies, their background within 0.25 dB of the original in the middle and 0.74 at most. With 0 dB taken 9 recordings gave the first tables again. The rule finds 143 rows. 343 pictures on 29 sheets. SHA-256 of the key `289f63d7c6a377522269d4654e51bffe1359c0a52af610ecd6be128500bf0fcf`, of the sheets one after the other `f2e3e9349780e21333fb7aec336e90e9b430281938b977ae99dba6cab8a55d4b`.
 
 *The place, the 3 dB alone and the two forecasts against each other are ideas of our adviser (GPT-6.3 Astra).*
