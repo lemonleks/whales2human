@@ -1,0 +1,110 @@
+427/735 recordings on 197 recorder-days; {'Entrance': 52, '85 km': 51, 'Jordan': 170, 'Outside': 154}
+95% percentile intervals: 10,000 draws of entire recorder-days with replacement, seed 50173.
+Q1: on-axis minus off-axis per loud hour; counts and hours shown on / off.
+Gulf      all             4.04 [1.29, 6.92]  39/7.954 h vs 12/13.900 h; 83 days
+Gulf      no continuation 2.91 [0.80, 4.94]  30/7.954 h vs 12/13.900 h; 83 days
+Entrance  all             1.64 [-2.06, 6.60]  2/0.844 h vs 1/1.371 h; 28 days
+Entrance  no continuation 1.64 [-2.06, 6.60]  2/0.844 h vs 1/1.371 h; 28 days
+85 km     all             4.20 [0.47, 10.33]  5/0.949 h vs 2/1.866 h; 18 days
+85 km     no continuation 2.09 [-1.59, 6.91]  3/0.949 h vs 2/1.866 h; 18 days
+Jordan    all             4.35 [0.77, 8.02]  32/6.161 h vs 9/10.663 h; 37 days
+Jordan    no continuation 3.21 [0.63, 5.72]  25/6.161 h vs 9/10.663 h; 37 days
+Q2: % at once, mean of daily fractions; counts are pooled, not the estimand.
+all             69.09 [45.45, 90.91]; 15/21, 11 days
+no continuation 67.50 [37.50, 92.50]; 13/17, 10 days
+Pauses: % with a buzz, pooled over pauses; includes JAX and WIL.
+>=36   4.49 [2.40, 6.85]; 30/668, 115 days
+25-30  4.76 [3.17, 6.32]; 35/736, 143 days
+30-33  3.51 [1.99, 5.15]; 15/427, 135 days
+33-36  3.52 [1.83, 5.32]; 14/398, 121 days
+36-39  3.79 [0.94, 7.17]; 11/290, 88 days
+39-42  5.88 [2.65, 9.24]; 11/187, 72 days
+42-inf 4.19 [1.75, 7.29]; 8/191, 57 days
+
+Decisions and sensitivity: rates all/filtered, daily % all/filtered, loud pause %. Absolute estimates, not deltas.
+base                 4.04    2.91   69.09   67.50    4.49
+ratio 1.20           3.30    2.42   67.78   63.89    4.19
+ratio 1.50           5.24    3.48   73.85   70.45    5.24
+core only            4.25    3.12   66.67   66.67    4.64
+no beam merge        4.42    3.03   69.09   67.50    4.48
+count pace           4.04    2.53   69.09   67.50    4.49
+narrow steady        4.04    2.91   72.22   75.00    4.49
+wide steady          4.04    2.91   52.89   49.74    4.49
+all fall clicks      4.04    2.91   89.09   97.50    4.49
+short loud           3.05    1.71   69.09   67.50    4.49
+allow edges          4.76    3.54   69.09   67.50    4.49
+one anchor           4.11    2.99   69.09   67.50    4.49
+beam usual           4.04    2.91   69.09   67.50    8.86
+two flanks           4.04    2.91   69.09   67.50    4.99
+40s usual            4.04    2.91   69.09   67.50    4.17
+JAX/WIL out          4.04    2.91   69.09   67.50    4.36
+tight match          4.91    3.60   73.64   75.00    3.92
+short echoes         4.30    3.17   66.15   64.58    4.52
+Day = recorder + UTC date in recording name. Match tracker pulses to nearest eligible on-axis click within 8 ms (tight: 3).
+Echo delays 7.5–350 ms (short: 150), three votes among preceding/following three matched parents. Test even tracker-listed echoes.
+Gap similarity = larger/smaller <=1.30. Use whole valid rows (core: just qualifying windows), joining gaps <2 s.
+Same buzz = overlap and >=6 coincidences within 3 ms; retain highest median dB, controls separate. Same pause = overlap and >=4 shared flank clicks; retain louder.
+Loud seconds: midpoint between first and last clean anchor, >=8 anchors in +/-20 s (short: +/-10; allow edges: full beam; one anchor: minimum 1).
+Buzz onset determines loudness. Controls use parent loud time and pre-level, with total side beam-hours as denominator.
+Continuation: clicks from +0.5 s through end, >=pre-median minus 6; rate vs half reciprocal median gap in preceding 20 s (alt count/20).
+Steady: 18 consecutive matched clean anchors before onset, each gap 0.22–2 s and within factor 1.5 of median (narrow 1.25, wide 2).
+Use nine before last eight for reference. Scan last eight anchors then all clean row clicks (alt all clean beam clicks throughout).
+First >=12 dB drop with >=1 following click and following median through +0.7 s still down within buzz; at once if either prior two within <4 dB. No fall = no.
+Usual = clean matched anchors > median +/-10 s minus 8 dB (alternatives +/-20 or all clean beam clicks against same anchor baseline).
+Count flanking endpoints in 8 and 5, use median matched levels in 20 s before gap incl. left endpoint (alt both flanks). Buzz starts in [left-1,right).
+
+Ten random loud Gulf detections, without replacement, seed 625; relative seconds/dB after echo removal.
+AEON4JOB-929/AMAR929.20231002T234100Z whale 0 t0=219.128s row=0.82s n=14 usual=34.2 row=12.3 drop=21.9 dB
+  before -3.837/14.9 -3.701/15.7 -3.525/13.4 -3.402/13.3 -3.203/37.5 -3.046/14.2 -2.830/9.4 -2.742/9.6 -2.470/9.5 -1.784/36.5 -1.249/11.1 -1.129/11.1 -0.896/37.0 -0.840/10.7
+  onset  +0.000/37.5 +0.008/21.8 +0.017/17.3 +0.034/15.5 +0.057/10.0 +0.065/11.2 +0.152/12.1 +0.242/10.4 +0.335/12.3 +0.421/10.6 +0.502/13.2 +0.592/13.2 +0.691/12.3 +0.816/11.5
+  middle +0.017/17.3 +0.034/15.5 +0.057/10.0 +0.065/11.2 +0.152/12.1 +0.242/10.4 +0.335/12.3 +0.421/10.6 +0.502/13.2
+AEON4-504/AMAR504.20220425T214110Z whale 0 t0=175.190s row=2.59s n=55 usual=42.9 row=9.4 drop=33.4 dB
+  before -2.830/27.4 -2.822/17.3 -2.769/8.8 -2.753/11.4 -1.751/7.4 -1.418/42.3 -1.407/22.3 -1.394/15.0 -1.368/21.3 -1.344/11.8 -0.786/7.5 -0.660/8.1 -0.636/9.4 -0.518/8.1
+  onset  +0.000/39.9 +0.008/30.8 +0.018/20.8 +0.051/24.9 +0.059/14.9 +0.088/8.7 +0.293/9.8 +0.352/7.3 +0.381/7.8 +0.400/7.6 +0.519/7.3 +0.547/7.4 +0.580/7.8 +0.607/7.0 +0.632/7.3 +0.657/8.7 +0.737/7.4 +0.762/8.3 +0.789/7.7 +0.977/7.2
+  middle +1.162/8.2 +1.191/8.6 +1.221/9.8 +1.244/8.5 +1.285/8.7 +1.320/8.8 +1.425/33.8 +1.484/16.0 +1.530/9.4
+AEON4JOB-929/AMAR929.20230722T164100Z whale 1 t0=21.008s row=10.02s n=192 usual=38.6 row=12.7 drop=25.9 dB
+  before -2.523/18.9 -2.487/16.5 -2.455/17.2 -2.421/15.2 -2.383/14.4 -2.342/39.1 -2.279/10.5 -2.246/9.9 -2.026/7.1 -1.744/39.0 -1.155/38.9 -0.575/38.4 -0.553/11.4 -0.526/12.2
+  onset  +0.000/36.2 +0.090/7.1 +0.209/8.0 +0.419/8.0 +0.436/7.6 +0.506/7.2 +0.559/7.8 +0.575/35.2 +0.585/18.3 +0.616/18.5 +0.663/9.2 +0.679/9.2 +0.697/10.2 +0.714/8.1 +0.730/11.1 +0.748/9.7 +0.848/10.1 +0.865/12.9 +0.882/10.3 +0.932/10.6
+  middle +2.593/12.8 +2.613/12.1 +2.633/12.7 +2.653/13.1 +2.672/12.9 +2.691/13.0 +2.710/11.7 +2.729/13.0 +2.748/13.9
+AEON4-504/AMAR504.20220529T132110Z whale 1 t0=134.330s row=3.31s n=49 usual=42.7 row=14.7 drop=28.0 dB
+  before -1.069/33.9 -1.061/30.4 -1.052/18.1 -1.028/20.9 -1.020/17.0 -1.012/12.9 -0.967/11.6 -0.859/10.4 -0.766/7.9 -0.687/10.4 -0.621/7.5 -0.485/7.0 -0.409/7.2 -0.271/9.7
+  onset  +0.000/9.3 +0.016/24.8 +0.026/18.9 +0.034/12.7 +0.084/9.9 +0.273/9.9 +0.415/7.2 +0.493/9.4 +0.563/11.2 +0.634/12.2 +0.706/13.0 +0.779/13.7 +0.849/14.7 +0.918/15.6 +0.990/14.5 +1.066/14.9 +1.142/14.2 +1.203/27.1 +1.212/21.5 +1.294/14.8
+  middle +1.387/13.9 +1.460/12.7 +1.548/12.8 +1.630/12.2 +1.710/12.6 +1.789/12.3 +1.872/12.8 +1.955/12.0 +2.035/13.5
+AEON4JOB-929/AMAR929.20230623T014100Z whale 0 t0=58.543s row=12.05s n=422 usual=49.7 row=13.4 drop=36.4 dB
+  before -5.200/46.3 -4.202/42.7 -3.663/7.6 -3.208/37.2 -2.233/26.6 -1.571/24.8 -0.972/23.0 -0.636/21.6 -0.349/19.4
+  onset  +0.000/18.4 +0.118/16.9 +0.264/15.5 +0.318/14.6 +0.364/15.0 +0.409/14.1 +0.453/14.8 +0.494/14.0 +0.535/12.6 +0.575/13.2 +0.617/12.9 +0.655/12.5 +0.694/11.5 +0.734/11.1 +0.770/13.6 +0.812/11.5 +0.846/11.8 +0.884/11.4 +0.919/12.7 +0.955/12.4
+  middle +6.748/19.7 +6.773/19.1 +6.797/18.6 +6.821/18.6 +6.845/18.0 +6.868/19.1 +6.892/17.5 +6.916/18.3 +6.939/17.8
+AEON4JOB-929/AMAR929.20230925T050100Z whale 1 t0=420.161s row=3.04s n=40 usual=nan row=14.0 drop=nan dB
+  before -1.435/9.5 -1.317/8.3 -1.227/8.5 -1.162/8.7 -1.108/42.4 -1.099/32.2 -1.087/19.6 -1.036/12.2 -1.023/10.2 -1.013/8.7 -0.994/12.0 -0.931/8.4 -0.725/8.3 -0.498/9.1
+  onset  +0.000/45.4 +0.008/33.0 +0.020/20.8 +0.044/30.0 +0.052/21.3 +0.064/15.9 +0.085/10.8 +0.103/8.3 +0.115/10.1 +0.130/11.2 +0.211/11.9 +0.313/14.3 +0.426/13.9 +0.514/13.0 +0.608/12.6 +0.727/11.9 +0.853/12.9 +0.985/13.0 +1.115/12.9 +1.243/13.0
+  middle +0.727/11.9 +0.853/12.9 +0.985/13.0 +1.115/12.9 +1.243/13.0 +1.372/13.0 +1.483/14.9 +1.567/12.7 +1.692/41.8
+AEON4JOB-929/AMAR929.20230722T182100Z whale 4 t0=440.853s row=2.74s n=28 usual=38.7 row=14.5 drop=24.2 dB
+  before -3.442/13.9 -3.416/18.5 -3.398/11.4 -3.379/7.9 -2.671/42.5 -2.521/7.5 -1.826/42.1 -1.802/11.5 -1.776/12.1 -1.766/10.8 -1.731/7.5 -0.942/38.0 -0.894/9.4 -0.251/27.4
+  onset  +0.000/20.2 +0.134/20.4 +0.240/19.6 +0.354/17.7 +0.362/7.7 +0.463/15.7 +0.570/15.9 +0.675/15.6 +0.768/16.6 +0.859/15.4 +0.868/7.3 +0.949/15.8 +1.044/14.8 +1.143/14.7 +1.242/14.5 +1.341/13.4 +1.436/14.5 +1.530/14.3 +1.625/12.9 +1.722/13.8
+  middle +0.859/15.4 +0.868/7.3 +0.949/15.8 +1.044/14.8 +1.143/14.7 +1.242/14.5 +1.341/13.4 +1.436/14.5 +1.530/14.3
+AE22023-705/AMAR705.20240213T034128Z whale 0 t0=234.410s row=0.83s n=25 usual=38.3 row=18.3 drop=20.0 dB
+  before -0.893/12.3 -0.885/11.9 -0.874/11.7 -0.866/10.8 -0.840/12.5 -0.832/12.1 -0.819/11.4 -0.795/11.2 -0.748/9.9 -0.731/7.7 -0.683/27.3 -0.301/41.7 -0.275/9.9 -0.267/7.2
+  onset  +0.000/16.9 +0.052/15.9 +0.064/41.5 +0.104/18.3 +0.145/18.8 +0.185/18.9 +0.219/19.3 +0.252/20.3 +0.284/20.0 +0.346/19.5 +0.376/19.5 +0.400/42.4 +0.421/15.1 +0.433/19.4 +0.461/18.4 +0.489/17.6 +0.517/16.7 +0.546/16.7 +0.576/15.9 +0.609/15.3
+  middle +0.284/20.0 +0.346/19.5 +0.376/19.5 +0.400/42.4 +0.421/15.1 +0.433/19.4 +0.461/18.4 +0.489/17.6 +0.517/16.7
+AEON4JOB-929/AMAR929.20230623T034100Z whale 0 t0=239.407s row=0.97s n=19 usual=36.8 row=9.2 drop=27.6 dB
+  before -2.857/9.9 -2.824/9.4 -2.757/8.0 -2.725/8.8 -2.666/10.1 -2.601/8.5 -2.569/7.0 -2.509/7.5 -2.477/7.8 -2.447/8.2 -2.241/9.3 -2.181/8.4 -2.056/8.1 -0.297/7.9
+  onset  +0.000/9.2 +0.041/9.2 +0.190/8.6 +0.225/10.5 +0.264/12.2 +0.301/10.8 +0.343/10.4 +0.377/9.1 +0.421/9.9 +0.453/10.3 +0.491/9.3 +0.524/8.0 +0.621/9.4 +0.649/8.9 +0.682/10.5 +0.748/8.5 +0.781/8.9 +0.878/8.0 +0.975/7.8
+  middle +0.301/10.8 +0.343/10.4 +0.377/9.1 +0.421/9.9 +0.453/10.3 +0.491/9.3 +0.524/8.0 +0.621/9.4 +0.649/8.9
+AEON4JOB-929/AMAR929.20230623T034100Z whale 0 t0=196.892s row=0.82s n=23 usual=45.6 row=15.7 drop=29.9 dB
+  before -3.701/12.9 -3.689/10.7 -3.658/11.8 -3.628/7.0 -2.693/42.4 -2.660/21.0 -2.626/10.9 -2.601/11.6 -1.668/40.7 -1.645/14.6 -1.618/12.2 -1.571/10.5 -0.709/40.9 -0.671/18.0
+  onset  +0.000/15.0 +0.043/40.8 +0.081/19.9 +0.091/10.8 +0.128/15.4 +0.143/8.7 +0.171/15.7 +0.214/15.3 +0.258/15.8 +0.303/15.7 +0.348/15.9 +0.391/14.9 +0.434/15.4 +0.479/15.4 +0.525/16.1 +0.572/15.5 +0.619/15.9 +0.669/16.0 +0.719/15.4 +0.735/39.6
+  middle +0.214/15.3 +0.258/15.8 +0.303/15.7 +0.348/15.9 +0.391/14.9 +0.434/15.4 +0.479/15.4 +0.525/16.1 +0.572/15.5
+
+Manual reading of these ten traces in order, not a change to the count:
+1. 219.128: plausible, 37 dB pulses then ~90 ms at 10–13 dB, but a short tail after a loud click.
+2. 175.190: doubtful; ragged near-threshold clicks, another strong pulse at +1.425 s.
+3. 21.008: clear fast train (~20 ms), irregular onset with another strong click at +0.575 s; just over 25 dB down.
+4. 134.330: fast ~75 ms train, but no clean preceding transition and 28 dB down.
+5. 58.543: convincing acceleration and fading from ~1 s to ~40 then 24 ms, but 36 dB down against prior median.
+6. 420.161: weak regular train between strong clicks, not a clear switch. No matched pre-level; loudness can come from the following 20 s.
+7. 440.853: convincing; ~0.85 s then 0.25, 0.13, ~0.10 s, 24 dB down.
+8. 234.410: fast weaker train, 20 dB down, but loud clicks still occur at +0.064 and +0.400 s. Source ambiguous.
+9. 239.407: no clear usual lead-in; very weak, broken row. Doubtful.
+10. 196.892: regular ~45 ms train crossed by 40 dB clicks, not a clean switch.
+Three of nine with matched prior levels had a 10–25 dB median drop (1, 7, 8). Only 7 clearly fits both tests; 5 looks persuasive despite the larger drop. Timing and levels alone cannot identify the animal.
+Plan limitations: “much like” and “steady” have no tolerances. An anchor list vs all beam clicks materially changes both falls and pauses. A continued loud click before +0.5 s escapes that filter. A low rate of detections is not a low rate of hunting.

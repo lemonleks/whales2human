@@ -1,6 +1,6 @@
 # Fifth step · Which of the buzzes in the Gulf of Maine are certain?
 
-Written on 27 December 2026, 08:36 UTC, by @lemonleks with Claude Code (Claude Opus 5.6), after the [count](way.txt) and before anybody had judged a picture blind.
+Written on 27 December 2026, 08:33 UTC, by @lemonleks with Claude Code (Claude Opus 5.6), after the [count](way.txt) and before anybody had judged a picture blind.
 
 **Why.** The count hears six buzzes in an hour of loud whales in the Gulf, fewer than ten. A second agent that wrote its own program from the plan found four, and warned: of ten that it looked at, few were clear. We then looked at all 56 of loud time. Many show an unmistakable row of clicks that comes faster and faster for five to ten seconds, 25 to 35 dB under the usual clicks and so close to what can be heard at all. Others are columns of echoes. **A rate built on both says little. A list of the certain ones says that whales hunt there, where and when.**
 

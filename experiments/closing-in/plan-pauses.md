@@ -31,3 +31,7 @@ Without a vote: the share by loudness, by length of the pause and by place, and 
 - What a whale does in a silent pause. It can breathe air back into its nose to go on clicking, listen, or swallow
 - That nothing was hunted. Buzzes 25 dB and more under the usual clicks are missed even at 40 dB ([plant.txt](plant.txt)), and some prey may need no buzz
 - What NOAA's pauses are. Their array, distances and rule for a pause differ
+
+## Added after the count
+
+27 December, 08:34 UTC. 30% is the share in the middle one of the 40 tags. Of all 20,074 pauses together it is 34%, and that is the number to hold against the sea floor, where all pauses are counted together. The 32% of the pilot come from recordings that T-3287 lists because there is a buzz in them.

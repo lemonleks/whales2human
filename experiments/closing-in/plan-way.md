@@ -67,3 +67,7 @@ At 08:12 UTC, after the last points of our adviser, a second model (GPT-6.3 Astr
 - An echo is also known if listen.py itself had taken a strong one for a click. Before, that switched the rule for echoes off
 - Any twelve clicks that fit the rule make a buzz, not only the most regular twelve
 - The planted buzzes are read with the usual clicks as listen.py would have them, not as they were planted, and deeper falls were planted, too
+
+## Added after the count
+
+27 December, 08:34 UTC. **The pilot hears 18 buzzes in an hour of loud time, 17 without those in which loud usual clicks go on,** not 20 and 18 as it says above. Those came from a trial that left out one of the four recorders. Nothing in the count depends on it. And the pilot was made of recordings that T-3287 lists because there is a buzz in them, so its rate is too high for any other day.
