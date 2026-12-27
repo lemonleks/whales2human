@@ -12,7 +12,7 @@ import numpy as np
 
 from far import ALONE, HERE, drawn, ratio, table, turn
 
-LISTED = {"AMAR384": "BLE2018-384", "AMAR705": "BLE2019-705", "AMAR509": "SAV2018-509", "AMAR679": "SAV2019-679"}  # recorders of T-3287, as in towards.py
+RECORDERS = {"AMAR384": "BLE2018-384", "AMAR705": "BLE2019-705", "AMAR509": "SAV2018-509", "AMAR679": "SAV2019-679"}  # of T-3287, as in towards.py
 DEPTHS = (0, 200, 400, 600, 900)
 KM = (0, 1.5, 2.5, 6)
 
@@ -48,19 +48,20 @@ def minutes():
 
 
 def load():
-    """Kilometres, depth, recorder, day, hours and buzzes for both readers of each minute, and whether T-3287 lists the recording for a buzz"""
+    """Kilometres, depth, recorder, day, hours and buzzes for both readers of each minute, and whether T-3287 had searched the recording: the rule for a buzz was made on those"""
     w = list(minutes())
     where = {x[:4]: i for i, x in enumerate(w)}
     km, depth = (np.array([x[q] for x in w]) for q in (4, 5))
     rec, stamp = np.array([x[0] for x in w]), np.array([x[1] for x in w])
     n = np.zeros(len(w))
-    listed = {(LISTED[r["recording"].split(".")[0]], r["recording"].split(".")[1]) for name in ("series.csv", "second/series.csv") for r in table(HERE.parent / "buzz-ends-in-sound" / name)}
+    searched = {(RECORDERS[amar], stamp) for name in ("series.csv", "second/series.csv", "second/recordings.csv") for r in table(HERE.parent / "buzz-ends-in-sound" / name) if r.get("searched", "yes")
+                for amar, stamp in [r["recording"].split(".")[:2]] if amar in RECORDERS}
     for r in table(HERE / "buzzes.csv"):
         if r["both_say_buzz"] == "yes" and r["whale"]:
             i = where.get((r["recorder"], r["buzz"].split("_")[1], r["whale"], int(float(r["second_in_recording"]) // 60)))
             if i is not None:
                 n[i] += 1
-    return len({x[:3] for x in w}), km, depth, rec, np.char.add(rec, [s[:8] for s in stamp]), np.full(len(w), 1 / 60), n, np.array([x[:2] in listed for x in w])
+    return len({x[:3] for x in w}), km, depth, rec, np.char.add(rec, [s[:8] for s in stamp]), np.full(len(w), 1 / 60), n, np.array([x[:2] in searched for x in w])
 
 
 def rate(k, take, n, h):
@@ -71,7 +72,7 @@ def rate(k, take, n, h):
 
 
 def main():
-    whales, km, depth, rec, day, h, n, listed = load()
+    whales, km, depth, rec, day, h, n, used = load()
     take = drawn(day)
 
     def tell(k):
@@ -105,11 +106,7 @@ def main():
     say("whales 400 m deep or deeper, within the same 100 m", bands(100), depth >= 400)
     blake = np.char.startswith(rec, "BLE")
     say("Blake Escarpment, within the same 100 m", bands(100), blake)
-    say("without the recordings that T-3287 lists because a buzz is heard in them", rec, ~listed)
-    say("the same within the same 100 m", bands(100), ~listed)
-    print(f"      there deeper than 600 m and within 1.5 km: {tell(good & ~listed)}. All other minutes: {tell(~good & ~listed)}. {times(good & ~listed, ~good & ~listed)} as many")
-    for a, b in ((600, 900), (400, 600), (0, 400)):
-        print(f"      {a} to {b} m: " + "; ".join(f"{c:g} to {d:g} km {tell((depth >= a) & (depth < b) & (km >= c) & (km < d) & ~listed)}" for c, d in zip(KM, KM[1:])))
+    print(f"   without every recording that T-3287 had searched, because the rule was made there: deeper than 600 m and within 1.5 km {tell(good & ~used)}; all other minutes {tell(~good & ~used)}")
     print(f"   all other places: {n[~blake].sum():.0f} buzzes in {h[~blake].sum():.0f} h, too few")
 
 

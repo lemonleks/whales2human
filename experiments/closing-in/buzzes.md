@@ -34,7 +34,7 @@ It fetches the recording (this one 14 MB), adds up its four hydrophones as the s
 
 ## What it is not good for
 
-- **How often whales hunt, or where they hunt more.** Only recordings with loud whales were read, some of them because a buzz is heard in them. And [a hunt is heard mostly from whales that are near and deep](far.md)
+- **How often whales hunt, or where they hunt more.** Only recordings in which a whale's usual clicks come at 25 dB or more over the noise were read. And [a hunt is heard mostly from whales that are near and deep](far.md)
 - **Proof of the species.** Two readers see a dense row of clicks that comes faster, no more. Dolphins and other whales buzz as well. For a sperm whale speaks that it comes from the side of one that is followed by its usual clicks, and most of all that these stop
 - **A catch.** A buzz is an attempt
 
