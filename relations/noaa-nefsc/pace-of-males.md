@@ -24,7 +24,7 @@
 >
 > We tried the ICI classes on whales that wore a recorder and whose sex is known, with the click tables of Marques and the tag teams. A class was given only where five windows of five minutes in a row agree, with the bands of Solsona-Berga and others 2022 and the limits of 0.6 and 0.8 s.
 >
-> None of 38 tags on females passes as an adult male. But of 17 tags on grown males (Norway, Kaikōura, Delaware) 9 pass as a social group and 6 as an adult male. Of 30 more on males off Norway it is 22 and 17. They are fast mostly in deep dives and around their catches.
+> None of 38 tags on females passes as an adult male. But of 17 tags on grown males (Norway, Kaikōura and two from Georges Bank, tagged from R/V Delaware in July 2003) 9 pass as a social group and 6 as an adult male. Of 30 more on males off Norway it is 22 and 17. They are fast mostly in deep dives, and not only around their catches.
 >
 > So the slow class looks safe, and the fast one does not exclude males. This is a program on single whales and not an analyst on an encounter, and these males are not from your stations.
 >
