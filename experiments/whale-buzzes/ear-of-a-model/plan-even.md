@@ -43,3 +43,19 @@ Written on 27 December 2026, 18:58 UTC, by @lemonleks with Claude Code (Claude O
 In 82% (79 to 86) of the 777 pairs the row is more even than the empty moment on the same track. From click to click it is 24 ms in the middle of the even ones, a tenth lies under 16 and a tenth over 65.
 
 **Less than we had expected** (70 to 80%), and it is one place that makes the difference: **away from Blake Escarpment 91% of 174 are even (85 to 96), there 47% of 604.** Looked at afterwards ([output](crowd.txt)): against the empty moments of the same places it is 88 and 49%, so this is not the reason. At Blake many whales click at once. With the clicks of an empty moment of Blake over them, 71% of the likely buzzes of the other places stay even in the place of 93%. So the crowd hides a part of it. The rest can be that these buzzes are fainter or of another pace, or that more of the rows there are none. This measure can not tell.
+
+*19:11 UTC, looked at after the count.* The crowd is not the reason. With at most one whale followed within 15 s of the row 55% of 53 are even at Blake and 92% of 64 at the other places, with three whales 57 and 93%. Ten of the likely buzzes at Blake are in the table of both recorders there, 281 m apart: in three of these pairs both are even, in six neither is, in one only one. So it lies in the sound and not in a chance of one recorder. Then we drew twelve uneven ones of Blake by lot and looked at their pictures. In several there is an even row, but a slower one, with a click every 120 to 250 ms. Our measure asks only for steps up to 99 ms.
+
+## Second measure: slower rows
+
+Written on 27 December 2026, 19:11 UTC, before its count, and before anybody had looked at an answer of the two models with ears.
+
+**The same for steps of 88 to 252 ms** (`even.py slow`), in windows of 1.2 s, each click drawn out over some 9 ms, because a slower row is less exact. On made-up sounds a click every 180 ms gives 0.31, and 0.30 among the usual clicks of two whales. As many clicks without order give 0.19, two whales alone 0.16, noise 0.21. We tried six settings on the 84 sounds of the pilot, in which a likely buzz was more even than an empty moment in 83 to 88% of the comparisons, and took one with 84% that parts the made-up sounds best.
+
+**What is counted.** As above, with the same 95%: which share is even at a quick step, at a slow one, and at either. For "either" each of the two must be over 97.5%, so that chance stays at 5% or less. The empty moments are counted against each other as well, so one sees what chance gives.
+
+**What we expect.** At Blake either step in 60 to 75%, elsewhere no more than now, 90%.
+
+**What it would mean.** Biologists call a row a buzz or creak when its clicks follow each other quickly, often in under 0.1 s, but not all draw the line at the same place. Our readers saw clicks at a quarter of the usual pace or less, and that lets slower rows in. So each row of the table gets its step, and whoever uses it can draw their own line.
+
+**And for the ears we now expect,** before looking: at Blake Escarpment they hear a buzz in fewer of the likely ones than elsewhere, GPT-6.3 Astra in 50 to 75% against 80 to 95%, and there more often where a quick even row is.
