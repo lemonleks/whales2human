@@ -21,10 +21,11 @@ import soundfile
 CLOSE = 5  # quiet recordings, those nearest in loudness, that take turns
 FAR = 6  # dB between the two backgrounds from which on a warning is printed
 STRETCH = 11  # s, over which the background is taken as one
+OFF = 3  # dB in a single second from which on it is said
 
 
 def background(path, low, high):
-    """Energy of the background in the band for each second, all channels together: the middle of its pieces of 10 ms, and of that the middle over some seconds around. Single loud clicks do not count"""
+    """Energy of the background in the band for each second, all channels together: the middle of its pieces of 10 ms, so that single loud clicks do not count. First the middle over some seconds around, then as it is"""
     seconds = []
     with soundfile.SoundFile(path) as f:
         rate, piece = f.samplerate, f.samplerate // 100
@@ -40,7 +41,7 @@ def background(path, low, high):
     assert e.max() > 0, f"{path}: silent in this band"
     e = np.maximum(e, e[e > 0].min())
     wide = np.pad(e, STRETCH // 2, mode="reflect") if len(e) > STRETCH else np.pad(e, STRETCH // 2, mode="edge")
-    return np.median(np.lib.stride_tricks.sliding_window_view(wide, STRETCH), axis=1)
+    return np.median(np.lib.stride_tricks.sliding_window_view(wide, STRETCH), axis=1), e
 
 
 def fade(x, q, here, there, db, rate):
@@ -55,10 +56,12 @@ def main(found, quiet, out, low, high, *levels):
     found, quiet = (sorted(p for p in pathlib.Path(d).iterdir() if p.suffix.lower() in (".wav", ".flac")) for d in (found, quiet))
     out, low, high, levels = pathlib.Path(out), float(low), float(high), [float(v) for v in levels]
     assert found and quiet, "no WAV or FLAC files"
-    sea = [(p, background(p, low, high)) for p in quiet]
+    assert len({p.stem for p in found}) == len(found), "two recordings of one name, as WAV and as FLAC"
+    assert not (out / "copies.csv").exists(), f"{out} has copies already, take a new folder"
+    sea = [(p, background(p, low, high)[0]) for p in quiet]
     rows = []
     for n, path in enumerate(found):
-        here = background(path, low, high)
+        here, second = background(path, low, high)
         near = sorted(sea, key=lambda s: abs(np.log(np.median(s[1]) / np.median(here))))[:CLOSE]
         other, there = near[n % len(near)]
         x, rate = soundfile.read(path, dtype="float32", always_2d=True)
@@ -75,10 +78,13 @@ def main(found, quiet, out, low, high, *levels):
             if top >= 1:
                 print(f"{target}: {np.mean(np.abs(y) >= 1):.2%} of the samples are too loud for the file and are cut")
             soundfile.write(target, np.clip(y, -1, 1 - 2**-23), rate, subtype="PCM_24")
-            change = 10 * np.log10(background(target, low, high) / here)
-            rows.append([path.name, f"{db:g}", other.name, f"{10 * np.log10(np.median(here)):.1f}", f"{apart:+.1f}", f"{np.median(change):+.2f}", f"{np.abs(change).max():.2f}"])
+            smooth, raw = background(target, low, high)
+            change, single = 10 * np.log10(smooth / here), 10 * np.log10(raw / second)
+            if np.any(np.abs(single) > OFF):
+                print(f"{target}: in {np.sum(np.abs(single) > OFF)} of {len(single)} seconds the noise is more than {OFF} dB off, up to {single[np.abs(single).argmax()]:+.1f} at second {np.abs(single).argmax()}. Is there a gap in the sound?")
+            rows.append([path.name, f"{db:g}", other.name, f"{10 * np.log10(np.median(here)):.1f}", f"{apart:+.1f}", f"{np.median(change):+.2f}", f"{np.abs(single).max():.1f}", int(np.sum(np.abs(single) > OFF))])
     with open(out / "copies.csv", "w", newline="") as f:
-        csv.writer(f, lineterminator="\n").writerows([["recording", "db_taken", "quiet_recording", "background_db", "quiet_against_it_db", "background_changed_db", "most_in_a_second_db"], *rows])
+        csv.writer(f, lineterminator="\n").writerows([["recording", "db_taken", "quiet_recording", "background_db", "quiet_against_it_db", "background_changed_db", "most_in_a_second_db", f"seconds_over_{OFF}_db"], *rows])
     print(f"{len(rows)} copies of {len(found)} recordings. Background changed by {min(float(r[5]) for r in rows):+.2f} to {max(float(r[5]) for r in rows):+.2f} dB, in a single second by {max(float(r[6]) for r in rows):.1f} at most")
 
 

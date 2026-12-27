@@ -48,7 +48,7 @@ Jordan Basin in the Gulf of Maine is 224 m deep, and large males hunt there. We 
 | **Buzzes counted, of the original** | **55%** | **47%**, 50 of 106 |
 | Single buzzes found again | 48% | 34% (24 to 41), 33 of 97 |
 
-**From what was lost at Blake we had foretold 38 to 57 of the 97, by the level of each buzz and its number of clicks. It was 33.** The level alone would have told it, 35. The buzzes there are longer, and we had thought that this helps. It did not. So what counts is how far a buzz stands over the noise, and here most are weak: half of them under 11 dB.
+**From what was lost at Blake we had foretold 38 to 57 of the 97, by the level of each buzz and its number of clicks. It was 33.** The level alone would have told it, 35. The buzzes there are longer, and we had thought that this helps. It did not. So what counts is how far a buzz stands over the noise, and here most are weak: half of them 11 dB or less.
 
 ## If you count buzzes, creaks or feeding at a recorder
 
