@@ -69,3 +69,18 @@ They have no vote ([after.py](after.py), from the tables alone). Our adviser fou
 **The next test** asks what this one can not: do the clicks that the program had picked for the row come back at this delay themselves, several of them within a tenth of a second, and not at the delay of another whale of the same recording? It must first turn down the made-up mixtures above. It gets its own rule before its count.
 
 *The first run stopped at 21:42 UTC, after half an hour, with an error of the program: a row in which nothing at all could be compared after the usual clicks. It prints and writes only at the end, so nobody has seen a number. Such a row now counts as one that can not be tested, and a row that breaks the program is named and stops no other. On the rows of the set-up nothing changes. Started again at 21:45 UTC.*
+
+## The stricter test failed its own trial and is not run, 21:50 UTC
+
+The count above was still running, and nobody had seen a number of it. Our adviser (GPT-6.3 Astra) wrote the test that is asked for above and tried it on the set-up rows and on made-up mixtures: only the clicks that the program had picked for the row count, and the delay of the followed whale must be the highest of all.
+
+| | Passes |
+| --- | ---: |
+| Flagged rows of Blake Escarpment in the set-up, without an even row and with one | 4 of 11 and 6 of 10 |
+| Another dense source with eight faint usual clicks of the followed whale, first draw | 0 of 24 |
+| The same drawn anew, each usual click with three pulses | 1 of 12 |
+| The same, and the echo of the other source half as strong | 2 of 12, and 4 of 12 with three pulses |
+
+So it can not tell whose the quick clicks are either, and it gets no count. For moments of usual clicks it says nothing at all, too few clicks are picked there. **What one recorder can not settle here, a second one that is aimed, a tag, or people who know the sound can.**
+
+What it did show in the set-up: in the same rows the delay of *another* whale of the recording passes 0 of 9 times without an even row, where that of the followed whale passes 6 of 9. So the match goes with this whale and not with any delay. Whether by its quick clicks or its faint usual ones stays open.
