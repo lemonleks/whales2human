@@ -1,0 +1,24 @@
+AEON1-NEC: we followed a whale on 157 of 310 days. Odds ratio by row (table says y on our days with a whale, on the others)
+  AEON1-NEC: 6.8 (90 of 157, 25 of 153)  <- its own row
+  AEON2-ECS: 3.5 (37 of 157, 12 of 153)
+  AEON3-GEB: 0.2 (8 of 157, 35 of 153)
+  AEON4-JOB: 2.0 (18 of 157, 9 of 153)
+  AEON5-WIB: 1.2 (9 of 157, 7 of 153)
+AEON2-ECS: we followed a whale on 57 of 310 days. Odds ratio by row (table says y on our days with a whale, on the others)
+  AEON1-NEC: 2.4 (31 of 57, 84 of 253)
+  AEON2-ECS: 7.3 (25 of 57, 24 of 253)  <- its own row
+  AEON3-GEB: 0.6 (5 of 57, 38 of 253)
+  AEON4-JOB: 2.5 (9 of 57, 18 of 253)
+  AEON5-WIB: 1.6 (4 of 57, 12 of 253)
+AEON3-GEB: we followed a whale on 6 of 310 days. Odds ratio by row (table says y on our days with a whale, on the others)
+  AEON1-NEC: 6.5 (5 of 6, 110 of 304)
+  AEON2-ECS: 10.3 (4 of 6, 45 of 304)
+  AEON3-GEB: 0.5 (0 of 6, 43 of 304)  <- its own row
+  AEON4-JOB: 2.9 (1 of 6, 26 of 304)
+  AEON5-WIB: 5.1 (1 of 6, 15 of 304)
+AEON4-JOB: we followed a whale on 53 of 310 days. Odds ratio by row (table says y on our days with a whale, on the others)
+  AEON1-NEC: 1.5 (24 of 53, 91 of 257)
+  AEON2-ECS: 1.8 (12 of 53, 37 of 257)
+  AEON3-GEB: 1.6 (10 of 53, 33 of 257)
+  AEON4-JOB: 11.3 (17 of 53, 10 of 257)  <- its own row
+  AEON5-WIB: 1.8 (4 of 53, 12 of 257)

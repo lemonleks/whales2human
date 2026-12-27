@@ -1,0 +1,11 @@
+Days on which we listened. A whale followed on ... of the days on which the table says yes, and on ... of those on which it says no (and with the pulses inside its clicks that only sperm whales have)
+  Entrance 2022 (JASCO, 15 recordings a day): yes 73 of 101 (72%, clear 71), no 108 of 285 (38%, clear 102)
+  Entrance 2023 (UNH, 14 recordings a day): yes 93 of 118 (79%, clear 87), no 67 of 254 (26%, clear 60)
+  Entrance 2024 (JASCO, 13 recordings a day): yes 124 of 249 (50%, clear 112), no 2 of 123 (2%, clear 1)
+  85 km inside 2022 (JASCO, 12 recordings a day): yes 10 of 14 (71%, clear 10), no 44 of 260 (17%, clear 34)
+  85 km inside 2023 (UNH, 14 recordings a day): yes 25 of 49 (51%, clear 20), no 33 of 323 (10%, clear 23)
+  85 km inside 2024 (JASCO, 12 recordings a day): yes 24 of 36 (67%, clear 22), no 39 of 92 (42%, clear 30)
+  Jordan Basin 2022 (JASCO, 6 recordings a day): yes 12 of 18 (67%, clear 12), no 51 of 248 (21%, clear 42)
+  Jordan Basin 2023 (UNH, 5 recordings a day): yes 17 of 27 (63%, clear 16), no 36 of 346 (10%, clear 32)
+  Georges Basin, western end 2023 (UNH, 7 recordings a day): yes 0 of 43 (0%, clear 0), no 6 of 330 (2%, clear 3)
+  all: yes 655, whale 378, clear 350, no 2261, whale at no 386, clear at no 327

@@ -1,0 +1,2 @@
+AEON3-679    49.1 48.1 45.3: halves 48.8 48.0 45.3 and 49.1 48.0 46.0; loud clicks of the other half miss the speed of sound by 6.4% with 50 cm, 5.6% now; 412 recordings
+  by the rule: 50.0 50.0 50.0 cm, because the fit is not good enough
