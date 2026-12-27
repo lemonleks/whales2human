@@ -1,0 +1,12 @@
+386 found by way.py: certain for both 225, for one of them 45, no buzz for both 10. First reader 255, second 240
+60 found in the beams aside: certain for both 9, for one of them 4, no buzz for both 3. First reader 12, second 10
+40 moments of loud whales at which nothing is found: certain for both 1, for one of them 0, no buzz for both 38. First reader 1, second 1
+The two agree on 88% of all pictures
+Certain: 225, on 42 days at 4 recorders. Whose they are: buzz-sides.csv
+   BLE2018-384: 114 of 193 on 17 days
+   BLE2019-705: 94 of 161 on 19 days
+   JAX2020-495: 0 of 4 on 0 days
+   SAV2018-509: 16 of 21 on 5 days
+   SAV2019-679: 1 of 1 on 1 days
+   VAC2018-510: 0 of 1 on 0 days
+   WIL2018-504: 0 of 5 on 0 days
