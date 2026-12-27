@@ -42,7 +42,7 @@ Whales that are faint for us are seldom heard to buzz. Is that because they hunt
 ## If you count buzzes, creaks or feeding at a recorder
 
 - **Compare only what is equally loud.** Two months, two places or the time before and after a building site differ in noise. If one of them is 3 dB louder, a third to a half of the hunts can be missing there for no other reason. At Blake Escarpment the nights are 2 to 4 dB louder than the days
-- **Do not take our numbers as a factor for yours.** What is lost hangs on how strong the buzzes arrive. A recorder close to its whales loses less, one hydrophone alone probably more
+- **Do not take our numbers as a factor for yours.** What is lost hangs on how strong the buzzes arrive. At 9 dB less we count 19% in recordings whose loudest whale stood 30 dB or more over the noise, and 5% in the others. One hydrophone alone probably loses more than four
 - **Make your own curve, it takes an hour of computing.** Take recordings in which you have found buzzes, turn them down, add sound without whales until the background is as loud as before, and run your program over them as if they were new. [fainter.py](fainter.py) does it for ours
 - **Say how loud the whales were.** 27% of our hours hold 79% of the buzzes ([how loud a whale must be](README.md#how-loud-must-a-whale-be-so-that-its-buzzes-are-heard))
 
@@ -62,8 +62,20 @@ Whales that are faint for us are seldom heard to buzz. Is that because they hunt
 - **What happens when a whale turns away.** A copy is fainter in all it does. A whale that points elsewhere may lose more of its buzz than of its usual clicks
 - **Other places, other programs, one hydrophone.** 257 recordings of two recorders on 47 dates, four hydrophones aimed at each whale
 
-## What was known
+## What was known, and what this adds
 
-For the calls of humpback whales [Helble and others 2013](https://doi.org/10.1121/1.4816581) worked out that "differences in noise levels between two sites (or at the same site over time) of just a few decibels can easily change the probability of detection by a factor of 2". For harbour porpoises [Todd and others 2025](https://doi.org/10.1371/journal.pone.0320925) played recorded clicks and buzzes to three kinds of recorders: the buzzes were heard less far. This is the same for the buzzes of sperm whales in the open sea, counted.
+**Counts of these sounds have been put right for noise before, by a formula.** [Thode and others 2014](https://doi.org/10.1121/1.4869853) counted the creaks (buzzes) of sperm whales at longlines off Alaska. They multiplied each count by a power of the noise. It comes from how sound spreads, if the whales are spread evenly around the recorder. Only then did the counts fit the fish that whales had taken. "Clearly, this adjustment has limits", they write.
+
+**Ours is a measurement of the same thing, at another place, through the whole way from sound to count.** It lies near their version for whales that keep to a layer, and not near the one for whales in the whole volume of water:
+
+| So many times more one would have to count | 3 dB | 6 dB | 9 dB | 12 dB |
+| --- | ---: | ---: | ---: | ---: |
+| **Measured here** | **1.8** (1.6 to 2.1) | **3.2** (2.5 to 4.4) | **8.8** (6.1 to 14.9) | **15** (9 to 33) |
+| Formula, whales in a layer | 2.0 | 4.0 | 7.9 | 16 |
+| Formula, whales in the whole volume | 2.8 | 7.9 | 22 | 63 |
+
+*This may be chance. The formula wants whales that are spread evenly, and we took recordings in which one was loud.*
+
+For the calls of humpback whales [Helble and others 2013](https://doi.org/10.1121/1.4816581) did both, sound put into recordings and a model of its way: "just a few decibels can easily change the probability of detection by a factor of 2". At recorders for harbour porpoises [Todd and others 2025](https://doi.org/10.1371/journal.pone.0320925) played clicks and buzzes: with one of three kinds of recorders the buzzes were heard clearly less far than the clicks.
 
 Programs: [fainter.py](fainter.py), [fainter_whose.py](fainter_whose.py), [fainter_count.py](fainter_count.py), [fainter_after.py](fainter_after.py). Tables in [fainter](fainter/). Sound: University of New Hampshire and JASCO, [ADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), kept by NOAA. Our adviser (GPT-6.3 Astra) had the same idea for the trial, and found three mistakes in the count program before it was used.

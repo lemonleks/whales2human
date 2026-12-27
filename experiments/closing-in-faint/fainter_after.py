@@ -58,6 +58,17 @@ x = np.array(F.LEVELS, float)
 slope = (x @ np.log(v[:, 0])) / (x @ x)
 print(f"One rate for all four: {np.exp(3 * slope):.0%} are left for each 3 dB, half for each {np.log(.5) / slope:.1f} dB")
 
+print("How many times as many would have to be counted to put it right, beside the formula of Thode and others 2014 for whales in a layer and for whales in the whole volume: " + ", ".join(
+    f"{db} dB {1 / q:.1f} ({1 / high:.1f} to {1 / low:.1f}) | {10 ** (db / 10):.1f} | {10 ** (db * .15):.1f}" for db, (q, low, high) in zip(F.LEVELS, v)))
+middle = {}
+for rec in sorted(set(first["recorder"])):
+    for r in night.table(night.TABLES / "whales" / f"{rec}.csv.gz"):
+        if r["loud"]:
+            middle[rec, r["recording"]] = max(middle.get((rec, r["recording"]), 0), float(r["loud"]))
+print("Not the same loss everywhere: buzzes counted of the original in recordings whose loudest whale has, in the middle of its track,")
+for name, a, b in (("under 30 dB", 0, 30), ("30 dB or more", 30, 99)):
+    here, there = (np.array([a <= middle[r, s] < b for r, s in zip(x["recorder"], x[key])]) for x, key in ((first, "recording"), (copy, "first")))
+    print(f"   {name}: " + ", ".join(f"{db} dB less {copy['n'][there & (copy['level'] == db)].sum():.0f} of {first['n'][here].sum():.0f}, {copy['n'][there & (copy['level'] == db)].sum() / first['n'][here].sum():.0%}" for db in F.LEVELS))
 print("Of the single buzzes both readers find again, by the level of the buzz itself in the original, dB over the noise (as in ../closing-in/single.md)")
 out, _ = F.found_again(copy)
 for name, a, b in (("under 11", 0, 11), ("11 to 13", 11, 13), ("13 to 16", 13, 16), ("16 or more", 16, 99)):
