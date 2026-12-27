@@ -25,6 +25,11 @@ HERE = pathlib.Path(__file__).resolve().parent
 FS, BEFORE, AFTER = 16000, 5, 7
 NOISE, MOST = 0.05, 0.45  # of full scale
 EXAMPLES = {"Usual clicks, no buzz": "BLE2018-384_20191105T170618Z_127.07_+93.9", "A clear buzz": "BLE2018-384_20190208T062618Z_227.34_-52.1", "A faint buzz": "BLE2018-384_20191105T170618Z_232.21_+93.9"}
+TRIAL = [  # what both models say, why, and the sound: from recordings of dates that no set has at that place, nor the day before or after
+    ("a buzz", "Loud clicks one by one, then from about second 5 they run together into a rattle that grows louder to the end.", "AEON4-504_20220412T082110Z_211.71_+126.9"),
+    ("no buzz", "Several whales click at the same time, each at its own pace. It is busy, but nowhere does one row of clicks turn into a rattle.", "BLE2018-384_20190517T120618Z_41.14_+70.1"),
+    ("a buzz", "It is faint: the loud clicks stop, and from about second 5 a quick, even rattle comes up out of the hiss and fades before second 8.", "HAT2018-501_20190624T230105Z_403.48_-40.2"),
+    ("no buzz", "One loud whale at an even pace. Its clicks crackle, but each stands alone with a clear gap after it.", "AEON2-507_20220714T112110Z_272.74_-3.4")]
 
 
 def table(path):
@@ -103,11 +108,11 @@ def clips(folder, rows):
 def pages(folder, sets):
     rows = {r["buzz"]: r for r in table(HERE.parent / "buzzes.csv") + table(HERE / "empty.csv")}
     chosen = {n: [r for r in table(HERE / "sets.csv") if r["set"] == n] for n in sets}
-    clips(folder, [rows[b] for b in EXAMPLES.values()] + [r for k in chosen.values() for r in k])
+    clips(folder, [rows[b] for b in [*EXAMPLES.values(), *(b for _, _, b in TRIAL)]] + [r for k in chosen.values() for r in k])
     inside = lambda name: base64.b64encode((folder / f"{name}.flac").read_bytes()).decode()
     page = (HERE / "by-ear.html").read_text()
     for n, k in chosen.items():
-        fill = {"SET": n, "EXAMPLES": [[words, inside(b)] for words, b in EXAMPLES.items()], "SOUNDS": [[int(r["sound"]), inside(r["buzz"])] for r in k]}
+        fill = {"SET": n, "EXAMPLES": [[words, inside(b)] for words, b in EXAMPLES.items()], "TRIAL": [[models, why, inside(b)] for models, why, b in TRIAL], "SOUNDS": [[int(r["sound"]), inside(r["buzz"])] for r in k]}
         out = page
         for word, value in fill.items():
             assert out.count(f"/*{word}*/") == 1, word

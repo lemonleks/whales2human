@@ -16,7 +16,7 @@ import numpy as np
 from scipy import stats
 
 HERE = pathlib.Path(__file__).resolve().parent
-HEAD = re.compile(r"by ear, set (\d+), (\S+), listener (\w+), name: (.*), knows the sound: (.+)")
+HEAD = re.compile(r"by ear, set (\d+), (\S+), listener (\w+), name: (.*), knows the sound: ([^,]+)(?:, tried out: (yes|no))?")
 KINDS, WORDS, EXPERT, FEWEST = ("both", "between", "none", "empty"), {"buzz", "no buzz", "cannot tell"}, "works with it", 5
 with open(HERE / "sets.csv") as f:
     SOUNDS = {(int(r["set"]), int(r["sound"])): r for r in csv.DictReader(f)}
@@ -24,11 +24,11 @@ with open(HERE / "sets.csv") as f:
 
 def read(path):
     head, letters = pathlib.Path(path).read_text().strip().split("\n", 1)
-    n, when, code, name, knows = HEAD.fullmatch(head.strip()).groups()
+    n, when, code, name, knows, tried = HEAD.fullmatch(head.strip()).groups()
     rows = [r.split(",") for r in base64.b64decode(letters).decode().splitlines()[1:]]
     assert sorted(int(r[0]) for r in rows) == list(range(1, 31)), f"{path}: not the 30 sounds of a set"
     assert {w for r in rows for w in r[1:3]} <= WORDS | {""} and all(r[1] for r in rows), f"{path}: an answer that the page does not know"
-    return dict(set=int(n), when=when, who={code} | ({name.strip().lower()} - {"none given"}), name=name, knows=knows, ear={int(r[0]): r[1] for r in rows}, picture={int(r[0]): r[2] for r in rows if r[2]})
+    return dict(set=int(n), when=when, who={code} | ({name.strip().lower()} - {"none given"}), name=name, knows=knows, tried=tried or "no", ear={int(r[0]): r[1] for r in rows}, picture={int(r[0]): r[2] for r in rows if r[2]})
 
 
 def said(x, kind, how="ear"):
@@ -103,11 +103,11 @@ def main(args):
     for x in sheets:  # handed in again, now with the pictures
         same = given.setdefault((x["person"], x["set"], str(sorted(x["ear"].items()))), x)
         same["picture"] = same["picture"] or x["picture"]
-    print("listener, set, knows the sound: called a buzz by ear, " + ", ".join(KINDS) + " | with the picture")
+    print("listener, set, knows the sound, tried out four before: called a buzz by ear, " + ", ".join(KINDS) + " | with the picture")
     for x in given.values():
         note = "not the first set of this person, does not count" if first.setdefault(x["person"], x) is not x else "" if awake(x) else "a buzz in more than one empty moment, does not count"
         tell = lambda how: ", ".join("{} of {}".format(*said(x, k, how=how)) for k in KINDS)
-        print(f"{x['name']}, {x['set']}, {x['knows']}: {tell('ear')}" + (f" | {tell('picture')}" if x["picture"] else "") + (f" | {note}" if note else ""))
+        print(f"{x['name']}, {x['set']}, {x['knows']}, {x['tried']}: {tell('ear')}" + (f" | {tell('picture')}" if x["picture"] else "") + (f" | {note}" if note else ""))
     people = [x for x in first.values() if awake(x)]
     for name, k in (("Everybody", people), ("Who works with the sound", [x for x in people if x["knows"] == EXPERT])):
         if len(k) < FEWEST:

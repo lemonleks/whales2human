@@ -30,6 +30,10 @@ button:disabled { opacity: 0.35; cursor: default; }
 .main { border-color: var(--lamp); color: var(--lamp); }
 .main:hover:enabled { background: var(--lamp); }
 .answers button { flex: 1 1 9rem; min-height: 5rem; font-size: 1.4rem; }
+.examples button { min-height: 2.6rem; padding: 0.3rem 0.8rem; font-size: 1rem; line-height: 1.2; }
+button.on { border-color: var(--lamp); color: var(--lamp); }
+#verdict { margin: 0 0 1rem; padding: 1rem 1.2rem; border-left: 3px solid var(--lamp); background: rgb(0 0 0 / 0.25); }
+#verdict .row { margin: 0; }
 kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
 #question:focus { outline: none; }
 #question span { display: block; }
@@ -44,7 +48,7 @@ kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo
 #now { position: absolute; top: 0; bottom: 0; left: 0; width: 2px; background: var(--paper); }
 .seconds { display: flex; justify-content: space-between; margin-bottom: 1.5rem; opacity: 0.75; }
 [hidden] { display: none !important; }
-@media (max-width: 40rem) { body { padding: 1.2rem 1rem 3rem 3.2rem; } h2 { font-size: 1.45rem; margin-bottom: 1rem; } #dive { left: 1rem; } #dive span { display: none; } #time { height: 6.5rem; } .seconds { margin-bottom: 1rem; } .answers { flex-wrap: nowrap; } .answers button { flex: 1 1 0; min-height: 4.5rem; padding: 0.4rem; font-size: 1.1rem; line-height: 1.2; } }
+@media (max-width: 40rem) { body { padding: 1.2rem 1rem 3rem 3.2rem; } h2 { font-size: 1.45rem; margin-bottom: 1rem; } #dive { left: 1rem; } #dive span { display: none; } #time { height: 6.5rem; } .seconds { margin-bottom: 1rem; } .answers, .examples { flex-wrap: nowrap; } .answers button { flex: 1 1 0; min-height: 4.5rem; padding: 0.4rem; font-size: 1.1rem; line-height: 1.2; } .examples button { flex: 1 1 0; padding: 0.3rem; font-size: 0.85rem; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 </head>
@@ -56,12 +60,12 @@ kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo
   <h1>Buzz or no buzz?</h1>
   <p>A sperm whale hunts in the dark by sound. It clicks about once a second. When it closes in on prey, the clicks run together into a <b>buzz</b>, like a creaking door.</p>
   <p>Recorders on the sea floor heard these whales. Two AI models have said where they buzz, but they looked at lists of clicks and did not listen. Now people say what they hear.</p>
-  <p>You hear 30 sounds of 12 seconds, about ten minutes in all. <b>Is there a buzz between seconds 3 and 8?</b> This part is amber. In some sounds there is one, in others not. How many, we do not tell you.</p>
+  <p>You hear sounds of 12 seconds: first four to try out, then 30 that count, about twelve minutes in all. <b>Is there a buzz between seconds 3 and 8?</b> This part is amber. In some sounds there is one, in others not. How many, we do not tell you.</p>
   <p>Listen for clicks so quick that they rattle, for about a second or longer. A gap or a fade alone is no buzz. If you are not sure, say so: there is a key for it.</p>
   <p>Take headphones or good speakers. The hiss is the background, the sea and the recorder. Set the volume so that you hear it well.</p>
   <h2 style="margin-top: 2.5rem">Three examples first</h2>
-  <div class="row" id="examples"></div>
-  <p class="small">The two models call them so. If you know this sound better than they do, go by what you know.</p>
+  <div class="row examples"></div>
+  <p class="small">The two models call them so. If you know this sound better than they do, go by what you know. The examples stay at hand at every step, and you can hear each sound as often as you like.</p>
   <fieldset>
     <legend>How well do you know the sound of sperm whales?</legend>
     <label><input type="radio" name="knows" value="works with it" required>I work with it</label>
@@ -72,7 +76,7 @@ kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo
     <label for="who">A name for the list of listeners, if you like. A made-up one will do: what you hand in on GitHub is public</label>
     <input type="text" id="who" maxlength="60" autocomplete="nickname">
   </fieldset>
-  <div class="row"><button class="main" id="begin" disabled>The sounds are loading, 7 MB</button><button type="button" id="resume" hidden>Go on where I stopped</button></div>
+  <div class="row"><button class="main" id="begin" value="yes" disabled>The sounds are loading, 7 MB</button><button id="straight" value="no" hidden>Straight to the 30</button><button type="button" id="resume" hidden>Go on where I stopped</button></div>
 </form>
 
 <section id="listen" hidden>
@@ -84,7 +88,10 @@ kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo
     <button value="no buzz" disabled>No buzz<kbd>2</kbd></button>
     <button value="cannot tell" disabled>Cannot tell<kbd>3</kbd></button>
   </div>
+  <div id="verdict" role="status" hidden><p id="told"></p><div class="row"><button class="main" id="onward"></button></div></div>
   <div class="row"><button id="again">Hear it again<kbd>4</kbd></button><button id="undo">Undo the last answer</button></div>
+  <p class="small" style="margin: 1.5rem 0 0.4rem">To compare, the examples:</p>
+  <div class="row examples"></div>
 </section>
 
 <section id="end" hidden>
@@ -101,16 +108,17 @@ kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo
 </main>
 
 <script>
-const SET = /*SET*/, EXAMPLES = /*EXAMPLES*/, SOUNDS = /*SOUNDS*/;  // [number or words, FLAC in base64]
+const SET = /*SET*/, EXAMPLES = /*EXAMPLES*/, TRIAL = /*TRIAL*/, SOUNDS = /*SOUNDS*/;  // [words, sound], [what the two models say, why, sound], [number, sound]. A sound is a FLAC file in base64
 const FROM = 3, TO = 8, LONG = 12, KEY = `by-ear-${SET}`;  // s: the part to judge, and the whole sound
 const $ = id => document.getElementById(id), buttons = [...$("answers").children];
-let audio, source, me, order, answers, plays, since;
+let audio, source, me, order, answers, tried, plays, since;
+const trying = () => tried < TRIAL.length;  // before anything counts
 const seen = () => answers.filter(a => a.picture).length;
 const looking = () => answers.length === order.length;  // first all by ear, then who wants with pictures
 const at = () => looking() ? seen() : answers.length;
 const lock = yes => buttons.forEach(b => b.disabled = yes);
 
-async function play(data, heard) {
+async function play(data, heard, button) {
   audio ??= new AudioContext();
   await audio.resume();
   const sound = await audio.decodeAudioData(Uint8Array.from(atob(data), c => c.charCodeAt(0)).buffer);
@@ -119,33 +127,38 @@ async function play(data, heard) {
   mine.buffer = sound;
   mine.connect(audio.destination);
   mine.start();
+  document.querySelector(".on")?.classList.remove("on");
+  button?.classList.add("on");
   const began = audio.currentTime;
   (function move() {
     if (source !== mine) return;
     const s = audio.currentTime - began;
     heard?.(Math.min(s, LONG));
     if (s < LONG) requestAnimationFrame(move);
+    else button?.classList.remove("on");
   })();
 }
 
 function hear() {
   plays++;
-  play(order[at()][1], s => {
+  play(trying() ? TRIAL[tried][2] : order[at()][1], s => {
     $("now").style.left = `${s / LONG * 100}%`;
-    if (s >= TO && !looking()) lock(false);
+    if (s >= TO && !looking() && $("verdict").hidden) lock(false);
   });
 }
 
 /** A new question comes into view and is read aloud */
 function ask(words) {
   lock(true);
-  $("count").textContent = `Set ${SET}, sound ${at() + 1} of ${order.length}`;
+  $("count").textContent = trying() ? `To try out, ${tried + 1} of ${TRIAL.length}, does not count` : `Set ${SET}, sound ${at() + 1} of ${order.length}`;
   $("ask").textContent = words;
   scrollTo(0, 0);
   $("question").focus({preventScroll: true});
 }
 
 function next() {
+  source?.stop();  // else the sound before would unlock the answers to this one
+  source = null;
   document.documentElement.style.setProperty("--down", answers.length / order.length);
   if (looking() && (!me.pictures || seen() === order.length)) return end();
   show("listen");
@@ -153,17 +166,29 @@ function next() {
   since = Date.now();
   $("time").classList.remove("drawn");
   $("time").firstChild.hidden = true;
-  $("undo").hidden = looking() || !answers.length;
+  $("undo").hidden = trying() || looking() || !answers.length;
+  $("verdict").hidden = true;
+  $("answers").hidden = false;
   ask(`Is there a buzz between seconds ${FROM} and ${TO}${looking() ? ", now that you see it" : ""}?`);
   if (looking()) draw(order[at()][1]).then(() => lock(false));
   else hear();
 }
 
+/** After a sound to try out: what the two models say, and what they go by */
+function tell(word) {
+  const [models, why] = TRIAL[tried];
+  lock(true);
+  $("told").textContent = `You say: ${word}. The two models say: ${models}. ${why}`;
+  $("onward").textContent = tried + 1 < TRIAL.length ? "Next one to try out" : "Now the 30 that count";
+  $("answers").hidden = true;
+  $("verdict").hidden = false;
+  $("onward").focus({preventScroll: true});
+}
+
 function answer(word) {
+  if (trying()) return tell(word);
   if (looking()) answers[seen()].picture = word;
   else answers.push({sound: order[answers.length][0], ear: word, picture: "", plays, seconds: Math.round((Date.now() - since) / 1000)});
-  source?.stop();
-  source = null;
   keep();
   next();
 }
@@ -214,9 +239,7 @@ function show(id) {
 }
 
 function end() {
-  source?.stop();
-  source = null;
-  $("text").value = [`by ear, set ${SET}, ${new Date().toISOString().slice(0, 16)}Z, listener ${me.code}, name: ${me.who.replace(/[\n,]/g, " ") || "none given"}, knows the sound: ${me.knows}`,
+  $("text").value = [`by ear, set ${SET}, ${new Date().toISOString().slice(0, 16)}Z, listener ${me.code}, name: ${me.who.replace(/[\n,]/g, " ") || "none given"}, knows the sound: ${me.knows}, tried out: ${me.tried ?? "no"}`,
     btoa(["sound,ear,picture,plays,seconds", ...answers.map(a => [a.sound, a.ear, a.picture, a.plays, a.seconds].join(","))].join("\n"))].join("\n") + "\n";
   $("more").hidden = location.protocol === "file:";
   $("pictures").hidden = seen() === order.length;
@@ -224,10 +247,12 @@ function end() {
   $("text").focus();
 }
 
-for (const [words, data] of EXAMPLES) {
-  const b = Object.assign(document.createElement("button"), {type: "button", textContent: words});
-  b.onclick = () => play(data);
-  $("examples").append(b);
+for (const box of document.querySelectorAll(".examples")) {
+  for (const [words, data] of EXAMPLES) {
+    const b = Object.assign(document.createElement("button"), {type: "button", textContent: words});
+    b.onclick = () => play(data, null, b);
+    box.append(b);
+  }
 }
 let old;
 try { old = JSON.parse(localStorage.getItem(KEY)); } catch { /* nothing kept */ }
@@ -236,6 +261,7 @@ $("resume").onclick = () => {
   me = old.me;
   answers = old.answers;
   order = old.order.map(n => SOUNDS.find(s => s[0] === n));
+  tried = TRIAL.length;
   next();
 };
 $("look").onclick = () => { me.pictures = true; keep(); next(); };
@@ -243,7 +269,8 @@ $("start").onsubmit = e => {
   e.preventDefault();
   let code = Math.random().toString(36).slice(2, 8);  // tells two people without a name apart, and the same one in two sets not
   try { localStorage.setItem("by-ear-code", code = localStorage.getItem("by-ear-code") ?? code); } catch { /* then every set has its own */ }
-  me = {code, who: $("who").value.trim(), knows: new FormData(e.target).get("knows"), pictures: false};
+  me = {code, who: $("who").value.trim(), knows: new FormData(e.target).get("knows"), tried: e.submitter?.value ?? "yes", pictures: false};
+  tried = me.tried === "yes" ? 0 : TRIAL.length;
   answers = [];
   order = [...SOUNDS];
   for (let i = order.length - 1; i > 0; i--) {
@@ -254,6 +281,7 @@ $("start").onsubmit = e => {
 };
 buttons.forEach(b => b.onclick = () => answer(b.value));
 $("again").onclick = hear;
+$("onward").onclick = () => { tried++; next(); };
 $("undo").onclick = () => { answers.pop(); keep(); next(); };
 addEventListener("keydown", e => {
   if ($("listen").hidden || e.repeat || e.metaKey || e.ctrlKey || e.altKey) return;
@@ -269,7 +297,8 @@ $("save").onclick = () => {
   a.click();
   URL.revokeObjectURL(a.href);
 };
-Object.assign($("begin"), {disabled: false, textContent: "Begin"});
+Object.assign($("begin"), {disabled: false, textContent: "Begin with four to try out"});
+$("straight").hidden = false;
 </script>
 </body>
 </html>
