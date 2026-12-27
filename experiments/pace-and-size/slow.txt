@@ -1,0 +1,20 @@
+32 males off Norway that met sonar: 32 of 32 whales, 509 hours. The rule says male in 84% (74% to 92%). By the most common window: adult male 19%, social group 45%
+22 small whales, Azores and Gulf of Mexico: 22 of 22 whales, 205 hours. The rule says male in 23% (9% to 38%). By the most common window: adult male 0%, social group 92%
+VERDICT
+   1. Does the rule find the males, in more than three quarters of their hours?: cannot tell
+   2. Does it leave the small ones alone, fewer than one hour in five?: cannot tell
+
+Without a vote
+Mediterranean, sex unknown: 8 of 8 whales, 44 hours. The rule says male in 81% (55% to 100%). By the most common window: adult male 13%, social group 55%
+Azores and Gulf of Mexico, sex and length unknown or longer: 23 of 24 whales, 169 hours. The rule says male in 25% (12% to 39%). By the most common window: adult male 1%, social group 89%
+shorter males off Delaware, young ones off Dominica, one in the Gulf: 8 of 8 whales, 46 hours. The rule says male in 12% (0% to 43%). By the most common window: adult male 0%, social group 75%
+males, 10% of the clicks taken away: 32 of 32 whales, 509 hours. The rule says male in 81% (70% to 90%). By the most common window: adult male 19%, social group 45%
+small whales, 10% taken away: 22 of 22 whales, 205 hours. The rule says male in 21% (8% to 35%). By the most common window: adult male 0%, social group 92%
+males, 20% of the clicks taken away: 32 of 32 whales, 509 hours. The rule says male in 78% (67% to 87%). By the most common window: adult male 19%, social group 45%
+small whales, 20% taken away: 22 of 22 whales, 205 hours. The rule says male in 19% (6% to 32%). By the most common window: adult male 0%, social group 92%
+males, 30% of the clicks taken away: 32 of 32 whales, 509 hours. The rule says male in 77% (67% to 86%). By the most common window: adult male 19%, social group 45%
+small whales, 30% taken away: 22 of 22 whales, 205 hours. The rule says male in 18% (5% to 31%). By the most common window: adult male 0%, social group 92%
+males, pieces of 30 minutes: 32 of 32 whales, 991 hours. The rule says male in 77% (67% to 85%). By the most common window: adult male 19%, social group 42%
+small whales, pieces of 30 minutes: 22 of 22 whales, 393 hours. The rule says male in 23% (11% to 36%). By the most common window: adult male 0%, social group 92%
+males, pieces of 120 minutes: 32 of 32 whales, 270 hours. The rule says male in 86% (75% to 95%). By the most common window: adult male 18%, social group 43%
+small whales, pieces of 120 minutes: 22 of 22 whales, 118 hours. The rule says male in 25% (10% to 41%). By the most common window: adult male 0%, social group 92%
