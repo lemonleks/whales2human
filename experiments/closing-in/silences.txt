@@ -1,0 +1,38 @@
+364 times a loud whale was followed, on days without a buzz of the first count
+   12.5 m or longer: 160 silences on 66 days, run into 17%, 17 clicks earlier 13%, +5 points (-3 to +12)
+   under 11 m: 91 silences on 36 days, run into 14%, 17 clicks earlier 23%, -8 points (-22 to +5)
+By length, ms between the pulses
+   0 to 2.7: 8 silences on 5 days, run into 0%, 17 clicks earlier 40%, -40 points (-80 to +0)
+   2.7 to 3.2: 15 silences on 10 days, run into 30%, 17 clicks earlier 25%, +5 points (+0 to +15)
+   3.2 to 3.7: 13 silences on 6 days, run into 3%, 17 clicks earlier 8%, -5 points (-25 to +10)
+   3.7 to 4.2: 55 silences on 16 days, run into 12%, 17 clicks earlier 22%, -10 points (-36 to +14)
+   4.2 to 4.8: 85 silences on 30 days, run into 22%, 17 clicks earlier 12%, +11 points (-4 to +27)
+   4.8 to 5.4: 68 silences on 20 days, run into 16%, 17 clicks earlier 21%, -6 points (-25 to +14)
+   5.4 to 6.2: 35 silences on 19 days, run into 4%, 17 clicks earlier 8%, -4 points (-16 to +5)
+   6.2 to 7.0: 46 silences on 21 days, run into 10%, 17 clicks earlier 15%, -5 points (-20 to +10)
+   7.0 to 12: 79 silences on 31 days, run into 31%, 17 clicks earlier 15%, +16 points (+3 to +31)
+By the usual gap
+   0.4 to 0.6 s, 12.5 m or longer: 20 silences on 14 days, run into 0%, 17 clicks earlier 7%, -7 points (-21 to +0)
+   0.4 to 0.6 s, under 11 m: 19 silences on 12 days, run into 17%, 17 clicks earlier 17%, +0 points (-25 to +25)
+   0.6 to 0.9 s, 12.5 m or longer: 45 silences on 19 days, run into 3%, 17 clicks earlier 4%, -1 points (-7 to +6)
+   0.6 to 0.9 s, under 11 m: 55 silences on 15 days, run into 11%, 17 clicks earlier 23%, -12 points (-32 to +4)
+   0.9 to 1.5 s, 12.5 m or longer: 78 silences on 35 days, run into 30%, 17 clicks earlier 24%, +7 points (-8 to +22)
+   0.9 to 1.5 s, under 11 m: 14 silences on 8 days, run into 19%, 17 clicks earlier 40%, -21 points (-58 to +8)
+Blake Escarpment
+   12.5 m or longer: fewer than three days
+   under 11 m: 16 silences on 4 days, run into 2%, 17 clicks earlier 8%, -5 points (-15 to +0)
+Savannah, Jacksonville, Hatteras, Wilmington
+   12.5 m or longer: 15 silences on 7 days, run into 14%, 17 clicks earlier 21%, -7 points (-50 to +36)
+   under 11 m: 54 silences on 16 days, run into 16%, 17 clicks earlier 15%, +2 points (-15 to +15)
+Virginia Canyons
+   12.5 m or longer: 32 silences on 14 days, run into 3%, 17 clicks earlier 1%, +2 points (+0 to +7)
+   under 11 m: 5 silences on 4 days, run into 0%, 17 clicks earlier 0%, +0 points (+0 to +0)
+Entrance of the Gulf of Maine
+   12.5 m or longer: 15 silences on 11 days, run into 5%, 17 clicks earlier 9%, -5 points (-14 to +0)
+   under 11 m: 8 silences on 4 days, run into 12%, 17 clicks earlier 38%, -25 points (-75 to +0)
+85 km inside the Gulf of Maine
+   12.5 m or longer: 33 silences on 10 days, run into 8%, 17 clicks earlier 15%, -7 points (-18 to +5)
+   under 11 m: fewer than three days
+Jordan Basin
+   12.5 m or longer: 63 silences on 23 days, run into 37%, 17 clicks earlier 18%, +19 points (+5 to +34)
+   under 11 m: 6 silences on 6 days, run into 17%, 17 clicks earlier 50%, -33 points (-67 to +0)
