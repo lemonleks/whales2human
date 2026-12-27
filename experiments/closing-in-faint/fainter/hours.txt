@@ -1,0 +1,8 @@
+16 recordings left out, made while the other recorder made one that had been read
+under 15 dB: real 62.2 h, copies less 3 dB 6.2 h, copies less 6 dB 7.0 h, copies less 9 dB 7.1 h, copies less 12 dB 7.7 h
+15 to 18: real 123.2 h, copies less 3 dB 19.9 h, copies less 6 dB 19.3 h, copies less 9 dB 18.4 h, copies less 12 dB 14.5 h
+18 to 21: real 81.2 h, copies less 3 dB 19.7 h, copies less 6 dB 19.2 h, copies less 9 dB 14.1 h, copies less 12 dB 7.4 h
+21 to 24: real 48.9 h, copies less 3 dB 17.7 h, copies less 6 dB 12.7 h, copies less 9 dB 6.4 h, copies less 12 dB 2.4 h
+24 to 27: real 27.4 h, copies less 3 dB 12.0 h, copies less 6 dB 6.2 h, copies less 9 dB 2.3 h, copies less 12 dB 1.0 h
+27 or more: real 23.6 h, copies less 3 dB 9.0 h, copies less 6 dB 3.7 h, copies less 9 dB 1.5 h, copies less 12 dB 0.6 h
+all: real 367 h, of these the originals of the copies 98 h; copies less 3 dB 85 h, copies less 6 dB 68 h, copies less 9 dB 50 h, copies less 12 dB 34 h

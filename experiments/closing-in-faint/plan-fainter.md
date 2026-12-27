@@ -19,6 +19,8 @@ Written on 27 December 2026 by @lemonleks with Claude Code (Claude Opus 5.6), wh
 
 The range comes from 2,000 draws of whole dates, for the real recordings and the copies at the same time. With fewer than 20 buzzes on one side nothing is said.
 
+**Would it see it?** Under 27 dB there are 343 hours of real whales, and 64 of the copies with 6 dB less and 33 of those with 12. With made-up buzzes in these minutes, as many as the loudness lets hope for, "hearing is enough" comes out in 193 of 200 tries if it is so. If real whales buzz half as often as the copies, "less" comes out in all 200 ([hours](fainter/hours.txt), [output](fainter/try.txt)).
+
 **Also given, without a verdict:**
 
 1. Of the 316 buzzes of the first count, how many are found again at 6 and at 12 dB less: by the rule, and by both readers. By the loudness that the whale then has. Found again: a row that begins within 3 s of it, from a side within 6 degrees of it
