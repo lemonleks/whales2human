@@ -21,6 +21,11 @@ Written on 27 December 2026 by @lemonleks with Claude Code (Claude Opus 5.6), be
 
 *And at 18:35 UTC, also wishes of @lemonleks and still before the first answer: seconds 3 and 8 stand under the bar, and a click on the bar plays the sound from there. So "cannot answer before second 8" now means: before seconds 3 to 8 have been heard without a gap. The number of plays that is handed in counts such jumps as well.*
 
+*And at 20:35 UTC, after the [review of @siriusfreak](https://github.com/DenisSergeevitch/whales2human/pull/4066), still before the first answer:*
+
+- *The list of the sets with what the models say, [sets.csv](sets.csv), lies in a public folder, and answers could be read by anybody. The list can not be taken back. But the page now asks whether somebody has looked into the table or the list, and who has is listed and does not count. And the page locks the answers with a public key ([key.pub](key.pub)). The other half, which opens them, stays with us and is published with the count.*
+- *The table has lost the word "likely" from its title already, because two models that judge the same pictures are no proof. So "it stands" below means that the word comes back, "it goes" that the first line of the table says that people hear no buzz in these rows.*
+
 **What is counted** ([count.py](count.py)): in how many of the 12 sounds that both models call a buzz a person says buzz, in how many no buzz, and how much more often buzz than in the pairs. Each person counts once, with their first set. Who calls more than one of its four empty moments a buzz does not count, and we say how many these are. All 95% ranges allow for both, that people differ and that sounds or pairs differ, and are rather too wide than too narrow.
 
 **Everybody:** the numbers with their ranges, no verdict. A buzz that is too faint for untrained ears can be one all the same.

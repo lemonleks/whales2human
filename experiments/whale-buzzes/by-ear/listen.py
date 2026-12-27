@@ -112,7 +112,8 @@ def pages(folder, sets):
     inside = lambda name: base64.b64encode((folder / f"{name}.flac").read_bytes()).decode()
     page = (HERE / "by-ear.html").read_text()
     for n, k in chosen.items():
-        fill = {"SET": n, "EXAMPLES": [[words, inside(b)] for words, b in EXAMPLES.items()], "TRIAL": [[models, why, inside(b)] for models, why, b in TRIAL], "SOUNDS": [[int(r["sound"]), inside(r["buzz"])] for r in k]}
+        fill = {"SET": n, "EXAMPLES": [[words, inside(b)] for words, b in EXAMPLES.items()], "TRIAL": [[models, why, inside(b)] for models, why, b in TRIAL], "SOUNDS": [[int(r["sound"]), inside(r["buzz"])] for r in k],
+                "LOCK": "".join((HERE / "key.pub").read_text().split("\n")[1:-2])}
         out = page
         for word, value in fill.items():
             assert out.count(f"/*{word}*/") == 1, word

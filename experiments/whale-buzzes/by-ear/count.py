@@ -1,34 +1,40 @@
 """What people hear. The rule is in plan.md, public before anybody had listened
 
-    python3 count.py ANSWERS...     the texts that the pages give at the end, one file for each
-    python3 count.py try            how often made-up listeners get which verdict
+    python3 count.py KEY ANSWERS...     KEY: key.pem, which opens the answers and is published with the count. ANSWERS: the texts that the pages give at the end, one file for each
+    python3 count.py try                how often made-up listeners get which verdict
 
-Needs numpy and scipy"""
+Needs numpy, scipy and the program openssl"""
 
 import base64
 import collections
 import csv
 import pathlib
 import re
+import subprocess
 import sys
 
 import numpy as np
 from scipy import stats
 
 HERE = pathlib.Path(__file__).resolve().parent
-HEAD = re.compile(r"by ear, set (\d+), (\S+), listener (\w+), name: (.*), knows the sound: ([^,]+)(?:, tried out: (yes|no))?")
-KINDS, WORDS, EXPERT, FEWEST = ("both", "between", "none", "empty"), {"buzz", "no buzz", "cannot tell"}, "works with it", 5
+HEAD = re.compile(r"by ear, set (\d+), (\S+), listener (\w+), name: (.*), knows the sound: ([^,]+)(?:, tried out: (yes|no))?(?:, looked: (.+))?")
+KINDS, WORDS, EXPERT, FEWEST = ("both", "between", "none", "empty"), {"b": "buzz", "n": "no buzz", "c": "cannot tell", "": ""}, "works with it", 5
 with open(HERE / "sets.csv") as f:
     SOUNDS = {(int(r["set"]), int(r["sound"])): r for r in csv.DictReader(f)}
 
 
-def read(path):
+def opened(key, letters):
+    done = subprocess.run(["openssl", "pkeyutl", "-decrypt", "-inkey", key, "-pkeyopt", "rsa_padding_mode:oaep", "-pkeyopt", "rsa_oaep_md:sha256"], input=base64.b64decode(letters), capture_output=True, check=True)
+    return done.stdout.decode()
+
+
+def read(key, path):
     head, letters = pathlib.Path(path).read_text().strip().split("\n", 1)
-    n, when, code, name, knows, tried = HEAD.fullmatch(head.strip()).groups()
-    rows = [r.split(",") for r in base64.b64decode(letters).decode().splitlines()[1:]]
+    n, when, code, name, knows, tried, looked = HEAD.fullmatch(head.strip()).groups()
+    rows = [r.split(",") for r in opened(key, letters).splitlines()]
     assert sorted(int(r[0]) for r in rows) == list(range(1, 31)), f"{path}: not the 30 sounds of a set"
-    assert {w for r in rows for w in r[1:3]} <= WORDS | {""} and all(r[1] for r in rows), f"{path}: an answer that the page does not know"
-    return dict(set=int(n), when=when, who={code} | ({name.strip().lower()} - {"none given"}), name=name, knows=knows, tried=tried or "no", ear={int(r[0]): r[1] for r in rows}, picture={int(r[0]): r[2] for r in rows if r[2]})
+    assert {w for r in rows for w in r[1:3]} <= set(WORDS) and all(r[1] for r in rows), f"{path}: an answer that the page does not know"
+    return dict(set=int(n), when=when, who={code} | ({name.strip().lower()} - {"none given"}), name=name, knows=knows, tried=tried or "no", looked=looked or "not asked", ear={int(r[0]): WORDS[r[1]] for r in rows}, picture={int(r[0]): WORDS[r[2]] for r in rows if r[2]})
 
 
 def said(x, kind, how="ear"):
@@ -72,6 +78,10 @@ def awake(x):
     return said(x, "empty")[0] <= 1
 
 
+def counts(x):
+    return awake(x) and x["looked"] != "yes"
+
+
 def trial(rng, many, both, spread, none=.15):
     """People who get a set by lot. Each calls a buzz what both models do with a chance of their own, around `both`"""
     out = []
@@ -95,7 +105,7 @@ def main(args):
                 row.append(f"{many}: {got['STANDS']}, {got['OPEN']}, {got['GOES']}")
             print(f"{both}, {spread}", "|", " | ".join(row))
         return
-    sheets, known, first = sorted((read(p) for p in args), key=lambda x: x["when"]), {}, {}
+    sheets, known, first = sorted((read(args[0], p) for p in args[1:]), key=lambda x: x["when"]), {}, {}
     for x in sheets:  # one person: the same browser or the same name
         x["person"] = next((known[k] for k in x["who"] if k in known), len(known))
         known |= dict.fromkeys(x["who"], x["person"])
@@ -103,12 +113,12 @@ def main(args):
     for x in sheets:  # handed in again, now with the pictures
         same = given.setdefault((x["person"], x["set"], str(sorted(x["ear"].items()))), x)
         same["picture"] = same["picture"] or x["picture"]
-    print("listener, set, knows the sound, tried out four before: called a buzz by ear, " + ", ".join(KINDS) + " | with the picture")
+    print("listener, set, knows the sound, tried out four before, looked into the table: called a buzz by ear, " + ", ".join(KINDS) + " | with the picture")
     for x in given.values():
-        note = "not the first set of this person, does not count" if first.setdefault(x["person"], x) is not x else "" if awake(x) else "a buzz in more than one empty moment, does not count"
+        note = "not the first set of this person, does not count" if first.setdefault(x["person"], x) is not x else "" if counts(x) else "a buzz in more than one empty moment, or has looked, does not count"
         tell = lambda how: ", ".join("{} of {}".format(*said(x, k, how=how)) for k in KINDS)
-        print(f"{x['name']}, {x['set']}, {x['knows']}, {x['tried']}: {tell('ear')}" + (f" | {tell('picture')}" if x["picture"] else "") + (f" | {note}" if note else ""))
-    people = [x for x in first.values() if awake(x)]
+        print(f"{x['name']}, {x['set']}, {x['knows']}, {x['tried']}, {x['looked']}: {tell('ear')}" + (f" | {tell('picture')}" if x["picture"] else "") + (f" | {note}" if note else ""))
+    people = [x for x in first.values() if counts(x)]
     for name, k in (("Everybody", people), ("Who works with the sound", [x for x in people if x["knows"] == EXPERT])):
         if len(k) < FEWEST:
             print(f"{name}: {len(k)}, too few")
@@ -127,6 +137,6 @@ def main(args):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 2:
+    if len(sys.argv) < 3 and sys.argv[1:] != ["try"]:
         sys.exit(__doc__)
     main(sys.argv[1:])

@@ -75,6 +75,11 @@ kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo
     <label><input type="radio" name="knows" value="first time">This is my first time</label>
   </fieldset>
   <fieldset>
+    <legend>Have you looked into the table of these sounds, or into the list of the sets?</legend>
+    <label><input type="radio" name="looked" value="no" required>No</label>
+    <label><input type="radio" name="looked" value="yes">Yes. Listen all the same, we only count it apart</label>
+  </fieldset>
+  <fieldset>
     <label for="who">A name for the list of listeners, if you like. A made-up one will do: what you hand in on GitHub is public</label>
     <input type="text" id="who" maxlength="60" autocomplete="nickname">
   </fieldset>
@@ -98,7 +103,7 @@ kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo
 
 <section id="end" hidden>
   <h1>You are on the sea floor.</h1>
-  <p>Thank you. Your answers are only on this page so far. They stand below in letters that nobody reads by chance, for the sake of those who listen after you. <b>Copy all of it into a comment under <a href="https://github.com/DenisSergeevitch/whales2human/pull/4066">#4066</a></b>, or send them to whoever gave you this page.</p>
+  <p>Thank you. Your answers are only on this page so far. They stand below locked, for the sake of those who listen after you: we open all of them together, on 28 February 2027. <b>Copy all of it into a comment under <a href="https://github.com/DenisSergeevitch/whales2human/pull/4066">#4066</a></b>, or send them to whoever gave you this page.</p>
   <textarea id="text" readonly aria-label="Your answers"></textarea>
   <div class="row" style="margin-top: 1rem"><button class="main" id="copy">Copy</button><button id="save">Save as a file</button></div>
   <div id="pictures"><p>Do you read spectrograms? Then see the 30 pictures now and answer again. What you heard stays as it is.</p>
@@ -110,7 +115,7 @@ kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo
 </main>
 
 <script>
-const SET = /*SET*/, EXAMPLES = /*EXAMPLES*/, TRIAL = /*TRIAL*/, SOUNDS = /*SOUNDS*/;  // [words, sound], [what the two models say, why, sound], [number, sound]. A sound is a FLAC file in base64
+const SET = /*SET*/, EXAMPLES = /*EXAMPLES*/, TRIAL = /*TRIAL*/, SOUNDS = /*SOUNDS*/, LOCK = /*LOCK*/;  // [words, sound], [what the two models say, why, sound], [number, sound]. A sound is a FLAC file in base64, the lock a public key
 const FROM = 3, TO = 8, LONG = 12, KEY = `by-ear-${SET}`;  // s: the part to judge, and the whole sound
 const $ = id => document.getElementById(id), buttons = [...$("answers").children];
 let audio, source, me, order, answers, tried, plays, since, far;  // far: up to which second the amber part has been heard without a gap
@@ -126,11 +131,13 @@ function stop() {
   document.querySelector(".on")?.classList.remove("on");
 }
 
+const bytes = data => Uint8Array.from(atob(data), c => c.charCodeAt(0));
+
 async function play(data, heard, button, from = 0) {
   stop();
   audio ??= new AudioContext();
   await audio.resume();
-  const sound = await audio.decodeAudioData(Uint8Array.from(atob(data), c => c.charCodeAt(0)).buffer);
+  const sound = await audio.decodeAudioData(bytes(data).buffer);
   stop();  // another one may have begun meanwhile
   const mine = source = audio.createBufferSource();
   mine.buffer = sound;
@@ -211,7 +218,7 @@ function keep() {
 
 /** The picture of hunt.py: how much louder each point is than the middle of its frequency, each the mean of 24 ms */
 async function draw(data) {
-  const x = (await new OfflineAudioContext(1, 1, 16000).decodeAudioData(Uint8Array.from(atob(data), c => c.charCodeAt(0)).buffer)).getChannelData(0);
+  const x = (await new OfflineAudioContext(1, 1, 16000).decodeAudioData(bytes(data).buffer)).getChannelData(0);
   const N = 128, STEP = 32, MEAN = 12, LOW = 20, HIGH = 61, wide = Math.floor((x.length - N) / STEP / MEAN), rows = [];
   for (let k = LOW; k <= HIGH; k++) {
     const c = [], s = [], row = new Float32Array(wide);
@@ -250,9 +257,15 @@ function show(id) {
   for (const s of ["start", "listen", "end"]) $(s).hidden = s !== id;
 }
 
-function end() {
-  $("text").value = [`by ear, set ${SET}, ${new Date().toISOString().slice(0, 16)}Z, listener ${me.code}, name: ${me.who.replace(/[\n,]/g, " ") || "none given"}, knows the sound: ${me.knows}, tried out: ${me.tried ?? "no"}`,
-    btoa(["sound,ear,picture,plays,seconds", ...answers.map(a => [a.sound, a.ear, a.picture, a.plays, a.seconds].join(","))].join("\n"))].join("\n") + "\n";
+/** Nobody reads the answers before they are counted: only key.pem opens this, which stays closed until then */
+async function locked(text) {
+  const key = await crypto.subtle.importKey("spki", bytes(LOCK), {name: "RSA-OAEP", hash: "SHA-256"}, false, ["encrypt"]);
+  return btoa(String.fromCharCode(...new Uint8Array(await crypto.subtle.encrypt("RSA-OAEP", key, new TextEncoder().encode(text)))));
+}
+
+async function end() {
+  $("text").value = [`by ear, set ${SET}, ${new Date().toISOString().slice(0, 16)}Z, listener ${me.code}, name: ${me.who.replace(/[\n,]/g, " ") || "none given"}, knows the sound: ${me.knows}, tried out: ${me.tried ?? "no"}, looked: ${me.looked ?? "not asked"}`,
+    await locked(answers.map(a => [a.sound, a.ear[0], a.picture[0] ?? "", Math.min(a.plays, 99), Math.min(a.seconds, 999)].join(",")).join("\n"))].join("\n") + "\n";
   $("more").hidden = location.protocol === "file:";
   $("pictures").hidden = seen() === order.length;
   show("end");
@@ -281,7 +294,7 @@ $("start").onsubmit = e => {
   e.preventDefault();
   let code = Math.random().toString(36).slice(2, 8);  // tells two people without a name apart, and the same one in two sets not
   try { localStorage.setItem("by-ear-code", code = localStorage.getItem("by-ear-code") ?? code); } catch { /* then every set has its own */ }
-  me = {code, who: $("who").value.trim(), knows: new FormData(e.target).get("knows"), tried: e.submitter?.value ?? "yes", pictures: false};
+  me = {code, who: $("who").value.trim(), knows: new FormData(e.target).get("knows"), looked: new FormData(e.target).get("looked"), tried: e.submitter?.value ?? "yes", pictures: false};
   tried = me.tried === "yes" ? 0 : TRIAL.length;
   answers = [];
   order = [...SOUNDS];
