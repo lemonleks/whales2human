@@ -29,7 +29,7 @@ Nobody knows how many whales are silent or missed. If their share is the same at
 - **"No contradiction shown" does not mean that the map fits.** In made-up seas, without the check for missed whales, a map that was wrong by a factor of four was caught in at most 3% of tries
 - **It was no blind test.** From the whales known before we knew that this ratio would be 3.2 if the new recordings had no whale at all. They could have undone it. On the common days a near whale is in 30 of 2,775 recordings drawn by lot in Jordan Basin and in 17 of 6,736 at the other place, where more were drawn in winter
 
-The programs listened to 33,647 recordings, 177 days of sound. They stand for 1,122 days of eight deployments, 267 of them in Jordan Basin. [None was lost](counted/complete.txt), and all 32 hydrophones lived to the end ([level of each every fifth day](hydrophones.csv)).
+The programs listened to 33,647 recordings, 177 days of sound. They stand for 1,122 days of eight deployments, 267 of them in Jordan Basin. [None was lost](counted/complete.txt), and all 32 hydrophones lived to the end ([level of each every fifth day](hydrophones.csv)). Found later: from 12 April 2025, 04:20 UTC, the recorder at the entrance was adrift, because its lander had come up by itself, and one recording of 13 February 2023 is from before the drop. This is 0.25% of the time there, without a whale, so no number here changes.
 
 ## Could it be something else?
 
