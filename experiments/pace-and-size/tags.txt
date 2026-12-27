@@ -1,0 +1,30 @@
+17 males, 1227 windows of five minutes: social group 29% (18% to 41%), midsize 46% (34% to 59%), adult male 24% (16% to 34%)
+   7 of them have a tenth of their windows or more in “social group” and in “adult male”
+   class of most of their windows: social group 5, midsize 9, adult male 3
+38 females, 1987 windows of five minutes: social group 93% (89% to 96%), midsize 5% (3% to 9%), adult male 1% (1% to 2%)
+   1 of them have a tenth of their windows or more in “social group” and in “adult male”
+   class of most of their windows: social group 37, midsize 1, adult male 0
+VERDICT
+   1. Does the rule find the males, in more than half of their windows?: no
+   2. Does it take them for a social group, in more than a tenth?: yes
+   3. Does it take females for adult males, in more than a tenth?: no
+
+Without a vote. Each whale one vote, by place and sex
+   Azores         F     1 tags,    11 windows: social group  27%, midsize  64%, adult male   9%, middle gap 0.61 s
+   Azores         UN   29 tags,  2568 windows: social group  75%, midsize  18%, adult male   6%, middle gap 0.56 s
+   Delaware       M     7 tags,   151 windows: social group  65%, midsize  32%, adult male   3%, middle gap 0.55 s
+   Dominica       AF    4 tags,   309 windows: social group  95%, midsize   3%, adult male   2%, middle gap 0.48 s
+   Dominica       F    25 tags,  1221 windows: social group  95%, midsize   4%, adult male   1%, middle gap 0.48 s
+   Dominica       JM    2 tags,   282 windows: social group  96%, midsize   4%, adult male   0%, middle gap 0.49 s
+   Dominica       UN    1 tags,    41 windows: social group   0%, midsize  76%, adult male  24%, middle gap 0.77 s
+   GoM            F     8 tags,   446 windows: social group  97%, midsize   3%, adult male   0%, middle gap 0.44 s
+   GoM            M     1 tags,    11 windows: social group  27%, midsize  36%, adult male  36%, middle gap 0.75 s
+   GoM            UN   17 tags,   678 windows: social group  92%, midsize   7%, adult male   1%, middle gap 0.49 s
+   Kaikoura       PM    6 tags,   222 windows: social group  40%, midsize  39%, adult male  21%, middle gap 0.59 s
+   Mediterranean  UN    8 tags,   387 windows: social group  47%, midsize  23%, adult male  30%, middle gap 0.72 s
+   Norway         M     9 tags,   973 windows: social group  26%, midsize  44%, adult male  30%, middle gap 0.76 s
+   Norway, sonar  M    32 tags,  4949 windows: social group  37%, midsize  39%, adult male  24%, middle gap 0.64 s
+The males who decide, by the greatest depth in the window
+   0 to 250 m: 522 windows of 13 males: social group 4%, midsize 40%, adult male 55%
+   250 to 600 m: 354 windows of 17 males: social group 16%, midsize 48%, adult male 36%
+   600 to 3000 m: 351 windows of 12 males: social group 51%, midsize 44%, adult male 5%

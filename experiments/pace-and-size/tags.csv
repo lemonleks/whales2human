@@ -1,0 +1,151 @@
+tag,place,sex,votes_as,social_group,midsize,adult_male,middle_gap
+pm10_211b,Azores,UN,other,55,58,1,0.61
+pm10_222a,Azores,UN,other,39,10,3,0.58
+pm10_222b,Azores,UN,other,64,7,7,0.52
+pm10_226a,Azores,UN,other,106,19,9,0.56
+pm10_227b,Azores,UN,other,5,0,0,0.57
+pm10_228a,Azores,UN,other,79,50,19,0.59
+pm10_228b,Azores,UN,other,65,45,4,0.59
+pm10_230a,Azores,UN,other,90,23,4,0.56
+pm13_050a,Kaikoura,PM,males,0,12,4,0.757
+pm13_051a,Kaikoura,PM,males,12,7,9,0.595
+pm13_056a,Kaikoura,PM,males,50,10,7,0.472
+pm13_057a,Kaikoura,PM,males,9,10,2,0.593
+pm13_061a,Kaikoura,PM,males,14,26,8,0.645
+pm13_061b,Kaikoura,PM,males,22,7,13,0.511
+sw01_200a,GoM,F,females,56,1,0,0.469
+sw01_204a,GoM,F,females,39,1,1,0.416
+sw01_208b,GoM,M,other,3,4,4,0.753
+sw01_209c,GoM,F,females,28,0,0,0.469
+sw01_265a,Mediterranean,UN,other,1,11,17,0.812
+sw02_235c,GoM,F,females,13,1,0,0.477
+sw02_237a,GoM,UN,other,15,1,0,0.512
+sw02_238a,GoM,F,females,34,2,0,0.423
+sw02_238b,GoM,UN,other,18,1,0,0.534
+sw02_239a,GoM,F,females,101,3,1,0.432
+sw02_239b,GoM,UN,other,7,0,0,0.467
+sw02_240a,GoM,UN,other,6,0,0,0.496
+sw02_240c,GoM,UN,other,44,2,2,0.512
+sw02_248a,GoM,UN,other,8,0,0,0.461
+sw02_249a,GoM,UN,other,16,0,0,0.492
+sw02_253a,GoM,UN,other,29,0,0,0.46
+sw02_254a,GoM,F,females,92,3,0,0.443
+sw02_254b,GoM,F,females,69,1,0,0.44
+sw02_254c,GoM,UN,other,82,2,1,0.432
+sw03_156a,GoM,UN,other,44,1,0,0.462
+sw03_162a,GoM,UN,other,8,0,0,0.455
+sw03_163a,GoM,UN,other,6,1,0,0.488
+sw03_164a,GoM,UN,other,99,1,1,0.489
+sw03_165a,GoM,UN,other,90,3,1,0.395
+sw03_165b,GoM,UN,other,148,5,0,0.408
+sw03_167a,GoM,UN,other,4,18,4,0.693
+sw03_173b,GoM,UN,other,9,1,0,0.592
+sw03_197a,Delaware,M,males,0,17,2,0.749
+sw03_197b,Delaware,M,males,3,9,1,0.639
+sw03_201b,Delaware,M,other,7,12,1,0.632
+sw03_202a,Delaware,M,other,6,0,0,0.497
+sw03_206a,Delaware,M,other,33,0,0,0.471
+sw03_206c,Delaware,M,other,24,0,0,0.552
+sw03_207a,Delaware,M,other,35,1,0,0.484
+sw03_247a,Mediterranean,UN,other,12,4,9,0.704
+sw03_249a,Mediterranean,UN,other,5,11,7,0.764
+sw03_249b,Mediterranean,UN,other,2,0,2,0.762
+sw03_249c,Mediterranean,UN,other,15,43,34,0.738
+sw03_253a,Mediterranean,UN,other,49,2,3,0.472
+sw03_253b,Mediterranean,UN,other,69,29,12,0.549
+sw03_253c,Mediterranean,UN,other,42,4,4,0.481
+sw05_196a,Norway,M,males,5,137,41,0.748
+sw05_199a,"Norway, sonar",M,other,12,6,1,0.56
+sw05_199b,"Norway, sonar",M,other,39,9,8,0.506
+sw05_199c,"Norway, sonar",M,other,33,22,10,0.585
+sw08_152a,"Norway, sonar",M,other,16,46,10,0.668
+sw09_141a,"Norway, sonar",M,other,19,84,21,0.712
+sw09_142a,"Norway, sonar",M,other,5,38,47,0.811
+sw09_153a,Norway,M,males,13,78,3,0.642
+sw09_160a,"Norway, sonar",M,other,51,62,23,0.613
+sw10_147a,Norway,M,males,15,45,44,0.793
+sw10_149a,Norway,M,males,15,92,52,0.771
+sw10_150a,Norway,M,males,36,43,53,0.794
+sw14_092a,Dominica,F,females,17,1,0,0.515
+sw14_106a,Dominica,F,females,44,6,0,0.502
+sw14_106b,Dominica,F,females,58,0,0,0.497
+sw14_114a,Dominica,F,females,47,1,0,0.437
+sw14_114b,Dominica,F,females,62,2,1,0.478
+sw14_119a,Dominica,F,females,66,3,0,0.473
+sw14_119b,Dominica,F,females,42,2,0,0.432
+sw15_061a,Dominica,F,females,34,2,0,0.458
+sw15_061b,Dominica,F,females,53,2,1,0.516
+sw15_061c,Dominica,F,females,46,2,3,0.467
+sw15_078a,Dominica,F,females,65,3,0,0.449
+sw15_078b,Dominica,F,females,26,0,0,0.503
+sw15_078c,Dominica,JM,other,61,1,0,0.46
+sw15_078d,Dominica,JM,other,206,14,0,0.52
+sw15_085a,Dominica,F,females,48,2,0,0.483
+sw15_090a,Dominica,F,females,62,3,1,0.521
+sw15_090b,Dominica,F,females,53,6,0,0.516
+sw15_090c,Dominica,F,females,44,4,0,0.536
+sw15_091a,Dominica,F,females,55,3,0,0.521
+sw15_091b,Dominica,F,females,56,2,2,0.549
+sw15_097a,Dominica,F,females,54,3,0,0.508
+sw15_100a,Dominica,F,females,22,0,1,0.45
+sw15_100b,Dominica,F,females,55,4,0,0.448
+sw16_103a,Dominica,F,females,52,1,1,0.527
+sw16_115b,Dominica,F,females,9,0,1,0.483
+sw16_126a,"Norway, sonar",M,other,89,248,23,0.646
+sw16_130a,"Norway, sonar",M,other,10,97,31,0.763
+sw16_131a,Norway,M,males,32,27,61,0.756
+sw16_133a,Dominica,F,females,54,1,0,0.432
+sw16_134a,Norway,M,males,1,11,30,0.864
+sw16_134ad,Dominica,F,females,32,1,0,0.471
+sw16_134b,"Norway, sonar",M,other,15,76,85,0.805
+sw16_135a,"Norway, sonar",M,other,48,74,47,0.683
+sw16_136a,"Norway, sonar",M,other,11,107,68,0.784
+sw17_119c,Dominica,UN,other,0,31,10,0.773
+sw17_180a,"Norway, sonar",M,other,12,79,113,0.78
+sw17_182a,"Norway, sonar",M,other,21,101,55,0.766
+sw17_182b,"Norway, sonar",M,other,5,17,111,0.85
+sw17_184a,"Norway, sonar",M,other,12,28,132,1.004
+sw17_186a,"Norway, sonar",M,other,114,21,51,0.509
+sw17_186b,"Norway, sonar",M,other,41,42,30,0.639
+sw17_188a,"Norway, sonar",M,other,47,75,58,0.718
+sw17_191a,"Norway, sonar",M,other,52,85,25,0.637
+sw18_083a,Dominica,AF,females,62,1,1,0.466
+sw18_140a,Dominica,AF,females,84,0,1,0.487
+sw18_140b,Dominica,AF,females,67,4,2,0.463
+sw18_143a,Dominica,AF,females,82,3,2,0.505
+sw18_267a,Azores,F,females,3,7,1,0.61
+sw18_281a,Azores,UN,other,5,4,1,0.56
+sw18_292a,Azores,UN,other,22,7,7,0.6
+sw19_088a,Azores,UN,other,51,130,15,0.67
+sw19_137a,Azores,UN,other,59,3,0,0.5
+sw19_158a,Azores,UN,other,63,3,2,0.4
+sw19_160a,Azores,UN,other,202,7,12,0.46
+sw19_163a,Azores,UN,other,107,3,9,0.4
+sw19_241a,"Norway, sonar",M,other,144,45,10,0.526
+sw19_241b,"Norway, sonar",M,other,127,57,11,0.56
+sw19_243a,"Norway, sonar",M,other,119,48,8,0.534
+sw19_245a,"Norway, sonar",M,other,26,75,35,0.687
+sw19_248a,"Norway, sonar",M,other,51,35,3,0.587
+sw19_248b,"Norway, sonar",M,other,86,87,69,0.642
+sw19_250a,"Norway, sonar",M,other,70,81,35,0.626
+sw19_253b,Norway,M,males,55,27,3,0.513
+sw19_253c,"Norway, sonar",M,other,108,32,12,0.556
+sw19_254a,"Norway, sonar",M,other,113,89,8,0.574
+sw19_255b,"Norway, sonar",M,other,65,51,31,0.617
+sw19_255c,"Norway, sonar",M,other,72,17,6,0.548
+sw19_259a,Norway,M,males,37,14,3,0.557
+sw19_259b,"Norway, sonar",M,other,97,87,21,0.593
+sw20_161a,Azores,UN,other,128,17,5,0.506
+sw20_184a,Azores,UN,other,26,36,21,0.699
+sw20_189a,Azores,UN,other,15,0,1,0.415
+sw20_191a,Azores,UN,other,1,0,0,0.576
+sw20_192a,Azores,UN,other,61,3,11,0.42
+sw20_225a,Azores,UN,other,73,33,7,0.58
+sw21_196a,Azores,UN,other,107,1,1,0.48
+sw21_209a,Azores,UN,other,79,2,5,0.464
+sw21_211a,Azores,UN,other,96,25,13,0.592
+sw21_215a,Azores,UN,other,83,3,2,0.506
+sw21_215b,Azores,UN,other,56,1,1,0.474
+sw21_221a,Azores,UN,other,62,8,4,0.489
+sw21_230a,Azores,UN,other,51,15,6,0.57
+sw21_242a,Azores,UN,other,14,21,0,0.624

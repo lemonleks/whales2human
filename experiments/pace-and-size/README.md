@@ -1,8 +1,19 @@
-# One male sperm whale clicks now like an adult male, now like a family
+# Slow clicks tell a male sperm whale. Fast clicks do not tell a family
 
-**By a rule in use, 0.6 s or less from click to click means a social group of females and young, 0.8 s or more an adult male. This whale of 15 m is first one and then the other, within half a minute.** The place matters too: at the entrance of the Gulf of Maine large males click every 0.55 s, in Jordan Basin, 216 km away and about as deep, every 1.2 s. The time between the pulses inside a click stays. It tells the length, and we read it for 792 visits of whales at eleven places from Florida to the Gulf of Maine: [visits.csv](visits.csv).
+**A rule in use takes 0.6 s or less from click to click for a social group of females and young, and 0.8 s or more for an adult male. We asked it of 55 whales that wore a recorder, so that one knows who they are.** Slow is right: 38 females are an “adult male” 1% of the time. **Fast is not: 17 large males are a “social group” 29% of the time, and an “adult male” only 24%.**
+
+| Five minutes of clicks | Up to 0.6 s, “social group” | Between, “midsize” | From 0.8 s, “adult male” |
+| --- | ---: | ---: | ---: |
+| 38 females: Dominica, Gulf of Mexico, Azores | 93% (89 to 96) | 5% (3 to 9) | **1%** (1 to 2) |
+| 17 males of 11 m or longer: Norway, Kaikōura, Delaware | **29%** (18 to 41) | 46% (34 to 59) | 24% (16 to 34) |
+
+*Each whale one vote. The [plan](plan-tags.md) was public before the count ([program](tags.py), [output](tags.txt), [each whale](tags.csv)). The clicks are from the tables of Tiago A. Marques and the tag teams ([S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)).*
+
+So if males and females click for as long, every fourth “social group” is a male. These males are fast when they are deep: below 600 m half of their time is “social group”, in dives of up to 250 m only 4%. But that is not so everywhere. **At the entrance of the Gulf of Maine, in 244 m of water, large males click every 0.55 s.** Below are these stations, and a measure that does not change with the pace: the time between the pulses inside a click tells the length. We read it for 792 visits of whales at eleven places from Florida to the Gulf of Maine: [visits.csv](visits.csv).
 
 @lemonleks with Claude Code (Claude Opus 5.6), 27 December 2026. Places and lengths were counted again from the sound by a second agent. Nothing here is checked by another team yet. The way to follow a whale and to read the pulses is the work of @abarsegov ([shared pace](../../discoveries/shared-pace.md), [own pace](../../discoveries/own-pace.md)).
+
+## One male, both classes within nine minutes
 
 ![One whale in one recording of nine minutes. It begins with a click every 2 s, then every 1.5 s. Between the second 110 and the second 141 the time falls to 0.6 s, and then it stays between 0.4 and 0.6 s for the other six minutes. On the right the loudest clicks of the slow and of the fast part: the second pulse comes after 7.20 and 7.19 ms.](both-paces-one.png)
 
@@ -12,9 +23,7 @@ It begins to click, and from the second 110 to the second 141 the time between c
 
 **The rule looks at five minutes at a time.** By it this whale is a social group both times: most of its gaps are between 0.4 and 0.5 s in the first five minutes and in the rest. The male of 16 m is an adult male in the first five minutes and a social group in the rest.
 
-**Tags had shown it before.** In four males off Norway, measured at 14.3 to 16.3 m, the peaks of the usual clicks lie between 0.4 and 0.8 s ([Teloni and others 2008](https://doi.org/10.1016/j.jembe.2007.10.010), figure 1). The rule speaks of adult males from 0.8 s on.
-
-**It is not rare here.** Of 111 large whales drawn by lot, one a day and place, 17 (15%) were at both paces within nine minutes. In twelve days of every recording at this place it was 18 of 78 ([program](within.py), [output](within.txt)). We counted this after we had seen it, not by a plan.
+**It is not rare.** Of the 17 males with a recorder all have windows of an “adult male” and 15 have windows of a “social group”. Of 111 large whales at our stations, drawn by lot, one a day and place, 17 (15%) were at both paces within nine minutes. In twelve days of every recording at this place it was 18 of 78 ([program](within.py), [output](within.txt)). We counted this after we had seen it, not by a plan.
 
 ## The pace goes with the place
 
@@ -53,9 +62,9 @@ A click of a sperm whale is a row of pulses, because the sound runs to and fro i
 
 [Program](lengths.py), [output](lengths.txt) with one more visit at Charleston Bump, 2018 to 2025. @rskvazh read the spacing at three of these places before us, in another channel of the same landers and with another program: 3.08, 3.99 and 4.31 ms at Blake Escarpment, Savannah Deep and Wilmington ([T-2222](../../theories/current/adeon-wideband-ipi.md)). Ours are 2.90, 3.81 and 4.47.
 
-These are the whales that can be read, not all whales. Large ones are heard from farther away, a whale that stays counts at every visit, and only hours with many clicks were listened to. It matters how one counts: a day with a single whale is more often the day of a large one. One whale a day by lot gives 10.7 m at Blake Escarpment, 11.4 at Virginia Canyons, 12.8 at the entrance, 15.0 85 km inside and 14.9 in Jordan Basin. Nobody has measured these whales, the lengths are those of the formulas of Gordon 1991 and Growcott 2011. Off Virginia a drone measured whales in 2021 and 2022, 9.8 m in the middle of 13 ([Engelhaupt and others 2024](https://navymarinespeciesmonitoring.us/application/files/4317/3799/2921/Engelhaupt_et_al._2024_-_OCS_VACAPES_2023_FINAL.pdf), table 2), where we have 11.7 at the edge of the shelf. So take the slope from south to north from this table, not the length of a population. **One reading is not enough:** at the entrance readings under 3.2 ms look like calves, and come back within the hour no more often than by chance.
+These are the whales that can be read, not all whales. Large ones are heard from farther away, a whale that stays counts at every visit, and only hours with many clicks were listened to. It matters how one counts: a day with a single whale is more often the day of a large one. One whale a day by lot gives 10.7 m at Blake Escarpment, 11.4 at Virginia Canyons, 12.8 at the entrance, 15.0 85 km inside and 14.9 in Jordan Basin. Nobody has measured these whales, the lengths are those of the formulas of Gordon 1991 and Growcott 2011. They may be too short: three males off Norway were 16.3, 16.0 and 14.3 m by video ([Teloni and others 2008](https://doi.org/10.1016/j.jembe.2007.10.010)) and 14.6, 13.2 and 11.1 m by their pulses in the table of Marques. Off Virginia a drone measured whales in 2021 and 2022, 9.8 m in the middle of 13 ([Engelhaupt and others 2024](https://navymarinespeciesmonitoring.us/application/files/4317/3799/2921/Engelhaupt_et_al._2024_-_OCS_VACAPES_2023_FINAL.pdf), table 2), where we have 11.7 at the edge of the shelf. So take the slope from south to north from this table, not the length of a population. **One reading is not enough:** at the entrance readings under 3.2 ms look like calves, and come back within the hour no more often than by chance.
 
-## Five planned tests
+## Six planned tests
 
 | | Plan, public before the count | What came out |
 | --- | --- | --- |
@@ -64,6 +73,7 @@ These are the whales that can be read, not all whales. Large ones are heard from
 | **3.** The same with size and pace from the same clicks, one whale a day by lot, no need to come back | [plan-blocks.md](plan-blocks.md), 04:31 UTC | **Held.** 0.57 s (22 whales) against 1.10 s (40), 1.95 times (1.68 to 2.27). **Whether most fast whales at the entrance are large cannot be told:** 13 of 22, 59% (38 to 78). We had expected 70 to 90% ([output](blocks.txt)). A rounding fault that our adviser found, put right: 1.97 times (1.72 to 2.32), 14 of 24 ([output](blocks-rounded.txt)). With stricter blocks the lower end falls to 1.5 |
 | **4.** Is the spacing there in the next minute of sound, also between 8 and 20 kHz, where we had never looked? | [plan-wide.md](plan-wide.md), 04:43 UTC | **Cannot be told** for the 50 fast large whales that decide: found in 20% (10 to 32), by chance 10. For all 178 whales it is 28% (21 to 35), and 54% (47 to 61) in the band that we use ([output](wide.txt)) |
 | **5.** Does one male change his pace? 864 recordings of twelve days, 666 of them never heard | [plan-diary.md](plan-diary.md), 04:55 UTC | **No verdict.** In the new ones he is read 11 times on 4 days, 30 on five were needed ([output](diary.txt)). In all 37 readings, old and new, he is a “social group” 12 times and an “adult male” 19 times ([output](within.txt)) |
+| **6.** Does the pace tell a male from a female, when one knows who it is? 55 whales with a recorder | [plan-tags.md](plan-tags.md), 05:33 UTC | **Males are not found:** 24% (16 to 34) of their time, more than half was asked for. **They are taken for a social group:** 29% (18 to 41), more than a tenth was asked for. **Females are not taken for males:** 1%. As we had expected ([output](tags.txt)) |
 
 The place 85 km inside, between the two, gives 0.67 s in test 2 and 0.73 in test 3. Test 2 was thought of after test 1 had shown the difference in other recordings. Tests 2 and 3 ask new recordings, not new whales: some males come for weeks.
 
@@ -100,7 +110,7 @@ Females reach 12.5 m ([NOAA](https://spo.nmfs.noaa.gov/sites/default/files/pdf-c
 
 It is also in use on the shelf off southern New England, 32 to 58 m deep, where wind farms are built ([Westell and others 2024](https://doi.org/10.1093/icesjms/fsae012)). There the pulses were not read: “this analysis uses only ICI”. The authors say themselves that it does not tell the size of a single whale. The only whale over the shelf of this region whose pulses we found in print was small and slow, 3.0 ms and a click every 0.7 s ([Tran and others 2014](https://doi.org/10.1121/1.4874601), 160 m).
 
-**What follows, and what does not.** At 0.6 s or less one cannot tell a family from large males by the pace alone. That does not show that a class in that study is wrong: its places, whales and procedure are others. It looks at all clicks of five minutes, we follow each whale by itself. The question is whether the rule can be carried from deep water to the shelf. It is a reason to look at the pulses there too.
+**What follows, and what does not.** At 0.6 s or less one cannot tell a family from large males by the pace alone. That does not show that a class in that study is wrong: its places, whales and procedure are others, and where the tagged males were in dives of up to 250 m only 4% of their time was at 0.6 s or less. It looks at all clicks of five minutes, we follow each whale by itself. The question is whether the rule can be carried from deep water to the shelf. It is a reason to look at the pulses there too.
 
 **We tried, their recordings are open.** It is harder than it looks. In the averages of each of five deployments stand steady peaks of its own, at about 6, 7.5 and 11.7 ms or at 6.6 and 11.2, whatever whales there were. Taken for pulses they are males of 13 and 15 m. We made that mistake, on 7 July 2021. We have no size from there yet.
 
@@ -127,6 +137,7 @@ I=AEON2-507,AEON2ECS-507,AEON4-504,AEON4JOB-929,AEON5WIB-696
 "${P[@]}" after.py seen.csv inside.csv lots.csv chosen.csv.gz
 "${P[@]}" within.py blocks.csv diary-blocks.csv                                  # both paces within nine minutes, and test 5 with all readings
 "${P[@]}" sides.py seen.csv inside.csv lots.csv sides.png
+"${P[@]}" tags.py try                                                            # test 6 on made-up whales. With clall.txt of S429C: tags.py count
 "${P[@]}" diary.py count diary-blocks.csv diary-used.csv                         # test 5
 ```
 
