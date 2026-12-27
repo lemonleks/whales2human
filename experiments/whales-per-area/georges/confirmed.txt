@@ -1,24 +1,24 @@
-Days on which we listened. A whale followed on ... of the days on which the table says yes, and on ... of those on which it says no (and with the pulses inside its clicks that only sperm whales have)
-  Entrance 2022 (JASCO, 15 recordings a day): yes 73 of 101 (72%, clear 71), no 108 of 285 (38%, clear 102)
-  Entrance 2023 (UNH, 14 recordings a day): yes 93 of 118 (79%, clear 87), no 67 of 254 (26%, clear 60)
-  Entrance 2024 (JASCO, 13 recordings a day): yes 124 of 249 (50%, clear 112), no 2 of 123 (2%, clear 1)
-  85 km inside 2022 (JASCO, 12 recordings a day): yes 10 of 14 (71%, clear 10), no 44 of 260 (17%, clear 34)
-  85 km inside 2023 (UNH, 14 recordings a day): yes 25 of 49 (51%, clear 20), no 33 of 323 (10%, clear 23)
-  85 km inside 2024 (JASCO, 12 recordings a day): yes 24 of 36 (67%, clear 22), no 39 of 92 (42%, clear 30)
-  Jordan Basin 2022 (JASCO, 6 recordings a day): yes 12 of 18 (67%, clear 12), no 51 of 248 (21%, clear 42)
-  Jordan Basin 2023 (UNH, 5 recordings a day): yes 17 of 27 (63%, clear 16), no 36 of 346 (10%, clear 32)
-  Georges Basin, western end 2023 (UNH, 7 recordings a day): yes 0 of 43 (0%, clear 0), no 6 of 330 (2%, clear 3)
-  all: yes 655, whale 378, clear 350, no 2261, whale at no 386, clear at no 327
+Days on which we listened, without 11 on which we followed something that is no whale. yes, no: NOAA's table. whale: we follow one. clear: with the pulses that only sperm whales have
+  Entrance 2022 (JASCO): whale on 73 of 101 days yes (72%, clear 71) and on 108 of 285 days no (38%, clear 102)
+  Entrance 2023 (UNH): whale on 93 of 118 days yes (79%, clear 87) and on 67 of 254 days no (26%, clear 60)
+  Entrance 2024 (JASCO): whale on 124 of 249 days yes (50%, clear 112) and on 2 of 123 days no (2%, clear 1)
+  85 km inside 2022 (JASCO): whale on 10 of 14 days yes (71%, clear 10) and on 44 of 260 days no (17%, clear 34)
+  85 km inside 2023 (UNH): whale on 24 of 48 days yes (50%, clear 20) and on 25 of 315 days no (8%, clear 22)
+  85 km inside 2024 (JASCO): whale on 24 of 36 days yes (67%, clear 22) and on 39 of 92 days no (42%, clear 30)
+  Jordan Basin 2022 (JASCO): whale on 12 of 18 days yes (67%, clear 12) and on 51 of 248 days no (21%, clear 42)
+  Jordan Basin 2023 (UNH): whale on 17 of 27 days yes (63%, clear 16) and on 36 of 346 days no (10%, clear 32)
+  Georges Basin, western end 2023 (UNH): whale on 0 of 43 days yes (0%, clear 0) and on 4 of 328 days no (1%, clear 3)
+  all: yes 654, whale 377, clear 350, no 2251, whale at no 376, clear at no 326 | recordings heard on a day of no: 4 to 55
 
-The same by season, because in spring the sea is louder. Days with yes on which we follow a whale
-  Entrance 2022 (JASCO): February to May 4 of 10, the other months 69 of 91
-  Entrance 2023 (UNH): February to May 8 of 13, the other months 85 of 105
-  Entrance 2024 (JASCO): February to May 4 of 54, the other months 120 of 195
-  85 km inside 2022 (JASCO): February to May 0 of 0, the other months 10 of 14
-  85 km inside 2023 (UNH): February to May 0 of 0, the other months 25 of 49
-  85 km inside 2024 (JASCO): February to May 0 of 0, the other months 24 of 36
-  Jordan Basin 2022 (JASCO): February to May 3 of 5, the other months 9 of 13
-  Jordan Basin 2023 (UNH): February to May 3 of 6, the other months 14 of 21
-  Georges Basin, western end 2023 (UNH): February to May 0 of 43, the other months 0 of 0
-  together, without Georges Basin: February to May 22 of 88, the other months 356 of 524
-  2023 alone, the same analysis: February to May 11 of 19, the other months 124 of 175
+Days yes from February to May, when the sea is louder: a whale with all that we heard, and with one recording by lot in every six hours. Then all that we heard in the other months
+  Entrance 2022 (JASCO): 4 of 10 (92 minutes a day), by lot 1 of 10 (32 minutes), other months 69 of 91
+  Entrance 2023 (UNH): 8 of 13 (124 minutes a day), by lot 3 of 13 (30 minutes), other months 85 of 105
+  Entrance 2024 (JASCO): 4 of 54 (102 minutes a day), by lot 3 of 52 (30 minutes), other months 120 of 195
+  85 km inside 2022 (JASCO): no such day, other months 10 of 14
+  85 km inside 2023 (UNH): no such day, other months 24 of 48
+  85 km inside 2024 (JASCO): no such day, other months 24 of 36
+  Jordan Basin 2022 (JASCO): 3 of 5 (159 minutes a day), by lot 1 of 5 (31 minutes), other months 9 of 13
+  Jordan Basin 2023 (UNH): 3 of 6 (67 minutes a day), by lot 1 of 6 (32 minutes), other months 14 of 21
+  Georges Basin, western end 2023 (UNH): 0 of 43 (61 minutes a day), by lot 0 of 43 (30 minutes), other months 0 of 0
+  2023, UNH, the two others: 11 of 19, by lot 4 of 19, other months 123 of 174
+  all eight others: 22 of 88, by lot 9 of 86, other months 355 of 523

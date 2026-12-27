@@ -2,16 +2,20 @@
 
 **From 15 April to 30 June 2025 NOAA's table has sperm whales near Jordan Basin on 49 of 77 days, from 1 July 2025 to 30 March 2026 on 6 of 273. We had written down that spring would have more before we opened these days.** In May it was 28 of 31 days, in September none of 30. On the density map used for permits in the USA, April is the emptiest month at this place and September the fullest.
 
-**What we had seen before.** The eight days just before, 7 to 14 April 2025, from the same recorder: whales on six of them. They are not part of the test, but they made its outcome likelier. And the same table shows no such spring in every year:
+**The sound of 2024 and 2025 is not open yet.** So these two years rest on NOAA's table alone, analysed by JASCO.
 
-| Jordan Basin, days with sperm whales | February to May | July to October |
+**What we had seen before.** The eight days just before, 7 to 14 April 2025, from the same recorder: whales on six of them. They are not part of the test, but they made its outcome likelier.
+
+**Not every year has such a spring.** On the same dates of each year, 77 days in each half:
+
+| Jordan Basin, days with sperm whales | 15 April to 30 June | 1 July to 15 September |
 | --- | ---: | ---: |
-| 2022 | 5 of 95 | 7 of 123 |
-| 2023 | 6 of 120 | 17 of 123 |
-| 2024 | 22 of 84 | 10 of 106 |
-| 2025 | 47 of 55 | 3 of 123 |
+| 2022, NOAA's table (days on which we follow one) | 8 (31) | 6 (17) |
+| 2023, NOAA's table (days on which we follow one) | 6 (13) | 14 (20) |
+| 2024, NOAA's table | 28 | 7 |
+| 2025, NOAA's table | 49 | 3 |
 
-For 2022 and 2023 it knows few whales at all. Of the 99 days on which [we followed a whale near by](../README.md) in these years and which it has, it says "no" for 74. In both years our own count has more whales in spring.
+Spring has more in three of the four years. 2023 is the other way round, in the table and in our own count. For 2022 and 2023 the table knows few whales at all: of the 99 days on which [we followed a whale near by](../README.md) in these years and which it has, it says "no" for 74.
 
 ## The test
 
@@ -35,9 +39,9 @@ On the 231 days of these months in 2023 that all five recorders have:
 | July to October | 73 of 123 | 40 of 123 | 0 of 123, **not confirmed** | 17 of 123 | 6 of 123 |
 | Month with most whales on the map | August | September | September | September | September |
 
-**Taken back on 27 December 2026, 02:10 UTC: a spring at the western end of Georges Basin.** We had read it from the table alone. Then we [listened to that recorder ourselves](../georges/README.md): on 43 days with whales in the table we follow none, while in the same months of 2023 we follow one on 11 of 19 such days at the entrance and in Jordan Basin. The whales that we do follow at that place are from July to October, where the table has none.
+**Taken back on 27 December 2026, 02:10 UTC: a spring at the western end of Georges Basin.** We had read it from the table alone. Then we [listened to that recorder ourselves](../georges/README.md): on 43 days with whales in the table we follow none, while in the same months of 2023 we follow one on 11 of 19 such days at the entrance and in Jordan Basin, by lot on 4 of 19. The whales that we do follow at that place are from July to October, where the table has none.
 
-**What this means for Jordan Basin.** There we follow a whale on 6 of the 11 days that the table has from February to May 2022 and 2023, and on 23 of 34 in the other months. But a "yes" can also be a whale too faint for us: at the entrance in spring 2024 we follow one on 4 of 54 such days. The sound of 2025 is not open yet, so the test above rests on the table of JASCO alone.
+**What this means for Jordan Basin.** There we follow a whale on 6 of the 11 days that the table has from February to May 2022 and 2023 (by lot on 2 of 11), and on 23 of 34 in the other months. But a "yes" can also be a whale too faint for us: at the entrance in spring 2024 we follow one on 4 of 54 such days ([comparison](../georges/confirmed.txt)).
 
 **It fits what others found.** [Nolan and others, 2025](https://doi.org/10.1121/10.0037993) analysed one of NOAA's own recorders "in Georges Basin, west of the Northeast Channel" and found sperm whales "with a mean percent presence of 87%" from June to November 2023 and 8.6% in the half year before. NOAA's eleven recorders there lay 40 to 94 km from this one, and at all of them the map has 3 to 5 times as many whales in these six months as in the others.
 
