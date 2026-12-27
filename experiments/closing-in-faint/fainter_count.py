@@ -42,12 +42,20 @@ def read(name):
         return list(csv.DictReader(f))
 
 
+def levels():
+    """How many dB were taken from each copy"""
+    out = {}
+    for r in read("copies.csv"):
+        db = int(r["db_taken"])
+        key = r["recorder"], f"{night.start(r['recording'].split('.')[1]) + dt.timedelta(seconds=db):%Y%m%dT%H%M%SZ}"
+        assert key not in out, "two copies of one name"
+        out[key] = db
+    return out
+
+
 def copies():
     """The minutes of the copies like those of the real recordings: each whale once, no days of other animals, no recordings in which the array does not fit. n: buzzes for both readers, all: rows of the rule"""
-    level = {}
-    for r in read("copies.csv"):
-        for db in (int(r["db_taken"]),):
-            level[r["recorder"], f"{night.start(r['recording'].split('.')[1]) + dt.timedelta(seconds=db):%Y%m%dT%H%M%SZ}"] = db
+    level = levels()
     other = {(r["recorder"], r["day"]) for r in night.table(night.TABLES / "days.csv") if r["kind"] == "other"}
     fit = {(rec, r["recording"]) for rec in {k[0] for k in level} for r in night.table(night.TABLES / "recordings" / f"{rec}.csv.gz") if float(r["fit"] or 0) >= night.FIT}
     echo, count = {}, collections.Counter()
@@ -55,11 +63,9 @@ def copies():
         k = r["recorder"], r["recording"]
         echo[*k, str(count[k])] = r["same_whale_as"]
         count[k] += 1
-    placed = {}
-    for rec in {k[0] for k in level}:
-        for r in night.table(night.TABLES / "minutes" / f"{rec}.csv.gz"):
-            if r["depth"]:
-                placed.setdefault((rec, r["recording"], int(r["minute"])), []).append((float(r["bearing"]), float(r["depth"])))
+    first_set = again.load(again.FIRST)  # depths, filled in between two known ones as there
+    placed = {(w, int((t - night.start(s)).total_seconds() // 60)): z for w, t, s, z in zip(first_set["whale"], first_set["when"], first_set["recording"], first_set["depth"])}
+    stays = {(r["recorder"], r["recording"], r["bearing"]): r["same_whale_as"] or r["bearing"] for r in night.table(again.FIRST / "tracks.csv")}
     out, where = collections.defaultdict(list), {}
     for r in read("minutes.csv.gz"):
         rec, copy = r["recorder"], r["recording"]
@@ -69,9 +75,9 @@ def copies():
             continue
         m = int(r["minute"])
         where[rec, copy, r["bearing"], m] = len(out["h"])
-        deep = [z for b, z in placed.get((rec, first, m), []) if turn(b, r["bearing"]) <= 3]
+        whale = stays.get((rec, first, r["original"]), "")
         for name, v in dict(recorder=rec, recording=copy, first=first, whale=f"{rec}_{copy}_{r['bearing']}", minute=m, h=1 / 60, db=float(r["loud"]), date=f"{night.start(first) + dt.timedelta(minutes=m + .5):%Y%m%d}", level=db,
-                            depth=deep[0] if len(deep) == 1 else np.nan, n=0., all=0.).items():
+                            depth=placed.get((f"{rec}_{first}_{whale}", m), np.nan), n=0., all=0.).items():
             out[name].append(v)
     d, counted = {k: np.array(v) for k, v in out.items()}, set()
     for word in ("n", "all"):
@@ -145,7 +151,7 @@ def found_again(copy):
     first = night.table(HERE.parent / "closing-in" / "buzzes.csv")
     d = again.load(again.FIRST)
     minutes = {(w, int((t - night.start(s)).total_seconds() // 60)): v for w, t, s, v in zip(d["whale"], d["when"], d["recording"], d["db"])}
-    rows, old, seen, out = collections.defaultdict(list), collections.defaultdict(list), set(), []
+    rows, old, seen, out, taken = collections.defaultdict(list), collections.defaultdict(list), set(), [], levels()
     for r in read("buzzes.csv"):
         rows[r["recorder"], r["buzz"].split("_")[1]].append(r)
     loud = collections.defaultdict(list)
@@ -161,15 +167,15 @@ def found_again(copy):
         seen.add(r["buzz"])
         for db in LEVELS:
             name = f"{night.start(stamp) + dt.timedelta(seconds=db):%Y%m%dT%H%M%SZ}"
-            here = [q for q in rows[rec, name] if abs(float(q["second_in_recording"]) - second) <= NEAR and turn(side(q), side(r)) <= SIDE]
+            if (rec, name) not in taken:
+                continue
+            here = [q for q in rows.get((rec, name), ()) if abs(float(q["second_in_recording"]) - second) <= NEAR and turn(side(q), side(r)) <= SIDE]
             follow = [v for b, v in loud[rec, name, int(second // 60)] if turn(b, whale) <= 3]
             out.append((db, minutes[f"{rec}_{stamp}_{whale}", int(second // 60)], max(follow, default=np.nan), bool(here), any(q["both_say_buzz"] == "yes" for q in here), stamp[:8]))
     fresh = collections.Counter()
     for (rec, name), k in rows.items():
-        for db in LEVELS:
-            for q in k:
-                if q["both_say_buzz"] == "yes" and (rec, stamp_of(name, db)) in old and not any(abs(float(q["second_in_recording"]) - s) <= NEAR for s in old[rec, stamp_of(name, db)]):
-                    fresh[db] += 1
+        db = taken[rec, name]
+        fresh[db] += sum(q["both_say_buzz"] == "yes" and not any(abs(float(q["second_in_recording"]) - s) <= NEAR for s in old.get((rec, stamp_of(name, db)), ())) for q in k)
     return np.array(out, dtype=[("db", int), ("was", float), ("loud", float), ("rule", bool), ("both", bool), ("date", "U8")]), fresh
 
 

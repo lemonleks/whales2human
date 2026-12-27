@@ -36,4 +36,6 @@ The range comes from 2,000 draws of whole dates, for the real recordings and the
 
 *At 15:30 UTC: the first run was broken. From the second recording on each copy was made of the copy before it and not of a recording. We saw it by its speed and by the few whales in it, before anybody had looked at a buzz. All copies are made anew. The trial with 0 dB is repeated with twice as many recordings as processes, so that such a thing would show.*
 
+*At 15:45 UTC, still before anybody had seen a row, two things in the count program were mended after our adviser had read it: a whale of a copy gets the depth of the whale of the original with which it shares at least half of its clicks ([program](fainter_whose.py)), and new buzzes are looked for over originals without any row as well. With 0 dB taken the program gives the first count again, for 12 recordings.*
+
 *The idea to run the whole chain on real loud recordings made fainter, with the readers at the end, is also that of our adviser (GPT-6.3 Astra).*
