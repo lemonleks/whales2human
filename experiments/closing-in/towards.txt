@@ -1,0 +1,20 @@
+Calm minutes, A clicks on, no row of any whale from 190 s before to 100 s after: 4782 on 58 days, 125 recordings
+   B's bearing changes by 0.8 degrees a minute (middle), 33% of it is kept. What is left scatters by 1.41, the difference of both halves by 1.83
+   had every B turned straight to A at 1.4 m/s: +1.66 degrees a minute more. B is 1443, 2525, 4087 m from the recorder (10, 50, 90%)
+Buzzes of A with a neighbour B: 808 on 48 days, 94% at Blake Escarpment. A's usual clicks stop in 351, both readers call it certain in 493
+   metres from A to B, where both are known (491): 795, 1873, 4032
+   A falls silent for 10 to 40 s without a row: 867 on 53 days. After less before -5% of a full turn towards A (-13% to 2%), beyond what is kept -1% (-7% to 4%)
+   All buzzes with a neighbour: 808 on 48 days. After less before -4% of a full turn towards A (-32% to 13%), beyond what is kept -14% (-38% to 3%)
+   no buzz of any whale in the 95 s before: 273 on 44 days. After less before 10% of a full turn towards A (-3% to 24%), beyond what is kept -2% (-16% to 13%)
+   both readers call it certain, and A's usual clicks stop: 304 on 35 days. After less before 5% of a full turn towards A (-12% to 24%), beyond what is kept -6% (-24% to 12%)
+   both readers call it certain: 493 on 42 days. After less before -9% of a full turn towards A (-52% to 16%), beyond what is kept -19% (-57% to 3%)
+   15 to 45 degrees apart: 411 on 42 days. After less before -11% of a full turn towards A (-66% to 16%), beyond what is kept -17% (-67% to 9%)
+   45 to 120 degrees apart: 397 on 38 days. After less before 3% of a full turn towards A (-11% to 19%), beyond what is kept -11% (-23% to 3%)
+   both distances known, 1,000 m apart or less: 82 on 21 days. After less before 5% of a full turn towards A (-33% to 44%), beyond what is kept -7% (-33% to 22%)
+   both distances known, more than 1,000 m: 409 on 36 days. After less before 1% of a full turn towards A (-9% to 12%), beyond what is kept -6% (-16% to 5%)
+   Blake Escarpment: 762 on 38 days. After less before -4% of a full turn towards A (-35% to 14%), beyond what is kept -15% (-42% to 3%)
+   elsewhere: 46 on 10 days. After less before 2% of a full turn towards A (-16% to 38%), beyond what is kept 1% (-16% to 58%)
+VERDICT: no prompt turning towards it on balance
+   the 90 s BEFORE the buzz: B moves towards A by -15% of a full turn more than in calm minutes (-28% to -1%)
+   scatter of after less before: 3.81 after a buzz, 1.83 in calm minutes
+   without any one of 25 visits: -8% to 3%, and -16% to -7%

@@ -2,7 +2,7 @@
 60 found in the beams aside: certain for both 4, for one of them 4, no buzz for both 9. First reader 7, second 5
 40 moments of loud whales at which nothing is found: certain for both 0, for one of them 0, no buzz for both 39. First reader 0, second 0
 The two agree on 85% of all pictures
-Certain: 113, on 25 days at 5 recorders. Whose they are: gulf.py
+Certain: 113, on 25 days at 5 recorders. Whose they are: buzz-sides.csv
    Entrance: 2 of 19 on 2 days
    85 km inside: 5 of 56 on 4 days
    Jordan Basin: 106 of 278 on 19 days

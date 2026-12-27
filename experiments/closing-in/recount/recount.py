@@ -1,14 +1,18 @@
-"""Independent reading of plan-way and plan-pauses. Run with the heard venv through cool."""
+"""Independent reading of plan-way.md and plan-pauses.md, written by another model from their words. Only the paths were changed since. The remarks at the end of recount.txt are by hand
+
+    python3 recount.py FOLDER     outputs of ../hear.py
+"""
 from collections import Counter, defaultdict
 import csv
+import sys
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
-OLD = ROOT / 'trees/closing-in/experiments/buzz-ends-in-sound'
+OLD = HERE.parents[1] / 'buzz-ends-in-sound'
+FOLDER = Path(sys.argv[1])  # outputs of ../hear.py
 PLACES = {'Entrance': ('2022', '2023', '2024'),
           '85 km': ('AEON2-507', 'AEON2ECS-507', 'AE22023-705'),
           'Jordan': ('AEON4-504', 'AEON4JOB-929')}
@@ -380,7 +384,7 @@ def main():
     assert not rows(np.arange(12)*.16, 1.3, False)
     test = np.arange(10.)
     assert np.array_equal(clean(np.sort(np.r_[test, test+.05]), test, .35), np.tile([True, False], 10))
-    files = sorted((HERE.parent/'all').glob('*/*.npz'))
+    files = sorted(FOLDER.glob('*/*.npz'))
     assert len(files) == 735
     excluded = exclusions()
     variants = defaultdict(list)

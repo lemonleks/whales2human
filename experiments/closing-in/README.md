@@ -1,6 +1,6 @@
 # Sperm whales hunt in the Gulf of Maine, and recorders on the sea floor can hear it
 
-27 December 2026, @lemonleks with Claude Code (Claude Opus 5.6). Exploratory. Each of five plans was public before its count. No specialist has listened to these buzzes yet.
+27 December 2026, @lemonleks with Claude Code (Claude Opus 5.6). Exploratory. Each of six plans was public before its count. No specialist has listened to these buzzes yet.
 
 **When a sperm whale closes in on prey, its clicks run together into a buzz. In NOAA's public recordings from the Gulf of Maine we list 113 of them** ([gulf-buzzes.csv](gulf-buzzes.csv)), each with its time, its direction and a link to the recording. Two AI models judged them blind, among pictures without a buzz, and both call every one of them certain. **In 45 the buzz comes from the side of one whale that we follow, and its loud usual clicks stop meanwhile.** 43 of these 45 were heard in Jordan Basin, on 12 days between March and August.
 
@@ -38,6 +38,8 @@ Only recordings of ten minutes in which we had already followed a loud whale wer
 Dolphins live there too and buzz as well. A buzz that comes from the side of a sperm whale just when that one falls silent speaks against them. A person who knows both by ear would settle it.
 
 **Twice two whales buzz within seconds of each other,** some 70 and 38 degrees apart (23 June 2023, 03:04 UTC, and 22 July 2023, 16:26 UTC). Whether that is more often than chance nobody has counted.
+
+**What the same table can be used for:** [do neighbours turn towards a whale that has just buzzed?](towards.md) Off the south-eastern USA, 808 cases, most of them more than a kilometre apart: on balance not at once.
 
 ## Hear one yourself
 
@@ -77,7 +79,7 @@ Another model wrote [its own program](recount/recount.py) from the words of the 
 
 ## Files
 
-[hear.py](hear.py) aims at each whale and keeps every faint click, [way.py](way.py) finds buzzes, [pauses.py](pauses.py) reads the pauses, [look.py](look.py) draws for the readers, [buzz_sides.py](buzz_sides.py) finds the side of a buzz and its whale, [gulf-buzzes.py](gulf-buzzes.py) writes the table, [figure.py](figure.py) draws, [after.py](after.py) has what was looked at afterwards. [ways.csv](ways.csv) has all 1,337 rows that the program calls a buzz, at 22 of the 24 recorders. In the Gulf only a third of them are certain, so do not count them as they are.
+[hear.py](hear.py) aims at each whale and keeps every faint click, [way.py](way.py) finds buzzes, [pauses.py](pauses.py) reads the pauses, [look.py](look.py) draws for the readers, [buzz_sides.py](buzz_sides.py) finds the side of a buzz and its whale, [gulf-buzzes.py](gulf-buzzes.py) writes the table, [figure.py](figure.py) draws, [after.py](after.py) has what was looked at afterwards, [towards.py](towards.py) is for the neighbours. [buzz-sides.csv](buzz-sides.csv) has a side and, where there is no doubt, a whale for the rows of all recorders. [ways.csv](ways.csv) has all 1,337 rows that the program calls a buzz, at 22 of the 24 recorders. In the Gulf only a third of them are certain, so do not count them as they are.
 
 In [gulf-buzzes.csv](gulf-buzzes.csv): `bearing` in degrees from north by ships that passed ([T-3158](../../tools/whale-north.md)), `height` over the horizon, `gap_s` the time between clicks that a fifth of them stays under, `db_over_noise` the middle level of the buzz in the sum of the four hydrophones, `nearest_whale_deg` and `next_whale_deg` how far beside it the followed whales are, `late1_us` to `late4_us` how much later its sound comes to each hydrophone, `picture` its number for hunt.py.
 

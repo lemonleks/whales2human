@@ -1,7 +1,8 @@
 """Pictures of the buzzes of way.py in the Gulf of Maine for two blind readers, with others among them, and what the readers say (plan-look.md)
 
 look.py draw FOLDER OUT KEY.csv        FOLDER holds the outputs of hear.py. Writes the sheets into OUT and the key beside them
-look.py say KEY.csv ONE.csv TWO.csv    joins the answers, writes look.csv, prints the counts
+look.py draw FOLDER OUT KEY.csv towards-cases.csv        the same for the buzzes of plan-towards.md, at the recorders off the south-eastern USA
+look.py say KEY.csv ONE.csv TWO.csv OUT.csv    joins the answers, writes OUT.csv (look.csv, look-south.csv), prints the counts
 """
 import collections
 import csv
@@ -18,7 +19,15 @@ GULF = ("AEON4-504", "AEON4JOB-929", "AEON2-507", "AEON2ECS-507", "AE22023-705",
 PER = 12
 
 
-def draw(folder, out, key):
+def rows_of(cases):
+    """The rows to be judged: those of the Gulf, or the buzzes of A in the cases of plan-towards.md, in the beam in which way.py found them"""
+    if not cases:
+        return {(r["recorder"], r["recording"], r["bearing"], round(float(r["second"]), 1)): r["here"] for r in csv.DictReader(open(HERE / "ways.csv")) if r["recorder"] in GULF}
+    want = {(r["recorder"], r["recording"], r["a"], r["second"]) for r in csv.DictReader(open(cases))}
+    return {(r["recorder"], r["recording"], r["bearing"], round(float(f"{float(r['second']):.5g}"), 1)): "" for r in csv.DictReader(open(HERE / "buzz-sides.csv")) if (r["recorder"], r["recording"], r["owner"], f"{float(r['second']):.1f}") in want}
+
+
+def draw(folder, out, key, cases=""):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -26,9 +35,9 @@ def draw(folder, out, key):
     from rows import listen, tables
     folder, out = pathlib.Path(folder), pathlib.Path(out)
     rng = np.random.default_rng(7)
-    found = {(r["recorder"], r["recording"], r["bearing"], round(float(r["second"]), 1)): r for r in csv.DictReader(open(HERE / "ways.csv")) if r["recorder"] in GULF}
+    found = rows_of(cases)
     items, used = [], set()
-    for rec in GULF:
+    for rec in sorted({k[0] for k in found}) if cases else GULF:
         for path in sorted((folder / rec).glob("*.npz")):
             stamp = path.name.split(".")[1]
             with np.load(path) as z:
@@ -50,7 +59,7 @@ def draw(folder, out, key):
                             if name in found and name not in used:
                                 used.add(name)
                                 mine.append(t[i:j + 1])
-                                item("found", t[i], found[name]["here"])
+                                item("found", t[i], found[name])
                         for a in at[loud >= 33]:  # moments of loud whales at which nothing is found
                             if rng.random() < .012 and not any(abs(a - t[i]) < 15 for i, _ in rows):
                                 item("none", a)
@@ -93,13 +102,13 @@ def draw(folder, out, key):
     print({k: len(x) for k, x in kinds.items()}, len(order), "pictures")
 
 
-def say(key, one, two):
+def say(key, one, two, target):
     rows = list(csv.DictReader(open(key)))
     a, b = ({int(r["number"]): r["label"].strip() for r in csv.DictReader(open(x))} for x in (one, two))
     for r in rows:
         r["one"], r["two"] = a[int(r["number"])], b[int(r["number"])]
         assert {r["one"], r["two"]} <= set("BPN"), r
-    with open(HERE / "look.csv", "w", newline="") as f:
+    with open(target, "w", newline="") as f:
         o = csv.DictWriter(f, list(rows[0]))
         o.writeheader()
         o.writerows(rows)
@@ -113,8 +122,9 @@ def say(key, one, two):
     same = np.mean([r["one"] == r["two"] for r in rows])
     print(f"The two agree on {same:.0%} of all pictures")
     sure = [r for r in rows if r["kind"] == "found" and r["one"] + r["two"] == "BB"]
-    print(f"Certain: {len(sure)}, on {len({(r['recorder'], r['recording'][:8]) for r in sure})} days at {len({r['recorder'] for r in sure})} recorders. Whose they are: gulf.py")
-    for name, recs in PLACES.items():
+    print(f"Certain: {len(sure)}, on {len({(r['recorder'], r['recording'][:8]) for r in sure})} days at {len({r['recorder'] for r in sure})} recorders. Whose they are: buzz-sides.csv")
+    south = {r["recorder"]: (r["recorder"],) for r in rows if r["recorder"] not in GULF}
+    for name, recs in sorted(south.items()) if south else PLACES.items():
         k = [r for r in sure if r["recorder"] in recs]
         print(f"   {name}: {len(k)} of {sum(r['kind'] == 'found' and r['recorder'] in recs for r in rows)} on {len({(r['recorder'], r['recording'][:8]) for r in k})} days")
 

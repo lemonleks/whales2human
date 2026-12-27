@@ -1,0 +1,29 @@
+days of a recorder, as in the plan: 48 days
+   all buzzes                     -4% (-32% to 13%) and -14% (-38% to 3%)
+   no buzz of any whale before    10% (-4% to 25%) and -2% (-16% to 13%)
+   certain, and A's clicks stop   5% (-13% to 25%) and -6% (-25% to 11%)
+   would read: no prompt turning towards it on balance
+days of a recorder, as in the plan, readings cut at 5 degrees a minute: 48 days
+   all buzzes                     3% (-9% to 14%) and -7% (-19% to 4%)
+   no buzz of any whale before    10% (-3% to 24%) and -2% (-16% to 12%)
+   certain, and A's clicks stop   2% (-14% to 21%) and -7% (-25% to 10%)
+   would read: no prompt turning towards it on balance
+dates of a place: 43 days
+   all buzzes                     -4% (-34% to 13%) and -14% (-40% to 3%)
+   no buzz of any whale before    10% (-4% to 24%) and -2% (-17% to 15%)
+   certain, and A's clicks stop   5% (-15% to 27%) and -6% (-24% to 12%)
+   would read: no prompt turning towards it on balance
+dates of a place, readings cut at 5 degrees a minute: 43 days
+   all buzzes                     3% (-9% to 14%) and -7% (-19% to 4%)
+   no buzz of any whale before    10% (-3% to 23%) and -2% (-17% to 14%)
+   certain, and A's clicks stop   2% (-15% to 22%) and -7% (-24% to 11%)
+   would read: no prompt turning towards it on balance
+
+Scatter of the two numbers after a buzz [3.81 3.38], in calm minutes [1.83 1.41]; with readings cut at 5 [1.53 1.32] and [1.4  1.21]
+The real buzzes, each with its own scatter and its middle taken out, and so many neighbours turning (200 tries each, dates of a place):
+    10% turn: cannot be told 60%, on balance they turn towards it 29%, no prompt turning towards it on balance 12%
+    20% turn: cannot be told 52%, on balance they turn towards it 48%
+    30% turn: on balance they turn towards it 58%, cannot be told 42%
+    40% turn: on balance they turn towards it 89%, cannot be told 11%
+    50% turn: on balance they turn towards it 99%, cannot be told 1%
+   100% turn: on balance they turn towards it 100%
