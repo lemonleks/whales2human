@@ -29,7 +29,7 @@ Written on 27 December 2026, 21:12 UTC, by @lemonleks with Claude Code (Claude O
 
 The second column asks what part of them is real, if the test finds a real row without evenness as easily as one with it. That is an assumption.
 
-**Also given, without a verdict:** the rows between and those that both readers call none. The other places. Loud and faint rows, and those in which the loud usual clicks of the whale stop and do not. How often the delay of the echo is the highest of all. The same if the loudest clicks count as much as the others. Each row of the table gets `own_echo`: yes, no, or empty where it can not be tested.
+**Also given, without a verdict:** the rows between and those that both readers call none. The other places. Loud and faint rows, and those in which the loud usual clicks of the whale stop and do not. How often the delay of the echo is the highest of all. The same if the loudest clicks count as much as the others. Each row of the table gets `delay_match`: yes, no, or empty where it can not be tested.
 
 **It was set up with 74 rows,** those of the [pilot of the ears](../ear-of-a-model/plan.md) and the twenty of the second recorder, and one moment of usual clicks for each. We tried about 70 settings on them: which clicks count, how loud, what is masked. In nearly all of them 50 to 70% of the flagged rows had their own echo and 5 to 12% of the usual clicks. In the form that we take it is 8 of 14 flagged rows of Blake without an even row, 7 of 10 with one, 0 of 20 moments of usual clicks and 0 of 4 rows that both readers call none ([output](try.txt)). These rows do not count.
 
@@ -53,3 +53,17 @@ So whatever comes out, we do not say that most of these rows are quick clicks of
 | else | Not shown, as above |
 
 Which of the two it is needs another test, with a control as dense as the rows. It gets a plan of its own before it is counted.
+
+## Looks fixed before any number was seen, 21:35 UTC
+
+They have no vote ([after.py](after.py), from the tables alone). Our adviser found that the rows which count are not as independent of the set-up as it seems: 88 of the 315 flagged rows without an even row come from recordings of days that the set-up used as well. And that a sound can stand in two beams, and a day at two recorders. So beside the planned count we give:
+
+- whole days of a place drawn, by the day on which the recording begins, both recorders of Blake Escarpment together
+- one row for each sound, and no day of the set-up
+- only pairs of a row and a moment on the same track in which both could be tested
+- the delay of the followed whale as the highest of all, and not only over 95%
+- each of them without any one day
+
+**In the table the column is called `delay_match` and not "own echo":** it says that energy comes back at the delay of the followed whale, from a beam that points above it. The height of that beam is what fitted best, no measured direction.
+
+**The next test** asks what this one can not: do the clicks that the program had picked for the row come back at this delay themselves, several of them within a tenth of a second, and not at the delay of another whale of the same recording? It must first turn down the made-up mixtures above. It gets its own rule before its count.
