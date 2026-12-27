@@ -1,0 +1,38 @@
+
+Entrance: 150 whales, one a day. The blocks agree in 39 (26%)
+  length, 10 25 50 75 90%: 8.5 11.4 12.8 14.9 15.3 m. Under 11 m 23%, 12.5 m or longer 51%
+  whales of 12 m or longer: 22, a click every 0.57 s (0.51 to 0.65)
+  size and pace from the same clicks, 0.6 s or less: 22, 12 m or longer 13, 59% (38% to 78%): CANNOT TELL
+  all with 0.6 s or less: 86. 12 m or longer 12, shorter 9, no size 65. So between 14% and 90% of them are large
+
+Jordan Basin: 108 whales, one a day. The blocks agree in 42 (39%)
+  length, 10 25 50 75 90%: 12.4 14.0 14.9 15.5 15.6 m. Under 11 m 0%, 12.5 m or longer 88%
+  whales of 12 m or longer: 40, a click every 1.10 s (1.01 to 1.25)
+  size and pace from the same clicks, 0.6 s or less: 2, 12 m or longer 2
+  all with 0.6 s or less: 3. 12 m or longer 1, shorter 0, no size 2. So between 33% and 100% of them are large
+
+85 km inside: 90 whales, one a day. The blocks agree in 24 (27%)
+  length, 10 25 50 75 90%: 11.6 14.0 15.0 15.2 15.7 m. Under 11 m 4%, 12.5 m or longer 79%
+  whales of 12 m or longer: 21, a click every 0.73 s (0.70 to 0.99)
+  size and pace from the same clicks, 0.6 s or less: 6, 12 m or longer 4
+  all with 0.6 s or less: 39. 12 m or longer 4, shorter 2, no size 33. So between 10% and 95% of them are large
+
+Virginia Canyons: 90 whales, one a day. The blocks agree in 53 (59%)
+  length, 10 25 50 75 90%: 10.6 11.2 11.4 12.1 13.3 m. Under 11 m 19%, 12.5 m or longer 13%
+  whales of 12 m or longer: 15, a click every 0.51 s (0.47 to 0.63)
+  size and pace from the same clicks, 0.6 s or less: 38, 12 m or longer 11, 29% (13% to 46%): CANNOT TELL
+  all with 0.6 s or less: 61. 12 m or longer 11, shorter 28, no size 22. So between 18% and 54% of them are large
+
+Blake Escarpment: 90 whales, one a day. The blocks agree in 28 (31%)
+  length, 10 25 50 75 90%: 8.5 8.9 10.7 12.3 13.3 m. Under 11 m 57%, 12.5 m or longer 21%
+  whales of 12 m or longer: 9, a click every 0.88 s (0.64 to 0.97)
+  size and pace from the same clicks, 0.6 s or less: 6, 12 m or longer 0
+  all with 0.6 s or less: 45. 12 m or longer 0, shorter 9, no size 36. So between 0% and 80% of them are large
+
+Savannah, Jacksonville, Hatteras, Wilmington: 120 whales, one a day. The blocks agree in 46 (38%)
+  length, 10 25 50 75 90%: 9.7 10.2 11.3 11.5 12.1 m. Under 11 m 39%, 12.5 m or longer 4%
+  whales of 12 m or longer: 6, a click every 0.97 s (0.80 to 1.10)
+  size and pace from the same clicks, 0.6 s or less: 13, 12 m or longer 0
+  all with 0.6 s or less: 55. 12 m or longer 0, shorter 15, no size 40. So between 0% and 73% of them are large
+
+Jordan Basin against the entrance, whales of 12 m or longer: 1.95 times (1.68 to 2.27): HELD

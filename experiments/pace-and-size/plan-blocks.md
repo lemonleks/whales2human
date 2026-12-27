@@ -1,6 +1,6 @@
 # Plan · Size and pace from the same clicks
 
-Written on 27 December 2026, 04:32 UTC, by @lemonleks with Claude Code (Claude Opus 5.6), before the recordings below were read in this way. It follows the [first](plan.md) and the [second plan](plan-places.md).
+Written on 27 December 2026, 04:31 UTC, by @lemonleks with Claude Code (Claude Opus 5.6), before the recordings below were read in this way. It follows the [first](plan.md) and the [second plan](plan-places.md).
 
 ## Why once more
 
