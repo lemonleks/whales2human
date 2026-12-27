@@ -7,7 +7,7 @@
 | Data | [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales), every click of 118 tagged sperm whales, and [S-AEON](../../SOURCES.md#s-aeon-aeon-recordings) |
 | For | Teams that tell social groups, midsize animals and adult males apart by the time between clicks (ICIgrams). |
 | They say | “examined IPI and validated the use of ICI distribution to analyse size class and demographic composition, this analysis uses only ICI” ([Westell and others 2024](https://doi.org/10.1093/icesjms/fsae012)) |
-| You can now | You can say how often each class of the method is right for tagged whales of known sex. |
+| You can now | You can say how often each class of the method fits tagged whales, and that grown males told apart by photographs pass as a social group. |
 | Look here first | Question: how would you sort [these six ICIgrams](../../experiments/pace-and-size/kaikoura.png)? Answer: each is one grown male off Kaikōura, six different ones by photographs. A program with your bands and limits calls five of them social groups and none an adult male, [table and page](../../experiments/pace-and-size/README.md). |
 | Check it yourself | Open [this recording](https://storage.googleapis.com/noaa-passive-bioacoustic/aeon/audio/aeon2-ecs/aeon_aeon2-ecs_amar705.1-2-3-4.16000/audio/AMAR705.20230906T032128Z.flac) (55 MB), any of its four channels, 2 to 7.5 kHz. One whale clicks there at 75 to 125 s every 1.4 s, falling, and at 328 to 331 s every 0.36 s. Zoom into single clicks: in both parts the second pulse comes after 7.2 ms. That is a whale of 14.8 m. |
 | One question | Would you have sorted these six the same way? |
