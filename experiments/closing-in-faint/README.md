@@ -27,7 +27,7 @@ By the rules of the plan the first "holds, but less than twice may be", and the 
 ## Why we do not lean on "more by day"
 
 - **The first recordings do not show it,** and both together do not either
-- **It hangs on the readers.** By night they call 26% of the rows of our rule a buzz, by day 45%. With all rows it is 0.77 (0.58 to 1.23). By night it is some 2 dB noisier, and with faint whales a picture is harder to read
+- **It hangs on the readers.** Of the rows of our rule that belong to a whale followed in these hours both call 26% a buzz by night (of 235) and 45% by day (of 251). With all rows it is 0.77 (0.58 to 1.23). By night it is some 2 dB noisier, and with faint whales a picture is harder to read
 - **Nights and days of the same date** give 0.72 (0.45 to 1.28) here and 1.09 (0.67 to 1.75) in both sets ([all checks](after.txt))
 
 What was known: at a site of like depth in Onslow Bay no difference between night and day was found, at Georges Bank clicks were there in 27% of the hours by day and 18% by night ([Stanistreet and others 2018](https://doi.org/10.3354/esr00867)). That is how often whales are heard at all, not how often they hunt.
@@ -35,7 +35,7 @@ What was known: at a site of like depth in Onslow Bay no difference between nigh
 ## What makes the first answer weaker
 
 - **Only 20 buzzes come from deep whales here,** in 7.9 hours. On dates from which we had read nothing before there are 7, too few to say anything alone. So it is the same place and mostly the same weeks, with other sound
-- **With all rows of the rule it is 1.7 times** (0.9 to 2.9). For faint whales most rows are something else
+- **With all rows of the rule it is 1.7 times** (0.9 to 2.9). Only 237 of the 885 rows are certain for both readers
 - Among whales whose distance is alike to 250 m it is 3.6 (1.5 to 8.6), among whales alone on their side 4.0 (1.7 to 8.3)
 - **Another model counted it again** from the words of the plan alone: 3.8 to 7.1 times, depending on how the classes are weighted and whether a depth is taken for the minute or for the ten minutes. Night: 0.47 (0.30 to 0.88) ([program](recount/recount.py), [output](recount/recount.txt))
 - **Whether they hunt more down there or are heard better there, this cannot tell**
