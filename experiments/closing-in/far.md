@@ -50,6 +50,8 @@ This sound alone cannot tell. Whales may hunt more near the floor, or be heard b
 
 A buzz was worked out to be heard at 6 km ([Madsen and others 2002](https://doi.org/10.1007/s00265-002-0548-1)) or at "between 3.3 and 10 km, depending on sea state and animal orientation" ([Mathias and others 2012](https://doi.org/10.1121/1.4726005)). That is the farthest. Ours came from 4.8 km. How many are heard at which distance and depth we have not found. We searched the full texts of these two and of [Mathias and others 2013](https://doi.org/10.1121/1.4816565) for it, and the web once.
 
+**Somebody has asked for this.** A report for the U.S. Navy counted 43 buzzes in 241 recording days at ten recorders from Jacksonville to Cape Hatteras. Its authors think that "some recorders were positioned too far from the immediate area of foraging activity and thus were not able to record foraging buzzes", and that tracking or tagging would be needed to tell ([Yack and others 2016](https://navymarinespeciesmonitoring.us/application/files/2217/6549/5378/Yack_et_al._2016_-_Sperm_Whale_Behavior.pdf), page 31).
+
 ## What it does not say
 
 - **Other places.** Outside of Blake Escarpment there are 9 buzzes in 4 hours, too few
