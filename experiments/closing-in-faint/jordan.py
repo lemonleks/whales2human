@@ -67,7 +67,7 @@ def forecast():
     OUT.mkdir(exist_ok=True)
     with open(OUT / "forecast.csv", "w", newline="") as f:
         o = csv.writer(f, lineterminator="\n")
-        o.writerow(["buzz", "date", "db_over_noise", "clicks", *NAMES])
+        o.writerow(["buzz", "date", "db_over_noise", "number_of_clicks", *NAMES])
         o.writerows([r["buzz"], r["start_utc"][:10], r["db_over_noise"], r["clicks"], *(f"{table[u][i]:.3f}" for u in NAMES)] for i, r in enumerate(rows))
 
 
@@ -78,7 +78,8 @@ def count():
     copy = collections.defaultdict(list)
     for r in read("buzzes.csv"):
         copy[r["recorder"], r["buzz"].split("_")[1]].append(r)
-    made = {(r["recorder"], r["recording"].split(".")[1]) for r in read("copies.csv")}
+    made = [(r["recorder"], r["recording"].split(".")[1]) for r in read("copies.csv")]
+    assert len(set(made)) == len(made) == 170 and set(made) == {(r["recorder"], r["recording"]) for r in night.table(again.FIRST / "tracks.csv") if r["recorder"] in RECORDERS}, "a copy of every recording, once"
     rows, told = originals(), read("forecast.csv")
     assert [r["buzz"] for r in rows] == [r["buzz"] for r in told]
     side = lambda r: r["side_deg"] or r["buzz"].split("_")[3]
@@ -97,6 +98,8 @@ def count():
     part = lambda v: np.percentile((take * v[:, None]).sum(0) / take.sum(0), (2.5, 97.5))
     low, high = part(y)
     print(f"Jordan Basin, {DB} dB less: both readers find {y.sum():.0f} of {len(y)} again, {y.mean():.0%} ({low:.0%} to {high:.0%}), the rule {found['rule'].sum():.0f}. {len(days)} dates")
+    most = [d for d, _ in collections.Counter(r["date"] for r in told).most_common(3)]
+    print("   without the three dates with most: " + ", ".join(f"{d} {y[np.array([r['date'] != d for r in told])].sum():.0f} of {sum(r['date'] != d for r in told)}" for d in most))
     bits = {}
     for use, text in NAMES.items():
         p = np.array([float(r[use]) for r in told])

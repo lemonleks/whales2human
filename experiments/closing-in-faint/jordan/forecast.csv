@@ -1,4 +1,4 @@
-buzz,date,db_over_noise,clicks,same,level,clicks,both
+buzz,date,db_over_noise,number_of_clicks,same,level,clicks,both
 AEON4-504_20220318T022110Z_289.68_-39.0,2022-03-18,9,230,0.484,0.115,0.817,0.414
 AEON4-504_20220318T022110Z_507.46_-39.0,2022-03-18,8,115,0.484,0.072,0.635,0.116
 AEON4-504_20220318T070110Z_330.55_+137.4,2022-03-18,10,64,0.484,0.180,0.439,0.140

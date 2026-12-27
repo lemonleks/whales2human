@@ -3,13 +3,13 @@
     python3 fade.py FOUND QUIET OUT LOW HIGH dB [dB ...]        for example: python3 fade.py found quiet copies 2500 7600 3 6 9 12
     python3 fade.py check                                       tries itself on made-up sound
 
-FOUND   folder with recordings (WAV or FLAC, any number of channels) in which your detector has found something, and some in which it has not
+FOUND   folder with whole recordings (WAV or FLAC, up to eight channels, no snippets and no lists of clicks) in which your detector has found something, and some in which it has not
 QUIET   folder with recordings of the same recorder without these animals. Ten or more from different days are better than one
 LOW HIGH  the band of your sounds in Hz, in which the background is measured
 
 Writes OUT/3dB/NAME.flac and so on, and OUT/copies.csv. The copy of a recording x is a*x + b*q: a turns it down by so many dB, q is the quiet recording nearest in loudness, and b is such that the background
 of the sum is that of x in each stretch of some seconds, so a noise that comes and goes stays as it was. All channels get the same a and b, so directions stay. The share of your detections that you find again in
-the copies is what you lose at a sea that is so much louder. Look at what is found in QUIET itself first: it must be nothing. Needs numpy and soundfile"""
+the copies is what is left at a sea that is so much louder. Look at what is found in QUIET itself first: it must be nothing. Needs numpy and soundfile"""
 
 import csv
 import pathlib
@@ -44,12 +44,33 @@ def background(path, low, high):
     return np.median(np.lib.stride_tricks.sliding_window_view(wide, STRETCH), axis=1), e
 
 
-def fade(x, q, here, there, db, rate):
-    """x: sound turned down by db. q: quiet sound, repeated if it is shorter. here, there: their background second by second"""
-    a, t = 10 ** (-db / 20), np.arange(len(x))
-    own = np.interp(t / rate, np.arange(len(here)) + 0.5, here)
-    other = np.interp((t % len(q)) / rate, np.arange(len(there)) + 0.5, there)
-    return (a * x + np.sqrt((1 - a * a) * own / other)[:, None] * q[t % len(q)]).astype("f4")
+def looped(f, start, n):
+    """n samples of an open file from this one on, from the beginning again when it ends"""
+    parts = []
+    while n:
+        f.seek(start % f.frames)
+        x = f.read(min(n, f.frames - start % f.frames), dtype="float32", always_2d=True)
+        parts.append(x)
+        start, n = start + len(x), n - len(x)
+    return np.concatenate(parts)
+
+
+def fade(path, other, target, here, there, db):
+    """Writes the copy, ten seconds at a time. here, there: the background of both second by second. Returns the share of samples that are too loud for the file"""
+    a, cut, part = 10 ** (-db / 20), 0, target.with_suffix(".part")
+    with soundfile.SoundFile(path) as f, soundfile.SoundFile(other) as g:
+        rate, own, added = f.samplerate, np.arange(len(here)) + 0.5, np.arange(len(there)) + 0.5
+        with soundfile.SoundFile(part, "w", rate, f.channels, "PCM_24", format="FLAC") as out:
+            for k in range(0, f.frames, 10 * rate):
+                x = f.read(10 * rate, dtype="float32", always_2d=True)
+                t = np.arange(k, k + len(x))
+                b = np.sqrt((1 - a * a) * np.interp(t / rate, own, here) / np.interp(t % g.frames / rate, added, there))
+                y = a * x + b[:, None] * looped(g, k, len(x))
+                cut += int((np.abs(y) >= 1).sum())
+                out.write(np.clip(y, -1, 1 - 2**-23))
+        size = f.frames * f.channels
+    part.replace(target)
+    return cut / size
 
 
 def main(found, quiet, out, low, high, *levels):
@@ -57,27 +78,28 @@ def main(found, quiet, out, low, high, *levels):
     out, low, high, levels = pathlib.Path(out), float(low), float(high), [float(v) for v in levels]
     assert found and quiet, "no WAV or FLAC files"
     assert len({p.stem for p in found}) == len(found), "two recordings of one name, as WAV and as FLAC"
-    assert not (out / "copies.csv").exists(), f"{out} has copies already, take a new folder"
+    assert not out.exists() or not any(out.iterdir()), f"{out} is not empty, take a new folder"
+    assert 0 <= low < high and levels and min(levels) >= 0, "the band goes from low to high, and dB are taken away"
+    kinds = {(i.samplerate, i.channels) for p in found + quiet for i in [soundfile.info(p)]}
+    assert len(kinds) == 1, f"the recordings differ in samples a second or in channels: {sorted(kinds)}"
+    rate, channels = kinds.pop()
+    assert high <= rate / 2, f"{rate} samples a second hold no sound over {rate // 2} Hz"
+    assert channels <= 8, "FLAC holds eight channels at most"
     sea = [(p, background(p, low, high)[0]) for p in quiet]
     rows = []
     for n, path in enumerate(found):
         here, second = background(path, low, high)
         near = sorted(sea, key=lambda s: abs(np.log(np.median(s[1]) / np.median(here))))[:CLOSE]
         other, there = near[n % len(near)]
-        x, rate = soundfile.read(path, dtype="float32", always_2d=True)
-        q, same = soundfile.read(other, dtype="float32", always_2d=True)
-        assert same == rate and q.shape[1] == x.shape[1], f"{other} and {path} differ in samples a second or in channels"
         apart = 10 * np.log10(np.median(there) / np.median(here))
         if abs(apart) > FAR:
             print(f"{path.name}: the quiet recording nearest in loudness is {apart:+.1f} dB away. Better find one that is nearer")
         for db in levels:
-            y = fade(x, q, here, there, db, rate)
             target = out / f"{db:g}dB" / f"{path.stem}.flac"
             target.parent.mkdir(parents=True, exist_ok=True)
-            top = float(np.abs(y).max())
-            if top >= 1:
-                print(f"{target}: {np.mean(np.abs(y) >= 1):.2%} of the samples are too loud for the file and are cut")
-            soundfile.write(target, np.clip(y, -1, 1 - 2**-23), rate, subtype="PCM_24")
+            cut = fade(path, other, target, here, there, db)
+            if cut:
+                print(f"{target}: {cut:.2%} of the samples are too loud for the file and are cut")
             smooth, raw = background(target, low, high)
             change, single = 10 * np.log10(smooth / here), 10 * np.log10(raw / second)
             if np.any(np.abs(single) > OFF):

@@ -54,7 +54,7 @@ Jordan Basin in the Gulf of Maine is 224 m deep, and large males hunt there. We 
 
 - **Compare only what is equally loud.** Two months, two places or the time before and after a building site differ in noise. If one of them is 3 dB louder, a third to a half of the hunts can be missing there for no other reason. At Blake Escarpment the nights are 2 to 4 dB louder than the days
 - **Do not take our numbers as a factor for yours.** What is lost hangs on how strong the buzzes arrive. At 9 dB less we count 19% in recordings whose loudest whale stood 30 dB or more over the noise, and 5% in the others. One hydrophone alone probably loses more than four
-- **Make your own curve.** [fade.py](fade.py) needs nothing of ours. Give it a folder with recordings, a folder with quiet ones of the same recorder, and the band of your sounds. It writes copies in which the animals are fainter and the background is as loud as before. Then run your own program over them as if they were new, and see how many of your finds come again. It works for any animal, any number of channels, WAV or FLAC
+- **Make your own curve.** [fade.py](fade.py) needs nothing of ours. Give it a folder with recordings, a folder with quiet ones of the same recorder, and the band of your sounds. It writes copies in which the animals are fainter and the background is as loud as before. Then run your own program over them as if they were new, and see how many of your finds come again. It works for any animal and for whole recordings as WAV or FLAC, not for lists of clicks as an F-POD writes them
 
 ```sh
 pip install numpy soundfile

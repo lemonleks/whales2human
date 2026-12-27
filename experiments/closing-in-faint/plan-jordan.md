@@ -38,6 +38,6 @@ Found again means as before: a row that both readers call a buzz, begins within 
 
 **The readers meet all conditions** ([output](jordan/look-rest-said.txt)): of 30 buzzes read before 30 are one again, of 30 that were none for both 2 are one now, of the 80 empty moments none. 50 of the 143 rows are a buzz for both ([table](jordan/buzzes.csv)). The question is asked after this commit.
 
-**Outcome, 16:44 UTC** ([output](jordan/count.txt)). Both readers find 33 of the 97 again. **By rule 1 the forecast failed:** it is less than 38. Rule 2 stays open (-0.02 bits a buzz, -0.33 to +0.16). By rule 3 the level counts more than the clicks (+0.27, +0.09 to +0.51), and the forecast by the level alone, 35, is the nearest. Of all buzzes for both readers 47% are left, at Blake 55%.
+**Outcome, 16:44 UTC** ([output](jordan/count.txt)). Both readers find 33 of the 97 again, 34%, and without any one of the three dates with most 31 to 35%. **By rule 1 the forecast failed:** it is less than 38. Rule 2 stays open (-0.02 bits a buzz, -0.33 to +0.16). By rule 3 the level counts more than the clicks (+0.27, +0.09 to +0.51), and the forecast by the level alone, 35, is the nearest. Of all buzzes for both readers 47% are left, at Blake 55%.
 
 *The place, the 3 dB alone and the two forecasts against each other are ideas of our adviser (GPT-6.3 Astra).*
