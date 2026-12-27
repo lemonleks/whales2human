@@ -31,37 +31,40 @@ def read(path):
     return dict(set=int(n), when=when, who={code} | ({name.strip().lower()} - {"none given"}), name=name, knows=knows, ear={int(r[0]): r[1] for r in rows}, picture={int(r[0]): r[2] for r in rows if r[2]})
 
 
-def said(x, kind, word="buzz", how="ear", paired=False):
-    """In how many sounds of this kind the answer was this word, and how many were judged"""
-    k = [w for n, w in x[how].items() if SOUNDS[x["set"], n]["kind"] == kind and (SOUNDS[x["set"], n]["pair"] or not paired)]
-    return k.count(word), len(k)
+def said(x, kind, how="ear"):
+    """How many sounds of this kind were called a buzz, and how many were judged"""
+    k = [w for n, w in x[how].items() if SOUNDS[x["set"], n]["kind"] == kind]
+    return k.count("buzz"), len(k)
 
 
-def spread(groups):
-    """Variance of the mean over groups of answers, each group one person or one sound"""
-    means = [np.mean(g) for g in groups]
-    return np.var(means, ddof=1) / len(means), len(means)
-
-
-def share(people, word):
-    """The share of the sounds that both models call a buzz in which people say this word, and between which numbers it lies with 95%. People differ and sounds differ, both count: rather too wide than too narrow"""
-    by_person, by_sound = [], collections.defaultdict(list)
+def ranged(people, values):
+    """The mean over people of what `values` says of each of their sounds or pairs, between which numbers it lies with 95%, and how many sounds or pairs these are.
+    People differ and sounds differ, both count: rather too wide than too narrow"""
+    persons, things = [], collections.defaultdict(list)
     for x in people:
-        mine = {n: w == word for n, w in x["ear"].items() if SOUNDS[x["set"], n]["kind"] == "both"}
-        by_person.append(list(mine.values()))
-        for n, yes in mine.items():
-            by_sound[x["set"], n].append(yes)
-    (a, many), (b, sounds) = spread(by_person), spread(by_sound.values())
-    m, half = np.mean([np.mean(g) for g in by_person]), stats.t.ppf(.975, many - 1) * (a + b) ** .5
-    return m, max(m - half, 0), min(m + half, 1), sounds
+        mine = values(x)
+        persons.append(np.mean(list(mine.values())))
+        for n, v in mine.items():
+            things[x["set"], n].append(v)
+    things = [np.mean(v) for v in things.values()]
+    half = stats.t.ppf(.975, len(persons) - 1) * (np.var(persons, ddof=1) / len(persons) + np.var(things, ddof=1) / len(things)) ** .5
+    return np.mean(persons), np.mean(persons) - half, np.mean(persons) + half, len(things)
 
 
 def score(people):
     """One set of each person"""
-    buzz, none = share(people, "buzz"), share(people, "no buzz")
-    more = [np.divide(*said(x, "both", paired=True)) - np.divide(*said(x, "none")) for x in people]
-    half = stats.t.ppf(.975, len(more) - 1) * np.std(more, ddof=1) / len(more) ** .5
-    more = np.mean(more), np.mean(more) - half, np.mean(more) + half
+    def word(w):
+        return ranged(people, lambda x: {n: a == w for n, a in x["ear"].items() if SOUNDS[x["set"], n]["kind"] == "both"})
+
+    def lift(x):
+        """For each pair: 1 if only the one that both models call a buzz is a buzz to this person, -1 if only the other one"""
+        out = collections.Counter()
+        for n, a in x["ear"].items():
+            r = SOUNDS[x["set"], n]
+            if r["pair"]:
+                out[r["pair"]] += (a == "buzz") * (1 if r["kind"] == "both" else -1)
+        return out
+    buzz, none, more = word("buzz"), word("no buzz"), ranged(people, lift)
     return "STANDS" if buzz[1] > .5 and more[1] > 0 else "GOES" if none[1] > .5 else "OPEN", buzz, none, more
 
 
@@ -111,7 +114,8 @@ def main(args):
             print(f"{name}: {len(k)}, too few")
             continue
         word, buzz, none, more = score(k)
-        print(f"{name}, {len(k)} people on {buzz[3]} sounds that both models call a buzz: a buzz in {buzz[0]:.0%} ({buzz[1]:.0%} to {buzz[2]:.0%}), no buzz in {none[0]:.0%} ({none[1]:.0%} to {none[2]:.0%}). "
+        show = lambda v: f"{v[0]:.0%} ({max(v[1], 0):.0%} to {min(v[2], 1):.0%})"
+        print(f"{name}, {len(k)} people on {buzz[3]} sounds that both models call a buzz: a buzz in {show(buzz)}, no buzz in {show(none)}. "
               f"Against the pairs {100 * more[0]:+.0f} points ({100 * more[1]:+.0f} to {100 * more[2]:+.0f})" + (f'. The word "likely": {word}' if name != "Everybody" else ""))
     heard = collections.defaultdict(list)
     for x in people:

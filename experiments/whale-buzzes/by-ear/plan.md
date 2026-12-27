@@ -9,15 +9,15 @@ Written on 27 December 2026 by @lemonleks with Claude Code (Claude Opus 5.6), be
 | In each set | |
 | --- | --- |
 | 12 that both models call a buzz for certain | by lot from 770 such sounds |
-| 8 that both call none | each is the pair of one of these 12, from the same recorder and nearly as loud in the 3 s before the question begins |
+| 8 that both call none | each is the pair of one of these 12, nearly as loud in the 3 s before the question begins, and in 78 of the 80 pairs from the same recorder |
 | 6 between | the models are not both certain, and do not both say none |
 | 4 empty moments | a whale is followed, and no beam has a row of quick clicks |
 
-**Inside the 80 pairs,** in the 3 s before the question begins, the buzz is the louder one in 40 and the fainter one in 40. The difference is 0.3 dB in the middle and under 1.6 dB in nine of ten. It has more clicks cut off in 45 and fewer in 31. In all candidates a sound that both call a buzz is the louder one in 62% of cases, so without pairs what comes before would help to guess.
+**Inside the 80 pairs,** in the 3 s before the question begins, the buzz is the louder one in 40 and the fainter one in 40. The difference is 0.3 dB in the middle and under 1.6 dB in nine of ten. More of its samples are cut off in 45 and fewer in 31. In all candidates a sound that both call a buzz is the louder one in 62% of cases, so without pairs what comes before would help to guess.
 
-**The question** is that of the models: does a buzz begin, or go on, from 2 s before the mark to 3 s after it? [The page](by-ear.html) calls this "between seconds 3 and 8" and shows it in amber. It plays three examples first. Everybody gets a set by lot, in an order of their own. They hear each sound as often as they like, cannot answer before second 8, and are not told how many buzzes there are. Who wants sees the pictures after all 30 are judged by ear, and answers again. What was said by ear stays as it is.
+**The question** is that of the models: does a buzz begin, or go on, from 2 s before the mark to 3 s after it? [The page](by-ear.html) calls this "between seconds 3 and 8" and shows it in amber. It offers three examples first, and says that a buzz is a row of clicks so quick that they rattle, for about a second or longer, and that a gap or a fade alone is none. Everybody gets a set by lot, in an order of their own. They hear each sound as often as they like, cannot answer before second 8, and are not told how many buzzes there are. Who wants sees the pictures after all 30 are judged by ear, and answers again. What was said by ear stays as it is.
 
-**What is counted** ([count.py](count.py)): in how many of the 12 sounds that both models call a buzz a person says buzz, in how many no buzz, and how much more often buzz than in the pairs. Each person counts once, with their first set. Who calls more than one of its four empty moments a buzz does not count, and we say how many these are. The 95% ranges allow for both, that people differ and that sounds differ, and are rather too wide than too narrow.
+**What is counted** ([count.py](count.py)): in how many of the 12 sounds that both models call a buzz a person says buzz, in how many no buzz, and how much more often buzz than in the pairs. Each person counts once, with their first set. Who calls more than one of its four empty moments a buzz does not count, and we say how many these are. All 95% ranges allow for both, that people differ and that sounds or pairs differ, and are rather too wide than too narrow.
 
 **Everybody:** the numbers with their ranges, no verdict. A buzz that is too faint for untrained ears can be one all the same.
 
