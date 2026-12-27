@@ -1,0 +1,16 @@
+
+0% of the clicks taken away by chance
+17 grown males: 17 of 17 whales, 137 hours. The rule says male in 91% (82% to 97%). By the most common window: adult male 20%, social group 34%
+38 females: 38 of 38 whales, 241 hours. The rule says male in 5% (1% to 12%). By the most common window: adult male 0%, social group 97%
+
+10% of the clicks taken away by chance
+17 grown males: 17 of 17 whales, 137 hours. The rule says male in 88% (76% to 96%). By the most common window: adult male 20%, social group 34%
+38 females: 38 of 38 whales, 241 hours. The rule says male in 2% (0% to 5%). By the most common window: adult male 0%, social group 97%
+
+20% of the clicks taken away by chance
+17 grown males: 17 of 17 whales, 137 hours. The rule says male in 85% (73% to 95%). By the most common window: adult male 20%, social group 34%
+38 females: 38 of 38 whales, 241 hours. The rule says male in 4% (0% to 10%). By the most common window: adult male 0%, social group 97%
+
+30% of the clicks taken away by chance
+17 grown males: 17 of 17 whales, 137 hours. The rule says male in 82% (70% to 93%). By the most common window: adult male 20%, social group 34%
+38 females: 38 of 38 whales, 241 hours. The rule says male in 2% (0% to 5%). By the most common window: adult male 0%, social group 97%

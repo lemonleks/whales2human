@@ -17,7 +17,7 @@
 
 ## If you use the method
 
-- **From 0.8 s on you hear a male.** One warning: in the Mediterranean eight tagged whales of unknown sex, six of them 10.1 to 10.9 m by their pulses, are at 0.8 s or more in 30% of their windows. If they are females, this does not hold there
+- **From 0.8 s on you hear a male.** One warning: in the Mediterranean eight tagged whales of unknown sex, six of them 10.1 to 10.9 m by their pulses, are at 0.8 s or more in 30% of their windows. Those who tagged in the Ligurian Sea in these months met “dispersed single animals (some known to be males)” there ([Watwood and others 2006](https://doi.org/10.1111/j.1365-2656.2006.01101.x)). If the eight are females, this does not hold there
 - **At 0.6 s or less it can be either.** If males and females click for as long, every fourth such window is a male's, and every sixth stretch of 25 minutes. Where many males are, more
 - **Males are fast when they hunt deep.** In windows in which they went below 600 m 51% are at 0.6 s or less, at 250 to 600 m 16%, up to 250 m 4%. And they are fast around their catches: without windows in which more than a tenth of all gaps is shorter than 0.3 s it is 13% instead of 29
 - **It depends on the place.** In the Northeast Channel, in 244 m of water, large males click every 0.55 s, in Jordan Basin, 216 km away and about as deep, every 1.2 s: **[eleven stations](stations.md)**. Off Alaska only 3% of 2,387 whales at 0.6 s or less were longer than 12 m by their pulses ([Posdaljian and others 2024](https://doi.org/10.1371/journal.pone.0285068))
