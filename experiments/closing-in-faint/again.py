@@ -40,6 +40,19 @@ def only(d, k):
     return {name: v[k] for name, v in d.items()}
 
 
+def unread():
+    """The new minutes, without the recordings made while the other recorder, 89 m away, made one that had been read: the same whales may be in both. A minute to spare, the clocks differ by 51 s"""
+    d = load(HERE)
+    lasts = {(rec, r["recording"]): float(r["seconds"]) for rec in set(d["recorder"]) for r in night.table(night.TABLES / "recordings" / f"{rec}.csv.gz")}
+
+    def spans(folder):
+        return {(k, night.start(k[1]), lasts[k]) for k in {(r["recorder"], r["recording"]) for r in night.table(folder / "tracks.csv")} if k in lasts}
+    old = spans(FIRST)
+    twice = {k for k, a, n in spans(HERE) if any(q[0] != k[0] and (b - a).total_seconds() < n + 60 and (a - b).total_seconds() < m + 60 for q, b, m in old)}
+    print(f"{len(twice)} recordings left out, made while the other recorder made one that had been read")
+    return only(d, np.array([(r, s) not in twice for r, s in zip(d["recorder"], d["recording"])]))
+
+
 def join(a, b):
     return {k: np.concatenate([a[k], b[k]]) for k in a}
 
@@ -64,7 +77,7 @@ def dark(d, group="loud", of="n"):
 
 
 def hours():
-    d = load(HERE)
+    d = unread()
     print(f"{d['h'].sum():.0f} hours of {len(set(d['whale']))} whales in {len(set(d['recording']))} recordings on {len(set(d['date']))} dates, {d['h'][d['night']].sum():.0f} by night")
     for low, high in ((600, 9e9), (400, 600), (0, 400)):
         k = (d["depth"] >= low) & (d["depth"] < high)
@@ -74,7 +87,7 @@ def hours():
 
 
 def try_():
-    d = load(HERE)
+    d = unread()
     rng = np.random.default_rng(1)
     _, at = np.unique(d["date"], return_inverse=True)
     animals, who = np.unique(d["whale"], return_inverse=True)
@@ -91,7 +104,7 @@ def try_():
 
 
 def count():
-    old, new = load(FIRST), load(HERE)
+    old, new = load(FIRST), unread()
     both, fresh = join(old, new), only(new, ~np.isin(new["date"], old["date"]))
     print("1. DEPTH. Whales 600 m deep or deeper for one less than 400 m deep, same recorder and like distance")
     for text, d in (("first recordings", old), ("NEW", new), ("both", both)):
