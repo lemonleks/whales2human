@@ -22,19 +22,32 @@ DEEP, HIGH, KM = 600, 400, (0, 1.5, 2.5)
 
 
 def load(folder):
-    """The minutes of Blake Escarpment, as night.py has them, from the tables of a folder"""
+    """The minutes of Blake Escarpment, as night.py has them, from the tables of a folder. all: rows of the rule with a known whale, whatever the readers say. alone: no other whale within 8 degrees"""
     far_depth.HERE = night.HERE = folder
-    return night.load()
+    d = night.load()
+    at = {(w, int((t - night.start(s)).total_seconds() // 60)): i for i, (w, t, s) in enumerate(zip(d["whale"], d["when"], d["recording"]))}
+    d["all"], seen = np.zeros(len(d["h"])), set()
+    for r in night.table(folder / "buzzes.csv"):
+        i = at.get((f"{r['recorder']}_{r['buzz'].split('_')[1]}_{r['same_whale_as'] or r['whale']}", int(float(r["second_in_recording"]) // 60)))
+        if i is not None and not set(r["same_sound"].split()) & seen:
+            seen.add(r["buzz"])
+            d["all"][i] += 1
+    d["alone"] = np.array([x.split()[3] == "True" for x in d["place"]])
+    return d
+
+
+def only(d, k):
+    return {name: v[k] for name, v in d.items()}
 
 
 def join(a, b):
     return {k: np.concatenate([a[k], b[k]]) for k in a}
 
 
-def depth(d, of="n", like=None):
+def depth(d, of="n", like=None, km=KM):
     """How often whales 600 m deep or deeper are heard to buzz for each time that whales less than 400 m deep are, at the same recorder and a like distance"""
     k = np.isfinite(d["depth"]) & ((d["depth"] >= DEEP) | (d["depth"] < HIGH))
-    group = np.char.add(np.char.add(d["recorder"], " "), np.searchsorted(KM, d["km"], side="right").astype(str))
+    group = np.char.add(np.char.add(d["recorder"], " "), np.searchsorted(km, d["km"], side="right").astype(str))
     if like is not None:
         group = np.char.add(np.char.add(group, " "), d[like])
     deep = d["depth"] >= DEEP
@@ -79,18 +92,16 @@ def try_():
 
 def count():
     old, new = load(FIRST), load(HERE)
-    both, fresh = join(old, new), ~np.isin(new["date"], old["date"])
-    fresh = {k: v[fresh] for k, v in new.items()}
+    both, fresh = join(old, new), only(new, ~np.isin(new["date"], old["date"]))
     print("1. DEPTH. Whales 600 m deep or deeper for one less than 400 m deep, same recorder and like distance")
     for text, d in (("first recordings", old), ("NEW", new), ("both", both)):
         q = depth(d)
         print(f"   {text}: {q[0]:.1f} times ({q[1]:.1f} to {q[2]:.1f}), {q[3]:.0f} buzzes in {q[4]:.1f} h deep, {q[5]:.0f} in {q[6]:.1f} h high" + (f". VERDICT: {holds(q[1])}" if d is new else ""))
     q = depth(fresh)
     print(f"   new, only dates from which nothing had been read: {q[0]:.1f} times ({q[1]:.1f} to {q[2]:.1f}), {q[3]:.0f} and {q[5]:.0f}")
-    q = depth(new, "firm")
-    print(f"   new, only buzzes in which the whale's usual clicks stop: {q[0]:.1f} times ({q[1]:.1f} to {q[2]:.1f}), {q[3]:.0f} and {q[5]:.0f}")
-    q = depth(new, like="loud")
-    print(f"   new, like month and loudness as well: {q[0]:.1f} times ({q[1]:.1f} to {q[2]:.1f})")
+    for text, q in (("distance alike to 250 m", depth(new, km=np.arange(0, 9, .25))), ("whales alone on their side", depth(only(new, new["alone"]))), ("all rows of the rule, whatever the readers say", depth(new, "all")),
+                    ("only buzzes in which the whale's usual clicks stop", depth(new, "firm")), ("like month and loudness as well", depth(new, like="loud"))):
+        print(f"   new, {text}: {q[0]:.1f} times ({q[1]:.1f} to {q[2]:.1f}), {q[3]:.0f} and {q[5]:.0f}")
     print("2. NIGHT. Buzzes in an hour by night for each one by day, like recorder, month and loudness")
     for text, d in (("first recordings", old), ("NEW", new), ("both", both)):
         q = dark(d)
