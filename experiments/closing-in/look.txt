@@ -1,0 +1,14 @@
+You read 453 small pictures on 38 sheets (sheet-01.png to sheet-38.png in this folder, numbers 1 to 453, twelve on a sheet, the last sheet has nine). Each shows the clicks that a recorder on the sea floor hears from one direction. Upper part: loudness of each click in dB against time in seconds. Lower part: the time since the click before, in seconds, on a logarithmic scale. A short red mark at the bottom stands at time 0.
+
+Usual clicks of a sperm whale come every 0.4 to 1.5 s and are often loud (25 to 55 dB). Their echoes stand below them in columns, several points at the same time: in the lower part they make columns of points between 0.01 and 0.05 s below each other, again and again at the pace of the usual clicks. That is no buzz.
+
+A BUZZ is a dense row of quiet clicks (mostly 7 to 30 dB) that follow each other every 0.02 to 0.15 s. In the lower part it draws a smooth curve or band between 0.015 and 0.15 s that lasts one second or longer, mostly falling (the clicks come faster and faster), sometimes rising again at the end. In the upper part the loudness of this row changes smoothly. Some points can be missing or doubled. Other whales can go on clicking at the same time.
+
+For each number say one of three things about a buzz that begins, or is going on, between 2 s before and 3 s after time 0:
+  B  a buzz, you are sure
+  P  perhaps: a row is there, but short, with holes, or without a smooth curve in the lower part, or its pace does not change at all for the whole time
+  N  no buzz there
+
+Some pictures were taken where there should be none. Nobody tells you how many. Judge each picture alone, by what it shows. Do not look for other files, programs or tables, and do not ask anybody.
+
+Write your answers to the file that your task names, as CSV with the header number,label and one line for each number from 1 to 453. Look at every sheet yourself with the read tool, no program may decide. When you are done, answer with the counts of B, P and N, and the numbers of your ten clearest buzzes.
