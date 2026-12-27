@@ -112,11 +112,11 @@ def middle(blocks):
 def whale(blocks):
     """Spacing, and the pace of just those blocks: three or more, and more than a third of all, must give one spacing"""
     if len(blocks) >= LEAST:
-        s = np.array([float(b["spacing"]) for b in blocks])
-        k = abs(s[:, None] - s) <= NEAR
+        s = np.array([round(1e3 * float(b["spacing"])) for b in blocks])  # whole microseconds: 5.700 - 5.640 is more than 0.06 for a computer
+        k = abs(s[:, None] - s) <= 1e3 * NEAR
         k = k[k.sum(1).argmax()]
         if k.sum() >= LEAST and k.sum() > len(s) / 3:
-            return float(np.median(s[k])), middle([b for b, own in zip(blocks, k) if own])
+            return float(np.median(s[k])) / 1e3, middle([b for b, own in zip(blocks, k) if own])
     return np.nan, np.nan
 
 

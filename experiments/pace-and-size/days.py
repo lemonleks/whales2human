@@ -70,7 +70,7 @@ for out in sys.argv[3:]:
             row[1].yaxis.set_label_position("right")
             row[1].yaxis.tick_right()
     axes[1][0].set_ylabel("time from click to click, s")
-    axes[2][0].set_xlabel("hour of the day, UTC. Grey: nothing listened to")
+    axes[2][0].set_xlabel("hour of the day, UTC. Grey: no recording, or few clicks")
     if not blind:
         axes[1][1].set_ylabel("length of the whale, m")
         axes[2][1].set_xlabel("hour of the day, UTC")
