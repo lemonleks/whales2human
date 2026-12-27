@@ -63,7 +63,7 @@ def load():
             month = f"{rec} {stamp[:6]}"
             when = start(stamp) + dt.timedelta(minutes=minute + .5)
             for name, value in dict(
-                    recorder=rec, recording=stamp, when=when, date=f"{when:%Y%m%d}", whale=f"{rec}_{stamp}_{side}", height=sun(when, *site[rec]), hour=(when.hour + when.minute / 60 + site[rec][1] / 15) % 24, km=km, depth=depth, noise=noise[q],
+                    recorder=rec, recording=stamp, when=when, date=f"{when:%Y%m%d}", whale=f"{rec}_{stamp}_{side}", height=sun(when, *site[rec]), hour=(when.hour + when.minute / 60 + site[rec][1] / 15) % 24, km=km, depth=depth, noise=noise[q], db=loud[q],
                     month=month, loud=f"{month} {thirds[0][q]}", quiet=f"{month} {thirds[1][q]}", nights=f"{rec} {stamp[:8]}",
                     place=f"{month} {thirds[0][q]} {alone} " + ("none" if np.isnan(km) else f"{np.searchsorted(KM, km, side='right')} {np.searchsorted(DEPTHS, depth, side='right')}")).items():
                 out[name].append(value)

@@ -1,0 +1,35 @@
+# Second step · The same whales, made fainter
+
+Written on 27 December 2026 by @lemonleks with Claude Code (Claude Opus 5.6), while the copies were being made and before anybody had seen a row of them.
+
+**Why.** After [the count](plan.md) we looked at how loud the whales are. In an hour of following 0.2 buzzes are heard from whales whose usual clicks stand less than 15 dB over the noise, and 13 from 35 dB on ([table](loud.csv)). Two things can make that. We may hear few buzzes of faint whales, because a buzz is many weak clicks. Or whales that are faint for us may do something else: 52% of the minutes of whales over 30 dB are 600 m deep or deeper, and 6% of those under 21. If it is the first, every count of buzzes at a recorder has to be put right for the loudness, and it can be.
+
+**What is done.** All 263 recordings of Blake Escarpment in the first set, those with a loud whale. Each is turned down by 6 dB and by 12 dB. To each copy the sound of the bare sea is added, from a recording of the same recorder in which nobody was followed, all four hydrophones at once, until the background is as loud as it was. So the whale is fainter and the sea is as it was. Then everything runs as on a new recording: the programs find the whales anew, aim at them, look for buzzes and for their side ([program](fainter.py)). Nothing is told to them. With 0 dB taken, six recordings gave the old tables again, minute by minute and row by row.
+
+**Who judges.** Every row that the rule finds in the copies, at both levels, is read blind by GPT-6.3 Astra and Claude Fable 5.2, with the same words, the same four kinds of controls and the same conditions as [before](plan.md). If they miss one condition, nothing is counted.
+
+## The question
+
+**Of whales that are equally loud for us, how many buzzes are heard in an hour from the real ones for each one from the copies?** Both sets of real recordings, all minutes in which a whale clicks, against all minutes of the copies, among like recorders and like loudness: less than 15 dB, to 18, to 21, to 24, to 27. The loudness of a copy is measured anew, not calculated. A buzz counts if both readers see it, once, in the minute and for the whale from whose side it comes, as in the first count.
+
+- **Hearing is enough:** the whole 95% range lies between 0.5 and 2. Then faint whales are heard to buzz seldom because they are faint
+- **Faint whales buzz less than loud ones made as faint,** if the whole range is under 1
+- **More,** if it is over 1
+- Else it stays open. The first can come together with the second or third
+
+The range comes from 2,000 draws of whole dates, for the real recordings and the copies at the same time. With fewer than 20 buzzes on one side nothing is said.
+
+**Also given, without a verdict:**
+
+1. Of the 316 buzzes of the first count, how many are found again at 6 and at 12 dB less: by the rule, and by both readers. By the loudness that the whale then has. Found again: a row that begins within 3 s of it, from a side within 6 degrees of it
+2. How many hours of following are lost
+3. How many rows of the copies are a buzz for both readers where nothing was found in the original
+4. The question once more among whales at a like depth, for each level alone, and with all rows of the rule whatever the readers say
+
+## What it will not say
+
+- **How many buzzes there are.** It tells how many of those that we hear from a loud whale are still heard if it is fainter
+- **Anything about whales that point away.** A copy is fainter in all it does. A whale that turns away may lose more of its buzz than of its usual clicks
+- **Other places and other programs.** The numbers are for four hydrophones and this rule. The way to get them can be used anywhere
+
+*The idea to run the whole chain on real loud recordings made fainter, with the readers at the end, is also that of our adviser (GPT-6.3 Astra).*

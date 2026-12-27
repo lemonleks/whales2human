@@ -1,0 +1,59 @@
+16 recordings left out, made while the other recorder made one that had been read
+first: buzzes in an hour by night for each one by day
+   as planned: 0.88 (0.52 to 1.41), 150 in 48 h by night, 141 in 40 h by day
+   like recorder and month only: 0.76 (0.41 to 1.31), 153 in 53 h by night, 142 in 40 h by day
+   like loudness, distance and depth, alone or not: 0.89 (0.59 to 1.30), 94 in 32 h by night, 119 in 34 h by day
+   like noise: 0.80 (0.42 to 1.88), 121 in 45 h by night, 117 in 33 h by day
+   only nights and days of the same date: 1.34 (0.61 to 2.70), 90 in 28 h by night, 71 in 24 h by day
+   without twilight: 0.86 (0.49 to 1.41), 128 in 41 h by night, 129 in 36 h by day
+   only buzzes in which the usual clicks stop: 0.75 (0.37 to 1.38), 89 in 48 h by night, 86 in 40 h by day
+   all rows of the rule, whatever the readers say: 0.78 (0.56 to 1.06), 236 in 48 h by night, 248 in 40 h by day
+   without the 1 date with the most buzzes (20200626 29): 0.79 (0.48 to 1.37), 139 in 47 h by night, 123 in 36 h by day
+   without the 3 dates with the most buzzes (20200626 29, 20191102 25, 20191003 21): 0.67 (0.38 to 1.27), 114 in 41 h by night, 102 in 29 h by day
+   10 classes of loudness: 0.89 (0.54 to 1.44), 140 in 46 h by night, 141 in 40 h by day
+   20 classes of loudness: 0.90 (0.53 to 1.42), 132 in 44 h by night, 135 in 40 h by day
+   of the rows of the rule both readers call a buzz: by night 63% of 251, by day 59% of 270
+   middle by night and by day: clicks over the noise, dB 22.2 and 22.4, noise, dB -74.2 and -77.7, depth, m 442.0 and 486.0, distance, km 2.3 and 2.8
+   by the hour of the sun: 00 to 03 3.6, 03 to 06 2.9, 06 to 09 2.4, 09 to 12 4.6, 12 to 15 3.4, 15 to 18 3.6, 18 to 21 2.6, 21 to 24 2.4
+   by month, buzzes and hours, night | day: 201811 24 in 7 | 5 in 0, 201812 0 in 2 | 14 in 3, 201902 7 in 2 | 0 in 0, 201903 0 in 0 | 0 in 0, 201904 0 in 0 | 15 in 3, 201906 1 in 1 | 2 in 1, 201908 13 in 3 | 0 in 0, 201910 42 in 18 | 25 in 12, 201911 17 in 7 | 27 in 13, 202001 0 in 0 | 1 in 0, 202003 0 in 0 | 0 in 0, 202004 5 in 1 | 0 in 0, 202006 23 in 7 | 64 in 9, 202007 26 in 6 | 4 in 2, 202010 0 in 0 | 1 in 0
+NEW: buzzes in an hour by night for each one by day
+   as planned: 0.49 (0.33 to 0.87), 60 in 152 h by night, 113 in 115 h by day
+   like recorder and month only: 0.44 (0.31 to 0.77), 60 in 152 h by night, 113 in 115 h by day
+   like loudness, distance and depth, alone or not: 0.54 (0.33 to 1.06), 45 in 134 h by night, 97 in 109 h by day
+   like noise: 0.50 (0.34 to 0.96), 55 in 144 h by night, 104 in 113 h by day
+   only nights and days of the same date: 0.72 (0.45 to 1.28), 37 in 95 h by night, 87 in 96 h by day
+   without twilight: 0.47 (0.28 to 0.89), 53 in 138 h by night, 95 in 104 h by day
+   only buzzes in which the usual clicks stop: 0.37 (0.14 to 0.83), 15 in 152 h by night, 35 in 115 h by day
+   all rows of the rule, whatever the readers say: 0.77 (0.58 to 1.23), 231 in 152 h by night, 247 in 115 h by day
+   without the 1 date with the most buzzes (20200626 18): 0.50 (0.32 to 0.91), 56 in 148 h by night, 99 in 110 h by day
+   without the 3 dates with the most buzzes (20200626 18, 20191102 14, 20190717 12): 0.51 (0.31 to 1.05), 52 in 137 h by night, 77 in 92 h by day
+   10 classes of loudness: 0.49 (0.32 to 0.88), 55 in 147 h by night, 109 in 114 h by day
+   20 classes of loudness: 0.52 (0.34 to 0.95), 54 in 144 h by night, 104 in 113 h by day
+   of the rows of the rule both readers call a buzz: by night 26% of 235, by day 45% of 251
+   middle by night and by day: clicks over the noise, dB 16.9 and 17.2, noise, dB -77.5 and -79.4, depth, m 226.0 and 300.0, distance, km 3.3 and 3.3
+   by the hour of the sun: 00 to 03 0.2, 03 to 06 0.6, 06 to 09 1.0, 09 to 12 0.8, 12 to 15 1.1, 15 to 18 0.7, 18 to 21 0.4, 21 to 24 0.5
+   by month, buzzes and hours, night | day: 201811 9 in 15 | 1 in 1, 201812 3 in 10 | 2 in 4, 201901 2 in 2 | 0 in 0, 201902 4 in 4 | 0 in 1, 201903 0 in 1 | 0 in 1, 201904 5 in 7 | 9 in 6, 201905 1 in 5 | 1 in 3, 201906 0 in 5 | 2 in 1, 201907 0 in 1 | 12 in 2, 201908 1 in 5 | 0 in 0, 201909 0 in 0 | 0 in 1, 201910 8 in 26 | 16 in 28, 201911 5 in 37 | 16 in 33, 201912 0 in 0 | 0 in 0, 202001 0 in 1 | 6 in 3, 202002 1 in 1 | 0 in 0, 202003 0 in 1 | 0 in 0, 202004 2 in 5 | 0 in 0, 202005 2 in 2 | 1 in 1, 202006 14 in 19 | 25 in 21, 202007 4 in 6 | 12 in 6, 202008 0 in 0 | 0 in 0, 202009 0 in 0 | 0 in 0, 202010 0 in 1 | 10 in 1, 202011 0 in 0 | 0 in 0
+both: buzzes in an hour by night for each one by day
+   as planned: 0.68 (0.47 to 1.06), 218 in 206 h by night, 271 in 159 h by day
+   like recorder and month only: 0.60 (0.41 to 1.01), 218 in 206 h by night, 271 in 159 h by day
+   like loudness, distance and depth, alone or not: 0.67 (0.49 to 0.97), 159 in 181 h by night, 241 in 150 h by day
+   like noise: 0.62 (0.44 to 1.09), 196 in 198 h by night, 271 in 157 h by day
+   only nights and days of the same date: 1.09 (0.67 to 1.75), 171 in 141 h by night, 209 in 135 h by day
+   without twilight: 0.66 (0.40 to 1.08), 192 in 186 h by night, 239 in 142 h by day
+   only buzzes in which the usual clicks stop: 0.62 (0.35 to 1.11), 108 in 206 h by night, 131 in 159 h by day
+   all rows of the rule, whatever the readers say: 0.77 (0.61 to 1.08), 482 in 206 h by night, 517 in 159 h by day
+   without the 1 date with the most buzzes (20200626 47): 0.65 (0.43 to 1.05), 203 in 201 h by night, 239 in 149 h by day
+   without the 3 dates with the most buzzes (20200626 47, 20191102 39, 20200706 26): 0.56 (0.35 to 1.00), 164 in 176 h by night, 213 in 124 h by day
+   10 classes of loudness: 0.71 (0.48 to 1.06), 212 in 202 h by night, 268 in 158 h by day
+   20 classes of loudness: 0.72 (0.50 to 1.08), 208 in 198 h by night, 251 in 155 h by day
+   of the rows of the rule both readers call a buzz: by night 45% of 486, by day 52% of 521
+   middle by night and by day: clicks over the noise, dB 17.7 and 18.2, noise, dB -76.4 and -78.5, depth, m 292.0 and 362.0, distance, km 3.0 and 3.2
+   by the hour of the sun: 00 to 03 1.0, 03 to 06 1.5, 06 to 09 1.2, 09 to 12 1.8, 12 to 15 2.1, 15 to 18 1.6, 18 to 21 0.8, 21 to 24 0.9
+   by month, buzzes and hours, night | day: 201811 33 in 22 | 6 in 2, 201812 3 in 12 | 16 in 8, 201901 2 in 2 | 0 in 0, 201902 11 in 6 | 0 in 1, 201903 0 in 1 | 0 in 1, 201904 5 in 7 | 24 in 8, 201905 1 in 5 | 1 in 3, 201906 1 in 6 | 4 in 2, 201907 0 in 1 | 12 in 2, 201908 14 in 9 | 0 in 1, 201909 0 in 0 | 0 in 1, 201910 50 in 44 | 41 in 40, 201911 22 in 44 | 43 in 46, 201912 0 in 0 | 0 in 0, 202001 0 in 1 | 7 in 4, 202002 1 in 1 | 0 in 0, 202003 0 in 1 | 0 in 0, 202004 7 in 6 | 0 in 0, 202005 2 in 2 | 1 in 1, 202006 37 in 26 | 89 in 30, 202007 30 in 12 | 16 in 8, 202008 0 in 0 | 0 in 0, 202009 0 in 0 | 0 in 0, 202010 0 in 1 | 11 in 2, 202011 0 in 0 | 0 in 0
+Both sets, by loudness of the usual clicks over the noise, dB: hours, buzzes in an hour by night and by day
+   0 to 12: night 0 h, 0, 0.00, day 0 h, 0, 0.00
+   12 to 15: night 36 h, 4, 0.11, day 27 h, 6, 0.23
+   15 to 18: night 73 h, 14, 0.19, day 50 h, 19, 0.38
+   18 to 21: night 46 h, 23, 0.50, day 36 h, 37, 1.04
+   21 to 25: night 32 h, 60, 1.86, day 27 h, 69, 2.53
+   25 to 99: night 21 h, 118, 5.69, day 20 h, 140, 7.12

@@ -1,0 +1,19 @@
+16 recordings left out, made while the other recorder made one that had been read
+1. DEPTH. Whales 600 m deep or deeper for one less than 400 m deep, same recorder and like distance
+   first recordings: 6.5 times (3.7 to 13.6), 162 buzzes in 19.0 h deep, 24 in 28.9 h high
+   NEW: 3.8 times (1.9 to 7.0), 20 buzzes in 7.9 h deep, 41 in 88.2 h high. VERDICT: holds, but less than twice may be
+   both: 6.3 times (4.2 to 9.1), 182 buzzes in 26.9 h deep, 65 in 117.1 h high
+   new, only dates from which nothing had been read: 5.8 times (0.0 to 403.4), 7 and 10
+   new, distance alike to 250 m: 3.6 times (1.5 to 8.6), 20 and 41
+   new, whales alone on their side: 4.0 times (1.7 to 8.3), 15 and 31
+   new, all rows of the rule, whatever the readers say: 1.7 times (0.9 to 2.9), 28 and 139
+   new, only buzzes in which the whale's usual clicks stop: 6.6 times (2.5 to 16.4), 8 and 12
+   new, like month and loudness as well: 3.6 times (1.4 to 11.0), 20 and 41
+2. NIGHT. Buzzes in an hour by night for each one by day, like recorder, month and loudness
+   first recordings: 0.88 (0.52 to 1.41), 158 in 54 h by night, 158 in 44 h by day
+   NEW: 0.49 (0.33 to 0.87), 61 in 153 h by night, 113 in 116 h by day. VERDICT: more by day
+   both: 0.66 (0.46 to 1.08), 219 in 207 h by night, 271 in 159 h by day
+   new, only dates from which nothing had been read: 0.71 (0.22 to 6.32)
+3. NEAR AND DEEP, no vote
+   first recordings: near and deep 101 in 7.2 h, 14.0, other minutes with a depth 181 in 63.7 h, 2.8, minutes without 34 in 27.1 h, 1.3
+   new: near and deep 7 in 0.8 h, 8.9, other minutes with a depth 103 in 117.9 h, 0.9, minutes without 64 in 149.9 h, 0.4
