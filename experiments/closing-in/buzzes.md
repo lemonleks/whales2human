@@ -69,7 +69,7 @@ One of the two read the last lot from the end. Neither changed on the way ([outp
 | `start_utc`, `second_in_recording`, `lasts_s`, `clicks` | when, for how long, how many clicks were heard |
 | `db_over_noise` | middle level of its clicks in the sum of the four hydrophones |
 | `side_deg`, `side_halves_deg` | from which side of the recorder it comes, and how far the two halves of its clicks disagree. Not degrees from north: for that see [T-3158](../../tools/whale-north.md) |
-| `whale` | the side of the whale it belongs to, if there is no doubt: 3 degrees or less away, every other one farther. The same number as `bearing` in [whales.csv](whales.csv) and in the [tables of whales](../../tools/whale-minutes.md) |
+| `whale` | the side of the whale it belongs to, the mean of the time for which it was followed. Only if there is no doubt: the buzz comes from within 3 degrees of where this whale clicks in the 40 s before and after, and the next whale is at least 3 degrees farther off and twice as far. The same number as `bearing` in [whales.csv](whales.csv). In the [tables of whales](../../tools/whale-minutes.md) it is that of `same_whale_as`, if this is filled. The recorders inside the Gulf of Maine are mostly not there |
 | `same_whale_as` | if that whale is only the echo of another off the surface, or a second track of it: the side of the one it belongs to. So it is with 43 of the 587. [tracks.csv](tracks.csv) says it for all 2,332 tracks, 330 of them are such |
 | `whale_distance_m`, `whale_depth_m` | of that whale, calculated from the echoes of its clicks, distance on the map |
 | `usual_clicks_stop` | whether its loud usual clicks come at a quarter of their pace or less in the buzz |
