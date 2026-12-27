@@ -41,6 +41,24 @@ with open("loud.csv", "w", newline="") as f:
     o.writerows(rows)
 for text, k in (("21 dB or more", d["db"] >= 21), ("less", d["db"] < 21)):
     print(f"{text}: {d['h'][k].sum() / d['h'].sum():.0%} of the hours, {d['n'][k].sum() / d['n'].sum():.0%} of the buzzes")
+
+print("Is it the whale or the moment? How often louder minutes hold a buzz for each time that fainter ones do")
+every = np.full(len(d["h"]), "all")
+for limit in (21, 30):
+    for text, group in (("all minutes together", every), ("only minutes of the same whale, in the same ten minutes", d["whale"])):
+        q = night.ratio(d["db"] >= limit, d["h"], d["n"], d["date"], group)
+        print(f"   {limit} dB or more against less, {text}: {q[0]:.1f} ({q[1]:.1f} to {q[2]:.1f})")
+print("The loudness of the minute before, which holds no row of the rule itself: buzzes in an hour")
+minute = np.array([int((t - night.start(s)).total_seconds() // 60) for t, s in zip(d["when"], d["recording"])])
+where = {(w, m): i for i, (w, m) in enumerate(zip(d["whale"], minute))}
+pairs = np.array([(where[w, m - 1], i) for (w, m), i in where.items() if (w, m - 1) in where and not d["all"][where[w, m - 1]]])
+for a, b in zip((0, 15, 18, 21, 24, 27, 30), (15, 18, 21, 24, 27, 30, 99)):
+    k = (d["db"][pairs[:, 0]] >= a) & (d["db"][pairs[:, 0]] < b)
+    i = np.zeros(len(d["h"]), bool)
+    i[pairs[k, 1]] = True
+    q = rate(i, d["n"])
+    print(f"   {a} to {b} dB: {d['n'][i].sum():.0f} in {d['h'][i].sum():.1f} h, {q[0]:.2f} ({q[1]:.2f} to {q[2]:.2f})")
+print("Share of the minutes with a depth in which the whale is 600 m deep or deeper: " + ", ".join(f"{t} {np.mean(d['depth'][k & np.isfinite(d['depth'])] >= 600):.0%}" for t, k in (("under 21 dB", d["db"] < 21), ("21 to 30", (d["db"] >= 21) & (d["db"] < 30)), ("30 or more", d["db"] >= 30))))
 fig, ax = plt.subplots(figsize=(8, 4.2))
 v = np.array([[float(r[x]) for x in ("per_hour", "low", "high")] for r in rows])
 ax.bar(range(len(rows)), v[:, 0], color="#2b7a9e", width=.75)

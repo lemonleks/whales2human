@@ -2,7 +2,7 @@
 
 27 December 2026, @lemonleks with Claude Code (Claude Opus 5.6). Exploratory. [Plan](plan-far.md) public before the count, the part on depth looked at afterwards.
 
-**A sperm whale that closes in on prey makes a buzz. At Blake Escarpment, off the south-eastern USA, whales deeper than 600 m and within 1.5 km of the recorder are heard to buzz 15 times an hour (11 to 18), all others that we follow 3.4 times (2.6 to 4.2).** So a count of buzzes at one recorder tells first where the whales were, and only then how much they hunt.
+**A sperm whale that closes in on prey makes a buzz. At Blake Escarpment, off the south-eastern USA, whales deeper than 600 m and within 1.5 km of the recorder are heard to buzz 15 times an hour (11 to 18), all others that we follow 3.4 times (2.6 to 4.2).** So a count of buzzes at one recorder tells first where the whales were, and only then how much they hunt. [On 269 hours of other sound](../closing-in-faint/README.md) from there, with fainter whales, the depth counts again: 600 m or deeper 3.8 times as often as less than 400 m (1.9 to 7.0).
 
 ![Bars for three distances and three depths. Up to 1.5 km: 14.4 buzzes heard in an hour of following from whales deeper than 600 m, 5.0 from 400 to 600 m, 2.1 from less than 400 m. From 1.5 to 2.5 km: 8.2, 4.2 and 0.7. From 2.5 km on: 4.1, 3.9 and 1.2.](far.png)
 

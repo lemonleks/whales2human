@@ -30,10 +30,12 @@ python3 hunt.py BLE2018-384_20190208T062618Z_227.34_-52.1
 
 It fetches the recording (this one 14 MB), adds up its four hydrophones as the sound of that whale reaches them, and writes a picture and a sound file from 20 s before the buzz to 15 s after it. In this recording two whales 1.6 km apart hunt in turn. The names of the other two buzzes begin with the same recording, at 87 and 140 s.
 
+**237 more** from 1,327 recordings of Blake Escarpment with fainter whales are in [a table of their own](../closing-in-faint/README.md).
+
 ## What it is good for
 
 - **To compare what another reader or program says of the same places.** The 750 other rows are no proven silence: in 121 of them both readers say no, in the rest one or both say perhaps. If you train or test a program, keep all rows of one sound (`same_sound`) and of one date together. 19 sounds have a row with a buzz for both and one without
-- **To know when to listen.** Day, hour and second are there, so depth of the sea, moon, currents or ships can be put beside them. A first use: [by night as by day](night.md)
+- **To know when to listen.** Day, hour and second are there, so depth of the sea, moon, currents or ships can be put beside them. A first use: [by night and by day](night.md)
 - **To hear how a buzz sounds at a recorder far from the whale.** Tags have it from the whale's own back
 
 ## What it is not good for
