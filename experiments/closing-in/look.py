@@ -2,6 +2,7 @@
 
 look.py draw FOLDER OUT KEY.csv        FOLDER holds the outputs of hear.py. Writes the sheets into OUT and the key beside them
 look.py draw FOLDER OUT KEY.csv towards-cases.csv        the same for the buzzes of plan-towards.md, at the recorders off the south-eastern USA
+look.py draw FOLDER OUT KEY.csv rest        the same for all rows of buzz-sides.csv that nobody has read yet, with 60 among them that were read before (plan-look-rest.md)
 look.py say KEY.csv ONE.csv TWO.csv OUT.csv    joins the answers, writes OUT.csv (look.csv, look-south.csv), prints the counts
 """
 import collections
@@ -19,8 +20,23 @@ GULF = ("AEON4-504", "AEON4JOB-929", "AEON2-507", "AEON2ECS-507", "AE22023-705",
 PER = 12
 
 
+def near(k, names):
+    """The same row in `names`: the files round the second differently"""
+    return next((q for d in (0, -.1, .1) if (q := (*k[:3], round(k[3] + d, 1))) in names), None)
+
+
 def rows_of(cases):
     """The rows to be judged: those of the Gulf, or the buzzes of A in the cases of plan-towards.md, in the beam in which way.py found them"""
+    if cases == "rest":
+        read = {(r["recorder"], r["recording"], r["bearing"], round(float(r["second"]), 1)): r["one"] + r["two"] for f in ("look.csv", "look-south.csv") for r in csv.DictReader(open(HERE / f)) if r["kind"] == "found"}
+        every = [(r["recorder"], r["recording"], r["bearing"], round(float(f"{float(r['second']):.5g}"), 1)) for r in csv.DictReader(open(HERE / "buzz-sides.csv"))]
+        known = {k: read[near(k, read)] for k in every if near(k, read)}
+        rng = np.random.default_rng(8)
+        again = {}
+        for word, ok in (("again, both said B", lambda x: x == "BB"), ("again, neither said B", lambda x: "B" not in x)):
+            these = sorted(k for k, x in known.items() if ok(x))
+            again |= {these[i]: word for i in rng.permutation(len(these))[:30]}
+        return {k: "" for k in every if k not in known} | again
     if not cases:
         return {(r["recorder"], r["recording"], r["bearing"], round(float(r["second"]), 1)): r["here"] for r in csv.DictReader(open(HERE / "ways.csv")) if r["recorder"] in GULF}
     want = {(r["recorder"], r["recording"], r["a"], r["second"]) for r in csv.DictReader(open(cases))}
@@ -56,10 +72,12 @@ def draw(folder, out, key, cases=""):
                         at, loud = way.loudness(z, k, usual, first, last)
                         for i, j in rows:
                             name = (rec, stamp, bearing, round(float(f"{t[i]:.5g}"), 1))
+                            if cases == "rest":
+                                name = near(name, found.keys() - used)
                             if name in found and name not in used:
                                 used.add(name)
                                 mine.append(t[i:j + 1])
-                                item("found", t[i], found[name])
+                                item("again" if found[name].startswith("again") else "found", t[i], found[name])
                         for a in at[loud >= 33]:  # moments of loud whales at which nothing is found
                             if rng.random() < .012 and not any(abs(a - t[i]) < 15 for i, _ in rows):
                                 item("none", a)
@@ -67,10 +85,10 @@ def draw(folder, out, key, cases=""):
                         for i, j in rows:  # rows beside the whale that are not the same sound
                             if not any(np.mean(np.abs(t[i:j + 1, None] - x[None]).min(1) < .002) > .3 for x in mine):
                                 item("aside", t[i])
-    kinds = {k: [i for i in items if i[0] == k] for k in ("found", "aside", "none")}
+    kinds = {k: [i for i in items if i[0] == k] for k in ("found", "again", "aside", "none")}
     rng.shuffle(kinds["aside"])
     rng.shuffle(kinds["none"])
-    some = kinds["found"] + kinds["aside"][:60] + kinds["none"][:40]
+    some = kinds["found"] + kinds["again"] + kinds["aside"][:60] + kinds["none"][:40]
     order = rng.permutation(len(some))
     with open(key, "w", newline="") as f:
         o = csv.writer(f)
@@ -99,12 +117,15 @@ def draw(folder, out, key, cases=""):
             b.grid(alpha=.3)
         plt.savefig(out / f"sheet-{s // PER + 1:02d}.png", dpi=55)
         plt.close(f)
-    print({k: len(x) for k, x in kinds.items()}, len(order), "pictures")
+    print({k: len(x) for k, x in kinds.items()}, len(order), "pictures,", len(found.keys() - used), "rows not drawn", *sorted(found.keys() - used)[:5])
 
 
 def say(key, one, two, target):
     rows = list(csv.DictReader(open(key)))
-    a, b = ({int(r["number"]): r["label"].strip() for r in csv.DictReader(open(x))} for x in (one, two))
+    a, b = ([(int(r["number"]), r["label"].strip()) for r in csv.DictReader(open(x))] for x in (one, two))
+    for x in (a, b):
+        assert sorted(n for n, _ in x) == list(range(1, len(rows) + 1)), "every picture once"
+    a, b = dict(a), dict(b)
     for r in rows:
         r["one"], r["two"] = a[int(r["number"])], b[int(r["number"])]
         assert {r["one"], r["two"]} <= set("BPN"), r
@@ -116,7 +137,18 @@ def say(key, one, two, target):
         k = [r for r in rows if r["kind"] == kind]
         n = collections.Counter(r["one"] + r["two"] for r in k)
         print(f"{len(k)} {name}: certain for both {n['BB']}, for one of them {sum(v for q, v in n.items() if q.count('B') == 1)}, no buzz for both {n['NN']}. First reader {sum(r['one'] == 'B' for r in k)}, second {sum(r['two'] == 'B' for r in k)}")
+    before = {w: [r["one"] + r["two"] == "BB" for r in rows if r["here"] == w] for w in ("again, both said B", "again, neither said B")}
+    if any(before.values()):
+        assert [sum(r["kind"] == k for r in rows) for k in ("again", "aside", "none")] == [60, 60, 40] and all(len(k) == 30 for k in before.values()), "a control is missing"
+        for a, b in ((1, 192), (193, 384), (385, 571), (572, 758)):  # does a reader change on the way? 1 to 384 and 385 to 758 had readers of their own, the second maker's began at the last sheet
+            k = [r for r in rows if r["kind"] == "found" and a <= int(r["number"]) <= b]
+            print(f"   pictures {a} to {b}: of {len(k)} new ones the first reader calls {sum(r['one'] == 'B' for r in k)} a buzz, the second {sum(r['two'] == 'B' for r in k)}, both {sum(r['one'] + r['two'] == 'BB' for r in k)}")
+    for w, k in before.items():
+        if k:
+            print(f"{len(k)} {w}: certain for both this time {sum(k)}")
     empty = [r["one"] + r["two"] == "BB" for r in rows if r["kind"] == "none"]
+    if all(before.values()) and (np.mean(before["again, both said B"]) < .8 or np.mean(before["again, neither said B"]) > .1):
+        return print("The readers do not repeat what was read before: their answers go into the table, none counts as a buzz for both")
     if np.mean(empty) > .05:
         return print("The readers cannot tell: no list")
     same = np.mean([r["one"] == r["two"] for r in rows])

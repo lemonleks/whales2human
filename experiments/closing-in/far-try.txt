@@ -1,0 +1,12 @@
+80 buzzes, a whale at 3.5 km heard 1 times as often as at 1.5: far whales are heard more than half as often 69, open 31 of 100. The range holds the truth in 91
+80 buzzes, a whale at 3.5 km heard 0.7 times as often as at 1.5: far whales are heard less than half as often 1, far whales are heard more than half as often 22, open 77 of 100. The range holds the truth in 92
+80 buzzes, a whale at 3.5 km heard 0.5 times as often as at 1.5: far whales are heard less than half as often 3, far whales are heard more than half as often 5, open 92 of 100. The range holds the truth in 92
+80 buzzes, a whale at 3.5 km heard 0.35 times as often as at 1.5: far whales are heard less than half as often 27, open 73 of 100. The range holds the truth in 95
+80 buzzes, a whale at 3.5 km heard 0.2 times as often as at 1.5: far whales are heard less than half as often 79, open 21 of 100. The range holds the truth in 92
+80 buzzes, a whale at 3.5 km heard 0.1 times as often as at 1.5: far whales are heard less than half as often 100 of 100. The range holds the truth in 94
+150 buzzes, a whale at 3.5 km heard 1 times as often as at 1.5: far whales are heard more than half as often 69, open 31 of 100. The range holds the truth in 91
+150 buzzes, a whale at 3.5 km heard 0.7 times as often as at 1.5: far whales are heard more than half as often 21, open 79 of 100. The range holds the truth in 89
+150 buzzes, a whale at 3.5 km heard 0.5 times as often as at 1.5: far whales are heard less than half as often 6, open 94 of 100. The range holds the truth in 94
+150 buzzes, a whale at 3.5 km heard 0.35 times as often as at 1.5: far whales are heard less than half as often 35, open 65 of 100. The range holds the truth in 94
+150 buzzes, a whale at 3.5 km heard 0.2 times as often as at 1.5: far whales are heard less than half as often 87, open 13 of 100. The range holds the truth in 94
+150 buzzes, a whale at 3.5 km heard 0.1 times as often as at 1.5: far whales are heard less than half as often 100 of 100. The range holds the truth in 91

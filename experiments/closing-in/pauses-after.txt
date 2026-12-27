@@ -1,0 +1,15 @@
+all 40 lists, as in pauses-tags.txt: 40
+   marked buzzes taken out first, marks where they are: 6910 of 20074 pauses hold a buzz, 34.4%. Middle of the tags 30%. Of those of 20 s and more 56% of 1993
+   marked buzzes taken out first, marks moved by three minutes: 6346 of 22712 pauses hold a buzz, 27.9%. Middle of the tags 24%. Of those of 20 s and more 37% of 2499
+   found without the marks, marks where they are: 6731 of 19762 pauses hold a buzz, 34.1%. Middle of the tags 30%. Of those of 20 s and more 50% of 1961
+   found without the marks, marks moved by three minutes: 1936 of 19762 pauses hold a buzz, 9.8%. Middle of the tags 7%. Of those of 20 s and more 13% of 1961
+without sw19_243a, whose clicks are another whale's: 39
+   marked buzzes taken out first, marks where they are: 6738 of 19373 pauses hold a buzz, 34.8%. Middle of the tags 31%. Of those of 20 s and more 56% of 1913
+   marked buzzes taken out first, marks moved by three minutes: 6172 of 22018 pauses hold a buzz, 28.0%. Middle of the tags 23%. Of those of 20 s and more 36% of 2412
+   found without the marks, marks where they are: 6677 of 19104 pauses hold a buzz, 35.0%. Middle of the tags 31%. Of those of 20 s and more 51% of 1915
+   found without the marks, marks moved by three minutes: 1880 of 19104 pauses hold a buzz, 9.8%. Middle of the tags 7%. Of those of 20 s and more 13% of 1915
+the lists that ../buzz-marks calls whole: 27
+   marked buzzes taken out first, marks where they are: 5009 of 14103 pauses hold a buzz, 35.5%. Middle of the tags 29%. Of those of 20 s and more 55% of 1528
+   marked buzzes taken out first, marks moved by three minutes: 4535 of 16011 pauses hold a buzz, 28.3%. Middle of the tags 22%. Of those of 20 s and more 34% of 1888
+   found without the marks, marks where they are: 5009 of 13887 pauses hold a buzz, 36.1%. Middle of the tags 29%. Of those of 20 s and more 52% of 1529
+   found without the marks, marks moved by three minutes: 1414 of 13887 pauses hold a buzz, 10.2%. Middle of the tags 5%. Of those of 20 s and more 13% of 1529

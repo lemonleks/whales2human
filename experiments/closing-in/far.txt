@@ -1,0 +1,23 @@
+193 buzzes for both readers of 114 whales, on 46 days, in 48 hours
+In an hour a whale 3.5 km away is heard to buzz 0.22 times as often as one 1.5 km away (0.11 to 0.37)
+VERDICT: far whales are heard less than half as often
+
+km, hours, buzzes, in an hour
+   0 to 1.5: 13.1 h, 108, 8.3 (6.1 to 10.4)
+   1.5 to 2: 8.1 h, 25, 3.1 (1.4 to 5.3)
+   2 to 2.5: 7.1 h, 27, 3.8 (1.5 to 6.9)
+   2.5 to 3: 5.2 h, 11, 2.1 (0.7 to 3.8)
+   3 to 3.5: 5.3 h, 13, 2.5 (0.6 to 5.2)
+   3.5 to 9: 9.6 h, 9, 0.9 (0.3 to 2.1)
+
+The same ratio in other ways
+   within the same day: 0.08 (0.03 to 0.18), 193 buzzes
+   within the same ten minutes: 0.02 (0.01 to 0.04), 193 buzzes
+   all that the rule finds, whatever the readers say: 0.30 (0.20 to 0.42), 300 buzzes
+   firm ones only: 0.20 (0.09 to 0.39), 114 buzzes
+   Blake Escarpment alone: 0.15 (0.08 to 0.25), 167 buzzes
+   whales with usual clicks of 33 dB or more at some time: 0.42 (0.21 to 0.74), 155 buzzes
+   whales deeper than 300 m: 0.23 (0.11 to 0.39), 169 buzzes
+   without the day with the most: 0.25 (0.13 to 0.42), 178 buzzes
+
+Level of the buzzes heard: -2 dB for ten times the distance. Spreading alone would give -20, but the faint ones are not heard
