@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Buzz or no buzz?</title>
+<p>One moment, we draw a set for you. If nothing happens, take <a href="set-1.html">set 1</a>.</p>
+<script>
+const done = n => { try { const s = JSON.parse(localStorage.getItem(`by-ear-${n}`)); return s && s.answers.length === s.order.length; } catch { return false; } };
+const sets = Array.from({length: 10}, (_, i) => i + 1), left = sets.filter(n => !done(n));
+location.replace(`set-${(left.length ? left : sets)[Math.floor(Math.random() * (left.length || 10))]}.html`);
+</script>
+</html>
