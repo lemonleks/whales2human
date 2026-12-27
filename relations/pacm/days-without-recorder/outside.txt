@@ -1,0 +1,63 @@
+Tables fetched 2026-12-27 01:48 to 01:48 UTC: narw, blue, humpback, fin, sei, minke, gray, brwh, beaked, sperm, kogia, kiwh, hapo, nbhf, dolphin, risso, bodo, pwdo, pilot, unid
+Rows (one recorder, one analysis, one code of a whale or sound, one day): {'n': 904274, 'y': 235060, 'm': 30602, 'na': 107159} | no dates of the recorder: {'n': 9872, 'y': 3685, 'm': 288, 'na': 60}
+Outside the recording by more than a day: {'n': 28306, 'y': 321, 'm': 56, 'na': 46183} | 3.1% of all rows with n, at 44 recorders
+Looked for and in order if 0: {'recorders that end before they start': 0, 'days in the future': 0, 'days listed twice': 0}
+Where these days come from, by source of the table. In PARS the dates of the analysis are the first and the last row, in MAKARA they are dates that somebody entered
+  MAKARA m  inside the dates of the analysis, which span a year or less: 8
+  MAKARA m  outside the dates of the analysis too: 48
+  MAKARA n  inside the dates of the analysis, which span a year or less: 1409
+  MAKARA n  inside the dates of the analysis, which span more than a year: 22076
+  MAKARA n  outside the dates of the analysis too: 746
+  MAKARA na inside the dates of the analysis, which span a year or less: 46183
+  MAKARA y  inside the dates of the analysis, which span a year or less: 67
+  MAKARA y  outside the dates of the analysis too: 254
+  PARS n  inside the dates of the analysis, which span more than a year: 4075
+By who put the recorder out, rows with n outside, of all their rows with n
+  PIFSC: 21945 of 23963 (91.6%)
+  UNH: 4075 of 37859 (10.8%)
+  WHOI: 1387 of 58660 (2.4%)
+  NAVFAC: 616 of 38211 (1.6%)
+  NEFSC: 268 of 303899 (0.1%)
+  UNB: 11 of 8180 (0.1%)
+  UME: 4 of 860 (0.5%)
+Drifting recorders of PIFSC: 79 | days inside the recording, counted for each code: 13957 | of these in the tables: 2762
+dcddedb528aecde2122f9eeafdc4296a819f6e52287b739dffb339855bebf18c beaked-deployments.json
+2c4adfe056520a197f701b313f9d9975476c9e9d7f6a867480780a4caed0d321 beaked-detections.csv
+d7092c55df6179877211deb73c3db6e9f96ba0b307e7558882f035cb4a64e570 blue-deployments.json
+bf67c524f1237441538eab9f3dee32c8f5792af8bc72479cb6d3693baf0c6195 blue-detections.csv
+f6a236e27edc31d6969e9dd6a46b270c6c89ef6dfa14f78b6b1d8b102ae71c41 bodo-deployments.json
+36d4bb8417813893e3aafd4c33d2a21cdb252c53bb5b4767bf7de3633b06f656 bodo-detections.csv
+590cdbc403431147e3c81869d5ec57d49cb282558ef3e795890ca695eecc1ac4 brwh-deployments.json
+c0643eebeb22ab4092e4cb175ecf3e1077c759128716a154ce0f08dbd29ded28 brwh-detections.csv
+0a160b3e9da36aa05dae832209293862cf949962eda1f44c47329ea3bebd9fdf dolphin-deployments.json
+230abb6910fce7c44a69849bef5d1bb65c60c826deb0b54f622007152ae50f01 dolphin-detections.csv
+d1c3eb90c21e1648e2b6854c212f7fe6f601b9e7ee3996942088a58d17213640 fin-deployments.json
+88c2cb86be97c5d82f4b509749186c0b16b74171bc06bcb5486e61ce58238f8e fin-detections.csv
+4c66ae452df12ff219c5189b803591d63bf2377c97686c583669f53f9ce02d02 gray-deployments.json
+11390a1f42196405145fc79bf1cc7e7a96b19632f85e215699c5916f44d217ff gray-detections.csv
+3116eb27b58bb17b2f7ba4222fecc9c75bc72484c693b7c59f8a89cc9fa1c0bd hapo-deployments.json
+c316ef22be5f7f3fedc6c6c460d63a334548b86f597d38382a316588fd913724 hapo-detections.csv
+f5b39cbed0cc9c84d7699eb85a675aae774f2790914c69c6cd512440e46e7c99 humpback-deployments.json
+b6e6eb1b29e3e644c690a340c950695f8dee8e62067531262bd2ccb7534d3f99 humpback-detections.csv
+66eb772fd0d0359b4509330dc4142fbd64085ea028f461bbed8d4768e4082cda kiwh-deployments.json
+0b51fc3f9257e62a5632d7ffacb6aee6dd3efaab3a0799a559155a9c2ec41c6b kiwh-detections.csv
+acfa58950d37ed5cde02ceaa34897f32245b00dda18cb85b8cc3a84e924601b8 kogia-deployments.json
+19dfb7cb6e9b7ab72ed773ef5ea4d4c2bf9abfcede678bfa464b7e47cce516a0 kogia-detections.csv
+d5334e06da33b64266df54b3014db70eb32a35ba74d1a429fcdb21bd9396b81a minke-deployments.json
+301515d38e954781577163fe9b46177268f12fd0d09326a7bfce1f4e17e0cb5d minke-detections.csv
+d9554e56e38bf0f736cff356d3cd170993eedbcfd687e4fc6e1746a6aa502594 narw-deployments.json
+0e207b3d5f16fd8f0be76a9aeabeb1d6427a54318ac8cffa25928c8d883ce571 narw-detections.csv
+15fd9ba3a1c64ff43a914fda23a4cc5be0077fd0c2a27f50e359b051c4f4cead nbhf-deployments.json
+bfaddffd3878132fbbdad004d81f4a4920cdf15ee4313af3ae4485fb72ed19da nbhf-detections.csv
+890f28492f82db99c5eb48de562ed1f8dd89bc4178397c142df911a1d1af2fbc pilot-deployments.json
+03373aaab07232d133573e7123aa3b2afbd93247b8dcf295bc866d5c5de9447c pilot-detections.csv
+3fd07edcb613afdbf13d54fd07aa96a48009f36d6ba0162f16cc5cafb137b3b1 pwdo-deployments.json
+1eed29d5c81c941af4d11ba029b3b323593a9a436192495147bd0fa3838cd589 pwdo-detections.csv
+f9c3119794820732d6aa8382efbdb3bb8cdb6a8cfd487ec46e8cb47899169e07 risso-deployments.json
+73efdae566380d00db779968b7132fd49438e9736b9084f23e1cab3713bd24da risso-detections.csv
+94d86ccf77f1746457e631790b3e966880e628942f3d298cadd1a9c1ff7eb48f sei-deployments.json
+21a544898b2cdc116848da7c6bfecfdf097a7d66822268c4730826a21d39824a sei-detections.csv
+d4a8609d5f7502e3f94fd84de75c04bf07a76d55383e3bc659582e478c7d5e21 sperm-deployments.json
+ac0242a0cc3f5e660ab730206c47a7aeb0832d72b07dfc445eabbb45ca19aeb1 sperm-detections.csv
+11f8723cba998e30dec875158c800b2010bbf3076f30d624911d26e61ab95e4c unid-deployments.json
+238b01ff05154281875e6137607f9ba9b697b3a39494b305c42a238a1cfa5cf5 unid-detections.csv

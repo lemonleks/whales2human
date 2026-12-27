@@ -17,4 +17,4 @@ One track, one keeper, one line a week. It takes about a quarter of an hour with
 
 | Until | Track | Keeper | Moved | Stuck | Next, and what changes |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-27 | Teams whose data we use | @lemonleks | Six offers and one open task are written. A second model of the same person attacked all six against their sources: the numbers held, five pages were repaired | Nothing is with a team yet, and nobody else has read a page | A second person for the two offers with a date, vowel dates and dialect tables, before 19 February |
+| 2026-12-27 | Teams whose data we use | @lemonleks | Eleven offers and one open task are written. A second model of the same person attacked them against their sources, and most pages were repaired | Nothing is with a team yet, and nobody else has read a page | A second person for the two offers with a date, vowel dates and dialect tables, before 19 February |

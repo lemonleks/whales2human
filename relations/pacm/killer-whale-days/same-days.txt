@@ -1,0 +1,19 @@
+345 days with killer whales at 11 of 554 recorders (one recorder, one day). What the same recorder has for pilot whales (PIWH or SFPW) on them: {'na': 4, 'n': 1, 'y': 340}
+  UNH:UNH_Gulf-of-Maine_2022-12_AEON1-NEC-LF: killer whales on 210 of 373 days recorded, pilot whales on 210, both on 210, killer whales alone 0, pilot whales alone 0
+  UNH:UNH_Gulf-of-Maine_2022-12_AEON4-JOB-LF: killer whales on 68 of 375 days recorded, pilot whales on 69, both on 68, killer whales alone 0, pilot whales alone 1
+  UNH:UNH_Gulf-of-Maine_2022-12_AEON3-GEB-LF: killer whales on 31 of 375 days recorded, pilot whales on 34, both on 31, killer whales alone 0, pilot whales alone 3
+  UNH:UNH_Gulf-of-Maine_2022-12_AEON2-ECS-LF: killer whales on 29 of 374 days recorded, pilot whales on 37, both on 29, killer whales alone 0, pilot whales alone 8
+  UNH:UNH_Gulf-of-Maine_2022-12_AEON5-WIB-LF: killer whales on 1 of 375 days recorded, pilot whales on 3, both on 1, killer whales alone 0, pilot whales alone 2
+  UNH:UNH_GOM_202201_LF_AEON4: killer whales on 1 of 1 days recorded, pilot whales on 1, both on 1, killer whales alone 0, pilot whales alone 0
+  UNH:UNH_GOM_202201_LF_AEON2: killer whales on 1 of 1 days recorded, pilot whales on 0, both on 0, killer whales alone 1, pilot whales alone 0
+  PIFSC:PIFSC_HEEZ_HICEAS23_2401_TA013: killer whales on 1 of 2 days recorded, pilot whales on 0, both on 0, killer whales alone 1, pilot whales alone 0
+  PIFSC:PIFSC_HEEZ_HICEAS23_2303_TA044: killer whales on 1 of 1 days recorded, pilot whales on 0, both on 0, killer whales alone 1, pilot whales alone 0
+  PIFSC:PIFSC_CENTRAL_PACIFIC_SCOPE24_2404_TA023: killer whales on 1 of 2 days recorded, pilot whales on 0, both on 0, killer whales alone 1, pilot whales alone 0
+  PIFSC:PIFSC_CENTRAL_PACIFIC_SCOPE24_2404_TA012: killer whales on 1 of 2 days recorded, pilot whales on 0, both on 0, killer whales alone 1, pilot whales alone 0
+
+Pairs of codes that are heard together at the same recorder on at least 90% of the days of the first, with at least 20 such days:
+  HAPO with UNDO: 2716 of 2889 days at 22 recorders
+  KIWH with PIWH: 339 of 339 days at 5 recorders
+  LBWH with UNDO: 58 of 59 days at 32 recorders
+  PIWH with KIWH: 339 of 353 days at 5 recorders
+  TRBW with GOBW: 33 of 33 days at 6 recorders

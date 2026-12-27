@@ -1,0 +1,6 @@
+"Table of encounters (DCLDE 2015, high frequency)",Line (no header),Label,Published length (s),Length if the end were on the day of the start (s),Link to this version of the table
+dcpp-a_hf_eval,10,UPP,86434,34,https://storage.googleapis.com/noaa-passive-bioacoustic/dclde/2015/products/detections/dclde_2015_dcpp-a_annotations_hf_eval/data/DCPP-A.csv?generation=1712168218651460
+dcpp-c_hf_dev,32,Pm,89500,3100,https://storage.googleapis.com/noaa-passive-bioacoustic/dclde/2015/products/detections/dclde_2015_dcpp-c_annotations_hf_dev/data/DCPP-C.csv?generation=1712168225997788
+dcpp-c_hf_dev,103,Pm,2938956,1356,https://storage.googleapis.com/noaa-passive-bioacoustic/dclde/2015/products/detections/dclde_2015_dcpp-c_annotations_hf_dev/data/DCPP-C.csv?generation=1712168225997788
+socal-e_hf_dev,66,Pm,94694416,16,https://storage.googleapis.com/noaa-passive-bioacoustic/dclde/2015/products/detections/dclde_2015_socal-e_annotations_hf_dev/data/SOCAL-E.csv?generation=1712168231455495
+socal-r_hf_dev,178,Pm,865917,1917,https://storage.googleapis.com/noaa-passive-bioacoustic/dclde/2015/products/detections/dclde_2015_socal-r_annotations_hf_dev/data/SOCAL-R.csv?generation=1712168234149480
