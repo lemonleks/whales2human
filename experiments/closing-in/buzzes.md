@@ -28,7 +28,7 @@ pip install numpy soundfile matplotlib
 python3 hunt.py BLE2018-384_20190208T062618Z_227.34_-52.1
 ```
 
-It fetches the recording (this one 14 MB), adds up its four hydrophones as the sound of that whale reaches them, and writes a picture and a sound file from 20 s before the buzz to 15 s after it. In this recording two whales 1.6 km apart hunt in turn. The names of the other two buzzes begin with the same recording, at 87 and 140 s.
+It fetches the recording (this one 14 MB), adds up its four hydrophones as the sound of that whale reaches them, and writes a picture and a sound file from 20 s before the buzz to 15 s after it. In this recording two whales 1.6 to 1.7 km apart hunt in turn. The names of the other two buzzes begin with the same recording, at 87 and 140 s.
 
 **237 more** from 1,327 recordings of Blake Escarpment with fainter whales are in [a table of their own](../closing-in-faint/README.md).
 
