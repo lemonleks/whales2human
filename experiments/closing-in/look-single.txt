@@ -1,0 +1,16 @@
+You read COUNT pictures on SHEETS sheets (FILES in this folder, numbers FIRST to LAST, six on a sheet). ORDER Each picture is a spectrogram of 24 seconds of sound from a recorder on the sea floor: time in seconds from left to right, frequency from 2.5 to 7.4 kHz upwards, bright is loud. A short light blue mark at the bottom stands at time 0.
+
+Usual clicks of sperm whales are thin bright lines from bottom to top, one every 0.4 to 1.5 s for each whale. If several whales click at once, the picture is full of such lines. That is no buzz.
+
+A BUZZ is a whale closing in on prey: its clicks become weak and follow each other so fast that they melt into a patch, a cloud or a fine comb, lasting from one to some fifteen seconds. Its patch often fills only a part of the frequencies, its edges and its brightest band are smooth, and they often move slowly up or down. Often the bright lines of one whale stop while it lasts, but other whales can go on clicking over it.
+
+No buzz are: many bright lines close together from bottom to top, the short shadow behind a single loud click, a steady band that goes on through the whole picture, and a band that begins or ends at once with straight edges and has the same strength all the time (a ship's or a scientist's sounder).
+
+For each number say one of three things about a buzz that begins, or is going on, between 2 s before and 3 s after time 0:
+  B  a buzz, you are sure
+  P  perhaps: something is there, but faint, short, or it could be one of the other things
+  N  no buzz there
+
+Some pictures were taken where there should be none. Nobody tells you how many. Judge each picture alone, by what it shows. Do not look for other files, programs or tables, and do not ask anybody.
+
+Write your answers to the file that your task names, as CSV with the header number,label and one line for each number from FIRST to LAST. Look at every sheet yourself with the read tool, no program may decide. When you are done, answer with the counts of B, P and N, and the numbers of your ten clearest buzzes.
