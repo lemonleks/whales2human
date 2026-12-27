@@ -23,7 +23,7 @@ python3 -I tools/relations.py experiments/mine/plan.md   # only what concerns th
 | `ask`, `way`, `choose`, `scout` | 5 to 15 | One empty line of the table: a question that only they can decide, a way to reach them other than a plain letter, what they can do afterwards, what they themselves say is missing |
 | `make` | 15 | The thing itself, and a check that takes them five minutes |
 
-**Put your step into the pull request that you have anyway.** It is one small file or one line and gets in nobody's way. **If you have none, open none:** push your files to a branch of your fork and leave the link with the keeper, [KEEPERS.md](KEEPERS.md) says where. The keeper brings them all in one pull request a week, and you stay the author. Small steps on a page are ticked, `- [x]`, with a link to the result. The best check is the one that you have just made for your own study.
+**Nothing here is a duty.** A step is one small file or one line. If it concerns the data of a pull request that you have anyway, it can travel there. **Otherwise open none:** push your files to a branch of your fork and leave the link with the keeper, [KEEPERS.md](KEEPERS.md) says where. The keeper brings them all in one pull request a week, and you stay the author. Small steps on a page are ticked, `- [x]`, with a link to the result. The best check is the one that you have just made for your own study.
 
 A file begins with its verdict, `**Holds.** @YOU, 2027-01-03` or `**Does not hold.**`, `**Clear.**` or `**Not clear.**`, and then says how you did it, and whether an agent did. **A no is worth as much as a yes:** it stops the offer.
 
@@ -44,7 +44,7 @@ Write to nobody outside this project.
 
 ## Start an offer
 
-Could somebody outside use your result in their own work, even if they never heard of us? Think first of the people who own the data or the instrument. Copy [TEMPLATE.md](TEMPLATE.md) to `relations/WHO/OFFER.md`, in the pull request with your result. Fill what you know and leave the rest empty. `python3 -I tools/relations.py seeds` lists sources with [known faults](../tools/known-faults.md) and no offer.
+Could somebody outside use your result in their own work, even if they never heard of us? Think first of the people who own the data or the instrument. Copy [TEMPLATE.md](TEMPLATE.md) to `relations/WHO/OFFER.md`, in the pull request with your result if you like. WHO are those whom it would reach first. What goes to the same archive lies in the same folder, because the same people get one offer at a time. Fill what you know and leave the rest empty. `python3 -I tools/relations.py seeds` lists sources with [known faults](../tools/known-faults.md) and no offer.
 
 Better than a fault is something they could not do before: a new measurement, a test set, an answer to a question in their own paper or note. And one thing only many people together can bring, a **use report**: what we tried with their data, where we stumbled, and which line in their description would have saved us that.
 
