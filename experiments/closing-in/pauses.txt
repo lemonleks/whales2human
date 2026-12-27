@@ -1,0 +1,19 @@
+Pauses of 5 to 40 s in the usual clicks of whales with 36 dB or more in the beam, on days that T-3287 has not used
+   all places: 363 pauses on 99 days, a buzz heard in 8% (5% to 12%)
+   VERDICT: most pauses hold no buzz that is heard
+   usual clicks of 25 to 30 dB: 490 pauses on 139 days, a buzz heard in 7% (5% to 9%)
+   usual clicks of 30 to 33 dB: 377 pauses on 120 days, a buzz heard in 6% (4% to 8%)
+   usual clicks of 33 to 36 dB: 259 pauses on 104 days, a buzz heard in 7% (4% to 10%)
+   usual clicks of 36 to 39 dB: 168 pauses on 78 days, a buzz heard in 8% (4% to 13%)
+   usual clicks of 39 to 42 dB: 110 pauses on 53 days, a buzz heard in 8% (4% to 13%)
+   usual clicks of 42 to 99 dB: 85 pauses on 34 days, a buzz heard in 8% (3% to 14%)
+   loud ones, 5 to 10 s long: 161 pauses on 70 days, a buzz heard in 3% (0% to 7%)
+   loud ones, 10 to 15 s long: 108 pauses on 51 days, a buzz heard in 6% (2% to 10%)
+   loud ones, 15 to 20 s long: 57 pauses on 34 days, a buzz heard in 12% (3% to 25%)
+   loud ones, 20 to 40 s long: 37 pauses on 23 days, a buzz heard in 32% (17% to 48%)
+   Blake Escarpment: 0 pauses, fewer than ten days
+   Savannah, Jacksonville, Hatteras, Wilmington: 80 pauses on 21 days, a buzz heard in 6% (0% to 14%)
+   Virginia Canyons: 47 pauses on 25 days, a buzz heard in 9% (2% to 16%)
+   Entrance of the Gulf of Maine: 28 pauses on 14 days, a buzz heard in 4% (0% to 11%)
+   85 km inside the Gulf of Maine: 20 pauses on 11 days, a buzz heard in 10% (0% to 24%)
+   Jordan Basin: 187 pauses on 27 days, a buzz heard in 10% (5% to 14%)

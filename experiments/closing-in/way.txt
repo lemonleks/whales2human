@@ -1,0 +1,34 @@
+1. Buzzes heard in an hour of whales with usual clicks of 36 dB or more, on days that T-3287 has not used
+   Gulf of Maine, all three places: 56 buzzes in 8.7 hours on 82 days, 6 an hour, beams aside 13 in 15.2 hours. Less these 6 an hour (3 to 8)
+   the same without buzzes in which loud usual clicks go on: 44 buzzes in 8.7 hours on 82 days, 5 an hour, beams aside 13 in 15.2 hours. Less these 4 an hour (2 to 6)
+   VERDICT: fewer than 10 an hour
+   Blake Escarpment: fewer than three days
+   Savannah, Jacksonville, Hatteras, Wilmington: 20 buzzes in 2.3 hours on 32 days, 9 an hour, beams aside 14 in 4.2 hours. Less these 5 an hour (-1 to 11)
+   Virginia Canyons: 11 buzzes in 1.3 hours on 34 days, 8 an hour, beams aside 6 in 2.6 hours. Less these 6 an hour (1 to 11)
+   Entrance of the Gulf of Maine: 1 buzzes in 0.9 hours on 27 days, 1 an hour, beams aside 1 in 1.5 hours. Less these 0 an hour (-2 to 3)
+   85 km inside the Gulf of Maine: 4 buzzes in 1.0 hours on 18 days, 4 an hour, beams aside 1 in 2.0 hours. Less these 3 an hour (1 to 8)
+   Jordan Basin: 51 buzzes in 6.7 hours on 37 days, 8 an hour, beams aside 11 in 11.6 hours. Less these 7 an hour (4 to 10)
+   Gulf of Maine without Jordan Basin: 5 buzzes in 2.0 hours on 45 days, 3 an hour, beams aside 2 in 3.6 hours. Less these 2 an hour (0 to 4)
+   Gulf of Maine without 85 km inside the Gulf of Maine: 52 buzzes in 7.6 hours on 64 days, 7 an hour, beams aside 12 in 13.1 hours. Less these 6 an hour (3 to 9)
+   Gulf of Maine without Entrance of the Gulf of Maine: 55 buzzes in 7.7 hours on 55 days, 7 an hour, beams aside 12 in 13.7 hours. Less these 6 an hour (3 to 9)
+   Gulf of Maine, 12.5 m or longer: 22 buzzes in 4.5 hours on 56 days, 5 an hour, beams aside 5 in 8.2 hours. Less these 4 an hour (2 to 8)
+   Gulf of Maine, under 12.5 m: 29 buzzes in 2.3 hours on 25 days, 12 an hour, beams aside 3 in 3.6 hours. Less these 12 an hour (5 to 15)
+2. How the level falls from 4 to 12 dB under the usual one
+   all places but Jacksonville and Wilmington: 35 buzzes on 21 days, at once 47% (28% to 67%). Clicks on the way, 0 to 5 and more: 12 6 3 5 3 3 3, never 12 dB less 0. With no click on the way 34% of all. At once takes 0.0 to 1.3 s, eight in ten
+   the same without buzzes in which loud usual clicks go on: 24 buzzes on 18 days, at once 42% (22% to 64%). Clicks on the way, 0 to 5 and more: 4 5 3 4 3 2 3, never 12 dB less 0. With no click on the way 17% of all. At once takes 0.0 to 1.3 s, eight in ten
+   VERDICT: cannot be told
+   Blake Escarpment: fewer than three days
+   Savannah, Jacksonville, Hatteras, Wilmington: 9 buzzes on 4 days, at once 56% (19% to 88%). Clicks on the way, 0 to 5 and more: 6 0 0 0 0 1 1, never 12 dB less 1. With no click on the way 67% of all. At once takes 0.2 to 0.8 s, eight in ten
+   Virginia Canyons: 7 buzzes on 7 days, at once 43% (14% to 86%). Clicks on the way, 0 to 5 and more: 2 1 1 0 1 0 2, never 12 dB less 0. With no click on the way 29% of all. At once takes 0.6 to 1.0 s, eight in ten
+   Entrance of the Gulf of Maine: fewer than three days
+   85 km inside the Gulf of Maine: 3 buzzes on 3 days, at once 67% (0% to 100%). Clicks on the way, 0 to 5 and more: 0 2 0 0 0 1 0, never 12 dB less 0. With no click on the way 0% of all. At once takes 0.8 to 1.5 s, eight in ten
+   Jordan Basin: 21 buzzes on 8 days, at once 36% (12% to 60%). Clicks on the way, 0 to 5 and more: 7 3 2 5 2 1 1, never 12 dB less 0. With no click on the way 33% of all. At once takes 0.0 to 1.3 s, eight in ten
+   under 11 m: 3 buzzes on 3 days, at once 33% (0% to 100%). Clicks on the way, 0 to 5 and more: 1 0 1 0 0 1 0, never 12 dB less 0. With no click on the way 33% of all. At once takes 0.3 to 0.3 s, eight in ten
+   11 to 12.5 m: 10 buzzes on 7 days, at once 69% (38% to 93%). Clicks on the way, 0 to 5 and more: 4 2 0 3 0 0 1, never 12 dB less 0. With no click on the way 40% of all. At once takes 0.4 to 1.2 s, eight in ten
+   12.5 m or longer: 14 buzzes on 8 days, at once 31% (6% to 62%). Clicks on the way, 0 to 5 and more: 5 2 1 1 3 0 2, never 12 dB less 0. With no click on the way 36% of all. At once takes 0.0 to 1.1 s, eight in ten
+   Of 542 buzzes 87 lie in loud time, 85 have a steady row of usual clicks before
+3. Level and pace. Rows: 0 or 1 click on the way of the level, 2 or 3, more. Columns: 0 or 1 short gap before the first one under 0.22 s, 2 or 3, more
+     12    4    2
+      4    3    1
+      4    2    3
+   Level 0.5 to 1.5 s into the buzz against the usual one: -29 dB, half of them -32 to -25
