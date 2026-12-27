@@ -5,7 +5,6 @@ every six hours of every whole day that the recorder lay on the sea floor, and s
 listening can stop anywhere."""
 
 import collections
-import csv
 import datetime
 import gzip
 import json

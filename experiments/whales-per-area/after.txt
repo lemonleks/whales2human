@@ -26,6 +26,10 @@ Jordan Basin alone, all days: followed (95% limits; only those whose upper limit
   July to March 2022: 0.0083 (0.0022 to 0.0175; 0.0039), map 0.0088 (0.0049 to 0.0158), 0.9 times the map; near whales on 27 of 262 days
   July to March 2023: 0.0066 (0.0030 to 0.0113; 0.0016), map 0.0088 (0.0049 to 0.0158), 0.8 times the map; near whales on 30 of 263 days
 
+April to June again, only whales with clear pulses whose upper limit of distance is nearer than 5 km as well
+  2022: 0.01527, map 0.0054, on 15 days, the richest day has 34% of it
+  2023: 0.00325, map 0.0053, on 3 days, the richest day has 85% of it
+
 Whales in Jordan Basin would have to be followed 32 times as well as 85 km inside for the map to be right in its middle, 11 times for its upper end
 
 If every distance in Jordan Basin were so many times as long, and every one 85 km inside so many times as short: the ratio (98.75% limits). It was 2.23, the map has at most 0.20

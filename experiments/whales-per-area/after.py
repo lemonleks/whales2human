@@ -36,6 +36,15 @@ if __name__ == "__main__":
                 f" {c.rate(q) / t.density:.1f} times the map; near whales on {q[q.near > 0].day.nunique()} of {q.day.nunique()} days"
             )
 
+    print("\nApril to June again, only whales with clear pulses whose upper limit of distance is nearer than 5 km as well")
+    w = c.whales(folder)
+    both = w.assign(near=w.surely * w.pulses.notna())
+    b = c.table(folder, both)[0]
+    for year in (2022, 2023):
+        q = b[(b.place == jordan) & b.month.isin([4, 5, 6]) & (b.year == year)]
+        part = (q.near * q.weight).groupby(q.day).sum()
+        print(f"  {year}: {c.rate(q):.5f}, map {c.on_map(q, m).density:.4f}, on {(part > 0).sum()} days, the richest day has {part.max() / part.sum():.0%} of it")
+
     ours, (value, span) = c.ratio(x, y), c.map_ratio(x, y, m)
     print(f"\nWhales in Jordan Basin would have to be followed {ours / value:.0f} times as well as 85 km inside for the map to be right in its middle, {ours / span[1]:.0f} times for its upper end")
     print("\nIf every distance in Jordan Basin were so many times as long, and every one 85 km inside so many times as short: the ratio (98.75% limits). It was " + f"{ours:.2f}, the map has at most {span[1]:.2f}")

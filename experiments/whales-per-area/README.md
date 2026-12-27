@@ -54,6 +54,7 @@ We chose these months after seeing the count, so this is a question and no resul
 | July to March | 0.0075 (0.0038 to 0.0125) | 0.0088 (0.0049 to 0.016) |
 
 - From April to June we follow 7.6 times as many whales as the map has, 9.8 times in 2022 and 5.4 times in 2023. Counting only whales whose upper limit of distance is nearer than 5 km, it is 0.011, in 2023 alone 0.0035
+- **By the strictest count spring lies above the map in 2022 only.** Whales that have clear pulses and an upper limit nearer than 5 km as well: 0.015 in 2022, on 15 days, and 0.0033 in 2023, on 3 days, one of which has 85% of it. The map has 0.0054 and 0.0053
 - April is the emptiest month of the map in Jordan Basin. In its assessment of wind leases in the Gulf, for a wider area with cable and ship routes, BOEM read from the same map: the highest density in September and "the lowest in April" ([2024, p. 5-13](https://www.boem.gov/sites/default/files/documents/renewable-energy/GOMe%20Commercial%20NMFS%20Biological%20Assessment.pdf#page=77)). Maine's research lease is 142 km from our recorder. What holds there we did not measure
 - **NOAA's table helps only in part** ([by month](noaa-months.txt)). In April and May of all years it has whales on 33 of 191 days in Jordan Basin and on none of 131 at the other place, on common days on 6 and on none of 121. But a spring richer than the rest of the year stands out only in 2024, which we have not counted: 31 of 91 days against 11 of 129. In 2022 it is 8 of 91 against 10 of 195, in 2023 7 of 91 against 20 of 264
 
