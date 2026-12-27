@@ -1,0 +1,22 @@
+6373 whales with a length and 100 gaps or more
+Blake Escarpment
+   12.5 m or longer, Blake Escarpment: 135 whales on 45 days. Slow rows say male in 48% (34% to 62%). By the usual gap: adult male 24% (14% to 34%), social group 47%
+   under 11 m, Blake Escarpment: 1067 whales on 74 days. Slow rows say male in 42% (34% to 50%). By the usual gap: adult male 9% (4% to 14%), social group 63%
+Savannah, Jacksonville, Hatteras, Wilmington
+   12.5 m or longer, Savannah, Jacksonville, Hatteras, Wilmington: 38 whales on 23 days. Slow rows say male in 76% (58% to 91%). By the usual gap: adult male 38% (21% to 55%), social group 25%
+   under 11 m, Savannah, Jacksonville, Hatteras, Wilmington: 386 whales on 121 days. Slow rows say male in 44% (36% to 52%). By the usual gap: adult male 9% (5% to 14%), social group 59%
+Virginia Canyons
+   12.5 m or longer, Virginia Canyons: 163 whales on 53 days. Slow rows say male in 30% (20% to 41%). By the usual gap: adult male 6% (1% to 12%), social group 80%
+   under 11 m, Virginia Canyons: 219 whales on 74 days. Slow rows say male in 15% (9% to 22%). By the usual gap: adult male 2% (0% to 5%), social group 93%
+Entrance of the Gulf of Maine
+   12.5 m or longer, Entrance of the Gulf of Maine: 1518 whales on 327 days. Slow rows say male in 35% (31% to 39%). By the usual gap: adult male 11% (8% to 14%), social group 74%
+   under 11 m, Entrance of the Gulf of Maine: 413 whales on 197 days. Slow rows say male in 22% (17% to 28%). By the usual gap: adult male 4% (2% to 7%), social group 82%
+85 km inside
+   12.5 m or longer, 85 km inside: 381 whales on 98 days. Slow rows say male in 65% (57% to 73%). By the usual gap: adult male 25% (18% to 32%), social group 55%
+   under 11 m, 85 km inside: 18 whales on 14 days. Slow rows say male in 46% (21% to 71%). By the usual gap: adult male 16% (0% to 37%), social group 63%
+Jordan Basin
+   12.5 m or longer, Jordan Basin: 433 whales on 83 days. Slow rows say male in 98% (95% to 100%). By the usual gap: adult male 83% (77% to 88%), social group 6%
+   under 11 m, Jordan Basin: 44 whales on 25 days. Slow rows say male in 94% (87% to 99%). By the usual gap: adult male 58% (40% to 75%), social group 25%
+VERDICT
+   1. Does the rule leave the small ones at Blake Escarpment alone, fewer than one in five?: no
+   2. Does it find more than twice as many of the large ones at the entrance as the usual gap?: yes
