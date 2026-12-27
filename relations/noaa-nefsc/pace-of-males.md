@@ -32,7 +32,7 @@
 
 - **This does not show that a class in a paper is wrong.** Off Alaska the authors read the pulses too, and only 3% of 2,387 whales at 0.6 s or less were longer than 12 m ([Posdaljian and others 2024](https://doi.org/10.1371/journal.pone.0285068)). How often males are fast depends on the place
 - **On a shallow shelf it may matter less.** Where the tagged males stayed above 250 m only 4% of their windows are at 0.6 s or less. But at the entrance of the Gulf of Maine, in 244 m, large males [click every 0.55 s](../../experiments/pace-and-size/stations.md)
-- **Slow need not mean male in the Mediterranean.** Eight tagged whales of unknown sex are slow there in 30% of their windows, six of them 10.1 to 10.9 m by their pulses
+- **Slow need not mean a large male.** In the Mediterranean eight tagged whales of unknown sex are slow in 30% of their windows, six of them 10.1 to 10.9 m by their pulses. One of only 8.4 m would pass as an adult male, with three rows of slow windows
 - **Off Norway it goes both ways:** of nine tags on males four pass as a social group and six as an adult male, one tag can have both. Their sex comes from size and place
 - **A tag is not a whale.** The 38 on females are from 30 animals at most
 - A rule by slow clicks in steady rows finds more males on tags and [fails on the sea floor](../../experiments/pace-and-size/README.md#a-better-rule-good-on-tags-poor-on-the-sea-floor)
