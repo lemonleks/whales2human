@@ -43,6 +43,8 @@ Written on 27 December 2026 by @lemonleks with Claude Code (Claude Opus 5.6), be
 
 **Also given, without a verdict:** every person, the sounds between, the answers with the pictures, further sets of the same person, how often two people say the same of one sound.
 
+**A way to be right without hearing a buzz.** While a whale buzzes its loud clicks stop, so the sound often gets quieter. Whoever says buzz whenever the last four seconds are 1 dB quieter than the first three gets 65 of the 120 buzzes, 17 of the 80 that both models call none and 4 of the 40 empty moments. By our rule ten such people would leave it open. The page says that a gap or a fade alone is no buzz.
+
 **What it will not say.** How many buzzes the table lacks. Whether it was a sperm whale, or whether it caught anything. And the examples are ours: who hears a buzz for the first time has learned from us what one is.
 
 Sound: University of New Hampshire and JASCO, [ADEON](../../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) and [AEON](../../../SOURCES.md#s-aeon-aeon-recordings), kept by NOAA. It calls the recordings of its archive "[nonproprietary, publicly available, and with no restrictions placed upon their use](https://www.ngdc.noaa.gov/mgg/pad/docs/pad_fair_use.pdf#page=2)" and asks for the citation, which stands on the page. GPT-6.3 Astra, our adviser, had the leaning pairs, the range over people and several faults of the page mended before it went out.
