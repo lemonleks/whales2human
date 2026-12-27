@@ -20,7 +20,7 @@ By the rules of the plan the first "holds, but less than twice may be", and the 
 **27% of the hours hold 79% of the buzzes: those of whales whose usual clicks stand 21 dB or more over the noise.** So whoever counts buzzes should give the loudness of the whales beside the count, and compare only whales that are equally loud.
 
 - **It is not the buzz that makes the minute loud.** By the loudness of the minute before, in which our rule finds nothing, it climbs in the same way, from 0.2 to 10
-- **It is hearing.** Loud whales made fainter give the same curve, and [with 3 dB less nearly half of the buzzes are lost](fainter.md)
+- **It is hearing.** Loud whales made fainter give the same curve, and [with 3 dB less nearly half of the buzzes are lost](fainter.md), at Jordan Basin as well
 - Loud whales are often deep ones: where the depth is known, the whale is 600 m deep or deeper in half of the minutes over 30 dB and in 6% of those under 21. Within the same ten minutes of the same whale, in which its loudness changes little, minutes over 21 dB hold 1.9 times as many buzzes as the others (1.4 to 2.7)
 - **The decibels are of our program:** the sum of the four hydrophones at 2 to 7.6 kHz, against the middle of the same second ([how](../../tools/whale-minutes.md))
 

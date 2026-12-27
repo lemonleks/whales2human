@@ -39,6 +39,17 @@ Whales that are faint for us are seldom heard to buzz. Is that because they hunt
 
 *In the second line less is lost, because a whale that is too faint is no longer followed, and its hours are gone too. Looked at after the count ([program](fainter_after.py), [output](fainter/after.txt), [table](fainter/left.csv)).*
 
+## At another place: again half, but our forecast failed
+
+Jordan Basin in the Gulf of Maine is 224 m deep, and large males hunt there. We turned all 170 recordings with whales down by 3 dB, with [the plan and a forecast for each buzz](plan-jordan.md) public before ([output](jordan/count.txt)).
+
+| 3 dB less | Blake Escarpment | Jordan Basin |
+| --- | ---: | ---: |
+| **Buzzes counted, of the original** | **55%** | **47%**, 50 of 106 |
+| Single buzzes found again | 48% | 34% (24 to 41), 33 of 97 |
+
+**From what was lost at Blake we had foretold 38 to 57 of the 97, by the level of each buzz and its number of clicks. It was 33.** The level alone would have told it, 35. The buzzes there are longer, and we had thought that this helps. It did not. So what counts is how far a buzz stands over the noise, and here most are weak: half of them under 11 dB.
+
 ## If you count buzzes, creaks or feeding at a recorder
 
 - **Compare only what is equally loud.** Two months, two places or the time before and after a building site differ in noise. If one of them is 3 dB louder, a third to a half of the hunts can be missing there for no other reason. At Blake Escarpment the nights are 2 to 4 dB louder than the days
@@ -57,7 +68,7 @@ python3 fade.py found quiet copies 2500 7600 3 6 9 12    # copies/3dB, copies/6d
 
 - **Another model counted it again** from the words of the plan and the tables alone: 0.96 (0.72 to 1.42), with other recordings as the real ones 0.77 (0.53 to 1.32), and the same number of buzzes found again at every step ([program](recount/fainter.py), [output](recount/fainter.txt))
 - **With nothing taken the whole chain gives the first tables again,** for 12 recordings, minute by minute and row by row
-- **The background of the copies** is within 0.3 dB of the original in the middle, 1 dB at most
+- **The background of the copies** is within 0.3 dB of the original in the middle, 1 dB at most. Against the noise in the seconds around it a buzz lost 3.2 dB in the middle where we took 3, nine in ten 2.3 to 4.3 ([output](fainter/local.txt))
 - **The readers** judged 1,000 pictures. Of 30 buzzes read before both saw 29 again, of 30 that neither had seen 1, of 80 empty moments none. 19 of these 30 buzzes were originals of copies in the same lot, which a reader could have noticed. In [the next step](plan-jordan.md) there are none
 - **Quick clicks in the added sound do not make the result.** 6 of the 25 recordings of the sea have some. Of the 392 buzzes 1 lies within 3 s of them, and without these copies it is 0.91
 - **Single buzzes followed:** of the 316 both readers find 48% again at 3 dB less, 27% at 6, 12% at 9 and 6% at 12. Others appear in return, that is why the count of all is not the same
@@ -67,7 +78,7 @@ python3 fade.py found quiet copies 2500 7600 3 6 9 12    # copies/3dB, copies/6d
 
 - **How many hunts there are.** It says how many of those that we hear from a loud whale are still heard if it is fainter. What we miss at a loud one stays unknown
 - **What happens when a whale turns away.** A copy is fainter in all it does. A whale that points elsewhere may lose more of its buzz than of its usual clicks
-- **Other places, other programs, one hydrophone.** 257 recordings of two recorders on 47 dates, four hydrophones aimed at each whale
+- **Other programs, one hydrophone.** Two places, four hydrophones aimed at each whale, one rule and two readers
 
 ## What was known, and what this adds
 
