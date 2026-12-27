@@ -1,3 +1,11 @@
 Blake Escarpment: of 604 likely buzzes even against the 603 empty moments of the same places 49% (40% to 57%)
 the other places: of 174 likely buzzes even against the 174 empty moments of the same places 88% (81% to 95%)
-The likely buzzes of the other places against the empty moments of Blake: even 93%. With the clicks of an empty moment of Blake over them 71%
+The likely buzzes of the other places against the empty moments of Blake: even 93%. With the clicks of an empty moment of Blake over them 69%, of another place 79%
+Blake Escarpment, 0 to 12 clicks found in a second: even 16 of 100
+Blake Escarpment, 12 to 18 clicks found in a second: even 80 of 214
+Blake Escarpment, 18 to 25 clicks found in a second: even 94 of 173
+Blake Escarpment, 25 to 999 clicks found in a second: even 93 of 117
+the other places, 0 to 12 clicks found in a second: even 9 of 12
+the other places, 12 to 18 clicks found in a second: even 32 of 39
+the other places, 18 to 25 clicks found in a second: even 48 of 51
+the other places, 25 to 999 clicks found in a second: even 70 of 72

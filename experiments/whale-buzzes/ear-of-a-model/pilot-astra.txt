@@ -1,3 +1,4 @@
+84 sounds. Answers that name no seconds for a buzz, or some without one: 0
 both a buzz: a buzz at the place of the row in 86% (73% to 97%), 25 of 29; a buzz anywhere in 86% (72% to 97%), 25 of 29; cannot tell 0
 between: a buzz at the place of the row in 62% (25% to 88%), 5 of 8; a buzz anywhere in 62% (25% to 100%), 5 of 8; cannot tell 0
 both none: a buzz at the place of the row in 11% (0% to 29%), 2 of 19; a buzz anywhere in 11% (0% to 26%), 2 of 19; cannot tell 0

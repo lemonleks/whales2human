@@ -1,0 +1,7 @@
+Quick: a click every 15 to 99 ms, more even than 95% of the empty moments. Slow: every 88 to 252 ms, likewise. Either: one of the two above 97.5%
+likely buzzes, 778: quick 57% (48% to 66%), slow 20% (15% to 27%), either 53% (43% to 63%)
+  of Blake Escarpment, 604: quick 47% (39% to 55%), slow 13% (9% to 18%), either 43% (34% to 52%)
+  of the other places, 174: quick 91% (85% to 96%), slow 46% (32% to 63%), either 88% (81% to 94%)
+between, 944: quick 31% (26% to 38%), slow 24% (20% to 29%), either 35% (29% to 42%)
+both none, 380: quick 7% (4% to 9%), slow 7% (4% to 11%), either 7% (4% to 11%)
+empty moments, each against the others, 777: quick 5% (3% to 7%), slow 6% (4% to 8%), either 5% (4% to 7%)

@@ -4,6 +4,7 @@
     python3 ear.py ask FOLDER WHO WHICH  asks through omp (https://omp.sh), a new session for each sound, no tools, no examples. WHICH: pilot, all (the others) or again (200 of these a second time). Goes on where it stopped
     python3 ear.py table FOLDER          heard.csv from what was said
     python3 ear.py count WHO [pilot]     what it heard
+    python3 ear.py both [pilot]          do the two hear the same?
 
 Needs numpy and soundfile; count needs only numpy"""
 
@@ -134,8 +135,8 @@ def share(values, dates, rng):
     return f"{np.mean(values):.0%} ({low:.0%} to {high:.0%}), {int(np.sum(values))} of {len(values)}", np.mean(values), low, high
 
 
-def count(who, pilot):
-    rng = np.random.default_rng(1)
+def rows_of(who, pilot):
+    """The sounds that count, each with what this model says"""
     readers = {r["buzz"]: r for r in table(HERE.parent / "buzzes.csv")}
     said_ = [r for r in table(HERE / "heard.csv") if r["who"] == who]
     heard = {r["moment"]: r for r in said_ if r["which"] == ("pilot" if pilot else "all")}
@@ -151,6 +152,40 @@ def count(who, pilot):
         r |= dict(word=word, over=hit(r), any=r["answer"] == "buzz", date=b["place"] + b["start_utc"][:10], db=float(b["db_over_noise"] or 0), firm=b["firm"],
                   what="empty" if r["kind"] == "empty" else {"BB": "both a buzz", "NN": "both none"}.get(word, "between"))
         rows.append(r)
+    return rows, said_, heard
+
+
+def both(pilot):
+    """The likely buzzes that both hear at the place, and the empty moments in which both hear a buzz at the same seconds"""
+    rng = np.random.default_rng(1)
+    one, two = ({r["moment"]: r for r in rows_of(who, pilot)[0]} for who in MODELS)
+    even = {r["moment"]: float(r["more_even_than"]) >= .95 for r in table(HERE / "even.csv")}
+    for name, inside in (("the likely buzzes", lambda r: True), ("  of Blake Escarpment", lambda r: r["date"].startswith("Blake")), ("  of the other places", lambda r: not r["date"].startswith("Blake")),
+                         ("  with an even row", lambda r: even[r["moment"]]), ("  without", lambda r: not even[r["moment"]])):
+        k = [(r["over"] is not None, two[m]["over"] is not None, r["date"]) for m, r in one.items() if r["what"] == "both a buzz" and inside(r)]
+        if len(k) > 4:
+            tell = lambda f: share(np.array([f(a, b) for a, b, _ in k], float), [d for *_, d in k], rng)[0]
+            print(f"{name}, {len(k)}: both hear one at the place {tell(lambda a, b: a and b)}, one of the two {tell(lambda a, b: a != b)}, neither {tell(lambda a, b: not (a or b))}")
+    empty = [m for m, r in one.items() if r["what"] == "empty"]
+    spans = lambda r: r["buzzes"] if r["answer"] == "buzz" else []
+    meet = lambda a, b: any(x[0] < y[1] and y[0] < x[1] for x in spans(one[a]) for y in spans(two[b]))
+    recorder = np.array([one[m]["buzz"].split("_")[0] for m in empty])
+    seen, lots = sum(meet(m, m) for m in empty), []
+    for _ in range(1000):  # the answers of the second exchanged among the empty moments of the same recorder
+        other = np.arange(len(empty))
+        for q in np.unique(recorder):
+            k = np.flatnonzero(recorder == q)
+            other[k] = rng.permutation(k)
+        lots.append(sum(meet(m, empty[j]) for m, j in zip(empty, other)))
+    print(f"{len(empty)} empty moments: a buzz to the first in {sum(bool(spans(one[m])) for m in empty)}, to the second in {sum(bool(spans(two[m])) for m in empty)}, to both at the same seconds in {seen}. "
+          f"With the answers of the second exchanged among those of the same recorder {np.mean(lots):.1f} on average, {np.percentile(lots, 97.5):.0f} or more in 1 of 40")
+
+
+def count(who, pilot):
+    rng = np.random.default_rng(1)
+    rows, said_, heard = rows_of(who, pilot)
+    odd = sum((r["answer"] == "buzz") != bool(r["buzzes"]) for r in rows)
+    print(f"{len(rows)} sounds. Answers that name no seconds for a buzz, or some without one: {odd}")
     out = {}
 
     def tell(name, k):
@@ -224,5 +259,7 @@ if __name__ == "__main__":
         keep(pathlib.Path(rest[0]))
     elif what == "count":
         count(rest[0], "pilot" in rest)
+    elif what == "both":
+        both("pilot" in rest)
     else:
         sys.exit(__doc__)

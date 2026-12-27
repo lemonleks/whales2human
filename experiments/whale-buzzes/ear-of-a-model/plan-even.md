@@ -42,7 +42,7 @@ Written on 27 December 2026, 18:58 UTC, by @lemonleks with Claude Code (Claude O
 
 In 82% (79 to 86) of the 777 pairs the row is more even than the empty moment on the same track. From click to click it is 24 ms in the middle of the even ones, a tenth lies under 16 and a tenth over 65.
 
-**Less than we had expected** (70 to 80%), and it is one place that makes the difference: **away from Blake Escarpment 91% of 174 are even (85 to 96), there 47% of 604.** Looked at afterwards ([output](crowd.txt)): against the empty moments of the same places it is 88 and 49%, so this is not the reason. At Blake many whales click at once. With the clicks of an empty moment of Blake over them, 71% of the likely buzzes of the other places stay even in the place of 93%. So the crowd hides a part of it. The rest can be that these buzzes are fainter or of another pace, or that more of the rows there are none. This measure can not tell.
+**Less than we had expected** (70 to 80%), and it is one place that makes the difference: **away from Blake Escarpment 91% of 174 are even (85 to 96), there 47% of 604.** Looked at afterwards ([output](crowd.txt)): against the empty moments of the same places it is 88 and 49%, so this is not the reason. At Blake many whales click at once. With the clicks of an empty moment of Blake over them, 71% of the likely buzzes of the other places stay even in the place of 93%. *(What follows here was wrong, see the corrections at the end:)* So the crowd hides a part of it. The rest can be that these buzzes are fainter or of another pace, or that more of the rows there are none. This measure can not tell.
 
 *19:11 UTC, looked at after the count.* The crowd is not the reason. With at most one whale followed within 15 s of the row 55% of 53 are even at Blake and 92% of 64 at the other places, with three whales 57 and 93%. Ten of the likely buzzes at Blake are in the table of both recorders there, 281 m apart: in three of these pairs both are even, in six neither is, in one only one. So it lies in the sound and not in a chance of one recorder. Then we drew twelve uneven ones of Blake by lot and looked at their pictures. In several there is an even row, but a slower one, with a click every 120 to 250 ms. Our measure asks only for steps up to 99 ms.
 
@@ -59,3 +59,29 @@ Written on 27 December 2026, 19:11 UTC, before its count, and before anybody had
 **What it would mean.** Biologists call a row a buzz or creak when its clicks follow each other quickly, often in under 0.1 s, but not all draw the line at the same place. Our readers saw clicks at a quarter of the usual pace or less, and that lets slower rows in. So each row of the table gets its step, and whoever uses it can draw their own line.
 
 **And for the ears we now expect,** before looking: at Blake Escarpment they hear a buzz in fewer of the likely ones than elsewhere, GPT-6.3 Astra in 50 to 75% against 80 to 95%, and there more often where a quick even row is.
+
+## Outcome of the second measure, 27 December, 19:14 UTC
+
+([output](slow.txt), [slow.csv](slow.csv))
+
+| | Quick step | Slow step | Either |
+| --- | ---: | ---: | ---: |
+| Likely buzzes of Blake Escarpment, 604 | 47% (39 to 55) | 13% (9 to 18) | 43% (34 to 52) |
+| Of the other places, 174 | 91% (85 to 96) | 46% (32 to 63) | 88% (81 to 94) |
+| Rows between, 944 | 31% (26 to 38) | 24% (20 to 29) | 35% (29 to 42) |
+| Rows that both readers call none, 380 | 7% (4 to 9) | 7% (4 to 11) | 7% (4 to 11) |
+| Empty moments, each against the others, 777 | 5% | 6% | 5% |
+
+**Our explanation failed.** At Blake we had expected 60 to 75% at either step, it is 43%. Some slower rows are there, but they do not make the difference.
+
+**What does part them is how many clicks a second our program had found** ([output](crowd.txt), looked at afterwards). At Blake 16 of 100 rows with fewer than 12 clicks a second are even, 80 of 214 with 12 to 18, 94 of 173 with 18 to 25, and 93 of 117 with 25 or more. At the other places 9 of 12, 32 of 39, 48 of 51 and 70 of 72. So about half of the likely buzzes of Blake have no witness here, and the thin rows hardly ever have one. That does not make them false: a row can lose clicks to the noise and to other whales. The two models with ears, and the second recorder at Blake, can tell more.
+
+## Corrections, 19:17 UTC
+
+Our adviser (GPT-6.3 Astra) counted all 2,222 rows again in its own way and got the same numbers. It also found this:
+
+- **The step that fits best is not always the step from click to click.** Three or five times the true one fits as well. The column `every_ms` now holds the shortest part that fits nearly as well: on made-up rows with a click every 10 to 90 ms it is right in 12 of 12 each time. It changes 18 of the 442 even ones and hardly the numbers: 24 ms in the middle, a tenth under 16, a tenth over 62 ([output](pace.txt))
+- **One echo does not make a row even, several can.** Usual clicks with one echo pass in 0 of 24 tries, with three echoes at equal distances in 13 of 24. Two steady tones 40 Hz apart always pass. An empty moment on the same track has the same echoes, and there the row is the more even one in 82% of the pairs
+- **The crowd of Blake is no part of the reason that we can name.** Clicks from empty moments of the *other* places do nearly the same: 79% stay even, with those of Blake 69% (drawn anew). So the test shows that added clicks harm the measure, and not that the crowd does it at Blake
+- **The windows reach beyond the row.** For 25 of the 442 even ones the middle of the best window lies outside of it. If all that is compared must lie inside, 431 are even in the place of 442, 55%
+- **It is no proof that a row is a buzz.** The rows were picked for being dense. The measure adds that they are regular as well

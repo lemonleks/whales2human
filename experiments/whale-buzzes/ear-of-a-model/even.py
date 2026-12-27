@@ -2,6 +2,7 @@
 
     python3 even.py measure FOLDER      FOLDER/even.npz: how even each sound of moments.csv is, window by window. FOLDER: the sounds of `ear.py cut`
     python3 even.py count FOLDER        even.csv, one line for each row of the table, and what it says of the likely buzzes
+    python3 even.py pace FOLDER         writes the true step from click to click into even.csv: the step that fits best can be 3, 5 or 7 times as long
     python3 even.py slow FOLDER         the same for slower rows, a click every 88 to 252 ms: slow.csv and what it says
     python3 even.py crowd FOLDER        after the count: why are the likely buzzes of Blake Escarpment less even?
     python3 even.py ear FOLDER WHO      the same for what a model hears (heard.csv), astra or neon
@@ -145,6 +146,48 @@ def count(folder):
     print(f"{len(pairs)} pairs on the same track, the same seconds: the row is the more even one in {share(np.array([a['even'] > b['even'] for a, b in pairs], float), [a['date'] for a, _ in pairs], rng)}")
 
 
+def true_step(x, j, fits):
+    """The shortest part of the step that fits best after which, and after twice of which, the sound is nearly as much like itself"""
+    d, reach = stands_out(x)[j * STEP:], 2 * LAGS[-1] + 3
+    a = d[:WINDOW] - d[:WINDOW].mean()
+    later = np.lib.stride_tricks.sliding_window_view(d[:WINDOW + reach], WINDOW)[:reach]
+    r = later @ a / (a.std() * later.std(1) * WINDOW + 1e-9)
+    like = lambda s: min(r[s - 1:s + 2].max(), r[2 * s - 2:2 * s + 3].max())
+
+    def middle(s):  # of the steps that fit as well
+        k = [q for q in range(max(s - 3, 8), min(s + 3, LAGS[-1]) + 1) if like(q) > like(s) - 1e-6]
+        return k[len(k) // 2]
+    for part in (9, 7, 5, 3):
+        if fits / part >= 8:
+            s = max(range(max(8, int(fits / part) - 1), int(np.ceil(fits / part)) + 2), key=like)
+            if like(s) >= .75 * like(fits) and r[s] >= max(r[max(s - 4, 0)], r[s + 4]):
+                return middle(s)
+    return middle(fits)
+
+
+def pace(folder):
+    import soundfile
+
+    rows, best, step = load(folder)
+    rows = {r["moment"]: r for r in rows}
+    old = table(HERE / "even.csv")
+    for q in old:
+        r = rows[q["moment"]]
+        k = where(r["a"], r["z"])
+        j = np.flatnonzero(k)[best[r["i"], k].argmax()]
+        q["every_ms"] = true_step(soundfile.read(folder / f"{q['moment']}.flac")[0], j, int(step[r["i"], j]))
+        r["pace"], r["fits"], r["ok"] = q["every_ms"], step[r["i"], j], float(q["more_even_than"]) >= HIGH
+    with open(HERE / "even.csv", "w", newline="") as f:
+        o = csv.DictWriter(f, old[0], lineterminator="\n")
+        o.writeheader()
+        o.writerows(old)
+    blake = lambda r: r["date"].startswith("Blake")
+    for name, inside in (("the even likely buzzes", lambda r: True), ("  of Blake Escarpment", blake), ("  of the other places", lambda r: not blake(r))):
+        k = [r for r in rows.values() if r["what"] == "both a buzz" and r["counts"] and r["ok"] and inside(r)]
+        v = np.array([r["pace"] for r in k])
+        print(f"From click to click, {name}, {len(k)}: {np.percentile(v, (10, 25, 50, 75, 90)).round()} ms (tenth, quarter, middle, three quarters, nine tenths). Another step than the one that fits best in {sum(abs(r['pace'] - r['fits']) > 3 for r in k)}")
+
+
 def slow(folder):
     import soundfile
 
@@ -172,6 +215,7 @@ def slow(folder):
             if r["kind"] == "row":
                 o.writerow([r["moment"], r["buzz"], f"{r['slow']:.2f}", r["slow_every"], f"{r['slow_rank']:.3f}"])
     both = 1 - (1 - HIGH) / 2
+    print(f"95% of the empty moments are under {np.median([np.percentile(found[np.ix_(empty, (middle >= r['a'] - .3) & (middle <= r['z'] + .3))].max(1), 95) for r in rows[:200] if r['z'] - r['a'] > 2]):.2f} in the slow measure")
     print(f"Quick: a click every 15 to 99 ms, more even than {HIGH:.0%} of the empty moments. Slow: every 88 to 252 ms, likewise. Either: one of the two above {both:.1%}")
     blake = lambda r: r["date"].startswith("Blake")
     for name, k in (("likely buzzes", [r for r in rows if r["what"] == "both a buzz"]), ("  of Blake Escarpment", [r for r in rows if r["what"] == "both a buzz" and blake(r)]), ("  of the other places", [r for r in rows if r["what"] == "both a buzz" and not blake(r)]),
@@ -194,6 +238,7 @@ def crowd(folder):
         print(f"{name}: of {len(k)} likely buzzes even against the {len(null)} empty moments of the same places {share(np.array([judge(r, best, step, null)[2] >= HIGH for r in k], float), [r['date'] for r in k], rng)}")
     many, away = [r for r in empty if at_blake(r)], [r for r in sure if not at_blake(r)]
     null = np.array([r["i"] for r in many])
+    few = [r for r in empty if not at_blake(r)]
 
     def sound(r):
         x = soundfile.read(folder / f"{r['moment']}.flac")[0][:LONG * 16]
@@ -202,13 +247,19 @@ def crowd(folder):
     def is_even(b, r):
         k = where(r["a"], r["z"])
         return np.mean(best[np.ix_(null, k)].max(1) < b[k].max()) >= HIGH
-    got = []
+    got = {"Blake": [], "another place": []}
     for r in away:
         x = sound(r)
-        for _ in range(3):
-            c = sound(many[rng.integers(len(many))])
-            got.append(is_even(even(x + np.sign(c) * np.maximum(np.abs(c) - 3 * np.median(np.abs(c)) / .6745, 0))[0], r))
-    print(f"The likely buzzes of the other places against the empty moments of Blake: even {np.mean([is_even(best[r['i']], r) for r in away]):.0%}. With the clicks of an empty moment of Blake over them {np.mean(got):.0%}")
+        for name, k in (("Blake", many), ("another place", [q for q in few if q["buzz"] != r["buzz"]])):
+            for _ in range(3):
+                c = sound(k[rng.integers(len(k))])
+                got[name].append(is_even(even(x + np.sign(c) * np.maximum(np.abs(c) - 3 * np.median(np.abs(c)) / .6745, 0))[0], r))
+    print(f"The likely buzzes of the other places against the empty moments of Blake: even {np.mean([is_even(best[r['i']], r) for r in away]):.0%}. With the clicks of an empty moment of Blake over them {np.mean(got['Blake']):.0%}, of another place {np.mean(got['another place']):.0%}")
+    readers = {r["buzz"]: r for r in table(HERE.parent / "buzzes.csv")}
+    for name, inside in (("Blake Escarpment", at_blake), ("the other places", lambda r: not at_blake(r))):
+        for low, high in ((0, 12), (12, 18), (18, 25), (25, 999)):
+            k = [r for r in sure if inside(r) and low <= float(readers[r["buzz"]]["clicks"]) / max(float(r["lasts_s"]), .1) < high]
+            print(f"{name}, {low} to {high} clicks found in a second: even {sum(judge(r, best, step, np.array([q['i'] for q in empty]))[2] >= HIGH for r in k)} of {len(k)}")
 
 
 def ear(folder, who):
@@ -246,6 +297,18 @@ def try_out():
     other, row = np.arange(.1, 11.8, .62), 3 + np.cumsum(.18 * rng.normal(1, .03, 25))
     made = {"a slow even row, a click every 180 ms": (row, .2), "as many without order": (np.sort(rng.uniform(3, 7.5, 25)), .2), "two whales with usual clicks, every 0.9 and 0.62 s": (np.sort(np.r_[usual, other]), .4), "noise": ([], 0)}
     made["a slow even row among two whales"] = (np.r_[row, usual, other], np.r_[np.full(25, .2), np.full(len(usual) + len(other), .4)])
+    for true in (10, 12, 16, 20, 28, 40, 60, 90):
+        right = 0
+        for _ in range(12):
+            y = rng.normal(0, .05, 12 * FS)
+            for a in 4 + np.cumsum(true / 1000 * rng.normal(1, .03, 2800 // true)):
+                y[int(a * FS):int(a * FS) + 48] += .15 * np.hanning(48) * rng.normal(0, 1, 48)
+            best, step = even(y)
+            k = np.flatnonzero(where(4.3, 6.5))
+            j = k[best[k].argmax()]
+            right += abs(true_step(y, j, int(step[j])) - true) <= max(1, .07 * true)
+        print(f"a click every {true} ms: the step is found in {right} of 12")
+        assert right >= 11
     for name, (at, loud) in made.items():
         y = rng.normal(0, .05, 12 * FS)
         for a, q in zip(at, np.broadcast_to(loud, len(at))):
@@ -259,6 +322,6 @@ def try_out():
 if __name__ == "__main__":
     if sys.argv[1:] == ["try"]:
         sys.exit(try_out())
-    if len(sys.argv) != 3 + (sys.argv[1:2] == ["ear"]) or sys.argv[1] not in ("measure", "count", "slow", "crowd", "ear"):
+    if len(sys.argv) != 3 + (sys.argv[1:2] == ["ear"]) or sys.argv[1] not in ("measure", "count", "pace", "slow", "crowd", "ear"):
         sys.exit(__doc__)
-    {"measure": measure, "count": count, "slow": slow, "crowd": crowd, "ear": ear}[sys.argv[1]](pathlib.Path(sys.argv[2]), *sys.argv[3:])
+    {"measure": measure, "count": count, "pace": pace, "slow": slow, "crowd": crowd, "ear": ear}[sys.argv[1]](pathlib.Path(sys.argv[2]), *sys.argv[3:])
