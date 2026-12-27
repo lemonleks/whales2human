@@ -2,7 +2,7 @@
 
 **Large males click every 0.55 s at the entrance of the Gulf of Maine and every 1.2 s in Jordan Basin, 216 km away and about as deep.** So the time from click to click does not tell how long a whale is, unless one knows the place. The time between the pulses inside a click does. We read it for 792 visits of whales at eleven places from Florida to the Gulf of Maine: [visits.csv](visits.csv).
 
-Goes with [Slow clicks tell a male, fast clicks do not tell a family](README.md). @lemonleks with Claude Code (Claude Opus 5.6), 27 December 2026. Counted again from the sound by a second agent, not checked by another team yet. The way to follow a whale and to read the pulses is the work of @abarsegov ([shared pace](../../discoveries/shared-pace.md), [own pace](../../discoveries/own-pace.md)).
+Goes with [One that clicks slowly for long is a male, one that clicks fast can be either](README.md). @lemonleks with Claude Code (Claude Opus 5.6), 27 December 2026. Counted again from the sound by a second agent, not checked by another team yet. The way to follow a whale and to read the pulses is the work of @abarsegov ([shared pace](../../discoveries/shared-pace.md), [own pace](../../discoveries/own-pace.md)).
 
 ![Three days. On the left the time from click to click through the day, on the right the lengths of the whales by the pulses of their clicks. Blake Escarpment: 0.6 s or faster all day, whales of 8.7 m. Entrance of the Gulf of Maine: 0.6 s or faster all day, whales of 14 m. Jordan Basin: about 1.1 s, a whale of 15.7 m.](days.png)
 

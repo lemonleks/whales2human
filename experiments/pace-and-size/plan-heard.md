@@ -31,3 +31,5 @@ Without a vote: all other places, small and large.
 
 - Length is not sex. A small male off Florida is small
 - These are whales with clear pulses, about half of those that we follow, and they are followed by their direction. With one hydrophone the clicks of several whales mix
+
+**Corrected before the count, 05:52 UTC:** 12.5 m is the length of the longest females in print ([stations.md](stations.md)), so “longer than any female” above should read “as long as the longest females”. The test is not changed. Found by our adviser.

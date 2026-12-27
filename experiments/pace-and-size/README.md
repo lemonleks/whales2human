@@ -1,4 +1,4 @@
-# Slow clicks tell a male sperm whale. Fast clicks do not tell a family
+# A sperm whale that clicks slowly for long is a male. One that clicks fast can be either
 
 **A method in use sorts sperm whales by the time from click to click: 0.6 s or less a social group of females and young, 0.8 s or more an adult male. We asked it of 55 whales that wore a recorder, so that one knows who they are.** No female passes as an adult male. **But 8 of 17 grown males pass as a social group for 25 minutes or more on end, and 3 as an adult male.** Of 32 more males off Norway it is 22 and 15.
 
@@ -17,8 +17,8 @@
 
 ## If you use the method
 
-- **From 0.8 s on you hear a male.** One warning: in the Mediterranean eight tagged whales of unknown sex, six of them 10.1 to 10.9 m by their pulses, are at 0.8 s or more in 30% of their windows. Those who tagged in the Ligurian Sea in these months met “dispersed single animals (some known to be males)” there ([Watwood and others 2006](https://doi.org/10.1111/j.1365-2656.2006.01101.x)). If the eight are females, this does not hold there
-- **At 0.6 s or less it can be either.** If males and females click for as long, every fourth such window is a male's, and every sixth stretch of 25 minutes. Where many males are, more
+- **25 minutes at 0.8 s or more: a male, as far as these whales can tell.** None of the 38 females does it, and none of 22 small whales. They are from 43 days, so up to 7% of such days could still be otherwise (95%). A single window of five minutes is not enough, females have some as well. And one warning: in the Mediterranean eight tagged whales of unknown sex, six of them 10.1 to 10.9 m by their pulses, are at 0.8 s or more in 30% of their windows. Those who tagged in the Ligurian Sea in these months met “dispersed single animals (some known to be males)” there ([Watwood and others 2006](https://doi.org/10.1111/j.1365-2656.2006.01101.x)). If the eight are females, this does not hold there
+- **At 0.6 s or less it can be either.** If males and females click for as long, every fourth window at 0.6 s or less is a male's, and every sixth of those that stand in rows of 25 minutes. Where many males are, more
 - **Males are fast when they hunt deep.** In windows in which they went below 600 m 51% are at 0.6 s or less, at 250 to 600 m 16%, up to 250 m 4%. And they are fast around their catches: without windows in which more than a tenth of all gaps is shorter than 0.3 s it is 13% instead of 29
 - **It depends on the place.** In the Northeast Channel, in 244 m of water, large males click every 0.55 s, in Jordan Basin, 216 km away and about as deep, every 1.2 s: **[eleven stations](stations.md)**. Off Alaska only 3% of 2,387 whales at 0.6 s or less were longer than 12 m by their pulses ([Posdaljian and others 2024](https://doi.org/10.1371/journal.pone.0285068))
 - **The pulses inside a click tell the length** and do not change with the pace. [stations.md](stations.md) has them for 792 visits of whales from Florida to the Gulf of Maine
@@ -34,7 +34,7 @@
 
 *[Plan](plan-slow.md), [program](slow.py), [output](slow.txt). The small whales are under 11 m by their pulses, of unknown sex, 15 off the Azores and seven in the Gulf of Mexico.*
 
-**By the plan neither is shown:** the males were to be found in more than 75% of their hours and the small whales called male in fewer than 20%, with their margins. So it finds four times as many males, and off the Azores it pays for that with false alarms. It stays much the same when up to 30% of the clicks are lost by chance. On recorders on the sea floor it is not tried yet.
+**By the plan neither is shown:** the males were to be found in more than 75% of their hours and the small whales called male in fewer than 20%, with their margins. Five of these 54 wore their tag on a day of one of the 55. Without them it is 84% (73 to 93) and 25% (10 to 41), [as our adviser asked](slow-apart.txt). So it finds four times as many males, and off the Azores it pays for that with false alarms. It stays much the same when up to 30% of the clicks are lost by chance. On recorders on the sea floor it is not tried yet.
 
 ## One male goes through both limits in half a minute
 
