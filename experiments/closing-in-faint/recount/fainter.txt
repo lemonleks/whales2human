@@ -1,0 +1,125 @@
+Reader checks before counting (joint B): found: 392/800, aside: 4/60, faint: 0/40, none: 0/40, again, both said B: 29/30, again, neither said B: 1/30
+Pass by comparison: repeat positives >=28 and repeat negatives becoming joint B <=3 are at least as good as the passing example in plan.md; loud empty =0 and faint empty <=2/40. The referenced plan-look-rest thresholds are outside the permitted material, not independently verified. Aside is descriptive (4/60 vs 8/60 in the last prior lot in buzzes.md).
+Exclusions: other/poor fit 6 first recordings; simultaneous second recordings 16
+Before class cuts: group, minutes, buzzes [('first', 5883, 316), ('second', 16115, 174), (3, 5071, 174), (6, 4088, 98), (9, 2990, 36), (12, 2022, 21)]
+Multiple eligible rows/whales: {('first', 'rows'): 4, ('second', 'rows'): 5, (3, 'rows'): 2}
+First sample loud tracks missing a minute-link: 0 unmapped clicking minutes by reduction: Counter({6: 464, 3: 452, 9: 359, 12: 264})
+Clicking copy minutes by original label: Counter({'main': 12818, 'absent': 831, 'echo': 708})
+Main: both real sets vs 6 and 12 pooled. Real/copy incidence ratio: conditional Poisson ML primary, Mantel-Haenszel (MH) beside it.
+Resample N recording-start UTC dates N times with replacement per draw, keeping both recorders and all copy levels together; N = dates with eligible minutes. 2,000 draws seed 20261227, NumPy PCG64 multinomial, percentile endpoints linear. Require both exposures per class in each draw. Apply 20-event limit to matched sample, not resamples.
+147 dates real 310/343.000h copies 93/97.583h | ML 0.9586 [0.7205, 1.4244] hearing enough | MH 0.9586 [0.7208, 1.4235] hearing enough
+Recorder, dB, real buzzes/hours, copy buzzes/hours, real:copy rate ratio
+BLE2018-384 <15 4/33.533 0/7.967 infinite
+BLE2018-384 15-<18 16/68.683 4/18.050 1.051
+BLE2018-384 18-<21 26/42.717 8/14.517 1.104
+BLE2018-384 21-<24 37/25.883 9/8.567 1.361
+BLE2018-384 24-<27 58/14.950 14/3.967 1.099
+BLE2019-705 <15 6/28.683 5/6.833 0.286
+BLE2019-705 15-<18 17/54.533 3/15.800 1.642
+BLE2019-705 18-<21 34/38.533 17/12.033 0.625
+BLE2019-705 21-<24 55/23.067 16/6.583 0.981
+BLE2019-705 24-<27 57/12.417 17/3.267 0.882
+#5: second only vs copies linked in that minute to original track loud >=25. Descriptive only, as are all single-level comparisons.
+147 dates real 160/266.450h copies 69/53.133h | ML 0.7720 [0.5262, 1.3166] (rule only: hearing enough) | MH 0.7717 [0.5294, 1.3185] (rule only: hearing enough)
+Recorder, dB, real buzzes/hours, copy buzzes/hours, real:copy rate ratio
+BLE2018-384 <15 4/31.533 0/2.383 infinite
+BLE2018-384 15-<18 15/59.033 3/7.683 0.651
+BLE2018-384 18-<21 23/32.633 7/8.917 0.898
+BLE2018-384 21-<24 23/16.067 7/7.067 1.445
+BLE2018-384 24-<27 13/5.017 13/3.433 0.684
+BLE2019-705 <15 4/26.717 1/2.450 0.367
+BLE2019-705 15-<18 9/46.617 1/6.083 1.174
+BLE2019-705 18-<21 29/29.483 10/7.367 0.725
+BLE2019-705 21-<24 26/14.550 15/5.183 0.617
+BLE2019-705 24-<27 14/4.800 12/2.567 0.624
+Reduction 6 both real: 147 dates real 310/343.000h copies 74/64.433h | ML 0.9354 [0.7102, 1.3564] (rule only: hearing enough) | MH 0.9358 [0.7101, 1.3547] (rule only: hearing enough)
+Reduction 6 #5: 147 dates real 160/266.450h copies 53/28.533h | ML 0.7221 [0.4895, 1.2060] (rule only: open) | MH 0.7266 [0.4981, 1.2010] (rule only: open)
+Reduction 12 both real: 146 dates real 310/343.000h copies 19/33.150h | ML 1.0187 [0.6213, 2.2754] (rule only: under 20) | MH 1.0185 [0.6221, 2.2415] (rule only: under 20)
+Reduction 12 #5: 146 dates real 160/266.450h copies 16/24.600h | ML 0.8701 [0.5496, 1.9917] (rule only: under 20) | MH 0.8704 [0.5494, 1.9863] (rule only: under 20)
+Sensitivity, one change at a time. Within each pair first main then #5. Primary: retain whale IDs, exclude duplicate/echo tracks by copy index; accept buzzes on them remapped to the parent. Use start in buzz name to 0.01 s, first eligible both-B row per connected same_sound group, first matching clicking whale if tied. Use original track loud, no echo remapping of original field.
+Each clicking whale-minute contributes 1/60 hour, including partial minutes. Real tracks joined by whale number, then whole-track bearing; copies by track row number within recording (all bearings checked). Collapse bearings retains first real row for an identical bearing and minute; bearing join retains copy echoes when the rounded bearing also names a main track. Rounded uses second_in_recording to 0.1 s. Last uses last eligible row and last matching whale; prefer direct favors non-echo rows.
+#5 alternatives: map original folds original echo labels onto the main track; modal original assigns one mapped main track per copy bearing by most linked minutes (first tie); median minutes uses the median of minute loudnesses, not all clicks; all linked removes the 25 dB cut as a diagnostic only.
+Exclude other-animal days and fit <70 for originals and corresponding copies, second recordings overlapping any first at the other recorder. Alternatives include those days for copies alone, then both; or ignore overlap. Echo and no-remap tests deliberately depart from one-whale counting.
+Upper edges inclusive except <15; includes 27: 147 dates real 313/343.567h copies 93/97.700h | ML 0.9656 [0.7219, 1.4343] hearing enough | MH 0.9656 [0.7227, 1.4354] hearing enough
+  #5: 147 dates real 161/266.567h copies 69/53.250h | ML 0.7875 [0.5353, 1.3425] (rule only: hearing enough) | MH 0.7878 [0.5369, 1.3372] (rule only: hearing enough)
+All eligible dates before loudness cut: 147 dates real 310/343.000h copies 93/97.583h | ML 0.9586 [0.7205, 1.4244] hearing enough | MH 0.9586 [0.7208, 1.4235] hearing enough
+  #5: 147 dates real 160/266.450h copies 69/53.133h | ML 0.7720 [0.5262, 1.3166] (rule only: hearing enough) | MH 0.7717 [0.5294, 1.3185] (rule only: hearing enough)
+Seed 42: 147 dates real 310/343.000h copies 93/97.583h | ML 0.9586 [0.7090, 1.4015] hearing enough | MH 0.9586 [0.7098, 1.4019] hearing enough
+  #5: 147 dates real 160/266.450h copies 69/53.133h | ML 0.7720 [0.5244, 1.3335] (rule only: hearing enough) | MH 0.7717 [0.5265, 1.3386] (rule only: hearing enough)
+rounded first N 316; rounded: 147 dates real 311/343.000h copies 93/97.583h | ML 0.9615 [0.7206, 1.4348] hearing enough | MH 0.9615 [0.7213, 1.4373] hearing enough
+  #5: 147 dates real 160/266.450h copies 69/53.133h | ML 0.7720 [0.5262, 1.3166] (rule only: hearing enough) | MH 0.7717 [0.5294, 1.3185] (rule only: hearing enough)
+last first N 316; same as primary for main and #5
+prefer direct first N 316; same as primary for main and #5
+all copies first N 316; all copies: 150 dates real 310/343.000h copies 93/98.700h | ML 0.9716 [0.7158, 1.4830] hearing enough | MH 0.9716 [0.7158, 1.4823] hearing enough
+  #5: 150 dates real 160/266.450h copies 69/53.917h | ML 0.7844 [0.5301, 1.3917] (rule only: hearing enough) | MH 0.7840 [0.5329, 1.3859] (rule only: hearing enough)
+all first N 316; all: 150 dates real 310/343.700h copies 93/98.700h | ML 0.9663 [0.7125, 1.4742] hearing enough | MH 0.9664 [0.7125, 1.4698] hearing enough
+  #5: 150 dates real 160/266.450h copies 69/53.917h | ML 0.7844 [0.5301, 1.3917] (rule only: hearing enough) | MH 0.7840 [0.5329, 1.3859] (rule only: hearing enough)
+overlap first N 316; overlap: 147 dates real 325/351.500h copies 93/97.583h | ML 0.9743 [0.7305, 1.4509] hearing enough | MH 0.9744 [0.7303, 1.4490] hearing enough
+  #5: 147 dates real 175/274.950h copies 69/53.133h | ML 0.8060 [0.5545, 1.3803] (rule only: hearing enough) | MH 0.8059 [0.5551, 1.3841] (rule only: hearing enough)
+collapse bearings first N 316; collapse bearings: 147 dates real 310/342.700h copies 93/97.583h | ML 0.9595 [0.7208, 1.4261] hearing enough | MH 0.9595 [0.7214, 1.4258] hearing enough
+  #5: 147 dates real 160/266.150h copies 69/53.133h | ML 0.7733 [0.5270, 1.3186] (rule only: hearing enough) | MH 0.7730 [0.5298, 1.3204] (rule only: hearing enough)
+bearing join first N 316; bearing join: 147 dates real 310/343.000h copies 93/97.850h | ML 0.9593 [0.7205, 1.4287] hearing enough | MH 0.9594 [0.7213, 1.4266] hearing enough
+  #5: 147 dates real 160/266.450h copies 69/53.133h | ML 0.7720 [0.5262, 1.3166] (rule only: hearing enough) | MH 0.7717 [0.5294, 1.3185] (rule only: hearing enough)
+echoes first N 316; echoes: 147 dates real 310/343.000h copies 93/104.600h | ML 1.0222 [0.7652, 1.5195] hearing enough | MH 1.0221 [0.7651, 1.5184] hearing enough
+  #5: 147 dates real 160/266.450h copies 69/54.517h | ML 0.7931 [0.5454, 1.3462] (rule only: hearing enough) | MH 0.7927 [0.5483, 1.3505] (rule only: hearing enough)
+no remap first N 294; no remap: 147 dates real 275/343.000h copies 88/97.583h | ML 0.8990 [0.6665, 1.3406] hearing enough | MH 0.8990 [0.6669, 1.3401] hearing enough
+  #5: 147 dates real 142/266.450h copies 69/53.133h | ML 0.7022 [0.4704, 1.2163] (rule only: open) | MH 0.7033 [0.4765, 1.2185] (rule only: open)
+map original first N 316; map original: 147 dates real 310/343.000h copies 93/97.583h | ML 0.9586 [0.7205, 1.4244] hearing enough | MH 0.9586 [0.7208, 1.4235] hearing enough
+  #5: 147 dates real 160/266.450h copies 71/55.017h | ML 0.7740 [0.5287, 1.3159] (rule only: hearing enough) | MH 0.7735 [0.5297, 1.3207] (rule only: hearing enough)
+modal original first N 316; modal original: 147 dates real 310/343.000h copies 93/97.583h | ML 0.9586 [0.7205, 1.4244] hearing enough | MH 0.9586 [0.7208, 1.4235] hearing enough
+  #5: 147 dates real 160/266.450h copies 73/56.833h | ML 0.7763 [0.5337, 1.3231] (rule only: hearing enough) | MH 0.7756 [0.5336, 1.3191] (rule only: hearing enough)
+median minutes first N 316; median minutes: 147 dates real 310/343.000h copies 93/97.583h | ML 0.9586 [0.7205, 1.4244] hearing enough | MH 0.9586 [0.7208, 1.4235] hearing enough
+  #5: 147 dates real 160/266.450h copies 69/49.650h | ML 0.7332 [0.5002, 1.2396] (rule only: hearing enough) | MH 0.7332 [0.5010, 1.2410] (rule only: hearing enough)
+all linked first N 316; all linked: 147 dates real 310/343.000h copies 93/97.583h | ML 0.9586 [0.7205, 1.4244] hearing enough | MH 0.9586 [0.7208, 1.4235] hearing enough
+  #5: 147 dates real 160/266.450h copies 79/86.100h | ML 0.8535 [0.5894, 1.3963] (rule only: hearing enough) | MH 0.8529 [0.5929, 1.4024] (rule only: hearing enough)
+Primary verdict changes in alternate calculations: none
+#1: Recovery among 316 original sounds. At least one copy rule row in the same source recording within 3.00 s and 6 circular degrees inclusive (side_deg, not beam); both = at least one such joint-B row. The copy need not itself have an assigned whale. No greedy pairing.
+Alternates: strict < rather than <= both limits; rounded to tenths; beam bearing from name instead of side of sound; last or any eligible original row of a sound; require an assigned copy whale (assigned).
+3 dB: rule 194/316 (61.39%), both 153/316 (48.42%)
+  strict rule/both 194 153
+  rounded rule/both 194 153
+  beam rule/both 191 151
+  last rule/both 194 153
+  any eligible rule/both 194 153
+  assigned rule/both 188 149
+  By dB class: original count/rule/both. Measured = loudness in original event minute of non-echo copy whale linked to original bearing; loudest if multiple. Missing retained. Alternative: original minute loudness minus attenuation, even when no track survives.
+  measured <15:1/1/0 15-<18:7/5/2 18-<21:41/20/17 21-<24:82/47/30 24-<27:72/46/40 >=27:91/66/58 missing:22/9/6
+  quietest <15:1/1/0 15-<18:7/5/2 18-<21:41/20/17 21-<24:82/47/30 24-<27:72/46/40 >=27:91/66/58 missing:22/9/6
+  remap echoes <15:1/1/0 15-<18:5/3/1 18-<21:41/20/17 21-<24:85/49/31 24-<27:74/46/40 >=27:93/68/59 missing:17/7/5
+  predicted <15:11/8/5 15-<18:8/6/3 18-<21:43/19/15 21-<24:88/54/39 24-<27:69/40/32 >=27:97/67/59 missing:0/0/0
+6 dB: rule 114/316 (36.08%), both 86/316 (27.22%)
+  strict rule/both 114 86
+  rounded rule/both 114 86
+  beam rule/both 111 83
+  last rule/both 114 86
+  any eligible rule/both 114 86
+  assigned rule/both 113 85
+  By dB class: original count/rule/both. Measured = loudness in original event minute of non-echo copy whale linked to original bearing; loudest if multiple. Missing retained. Alternative: original minute loudness minus attenuation, even when no track survives.
+  measured <15:2/1/1 15-<18:29/7/4 18-<21:70/20/14 21-<24:72/24/16 24-<27:57/27/20 >=27:37/22/20 missing:49/13/11
+  quietest <15:2/1/1 15-<18:29/7/4 18-<21:70/20/14 21-<24:72/24/16 24-<27:57/27/20 >=27:37/22/20 missing:49/13/11
+  remap echoes <15:2/1/1 15-<18:29/7/4 18-<21:72/21/15 21-<24:77/25/16 24-<27:60/29/22 >=27:37/22/20 missing:39/9/8
+  predicted <15:19/8/7 15-<18:43/12/7 18-<21:88/28/21 21-<24:69/18/13 24-<27:54/23/15 >=27:43/25/23 missing:0/0/0
+9 dB: rule 66/316 (20.89%), both 37/316 (11.71%)
+  strict rule/both 66 37
+  rounded rule/both 66 37
+  beam rule/both 64 37
+  last rule/both 66 37
+  any eligible rule/both 66 37
+  assigned rule/both 65 37
+  By dB class: original count/rule/both. Measured = loudness in original event minute of non-echo copy whale linked to original bearing; loudest if multiple. Missing retained. Alternative: original minute loudness minus attenuation, even when no track survives.
+  measured <15:5/1/0 15-<18:63/5/2 18-<21:72/15/7 21-<24:53/16/10 24-<27:22/9/5 >=27:19/10/9 missing:82/10/4
+  quietest <15:5/1/0 15-<18:63/5/2 18-<21:72/15/7 21-<24:53/16/10 24-<27:22/9/5 >=27:19/10/9 missing:82/10/4
+  remap echoes <15:5/1/0 15-<18:63/6/2 18-<21:76/15/7 21-<24:59/16/10 24-<27:23/9/5 >=27:20/10/9 missing:70/9/4
+  predicted <15:62/11/1 15-<18:88/10/6 18-<21:69/12/8 21-<24:54/13/8 24-<27:25/12/7 >=27:18/8/7 missing:0/0/0
+12 dB: rule 28/316 (8.86%), both 18/316 (5.70%)
+  strict rule/both 28 18
+  rounded rule/both 28 18
+  beam rule/both 28 18
+  last rule/both 28 18
+  any eligible rule/both 28 18
+  assigned rule/both 28 18
+  By dB class: original count/rule/both. Measured = loudness in original event minute of non-echo copy whale linked to original bearing; loudest if multiple. Missing retained. Alternative: original minute loudness minus attenuation, even when no track survives.
+  measured <15:24/0/0 15-<18:68/4/1 18-<21:59/9/5 21-<24:25/5/5 24-<27:16/5/4 >=27:4/2/2 missing:120/3/1
+  quietest <15:24/0/0 15-<18:68/4/1 18-<21:59/9/5 21-<24:25/5/5 24-<27:16/5/4 >=27:4/2/2 missing:120/3/1
+  remap echoes <15:25/0/0 15-<18:73/4/1 18-<21:63/9/5 21-<24:25/5/5 24-<27:17/5/4 >=27:4/2/2 missing:109/3/1
+  predicted <15:150/5/2 15-<18:69/7/4 18-<21:54/3/2 21-<24:25/8/6 24-<27:14/2/2 >=27:4/3/2 missing:0/0/0

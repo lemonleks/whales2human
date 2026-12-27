@@ -1,0 +1,55 @@
+Both readers see a buzz: again, both said B 29 of 30, again, neither said B 1 of 30, aside 4 of 60, none 0 of 40, faint 0 of 40
+16 recordings left out, made while the other recorder made one that had been read
+Buzzes heard in an hour from real whales for each one from loud whales made as faint, like recorder and loudness, under 27 dB
+   PLANNED: 0.96 (0.71 to 1.50), real 311 in 343 h, copies 93 in 98 h. VERDICT: hearing is enough
+   like depth as well (under 400 m, to 600, deeper, unknown): 1.32 (1.02 to 2.01), real 311 in 343 h, copies 93 in 98 h
+   only recordings of the second set against copies of whales that had 25 dB or more themselves: 0.77 (0.53 to 1.42), real 160 in 266 h, copies 71 in 55 h
+   without the copies to which a recording with quick clicks of its own was added: 0.91 (0.66 to 1.46), real 311 in 343 h, copies 82 in 79 h
+   of the 392 rows of the copies that are a buzz for both, 1 lie within 3 s of such quick clicks
+   only the copies with 3 dB less: 0.97 (0.80 to 1.27), real 311 in 343 h, copies 107 in 75 h
+   only the copies with 6 dB less: 0.94 (0.72 to 1.41), real 311 in 343 h, copies 74 in 64 h
+   only the copies with 9 dB less: 1.53 (1.02 to 3.10), real 311 in 343 h, copies 25 in 48 h
+   only the copies with 12 dB less: 1.02 (0.64 to 2.30), real 311 in 343 h, copies 19 in 33 h
+   all rows of the rule, whatever the readers say: 1.29 (1.03 to 1.77), real 753 in 343 h, copies 167 in 98 h
+By class of loudness, no vote. The planned number is one for all of them
+   under 15 dB: 0.48 (0.14 to 403.43), real 10 in 62 h, copies 5 in 15 h
+   15 to 18: 1.30 (0.56 to 10.22), real 33 in 123 h, copies 7 in 34 h
+   18 to 21: 0.78 (0.50 to 1.43), real 60 in 81 h, copies 25 in 27 h
+   21 to 24: 1.11 (0.71 to 2.16), real 92 in 49 h, copies 25 in 15 h
+   24 to 27: 0.99 (0.71 to 1.46), real 116 in 27 h, copies 31 in 7 h
+By loudness: buzzes in an hour, real | less 3 dB | less 6 dB | less 9 dB | less 12 dB
+   under 15 dB: 0.16 (10 in 62.2 h) | 0.00 (0 in 6.2 h) | 0.71 (5 in 7.0 h) | 0.00 (0 in 7.1 h) | 0.00 (0 in 7.7 h)
+   15 to 18: 0.27 (33 in 123.2 h) | 0.15 (3 in 19.9 h) | 0.26 (5 in 19.3 h) | 0.11 (2 in 18.4 h) | 0.14 (2 in 14.5 h)
+   18 to 21: 0.74 (60 in 81.2 h) | 1.07 (21 in 19.7 h) | 0.99 (19 in 19.2 h) | 0.50 (7 in 14.1 h) | 0.81 (6 in 7.4 h)
+   21 to 24: 1.88 (92 in 48.9 h) | 1.98 (35 in 17.7 h) | 1.57 (20 in 12.7 h) | 1.72 (11 in 6.4 h) | 2.04 (5 in 2.4 h)
+   24 to 27: 4.24 (116 in 27.4 h) | 3.99 (48 in 12.0 h) | 4.04 (25 in 6.2 h) | 2.13 (5 in 2.3 h) | 5.71 (6 in 1.0 h)
+   27 or more: 7.57 (179 in 23.6 h) | 7.42 (67 in 9.0 h) | 6.49 (24 in 3.7 h) | 7.10 (11 in 1.5 h) | 3.64 (2 in 0.6 h)
+Buzzes of the first count found again: by the rule, by both readers as well
+   3 dB less: of 316 the rule 194, 61%, both readers 153, 48% (40% to 57%). The whale is no longer followed in that minute for 17. A buzz for both where the original had no row: 22
+      whale then under 15 dB: 0 of 1, by the rule 1
+      whale then 15 to 18: 2 of 7, by the rule 5
+      whale then 18 to 21: 17 of 41, by the rule 20
+      whale then 21 to 24: 31 of 86, by the rule 50
+      whale then 24 to 27: 40 of 73, by the rule 45
+      whale then 27 or more: 58 of 91, by the rule 66
+   6 dB less: of 316 the rule 114, 36%, both readers 86, 27% (20% to 35%). The whale is no longer followed in that minute for 39. A buzz for both where the original had no row: 7
+      whale then under 15 dB: 1 of 2, by the rule 1
+      whale then 15 to 18: 4 of 29, by the rule 7
+      whale then 18 to 21: 15 of 73, by the rule 21
+      whale then 21 to 24: 17 of 77, by the rule 26
+      whale then 24 to 27: 22 of 60, by the rule 29
+      whale then 27 or more: 19 of 36, by the rule 21
+   9 dB less: of 316 the rule 66, 21%, both readers 37, 12% (7% to 17%). The whale is no longer followed in that minute for 70. A buzz for both where the original had no row: 1
+      whale then under 15 dB: 0 of 5, by the rule 1
+      whale then 15 to 18: 2 of 63, by the rule 6
+      whale then 18 to 21: 7 of 76, by the rule 15
+      whale then 21 to 24: 10 of 59, by the rule 16
+      whale then 24 to 27: 5 of 23, by the rule 9
+      whale then 27 or more: 9 of 20, by the rule 10
+   12 dB less: of 316 the rule 28, 9%, both readers 18, 6% (3% to 9%). The whale is no longer followed in that minute for 109. A buzz for both where the original had no row: 1
+      whale then under 15 dB: 0 of 25, by the rule 0
+      whale then 15 to 18: 1 of 73, by the rule 4
+      whale then 18 to 21: 5 of 63, by the rule 9
+      whale then 21 to 24: 5 of 25, by the rule 5
+      whale then 24 to 27: 4 of 17, by the rule 5
+      whale then 27 or more: 2 of 4, by the rule 2

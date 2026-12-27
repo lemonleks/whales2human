@@ -28,7 +28,7 @@ pip install numpy soundfile matplotlib
 python3 hunt.py BLE2018-384_20190208T062618Z_227.34_-52.1
 ```
 
-It fetches the recording (this one 14 MB), adds up its four hydrophones as the sound of that whale reaches them, and writes a picture and a sound file from 20 s before the buzz to 15 s after it. In this recording two whales 1.6 km apart hunt in turn. The names of the other two buzzes begin with the same recording, at 87 and 140 s.
+It fetches the recording (this one 14 MB), adds up its four hydrophones as the sound of that whale reaches them, and writes a picture and a sound file from 20 s before the buzz to 15 s after it. In this recording two whales 1.6 to 1.7 km apart hunt in turn. The names of the other two buzzes begin with the same recording, at 87 and 140 s.
 
 **237 more** from 1,327 recordings of Blake Escarpment with fainter whales are in [a table of their own](../closing-in-faint/README.md).
 
@@ -54,8 +54,10 @@ GPT-6.3 Astra and Claude Fable 5.2 read three lots of pictures. Among them were 
 | Rows of the rule: a buzz for both | 113 of 353 | 225 of 386 | 249 of 598 |
 | Moments of loud whales at which the rule finds nothing: a buzz for both | 0 of 40 | 1 of 40 | 0 of 40 |
 | Beams beside the whales, 40 degrees off: a buzz for both | 4 of 60 | 9 of 60 | 8 of 60 |
-| Read before, a buzz for both: again | | | 28 of 30 |
-| Read before, no buzz for either: now one for both | | | 1 of 30 |
+| Read before, both certain of a buzz: again | | | 28 of 30 |
+| Read before, neither certain of a buzz: now both | | | 1 of 30 |
+
+*The one moment that both call a buzz lies at one: another whale, 11 degrees to the side, buzzes there. "Neither certain" is mostly "perhaps" for both, 26 of the 30.*
 
 One of the two read the last lot from the end. Neither changed on the way ([output](look-rest-said.txt)). Whether a person who knows the sound would say the same is open. So both answers stand in the table.
 
@@ -67,7 +69,7 @@ One of the two read the last lot from the end. Neither changed on the way ([outp
 | `start_utc`, `second_in_recording`, `lasts_s`, `clicks` | when, for how long, how many clicks were heard |
 | `db_over_noise` | middle level of its clicks in the sum of the four hydrophones |
 | `side_deg`, `side_halves_deg` | from which side of the recorder it comes, and how far the two halves of its clicks disagree. Not degrees from north: for that see [T-3158](../../tools/whale-north.md) |
-| `whale` | the side of the whale it belongs to, if there is no doubt: 3 degrees or less away, every other one farther. The same number as `bearing` in [whales.csv](whales.csv) and in the [tables of whales](../../tools/whale-minutes.md) |
+| `whale` | the side of the whale it belongs to, the mean of the time for which it was followed. Only if there is no doubt: the buzz comes from within 3 degrees of where this whale clicks in the 40 s before and after, and the next whale is at least 3 degrees farther off and twice as far. The same number as `bearing` in [whales.csv](whales.csv). In the [tables of whales](../../tools/whale-minutes.md) it is that of `same_whale_as`, if this is filled. The recorders inside the Gulf of Maine are mostly not there |
 | `same_whale_as` | if that whale is only the echo of another off the surface, or a second track of it: the side of the one it belongs to. So it is with 43 of the 587. [tracks.csv](tracks.csv) says it for all 2,332 tracks, 330 of them are such |
 | `whale_distance_m`, `whale_depth_m` | of that whale, calculated from the echoes of its clicks, distance on the map |
 | `usual_clicks_stop` | whether its loud usual clicks come at a quarter of their pace or less in the buzz |

@@ -1,0 +1,22 @@
+In the originals 316 buzzes for both readers in 98 h of following. In the copies:
+   3 dB less: 174 buzzes, 55% (47% to 64%). In an hour of following 64% (54% to 74%). Hours of following 86%. All rows of the rule 53% (47% to 58%)
+      by the depth of the whale: 600 m or deeper 96 of 162, 400 to 600 m 46 of 96, less than 400 m 8 of 24
+   6 dB less: 98 buzzes, 31% (23% to 40%). In an hour of following 45% (32% to 57%). Hours of following 69%. All rows of the rule 32% (25% to 39%)
+      by the depth of the whale: 600 m or deeper 53 of 162, 400 to 600 m 24 of 96, less than 400 m 5 of 24
+   9 dB less: 36 buzzes, 11% (7% to 16%). In an hour of following 22% (13% to 32%). Hours of following 51%. All rows of the rule 17% (11% to 22%)
+      by the depth of the whale: 600 m or deeper 21 of 162, 400 to 600 m 9 of 96, less than 400 m 1 of 24
+   12 dB less: 21 buzzes, 7% (3% to 11%). In an hour of following 19% (9% to 31%). Hours of following 34%. All rows of the rule 7% (3% to 10%)
+      by the depth of the whale: 600 m or deeper 13 of 162, 400 to 600 m 4 of 96, less than 400 m 0 of 24
+One rate for all four: 51% are left for each 3 dB, half for each 3.1 dB
+How many times as many would have to be counted to put it right, beside the formula of Thode and others 2014 for whales in a layer and for whales in the whole volume: 3 dB 1.8 (1.6 to 2.1) | 2.0 | 2.8, 6 dB 3.2 (2.5 to 4.4) | 4.0 | 7.9, 9 dB 8.8 (6.1 to 14.9) | 7.9 | 22.4, 12 dB 15.2 (9.3 to 33.3) | 15.8 | 63.1
+Not the same loss everywhere: buzzes counted of the original in recordings whose loudest whale has, in the middle of its track,
+   under 30 dB: 3 dB less 88 of 175, 50%, 6 dB less 42 of 175, 24%, 9 dB less 9 of 175, 5%, 12 dB less 6 of 175, 3%
+   30 dB or more: 3 dB less 86 of 141, 61%, 6 dB less 56 of 141, 40%, 9 dB less 27 of 141, 19%, 12 dB less 15 of 141, 11%
+Of the single buzzes both readers find again, by the level of the buzz itself in the original, dB over the noise (as in ../closing-in/single.md)
+   under 11: 3 dB less 2 of 47, 4%, 6 dB less 2 of 47, 4%, 9 dB less 0 of 47, 0%, 12 dB less 0 of 47, 0%
+   11 to 13: 3 dB less 49 of 125, 39%, 6 dB less 15 of 125, 12%, 9 dB less 4 of 125, 3%, 12 dB less 2 of 125, 2%
+   13 to 16: 3 dB less 54 of 91, 59%, 6 dB less 31 of 91, 34%, 9 dB less 12 of 91, 13%, 12 dB less 5 of 91, 5%
+   16 or more: 3 dB less 48 of 53, 91%, 6 dB less 38 of 53, 72%, 9 dB less 21 of 53, 40%, 12 dB less 11 of 53, 21%
+16 recordings left out, made while the other recorder made one that had been read
+The question of the plan with other recordings as the real ones and copies of whales that were loud themselves (number 5 of the plan), once more
+   only real ones of dates from which nothing was copied: 1.25 (0.50 to 2.92), real 40 in 60 h, copies 71 in 55 h

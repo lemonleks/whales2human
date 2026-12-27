@@ -1,0 +1,8 @@
+fainter: 316 buzzes
+   3 dB taken: lost against the noise around the buzz 3.2 dB in the middle, half 2.9 to 3.5, nine in ten 2.3 to 4.3
+   6 dB taken: lost against the noise around the buzz 6.3 dB in the middle, half 5.9 to 6.7, nine in ten 5.0 to 7.8
+   9 dB taken: lost against the noise around the buzz 9.3 dB in the middle, half 8.9 to 9.8, nine in ten 7.8 to 11.0
+   12 dB taken: lost against the noise around the buzz 12.4 dB in the middle, half 11.9 to 12.9, nine in ten 10.7 to 14.1
+jordan: 97 buzzes
+   3 dB taken: lost against the noise around the buzz 3.2 dB in the middle, half 2.7 to 3.6, nine in ten 2.1 to 4.7
+

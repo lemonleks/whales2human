@@ -8,7 +8,7 @@
 
 Whales in larger groups eat better, perhaps because each hears where others find food ([Whitehead and others 2026](https://doi.org/10.1098/rsbl.2026.0129)). In his [talk on it](https://cassyni.com/events/DHmmyPgQZyAd9CmBQTBX9f?t=1013) Hal Whitehead says: "And then the other whales hear the buzzes and start moving in, and they start buzzing, and then more whales move in." He calls it a suggestion. We ask for the first step of it. Another species does take it: Risso's dolphins that heard the feeding sounds of others from a loudspeaker changed their course towards it in six of seven trials ([Barluet de Beauchesne and others 2021](https://doi.org/10.1007/s10071-021-01535-y)).
 
-**Hear it:** in [this recording](https://storage.googleapis.com/noaa-passive-bioacoustic/adeon/audio/ble/adeon_ble_amar384.1-2-3-4.16/audio/AMAR384.20190208T062618Z.flac) (14 MB, any channel, 2.5 to 7 kHz) two whales 1.6 km apart hunt in turn. The buzzes at 87 and 227 s come from one of them, the buzz at 140 s from the other.
+**Hear it:** in [this recording](https://storage.googleapis.com/noaa-passive-bioacoustic/adeon/audio/ble/adeon_ble_amar384.1-2-3-4.16/audio/AMAR384.20190208T062618Z.flac) (14 MB, any channel, 2.5 to 7 kHz) two whales 1.6 to 1.7 km apart hunt in turn. The buzzes at 87 and 227 s come from one of them, the buzz at 140 s from the other.
 
 A buzz is the sound of a whale closing in on prey. A recorder in 868 m of water at Blake Escarpment follows several whales at once, each by the direction of its clicks. When one of them has buzzed, does the bearing of another begin to move to that side?
 

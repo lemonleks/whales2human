@@ -1,0 +1,19 @@
+143 found by way.py: certain for both 50, for one of them 25, no buzz for both 2. First reader 64, second 61
+60 found in the beams aside: certain for both 7, for one of them 3, no buzz for both 0. First reader 10, second 7
+40 moments of loud whales at which nothing is found: certain for both 0, for one of them 0, no buzz for both 39. First reader 0, second 0
+40 moments of faint whales at which nothing is found: certain for both 0, for one of them 0, no buzz for both 39. First reader 0, second 0
+   pictures 1 to 42: of 20 new ones the first reader calls 10 a buzz, the second 6, both 6
+   pictures 43 to 85: of 17 new ones the first reader calls 10 a buzz, the second 9, both 8
+   pictures 86 to 128: of 16 new ones the first reader calls 7 a buzz, the second 7, both 7
+   pictures 129 to 171: of 17 new ones the first reader calls 4 a buzz, the second 4, both 3
+   pictures 172 to 214: of 17 new ones the first reader calls 12 a buzz, the second 7, both 7
+   pictures 215 to 257: of 17 new ones the first reader calls 9 a buzz, the second 7, both 7
+   pictures 258 to 300: of 20 new ones the first reader calls 5 a buzz, the second 10, both 5
+   pictures 301 to 343: of 19 new ones the first reader calls 7 a buzz, the second 11, both 7
+30 again, both said B: certain for both this time 30
+30 again, neither said B: certain for both this time 2
+The two agree on 89% of all pictures
+Certain: 50, on 11 days at 2 recorders. Whose they are: buzz-sides.csv
+   BLE2018-384: 0 of 0 on 0 days
+   BLE2019-705: 0 of 0 on 0 days
+   SAV2018-509: 0 of 0 on 0 days

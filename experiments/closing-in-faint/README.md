@@ -20,14 +20,14 @@ By the rules of the plan the first "holds, but less than twice may be", and the 
 **27% of the hours hold 79% of the buzzes: those of whales whose usual clicks stand 21 dB or more over the noise.** So whoever counts buzzes should give the loudness of the whales beside the count, and compare only whales that are equally loud.
 
 - **It is not the buzz that makes the minute loud.** By the loudness of the minute before, in which our rule finds nothing, it climbs in the same way, from 0.2 to 10
-- **It is more the whale than the moment.** Within the same ten minutes of the same whale, minutes over 21 dB hold 1.9 times as many buzzes as the others (1.4 to 2.7), not 10 times. Where the depth is known, the whale is 600 m deep or deeper in half of the minutes over 30 dB and in 6% of those under 21
-- **So this is not yet a curve of hearing.** Faint whales may buzz less, or we may miss it. We are trying it now with the same whales, made fainter ([plan](plan-fainter.md))
+- **It is hearing.** Loud whales made fainter give the same curve, and [with 3 dB less nearly half of the buzzes are lost](fainter.md), at Jordan Basin as well
+- Loud whales are often deep ones: where the depth is known, the whale is 600 m deep or deeper in half of the minutes over 30 dB and in 6% of those under 21. Within the same ten minutes of the same whale, in which its loudness changes little, minutes over 21 dB hold 1.9 times as many buzzes as the others (1.4 to 2.7)
 - **The decibels are of our program:** the sum of the four hydrophones at 2 to 7.6 kHz, against the middle of the same second ([how](../../tools/whale-minutes.md))
 
 ## Why we do not lean on "more by day"
 
 - **The first recordings do not show it,** and both together do not either
-- **It hangs on the readers.** By night they call 26% of the rows of our rule a buzz, by day 45%. With all rows it is 0.77 (0.58 to 1.23). By night it is some 2 dB noisier, and with faint whales a picture is harder to read
+- **It hangs on the readers.** Of the rows of our rule that belong to a whale followed in these hours both call 26% a buzz by night (of 235) and 45% by day (of 251). With all rows it is 0.77 (0.58 to 1.23). By night it is some 2 dB noisier, and with faint whales a picture is harder to read
 - **Nights and days of the same date** give 0.72 (0.45 to 1.28) here and 1.09 (0.67 to 1.75) in both sets ([all checks](after.txt))
 
 What was known: at a site of like depth in Onslow Bay no difference between night and day was found, at Georges Bank clicks were there in 27% of the hours by day and 18% by night ([Stanistreet and others 2018](https://doi.org/10.3354/esr00867)). That is how often whales are heard at all, not how often they hunt.
@@ -35,7 +35,7 @@ What was known: at a site of like depth in Onslow Bay no difference between nigh
 ## What makes the first answer weaker
 
 - **Only 20 buzzes come from deep whales here,** in 7.9 hours. On dates from which we had read nothing before there are 7, too few to say anything alone. So it is the same place and mostly the same weeks, with other sound
-- **With all rows of the rule it is 1.7 times** (0.9 to 2.9). For faint whales most rows are something else
+- **With all rows of the rule it is 1.7 times** (0.9 to 2.9). Only 237 of the 885 rows are certain for both readers
 - Among whales whose distance is alike to 250 m it is 3.6 (1.5 to 8.6), among whales alone on their side 4.0 (1.7 to 8.3)
 - **Another model counted it again** from the words of the plan alone: 3.8 to 7.1 times, depending on how the classes are weighted and whether a depth is taken for the minute or for the ten minutes. Night: 0.47 (0.30 to 0.88) ([program](recount/recount.py), [output](recount/recount.txt))
 - **Whether they hunt more down there or are heard better there, this cannot tell**
@@ -46,11 +46,13 @@ The rule finds 885 rows in 387 of the recordings. GPT-6.3 Astra and Claude Fable
 
 | Hidden among them | A buzz for both |
 | --- | ---: |
-| Buzzes read before | 28 of 30 |
-| Read before, no buzz for either | 3 of 30 |
+| Read before, both certain of a buzz | 28 of 30 |
+| Read before, neither certain of a buzz | 3 of 30 |
 | Moments of loud whales at which the rule finds nothing | 0 of 40 |
 | Moments of faint whales at which the rule finds nothing | 0 of 40 |
 | Beams beside the whales, 40 degrees off | 5 of 60 |
+
+*The 30 and 30 that were read before are the same rows as in the [last lot before](../closing-in/buzzes.md#how-sure-are-the-readers). Of the 30 buzzes 26 were certain for both all three times.*
 
 [tracks.csv](tracks.csv) has every whale that was followed, [whales.csv](whales.csv) for how long. Programs: [again.py](again.py) for the count ([output](again.txt)), [after.py](after.py) for what was looked at afterwards, the others as in [closing-in](../closing-in/README.md).
 

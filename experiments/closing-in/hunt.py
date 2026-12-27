@@ -2,7 +2,7 @@
              python3 hunt.py BLE2018-384_20190208T062618Z_227.34_-52.1            or names from buzzes.csv
 
 Fetches the recording from NOAA's public archive (some 50 MB), adds up its four hydrophones as the sound of this whale reaches them, and writes hunt-208.wav and hunt-208.png, from 20 s before the buzz
-to 15 s after it. On a single hydrophone most of these buzzes drown in the noise. Loud clicks are cut off, or the buzz could not be heard beside them. Needs numpy, soundfile and matplotlib"""
+to 15 s after it. One hydrophone alone shows fewer of these buzzes. Loud clicks are cut off, or the buzz could not be heard beside them. Needs numpy, soundfile and matplotlib"""
 import csv
 import io
 import pathlib
