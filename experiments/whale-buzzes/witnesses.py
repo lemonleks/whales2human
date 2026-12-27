@@ -39,10 +39,11 @@ with open(HERE / "buzzes.csv", "w", newline="") as f:
     o = csv.DictWriter(f, order, lineterminator="\n")
     o.writeheader()
     o.writerows(rows)
-controls = [dict(kind="no row, for the ears", buzz=m["buzz"], set_up=m["pilot"]) | ears(m) for m in moments if m["kind"] == "empty" and m["stands"]]
-controls += [dict(kind="usual clicks, for the echo", buzz=r["buzz"], set_up=r["set_up"], delay_match=r["own"]) for r in echoes if r["kind"] != "row" and r["own"]]
-controls += [dict(kind="usual clicks, for the other recorder", buzz=r["buzz"], set_up=r["set_up"], other_recorder=r["both"] or "no") for r in both if r["kind"] != "row"]
+at = lambda m: f"{float(m['starts_s']) + float(m['mark_s']):.2f}"
+controls = [dict(witness="ears", buzz=m["buzz"], second_in_recording=at(m), set_up=m["pilot"]) | ears(m) for m in moments if m["kind"] == "empty" and m["stands"]]  # no row near
+controls += [dict(witness="echo", buzz=r["buzz"], second_in_recording=r["second"], set_up=r["set_up"], delay_match=r["own"]) for r in echoes if r["kind"] != "row" and r["own"]]  # usual clicks
+controls += [dict(witness="recorder", buzz=r["buzz"], second_in_recording=r["second"], set_up=r["set_up"], other_recorder=r["both"] or "no") for r in both if r["kind"] != "row"]  # usual clicks
 with open(HERE / "controls.csv", "w", newline="") as f:
-    o = csv.DictWriter(f, ["kind", "buzz", "set_up", "delay_match", "other_recorder", "astra_hears", "gemini_hears"], lineterminator="\n")
+    o = csv.DictWriter(f, ["witness", "buzz", "second_in_recording", "set_up", "delay_match", "other_recorder", "astra_hears", "gemini_hears"], lineterminator="\n")
     o.writeheader()
-    o.writerows(sorted(controls, key=lambda r: (r["kind"], r["buzz"])))
+    o.writerows(sorted(controls, key=lambda r: (r["witness"], r["buzz"], float(r["second_in_recording"]))))

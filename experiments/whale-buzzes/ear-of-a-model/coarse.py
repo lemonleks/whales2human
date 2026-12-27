@@ -48,7 +48,7 @@ def sham(K,folds):
     X=np.pad(K,((0,0),(12,12),(0,0)),mode='edge')
     c=np.pad(X.cumsum(1),((0,0),(1,0),(0,0)))
     win=np.arange(4,45); t=win/4
-    f=np.concatenate([(c[:,win+r+12]-c[:,win+l+12])/(r-l) for l,r in [(-12,-6),(-6,-2),(-2,0),(0,2),(2,6),(6,12)]],2)
+    f=np.concatenate([(c[:,win+hi+12]-c[:,win+lo+12])/(hi-lo) for lo,hi in [(-12,-6),(-6,-2),(-2,0),(0,2),(2,6),(6,12)]],2)
     target=(abs(t[None,:]-marks[:,None])<=.5)&flag[:,None]
     pred=np.zeros_like(target,float)
     for i in np.unique(folds):
