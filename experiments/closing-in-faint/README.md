@@ -46,11 +46,13 @@ The rule finds 885 rows in 387 of the recordings. GPT-6.3 Astra and Claude Fable
 
 | Hidden among them | A buzz for both |
 | --- | ---: |
-| Buzzes read before | 28 of 30 |
-| Read before, no buzz for either | 3 of 30 |
+| Read before, both certain of a buzz | 28 of 30 |
+| Read before, neither certain of a buzz | 3 of 30 |
 | Moments of loud whales at which the rule finds nothing | 0 of 40 |
 | Moments of faint whales at which the rule finds nothing | 0 of 40 |
 | Beams beside the whales, 40 degrees off | 5 of 60 |
+
+*The 30 and 30 that were read before are the same rows as in the [last lot before](../closing-in/buzzes.md#how-sure-are-the-readers). Of the 30 buzzes 26 were certain for both all three times.*
 
 [tracks.csv](tracks.csv) has every whale that was followed, [whales.csv](whales.csv) for how long. Programs: [again.py](again.py) for the count ([output](again.txt)), [after.py](after.py) for what was looked at afterwards, the others as in [closing-in](../closing-in/README.md).
 

@@ -54,8 +54,10 @@ GPT-6.3 Astra and Claude Fable 5.2 read three lots of pictures. Among them were 
 | Rows of the rule: a buzz for both | 113 of 353 | 225 of 386 | 249 of 598 |
 | Moments of loud whales at which the rule finds nothing: a buzz for both | 0 of 40 | 1 of 40 | 0 of 40 |
 | Beams beside the whales, 40 degrees off: a buzz for both | 4 of 60 | 9 of 60 | 8 of 60 |
-| Read before, a buzz for both: again | | | 28 of 30 |
-| Read before, no buzz for either: now one for both | | | 1 of 30 |
+| Read before, both certain of a buzz: again | | | 28 of 30 |
+| Read before, neither certain of a buzz: now both | | | 1 of 30 |
+
+*The one moment that both call a buzz lies at one: another whale, 11 degrees to the side, buzzes there. "Neither certain" is mostly "perhaps" for both, 26 of the 30.*
 
 One of the two read the last lot from the end. Neither changed on the way ([output](look-rest-said.txt)). Whether a person who knows the sound would say the same is open. So both answers stand in the table.
 

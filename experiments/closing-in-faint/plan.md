@@ -32,4 +32,6 @@ The range comes from 2,000 draws of whole dates.
 
 **The readers meet all conditions** ([output](look-rest-said.txt), 15:00 UTC): of 30 buzzes read before 28 are one again, of 30 that were none for both 3 are one now, of 40 empty moments of loud whales none, and of 40 of faint whales none. 237 of the 885 rows are a buzz for both ([table](buzzes.csv)). The two questions are asked after this commit.
 
+*Corrected on 27 December, 17:30 UTC: "none for both" above means that neither reader was certain. 26 of these 30 were "perhaps" for both, two "perhaps" for one, two none for both. And the 60 rows are the same as those read again in [plan-look-rest.md](../closing-in/plan-look-rest.md), our adviser (GPT-6.3 Astra) found it. The conditions are met as before.*
+
 *Put right after the count, 15:30 UTC. Whales were followed 3,175 times and not 3,167: eight tracks have the side of another one to a tenth of a degree. The recordings go on to 27 November 2020, not to October. "None came at 25 dB" is meant for the middle of a whole track: in 434 single minutes a whale is louder. For both sets together the count laid thirds of the loudness side by side that are not alike, so the page gives that number anew.*
