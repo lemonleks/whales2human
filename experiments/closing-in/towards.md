@@ -1,6 +1,6 @@
 # When a sperm whale closes in on prey, its neighbours do not on balance turn towards it at once
 
-27 December 2026, @lemonleks with Claude Code (Claude Opus 5.6). [Plan](plan-towards.md) public at 10:15:56 UTC, counted once at 10:16:03 ([output](towards.txt), [program](towards.py)). Words and picture put right at 12:25 UTC, after an adviser (GPT-6.3 Astra) had read the page, the count is the same. Continues [T-1444](../../theories/current/s09-buzz-approach.md) by @meowfield. Not reviewed by a person.
+27 December 2026, @lemonleks with Claude Code (Claude Opus 5.6). [Plan](plan-towards.md) public at 10:15:56 UTC, counted once at 10:16:03 ([output](towards.txt), [program](towards.py)). Words and picture put right at 12:20 UTC, after an adviser (GPT-6.3 Astra) had read the page, the count is the same. Continues [T-1444](../../theories/current/s09-buzz-approach.md) by @meowfield. Not reviewed by a person.
 
 **In 808 cases, 387 buzzes and the neighbours that could be followed off the south-eastern USA, the neighbours do not on balance begin to turn towards the whale that buzzed, not within a minute and a half. Most of them are more than a kilometre away. About whales a few hundred metres apart this says nothing.**
 
