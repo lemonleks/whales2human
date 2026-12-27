@@ -108,7 +108,7 @@ def keep(folder):
         for which in ("pilot", "all", "again"):
             log = folder / f"{which}.jsonl"
             for a in sorted(map(json.loads, log.read_text().splitlines() if log.exists() else []), key=lambda a: int(a["moment"])):
-                o.writerow([which, a["moment"], a["asked"], a["tokens"], f"{fades(a['moment']):.2f}", a["answer"], a["chance"], " ".join(f"{b}-{e}" for b, e in a["buzzes"]), a.get("heard", "")])
+                o.writerow([which, a["moment"], a["asked"], a["tokens"], f"{fades(a['moment']):.2f}", a["answer"], a["chance"], " ".join(f"{max(b, 0)}-{min(e, 12)}" for b, e in a["buzzes"] if b < e and b < 12 and e > 0), a.get("heard", "")])
 
 
 def hit(r):
@@ -166,6 +166,7 @@ def count(pilot):
     for what in ("both a buzz", "between", "both none", "empty"):
         tell(what, of(what))
     more = begins("both a buzz", of("both a buzz"))
+    begins("  of them away from Blake Escarpment", [r for r in of("both a buzz") if not r["date"].startswith("Blake")])
     begins("empty", of("empty"))
     print("A listener that hears no buzz and says one from second 4 to 8 whenever the end is quieter than the beginning:")
     deaf = {what: [r | dict(answer="buzz" if r["end_to_start_db"] < 0 else "no buzz", buzzes=[(4., 8.)] if r["end_to_start_db"] < 0 else []) for r in of(what)] for what in ("both a buzz", "empty")}
@@ -197,9 +198,12 @@ def count(pilot):
     twice = [(heard[r["moment"]]["answer"], r["answer"]) for r in said_ if r["which"] == "again" and r["moment"] in heard]
     if twice and not pilot:
         print(f"The same sound a second time: the same answer in {sum(a == b for a, b in twice)} of {len(twice)}")
+    says_none = share(np.array([r["answer"] == "no buzz" for r in sure], float), [r["date"] for r in sure], rng)
+    print(f"It says \"no buzz\" of {says_none[0]} that both call a buzz")
     if {"both a buzz", "empty", "both none"} <= set(out) and not pilot:
         h, e = out["both a buzz"], out["empty"]
-        print("By the rule:", "THE EAR AGREES" if h[2] > .5 and h[2] > e[3] and more[2] > .25 else "THE EAR SPEAKS AGAINST IT" if h[3] < .5 else "OPEN")
+        assert sum(sum(r["what"] == w for r in rows) for w in ("both a buzz", "between", "both none")) == sum(r["kind"] == "row" for r in rows)
+        print("By the rule:", "THE EAR AGREES" if h[2] > .5 and h[2] > e[3] and more[2] > .25 else "THE EAR SPEAKS AGAINST IT" if says_none[2] > .5 else "OPEN")
         for name in ("empty", "both none"):
             print(f"  If it called what is no buzz one as often as in \"{name}\", at least {(h[1] - out[name][1]) / (1 - out[name][1]):.0%} of the sounds that both call a buzz would hold one")
 
