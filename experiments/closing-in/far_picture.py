@@ -8,7 +8,7 @@ from far_depth import load, rate
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
-KM, DEPTHS = ((0, 1.5, "up to 1.5 km"), (1.5, 2.5, "1.5 to 2.5 km"), (2.5, 6, "2.5 to 5 km")), ((600, 900, "deeper than 600 m", "#17456b"), (400, 600, "400 to 600 m", "#4f93c4"), (0, 400, "less than 400 m", "#b9d5ea"))
+KM, DEPTHS = ((0, 1.5, "up to 1.5 km"), (1.5, 2.5, "1.5 to 2.5 km"), (2.5, 6, "2.5 to 5 km")), ((600, 9000, "deeper than 600 m", "#17456b"), (400, 600, "400 to 600 m", "#4f93c4"), (0, 400, "less than 400 m", "#b9d5ea"))
 _, km, depth, _, day, h, n, _ = load()
 take = drawn(day)
 f, a = plt.subplots(figsize=(10, 4.8), layout="constrained")

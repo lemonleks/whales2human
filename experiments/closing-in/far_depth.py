@@ -13,7 +13,7 @@ import numpy as np
 from far import ALONE, HERE, drawn, ratio, table, turn
 
 RECORDERS = {"AMAR384": "BLE2018-384", "AMAR705": "BLE2019-705", "AMAR509": "SAV2018-509", "AMAR679": "SAV2019-679"}  # of T-3287, as in towards.py
-DEPTHS = (0, 200, 400, 600, 900)
+DEPTHS = (0, 200, 400, 600, 9000)
 KM = (0, 1.5, 2.5, 6)
 
 

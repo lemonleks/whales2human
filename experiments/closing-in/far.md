@@ -4,13 +4,13 @@
 
 **A sperm whale that closes in on prey makes a buzz. At Blake Escarpment, off the south-eastern USA, a whale deeper than 600 m and within 1.5 km of the recorder is heard to buzz 14 times an hour. In all other minutes in which we follow a whale it is 3 times.** So whoever counts buzzes at a recorder counts first where the whales are, and only then how much they hunt.
 
-![Bars for three distances and three depths. Up to 1.5 km: 14.4 buzzes heard in an hour of following from whales deeper than 600 m, 5.0 from 400 to 600 m, 2.1 from less than 400 m. From 1.5 to 2.5 km: 7.7, 4.2 and 0.7. From 2.5 to 5 km: 4.0, 3.9 and 1.2.](far.png)
+![Bars for three distances and three depths. Up to 1.5 km: 14.4 buzzes heard in an hour of following from whales deeper than 600 m, 5.0 from 400 to 600 m, 2.1 from less than 400 m. From 1.5 to 2.5 km: 8.2, 4.2 and 0.7. From 2.5 to 5 km: 4.1, 3.9 and 1.2.](far.png)
 
 *48 hours of 629 whales on 98 days, 44 of the hours at Blake Escarpment, where the recorder lies 868 m deep. 220 buzzes, each called one by two blind readers ([table](buzzes.md)). Lines: 95% from whole days.*
 
 | Buzzes heard in an hour of following | Up to 1.5 km | 1.5 to 2.5 km | 2.5 to 5 km |
 | --- | ---: | ---: | ---: |
-| Deeper than 600 m | **14.4** (11.0 to 17.7) | 7.7 (4.5 to 11.8) | 4.0 (0.8 to 7.7) |
+| Deeper than 600 m | **14.4** (11.1 to 17.6) | 8.2 (5.1 to 12.4) | 4.1 (1.4 to 6.4) |
 | 400 to 600 m | 5.0 (2.1 to 7.8) | 4.2 (1.8 to 7.7) | 3.9 (1.7 to 6.2) |
 | Less than 400 m | 2.1 (0.5 to 4.0) | 0.7 (0 to 2.0) | 1.2 (0.6 to 2.1) |
 
