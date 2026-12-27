@@ -84,3 +84,22 @@ The count above was still running, and nobody had seen a number of it. Our advis
 So it can not tell whose the quick clicks are either, and it gets no count. For moments of usual clicks it says nothing at all, too few clicks are picked there. **What one recorder can not settle here, a second one that is aimed, a tag, or people who know the sound can.**
 
 What it did show in the set-up: in the same rows the delay of *another* whale of the recording passes 0 of 9 times without an even row, where that of the followed whale passes 6 of 9. So the match goes with this whale and not with any delay. Whether by its quick clicks or its faint usual ones stays open.
+
+## Outcome, 27 December, 22:46 UTC
+
+([Output](echoes.txt), [every row and moment](echoes.csv), [the looks without a vote](after.txt))
+
+| Energy comes back at the delay of the followed whale's echo | Blake Escarpment | The other places |
+| --- | ---: | ---: |
+| **Both readers flag it, no even row** | **92 of 251, 37%** (29 to 45) | 2 of 6 |
+| **Usual clicks on the same tracks** | **12 of 177, 7%** (3 to 11) | 0 of 3 |
+| Both flag it, with an even row | 119 of 231, 52% (42 to 59) | 33 of 53, 62% (49 to 76) |
+| Between | 74 of 294, 25% (19 to 31) | 14 of 75, 19% (9 to 30) |
+| Both call it none | 2 of 38, 5% (0 to 15) | 0 of 3 |
+
+**By the rule as it stood before the count: clicks with the echo of the followed whale are in these rows more often than in moments of its usual clicks, by 30 points (23 to 38). Whether they are the quick ones stays open.** A few faint usual clicks of that whale among the quick clicks of another are enough, see above.
+
+- **It hangs on no single day** (28 to 31 points without any one of them) and not on the days of the set-up (72 of 174 against 9 of 121 without these)
+- **The first form of the rule would have said "most of them" here:** 0.67 of what the even ones have, 0.52 to 0.88. It was taken back before anybody saw a number, because made-up mixtures pass as well, so we do not say it
+- **Less than we had expected:** 50 to 70% of the flagged ones
+- **951 of the 2,148 rows could be tested.** In the others the usual clicks have no clear echo (519), it comes too soon (316), or there are too few quick clicks (268) or usual ones (94). That is no vote against a row

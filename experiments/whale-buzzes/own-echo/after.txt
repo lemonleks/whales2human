@@ -1,0 +1,20 @@
+Blake Escarpment, flagged, no even row, against usual clicks on the same tracks
+   all, by the day of the recording: 92 of 251 (37%) against 12 of 177 (7%), +30% (+23% to +39%), 42 dates, without any one date +28% to +31%
+   one row for each sound, no date of the set-up: 72 of 174 (41%) against 9 of 121 (7%), +34% (+25% to +44%), 36 dates, without any one date +32% to +36%
+   only pairs in which both could be tested: 66 of 177 (37%) against 12 of 177 (7%), +31% (+24% to +39%), 37 dates, without any one date +29% to +32%
+   the highest of all delays: 50 of 251 (20%) against 4 of 177 (2%), +18% (+11% to +26%), 42 dates, without any one date +16% to +19%
+Blake Escarpment, flagged, an even row, against usual clicks on the same tracks
+   all, by the day of the recording: 119 of 231 (52%) against 14 of 180 (8%), +44% (+33% to +53%), 39 dates, without any one date +41% to +46%
+   one row for each sound, no date of the set-up: 100 of 193 (52%) against 12 of 151 (8%), +44% (+32% to +55%), 33 dates, without any one date +41% to +46%
+   only pairs in which both could be tested: 94 of 180 (52%) against 14 of 180 (8%), +44% (+34% to +53%), 37 dates, without any one date +43% to +46%
+   the highest of all delays: 91 of 231 (39%) against 1 of 180 (1%), +39% (+30% to +47%), 39 dates, without any one date +37% to +40%
+The other places, flagged, no even row, against usual clicks on the same tracks
+   all, by the day of the recording: 2 of 6 (33%) against 0 of 3 (0%), +33% (+0% to +80%), 5 dates, without any one date +20% to +50%
+   one row for each sound, no date of the set-up: 2 of 6 (33%) against 0 of 3 (0%), +33% (+0% to +80%), 5 dates, without any one date +20% to +50%
+   only pairs in which both could be tested: 1 of 3 (33%) against 0 of 3 (0%), +33% (+0% to +100%), 3 dates, without any one date +0% to +50%
+   the highest of all delays: 1 of 6 (17%) against 0 of 3 (0%), +17% (+0% to +60%), 5 dates, without any one date +0% to +25%
+The other places, flagged, an even row, against usual clicks on the same tracks
+   all, by the day of the recording: 33 of 53 (62%) against 2 of 33 (6%), +56% (+40% to +69%), 19 dates, without any one date +52% to +59%
+   one row for each sound, no date of the set-up: 32 of 49 (65%) against 2 of 31 (6%), +59% (+43% to +74%), 18 dates, without any one date +55% to +62%
+   only pairs in which both could be tested: 24 of 33 (73%) against 2 of 33 (6%), +67% (+45% to +82%), 13 dates, without any one date +62% to +71%
+   the highest of all delays: 22 of 53 (42%) against 0 of 33 (0%), +42% (+27% to +51%), 19 dates, without any one date +38% to +43%
