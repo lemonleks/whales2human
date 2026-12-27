@@ -54,3 +54,5 @@ Without a vote: eight buzzes on six days of whales of 11 m or longer, 15 of whal
 - One whale can stand there on several days
 - **The last clicks may be fainter, and then they are lost.** On tags, with usual clicks 27 dB over the noise, each 4 dB up or down, and a detector that takes 11.8 dB: if the last six clicks fade by 15 dB, Norway still reads 79% and the whale of 13.7 m 89%, the Azores fall from 55 to 43%, and at 24 dB to 31%, as low as the females off Dominica
 - Runs can be asked less often than jumps, 42 against 68% of the buzzes on tags, because the clicks before a run are less steady. If a whale does both, runs are counted too low: 60% would read as 48%
+
+**Added on 27 December 2026, 08:05 UTC, after the count.** The rule "whose buzz it is" is wrong in many cases. By the side of the buzz's own clicks 30 of the 53 whales were the right ones ([whose.txt](whose.txt)). What follows from it stands in the [third plan](plan-way.md).

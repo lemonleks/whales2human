@@ -1,0 +1,11 @@
+487 buzzes, 447 with a sure side
+   nearest whale 0 to 2 degrees off: 155. Its loud usual clicks stop in 78% of 145
+   nearest whale 2 to 4 degrees off: 87. Its loud usual clicks stop in 49% of 76
+   nearest whale 4 to 8 degrees off: 34. Its loud usual clicks stop in 19% of 27
+   nearest whale 8 to 20 degrees off: 55. Its loud usual clicks stop in 28% of 43
+   nearest whale 20 to 180 degrees off: 89. Its loud usual clicks stop in 16% of 79
+   whales more than 15 degrees off: they stop in 19% of 786
+The 53 buzzes of the first count, whose whale was the one that fell silent
+   under 11 m: 30, the right whale in 17, no sure side in 3. Of the right ones 1 ran into it
+   11 m or longer: 8, the right whale in 5, no sure side in 1. Of the right ones 4 ran into it
+   length not read: 15, the right whale in 8, no sure side in 0. Of the right ones 2 ran into it
