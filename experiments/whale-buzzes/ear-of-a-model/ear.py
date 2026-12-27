@@ -1,0 +1,197 @@
+"""Lets GPT-6.3 Astra hear the sounds of moments.csv, each alone, and counts. The rule is in plan.md, public before the count
+
+    python3 ear.py cut FOLDER            12 s for each moment, as ../by-ear/listen.py makes them. Fetches 801 recordings from NOAA's archive
+    python3 ear.py ask FOLDER WHICH      asks through omp (https://omp.sh), a new session for each sound, no tools, no examples. WHICH: pilot, all (the others) or again (200 of these a second time). Goes on where it stopped
+    python3 ear.py table FOLDER          heard.csv from what was said
+    python3 ear.py count [pilot]         what it heard
+
+Needs numpy and soundfile; count needs only numpy"""
+
+import csv
+import json
+import pathlib
+import re
+import subprocess
+import sys
+import tempfile
+import time
+from concurrent.futures import ThreadPoolExecutor
+
+import numpy as np
+
+HERE = pathlib.Path(__file__).resolve().parent
+MODEL, EFFORT, AT_ONCE, AGAIN = "openai-codex/gpt-6.3-astra", "medium", 8, 200
+SYSTEM = "You are a careful listener. You judge by what you hear in the sound that is given to you, and you answer in the form that is asked for."
+ASK = """You get a sound of 12 seconds from a recorder on the sea floor.
+A sperm whale hunts in the dark by sound. It clicks about once a second or somewhat faster. When it closes in on prey, the clicks run together into a buzz, like a creaking door: clicks so quick that they rattle, for about a second or longer. Several whales can click at the same time, each at its own pace: that is no buzz. A gap or a fade alone is no buzz. The hiss is the background, the sea and the recorder.
+Is there a buzz in this sound, and when? In some sounds there is one or more, in others there is none.
+Answer with one line of JSON and nothing else: {"answer": "buzz" or "no buzz" or "cannot tell", "chance": your chance in percent that there is a buzz in it, "buzzes": a list of [second at which it begins, second at which it ends] for each buzz that you hear, or [], "heard": what you hear, in at most 20 words}"""
+WORDS, SLACK = ("buzz", "no buzz", "cannot tell"), 0.5  # s by which a heard buzz may miss the row
+
+
+def table(path):
+    with open(path) as f:
+        return list(csv.DictReader(f))
+
+
+def cut(folder):
+    sys.path.insert(0, str(HERE.parent / "by-ear"))
+    import listen
+
+    keys = [f"late{k}_us" for k in range(1, 5)]
+    listen.clips(folder, [dict(buzz=r["moment"], recording=r["recording"], second_in_recording=float(r["starts_s"]) + listen.BEFORE) | {k: r[k] for k in keys} for r in table(HERE / "moments.csv")])
+
+
+def good(a):
+    """An answer in the form that was asked for"""
+    return a.get("answer") in WORDS and isinstance(a.get("chance"), (int, float)) and isinstance(a.get("buzzes"), list) and all(len(b) == 2 and all(isinstance(v, (int, float)) for v in b) for b in a["buzzes"])
+
+
+def one(clip):
+    import soundfile
+
+    with tempfile.TemporaryDirectory() as d:
+        x, fs = soundfile.read(clip)
+        assert (len(x), fs) == (192000, 16000), clip
+        soundfile.write(f"{d}/sound.wav", x, fs, subtype="PCM_16")  # nothing in the name or the file tells what it is
+        for wait in (5, 30, 120, 600, None):
+            r = subprocess.run(["omp", "-p", "--mode", "json", "--model", MODEL, "--thinking", EFFORT, "--no-tools", "--no-session", "--no-skills", "--no-rules", "--no-context-files", "--no-extensions", "--no-title", "--no-lsp", "--offline",
+                                "--system-prompt", SYSTEM, "@sound.wav", ASK], capture_output=True, text=True, cwd=d, stdin=subprocess.DEVNULL)
+            a, tokens = said(r.stdout)
+            if good(a):
+                return a | {"tokens": tokens}
+            if wait is None:
+                raise SystemExit(f"{clip}: no answer after five tries: {(r.stdout + r.stderr)[-500:]}")
+            time.sleep(wait)
+
+
+def said(lines):
+    """The answer, and how many tokens went in: they are always the same if the sound has reached the model"""
+    for q in lines.splitlines():
+        m = json.loads(q).get("message", {}) if q.startswith('{"type":"message_end"') else {}
+        if m.get("role") == "assistant":
+            assert f"{m['provider']}/{m['model']}" == MODEL, f"{m['model']} has answered"  # omp takes another model if it does not know the one asked for
+            words = re.search(r"\{.*\}", "".join(c.get("text", "") for c in m["content"]), re.S)
+            try:
+                return json.loads(words[0]) if words else {}, m["usage"]["input"] + m["usage"]["cacheRead"]
+            except json.JSONDecodeError:
+                pass
+    return {}, 0
+
+
+def ask(folder, which):
+    log = folder / f"{which}.jsonl"
+    done = {json.loads(q)["moment"] for q in log.read_text().splitlines()} if log.exists() else set()
+    rows = [r for r in table(HERE / "moments.csv") if (r["pilot"] == "yes") == (which == "pilot")]
+    if which == "again":
+        rows = rows[:AGAIN]  # moments.csv is in an order by lot
+
+    def hear(r):
+        a = one(folder / f"{r['moment']}.flac")
+        with open(log, "a") as f:
+            f.write(json.dumps({"moment": r["moment"], "asked": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())} | a) + "\n")
+    with ThreadPoolExecutor(AT_ONCE) as pool:
+        list(pool.map(hear, [r for r in rows if r["moment"] not in done]))
+
+
+def keep(folder):
+    with open(HERE / "heard.csv", "w", newline="") as f:
+        o = csv.writer(f, lineterminator="\n")
+        o.writerow("which moment asked tokens answer chance buzzes_s heard".split())
+        for which in ("pilot", "all", "again"):
+            log = folder / f"{which}.jsonl"
+            for a in sorted(map(json.loads, log.read_text().splitlines() if log.exists() else []), key=lambda a: int(a["moment"])):
+                o.writerow([which, a["moment"], a["asked"], a["tokens"], a["answer"], a["chance"], " ".join(f"{b}-{e}" for b, e in a["buzzes"]), a.get("heard", "")])
+
+
+def hit(r):
+    """The heard buzz that lies over the row, or over the place in an empty sound at which its twin has the row"""
+    if r["answer"] != "buzz":
+        return None
+    a, b = float(r["mark_s"]) - SLACK, float(r["mark_s"]) + float(r["lasts_s"]) + SLACK
+    return min((q for q in r["buzzes"] if q[0] <= b and q[1] >= a), key=lambda q: abs(q[0] - float(r["mark_s"])), default=None)
+
+
+def share(values, dates, rng):
+    """A share and its 95% range: whole dates of a place are drawn again"""
+    names, k = np.unique(dates, return_inverse=True)
+    top, all_ = np.bincount(k, values), np.bincount(k)
+    w = rng.multinomial(len(names), np.full(len(names), 1 / len(names)), 4000)
+    low, high = np.percentile(w @ top / np.maximum(w @ all_, 1), (2.5, 97.5))
+    return f"{np.mean(values):.0%} ({low:.0%} to {high:.0%}), {int(np.sum(values))} of {len(values)}", np.mean(values), low, high
+
+
+def count(pilot):
+    rng = np.random.default_rng(1)
+    readers = {r["buzz"]: r for r in table(HERE.parent / "buzzes.csv")}
+    said_ = table(HERE / "heard.csv")
+    heard = {r["moment"]: r for r in said_ if r["which"] == ("pilot" if pilot else "all")}
+    rows, seen = [], set()
+    for r in table(HERE / "moments.csv"):
+        if (r["pilot"] == "yes") != pilot or r["moment"] not in heard:
+            continue
+        b = readers[r["buzz"]]
+        first = min([r["buzz"], *b["same_sound"].split()])
+        if (r["kind"], first) in seen:  # the same sound in another beam
+            continue
+        seen.add((r["kind"], first))
+        r |= heard[r["moment"]]
+        r["buzzes"] = [tuple(map(float, q.split("-"))) for q in r["buzzes_s"].split()]
+        word = b["reader_one"] + b["reader_two"]
+        r |= dict(word=word, over=hit(r), any=r["answer"] == "buzz", date=b["place"] + b["start_utc"][:10], db=float(b["db_over_noise"] or 0), firm=b["firm"],
+                  what="empty" if r["kind"] == "empty" else {"BB": "both a buzz", "NN": "both none"}.get(word, "between"))
+        rows.append(r)
+    out = {}
+
+    def tell(name, k):
+        if k:
+            dates = [r["date"] for r in k]
+            out[name] = share(np.array([r["over"] is not None for r in k], float), dates, rng)
+            print(f"{name}: a buzz at the place of the row in {out[name][0]}; a buzz anywhere in {share(np.array([r['any'] for r in k], float), dates, rng)[0]}; cannot tell {sum(r['answer'] == 'cannot tell' for r in k)}")
+    of = lambda what: [r for r in rows if r["what"] == what]
+    for what in ("both a buzz", "between", "both none", "empty"):
+        tell(what, of(what))
+    print("By what reader one, GPT-6.3 Astra, and reader two, Claude Fable 5.2, had said of the clicks (B a buzz, P perhaps, N none):")
+    for word in ("BB", "BP", "PB", "PP", "PN", "NP", "NN"):
+        tell(f"  {word}", [r for r in rows if r["kind"] == "row" and r["word"] == word])
+    sure = of("both a buzz")
+    print("Of those that both call a buzz:")
+    tell("  firm, the loud clicks of the whale stop meanwhile", [r for r in sure if r["firm"] == "yes"])
+    tell("  not firm", [r for r in sure if r["firm"] != "yes"])
+    for low, high in ((0, 11), (11, 14), (14, 99)):
+        tell(f"  {low} to {high} dB over the noise", [r for r in sure if low <= r["db"] < high])
+    twin = {r["buzz"]: r for r in of("empty")}
+    pairs = [(r, twin[r["buzz"]]) for r in sure if r["buzz"] in twin]
+    if pairs:
+        less = np.array([(a["over"] is not None) - (b["over"] is not None) for a, b in pairs], float)
+        print(f"{len(pairs)} pairs of a row and an empty moment of the same whale: only in the row {int((less > 0).sum())}, only in the empty moment {int((less < 0).sum())}, in both {sum(a['over'] is not None and b['over'] is not None for a, b in pairs)}")
+    k = [r for r in sure if r["any"] and r["buzzes"]]
+    if len(k) > 2:
+        mark = np.array([float(r["mark_s"]) for r in k])
+        near = np.array([min(r["buzzes"], key=lambda q: abs(q[0] - float(r["mark_s"])))[0] for r in k])
+        one_ = np.array([len(r["buzzes"]) == 1 for r in k])
+        off = near - mark
+        print(f"When: the row begins between seconds {mark.min():.1f} and {mark.max():.1f}, by lot. The model says so many s later: {np.median(off):+.1f} in the middle, half of them {np.percentile(off, 25):+.1f} to {np.percentile(off, 75):+.1f}. "
+              f"Of {one_.sum()} with a single buzz heard, rank correlation of the two times {np.corrcoef(*(np.argsort(np.argsort(v[one_])) for v in (mark, near)))[0, 1]:.2f}")
+    twice = [(heard[r["moment"]]["answer"], r["answer"]) for r in said_ if r["which"] == "again" and r["moment"] in heard]
+    if twice and not pilot:
+        print(f"The same sound a second time: the same answer in {sum(a == b for a, b in twice)} of {len(twice)}")
+    if {"both a buzz", "empty", "both none"} <= set(out) and not pilot:
+        h, e = out["both a buzz"], out["empty"]
+        print("By the rule:", "THE EAR AGREES" if h[2] > .5 and h[2] > e[3] else "THE EAR SPEAKS AGAINST IT" if h[3] < .5 else "OPEN")
+        for name in ("empty", "both none"):
+            print(f"  If it called what is no buzz one as often as in \"{name}\", at least {(h[1] - out[name][1]) / (1 - out[name][1]):.0%} of the sounds that both call a buzz would hold one")
+
+
+if __name__ == "__main__":
+    what, rest = sys.argv[1] if len(sys.argv) > 1 else "", sys.argv[2:]
+    if what == "cut":
+        cut(pathlib.Path(rest[0]))
+    elif what == "ask":
+        ask(pathlib.Path(rest[0]), rest[1])
+    elif what == "table":
+        keep(pathlib.Path(rest[0]))
+    elif what == "count":
+        count("pilot" in rest)
+    else:
+        sys.exit(__doc__)
