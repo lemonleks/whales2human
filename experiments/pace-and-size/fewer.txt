@@ -1,0 +1,20 @@
+Posdaljian 2024 and Westell 2024: centred bands, up to 0.6 and from 0.8
+   6 grown males off Kaikoura: 2 in a row 5 as a social group, 5 as an adult male, 4 as both; 3 in a row 5 as a social group, 4 as an adult male, 3 as both; 4 in a row 5 as a social group, 1 as an adult male, 1 as both; 5 in a row 5 as a social group, 0 as an adult male, 0 as both
+      longest row as an adult male: 050a 3, 051a 3, 056a 1, 057a 2, 061a 3, 061b 4
+   9 males off Norway: 2 in a row 7 as a social group, 7 as an adult male, 5 as both; 3 in a row 7 as a social group, 7 as an adult male, 5 as both; 4 in a row 6 as a social group, 7 as an adult male, 4 as both; 5 in a row 4 as a social group, 6 as an adult male, 2 as both
+   2 males south of Georges Bank: 2 in a row 1 as a social group, 1 as an adult male, 0 as both; 3 in a row 0 as a social group, 1 as an adult male, 0 as both; 4 in a row 0 as a social group, 0 as an adult male, 0 as both; 5 in a row 0 as a social group, 0 as an adult male, 0 as both
+   29 more off Norway: 2 in a row 28 as a social group, 28 as an adult male, 27 as both; 3 in a row 25 as a social group, 23 as an adult male, 19 as both; 4 in a row 22 as a social group, 20 as an adult male, 13 as both; 5 in a row 21 as a social group, 17 as an adult male, 9 as both
+   38 females: 2 in a row 38 as a social group, 0 as an adult male, 0 as both; 3 in a row 38 as a social group, 0 as an adult male, 0 as both; 4 in a row 38 as a social group, 0 as an adult male, 0 as both; 5 in a row 38 as a social group, 0 as an adult male, 0 as both
+   22 small whales: 2 in a row 22 as a social group, 6 as an adult male, 6 as both; 3 in a row 22 as a social group, 1 as an adult male, 1 as both; 4 in a row 22 as a social group, 0 as an adult male, 0 as both; 5 in a row 22 as a social group, 0 as an adult male, 0 as both
+Solsona-Berga 2022: centred bands, below 0.6 and from 0.8
+   6 grown males off Kaikoura: 2 in a row 5 as a social group, 5 as an adult male, 4 as both; 3 in a row 5 as a social group, 4 as an adult male, 3 as both; 4 in a row 5 as a social group, 1 as an adult male, 1 as both; 5 in a row 4 as a social group, 0 as an adult male, 0 as both
+      longest row as an adult male: 050a 3, 051a 3, 056a 1, 057a 2, 061a 3, 061b 4
+   9 males off Norway: 2 in a row 5 as a social group, 7 as an adult male, 3 as both; 3 in a row 4 as a social group, 7 as an adult male, 2 as both; 4 in a row 3 as a social group, 7 as an adult male, 1 as both; 5 in a row 3 as a social group, 6 as an adult male, 1 as both
+   2 males south of Georges Bank: 2 in a row 0 as a social group, 1 as an adult male, 0 as both; 3 in a row 0 as a social group, 1 as an adult male, 0 as both; 4 in a row 0 as a social group, 0 as an adult male, 0 as both; 5 in a row 0 as a social group, 0 as an adult male, 0 as both
+   29 more off Norway: 2 in a row 24 as a social group, 28 as an adult male, 23 as both; 3 in a row 19 as a social group, 23 as an adult male, 13 as both; 4 in a row 16 as a social group, 20 as an adult male, 7 as both; 5 in a row 14 as a social group, 17 as an adult male, 5 as both
+   38 females: 2 in a row 37 as a social group, 0 as an adult male, 0 as both; 3 in a row 37 as a social group, 0 as an adult male, 0 as both; 4 in a row 37 as a social group, 0 as an adult male, 0 as both; 5 in a row 37 as a social group, 0 as an adult male, 0 as both
+   22 small whales: 2 in a row 21 as a social group, 6 as an adult male, 6 as both; 3 in a row 18 as a social group, 1 as an adult male, 1 as both; 4 in a row 18 as a social group, 0 as an adult male, 0 as both; 5 in a row 18 as a social group, 0 as an adult male, 0 as both
+Windows of the 17 males at 0.6 s or less by the greatest depth in them, bands of the plan as in tags.txt: mean of the tags, and all windows together
+   0 to 250 m: 4% of 13 tags, 24 of 522 windows, 5%
+   250 to 600 m: 16% of 17 tags, 81 of 354 windows, 23%
+   600 to 3000 m: 51% of 12 tags, 214 of 351 windows, 61%
