@@ -1,0 +1,27 @@
+8 whales followed. Like a clock from one direction: 0. With clear pulses: 2. Uneven by 1.7 to 12.9 %, middle 4.8
+
+Visits (days with a followed whale, not more than two days apart)
+  AEON3-501 2024-08-17 to 2024-08-17: 1 recordings, 3 minutes, weighted 27 (July to October)
+  AEON3-501 2024-08-26 to 2024-08-26: 1 recordings, 4 minutes, weighted 36 (July to October)
+  AEON3-501 2024-11-26 to 2024-11-26: 1 recordings, 5 minutes, weighted 90 (neither)
+  AEON3-509 2022-07-28 to 2022-07-28: 4 recordings, 22 minutes, weighted 202 (July to October)
+  AEON3-509 2022-08-21 to 2022-08-21: 1 recordings, 4 minutes, weighted 40 (July to October)
+
+By calendar year, whales followed at any moment (recordings with a whale)
+  2022: February to May 0.0000 (0 of 960); July to October 0.0036 (5 of 984)
+  2023: February to May 0.0000 (0 of 104); July to October no recordings
+  2024: February to May 0.0000 (0 of 696); July to October 0.0009 (2 of 984)
+  2025: February to May 0.0000 (0 of 320); July to October no recordings
+
+The rule again
+  as it is: CANNOT TELL, ratio 0.00 (0.00 to 1.78)
+  weeks begin 1 days later: CANNOT TELL, ratio 0.00 (0.00 to 1.59)
+  weeks begin 2 days later: CANNOT TELL, ratio 0.00 (0.00 to 1.69)
+  weeks begin 3 days later: CANNOT TELL, ratio 0.00 (0.00 to 1.90)
+  weeks begin 4 days later: CANNOT TELL, ratio 0.00 (0.00 to 1.76)
+  weeks begin 5 days later: CANNOT TELL, ratio 0.00 (0.00 to 2.14)
+  weeks begin 6 days later: CANNOT TELL, ratio 0.00 (0.00 to 1.83)
+  without the strongest visit (2022-07-28 to 2022-07-28): CANNOT TELL, ratio 0.00 (0.00 to 5.89)
+  without those like a clock: CANNOT TELL, ratio 0.00 (0.00 to 1.78)
+  the year 2022 against 2022 alone: CANNOT TELL, ratio 0.00 (0.00 to 11.41)
+  the year 2024 against 2024 alone: CANNOT TELL, ratio 0.00 (0.00 to 39.80)

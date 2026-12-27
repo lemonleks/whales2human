@@ -6,6 +6,7 @@ The order is by lot, too, so that listening can stop anywhere"""
 import collections
 import gzip
 import json
+import os
 import pathlib
 import random
 import sys
@@ -14,8 +15,8 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 from draw import listing  # noqa: E402
 
 SEED = 20220201
-# Whole days on the floor by the deployment dates of the University of New Hampshire
-STAY = {"AEON3-509": ("aeon3/aeon_aeon3_amar509", "20220113", "20230213"), "AEON3-501": ("aeon3-geb/aeon_aeon3-geb_amar501", "20240306", "20250312")}
+# Whole days on the floor by the deployment dates of the University of New Hampshire. GEORGES=2023 in the environment: the year in between, as a control
+STAY = {"AEON3-679": ("aeon3-geb/aeon_aeon3-geb_amar679", "20230214", "20240221")} if os.environ.get("GEORGES") == "2023" else {"AEON3-509": ("aeon3/aeon_aeon3_amar509", "20220113", "20230213"), "AEON3-501": ("aeon3-geb/aeon_aeon3-geb_amar501", "20240306", "20250312")}
 SPRING, LATE = (2, 3, 4, 5), (7, 8, 9, 10)
 
 

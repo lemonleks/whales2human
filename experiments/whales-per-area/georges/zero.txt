@@ -1,0 +1,9 @@
+February to May: 2080 recordings on 260 days
+  whales on 28% of days, days by lot, one can be followed in 1 of 72 recordings: 8.2 expected, none in 0.07%
+  whales on 28% of days, weeks by lot, one can be followed in 1 of 72 recordings: 8.2 expected, none in 0.10%
+  whales on 28% of days, days by lot, one can be followed in 3 of 72 recordings: 24.6 expected, none in 0.00%
+  whales on 28% of days, weeks by lot, one can be followed in 3 of 72 recordings: 24.6 expected, none in 0.00%
+  whales on 41% of days, days by lot, one can be followed in 1 of 72 recordings: 11.7 expected, none in 0.00%
+  whales on 41% of days, weeks by lot, one can be followed in 1 of 72 recordings: 11.7 expected, none in 0.00%
+  whales on 41% of days, days by lot, one can be followed in 3 of 72 recordings: 35.4 expected, none in 0.00%
+  whales on 41% of days, weeks by lot, one can be followed in 3 of 72 recordings: 35.3 expected, none in 0.00%

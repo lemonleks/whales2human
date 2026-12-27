@@ -16,7 +16,7 @@ if __name__ == "__main__":
         if (FROM / name).exists():
             shutil.copytree(FROM / name, work / name, ignore=shutil.ignore_patterns("__pycache__", "*.png", "new", "counted", "spring-*", "georges"), dirs_exist_ok=True)
     table = work / "whale-distances/recorders.csv"
-    old, new = table.read_text().rstrip("\n"), (HERE / "recorders-georges.csv").read_text().split("\n", 1)
+    old, new = table.read_text().rstrip("\n"), (HERE / ("recorders-2023.csv" if "AEON3-679" in STAY else "recorders-georges.csv")).read_text().split("\n", 1)
     assert old.split("\n")[0] == new[0]  # the same columns
     table.write_text(old + "\n" + new[1])
     draw = work / "whales-per-area/draw.py"  # heard.py asks there which recorders there are

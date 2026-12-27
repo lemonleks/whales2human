@@ -1,0 +1,37 @@
+Whales followed at any moment, any distance. February to May 0.0000, July to October 0.0023. Ratio 0.00 (95% 0.00 to 1.78), on the map 0.18
+  AEON3-501: 0.0000 and 0.0009
+  AEON3-509: 0.0000 and 0.0036
+CANNOT TELL
+
+Without a vote
+  clear pulses alone: ratio 0.00 (0.00 to 143.30): CANNOT TELL
+  AEON3-501: whales with clear pulses have 82% of the minutes
+    2024-03: 0.0000; a whale in 0 of 208 recordings, on 0 of 26 days; clicks in 38% of the recordings; sea -62 dB; map 0.017
+    2024-04: 0.0000; a whale in 0 of 240 recordings, on 0 of 30 days; clicks in 47% of the recordings; sea -68 dB; map 0.005
+    2024-05: 0.0000; a whale in 0 of 248 recordings, on 0 of 31 days; clicks in 43% of the recordings; sea -68 dB; map 0.008
+    2024-06: 0.0000; a whale in 0 of 120 recordings, on 0 of 30 days; clicks in 48% of the recordings; sea -68 dB; map 0.014
+    2024-07: 0.0000; a whale in 0 of 248 recordings, on 0 of 31 days; clicks in 63% of the recordings; sea -70 dB; map 0.016
+    2024-08: 0.0038; a whale in 2 of 248 recordings, on 2 of 31 days; clicks in 69% of the recordings; sea -71 dB; map 0.047
+    2024-09: 0.0000; a whale in 0 of 240 recordings, on 0 of 30 days; clicks in 67% of the recordings; sea -70 dB; map 0.135
+    2024-10: 0.0000; a whale in 0 of 248 recordings, on 0 of 31 days; clicks in 60% of the recordings; sea -66 dB; map 0.022
+    2024-11: 0.0055; a whale in 1 of 120 recordings, on 1 of 30 days; clicks in 39% of the recordings; sea -62 dB; map 0.004
+    2024-12: 0.0000; a whale in 0 of 124 recordings, on 0 of 31 days; clicks in 43% of the recordings; sea -63 dB; map 0.003
+    2025-01: 0.0000; a whale in 0 of 124 recordings, on 0 of 31 days; clicks in 43% of the recordings; sea -61 dB; map 0.006
+    2025-02: 0.0000; a whale in 0 of 224 recordings, on 0 of 28 days; clicks in 41% of the recordings; sea -62 dB; map 0.010
+    2025-03: 0.0000; a whale in 0 of 96 recordings, on 0 of 12 days; clicks in 38% of the recordings; sea -61 dB; map 0.017
+  AEON3-509: whales with clear pulses have 0% of the minutes
+    2022-01: 0.0000; a whale in 0 of 76 recordings, on 0 of 19 days; clicks in 24% of the recordings; sea -63 dB; map 0.006
+    2022-02: 0.0000; a whale in 0 of 224 recordings, on 0 of 28 days; clicks in 18% of the recordings; sea -62 dB; map 0.010
+    2022-03: 0.0000; a whale in 0 of 248 recordings, on 0 of 31 days; clicks in 22% of the recordings; sea -64 dB; map 0.017
+    2022-04: 0.0000; a whale in 0 of 240 recordings, on 0 of 30 days; clicks in 28% of the recordings; sea -64 dB; map 0.005
+    2022-05: 0.0000; a whale in 0 of 248 recordings, on 0 of 31 days; clicks in 50% of the recordings; sea -69 dB; map 0.008
+    2022-06: 0.0000; a whale in 0 of 120 recordings, on 0 of 30 days; clicks in 58% of the recordings; sea -72 dB; map 0.014
+    2022-07: 0.0120; a whale in 4 of 248 recordings, on 1 of 31 days; clicks in 58% of the recordings; sea -71 dB; map 0.016
+    2022-08: 0.0024; a whale in 1 of 248 recordings, on 1 of 31 days; clicks in 52% of the recordings; sea -71 dB; map 0.047
+    2022-09: 0.0000; a whale in 0 of 240 recordings, on 0 of 30 days; clicks in 40% of the recordings; sea -68 dB; map 0.135
+    2022-10: 0.0000; a whale in 0 of 248 recordings, on 0 of 31 days; clicks in 41% of the recordings; sea -68 dB; map 0.022
+    2022-11: 0.0000; a whale in 0 of 120 recordings, on 0 of 30 days; clicks in 21% of the recordings; sea -64 dB; map 0.004
+    2022-12: 0.0000; a whale in 0 of 124 recordings, on 0 of 31 days; clicks in 15% of the recordings; sea -61 dB; map 0.003
+    2023-01: 0.0000; a whale in 0 of 124 recordings, on 0 of 31 days; clicks in 25% of the recordings; sea -64 dB; map 0.006
+    2023-02: 0.0000; a whale in 0 of 104 recordings, on 0 of 13 days; clicks in 13% of the recordings; sea -61 dB; map 0.010
+  the strongest week has 0% of February to May
