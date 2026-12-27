@@ -19,7 +19,7 @@ KM = (0, 1.5, 2.5, 6)
 
 def minutes():
     """One line for each minute of a whale that is alone on its side: recorder, recording, side, minute, km, depth"""
-    rows = table(HERE / "whales.csv")
+    rows = [r for r in table(HERE / "tracks.csv") if not r["same_whale_as"]]  # far.py counts echoes and second tracks as other whales, so it leaves out many that are alone
     deep = {r["recorder"]: float(r["depth_m"]) for r in table(HERE.parent / "whale-minutes" / "recorders.csv")}
     there = collections.defaultdict(list)
     for r in rows:
@@ -53,12 +53,13 @@ def load():
     where = {x[:4]: i for i, x in enumerate(w)}
     km, depth = (np.array([x[q] for x in w]) for q in (4, 5))
     rec, stamp = np.array([x[0] for x in w]), np.array([x[1] for x in w])
-    n = np.zeros(len(w))
+    n, counted = np.zeros(len(w)), set()  # one sound once, if it stands in two beams
     searched = {(RECORDERS[amar], stamp) for name in ("series.csv", "second/series.csv", "second/recordings.csv") for r in table(HERE.parent / "buzz-ends-in-sound" / name) if r.get("searched", "yes")
                 for amar, stamp in [r["recording"].split(".")[:2]] if amar in RECORDERS}
     for r in table(HERE / "buzzes.csv"):
-        if r["both_say_buzz"] == "yes" and r["whale"]:
-            i = where.get((r["recorder"], r["buzz"].split("_")[1], r["whale"], int(float(r["second_in_recording"]) // 60)))
+        if r["both_say_buzz"] == "yes" and r["whale"] and not (set(r["same_sound"].split()) & counted):
+            counted.add(r["buzz"])
+            i = where.get((r["recorder"], r["buzz"].split("_")[1], r["same_whale_as"] or r["whale"], int(float(r["second_in_recording"]) // 60)))
             if i is not None:
                 n[i] += 1
     return len({x[:3] for x in w}), km, depth, rec, np.char.add(rec, [s[:8] for s in stamp]), np.full(len(w), 1 / 60), n, np.array([x[:2] in searched for x in w])

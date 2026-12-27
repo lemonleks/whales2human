@@ -15,6 +15,7 @@ import soundfile
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
+from matplotlib import mlab  # noqa: E402
 
 FS = 16000
 
@@ -35,6 +36,14 @@ def beam(row, before=20, after=15, one=None):
     return y / (np.median(np.abs(y)) / .6745), first / FS - start
 
 
+def draw(a, y, begins):
+    """A spectrogram: how much louder each point is than the middle of its frequency. Each is the mean of 24 ms: a buzz is many faint clicks, and a picture that shows only one of them would lose it"""
+    p = mlab.specgram(y, NFFT=128, Fs=FS, noverlap=96)[0]
+    p = 10 * np.log10(p[:, :p.shape[1] // 12 * 12].reshape(len(p), -1, 12).mean(2) + 1e-12)
+    a.imshow(p - np.median(p, axis=1, keepdims=True), origin="lower", aspect="auto", cmap="magma", vmin=0, vmax=14, extent=(begins, begins + len(y) / FS, 0, FS / 2), interpolation="antialiased")
+    a.set(ylim=(2500, 7600), xlabel="seconds from the start of the buzz", ylabel="Hz")
+
+
 def main(numbers):
     rows = {}
     for file, name in (("gulf-buzzes.csv", "picture"), ("buzzes.csv", "buzz")):
@@ -46,8 +55,8 @@ def main(numbers):
         y, begins = beam(r)
         soundfile.write(f"hunt-{n}.wav", np.clip(y * .05, -.9, .9), FS)
         f, a = plt.subplots(figsize=(14, 4), layout="constrained")
-        a.specgram(y, NFFT=128, Fs=FS, noverlap=96, xextent=(begins, begins + len(y) / FS), cmap="magma", vmin=-42, vmax=-22)
-        a.set(ylim=(2500, 7600), xlabel="seconds from the start of the buzz", ylabel="Hz", title=f"{r['start_utc']}, {r['place']}, buzz of {float(r['lasts_s'] or 2):.0f} s" + (f", whale of {r['whale_m']} m" if r.get("whale_m") else ""))
+        draw(a, y, begins)
+        a.set_title(f"{r['start_utc']}, {r['place']}, buzz of {float(r['lasts_s'] or 2):.0f} s" + (f", whale of {r['whale_m']} m" if r.get("whale_m") else ""))
         plt.savefig(f"hunt-{n}.png", dpi=100)
         plt.close(f)
         print(f"hunt-{n}.wav, hunt-{n}.png: the buzz begins at {-begins:.1f} s and lasts {r['lasts_s']} s")

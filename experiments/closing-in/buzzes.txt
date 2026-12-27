@@ -1,15 +1,15 @@
 1337 rows, 1 without a side. 1296 sounds, if one in the beams of two whales counts once
-a buzz for both, yes: 587 rows, 576 sounds, on 97 days at 16 recorders; with a known whale 531, whose usual clicks stop 293; with its distance 341
-a buzz for both, no: 750 rows, 739 sounds, on 136 days at 22 recorders; with a known whale 527, whose usual clicks stop 66; with its distance 195
+a buzz for both, yes: 587 rows, 576 sounds, on 97 days at 16 recorders; with a known whale 531, whose usual clicks stop 293; with its distance 371
+a buzz for both, no: 750 rows, 739 sounds, on 136 days at 22 recorders; with a known whale 527, whose usual clicks stop 66; with its distance 240
 place: recordings with whales, hours of whales followed, rows, a buzz for both, firm, days with one for both
-   Blake Escarpment: 263, 129, 726, 388, 204, 42
-   Gulf of Maine: Jordan Basin: 170, 30, 278, 106, 43, 19
-   Savannah Deep: 51, 14, 72, 52, 26, 8
+   Blake Escarpment: 263, 108, 726, 388, 204, 42
+   Gulf of Maine: Jordan Basin: 170, 29, 278, 106, 43, 19
+   Savannah Deep: 51, 11, 72, 52, 26, 8
    Gulf of Maine: Northeast Channel: 52, 9, 19, 2, 2, 2
-   Virginia Canyons: 73, 9, 69, 20, 12, 13
-   Gulf of Maine: 85 km inside: 51, 8, 56, 5, 0, 4
+   Virginia Canyons: 73, 8, 69, 20, 12, 13
+   Gulf of Maine: 85 km inside: 51, 7, 56, 5, 0, 4
    Cape Hatteras: 28, 4, 29, 10, 5, 6
-   Wilmington: 22, 4, 29, 1, 1, 1
+   Wilmington: 22, 3, 29, 1, 1, 1
    Jacksonville: 18, 3, 57, 3, 0, 2
    Gulf of Maine: Wilkinson Basin: 4, 1, 1, 0, 0, 0
    Charleston Bump: 3, 0, 1, 0, 0, 0

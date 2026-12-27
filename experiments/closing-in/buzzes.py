@@ -57,6 +57,7 @@ def main(jobs, folder):
     sites = {r["recorder"]: r for p in ("whale-minutes", "pace-and-size") for r in csv.DictReader(open(HERE.parent / p / "recorders.csv"))}
     rows = table("buzz-sides.csv")
     known = whales({r["recorder"] for r in rows})
+    copy_of = {(r["recorder"], r["recording"], r["bearing"]): r["same_whale_as"] for r in table("tracks.csv")}  # an echo or a second track: of which whale
     said, trusted = collections.defaultdict(list), {}
     for name, file in READINGS.items():
         for r in table(file):
@@ -79,10 +80,12 @@ def main(jobs, folder):
     name = lambda r: f"{r['recorder']}_{r['recording']}_{float(r['second']):.2f}_{float(r['bearing']):+.1f}"
 
     def same(r):
-        """The same sound in the beam of another whale: it overlaps in time and comes from the same side"""
+        """The same sound in another beam: it overlaps in time and comes from the same side, or both belong to one whale and its echo"""
+        def animal(q):
+            return copy_of.get((q["recorder"], q["recording"], q["owner"])) or q["owner"]
         a, b = float(r["second"]), float(r["second"]) + float(r["lasts"] or 0)
         return [q for q, _ in near[r["recorder"], r["recording"]] if q is not r and r["side"] and q["side"] and float(q["second"]) <= b and float(q["second"]) + float(q["lasts"]) >= a
-                and abs((float(q["side"]) - float(r["side"]) + 180) % 360 - 180) <= 6]
+                and (abs((float(q["side"]) - float(r["side"]) + 180) % 360 - 180) <= 6 or r["owner"] and animal(q) == animal(r))]
     near = collections.defaultdict(list)
     for r, x in out:
         near[r["recorder"], r["recording"]].append((r, x))
@@ -93,13 +96,14 @@ def main(jobs, folder):
         rec, stamp, second = r["recorder"], r["recording"], float(r["second"])
         site = sites[rec]
         start = dt.datetime.strptime(stamp, "%Y%m%dT%H%M%SZ") + dt.timedelta(seconds=second)
-        far, deep = known.get((rec, stamp, r["owner"]), ("", ""))
+        same_whale = copy_of.get((rec, stamp, r["owner"]), "")
+        far, deep = known.get((rec, stamp, same_whale or r["owner"]), ("", ""))
         twin = same(r)
         link = files[rec, stamp][0]
         written.append(dict(
             buzz=name(r), recorder=rec, place=PLACES.get(site["place"], site["place"]), latitude=site.get("latitude", site.get("lat", "")), longitude=site.get("longitude", site.get("lon", "")), recorder_depth_m=site["depth_m"],
             start_utc=f"{start:%Y-%m-%dT%H:%M:%SZ}", second_in_recording=f"{second:.1f}", lasts_s=f"{float(r['lasts']):.1f}" if r["lasts"] else "", clicks=r["clicks"], db_over_noise=f"{float(r['level']):.0f}" if r["level"] else "",
-            side_deg=f"{float(r['side']):.0f}" if r["side"] else "", side_halves_deg=f"{float(r['halves']):.1f}" if r["halves"] else "", whale=r["owner"], whale_distance_m=far, whale_depth_m=deep,
+            side_deg=f"{float(r['side']):.0f}" if r["side"] else "", side_halves_deg=f"{float(r['halves']):.1f}" if r["halves"] else "", whale=r["owner"], same_whale_as=same_whale, whale_distance_m=far, whale_depth_m=deep,
             usual_clicks_stop="" if r["goes_on"] == "" else "yes" if float(r["goes_on"]) <= STOPS else "no", reader_one=one, reader_two=two, both_say_buzz=(both := ("yes" if one + two == "BB" else "no") if trusted[reading] else "not said"),
             firm="yes" if both == "yes" and r["goes_on"] and float(r["goes_on"]) <= STOPS else "",
             **{f"late{q + 1}_us": f"{r['late'][q]:.0f}" for q in range(4)}, reading=reading, same_sound=" ".join(sorted(name(q) for q in twin)), recording=link if link.startswith("http") else ARCHIVE + link))
@@ -127,6 +131,8 @@ def main(jobs, folder):
                   f"whose usual clicks stop {sum(w['usual_clicks_stop'] == 'yes' for w in k)}; with its distance {sum(bool(w['whale_distance_m']) for w in k)}")
     hours, heard = collections.Counter(), collections.defaultdict(set)
     for r in table("whales.csv"):
+        if copy_of[r["recorder"], r["recording"], r["bearing"]]:
+            continue
         site = sites[r["recorder"]]["place"]
         hours[PLACES.get(site, site)] += float(r["followed"]) / 3600
         heard[PLACES.get(site, site)].add((r["recorder"], r["recording"]))
