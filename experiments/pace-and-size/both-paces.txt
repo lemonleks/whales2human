@@ -1,45 +1,46 @@
-alone
-One whale, nobody else: 680 clicks
-   0.6 s or less after the last: 542 clicks. In the 30 loudest together the pulses are 7.19 ms apart, 14.8 m. One by one within 0.15 ms of it in 20
+one
+One whale: 766 clicks
+   from 110 to 141 s the gaps fall from 1.29 to 0.59 s, none is longer than the one before by more than 9%
+   0.6 s or less after the last: 622 clicks. In the 30 loudest together the pulses are 7.19 ms apart, 14.8 m. One by one within 0.15 ms of it in 20
    0.8 s or more after the last: 52 clicks. In the 30 loudest together the pulses are 7.20 ms apart, 14.8 m. One by one within 0.15 ms of it in 26
    56 clicks from 56 to 130 s: pulses 7.20 ms apart in the first sound, 7.20 in the first echo, 7.20 in the second
-   0 to 300 s: of 289 gaps from 0.3 to 2 s most, 129, between 0.4 and 0.5 s
-   300 to 600 s: of 371 gaps from 0.3 to 2 s most, 193, between 0.4 and 0.5 s
+   0 to 300 s: of 330 gaps from 0.3 to 2 s most, 150, between 0.4 and 0.5 s
+   300 to 600 s: of 411 gaps from 0.3 to 2 s most, 226, between 0.4 and 0.5 s
    minute 1:   0 steady gaps
    minute 2:  43 steady gaps, 1.19 to 1.58 s, middle 1.42
-   minute 3:  86 steady gaps, 0.38 to 0.80 s, middle 0.45
-   minute 4:  81 steady gaps, 0.41 to 0.50 s, middle 0.45
-   minute 5:  62 steady gaps, 0.39 to 0.58 s, middle 0.42
-   minute 6: 107 steady gaps, 0.36 to 0.40 s, middle 0.37
-   minute 7:  95 steady gaps, 0.42 to 0.59 s, middle 0.48
-   minute 8:  57 steady gaps, 0.41 to 0.60 s, middle 0.48
-   minute 9: 100 steady gaps, 0.40 to 0.45 s, middle 0.43
+   minute 3: 103 steady gaps, 0.37 to 0.77 s, middle 0.44
+   minute 4:  94 steady gaps, 0.40 to 0.50 s, middle 0.43
+   minute 5:  69 steady gaps, 0.38 to 0.58 s, middle 0.42
+   minute 6: 114 steady gaps, 0.36 to 0.41 s, middle 0.37
+   minute 7: 102 steady gaps, 0.42 to 0.60 s, middle 0.48
+   minute 8:  83 steady gaps, 0.40 to 0.60 s, middle 0.45
+   minute 9: 104 steady gaps, 0.40 to 0.45 s, middle 0.43
 two
-The male from the northeast: 432 clicks
-   0.6 s or less after the last: 197 clicks. In the 30 loudest together the pulses are 7.91 ms apart, 15.7 m. One by one within 0.15 ms of it in 25
-   0.8 s or more after the last: 127 clicks. In the 30 loudest together the pulses are 7.96 ms apart, 15.7 m. One by one within 0.15 ms of it in 14
-   0 to 300 s: of 168 gaps from 0.3 to 2 s most, 27, between 1.6 and 1.7 s
-   300 to 600 s: of 208 gaps from 0.3 to 2 s most, 88, between 0.4 and 0.5 s
-   minute 1:  35 steady gaps, 0.33 to 1.59 s, middle 1.27
+The male from the northeast: 494 clicks
+   0.6 s or less after the last: 277 clicks. In the 30 loudest together the pulses are 7.91 ms apart, 15.7 m. One by one within 0.15 ms of it in 25
+   0.8 s or more after the last: 132 clicks. In the 30 loudest together the pulses are 7.96 ms apart, 15.7 m. One by one within 0.15 ms of it in 14
+   0 to 300 s: of 153 gaps from 0.3 to 2 s most, 28, between 1.6 and 1.7 s
+   300 to 600 s: of 239 gaps from 0.3 to 2 s most, 107, between 0.4 and 0.5 s
+   minute 1:  39 steady gaps, 0.31 to 1.60 s, middle 1.41
    minute 2:  38 steady gaps, 1.42 to 1.74 s, middle 1.56
    minute 3:  14 steady gaps, 1.39 to 1.77 s, middle 1.62
    minute 4:  42 steady gaps, 1.11 to 1.68 s, middle 1.42
-   minute 5:  14 steady gaps, 0.66 to 0.98 s, middle 0.84
-   minute 6:  71 steady gaps, 0.26 to 0.56 s, middle 0.41
-   minute 7:  59 steady gaps, 0.46 to 0.71 s, middle 0.55
-   minute 8:  35 steady gaps, 0.32 to 0.44 s, middle 0.36
-   minute 9:  43 steady gaps, 0.43 to 0.56 s, middle 0.48
-The male from the south: 447 clicks
-   0.6 s or less after the last: 186 clicks. In the 30 loudest together the pulses are 7.26 ms apart, 14.9 m. One by one within 0.15 ms of it in 12
-   0.8 s or more after the last: 71 clicks. In the 30 loudest together the pulses are 7.34 ms apart, 15.0 m. One by one within 0.15 ms of it in 9
-   0 to 300 s: of 257 gaps from 0.3 to 2 s most, 62, between 0.5 and 0.6 s
-   300 to 600 s: of 140 gaps from 0.3 to 2 s most, 81, between 0.4 and 0.5 s
-   minute 1:  12 steady gaps, 0.80 to 1.83 s, middle 1.25
-   minute 2:  39 steady gaps, 0.64 to 1.87 s, middle 0.71
-   minute 3:  30 steady gaps, 0.81 to 1.58 s, middle 1.14
-   minute 4:  59 steady gaps, 0.51 to 0.88 s, middle 0.55
-   minute 5:  71 steady gaps, 0.42 to 0.79 s, middle 0.59
-   minute 6:  65 steady gaps, 0.43 to 0.46 s, middle 0.44
-   minute 7:  49 steady gaps, 0.35 to 0.72 s, middle 0.51
-   minute 8:   9 steady gaps, 0.23 to 0.28 s, middle 0.25
-   minute 9:   0 steady gaps
+   minute 5:  24 steady gaps, 0.23 to 0.96 s, middle 0.66
+   minute 6:  85 steady gaps, 0.26 to 0.55 s, middle 0.39
+   minute 7:  71 steady gaps, 0.45 to 0.70 s, middle 0.54
+   minute 8:  55 steady gaps, 0.27 to 0.45 s, middle 0.36
+   minute 9:  70 steady gaps, 0.25 to 0.56 s, middle 0.46
+The male from the south: 520 clicks
+   0.6 s or less after the last: 235 clicks. In the 30 loudest together the pulses are 7.27 ms apart, 14.9 m. One by one within 0.15 ms of it in 13
+   0.8 s or more after the last: 68 clicks. In the 30 loudest together the pulses are 7.34 ms apart, 15.0 m. One by one within 0.15 ms of it in 9
+   0 to 300 s: of 237 gaps from 0.3 to 2 s most, 66, between 0.5 and 0.6 s
+   300 to 600 s: of 193 gaps from 0.3 to 2 s most, 101, between 0.4 and 0.5 s
+   minute 1:  13 steady gaps, 1.18 to 2.05 s, middle 1.66
+   minute 2:  36 steady gaps, 0.64 to 1.77 s, middle 0.70
+   minute 3:  27 steady gaps, 0.80 to 1.61 s, middle 1.15
+   minute 4:  67 steady gaps, 0.51 to 0.84 s, middle 0.55
+   minute 5:  70 steady gaps, 0.41 to 0.79 s, middle 0.59
+   minute 6:  77 steady gaps, 0.41 to 0.46 s, middle 0.44
+   minute 7:  56 steady gaps, 0.27 to 0.72 s, middle 0.49
+   minute 8:  26 steady gaps, 0.23 to 0.37 s, middle 0.25
+   minute 9:   6 steady gaps, 0.24 to 0.36 s, middle 0.32

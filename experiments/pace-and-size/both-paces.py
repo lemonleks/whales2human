@@ -1,9 +1,9 @@
 """One male at both paces within one recording: a click every 1.5 to 2 s, and then every half a second. The time between the pulses inside his clicks stays the same
 
-    uv run --with numpy==2.5.5 --with scipy==1.18.0 --with soundfile==0.14.0 --with matplotlib==3.11.2 python both-paces.py alone|two [PICTURE.png]
+    uv run --with numpy==2.5.5 --with scipy==1.18.0 --with soundfile==0.14.0 --with matplotlib==3.11.2 python both-paces.py one|two [PICTURE.png]
 
-alone: a whale that is alone in its recording, 6 September 2023. two: two males at once, 21 July 2022, their clicks sorted by the side they come from and by nothing else.
-Fetches an open recording (55 MB) from 85 km inside the Gulf of Maine"""
+one: a whale on 6 September 2023. Another one, from another side, gives nine faint clicks in the seconds 141 to 144, and is left out. two: two males at once, 21 July 2022.
+The clicks are sorted by the side they come from and by nothing else. Fetches an open recording (55 MB) from 85 km inside the Gulf of Maine"""
 
 import datetime
 import io
@@ -16,19 +16,22 @@ from look import spacing
 from scipy.signal import butter, hilbert, sosfiltfilt
 
 ARCHIVE = "https://storage.googleapis.com/noaa-passive-bioacoustic/aeon/audio/"
-RECORDINGS = {  # and by how many microseconds hydrophone 2 hears the clicks of a whale later than hydrophone 1
-    "alone": ("aeon2-ecs/aeon_aeon2-ecs_amar705.1-2-3-4.16000/audio/AMAR705.20230906T032128Z.flac", {"One whale, nobody else": (-999, 999)}),
-    "two": ("aeon2/aeon_aeon2_amar507.1-2-3-4.16000/audio/AMAR507.20220721T050110Z.flac", {"The male from the northeast": (200, 340), "The male from the south": (-260, -190)}),
+RECORDINGS = {  # and by how many microseconds hydrophones 2, 3 and 4 hear the clicks of a whale later than hydrophone 1, give or take
+    "one": ("aeon2-ecs/aeon_aeon2-ecs_amar705.1-2-3-4.16000/audio/AMAR705.20230906T032128Z.flac", {"One whale": ((265, 5, -185), (50, 50, 55))}),
+    "two": (
+        "aeon2/aeon_aeon2_amar507.1-2-3-4.16000/audio/AMAR507.20220721T050110Z.flac",
+        {"The male from the northeast": ((270, 5, -180), (55, 50, 60)), "The male from the south": ((-230, 97, 55), (35, 25, 80))},
+    ),
 }
 FAST, SLOW = 0.6, 0.8  # s between clicks: the rule calls these a social group and an adult male
 
 
 def later(click, rate, zoom=32):
-    """By how many microseconds hydrophone 2 hears the click later than hydrophone 1"""
-    z = np.fft.rfft(click[:, :2], 512, axis=0)
-    r = np.fft.fftshift(np.fft.irfft(z[:, 1] * z[:, 0].conj(), 512 * zoom))
+    """By how many microseconds hydrophones 2, 3 and 4 hear the click later than hydrophone 1"""
+    z = np.fft.rfft(click, 512, axis=0)
+    r = np.fft.fftshift(np.fft.irfft(z[:, 1:] * z[:, :1].conj(), 512 * zoom, axis=0), axes=0)
     middle = len(r) // 2
-    return (r[middle - 9 * zoom : middle + 9 * zoom].argmax() - 9 * zoom) / zoom / rate * 1e6
+    return (r[middle - 9 * zoom : middle + 9 * zoom].argmax(0) - 9 * zoom) / zoom / rate * 1e6
 
 
 def loudest(x, clicks, rate, many=30):
@@ -51,7 +54,7 @@ if __name__ == "__main__":
     level = np.sqrt(np.convolve((x**2).sum(1), np.ones(16) / 16, "same"))
     level /= np.median(level)
     clicks = []
-    for k in np.flatnonzero(level > 5):  # 14 dB over the noise
+    for k in np.flatnonzero(level > 4):  # 12 dB over the noise
         if not clicks or k - clicks[-1] > 0.02 * rate:
             clicks.append(k)
         elif level[k] > level[clicks[-1]]:
@@ -59,9 +62,9 @@ if __name__ == "__main__":
     clicks = [k for k in clicks if 60 < k < len(x) - 400]
     side = np.array([later(x[k - 30 : k + 50], rate) for k in clicks])
     found = {}
-    for name, (low, high) in males.items():
+    for name, (delay, give) in males.items():
         own = []
-        for k in np.array(clicks)[(side > low) & (side < high)]:
+        for k in np.array(clicks)[(abs(side - delay) < give).all(1)]:
             if not own or k - own[-1] > 0.15 * rate:  # what comes sooner is an echo or a creak
                 own.append(k)
         own = np.array(own)
@@ -70,10 +73,13 @@ if __name__ == "__main__":
         parts = {word: own[1:][steady & k] for word, k in (("0.6 s or less", gap <= FAST), ("0.8 s or more", (gap >= SLOW) & (gap < 2.5)))}
         found[name] = own / rate, gap, {word: loudest(x, k, rate) for word, k in parts.items()}
         print(f"{name}: {len(own)} clicks")
+        run = np.flatnonzero((own[1:] > 110 * rate) & (own[1:] < 141.5 * rate)) if sys.argv[1] == "one" else []
+        if len(run):
+            print(f"   from {own[1:][run[0]] / rate:.0f} to {own[1:][run[-1]] / rate:.0f} s the gaps fall from {gap[run[0]]:.2f} to {gap[run[-1]]:.2f} s, none is longer than the one before by more than {max(np.exp(np.diff(np.log(gap[run]))).max() - 1, 0):.0%}")
         for word, k in parts.items():
             ms, single, _ = found[name][2][word]
             print(f"   {word} after the last: {len(k)} clicks. In the {len(single)} loudest together the pulses are {ms:.2f} ms apart, {1.257 * ms + 5.736:.1f} m. One by one within 0.15 ms of it in {np.sum(abs(single - ms) <= 0.15)}")
-        if sys.argv[1] == "alone":  # its clicks come again off the surface and the floor, after 32 to 36 ms and after 87 to 92
+        if sys.argv[1] == "one":  # its clicks come again off the surface and the floor, after 32 to 36 ms and after 87 to 92
             slow = own[(own > 56 * rate) & (own < 130 * rate)]
             echoes = [spacing(np.hstack([x[k + int(a * rate) : k + int(b * rate)] / np.linalg.norm(x[k + int(a * rate) : k + int(b * rate)]) for k in slow]), rate)[0] for a, b in ((-0.002, 0.025), (0.031, 0.058), (0.085, 0.112))]
             print(f"   {len(slow)} clicks from 56 to 130 s: pulses {echoes[0]:.2f} ms apart in the first sound, {echoes[1]:.2f} in the first echo, {echoes[2]:.2f} in the second")
