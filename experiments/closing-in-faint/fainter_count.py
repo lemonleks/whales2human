@@ -186,9 +186,16 @@ def found_again(copy):
     return np.array(out, dtype=[("db", int), ("was", float), ("loud", float), ("rule", bool), ("both", bool), ("date", "U8")]), fresh
 
 
+def readers(rows):
+    """The four conditions, from the answers themselves: all controls there, 24 of 30 again, 3 of 30 new at most, 2 of 40 empty moments at most, for loud and for faint whales"""
+    both = {k: [r["one"] + r["two"] == "BB" for r in rows if (r["here"] or r["kind"]) == k] for k in ("again, both said B", "again, neither said B", "aside", "none", "faint")}
+    print("Both readers see a buzz: " + ", ".join(f"{k} {sum(v)} of {len(v)}" for k, v in both.items()))
+    yes, no, _, none, faint = both.values()
+    return [len(v) for v in both.values()] == [30, 30, 60, 40, 40] and sum(yes) >= 24 and sum(no) <= 3 and max(sum(none), sum(faint)) <= 2
+
+
 def count():
-    said = (COPIES / "look-rest-said.txt").read_text()
-    if "none counts as a buzz for both" in said or "The readers cannot tell" in said:
+    if not readers(read("look-rest.csv")):
         sys.exit("NO COUNT: the readers do not meet the conditions of the plan")
     d, copy = together()
     every = d["asked"]
