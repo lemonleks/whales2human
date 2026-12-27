@@ -1,0 +1,39 @@
+Large whales by recorder, recordings picked for their clicks
+  2022: 691, middle 0.54 s, 10 to 90% 0.44 to 0.85, at 0.6 s or less 67%, at 0.8 or more 13%
+  2023: 694, middle 0.53 s, 10 to 90% 0.44 to 0.78, at 0.6 s or less 76%, at 0.8 or more 9%
+  2024: 546, middle 0.54 s, 10 to 90% 0.45 to 0.92, at 0.6 s or less 68%, at 0.8 or more 16%
+  AEON4-504: 386, middle 1.09 s, 10 to 90% 0.71 to 1.37, at 0.6 s or less 3%, at 0.8 or more 83%
+  AEON4JOB-929: 244, middle 1.07 s, 10 to 90% 0.61 to 1.40, at 0.6 s or less 9%, at 0.8 or more 76%
+Drawn by lot
+  2022: 59, middle 0.55 s, 10 to 90% 0.44 to 0.82, at 0.6 s or less 66%, at 0.8 or more 14%
+  2023: 54, middle 0.53 s, 10 to 90% 0.44 to 0.88, at 0.6 s or less 65%, at 0.8 or more 13%
+  2024: 33, middle 0.55 s, 10 to 90% 0.46 to 0.85, at 0.6 s or less 64%, at 0.8 or more 12%
+  AEON4-504: 19, middle 1.11 s, 10 to 90% 0.67 to 1.36, at 0.6 s or less 0%, at 0.8 or more 84%
+  AEON4JOB-929: 11, middle 1.26 s, 10 to 90% 0.75 to 1.39, at 0.6 s or less 0%, at 0.8 or more 82%
+Each spacing once: middle pace of all whales in a class of 0.1 ms, then these classes alike. A few males that come often count no more than one
+  entrance, recorder and spacing: 96, middle 0.54 s, 10 to 90% 0.49 to 0.69, at 0.6 s or less 80%, at 0.8 or more 5%
+  Jordan Basin, recorder and spacing: 42, middle 1.03 s, 10 to 90% 0.69 to 1.25, at 0.6 s or less 2%, at 0.8 or more 81%
+By length
+  5 to 6 ms: entrance 0.52 s (570), Jordan Basin 0.73 (121)
+  6 to 7 ms: entrance 0.54 s (878), Jordan Basin 1.11 (147)
+  7 to 9 ms: entrance 0.54 s (629), Jordan Basin 1.15 (392)
+By loudness over the noise
+  0 to 16 dB: entrance 0.52 s (850), Jordan Basin 1.01 (104)
+  16 to 18 dB: entrance 0.53 s (716), Jordan Basin 1.10 (135)
+  18 to 21 dB: entrance 0.54 s (382), Jordan Basin 1.05 (163)
+  21 to 25 dB: entrance 0.80 s (96), Jordan Basin 1.11 (132)
+  25 to 70 dB: entrance 0.94 s (33), Jordan Basin 1.15 (126)
+By month
+   1: entrance 0.67 s (15), Jordan Basin (0)
+   2: entrance (4), Jordan Basin 0.81 (6)
+   3: entrance (0), Jordan Basin 1.11 (21)
+   4: entrance 0.84 s (22), Jordan Basin 1.12 (162)
+   5: entrance 0.59 s (91), Jordan Basin 1.10 (98)
+   6: entrance 0.55 s (215), Jordan Basin 1.25 (134)
+   7: entrance 0.53 s (457), Jordan Basin 0.83 (86)
+   8: entrance 0.52 s (684), Jordan Basin 0.97 (86)
+   9: entrance 0.53 s (332), Jordan Basin 1.02 (49)
+  10: entrance 0.51 s (95), Jordan Basin 1.21 (15)
+  11: entrance 0.59 s (122), Jordan Basin (3)
+  12: entrance 0.67 s (40), Jordan Basin (0)
+The same weeks: 36 weeks with large whales at both, slower in Jordan Basin in 36, middle of the ratios 1.77
