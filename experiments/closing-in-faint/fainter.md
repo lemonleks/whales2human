@@ -33,6 +33,7 @@ Whales that are faint for us are seldom heard to buzz. Is that because they hunt
 
 ## How it was made sure
 
+- **Another model counted it again** from the words of the plan and the tables alone: 0.96 (0.72 to 1.42), with nothing in common 0.77 (0.53 to 1.32), and the same number of buzzes found again at every step ([program](recount/fainter.py), [output](recount/fainter.txt))
 - **With nothing taken the whole chain gives the first tables again,** for 12 recordings, minute by minute and row by row
 - **The background of the copies** is within 0.3 dB of the original in the middle, 1 dB at most
 - **The readers** judged 1,000 pictures. Of 30 buzzes read before both saw 29 again, of 30 that neither had seen 1, of 80 empty moments none
