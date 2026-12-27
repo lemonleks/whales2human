@@ -7,7 +7,7 @@ Written on 27 December 2026, 18:44 UTC, by @lemonleks with Claude Code (Claude O
 **What it hears** ([moments.py](moments.py), [moments.csv](moments.csv)). 3,028 sounds of 12 s:
 
 - **All 2,222 rows of the table**
-- **806 empty moments,** one for each likely buzz but one: the same track in the same recording, with its usual clicks, and no row of quick clicks in any beam from 3 s before to 3 s after. For 71 of these tracks the table names no whale
+- **806 empty moments,** one for each likely buzz but one: the same track in the same recording, with its usual clicks, and no row of quick clicks in any beam from 3 s before to 3 s after. For 71 of these tracks the table names no whale, and for 14 one that lies on another side
 
 All are made in the same way ([listen.py](../by-ear/listen.py)): four hydrophones added up towards the place, 2.5 to 7.6 kHz, the noise equally loud at all frequencies and in all sounds, loud clicks cut off. A row begins between seconds 2 and 9 of its sound, by lot, and near the ends of a recording between 0 and 11.7 (56 rows).
 
@@ -42,3 +42,5 @@ Whatever it says goes into the page of the table with its numbers, and what it h
 - **Whether it was a sperm whale,** how many buzzes the table lacks, or whether the whale caught anything
 
 *Changed at 18:47 UTC, before the model had heard anything but the pilot, after our adviser had read the plan: which row stands for a sound, what the bound needs, tracks in the place of whales, and every sound cut to exactly 192,000 samples. The adviser is GPT-6.3 Astra as well.*
+
+*Added at 18:48 UTC, while the model was hearing them and before anybody had looked at an answer: the 14 tracks above, and that 7 rows which count overlap in time with a sound of the pilot.*
