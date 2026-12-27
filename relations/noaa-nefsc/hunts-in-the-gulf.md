@@ -32,7 +32,7 @@
 
 - **Nobody who knows the sound has listened.** Dolphins live there too and buzz as well. For the sperm whale speaks that the buzz comes from its side just when it falls silent: 45 of 52, other whales at the same time 12 of 54
 - **68 of the 113 are less sure,** though both readers see a buzz. In 51 it cannot be read whether the whale's usual clicks stop, in 10 whose buzz it is, and in 7 clicks from its side go on
-- **It does not say how often they hunt.** Only recordings with loud whales were read, and on the sea floor a buzz is heard in 8% of the pauses in the clicks, on tags off Norway in 35%. Off the south-eastern USA a buzz is [heard mostly from whales that are near and deep](../../experiments/closing-in/far.md). In the Gulf the distance is not known
+- **It does not say how often they hunt.** Only recordings with loud whales were read, and on the sea floor a buzz is heard in 8% of the pauses in the clicks, on tags off Norway in 35%. Off the south-eastern USA whales that are near and deep are [heard to buzz four times as often in an hour of following](../../experiments/closing-in/far.md) as the others. In the Gulf the distance is not known
 - **Three days hold more than half of them,** perhaps the same few whales
 - A buzz is an attempt, not a catch
 - The recorder in Jordan Basin lies in 224 m. Where the whale is, and how deep, is not known

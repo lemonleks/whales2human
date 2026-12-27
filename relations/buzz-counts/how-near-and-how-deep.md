@@ -24,7 +24,7 @@
 >
 > In your 2016 report on sperm whales from Jacksonville to Cape Hatteras you found 43 buzzes in 241 days of recording. You wrote that some recorders may have been too far from the foraging, and that tracking or tagging would be needed to tell.
 >
-> The public ADEON recorders off the same coast have four hydrophones each, so whales can be followed by their clicks, with distance and depth. At Blake Escarpment whales within 1.5 km and deeper than 600 m are heard to buzz 15 times an hour, all others 3.4 times. And one hydrophone alone shows four in ten of the buzzes that the four show.
+> The public ADEON recorders off the same coast have four hydrophones each, so whales can be followed by their clicks, with distance and depth. At Blake Escarpment whales within 1.5 km and deeper than 600 m are heard to buzz 15 times an hour, all others 3.4 times. And at all our sites together two blind readers who were shown the right second saw 54 of 128 buzzes with one hydrophone that they saw with four, at Blake 18 of 56.
 >
 > With one hydrophone nobody knows the distance, but there is a sign of it. At Blake the minute before one with a buzz is 1.1 dB louder over the noise than the other minutes of the same recording, at each of the four hydrophones by itself. Is it so in yours: at one recorder, had the click trains with a buzz a higher signal-to-noise ratio in ROCCA than the others? One line would be enough.
 >
@@ -37,7 +37,7 @@
 - **Depth was looked at after the count.** The planned question was on distance alone, and part of its answer is depth ([page](../../experiments/closing-in/far.md#what-we-had-planned-to-ask))
 - **One place.** Off Jacksonville, Cape Hatteras and the other sites there are 12 buzzes in 5 hours with a known distance, too few
 - **Four in ten is for a reader who is shown the second.** Whoever searches hours will find fewer
-- **1.1 dB is little** (0.4 to 1.9), and it holds in 60 of 100 recordings only. A crowd of whales is louder too
+- **1.1 dB is little** (0.4 to 1.9), and it holds in 59 of 100 recordings only. It may be the nearness of the whale, the way it points, or a hunt that goes on. Without minutes that have a buzz themselves it is 1.6 dB (0.3 to 3.0)
 - Dolphins buzz as well. In 293 of 587 the usual clicks of the sperm whale from whose side the buzz comes stop meanwhile
 
 ## Small steps for others
