@@ -77,3 +77,26 @@ It gets the same sounds, the same question and the same rule, and its answers ar
 | It may also say no | 53% (47 to 61) | 6% (4 to 8) | 22 points (19 to 27) |
 
 The rule stays as it is. But if a model agrees, that says only that **it finds the marked sound, where clicks grow dense. It does not say that it recognizes a buzz.** The page of the table will say so in these words.
+
+## Outcome, 27 December, 22:44 UTC
+
+([Astra](astra.txt), [Gemini](neon.txt), [both](both.txt), beside the even rows [Astra](even-astra.txt) and [Gemini](even-neon.txt), every answer in [heard.csv](heard.csv))
+
+| A buzz at the place of the row | GPT-6.3 Astra | Gemini 4 Neon | The rule that sees only loudness, if it may say no |
+| --- | ---: | ---: | ---: |
+| 778 flagged rows | **65%** (59 to 70) | **40%** (35 to 46) | 53% |
+| 944 rows between | 43% (38 to 48) | 39% (35 to 43) | |
+| 380 that both readers call none | 17% (13 to 23) | 18% (13 to 23) | |
+| 777 empty moments | 5% (3 to 7) | 15% (11 to 18) | 6% |
+| The beginning within 1 s, more often than for the marks of the others | 30 points (25 to 34) | 11 points (8 to 15) | 22 points |
+| "No buzz" of the flagged rows | 33% (28 to 38) | **58%** (51 to 63) | |
+| **By the rule** | **the ear agrees** | **the ear speaks against the table** | |
+
+**The two ears do not say the same, and the page of the table says so in its first lines.** Astra passes just so: the lower end of its 30 points is 25, and that is the limit. Both hear less than we had expected (70 to 85% and 55 to 70%).
+
+- **The words of the two readers carry less far than we thought.** Gemini hears a buzz as often in the rows between as in the flagged ones. For Astra it is 43 against 65%
+- **Both hear a buzz at the place in 260 of the 778 (33%), one of them in 295, neither in 223 (29%).** At Blake Escarpment both in 28%, elsewhere in 52%. With an even row in 45%, without in 19%
+- **Gemini is the weaker ear,** as the pilot had said: it hears a buzz three times as often where there is none, and it names the beginning less exactly than the rule that sees only loudness (which was trained on the marks of other places). So its "no" does not prove that a row is none
+- **Astra's "yes" does not prove that it is one.** It had read these rows as lists before, and agreement says only that it finds the marked sound
+- **In 18 empty moments both hear a buzz at the same seconds,** by lot it would be 8.5, and 14 or more once in 40 times. So the table lacks some
+- Astra gives the same answer a second time for 179 of 200 sounds

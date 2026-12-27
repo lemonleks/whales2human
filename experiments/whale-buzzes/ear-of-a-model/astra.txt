@@ -1,0 +1,35 @@
+2879 sounds. Answers that name no seconds for a buzz, or some without one: 0
+both a buzz: a buzz at the place of the row in 65% (59% to 70%), 503 of 778; a buzz anywhere in 67% (61% to 72%), 520 of 778; cannot tell 0
+between: a buzz at the place of the row in 43% (38% to 48%), 405 of 944; a buzz anywhere in 48% (43% to 54%), 456 of 944; cannot tell 0
+both none: a buzz at the place of the row in 17% (13% to 23%), 66 of 380; a buzz anywhere in 22% (17% to 28%), 85 of 380; cannot tell 0
+empty: a buzz at the place of the row in 5% (3% to 7%), 41 of 777; a buzz anywhere in 9% (6% to 11%), 69 of 777; cannot tell 0
+both a buzz: a buzz that begins within 1 s of the mark in 47% (42% to 53%), 365 of 778, for the marks of the others in 17%. More by 30% (25% to 34%)
+  of them away from Blake Escarpment: a buzz that begins within 1 s of the mark in 57% (50% to 63%), 99 of 174, for the marks of the others in 21%. More by 35% (29% to 41%)
+empty: a buzz that begins within 1 s of the mark in 1% (1% to 2%), 11 of 777, for the marks of the others in 2%. More by -0% (-1% to 1%)
+A listener that hears no buzz and says one from second 4 to 8 whenever the end is quieter than the beginning:
+  both a buzz: at the place in 67% (62% to 72%), 519 of 778
+  both a buzz: a buzz that begins within 1 s of the mark in 22% (19% to 25%), 171 of 778, for the marks of the others in 22%. More by 0% (-2% to 2%)
+  empty: at the place in 45% (40% to 49%), 347 of 777
+  empty: a buzz that begins within 1 s of the mark in 14% (11% to 16%), 108 of 777, for the marks of the others in 15%. More by -1% (-3% to 1%)
+By what reader one, GPT-6.3 Astra, and reader two, Claude Fable 5.2, had said of the clicks (B a buzz, P perhaps, N none):
+  BB: a buzz at the place of the row in 65% (59% to 70%), 503 of 778; a buzz anywhere in 67% (62% to 72%), 520 of 778; cannot tell 0
+  BP: a buzz at the place of the row in 44% (35% to 54%), 55 of 125; a buzz anywhere in 51% (42% to 61%), 64 of 125; cannot tell 0
+  PB: a buzz at the place of the row in 42% (27% to 58%), 28 of 67; a buzz anywhere in 45% (29% to 63%), 30 of 67; cannot tell 0
+  NB: a buzz at the place of the row in 100% (100% to 100%), 1 of 1; a buzz anywhere in 100% (100% to 100%), 1 of 1; cannot tell 0
+  PP: a buzz at the place of the row in 44% (38% to 50%), 267 of 608; a buzz anywhere in 49% (42% to 55%), 295 of 608; cannot tell 0
+  PN: a buzz at the place of the row in 30% (16% to 44%), 24 of 81; a buzz anywhere in 42% (27% to 57%), 34 of 81; cannot tell 0
+  NP: a buzz at the place of the row in 48% (37% to 59%), 30 of 62; a buzz anywhere in 52% (39% to 63%), 32 of 62; cannot tell 0
+  NN: a buzz at the place of the row in 17% (13% to 23%), 66 of 380; a buzz anywhere in 22% (17% to 29%), 85 of 380; cannot tell 0
+Of those that both call a buzz:
+  firm, the loud clicks of the whale stop meanwhile: a buzz at the place of the row in 67% (59% to 76%), 229 of 341; a buzz anywhere in 69% (61% to 77%), 236 of 341; cannot tell 0
+  not firm: a buzz at the place of the row in 63% (58% to 68%), 274 of 437; a buzz anywhere in 65% (60% to 70%), 284 of 437; cannot tell 0
+  0 to 11 dB over the noise: a buzz at the place of the row in 39% (30% to 49%), 52 of 133; a buzz anywhere in 47% (38% to 55%), 62 of 133; cannot tell 0
+  11 to 14 dB over the noise: a buzz at the place of the row in 62% (55% to 70%), 256 of 414; a buzz anywhere in 63% (56% to 71%), 261 of 414; cannot tell 0
+  14 to 99 dB over the noise: a buzz at the place of the row in 84% (78% to 90%), 195 of 231; a buzz anywhere in 85% (78% to 91%), 197 of 231; cannot tell 0
+777 pairs of a row and an empty moment on the same track: only in the row 478, only in the empty moment 17, in both 24
+When: the row begins between seconds 0.0 and 10.0, by lot. The model says so many s later: +0.1 in the middle, half of them -0.3 to +0.7. Of 467 with a single buzz heard, rank correlation of the two times 0.78
+The same sound a second time: the same answer in 179 of 200
+It says "no buzz" of 33% (28% to 38%), 258 of 778 that both call a buzz
+By the rule: THE EAR AGREES
+  If it called what is no buzz one as often as in "empty", at least 63% of the sounds that both call a buzz would hold one
+  If it called what is no buzz one as often as in "both none", at least 57% of the sounds that both call a buzz would hold one
