@@ -22,7 +22,7 @@
 
 > **Your noise correction for creak counts, measured with copies of recordings**
 >
-> In 2014 you multiplied counts of sperm whale creaks by a power of the noise, 3 for whales spread over a volume, 2 for whales in a layer, and only then did they fit the marks on the fish.
+> In 2014 you multiplied counts of sperm whale creaks by a power of the noise, 3 for whales spread over a volume, 2 for whales in a layer, and with it they went along with the lips left on the lines.
 >
 > We measured the same loss without a model of where the whales are. We took public recordings from Blake Escarpment, made the whales 3, 6, 9 and 12 dB fainter against the sea, and counted again. One would have to count 1.8, 3.2, 8.8 and 15 times more. Your power of 2 gives 2, 4, 8 and 16, the power of 3 gives 2.8, 8, 22 and 63.
 >
