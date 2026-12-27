@@ -18,7 +18,7 @@ Written on 27 December 2026, 20:26 UTC, by @lemonleks with Claude Code (Claude O
 
 **Also given, without a verdict:** all other groups, and whether the delay of the run is that of the whale's own usual clicks in the 25 s around, within 40 ms.
 
-**It was set up with the ten buzzes that both recorders have in the table,** 18 rows. The other recorder has the same quick row for 14 of them, with 17 to 93 pulses in a run where the shifts give 8 to 20, also for 5 of the 8 without evenness. Of 54 moments of usual clicks on their tracks 5 pass, two of these with runs of 15 and 26, so there may be a buzz that the table lacks. These rows do not count. A first try had failed because we had used one clock for all days: our adviser (GPT-6.3 Astra) found that the two clocks drift apart by more than a second.
+**It was set up with the ten buzzes that both recorders have in the table,** 18 rows. The other recorder has the same quick row for 14 of them, with 17 to 93 pulses in a run where the shifts give 8 to 20, for all 6 with evenness and for 8 of the 12 without. Of 54 moments of usual clicks on their tracks 5 pass, two of these with runs of 15 and 26, so there may be a buzz that the table lacks. These rows do not count. A first try had failed because we had used one clock for all days: our adviser (GPT-6.3 Astra) found that the two clocks drift apart by more than a second.
 
 **What we expect:** 50 to 80% of the likely ones, 30 to 60% of those between, fewer than 15% of the usual clicks.
 
