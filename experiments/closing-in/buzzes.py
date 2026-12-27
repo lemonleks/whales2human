@@ -1,0 +1,115 @@
+"""Every buzz of buzz-sides.csv in one table, with what two blind readers say of it (plan-look-rest.md)
+
+    python3 buzzes.py LIST.json     LIST as for hear.py: [[recorder, recording, [files]], ...]. Writes buzzes.csv, prints what is in it
+
+Joins buzz-sides.csv, the three readings (look.csv, look-south.csv, look-rest.csv) and the tables of whales and recorders. No sound is needed"""
+
+import collections
+import csv
+import datetime as dt
+import gzip
+import json
+import pathlib
+import sys
+
+HERE = pathlib.Path(__file__).resolve().parent
+ARCHIVE = "https://storage.googleapis.com/noaa-passive-bioacoustic/"
+READINGS = {"gulf": "look.csv", "south": "look-south.csv", "rest": "look-rest.csv"}
+STOPS = .25  # as in buzz_sides.py: this share of the whale's usual clicks at most goes on in the buzz
+
+
+def table(name):
+    with open(HERE / name) as f:
+        return list(csv.DictReader(f))
+
+
+def whales(recorders):
+    """Calculated distance and depth of every whale followed, m, where its echoes gave them"""
+    out = {}
+    for rec in recorders:
+        path = HERE.parent / "whale-minutes" / "whales" / f"{rec}.csv.gz"
+        if path.exists():
+            for r in csv.DictReader(gzip.open(path, "rt")):
+                out[rec, r["recording"], r["bearing"]] = r["range"], r["depth"]
+    return out
+
+
+def main(jobs):
+    files = {(rec, name.split(".")[1]): f for rec, name, f in json.load(open(jobs))}
+    sites = {r["recorder"]: r for p in ("whale-minutes", "pace-and-size") for r in csv.DictReader(open(HERE.parent / p / "recorders.csv"))}
+    rows = table("buzz-sides.csv")
+    known = whales({r["recorder"] for r in rows})
+    said, trusted = collections.defaultdict(list), {}
+    for name, file in READINGS.items():
+        for r in table(file):
+            if r["kind"] == "found":
+                said[r["recorder"], r["recording"], r["bearing"]].append([float(r["second"]), name, r["one"], r["two"]])
+        told = (HERE / file.replace(".csv", "-said.txt")).read_text()
+        trusted[name] = "none counts as a buzz for both" not in told and "The readers cannot tell" not in told
+    out, lost = [], []
+    for r in rows:
+        key, at = (r["recorder"], r["recording"], r["bearing"]), float(r["second"])
+        mine = [x for x in said[key] if abs(x[0] - at) < .0051]
+        assert len(mine) == 1, (key, at, mine)
+        said[key].remove(mine[0])
+        out.append((r, mine[0]))
+    for key, left in said.items():  # a side could not be read
+        for x in left:
+            lost.append(key)
+            out.append((dict(recorder=key[0], recording=key[1], bearing=key[2], second=f"{x[0]:.3f}", lasts="", clicks="", level="", side="", halves="", owner="", goes_on=""), x))
+    out.sort(key=lambda o: (o[0]["recorder"], o[0]["recording"], float(o[0]["second"]), o[0]["bearing"]))
+    name = lambda r: f"{r['recorder']}_{r['recording']}_{float(r['second']):.2f}_{float(r['bearing']):+.1f}"
+
+    def same(r):
+        """The same sound in the beam of another whale: it overlaps in time and comes from the same side"""
+        a, b = float(r["second"]), float(r["second"]) + float(r["lasts"] or 0)
+        return [q for q, _ in near[r["recorder"], r["recording"]] if q is not r and r["side"] and q["side"] and float(q["second"]) <= b and float(q["second"]) + float(q["lasts"]) >= a
+                and abs((float(q["side"]) - float(r["side"]) + 180) % 360 - 180) <= 6]
+    near = collections.defaultdict(list)
+    for r, x in out:
+        near[r["recorder"], r["recording"]].append((r, x))
+    written = []
+    for r, (_, reading, one, two) in out:
+        rec, stamp, second = r["recorder"], r["recording"], float(r["second"])
+        site = sites[rec]
+        start = dt.datetime.strptime(stamp, "%Y%m%dT%H%M%SZ") + dt.timedelta(seconds=second)
+        far, deep = known.get((rec, stamp, r["owner"]), ("", ""))
+        twin = same(r)
+        link = files[rec, stamp][0]
+        written.append(dict(
+            buzz=name(r), recorder=rec, latitude=site.get("latitude", site.get("lat", "")), longitude=site.get("longitude", site.get("lon", "")), recorder_depth_m=site["depth_m"],
+            start_utc=f"{start:%Y-%m-%dT%H:%M:%SZ}", second_in_recording=f"{second:.1f}", lasts_s=f"{float(r['lasts']):.1f}" if r["lasts"] else "", clicks=r["clicks"], db_over_noise=f"{float(r['level']):.0f}" if r["level"] else "",
+            side_deg=f"{float(r['side']):.0f}" if r["side"] else "", side_halves_deg=f"{float(r['halves']):.1f}" if r["halves"] else "", whale=r["owner"], whale_distance_m=far, whale_depth_m=deep,
+            usual_clicks_stop="" if r["goes_on"] == "" else "yes" if float(r["goes_on"]) <= STOPS else "no", reader_one=one, reader_two=two, both_say_buzz=(both := ("yes" if one + two == "BB" else "no") if trusted[reading] else "not said"),
+            firm="yes" if both == "yes" and r["goes_on"] and float(r["goes_on"]) <= STOPS else "",
+            reading=reading, same_sound=" ".join(sorted(name(q) for q in twin)), recording=link if link.startswith("http") else ARCHIVE + link))
+    with open(HERE / "buzzes.csv", "w", newline="") as f:
+        o = csv.DictWriter(f, list(written[0]), lineterminator="\n")
+        o.writeheader()
+        o.writerows(written)
+    assert len({w["buzz"] for w in written}) == len(written)
+
+    def once(some):
+        """Sounds, not rows: one that stands in the beams of two whales counts once"""
+        seen, n = set(), 0
+        for w in some:
+            if w["buzz"] not in seen:
+                n += 1
+            seen |= {w["buzz"], *w["same_sound"].split()}
+        return n
+    print(f"{len(written)} rows, {len(lost)} without a side. {once(written)} sounds, if one in the beams of two whales counts once")
+    for word in ("yes", "no", "not said"):
+        k = [w for w in written if w["both_say_buzz"] == word]
+        if k:
+            print(f"a buzz for both, {word}: {len(k)} rows, {once(k)} sounds, on {len({(w['recorder'], w['start_utc'][:10]) for w in k})} days at {len({w['recorder'] for w in k})} recorders; with a known whale {sum(bool(w['whale']) for w in k)}, "
+                  f"whose usual clicks stop {sum(w['usual_clicks_stop'] == 'yes' for w in k)}; with its distance {sum(bool(w['whale_distance_m']) for w in k)}")
+    for rec in sorted({w["recorder"] for w in written}):
+        k = [w for w in written if w["recorder"] == rec]
+        c = [w for w in k if w["both_say_buzz"] == "yes"]
+        print(f"   {rec:13} {len(k):4} rows, a buzz for both {len(c):4}, firm {sum(bool(w["firm"]) for w in c):4}, on {len({w['start_utc'][:10] for w in c}):3} days")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 2:
+        sys.exit(__doc__)
+    main(sys.argv[1])
