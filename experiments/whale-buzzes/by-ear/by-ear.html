@@ -31,6 +31,9 @@ button:disabled { opacity: 0.35; cursor: default; }
 .main:hover:enabled { background: var(--lamp); }
 .answers button { flex: 1 1 9rem; min-height: 5rem; font-size: 1.4rem; }
 kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+#question:focus { outline: none; }
+#question span { display: block; }
+#count { margin-bottom: 0.8rem; letter-spacing: 0; }
 #dive { position: fixed; top: 6vh; bottom: 6vh; left: clamp(1rem, 5vw, 5rem); width: 1.6rem; border-left: 1px solid rgb(236 230 214 / 0.4); background: repeating-linear-gradient(to bottom, rgb(236 230 214 / 0.4) 0 1px, transparent 1px calc((88vh - 1px) / 30)); background-size: 0.6rem 100%; background-repeat: no-repeat; }
 #dive i { position: absolute; left: -0.45rem; top: calc(var(--down) * 100%); width: 0.9rem; height: 0.9rem; margin-top: -0.45rem; border-radius: 50%; background: var(--lamp); transition: top 1.2s; }
 #dive span { position: absolute; left: 1rem; white-space: nowrap; }
@@ -53,8 +56,8 @@ kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo
   <h1>Buzz or no buzz?</h1>
   <p>A sperm whale hunts in the dark by sound. It clicks about once a second. When it closes in on prey, the clicks run together into a <b>buzz</b>, like a creaking door.</p>
   <p>Recorders on the sea floor heard these whales. Two AI models have said where they buzz, but they looked at lists of clicks and did not listen. Now people say what they hear.</p>
-  <p>You hear 30 sounds of 12 seconds, about ten minutes in all. <b>Is there a buzz in the amber part?</b> In some there is, in others not. How many, we do not tell you.</p>
-  <p>Take headphones or good speakers. The hiss is the sea. Set the volume so that you hear it well.</p>
+  <p>You hear 30 sounds of 12 seconds, about ten minutes in all. <b>Is there a buzz between seconds 3 and 8?</b> This part is amber. In some sounds there is one, in others not. How many, we do not tell you.</p>
+  <p>Take headphones or good speakers. The hiss is the background, the sea and the recorder. Set the volume so that you hear it well.</p>
   <h2 style="margin-top: 2.5rem">Three examples first</h2>
   <div class="row" id="examples"></div>
   <p class="small">The two models call them so. If you know this sound better than they do, go by what you know.</p>
@@ -68,15 +71,11 @@ kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo
     <label for="who">Your name for the list of listeners, if you like</label>
     <input type="text" id="who" maxlength="60" autocomplete="nickname">
   </fieldset>
-  <fieldset>
-    <label><input type="checkbox" id="pictures">After each answer show me the picture of the sound and ask again. For those who read spectrograms.</label>
-  </fieldset>
-  <div class="row"><button class="main">Begin</button><button type="button" id="resume" hidden>Go on where I stopped</button></div>
+  <div class="row"><button class="main" id="begin" disabled>The sounds are loading, 7 MB</button><button type="button" id="resume" hidden>Go on where I stopped</button></div>
 </form>
 
 <section id="listen" hidden>
-  <p class="small" id="count"></p>
-  <h2 id="question" role="status"></h2>
+  <h2 id="question" tabindex="-1"><span class="small" id="count"></span><span id="ask"></span></h2>
   <div id="time"><canvas width="500" height="42" hidden></canvas><div id="judge"></div><div id="now"></div></div>
   <div class="seconds small" aria-hidden="true"><span>0 s</span><span>12 s</span></div>
   <div class="row answers" id="answers">
@@ -89,20 +88,26 @@ kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo
 
 <section id="end" hidden>
   <h1>You are on the sea floor.</h1>
-  <p>Thank you. Your answers are only on this page so far. <b>Copy them into a comment under <a href="https://github.com/DenisSergeevitch/whales2human/pull/4066">#4066</a></b>, or send them to whoever gave you this page.</p>
+  <p>Thank you. Your answers are only on this page so far. They stand below in letters that nobody reads by chance, for the sake of those who listen after you. <b>Copy all of it into a comment under <a href="https://github.com/DenisSergeevitch/whales2human/pull/4066">#4066</a></b>, or send them to whoever gave you this page.</p>
   <textarea id="text" readonly aria-label="Your answers"></textarea>
   <div class="row" style="margin-top: 1rem"><button class="main" id="copy">Copy</button><button id="save">Save as a file</button></div>
+  <div id="pictures"><p>Do you read spectrograms? Then see the 30 pictures now and answer again. What you heard stays as it is.</p>
+  <div class="row"><button id="look">See the pictures</button></div></div>
   <p id="more">Would you like to do <a href="index.html">another set</a>? Then do not look into the table before.</p>
 </section>
 
-<p class="small" style="margin-top: 4rem; opacity: 0.75">Sound: University of New Hampshire and JASCO Applied Sciences, <a href="https://doi.org/10.25921/0ysj-0c90">ADEON</a> and <a href="https://doi.org/10.25921/3xxc-dy12">AEON</a>, kept by NOAA. Changed by us: four hydrophones added up towards the whale, 2.5 to 7.6 kHz, loud clicks cut off.</p>
+<p class="small" style="margin-top: 4rem; opacity: 0.75">Sound: University of New Hampshire and JASCO Applied Sciences. 2020. ADEON Raw Passive Acoustic Data. <a href="https://doi.org/10.25921/0ysj-0c90">doi:10.25921/0ysj-0c90</a>. And 2025. AEON Raw Passive Acoustic Data. <a href="https://doi.org/10.25921/3xxc-dy12">doi:10.25921/3xxc-dy12</a>. NOAA National Centers for Environmental Information, accessed 27 December 2026. Changed by us: four hydrophones added up towards the whale, 2.5 to 7.6 kHz, the background made even, loud clicks cut off.</p>
 </main>
 
 <script>
 const SET = /*SET*/, EXAMPLES = /*EXAMPLES*/, SOUNDS = /*SOUNDS*/;  // [number or words, FLAC in base64]
 const FROM = 3, TO = 8, LONG = 12, KEY = `by-ear-${SET}`;  // s: the part to judge, and the whole sound
 const $ = id => document.getElementById(id), buttons = [...$("answers").children];
-let audio, source, me, order, answers, plays, since, looking;  // looking: the ear has answered, now the picture is asked
+let audio, source, me, order, answers, plays, since;
+const seen = () => answers.filter(a => a.picture).length;
+const looking = () => answers.length === order.length;  // first all by ear, then who wants with pictures
+const at = () => looking() ? seen() : answers.length;
+const lock = yes => buttons.forEach(b => b.disabled = yes);
 
 async function play(data, heard) {
   audio ??= new AudioContext();
@@ -124,39 +129,40 @@ async function play(data, heard) {
 
 function hear() {
   plays++;
-  play(order[answers.length - looking][1], s => {
+  play(order[at()][1], s => {
     $("now").style.left = `${s / LONG * 100}%`;
-    if (s >= TO) buttons.forEach(b => b.disabled = false);
+    if (s >= TO && !looking()) lock(false);
   });
 }
 
+/** A new question comes into view and is read aloud */
+function ask(words) {
+  lock(true);
+  $("count").textContent = `Set ${SET}, sound ${at() + 1} of ${order.length}`;
+  $("ask").textContent = words;
+  scrollTo(0, 0);
+  $("question").focus({preventScroll: true});
+}
+
 function next() {
-  const n = answers.length;
-  document.documentElement.style.setProperty("--down", n / order.length);
-  if (n === order.length) return end();
-  plays = looking = 0;
+  document.documentElement.style.setProperty("--down", answers.length / order.length);
+  if (looking() && (!me.pictures || seen() === order.length)) return end();
+  show("listen");
+  plays = 0;
   since = Date.now();
-  buttons.forEach(b => b.disabled = true);
   $("time").classList.remove("drawn");
   $("time").firstChild.hidden = true;
-  $("count").textContent = `Set ${SET}, sound ${n + 1} of ${order.length}`;
-  $("question").textContent = "Is there a buzz in the amber part?";
-  $("undo").hidden = me.pictures || !n;
-  hear();
+  $("undo").hidden = looking() || !answers.length;
+  ask(`Is there a buzz between seconds ${FROM} and ${TO}${looking() ? ", now that you see it" : ""}?`);
+  if (looking()) draw(order[at()][1]).then(() => lock(false));
+  else hear();
 }
 
 function answer(word) {
-  if (looking) {
-    answers.at(-1).picture = word;
-  } else {
-    answers.push({sound: order[answers.length][0], ear: word, picture: "", plays, seconds: Math.round((Date.now() - since) / 1000)});
-    if (me.pictures) {
-      looking = 1;
-      draw(order[answers.length - 1][1]);
-      $("question").textContent = "And now that you see it?";
-      return;
-    }
-  }
+  if (looking()) answers[seen()].picture = word;
+  else answers.push({sound: order[answers.length][0], ear: word, picture: "", plays, seconds: Math.round((Date.now() - since) / 1000)});
+  source?.stop();
+  source = null;
   keep();
   next();
 }
@@ -209,9 +215,10 @@ function show(id) {
 function end() {
   source?.stop();
   source = null;
-  $("text").value = [`by ear, set ${SET}, ${new Date().toISOString().slice(0, 16)}Z, name: ${me.who.replace(/[\n,]/g, " ") || "none given"}, knows the sound: ${me.knows}`,
-    "sound,ear,picture,plays,seconds", ...answers.map(a => [a.sound, a.ear, a.picture, a.plays, a.seconds].join(","))].join("\n") + "\n";
+  $("text").value = [`by ear, set ${SET}, ${new Date().toISOString().slice(0, 16)}Z, listener ${me.code}, name: ${me.who.replace(/[\n,]/g, " ") || "none given"}, knows the sound: ${me.knows}`,
+    btoa(["sound,ear,picture,plays,seconds", ...answers.map(a => [a.sound, a.ear, a.picture, a.plays, a.seconds].join(","))].join("\n"))].join("\n") + "\n";
   $("more").hidden = location.protocol === "file:";
+  $("pictures").hidden = seen() === order.length;
   show("end");
   $("text").focus();
 }
@@ -228,19 +235,20 @@ $("resume").onclick = () => {
   me = old.me;
   answers = old.answers;
   order = old.order.map(n => SOUNDS.find(s => s[0] === n));
-  show("listen");
   next();
 };
+$("look").onclick = () => { me.pictures = true; keep(); next(); };
 $("start").onsubmit = e => {
   e.preventDefault();
-  me = {who: $("who").value.trim(), knows: new FormData(e.target).get("knows"), pictures: $("pictures").checked};
+  let code = Math.random().toString(36).slice(2, 8);  // tells two people without a name apart, and the same one in two sets not
+  try { localStorage.setItem("by-ear-code", code = localStorage.getItem("by-ear-code") ?? code); } catch { /* then every set has its own */ }
+  me = {code, who: $("who").value.trim(), knows: new FormData(e.target).get("knows"), pictures: false};
   answers = [];
   order = [...SOUNDS];
   for (let i = order.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [order[i], order[j]] = [order[j], order[i]];
   }
-  show("listen");
   next();
 };
 buttons.forEach(b => b.onclick = () => answer(b.value));
@@ -260,6 +268,7 @@ $("save").onclick = () => {
   a.click();
   URL.revokeObjectURL(a.href);
 };
+Object.assign($("begin"), {disabled: false, textContent: "Begin"});
 </script>
 </body>
 </html>

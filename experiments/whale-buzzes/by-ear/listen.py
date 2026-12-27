@@ -3,7 +3,8 @@
     python3 listen.py clips FOLDER            12 s for every row of ../buzzes.csv and of empty.csv, for draw.py. Fetches 801 recordings from NOAA's archive
     python3 listen.py pages FOLDER 1 2 3      FOLDER/set-1.html and so on: by-ear.html with the 30 sounds of a set inside. Fetches what is not in FOLDER yet
 
-Each sound is the sum of the four hydrophones towards the place, 2.5 to 7.6 kHz, from 5 s before the mark to 7 s after it, its noise always equally loud. Clicks are cut off at 9 times the noise. Needs numpy and soundfile"""
+Each sound is the sum of the four hydrophones towards the place, 2.5 to 7.6 kHz, from 5 s before the mark to 7 s after it. Its noise is made equally loud at all frequencies and in all sounds, so nobody can tell a
+recording by its hiss. Clicks are cut off at 9 times the noise. Needs numpy and soundfile"""
 
 import base64
 import collections
@@ -65,14 +66,24 @@ def pieces(url, wants):
             yield x
 
 
+def level(x):
+    """The noise at each frequency of a sound: the middle over time, smooth over 300 Hz so that the filter made of it stays shorter than 10 ms"""
+    n = 512
+    windows = np.lib.stride_tricks.sliding_window_view(x, n)[:: n // 2] * np.hanning(n)
+    middle = np.median(np.abs(np.fft.rfft(windows)), 0)
+    return np.convolve(np.pad(middle, 5, "edge"), np.hanning(11) / np.hanning(11).sum(), "valid")
+
+
 def cut(job):
     folder, url, rows = job
     wants = [(max(int((float(r["second_in_recording"]) - BEFORE) * FS), 0), int((float(r["second_in_recording"]) + AFTER) * FS)) for r in rows]
     for r, x in zip(rows, pieces(url, [(a, b - a) for a, b in wants])):
         f = np.fft.rfftfreq(len(x), 1 / FS)
-        band = 1 / np.sqrt((1 + (2500 / np.maximum(f, 1)) ** 8) * (1 + (f / 7600) ** 8))
         late = np.array([float(r[f"late{k}_us"]) for k in range(1, 5)]) * 1e-6
-        y = np.fft.irfft((np.fft.rfft(x.T) * band * np.exp(2j * np.pi * f * late[:, None])).sum(0), len(x))
+        whole = (np.fft.rfft(x.T) * np.exp(2j * np.pi * f * late[:, None])).sum(0)
+        noise = np.interp(f, np.linspace(0, FS / 2, 257), level(np.fft.irfft(whole, len(x))))
+        edge = lambda q: 0.5 + 0.5 * np.sin(np.pi * np.clip(q, -0.5, 0.5))
+        y = np.fft.irfft(whole / np.maximum(noise, 1e-12) * edge((f - 2500) / 200) * edge((7600 - f) / 200), len(x))
         y = np.clip(y / (np.median(np.abs(y)) / 0.6745) * NOISE, -MOST, MOST)
         part = folder / f"{r['buzz']}.part"
         soundfile.write(part, (np.round(y * 512) * 64).astype(np.int16), FS, format="FLAC", subtype="PCM_16")  # in steps of 1/26 of the noise: a third of the size, not to be heard

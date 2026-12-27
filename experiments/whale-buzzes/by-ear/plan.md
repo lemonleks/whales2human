@@ -1,45 +1,48 @@
-# Do people hear a buzz where two AI models are certain of one?
+# What do people hear where two AI models are certain of a buzz?
 
 Written on 27 December 2026 by @lemonleks with Claude Code (Claude Opus 5.6), before anybody had listened.
 
 **Why.** The [807 likely buzzes](../../../tools/whale-buzzes.md) of [#4066](https://github.com/DenisSergeevitch/whales2human/pull/4066) were judged by two AI models from lists of clicks. No person has judged them by ear.
 
-**What people hear.** Ten sets of 30 sounds, drawn by lot ([draw.py](draw.py), [sets.csv](sets.csv)). Each lasts 12 s, with the mark at 5 s. It is the sum of the four hydrophones towards the place. Its noise is always equally loud, and loud clicks are cut off ([listen.py](listen.py)). All are equally long, because the length would tell: the rows that both models call a buzz last 4.0 s in the middle, those that both call none 2.4 s.
+**What people hear.** Ten sets of 30 sounds, drawn by lot ([draw.py](draw.py), [sets.csv](sets.csv)). Each lasts 12 s, with the mark at 5 s: the sum of the four hydrophones towards the place, from 2.5 to 7.6 kHz. The background is made equally loud at all frequencies and in all sounds, and loud clicks are cut off ([listen.py](listen.py)). All are equally long, because the length would tell: the rows that both models call a buzz last 4.0 s in the middle, those that both call none 2.4 s.
 
 | In each set | |
 | --- | --- |
-| 12 that both models call a buzz for certain | from 770 such sounds |
-| 8 that both call none | each is the pair of one of these 12: the nearest in loudness in the 3 s before the question begins, and in 78 of 80 pairs from the same recorder |
-| 6 between | at least one model says perhaps |
+| 12 that both models call a buzz for certain | by lot from 770 such sounds |
+| 8 that both call none | each is the pair of one of these 12, from the same recorder and nearly as loud in the 3 s before the question begins |
+| 6 between | the models are not both certain, and do not both say none |
 | 4 empty moments | a whale is followed, and no beam has a row of quick clicks |
 
-What comes before the question does not tell the answer: the louder one of a pair is the buzz in 50% of cases, the one with more cut-off clicks in 54%. In all candidates it would be 56% and 62%.
+**Inside the 80 pairs,** in the 3 s before the question begins, the buzz is the louder one in 40 and the fainter one in 40. The difference is 0.3 dB in the middle and under 1.6 dB in nine of ten. It has more clicks cut off in 45 and fewer in 31. In all candidates a sound that both call a buzz is the louder one in 62% of cases, so without pairs what comes before would help to guess.
 
-**The question** is that of the models: does a buzz begin, or go on, from 2 s before the mark to 3 s after it? [The page](by-ear.html) shows this part in amber. It plays three examples first. Everybody gets a set by lot, in an order of their own. They hear each sound as often as they like, cannot answer before the amber part is over, and are not told how many buzzes there are. The ear answers first. Who wants then sees the picture and answers again, and the first answer stays as it is.
+**The question** is that of the models: does a buzz begin, or go on, from 2 s before the mark to 3 s after it? [The page](by-ear.html) calls this "between seconds 3 and 8" and shows it in amber. It plays three examples first. Everybody gets a set by lot, in an order of their own. They hear each sound as often as they like, cannot answer before second 8, and are not told how many buzzes there are. Who wants sees the pictures after all 30 are judged by ear, and answers again. What was said by ear stays as it is.
 
-**What is counted** ([count.py](count.py)): in how many of the sounds that both models call a buzz people hear one. "Cannot tell" is not a buzz. 95% from 2,000 draws of whole dates.
+**What is counted** ([count.py](count.py)): in how many of the 12 sounds that both models call a buzz a person says buzz, in how many no buzz, and how much more often buzz than in the pairs. Each person counts once, with their first set. Who calls more than one of its four empty moments a buzz does not count, and we say how many these are. The 95% ranges allow for both, that people differ and that sounds differ, and are rather too wide than too narrow.
 
-- **The word "likely" stands,** if the whole range is over half, and if they hear more buzzes there than in the pairs, again with the whole range
-- **The word goes,** if the whole range is under half, or if they hear fewer there than in the pairs
-- **Else it is open,** and the page gives the number
+**Everybody:** the numbers with their ranges, no verdict. A buzz that is too faint for untrained ears can be one all the same.
 
-At least three listeners and three different sets. If three or more of them work with the sound of sperm whales, theirs is the answer, and that of everybody stands beside it. Who calls more than one of the four empty moments a buzz does not count, and we say how many these are.
+**People who work with the sound of sperm whales** decide on the word "likely" in the title of the table, if there are five or more. This is our rule for a word, no proof of what the whales did:
 
-**When.** Once, when ten people have handed in, or on 28 February 2027 with those who have. Until then we say how many have listened and nothing about what they say.
+- **It stands,** if they say buzz in more than half of these sounds, and more often than in the pairs, both with the whole range
+- **It goes,** if they say no buzz in more than half of them, with the whole range
+- **Else it is open.** "Cannot tell" speaks for neither side. With fewer than five each one's numbers are given and nothing is concluded
 
-**Would it see it?** Of 100 tries with made-up listeners ([output](try.txt)):
+**When.** Once, on 28 February 2027. Until then we say how many have listened and nothing about what they say. The answers are handed in as letters that nobody reads by chance.
 
-| Chance that they call a buzz what both models do, and what both call none | 3 listeners: stands, open, goes | 10 listeners |
+**Would it see it?** 400 tries with made-up people who each get a set by lot and differ from each other ([output](try.txt)):
+
+| They say buzz in | 5 people: stands, open, goes | 10 people |
 | --- | ---: | ---: |
-| 71% and 15% | 70, 30, 0 | 100, 0, 0 |
-| 60% and 15% | 14, 86, 0 | 57, 43, 0 |
-| 50% and 15% | 6, 92, 2 | 1, 99, 0 |
-| 35% and 10% | 0, 53, 47 | 0, 9, 91 |
+| 70%, half of the people 60 and half 80 | 102, 298, 0 | 311, 89, 0 |
+| 70%, half 45 and half 95 | 60, 340, 0 | 149, 251, 0 |
+| 50%, half 40 and half 60 | 0, 400, 0 | 0, 399, 1 |
+| 50%, half 20 and half 80 | 15, 373, 12 | 10, 386, 4 |
+| 30%, half 20 and half 40 | 0, 288, 112 | 0, 87, 313 |
 
-**What we expect.** In plain spectrograms both models are certain of 71%. By ear, without a picture, it will be less, perhaps 60%.
+**What we expect.** In plain spectrograms both models are certain of 71%. By ear it will be less, perhaps 60%.
 
-**Also given, without a verdict:** every listener, the sounds between, the answers with the picture, how often two people say the same of one sound.
+**Also given, without a verdict:** every person, the sounds between, the answers with the pictures, further sets of the same person, how often two people say the same of one sound.
 
-**What it will not say.** How many buzzes the table lacks. Whether it was a sperm whale, or whether it caught anything. And who hears a buzz for the first time has learned from our examples what one is, so people who know the sound come first.
+**What it will not say.** How many buzzes the table lacks. Whether it was a sperm whale, or whether it caught anything. And the examples are ours: who hears a buzz for the first time has learned from us what one is.
 
-Sound: University of New Hampshire and JASCO, [ADEON](../../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) and [AEON](../../../SOURCES.md#s-aeon-aeon-recordings), kept by NOAA, which calls the recordings of its archive "[nonproprietary, publicly available, and with no restrictions placed upon their use](https://www.ngdc.noaa.gov/mgg/pad/docs/pad_fair_use.pdf#page=2)" and asks for the citation.
+Sound: University of New Hampshire and JASCO, [ADEON](../../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) and [AEON](../../../SOURCES.md#s-aeon-aeon-recordings), kept by NOAA. It calls the recordings of its archive "[nonproprietary, publicly available, and with no restrictions placed upon their use](https://www.ngdc.noaa.gov/mgg/pad/docs/pad_fair_use.pdf#page=2)" and asks for the citation, which stands on the page. GPT-6.3 Astra, our adviser, had the leaning pairs, the range over people and several faults of the page mended before it went out.

@@ -68,10 +68,11 @@ if __name__ == "__main__":
         taken, chosen = set(), []
 
         def take(kind, best=None):
-            """The next one by lot, or the one nearest to `best`, from a recording that this set does not have yet"""
+            """The next one by lot, or the one nearest to `best`, from a recording that this set does not have yet. A lot says whether it may have more or fewer clicks cut off, or all pairs would lean one way"""
             k = [r for r in lot[kind] if r["recording"] not in taken]
             if best:
-                k = [r for r in k if r["recorder"] == best["recorder"]] or k
+                more = rng.choice((-1, 1))
+                k = [r for r in k if r["recorder"] == best["recorder"] and more * (r["before"][1] - best["before"][1]) >= 0] or [r for r in k if r["recorder"] == best["recorder"]] or k
                 k.sort(key=lambda r: abs(r["before"][0] - best["before"][0]) + 300 * abs(r["before"][1] - best["before"][1]))
             r = k[0]
             lot[kind].remove(r)
@@ -94,6 +95,9 @@ if __name__ == "__main__":
             o.writerow([s, n, r["kind"], r["pair"], r["buzz"], *(r[k] for k in ("second_in_recording", "late1_us", "late2_us", "late3_us", "late4_us", "recording"))])
     print({kind: len(rows) for kind, rows in kinds.items()}, "sounds to draw from")
     side = lambda a, b: np.mean([(x > y) + (x == y) / 2 for x in a for y in b])
-    for name, k in (("dB", 0), ("cut off", 1)):
-        a, b = ([r["before"][k] for _, _, r in out if r["kind"] == kind and r["pair"]] for kind in ("both", "none"))
-        print(f"{name} before the question: how often a buzz for both has more than a none, in all candidates {side([r['before'][k] for r in kinds['both']], [r['before'][k] for r in kinds['none']]):.2f}, in the {len(a)} pairs {side(a, b):.2f}")
+    pairs = [[next(r for s, _, r in out if (s, r["kind"], r["pair"]) == (n, kind, p)) for kind in ("both", "none")] for n in range(1, SETS + 1) for p in range(1, MANY["none"] + 1)]
+    print(len(pairs), "pairs, of one recorder", sum(a["recorder"] == b["recorder"] for a, b in pairs))
+    for name, k, unit in (("loudness, dB", 0, 1), ("cut off, % of the samples", 1, 100)):
+        d = unit * np.array([a["before"][k] - b["before"][k] for a, b in pairs])
+        print(f"{name}, before the question: the buzz has more in {(d > 0).sum()} pairs, less in {(d < 0).sum()}, the difference is {np.median(abs(d)):.2f} in the middle and under {np.percentile(abs(d), 90):.2f} in nine of ten. "
+              f"In all candidates a buzz for both has more than a none in {side([r['before'][k] for r in kinds['both']], [r['before'][k] for r in kinds['none']]):.0%} of cases")
