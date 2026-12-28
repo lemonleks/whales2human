@@ -1,5 +1,7 @@
 # How long sperm whales are and how fast they click, at eleven stations off the US East Coast
 
+> **Correction, 28 December 2026.** A part of the difference between the entrance and Jordan Basin is our own program: it loses faint whales that click slowly sooner than faint ones that click fast ([#4270](https://github.com/DenisSergeevitch/whales2human/pull/4270)). At the entrance the faint whales are fast (0.52 s) and the loud ones are not (0.89 s, against 1.14 in Jordan Basin, [output](loud.txt)). So of the whales that arrive loud it is 1.3 times, not twice. The counts below stand as counts. The lengths and the pace of a single whale are not touched, the shares of fast whales are.
+
 **Large males click every 0.55 s at the entrance of the Gulf of Maine and every 1.2 s in Jordan Basin, 216 km away and about as deep.** So the time from click to click does not tell how long a whale is, unless one knows the place. The time between the pulses inside a click does. We read it for 792 visits of whales at eleven places from Florida to the Gulf of Maine: [visits.csv](visits.csv).
 
 Goes with [One that clicks slowly for long is a male, one that clicks fast can be either](README.md). @lemonleks with Claude Code (Claude Opus 5.6), 27 December 2026. Counted again from the sound by a second agent, not checked by another team yet. The way to follow a whale and to read the pulses is the work of @abarsegov ([shared pace](../../discoveries/shared-pace.md), [own pace](../../discoveries/own-pace.md)).
