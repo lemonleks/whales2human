@@ -1,0 +1,12 @@
+Entrance of the Gulf of Maine
+   0 to 18 dB: 1889 whales of a recording on 365 days, every 0.52 s (0.51 to 0.53), middle of the days 0.53. 0.6 s or faster 76%
+   18 to 22 dB: 429 whales of a recording on 192 days, every 0.56 s (0.54 to 0.58), middle of the days 0.57. 0.6 s or faster 59%
+   22 to 99 dB: 87 whales of a recording on 58 days, every 0.89 s (0.81 to 0.93), middle of the days 0.83. 0.6 s or faster 20%
+85 km inside
+   0 to 18 dB: 444 whales of a recording on 118 days, every 0.62 s (0.59 to 0.71), middle of the days 0.62. 0.6 s or faster 44%
+   18 to 22 dB: 77 whales of a recording on 31 days, every 0.75 s (0.60 to 0.94), middle of the days 0.74. 0.6 s or faster 34%
+   22 to 99 dB: 56 whales of a recording on 24 days, every 0.78 s (0.67 to 0.97), middle of the days 0.78. 0.6 s or faster 23%
+Jordan Basin
+   0 to 18 dB: 300 whales of a recording on 79 days, every 1.06 s (1.01 to 1.11), middle of the days 1.10. 0.6 s or faster 3%
+   18 to 22 dB: 213 whales of a recording on 65 days, every 1.07 s (1.00 to 1.14), middle of the days 1.10. 0.6 s or faster 5%
+   22 to 99 dB: 229 whales of a recording on 44 days, every 1.14 s (1.03 to 1.20), middle of the days 1.15. 0.6 s or faster 7%
