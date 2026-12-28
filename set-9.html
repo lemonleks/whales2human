@@ -105,7 +105,7 @@ kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo
 
 <section id="end" hidden>
   <h1>You are on the sea floor.</h1>
-  <p>Thank you. Your answers are only on this page so far. They stand below locked, for the sake of those who listen after you: on 28 February 2027 we open all of them together, and then everybody can read them beside your name on GitHub. <b>If that is fine with you, copy all of it into a comment under <a href="https://github.com/DenisSergeevitch/whales2human/pull/4066">#4066</a></b>, or send them to whoever gave you this page.</p>
+  <p>Thank you. Your answers are only on this page so far. They stand below locked, for the sake of those who listen after you: on 28 February 2027 we open all of them together, and then everybody can read them beside your name on GitHub. <b>If that is fine with you, copy all of it into a comment under <a href="https://github.com/DenisSergeevitch/whales2human/pull/4066">#4066</a></b>, or send them to whoever gave you this page. One account or mail address counts as one listener, so if several of you listened, each hands in their own.</p>
   <textarea id="text" readonly aria-label="Your answers"></textarea>
   <div class="row" style="margin-top: 1rem"><button class="main" id="copy">Copy</button><button id="save">Save as a file</button></div>
   <div id="pictures"><p>Do you read spectrograms? Then see the 30 pictures now and answer again. What you heard stays as it is.</p>
@@ -291,7 +291,7 @@ $("resume").onclick = () => {
 $("look").onclick = () => { me.pictures = true; keep(); next(); };
 $("start").onsubmit = e => {
   e.preventDefault();
-  let code = Math.random().toString(36).slice(2, 8);  // tells two people without a name apart, and the same one in two sets not
+  let code = Math.random().toString(36).slice(2, 8);  // the list of listeners says where two of them used one browser
   try { localStorage.setItem("by-ear-code", code = localStorage.getItem("by-ear-code") ?? code); } catch { /* then every set has its own */ }
   me = {code, who: $("who").value.trim(), knows: new FormData(e.target).get("knows"), looked: new FormData(e.target).get("looked"), tried: e.submitter?.value ?? "yes", pictures: false};
   tried = me.tried === "yes" ? 0 : TRIAL.length;
