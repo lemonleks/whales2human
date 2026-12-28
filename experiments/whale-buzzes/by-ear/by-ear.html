@@ -80,9 +80,11 @@ kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo
     <label><input type="radio" name="looked" value="yes">Yes. Listen all the same, we only count it apart</label>
   </fieldset>
   <fieldset>
-    <label for="who">A name for the list of listeners, if you like. A made-up one will do: what you hand in on GitHub is public</label>
+    <label for="who">A name for the list of listeners, if you like. A made-up one will do</label>
     <input type="text" id="who" maxlength="60" autocomplete="nickname">
   </fieldset>
+  <h2>What becomes of your answers</h2>
+  <p>Nothing leaves this page unless you hand it in at the end, and you can stop at any time. What you hand in on GitHub is public, first locked. <b>On 28 February 2027 we open all answers together. From then on everybody can read what you said of each of the 30 sounds, beside your GitHub name and the name you give here.</b> If you do not want that, use an account and a name that do not tell who you are, or do not hand it in.</p>
   <div class="row"><button class="main" id="begin" value="yes" disabled>The sounds are loading, 7 MB</button><button id="straight" value="no" hidden>Straight to the 30</button><button type="button" id="resume" hidden>Go on where I stopped</button></div>
 </form>
 
@@ -103,7 +105,7 @@ kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo
 
 <section id="end" hidden>
   <h1>You are on the sea floor.</h1>
-  <p>Thank you. Your answers are only on this page so far. They stand below locked, for the sake of those who listen after you: we open all of them together, on 28 February 2027. <b>Copy all of it into a comment under <a href="https://github.com/DenisSergeevitch/whales2human/pull/4066">#4066</a></b>, or send them to whoever gave you this page.</p>
+  <p>Thank you. Your answers are only on this page so far. They stand below locked, for the sake of those who listen after you: on 28 February 2027 we open all of them together, and then everybody can read them beside your name on GitHub. <b>If that is fine with you, copy all of it into a comment under <a href="https://github.com/DenisSergeevitch/whales2human/pull/4066">#4066</a></b>, or send them to whoever gave you this page.</p>
   <textarea id="text" readonly aria-label="Your answers"></textarea>
   <div class="row" style="margin-top: 1rem"><button class="main" id="copy">Copy</button><button id="save">Save as a file</button></div>
   <div id="pictures"><p>Do you read spectrograms? Then see the 30 pictures now and answer again. What you heard stays as it is.</p>
@@ -118,7 +120,7 @@ kbd { display: block; opacity: 0.65; font: 0.8rem ui-monospace, "SF Mono", Menlo
 const SET = /*SET*/, EXAMPLES = /*EXAMPLES*/, TRIAL = /*TRIAL*/, SOUNDS = /*SOUNDS*/, LOCK = /*LOCK*/;  // [words, sound], [what the two models say, why, sound], [number, sound]. A sound is a FLAC file in base64, the lock a public key
 const FROM = 3, TO = 8, LONG = 12, KEY = `by-ear-${SET}`;  // s: the part to judge, and the whole sound
 const $ = id => document.getElementById(id), buttons = [...$("answers").children];
-let audio, source, me, order, answers, tried, plays, since, far;  // far: up to which second the amber part has been heard without a gap
+let audio, source, me, order, answers, tried, far;  // far: up to which second the amber part has been heard without a gap
 const trying = () => tried < TRIAL.length;  // before anything counts
 const seen = () => answers.filter(a => a.picture).length;
 const looking = () => answers.length === order.length;  // first all by ear, then who wants with pictures
@@ -156,7 +158,6 @@ async function play(data, heard, button, from = 0) {
 
 function hear(from = 0) {
   const on = from <= far, bar = s => $("now").style.left = `${s / LONG * 100}%`;
-  plays++;
   bar(from);  // at once, so that two quick jumps add up
   play(trying() ? TRIAL[tried][2] : order[at()][1], s => {
     bar(s);
@@ -179,9 +180,7 @@ function next() {
   document.documentElement.style.setProperty("--down", answers.length / order.length);
   if (looking() && (!me.pictures || seen() === order.length)) return end();
   show("listen");
-  plays = 0;
   far = FROM;
-  since = Date.now();
   $("now").style.left = 0;
   $("time").classList.remove("drawn");
   $("time").firstChild.hidden = true;
@@ -207,7 +206,7 @@ function tell(word) {
 function answer(word) {
   if (trying()) return tell(word);
   if (looking()) answers[seen()].picture = word;
-  else answers.push({sound: order[answers.length][0], ear: word, picture: "", plays, seconds: Math.round((Date.now() - since) / 1000)});
+  else answers.push({sound: order[answers.length][0], ear: word, picture: ""});
   keep();
   next();
 }
@@ -265,7 +264,7 @@ async function locked(text) {
 
 async function end() {
   $("text").value = [`by ear, set ${SET}, ${new Date().toISOString().slice(0, 16)}Z, listener ${me.code}, name: ${me.who.replace(/[\n,]/g, " ") || "none given"}, knows the sound: ${me.knows}, tried out: ${me.tried ?? "no"}, looked: ${me.looked ?? "not asked"}`,
-    await locked(answers.map(a => [a.sound, a.ear[0], a.picture[0] ?? "", Math.min(a.plays, 99), Math.min(a.seconds, 999)].join(",")).join("\n"))].join("\n") + "\n";
+    await locked(answers.map(a => [a.sound, a.ear[0], a.picture[0] ?? ""].join(",")).join("\n"))].join("\n") + "\n";
   $("more").hidden = location.protocol === "file:";
   $("pictures").hidden = seen() === order.length;
   show("end");
