@@ -1,0 +1,4 @@
+run: followed before 867, also after 733 = 84.5% (81.0% to 87.5%), no click at all after 7.0%
+   by kind: {0: '91% of 214', 1: '88% of 209', 2: '80% of 232', 3: '80% of 212'}
+calm: followed before 5664, also after 4791 = 84.6% (81.9% to 87.7%), no click at all after 6.4%
+   by kind: {0: '92% of 1538', 1: '91% of 1475', 2: '78% of 1543', 3: '75% of 1108'}
