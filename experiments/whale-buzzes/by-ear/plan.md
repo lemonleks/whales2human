@@ -31,7 +31,9 @@ Written on 27 December 2026 by @lemonleks with Claude Code (Claude Opus 5.6), be
 - *The page now says before it begins what becomes of the answers: on 28 February everybody can read what each listener said of each sound, beside the name on GitHub. Before, it said only at the end that all answers are opened together.*
 - *How often a sound was played and how long an answer took are no longer handed in. Nothing in the count uses them.*
 
-**What is counted** ([count.py](count.py)): in how many of the 12 sounds that both models call a buzz a person says buzz, in how many no buzz, and how much more often buzz than in the pairs. Each person counts once, with their first set. Who calls more than one of its four empty moments a buzz does not count, and we say how many these are. All 95% ranges allow for both, that people differ and that sounds or pairs differ, and are rather too wide than too narrow.
+*And at 02:15 UTC, still before the first answer, found by the same adviser: one person is now one account on GitHub, one mail address or one name. Before, it was one browser or one name, so two people at one computer would have been one, and one person at two computers without a name two. The list says where two listeners used the same browser.*
+
+**What is counted** ([count.py](count.py)): in how many of the 12 sounds that both models call a buzz a person says buzz, in how many no buzz, and how much more often buzz than in the pairs. Each person counts once, with their first set. One account on GitHub, one mail address or one name is one person. Who calls more than one of its four empty moments a buzz does not count, and we say how many these are. All 95% ranges allow for both, that people differ and that sounds or pairs differ, and are rather too wide than too narrow.
 
 **Everybody:** the numbers with their ranges, no verdict. A buzz that is too faint for untrained ears can be one all the same.
 

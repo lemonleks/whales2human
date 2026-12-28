@@ -1,6 +1,7 @@
 """What people hear. The rule is in plan.md, public before anybody had listened
 
-    python3 count.py KEY ANSWERS...     KEY: key.pem, which opens the answers and is published with the count. ANSWERS: the texts that the pages give at the end, one file for each
+    python3 count.py KEY ANSWERS...     KEY: key.pem, which opens the answers and is published with the count. ANSWERS: the texts that the pages give at the end, one file for each,
+                                        named by who sent it, the account on GitHub or the mail address: SENDER.txt, a second one SENDER--2.txt
     python3 count.py try                how often made-up listeners get which verdict
 
 Needs numpy, scipy and the program openssl"""
@@ -34,7 +35,7 @@ def read(key, path):
     rows = [r.split(",") for r in opened(key, letters).splitlines()]
     assert sorted(int(r[0]) for r in rows) == list(range(1, 31)), f"{path}: not the 30 sounds of a set"
     assert {w for r in rows for w in r[1:3]} <= set(WORDS) and all(r[1] for r in rows), f"{path}: an answer that the page does not know"
-    return dict(set=int(n), when=when, who={code} | ({name.strip().lower()} - {"none given"}), name=name, knows=knows, tried=tried or "no", looked=looked or "not asked", ear={int(r[0]): WORDS[r[1]] for r in rows}, picture={int(r[0]): WORDS[r[2]] for r in rows if r[2]})
+    return dict(set=int(n), when=when, browser=code, who={"from " + pathlib.Path(path).stem.split("--")[0].lower()} | ({"named " + name.strip().lower()} - {"named none given"}), name=name, knows=knows, tried=tried or "no", looked=looked or "not asked", ear={int(r[0]): WORDS[r[1]] for r in rows}, picture={int(r[0]): WORDS[r[2]] for r in rows if r[2]})
 
 
 def said(x, kind, how="ear"):
@@ -106,18 +107,23 @@ def main(args):
             print(f"{both}, {spread}", "|", " | ".join(row))
         return
     sheets, known, first = sorted((read(args[0], p) for p in args[1:]), key=lambda x: x["when"]), {}, {}
-    for x in sheets:  # one person: the same browser or the same name
-        x["person"] = next((known[k] for k in x["who"] if k in known), len(known))
-        known |= dict.fromkeys(x["who"], x["person"])
+    for n, x in enumerate(sheets):  # one person: the same sender or the same name, also over a third text that shares one with each
+        same = {known[k] for k in x["who"] if k in known}
+        known = {k: n if v in same else v for k, v in known.items()} | dict.fromkeys(x["who"], n)
+    for x in sheets:
+        x["person"] = known[min(x["who"])]
     given = {}
     for x in sheets:  # handed in again, now with the pictures
         same = given.setdefault((x["person"], x["set"], str(sorted(x["ear"].items()))), x)
         same["picture"] = same["picture"] or x["picture"]
     print("listener, set, knows the sound, tried out four before, looked into the table: called a buzz by ear, " + ", ".join(KINDS) + " | with the picture")
+    shared = collections.defaultdict(set)
+    for x in sheets:
+        shared[x["browser"]].add(x["person"])
     for x in given.values():
         note = "not the first set of this person, does not count" if first.setdefault(x["person"], x) is not x else "" if counts(x) else "a buzz in more than one empty moment, or has looked, does not count"
         tell = lambda how: ", ".join("{} of {}".format(*said(x, k, how=how)) for k in KINDS)
-        print(f"{x['name']}, {x['set']}, {x['knows']}, {x['tried']}, {x['looked']}: {tell('ear')}" + (f" | {tell('picture')}" if x["picture"] else "") + (f" | {note}" if note else ""))
+        print(f"{x['name']}, {x['set']}, {x['knows']}, {x['tried']}, {x['looked']}: {tell('ear')}" + (f" | {tell('picture')}" if x["picture"] else "") + (f" | {note}" if note else "") + (" | another listener used the same browser" if len(shared[x["browser"]]) > 1 else ""))
     people = [x for x in first.values() if counts(x)]
     for name, k in (("Everybody", people), ("Who works with the sound", [x for x in people if x["knows"] == EXPERT])):
         if len(k) < FEWEST:
