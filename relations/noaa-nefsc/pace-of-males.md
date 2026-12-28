@@ -32,7 +32,7 @@
 
 - **Two slow windows as the sign of a male** were found on these tags and tried on no others. 6 of 22 small whales of unknown sex have them too
 - **This does not show that a class in a paper is wrong.** Off Alaska the authors read the pulses too, and only 3% of 2,387 whales at 0.6 s or less were longer than 12 m ([Posdaljian and others 2024](https://doi.org/10.1371/journal.pone.0285068)). How often males are fast depends on the place
-- **On a shallow shelf it may matter less.** Where the tagged males stayed above 250 m only 4% of their windows are at 0.6 s or less. But at the entrance of the Gulf of Maine, in 244 m, large males [click every 0.55 s](../../experiments/pace-and-size/stations.md)
+- **On a shallow shelf it may matter less.** Where the tagged males stayed above 250 m only 4% of their windows are at 0.6 s or less. At the entrance of the Gulf of Maine, in 244 m, one in five of the large whales that arrive loud is at 0.6 s or less (87 readings). Among faint ones it is more, but our program loses faint slow whales ([#4270](https://github.com/DenisSergeevitch/whales2human/pull/4270))
 - **Slow need not mean a large male.** In the Mediterranean eight tagged whales of unknown sex are slow in 30% of their windows, six of them 10.1 to 10.9 m by their pulses. One of only 8.4 m would pass as an adult male, with three rows of slow windows
 - **Off Norway it goes both ways:** of nine tags on males four pass as a social group and six as an adult male with five windows in a row, seven and seven with two. One tag can have both. Their sex comes from size and place
 - **A tag is not a whale.** The 38 on females are from 30 animals at most
