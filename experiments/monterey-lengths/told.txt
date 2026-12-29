@@ -1,0 +1,90 @@
+$ lengths.py tell TABLES new 2019-01-01 2022-12-30     the count, once, 29 December 2026, 03:24 UTC. `lengths.py recount` prints the same from trains.csv
+3,865 trains on 394 days in 154 visits, 2,486 with 16 loud clicks, 704 of them with a spacing
+a whale is measured on 58 days in 43 visits, one with 7 ms or more on 48 days in 38 visits
+winter: 220 trains with 7 ms or more. Two of one day are alike in 72% (40 days). With the spacings changing places between the days 15%, at most 22% in 97.5% of the drawings
+   18 visits, spacing 8.14 ms, 7.3 to 8.9, length 16.0 or 15.9 m, from 14.9 or 15.2 m to 17.0 or 16.6 m
+summer: 171 trains with 7 ms or more. Two of one day are alike in 76% (34 days). With the spacings changing places between the days 24%, at most 34% in 97.5% of the drawings
+   20 visits, spacing 8.32 ms, 7.4 to 8.8, length 16.2 or 16.1 m, from 15.0 or 15.2 m to 16.7 or 16.5 m
+BY THE RULE: large whales are measured again, in winter and in summer
+winter less summer -0.18 ms (95% limits -0.45 to +0.09). BY THE RULE: open
+all days. Trains with loud clicks, and those with a large spacing: fast 498 and 18, middle 525 and 81, slow 1463 and 292
+   under 0.6 s a large spacing is 0.18 times as common as over 0.8 s (95% limits 0.09 to 0.32)
+   BY THE RULE: less often in fast trains
+   25% of the trains with a large spacing have a pace of 0.8 s or less (95% limits 19 to 32%). BY THE RULE: often
+days on which the OTHER trains measure a large whale, told beside it. Trains with loud clicks, and those with a large spacing: fast 40 and 8, middle 202 and 57, slow 657 and 196
+   under 0.6 s a large spacing is 0.67 times as common as over 0.8 s (95% limits 0.24 to 1.14)
+other days with a measured spacing: {'2019-08-19': 2.3, '2019-10-01': 2.6, '2020-01-17': 4.8, '2021-11-21': 2.8, '2022-01-07': 2.3, '2022-03-15': 2.1, '2022-05-04': 6.1, '2022-11-24': 6.2, '2022-11-30': 2.2, '2022-12-07': 2.1}
+
+$ lengths.py tell TABLES open 2015-08-01 2018-12-09     the days on which the method was tried
+2,975 trains on 295 days in 99 visits, 1,879 with 16 loud clicks, 608 of them with a spacing
+a whale is measured on 54 days in 33 visits, one with 7 ms or more on 44 days in 28 visits
+winter: 228 trains with 7 ms or more. Two of one day are alike in 69% (43 days). With the spacings changing places between the days 19%, at most 26% in 97.5% of the drawings
+   17 visits, spacing 8.40 ms, 8.0 to 9.2, length 16.3 or 16.2 m, from 15.8 or 15.8 m to 17.3 or 16.9 m
+summer: 114 trains with 7 ms or more. Two of one day are alike in 81% (18 days). With the spacings changing places between the days 19%, at most 30% in 97.5% of the drawings
+   11 visits, spacing 8.52 ms, 7.5 to 9.0, length 16.5 or 16.3 m, from 15.1 or 15.3 m to 17.1 or 16.7 m
+BY THE RULE: large whales are measured again, in winter and in summer
+winter less summer -0.12 ms (95% limits -0.44 to +0.23). BY THE RULE: open
+all days. Trains with loud clicks, and those with a large spacing: fast 260 and 16, middle 531 and 93, slow 1088 and 233
+   under 0.6 s a large spacing is 0.29 times as common as over 0.8 s (95% limits 0.07 to 0.51)
+   BY THE RULE: less often in fast trains
+   32% of the trains with a large spacing have a pace of 0.8 s or less (95% limits 22 to 41%). BY THE RULE: often
+days on which the OTHER trains measure a large whale, told beside it. Trains with loud clicks, and those with a large spacing: fast 61 and 15, middle 207 and 72, slow 533 and 164
+   under 0.6 s a large spacing is 0.80 times as common as over 0.8 s (95% limits 0.34 to 1.13)
+other days with a measured spacing: {'2015-08-06': 2.3, '2015-10-04': 2.2, '2015-12-16': 6.4, '2017-06-26': 2.6, '2018-02-04': 2.2, '2018-02-11': 1.9, '2018-02-28': 2.1, '2018-03-14': 2.1, '2018-04-24': 6.9, '2018-07-14': 2.1}
+
+All that follows was added after the count
+
+$ lengths.py hours
+2015 to 2018: two trains of one day with 7 ms or more, how often within 0.15 ms? By chance: the times of a season change places, 1,000 drawings, at most: in 97.5% of them
+      0 to    5 minutes apart:   84 pairs on 27 days, 92% alike, by chance 19%, at most 29%. Each day once: 93%, by chance 19%, at most 33%
+      5 to   20 minutes apart:  121 pairs on 32 days, 78% alike, by chance 19%, at most 27%. Each day once: 77%, by chance 19%, at most 30%
+     20 to   60 minutes apart:  155 pairs on 36 days, 80% alike, by chance 19%, at most 26%. Each day once: 72%, by chance 20%, at most 29%
+     60 to  180 minutes apart:  297 pairs on 41 days, 75% alike, by chance 19%, at most 24%. Each day once: 65%, by chance 19%, at most 28%
+    180 to  360 minutes apart:  201 pairs on 29 days, 75% alike, by chance 20%, at most 26%. Each day once: 63%, by chance 20%, at most 29%
+    360 to 1440 minutes apart:  133 pairs on 22 days, 78% alike, by chance 19%, at most 28%. Each day once: 71%, by chance 19%, at most 31%
+2019 to 2022: two trains of one day with 7 ms or more, how often within 0.15 ms? By chance: the times of a season change places, 1,000 drawings, at most: in 97.5% of them
+      0 to    5 minutes apart:  120 pairs on 36 days, 91% alike, by chance 19%, at most 27%. Each day once: 87%, by chance 19%, at most 30%
+      5 to   20 minutes apart:  162 pairs on 36 days, 76% alike, by chance 18%, at most 24%. Each day once: 67%, by chance 18%, at most 29%
+     20 to   60 minutes apart:  305 pairs on 49 days, 86% alike, by chance 19%, at most 23%. Each day once: 77%, by chance 18%, at most 26%
+     60 to  180 minutes apart:  241 pairs on 40 days, 77% alike, by chance 19%, at most 24%. Each day once: 74%, by chance 19%, at most 27%
+    180 to  360 minutes apart:  180 pairs on 30 days, 68% alike, by chance 17%, at most 23%. Each day once: 64%, by chance 19%, at most 29%
+    360 to 1440 minutes apart:  163 pairs on 19 days, 77% alike, by chance 20%, at most 28%. Each day once: 73%, by chance 18%, at most 31%
+
+$ lengths.py pulses TABLES open 2015-08-01 2018-12-09
+95 trains on 33 days. Energy at a pulse over the energy beside it
+   1 spacings after the loudest: 1.66. With the spacing of another day 1.16, as high or higher in 0 of 1,000 drawings
+   2 spacings after the loudest: 1.06. With the spacing of another day 0.98, as high or higher in 0 of 1,000 drawings
+   3 spacings after the loudest: 1.00. With the spacing of another day 1.00, as high or higher in 462 of 1,000 drawings
+
+$ lengths.py quiet TABLES IN 2015-08-01 2018-12-09
+105 stretches with 16 loud sounds or more on 57 days without whales: 13 with a spacing, 0 of 7 ms and more
+
+$ lengths.py trace TABLES open 2015-08-01 2017-06-12 7.97
+7.97 ms, trains with this spacing: 54 on 17 days, height +0.731, uncertain by 0.050
+7.97 ms, trains with another large one: 83 on 25 days, height -0.001, uncertain by 0.022
+$ lengths.py trace TABLES open 2017-06-13 2018-12-09 8.6
+8.6 ms, trains with this spacing: 10 on 5 days, height +0.525, uncertain by 0.069
+8.6 ms, trains with another large one: 121 on 34 days, height -0.058, uncertain by 0.025
+$ lengths.py trace TABLES new 2019-01-01 2022-12-30 8.6
+8.6 ms, trains with this spacing: 63 on 23 days, height +0.615, uncertain by 0.051
+8.6 ms, trains with another large one: 238 on 69 days, height -0.067, uncertain by 0.021
+
+$ original.py TABLES open
+33 minutes, 30 with 8 loud clicks or more. The highest peak between 7 and 9.6 ms lies within 0.1 ms of the spacing at 16,000 samples a second in 25. Against the spacings of the other days it would in 3.9
+the highest peak of all lies there in 7, and at 2 to 5 ms in 22
+
+$ lengths.py again
+77 lengths in 66 visits, one for each group of alike times in a visit
+second hydrophone: 59 lengths in 53 visits, 123 pairs from two visits within 0.05 ms, on average 563 days apart
+   lengths change places among all: 678 days, as close or closer in 1.3% of the drawings
+   lengths change places within a year and season: 544 days, as close or closer in 96.2% of the drawings
+
+$ blake.py
+60 recordings with 112 whales of known spacing, 2.0 to 8.4 ms, middle 2.8
+   trains that stand alone, as off Monterey: 1, 1 with 16 loud clicks, 1 of them with a spacing, 1 of these within 0.15 ms of a whale known in the recording
+   even trains with company let in: 100, 83 with 16 loud clicks, 10 of them with a spacing, 7 of these within 0.15 ms of a whale known in the recording
+
+$ ../monterey-sizes/between.py TABLES slow-trains.csv 2019-01-01 2022-12-30
+841 trains of 1.1 to 2.4 s on 170 days, 471 of them on 69 days in summer
+meet the screen for missed clicks: 0 trains halfway, 3 at both thirds, 1 of them in summer. In the others at most 37% of the gaps hold such a sound
+visits slower than 1.2 s among these days: 16, 16 of them with 210 of these trains, 0 of which meet the screen

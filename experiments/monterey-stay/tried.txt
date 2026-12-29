@@ -1,0 +1,62 @@
+
+---- all
+733 trains of 7 ms and more on 183 days in 94 clusters
+hours between two trains, pairs of days, share that fits one whale (95% limits), spread of the differences of one whale, alike within 0.15 ms
+       6 to 18 hours:  75,  78% (65 to 88), 0.12 ms, 67%. From 39 clusters. Lower limit over 50%: held
+     48 to 120 hours:  59,   0% (0 to 6), not estimated, 13%. From 21 clusters. Upper limit under 40%: held
+ less than 5 minutes:  63,  88% (78 to 96), 0.05 ms, 90%
+        0 to 1 hours: 120,  81% (71 to 89), 0.09 ms, 76%
+        1 to 3 hours:  97,  80% (71 to 89), 0.11 ms, 68%
+        3 to 6 hours:  83,  77% (62 to 88), 0.12 ms, 64%
+       6 to 12 hours:  67,  81% (67 to 91), 0.12 ms, 69%
+      12 to 18 hours:  32,  65% (45 to 82), 0.12 ms, 59%
+      18 to 24 hours:  18,  49% (26 to 82), 0.13 ms, 46%
+      24 to 36 hours:  23,  18% (0 to 46), 0.10 ms, 29%
+      36 to 48 hours:  15,  24% (0 to 55), 0.12 ms, 28%
+      48 to 72 hours:  23,   4% (0 to 23), 0.06 ms, 20%
+     72 to 120 hours:  42,   0% (0 to 8), not estimated, 12%
+      10 to 400 days: 3,806, alike within 0.15 ms 15%
+
+---- 2015, 2017 and 2018
+342 trains of 7 ms and more on 83 days in 36 clusters
+hours between two trains, pairs of days, share that fits one whale (95% limits), spread of the differences of one whale, alike within 0.15 ms
+       6 to 18 hours:  38,  78% (58 to 91), 0.12 ms, 64%. From 18 clusters. Lower limit over 50%: held
+     48 to 120 hours:  32,   0% (0 to 3), not estimated, 9%. From 11 clusters. Upper limit under 40%: held
+ less than 5 minutes:  27,  96% (76 to 100), 0.07 ms, 93%
+        0 to 1 hours:  53,  76% (62 to 90), 0.08 ms, 75%
+        1 to 3 hours:  50,  84% (74 to 94), 0.13 ms, 65%
+        3 to 6 hours:  44,  81% (66 to 91), 0.12 ms, 66%
+       6 to 12 hours:  37,  79% (59 to 92), 0.12 ms, 66%
+      12 to 18 hours:  17,  68% (32 to 91), 0.14 ms, 56%
+      18 to 24 hours:   9,  42% (6 to 100), 0.11 ms, 48%
+      24 to 36 hours:  16,  16% (0 to 36), 0.06 ms, 28%
+      36 to 48 hours:  10,  19% (0 to 50), 0.09 ms, 29%
+      48 to 72 hours:  12,  10% (0 to 31), 0.05 ms, 22%
+     72 to 120 hours:  23,   0% (0 to 0), not estimated, 8%
+      10 to 400 days: 1,152, alike within 0.15 ms 16%
+
+---- 2019 to 2022
+391 trains of 7 ms and more on 100 days in 58 clusters
+hours between two trains, pairs of days, share that fits one whale (95% limits), spread of the differences of one whale, alike within 0.15 ms
+       6 to 18 hours:  37,  77% (60 to 92), 0.11 ms, 70%. From 21 clusters. Lower limit over 50%: held
+     48 to 120 hours:  27,   3% (0 to 31), 0.15 ms, 17%. From 10 clusters. Upper limit under 40%: held
+ less than 5 minutes:  36,  85% (70 to 95), 0.05 ms, 87%
+        0 to 1 hours:  67,  84% (72 to 93), 0.09 ms, 77%
+        1 to 3 hours:  47,  76% (61 to 90), 0.09 ms, 71%
+        3 to 6 hours:  39,  72% (44 to 93), 0.12 ms, 61%
+       6 to 12 hours:  30,  82% (62 to 96), 0.11 ms, 74%
+      12 to 18 hours:  15,  63% (37 to 89), 0.10 ms, 63%
+      18 to 24 hours:   9,  61% (26 to 100), 0.15 ms, 43%
+      24 to 36 hours:   7,  44% (0 to 100), 0.15 ms, 31%
+      36 to 48 hours:   5,  43% (0 to 100), 0.15 ms, 26%
+      48 to 72 hours:  11,   0% (0 to 47), not estimated, 18%
+     72 to 120 hours:  19,   4% (0 to 27), 0.15 ms, 16%
+      10 to 400 days: 2,228, alike within 0.15 ms 15%
+with other choices: share that fits one whale 6 to 18 hours and 48 to 120 hours apart, pairs of days
+   hydrophone 1 alone, also for the differences between two whales: 78% (15), 0% (18)
+   hydrophone 2 alone, also for the differences between two whales: 77% (60), 0% (41)
+   November to April: 75% (43), 0% (45)
+   May to October: 81% (31), 0% (10)
+   every second train of a day: 72% (66), 0% (59)
+   only trains that two others of the day agree with: 92% (43), 0% (17)
+   7.5 ms and more: 78% (67), 0% (50)
