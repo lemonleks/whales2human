@@ -2,7 +2,7 @@
 
 29 December 2026, @lemonleks, [#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN). [The plan](plan.md) was public before any train of clicks of the summer and the autumn was measured. Counted once.
 
-**On 25 of the 30 days with whales in July and August 2024, and on 4 of 22 in October to December 2023, we measured trains of clicks whose pulses fit whales of 15.3 to 17.1 m. Females reach at most 12 m. Our first rule asked for three such days in each of the two seasons, and it held. The second one stays open: we could not show that the length two to five days later is more often the same than ten days later.**
+**On 25 of the 30 days with whales in July and August 2024, and on 4 of 22 in October to December 2023, we measured trains of clicks whose pulses fit whales of 15.3 to 17.1 m. Females are hardly ever longer than 12.5 m: of 5,680 that the Soviet fleet took in the North Pacific in 1969 two were ([Ivashchenko and Clapham 2015](https://doi.org/10.1098/rsos.150177)). Our first rule asked for three such days in each of the two seasons, and it held. The second one stays open: we could not show that the length two to five days later is more often the same than ten days later.**
 
 ![Length of each measured train of clicks by its date, in autumn 2023, spring 2024 and summer 2024. The large ones lie between 14.6 and 17.5 m, the others between 8 and 14 m](lengths.png)
 
