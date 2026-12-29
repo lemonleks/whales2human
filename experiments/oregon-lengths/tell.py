@@ -2,6 +2,7 @@
 
 python3 tell.py spring              the development: spring.csv, already looked at
 python3 tell.py count               third.csv and autumn.csv, once
+python3 tell.py after               what was seen after the count: the lengths of the summer stand in clumps
 python3 tell.py power               made-up males that are heard for a known number of days, at the times of the slots: how often does the second rule hold?
 """
 
@@ -148,6 +149,29 @@ def beside(samples):
         print(f"   without {name}: " + "; ".join(text) + (f"; {n} near pairs, {100 * now:+.0f} points over chance, p = {p:.4f}" if n else "; no comparison"))
 
 
+def after():
+    """Not in the plan. The borders were chosen after the numbers had been seen"""
+    stay = pd.read_csv(HERE.parent / "oregon-pair" / "dates.csv").set_index("date").stay
+    q = {s: (lambda t: t[t.spacing_ms >= LARGE].assign(stay=lambda t: t.date.map(stay)))(slots(s)[1]) for s in TITLES}
+    for name, low, high in (("within 0.10 ms of 8.43", 8.33, 8.53), ("from 8.09 to 8.31 ms", 8.09, 8.31)):
+        for s in ("third", "spring", "autumn"):
+            g = q[s][q[s].spacing_ms.between(low, high)]
+            print(f"{name}, {TITLES[s]}: {len(g)} of {len(q[s])} large trains" + (f", in {len(set(zip(g.date, g.time)))} files on {g.date.nunique()} days, {g.date.min()} to {g.date.max()}" if len(g) else ""))
+    five = q["third"][["all_ms", "odd_ms", "even_ms", "first_ms", "second_ms"]]
+    g = q["third"][(q["third"].clean_clicks >= 48) & (five.max(axis=1) - five.min(axis=1) < 0.04)]
+    k = g[g.spacing_ms.between(8.33, 8.53)]
+    print(f"harder, 48 clean clicks and the five values within 0.04 ms: {len(k)} of {len(g)} within 0.10 ms of 8.43, {k.date.min()} to {k.date.max()}, and {g.spacing_ms.between(8.09, 8.31).sum()} from 8.09 to 8.31")
+    a = q["third"]
+    i, j = np.triu_indices(len(a), 1)
+    other = a.stay.to_numpy()[i] != a.stay.to_numpy()[j]
+    near = np.abs(a.spacing_ms.to_numpy()[i] - a.spacing_ms.to_numpy()[j]) < 0.05
+    print(f"pairs of large trains within 0.05 ms: different stays of the summer {near[other].sum()} of {other.sum()} ({100 * near[other].mean():.1f}%)", end="")
+    for s, name in (("autumn", "summer and the autumn before"), ("spring", "summer and spring")):
+        d = np.abs(a.spacing_ms.to_numpy()[:, None] - q[s].spacing_ms.to_numpy()) < 0.05
+        print(f"; {name} {d.sum()} of {d.size} ({100 * d.mean():.1f}%)", end="")
+    print()
+
+
 def power():
     """At the times of the slots of summer and autumn, 36% of them measured, males follow each other, each heard for the same number of days, lengths at random from 7.1 to 9.5 ms, and 0.055 ms of error"""
     r, times = np.random.default_rng(SEED), []
@@ -176,6 +200,8 @@ if __name__ == "__main__":
     step = sys.argv[1]
     if step == "power":
         power()
+    elif step == "after":
+        after()
     elif step in ("spring", "count"):
         samples = ["spring"] if step == "spring" else ["third", "autumn"]
         first = [who(s) for s in samples]

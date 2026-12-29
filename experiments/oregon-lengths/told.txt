@@ -1,0 +1,29 @@
+
+5 July to 13 August 2024: 172 slots with whales on 30 days and in 8 stays. 339 trains with 16 clean clicks or more, 179 measured, in 101 slots
+   7 ms and more: 142 trains in 87 slots, on 25 days, in 5 calendar weeks and 6 stays. 7.46 to 9.31 ms, middle 8.38
+   5 to 7 ms: 12 trains in 8 slots, on 7 days, in 5 calendar weeks and 4 stays. 5.39 to 6.72 ms, middle 6.19
+   under 5 ms: 25 trains in 21 slots, on 15 days, in 5 calendar weeks and 5 stays. 1.96 to 4.08 ms, middle 2.56
+   days with both the largest and the smallest 15, only the largest 10, only the smallest 0, nothing measured 5
+   THE LENGTH of the large ones, one train a day: 16.3 m in the middle of 25 days, 15.3 to 17.1 m
+   RULE 1, three days or more with a large spacing in two calendar weeks or more: held
+
+7 October to 30 December 2023: 61 slots with whales on 22 days and in 14 stays. 62 trains with 16 clean clicks or more, 15 measured, in 9 slots
+   7 ms and more: 11 trains in 6 slots, on 4 days, in 4 calendar weeks and 4 stays. 7.48 to 9.03 ms, middle 7.61
+   5 to 7 ms: 2 trains in 1 slots, on 1 days, in 1 calendar weeks and 1 stays. 5.36 to 5.79 ms, middle 5.57
+   under 5 ms: 2 trains in 2 slots, on 2 days, in 2 calendar weeks and 2 stays. 1.98 to 3.11 ms, middle 2.55
+   days with both the largest and the smallest 1, only the largest 3, only the smallest 1, nothing measured 16
+   THE LENGTH of the large ones, one train a day: 16.5 m in the middle of 4 days, 15.3 to 17.1 m
+   RULE 1, three days or more with a large spacing in two calendar weeks or more: held
+
+RULE 1 in both seasons: held
+
+The same length two to five days later? One large train a day, days at least 48 hours apart
+   5 July to 13 August 2024: 12 days, 2 of 14 pairs within 0.15 ms two to five days apart, 8 of 36 ten days and more apart. Of the near pairs 1 of 7 lie in one stay of T-1778, 1 of 7 in two. In order: 8.86, 7.57, 8.38, 7.84, 7.66, 8.82, 8.01, 8.34, 7.63, 8.37, 8.39, 8.46
+   7 October to 30 December 2023: 4 days, 0 of 1 pairs within 0.15 ms two to five days apart, 0 of 4 ten days and more apart. Of the near pairs 0 of 0 lie in one stay of T-1778, 0 of 1 in two. In order: 8.43, 9.03, 7.63, 8.63
+   together 15 near pairs, -7 points over chance, p = 0.7527
+   RULE 2, ten near pairs or more, more alike than ten days apart, p at most 0.05: open
+
+Beside it, no verdict
+   without the files with a doubtful direction: 5 July to 13 August 2024 9 large trains less, 25 days with one, in 5 calendar weeks; 7 October to 30 December 2023 0 large trains less, 4 days with one, in 4 calendar weeks; 10 near pairs, +10 points over chance, p = 0.2706
+   without the files with knocking: 5 July to 13 August 2024 12 large trains less, 25 days with one, in 5 calendar weeks; 7 October to 30 December 2023 0 large trains less, 4 days with one, in 4 calendar weeks; 15 near pairs, -7 points over chance, p = 0.7527
+   without the trains within 0.08 ms of two or three times 2.76 ms, as the ping of the station repeats itself: 5 July to 13 August 2024 10 large trains less, 25 days with one, in 5 calendar weeks; 7 October to 30 December 2023 0 large trains less, 4 days with one, in 4 calendar weeks; 15 near pairs, -7 points over chance, p = 0.7527
