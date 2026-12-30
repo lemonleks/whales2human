@@ -1,5 +1,9 @@
 # Plan: what does the rule say when a ship passes?
 
+**What became of it, 30 December, 02:41 UTC: it cannot be done with 2018, and no mark was looked at.** In 320 days 164 ships with a radio came within 3 km of the hydrophone. Of 127 of them the reports do not show how they came and went, because 70 km from the coast the receivers on land hear a ship only now and then. 18 were slow, stayed or turned, and 4 had company. Fifteen passed alone. Eleven of these have all seven recordings, six of them in the months of the plan. Forty were asked ([`passages.csv`](passages.csv)). With gaps of an hour allowed and passages up to 5 km it would be 27. **So the question stays open.** It would take some five more years of ship reports, or ships that somebody has heard and not only seen by radio. The days that we read, with their checksums: [`archives.csv`](archives.csv).
+
+*The plan as it was written:*
+
 30 December 2026, @lemonleks. Written before any ship position near this station was opened. We have seen that the archive lists every day of 2018, and the size of two of them.
 
 **Why.** [The table of all days off Oregon](https://github.com/DenisSergeevitch/whales2human/pull/5079) has 742 recordings that a program marks, because it found a regular train of clicks in them. Nobody knows how many are sperm whales. Ships are the nearest suspect. The program marked 9 of 20 recordings that a person had labelled with a ship, and a propeller can knock in a row. **Whoever sets this table beside ship tracks has to know this first.** If a passing ship adds marks by itself, "whales click more when ships pass" comes out of the table with no whale at all. If it takes marks away, the opposite does.
