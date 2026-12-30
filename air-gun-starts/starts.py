@@ -31,7 +31,7 @@ BRIDGE = 2  # as many unclear recordings between two of the same kind count as t
 BETWEEN = 3  # and as many may lie between the two sides of a change
 SIDE = 6  # recordings: two hours
 FIFTH = 0.2  # the smallest loss that we look for
-HEIGHTS = (11.0, 13.0, 16.0)  # dB over the background: four classes of whales, the last one is loud
+LOUD = 14.0  # dB over the loudest background of the twelve recordings of a start: whales that count are as strong as this
 Z = 2.24  # one-sided 1.25%, as in T-2565
 AWAY = 3  # days: a turn is at least as far from the truth
 MISTAKES = 0.025  # an answer that comes up by mistake more often than this does not count
@@ -92,7 +92,7 @@ def of(sea, recorder, day, clock):
 
 
 def table(*folders):
-    """One row for each recording. `whale` counts its minutes with a whale, `h0` to `h3` how many of these are below 11, 13 and 16 dB and above, `new` says that T-2565 left the recording out."""
+    """One row for each recording. `whale` counts its minutes with a whale, `new` says that T-2565 left the recording out."""
     rows, files = {}, set()
     for new, folder in enumerate(folders):
         for r in g.lines(folder):
@@ -100,15 +100,14 @@ def table(*folders):
             if "pieces" in r:
                 recorder, clock = re.search(r"/(AMAR\d+)\.1\.\d{8}T(\d{6})Z", r["file"]).groups()
                 state = SHOTS if g.has_shots(r) else NONE if len(r["shots"]) < g.FEW else UNCLEAR
-                height = [int(np.searchsorted(HEIGHTS, np.median(p["q"]), "right")) for p in r["pieces"] if p]
-                rows.setdefault(r["station"], []).append([recorder, r["day"], clock, int(state), r["loud"], r["leak"], len(height), len(r["pieces"]), *(height.count(k) for k in range(4)), new])
+                rows.setdefault(r["station"], []).append([recorder, r["day"], clock, int(state), r["loud"], r["leak"], sum(map(bool, r["pieces"])), len(r["pieces"]), new])
     if set(rows) != set(DEVELOPMENT) and files != {j[2] for j in g.choose("test") + left_out()}:
         raise SystemExit("these are not all recordings, or others, no table is written")
     for station, v in sorted(rows.items()):
         sea = levels(station)
         with gzip.GzipFile(HERE / f"{station}.csv.gz", "wb", mtime=0) as f, io.TextIOWrapper(f, newline="") as text:
             w = csv.writer(text, lineterminator="\n")
-            w.writerow("recorder day clock shots loud leak whale pieces h0 h1 h2 h3 new low high".split())
+            w.writerow("recorder day clock shots loud leak whale pieces new low high".split())
             w.writerows(r + of(sea, *r[:3]) for r in sorted(v))
         print(station, len(v), "recordings")
 
@@ -160,8 +159,6 @@ class Stretch:
             setattr(self, c, v)
         self.whale = np.full(n, np.nan)
         self.whale[at - self.first] = [int(r["whale"]) / int(r["pieces"]) for r in rows]
-        self.heights = np.zeros((n, 4))
-        self.heights[at - self.first] = [[int(r[f"h{k}"]) for k in range(4)] for r in rows]
         self.shots[(self.shots == NONE) & (self.loud > QUIET)] = UNCLEAR
 
     def week(self, i):
@@ -263,25 +260,31 @@ def blocks(look, values):
     return [np.array(c) for c in zip(*both)] if both else None
 
 
-def laid(stations, weights):
-    """Which part of what the program finds on one side of a start would it find on both sides? From the whales of laid.py, as strong as over the background of this side.
-    `weights`: how often each of the four classes of height comes on it. The part without shots, the part with them, and the second over the first: with all weeks (None)
-    and without each of them. With this factor only whales that are loud enough for both sides are compared. Nothing if a class or the weeks cannot tell."""
-    with open(HERE / ("laid.csv" if stations == STATIONS else "laid-development.csv")) as f:
-        rows = list(csv.DictReader(f))
-    weeks, parts = sorted({int(r["week"]) for r in rows}), []
-    for here, there in (("off", "on"), ("on", "off")):
-        n = np.zeros((2, len(weeks), 4))
-        for r in rows:
-            if r["anchor"] == here:
-                n[:, weeks.index(int(r["week"])), int(r["class"])] += int(r[here]), int(r[there])
-        n = np.concatenate([n.sum(axis=1, keepdims=True), n.sum(axis=1, keepdims=True) - n], axis=1)  # all weeks, then without each of them
-        if len(weeks) < ENOUGH[1] or (n[0][:, weights[here] > 0] == 0).any():
-            return None
-        parts.append((weights[here] * n[1] / np.maximum(n[0], 1)).sum(axis=1))
-    if (parts[0] <= 0).any():
-        return None
-    return float(parts[0][0]), float(parts[1][0]), dict(zip((None, *weeks), parts[1] / parts[0]))
+def strong(look, limit=LOUD):
+    """From loud.py: the share of the minutes with a whale of `limit` dB or more over the sea of its start, for each of the six recordings before and after it,
+    None for the stops. For the whales that were laid in, the share that counts before and after, and how many times more often after: with all weeks (None) and without each of them."""
+    name = "" if {p.station for p in look.parts} == set(STATIONS) else "-development"
+    key = lambda r: (r["station"], r["day"], int(r["clock"][:2]) * 3 + int(r["clock"][2:4]) // 20)
+    minutes, laid, starts = {}, {}, {}
+    with gzip.open(HERE / f"minutes{name}.csv.gz", "rt") as f:
+        for r in csv.DictReader(f):
+            minutes.setdefault(key(r), np.zeros((2 * SIDE, 11)))[int(r["place"]) + SIDE, int(r["minute"])] = 1 + (r["whale"] != "" and float(r["whale"]) >= float(r["sea"]) + limit)
+    with open(HERE / f"laid{name}.csv") as f:
+        for r in csv.DictReader(f):
+            laid.setdefault(key(r), []).append([r[c] != "" and float(r[c]) >= float(r["sea"]) + limit for c in ("before", "after")])
+    for n, (i, k, b) in enumerate(zip(look.part, look.kind, look.b)):
+        if k > 0:
+            p = look.parts[i]
+            starts[p.station, datetime.date.fromordinal(p.day0 + b // DAY).isoformat(), int(b % DAY)] = n
+    if set(starts) != set(minutes) or set(starts) != set(laid) or any((v == 0).any() for v in minutes.values()):
+        raise SystemExit("minutes.csv.gz and laid.csv are not those of these starts")
+    sides, n = np.full((2, len(look.kind), SIDE), np.nan), np.zeros((len(look.kind), 2))
+    for k, x in starts.items():
+        sides[:, x], n[x] = (minutes[k].reshape(2, SIDE, 11) - 1).mean(axis=2), np.sum(laid[k], axis=0)
+    on = look.kind > 0
+    factor = {w: float(np.divide(*n[on & (look.week != w)].sum(axis=0)[::-1])) for w in (-1, *np.unique(look.week[on]))}
+    factor[None] = factor.pop(-1)
+    return *sides, n.sum(axis=0) / (SIDE * on.sum()), factor
 
 
 def whales(parts):
@@ -314,98 +317,80 @@ def tell(stations=STATIONS, say=print):
     say(f"{sum(int(np.isfinite(p.shots).sum()) for p in parts)} recordings of {len(parts)} stretches: " + ", ".join(f"{sum(int((p.shots == s).sum()) for p in parts)} {n}" for s, n in ((SHOTS, "with shots"), (NONE, "without"), (UNCLEAR, "unclear"))))
     off, on = look.sides(w)
     start = look.kind > 0
-    v, e = one("THE COUNT, starts", off[start], on[start], look.week[start], say)
-    s = off[start], on[start], look.week[start]
+    before, after, share, factor = strong(look)
+    before, after = before.mean(axis=1), after.mean(axis=1)
+    s = before[start], after[start], look.week[start]
+    one(f"THE COUNT, whales of {LOUD:.0f} dB or more", *s, say)
     plain = says(*s)
     say(f"  by itself: {answer(*plain)}")
+    one("  all whales", off[start], on[start], look.week[start], say)
     t = turned(look, w, np.random.default_rng(SEED), 4000)
-    say(f"  the whales of other days: {100 * t[:, 0].mean():+.2f} points, spread {100 * t[:, 0].std():.2f}, {t[:, 1].mean():.0f} starts on average, {np.mean(t[:, 0] <= v):.1%} of them as low as the count")
-    heights = {n: np.sum([parts[i].heights[x : x + SIDE].sum(axis=0) for i, k, x in zip(look.part, look.kind, at) if k > 0], axis=0) for n, at in (("off", look.a - SIDE), ("on", look.b))}
-    heights = {n: x / x.sum() for n, x in heights.items()}
-    for here, name in (("off", "without"), ("on", "with")):
-        say(f"  heights of the minutes with a whale {name} shots: " + ", ".join(f"{x:.0%} {n}" for x, n in zip(heights[here], ("below 11 dB", "11 to 13", "13 to 16", "from 16 on"))))
-    r = laid(stations, heights)
-    if r:
-        e = Z * spread(np.array([x for w, x in r[2].items() if w]))
-        say(f"  laid whales: of those found without shots {r[0]:.1%} are found on both sides, of those found with shots {r[1]:.1%}. So the minutes with shots count {r[2][None]:.3f} times ({r[2][None] - e:.3f} to {r[2][None] + e:.3f})")
-    else:
-        say("  laid whales: too few to say anything")
-    n, weeks, share, more, false = feigned() if stations == STATIONS else (0, 0, 0.0, 0.0, (0.0, 0.0))
+    shift = t[:, 0].mean() * s[0].mean() / off[start].mean()
+    say(f"  all whales of other days: {100 * t[:, 0].mean():+.2f} points, spread {100 * t[:, 0].std():.2f}, {t[:, 1].mean():.0f} starts on average, {np.mean(t[:, 0] <= np.mean(on[start] - off[start])):.1%} of them as low as those of these days")
+    e = Z * spread(np.array([x for w, x in factor.items() if w]))
+    say(f"  laid whales that count: {share[0]:.1%} without shots and {share[1]:.1%} with them, {factor[None]:.3f} times as many ({factor[None] - e:.3f} to {factor[None] + e:.3f})")
+    n, weeks, few, more, false = feigned() if stations == STATIONS else (0, 0, 0.0, 0.0, (0.0, 0.0))
     say(
-        f"  shallow station: {n} starts in {weeks} weeks, {100 * share:.2f}% of the minutes without shots and {100 * more:.2f}% with them"
+        f"  shallow station: {n} starts in {weeks} weeks, {100 * few:.2f}% of the minutes without shots and {100 * more:.2f}% with them"
         + (", too few to say anything" if false is None else f". False whales can take {-100 * false[0]:.2f} points away and add {100 * false[1]:.2f}")
     )
-    hard = says(*s, r[2], false, t[:, 0].mean()) if r and false else (False, False)
+    hard = says(*s, {k: 1 / x for k, x in factor.items()}, false, shift) if false else (False, False)
     say(f"  with all of this at once: {answer(*hard)}")
     wrong = made(stations, say=lambda _: None)
     good = wrong[0.0][0] <= MISTAKES, wrong[FIFTH][1] <= MISTAKES
-    say(f"  mistakes of the rule on whales of other days: a loss without one in {wrong[0.0][0]:.2%} of the trials, no loss of a fifth where a fifth is lost in {wrong[FIFTH][1]:.2%}")
+    say(f"  mistakes of the rule with the sides of each week turned by a coin: a loss without one in {wrong[0.0][0]:.2%} of the trials, no loss of a fifth where a fifth is lost in {wrong[FIFTH][1]:.2%}")
     say("ANSWER: " + answer(*(all(x) for x in zip(plain, hard, good))))
 
-    say("\nBeside it, no verdict")
+    say(f"\nBeside it, no verdict. Whales of {LOUD:.0f} dB or more, if not said otherwise:")
+    for limit in (12.0, 16.0):
+        one(f"whales of {limit:.0f} dB or more", *(x.mean(axis=1)[start] for x in strong(look, limit)[:2]), look.week[start], say)
+    quiet = np.array([k > 0 and a >= 24 and np.all(parts[i].state[a - 24 : a] == NONE) for i, k, a in zip(look.part, look.kind, look.a)])
+    shots = {c: look.side([getattr(p, c) for p in parts], look.b) for c in ("loud", "leak")}
+    leaks = look.side([(p.leak > g.LEAK).astype(float) for p in parts], look.b)
+    half = np.median(shots["loud"][start])
+    sea = look.sides([p.high for p in parts])
+    old = look.sides([np.where(p.new == 1, np.nan, 1.0) for p in parts])
+    here = {f"station {x[3:]}": np.array([parts[i].station == x for i in look.part]) for x in stations}
+    here |= {f"year {x[0][:4]}": np.array([parts[i].season == k for i in look.part]) for k, x in enumerate(SEASONS)}
+    here |= {f"the louder half, shots of {half:.0f} dB and more over the background": shots["loud"] >= half, "the fainter half": shots["loud"] < half, "no shot heard in the click band": leaks == 0}
+    here |= {"the click band within 1 dB of before": np.abs(sea[1] - sea[0]) < 1, "after eight hours or more without shots": quiet, "only days that T-2565 has": np.isfinite(old[0] + old[1])}
+    for name, x in here.items():
+        if (x & start).any():
+            one(name, *(v[x & start] for v in (before, after, look.week)), say)
+
+    say("\nAll whales that the program finds:")
     one("stops", off[~start], on[~start], look.week[~start], say)
     b = blocks(look, w)
     one("slow: after four hours of shooting, against eight without, blocks of two hours", b[1], b[2], b[0], say)
-    late_off, late_on = look.sides(w, later=SIDE, n=12)
+    late = look.sides(w, later=SIDE, n=12)
     long = np.array([k > 0 and np.all(parts[i].state[b : b + 18] == SHOTS) for i, k, b in zip(look.part, look.kind, look.b)])
-    one("hours two to six after a start, against the two before it", late_off[long], late_on[long], look.week[long], say)
-    quiet = np.array([k > 0 and a >= 24 and np.all(parts[i].state[a - 24 : a] == NONE) for i, k, a in zip(look.part, look.kind, look.a)])
-    one("starts after eight hours or more without shots", off[quiet], on[quiet], look.week[quiet], say)
-    for name, key in (("station", [p.station for p in parts]), ("year", [SEASONS[p.season][0][:4] for p in parts])):
-        for x in sorted(set(key)):
-            here = start & np.array([key[i] == x for i in look.part])
-            if here.any():
-                one(f"starts, {name} {x.removeprefix('stn')}", off[here], on[here], look.week[here], say)
-
-    def shots(values):
-        return look.side(values, look.b)
-
-    loud, leak = shots([p.loud for p in parts]), shots([(p.leak > g.LEAK).astype(float) for p in parts])
-    sea = look.sides([p.high for p in parts])
-    half = np.median(loud[start])
-    one(f"starts, the louder half (shots {half:.0f} dB and more over the background)", *(x[start & (loud >= half)] for x in (off, on, look.week)), say)
-    one("starts, the fainter half", *(x[start & (loud < half)] for x in (off, on, look.week)), say)
-    one("starts, no shot heard in the click band", *(x[start & (leak == 0)] for x in (off, on, look.week)), say)
-    one("starts, the click band within 1 dB of before", *(x[start & (np.abs(sea[1] - sea[0]) < 1)] for x in (off, on, look.week)), say)
+    one("hours two to six after a start, against the two before it", late[0][long], late[1][long], look.week[long], say)
+    for name, other in (("no unclear recording bridged", Look(parts, 0)), ("no unclear recording between the sides", Look(parts, BRIDGE, 0))):
+        o, x = other.sides(w), other.kind > 0
+        one("starts, " + name, o[0][x], o[1][x], other.week[x], say)
     for name, band in (("click band, 2 to 3.15 kHz,", sea), ("band of the shots, 40 to 160 Hz,", look.sides([p.low for p in parts]))):
         a, b = band[0][start], band[1][start]
         say(
             f"the {name} at the starts: {np.nanmedian(a):.1f} dB re 1 uPa in the middle without shots, {np.nanmedian(b):.1f} with them. The difference at each start: {np.nanmedian(b - a):+.1f} dB (quarters {np.nanpercentile(b - a, 25):+.1f} and {np.nanpercentile(b - a, 75):+.1f})"
         )
-    for name, other in (("no unclear recording bridged", Look(parts, 0)), ("no unclear recording between the sides", Look(parts, BRIDGE, 0))):
-        o, w2, s2 = other.sides(w), other.week, other.kind > 0
-        one("starts, " + name, o[0][s2], o[1][s2], w2[s2], say)
-    Look(parts)  # the states as in the count again
-    old = [np.where(p.new == 1, np.nan, p.whale) for p in parts]
-    o = look.sides(old)
-    ok = start & np.isfinite(o[0] + o[1])
-    one("starts, only days that T-2565 has", o[0][ok], o[1][ok], look.week[ok], say)
 
 
 def made(stations=STATIONS, trials=2000, say=print):
-    """The rule on whales of other days, which cannot know the shots, and on the same whales when a part of the recordings with shots falls silent. How often it says a loss, and no loss of a fifth."""
-    parts = stretches(stations)
-    look, w, rng, out = Look(parts), whales(parts), np.random.default_rng([SEED, 1]), {}
+    """How often is the rule wrong? On the very minutes of the count, but blind: in each trial a coin decides for each calendar week whether all of its starts are turned round,
+    so that nobody can see which side is louder in whales. Then a part of the recordings on the new second side falls silent. How often a loss is said, and no loss of a fifth."""
+    look, rng, out = Look(stretches(stations)), np.random.default_rng([SEED, 1]), {}
     start = look.kind > 0
-    say("silent recordings | says a loss | says no loss of a fifth | starts")
+    sides, week = np.array([x[start] for x in strong(look)[:2]]), look.week[start]
+    weeks, i = np.unique(week, return_inverse=True)
+    say("silent recordings | says a loss | says no loss of a fifth")
     for lost in (0.0, 0.05, 0.1, 0.15, FIFTH, 0.25, 0.3, 0.4):
-        got, n = [], []
+        got = []
         for _ in range(trials):
-            turn = turns(rng)
-            v = []
-            for p, x in zip(parts, w):
-                back = turn[p.season] * DAY
-                at = np.flatnonzero(p.state == SHOTS) + back
-                at = at[(at >= 0) & (at < len(x))]
-                y = x.copy()
-                y[at[rng.random(len(at)) < lost]] *= 0  # what is missing stays missing
-                v.append(y)
-            off, on = look.sides(v, turn)
-            ok = start & np.isfinite(off + on)
-            got.append(says(off[ok], on[ok], look.week[ok]))
-            n.append(ok.sum())
+            turn = (rng.random(len(weeks)) < 0.5)[i]
+            off, on = np.where(turn[:, None], sides[1], sides[0]), np.where(turn[:, None], sides[0], sides[1])
+            got.append(says(off.mean(axis=1), (on * (rng.random(on.shape) >= lost)).mean(axis=1), week))
         out[lost] = tuple(np.mean(got, axis=0))
-        say(f"{lost:4.0%} | {out[lost][0]:6.2%} | {out[lost][1]:6.2%} | {np.mean(n):.0f}")
+        say(f"{lost:4.0%} | {out[lost][0]:6.2%} | {out[lost][1]:6.2%}")
     return out
 
 
