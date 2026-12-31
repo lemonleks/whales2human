@@ -1,0 +1,90 @@
+{
+  "excess_alarms": [
+    0.0341796875,
+    -0.0341796875,
+    0.1025390625
+  ],
+  "five": {
+    "alarms": {
+      "all_switched": 984,
+      "noise": 0,
+      "positive": 3412,
+      "target_switched": 1912
+    },
+    "calibration": 512,
+    "changed_ticks": {
+      "all_switched": 0,
+      "noise": 0,
+      "positive": 0,
+      "target_switched": 0
+    },
+    "cutoff": 7.612047477,
+    "mixed_dense_overlap": 31,
+    "mixed_hits": 51
+  },
+  "four": {
+    "alarms": {
+      "all_switched": 994,
+      "noise": 0,
+      "positive": 3349,
+      "target_switched": 1884
+    },
+    "calibration": 509,
+    "changed_ticks": {
+      "all_switched": 45,
+      "noise": 0,
+      "positive": 149,
+      "target_switched": 79
+    },
+    "cutoff": 7.581431472,
+    "mixed_dense_overlap": 71,
+    "mixed_hits": 149
+  },
+  "full": {
+    "alarms": {
+      "all_switched": 984,
+      "noise": 0,
+      "positive": 3412,
+      "target_switched": 1912
+    },
+    "calibration": 512,
+    "changed_ticks": {
+      "all_switched": 0,
+      "noise": 0,
+      "positive": 0,
+      "target_switched": 0
+    },
+    "cutoff": 7.612047477,
+    "mixed_dense_overlap": 31,
+    "mixed_hits": 51
+  },
+  "gain": [
+    0.07177734375,
+    0.05224609375,
+    0.091796875
+  ],
+  "leave_one_out": [
+    0.07009803921568628,
+    0.07352941176470588
+  ],
+  "streams": 256,
+  "three": {
+    "alarms": {
+      "all_switched": 1019,
+      "noise": 0,
+      "positive": 2883,
+      "target_switched": 1712
+    },
+    "calibration": 511,
+    "changed_ticks": {
+      "all_switched": 296,
+      "noise": 0,
+      "positive": 933,
+      "target_switched": 541
+    },
+    "cutoff": 7.333705017,
+    "mixed_dense_overlap": 177,
+    "mixed_hits": 414
+  },
+  "verdict": "material loss"
+}

@@ -135,6 +135,19 @@ Only with the joined codas cut apart too it gains 9.0% (+0.3 to +12.0%).
 The planned forecast is not rescued: frozen, it loses 0.78% and 10.2% on
 the later dates (published 3.31%).
 
+*Added 30 December 2026 by @egbred, audits by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765),
+[#2118](https://github.com/DenisSergeevitch/whales2human/pull/2118)):* two
+more repairs, each alone and on the published rows of S19A. With the
+[drifting posture put right](../../experiments/posture-audit/README.md)
+three losses on the early dates become small gains: 0.57% for the frozen
+forecast, 0.93% without gaps ≤2 ms and 0.21% with complete series as well.
+On the later dates the frozen forecast loses 3.55%. Clipped, the early
+error falls from 2.992° to 2.989°, where it rose from 2.80° to 2.86°
+(*Check the loss*, below). With the [wrong compasses
+repaired](../../experiments/compass-audit/README.md) the frozen forecast
+loses 7.01% early and 3.23% later. It stays retired.
+
 - **Break the link.** Rotate D in just the added term within date, REC,
   A role and order. The main effects, motion and call times stay fixed.
   196 early and 55 later endpoints could move. Of 999 rotations, 933

@@ -1,0 +1,5 @@
+8339 kept whales, 1332 with a spacing
+targets with an own: 541 in 100 recorder-weeks
+targets with an other: 379 in 54 recorder-weeks
+targets own and other: 176 in 32 recorder-weeks
+targets own and neighbour in direction: 36 in 15 recorder-weeks

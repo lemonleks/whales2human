@@ -1,0 +1,47 @@
+12,947 tracks at 19 recorders, 7,452 with a spacing in the table, 12,530 with peaks in peaks.csv.gz
+The spacing of the table is one of the peaks in 7,452
+Left out below: 46 spacings of the double clicks of Virginia Canyons and of days marked other
+
+Does a spacing come back? Of the tracks in other recordings of the same recorder within 3 hours, the share with the same spacing, less than 0.1 ms apart, and in the 6 hours around 5 and 7 days before and after. Every track that has others to compare at both times has one vote
+  Blake Escarpment, 1.9 to 3.3 ms: 1,272 tracks, 553 count | 19.5% (14.9 to 22.9), 5 and 7 days away 14.6% (6.5 to 18.9)
+  Blake Escarpment, 3.3 to 4.3 ms: 315 tracks, 94 count | 15.4% (7.8 to 25.7), 5 and 7 days away 2.7% (0.5 to 6.3)
+  Blake Escarpment, 4.3 to 9.0 ms: 381 tracks, 90 count | 11.4% (4.7 to 21.7), 5 and 7 days away 0.0% (0.0 to 0.0)
+  Entrance of the Gulf of Maine, 1.9 to 3.3 ms: 571 tracks, 443 count | 2.2% (0.8 to 3.4), 5 and 7 days away 2.1% (1.4 to 3.3)
+  Entrance of the Gulf of Maine, 3.3 to 4.3 ms: 248 tracks, 202 count | 12.4% (4.3 to 16.7), 5 and 7 days away 1.5% (0.6 to 2.1)
+  Entrance of the Gulf of Maine, 4.3 to 9.0 ms: 2,828 tracks, 2,273 count | 19.9% (17.2 to 24.5), 5 and 7 days away 7.8% (6.8 to 9.1)
+  Entrance of the Gulf of Maine, 3.3 to 3.8 ms: 123 tracks, 94 count | 6.1% (0.0 to 17.1), 5 and 7 days away 1.5% (0.4 to 3.5)
+  Entrance of the Gulf of Maine, 3.8 to 4.3 ms: 125 tracks, 108 count | 17.9% (5.6 to 24.2), 5 and 7 days away 1.4% (0.4 to 1.9)
+  The seven other places, 1.9 to 3.3 ms: 216 tracks, 50 count | 12.5% (0.9 to 23.3), 5 and 7 days away 4.2% (0.1 to 12.0)
+  The seven other places, 3.3 to 4.3 ms: 635 tracks, 229 count | 34.9% (26.7 to 44.5), 5 and 7 days away 10.4% (6.4 to 14.2)
+  The seven other places, 4.3 to 9.0 ms: 940 tracks, 455 count | 41.9% (35.6 to 54.1), 5 and 7 days away 9.6% (5.2 to 16.7)
+
+Two tracks in recordings that follow each other within half an hour, each alone within 25 degrees in both, by all tracks of the table, with bearings less than 10 degrees apart
+  Entrance of the Gulf of Maine, 742 pairs. If both have a spacing, each of the two is asked in turn. By chance: spacings of the same recorder a day or more away
+  its spacing under 3.3 ms: 93 of 93 (80 tracks), the other has the same in 4, by chance 2.1
+  the same tracks with their tallest good peak from 4.3 ms on: 86 of 93 (74 tracks), the other has the same in 23, by chance 3.9
+  its spacing 3.3 to 4.3 ms: 54 of 54 (49 tracks), the other has the same in 12, by chance 0.7
+  its spacing 4.3 ms or more: 519 of 519 (465 tracks), the other has the same in 238, by chance 29.3
+  those of them that do not pass the rule of T-2310, with their tallest good peak from 4.3 ms on: 158 of 158 (147 tracks), the other has the same in 58, by chance 8.1
+  both pass the rule of T-2310: 182 pairs, the same spacing in 115
+
+Tracks that show it, one in each of three recordings that follow each other
+  2023 20230720T002138Z: bearing -99, spacing of the table 7.57, tallest good peak from 4.3 ms on 7.57
+  2023 20230720T004138Z: bearing -97, spacing of the table 2.11, tallest good peak from 4.3 ms on 7.52
+  2023 20230720T010138Z: bearing -94, spacing of the table 7.54, tallest good peak from 4.3 ms on 7.54
+  2024 20241111T010124Z: bearing 85, spacing of the table 6.87, tallest good peak from 4.3 ms on 6.88
+  2024 20241111T012124Z: bearing 93, spacing of the table 2.25, tallest good peak from 4.3 ms on 6.84
+  2024 20241111T014124Z: bearing 100, spacing of the table 6.85, tallest good peak from 4.3 ms on 6.85
+
+Long spacings at Blake Escarpment
+  5 ms or more: 193 tracks, 13 without a spacing in another recording within 3 hours
+  another one has the same: 106 tracks, a click every 0.82 s in the middle
+  none has it: 74 tracks, a click every 0.56 s in the middle
+  under 3.3 ms: 1,272 tracks, a click every 0.55 s
+
+Blake Escarpment, recordings with one short spacing in T-2222 before and after: 12. A track within 0.15 ms of both in the table: 8, by lot 6.2, as many or more in 15% of the exchanges
+
+The draw of T-4256 at the entrance: 150 tracks, 87 fast, 24 of these with a size. 14 have 5 ms or more, 7 under 3.3 ms, 3 between
+
+Of 417 days marked sperm at the entrance, so many fall under the 15% that the mark asks for: 16 without the spacings under 3.3 ms, 20 without the spacings under 4.3 ms
+
+By the rule of T-2310, tracks with a spacing: Blake Escarpment 498 of 4,596, Entrance of the Gulf of Maine 2,411 of 5,549, The seven other places 1,041 of 2,802

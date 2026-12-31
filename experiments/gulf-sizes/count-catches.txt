@@ -1,0 +1,15 @@
+  all: 54 males of August to October and 47 others in 1970, 1971, 1972, 1 in years with one side only. +0.5 feet (+0.16 m), as little in 101 of 180 ways
+  only the ways that a window of 92 days can give: 54 males of August to October and 47 others in 1970, 1971, 1972, 1 in years with one side only. +0.5 feet (+0.16 m), as little in 6 of 6 ways
+  gaps of 5 days: 54 males of August to October and 47 others in 1970, 1971, 1972, 1 in years with one side only. +0.5 feet (+0.16 m), as little in 708 of 1,260 ways
+  gaps of 11 days: 54 males of August to October and 47 others in 1970, 1971, 1972, 1 in years with one side only. +0.5 feet (+0.16 m), as little in 70 of 120 ways
+  35 feet and more, the least that a land station might take: 54 males of August to October and 44 others in 1970, 1971, 1972, 1 in years with one side only. -0.5 feet (-0.15 m), as little in 77 of 180 ways
+  37 feet and more, as the whales of the sound: 53 males of August to October and 44 others in 1970, 1971, 1972, 1 in years with one side only. -0.2 feet (-0.05 m), as little in 29 of 60 ways
+  1970 alone: 23 males of August to October and 1 others in 1970, 0 in years with one side only. -0.4 feet (-0.12 m), as little in 2 of 3 ways
+  1971 alone: 12 males of August to October and 25 others in 1971, 0 in years with one side only. -1.2 feet (-0.36 m), as little in 1 of 4 ways
+  1972 alone: 19 males of August to October and 21 others in 1972, 0 in years with one side only. +2.0 feet (+0.62 m), as little in 9 of 15 ways
+  1972, only males with one of the other side within 50 km: 19 males of August to October and 10 others in 1972, 0 in years with one side only. +1.7 feet (+0.51 m), as little in 4 of 6 ways
+By year and month, the mean in feet, how many, and how many of 46 feet (14 m) or more:
+  1967: 9: 50.0 (1, 1)
+  1970: 8: 51.5 (8, 8), 9: 49.1 (10, 8), 10: 43.0 (5, 0), 11: 49.0 (1, 1)
+  1971: 5: 52.0 (2, 2), 6: 47.2 (23, 13), 8: 47.2 (4, 2), 9: 46.9 (7, 4), 10: 40.0 (1, 0)
+  1972: 5: 46.7 (7, 4), 6: 40.0 (6, 2), 7: 45.7 (7, 3), 8: 47.4 (18, 14), 9: 35.0 (1, 0), 11: 53.0 (1, 1)

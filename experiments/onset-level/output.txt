@@ -1,0 +1,415 @@
+The tables as they are
+  test: A 1047 cases at 512 beginnings in 54 weeks, score -0.0099. C E -0.1029. D 275 listeners, 0.7127. E 611 cases at 246 beginnings in 47 weeks, score -0.0124. E2 514 cases, -0.0292
+  published for the test set: (1047, 512, 54, -0.01, -0.103, 275, 0.713, 611, 246, 47, -0.0124, 514, -0.0292)
+  here:                       (1047, 512, 54, -0.01, -0.103, 275, 0.713, 611, 246, 47, -0.0124, 514, -0.0292)  the same
+  development: A 559 cases at 229 beginnings in 25 weeks, score -0.0113. C E -0.0021. D 150 listeners, 0.7867. E 311 cases at 117 beginnings in 21 weeks, score +0.0038. E2 257 cases, -0.0058
+
+Check of the p of t: at four known places it is .05 within 4.1e-09. J on the weeks worked out by hand: off by 1.1e-16
+
+The test set, 2022 with 2024
+  excess of the minute before   -0.09 points (-0.94 to +0.82), 54 weeks with a case
+  excess of the quarter before  +0.17 points (-1.53 to +1.68)
+The worlds
+  R    reference, moved bouts at their own times
+  U    every beginning at a second drawn evenly
+  M-   minute, low end of the range, strength -0.596
+  M+   minute, high end of the range, strength +0.511
+  Q-   quarter, low end of its own range, strength -0.396
+  Q+   quarter, high end of its own range, strength +0.411
+  M-1  minute, strength -1, beyond what the tables allow
+  M+1  minute, strength +1, beyond what the tables allow
+
+Check against the kept output of T-5080: 64 counts of studies found for H and H2 with P. Not the same: 0
+
+
+Nothing there, fresh: studies found of 4000, seeds 2000000 to 2003999. In brackets the 99% Wilson limits in per cent.
+'generous': the lower limit is above 5%. 'strict': the upper limit is below 5%. Then, of the studies found, those with the score below 0.
+
+H, P: range of weeks, p <= .05
+  R       290   7.25% (6.26 to 8.38)  generous  below 0:  197   | old seeds:  137 of 2000
+  U       239   5.97% (5.08 to 7.02)  generous  below 0:  120   | old seeds:  134 of 2000
+  M-      243   6.08% (5.17 to 7.12)  generous  below 0:  127   | old seeds:  131 of 2000
+  M+      252   6.30% (5.38 to 7.36)  generous  below 0:  114   | old seeds:  127 of 2000
+  Q-      279   6.97% (6.01 to 8.09)  generous  below 0:  199   | old seeds:  135 of 2000
+  Q+      271   6.78% (5.82 to 7.87)  generous  below 0:   71   | old seeds:  143 of 2000
+  M-1     249   6.22% (5.31 to 7.28)  generous  below 0:  131   | old seeds:  132 of 2000
+  M+1     250   6.25% (5.33 to 7.31)  generous  below 0:  123   | old seeds:  125 of 2000
+
+H, C: range of weeks, p <= .030
+  R       181   4.53% (3.75 to 5.45)            below 0:  128   | old seeds:   93 of 2000
+  U       151   3.77% (3.07 to 4.63)  strict    below 0:   74   | old seeds:   86 of 2000
+  M-      162   4.05% (3.32 to 4.93)  strict    below 0:   83   | old seeds:   95 of 2000
+  M+      152   3.80% (3.09 to 4.66)  strict    below 0:   70   | old seeds:   86 of 2000
+  Q-      190   4.75% (3.96 to 5.69)            below 0:  132   | old seeds:   94 of 2000
+  Q+      181   4.53% (3.75 to 5.45)            below 0:   42   | old seeds:   91 of 2000
+  M-1     167   4.17% (3.43 to 5.07)            below 0:   84   | old seeds:   95 of 2000
+  M+1     171   4.28% (3.52 to 5.18)            below 0:   84   | old seeds:   79 of 2000
+
+H, J: one week left out, t
+  R       233   5.83% (4.94 to 6.85)            below 0:  161   | old seeds:  114 of 2000
+  U       190   4.75% (3.96 to 5.69)            below 0:   89   | old seeds:  111 of 2000
+  M-      211   5.28% (4.44 to 6.26)            below 0:  114   | old seeds:  113 of 2000
+  M+      211   5.28% (4.44 to 6.26)            below 0:   99   | old seeds:  111 of 2000
+  Q-      232   5.80% (4.92 to 6.83)            below 0:  165   | old seeds:  117 of 2000
+  Q+      227   5.67% (4.80 to 6.69)            below 0:   57   | old seeds:  127 of 2000
+  M-1     223   5.58% (4.71 to 6.59)            below 0:  119   | old seeds:  111 of 2000
+  M+1     215   5.38% (4.53 to 6.37)            below 0:  105   | old seeds:  105 of 2000
+
+H, F: signs of weeks flipped
+  R       224   5.60% (4.74 to 6.61)            below 0:  160   | old seeds:  116 of 2000
+  U       186   4.65% (3.86 to 5.59)            below 0:   91   | old seeds:  110 of 2000
+  M-      196   4.90% (4.09 to 5.86)            below 0:  106   | old seeds:  112 of 2000
+  M+      196   4.90% (4.09 to 5.86)            below 0:   97   | old seeds:  107 of 2000
+  Q-      232   5.80% (4.92 to 6.83)            below 0:  169   | old seeds:  110 of 2000
+  Q+      218   5.45% (4.60 to 6.45)            below 0:   56   | old seeds:  118 of 2000
+  M-1     204   5.10% (4.28 to 6.07)            below 0:  108   | old seeds:  113 of 2000
+  M+1     202   5.05% (4.23 to 6.02)            below 0:   99   | old seeds:  104 of 2000
+
+H2, P: range of weeks, p <= .05
+  R       282   7.05% (6.08 to 8.17)  generous  below 0:  192   | old seeds:  137 of 2000
+  U       235   5.88% (4.99 to 6.91)            below 0:  114   | old seeds:  130 of 2000
+  M-      239   5.97% (5.08 to 7.02)  generous  below 0:  122   | old seeds:  142 of 2000
+  M+      249   6.22% (5.31 to 7.28)  generous  below 0:  114   | old seeds:  131 of 2000
+  Q-      252   6.30% (5.38 to 7.36)  generous  below 0:  127   | old seeds:  139 of 2000
+  Q+      263   6.58% (5.64 to 7.66)  generous  below 0:  119   | old seeds:  132 of 2000
+  M-1     251   6.28% (5.36 to 7.34)  generous  below 0:  125   | old seeds:  142 of 2000
+  M+1     234   5.85% (4.97 to 6.88)            below 0:  108   | old seeds:  127 of 2000
+
+H2, C: range of weeks, p <= .030
+  R       177   4.42% (3.66 to 5.34)            below 0:  122   | old seeds:   92 of 2000
+  U       155   3.88% (3.16 to 4.74)  strict    below 0:   73   | old seeds:   85 of 2000
+  M-      159   3.98% (3.25 to 4.85)  strict    below 0:   80   | old seeds:   98 of 2000
+  M+      166   4.15% (3.41 to 5.04)            below 0:   74   | old seeds:   86 of 2000
+  Q-      154   3.85% (3.14 to 4.71)  strict    below 0:   74   | old seeds:   99 of 2000
+  Q+      166   4.15% (3.41 to 5.04)            below 0:   77   | old seeds:   95 of 2000
+  M-1     175   4.38% (3.61 to 5.29)            below 0:   86   | old seeds:   88 of 2000
+  M+1     166   4.15% (3.41 to 5.04)            below 0:   68   | old seeds:   81 of 2000
+
+H2, J: one week left out, t
+  R       223   5.58% (4.71 to 6.59)            below 0:  147   | old seeds:  112 of 2000
+  U       194   4.85% (4.05 to 5.80)            below 0:   93   | old seeds:  107 of 2000
+  M-      202   5.05% (4.23 to 6.02)            below 0:   99   | old seeds:  120 of 2000
+  M+      213   5.33% (4.48 to 6.32)            below 0:   99   | old seeds:  105 of 2000
+  Q-      211   5.28% (4.44 to 6.26)            below 0:  103   | old seeds:  122 of 2000
+  Q+      206   5.15% (4.32 to 6.13)            below 0:   92   | old seeds:  117 of 2000
+  M-1     214   5.35% (4.51 to 6.34)            below 0:  111   | old seeds:  121 of 2000
+  M+1     209   5.22% (4.39 to 6.21)            below 0:   97   | old seeds:  102 of 2000
+
+H2, F: signs of weeks flipped
+  R       222   5.55% (4.69 to 6.56)            below 0:  156   | old seeds:  114 of 2000
+  U       191   4.78% (3.98 to 5.72)            below 0:   94   | old seeds:  104 of 2000
+  M-      194   4.85% (4.05 to 5.80)            below 0:   94   | old seeds:  120 of 2000
+  M+      205   5.12% (4.30 to 6.10)            below 0:   96   | old seeds:  105 of 2000
+  Q-      203   5.08% (4.25 to 6.05)            below 0:  103   | old seeds:  123 of 2000
+  Q+      209   5.22% (4.39 to 6.21)            below 0:   92   | old seeds:  115 of 2000
+  M-1     204   5.10% (4.28 to 6.07)            below 0:  108   | old seeds:  116 of 2000
+  M+1     199   4.97% (4.16 to 5.94)            below 0:   89   | old seeds:  100 of 2000
+
+Too generous in, of the eight worlds:
+  H   P: 8  R, U, M-, M+, Q-, Q+, M-1, M+1
+  H   C: 0  none   keeps its level   too strict in U, M-, M+
+  H   J: 0  none   keeps its level
+  H   F: 0  none   keeps its level
+  H2  P: 6  R, M-, M+, Q-, Q+, M-1
+  H2  C: 0  none   keeps its level   too strict in U, M-, Q-
+  H2  J: 0  none   keeps its level
+  H2  F: 0  none   keeps its level
+
+How the ways agree, in U with nothing there, fresh: found by both, by the first alone, by the second alone
+  H   P and C:  151   88    0
+  H   P and J:  186   53    4
+  H   P and F:  182   57    4
+  H   C and J:  146    5   44
+  H   C and F:  147    4   39
+  H   J and F:  173   17   13
+  H2  P and C:  155   80    0
+  H2  P and J:  189   46    5
+  H2  P and F:  185   50    6
+  H2  C and J:  151    4   43
+  H2  C and F:  148    7   43
+  H2  J and F:  173   21   18
+
+
+silence at 10%: studies found of 5000, seeds 10000 to 14999, the share, and against U study by study: gained, lost, standard errors (* differs)
+
+H, P: range of weeks, p <= .05
+  R      4716   94.3%
+  U      4602   92.0%
+  M-     4619   92.4%    116   99  +1.2
+  M+     4617   92.3%    100   85  +1.1
+  Q-     4731   94.6%    155   26  +9.6*
+  Q+     4480   89.6%     60  182  -7.8*
+  M-1    4604   92.1%    154  152  +0.1
+  M+1    4616   92.3%    148  134  +0.8
+
+H, C: range of weeks, p <= .030
+  R      4594   91.9%
+  U      4445   88.9%
+  M-     4434   88.7%    145  156  -0.6
+  M+     4445   88.9%    127  127  +0.0
+  Q-     4582   91.6%    191   54  +8.8*
+  Q+     4265   85.3%     66  246 -10.2*
+  M-1    4445   88.9%    200  200  +0.0
+  M+1    4453   89.1%    191  183  +0.4
+
+H, J: one week left out, t
+  R      4683   93.7%
+  U      4563   91.3%
+  M-     4568   91.4%    122  117  +0.3
+  M+     4579   91.6%    107   91  +1.1
+  Q-     4684   93.7%    156   35  +8.8*
+  Q+     4418   88.4%     61  206  -8.9*
+  M-1    4557   91.1%    160  166  -0.3
+  M+1    4575   91.5%    160  148  +0.7
+
+H, F: signs of weeks flipped
+  R      4659   93.2%
+  U      4527   90.5%
+  M-     4541   90.8%    131  117  +0.9
+  M+     4548   91.0%    122  101  +1.4
+  Q-     4650   93.0%    160   37  +8.8*
+  Q+     4371   87.4%     65  221  -9.2*
+  M-1    4535   90.7%    181  173  +0.4
+  M+1    4536   90.7%    175  166  +0.5
+
+H2, P: range of weeks, p <= .05
+  R      4667   93.3%
+  U      4575   91.5%
+  M-     4568   91.4%    135  142  -0.4
+  M+     4559   91.2%    110  126  -1.0
+  Q-     4550   91.0%    111  136  -1.6
+  Q+     4565   91.3%    113  123  -0.7
+  M-1    4567   91.3%    178  186  -0.4
+  M+1    4588   91.8%    179  166  +0.7
+
+H2, C: range of weeks, p <= .030
+  R      4509   90.2%
+  U      4359   87.2%
+  M-     4380   87.6%    189  168  +1.1
+  M+     4392   87.8%    174  141  +1.9
+  Q-     4329   86.6%    126  156  -1.8
+  Q+     4406   88.1%    172  125  +2.7
+  M-1    4385   87.7%    238  212  +1.2
+  M+1    4402   88.0%    262  219  +2.0
+
+H2, J: one week left out, t
+  R      4623   92.5%
+  U      4510   90.2%
+  M-     4520   90.4%    160  150  +0.6
+  M+     4515   90.3%    137  132  +0.3
+  Q-     4487   89.7%    117  140  -1.4
+  Q+     4529   90.6%    140  121  +1.2
+  M-1    4514   90.3%    206  202  +0.2
+  M+1    4532   90.6%    211  189  +1.1
+
+H2, F: signs of weeks flipped
+  R      4588   91.8%
+  U      4461   89.2%
+  M-     4483   89.7%    169  147  +1.2
+  M+     4485   89.7%    148  124  +1.5
+  Q-     4464   89.3%    132  129  +0.2
+  Q+     4491   89.8%    147  117  +1.8
+  M-1    4474   89.5%    211  198  +0.6
+  M+1    4491   89.8%    231  201  +1.4
+
+
+silence at 5%: studies found of 5000, seeds 10000 to 14999, the share, and against U study by study: gained, lost, standard errors (* differs)
+
+H, P: range of weeks, p <= .05
+  R      2578   51.6%
+  U      2225   44.5%
+  M-     2266   45.3%    305  264  +1.7
+  M+     2241   44.8%    260  244  +0.7
+  Q-     2602   52.0%    456   79 +16.3*
+  Q+     1900   38.0%     84  409 -14.6*
+  M-1    2278   45.6%    401  348  +1.9
+  M+1    2226   44.5%    378  377  +0.0
+
+H, C: range of weeks, p <= .030
+  R      2155   43.1%
+  U      1880   37.6%
+  M-     1921   38.4%    287  246  +1.8
+  M+     1851   37.0%    219  248  -1.3
+  Q-     2238   44.8%    445   87 +15.5*
+  Q+     1525   30.5%     79  434 -15.7*
+  M-1    1909   38.2%    373  344  +1.1
+  M+1    1866   37.3%    348  362  -0.5
+
+H, J: one week left out, t
+  R      2416   48.3%
+  U      2096   41.9%
+  M-     2139   42.8%    284  241  +1.9
+  M+     2097   41.9%    242  241  +0.0
+  Q-     2470   49.4%    451   77 +16.3*
+  Q+     1746   34.9%     80  430 -15.5*
+  M-1    2156   43.1%    408  348  +2.2
+  M+1    2083   41.7%    359  372  -0.5
+
+H, F: signs of weeks flipped
+  R      2375   47.5%
+  U      2059   41.2%
+  M-     2093   41.9%    275  241  +1.5
+  M+     2041   40.8%    236  254  -0.8
+  Q-     2410   48.2%    441   90 +15.2*
+  Q+     1695   33.9%     91  455 -15.6*
+  M-1    2108   42.2%    392  343  +1.8
+  M+1    2025   40.5%    349  383  -1.3
+
+H2, P: range of weeks, p <= .05
+  R      2465   49.3%
+  U      2183   43.7%
+  M-     2225   44.5%    342  300  +1.7
+  M+     2180   43.6%    287  290  -0.1
+  Q-     2191   43.8%    263  255  +0.4
+  Q+     2209   44.2%    289  263  +1.1
+  M-1    2230   44.6%    456  409  +1.6
+  M+1    2197   43.9%    420  406  +0.5
+
+H2, C: range of weeks, p <= .030
+  R      2092   41.8%
+  U      1827   36.5%
+  M-     1851   37.0%    315  291  +1.0
+  M+     1790   35.8%    264  301  -1.6
+  Q-     1849   37.0%    268  246  +1.0
+  Q+     1821   36.4%    256  262  -0.3
+  M-1    1848   37.0%    427  406  +0.7
+  M+1    1821   36.4%    409  415  -0.2
+
+H2, J: one week left out, t
+  R      2332   46.6%
+  U      2060   41.2%
+  M-     2087   41.7%    327  300  +1.1
+  M+     2049   41.0%    273  284  -0.5
+  Q-     2042   40.8%    247  265  -0.8
+  Q+     2048   41.0%    248  260  -0.5
+  M-1    2095   41.9%    440  405  +1.2
+  M+1    2050   41.0%    408  418  -0.3
+
+H2, F: signs of weeks flipped
+  R      2289   45.8%
+  U      1994   39.9%
+  M-     2040   40.8%    327  281  +1.9
+  M+     1981   39.6%    275  288  -0.5
+  Q-     2021   40.4%    260  233  +1.2
+  Q+     2015   40.3%    271  250  +0.9
+  M-1    2041   40.8%    446  399  +1.6
+  M+1    1999   40.0%    413  408  +0.2
+
+
+exchange at 30%: studies found of 5000, seeds 10000 to 14999, the share, and against U study by study: gained, lost, standard errors (* differs)
+
+H, P: range of weeks, p <= .05
+  R       326    6.5%
+  U       316    6.3%
+  M-      303    6.1%     81   94  -1.0
+  M+      326    6.5%     85   75  +0.8
+  Q-      331    6.6%     98   83  +1.1
+  Q+      365    7.3%    131   82  +3.4*
+  M-1     290    5.8%     97  123  -1.8
+  M+1     339    6.8%    154  131  +1.4
+
+H, C: range of weeks, p <= .030
+  R       211    4.2%
+  U       196    3.9%
+  M-      204    4.1%     61   53  +0.7
+  M+      189    3.8%     56   63  -0.6
+  Q-      223    4.5%     79   52  +2.4
+  Q+      228    4.6%     87   55  +2.7
+  M-1     202    4.0%     83   77  +0.5
+  M+1     215    4.3%    110   91  +1.3
+
+H, J: one week left out, t
+  R       266    5.3%
+  U       258    5.2%
+  M-      252    5.0%     60   66  -0.5
+  M+      252    5.0%     67   73  -0.5
+  Q-      283    5.7%     90   65  +2.0
+  Q+      304    6.1%    123   77  +3.3*
+  M-1     243    4.9%     89  104  -1.1
+  M+1     280    5.6%    127  105  +1.4
+
+H, F: signs of weeks flipped
+  R       261    5.2%
+  U       244    4.9%
+  M-      240    4.8%     64   68  -0.3
+  M+      249    5.0%     71   66  +0.4
+  Q-      280    5.6%     95   59  +2.9
+  Q+      294    5.9%    116   66  +3.7*
+  M-1     239    4.8%     95  100  -0.4
+  M+1     272    5.4%    128  100  +1.9
+
+H2, P: range of weeks, p <= .05
+  R       323    6.5%
+  U       302    6.0%
+  M-      307    6.1%    102   97  +0.4
+  M+      317    6.3%    107   92  +1.1
+  Q-      314    6.3%     92   80  +0.9
+  Q+      310    6.2%     98   90  +0.6
+  M-1     317    6.3%    150  135  +0.9
+  M+1     318    6.4%    169  153  +0.9
+
+H2, C: range of weeks, p <= .030
+  R       206    4.1%
+  U       196    3.9%
+  M-      215    4.3%     79   60  +1.6
+  M+      196    3.9%     73   73  +0.0
+  Q-      211    4.2%     60   45  +1.5
+  Q+      189    3.8%     59   66  -0.6
+  M-1     210    4.2%     99   85  +1.0
+  M+1     198    4.0%    110  108  +0.1
+
+H2, J: one week left out, t
+  R       270    5.4%
+  U       259    5.2%
+  M-      267    5.3%     91   83  +0.6
+  M+      265    5.3%     93   87  +0.4
+  Q-      265    5.3%     75   69  +0.5
+  Q+      272    5.4%     83   70  +1.1
+  M-1     261    5.2%    126  124  +0.1
+  M+1     267    5.3%    141  133  +0.5
+
+H2, F: signs of weeks flipped
+  R       270    5.4%
+  U       247    4.9%
+  M-      255    5.1%     87   79  +0.6
+  M+      254    5.1%     90   83  +0.5
+  Q-      264    5.3%     79   62  +1.4
+  Q+      245    4.9%     73   75  -0.2
+  M-1     252    5.0%    116  111  +0.3
+  M+1     252    5.0%    135  130  +0.3
+
+
+The chosen way: among J, F and C those that keep their level, the one that finds the silence at 5% in U most often, F before J before C
+  H   keep their level: F, J, C. Silence at 5% in U: F 2059, J 2096, C 1880. Chosen: J.
+      sight at the ends M-, M+, both silences, 250 studies or more from U: none. Printed only; decides nothing.
+  H2  keep their level: F, J, C. Silence at 5% in U: F 1994, J 2060, C 1827. Chosen: J.
+      sight at the ends M-, M+, Q-, Q+, both silences, 250 studies or more from U: none. H2 is usable.
+
+
+What the plan expected
+  1. came out          P is too generous in at least five of the eight worlds: H in 8, H2 in 6
+  2. came out          F keeps its level: H too generous in 0, H2 too generous in 0
+  3. DID NOT COME OUT  J finds fewer than P in every world and is too generous in at least one: H fewer in every world yes, too generous in 0, H2 fewer in every world yes, too generous in 0
+  4. came out          C keeps its level: H too generous in 0, H2 too generous in 0
+  5. came out          H2 with J finds the silence at 5% in U in 34 to 42% of studies and is usable: 41.2%, usable
+  6. came out          H2 with J finds nothing in either set and its score is below 0 in both: test -0.66 points, p = 0.227, development -0.85 points, p = 0.126
+
+
+The reading of the tables as they are: H2 with J (one week left out, t), and H beside it. 'test' is 2022 with 2024, 'development' is 2023.
+  test         all recordings  H2  -0.66 points, J: p = 0.227 | P: p = 0.156, 95% range -1.84 to +0.32 | 1047 cases at 449 beginnings in 54 weeks
+  test         all recordings  H   -0.79 points, J: p = 0.171 | P: p = 0.130, 95% range -2.07 to +0.22 | 1047 cases at 449 beginnings in 54 weeks
+  test         5 minutes       H2  -0.95 points, J: p = 0.416 | P: p = 0.390, 95% range -3.44 to +1.08 | 147 cases at 75 beginnings in 34 weeks
+  test         5 minutes       H   -0.92 points, J: p = 0.419 | P: p = 0.384, 95% range -3.45 to +1.00 | 147 cases at 75 beginnings in 34 weeks
+  test         9 minutes       H2  -0.62 points, J: p = 0.317 | P: p = 0.270, 95% range -1.88 to +0.43 | 900 cases at 374 beginnings in 53 weeks
+  test         9 minutes       H   -0.77 points, J: p = 0.236 | P: p = 0.196, 95% range -2.08 to +0.39 | 900 cases at 374 beginnings in 53 weeks
+  development  all recordings  H2  -0.85 points, J: p = 0.126 | P: p = 0.124, 95% range -1.68 to +0.28 | 559 cases at 210 beginnings in 25 weeks
+  development  all recordings  H   -0.78 points, J: p = 0.202 | P: p = 0.182, 95% range -1.67 to +0.43 | 559 cases at 210 beginnings in 25 weeks
+  development  5 minutes       H2  +0.32 points, J: p = 0.791 | P: p = 0.794, 95% range -2.03 to +2.38 | 93 cases at 40 beginnings in 16 weeks
+  development  5 minutes       H   +1.18 points, J: p = 0.364 | P: p = 0.328, 95% range -1.24 to +3.35 | 93 cases at 40 beginnings in 16 weeks
+  development  9 minutes       H2  -1.08 points, J: p = 0.053 | P: p = 0.082, 95% range -2.00 to +0.14 | 466 cases at 170 beginnings in 24 weeks
+  development  9 minutes       H   -1.17 points, J: p = 0.050 | P: p = 0.076, 95% range -2.12 to +0.22 | 466 cases at 170 beginnings in 24 weeks
+  By the length of the recording the four scores of H2 have not one sign: the two sets are not alike.
+
+What it could have seen on the test set, H2 with J: per cent of 5000 studies
+  silence at 5%    R 46.6  U 41.2  M- 41.7  M+ 41.0  Q- 40.8  Q+ 41.0
+  silence at 10%   R 92.5  U 90.2  M- 90.4  M+ 90.3  Q- 89.7  Q+ 90.6

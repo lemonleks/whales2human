@@ -127,6 +127,16 @@ S19A](../../experiments/s19a-rows/README.md) repaired the later range is
 −.0845 to +.0002, and without April 12 it is −.0211, a loss. The numbers
 are the same with the joined codas cut apart too. Fails as before.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides),
+on the published rows, the later gain in this table is +.00450, not
+−.00153. The earlier one stays below zero, −.01869, so the forecast still
+fails its rule. Two later gains in the list below turn too: pitch alone
+gives −.00064, not +.02963, and no new marked click during the wait gives
++.00210, not −.00219.
+
 ## Denominators and counterexamples
 
 Twelve earlier and nine later tags. Omit sw114a (no cue) and

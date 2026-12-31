@@ -1,0 +1,40 @@
+{'files': 3290, 'outside_the_good_dates': 0, 'short_files': 0, 'pieces': 13160, 'at_the_end_of_the_scale': 1, 'with_a_clock': 31, 'with_a_thump': 1, 'left': 13127}
+             pieces  days   noise  marked   loud
+at                                              
+autumn 2019    2181    91  51.750   0.195  0.079
+autumn 2020    2177    91  50.930   0.287  0.102
+autumn 2021    2180    91  52.485   0.300  0.210
+spring 2020    2194    92  51.435   0.394  0.203
+spring 2021    2198    92  50.670   0.390  0.204
+spring 2022    2197    92  51.900   0.260  0.098
+                       size                              mean                 
+deployment nrs_02_2018-2020 nrs_02_2020-2022 nrs_02_2018-2020 nrs_02_2020-2022
+noise                                                                         
+34                      NaN              4.0              NaN            0.750
+36                      NaN             41.0              NaN            0.683
+38                     12.0            195.0            0.417            0.744
+40                     94.0            306.0            0.511            0.725
+42                    303.0            428.0            0.729            0.734
+44                    348.0            515.0            0.641            0.617
+46                    384.0            740.0            0.523            0.543
+48                    500.0           1075.0            0.314            0.366
+50                    725.0           1381.0            0.230            0.277
+52                    854.0           1679.0            0.190            0.171
+54                    707.0           1219.0            0.122            0.124
+56                    328.0            762.0            0.055            0.079
+58                     81.0            266.0            0.012            0.008
+60                     34.0             98.0            0.000            0.010
+62                      5.0             32.0            0.000            0.000
+64                      NaN             11.0              NaN            0.000
+3,998 marked pieces in 1,552 files. Seconds from the first to the last click: 23 / 45 / 109. From click to click: 0.75 / 0.89 / 1.03 s. Height over the noise: 10.5 / 11.8 / 13.6 dB, as it arrives 57.0 / 59.8 / 62.9 dB of counts. In 22 low sound swells with the clicks, at most -5.7 dB against them
+the share over the noise, height at 50 dB and slope: {'nrs_02_2018-2020': [-0.856, -0.241], 'nrs_02_2020-2022': [-0.788, -0.236]}
+alike within a file 0.73, and files so many days apart: 0.17: 0.45, 0.33: 0.33, 0.50: 0.31, 0.67: 0.27, 0.83: 0.23, 1.00: 0.22, 1.50: 0.12, 2.00: 0.10, 3.00: 0.13, 4.00: 0.13, 5.00: 0.09, 7.00: 0.13, 10.00: 0.15, 14.00: 0.05, 21.00: 0.06, 30.00: 0.05, 42.00: -0.00
+shares of the swings by their days: {0.25: 0.287, 1.0: 0.206, 4.0: 0.0, 15.0: 0.075, 60.0: 0.056, 'one file': 0.103}
+laid at 52 dB, found: 4% of 967 pieces of spring and 7% of 1,166 of autumn. At equal noise -0.0 points with the old instrument and -0.8 with the new one
+laid at 56 dB, found: 19% of 967 pieces of spring and 22% of 1,166 of autumn. At equal noise -3.6 points with the old instrument and +0.4 with the new one
+laid at 60 dB, found: 58% of 967 pieces of spring and 59% of 1,166 of autumn. At equal noise -5.2 points with the old instrument and +3.0 with the new one
+laid at 64 dB, found: 92% of 967 pieces of spring and 90% of 1,166 of autumn. At equal noise +3.5 points with the old instrument and -1.2 with the new one
+laid at 52 dB, called loud in a quiet sea: 0% of 373 pieces of spring and 0% of 498 of autumn. At equal noise +0.0 points with the old instrument and -0.3 with the new one
+laid at 56 dB, called loud in a quiet sea: 9% of 373 pieces of spring and 8% of 498 of autumn. At equal noise +2.1 points with the old instrument and -2.3 with the new one
+laid at 60 dB, called loud in a quiet sea: 88% of 373 pieces of spring and 86% of 498 of autumn. At equal noise +0.9 points with the old instrument and +1.2 with the new one
+laid at 64 dB, called loud in a quiet sea: 100% of 373 pieces of spring and 100% of 498 of autumn. At equal noise +0.3 points with the old instrument and -0.3 with the new one

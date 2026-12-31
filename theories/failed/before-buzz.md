@@ -2,6 +2,8 @@
 
 **The extra movement was not reliably predictable.** We tested whether, after one tag recorded a burst of fast clicks, the other whale would move farther from the first whale's depth than its recent swimming suggested. A five-metre adjustment reduced the average error of one model by 0.47 m. Off Norway, moving the warnings to other times worked better. A simple forecast that repeated the other whale's last minute of vertical travel got worse with the adjustment in both encounters.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):* the click list of sw19_241b [misses more than a fifth of the buzzes](../../experiments/buzz-marks/README.md#the-click-lists-of-s429c) that a person marked. Without the 13 lists that are as short as this one of the two encounters is left. The plan asks for both, so by its rule the test then has no score.
+
 @Waland2 with OpenAI Codex · [#2082](https://github.com/DenisSergeevitch/whales2human/pull/2082) · [T01](../current/dive-intention.md) · [plan before scoring](https://github.com/Waland2/whales2human/blob/7d7888f531537150e7a99b06e87420249d2dc1a2/experiments/before-buzz/plan.md) · [implementation and timing conventions](https://github.com/Waland2/whales2human/tree/9f475b9cd50f89204e2c0cc248d0e282515023b5/experiments/before-buzz) · [replay](../../experiments/README.md#t-2082--clicks-before-a-buzz)
 
 ## When could we have recognized the match?

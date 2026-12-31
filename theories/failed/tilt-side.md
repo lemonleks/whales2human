@@ -12,6 +12,13 @@ whether two measurements change together became a 5.72% loss on
 alternate tags. Giving the model the timing change of each role
 separately made the cost of adding their similarity even larger.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#same-verdict-but-a-sentence-no-longer-holds)
+there is no improvement on the original tags either. The error grows from
+.18221 to .18335, by 0.62%. The claim stays retired.
+
 ## Prediction
 
 Of [twelve screened questions](https://github.com/weals-theater/whales2human/tree/3ab08fd6a9de78584d13dfb9b923c949a0951c0f/experiments/call-probes/dynamics)

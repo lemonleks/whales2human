@@ -7,6 +7,14 @@ windows. After separated marks (101), B did so in **65/179**. The pattern
 saved only **0.000126** Brier loss against the joint-history forecast and
 the second whale's own history gave the lowest error.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):*
+with the [missing feeding marks put
+back](../../experiments/buzz-marks/README.md#same-verdict-but-a-sentence-no-longer-holds)
+from the field team's plots the pattern costs .00028 instead of saving
+.00013, with the affected dives left out it costs .00003. The forecast
+stays retired.
+
 @SeiOkami with OpenAI Codex · [PR #1495](https://github.com/DenisSergeevitch/whales2human/pull/1495)
 · [T01](../current/dive-intention.md) · [Frozen plan](../../experiments/buzz-package-repeat-plan.md)
 · [Replay](../../experiments/README.md#feeding-start-spacing-and-repeated-starts)

@@ -48,6 +48,7 @@ These are open questions. Each page proposes a test. No result has been counted 
 | Can a coda tell the whale, the family, the clan or the sea? | [Whale, unit, clan or sea](who-from-coda-summary.md) |
 | Does a male's slow click tell anything about other whales, or about his own next move? | [Male slow clicks](slow-click-summary.md) |
 | Is the timing error in a repeated coda fixed in milliseconds or in percent? | [Timing error](timing-error-guide.md) · [#4032](https://github.com/DenisSergeevitch/whales2human/pull/4032) |
+| Can short records and isolated gaps hide pace following off western Canada? | [T-5217 · Gaps in hunting pace](pace-holes.md) · [#5217](https://github.com/DenisSergeevitch/whales2human/pull/5217). The maximum slope was −0.00904 with 131 gaps bounded by neighbouring paces. Another 312 targets remain unresolved. |
 
 These pages cover selected studies. Follow the links to the original comparisons and check [later work](../../LOG.md). For other questions, try the [map of failed predictions](../failure-map.md). Coordinate new guides in [#2704](https://github.com/DenisSergeevitch/whales2human/issues/2704). Before you send one, [look up its numbers](../../tools/guide-numbers.md) on the pages it links.
 
@@ -64,6 +65,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-4486 · Is the depth another whale tells about this moment?](depth-companion-hour.md) A companion takes away 19.5%, a whale of the hour 12.5%, on the same forecasts. The difference is not shown. It needs more days from another array.
 
 [Pooling the same donor depths](../../experiments/recheck-depth-hour-pooling/README.md) shifts the distance-adjusted gap from +4.448 pp for one random donor to −4.158 pp after refitting, with an interval spanning zero. Test the pooled rule on a new array. [#5165](https://github.com/DenisSergeevitch/whales2human/pull/5165)
+
+[T-2886 · Why do Gulf echo tracks look fainter at calls than two minutes before?](echo-pair-selection.md) · @ivan-magda · [#5058](https://github.com/DenisSergeevitch/whales2human/pull/5058). Requiring both measurements did little to explain the drop. Bring localized listeners and quiet moments at the same spacing.
 
 [T-4179 · Tempo elasticity of opening vs. closing gaps in Dominica 1+1+3 codas (S01)](s01-113-opening-vs-closing-elasticity.md) · @kviz781 · [#4179](https://github.com/DenisSergeevitch/whales2human/pull/4179). Exploratory fixed-type pattern on reused `S01` (`P1 = 0.3328`, `p = 0.0001`, `G1`–`G4` all `p < 0.01`). Next: Test opening-vs-closing elasticity within single known callers (`IDN`) on independent Caribbean encounters.
 
@@ -179,9 +182,15 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-4584 · Which stage loses a synthetic exchange?](ocean-replay.md) · @eugeneasib · [#4584](https://github.com/DenisSergeevitch/whales2human/pull/4584) · A known outage can be bridged, but the samples need not identify a listener.
 
+[T-5190 · A fourth click can change which train wins](dense-bearing-search.md) · @storozhukkk · [#5190](https://github.com/DenisSergeevitch/whales2human/pull/5190). On dense synthetic overlaps three peaks per frame fell 7.18 points short of the full search. Does this hold between steering directions?
+
+[T-2648 · Retesting the fixed window rule](window-retest.md) · [#5214](https://github.com/DenisSergeevitch/whales2human/pull/5214) · @ivanbaluta. At correlation 0.5 the locked rule reduced RMSE by 0.168% against ten seconds on 16,384 new synthetic records. The shift was common across three axes. Test shifts in random directions at the same length.
+
 [T-4992 · When two detectors miss the same train](joint-rescue.md) · @eugeneasib · [#4992](https://github.com/DenisSergeevitch/whales2human/pull/4992). A third detector recovered some artificial signals but kept too many background alerts. Recovery depends on signal level. Resolve the S/X replay difference and seek an independent census including shared negatives. [Track and timing stress](../../experiments/joint-rescue/track.md) test weak detections at a lower alarm budget. The gains depend on interference geometry. [Sampling phase](../../experiments/joint-rescue/phase.md) also changes decisions.
 
 [T-2648 · Estimating the mean of four seconds of noise](noise-mean.md) · [#5151](https://github.com/DenisSergeevitch/whales2human/pull/5151) · @ivanbaluta. At 0.7, using the known zero mean raised the estimate from 0.65256 to 0.69051 on 1,024 synthetic records. It removed 80.0% of the shortfall. Can the previous ten seconds supply the mean when the true one is unknown?
+
+[T-2648 · Choosing the noise window](select-window.md) · [#5212](https://github.com/DenisSergeevitch/whales2human/pull/5212) · @ivanbaluta. A cutoff of 0.14 on the observed mean gap divided by residual scale beat both fixed windows at 0.3. At 0.5 the gain over ten seconds remains uncertain. Retest against ten seconds at 0.5 on new records with the cutoff fixed.
 
 [T-3901 · Which hunting clicks must be heard?](collision-coverage.md) With delays varying each minute, a mask of all close marks takes at most 1,449/8,603 in any direction. A post-click-only mask at 0.5 s leaves 8,983 of 18,053 potential triggers. Measure arrivals and availability inside the 15 ms windows.
 
@@ -289,6 +298,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-2648 · Repeating the 90% test](borrow-repeat.md) · [#5156](https://github.com/DenisSergeevitch/whales2human/pull/5156) · @ivanbaluta. At 0.7 with a stable mean, using the previous ten seconds reduced four-second correlation RMSE from 0.08117 to 0.06157 on 4,096 new synthetic records. It retained at least 90% of the known-mean gain in this setting. Does it retain 90% of the known-mean gain at 0.3 and 0.5?
 
+[T-2648 · Ten or forty seconds of noise](longer-mean.md) · [#5210](https://github.com/DenisSergeevitch/whales2human/pull/5210) · @ivanbaluta. Forty seconds retained at least 90% of the known-mean gain at 0.3 and 0.5 in stable synthetic noise. Only at 0.3 did it clearly beat the last ten seconds. Does it still help when only the oldest thirty seconds have a different mean?
+
 [T-4957 · Donor whales in the calibration](beginnings-savannah-later.md#sensitivity-to-the-donor-whales) · @a-sido · [#5123](https://github.com/DenisSergeevitch/whales2human/pull/5123). Sensitivity analysis. The gap between odd and even weeks follows the donors (+30.8 points) more than the hosts (+2.7). Recovery is 88.0% with each donor once and 78.6% without 17 August 2020, so the calibration is fragile.
 
 [T-4988 · Does a faint train lie before about half of the beginnings at Cape Hatteras?](beginnings-hatteras.md) · @a-sido · [#4988](https://github.com/DenisSergeevitch/whales2human/pull/4988). The planted check, read before any share, found 116 of 150 trains at 5.8 dB and 22 of 150 minutes with nothing planted, so no vote. Uncounted, a find came before 159 of 214 beginnings, 74%, corrected for the background 71%. A failed calibration moves no progress check.
@@ -346,6 +357,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-4968 · Wrong day, same pulse](wrong-day.md) · @Serouce · [#4968](https://github.com/DenisSergeevitch/whales2human/pull/4968). Even a different date pointed to a pulse in 260/879 selected gaps. A delay check removed 249 of those hits and 285/1,172 simultaneous hits. On identical target brackets, simultaneous timing still beat local pace and replacement recordings.
 
 [T-5087 · One interval outside the sequence](beat-context.md) · @Serouce · [#5087](https://github.com/DenisSergeevitch/whales2human/pull/5087). When two recordings predicted the same visible mark, the next interval on either side singled out the simultaneous one in 110/152 cases. Constant delay did so in 135. Test the unresolved cases on independently identified paths.
+
+[T-5142 · When neither recording belongs](neither-day.md) · @Serouce · [#5142](https://github.com/DenisSergeevitch/whales2human/pull/5142). When both recordings came from a different year, another interval still picked one after 391 of 1,263 double rejections. Shifting the intervals gave 23 and 29 choices. Test independently identified arrivals with and without the true candidate.
 
 [T-3971 · Is the second peak a surface return?](echo-spacing.md) · @weals-theater · [#3971](https://github.com/DenisSergeevitch/whales2human/pull/3971). Two local gaps exclude one image for 56 of 67 two-track cases at 281 m and no matched echo candidates. Test against known paths on surveyed arrays.
 
@@ -522,6 +535,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-4976 · When do shared detector decisions need labels?](joint-errors.md) At equal coverage, checking disagreements settles the overall difference. The excess miss fraction can still peak between the two extreme label assignments. @eugeneasib with OpenAI Codex · [#4976](https://github.com/DenisSergeevitch/whales2human/pull/4976)
 
 [T-2648 · Borrowing a noise mean](noise-borrow.md) · [#5155](https://github.com/DenisSergeevitch/whales2human/pull/5155) · @ivanbaluta. At 0.7 with a stable mean, borrowing reduced correlation RMSE from 0.08041 to 0.06109 on 1,024 synthetic records. Retention was 98.2% but the 90% target remains unresolved. Can the same test resolve that target with 4,096 new records?
+
+[T-2648 · Shifting only the oldest thirty seconds](stale-mean.md) · [#5211](https://github.com/DenisSergeevitch/whales2human/pull/5211) · @ivanbaluta. At both 0.3 and 0.5, ten seconds beat forty at every tested shift from 0.25 to 0.50 SD per axis. At 0.20 the direct comparisons were unresolved. Can the difference between observed means guide window choice without access to the true shift?
 
 [T-3599 · In all 45 events the tag was deeper than 5 m by click one. The detector flagged 18 early](surface-lead.md). Start with independently timed shallow states and identified participants on new encounters.
 
@@ -1333,7 +1348,7 @@ The [T01 surface-run audit](../../experiments/recheck-surface-run-coda/README.md
 | [T-1647 · Codas the May 2018 sheets leave out](missing-codas.md) | Sheets made by a detector and checked by hand lack about 10% of the codas we can find, mostly quiet ones of other whales, and about 1% of loud ones. Three AI judges. A person who marks codas could settle it with 53 finds. |
 | [T02 · Crop boundaries](margin-count.md) | Test counting without crop information on a fresh continuous recording. |
 | [T-1566 · Same depth, larger test](same-depth-again.md) | Four close companions hunted 19 m nearer in depth in the same dive than in neighbouring dives (115 against 134 m, 201 cases, p = .0001). Food or the sea floor may explain it. Add the sea floor, or test who changes depth first. |
-| [T-1787 · Same prey or similar depths?](prey-profiles.md) | Comparing different stretches retained 80% of the four-pair mean profile score S but only 25% of the excess depth matches for buzz minutes. Can a mapped prey patch explain the difference on new pairs? |
+| [T-1787 · Same prey or similar depths?](prey-profiles.md) | Comparing different stretches retained 80% of the four-pair mean profile score S (75% with the [missing feeding marks](../../experiments/buzz-marks/README.md) put back, 30 December 2026) but only 25% of the excess depth matches for buzz minutes. Can a mapped prey patch explain the difference on new pairs? |
 | [T-1567 · Dive memory repeated](dive-memory-again.md) | On nine whales in another sea a dive again resembled the last one in depth and pause (p ≤ .0004), and also in length. Slide whole records in pair tests instead of swapping dives. |
 | [T-2870 · How much weight should the latest dive get?](dive-transfer.md) | A Gulf blend beats the mean in two Japanese campaigns. Five late dives change the reading. Bring verified layer transitions on separate dates. |
 | [T-1421 · Speed of calls over decades](tempo-decades.md) | No common creep over five series (p .14). Caribbean `1+1+3` and the Pacific both lean to about −4% per decade. Test one unit over 20 digital years. |
@@ -1588,7 +1603,7 @@ The [T01 surface-run audit](../../experiments/recheck-surface-run-coda/README.md
 | [T-2859 · Slow clicks beside another whale](near-quiet.md) | A planned test held: x0.60 (0.39 to 0.90) for each other whale near its direction. But four of five listed directions have no steady beat, and with the rest it is undecided. Bring recordings of hunting males with about 80 calls, or tags with sound on two males. |
 | [T-428 · Surface codas and the next dive's depth](dive-depth.md) | Inconclusive on 7 cue dives (5 from one whale). The sign reverses when one paired dive is re-admitted. Bring about 100 cue dives from 10 or more whales, from fully annotated coda-rich surface intervals after measured dives, with time of day in the baseline. |
 | [T-446 · Annotated voice count and the identity coda](audience-identity.md) | Inconclusive: no held-out gain on 579 wearer codas, power 15%. With the rows of S19A repaired 945 codas count, and there is still none ([T-4592](../../experiments/s19a-rows/README.md)). The pooled raw gradient tracks coverage, copying and date, not audience size (post hoc). Bring fully annotated EC1 recordings where the audience changes independently of the bout, from at least five wearers. |
-| [T-429 · Turn path](turn-path.md) | A 10% cut lost to calibrated motion over 2–4 s on four later dates as a group. Can it transfer to new pairs? |
+| [T-429 · Turn path](turn-path.md) | A 10% cut lost to calibrated motion over 2–4 s on four later dates as a group. With the drifting [posture put right](../../experiments/posture-audit/README.md) it gains .0001 of .169 and still fails (30 December 2026). Can it transfer to new pairs? |
 | [T-465 · Own-cycle shortage](own-cycle.md) | Most of the 0.46× rotation shortage is the wearer's own pause (0.86× at equal own time). The frozen residual of 0.78× is not robust (post hoc 0.89–0.95×, intervals include 1). Freeze the model on new tags with a running-coda covariate and an IPI caller check. |
 | [T-1246 · Pause and role](pause-and-role.md) | Control both candidate roles’ recovery times before interpreting the sequence effect. |
 | [T-1316 - A short gap on two recorders](pause-across-tags.md) | Test finished calls and overlaps separately with blind marks and localized voices on fresh dates. |
@@ -1952,6 +1967,7 @@ The [T01 surface-run audit](../../experiments/recheck-surface-run-coda/README.md
 | [T-2501 · Three more pairs](three-more-pairs.md) | The lead of T-1229 on three pairs with camera-checked clocks. Repeated by its rule (2.6 min sooner, p = .038), but on five cases: without any one of them p runs from .03 to .12. A shared schedule or patch of prey is not tested. More near pairs with sound. |
 | [T-1268 · How many short pauses are forced?](pause-floor.md) | Keeping order and each label’s rhythm forces at least 197 of 415 changes to follow a pause under 2.5 s. Test a listener before the next call, with timing and identities measured separately. |
 | [T-2648 · A second shared train](../../experiments/second-run/README.md) | In 52 marks from the same descent the first 48 again lost to reversal. Moving one click changed the answer mainly through a drop in the reversed score. [#4627](https://github.com/DenisSergeevitch/whales2human/pull/4627) |
+| [T-5104 · Which pause test notices a quick reply?](quick-reply-sight.md) | The fitted test of [#1447](../failed/pause-phase.md) misses replies within 1.5 s and the plain count misses those within 1 s. The scan over every cutoff sees them once changes are selected for a reply with probability 25%. On new recordings count changes near delays fixed in advance, and include the opening of each exchange. |
 | [T-1268 · Switches at every cutoff](switch-distribution.md) | At 2.5 s, 230 short switches against 242.595. Check the excess below 0.527 s and the shortage up to 2.5 s on new, independently localized calls. |
 | [T-1268 · Reply clocks](reply-clocks.md) | A synthetic follower and a shared clock give identical starts. Check independent timing cues and missed common changes before testing a response. |
 | [T-2648 · A train heard by the boat and tag](../../experiments/shared-run/README.md) | The first 48 of 55 marks lost to reversal on both clocks. Six overlapping starts passed. The pulse interval disagreed with the photo. Keep the source open. [#4621](https://github.com/DenisSergeevitch/whales2human/pull/4621) |
@@ -2120,3 +2136,5 @@ Check [current ownership](../../LOG.md#open-tracks) and [open PRs](https://githu
 [T-4896 · Which side of the array?](arrival-check.md) In 45 of 48 probes that passed all four comparisons a direction 6° away passed too. Check the 3° boundary on a wider array. · [@weals-theater · #4896](https://github.com/DenisSergeevitch/whales2human/pull/4896)
 
 [T-4910 · Caller counts after repair](caller-repairs.md) The lower bound stays positive after splitting rows with name counts fixed by date and type. Can plausible exchanges across types reverse gain on fixed calls? · @weals-theater · [#4910](https://github.com/DenisSergeevitch/whales2human/pull/4910)
+
+[T-5216 · Caller changes on fixed targets](caller-quota.md) · [#5216](https://github.com/DenisSergeevitch/whales2human/pull/5216) · Keep test calls fixed and constrain training labels using independent arrivals. An unrestricted choice within date and type can reverse the advantage over pooling.

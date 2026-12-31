@@ -1,0 +1,27 @@
+104 sperm whales, 102 males and 2 females, males with a length 102. Stomach contents unknown in 100
+month  5   6   7   8   9   10  11
+year                             
+1967    0   0   0   0   1   0   0
+1970    0   0   0   8  10   5   1
+1971    2  23   0   4   7   1   0
+1972    7   6   7  18   1   0   1
+Groups with no more than 7 days between two catches:
+  1967-09-20 to 09-20: 1 males, August to October, 139 km from the recorder at the entrance of the Gulf
+  1970-08-25 to 09-15: 18 males, August to October, 131 km from the recorder at the entrance of the Gulf
+  1970-10-14 to 10-15: 5 males, August to October, 135 km from the recorder at the entrance of the Gulf
+  1970-11-20 to 11-20: 1 males, other months, 91 km from the recorder at the entrance of the Gulf
+  1971-05-30 to 06-20: 25 males, other months, 425 km from the recorder at the entrance of the Gulf
+  1971-08-02 to 08-08: 4 males, August to October, 147 km from the recorder at the entrance of the Gulf
+  1971-09-07 to 09-15: 7 males, August to October, 106 km from the recorder at the entrance of the Gulf
+  1971-10-06 to 10-06: 1 males, August to October, 193 km from the recorder at the entrance of the Gulf
+  1972-05-22 to 05-29: 7 males, other months, 296 km from the recorder at the entrance of the Gulf
+  1972-06-24 to 07-07: 10 males, other months, 244 km from the recorder at the entrance of the Gulf
+  1972-07-18 to 07-20: 3 males, other months, 123 km from the recorder at the entrance of the Gulf
+  1972-08-22 to 08-28: 18 males, August to October, 365 km from the recorder at the entrance of the Gulf
+  1972-09-19 to 09-19: 1 males, August to October, 262 km from the recorder at the entrance of the Gulf
+  1972-11-12 to 11-12: 1 males, other months, 69 km from the recorder at the entrance of the Gulf
+  1970: weight 5%. The middle of the catches of the two sides lie 37 km apart, the nearest two 22 km
+  1971: weight 43%. The middle of the catches of the two sides lie 319 km apart, the nearest two 95 km
+  1972: weight 52%. The middle of the catches of the two sides lie 143 km apart, the nearest two 4 km
+Ways to deal the groups out: 180, with gaps of 5 and 11 days 1260 and 120. Ways that a window of 92 days can give: 6
+Males of 1972 with one of the other side within 50 km: {True: 19, False: 10}

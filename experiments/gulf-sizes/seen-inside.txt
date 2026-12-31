@@ -1,0 +1,3 @@
+The entrance in 2022, from the tables of T-2310
+  the tallest peak from 4.3 ms on: 1,792 tracks, -0.76 ms (2022 -0.76), 12.5% of the turns give as little, 90.0% as much
+  the rule of T-2310: 937 tracks, -0.96 ms (2022 -0.96), 12.5% of the turns give as little, 90.0% as much

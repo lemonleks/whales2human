@@ -16,7 +16,7 @@ import pandas as pd
 DATA = Path(__file__).resolve().parents[1] / "experiments" / "whale-minutes"
 RECORDING = ["recorder", "recording"]
 DAY = ["recorder", "day"]
-FLAGS = ["likely", "paced", "double", "up_doubt", "pulses_doubt"]
+FLAGS = ["likely", "paced", "double", "propeller", "up_doubt", "pulses_doubt"]
 
 DEEPER = "VAC2019-510"  # its sea floor is deeper than the tables were made with
 
@@ -92,14 +92,22 @@ def whales():
     w.loc[here, ["depth", "range"]] = again.reindex(pd.MultiIndex.from_frame(w.loc[here, ["recording", "whale"]])).to_numpy()
 
     # The double click of Virginia Canyons is no hunting whale. 19 days were `sperm` by these clicks alone
-    w["double"] = w.recorder.isin(["VAC2018-510", "VAC2019-510"]) & w.interval.ge(1.4) & w.low.ge(0.9)
-    share = w.pulses.notna().where(~w.double).groupby([w.recorder, w.day]).transform("mean")
+    w["double"] = w.place.eq("Virginia Canyons") & w.interval.ge(1.4) & w.low.ge(0.9)
+
+    # The propeller of a ship: uneven clicks whose times favour one fast beat. tools/whale-minutes.md#some-are-the-propeller-of-a-ship
+    beats = pd.read_csv(DATA / "beats.csv.gz", usecols=[*RECORDING, "whale", "power"], dtype={"recorder": str})
+    w = w.merge(beats, on=[*RECORDING, "whale"], how="left", validate="one_to_one")
+    whole(w.power, "beats.csv.gz")
+    w["propeller"] = w.uneven.ge(8) & w.pop("power").ge(6)
+    share = w.pulses.notna().where(~w.double & ~w.propeller).groupby([w.recorder, w.day]).transform("mean")
     w.loc[w.kind.eq("sperm") & ~share.ge(0.15), "kind"] = ""
 
     # The first screens of the page, no proof of a sperm whale
-    w["likely"] = w.kind.ne("other") & w.fit.ge(70) & ~w.double
+    w["likely"] = w.kind.ne("other") & w.fit.ge(70) & ~w.double & ~w.propeller
     w["paced"] = w.likely & w.uneven.between(0.5, 10, inclusive="left") & w.steady.ge(60)
-    w["pulses_doubt"] = w.kind.ne("sperm") | w.double
+    # experiments/whale-minutes/spacings.md: such short ones do not clearly repeat in the next hours at the entrance of the Gulf of Maine
+    short = w.recorder.isin(["2022", "2023", "2024"]) & w.pulses.lt(3.3)
+    w["pulses_doubt"] = w.kind.ne("sperm") | w.double | w.propeller | short
     w["up_doubt"] = _up_doubt(w)
     w["compass"] = _compass(w)
     return w
@@ -131,9 +139,9 @@ def pairs():
 
 
 def _kind_so_far(recordings):
-    """The mark of the day as the earlier recordings of this UTC day tell it: rule P of experiments/day-at-start/README.md by @weals-theater, without the double clicks."""
+    """The mark of the day as the earlier recordings of this UTC day tell it: rule P of experiments/day-at-start/README.md by @weals-theater, without the double clicks and propellers."""
     w = whales()
-    w = w[~w.double].merge(table("recordings", usecols=["recording", "seconds"]), on=RECORDING, validate="many_to_one")
+    w = w[~w.double & ~w.propeller].merge(table("recordings", usecols=["recording", "seconds"]), on=RECORDING, validate="many_to_one")
     w["over"] = w.time + pd.to_timedelta(w.seconds + 1, unit="s")
     fast = recorders().samples_per_s.eq(16000)
     before, out = dict(list(w.groupby(DAY))), []
@@ -160,7 +168,7 @@ def known():
     tools/whale-minutes.md#what-was-known-at-the-end-of-a-minute says what still comes from the whole season.
     """
     k = _followed()
-    k["double"] = k.recorder.isin(["VAC2018-510", "VAC2019-510"]) & k.interval.ge(1.4) & k.low.ge(0.9)
+    k["double"] = k.recorder.str.startswith("VAC") & k.interval.ge(1.4) & k.low.ge(0.9)
     files = k[RECORDING].drop_duplicates()
     k = k.merge(files.assign(kind=_kind_so_far(files)), on=RECORDING, validate="many_to_one")
     k["likely"] = k.kind.ne("other") & k.fit.ge(70) & ~k.double
@@ -199,7 +207,7 @@ def hours():
     h, r = table("hours"), table("recordings", usecols=["recording", "noise", "fit"])
     begin, end = (recorders()[c] for c in ("water_from", "water_until"))
     # tools/whale-minutes.md#what-the-tables-cannot-say: too loud for any whale, a hydrophone that had moved, or the array of VAC2018-506 no longer fits. 39 later recordings there still do
-    moved = r.recorder.eq("VAC2019-510") & r.recording.ge("20200607T1122")
+    moved = r.recorder.eq("VAC2019-510") & r.recording.ge("20200607T1247")
     broken = moved | r.recorder.eq("VAC2018-506") & r.recording.ge("20180626T2130") & ~r.fit.ge(70)
     good = ~r.noise.gt(-40) & ~broken & r.recording.between(r.recorder.map(begin), r.recorder.map(end))
     for name, some in (("usable", good), ("fits", good & r.fit.ge(70))):
@@ -213,8 +221,8 @@ def main():
     w, p = whales(), pairs()
     for name, rows, expected in (
         ("whales", len(w), 15832),
-        ("  likely", w.likely.sum(), 15527),
-        ("  paced", w.paced.sum(), 13341),
+        ("  likely", w.likely.sum(), 15420),
+        ("  paced", w.paced.sum(), 13339),
         ("minutes", len(minutes()), 77699),
         ("pairs", len(p), 48633),
         ("hours", len(hours()), 216901),

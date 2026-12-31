@@ -69,6 +69,15 @@ rose from 0.467937 to 0.469306. The two extreme assignments are scenarios,
 not sharp bounds over mixtures. A scalar walk verifies crossing times.
 Augmented least squares verifies predictions from the same rows.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides),
+on the published rows, the interval is [−.001045, +.000263] and holds
+zero. The two dates change places: on 085a the added cue hurts (.311783 to
+.312032), on 097a it helps (.470177 to .468173). On average the error
+still rises, by .00039 s instead of .00044, so the cue stays retired.
+
 These are reused dates with overlapping windows and possible recurring
 whales. Local roles do not identify a sender or establish audibility.
 A new test would need synchronized source positions, calibrated tag axes

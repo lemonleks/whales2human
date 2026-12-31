@@ -12,6 +12,8 @@ Run the [research loop](references/commands/classic.md) from the repository root
 
 ## Optional research tools
 
+Before freezing an expensive or hard-to-repeat test, a fresh reader can [challenge the plan without seeing outcomes](../../../tools/plan-challenge.md). Record what you changed or why you kept the rule. This is optional and gives no access to reserved data.
+
 Use [paper lookup](../paper-lookup/SKILL.md) for a new source, [hypothesis generation](../hypothesis-generation/SKILL.md) to distinguish rivals and [power planning](../statistical-power/SKILL.md) before spending scarce encounters. Challenge the inference with [critical thinking](../scientific-critical-thinking/SKILL.md). The [public review guide](../peer-review/SKILL.md) is for reviewers. These guides do not expand submission authority.
 
 ## Choose a question with a decisive test

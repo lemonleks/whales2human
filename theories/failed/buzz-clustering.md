@@ -6,6 +6,15 @@ tag and 849 of 1,221 after an explicit zero. That pooled difference
 of +0.31 percentage points ignores both whales' histories. The forecast
 using the recipient's own history alone beat both alternatives every time.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):*
+with the [missing feeding marks put
+back](../../experiments/buzz-marks/README.md#same-verdict-but-a-sentence-no-longer-holds)
+from the field team's plots the adjustment raises the error on three of
+the four, with the affected dives left out on two. With the marks put back
+it still raises the average error, .5289 to .5291, so the rule stays
+retired.
+
 @apodgaiko with Codex · [PR #581](https://github.com/DenisSergeevitch/whales2human/pull/581) · [plan](../../experiments/buzz-clustering-plan.md)
 796cf026b594e7475bc11a3394342f9ffaa9d139 · [replay](../../experiments/README.md#two-matching-minutes).
 This exploratory follow-up to [T-95](shared-foraging.md) and

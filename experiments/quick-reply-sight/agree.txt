@@ -1,0 +1,2 @@
+93 tables, 12 of them with fewer than six scored dates, 771 gains by date, largest difference 1.4e-16
+93 largest differences over all cutoffs agree

@@ -27,6 +27,17 @@ right](../../experiments/posture-audit/README.md) as well the first
 gap loses to the average order on all three tables, by .0016 to .0022.
 On the better records it stays retired.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2118](https://github.com/DenisSergeevitch/whales2human/pull/2118)):* on
+the published rows the word also hangs on [which sensor was
+wrong](../../experiments/compass-audit/README.md#five-verdicts-hang-on-the-sensor)
+on 106b and 114b. If it was the accelerometer, the first gap beats all
+four controls, the average order by .000434, and is open by the rule. If
+it was the magnetometer, it loses to the average order by .002614 and to
+the whale's own history by .000757, and is retired. The audit thinks the
+accelerometer more likely. With the drifting posture put right it is
+retired, as the note above says.
+
 ## Why check both identity and order?
 
 [#916](https://github.com/DenisSergeevitch/whales2human/pull/916) found a

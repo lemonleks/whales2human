@@ -1,0 +1,338 @@
+# T-2565 Air-Gun Minority-Tail Audit Summary
+# Frozen plan: experiments/air-gun-minority-tail/plan.md
+
+[META]
+sha256_verified=10/10
+known_faults_s2184_hits=0
+heard_total=16305 heard_quiet=9919 heard_eligible=7965 heard_leak=5086
+deaf_total=10000 deaf_quiet=5493 deaf_eligible=5221 deaf_leak=4252
+planted_extra_rows=7965 louder_cutoff_db=18.800000 louder_heard=3919 louder_deaf=3210
+
+[MODULE_A_T2565_REPLAY]
+A_VERDICT cohort=primary delay=no pause=no overall=no
+A_GROUP cohort=primary score=delay group=heard mean=+0.000599 n=7965 weeks=48 max_week_share=0.065537
+A_GROUP cohort=primary score=delay group=deaf mean=-0.001383 n=5221 weeks=48 max_week_share=0.054970
+A_GROUP cohort=primary score=delay group=adds mean=+0.072763 n=15930 weeks=48 max_week_share=0.065636
+A_CONTRAST cohort=primary score=delay name=heard_over_nothing val=+0.000599 se=0.003831 z=+0.1564
+A_CONTRAST cohort=primary score=delay name=heard_over_deaf val=+0.001982 se=0.008860 z=+0.2237
+A_CONTRAST cohort=primary score=delay name=planted_more_than_shots_over_nothing val=+0.072165 se=0.007892 z=+9.1440
+A_CONTRAST cohort=primary score=delay name=planted_more_than_shots_over_deaf val=+0.070781 se=0.010655 z=+6.6428
+A_CONTRAST cohort=primary score=delay name=planted_adds val=+0.072763 se=0.005096 z=+14.2792
+A_CONTRAST cohort=primary score=delay name=planted_adds_in_deaf val=+0.093203 se=0.008316 z=+11.2077
+A_CONTRAST cohort=primary score=delay name=deaf_over_nothing val=-0.001383 se=0.008152 z=-0.1697
+A_STATIONS cohort=primary score=delay stn13=-0.001780 stn15=+0.005425 stn17=+0.008999 stn19=-0.003399
+A_GROUP cohort=primary score=pause group=heard mean=-0.001457 n=7965 weeks=48 max_week_share=0.066190
+A_GROUP cohort=primary score=pause group=deaf mean=+0.003741 n=5221 weeks=48 max_week_share=0.055419
+A_GROUP cohort=primary score=pause group=adds mean=+0.026696 n=15930 weeks=48 max_week_share=0.066657
+A_CONTRAST cohort=primary score=pause name=heard_over_nothing val=-0.001457 se=0.004138 z=-0.3521
+A_CONTRAST cohort=primary score=pause name=heard_over_deaf val=-0.005198 se=0.007851 z=-0.6621
+A_CONTRAST cohort=primary score=pause name=planted_more_than_shots_over_nothing val=+0.028153 se=0.005369 z=+5.2438
+A_CONTRAST cohort=primary score=pause name=planted_more_than_shots_over_deaf val=+0.031894 se=0.008164 z=+3.9068
+A_CONTRAST cohort=primary score=pause name=planted_adds val=+0.026696 se=0.002351 z=+11.3536
+A_CONTRAST cohort=primary score=pause name=planted_adds_in_deaf val=+0.154005 se=0.012808 z=+12.0238
+A_CONTRAST cohort=primary score=pause name=deaf_over_nothing val=+0.003741 se=0.006491 z=+0.5764
+A_STATIONS cohort=primary score=pause stn13=-0.009678 stn15=-0.010243 stn17=-0.003903 stn19=-0.002272
+A_VERDICT cohort=louder_half delay=no pause=no overall=no
+A_GROUP cohort=louder_half score=delay group=heard mean=-0.003281 n=3919 weeks=48 max_week_share=0.067874
+A_GROUP cohort=louder_half score=delay group=deaf mean=+0.001089 n=3210 weeks=46 max_week_share=0.070405
+A_GROUP cohort=louder_half score=delay group=adds mean=+0.075535 n=7838 weeks=48 max_week_share=0.067675
+A_CONTRAST cohort=louder_half score=delay name=heard_over_nothing val=-0.003281 se=0.006282 z=-0.5223
+A_CONTRAST cohort=louder_half score=delay name=heard_over_deaf val=-0.004370 se=0.011672 z=-0.3744
+A_CONTRAST cohort=louder_half score=delay name=planted_more_than_shots_over_nothing val=+0.078816 se=0.013363 z=+5.8979
+A_CONTRAST cohort=louder_half score=delay name=planted_more_than_shots_over_deaf val=+0.079905 se=0.015318 z=+5.2164
+A_CONTRAST cohort=louder_half score=delay name=planted_adds val=+0.075535 se=0.008079 z=+9.3495
+A_CONTRAST cohort=louder_half score=delay name=planted_adds_in_deaf val=+0.093449 se=0.011614 z=+8.0460
+A_CONTRAST cohort=louder_half score=delay name=deaf_over_nothing val=+0.001089 se=0.011167 z=+0.0975
+A_STATIONS cohort=louder_half score=delay stn15=-0.006892 stn17=+0.006265 stn19=-0.005839
+A_GROUP cohort=louder_half score=pause group=heard mean=+0.004449 n=3919 weeks=48 max_week_share=0.064736
+A_GROUP cohort=louder_half score=pause group=deaf mean=+0.005456 n=3210 weeks=46 max_week_share=0.073446
+A_GROUP cohort=louder_half score=pause group=adds mean=+0.030037 n=7838 weeks=48 max_week_share=0.062093
+A_CONTRAST cohort=louder_half score=pause name=heard_over_nothing val=+0.004449 se=0.005839 z=+0.7619
+A_CONTRAST cohort=louder_half score=pause name=heard_over_deaf val=-0.001007 se=0.010345 z=-0.0974
+A_CONTRAST cohort=louder_half score=pause name=planted_more_than_shots_over_nothing val=+0.025588 se=0.007442 z=+3.4385
+A_CONTRAST cohort=louder_half score=pause name=planted_more_than_shots_over_deaf val=+0.031045 se=0.010408 z=+2.9828
+A_CONTRAST cohort=louder_half score=pause name=planted_adds val=+0.030037 se=0.003534 z=+8.4995
+A_CONTRAST cohort=louder_half score=pause name=planted_adds_in_deaf val=+0.159967 se=0.016244 z=+9.8479
+A_CONTRAST cohort=louder_half score=pause name=deaf_over_nothing val=+0.005456 se=0.008938 z=+0.6105
+A_STATIONS cohort=louder_half score=pause stn15=-0.007696 stn17=+0.003298 stn19=+0.003711
+A_LIMIT size=8ms score=delay z_zero=+9.1440 z_deaf=+6.6428 add=+0.072763 z_add=+14.2792 lowo_min_z=+6.1400 status=ruled_out
+A_LIMIT size=3ms score=delay z_zero=+1.0519 z_deaf=+0.6002 add=+0.008359 z_add=+1.8290 lowo_min_z=+0.3199 status=not_ruled_out
+A_LIMIT size=4ms score=delay z_zero=+2.7885 z_deaf=+1.7634 add=+0.020603 z_add=+5.1859 lowo_min_z=+1.4661 status=not_ruled_out
+A_LIMIT size=5ms score=delay z_zero=+3.5628 z_deaf=+2.6742 add=+0.034084 z_add=+5.4319 lowo_min_z=+2.3900 status=ruled_out
+A_LIMIT size=6ms score=delay z_zero=+6.7620 z_deaf=+4.8077 add=+0.049328 z_add=+10.7524 lowo_min_z=+4.3590 status=ruled_out
+A_LIMIT size=1in20 score=pause z_zero=+5.2438 z_deaf=+3.9068 add=+0.026696 z_add=+11.3536 lowo_min_z=+3.4469 status=ruled_out
+A_LIMIT size=1in40 score=pause z_zero=+1.4915 z_deaf=+1.3480 add=+0.005855 z_add=+4.6095 lowo_min_z=+0.9951 status=not_ruled_out
+A_LIMIT size=1in30 score=pause z_zero=+2.6849 z_deaf=+2.1057 add=+0.011926 z_add=+7.1962 lowo_min_z=+1.7243 status=not_ruled_out
+A_LIMIT size=1in25 score=pause z_zero=+3.7182 z_deaf=+2.7793 add=+0.017430 z_add=+8.9849 lowo_min_z=+2.3710 status=ruled_out
+A_REPLAY_CHECK pass=1 checked_contrasts=28 max_val_err=0.000049 max_se_err=0.000049 max_z_err=0.0044 limits_match=1
+
+[MODULE_B_UPPER_TAILS]
+B_THRESH score=delay tau_deaf_q95=+0.658310 e95_heard=0.049843 e95_deaf=0.049990 b_used=2000
+B_STAT score=delay stat=Q90 tier=primary heard=+0.487138 deaf=+0.478506 diff=+0.008632 se_jack=0.015407 z_jack=+0.5603 lowo_min=+0.003946 lowo_max=+0.015269 wk_infl=105175 se_boot=0.011331 ci95_lo=-0.012188 ci95_hi=+0.031537 p_boot=0.230885 boot_le_zero=461
+B_STAT score=delay stat=Q95 tier=primary heard=+0.658231 deaf=+0.658310 diff=-0.000080 se_jack=0.021747 z_jack=-0.0037 lowo_min=-0.006299 lowo_max=+0.005409 wk_infl=105125 se_boot=0.019004 ci95_lo=-0.041860 ci95_hi=+0.036694 p_boot=0.508246 boot_le_zero=1016
+B_STAT score=delay stat=E95 tier=primary heard=+0.049843 deaf=+0.049990 diff=-0.000147 se_jack=0.004827 z_jack=-0.0305 lowo_min=-0.001271 lowo_max=+0.001242 wk_infl=105169 se_boot=0.003647 ci95_lo=-0.007809 ci95_hi=+0.007332 p_boot=0.495252 boot_le_zero=990
+B_STAT score=delay stat=Q99 tier=secondary heard=+1.042511 deaf=+1.067425 diff=-0.024914 se_jack=0.030893 z_jack=-0.8065 lowo_min=-0.035985 lowo_max=-0.013035 wk_infl=105180 se_boot=0.039048 ci95_lo=-0.108400 ci95_hi=+0.055555 p_boot=0.791104 boot_le_zero=1582
+B_STAT score=delay stat=Q05 tier=secondary heard=-0.534199 deaf=-0.547618 diff=+0.013419 se_jack=0.009593 z_jack=+1.3988 lowo_min=+0.010508 lowo_max=+0.016907 wk_infl=105175 se_boot=0.009837 ci95_lo=-0.006838 ci95_hi=+0.032428 p_boot=0.082459 boot_le_zero=164
+B_STAT score=delay stat=Q10 tier=secondary heard=-0.430467 deaf=-0.447483 diff=+0.017016 se_jack=0.012846 z_jack=+1.3246 lowo_min=+0.013776 lowo_max=+0.020454 wk_infl=105175 se_boot=0.009045 ci95_lo=-0.001594 ci95_hi=+0.033638 p_boot=0.037981 boot_le_zero=75
+B_THRESH score=pause tau_deaf_q95=+0.629887 e95_heard=0.051099 e95_deaf=0.049990 b_used=2000
+B_STAT score=pause stat=Q90 tier=primary heard=+0.439341 deaf=+0.408512 diff=+0.030829 se_jack=0.019436 z_jack=+1.5861 lowo_min=+0.024290 lowo_max=+0.035787 wk_infl=105166 se_boot=0.020166 ci95_lo=-0.009031 ci95_hi=+0.068566 p_boot=0.070465 boot_le_zero=140
+B_STAT score=pause stat=Q95 tier=primary heard=+0.635104 deaf=+0.629887 diff=+0.005217 se_jack=0.043859 z_jack=+0.1189 lowo_min=-0.011460 lowo_max=+0.013631 wk_infl=105163 se_boot=0.025822 ci95_lo=-0.052741 ci95_hi=+0.048144 p_boot=0.493253 boot_le_zero=986
+B_STAT score=pause stat=E95 tier=primary heard=+0.051099 deaf=+0.049990 diff=+0.001108 se_jack=0.009106 z_jack=+0.1217 lowo_min=-0.002295 lowo_max=+0.002481 wk_infl=105163 se_boot=0.004384 ci95_lo=-0.008183 ci95_hi=+0.008417 p_boot=0.485757 boot_le_zero=971
+B_STAT score=pause stat=Q99 tier=secondary heard=+1.139983 deaf=+1.169662 diff=-0.029679 se_jack=0.064128 z_jack=-0.4628 lowo_min=-0.048763 lowo_max=+0.010564 wk_infl=105172 se_boot=0.062340 ci95_lo=-0.157059 ci95_hi=+0.094130 p_boot=0.689155 boot_le_zero=1378
+B_STAT score=pause stat=Q05 tier=secondary heard=-0.521425 deaf=-0.511881 diff=-0.009544 se_jack=0.015386 z_jack=-0.6203 lowo_min=-0.015220 lowo_max=-0.005163 wk_infl=105215 se_boot=0.009978 ci95_lo=-0.026324 ci95_hi=+0.013662 p_boot=0.802599 boot_le_zero=1605
+B_STAT score=pause stat=Q10 tier=secondary heard=-0.427986 deaf=-0.412590 diff=-0.015396 se_jack=0.014535 z_jack=-1.0592 lowo_min=-0.020540 lowo_max=-0.011594 wk_infl=105215 se_boot=0.009739 ci95_lo=-0.033651 ci95_hi=+0.004453 p_boot=0.941029 boot_le_zero=1882
+
+[MODULE_C1_EXACT_MINORITY_MIXTURE]
+C1_PSTAR score=delay mean=0.35 Q90=1.00 Q95=1.00 E95=0.50 lowo_mean=0.50 lowo_Q90=1.00 lowo_Q95=1.00 lowo_E95=1.00
+C1_MEAN score=delay p=0.10 add=+0.007276 se_add=0.000510 z_add=+14.2792 m_zero=+0.006677 se_zero=0.004135 z_zero=+1.6149 lowo_z_zero=+1.2899 m_deaf=+0.005294 se_deaf=0.008925 z_deaf=+0.5932 lowo_z_deaf=+0.2733 excl=0 excl_lowo=0
+C1_TAIL score=delay p=0.10 stat=Q90 add=+0.007664 se_add=0.002963 z_add=+2.5870 m_deaf=-0.000980 se_deaf=0.016659 z_deaf=-0.0588 lowo_z_deaf=-0.3763 excl=0 excl_lowo=0
+C1_TAIL score=delay p=0.10 stat=Q95 add=+0.015771 se_add=0.006717 z_add=+2.3480 m_deaf=+0.016387 se_deaf=0.024131 z_deaf=+0.6791 lowo_z_deaf=+0.3008 excl=0 excl_lowo=0
+C1_E95 score=delay p=0.10 add=+0.002304 se_add=0.000346 z_add=+6.6572 m_zero=+0.002461 se_zero=0.004746 z_zero=+0.5185 m_deaf=+0.002451 se_deaf=0.004773 z_deaf=+0.5135 lowo_z_deaf=+0.2260 excl=0 excl_lowo=0
+C1_MEAN score=delay p=0.15 add=+0.010915 se_add=0.000764 z_add=+14.2792 m_zero=+0.010316 se_zero=0.004302 z_zero=+2.3981 lowo_z_zero=+2.0764 m_deaf=+0.008932 se_deaf=0.008969 z_deaf=+0.9960 lowo_z_deaf=+0.6785 excl=0 excl_lowo=0
+C1_TAIL score=delay p=0.15 stat=Q90 add=+0.011295 se_add=0.004062 z_add=+2.7805 m_deaf=+0.002651 se_deaf=0.017585 z_deaf=+0.1507 lowo_z_deaf=-0.1953 excl=0 excl_lowo=0
+C1_TAIL score=delay p=0.15 stat=Q95 add=+0.022223 se_add=0.006415 z_add=+3.4644 m_deaf=+0.022839 se_deaf=0.024074 z_deaf=+0.9487 lowo_z_deaf=+0.4300 excl=0 excl_lowo=0
+C1_E95 score=delay p=0.15 add=+0.003456 se_add=0.000519 z_add=+6.6572 m_zero=+0.003613 se_zero=0.004777 z_zero=+0.7563 m_deaf=+0.003603 se_deaf=0.004807 z_deaf=+0.7496 lowo_z_deaf=+0.4627 excl=0 excl_lowo=0
+C1_MEAN score=delay p=0.20 add=+0.014553 se_add=0.001019 z_add=+14.2792 m_zero=+0.013954 se_zero=0.004477 z_zero=+3.1170 lowo_z_zero=+2.7956 m_deaf=+0.012570 se_deaf=0.009019 z_deaf=+1.3938 lowo_z_deaf=+1.0757 excl=0 excl_lowo=0
+C1_TAIL score=delay p=0.20 stat=Q90 add=+0.015183 se_add=0.004023 z_add=+3.7738 m_deaf=+0.006539 se_deaf=0.017209 z_deaf=+0.3799 lowo_z_deaf=+0.0169 excl=0 excl_lowo=0
+C1_TAIL score=delay p=0.20 stat=Q95 add=+0.026114 se_add=0.005698 z_add=+4.5830 m_deaf=+0.026730 se_deaf=0.023917 z_deaf=+1.1176 lowo_z_deaf=+0.5725 excl=0 excl_lowo=0
+C1_E95 score=delay p=0.20 add=+0.004608 se_add=0.000692 z_add=+6.6572 m_zero=+0.004765 se_zero=0.004813 z_zero=+0.9899 m_deaf=+0.004755 se_deaf=0.004847 z_deaf=+0.9811 lowo_z_deaf=+0.6781 excl=0 excl_lowo=0
+C1_MEAN score=delay p=0.25 add=+0.018191 se_add=0.001274 z_add=+14.2792 m_zero=+0.017592 se_zero=0.004659 z_zero=+3.7759 lowo_z_zero=+3.4520 m_deaf=+0.016209 se_deaf=0.009076 z_deaf=+1.7858 lowo_z_deaf=+1.4658 excl=0 excl_lowo=0
+C1_TAIL score=delay p=0.25 stat=Q90 add=+0.020543 se_add=0.006035 z_add=+3.4042 m_deaf=+0.011899 se_deaf=0.017967 z_deaf=+0.6623 lowo_z_deaf=+0.2663 excl=0 excl_lowo=0
+C1_TAIL score=delay p=0.25 stat=Q95 add=+0.030167 se_add=0.006234 z_add=+4.8391 m_deaf=+0.030783 se_deaf=0.024431 z_deaf=+1.2600 lowo_z_deaf=+0.7108 excl=0 excl_lowo=0
+C1_E95 score=delay p=0.25 add=+0.005760 se_add=0.000865 z_add=+6.6572 m_zero=+0.005917 se_zero=0.004856 z_zero=+1.2184 m_deaf=+0.005907 se_deaf=0.004892 z_deaf=+1.2075 lowo_z_deaf=+0.8891 excl=0 excl_lowo=0
+C1_MEAN score=delay p=0.35 add=+0.025467 se_add=0.001784 z_add=+14.2792 m_zero=+0.024868 se_zero=0.005043 z_zero=+4.9315 lowo_z_zero=+4.5960 m_deaf=+0.023485 se_deaf=0.009211 z_deaf=+2.5496 lowo_z_deaf=+2.2224 excl=1 excl_lowo=0
+C1_TAIL score=delay p=0.35 stat=Q90 add=+0.031107 se_add=0.006225 z_add=+4.9974 m_deaf=+0.022462 se_deaf=0.017900 z_deaf=+1.2549 lowo_z_deaf=+0.6974 excl=0 excl_lowo=0
+C1_TAIL score=delay p=0.35 stat=Q95 add=+0.040519 se_add=0.007663 z_add=+5.2878 m_deaf=+0.041135 se_deaf=0.024453 z_deaf=+1.6822 lowo_z_deaf=+0.9775 excl=0 excl_lowo=0
+C1_E95 score=delay p=0.35 add=+0.008063 se_add=0.001211 z_add=+6.6572 m_zero=+0.008220 se_zero=0.004958 z_zero=+1.6580 m_deaf=+0.008211 se_deaf=0.005000 z_deaf=+1.6423 lowo_z_deaf=+1.2964 excl=0 excl_lowo=0
+C1_MEAN score=delay p=0.50 add=+0.036382 se_add=0.002548 z_add=+14.2792 m_zero=+0.035783 se_zero=0.005656 z_zero=+6.3269 lowo_z_zero=+5.9147 m_deaf=+0.034400 se_deaf=0.009461 z_deaf=+3.6358 lowo_z_deaf=+3.2906 excl=1 excl_lowo=1
+C1_TAIL score=delay p=0.50 stat=Q90 add=+0.043646 se_add=0.007622 z_add=+5.7267 m_deaf=+0.035002 se_deaf=0.019653 z_deaf=+1.7810 lowo_z_deaf=+1.1907 excl=0 excl_lowo=0
+C1_TAIL score=delay p=0.50 stat=Q95 add=+0.054824 se_add=0.008689 z_add=+6.3093 m_deaf=+0.055440 se_deaf=0.025021 z_deaf=+2.2158 lowo_z_deaf=+1.3855 excl=0 excl_lowo=0
+C1_E95 score=delay p=0.50 add=+0.011519 se_add=0.001730 z_add=+6.6572 m_zero=+0.011676 se_zero=0.005151 z_zero=+2.2668 m_deaf=+0.011667 se_deaf=0.005200 z_deaf=+2.2435 lowo_z_deaf=+1.8670 excl=1 excl_lowo=0
+C1_MEAN score=delay p=1.00 add=+0.072763 se_add=0.005096 z_add=+14.2792 m_zero=+0.072165 se_zero=0.007892 z_zero=+9.1440 lowo_z_zero=+8.5562 m_deaf=+0.070781 se_deaf=0.010655 z_deaf=+6.6428 lowo_z_deaf=+6.1400 excl=1 excl_lowo=1
+C1_TAIL score=delay p=1.00 stat=Q90 add=+0.083562 se_add=0.011553 z_add=+7.2326 m_deaf=+0.074918 se_deaf=0.022023 z_deaf=+3.4018 lowo_z_deaf=+2.5210 excl=1 excl_lowo=1
+C1_TAIL score=delay p=1.00 stat=Q95 add=+0.097287 se_add=0.012232 z_add=+7.9533 m_deaf=+0.097903 se_deaf=0.027582 z_deaf=+3.5495 lowo_z_deaf=+2.4570 excl=1 excl_lowo=1
+C1_E95 score=delay p=1.00 add=+0.023038 se_add=0.003461 z_add=+6.6572 m_zero=+0.023195 se_zero=0.006077 z_zero=+3.8169 m_deaf=+0.023186 se_deaf=0.006144 z_deaf=+3.7735 lowo_z_deaf=+3.2720 excl=1 excl_lowo=1
+C1_PSTAR score=pause mean=0.50 Q90=NONE Q95=1.00 E95=NONE lowo_mean=1.00 lowo_Q90=NONE lowo_Q95=NONE lowo_E95=NONE
+C1_MEAN score=pause p=0.10 add=+0.002670 se_add=0.000235 z_add=+11.3536 m_zero=+0.004127 se_zero=0.004218 z_zero=+0.9783 lowo_z_zero=+0.6098 m_deaf=+0.007868 se_deaf=0.007851 z_deaf=+1.0021 lowo_z_deaf=+0.6379 excl=0 excl_lowo=0
+C1_TAIL score=pause p=0.10 stat=Q90 add=+0.007368 se_add=0.003537 z_add=+2.0831 m_deaf=-0.023657 se_deaf=0.019041 z_deaf=-1.2425 lowo_z_deaf=-1.7077 excl=0 excl_lowo=0
+C1_TAIL score=pause p=0.10 stat=Q95 add=+0.009546 se_add=0.008641 z_add=+1.1048 m_deaf=+0.005015 se_deaf=0.049587 z_deaf=+0.1011 lowo_z_deaf=-0.1098 excl=0 excl_lowo=0
+C1_E95 score=pause p=0.10 add=+0.002053 se_add=0.000272 z_add=+7.5435 m_zero=+0.001205 se_zero=0.009908 z_zero=+0.1216 m_deaf=+0.001196 se_deaf=0.009874 z_deaf=+0.1211 lowo_z_deaf=-0.1629 excl=0 excl_lowo=0
+C1_MEAN score=pause p=0.15 add=+0.004004 se_add=0.000353 z_add=+11.3536 m_zero=+0.005461 se_zero=0.004263 z_zero=+1.2812 lowo_z_zero=+0.9217 m_deaf=+0.009202 se_deaf=0.007854 z_deaf=+1.1717 lowo_z_deaf=+0.8058 excl=0 excl_lowo=0
+C1_TAIL score=pause p=0.15 stat=Q90 add=+0.011559 se_add=0.004159 z_add=+2.7789 m_deaf=-0.019467 se_deaf=0.021053 z_deaf=-0.9247 lowo_z_deaf=-1.2265 excl=0 excl_lowo=0
+C1_TAIL score=pause p=0.15 stat=Q95 add=+0.017885 se_add=0.008902 z_add=+2.0092 m_deaf=+0.013354 se_deaf=0.048494 z_deaf=+0.2754 lowo_z_deaf=+0.1424 excl=0 excl_lowo=0
+C1_E95 score=pause p=0.15 add=+0.003079 se_add=0.000408 z_add=+7.5435 m_zero=+0.002232 se_zero=0.010000 z_zero=+0.2232 m_deaf=+0.002222 se_deaf=0.009966 z_deaf=+0.2230 lowo_z_deaf=+0.0573 excl=0 excl_lowo=0
+C1_MEAN score=pause p=0.20 add=+0.005339 se_add=0.000470 z_add=+11.3536 m_zero=+0.006796 se_zero=0.004310 z_zero=+1.5768 lowo_z_zero=+1.2260 m_deaf=+0.010537 se_deaf=0.007858 z_deaf=+1.3409 lowo_z_deaf=+0.9740 excl=0 excl_lowo=0
+C1_TAIL score=pause p=0.20 stat=Q90 add=+0.014368 se_add=0.003935 z_add=+3.6516 m_deaf=-0.016657 se_deaf=0.022002 z_deaf=-0.7571 lowo_z_deaf=-1.0743 excl=0 excl_lowo=0
+C1_TAIL score=pause p=0.20 stat=Q95 add=+0.024759 se_add=0.009058 z_add=+2.7334 m_deaf=+0.020228 se_deaf=0.049751 z_deaf=+0.4066 lowo_z_deaf=+0.3528 excl=0 excl_lowo=0
+C1_E95 score=pause p=0.20 add=+0.004105 se_add=0.000544 z_add=+7.5435 m_zero=+0.003258 se_zero=0.010094 z_zero=+0.3228 m_deaf=+0.003248 se_deaf=0.010059 z_deaf=+0.3229 lowo_z_deaf=+0.2190 excl=0 excl_lowo=0
+C1_MEAN score=pause p=0.25 add=+0.006674 se_add=0.000588 z_add=+11.3536 m_zero=+0.008131 se_zero=0.004360 z_zero=+1.8649 lowo_z_zero=+1.5224 m_deaf=+0.011872 se_deaf=0.007865 z_deaf=+1.5096 lowo_z_deaf=+1.1424 excl=0 excl_lowo=0
+C1_TAIL score=pause p=0.25 stat=Q90 add=+0.016929 se_add=0.003576 z_add=+4.7336 m_deaf=-0.014096 se_deaf=0.021155 z_deaf=-0.6663 lowo_z_deaf=-0.9640 excl=0 excl_lowo=0
+C1_TAIL score=pause p=0.25 stat=Q95 add=+0.032880 se_add=0.007418 z_add=+4.4322 m_deaf=+0.028350 se_deaf=0.049609 z_deaf=+0.5715 lowo_z_deaf=+0.4850 excl=0 excl_lowo=0
+C1_E95 score=pause p=0.25 add=+0.005132 se_add=0.000680 z_add=+7.5435 m_zero=+0.004284 se_zero=0.010188 z_zero=+0.4205 m_deaf=+0.004275 se_deaf=0.010153 z_deaf=+0.4210 lowo_z_deaf=+0.3123 excl=0 excl_lowo=0
+C1_MEAN score=pause p=0.35 add=+0.009343 se_add=0.000823 z_add=+11.3536 m_zero=+0.010800 se_zero=0.004468 z_zero=+2.4176 lowo_z_zero=+2.0845 m_deaf=+0.014542 se_deaf=0.007882 z_deaf=+1.8448 lowo_z_deaf=+1.4780 excl=0 excl_lowo=0
+C1_TAIL score=pause p=0.35 stat=Q90 add=+0.025839 se_add=0.006162 z_add=+4.1935 m_deaf=-0.005187 se_deaf=0.019371 z_deaf=-0.2678 lowo_z_deaf=-0.5487 excl=0 excl_lowo=0
+C1_TAIL score=pause p=0.35 stat=Q95 add=+0.050024 se_add=0.010298 z_add=+4.8578 m_deaf=+0.045493 se_deaf=0.050037 z_deaf=+0.9092 lowo_z_deaf=+0.7507 excl=0 excl_lowo=0
+C1_E95 score=pause p=0.35 add=+0.007185 se_add=0.000952 z_add=+7.5435 m_zero=+0.006337 se_zero=0.010380 z_zero=+0.6105 m_deaf=+0.006328 se_deaf=0.010344 z_deaf=+0.6117 lowo_z_deaf=+0.4935 excl=0 excl_lowo=0
+C1_MEAN score=pause p=0.50 add=+0.013348 se_add=0.001176 z_add=+11.3536 m_zero=+0.014805 se_zero=0.004646 z_zero=+3.1863 lowo_z_zero=+2.8442 m_deaf=+0.018546 se_deaf=0.007922 z_deaf=+2.3411 lowo_z_deaf=+1.9533 excl=1 excl_lowo=0
+C1_TAIL score=pause p=0.50 stat=Q90 add=+0.037224 se_add=0.005162 z_add=+7.2117 m_deaf=+0.006199 se_deaf=0.021803 z_deaf=+0.2843 lowo_z_deaf=+0.0092 excl=0 excl_lowo=0
+C1_TAIL score=pause p=0.50 stat=Q95 add=+0.070329 se_add=0.008084 z_add=+8.6994 m_deaf=+0.065799 se_deaf=0.048705 z_deaf=+1.3510 lowo_z_deaf=+1.0684 excl=0 excl_lowo=0
+C1_E95 score=pause p=0.50 add=+0.010264 se_add=0.001361 z_add=+7.5435 m_zero=+0.009416 se_zero=0.010674 z_zero=+0.8822 m_deaf=+0.009407 se_deaf=0.010637 z_deaf=+0.8843 lowo_z_deaf=+0.7346 excl=0 excl_lowo=0
+C1_MEAN score=pause p=1.00 add=+0.026696 se_add=0.002351 z_add=+11.3536 m_zero=+0.028153 se_zero=0.005369 z_zero=+5.2438 lowo_z_zero=+4.8827 m_deaf=+0.031894 se_deaf=0.008164 z_deaf=+3.9068 lowo_z_deaf=+3.4469 excl=1 excl_lowo=1
+C1_TAIL score=pause p=1.00 stat=Q90 add=+0.074619 se_add=0.008980 z_add=+8.3094 m_deaf=+0.043594 se_deaf=0.023397 z_deaf=+1.8632 lowo_z_deaf=+1.2763 excl=0 excl_lowo=0
+C1_TAIL score=pause p=1.00 stat=Q95 add=+0.133743 se_add=0.017444 z_add=+7.6669 m_deaf=+0.129212 se_deaf=0.052260 z_deaf=+2.4725 lowo_z_deaf=+1.9852 excl=1 excl_lowo=0
+C1_E95 score=pause p=1.00 add=+0.020527 se_add=0.002721 z_add=+7.5435 m_zero=+0.019680 se_zero=0.011704 z_zero=+1.6815 m_deaf=+0.019670 se_deaf=0.011664 z_deaf=+1.6864 lowo_z_deaf=+1.3368 excl=0 excl_lowo=0
+
+[MODULE_C2_MC_RECORDING_MIXTURE]
+C2_MC score=delay p=0.10 reps=50 mean_med_z=+0.5729 mean_pass=0.0000 Q90_med_z=-0.0445 Q90_pass=0.0000 Q95_med_z=+0.6562 Q95_pass=0.0000 E95_med_z=+0.4762 E95_pass=0.0000
+C2_MC score=delay p=0.15 reps=50 mean_med_z=+0.9984 mean_pass=0.0000 Q90_med_z=+0.1511 Q90_pass=0.0000 Q95_med_z=+0.9209 Q95_pass=0.0000 E95_med_z=+0.7267 E95_pass=0.0000
+C2_MC score=delay p=0.20 reps=50 mean_med_z=+1.3412 mean_pass=0.0000 Q90_med_z=+0.3583 Q90_pass=0.0000 Q95_med_z=+1.1320 Q95_pass=0.0000 E95_med_z=+0.8944 E95_pass=0.0000
+C2_MC score=delay p=0.25 reps=50 mean_med_z=+1.7531 mean_pass=0.0400 Q90_med_z=+0.6011 Q90_pass=0.0000 Q95_med_z=+1.3377 Q95_pass=0.0000 E95_med_z=+1.1227 E95_pass=0.0000
+C2_MC score=delay p=0.35 reps=50 mean_med_z=+2.4490 mean_pass=0.8600 Q90_med_z=+1.1819 Q90_pass=0.0000 Q95_med_z=+1.5983 Q95_pass=0.0200 E95_med_z=+1.5231 E95_pass=0.0200
+C2_MC score=delay p=0.50 reps=50 mean_med_z=+3.5116 mean_pass=1.0000 Q90_med_z=+1.8256 Q90_pass=0.0800 Q95_med_z=+2.2075 Q95_pass=0.4800 E95_med_z=+2.1547 E95_pass=0.4800
+C2_MC score=delay p=1.00 reps=50 mean_med_z=+6.5838 mean_pass=1.0000 Q90_med_z=+3.4430 Q90_pass=1.0000 Q95_med_z=+3.5829 Q95_pass=1.0000 E95_med_z=+3.6630 E95_pass=1.0000
+C2_MC score=pause p=0.10 reps=50 mean_med_z=+1.0009 mean_pass=0.0000 Q90_med_z=-1.2056 Q90_pass=0.0000 Q95_med_z=+0.1275 Q95_pass=0.0000 E95_med_z=+0.1226 E95_pass=0.0000
+C2_MC score=pause p=0.15 reps=50 mean_med_z=+1.1704 mean_pass=0.0000 Q90_med_z=-0.8942 Q90_pass=0.0000 Q95_med_z=+0.2756 Q95_pass=0.0000 E95_med_z=+0.1974 E95_pass=0.0000
+C2_MC score=pause p=0.20 reps=50 mean_med_z=+1.2585 mean_pass=0.0000 Q90_med_z=-0.7958 Q90_pass=0.0000 Q95_med_z=+0.4192 Q95_pass=0.0000 E95_med_z=+0.2999 E95_pass=0.0000
+C2_MC score=pause p=0.25 reps=50 mean_med_z=+1.5857 mean_pass=0.0000 Q90_med_z=-0.6215 Q90_pass=0.0000 Q95_med_z=+0.6205 Q95_pass=0.0000 E95_med_z=+0.4408 E95_pass=0.0000
+C2_MC score=pause p=0.35 reps=50 mean_med_z=+1.7746 mean_pass=0.0600 Q90_med_z=-0.3485 Q90_pass=0.0000 Q95_med_z=+0.9424 Q95_pass=0.0000 E95_med_z=+0.5858 E95_pass=0.0000
+C2_MC score=pause p=0.50 reps=50 mean_med_z=+2.3316 mean_pass=0.5600 Q90_med_z=+0.3353 Q90_pass=0.0000 Q95_med_z=+1.3240 Q95_pass=0.0000 E95_med_z=+0.9189 E95_pass=0.0000
+C2_MC score=pause p=1.00 reps=50 mean_med_z=+3.7574 mean_pass=1.0000 Q90_med_z=+1.7911 Q90_pass=0.1200 Q95_med_z=+2.6169 Q95_pass=0.9600 E95_med_z=+1.8112 E95_pass=0.0600
+
+[MODULE_C3_MC_WEEK_CLUSTERED_MIXTURE]
+C3_WEEK score=delay p=0.10 k_weeks=5 reps=50 mean_med_z=+0.5053 mean_pass=0.0000 Q90_med_z=-0.0857 Q90_pass=0.0000 Q95_med_z=+0.6062 Q95_pass=0.0000 E95_med_z=+0.4644 E95_pass=0.0000
+C3_WEEK score=delay p=0.15 k_weeks=7 reps=50 mean_med_z=+0.8325 mean_pass=0.0000 Q90_med_z=+0.1279 Q90_pass=0.0000 Q95_med_z=+0.8154 Q95_pass=0.0000 E95_med_z=+0.6466 E95_pass=0.0000
+C3_WEEK score=delay p=0.20 k_weeks=10 reps=50 mean_med_z=+1.3324 mean_pass=0.0000 Q90_med_z=+0.4431 Q90_pass=0.0000 Q95_med_z=+1.0972 Q95_pass=0.0000 E95_med_z=+0.9479 E95_pass=0.0000
+C3_WEEK score=delay p=0.25 k_weeks=12 reps=50 mean_med_z=+1.4434 mean_pass=0.0800 Q90_med_z=+0.5672 Q90_pass=0.0000 Q95_med_z=+1.1943 Q95_pass=0.0000 E95_med_z=+1.0931 E95_pass=0.0000
+C3_WEEK score=delay p=0.35 k_weeks=17 reps=50 mean_med_z=+2.0809 mean_pass=0.4000 Q90_med_z=+1.0479 Q90_pass=0.0000 Q95_med_z=+1.5277 Q95_pass=0.0400 E95_med_z=+1.4472 E95_pass=0.0000
+C3_WEEK score=delay p=0.50 k_weeks=24 reps=50 mean_med_z=+2.9057 mean_pass=0.9200 Q90_med_z=+1.6566 Q90_pass=0.1000 Q95_med_z=+2.0051 Q95_pass=0.2600 E95_med_z=+1.9109 E95_pass=0.1600
+C3_WEEK score=delay p=1.00 k_weeks=48 reps=50 mean_med_z=+6.5692 mean_pass=1.0000 Q90_med_z=+3.4315 Q90_pass=1.0000 Q95_med_z=+3.5581 Q95_pass=1.0000 E95_med_z=+3.6367 E95_pass=1.0000
+C3_WEEK score=pause p=0.10 k_weeks=5 reps=50 mean_med_z=+0.9800 mean_pass=0.0000 Q90_med_z=-1.1980 Q90_pass=0.0000 Q95_med_z=+0.1103 Q95_pass=0.0000 E95_med_z=+0.1131 E95_pass=0.0000
+C3_WEEK score=pause p=0.15 k_weeks=7 reps=50 mean_med_z=+1.1196 mean_pass=0.0000 Q90_med_z=-0.8675 Q90_pass=0.0000 Q95_med_z=+0.2792 Q95_pass=0.0000 E95_med_z=+0.2192 E95_pass=0.0000
+C3_WEEK score=pause p=0.20 k_weeks=10 reps=50 mean_med_z=+1.2731 mean_pass=0.0000 Q90_med_z=-0.7888 Q90_pass=0.0000 Q95_med_z=+0.3916 Q95_pass=0.0000 E95_med_z=+0.2792 E95_pass=0.0000
+C3_WEEK score=pause p=0.25 k_weeks=12 reps=50 mean_med_z=+1.4159 mean_pass=0.0000 Q90_med_z=-0.6519 Q90_pass=0.0000 Q95_med_z=+0.5775 Q95_pass=0.0000 E95_med_z=+0.4020 E95_pass=0.0000
+C3_WEEK score=pause p=0.35 k_weeks=17 reps=50 mean_med_z=+1.8227 mean_pass=0.0000 Q90_med_z=-0.1352 Q90_pass=0.0000 Q95_med_z=+0.9578 Q95_pass=0.0000 E95_med_z=+0.6367 E95_pass=0.0000
+C3_WEEK score=pause p=0.50 k_weeks=24 reps=50 mean_med_z=+2.1871 mean_pass=0.3800 Q90_med_z=+0.3564 Q90_pass=0.0000 Q95_med_z=+1.3594 Q95_pass=0.0000 E95_med_z=+0.9302 E95_pass=0.0000
+C3_WEEK score=pause p=1.00 k_weeks=48 reps=50 mean_med_z=+3.8463 mean_pass=1.0000 Q90_med_z=+1.8802 Q90_pass=0.1200 Q95_med_z=+2.6130 Q95_pass=0.9600 E95_med_z=+1.8133 E95_pass=0.0400
+
+[MODULE_C4_SMALLER_PLANTED_SIZES]
+C4_PSTAR size=6ms score=delay mean=0.50 Q90=NONE Q95=1.00 E95=1.00 lowo_mean=1.00 lowo_Q90=NONE lowo_Q95=NONE lowo_E95=1.00
+C4_ROW size=6ms score=delay p=0.10 mean_z=+0.3331 mean_ex=0 Q90_z=-0.1993 Q90_ex=0 Q95_z=+0.4508 Q95_ex=0 E95_z=+0.3716 E95_ex=0
+C4_ROW size=6ms score=delay p=0.15 mean_z=+0.6111 mean_ex=0 Q90_z=-0.0620 Q90_ex=0 Q95_z=+0.6876 Q95_ex=0 E95_z=+0.5457 E95_ex=0
+C4_ROW size=6ms score=delay p=0.20 mean_z=+0.8880 mean_ex=0 Q90_z=+0.1226 Q90_ex=0 Q95_z=+0.8773 Q95_ex=0 E95_z=+0.7214 E95_ex=0
+C4_ROW size=6ms score=delay p=0.25 mean_z=+1.1632 mean_ex=0 Q90_z=+0.2098 Q90_ex=0 Q95_z=+0.9862 Q95_ex=0 E95_z=+0.8982 E95_ex=0
+C4_ROW size=6ms score=delay p=0.35 mean_z=+1.7068 mean_ex=0 Q90_z=+0.4699 Q90_ex=0 Q95_z=+1.1868 Q95_ex=0 E95_z=+1.2518 E95_ex=0
+C4_ROW size=6ms score=delay p=0.50 mean_z=+2.4976 mean_ex=1 Q90_z=+0.9306 Q90_ex=0 Q95_z=+1.5663 Q95_ex=0 E95_z=+1.7707 E95_ex=0
+C4_ROW size=6ms score=delay p=1.00 mean_z=+4.8077 mean_ex=1 Q90_z=+1.9940 Q90_ex=0 Q95_z=+2.6645 Q95_ex=1 E95_z=+3.2052 E95_ex=1
+C4_PSTAR size=5ms score=delay mean=1.00 Q90=NONE Q95=NONE E95=NONE lowo_mean=1.00 lowo_Q90=NONE lowo_Q95=NONE lowo_E95=NONE
+C4_ROW size=5ms score=delay p=0.10 mean_z=+0.1580 mean_ex=0 Q90_z=-0.3011 Q90_ex=0 Q95_z=+0.3668 Q95_ex=0 E95_z=+0.2490 E95_ex=0
+C4_ROW size=5ms score=delay p=0.15 mean_z=+0.3430 mean_ex=0 Q90_z=-0.2214 Q90_ex=0 Q95_z=+0.4495 Q95_ex=0 E95_z=+0.3546 E95_ex=0
+C4_ROW size=5ms score=delay p=0.20 mean_z=+0.5234 mean_ex=0 Q90_z=-0.1541 Q90_ex=0 Q95_z=+0.6412 Q95_ex=0 E95_z=+0.4575 E95_ex=0
+C4_ROW size=5ms score=delay p=0.25 mean_z=+0.6990 mean_ex=0 Q90_z=-0.0757 Q90_ex=0 Q95_z=+0.7316 Q95_ex=0 E95_z=+0.5576 E95_ex=0
+C4_ROW size=5ms score=delay p=0.35 mean_z=+1.0343 mean_ex=0 Q90_z=+0.1055 Q90_ex=0 Q95_z=+0.9017 Q95_ex=0 E95_z=+0.7482 E95_ex=0
+C4_ROW size=5ms score=delay p=0.50 mean_z=+1.4952 mean_ex=0 Q90_z=+0.3007 Q90_ex=0 Q95_z=+1.0476 Q95_ex=0 E95_z=+1.0086 E95_ex=0
+C4_ROW size=5ms score=delay p=1.00 mean_z=+2.6742 mean_ex=1 Q90_z=+1.0359 Q90_ex=0 Q95_z=+1.4973 Q95_ex=0 E95_z=+1.6587 E95_ex=0
+C4_PSTAR size=4ms score=delay mean=NONE Q90=NONE Q95=NONE E95=NONE lowo_mean=NONE lowo_Q90=NONE lowo_Q95=NONE lowo_E95=NONE
+C4_ROW size=4ms score=delay p=0.10 mean_z=+0.0087 mean_ex=0 Q90_z=-0.3710 Q90_ex=0 Q95_z=+0.1533 Q95_ex=0 E95_z=+0.1611 E95_ex=0
+C4_ROW size=4ms score=delay p=0.15 mean_z=+0.1228 mean_ex=0 Q90_z=-0.3063 Q90_ex=0 Q95_z=+0.3134 Q95_ex=0 E95_z=+0.2269 E95_ex=0
+C4_ROW size=4ms score=delay p=0.20 mean_z=+0.2353 mean_ex=0 Q90_z=-0.2324 Q90_ex=0 Q95_z=+0.3693 Q95_ex=0 E95_z=+0.2930 E95_ex=0
+C4_ROW size=4ms score=delay p=0.25 mean_z=+0.3462 mean_ex=0 Q90_z=-0.1848 Q90_ex=0 Q95_z=+0.3877 Q95_ex=0 E95_z=+0.3591 E95_ex=0
+C4_ROW size=4ms score=delay p=0.35 mean_z=+0.5624 mean_ex=0 Q90_z=-0.0465 Q90_ex=0 Q95_z=+0.5537 Q95_ex=0 E95_z=+0.4900 E95_ex=0
+C4_ROW size=4ms score=delay p=0.50 mean_z=+0.8719 mean_ex=0 Q90_z=+0.1647 Q90_ex=0 Q95_z=+0.6989 Q95_ex=0 E95_z=+0.6788 E95_ex=0
+C4_ROW size=4ms score=delay p=1.00 mean_z=+1.7634 mean_ex=0 Q90_z=+0.7439 Q90_ex=0 Q95_z=+1.0022 Q95_ex=0 E95_z=+1.1807 E95_ex=0
+C4_PSTAR size=1in25 score=pause mean=1.00 Q90=NONE Q95=NONE E95=NONE lowo_mean=1.00 lowo_Q90=NONE lowo_Q95=NONE lowo_E95=NONE
+C4_ROW size=1in25 score=pause p=0.10 mean_z=+0.8832 mean_ex=0 Q90_z=-1.3138 Q90_ex=0 Q95_z=+0.0183 Q95_ex=0 E95_z=+0.0658 E95_ex=0
+C4_ROW size=1in25 score=pause p=0.15 mean_z=+0.9934 mean_ex=0 Q90_z=-1.1883 Q90_ex=0 Q95_z=+0.1241 Q95_ex=0 E95_z=+0.1410 E95_ex=0
+C4_ROW size=1in25 score=pause p=0.20 mean_z=+1.1032 mean_ex=0 Q90_z=-0.9387 Q90_ex=0 Q95_z=+0.2734 Q95_ex=0 E95_z=+0.2147 E95_ex=0
+C4_ROW size=1in25 score=pause p=0.25 mean_z=+1.2127 mean_ex=0 Q90_z=-0.8380 Q90_ex=0 Q95_z=+0.3863 Q95_ex=0 E95_z=+0.2872 E95_ex=0
+C4_ROW size=1in25 score=pause p=0.35 mean_z=+1.4302 mean_ex=0 Q90_z=-0.6709 Q90_ex=0 Q95_z=+0.5700 Q95_ex=0 E95_z=+0.4284 E95_ex=0
+C4_ROW size=1in25 score=pause p=0.50 mean_z=+1.7526 mean_ex=0 Q90_z=-0.2113 Q90_ex=0 Q95_z=+0.9097 Q95_ex=0 E95_z=+0.6308 E95_ex=0
+C4_ROW size=1in25 score=pause p=1.00 mean_z=+2.7793 mean_ex=1 Q90_z=+0.8238 Q90_ex=0 Q95_z=+1.8447 Q95_ex=0 E95_z=+1.2315 E95_ex=0
+C4_PSTAR size=1in30 score=pause mean=NONE Q90=NONE Q95=NONE E95=NONE lowo_mean=NONE lowo_Q90=NONE lowo_Q95=NONE lowo_E95=NONE
+C4_ROW size=1in30 score=pause p=0.10 mean_z=+0.8127 mean_ex=0 Q90_z=-1.4380 Q90_ex=0 Q95_z=-0.0126 Q95_ex=0 E95_z=+0.0174 E95_ex=0
+C4_ROW size=1in30 score=pause p=0.15 mean_z=+0.8876 mean_ex=0 Q90_z=-1.2922 Q90_ex=0 Q95_z=+0.0182 Q95_ex=0 E95_z=+0.0688 E95_ex=0
+C4_ROW size=1in30 score=pause p=0.20 mean_z=+0.9623 mean_ex=0 Q90_z=-1.2158 Q90_ex=0 Q95_z=+0.1184 Q95_ex=0 E95_z=+0.1192 E95_ex=0
+C4_ROW size=1in30 score=pause p=0.25 mean_z=+1.0368 mean_ex=0 Q90_z=-0.9963 Q90_ex=0 Q95_z=+0.1895 Q95_ex=0 E95_z=+0.1686 E95_ex=0
+C4_ROW size=1in30 score=pause p=0.35 mean_z=+1.1847 mean_ex=0 Q90_z=-0.8335 Q90_ex=0 Q95_z=+0.3846 Q95_ex=0 E95_z=+0.2646 E95_ex=0
+C4_ROW size=1in30 score=pause p=0.50 mean_z=+1.4040 mean_ex=0 Q90_z=-0.5943 Q90_ex=0 Q95_z=+0.5807 Q95_ex=0 E95_z=+0.4016 E95_ex=0
+C4_ROW size=1in30 score=pause p=1.00 mean_z=+2.1057 mean_ex=0 Q90_z=+0.2555 Q90_ex=0 Q95_z=+1.3472 Q95_ex=0 E95_z=+0.8047 E95_ex=0
+
+[MODULE_D_STRATA_DIAGNOSTICS_CONTROLS]
+D_STATION station=stn13 score=delay ref=all_deaf stat=mean n_heard=557 n_deaf=710 heard=-0.003163 deaf=-0.001383 diff=-0.001780 se_jack=0.030187 z_jack=-0.0590
+D_STATION station=stn13 score=delay ref=all_deaf stat=Q90 n_heard=557 n_deaf=710 heard=+0.472454 deaf=+0.478506 diff=-0.006051 se_jack=0.035822 z_jack=-0.1689
+D_STATION station=stn13 score=delay ref=all_deaf stat=Q95 n_heard=557 n_deaf=710 heard=+0.599484 deaf=+0.658310 diff=-0.058826 se_jack=0.055110 z_jack=-1.0674
+D_STATION station=stn13 score=delay ref=all_deaf stat=E95 n_heard=557 n_deaf=710 heard=+0.034111 deaf=+0.049990 diff=-0.015879 se_jack=0.011883 z_jack=-1.3363
+D_STATION station=stn13 score=delay ref=stn_deaf stat=mean n_heard=557 n_deaf=710 heard=-0.003163 deaf=+0.007150 diff=-0.010313 se_jack=0.035726 z_jack=-0.2887
+D_STATION station=stn13 score=delay ref=stn_deaf stat=Q90 n_heard=557 n_deaf=710 heard=+0.472454 deaf=+0.479034 diff=-0.006580 se_jack=0.056223 z_jack=-0.1170
+D_STATION station=stn13 score=delay ref=stn_deaf stat=Q95 n_heard=557 n_deaf=710 heard=+0.599484 deaf=+0.660070 diff=-0.060586 se_jack=0.074040 z_jack=-0.8183
+D_STATION station=stn13 score=delay ref=stn_deaf stat=E95 n_heard=557 n_deaf=710 heard=+0.034111 deaf=+0.050704 diff=-0.016593 se_jack=0.013920 z_jack=-1.1920
+D_STATION station=stn13 score=pause ref=all_deaf stat=mean n_heard=557 n_deaf=710 heard=-0.005937 deaf=+0.003741 diff=-0.009678 se_jack=0.014227 z_jack=-0.6802
+D_STATION station=stn13 score=pause ref=all_deaf stat=Q90 n_heard=557 n_deaf=710 heard=+0.451356 deaf=+0.408512 diff=+0.042844 se_jack=0.022899 z_jack=+1.8710
+D_STATION station=stn13 score=pause ref=all_deaf stat=Q95 n_heard=557 n_deaf=710 heard=+0.689548 deaf=+0.629887 diff=+0.059661 se_jack=0.118369 z_jack=+0.5040
+D_STATION station=stn13 score=pause ref=all_deaf stat=E95 n_heard=557 n_deaf=710 heard=+0.059246 deaf=+0.049990 diff=+0.009256 se_jack=0.017706 z_jack=+0.5227
+D_STATION station=stn13 score=pause ref=stn_deaf stat=mean n_heard=557 n_deaf=710 heard=-0.005937 deaf=-0.002777 diff=-0.003160 se_jack=0.025273 z_jack=-0.1250
+D_STATION station=stn13 score=pause ref=stn_deaf stat=Q90 n_heard=557 n_deaf=710 heard=+0.451356 deaf=+0.426882 diff=+0.024474 se_jack=0.083034 z_jack=+0.2947
+D_STATION station=stn13 score=pause ref=stn_deaf stat=Q95 n_heard=557 n_deaf=710 heard=+0.689548 deaf=+0.684836 diff=+0.004711 se_jack=0.129558 z_jack=+0.0364
+D_STATION station=stn13 score=pause ref=stn_deaf stat=E95 n_heard=557 n_deaf=710 heard=+0.052065 deaf=+0.050704 diff=+0.001360 se_jack=0.013020 z_jack=+0.1045
+D_STATION station=stn15 score=delay ref=all_deaf stat=mean n_heard=2002 n_deaf=2274 heard=+0.004042 deaf=-0.001383 diff=+0.005425 se_jack=0.014499 z_jack=+0.3742
+D_STATION station=stn15 score=delay ref=all_deaf stat=Q90 n_heard=2002 n_deaf=2274 heard=+0.473964 deaf=+0.478506 diff=-0.004542 se_jack=0.025561 z_jack=-0.1777
+D_STATION station=stn15 score=delay ref=all_deaf stat=Q95 n_heard=2002 n_deaf=2274 heard=+0.656444 deaf=+0.658310 diff=-0.001866 se_jack=0.025580 z_jack=-0.0729
+D_STATION station=stn15 score=delay ref=all_deaf stat=E95 n_heard=2002 n_deaf=2274 heard=+0.049451 deaf=+0.049990 diff=-0.000540 se_jack=0.008934 z_jack=-0.0604
+D_STATION station=stn15 score=delay ref=stn_deaf stat=mean n_heard=2002 n_deaf=2274 heard=+0.004042 deaf=+0.004780 diff=-0.000738 se_jack=0.016662 z_jack=-0.0443
+D_STATION station=stn15 score=delay ref=stn_deaf stat=Q90 n_heard=2002 n_deaf=2274 heard=+0.473964 deaf=+0.481347 diff=-0.007384 se_jack=0.028527 z_jack=-0.2588
+D_STATION station=stn15 score=delay ref=stn_deaf stat=Q95 n_heard=2002 n_deaf=2274 heard=+0.656444 deaf=+0.649239 diff=+0.007205 se_jack=0.035430 z_jack=+0.2034
+D_STATION station=stn15 score=delay ref=stn_deaf stat=E95 n_heard=2002 n_deaf=2274 heard=+0.053447 deaf=+0.050132 diff=+0.003315 se_jack=0.011179 z_jack=+0.2965
+D_STATION station=stn15 score=pause ref=all_deaf stat=mean n_heard=2002 n_deaf=2274 heard=-0.006502 deaf=+0.003741 diff=-0.010243 se_jack=0.010044 z_jack=-1.0198
+D_STATION station=stn15 score=pause ref=all_deaf stat=Q90 n_heard=2002 n_deaf=2274 heard=+0.394203 deaf=+0.408512 diff=-0.014309 se_jack=0.036935 z_jack=-0.3874
+D_STATION station=stn15 score=pause ref=all_deaf stat=Q95 n_heard=2002 n_deaf=2274 heard=+0.586328 deaf=+0.629887 diff=-0.043559 se_jack=0.045933 z_jack=-0.9483
+D_STATION station=stn15 score=pause ref=all_deaf stat=E95 n_heard=2002 n_deaf=2274 heard=+0.044456 deaf=+0.049990 diff=-0.005535 se_jack=0.010329 z_jack=-0.5359
+D_STATION station=stn15 score=pause ref=stn_deaf stat=mean n_heard=2002 n_deaf=2274 heard=-0.006502 deaf=+0.007080 diff=-0.013581 se_jack=0.010331 z_jack=-1.3146
+D_STATION station=stn15 score=pause ref=stn_deaf stat=Q90 n_heard=2002 n_deaf=2274 heard=+0.394203 deaf=+0.390025 diff=+0.004178 se_jack=0.039907 z_jack=+0.1047
+D_STATION station=stn15 score=pause ref=stn_deaf stat=Q95 n_heard=2002 n_deaf=2274 heard=+0.586328 deaf=+0.609632 diff=-0.023304 se_jack=0.023213 z_jack=-1.0039
+D_STATION station=stn15 score=pause ref=stn_deaf stat=E95 n_heard=2002 n_deaf=2274 heard=+0.046454 deaf=+0.050132 diff=-0.003678 se_jack=0.005304 z_jack=-0.6935
+D_STATION station=stn17 score=delay ref=all_deaf stat=mean n_heard=1977 n_deaf=852 heard=+0.007616 deaf=-0.001383 diff=+0.008999 se_jack=0.011536 z_jack=+0.7801
+D_STATION station=stn17 score=delay ref=all_deaf stat=Q90 n_heard=1977 n_deaf=852 heard=+0.499860 deaf=+0.478506 diff=+0.021354 se_jack=0.021380 z_jack=+0.9988
+D_STATION station=stn17 score=delay ref=all_deaf stat=Q95 n_heard=1977 n_deaf=852 heard=+0.688022 deaf=+0.658310 diff=+0.029712 se_jack=0.025554 z_jack=+1.1627
+D_STATION station=stn17 score=delay ref=all_deaf stat=E95 n_heard=1977 n_deaf=852 heard=+0.055640 deaf=+0.049990 diff=+0.005649 se_jack=0.006234 z_jack=+0.9063
+D_STATION station=stn17 score=delay ref=stn_deaf stat=mean n_heard=1977 n_deaf=852 heard=+0.007616 deaf=-0.026166 diff=+0.033782 se_jack=0.028078 z_jack=+1.2031
+D_STATION station=stn17 score=delay ref=stn_deaf stat=Q90 n_heard=1977 n_deaf=852 heard=+0.499860 deaf=+0.444164 diff=+0.055695 se_jack=0.046869 z_jack=+1.1883
+D_STATION station=stn17 score=delay ref=stn_deaf stat=Q95 n_heard=1977 n_deaf=852 heard=+0.688022 deaf=+0.611472 diff=+0.076549 se_jack=0.035260 z_jack=+2.1710
+D_STATION station=stn17 score=delay ref=stn_deaf stat=E95 n_heard=1977 n_deaf=852 heard=+0.066768 deaf=+0.050469 diff=+0.016298 se_jack=0.012173 z_jack=+1.3389
+D_STATION station=stn17 score=pause ref=all_deaf stat=mean n_heard=1977 n_deaf=852 heard=-0.000162 deaf=+0.003741 diff=-0.003903 se_jack=0.008858 z_jack=-0.4406
+D_STATION station=stn17 score=pause ref=all_deaf stat=Q90 n_heard=1977 n_deaf=852 heard=+0.396368 deaf=+0.408512 diff=-0.012144 se_jack=0.023855 z_jack=-0.5091
+D_STATION station=stn17 score=pause ref=all_deaf stat=Q95 n_heard=1977 n_deaf=852 heard=+0.592250 deaf=+0.629887 diff=-0.037637 se_jack=0.064009 z_jack=-0.5880
+D_STATION station=stn17 score=pause ref=all_deaf stat=E95 n_heard=1977 n_deaf=852 heard=+0.042994 deaf=+0.049990 diff=-0.006996 se_jack=0.009924 z_jack=-0.7050
+D_STATION station=stn17 score=pause ref=stn_deaf stat=mean n_heard=1977 n_deaf=852 heard=-0.000162 deaf=-0.007599 diff=+0.007437 se_jack=0.016733 z_jack=+0.4445
+D_STATION station=stn17 score=pause ref=stn_deaf stat=Q90 n_heard=1977 n_deaf=852 heard=+0.396368 deaf=+0.388863 diff=+0.007505 se_jack=0.031930 z_jack=+0.2351
+D_STATION station=stn17 score=pause ref=stn_deaf stat=Q95 n_heard=1977 n_deaf=852 heard=+0.592250 deaf=+0.586867 diff=+0.005383 se_jack=0.061850 z_jack=+0.0870
+D_STATION station=stn17 score=pause ref=stn_deaf stat=E95 n_heard=1977 n_deaf=852 heard=+0.050582 deaf=+0.050469 diff=+0.000112 se_jack=0.008261 z_jack=+0.0136
+D_STATION station=stn19 score=delay ref=all_deaf stat=mean n_heard=3429 n_deaf=1385 heard=-0.004782 deaf=-0.001383 diff=-0.003399 se_jack=0.008886 z_jack=-0.3825
+D_STATION station=stn19 score=delay ref=all_deaf stat=Q90 n_heard=3429 n_deaf=1385 heard=+0.487806 deaf=+0.478506 diff=+0.009301 se_jack=0.020711 z_jack=+0.4491
+D_STATION station=stn19 score=delay ref=all_deaf stat=Q95 n_heard=3429 n_deaf=1385 heard=+0.655007 deaf=+0.658310 diff=-0.003304 se_jack=0.026987 z_jack=-0.1224
+D_STATION station=stn19 score=delay ref=all_deaf stat=E95 n_heard=3429 n_deaf=1385 heard=+0.049286 deaf=+0.049990 diff=-0.000705 se_jack=0.004537 z_jack=-0.1554
+D_STATION station=stn19 score=delay ref=stn_deaf stat=mean n_heard=3429 n_deaf=1385 heard=-0.004782 deaf=-0.000907 diff=-0.003875 se_jack=0.012961 z_jack=-0.2990
+D_STATION station=stn19 score=delay ref=stn_deaf stat=Q90 n_heard=3429 n_deaf=1385 heard=+0.487806 deaf=+0.495866 diff=-0.008060 se_jack=0.054253 z_jack=-0.1486
+D_STATION station=stn19 score=delay ref=stn_deaf stat=Q95 n_heard=3429 n_deaf=1385 heard=+0.655007 deaf=+0.692932 diff=-0.037925 se_jack=0.084448 z_jack=-0.4491
+D_STATION station=stn19 score=delay ref=stn_deaf stat=E95 n_heard=3429 n_deaf=1385 heard=+0.044619 deaf=+0.050542 diff=-0.005922 se_jack=0.014122 z_jack=-0.4194
+D_STATION station=stn19 score=pause ref=all_deaf stat=mean n_heard=3429 n_deaf=1385 heard=+0.001469 deaf=+0.003741 diff=-0.002272 se_jack=0.009802 z_jack=-0.2318
+D_STATION station=stn19 score=pause ref=all_deaf stat=Q90 n_heard=3429 n_deaf=1385 heard=+0.470238 deaf=+0.408512 diff=+0.061726 se_jack=0.028837 z_jack=+2.1405
+D_STATION station=stn19 score=pause ref=all_deaf stat=Q95 n_heard=3429 n_deaf=1385 heard=+0.675787 deaf=+0.629887 diff=+0.045900 se_jack=0.055373 z_jack=+0.8289
+D_STATION station=stn19 score=pause ref=all_deaf stat=E95 n_heard=3429 n_deaf=1385 heard=+0.058326 deaf=+0.049990 diff=+0.008336 se_jack=0.009593 z_jack=+0.8689
+D_STATION station=stn19 score=pause ref=stn_deaf stat=mean n_heard=3429 n_deaf=1385 heard=+0.001469 deaf=+0.008577 diff=-0.007108 se_jack=0.014520 z_jack=-0.4895
+D_STATION station=stn19 score=pause ref=stn_deaf stat=Q90 n_heard=3429 n_deaf=1385 heard=+0.470238 deaf=+0.434348 diff=+0.035889 se_jack=0.054991 z_jack=+0.6526
+D_STATION station=stn19 score=pause ref=stn_deaf stat=Q95 n_heard=3429 n_deaf=1385 heard=+0.675787 deaf=+0.711580 diff=-0.035794 se_jack=0.131877 z_jack=-0.2714
+D_STATION station=stn19 score=pause ref=stn_deaf stat=E95 n_heard=3429 n_deaf=1385 heard=+0.044911 deaf=+0.050542 diff=-0.005630 se_jack=0.021784 z_jack=-0.2585
+D_LOUD_THRESH score=delay tau_deaf_q95=+0.664842 e95_heard=0.051033 e95_deaf=0.050156 b_used=2000
+D_LOUD_STAT score=delay stat=Q90 heard=+0.489873 deaf=+0.477320 diff=+0.012553 se_jack=0.026750 z_jack=+0.4693 lowo_min=+0.006817 lowo_max=+0.023155 wk_infl=105175 se_boot=0.017066 ci95_lo=-0.020564 ci95_hi=+0.044040 p_boot=0.231884 boot_le_zero=463
+D_LOUD_STAT score=delay stat=Q95 heard=+0.668850 deaf=+0.664842 diff=+0.004008 se_jack=0.033804 z_jack=+0.1186 lowo_min=-0.010783 lowo_max=+0.014734 wk_infl=105216 se_boot=0.023850 ci95_lo=-0.046288 ci95_hi=+0.047720 p_boot=0.483258 boot_le_zero=966
+D_LOUD_STAT score=delay stat=E95 heard=+0.051033 deaf=+0.050156 diff=+0.000878 se_jack=0.005202 z_jack=+0.1687 lowo_min=-0.002269 lowo_max=+0.001979 wk_infl=105216 se_boot=0.004894 ci95_lo=-0.009135 ci95_hi=+0.010393 p_boot=0.477261 boot_le_zero=954
+D_LOUD_STAT score=delay stat=Q99 heard=+1.043589 deaf=+1.080400 diff=-0.036811 se_jack=0.020867 z_jack=-1.7641 lowo_min=-0.042298 lowo_max=-0.024954 wk_infl=105118 se_boot=0.053081 ci95_lo=-0.128761 ci95_hi=+0.088133 p_boot=0.771614 boot_le_zero=1543
+D_LOUD_STAT score=delay stat=Q05 heard=-0.542157 deaf=-0.545936 diff=+0.003779 se_jack=0.019790 z_jack=+0.1909 lowo_min=-0.004411 lowo_max=+0.008923 wk_infl=105215 se_boot=0.012346 ci95_lo=-0.024015 ci95_hi=+0.024671 p_boot=0.415292 boot_le_zero=830
+D_LOUD_STAT score=delay stat=Q10 heard=-0.442952 deaf=-0.441275 diff=-0.001677 se_jack=0.018046 z_jack=-0.0930 lowo_min=-0.008710 lowo_max=+0.003794 wk_infl=105215 se_boot=0.011763 ci95_lo=-0.021832 ci95_hi=+0.024152 p_boot=0.512244 boot_le_zero=1024
+D_LOUD_PSTAR score=delay mean=0.35 Q90=1.00 Q95=NONE E95=1.00 lowo_mean=0.50 lowo_Q90=NONE lowo_Q95=NONE lowo_E95=NONE
+D_LOUD_THRESH score=pause tau_deaf_q95=+0.623424 e95_heard=0.054606 e95_deaf=0.050156 b_used=2000
+D_LOUD_STAT score=pause stat=Q90 heard=+0.450094 deaf=+0.413904 diff=+0.036191 se_jack=0.032914 z_jack=+1.0996 lowo_min=+0.024407 lowo_max=+0.044933 wk_infl=105166 se_boot=0.022251 ci95_lo=-0.010047 ci95_hi=+0.077599 p_boot=0.057471 boot_le_zero=114
+D_LOUD_STAT score=pause stat=Q95 heard=+0.643439 deaf=+0.623424 diff=+0.020015 se_jack=0.027316 z_jack=+0.7327 lowo_min=+0.010707 lowo_max=+0.028824 wk_infl=105177 se_boot=0.024604 ci95_lo=-0.034580 ci95_hi=+0.060841 p_boot=0.237881 boot_le_zero=475
+D_LOUD_STAT score=pause stat=E95 heard=+0.054606 deaf=+0.050156 diff=+0.004450 se_jack=0.004624 z_jack=+0.9623 lowo_min=+0.002254 lowo_max=+0.005163 wk_infl=105166 se_boot=0.004462 ci95_lo=-0.006068 ci95_hi=+0.011346 p_boot=0.228886 boot_le_zero=457
+D_LOUD_STAT score=pause stat=Q99 heard=+1.149764 deaf=+1.179591 diff=-0.029827 se_jack=0.082211 z_jack=-0.3628 lowo_min=-0.047375 lowo_max=+0.008474 wk_infl=105172 se_boot=0.072261 ci95_lo=-0.156671 ci95_hi=+0.122821 p_boot=0.665667 boot_le_zero=1331
+D_LOUD_STAT score=pause stat=Q05 heard=-0.515533 deaf=-0.517280 diff=+0.001747 se_jack=0.026275 z_jack=+0.0665 lowo_min=-0.004605 lowo_max=+0.010073 wk_infl=105168 se_boot=0.014577 ci95_lo=-0.026012 ci95_hi=+0.030440 p_boot=0.457271 boot_le_zero=914
+D_LOUD_STAT score=pause stat=Q10 heard=-0.418618 deaf=-0.413314 diff=-0.005304 se_jack=0.020422 z_jack=-0.2597 lowo_min=-0.014001 lowo_max=+0.001664 wk_infl=105163 se_boot=0.015958 ci95_lo=-0.036688 ci95_hi=+0.025638 p_boot=0.655172 boot_le_zero=1310
+D_LOUD_PSTAR score=pause mean=1.00 Q90=NONE Q95=1.00 E95=1.00 lowo_mean=1.00 lowo_Q90=NONE lowo_Q95=NONE lowo_E95=NONE
+D_LEAK score=delay stat=mean n_heard=5086 n_deaf=4252 heard=+0.009395 deaf=+0.011197 diff=-0.001802 se_jack=0.010000 z_jack=-0.1802
+D_LEAK score=delay stat=Q90 n_heard=5086 n_deaf=4252 heard=+0.495609 deaf=+0.503956 diff=-0.008347 se_jack=0.016450 z_jack=-0.5074
+D_LEAK score=delay stat=Q95 n_heard=5086 n_deaf=4252 heard=+0.649162 deaf=+0.684820 diff=-0.035659 se_jack=0.037962 z_jack=-0.9393
+D_LEAK score=delay stat=E95 n_heard=5086 n_deaf=4252 heard=+0.043256 deaf=+0.050094 diff=-0.006838 se_jack=0.004470 z_jack=-1.5297
+D_LEAK score=pause stat=mean n_heard=5086 n_deaf=4252 heard=+0.027990 deaf=+0.029244 diff=-0.001253 se_jack=0.009596 z_jack=-0.1306
+D_LEAK score=pause stat=Q90 n_heard=5086 n_deaf=4252 heard=+0.489000 deaf=+0.509675 diff=-0.020675 se_jack=0.042238 z_jack=-0.4895
+D_LEAK score=pause stat=Q95 n_heard=5086 n_deaf=4252 heard=+0.730755 deaf=+0.751371 diff=-0.020616 se_jack=0.035558 z_jack=-0.5798
+D_LEAK score=pause stat=E95 n_heard=5086 n_deaf=4252 heard=+0.046599 deaf=+0.050094 diff=-0.003496 se_jack=0.005128 z_jack=-0.6816
+D_COV_WEIGHT group=heard mean=0.750257 median=0.792000 q10=0.269000 q90=1.155000
+D_COV_WEIGHT group=deaf mean=0.719937 median=0.738000 q10=0.256000 q90=1.155000
+D_COV_ACTIVE_PAUSE heard_n=4895 heard_share=0.614564 deaf_n=2851 deaf_share=0.546064
+D_COV_WEIGHTED_DELAY stat=Q90 heard=+0.484325 deaf=+0.488920 diff=-0.004594 se_jack=0.021730 z_jack=-0.2114
+D_COV_WEIGHTED_DELAY stat=Q95 heard=+0.658205 deaf=+0.662197 diff=-0.003993 se_jack=0.021310 z_jack=-0.1874
+D_COV_ACTIVE_PAUSE_TAIL stat=Q90 heard=+0.574484 deaf=+0.609564 diff=-0.035080 se_jack=0.017863 z_jack=-1.9638
+D_COV_ACTIVE_PAUSE_TAIL stat=Q95 heard=+0.789922 deaf=+0.847006 diff=-0.057084 se_jack=0.049059 z_jack=-1.1636
+D_PERM score=delay stat=Q90 obs=+0.008632 perm_mean=+0.000302 perm_sd=0.011937 p_perm=0.243756 ge_count=243 reps=1000
+D_PERM score=delay stat=Q95 obs=-0.000080 perm_mean=-0.000272 perm_sd=0.015747 p_perm=0.499500 ge_count=499 reps=1000
+D_PERM score=delay stat=E95 obs=-0.000147 perm_mean=+0.000023 perm_sd=0.003144 p_perm=0.509491 ge_count=509 reps=1000
+D_PERM score=pause stat=Q90 obs=+0.030829 perm_mean=+0.000997 perm_sd=0.022955 p_perm=0.102897 ge_count=102 reps=1000
+D_PERM score=pause stat=Q95 obs=+0.005217 perm_mean=+0.000403 perm_sd=0.023754 p_perm=0.417582 ge_count=417 reps=1000
+D_PERM score=pause stat=E95 obs=+0.001108 perm_mean=+0.000127 perm_sd=0.003852 p_perm=0.388611 ge_count=388 reps=1000
+D_SPLIT score=delay stat=Q90 mean_z=+0.0290 sd_z=0.7789 fpr_224=0.0100 fpr_264=0.0050 reps=200
+D_SPLIT score=delay stat=Q95 mean_z=+0.0474 sd_z=0.5697 fpr_224=0.0000 fpr_264=0.0000 reps=200
+D_SPLIT score=delay stat=E95 mean_z=+0.0469 sd_z=0.6953 fpr_224=0.0000 fpr_264=0.0000 reps=200
+D_SPLIT score=pause stat=Q90 mean_z=+0.0854 sd_z=0.7528 fpr_224=0.0000 fpr_264=0.0000 reps=200
+D_SPLIT score=pause stat=Q95 mean_z=+0.0215 sd_z=0.8128 fpr_224=0.0050 fpr_264=0.0000 reps=200
+D_SPLIT score=pause stat=E95 mean_z=+0.0121 sd_z=0.8320 fpr_224=0.0100 fpr_264=0.0050 reps=200
+
+[VERDICT]
+V_GATE score=delay stat=Q90 g1_z=0 g2_boot=0 g3_perm=0 g4_stn=0 pos_stn=2 g5_lowo_asym=1 passed_all=0 nominal=0
+V_GATE score=delay stat=Q95 g1_z=0 g2_boot=0 g3_perm=0 g4_stn=0 pos_stn=1 g5_lowo_asym=0 passed_all=0 nominal=0
+V_GATE score=delay stat=E95 g1_z=0 g2_boot=0 g3_perm=0 g4_stn=0 pos_stn=1 g5_lowo_asym=0 passed_all=0 nominal=0
+V_GATE score=pause stat=Q90 g1_z=0 g2_boot=0 g3_perm=0 g4_stn=0 pos_stn=2 g5_lowo_asym=1 passed_all=0 nominal=0
+V_GATE score=pause stat=Q95 g1_z=0 g2_boot=0 g3_perm=0 g4_stn=0 pos_stn=2 g5_lowo_asym=0 passed_all=0 nominal=0
+V_GATE score=pause stat=E95 g1_z=0 g2_boot=0 g3_perm=0 g4_stn=0 pos_stn=2 g5_lowo_asym=0 passed_all=0 nominal=0
+V_POWER delay_p100=1 pause_p100=1
+PRIMARY_VERDICT=NO_TAIL_EXCESS
+PSTAR_DELAY_8MS mean=0.35 Q90=1.00 Q95=1.00 E95=0.50
+PSTAR_PAUSE_1IN20 mean=0.50 Q90=NONE Q95=1.00 E95=NONE

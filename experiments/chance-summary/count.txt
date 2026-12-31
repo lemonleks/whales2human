@@ -2,14 +2,16 @@
 marked: 52 yes, 162 partly, 55 no; marked yes or partly, to be read in full: 214
 update: 124 more pages listed: 110 by opening, 14 by links an anchor page; readers: 6, 7, 8, 9
 update marked: 32 yes, 67 partly, 25 no; marked yes or partly: 99
-together 393 pages in the table, marked: 84 yes, 229 partly, 80 no; marked yes or partly: 313
-kinds among those marked yes or partly: {'null': 237, 'power': 196, 'selection': 167, 'unit': 135, 'range': 76, 'other': 30}
-folders among those marked yes or partly: {'failed': 166, 'current': 139, 'discoveries': 7, 'tools': 1}
-the rule lists 411 pages now: 388 by opening, 23 by links an anchor page
-listed now but not in the table: ['theories/current/addressed-incumbent-resumption.md', 'theories/current/clock-cutoff.md', 'theories/current/coda-form-coverage.md', 'theories/current/dive-irregularity.md', 'theories/current/exact-returns.md', 'theories/current/interval-loss.md', 'theories/current/lander-shift.md', 'theories/current/missing-neighbour.md', 'theories/current/neighbour-slap-course.md', 'theories/current/pressure-clock.md', 'theories/current/prior-orientation.md', 'theories/current/s07-forward-first-click-cross-phase-attribution.md', 'theories/current/sector-following.md', 'theories/current/tactic-phase.md', 'theories/current/ten-second-tail.md', 'theories/current/vote-power.md', 'theories/current/window-edges.md', 'theories/failed/before-last-gaps.md', 'theories/failed/paired-search-overlap-phase-resolution.md', 'theories/failed/pitch-clock.md', 'theories/failed/reheard-level.md']
+second update: 112 more pages listed: 109 by opening, 3 by links an anchor page; readers: 10
+second update marked: 51 yes, 28 partly, 33 no; marked yes or partly: 79
+together 505 pages in the table, marked: 135 yes, 257 partly, 113 no; marked yes or partly: 392
+kinds among those marked yes or partly: {'null': 293, 'selection': 233, 'power': 230, 'unit': 156, 'range': 80, 'other': 43}
+folders among those marked yes or partly: {'current': 198, 'failed': 184, 'discoveries': 7, 'tools': 3}
+the rule lists 504 pages now: 477 by opening, 27 by links an anchor page
+listed now but not in the table: ['theories/failed/caller-own-stroke.md', 'theories/failed/fade-watch.md']
 in the table but not listed now: ['theories/current/companion-stop.md', 'theories/current/joint-switch.md', 'theories/failed/memory-or-dive.md']
-pages of the table linked on the guide: 72, marked yes or partly but not on it: 241
-study pages linked on the guide but not in the table: ['discoveries/six-in-mixtures.md', 'theories/current/alike-control.md', 'theories/current/buzz-neighbours.md', 'theories/current/clock-cutoff.md', 'theories/current/coherent-floor-delay.md', 'theories/current/date-weights.md', 'theories/current/exact-returns.md', 'theories/current/human-control.md', 'theories/current/injected-response.md', 'theories/current/own-tag-reply.md', 'theories/current/vote-power.md', 'theories/current/went-quiet.md', 'theories/failed/opener-stability.md', 'theories/failed/pace-coverage.md', 'tools/guide-numbers.md']
+pages of the table linked on the guide: 91, marked yes or partly but not on it: 301
+study pages linked on the guide but not in the table: ['discoveries/six-in-mixtures.md', 'theories/current/alike-control.md', 'theories/current/buzz-neighbours.md', 'theories/current/coherent-floor-delay.md', 'theories/current/date-weights.md', 'theories/current/human-control.md', 'theories/current/injected-response.md', 'theories/current/own-tag-reply.md', 'theories/current/paired-date-listener-selection.md', 'theories/current/role-audit.md', 'theories/current/switch-margin.md', 'theories/current/tempo-support.md', 'theories/current/two-list-switches.md', 'theories/current/went-quiet.md', 'theories/failed/buzz-dive-control.md', 'theories/failed/coda-imprint.md', 'theories/failed/galapagos-clock.md', 'theories/failed/opener-stability.md', 'theories/failed/pace-coverage.md', 'theories/failed/third-click.md', 'tools/guide-numbers.md', 'tools/onset-planted.md', 'tools/onset-state.md']
 linked on the guide but marked no: none
 marked on_the_guide in the table but not linked: none
 linked on the guide but not marked on_the_guide in the table: none

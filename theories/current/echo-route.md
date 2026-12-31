@@ -26,3 +26,5 @@ depth or bearing measurements on two simultaneously tagged animals
 could rule out such assignments and test [T01](dive-intention.md).
 See [#4397](https://github.com/DenisSergeevitch/whales2human/pull/4397)
 for a separate check of the prediction direction.
+
+**2026-12-31, [#5195](https://github.com/DenisSergeevitch/whales2human/pull/5195), @antonakulov.** On the same encounters, [two overlapping increasing fits](../../experiments/dual-echo-dive/results.md) passed the level-swimming screen and stayed over 28 ms apart for at least 30 s in 25/73 post-coda windows versus 37/219 phase-matched controls. One path within 14 ms cannot cover both together. It can still skip pieces and carry the mean. The number of animals remains unknown.

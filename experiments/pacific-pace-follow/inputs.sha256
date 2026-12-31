@@ -1,0 +1,33 @@
+# SHA-256 checksums of committed S-ONC-BOX 2024 multi-whale click tables reused from T-4259 (#4259).
+# Source: Ocean Networks Canada Society (S-ONC-BOX), click extraction by @abarsegov (experiments/pacific-boxes/gate/).
+77218579a5c545612ff5775ac79871f083a078ebe974694173b0fa8dbb0d84ad  experiments/pacific-boxes/gate/clicks-BACNH-01.csv.gz
+1e8231021d0f6bb05c06ec6840129422c3a56ff86351931a3ac819a4693dd5cf  experiments/pacific-boxes/gate/clicks-BACNH-03.csv.gz
+bad16de336a64d883b1f9fed8af9fbbccdb5c06ecf6d0151f05853070f6a7b5e  experiments/pacific-boxes/gate/clicks-BACNH-04.csv.gz
+df32fa1609c61800df30dcbc4e541b0da254377027a75cfa72e934e41fba2223  experiments/pacific-boxes/gate/clicks-BACNH-05.csv.gz
+1e7ffb917dd28ed84f5ccbf7206614e1b7ce37eab77369f0a66b5135ee89b909  experiments/pacific-boxes/gate/clicks-BACNH-06.csv.gz
+30743483a505d20af0e2bef5a026c03619a6160bb125c891f9ba4530ef3e339d  experiments/pacific-boxes/gate/clicks-BACNH-07.csv.gz
+460763e3a6a83301d4c650d909058cbccf0078ead3625e7e996d2ba8fcd5313d  experiments/pacific-boxes/gate/clicks-BACNH-08.csv.gz
+017c3b56c798bc3252e8df0731b162894812228f42e5c2ad04c45be89f537592  experiments/pacific-boxes/gate/clicks-BACNH-09.csv.gz
+ae8759e11b6bb1d0b1f5b2448db56df1b51854e4750a66fb4228805603a2d2fc  experiments/pacific-boxes/gate/clicks-BACNH-10.csv.gz
+516c20d7862ee1247624093e1d82de9240fbbb0fe8a1a40657d484aaee027bc7  experiments/pacific-boxes/gate/clicks-BACNH-11.csv.gz
+72fd51444ab3d37bb2f45bce2f899d2a272e5aaee5b13b0a1dcda63ac1f07ce9  experiments/pacific-boxes/gate/clicks-CBCH-01.csv.gz
+7b472c8412db66db01e26531b08a64c1895eee5d34e0d10d1a6b168285c401b6  experiments/pacific-boxes/gate/clicks-CBCH-02.csv.gz
+6c69caf09daa54f327940ab7b0b5b5e13e8aac58cd255e0c13ad3e9319c65180  experiments/pacific-boxes/gate/clicks-CBCH-04.csv.gz
+004154364bdfcd256721282e1e46d8f932a936caa60527a885b0bc755c6deffb  experiments/pacific-boxes/gate/clicks-CBCH-05.csv.gz
+9973a68489f91bfb725d2defc389e0740f60f809a0865413f2f31d9325853600  experiments/pacific-boxes/gate/clicks-CBCH-06.csv.gz
+4f692f56b3e70b337df61b35885bb60a642873d7dbded90e90230f3a56054008  experiments/pacific-boxes/gate/clicks-CBCH-07.csv.gz
+2c6920c1fa80b14e62ef9902bb1b06aa1369cc3633552fa8950dadbd61cbe285  experiments/pacific-boxes/gate/clicks-CBCH-09.csv.gz
+0d814933687d5c6870374feb3bfd23991a7864483cbc77fd9ccaa9956c1b216c  experiments/pacific-boxes/gate/clicks-CQSH-01.csv.gz
+6a9422979847f8677fcc3673590ba2194432f52136c60409e010c489c8c2254f  experiments/pacific-boxes/gate/clicks-CQSH-02.csv.gz
+fa01024edd33ca447e55b5374c1ff791d5cd65aea99f6ad1b5ed9816af0abbbc  experiments/pacific-boxes/gate/clicks-CQSH-03.csv.gz
+5234b54b7b9fa5b63d7fbc14ab2d892dd8e5a0d403ec6f1f3602b11871cc1c29  experiments/pacific-boxes/gate/clicks-CQSH-04.csv.gz
+f7688c9a6d029b98ff623ade7b7f7d27c852072ee81bbeaa3147698361d09368  experiments/pacific-boxes/gate/clicks-CQSH-05.csv.gz
+b289768b9a379d08e6fdeca9efc61674423d75b75b9e01b57194511377161f1f  experiments/pacific-boxes/gate/clicks-CQSH-06.csv.gz
+62009bcf1b61585ec32b2860b68e5c633af45e49259e6594f62358df22768689  experiments/pacific-boxes/gate/clicks-CQSH-07.csv.gz
+58cbb79754be54d500fba13092e78ac1db751fe092a4c5ddbcc09a20c4a7bf67  experiments/pacific-boxes/gate/clicks-CQSH-08.csv.gz
+8be4cae3f5bbc2dbdc1f6bf601023db8ce3792545c8b744f7adbc5b9410f113e  experiments/pacific-boxes/gate/clicks-CQSH-09.csv.gz
+b548aa59958e497f9bd861d823137082713f45e273273f8be8b15d2c0fef4720  experiments/pacific-boxes/gate/clicks-CQSH-10.csv.gz
+bae5d01eb4bac8b31438d5320b6776ff7336c8f22376b576faffcfdb43aad1d8  experiments/pacific-boxes/gate/clicks-KEMFH-03.csv.gz
+7cbe41991bb50acb015f59a486b299eff9392104975826cc69b92aae036a156c  experiments/pacific-boxes/gate/clicks-KEMFH-04.csv.gz
+4c89571609c8874b5d6f59993b1a20a315a39775d74f685aa4ac5261f561a0f0  experiments/pacific-boxes/gate/clicks-KEMFH-05.csv.gz
+8baf09bbd35cf94286675768f48636f6a75386f6a20b21f20f68c25bc87bcd31  experiments/pacific-boxes/gate/clicks-KEMFH-12.csv.gz

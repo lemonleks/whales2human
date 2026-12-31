@@ -1,0 +1,32 @@
+# When does older background noise hurt the forty-second estimate?
+
+T-2648 · @ivanbaluta · 31 December 2026 · before new simulations
+
+[In #5210](https://github.com/ivanbaluta/whales2human/blob/3f9d48054e5b2ffad123d517f7774bf666f0ce35/theories/current/longer-mean.md), with a steady mean, forty seconds beat ten by 0.002333 correlation RMSE at 0.3. The difference of 0.000959 at 0.5 was unresolved. We share no field encounters. On fresh records we expect the sampling advantage of the longer history to give way to a penalty when only the oldest thirty seconds have a different mean. A small offset might instead compensate for bias in the correlation estimate. Compare each shifted long window both with the unchanged short one and with its own zero-shift version.
+
+This synthetic test concerns the [click imprint](../../discoveries/click-imprint.md) calibration step. It estimates lag-one correlation at the end of four fresh seconds. No clicks, callers, recipients, behavior or field forecast are involved. Recheck [the earlier study](https://github.com/ivanbaluta/whales2human/blob/29cad0e815d9173d895f647d379e578fbf83916f/experiments/noise-borrow/longer-plan.md) separately on 18496-22591. Treat all IDs through 22591 as development history. No fitting, pooling or additional trials after looking.
+
+## Fixed records and perturbation
+
+1. Use Python 3.12.10, NumPy 2.2.6, binary64 and one BLAS thread. Take all 4,096 new records r = 22592 through 26687 in order. Use NumPy default_rng (PCG64) to draw standard_normal((500,3)) for u from [5135,r,25] and standard_normal((50,3)) for v from [5143,r,25], in row order. Reuse both arrays within record across all views. Sample at 12.5 Hz on three axes. Base population mean zero and marginal variance one.
+2. Use the [#5210 recursion](https://github.com/ivanbaluta/whales2human/blob/7eb2bb57cc26b8778e54dd08a6858b4a582693c2/experiments/noise-borrow/longer.py). Set x[0] = u[0], then x[i] = 0.5 x[i-1] + sqrt(1 - 0.5²) u[i]. For fresh h in (0.3, 0.5) start with y[0] = h x[499] + sqrt(1 - h²) v[0]. Then y[i] = h y[i-1] + sqrt(1 - h²) v[i]. For the descriptive restart control change only the starting rule to y[0] = v[0] before recursion.
+3. Use magnitudes m = k/20 for k = 0 through 10, a fixed grid from zero through half a marginal standard deviation (SD) per axis. Use s = 0 once, then +m and -m for each positive m, in that order. After generating x and y add s to each of the three axes in x[0:375] only (rows 0 through 374). Do not propagate the step through the recursion. The last 125 rows x[375:500] and all 50 rows of y must stay bitwise identical across shifts. No other step, pulse or reset.
+4. B10 subtracts the per-axis mean over the last 125 rows of x from y. B40 uses all 500 earlier rows including the changed 375. Equivalently its per-axis mean is the original long mean plus 0.75 s. Verify this identity by literal shifts and check both fixed windows. C subtracts y's own per-axis mean and Z the true zero, as descriptive benchmarks. Only Z knows the true mean. No estimator receives h.
+5. Use the [original estimator](https://github.com/ivanbaluta/whales2human/blob/76d06f82ea67272fd67b1933c82991775a4acf50/experiments/noise-borrow/borrow.py). Let p exclude the last row of centered y and q exclude the first. R = 2 sum(p q) / (sum(p²) + sum(q²)), pooling all 49 adjacent pairs per axis, entirely inside y. Keep negative values. Check against 1 - sum((p-q)²)/(sum(p²)+sum(q²)) to absolute tolerance 1e-12. Stop on incorrect shapes, failed checks, nonfinite values, nonpositive energy or abs(R) >= 1. No exclusions, replacement or abstention.
+
+## Decisions
+
+Within each record average (R - h)² over the two signs at each magnitude, with zero counted once. RMSE is the square root of the equal-record mean loss. Decisions use the continuous series. For each h let b(m) be B40 RMSE and a be the unchanged B10 RMSE.
+
+- H(m) = a - b(m) measures the direct gain over ten seconds at all eleven magnitudes. Positive favors forty seconds, negative favors ten.
+- P(m) = b(m) - b(0) measures deterioration relative to the same long reference without the shift, at the ten nonzero magnitudes. Positive means the stale segment hurts. These 21 contrasts per h form one family of 42.
+- Draw 100,000 paired bootstrap samples of 4,096 record indices with replacement from a single row-major int64 stream default_rng([5135,22592,90]).integers(0,4096). Keep both correlations, every shift and both signs together. Recompute RMSE and contrasts per draw. Linear percentiles at probabilities 0.025/42 and 1 - 0.025/42 give approximate simultaneous 95% coverage by Bonferroni. Call positive only if the lower limit exceeds zero, negative only if the upper limit is below zero and unresolved otherwise.
+- For each h report the first positive magnitude with H below zero by point estimate, the first with a strictly negative upper limit for H, and the first with a strictly positive lower limit for P. Report none if absent. Show every magnitude and any later exceptions. Claim a reversal only if H is supported positive at zero and supported negative at the shifted value. No interpolation, monotonicity assumption or test between correlations.
+
+## Diagnostics and replay
+
+For both boundaries and h give RMSE for C, Z and B10, B40 pooled RMSE at every magnitude and its signed RMSEs. Report fractions of the known-mean gain (RMSE(C) - RMSE(method)) / (RMSE(C) - RMSE(Z)) if the denominator is positive. These are descriptive, with no new 90% decision. Count records where B40 has smaller, equal or larger sign-averaged loss than B10 and give the largest excess with its record ID, lowest on ties. For each contrast omit every record once and report the range and most influential ID by absolute change, lowest on ties.
+
+Commit code before scoring. Verify all estimates, draws, omissions and decisions independently. Publish the summary and the SHA-256 of the record table (UTF-8, LF, final newline). One header and four blocks of 4,096 records, continuous then restart, ascending h. Print C, Z, B10 and all signed B40 estimates at twelve decimals. Score at full precision.
+
+From the repository root run `python3 -I experiments/noise-borrow/test_borrow.py`, `python3 -I experiments/noise-borrow/test_stale.py` and `python3 -I experiments/noise-borrow/stale.py`. Append `records` to the last command to regenerate the table. No earlier PR needs to merge first.

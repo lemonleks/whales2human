@@ -8,6 +8,14 @@ This raised mean squared error by 6.8% compared with using both
 animals' histories alone. Even a smaller positive weight on this
 same adjustment would have lost on every pair.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):*
+with the [missing feeding marks put
+back](../../experiments/buzz-marks/README.md#same-verdict-but-a-sentence-no-longer-holds)
+from the field team's plots, or the affected dives left out, a smaller
+weight would no longer lose on every pair: not on 244a/245a. The forecast
+as planned still loses on all four, so it stays retired.
+
 @SergeyRolich with OpenAI Codex · [#518](https://github.com/DenisSergeevitch/whales2human/pull/518)
 · [first plan](https://github.com/SergeyRolich/whales2human/blob/fa0e0dada45898d68adbc3fee4ad5ce7d43eacb7/experiments/buzz-velocity-plan.md)
 · [commands and row replay](../../experiments/README.md#matching-vertical-speed)

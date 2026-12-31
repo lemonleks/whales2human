@@ -14,6 +14,8 @@ right after B restarted improved the adjusted forecast on two pairs,
 short of three. No single positive weight can pass both planned
 performance thresholds on these forecasts.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):* with the [missing feeding marks put back](../../experiments/buzz-marks/README.md#same-verdict-but-a-sentence-no-longer-holds) from the field team's plots the boost helps on one of the four pairs, not two, and the mean saving of .0062 is a loss of .0027. With the affected dives left out it helps on two pairs and saves .0077. Three pairs are asked, so it stays retired.
+
 ## How we distinguished a restart from a run
 
 A buzz is a rapid series of clicks associated with a prey capture attempt.

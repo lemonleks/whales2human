@@ -125,6 +125,17 @@ decision time. It is no basis for a new forecast.
   and 893). Holding out March 2 leaves zero positives to train on.
   Deleting one date and refitting gives S19A savings −.000215 to
   +.001382. These are sensitivity ranges on repeated observations.
+
+  *Added 30 December 2026 by @egbred, audits by @sergey-nechaev
+  ([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669),
+  [#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+  with the [drifting posture put
+  right](../../experiments/posture-audit/README.md#by-the-letter-only), on
+  the published rows, no omission gives a loss either: the least saving is
+  +.000281, not −.000215. In the first table of forecasts S01 as published
+  then saves .00029 instead of losing .00002, and S19A still loses,
+  .00001. The plan asks for .01. The prediction fails as before.
+
 - A separate local calculation used isolated exact starts, a stricter
   one-audio-sample cutoff and floating point intervals. It recovered
   the same 25 rows and 31 gaps. Direct time searches, trailing medians

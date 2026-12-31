@@ -35,6 +35,45 @@ The plan said: without rule 4, no yes of rules 2 and 3 is read as being about th
 
 The first run compared differences of pulse spacings without rounding, so that a difference of exactly 0.1 or 0.3 ms was not read as the plan says. [A second program](../../experiments/own-other-adeon/second.py) showed it. Before: 507 targets, rule 3 +0.17 (0.08 to 0.33), rule 4 +0.07 (-0.29 to +0.43) ([first output](../../experiments/own-other-adeon/score-before-fix.txt)). The verdicts are the same. The second program is by the same author, so it is no independent reading.
 
+## Asked again with whales known as T-2310 knew them
+
+30 December 2026 · @cheack with Claude Code · [#5149](https://github.com/DenisSergeevitch/whales2human/pull/5149) · [plan, public before the score](../../experiments/own-other-screen/plan.md) · exploratory: the same paces as above, other rules.
+
+@lemonleks [published every peak of each track](https://github.com/DenisSergeevitch/whales2human/pull/5144) and pointed out that the screen left out above could now be run. The spacing is now T-2310's (the strong peak from 4.3 to 9 ms), the "own" whale is chosen by spacing alone, and another whale must show no trace of it, nor it of the other. 1,332 of 8,339 tracks have such a spacing. [Output](../../experiments/own-other-screen/score.txt).
+
+| Rule of the plan | Result | Verdict |
+| --- | --- | --- |
+| 1. Another whale alone tells something | +0.27 (0.12 to 0.43), 379 targets | held |
+| 2. The own tells more than another | +0.52 (0.30 to 0.84) more, 176 targets | held |
+| 3. What another whale adds beside the own | +0.11 (-0.18 to +0.26); own +0.63 (0.48 to 0.76) | **open** |
+| 4. The own tells more than a neighbour in direction | 36 targets | no verdict |
+
+**So an earlier track of the same spacing tells much more than a track of another spacing, without using direction to pick it.** Whether another whale adds a little is still open: the upper end is above the 0.2 of the plan. In [made-up worlds](../../experiments/own-other-screen/power.txt) with an own share of 0.5 and nothing from others, rule 3 said "little or nothing" in only 43%.
+
+The post-score analysis centers each log interval on observations within 180 hours on either side. Later observations can therefore enter an earlier track's reference mean. These slopes describe retrospective associations.
+
+In the [non-voting 12 to 30 minute check](../../experiments/own-other-screen/score.txt), the directional comparison has just one target in one recorder-week. A single row cannot identify two slopes. Disregard the printed −32.00 and +32.29 and their zero-width intervals. This does not affect the primary verdicts.
+
+**It still does not show that "own" is the same whale.** Made after the score ([output](../../experiments/own-other-screen/after.txt)): a track of the same spacing from days earlier often has a pace associated with the target pace too, and these tables do not say which whale made either track. All four ranges of the check:
+
+| "Own" taken from | Targets | "Own" |
+| --- | ---: | ---: |
+| 1 to 3 days earlier | 97 | +0.16 (-0.04 to +1.11) |
+| 3 to 7 days earlier | 64 | +0.79 (+0.10 to +1.99) |
+| 7 to 30 days earlier | 206 | +0.53 (+0.18 to +0.85) |
+| more than 30 days earlier | 275 | -0.09 (-0.42 to +0.05) |
+
+The sizes jump about and the first range includes 0. These rows score other targets than the main one. Whatever goes with the spacing seems to last some weeks at a recorder: the same whales staying, a group of like size, or something else. These tables cannot tell which.
+
+**Both at once, on the same targets** (exploratory, asked by [@Beefeater84](https://github.com/DenisSergeevitch/whales2human/pull/5149#issuecomment-8232536060), who counted it first):
+
+| Targets that have | Recent track, 12 to 90 minutes | Same spacing, 1 to 30 days earlier |
+| --- | ---: | ---: |
+| both, 348 in 61 recorder-weeks | +0.64 (+0.39 to +0.80) | +0.29 (+0.04 to +0.57) |
+| both and an "other", 125 in 23 | +0.47 (+0.04 to +0.74) | +0.49 (+0.14 to +1.18) |
+
+So the recent track of the same spacing tells something beyond the older tracks of that spacing. That still does not prove one whale: a group of like-sized whales that stays for an hour would look the same.
+
 ## What would settle it
 
 A surer way to know a whale again: tags, or recorders close enough together to follow one whale for an hour. On these tables alone, spacing and direction are not enough.

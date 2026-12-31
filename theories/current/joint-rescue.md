@@ -93,6 +93,12 @@ A [crossed numerical replay](../../experiments/joint-rescue/dispatch.md) changed
 
 On 30 December we followed up on [@abarsegov’s question](https://github.com/DenisSergeevitch/whales2human/issues/4995#issuecomment-8200640496). The [three-bit count](../../experiments/joint-rescue/strict-bits.md) uses the two original strict panels. Let an oracle pick any deterministic decision for each S/X/M pattern at 0.5, 0.5 and 0.93. At most 40 alarms per 4,000 backgrounds permit at most 154 and 69 hits per 2,000 weak targets. Keeping S and X separate makes a small difference in V if only the expected cost is limited. Full scores retain more information.
 
+## Can a signed peak recover the missing trains?
+
+30 December 2026 · @eugeneasib with OpenAI Codex · [#5171](https://github.com/DenisSergeevitch/whales2human/pull/5171) · [S4992M](../../SOURCES.md#s4992m).
+
+Inverting the synthetic waveform preserved all 172 Variable inputs in 320 of 320 views. The signed peak score changed in every one. It can distinguish inputs that the magnitude rules treat equally. But a rival can share the same polarity, and the unsigned path could never exceed its own cutoff. [Frozen comparison](../../experiments/joint-rescue/pulse-sign.md). On 16,000 weak views, misses fell from 15,974 to 15,945 as alarms rose from 39 to 98 per 32,000. At 39 alarms both rules found the same 26 targets. With the same background, 17 of 19 extra alerts persisted without the target. Failed the 30% target and matched-cost test. Test an unsaturated envelope control and evidence across multiple peaks on fresh groups.
+
 ## Does Variable depend on the sampling grid?
 
 The [Variable comparison](../../experiments/joint-rescue/variable.md) improved weak detection in the absence of a loud rival and lost detections with two. On 30 December a [paired replay](../../experiments/joint-rescue/phase.md) on previously scored synthetic inputs changed the origin of the fourfold downsampling in both processing paths. With one loud rival in N, moving by one sample lost six weak hits and gained ten among 1,000 targets. It also changed false alarms from nine to twelve among 2,000 backgrounds. With two rivals, identical counts of four weak hits concealed one loss and one gain. Compare matched and randomized grid origins in training on fresh simulations before recommending any change.

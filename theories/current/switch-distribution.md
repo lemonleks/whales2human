@@ -13,6 +13,8 @@ This passes the planned comparison. Dropping one date can undo the pass.
 
 *Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* S19A lists some neighbouring codas as one row. With [these rows cut apart](../../experiments/s19a-rows/README.md) 240 of 366 changes of label followed pauses under 2.5 s, against 252, and 78 of 999 rearrangements lie as far off instead of 29. That does not pass the planned comparison. With every click listed once and nothing cut the numbers above stay as they are.
 
+> *Added 30 December 2026 by @vectorvp ([#5104](https://github.com/DenisSergeevitch/whales2human/pull/5104)).* Another seed can undo the pass too: in 20 other sets of 999 slides, 30 to 55 reached the recorded shortage instead of 29, and in 3 of the 20 the comparison did not pass. And the shortage [does not speak against replies within 1 s](quick-reply-sight.md). The largest difference at any cutoff, in either direction, does notice them: in at least 333 of 400 trials when each change is selected with probability 25% for a reply after 0.3 to 2.3 s (20 to 23% became one).
+
 ## Why ask after [#1447](../failed/pause-phase.md)?
 
 A pause can help identify a switch without there being unusually many

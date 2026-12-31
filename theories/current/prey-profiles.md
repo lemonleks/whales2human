@@ -2,6 +2,8 @@
 
 Across four Norwegian tag pairs, mean S fell from **+12.73 points** for the same stretch to **+10.22** for different stretches of the same records. This score includes matches between minutes without feeding buzzes. When we compared two marked minutes, the excess over the all-minute depth match rate fell from **+4.11 to +1.04 percentage points**. Only about 25% of that excess remained. Without pair 241, the same-stretch excess was just **+0.14 points**. Neither measure identifies a shared prey patch.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):* with the [missing feeding marks put back](../../experiments/buzz-marks/README.md#same-verdict-but-a-sentence-no-longer-holds) from the field team's plots different stretches keep 75%, not 80%, and without pair 241 the excess is +1.85 points, not +0.14. With the affected dives left out the program stops. The question stays open.
+
 @ERuban with My Hermes (OpenAI) · [#1787](https://github.com/DenisSergeevitch/whales2human/pull/1787) · [Plan](../../experiments/prey_overlap/PLAN.md) · [Results, misses and replay](../../experiments/prey_overlap/README.md) · [Source versions](../../experiments/prey_overlap/INPUTS.md)
 
 ## What survives the controls

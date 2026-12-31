@@ -1,0 +1,20 @@
+POST-REVIEW SENSITIVITY & AUDIT CHECKS (T-5205 / PR #5205)
+Verified 31 SHA-256 inputs (stdlib only). Frozen totals: 10s=2089, 60s=2826
+
+1. Retrospective hour-mate direction audit (both-sided 10..180 min vs past-only):
+   10s matched=1890: strictly later stretch (st2 > st) = 733/1890 (38.8%), earlier = 1157
+   60s matched=2469: strictly later stretch (st2 > st) = 955/2469 (38.7%), earlier = 1514
+   Past-only hour-mate T2 (st2 < st, n=1312, G=21, df_eff=8.55): est=+0.01142 (bA=-0.01201, bH=-0.02343), SE=0.02148, p2=0.6084, 98.75% [-0.05625, +0.07909]
+   Past-only hour-mate T4 (stored-error JK, n=1719, G=22, df_eff=8.29): est=-0.240%, SE=0.181%, t=-1.329, p1=0.8904, 98.75% [-0.815%, +0.334%]
+   Past-only hour-mate T4 (refit-CV JK    , n=1719, G=22, df_eff=8.29): est=-0.240%, SE=0.287%, t=-0.838, p1=0.7873, 98.75% [-1.152%, +0.671%]
+
+2. T4 jackknife sensitivity (frozen stored-error JK vs full refit-CV JK):
+   Frozen stored-error JK  : est=+0.087%, SE=0.174%, t=+0.499, df_eff=9.24, p1=0.3149 (p2=0.6297), 95% [-0.305%, +0.478%], 98.75% [-0.450%, +0.624%]
+   Refit-CV JK (drop+refit): est=+0.087%, SE=0.264%, t=+0.328, df_eff=9.24, p1=0.3750 (p2=0.7500), 95% [-0.508%, +0.681%], 98.75% [-0.729%, +0.902%]
+   Secondary 60s Own+A vs Own (n=2826):
+   Frozen stored-error JK  : est=+0.324%, SE=0.291%, 95% [-0.321%, +0.970%]
+   Refit-CV JK (drop+refit): est=+0.324%, SE=0.322%, 95% [-0.391%, +1.039%]
+
+3. 60s causal prefix-echo exclusions (n=2):
+   BACNH 20240701T013000 m=1 (t_s=60s) B=0 A=1 sep=117.59deg
+   BACNH 20240701T013000 m=1 (t_s=60s) B=1 A=0 sep=117.59deg

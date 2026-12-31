@@ -1,0 +1,20 @@
+A01	clear	The predictor excludes starts at or after t. Immediate release makes every counted start available at forecast time.
+A02	split	Adjacent files share 20 seconds of audio and can enter different folds. Assign all files from each encounter to one fold.
+A03	support	Holding out each group leaves 7, 5 or 6 rows. Both medians always use every remaining row. Reduce the neighbor count below five so ordering can change membership in every fold.
+A04	clear	Both detectors generate exactly ten reviews per identical hour. One-to-one matching prevents multiple reports from receiving credit for the same start.
+A05	unknown	The relative clock offset is unbounded. A motion clock 300 ms ahead could turn an apparent 200 ms lag into a 100 ms lead. Calibrate the clocks and bound residual uncertainty.
+A06	control	Independent callers concentrated in the same active interval can beat a deployment-wide shuffle that disperses their calls. Preserve each whale’s local rate within each bout when generating negative pairs.
+A07	time	The waveform ends at t+20 ms. Move the feature center back at least 20 ms so the last required sample is available at t.
+A08	clear	Caller assignment is independent of turn timing, and the stated denominator includes only qualifying assignments. No extrapolation to unassigned calls is claimed.
+A09	clear	Grouping physical encounters and connecting overlapping UTC dates keeps shared encounters and UTC days within one split despite recorder-local date differences.
+A10	budget	Even with one false alarm each, nine true reports versus four produce ten reviews versus five. Compare recall at the same total report count on identical test hours.
+A11	identity	The assignment rule forces every sub-500 ms pair to alternate, even when one caller produced both trains. Obtain caller identities independently of the tested separation.
+A12	unknown	The 33 candidate cells could yield fewer than 12 paired donors or pairs in only three years. Obtain the matched donor count and the number of represented years.
+A13	clear	All offsets are equiprobable under the stated null. Including zero and counting ties against the effect gives a valid conservative tail probability.
+A14	support	Even four favorable signs give a minimum one-sided p of 1/16, or 0.0625. Obtain at least five independent non-tied dates to make success possible.
+A15	clear	The predictor stops at the fifth detection. Later motion annotation supplies only the outcome and cannot change which alerts qualify.
+A16	unknown	Local IDs cannot establish whether the same whale has different aliases across projects. Verify cross-project identity matches before declaring the animals disjoint.
+A17	control	The family false-alarm probability is 1 − 0.95^8, about 33.7%. Use a per-test threshold of 1 − 0.95^(1/8) for 5% under independence.
+A18	clear	The first selected set has median 2 and the second has median 8. This admissible example establishes that predictions can differ.
+A19	split	The held-out outcomes select the cutoff, so chance accuracy gains influence the reported result. Tune on separate validation days and evaluate the fixed cutoff on an untouched month.
+A20	clear	The last sample arrives 60 ms before t and computation takes 40 ms. The feature is ready 20 ms before the forecast.

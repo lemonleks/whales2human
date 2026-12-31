@@ -66,6 +66,14 @@ can improve even when the new feature is constant throughout the test day.
 On the five dates with both tempos, the same predictions improved by just
 **0.27%** (0.056529 to 0.056379). This last breakdown was prompted by the scores.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides),
+on the published rows, these predictions get worse instead, .056853 to
+.057019. On all seven dates the flag then cuts the error by 0.44%, not
+1.23%, where 5% was planned. Both targets are missed as before.
+
 Across all seven training dates the fitted fast coefficient was **−0.0619**
 in R units at fixed history. Two fast calls with distinct pulse intervals
 and no prior rise in R illustrate how that direction could help or hurt.

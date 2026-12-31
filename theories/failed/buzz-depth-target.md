@@ -6,6 +6,15 @@ points to a depth the other whale will swim toward in the next minute.
 Adding that cue raised mean squared error from **1,323.69 to 1,328.55
 m²**. The other whale’s own history alone did best at 1,286.46 m².
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):*
+with the [missing feeding marks put
+back](../../experiments/buzz-marks/README.md#same-verdict-but-a-sentence-no-longer-holds)
+from the field team's plots the forecast gets worse on two of the four
+pairs and costs 3.41 m², not 4.87. With the affected dives left out it is
+three pairs and 5.43 m². Two losing pairs retire the rule, so it stays
+retired.
+
 [Plan and decisions](../../experiments/buzz-layer-plan.md) ·
 [Reproduce both calculations](../../experiments/README.md#movement-toward-a-buzz) ·
 [Wensveen et al., S160W](../../SOURCES.md#s160w-norway-2019-paired-tags) ·

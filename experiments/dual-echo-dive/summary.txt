@@ -1,0 +1,179 @@
+encounters=73 whole=1971 holes=0 date_groups=59
+S9 windows=16 latest_end_UTC=2019-12-06 unsafe=0
+primary call=25/73 control=37/219 D=+0.173516
+call pieces=1791 abstain=0 kept=571 pairs=260
+control pieces=5199 abstain=0 kept=921 pairs=213
+wins=20 ties=45 losses=8 date_bootstrap95=[+0.076190,+0.272367]
+omit recorder RH401 n_removed=17 D=+0.178571
+omit recorder RH402 n_removed=5 D=+0.171569
+omit recorder RH403 n_removed=3 D=+0.166667
+omit recorder RH404 n_removed=7 D=+0.181818
+omit recorder RH405 n_removed=6 D=+0.189055
+omit recorder RH406 n_removed=9 D=+0.187500
+omit recorder RH407 n_removed=14 D=+0.146893
+omit recorder RH408 n_removed=4 D=+0.140097
+omit recorder RH409 n_removed=5 D=+0.181373
+omit recorder RH410 n_removed=1 D=+0.175926
+omit recorder RH411 n_removed=2 D=+0.187793
+omit deployment dep01_s1 n_removed=5 D=+0.181373
+omit deployment dep01_s3 n_removed=3 D=+0.166667
+omit deployment dep01_s6 n_removed=8 D=+0.143590
+omit deployment dep01_s7 n_removed=2 D=+0.178404
+omit deployment dep02_s1 n_removed=3 D=+0.176190
+omit deployment dep02_s3 n_removed=5 D=+0.181373
+omit deployment dep02_s6 n_removed=5 D=+0.171569
+omit deployment dep02_s7 n_removed=1 D=+0.175926
+omit deployment dep02_s9_2 n_removed=10 D=+0.153439
+omit deployment dep03_s1 n_removed=9 D=+0.208333
+omit deployment dep03_s3 n_removed=4 D=+0.183575
+omit deployment dep03_s6 n_removed=4 D=+0.140097
+omit deployment dep03_s9 n_removed=2 D=+0.187793
+omit deployment dep04_s3 n_removed=4 D=+0.169082
+omit deployment dep04_s6 n_removed=4 D=+0.178744
+omit deployment dep04_s9 n_removed=4 D=+0.178744
+omit site s1 n_removed=17 D=+0.226190
+omit site s3 n_removed=16 D=+0.181287
+omit site s6 n_removed=21 D=+0.096154
+omit site s7 n_removed=3 D=+0.180952
+omit site s9 n_removed=16 D=+0.175439
+omit date_group 0 n_removed=2 D=+0.178404
+omit date_group 1 n_removed=1 D=+0.175926
+omit date_group 2 n_removed=1 D=+0.175926
+omit date_group 3 n_removed=1 D=+0.180556
+omit date_group 4 n_removed=1 D=+0.166667
+omit date_group 5 n_removed=1 D=+0.162037
+omit date_group 6 n_removed=1 D=+0.175926
+omit date_group 7 n_removed=1 D=+0.175926
+omit date_group 8 n_removed=1 D=+0.175926
+omit date_group 9 n_removed=2 D=+0.169014
+omit date_group 11 n_removed=1 D=+0.175926
+omit date_group 12 n_removed=2 D=+0.164319
+omit date_group 14 n_removed=1 D=+0.166667
+omit date_group 15 n_removed=1 D=+0.162037
+omit date_group 16 n_removed=1 D=+0.175926
+omit date_group 18 n_removed=1 D=+0.175926
+omit date_group 19 n_removed=2 D=+0.164319
+omit date_group 20 n_removed=2 D=+0.159624
+omit date_group 21 n_removed=2 D=+0.169014
+omit date_group 22 n_removed=1 D=+0.180556
+omit date_group 24 n_removed=1 D=+0.175926
+omit date_group 25 n_removed=1 D=+0.175926
+omit date_group 27 n_removed=2 D=+0.178404
+omit date_group 28 n_removed=1 D=+0.175926
+omit date_group 29 n_removed=2 D=+0.178404
+omit date_group 31 n_removed=2 D=+0.178404
+omit date_group 33 n_removed=1 D=+0.166667
+omit date_group 34 n_removed=1 D=+0.175926
+omit date_group 35 n_removed=1 D=+0.162037
+omit date_group 37 n_removed=1 D=+0.175926
+omit date_group 39 n_removed=1 D=+0.175926
+omit date_group 40 n_removed=2 D=+0.173709
+omit date_group 42 n_removed=1 D=+0.180556
+omit date_group 43 n_removed=1 D=+0.185185
+omit date_group 44 n_removed=1 D=+0.175926
+omit date_group 45 n_removed=1 D=+0.175926
+omit date_group 46 n_removed=2 D=+0.187793
+omit date_group 48 n_removed=1 D=+0.175926
+omit date_group 49 n_removed=1 D=+0.162037
+omit date_group 50 n_removed=1 D=+0.175926
+omit date_group 51 n_removed=1 D=+0.175926
+omit date_group 52 n_removed=1 D=+0.175926
+omit date_group 53 n_removed=1 D=+0.175926
+omit date_group 54 n_removed=3 D=+0.152381
+omit date_group 55 n_removed=1 D=+0.162037
+omit date_group 56 n_removed=1 D=+0.175926
+omit date_group 59 n_removed=1 D=+0.185185
+omit date_group 60 n_removed=1 D=+0.175926
+omit date_group 61 n_removed=1 D=+0.162037
+omit date_group 62 n_removed=1 D=+0.175926
+omit date_group 63 n_removed=1 D=+0.175926
+omit date_group 64 n_removed=1 D=+0.175926
+omit date_group 65 n_removed=1 D=+0.175926
+omit date_group 66 n_removed=1 D=+0.175926
+omit date_group 67 n_removed=1 D=+0.171296
+omit date_group 68 n_removed=1 D=+0.175926
+omit date_group 69 n_removed=1 D=+0.175926
+omit date_group 70 n_removed=1 D=+0.175926
+omit date_group 71 n_removed=2 D=+0.173709
+VERDICT PASS
+Secondary only
+>20ms >=30s call=25/73 control=37/219 D=+0.173516
+>40ms >=30s call=22/73 control=37/219 D=+0.132420
+>28ms >=15s call=26/73 control=41/219 D=+0.168950
+>28ms >=45s call=22/73 control=32/219 D=+0.155251
+center_phase call=25/73 control=40/219 D=+0.159817
+prior call=15/73 control=40/219 D=+0.022831
+id dates_UTC group recorder deployment controls_s call_and_control_flags
+0 2018-07-14 0 RH406 dep01_s1 -900,-1080,3240 0000
+1 2018-07-18 1 RH406 dep01_s1 -1620,1080,3060 0000
+2 2018-08-03 2 RH406 dep01_s1 -1260,-1440,-1080 0000
+3 2018-08-09 3 RH406 dep01_s1 3240,-1080,-1260 0100
+4 2018-08-14 4 RH406 dep01_s1 2880,-2880,3060 1010
+5 2018-06-29 5 RH403 dep01_s3 -2880,-1260,3240 1000
+6 2018-06-30 6 RH403 dep01_s3 900,1080,1260 0000
+7 2018-07-09 7 RH403 dep01_s3 -2880,-2700,-2520 0000
+8 2018-05-22,2018-05-23 8 RH401 dep01_s6 -1620,-1440,1260 0000
+9 2018-07-03,2018-07-04 9 RH401 dep01_s6 1620,900,2160 1100
+10 2018-07-04 9 RH401 dep01_s6 -2340,-2520,-1980 0000
+11 2018-07-05 11 RH401 dep01_s6 3060,-1080,-900 0000
+12 2018-07-10 12 RH401 dep01_s6 2880,3060,1260 1000
+13 2018-07-10 12 RH401 dep01_s6 -2160,-2520,-2340 0000
+14 2018-09-15 14 RH401 dep01_s6 1080,1800,3240 1010
+15 2018-09-21,2018-09-22 15 RH401 dep01_s6 1440,-900,-2520 1000
+16 2018-07-01 16 RH405 dep01_s7 -2880,-2700,-2520 0000
+17 2018-07-14,2018-07-15 0 RH405 dep01_s7 -900,-1080,-1260 0000
+18 2018-11-16,2018-11-17 18 RH404 dep02_s1 -2880,-2700,-2340 1111
+19 2018-12-23,2018-12-24 19 RH404 dep02_s1 -1080,3060,-1260 1111
+20 2019-02-12 20 RH404 dep02_s1 2520,2340,1980 1110
+21 2018-11-20 21 RH409 dep02_s3 1260,-900,1080 0010
+22 2018-12-17 22 RH409 dep02_s3 900,-2880,-1260 0100
+23 2018-12-22,2018-12-23 19 RH409 dep02_s3 1980,2700,2160 1000
+24 2019-01-11 24 RH409 dep02_s3 -2340,-2160,-2520 1111
+25 2019-05-03 25 RH409 dep02_s3 -1440,-1260,-1080 0000
+26 2018-11-19,2018-11-20 21 RH402 dep02_s6 -1260,-900,-2880 1000
+27 2018-12-03 27 RH402 dep02_s6 -2340,-1980,-2160 0000
+28 2019-01-03 28 RH402 dep02_s6 -2520,-2340,-2160 0000
+29 2019-01-06 29 RH402 dep02_s6 -2700,-2520,-2880 0000
+30 2019-01-06,2019-01-07 29 RH402 dep02_s6 -2340,1260,-1080 0000
+31 2019-04-25 31 RH410 dep02_s7 -2160,-1980,-1800 0000
+32 2018-12-03 27 RH407 dep02_s9_2 900,-2160,-2340 0000
+33 2018-12-12 33 RH407 dep02_s9_2 -2700,-2880,-1620 1001
+34 2018-12-15 34 RH407 dep02_s9_2 -1080,-900,900 0000
+35 2019-01-28,2019-01-29 35 RH407 dep02_s9_2 -1800,-1620,-900 1000
+36 2019-02-12,2019-02-13 20 RH407 dep02_s9_2 -900,-1260,-1080 1000
+37 2019-04-18 37 RH407 dep02_s9_2 1080,900,1260 1111
+38 2019-04-25 31 RH407 dep02_s9_2 1080,1980,1260 0000
+39 2019-04-26,2019-04-27 39 RH407 dep02_s9_2 -1620,-1440,-2880 0000
+40 2019-04-30 40 RH407 dep02_s9_2 2160,-1260,1980 1101
+41 2019-04-30,2019-05-01 40 RH407 dep02_s9_2 -2880,-2700,-2520 0000
+42 2019-05-17 42 RH401 dep03_s1 -1800,-1260,-2880 0001
+43 2019-05-18 43 RH401 dep03_s1 1980,2160,-1080 0110
+44 2019-06-30 44 RH401 dep03_s1 1440,1260,1080 0000
+45 2019-07-01 45 RH401 dep03_s1 -2880,-2700,-1800 0000
+46 2019-07-29 46 RH401 dep03_s1 1800,900,2340 0010
+47 2019-07-29 46 RH401 dep03_s1 1080,-1440,900 0010
+48 2019-08-25 48 RH401 dep03_s1 1620,-2700,-2340 0000
+49 2019-08-26 49 RH401 dep03_s1 2880,3240,3060 1000
+50 2019-10-04 50 RH401 dep03_s1 -1800,-1620,-1440 0000
+51 2019-06-02 51 RH405 dep03_s3 3060,-2700,-1080 0000
+52 2019-07-20 52 RH405 dep03_s3 900,1080,1260 0000
+53 2019-07-25 53 RH405 dep03_s3 -2880,-2700,-2160 0000
+54 2019-09-05 54 RH405 dep03_s3 -2880,-2340,-2160 0000
+55 2019-07-22 55 RH408 dep03_s6 2700,-2880,3240 1000
+56 2019-08-22 56 RH408 dep03_s6 900,1080,1260 0000
+57 2019-09-04 54 RH408 dep03_s6 -1080,-900,-1440 1000
+58 2019-09-04,2019-09-05 54 RH408 dep03_s6 -2700,-2880,-2160 1000
+59 2019-07-19 59 RH411 dep03_s9 -2700,-2880,-2160 0110
+60 2019-10-11,2019-10-12 60 RH411 dep03_s9 1800,2160,1980 0000
+61 2019-11-15,2019-11-16 61 RH407 dep04_s3 -900,900,-1080 1000
+62 2019-12-21 62 RH407 dep04_s3 -1080,-900,2340 0000
+63 2020-04-16 63 RH407 dep04_s3 3060,2880,2340 0000
+64 2020-05-25 64 RH407 dep04_s3 900,1080,2520 0000
+65 2019-11-09 65 RH404 dep04_s6 -2520,-2340,-900 0000
+66 2020-02-03 66 RH404 dep04_s6 -2880,-2700,-2520 0000
+67 2020-02-04 67 RH404 dep04_s6 3240,3060,2880 1011
+68 2020-04-20 68 RH404 dep04_s6 -1080,900,1080 0000
+69 2019-11-28 69 RH406 dep04_s9 1080,-1440,2340 0000
+70 2019-12-03 70 RH406 dep04_s9 -2520,-2700,-2880 0000
+71 2019-12-05 71 RH406 dep04_s9 900,2160,1980 1101
+72 2019-12-05,2019-12-06 71 RH406 dep04_s9 3240,3060,2880 1111

@@ -1,0 +1,18 @@
+all
+positive / occupied files 42/615, votes per file {0: 573, 2: 30, 3: 11, 4: 1}
+positive / all bouts 97/737, order {'later': 43, 'earlier': 47, 'both': 7}, pooled neighbors 314/2191
+paired bouts n=737 same 0.131614654 near 0.134441429
+equal files n=615 same 0.068292683 near 0.129098916
+equal count n=368 same 0.081521739 near 0.129000604
+2022
+positive / occupied files 23/361, votes per file {0: 338, 2: 16, 3: 7}
+positive / all bouts 53/439, order {'later': 24, 'earlier': 25, 'both': 4}, pooled neighbors 162/1334
+paired bouts n=439 same 0.120728929 near 0.113705391
+equal files n=361 same 0.063711911 near 0.108725762
+equal count n=227 same 0.070484581 near 0.105604503
+2024
+positive / occupied files 19/254, votes per file {0: 235, 2: 14, 3: 4, 4: 1}
+positive / all bouts 44/298, order {'later': 19, 'both': 3, 'earlier': 22}, pooled neighbors 152/857
+paired bouts n=298 same 0.147651007 near 0.164988814
+equal files n=254 same 0.074803150 near 0.158054462
+equal count n=141 same 0.099290780 near 0.166666667

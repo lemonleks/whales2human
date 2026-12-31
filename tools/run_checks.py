@@ -1,6 +1,7 @@
 """Run all curated offline standard-library repository checks in isolated Python (-I).
 
-Standard library only (Python 3.11+). Needs no network access or external datasets.
+Python 3.11+ (standard library) and Git. Some tests create temporary repositories
+or bind a loopback socket. No external network access or datasets are needed.
 
 Usage:
     python3 -I tools/run_checks.py [--list] [--only PATTERN]
@@ -21,11 +22,14 @@ CURATED_CHECKS = (
     "tools/check_skill_sources.py",
     "tools/check_guide_numbers.py --accepted --note-numbers",
     "tools/test_affected.py",
+    "tools/test_answer_faults.py",
     "tools/test_blinded_pilot.py",
     "tools/test_cards.py",
     "tools/test_check_guide_numbers.py",
     "tools/test_check_skill_sources.py",
+    "tools/test_coda_rows.py",
     "tools/test_coda_pairs.py",
+    "tools/test_contrast_check.py",
     "tools/test_corpus_hygiene.py",
     "tools/test_cutoff_check.py",
     "tools/test_encounters.py",
@@ -36,11 +40,13 @@ CURATED_CHECKS = (
     "tools/test_onset_bench.py",
     "tools/test_originals.py",
     "tools/test_pair_inventory.py",
+    "tools/test_post_merge.py",
     "tools/test_pr_hygiene.py",
     "tools/test_prior_work_scan.py",
     "tools/test_recheck.py",
     "tools/test_relations.py",
     "tools/test_replays.py",
+    "tools/test_shared_clicks.py",
     "tools/test_source_wear.py",
     "tools/test_who_was_asked.py",
     "experiments/test_inputs.py",

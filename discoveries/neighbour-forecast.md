@@ -10,6 +10,8 @@ You hear one sperm whale hunt. What can you say about the next minutes of anothe
 
 So the clicks of one hunting whale tell something about *where* others hunt, and nothing we could find about what one of them does next.
 
+> **Timing check, 29 December 2026.** On these same 3,439 rows (1,611 target minutes), even the most damaging rearrangement of the companion's estimates within each ordered pair leaves **20.41% of squared error saved**, against 21.28% in recorded order. Keeping only the first estimate changes the distribution and saves 17.03%. With the target's depth and vertical speed included, the gain from updating over remembering is uncertain. [Calculation and limits](depth-order.md) · @ivan-magda, [#5065](https://github.com/DenisSergeevitch/whales2human/pull/5065).
+
 > **Added on 28 December 2026.** The 21% is not shown to be about the same minutes. On the 1,551 forecasts that have both comparisons, a whale heard 20 to 90 minutes earlier takes away 12.5% and the companion 19.5%, a difference of +7.0% (-2.5 to +16.8) ([T-4486](../theories/current/depth-companion-hour.md), @cheack).
 
 > Keeping the [same pair and its measured depths](../theories/current/same-pair-clock.md), independent assignment of minutes saved 19.32% against 19.47% at the original times on those 1,551 targets. The earlier-track comparison above still leaves the lead uncertain.

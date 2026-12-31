@@ -1,0 +1,72 @@
+files and what is left out: {'files': 3450, 'outside_the_good_dates': 18, 'short_files': 0, 'pieces': 13728, 'at_the_end_of_the_scale': 6, 'with_a_clock': 33, 'with_a_thump': 30, 'left': 13660}
+the limits are widened 2.07 times
+laid at 52 dB, found: 10% of 682 pieces of summer and 3% of 1,252 of winter. At equal noise +2.3 points with the old instrument and -1.1 with the new one
+laid at 56 dB, found: 44% of 682 pieces of summer and 10% of 1,252 of winter. At equal noise +4.3 points with the old instrument and -0.9 with the new one
+laid at 60 dB, found: 84% of 682 pieces of summer and 41% of 1,252 of winter. At equal noise +3.9 points with the old instrument and -1.1 with the new one
+laid at 64 dB, found: 97% of 682 pieces of summer and 80% of 1,252 of winter. At equal noise -1.5 points with the old instrument and -0.6 with the new one
+laid at 52 dB, called loud in a quiet sea: 0% of 513 pieces of summer and 0% of 279 of winter. At equal noise +0.1 points with the old instrument and +0.0 with the new one
+laid at 56 dB, called loud in a quiet sea: 8% of 513 pieces of summer and 7% of 279 of winter. At equal noise +7.7 points with the old instrument and -2.0 with the new one
+laid at 60 dB, called loud in a quiet sea: 86% of 513 pieces of summer and 86% of 279 of winter. At equal noise +0.5 points with the old instrument and -1.2 with the new one
+laid at 64 dB, called loud in a quiet sea: 99% of 513 pieces of summer and 99% of 279 of winter. At equal noise +1.1 points with the old instrument and +0.0 with the new one
+
+
+BY THE PLAN: not shown
+marked pieces, summer minus winter at equal noise: +8.3 points (-3.6 to +19.2), the winters -2.3, +7.4, +19.9. 1.29 times as many (0.91 to 1.91)
+
+Loud rows in a quiet sea, no verdict:
+summer minus winter at equal noise: +3.2 points (-7.8 to +13.2), the winters -4.8, +0.8, +13.6. 1.26 times as many (0.74 to 2.35)
+season  16 days of August 2020  summer 2019  summer 2020  summer 2021  summer 2022  winter 2019/20  winter 2020/21  winter 2021/22
+size                  282.0000    1060.0000    1112.0000    1791.0000    1830.0000        704.0000        657.0000        861.0000
+mean                    0.0674       0.0651       0.2113       0.2044       0.2016          0.2486          0.2451          0.0952
+
+By season, nothing held equal:
+                        days  pieces   noise  marked  files_marked  days_marked
+season                                                                         
+16 days of August 2020    16     379  47.080   0.388         0.537        0.800
+summer 2019               50    1188  46.320   0.441         0.671        0.959
+summer 2020               60    1429  49.280   0.487         0.684        0.931
+summer 2021               92    2160  48.380   0.520         0.717        0.945
+summer 2022               84    2012  47.185   0.593         0.778        0.952
+winter 2019/20            91    2177  53.700   0.244         0.391        0.856
+winter 2020/21            90    2158  54.195   0.202         0.320        0.700
+winter 2021/22            90    2157  53.010   0.159         0.250        0.644
+
+Beside it, no verdict:
+plain shares: summer 52.1%, winter 20.2%
+winter 2019/20: 93% of its pieces have pieces of equal noise in the summers, 99% of those of the summers in the winter
+winter 2020/21: 97% of its pieces have pieces of equal noise in the summers, 100% of those of the summers in the winter
+winter 2021/22: 99% of its pieces have pieces of equal noise in the summers, 99% of those of the summers in the winter
+classes of 0.5 dB: +8.3 points (-3.6 to +19.1), the winters -2.3, +7.3, +19.8
+classes of 2.0 dB: +8.5 points (-3.6 to +19.5), the winters -2.0, +7.7, +19.8
+score 12 or more: +8.3 points (-4.3 to +20.0), the winters -4.4, +8.6, +20.8
+score 20 or more: +8.1 points (-2.2 to +17.8), the winters -1.3, +7.3, +18.4
+score 30 or more: +7.0 points (-2.4 to +15.8), the winters -1.0, +5.4, +16.7
+the quieter half of each instrument: +11.2 points (-5.3 to +26.2), the winters -5.7, +13.3, +26.2
+the louder half: +5.5 points (-5.7 to +18.9), the winters +0.8, +2.8, +13.0
+without summer 2019: +10.5 points (-1.9 to +22.3), the winters +4.3, +7.4, +19.9
+without summer 2020: +4.5 points (-8.3 to +15.6), the winters -13.9, +7.4, +19.9
+without summer 2021: +9.8 points (-6.5 to +26.1), the winters -2.3, +9.4, +22.4
+without summer 2022: +8.3 points (-3.9 to +19.5), the winters -2.3, +7.5, +19.8
+
+Marked pieces: seconds from click to click (quarters), share under 0.7 s, seconds from the first to the last click, clicks
+16 days of August 2020: 0.79 / 0.85 / 0.90, 3%, 26 / 50 / 122, 32 / 60 / 149
+summer 2019: 0.74 / 0.83 / 0.98, 16%, 26 / 50 / 113, 30 / 55 / 120
+summer 2020: 0.72 / 0.88 / 1.03, 21%, 26 / 52 / 126, 30 / 59 / 138
+summer 2021: 0.72 / 0.83 / 0.95, 22%, 26 / 54 / 140, 32 / 66 / 152
+summer 2022: 0.74 / 0.85 / 0.97, 17%, 28 / 57 / 118, 33 / 66 / 131
+winter 2019/20: 0.80 / 0.90 / 1.00, 13%, 23 / 44 / 99, 26 / 49 / 108
+winter 2020/21: 0.87 / 0.96 / 1.04, 7%, 23 / 46 / 112, 25 / 48 / 120
+winter 2021/22: 0.72 / 0.84 / 0.99, 21%, 20 / 41 / 87, 25 / 45 / 102
+
+The same 523 days at both places (five files or more at Papa, 23 hours or more off Monterey). Papa: marked pieces. Monterey: days with sperm whales by Oestreich and others
+                days   papa  monterey
+season                               
+summer 2019       49  0.439     0.408
+summer 2020       57  0.481     0.333
+summer 2021       79  0.501     0.241
+summer 2022       76  0.601     0.289
+winter 2019/20    85  0.242     0.576
+winter 2020/21    87  0.199     0.563
+winter 2021/22    90  0.160     0.556
+Papa on these days, summer minus winter at equal noise: +8.5 points (-3.2 to +19.1), the winters -3.1, +8.0, +20.6
+Monterey on these days, winter minus summer: +26.6 points (+10.4 to +42.1), the winters +20.9, +29.9, +29.1

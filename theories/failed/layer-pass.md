@@ -8,6 +8,14 @@ But these groups can differ in speed, depth and stage of the dive.
 Once the forecast knew both animals' histories, adding the buzz
 flag made it worse on three of four later pairs.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):*
+with the [missing feeding marks put
+back](../../experiments/buzz-marks/README.md#same-verdict-but-a-sentence-no-longer-holds)
+from the field team's plots the flag makes the forecast worse on two of
+the four pairs, with the affected dives left out on three. The rule stays
+retired.
+
 [T-629](https://github.com/DenisSergeevitch/whales2human/pull/629)
 · @weals-theater with OpenAI Codex · exploratory
 · [Plan before scores](https://github.com/weals-theater/whales2human/blob/8de0ef0a60c8512f122d3010b4f0215a98fab093/experiments/layer-pass-plan.md)

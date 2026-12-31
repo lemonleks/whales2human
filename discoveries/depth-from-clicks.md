@@ -56,6 +56,14 @@ tables**. Each recording counts once, with equal weights inside it.
    elevation therefore reduces the absolute saving. The proportional
    gains against the two different baselines look very similar.
 
+> **Follow-up, 31 December 2026, T-5200 ([#5200](https://github.com/DenisSergeevitch/whales2human/pull/5200)).** On 2,050 matched forecasts,
+> [the previous recording](../experiments/lagged-depth-layer/results.md)
+> kept 91.36% of the saving against H. Current depths saved 2.62%
+> more against that substitute (95% interval −3.83 to +7.24%),
+> below the follow-up's 5% hurdle. A separate recorder supplied
+> earlier depths on 1,009 cases but only three blocks. The original
+> comparison with H stands. Animals may recur across recordings.
+
 ## Where the forecast loses
 
 **Use B's last depth first.** On the 1,898 cases with a current depth,

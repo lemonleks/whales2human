@@ -1,0 +1,24 @@
+Input rows by label {'kept': 410270, 'repeats 0': 2183, 'repeats 1': 288, 'repeats 2': 652} kept tracks 1040
+All dates 101 runs 45
+Ordered track-pair cutoffs 122960 rejected in sequence {'history': 116900, 'step': 624, 'bearing': 2432, 'shared': 0, 'echo': 0}
+Masked targets 1322 outside 708 second cap 45 both 26
+all median/p90 0.00390372 0.06936945
+outside median/p90 0.03001544 0.10536052
+Keep second cap True
+q 0.00000000 maximum -0.00904258
+q 0.00390372 maximum -0.00761179
+q 0.06936945 maximum +0.01598330
+q 0.30000000 maximum +0.06860499
+Required q 0.1553667075 or at least 39 departures with individual limits
+Above q 19 additional cap failures 38
+Feasible deletions 27 of 27
+Deletion q min/max 0.1238824997 0.1781232330
+Keep second cap False
+q 0.00000000 maximum -0.00735615
+q 0.00390372 maximum -0.00580680
+q 0.06936945 maximum +0.01980345
+q 0.30000000 maximum +0.09291742
+Required q 0.1331773628 or at least 26 departures with individual limits
+Above q 38 additional cap failures 0
+Feasible deletions 27 of 27
+Deletion q min/max 0.1098908748 0.1518591779

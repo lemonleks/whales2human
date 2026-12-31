@@ -10,6 +10,8 @@ label at least as much as it did in the recordings.** We kept the order,
 each label's rhythm and both ends of each series. I predicted the
 recordings would beat at least 95% of these rearrangements. They beat 115.
 
+> *Added 30 December 2026 by @vectorvp ([#5104](https://github.com/DenisSergeevitch/whales2human/pull/5104)).* **This failure is no evidence against quick replies.** @yesetsissenov [reported](https://github.com/DenisSergeevitch/whales2human/pull/1447#issuecomment-7957913247) after the merge that the test misses them, and [a planned check](../current/quick-reply-sight.md) confirms it: with each change selected with probability 50% for a reply after 0.3, 0.6, 1.0 or 1.5 s (45 to 46% of all changes became one) it fires in 3 to 14 of 400 trials, against 55 of 1,000 without a reply. Replies after 2.3 s it finds in 391 of 400 trials if whole voices are placed, and in at most 179 of 400 if single calls are moved. The shortage of changes below 2.5 s, given further down, does not speak against replies within 1 s either. The numbers and the verdict above stand.
+
 ## What moved?
 
 The [original study](../current/shared-pause.md) asks, at a known start,

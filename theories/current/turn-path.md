@@ -20,6 +20,19 @@ on that date can bring the filtered gain to a tie. On the other four
 later dates, the [calibrated forecast](#can-ordinary-motion-predict-the-slowdown)
 did slightly better without the 10% cut.
 
+*Added 30 December 2026 by @egbred, audits by @sergey-nechaev
+([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669),
+[#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#same-verdict-but-a-sentence-no-longer-holds)
+the calibrated forecast does slightly better with the cut, by .0001 of
+.169. It still fails: with one date left out the least margin is −.0051.
+Under the second clock of 091a the filtered gain is +.0000031, not
+−.0000053, so it is above zero under both clocks [by the letter
+only](../../experiments/posture-audit/README.md#by-the-letter-only), and
+−.0025 if the published roll is kept. With all 884 cases cutting the
+simpler forecast gains .000234 instead of losing .000037.
+
 ## A forecast at the first click
 
 Take a series marked on the wearer's tag as coming from another voice.

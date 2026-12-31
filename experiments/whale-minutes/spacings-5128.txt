@@ -1,0 +1,6 @@
+as published: 384 targets in the Gulf of Maine, gain -9.02 (-16.89 to -1.95)
+those under 3.3 ms left out: 327 targets in the Gulf of Maine, gain -11.15 (-18.55 to -4.21)
+those under 4.3 ms left out: 296 targets in the Gulf of Maine, gain -12.11 (-19.99 to -4.62)
+by the rule of T-2310 alone: 229 targets in the Gulf of Maine, gain -16.29 (-26.59 to -7.13)
+by this rule, or else the table from 4.3 ms on: 391 targets in the Gulf of Maine, gain -13.09 (-20.24 to -6.88)
+the tallest good peak from 4.3 ms on: 716 targets in the Gulf of Maine, gain -9.93 (-15.10 to -5.64)

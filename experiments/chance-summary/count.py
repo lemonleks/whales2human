@@ -2,8 +2,8 @@
 
 python3 -I experiments/chance-summary/count.py        (from the root, no packages, a second)
 
-Readers 1 to 5 are the first reading of 25 December 2026, readers from 6 on the update of
-27 December 2026. `listed_by` is what the rule said when the page was first listed.
+Readers 1 to 5 are the first reading of 25 December 2026, readers 6 to 9 the update of
+27 December 2026 and readers from 10 on the update of 30 December 2026. `listed_by` is what the rule said when the page was first listed.
 """
 import csv
 import importlib.util
@@ -14,6 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 PAGE = ROOT / "theories/current/chance-summary.md"
 FIRST_READERS = {"1", "2", "3", "4", "5"}
+SECOND_READERS = {"6", "7", "8", "9"}
 rows = list(csv.DictReader((Path(__file__).parent / "pages.csv").open()))
 
 
@@ -27,12 +28,15 @@ def listed(part):
 
 
 first = [r for r in rows if r["reader"] in FIRST_READERS]
-later = [r for r in rows if r["reader"] not in FIRST_READERS]
+later = [r for r in rows if r["reader"] in SECOND_READERS]
+third = [r for r in rows if r["reader"] not in FIRST_READERS | SECOND_READERS]
 read = [r for r in rows if r["scope"] != "no"]
 print(f"{len(first)} pages listed: {listed(first)}")
 print(f"marked: {marks(first)}; marked yes or partly, to be read in full: {len([r for r in first if r['scope'] != 'no'])}")
 print(f"update: {len(later)} more pages listed: {listed(later)}; readers: {', '.join(sorted({r['reader'] for r in later}, key=int)) or 'none'}")
 print(f"update marked: {marks(later)}; marked yes or partly: {len([r for r in later if r['scope'] != 'no'])}")
+print(f"second update: {len(third)} more pages listed: {listed(third)}; readers: {', '.join(sorted({r['reader'] for r in third}, key=int)) or 'none'}")
+print(f"second update marked: {marks(third)}; marked yes or partly: {len([r for r in third if r['scope'] != 'no'])}")
 print(f"together {len(rows)} pages in the table, marked: {marks(rows)}; marked yes or partly: {len(read)}")
 print("kinds among those marked yes or partly:", dict(Counter(k for r in read for k in r["kinds"].split()).most_common()))
 print("folders among those marked yes or partly:", dict(Counter(r["page"].rsplit("/", 2)[-2] for r in read).most_common()))

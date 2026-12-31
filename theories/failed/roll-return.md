@@ -72,6 +72,18 @@ folds. Repeating recent movement still beat that augmented model.
 This diagnostic can pick up prior motion, selection or differences
 between recordings. It cannot establish which produced the pattern.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+repeating the recent movement loses to that model, .8746 against .7133. In
+the rechecks below the 246 cases gain +.001160 forward instead of losing
+.002154. But this is a forecast of roll, and the roll of the repair
+[failed its
+checks](../../experiments/posture-audit/README.md#what-this-cannot-clear).
+So both new numbers are open. The frozen forecast still loses, .0237
+instead of .0334.
+
 | Tag | Pairs | Flagged | Forward gain | Earlier gain |
 | --- | ---: | ---: | ---: | ---: |
 | 106a | 3 | 0 | −.04534 | +.06329 |

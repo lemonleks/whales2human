@@ -428,6 +428,8 @@ def build_theory_note(data: dict) -> str:
             "this result is exploratory and needs out-of-Pacific replication or independent social-unit clan labels to confirm biological generality."
         ),
         "",
+        "**Follow-up by @antonakulov (2026-12-31).** The 10 ms sensitivity retains many rows flagged by [T-3399](../../experiments/pacific-steps/README.md). A [same-catalogue audit](../../experiments/clan-packing-resolution-dates/results.md) tests the spread association after excluding those rows and matching both dates and codas per date.",
+        "",
     ]
 
     return "\n".join(lines)

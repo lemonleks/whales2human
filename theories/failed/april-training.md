@@ -11,6 +11,20 @@ omitting April. Only six, including the observed one, beat the movement
 and rhythm baseline. Removing March 19 from the average turned the
 observed gain into a loss.
 
+*Added 30 December 2026 by @egbred, audits by @sergey-nechaev
+([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669),
+[#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+this verdict hangs on two faults in the data. With the [drifting posture
+put
+right](../../experiments/posture-audit/README.md#the-verdicts-that-change)
+the forecast passes its own rule: leaving out any one later date keeps an
+average gain of at least +1.048 degrees squared, where the least was
+−0.377. With every click of S19A [listed
+once](../../experiments/s19a-rows/README.md) as well the least is −0.299
+and it fails. With the joined codas cut apart too it is +1.080 and it
+passes again. With labels made by hand it loses, −3.76. So its word
+changes with the table that is used.
+
 [T-244](vowel-move.md) found no benefit for predicting depth. A secondary
 pitch result depended on who labelled the sounds. On the same 172 calls
 both label sets lost in [#467](https://github.com/Waland2/whales2human/blob/6e7ee3ce37511b7f9356344a403298778b514d07/theories/failed/pitch-labels.md).

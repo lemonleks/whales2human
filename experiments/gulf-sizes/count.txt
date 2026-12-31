@@ -1,0 +1,20 @@
+2023 and 2024
+  the tallest good peak from 4.3 ms on: 3,057 tracks, -0.49 ms (-0.29, -0.70), 1.3% of the turns give as little, 98.8% as much. With both seasons turned alike 2.7% as little
+  the rule of T-2310: 1,428 tracks, -0.50 ms (-0.39, -0.62), 1.8% of the turns give as little, 98.2% as much. With both seasons turned alike 6.1% as little
+BY THE PLAN: shorter from August to October
+Without a vote:
+  the quieter half of the recordings, the tallest good peak from 4.3 ms on: 1,534 tracks, -0.52 ms (-0.52, -0.52), 2.4% of the turns give as little, 97.7% as much. With both seasons turned alike 6.2% as little
+  the quieter half of the recordings, the rule of T-2310: 680 tracks, -0.50 ms (-0.78, -0.22), 3.0% of the turns give as little, 97.1% as much. With both seasons turned alike 4.8% as little
+  the louder half, the tallest good peak from 4.3 ms on: 1,523 tracks, -0.21 ms (+0.10, -0.51), 11.2% of the turns give as little, 88.9% as much. With both seasons turned alike 10.7% as little
+  the louder half, the rule of T-2310: 748 tracks, -0.16 ms (+0.18, -0.51), 30.3% of the turns give as little, 69.8% as much. With both seasons turned alike 45.8% as little
+  18 dB over the noise or more, the tallest good peak from 4.3 ms on: 587 tracks, -0.31 ms (+0.14, -0.76), 13.4% of the turns give as little, 86.7% as much. With both seasons turned alike 24.0% as little
+  18 dB over the noise or more, the rule of T-2310: 349 tracks, -0.41 ms (+0.18, -1.00), 15.1% of the turns give as little, 85.0% as much. With both seasons turned alike 16.7% as little
+  a click every 0.55 s or more, the tallest good peak from 4.3 ms on: 1,167 tracks, -0.27 ms (+0.07, -0.62), 18.1% of the turns give as little, 82.0% as much. With both seasons turned alike 11.8% as little
+  a click every 0.55 s or more, the rule of T-2310: 617 tracks, -0.36 ms (-0.16, -0.56), 10.0% of the turns give as little, 90.1% as much. With both seasons turned alike 9.1% as little
+  found again within 3 hours, the rule of T-2310: 760 tracks, -0.55 ms (-0.43, -0.68), 2.3% of the turns give as little, 97.8% as much. With both seasons turned alike 6.2% as little
+  2023, August to October: 74 days with tracks. Days with a tallest good peak of (4.3, 5.0] ms 57, (5.0, 6.5] ms 66, (6.5, 9.0] ms 62. The rule takes 75 of 198, 332 of 628, 214 of 504
+  2023, the other months: 76 days with tracks. Days with a tallest good peak of (4.3, 5.0] ms 31, (5.0, 6.5] ms 41, (6.5, 9.0] ms 55. The rule takes 27 of 75, 88 of 194, 123 of 230
+  2023, middle by month: 1: 5.6 (8), 2: 7.8 (1), 4: 7.2 (14), 5: 6.8 (58), 6: 6.2 (68), 7: 6.4 (287), 8: 6.3 (890), 9: 6.2 (360), 10: 5.4 (80), 11: 7.0 (51), 12: 6.0 (12)
+  2024, August to October: 52 days with tracks. Days with a tallest good peak of (4.3, 5.0] ms 31, (5.0, 6.5] ms 43, (6.5, 9.0] ms 37. The rule takes 37 of 81, 147 of 292, 95 of 220
+  2024, the other months: 68 days with tracks. Days with a tallest good peak of (4.3, 5.0] ms 27, (5.0, 6.5] ms 50, (6.5, 9.0] ms 51. The rule takes 18 of 70, 136 of 262, 133 of 303
+  2024, middle by month: 4: 7.5 (5), 5: 7.4 (5), 6: 6.9 (327), 7: 6.3 (236), 8: 6.3 (460), 9: 6.0 (101), 10: 4.9 (32), 11: 6.9 (38), 12: 5.6 (24)

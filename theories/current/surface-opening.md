@@ -6,6 +6,8 @@
 
 *Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two codas that stand in one row of S19A](../../experiments/s19a-rows/README.md) cut apart, the tiny later gain is a tiny loss (−0.001, 0/2 dates). The abstention stays.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669)):* the later gain also turns with the [drifting posture put right](../../experiments/posture-audit/README.md#same-verdict-but-a-sentence-no-longer-holds), on the published rows of S19A: −.0039, not +.0020. There are still 3 surface intervals where the plan asks for 10, so the rule abstains as before.
+
 ## Question
 
 [W02](../../discoveries/dive.md) is the only caller pattern on record. A fast opening (first to fifth click under 0.5 s) in the tag wearer's first coda deeper than 10 m went with a long dive, and earlier descent predicted that dive just as well. This test moves the same cue to a decision point where the whale has not yet started down: **the top 10 m**. At the end of each coda the wearer makes in the top 10 m, does a fast opening tell how soon the wearer starts its next dive past 30 m (T-514's departure), beyond its elapsed time since the last such dive, depth, vertical speed, pitch and recent calling? (Replaced: "does a fast opening tell how soon the wearer leaves".)

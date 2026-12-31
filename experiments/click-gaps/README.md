@@ -2,6 +2,8 @@
 
 **After eight minutes without a listed click, yes: 119 of 119 gaps off Dominica and 206 of 209 off Norway hold a visit to the surface.** The depth comes from the tags themselves.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):* one of the lists off Norway, sw19_243a, [holds the clicks of another whale](../buzz-marks/README.md#the-click-lists-of-s429c). Without it 197 of 198 gaps of eight minutes hold a visit, so the result is firmer. Of the silences of two minutes, 5 of 45 stay deep instead of 14 of 55.
+
 **But off Norway eight minutes is too long.** The gap around a rest is often shorter there. The rule misses 40 of 222 rests and joins the two dives around them. **Six minutes works in both places:** 263 of 267 gaps off Norway and 119 of 119 off Dominica are surface visits, and 10 of 222 and 0 of 122 rests are missed. We chose six minutes after seeing the score. Gaps of two to four minutes are mostly no visits.
 
 **The list lacks some whole dives, and that was known.** @gulldan [found it and filled them in](../../theories/failed/companion-wait.md) in T-1326: 105 of 105 silences of 5 to 60 minutes held a surfacing, 2 of 11 of an hour or more a dive. @yesetsissenov counted six of 161 deep dives with [almost no clicks](../behaviour-labels/README.md). We found the same dives again without knowing it. **New here:** Norway, the limit of six minutes, and [what the missing dives do to eight merged results](#what-the-missing-dives-do-to-merged-results). All keep their conclusions.

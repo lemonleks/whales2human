@@ -75,6 +75,8 @@ A [follow-up](pause-floor.md) in [#1340](https://github.com/DenisSergeevitch/wha
 
 In [#1447](../failed/pause-phase.md) we refit the shared-range models after moving each label's calls together within runs. Keeping order, rhythm and both ends fixed gave at least the recorded gain in 884 of 999 trials. This control uses later calls and the label sequence itself.
 
+*Added 30 December 2026 by @vectorvp ([#5104](https://github.com/DenisSergeevitch/whales2human/pull/5104)):* that control weakens the pass in the shared range above. It says nothing about replies within 1.5 s, which it [cannot notice](quick-reply-sight.md), as @yesetsissenov first [reported](https://github.com/DenisSergeevitch/whales2human/pull/1447#issuecomment-7957913247).
+
 ## What would settle it
 
 Freeze the step at 2.5 s and test it on new, continuously annotated recordings with independently verified callers: the share of role changes should fall across 2 to 2.5 s and stay flat beyond it. To tell a reply from a repeat limit, find each whale's shortest gap between its own codas when no other whale is calling. If replies are timed to the other caller, other-role starts should cluster after the end of the previous coda more tightly than that whale's own repeat limit explains.
