@@ -1,0 +1,35 @@
+2025-09-09 to 2026-02-10: 155 days with sound, 146 with whales, 95 measured. On 90 of these a train has 8.5 to 9.0 ms, and 358 of the 423 large trains do
+the medians of 87 of these 95 days lie within 0.5 ms of each other
+   2025-09: 15 measured days, middle 8.70 ms
+   2025-10: 22 measured days, middle 8.76 ms
+   2025-11: 17 measured days, middle 8.78 ms
+   2025-12: 17 measured days, middle 8.76 ms
+   2026-01: 15 measured days, middle 8.87 ms
+   2026-02: 9 measured days, middle 8.88 ms
+before it, the best row of 95 measured days in ten years has 42 within 0.5 ms
+made-up years: 181 visits before the row give the spacings, 39% of them 8.5 to 9.0 ms. A day wanders by 0.09 ms
+   males stay   2 days on average: a row like this, anywhere in the eleven years, in 0 of 4,000 histories (0.0%). The best row has 49 of 95 in the middle
+   males stay   4 days on average: a row like this, anywhere in the eleven years, in 0 of 4,000 histories (0.0%). The best row has 52 of 95 in the middle
+   males stay   7 days on average: a row like this, anywhere in the eleven years, in 0 of 4,000 histories (0.0%). The best row has 55 of 95 in the middle
+   males stay  14 days on average: a row like this, anywhere in the eleven years, in 22 of 4,000 histories (0.6%). The best row has 60 of 95 in the middle
+   males stay  21 days on average: a row like this, anywhere in the eleven years, in 164 of 4,000 histories (4.1%). The best row has 64 of 95 in the middle. In those histories one male makes 44 of the 95 days, in 19 of 20 of them 23 or more
+   males stay  30 days on average: a row like this, anywhere in the eleven years, in 430 of 4,000 histories (10.8%). The best row has 69 of 95 in the middle. In those histories one male makes 55 of the 95 days, in 19 of 20 of them 30 or more
+   males stay  45 days on average: a row like this, anywhere in the eleven years, in 973 of 4,000 histories (24.3%). The best row has 76 of 95 in the middle. In those histories one male makes 66 of the 95 days, in 19 of 20 of them 36 or more
+   males stay  60 days on average: a row like this, anywhere in the eleven years, in 1,576 of 4,000 histories (39.4%). The best row has 82 of 95 in the middle. In those histories one male makes 75 of the 95 days, in 19 of 20 of them 39 or more
+   males stay  90 days on average: a row like this, anywhere in the eleven years, in 2,336 of 4,000 histories (58.4%). The best row has 90 of 95 in the middle. In those histories one male makes 88 of the 95 days, in 19 of 20 of them 43 or more
+   males stay 120 days on average: a row like this, anywhere in the eleven years, in 2,814 of 4,000 histories (70.3%). The best row has 94 of 95 in the middle. In those histories one male makes 93 of the 95 days, in 19 of 20 of them 47 or more
+   males stay 180 days on average: a row like this, anywhere in the eleven years, in 3,426 of 4,000 histories (85.7%). The best row has 95 of 95 in the middle. In those histories one male makes 95 of the 95 days, in 19 of 20 of them 50 or more
+the test for 2027 with 20 measured days says yes by chance, if males stay for so long on average: 1.0% (2 days), 2.9% (4 days), 5.2% (7 days), 10.7% (14 days)
+the test for 2027 with 30 measured days says yes by chance, if males stay for so long on average: 0.6% (2 days), 1.5% (4 days), 4.0% (7 days), 9.7% (14 days)
+the test for 2027 with 45 measured days says yes by chance, if males stay for so long on average: 0.1% (2 days), 0.6% (4 days), 3.1% (7 days), 7.4% (14 days)
+   2015 to 2016: 15 measured days, 3 with such a median, no answer
+   2016 to 2017: 4 measured days, 1 with such a median, no answer
+   2017 to 2018: 9 measured days, 5 with such a median, no answer
+   2018 to 2019: 4 measured days, 2 with such a median, no answer
+   2019 to 2020: 7 measured days, 1 with such a median, no answer
+   2020 to 2021: 5 measured days, 1 with such a median, no answer
+   2021 to 2022: 7 measured days, 0 with such a median, no answer
+   2022 to 2023: 12 measured days, 1 with such a median, no answer
+   2023 to 2024: 4 measured days, 2 with such a median, no answer
+   2024 to 2025: 0 measured days, 0 with such a median, no answer
+   2025 to 2026: 43 measured days, 34 with such a median, it came again

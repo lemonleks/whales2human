@@ -1,0 +1,8 @@
+8.65 ms, trains with this spacing: 116 on 68 days, height +0.515, uncertain by 0.019
+8.65 ms, trains with another large one: 307 on 110 days, height -0.081, uncertain by 0.020
+8.75 ms, trains with this spacing: 139 on 79 days, height +0.595, uncertain by 0.021
+8.75 ms, trains with another large one: 269 on 90 days, height -0.004, uncertain by 0.018
+8.85 ms, trains with this spacing: 203 on 95 days, height +0.699, uncertain by 0.030
+8.85 ms, trains with another large one: 299 on 105 days, height -0.040, uncertain by 0.016
+8.95 ms, trains with this spacing: 127 on 63 days, height +0.807, uncertain by 0.043
+8.95 ms, trains with another large one: 356 on 132 days, height -0.067, uncertain by 0.014
