@@ -1,0 +1,29 @@
+name: Air guns, a second ear on the 64 s at 250 kHz round the 355 starts of the test stations
+# experiments/air-gun-starts/wide.py. Says only how many starts are done, nothing about whales.
+on:
+  push:
+    paths: [".github/workflows/wide-test.yml"]
+permissions:
+  contents: read
+env:
+  OPENBLAS_NUM_THREADS: 1
+  OMP_NUM_THREADS: 1
+jobs:
+  wide:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install -q numpy==2.5.5 scipy==1.18.1 soundfile==0.14.0
+      - run: |
+          for i in 1 2 3 4 5 6; do python -W ignore air-gun-starts/wide.py read part-${{ matrix.part }}.jsonl ${{ matrix.part }} 20 && break; sleep 30; done
+          wc -l part-*.jsonl; gzip part-*.jsonl; ls -la
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.part }}", path: "part-*.jsonl.gz", retention-days: 5, compression-level: 0 }
