@@ -110,3 +110,14 @@ hunting conditions can change both animals' behavior. The next test
 needs new nearby pairs with synchronized audio, direct arrival checks,
 continuous movement and independent prey measurements. Freeze this
 comparison before seeing their outcomes.
+
+## What the rotation moved
+
+[Audit by @ivan-magda with OpenAI Codex](../../experiments/buzz-rotation/README.md) · [#5062](https://github.com/DenisSergeevitch/whales2human/pull/5062) · 29 December 2026
+
+On July 1, 36 of 999 rotations did as well as the observed order when
+only recorded seconds moved, against 25 when recorded and expected
+seconds moved together. Keeping the minutes containing buzzes fixed
+left only 35 movable targets and gave 60 of 999. On July 5 the two
+recorded-time checks gave 761 and 775. These are the same encounters
+and forecasts. The 1% rule remains retired.

@@ -1,0 +1,22 @@
+links, eligible rows, dropped, screened 462 1369 51 1318
+links, eligible rows, dropped, screened 462 1369 51 1318
+scored, dates, full slope, gain 466 10 +0.578169282 +0.071019697
+type rows method separate / linked / with prices (component minima in billionths down)
+1+1+3 30 fixed 3263022 3263022 3263022
+1+1+3 69 condition 4225874 5478472 5478472
+1+1+3 334 prices 2331931 2331931 3947703
+1+1+3 76 support -4800116 -2699801 -2699801
+6R 4 enumerate -90026 -90026 -90026
+9i 21 enumerate 1208290 1502320 1502320
+8R 15 enumerate 1034996 1039183 1039183
+5R1 25 fixed -1802814 -1802814 -1802814
+5R1 86 support -6404508 -6030663 -6030663
+6i 3 fixed 3396119 3396119 3396119
+6i 10 enumerate -2067863 -2067863 -2067863
+5R2 44 enumerate -319143 -311145 -311145
+9R 3 fixed 6426 6426 6426
+global corners 1024
+lower bounds down 506487 4533305 6149078
+feasible upper up 12208060
+fraction of listed gain 0.086582719 0.171896814
+5 percent target certified

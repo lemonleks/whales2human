@@ -67,6 +67,8 @@ These copies are added on top of whatever the recordings already hold. The unhea
 
 **The case a critic should examine** is the last row. When the caller switches, partner codas look most useful, though the interval still includes zero. One date, sw103a, supplies the largest gain (+0.876 on its 38 changed codas; +0.555 across all 70 codas on that date). Also note that `sw078a` and `sw085a` share one wearer (FORK, IDN 5151, noted by @YevgeniyMovsesov), so the 14 dates represent at most 13 distinct wearers while the date bootstrap treats dates as independent.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired this gain is +.173 (−.009 to +.383). With the joined codas cut apart too it is +.217 (+.049 to +.437), so the interval no longer includes zero. Without the 77 changed rows, too (+.240, +.070 to +.438). It is one part of the cases. The page's answer stays.
+
 Requiring a later partner coda selects targets using the future. Without that requirement (added after review) there are 2,399 targets and the gain is +0.042 bits (−0.017 to +0.132), on 10 of 14 dates. It still misses the size and interval parts, but passes the share of dates.
 
 **Independent recount.** A separate agent wrote [its own version](../../experiments/coda_context_check.py) from the plan without seeing our code, with a different optimiser. Samples and exclusions match, and every number agrees within 0.0001 bits. The same agent reviewed the design and found the flaw above.

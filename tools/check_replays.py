@@ -116,6 +116,10 @@ def source_errors(text, baseline=""):
     return errors
 
 
+def git_text(*args):
+    return subprocess.check_output(["git", *args], cwd=ROOT, encoding="utf-8")
+
+
 def check(guide, base):
     for name, expected in EXPECTED.items():
         out = subprocess.check_output(
@@ -128,26 +132,19 @@ def check(guide, base):
             if item not in out:
                 raise SystemExit(f"{name} missing {item!r}")
         print(name, "OK")
-    problems = guide_errors(guide.read_text())
+    problems = guide_errors(guide.read_text(encoding="utf-8"))
     if base and problems:
-        original = subprocess.check_output(
-            ["git", "show", f"{base}:{GUIDE}"], cwd=ROOT, text=True
-        )
-        files = subprocess.check_output(
-            ["git", "ls-tree", "-r", "-t", "--name-only", base], cwd=ROOT, text=True
-        ).splitlines()
+        original = git_text("show", f"{base}:{GUIDE}")
+        files = git_text("ls-tree", "-r", "-t", "--name-only", base).splitlines()
         existing = guide_errors(original, set(files))
         for problem in sorted(existing & problems):
             print("Already present on base:", problem)
         problems -= existing
     if not problems:
         print("No new guide errors" if base else "Guide OK")
-    baseline = ""
-    if base:
-        baseline = subprocess.check_output(
-            ["git", "show", f"{base}:SOURCES.md"], cwd=ROOT, text=True
-        )
-    problems.update(source_errors((ROOT / "SOURCES.md").read_text(), baseline))
+    baseline = git_text("show", f"{base}:SOURCES.md") if base else ""
+    ledger = (ROOT / "SOURCES.md").read_text(encoding="utf-8")
+    problems.update(source_errors(ledger, baseline))
     if problems:
         raise SystemExit("\n".join(sorted(problems)))
 

@@ -20,6 +20,20 @@ entirely also leaves **0 of 16**. S19A leaves its outcome unresolved.
 found the same four passes above 2% even after grouping two more
 dates. The number with any positive gain depends on the grouping.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* one of
+the five positive openers
+[lists two clicks twice](../../experiments/s19a-rows/README.md), S19A
+line 3462. **With every click once no completion survives, and no longer
+because of two dates.** Fitted again on all dates, shape loses to
+history in 27 of the 32 completions. Leaving out any one date gives 0
+of 32 above 2%, from the score only (32 above) and from the training
+too (4 above), also with 31 March and 1 April as one. If the changed
+rows are left out instead, these counts are 17 and 0. The forecast
+stays set aside.
+[openers.py](../../experiments/s19a-rows/openers.py) prints the numbers
+for any version of the table.
+
 Against the positive fraction on training dates, even the best blend of the
 three predictions falls short of 2% without 2 March 2015. This last
 comparison was added after seeing the primary result. The 2% floor is a

@@ -117,6 +117,8 @@ Each world has no link between voices, plus one shared series per exchange, size
 
 The plan asked for at least 80% in the third row and at most 10% in the first, so the long step can be read. The short step is weak: a miss says nothing.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../../experiments/s19a-rows/README.md) the third row passes in 78% of the worlds, just below the 80% asked, and with the joined codas cut apart too in 80%. So whether the long step can be read lies on the edge of the rule.
+
 ### Result
 
 Voices that overlap in time (`OVERLAP`), class of the plan, dates equal.

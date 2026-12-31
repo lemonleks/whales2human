@@ -7,6 +7,13 @@ rhythm change to movement and calling history raised mean squared error
 from **1.518482 to 1.520777**. All six training groups estimated a
 change in the opposite direction. The data leave small effects open.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+the error rises by 0.07% instead of 0.15%, and with the joined codas cut
+apart too it falls by 0.58%. The plan asked for 2%, and all training
+groups still estimate a change in the opposite direction.
+
 @DenisSamilton with OpenAI Codex · 2026-12-22 · [#1520](https://github.com/DenisSergeevitch/whales2human/pull/1520)
 · [T01](../current/dive-intention.md) · [Frozen plan](../../experiments/rhythm-bursts/plan.md)
 · [Decisions](../../experiments/rhythm-bursts/decisions.md)

@@ -8,6 +8,7 @@
 
 **For tests of companions this matters.** Take two whales that never met and let both begin a hunt at the same minute. They end within 5 minutes of each other in **41%** of cases and within 10 minutes in **71%**, without hearing anything. "They stopped together" is news only beyond that.
 
+[Follow-up #5289](../failed/ascent-speed-search-end.md) tested a 60-second endpoint during an ascent already under way. Recent upward acceleration fell short of the planned gain over a rival using current upward speed, depth and earlier click history.
 ## The score
 
 Click times and depths of 118 tags ([S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)), without the 32 tags of whales exposed to sonar. A hunt is clicking without a silence of 8 minutes. The first and last hunt of each record are left out. At every whole minute the question is: does the last click come within ten minutes? Each sea is forecast from the six others, and the rival is the constant of the six others. Every date weighs the same.

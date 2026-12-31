@@ -1,0 +1,10 @@
+plan only: 146 plans link first to such a study, 91 drawn
+  long, 91 queries, parent among the first 8: pages alone 0, plans mixed in 49, list of studies with plans only 57
+    found only without plans 0, only with plans 49
+  short, 91 queries, parent among the first 8: pages alone 0, plans mixed in 14, list of studies with plans only 34
+    found only without plans 0, only with plans 14
+with page: 2971 plans link first to such a study, 150 drawn
+  long, 150 queries, parent among the first 8: pages alone 53, plans mixed in 41, list of studies with plans only 0
+    found only without plans 23, only with plans 11
+  short, 150 queries, parent among the first 8: pages alone 35, plans mixed in 30, list of studies with plans only 0
+    found only without plans 7, only with plans 2

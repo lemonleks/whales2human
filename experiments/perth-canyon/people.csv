@@ -1,0 +1,606 @@
+people,week,begin,rate,noise,score,clicks,interval,change,start,end,over,name
+none,cinms-b_17_1,2011-12-26 01:20:00,200000,14.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111226_012000.x.flac
+none,cinms-b_17_1,2011-12-26 06:20:00,200000,7.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111226_062000.x.flac
+none,cinms-b_17_1,2011-12-26 08:12:30,200000,6.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111226_081230.x.flac
+none,cinms-b_17_1,2011-12-26 11:20:00,200000,5.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111226_112000.x.flac
+none,cinms-b_17_1,2011-12-26 14:27:30,200000,7.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111226_142730.x.flac
+none,cinms-b_17_1,2011-12-27 13:35:00,200000,14.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111227_133500.x.flac
+none,cinms-b_17_1,2011-12-27 17:20:00,200000,10.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111227_172000.x.flac
+none,cinms-b_17_1,2011-12-27 21:42:30,200000,9.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111227_214230.x.flac
+none,cinms-b_17_1,2011-12-28 02:05:00,200000,13.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111228_020500.x.flac
+none,cinms-b_17_1,2011-12-29 07:27:30,200000,15.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111229_072730.x.flac
+none,cinms-b_17_1,2011-12-29 11:50:00,200000,14.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111229_115000.x.flac
+none,cinms-b_17_1,2011-12-29 16:12:30,200000,11.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111229_161230.x.flac
+none,cinms-b_17_1,2011-12-30 07:12:30,200000,12.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111230_071230.x.flac
+none,cinms-b_17_1,2011-12-30 14:42:30,200000,11.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111230_144230.x.flac
+none,cinms-b_17_1,2011-12-30 16:35:00,200000,31.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111230_163500.x.flac
+none,cinms-b_17_1,2011-12-30 20:57:30,200000,12.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111230_205730.x.flac
+none,cinms-b_17_1,2011-12-31 10:05:00,200000,8.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111231_100500.x.flac
+none,cinms-b_17_1,2011-12-31 16:20:00,200000,29.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111231_162000.x.flac
+none,cinms-b_17_1,2011-12-31 22:35:00,200000,11.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111231_223500.x.flac
+none,cinms-b_17_1,2012-01-01 15:27:30,200000,13.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_120101_152730.x.flac
+none,cinms-b_18_2,2012-04-15 14:30:01,200000,20.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120415_143001.x.flac
+none,cinms-b_18_2,2012-04-16 01:07:31,200000,20.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120416_010731.x.flac
+none,cinms-b_18_2,2012-04-16 06:45:01,200000,12.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120416_064501.x.flac
+none,cinms-b_18_2,2012-04-16 15:30:01,200000,16.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120416_153001.x.flac
+none,cinms-b_18_2,2012-04-17 12:45:01,200000,12.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120417_124501.x.flac
+none,cinms-b_18_2,2012-04-18 01:52:31,200000,25.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120418_015231.x.flac
+none,cinms-b_18_2,2012-04-18 03:07:31,200000,26.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120418_030731.x.flac
+none,cinms-b_18_2,2012-04-19 16:37:31,200000,12.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120419_163731.x.flac
+none,cinms-b_18_2,2012-04-20 05:45:01,200000,26.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120420_054501.x.flac
+none,cinms-b_18_2,2012-04-20 06:22:31,200000,15.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120420_062231.x.flac
+none,cinms-b_18_2,2012-04-20 10:45:01,200000,17.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120420_104501.x.flac
+none,cinms-b_18_2,2012-04-21 10:30:01,200000,20.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120421_103001.x.flac
+none,cinms-b_18_2,2012-04-21 13:00:01,200000,14.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120421_130001.x.flac
+none,cinms-b_18_2,2012-04-21 15:30:01,200000,22.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120421_153001.x.flac
+none,cinms-b_18_2,2012-04-21 16:07:31,200000,18.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120421_160731.x.flac
+none,cinms-c_18_1,2012-04-07 13:01:33,320000,23.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120407_130133.x.flac
+none,cinms-c_18_1,2012-04-07 20:19:03,320000,21.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120407_201903.x.flac
+none,cinms-c_18_1,2012-04-07 20:40:56,320000,20.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120407_204056.x.flac
+none,cinms-c_18_1,2012-04-08 05:47:48,320000,22.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120408_054748.x.flac
+none,cinms-c_18_1,2012-04-08 07:15:18,320000,21.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120408_071518.x.flac
+none,cinms-c_18_1,2012-04-08 09:04:41,320000,21.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120408_090441.x.flac
+none,cinms-c_18_1,2012-04-08 11:59:41,320000,22.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120408_115941.x.flac
+none,cinms-c_18_1,2012-04-08 17:27:48,320000,19.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120408_172748.x.flac
+none,cinms-c_18_1,2012-04-09 10:35:56,320000,23.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120409_103556.x.flac
+none,cinms-c_18_1,2012-04-10 00:27:11,320000,20.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120410_002711.x.flac
+none,cinms-c_18_1,2012-04-10 07:44:41,320000,16.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120410_074441.x.flac
+none,cinms-c_18_1,2012-04-10 09:55:56,320000,16.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120410_095556.x.flac
+none,cinms-c_18_1,2012-04-10 10:17:48,320000,28.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120410_101748.x.flac
+none,cinms-c_18_1,2012-04-10 17:35:18,320000,19.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120410_173518.x.flac
+none,cinms-c_18_1,2012-04-10 20:52:11,320000,20.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120410_205211.x.flac
+none,cinms-c_18_1,2012-04-11 00:09:03,320000,14.2,38.1,70,0.528,0.0147,131.9,166.2,10.9,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120411_000903.x.flac
+none,cinms-c_18_1,2012-04-11 01:14:41,320000,21.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120411_011441.x.flac
+none,cinms-c_18_1,2012-04-11 02:20:18,320000,21.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120411_022018.x.flac
+none,cinms-c_18_1,2012-04-11 11:49:03,320000,28.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120411_114903.x.flac
+none,cinms-c_18_1,2012-04-11 13:38:26,320000,17.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120411_133826.x.flac
+none,cinms-c_18_1,2012-04-11 20:55:56,320000,14.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120411_205556.x.flac
+none,cinms-c_18_1,2012-04-11 21:39:41,320000,15.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120411_213941.x.flac
+none,cinms-c_18_1,2012-04-12 08:57:48,320000,15.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120412_085748.x.flac
+none,cinms-c_18_1,2012-04-12 14:47:48,320000,14.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120412_144748.x.flac
+none,cinms-c_18_1,2012-04-12 19:10:18,320000,19.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120412_191018.x.flac
+none,cinms-c_18_1,2012-04-12 23:10:56,320000,16.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120412_231056.x.flac
+none,cinms-c_18_1,2012-04-13 02:05:56,320000,26.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120413_020556.x.flac
+none,cinms-c_18_1,2012-04-13 05:22:48,320000,18.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120413_052248.x.flac
+none,cinms-c_18_1,2012-04-13 06:06:33,320000,17.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120413_060633.x.flac
+none,cinms-c_18_1,2012-04-13 09:45:18,320000,23.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120413_094518.x.flac
+none,cinms-c_18_1,2012-04-13 21:47:11,320000,23.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120413_214711.x.flac
+none,cinms-c_19_2,2012-11-01 02:29:34,320000,21.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121101_022934.x.flac
+none,cinms-c_19_2,2012-11-01 03:35:12,320000,20.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121101_033512.x.flac
+none,cinms-c_19_2,2012-11-01 07:13:57,320000,19.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121101_071357.x.flac
+none,cinms-c_19_2,2012-11-01 07:35:49,320000,20.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121101_073549.x.flac
+none,cinms-c_19_2,2012-11-01 11:36:27,320000,27.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121101_113627.x.flac
+none,cinms-c_19_2,2012-11-01 17:04:34,320000,14.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121101_170434.x.flac
+none,cinms-c_19_2,2012-11-01 18:32:04,320000,18.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121101_183204.x.flac
+none,cinms-c_19_2,2012-11-02 00:22:48,320000,20.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121102_002248.x.flac
+none,cinms-c_19_2,2012-11-02 02:12:10,320000,18.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121102_021210.x.flac
+none,cinms-c_19_2,2012-11-02 15:41:33,320000,25.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121102_154133.x.flac
+none,cinms-c_19_2,2012-11-02 16:47:10,320000,25.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121102_164710.x.flac
+none,cinms-c_19_2,2012-11-02 21:09:40,320000,23.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121102_210940.x.flac
+none,cinms-c_19_2,2012-11-02 22:37:10,320000,24.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121102_223710.x.flac
+none,cinms-c_19_2,2012-11-03 00:48:25,320000,25.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121103_004825.x.flac
+none,cinms-c_19_2,2012-11-03 06:38:25,320000,25.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121103_063825.x.flac
+none,cinms-c_19_2,2012-11-03 12:06:33,320000,23.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121103_120633.x.flac
+none,cinms-c_19_2,2012-11-03 12:28:25,320000,23.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121103_122825.x.flac
+none,cinms-c_19_2,2012-11-03 20:29:40,320000,18.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121103_202940.x.flac
+none,cinms-c_19_2,2012-11-04 07:25:55,320000,21.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121104_072555.x.flac
+none,cinms-c_19_2,2012-11-04 08:31:33,320000,20.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121104_083133.x.flac
+none,cinms-c_19_2,2012-11-04 14:21:33,320000,17.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121104_142133.x.flac
+none,cinms-c_19_2,2012-11-04 14:43:25,320000,16.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121104_144325.x.flac
+none,cinms-c_19_2,2012-11-04 15:27:10,320000,18.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121104_152710.x.flac
+none,cinms-c_19_2,2012-11-05 09:19:03,320000,16.3,18.4,25,1.018,0.0325,80.6,106.4,11.4,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121105_091903.x.flac
+none,cinms-c_19_2,2012-11-05 16:36:33,320000,13.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121105_163633.x.flac
+none,cinms-c_19_2,2012-11-05 22:04:40,320000,16.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121105_220440.x.flac
+none,cinms-c_19_2,2012-11-06 07:55:18,320000,15.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121106_075518.x.flac
+none,cinms-c_19_2,2012-11-06 08:17:10,320000,16.7,14.0,17,0.409,0.0147,56.7,63.3,7.6,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121106_081710.x.flac
+none,cinms-c_19_2,2012-11-06 09:44:40,320000,17.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121106_094440.x.flac
+none,cinms-c_19_2,2012-11-06 10:06:33,320000,17.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121106_100633.x.flac
+none,cinms-c_19_2,2012-11-06 11:34:03,320000,14.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121106_113403.x.flac
+none,cinms-c_19_2,2012-11-06 12:17:48,320000,13.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121106_121748.x.flac
+none,cinms-c_19_2,2012-11-06 16:40:18,320000,20.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121106_164018.x.flac
+none,dcpp-a_01_1,2012-11-13 01:15:25,320000,25.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121113_011525.x.flac
+none,dcpp-a_01_1,2012-11-13 01:37:17,320000,25.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121113_013717.x.flac
+none,dcpp-a_01_1,2012-11-13 02:21:02,320000,23.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121113_022102.x.flac
+none,dcpp-a_01_1,2012-11-13 04:32:17,320000,22.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121113_043217.x.flac
+none,dcpp-a_01_1,2012-11-13 05:37:55,320000,22.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121113_053755.x.flac
+none,dcpp-a_01_1,2012-11-13 09:38:32,320000,20.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121113_093832.x.flac
+none,dcpp-a_01_1,2012-11-13 10:22:17,320000,20.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121113_102217.x.flac
+none,dcpp-a_01_1,2012-11-13 16:12:17,320000,22.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121113_161217.x.flac
+none,dcpp-a_01_1,2012-11-13 20:56:40,320000,21.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121113_205640.x.flac
+none,dcpp-a_01_1,2012-11-14 11:09:47,320000,22.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121114_110947.x.flac
+none,dcpp-a_01_1,2012-11-14 12:59:10,320000,20.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121114_125910.x.flac
+none,dcpp-a_01_1,2012-11-14 13:21:02,320000,20.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121114_132102.x.flac
+none,dcpp-a_01_1,2012-11-14 15:10:25,320000,23.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121114_151025.x.flac
+none,dcpp-a_01_1,2012-11-14 15:54:10,320000,23.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121114_155410.x.flac
+none,dcpp-a_01_1,2012-11-14 16:37:55,320000,25.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121114_163755.x.flac
+none,dcpp-a_01_1,2012-11-14 17:43:32,320000,22.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121114_174332.x.flac
+none,dcpp-a_01_1,2012-11-15 20:20:25,320000,23.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121115_202025.x.flac
+none,dcpp-a_01_1,2012-11-15 23:37:17,320000,22.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121115_233717.x.flac
+none,dcpp-a_01_1,2012-11-16 02:54:10,320000,22.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121116_025410.x.flac
+none,dcpp-a_01_1,2012-11-16 05:05:25,320000,22.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121116_050525.x.flac
+none,dcpp-a_01_1,2012-11-16 09:06:02,320000,21.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121116_090602.x.flac
+none,dcpp-a_01_1,2012-11-16 12:44:47,320000,24.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121116_124447.x.flac
+none,dcpp-a_01_1,2012-11-16 15:17:55,320000,26.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121116_151755.x.flac
+none,dcpp-a_01_1,2012-11-16 18:56:40,320000,27.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121116_185640.x.flac
+none,dcpp-a_01_1,2012-11-16 22:57:17,320000,23.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121116_225717.x.flac
+none,dcpp-a_01_1,2012-11-17 10:59:10,320000,28.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121117_105910.x.flac
+none,dcpp-a_01_1,2012-11-17 16:27:17,320000,25.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121117_162717.x.flac
+none,dcpp-a_01_1,2012-11-17 20:49:47,320000,23.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121117_204947.x.flac
+none,dcpp-a_01_1,2012-11-18 03:01:40,320000,25.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121118_030140.x.flac
+none,dcpp-a_01_1,2012-11-18 11:24:47,320000,24.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121118_112447.x.flac
+none,dcpp-a_01_1,2012-11-18 12:08:32,320000,26.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121118_120832.x.flac
+none,dcpp-a_01_1,2012-11-18 15:25:25,320000,25.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121118_152525.x.flac
+none,dcpp-a_01_1,2012-11-18 20:53:32,320000,22.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121118_205332.x.flac
+none,dcpp-a_01_1,2012-11-18 21:59:10,320000,22.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121118_215910.x.flac
+none,dcpp-a_01_1,2012-11-19 13:39:47,320000,23.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121119_133947.x.flac
+none,dcpp-a_01_1,2012-11-19 20:57:17,320000,21.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121119_205717.x.flac
+none,dcpp-a_01_1,2012-11-19 21:41:02,320000,21.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121119_214102.x.flac
+none,dcpp-a_01_2,2013-03-01 00:50:12,320000,27.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130301_005012.x.flac
+none,dcpp-a_01_2,2013-03-01 03:01:27,320000,23.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130301_030127.x.flac
+none,dcpp-a_01_2,2013-03-01 04:07:05,320000,21.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130301_040705.x.flac
+none,dcpp-a_01_2,2013-03-01 09:35:12,320000,21.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130301_093512.x.flac
+none,dcpp-a_01_2,2013-03-01 11:46:27,320000,25.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130301_114627.x.flac
+none,dcpp-a_01_2,2013-03-01 15:03:20,320000,21.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130301_150320.x.flac
+none,dcpp-a_01_2,2013-03-01 19:47:42,320000,21.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130301_194742.x.flac
+none,dcpp-a_01_2,2013-03-01 23:26:27,320000,24.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130301_232627.x.flac
+none,dcpp-a_01_2,2013-03-01 23:48:20,320000,23.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130301_234820.x.flac
+none,dcpp-a_01_2,2013-03-02 00:10:12,320000,22.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130302_001012.x.flac
+none,dcpp-a_01_2,2013-03-02 01:59:35,320000,25.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130302_015935.x.flac
+none,dcpp-a_01_2,2013-03-02 03:27:05,320000,21.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130302_032705.x.flac
+none,dcpp-a_01_2,2013-03-02 07:05:50,320000,19.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130302_070550.x.flac
+none,dcpp-a_01_2,2013-03-02 10:00:50,320000,21.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130302_100050.x.flac
+none,dcpp-a_01_2,2013-03-02 17:40:12,320000,18.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130302_174012.x.flac
+none,dcpp-a_01_2,2013-03-02 18:45:50,320000,22.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130302_184550.x.flac
+none,dcpp-a_01_2,2013-03-03 05:42:05,320000,20.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130303_054205.x.flac
+none,dcpp-a_01_2,2013-03-03 06:25:50,320000,20.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130303_062550.x.flac
+none,dcpp-a_01_2,2013-03-03 10:26:27,320000,23.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130303_102627.x.flac
+none,dcpp-a_01_2,2013-03-03 15:10:50,320000,22.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130303_151050.x.flac
+none,dcpp-a_01_2,2013-03-03 17:43:57,320000,23.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130303_174357.x.flac
+none,dcpp-a_01_2,2013-03-04 11:35:50,320000,22.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130304_113550.x.flac
+none,dcpp-a_01_2,2013-03-04 12:19:35,320000,22.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130304_121935.x.flac
+none,dcpp-a_01_2,2013-03-04 15:36:27,320000,23.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130304_153627.x.flac
+none,dcpp-a_01_2,2013-03-04 20:42:42,320000,24.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130304_204242.x.flac
+none,dcpp-a_01_2,2013-03-05 09:50:12,320000,21.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130305_095012.x.flac
+none,dcpp-a_01_2,2013-03-05 19:18:57,320000,19.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130305_191857.x.flac
+none,dcpp-a_01_2,2013-03-06 04:25:50,320000,25.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130306_042550.x.flac
+none,dcpp-a_01_2,2013-03-06 08:26:27,320000,31.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130306_082627.x.flac
+none,dcpp-a_01_2,2013-03-06 13:54:35,320000,28.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130306_135435.x.flac
+none,dcpp-a_01_2,2013-03-06 14:16:27,320000,29.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130306_141627.x.flac
+none,dcpp-a_01_2,2013-03-06 16:05:50,320000,24.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130306_160550.x.flac
+none,dcpp-a_01_2,2013-03-06 17:55:12,320000,23.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130306_175512.x.flac
+none,dcpp-a_01_2,2013-03-06 19:22:42,320000,20.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130306_192242.x.flac
+none,dcpp-a_02_3,2013-07-24 03:44:05,320000,17.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130724_034405.x.flac
+none,dcpp-a_02_3,2013-07-24 10:39:42,320000,15.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130724_103942.x.flac
+none,dcpp-a_02_3,2013-07-24 13:56:35,320000,16.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130724_135635.x.flac
+none,dcpp-a_02_3,2013-07-24 23:25:20,320000,29.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130724_232520.x.flac
+none,dcpp-a_02_3,2013-07-25 03:47:50,320000,18.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130725_034750.x.flac
+none,dcpp-a_02_3,2013-07-25 04:31:35,320000,19.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130725_043135.x.flac
+none,dcpp-a_02_3,2013-07-25 07:04:42,320000,14.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130725_070442.x.flac
+none,dcpp-a_02_3,2013-07-25 10:43:27,320000,16.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130725_104327.x.flac
+none,dcpp-a_02_3,2013-07-25 16:11:35,320000,16.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130725_161135.x.flac
+none,dcpp-a_02_3,2013-07-26 00:35:46,320000,20.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130726_003546.x.flac
+none,dcpp-a_02_3,2013-07-26 04:36:23,320000,16.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130726_043623.x.flac
+none,dcpp-a_02_3,2013-07-26 07:31:23,320000,14.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130726_073123.x.flac
+none,dcpp-a_02_3,2013-07-26 12:37:38,320000,15.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130726_123738.x.flac
+none,dcpp-a_02_3,2013-07-26 15:10:46,320000,19.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130726_151046.x.flac
+none,dcpp-a_02_3,2013-07-26 16:38:16,320000,20.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130726_163816.x.flac
+none,dcpp-a_02_3,2013-07-27 00:39:31,320000,18.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130727_003931.x.flac
+none,dcpp-a_02_3,2013-07-27 03:34:31,320000,20.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130727_033431.x.flac
+none,dcpp-a_02_3,2013-07-27 21:26:23,320000,19.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130727_212623.x.flac
+none,dcpp-a_02_3,2013-07-28 02:10:46,320000,19.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130728_021046.x.flac
+none,dcpp-a_02_3,2013-07-28 06:55:08,320000,14.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130728_065508.x.flac
+none,dcpp-a_02_3,2013-07-28 09:06:23,320000,14.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130728_090623.x.flac
+none,dcpp-a_02_3,2013-07-28 09:50:08,320000,14.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130728_095008.x.flac
+none,dcpp-a_02_3,2013-07-28 18:13:16,320000,15.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130728_181316.x.flac
+none,dcpp-a_02_3,2013-07-28 23:41:23,320000,14.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130728_234123.x.flac
+none,dcpp-a_02_3,2013-07-29 08:04:31,320000,15.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130729_080431.x.flac
+none,dcpp-a_02_3,2013-07-29 12:27:01,320000,16.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130729_122701.x.flac
+none,dcpp-a_02_3,2013-07-29 17:11:23,320000,20.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130729_171123.x.flac
+none,dcpp-a_02_3,2013-07-29 19:00:46,320000,17.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130729_190046.x.flac
+none,dcpp-a_02_3,2013-07-29 23:01:23,320000,18.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130729_230123.x.flac
+none,dcpp-a_02_3,2013-07-30 00:28:53,320000,14.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130730_002853.x.flac
+none,dcpp-a_02_3,2013-07-30 01:56:23,320000,15.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130730_015623.x.flac
+none,dcpp-a_02_3,2013-07-30 05:13:16,320000,14.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130730_051316.x.flac
+none,dcpp-a_02_3,2013-07-30 05:57:01,320000,14.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130730_055701.x.flac
+none,dcpp-a_02_3,2013-07-30 06:40:46,320000,19.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130730_064046.x.flac
+none,dcpp-a_02_3,2013-07-30 17:37:01,320000,16.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130730_173701.x.flac
+none,dcpp-a_02_3,2013-07-30 19:26:23,320000,14.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130730_192623.x.flac
+none,dcpp-b_01_1,2012-12-11 04:36:58,320000,17.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121211_043658.x.flac
+none,dcpp-b_01_1,2012-12-11 04:58:50,320000,18.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121211_045850.x.flac
+none,dcpp-b_01_1,2012-12-11 07:10:05,320000,19.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121211_071005.x.flac
+none,dcpp-b_01_1,2012-12-11 07:53:50,320000,18.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121211_075350.x.flac
+none,dcpp-b_01_1,2012-12-11 12:16:20,320000,17.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121211_121620.x.flac
+none,dcpp-b_01_1,2012-12-11 15:11:20,320000,18.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121211_151120.x.flac
+none,dcpp-b_01_1,2012-12-11 17:44:28,320000,19.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121211_174428.x.flac
+none,dcpp-b_01_1,2012-12-11 18:06:20,320000,19.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121211_180620.x.flac
+none,dcpp-b_01_1,2012-12-11 18:50:05,320000,18.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121211_185005.x.flac
+none,dcpp-b_01_1,2012-12-12 01:45:43,320000,16.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121212_014543.x.flac
+none,dcpp-b_01_1,2012-12-12 02:51:20,320000,16.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121212_025120.x.flac
+none,dcpp-b_01_1,2012-12-12 04:40:43,320000,17.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121212_044043.x.flac
+none,dcpp-b_01_1,2012-12-12 11:36:20,320000,16.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121212_113620.x.flac
+none,dcpp-b_01_1,2012-12-12 13:25:43,320000,15.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121212_132543.x.flac
+none,dcpp-b_01_1,2012-12-12 20:21:20,320000,20.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121212_202120.x.flac
+none,dcpp-b_01_1,2012-12-13 08:45:05,320000,19.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121213_084505.x.flac
+none,dcpp-b_01_1,2012-12-13 14:35:05,320000,19.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121213_143505.x.flac
+none,dcpp-b_01_1,2012-12-13 20:03:13,320000,19.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121213_200313.x.flac
+none,dcpp-b_01_1,2012-12-13 22:36:20,320000,20.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121213_223620.x.flac
+none,dcpp-b_01_1,2012-12-14 12:05:43,320000,16.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121214_120543.x.flac
+none,dcpp-b_01_1,2012-12-14 13:11:20,320000,16.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121214_131120.x.flac
+none,dcpp-b_01_1,2012-12-14 17:33:50,320000,19.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121214_173350.x.flac
+none,dcpp-b_01_1,2012-12-15 13:36:58,320000,19.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121215_133658.x.flac
+none,dcpp-b_01_1,2012-12-16 01:16:58,320000,19.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121216_011658.x.flac
+none,dcpp-b_01_1,2012-12-16 08:12:35,320000,21.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121216_081235.x.flac
+none,dcpp-b_01_1,2012-12-16 12:35:05,320000,20.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121216_123505.x.flac
+none,dcpp-b_01_1,2012-12-16 15:08:13,320000,27.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121216_150813.x.flac
+none,dcpp-b_01_1,2012-12-16 15:30:05,320000,22.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121216_153005.x.flac
+none,dcpp-b_01_1,2012-12-16 19:30:43,320000,17.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121216_193043.x.flac
+none,dcpp-b_01_1,2012-12-16 21:41:58,320000,20.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121216_214158.x.flac
+none,dcpp-b_01_1,2012-12-17 00:36:58,320000,18.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121217_003658.x.flac
+none,dcpp-b_01_1,2012-12-17 01:42:35,320000,25.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121217_014235.x.flac
+none,dcpp-b_01_1,2012-12-17 02:48:13,320000,17.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121217_024813.x.flac
+none,dcpp-b_01_1,2012-12-17 04:15:43,320000,15.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121217_041543.x.flac
+none,dcpp-b_01_1,2012-12-17 13:22:35,320000,19.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121217_132235.x.flac
+none,dcpp-b_01_1,2012-12-17 16:39:28,320000,20.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121217_163928.x.flac
+none,dcpp-b_01_1,2012-12-17 17:45:05,320000,25.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121217_174505.x.flac
+none,dcpp-b_01_1,2012-12-17 18:06:58,320000,19.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121217_180658.x.flac
+none,dcpp-b_01_1,2012-12-17 19:56:20,320000,19.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121217_195620.x.flac
+none,dcpp-b_01_2,2013-03-06 07:56:45,320000,23.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_2_hf/audio/DCPP01B_DL27_130306_075645.x.flac
+none,dcpp-b_01_2,2013-03-06 22:31:45,320000,20.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_2_hf/audio/DCPP01B_DL27_130306_223145.x.flac
+none,dcpp-b_01_2,2013-03-07 10:11:45,320000,17.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_2_hf/audio/DCPP01B_DL27_130307_101145.x.flac
+none,dcpp-b_01_2,2013-03-07 13:06:45,320000,16.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_2_hf/audio/DCPP01B_DL27_130307_130645.x.flac
+none,dcpp-b_01_2,2013-03-07 18:56:45,320000,16.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_2_hf/audio/DCPP01B_DL27_130307_185645.x.flac
+none,dcpp-b_01_2,2013-03-07 21:08:00,320000,15.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_2_hf/audio/DCPP01B_DL27_130307_210800.x.flac
+none,dcpp-b_01_2,2013-03-08 10:15:30,320000,19.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_2_hf/audio/DCPP01B_DL27_130308_101530.x.flac
+none,dcpp-b_01_2,2013-03-08 18:16:45,320000,18.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_2_hf/audio/DCPP01B_DL27_130308_181645.x.flac
+none,dcpp-b_01_2,2013-03-08 20:28:00,320000,19.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_2_hf/audio/DCPP01B_DL27_130308_202800.x.flac
+none,dcpp-b_01_2,2013-03-08 22:17:22,320000,18.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_2_hf/audio/DCPP01B_DL27_130308_221722.x.flac
+none,dcpp-b_01_2,2013-03-09 16:09:15,320000,21.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_2_hf/audio/DCPP01B_DL27_130309_160915.x.flac
+none,dcpp-b_01_2,2013-03-09 19:48:00,320000,21.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_2_hf/audio/DCPP01B_DL27_130309_194800.x.flac
+none,dcpp-b_01_2,2013-03-10 01:38:00,320000,21.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_2_hf/audio/DCPP01B_DL27_130310_013800.x.flac
+none,dcpp-b_01_2,2013-03-10 01:59:52,320000,20.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_2_hf/audio/DCPP01B_DL27_130310_015952.x.flac
+none,dcpp-b_01_2,2013-03-10 05:16:45,320000,16.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_2_hf/audio/DCPP01B_DL27_130310_051645.x.flac
+none,dcpp-b_01_2,2013-03-10 12:34:15,320000,26.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_2_hf/audio/DCPP01B_DL27_130310_123415.x.flac
+none,dcpp-b_01_2,2013-03-10 16:34:52,320000,19.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_2_hf/audio/DCPP01B_DL27_130310_163452.x.flac
+none,dcpp-b_01_3,2013-01-01 02:19:09,320000,19.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130101_021909.x.flac
+none,dcpp-b_01_3,2013-01-01 09:36:39,320000,17.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130101_093639.x.flac
+none,dcpp-b_01_3,2013-01-01 11:47:54,320000,18.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130101_114754.x.flac
+none,dcpp-b_01_3,2013-01-01 20:11:02,320000,14.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130101_201102.x.flac
+none,dcpp-b_01_3,2013-01-02 00:55:24,320000,17.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130102_005524.x.flac
+none,dcpp-b_01_3,2013-01-02 02:22:54,320000,18.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130102_022254.x.flac
+none,dcpp-b_01_3,2013-01-02 04:12:17,320000,16.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130102_041217.x.flac
+none,dcpp-b_01_3,2013-01-02 08:12:54,320000,19.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130102_081254.x.flac
+none,dcpp-b_01_3,2013-01-02 12:13:32,320000,18.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130102_121332.x.flac
+none,dcpp-b_01_3,2013-01-02 16:05:24,320000,16.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130102_160524.x.flac
+none,dcpp-b_01_3,2013-01-02 16:27:17,320000,16.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130102_162717.x.flac
+none,dcpp-b_01_3,2013-01-02 19:44:09,320000,15.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130102_194409.x.flac
+none,dcpp-b_01_3,2013-01-02 21:11:39,320000,15.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130102_211139.x.flac
+none,dcpp-b_01_3,2013-01-03 01:56:02,320000,22.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130103_015602.x.flac
+none,dcpp-b_01_3,2013-01-03 09:35:24,320000,17.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130103_093524.x.flac
+none,dcpp-b_01_3,2013-01-03 12:52:17,320000,17.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130103_125217.x.flac
+none,dcpp-b_01_3,2013-01-03 15:47:17,320000,16.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130103_154717.x.flac
+none,dcpp-b_01_3,2013-01-03 16:52:54,320000,16.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130103_165254.x.flac
+none,dcpp-b_01_3,2013-01-03 17:58:32,320000,15.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130103_175832.x.flac
+none,dcpp-b_01_3,2013-01-04 02:21:39,320000,22.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130104_022139.x.flac
+none,dcpp-b_01_3,2013-01-04 02:43:32,320000,23.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130104_024332.x.flac
+none,dcpp-b_01_3,2013-01-04 03:27:17,320000,19.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130104_032717.x.flac
+none,dcpp-b_01_3,2013-01-04 15:07:17,320000,22.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130104_150717.x.flac
+none,dcpp-b_01_3,2013-01-04 16:12:54,320000,19.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130104_161254.x.flac
+none,dcpp-b_01_3,2013-01-04 16:34:47,320000,20.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130104_163447.x.flac
+none,dcpp-b_01_3,2013-01-04 16:56:39,320000,20.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130104_165639.x.flac
+none,dcpp-b_01_3,2013-01-04 18:46:02,320000,19.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130104_184602.x.flac
+none,dcpp-b_01_3,2013-01-04 20:13:32,320000,16.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130104_201332.x.flac
+none,dcpp-b_01_3,2013-01-04 23:52:17,320000,17.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130104_235217.x.flac
+none,dcpp-b_01_3,2013-01-05 20:39:09,320000,16.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130105_203909.x.flac
+none,dcpp-b_01_3,2013-01-06 00:17:54,320000,18.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130106_001754.x.flac
+none,dcpp-b_01_3,2013-01-06 02:07:17,320000,21.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130106_020717.x.flac
+none,dcpp-b_01_3,2013-01-06 12:19:47,320000,20.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130106_121947.x.flac
+none,dcpp-b_01_3,2013-01-06 14:52:54,320000,23.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130106_145254.x.flac
+none,dcpp-b_01_3,2013-01-06 17:04:09,320000,25.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130106_170409.x.flac
+none,dcpp-b_01_3,2013-01-06 18:31:39,320000,27.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130106_183139.x.flac
+none,dcpp-b_01_3,2013-01-06 22:10:24,320000,25.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130106_221024.x.flac
+none,dcpp-b_01_3,2013-01-07 02:11:02,320000,25.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130107_021102.x.flac
+none,dcpp-b_01_3,2013-01-07 13:07:17,320000,18.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130107_130717.x.flac
+none,dcpp-c_01_1,2012-12-09 18:41:15,200000,15.8,81.5,115,0.453,0.0256,9.0,62.9,13.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_184115.x.flac
+none,dcpp-c_01_1,2012-12-10 00:56:15,200000,16.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121210_005615.x.flac
+none,dcpp-c_01_1,2012-12-10 07:11:15,200000,14.5,56.0,67,0.661,0.018,33.0,78.2,8.9,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121210_071115.x.flac
+none,dcpp-c_01_1,2012-12-10 08:26:15,200000,15.6,119.7,74,0.64,0.0303,21.2,67.8,10.6,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121210_082615.x.flac
+none,dcpp-c_01_1,2012-12-11 03:48:45,200000,16.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121211_034845.x.flac
+none,dcpp-c_01_1,2012-12-11 06:18:45,200000,13.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121211_061845.x.flac
+none,dcpp-c_01_1,2012-12-12 19:48:45,200000,17.6,61.1,56,0.715,0.0232,4.6,45.3,8.6,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121212_194845.x.flac
+none,dcpp-c_01_1,2012-12-13 14:16:15,200000,21.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121213_141615.x.flac
+none,dcpp-c_01_1,2012-12-13 19:53:45,200000,21.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121213_195345.x.flac
+none,dcpp-c_01_1,2012-12-14 00:53:45,200000,21.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121214_005345.x.flac
+none,dcpp-c_01_1,2012-12-14 23:23:45,200000,16.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121214_232345.x.flac
+none,dcpp-c_01_1,2012-12-15 03:08:45,200000,12.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121215_030845.x.flac
+none,dcpp-c_01_1,2012-12-15 10:01:15,200000,18.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121215_100115.x.flac
+none,dcpp-c_01_2,2013-02-05 00:07:30,200000,24.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130205_000730.x.flac
+none,dcpp-c_01_2,2013-02-05 02:00:00,200000,26.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130205_020000.x.flac
+none,dcpp-c_01_2,2013-02-05 03:15:00,200000,24.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130205_031500.x.flac
+none,dcpp-c_01_2,2013-02-05 17:57:30,200000,25.3,49.6,33,0.42,0.01,113.2,126.7,8.2,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130205_175730.x.flac
+none,dcpp-c_01_2,2013-02-07 14:57:30,200000,24.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130207_145730.x.flac
+none,dcpp-c_01_2,2013-02-07 19:20:00,200000,20.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130207_192000.x.flac
+none,dcpp-c_01_2,2013-02-07 20:35:00,200000,17.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130207_203500.x.flac
+none,dcpp-c_01_2,2013-02-07 21:12:30,200000,16.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130207_211230.x.flac
+none,dcpp-c_01_2,2013-02-08 16:35:00,200000,25.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130208_163500.x.flac
+none,dcpp-c_01_2,2013-02-09 02:35:00,200000,27.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130209_023500.x.flac
+none,dcpp-c_01_2,2013-02-09 03:12:30,200000,27.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130209_031230.x.flac
+none,dcpp-c_01_2,2013-02-09 21:57:30,200000,21.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130209_215730.x.flac
+none,dcpp-c_01_2,2013-02-10 04:50:00,200000,20.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130210_045000.x.flac
+none,dcpp-c_01_2,2013-02-10 09:50:00,200000,11.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130210_095000.x.flac
+none,dcpp-c_01_2,2013-02-10 15:27:30,200000,9.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130210_152730.x.flac
+none,dcpp-c_01_2,2013-02-10 18:35:00,200000,8.7,21.6,23,0.487,0.0424,167.6,178.5,9.3,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130210_183500.x.flac
+none,dcpp-c_01_2,2013-02-10 19:12:30,200000,8.4,38.3,31,0.579,0.0311,182.6,200.0,9.6,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130210_191230.x.flac
+none,dcpp-c_01_3,2013-03-11 10:22:30,200000,20.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_3_hf/audio/DCPP01C_DL67_130311_102230.x.flac
+none,dcpp-c_01_3,2013-03-11 22:52:30,200000,20.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_3_hf/audio/DCPP01C_DL67_130311_225230.x.flac
+none,dcpp-c_01_3,2013-03-12 01:22:30,200000,21.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_3_hf/audio/DCPP01C_DL67_130312_012230.x.flac
+none,dcpp-c_01_3,2013-03-12 05:45:00,200000,21.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_3_hf/audio/DCPP01C_DL67_130312_054500.x.flac
+none,dcpp-c_01_3,2013-03-12 08:15:00,200000,23.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_3_hf/audio/DCPP01C_DL67_130312_081500.x.flac
+none,dcpp-c_01_3,2013-03-12 15:45:00,200000,22.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_3_hf/audio/DCPP01C_DL67_130312_154500.x.flac
+none,dcpp-c_01_3,2013-03-13 10:30:00,200000,21.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_3_hf/audio/DCPP01C_DL67_130313_103000.x.flac
+none,dcpp-c_01_3,2013-03-14 00:35:00,200000,21.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_3_hf/audio/DCPP01C_DL67_130314_003500.x.flac
+none,socal-e_32_1,2009-04-20 23:57:30,200000,22.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090420_235730.x.flac
+none,socal-e_32_1,2009-04-21 12:27:30,200000,24.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090421_122730.x.flac
+none,socal-e_32_1,2009-04-21 16:50:00,200000,24.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090421_165000.x.flac
+none,socal-e_32_1,2009-04-21 20:35:00,200000,25.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090421_203500.x.flac
+none,socal-e_32_1,2009-04-22 16:35:00,200000,24.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090422_163500.x.flac
+none,socal-e_32_1,2009-04-22 20:57:30,200000,25.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090422_205730.x.flac
+none,socal-e_32_1,2009-04-24 01:13:45,200000,22.2,58.4,49,0.93,0.0275,9.5,55.7,7.9,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090424_011345.x.flac
+none,socal-e_32_1,2009-04-24 02:28:45,200000,22.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090424_022845.x.flac
+none,socal-e_32_1,2009-04-24 08:06:15,200000,22.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090424_080615.x.flac
+none,socal-e_32_1,2009-04-24 13:43:45,200000,22.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090424_134345.x.flac
+none,socal-e_32_1,2009-04-24 16:51:15,200000,22.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090424_165115.x.flac
+none,socal-e_32_1,2009-04-24 23:43:45,200000,24.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090424_234345.x.flac
+none,socal-e_32_1,2009-04-25 12:13:45,200000,30.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090425_121345.x.flac
+none,socal-e_32_1,2009-04-26 00:43:45,200000,30.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090426_004345.x.flac
+none,socal-e_32_1,2009-04-26 13:51:15,200000,31.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090426_135115.x.flac
+none,socal-e_33_2,2009-06-05 04:57:30,200000,22.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_33_2_hf/audio/SOCAL33E_DL24_090605_045730.x.flac
+none,socal-e_33_2,2009-06-05 06:50:00,200000,22.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_33_2_hf/audio/SOCAL33E_DL24_090605_065000.x.flac
+none,socal-e_33_2,2009-06-05 16:12:30,200000,22.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_33_2_hf/audio/SOCAL33E_DL24_090605_161230.x.flac
+none,socal-e_33_2,2009-06-05 19:20:00,200000,22.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_33_2_hf/audio/SOCAL33E_DL24_090605_192000.x.flac
+none,socal-e_33_2,2009-06-05 19:57:30,200000,22.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_33_2_hf/audio/SOCAL33E_DL24_090605_195730.x.flac
+none,socal-e_33_2,2009-06-08 14:58:45,200000,23.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_33_2_hf/audio/SOCAL33E_DL24_090608_145845.x.flac
+none,socal-e_33_2,2009-06-08 18:43:45,200000,24.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_33_2_hf/audio/SOCAL33E_DL24_090608_184345.x.flac
+none,socal-e_33_2,2009-06-08 19:21:15,200000,24.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_33_2_hf/audio/SOCAL33E_DL24_090608_192115.x.flac
+none,socal-e_33_2,2009-06-09 10:58:45,200000,24.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_33_2_hf/audio/SOCAL33E_DL24_090609_105845.x.flac
+none,socal-e_33_2,2009-06-09 21:36:15,200000,22.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_33_2_hf/audio/SOCAL33E_DL24_090609_213615.x.flac
+none,socal-r_35_1,2009-11-05 00:13:45,200000,16.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091105_001345.x.flac
+none,socal-r_35_1,2009-11-05 17:06:15,200000,16.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091105_170615.x.flac
+none,socal-r_35_1,2009-11-06 05:36:15,200000,18.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091106_053615.x.flac
+none,socal-r_35_1,2009-11-06 16:51:15,200000,21.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091106_165115.x.flac
+none,socal-r_35_1,2009-11-06 18:06:15,200000,23.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091106_180615.x.flac
+none,socal-r_35_1,2009-11-07 07:13:45,200000,24.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091107_071345.x.flac
+none,socal-r_35_1,2009-11-07 10:58:45,200000,24.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091107_105845.x.flac
+none,socal-r_35_1,2009-11-07 12:51:15,200000,24.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091107_125115.x.flac
+none,socal-r_35_1,2009-11-08 00:43:45,200000,24.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091108_004345.x.flac
+none,socal-r_35_1,2009-11-08 12:07:30,200000,17.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091108_120730.x.flac
+none,socal-r_35_1,2009-11-08 17:07:30,200000,16.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091108_170730.x.flac
+none,socal-r_35_1,2009-11-09 05:37:30,200000,16.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091109_053730.x.flac
+none,socal-r_35_1,2009-11-09 10:37:30,200000,16.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091109_103730.x.flac
+none,socal-r_35_1,2009-11-09 12:30:00,200000,16.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091109_123000.x.flac
+none,socal-r_35_1,2009-11-09 20:00:00,200000,16.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091109_200000.x.flac
+none,socal-r_35_1,2009-11-10 18:30:00,200000,16.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091110_183000.x.flac
+none,socal-r_35_1,2009-11-11 19:38:45,200000,16.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091111_193845.x.flac
+none,socal-r_35_1,2009-11-11 20:16:15,200000,16.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091111_201615.x.flac
+none,socal-r_35_1,2009-11-11 22:08:45,200000,17.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091111_220845.x.flac
+none,socal-r_38_2,2010-04-13 00:12:30,200000,22.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100413_001230.x.flac
+none,socal-r_38_2,2010-04-13 03:57:30,200000,21.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100413_035730.x.flac
+none,socal-r_38_2,2010-04-13 07:05:00,200000,21.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100413_070500.x.flac
+none,socal-r_38_2,2010-04-13 14:35:00,200000,20.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100413_143500.x.flac
+none,socal-r_38_2,2010-04-13 18:20:00,200000,21.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100413_182000.x.flac
+none,socal-r_38_2,2010-04-13 19:35:00,200000,22.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100413_193500.x.flac
+none,socal-r_38_2,2010-04-13 20:12:30,200000,22.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100413_201230.x.flac
+none,socal-r_38_2,2010-04-13 22:42:30,200000,22.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100413_224230.x.flac
+none,socal-r_38_2,2010-04-13 23:20:00,200000,22.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100413_232000.x.flac
+none,socal-r_38_2,2010-04-14 13:05:00,200000,24.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100414_130500.x.flac
+none,socal-r_38_2,2010-04-14 13:42:30,200000,27.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100414_134230.x.flac
+none,socal-r_38_2,2010-04-15 13:27:30,200000,24.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100415_132730.x.flac
+none,socal-r_38_2,2010-04-15 23:27:30,200000,21.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100415_232730.x.flac
+none,socal-r_38_2,2010-04-16 23:50:00,200000,24.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100416_235000.x.flac
+none,socal-r_38_2,2010-04-18 13:26:15,200000,21.9,78.3,63,0.791,0.0188,111.6,162.6,8.5,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100418_132615.x.flac
+none,socal-r_38_2,2010-04-18 19:03:45,200000,21.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100418_190345.x.flac
+none,socal-r_38_2,2010-04-19 13:48:45,200000,20.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100419_134845.x.flac
+other: Bb,socal-r_38_2,2010-04-19 20:03:45,200000,20.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100419_200345.x.flac
+other: Gg,cinms-b_17_1,2011-12-30 04:42:30,200000,12.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111230_044230.x.flac
+other: Gg,cinms-c_19_2,2012-11-01 08:41:27,320000,19.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121101_084127.x.flac
+other: Gg,cinms-c_19_2,2012-11-03 02:37:48,320000,25.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121103_023748.x.flac
+other: Gg,cinms-c_19_2,2012-11-03 02:59:40,320000,26.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121103_025940.x.flac
+other: Gg,cinms-c_19_2,2012-11-03 03:21:33,320000,25.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121103_032133.x.flac
+other: Gg,cinms-c_19_2,2012-11-03 04:49:03,320000,25.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121103_044903.x.flac
+other: Gg,cinms-c_19_2,2012-11-04 03:25:18,320000,19.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121104_032518.x.flac
+other: Gg,cinms-c_19_2,2012-11-04 21:17:10,320000,17.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121104_211710.x.flac
+other: Gg,cinms-c_19_2,2012-11-05 01:17:48,320000,20.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121105_011748.x.flac
+other: Gg,cinms-c_19_2,2012-11-05 07:07:48,320000,18.3,74.9,58,0.843,0.0175,99.2,149.3,14.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121105_070748.x.flac
+other: Gg,dcpp-a_01_1,2012-11-15 05:23:32,320000,23.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121115_052332.x.flac
+other: Gg,dcpp-a_02_3,2013-07-30 05:35:08,320000,14.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_02_3_hf/audio/DCPP02A_DL16_130730_053508.x.flac
+other: Gg,dcpp-b_01_1,2012-12-15 10:20:05,320000,19.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121215_102005.x.flac
+other: Gg,dcpp-b_01_1,2012-12-15 17:15:43,320000,26.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121215_171543.x.flac
+other: Gg,dcpp-b_01_3,2013-01-04 08:11:39,320000,18.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130104_081139.x.flac
+other: Gg,dcpp-b_01_3,2013-01-04 09:17:17,320000,16.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130104_091717.x.flac
+other: Gg,dcpp-c_01_3,2013-03-11 04:45:00,200000,23.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_3_hf/audio/DCPP01C_DL67_130311_044500.x.flac
+other: Gg,dcpp-c_01_3,2013-03-12 03:15:00,200000,20.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_3_hf/audio/DCPP01C_DL67_130312_031500.x.flac
+other: Gg,dcpp-c_01_3,2013-03-12 08:52:30,200000,24.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_3_hf/audio/DCPP01C_DL67_130312_085230.x.flac
+other: Gg,dcpp-c_01_3,2013-03-13 06:45:00,200000,20.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_3_hf/audio/DCPP01C_DL67_130313_064500.x.flac
+other: Gg,dcpp-c_01_3,2013-03-13 08:37:30,200000,20.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_3_hf/audio/DCPP01C_DL67_130313_083730.x.flac
+other: Gg,dcpp-c_01_3,2013-03-13 11:07:30,200000,22.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_3_hf/audio/DCPP01C_DL67_130313_110730.x.flac
+other: Gg,dcpp-c_01_3,2013-03-14 06:50:00,200000,12.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_3_hf/audio/DCPP01C_DL67_130314_065000.x.flac
+other: Gg,socal-e_32_1,2009-04-20 07:42:30,200000,23.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090420_074230.x.flac
+other: Lo,dcpp-a_01_2,2013-03-04 05:23:57,320000,32.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130304_052357.x.flac
+other: Lo,socal-e_32_1,2009-04-22 09:05:00,200000,26.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090422_090500.x.flac
+other: Lo,socal-e_32_1,2009-04-24 05:36:15,200000,22.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090424_053615.x.flac
+other: Lo,socal-e_33_2,2009-06-08 10:27:30,200000,25.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_33_2_hf/audio/SOCAL33E_DL24_090608_102730.x.flac
+other: Lo,socal-e_33_2,2009-06-09 09:06:15,200000,23.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_33_2_hf/audio/SOCAL33E_DL24_090609_090615.x.flac
+other: UO,cinms-b_17_1,2011-12-26 03:50:00,200000,15.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111226_035000.x.flac
+other: UO,cinms-b_17_1,2011-12-26 05:05:00,200000,11.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111226_050500.x.flac
+other: UO,cinms-b_17_1,2011-12-28 04:35:00,200000,15.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111228_043500.x.flac
+other: UO,cinms-b_17_1,2011-12-28 06:27:30,200000,14.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111228_062730.x.flac
+other: UO,cinms-b_17_1,2011-12-28 07:42:30,200000,10.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_17_1_hf/audio/CINMS17B_DL37_111228_074230.x.flac
+other: UO,cinms-b_18_2,2012-04-15 09:30:01,200000,18.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120415_093001.x.flac
+other: UO,cinms-b_18_2,2012-04-16 04:52:31,200000,13.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120416_045231.x.flac
+other: UO,cinms-b_18_2,2012-04-16 05:30:01,200000,12.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120416_053001.x.flac
+other: UO,cinms-b_18_2,2012-04-19 09:07:31,200000,23.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120419_090731.x.flac
+other: UO,cinms-b_18_2,2012-04-19 09:45:01,200000,27.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120419_094501.x.flac
+other: UO,cinms-c_19_2,2012-11-05 10:24:40,320000,20.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121105_102440.x.flac
+other: UO,cinms-c_19_2,2012-11-05 11:30:18,320000,22.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121105_113018.x.flac
+other: UO,cinms-c_19_2,2012-11-05 13:19:40,320000,21.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_19_2_hf/audio/CINMS19C_DL17_121105_131940.x.flac
+other: UO,dcpp-a_01_1,2012-11-19 10:44:47,320000,22.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121119_104447.x.flac
+other: UO,dcpp-a_01_1,2012-11-19 11:06:40,320000,28.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121119_110640.x.flac
+other: UO,dcpp-a_01_1,2012-11-19 12:12:17,320000,23.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121119_121217.x.flac
+other: UO,dcpp-a_01_2,2013-03-01 14:41:27,320000,21.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130301_144127.x.flac
+other: UO,dcpp-a_01_2,2013-03-02 02:21:27,320000,26.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130302_022127.x.flac
+other: UO,dcpp-a_01_2,2013-03-05 07:38:57,320000,20.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130305_073857.x.flac
+other: UO,dcpp-b_01_1,2012-12-11 14:05:43,320000,19.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_1_hf/audio/DCPP01B_DL27_121211_140543.x.flac
+other: UO,dcpp-b_01_3,2013-01-01 04:30:24,320000,20.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_3_hf/audio/DCPP01B_DL27_130101_043024.x.flac
+other: UO,dcpp-c_01_1,2012-12-10 09:41:15,200000,16.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121210_094115.x.flac
+other: UO,dcpp-c_01_1,2012-12-11 05:03:45,200000,16.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121211_050345.x.flac
+other: UO,dcpp-c_01_1,2012-12-11 08:11:15,200000,17.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121211_081115.x.flac
+other: UO,dcpp-c_01_1,2012-12-11 08:48:45,200000,14.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121211_084845.x.flac
+other: UO,dcpp-c_01_1,2012-12-15 02:31:15,200000,16.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121215_023115.x.flac
+other: UO,dcpp-c_01_1,2012-12-15 09:23:45,200000,18.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121215_092345.x.flac
+other: UO,socal-e_32_1,2009-04-21 04:20:00,200000,26.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090421_042000.x.flac
+other: UO,socal-e_32_1,2009-04-22 03:27:30,200000,28.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090422_032730.x.flac
+other: UO,socal-e_32_1,2009-04-22 10:20:00,200000,27.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090422_102000.x.flac
+other: UO,socal-e_32_1,2009-04-23 03:50:00,200000,26.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090423_035000.x.flac
+other: UO,socal-e_32_1,2009-04-23 04:27:30,200000,26.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090423_042730.x.flac
+other: UO,socal-e_32_1,2009-04-24 12:28:45,200000,22.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090424_122845.x.flac
+other: UO,socal-e_32_1,2009-04-26 01:58:45,200000,30.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090426_015845.x.flac
+other: UO,socal-e_32_1,2009-04-26 10:06:15,200000,31.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090426_100615.x.flac
+other: UO,socal-e_33_2,2009-06-06 17:50:00,200000,22.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_33_2_hf/audio/SOCAL33E_DL24_090606_175000.x.flac
+other: UO,socal-r_35_1,2009-11-06 11:13:45,200000,36.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091106_111345.x.flac
+other: UO,socal-r_35_1,2009-11-08 05:15:00,200000,24.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091108_051500.x.flac
+other: UO,socal-r_35_1,2009-11-08 05:52:30,200000,24.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091108_055230.x.flac
+other: UO,socal-r_35_1,2009-11-08 07:07:30,200000,24.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091108_070730.x.flac
+other: UO,socal-r_35_1,2009-11-08 11:30:00,200000,18.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091108_113000.x.flac
+other: UO,socal-r_35_1,2009-11-09 07:30:00,200000,21.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091109_073000.x.flac
+other: UO,socal-r_35_1,2009-11-11 05:45:00,200000,22.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091111_054500.x.flac
+other: UO,socal-r_35_1,2009-11-11 08:52:30,200000,18.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091111_085230.x.flac
+other: UO,socal-r_38_2,2010-04-14 03:42:30,200000,26.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100414_034230.x.flac
+other: UO,socal-r_38_2,2010-04-14 05:35:00,200000,26.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100414_053500.x.flac
+other: UO,socal-r_38_2,2010-04-14 07:27:30,200000,28.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100414_072730.x.flac
+other: UO,socal-r_38_2,2010-04-15 04:05:00,200000,26.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100415_040500.x.flac
+other: UO,socal-r_38_2,2010-04-15 04:42:30,200000,26.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100415_044230.x.flac
+other: UO,socal-r_38_2,2010-04-15 05:20:00,200000,26.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100415_052000.x.flac
+other: UO,socal-r_38_2,2010-04-17 04:56:15,200000,25.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100417_045615.x.flac
+other: UO,socal-r_38_2,2010-04-17 11:11:15,200000,26.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100417_111115.x.flac
+other: UO,socal-r_38_2,2010-04-18 05:18:45,200000,24.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100418_051845.x.flac
+other: UO,socal-r_38_2,2010-04-18 07:48:45,200000,28.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100418_074845.x.flac
+other: UO+UPP,dcpp-a_01_2,2013-03-04 09:02:42,320000,26.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_2_hf/audio/DCPP01A_DL33_130304_090242.x.flac
+other: UO+Zc,socal-e_32_1,2009-04-21 07:27:30,200000,24.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090421_072730.x.flac
+other: UO+Zc,socal-r_38_2,2010-04-14 02:27:30,200000,24.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100414_022730.x.flac
+other: UPP,dcpp-a_01_1,2012-11-16 19:40:25,320000,25.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121116_194025.x.flac
+other: UPP,dcpp-a_01_1,2012-11-18 04:29:10,320000,23.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-a_01_1_hf/audio/DCPP01A_DL33_121118_042910.x.flac
+other: UPP,dcpp-b_01_2,2013-03-08 12:04:52,320000,17.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-b_01_2_hf/audio/DCPP01B_DL27_130308_120452.x.flac
+other: Zc,socal-e_32_1,2009-04-21 18:05:00,200000,24.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090421_180500.x.flac
+other: Zc,socal-e_32_1,2009-04-22 02:50:00,200000,27.5,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090422_025000.x.flac
+other: Zc,socal-e_32_1,2009-04-24 19:58:45,200000,24.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090424_195845.x.flac
+other: Zc,socal-e_32_1,2009-04-25 22:51:15,200000,32.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090425_225115.x.flac
+other: Zc,socal-e_32_1,2009-04-26 01:21:15,200000,30.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090426_012115.x.flac
+other: Zc,socal-e_32_1,2009-04-26 08:51:15,200000,31.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090426_085115.x.flac
+other: Zc,socal-e_32_1,2009-04-26 22:07:30,200000,30.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090426_220730.x.flac
+other: Zc,socal-e_32_1,2009-04-26 23:22:30,200000,30.8,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090426_232230.x.flac
+other: Zc,socal-r_38_2,2010-04-16 14:27:30,200000,24.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100416_142730.x.flac
+other: Zc,socal-r_38_2,2010-04-18 20:56:15,200000,21.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100418_205615.x.flac
+sperm whale,cinms-b_18_2,2012-04-16 22:22:31,200000,14.3,8.7,23,1.111,0.0342,16.2,42.5,10.3,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120416_222231.x.flac
+sperm whale,cinms-b_18_2,2012-04-17 00:15:01,200000,18.1,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120417_001501.x.flac
+sperm whale,cinms-b_18_2,2012-04-17 02:07:31,200000,20.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-b_18_2_hf/audio/CINMS18B_DL68_120417_020731.x.flac
+sperm whale,cinms-c_18_1,2012-04-08 14:54:41,320000,22.7,97.3,78,0.856,0.0224,82.7,152.6,11.1,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120408_145441.x.flac
+sperm whale,cinms-c_18_1,2012-04-08 15:38:26,320000,21.7,92.0,47,0.724,0.0323,52.1,85.5,12.8,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120408_153826.x.flac
+sperm whale,cinms-c_18_1,2012-04-08 16:44:03,320000,20.3,178.6,143,0.729,0.0144,94.2,199.3,10.3,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120408_164403.x.flac
+sperm whale,cinms-c_18_1,2012-04-13 10:50:56,320000,24.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120413_105056.x.flac
+sperm whale,cinms-c_18_1,2012-04-13 11:12:48,320000,22.4,30.3,44,0.814,0.0193,161.9,199.2,8.5,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120413_111248.x.flac
+sperm whale,cinms-c_18_1,2012-04-13 11:34:41,320000,22.6,172.0,206,0.904,0.0163,0.7,199.6,10.3,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120413_113441.x.flac
+sperm whale,cinms-c_18_1,2012-04-13 11:56:33,320000,23.1,168.1,113,0.956,0.0228,0.2,106.5,14.5,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120413_115633.x.flac
+sperm whale,cinms-c_18_1,2012-04-13 12:18:26,320000,24.9,178.9,190,0.823,0.018,35.3,199.2,9.3,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120413_121826.x.flac
+sperm whale,cinms-c_18_1,2012-04-13 12:40:18,320000,26.7,79.6,152,0.915,0.0236,24.9,166.7,8.6,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120413_124018.x.flac
+sperm whale,cinms-c_18_1,2012-04-13 13:02:11,320000,27.6,267.0,208,0.875,0.021,1.1,188.0,13.3,dclde/2015/audio/dclde_2015_cinms-c_18_1_hf/audio/CINMS18C_DL77_120413_130211.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 01:11:15,200000,21.9,260.8,270,0.585,0.0202,6.6,199.5,12.4,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_011115.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 03:03:45,200000,21.5,219.1,291,0.623,0.0197,0.0,199.9,8.9,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_030345.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 03:41:15,200000,20.6,46.1,44,0.606,0.0187,0.1,26.6,10.1,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_034115.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 04:18:45,200000,20.2,314.2,229,0.618,0.0263,27.2,187.4,14.7,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_041845.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 04:56:15,200000,20.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_045615.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 05:33:45,200000,20.7,23.9,25,0.723,0.0212,163.1,180.6,9.3,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_053345.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 06:11:15,200000,22.1,19.1,23,0.65,0.0357,182.7,199.3,10.4,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_061115.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 06:48:45,200000,21.4,100.3,74,0.643,0.0374,150.8,199.6,12.7,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_064845.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 07:26:15,200000,19.7,333.1,253,0.603,0.0195,45.5,199.9,12.9,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_072615.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 08:03:45,200000,20.8,155.6,205,0.678,0.0217,10.0,169.8,14.2,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_080345.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 08:41:15,200000,22.9,136.4,159,0.634,0.0164,17.8,118.4,14.9,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_084115.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 09:18:45,200000,20.1,481.0,321,0.618,0.0168,0.0,199.4,24.4,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_091845.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 09:56:15,200000,20.1,136.4,172,0.63,0.0271,0.1,116.1,21.6,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_095615.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 10:33:45,200000,18.9,177.3,214,0.665,0.0229,0.2,155.5,22.8,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_103345.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 11:11:15,200000,19.0,122.2,163,0.602,0.0234,98.3,199.9,19.9,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_111115.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 11:48:45,200000,20.9,232.4,249,0.595,0.0253,39.1,199.0,12.2,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_114845.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 12:26:15,200000,27.6,64.5,144,0.676,0.0274,68.7,173.4,10.5,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_122615.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 13:03:45,200000,20.3,175.3,259,0.442,0.021,51.9,199.9,11.1,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_130345.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 13:41:15,200000,16.4,48.5,57,0.698,0.023,158.4,199.5,18.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_134115.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 14:18:45,200000,21.0,29.6,30,0.441,0.014,19.5,32.4,11.3,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_141845.x.flac
+sperm whale,dcpp-c_01_1,2012-12-09 14:56:15,200000,20.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121209_145615.x.flac
+sperm whale,dcpp-c_01_1,2012-12-11 10:41:15,200000,11.5,59.0,26,0.582,0.0145,185.0,199.7,10.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121211_104115.x.flac
+sperm whale,dcpp-c_01_1,2012-12-11 15:03:45,200000,10.8,322.9,258,0.639,0.0216,22.8,199.7,9.5,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121211_150345.x.flac
+sperm whale,dcpp-c_01_1,2012-12-11 16:56:15,200000,13.2,174.3,251,0.657,0.0224,0.1,199.9,8.8,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121211_165615.x.flac
+sperm whale,dcpp-c_01_1,2012-12-11 17:33:45,200000,13.9,113.0,169,0.674,0.0212,0.3,128.9,9.7,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121211_173345.x.flac
+sperm whale,dcpp-c_01_1,2012-12-11 18:11:15,200000,14.6,130.5,77,0.672,0.0241,117.8,169.6,15.7,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121211_181115.x.flac
+sperm whale,dcpp-c_01_1,2012-12-11 18:48:45,200000,14.9,122.7,186,0.711,0.0346,5.0,140.1,8.6,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121211_184845.x.flac
+sperm whale,dcpp-c_01_1,2012-12-11 19:26:15,200000,14.1,331.8,246,0.694,0.0231,27.9,199.7,15.9,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121211_192615.x.flac
+sperm whale,dcpp-c_01_1,2012-12-11 20:03:45,200000,13.5,55.6,48,1.252,0.0152,121.1,179.9,11.9,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121211_200345.x.flac
+sperm whale,dcpp-c_01_1,2012-12-11 20:41:15,200000,13.1,88.4,144,1.149,0.0371,48.7,198.6,23.5,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121211_204115.x.flac
+sperm whale,dcpp-c_01_1,2012-12-11 21:18:45,200000,14.4,160.6,187,0.851,0.0209,0.5,183.4,18.5,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121211_211845.x.flac
+sperm whale,dcpp-c_01_1,2012-12-11 21:56:15,200000,16.0,230.1,215,0.722,0.0264,36.9,199.5,15.9,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121211_215615.x.flac
+sperm whale,dcpp-c_01_1,2012-12-11 22:33:45,200000,16.5,317.4,172,0.679,0.0245,35.8,152.6,26.1,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121211_223345.x.flac
+sperm whale,dcpp-c_01_1,2012-12-11 23:11:15,200000,14.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121211_231115.x.flac
+sperm whale,dcpp-c_01_1,2012-12-11 23:48:45,200000,16.5,301.2,232,0.675,0.0181,14.3,174.5,9.2,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121211_234845.x.flac
+sperm whale,dcpp-c_01_1,2012-12-12 01:03:45,200000,14.4,292.0,181,0.756,0.0299,0.1,132.5,29.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121212_010345.x.flac
+sperm whale,dcpp-c_01_1,2012-12-12 01:41:15,200000,14.7,199.8,161,0.733,0.0267,0.1,139.1,25.1,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121212_014115.x.flac
+sperm whale,dcpp-c_01_1,2012-12-12 04:48:45,200000,17.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121212_044845.x.flac
+sperm whale,dcpp-c_01_1,2012-12-12 11:03:45,200000,12.2,351.9,267,0.685,0.0302,0.2,199.9,14.8,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121212_110345.x.flac
+sperm whale,dcpp-c_01_1,2012-12-12 11:41:15,200000,12.0,245.8,199,0.652,0.0196,64.7,199.8,9.6,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121212_114115.x.flac
+sperm whale,dcpp-c_01_1,2012-12-12 12:18:45,200000,12.4,108.4,213,0.629,0.0283,49.3,199.9,8.4,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121212_121845.x.flac
+sperm whale,dcpp-c_01_1,2012-12-12 13:33:45,200000,11.6,338.1,187,0.63,0.0215,0.5,125.5,12.6,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121212_133345.x.flac
+sperm whale,dcpp-c_01_1,2012-12-12 14:11:15,200000,11.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121212_141115.x.flac
+sperm whale,dcpp-c_01_1,2012-12-14 07:08:45,200000,18.6,52.8,62,0.673,0.0166,66.7,107.4,8.9,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121214_070845.x.flac
+sperm whale,dcpp-c_01_1,2012-12-14 07:46:15,200000,15.5,217.9,191,0.645,0.0238,0.2,126.3,12.0,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121214_074615.x.flac
+sperm whale,dcpp-c_01_1,2012-12-14 08:23:45,200000,14.0,127.7,194,0.695,0.0232,48.8,194.2,9.9,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121214_082345.x.flac
+sperm whale,dcpp-c_01_1,2012-12-14 09:01:15,200000,14.3,328.2,233,0.667,0.0253,43.3,199.8,11.3,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121214_090115.x.flac
+sperm whale,dcpp-c_01_1,2012-12-14 10:53:45,200000,21.2,8.2,39,0.643,0.0527,125.0,149.7,7.5,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121214_105345.x.flac
+sperm whale,dcpp-c_01_1,2012-12-14 11:31:15,200000,20.6,83.4,249,0.655,0.0343,1.8,175.4,8.1,dclde/2015/audio/dclde_2015_dcpp-c_01_1_hf/audio/DCPP01C_DL67_121214_113115.x.flac
+sperm whale,dcpp-c_01_2,2013-02-05 10:07:30,200000,25.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130205_100730.x.flac
+sperm whale,dcpp-c_01_2,2013-02-05 11:22:30,200000,24.8,55.4,23,0.505,0.0184,188.5,199.6,10.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130205_112230.x.flac
+sperm whale,dcpp-c_01_2,2013-02-05 12:00:00,200000,25.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130205_120000.x.flac
+sperm whale,dcpp-c_01_2,2013-02-05 12:20:00,200000,25.0,357.6,366,0.504,0.0135,0.1,199.8,13.5,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130205_122000.x.flac
+sperm whale,dcpp-c_01_2,2013-02-06 13:57:30,200000,25.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130206_135730.x.flac
+sperm whale,dcpp-c_01_2,2013-02-06 15:12:30,200000,25.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130206_151230.x.flac
+sperm whale,dcpp-c_01_2,2013-02-06 15:50:00,200000,25.6,8.5,17,0.901,0.0086,130.6,145.1,8.3,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130206_155000.x.flac
+sperm whale,dcpp-c_01_2,2013-02-06 16:27:30,200000,26.0,67.3,189,0.92,0.0209,0.0,187.4,7.8,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130206_162730.x.flac
+sperm whale,dcpp-c_01_2,2013-02-06 17:05:00,200000,26.4,222.6,164,0.897,0.0206,50.1,198.4,10.3,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130206_170500.x.flac
+sperm whale,dcpp-c_01_2,2013-02-06 17:42:30,200000,25.7,341.6,209,0.925,0.0245,0.9,193.9,15.2,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130206_174230.x.flac
+sperm whale,dcpp-c_01_2,2013-02-06 19:35:00,200000,23.8,128.1,189,0.918,0.0241,1.3,191.9,10.6,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130206_193500.x.flac
+sperm whale,dcpp-c_01_2,2013-02-06 21:27:30,200000,23.7,46.0,24,0.946,0.0241,46.9,68.6,11.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130206_212730.x.flac
+sperm whale,dcpp-c_01_2,2013-02-06 22:42:30,200000,25.4,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130206_224230.x.flac
+sperm whale,dcpp-c_01_2,2013-02-06 23:57:30,200000,26.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130206_235730.x.flac
+sperm whale,dcpp-c_01_2,2013-02-07 01:12:30,200000,26.3,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130207_011230.x.flac
+sperm whale,dcpp-c_01_2,2013-02-09 08:12:30,200000,25.1,20.1,12,0.75,0.0228,97.7,106.0,9.3,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130209_081230.x.flac
+sperm whale,dcpp-c_01_2,2013-02-09 08:50:00,200000,24.5,95.2,38,0.987,0.0291,163.8,199.5,14.6,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130209_085000.x.flac
+sperm whale,dcpp-c_01_2,2013-02-09 09:27:30,200000,24.0,75.4,181,0.851,0.0222,33.8,199.5,8.9,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130209_092730.x.flac
+sperm whale,dcpp-c_01_2,2013-02-09 10:05:00,200000,24.2,189.7,236,0.814,0.0231,0.0,199.3,11.4,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130209_100500.x.flac
+sperm whale,dcpp-c_01_2,2013-02-09 10:42:30,200000,24.4,110.9,222,0.794,0.0204,0.3,195.7,9.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130209_104230.x.flac
+sperm whale,dcpp-c_01_2,2013-02-09 11:20:00,200000,25.0,131.9,104,0.93,0.025,65.3,162.4,13.5,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130209_112000.x.flac
+sperm whale,dcpp-c_01_2,2013-02-09 11:57:30,200000,23.6,180.6,205,0.963,0.0264,0.1,199.6,14.2,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130209_115730.x.flac
+sperm whale,dcpp-c_01_2,2013-02-09 12:35:00,200000,22.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130209_123500.x.flac
+sperm whale,dcpp-c_01_2,2013-02-09 13:12:30,200000,22.5,116.3,120,0.988,0.0225,53.9,178.3,11.2,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130209_131230.x.flac
+sperm whale,dcpp-c_01_2,2013-02-09 13:50:00,200000,22.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130209_135000.x.flac
+sperm whale,dcpp-c_01_2,2013-02-09 14:27:30,200000,23.1,127.3,214,0.9,0.0299,0.1,199.9,11.2,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130209_142730.x.flac
+sperm whale,dcpp-c_01_2,2013-02-09 15:05:00,200000,23.5,41.2,48,0.78,0.0245,86.5,121.4,10.3,dclde/2015/audio/dclde_2015_dcpp-c_01_2_hf/audio/DCPP01C_DL67_130209_150500.x.flac
+sperm whale,dcpp-c_01_3,2013-03-11 03:30:00,200000,22.7,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_dcpp-c_01_3_hf/audio/DCPP01C_DL67_130311_033000.x.flac
+sperm whale,socal-e_32_1,2009-04-23 12:35:00,200000,23.5,31.8,29,0.848,0.0324,65.2,89.1,8.3,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090423_123500.x.flac
+sperm whale,socal-e_32_1,2009-04-23 12:43:45,200000,23.0,51.2,44,0.928,0.031,4.1,46.5,8.5,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090423_124345.x.flac
+sperm whale,socal-e_32_1,2009-04-23 20:13:45,200000,22.4,42.4,31,0.884,0.0297,46.7,73.4,10.1,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090423_201345.x.flac
+sperm whale,socal-e_32_1,2009-04-23 21:28:45,200000,22.4,160.7,143,0.954,0.0263,48.0,184.3,11.4,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090423_212845.x.flac
+sperm whale,socal-e_32_1,2009-04-23 22:06:15,200000,22.3,188.1,116,0.968,0.0196,42.3,152.9,10.9,dclde/2015/audio/dclde_2015_socal-e_32_1_hf/audio/SOCAL32E_sitE_090423_220615.x.flac
+sperm whale,socal-r_35_1,2009-11-06 22:28:45,200000,22.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091106_222845.x.flac
+sperm whale,socal-r_35_1,2009-11-07 00:21:15,200000,23.2,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091107_002115.x.flac
+sperm whale,socal-r_35_1,2009-11-08 22:07:30,200000,17.0,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091108_220730.x.flac
+sperm whale,socal-r_35_1,2009-11-08 22:45:00,200000,17.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091108_224500.x.flac
+sperm whale,socal-r_35_1,2009-11-10 06:00:00,200000,17.4,327.5,198,0.685,0.0242,0.4,143.8,13.9,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091110_060000.x.flac
+sperm whale,socal-r_35_1,2009-11-10 08:30:00,200000,18.6,16.6,22,0.725,0.0247,0.6,15.8,9.4,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091110_083000.x.flac
+sperm whale,socal-r_35_1,2009-11-10 09:45:00,200000,19.3,62.4,197,0.729,0.0293,0.3,177.5,10.0,dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091110_094500.x.flac
+sperm whale,socal-r_38_2,2010-04-17 23:41:15,200000,25.0,40.9,32,0.981,0.0174,153.3,183.3,9.1,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100417_234115.x.flac
+sperm whale,socal-r_38_2,2010-04-18 00:56:15,200000,24.6,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100418_005615.x.flac
+sperm whale,socal-r_38_2,2010-04-18 02:11:15,200000,24.9,0.0,0,0.0,0.0,0.0,0.0,0.0,dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100418_021115.x.flac

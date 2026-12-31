@@ -103,6 +103,18 @@ six rows retain the original veto on wearer starts during C.
 | Same, negative witness by 30 s | 24/45 | 31/52 | +.054 | .33606 → .34684 |
 | **First, complete, no active wearer** | **10/21** | **10/24** | **−.100** | **.35768 → .36299** |
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired most recordings
+pass the prefix check again, and this sample grows from 45 to 95 first
+opportunities. The last row then reads 24/43 against 34/52, a difference
+of +.067, and the error goes from .34561 to .34906 (with the joined
+codas cut apart too from .35951 to .36130). So leaving out whole
+recordings no longer changes the sign of the contrast. Only without the
+77 changed rows the adjustment gains a little (.33450 to .33390).
+Retired as before.
+
 Taking the first opportunity alone roughly halves the contrast.
 Excluding whole recordings changes its sign. Fourteen rows fail
 the original gap prefix check. Rejecting their entire recordings

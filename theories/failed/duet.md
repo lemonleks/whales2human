@@ -250,6 +250,14 @@ duration. The reversed vote scored .13341. Pooling turns gave
   only three excerpts. Its mean vote saved .005292 and 163/414 shifts
   did as well as its actual placement.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired a gain of −.0009
+to +.0014 is left, and with the joined codas cut apart too −.0008 to
++.0015. So one omission turns it into a loss. Without the 77 changed
+rows it is a loss throughout (−.0015 to −.0008).
+
 ## Coverage and limits
 
 - [Diamant et al., S82R](../../SOURCES.md#s82r-recording-identifiers)

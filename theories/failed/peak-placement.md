@@ -9,6 +9,8 @@ over a forecast using both whales' movements on each of four deployments.
 Against B's own history, it helped on two and hurt on two. The mean saving
 was 0.000050, a tenth of the required 0.0005.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):* with the [missing feeding marks put back](../../experiments/buzz-marks/README.md#same-verdict-but-a-sentence-no-longer-holds) from the field team's plots, or the affected dives left out, the buzz helps on three of the four deployments, and against B's own history it loses a little instead of saving .000050. The forecast stays retired.
+
 ## Two minutes, one decision
 
 [#1241](buzz-pulse.md) compared a recent mark with an older one. Those

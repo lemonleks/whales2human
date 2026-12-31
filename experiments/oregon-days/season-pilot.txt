@@ -1,0 +1,25 @@
+2026-12-29 20:27:26 UTC
+written: season-pilot-plants.csv
+                                     files  days  gaps  noise  floor  clicks  dense  knocks    ping  without_ping  dropped_strict
+season                                                                                                                           
+2015 to 2016, March to July             24    22     0  50.95  50.00    38.5      2       0  2.1500             0               0
+2015 to 2016, September to February     24    20     0  51.30  50.60    46.5      2       0  2.1500             0             210
+2017 to 2018, March to July             24    23     0  50.95  50.20    46.5      0       1  2.1500             0              68
+2017 to 2018, September to February     24    20     0  49.90  49.10    92.5      3       1  2.1500             0             240
+2018 to 2019, March to July             24    19     0  49.50  47.90    39.0      3       0  1.8807             0               0
+2018 to 2019, September to February     24    23     0  49.95  48.95    91.5      4       2  1.8808             0               0
+percent of the trains found, by level:
+level                                  50    54    58    62   all  file_turned
+season                                                                        
+2015 to 2016, March to July          29.0  48.0  58.0  73.0  52.1         53.6
+2015 to 2016, September to February  31.0  46.0  58.0  77.0  53.1         53.1
+2017 to 2018, March to July          35.0  58.0  81.0  92.0  66.7         66.7
+2017 to 2018, September to February  42.0  60.0  75.0  88.0  66.1         66.1
+2018 to 2019, March to July          42.0  67.0  79.0  85.0  68.2         68.2
+2018 to 2019, September to February  31.0  48.0  71.0  88.0  59.4         59.9
+in knocking files: 2017 to 2018, March to July 0 of 8, 2017 to 2018, September to February 0 of 8, 2018 to 2019, September to February 3 of 16
+in files with 1,500 clicks or more: 2015 to 2016, March to July 2 of 16, 2015 to 2016, September to February 12 of 16, 2017 to 2018, September to February 13 of 24, 2018 to 2019, March to July 15 of 24, 2018 to 2019, September to February 15 of 32
+in the others: 2015 to 2016, March to July 98 of 176, 2015 to 2016, September to February 90 of 176, 2017 to 2018, March to July 128 of 184, 2017 to 2018, September to February 114 of 168, 2018 to 2019, March to July 116 of 168, 2018 to 2019, September to February 96 of 152
+2015 to 2016, September to February and 2015 to 2016, March to July: percent of the trains found at 50, 54, 58, 62 dB [31, 46, 58, 77] and [29, 48, 58, 73]. The shares of 2015 to 2016, March to July are taken times 1.00
+2017 to 2018, September to February and 2017 to 2018, March to July: percent of the trains found at 50, 54, 58, 62 dB [42, 60, 75, 88] and [35, 58, 81, 92]. The shares of 2017 to 2018, March to July are taken times 0.92
+2018 to 2019, September to February and 2018 to 2019, March to July: percent of the trains found at 50, 54, 58, 62 dB [31, 48, 71, 88] and [42, 67, 79, 85]. The shares of 2018 to 2019, March to July are taken times 0.72

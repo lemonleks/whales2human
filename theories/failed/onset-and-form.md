@@ -10,6 +10,8 @@ The previous-second indicator improved only 5/14 dates. Deleting any one date sc
 
 Two positive bins lacked a completed other history. On 753 remaining targets own versus other mean squared error was 1.123 versus 2.217 for count and 0.05986 versus 0.15521 for log duration. For 643 five-click targets it was 0.000594 versus 0.001111 for relative gaps. Wins were 12/14, 12/14 and 12/13 dates. Count error reversed on 2015-03-26 (1.657 versus 0.642). Adding other history beyond own failed the consistency rule on all three. History age was not matched. Better form prediction cannot rescue the failed timing requirement.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../../experiments/s19a-rows/README.md) the third measure passes the consistency rule. For the relative gaps of 660 five-click targets the other history adds a little beyond own (+.000015, 7 of 13 dates, still positive without any one date). Count and duration fail as before, and so does the timing requirement.
+
 ## Comparison and limits
 
 For each held-out date use all other dates to fit standardized ridge models and give dates equal weight. Lower Brier or mean squared error is better. Each comparison names the added model first, then its reference. Gain is reference loss minus comparison loss. Require positive mean gain, a strict majority of date wins and positive gain after dropping any one date score. Deletions keep fitted predictions fixed. This measures influence only. No significance test.

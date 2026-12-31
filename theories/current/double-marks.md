@@ -33,6 +33,8 @@ A near miss is a coda whose nearest click is 1 to 40 thousandths of a second fro
 
 **Is the size inflated? Undecided.** With the double marks dropped the ratio is 3.5% lower than with near misses dropped (1.99 against 2.06, quotient 0.965). The plan called 0.97 or more "alike" and less than 0.93 "inflated".
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired the quotient is 0.973, "alike" by the plan (1.97 against 2.03). With [every click listed once](../../experiments/s19a-rows/README.md) only it is 0.962, undecided as before. The joint starts stand either way.
+
 ### The rule was changed before the score
 
 Our first rule said "stands" only if the comparison with near misses *also* came out "alike". On made-up worlds with a real link it said "stands" in only 67 to 69% of those with ordinary double marks ([output](../../experiments/double-marks/worlds-first-rule.txt)). So we made the near misses a second, separate reading, and then published the plan. The plan did not mention this.

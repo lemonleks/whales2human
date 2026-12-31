@@ -6,6 +6,13 @@ from calls attributed to the whale wearing the tag. On the 144 calls
 attributed to another whale, error **rose by 0.24%**. It rose on four of
 those dates and on five of seven earlier dates.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+the error rises on six of the seven earlier dates. The sixth is 31 March
+2015, by next to nothing (.23238 to .23241). The forecast still fails.
+
 @ormeilu · [#688](https://github.com/DenisSergeevitch/whales2human/pull/688)
 · [plan before scoring](../../experiments/incoming/plan.md)
 · [decision log](../../experiments/incoming/decisions.md)

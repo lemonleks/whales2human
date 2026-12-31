@@ -6,6 +6,8 @@
 
 **Insufficient dates.** Eight dates qualified against ten required. The 67.07% agreement gives a quarter of the weight to two dates with just one perfect choice each. The remaining six dates average **56.09%** in a check added after scoring. On comparable forms, the cross-role and within-focal estimates were 48.12% and 46.47%. These data do not distinguish shared tempo from differences in form coverage or identify a listener.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired seven dates qualify and agree in 61.4% (61.8% with the joined codas cut apart too).
+
 ## What changed from the parent
 
 [The weighting comparison](https://github.com/DenisSergeevitch/whales2human/pull/1921) uses the same underlying [S19A](../../SOURCES.md#s19a-retagged-deployment) field dates, regardless of role. Here we require a focal form X and a distinct outside form Y, each represented in **both** excerpts. The duration of an occurrence is the sum of its gaps. Rank the excerpts by their median duration within each role and form. Score 1 for matching ranks, 0 for opposite ranks and ½ on a tie. Average form choices within excerpt pair, then pairs per day and days equally. Independent random directions give 50% in expectation. Reusing excerpts means that a binomial calculation on the individual choices would be inappropriate. The shuffle below preserves that reuse.

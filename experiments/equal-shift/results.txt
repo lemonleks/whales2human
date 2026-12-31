@@ -1,0 +1,91 @@
+#4980 10 Hz Full NoNeighbor for D2 and raw [[3406.0, 3176.0], [3788.0, 2895.0]]
+#4980 12.5 Hz Full NoNeighbor for D2 and raw [[3715.0, 3183.0], [3997.0, 2677.0]]
+credit and ties by arm (- then +), out of 3072 per sign
+contrasts: mean, low, high in percentage points
+10 Hz 4 steps D2
+Full 1822.0 2008.0 ties 0 0
+NoOwn 1778.0 2033.0 ties 0 0
+NoNeighbor 1433.0 1762.0 ties 0 0
+Neither 1371.0 1679.0 ties 0 0
+Noise 1505.0 1582.0 ties 0 0
+Unrelated 1522.0 1573.0 ties 0 0
+neighbor 10.33529 8.79705 11.87353
+neighbor without own 12.38607 10.21197 14.56017
+own 0.30924 -1.06061 1.67910
+own without neighbor 2.36003 0.42495 4.29510
+interaction -2.05078 -3.65336 -0.44820
+10 Hz 4 steps raw
+Full 1925.0 2093.0 ties 0 0
+NoOwn 1925.0 2093.0 ties 0 0
+NoNeighbor 1149.0 1515.0 ties 0 0
+Neither 1149.0 1515.0 ties 0 0
+Noise 1509.0 1576.0 ties 0 0
+Unrelated 1560.0 1572.0 ties 0 0
+neighbor 22.03776 17.27949 26.79603
+neighbor without own 22.03776 17.27949 26.79603
+own 0.00000 0.00000 0.00000
+own without neighbor 0.00000 0.00000 0.00000
+interaction 0.00000 0.00000 0.00000
+12.5 Hz 5 steps D2
+Full 1782.0 1820.0 ties 0 0
+NoOwn 1782.0 1820.0 ties 0 0
+NoNeighbor 1556.0 1565.0 ties 0 0
+Neither 1556.0 1565.0 ties 0 0
+Noise 1564.0 1507.0 ties 0 0
+Unrelated 1563.0 1494.0 ties 0 0
+neighbor 7.82878 6.56371 9.09384
+neighbor without own 7.82878 6.56371 9.09384
+own 0.00000 0.00000 0.00000
+own without neighbor 0.00000 0.00000 0.00000
+interaction 0.00000 0.00000 0.00000
+12.5 Hz 5 steps raw
+Full 1977.0 1990.0 ties 0 0
+NoOwn 1977.0 1990.0 ties 0 0
+NoNeighbor 1499.0 1432.0 ties 0 0
+Neither 1499.0 1432.0 ties 0 0
+Noise 1582.0 1526.0 ties 0 0
+Unrelated 1535.0 1488.0 ties 0 0
+neighbor 16.86198 13.20963 20.51433
+neighbor without own 16.86198 13.20963 20.51433
+own 0.00000 0.00000 0.00000
+own without neighbor 0.00000 0.00000 0.00000
+interaction 0.00000 0.00000 0.00000
+10 Hz 5 steps D2
+Full 1652.0 1597.0 ties 0 0
+NoOwn 1652.0 1597.0 ties 0 0
+NoNeighbor 1551.0 1520.0 ties 0 0
+Neither 1551.0 1520.0 ties 0 0
+Noise 1598.0 1542.0 ties 0 0
+Unrelated 1593.0 1551.0 ties 0 0
+neighbor 2.89714 1.30738 4.48689
+neighbor without own 2.89714 1.30738 4.48689
+own 0.00000 0.00000 0.00000
+own without neighbor 0.00000 0.00000 0.00000
+interaction 0.00000 0.00000 0.00000
+10 Hz 5 steps raw
+Full 1978.0 1873.0 ties 0 0
+NoOwn 1978.0 1873.0 ties 0 0
+NoNeighbor 1303.0 1463.0 ties 0 0
+Neither 1303.0 1463.0 ties 0 0
+Noise 1588.0 1559.0 ties 0 0
+Unrelated 1624.0 1533.0 ties 0 0
+neighbor 17.65951 12.30830 23.01071
+neighbor without own 17.65951 12.30830 23.01071
+own 0.00000 0.00000 0.00000
+own without neighbor 0.00000 0.00000 0.00000
+interaction 0.00000 0.00000 0.00000
+D2 10 minus 12.5 Hz at 400 ms neighbor 2.50651 0.76351 4.24951
+D2 400 minus 500 ms at 10 Hz neighbor 7.43815 4.99899 9.87731
+D2 10 minus 12.5 Hz at 400 ms neighbor without own 4.55729 2.15726 6.95732
+D2 400 minus 500 ms at 10 Hz neighbor without own 9.48893 6.62965 12.34822
+raw 10 minus 12.5 Hz at 400 ms neighbor 5.17578 -0.60373 10.95529
+raw 400 minus 500 ms at 10 Hz neighbor 4.37826 -1.59233 10.34884
+raw 10 minus 12.5 Hz at 400 ms neighbor without own 5.17578 -0.60373 10.95529
+raw 400 minus 500 ms at 10 Hz neighbor without own 4.37826 -1.59233 10.34884
+interaction - -0.58594 -2.60938 1.43750
+interaction + -3.51562 -5.54089 -1.49036
+positive zero negative runs 10 2 20
+omit one -2.40255 -1.76411
+largest absolute interaction run 394 credits 134.0 121.0 113.0 79.0 104.0 104.0
+primary control percentages 50.24414 50.37435
+average change: smaller than five

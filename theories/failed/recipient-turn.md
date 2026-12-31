@@ -130,6 +130,12 @@ case each. The slow coefficient became positive in six of seven fits,
 but was negative when March 2 was left out. The sign is sensitive to
 which earlier movements are included. The gain still falls short of 1°.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+this saving of 0.075° is a loss of 0.055°. The forecast still fails.
+
 The [Assayag et al. table (S19A)](../../SOURCES.md#s19a-retagged-deployment)
 also gives the same wearer ID for March 19 and 26. Holding out those dates
 together and each other wearer separately on the original 310 cases

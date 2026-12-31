@@ -1,0 +1,25 @@
+cuts E U K J 17.6046271849812 23.48278275343907 5.21533368921069 2.8162406112993157
+check primary coverage 64000 of 64000 refusals 0
+scores 8b28217b9c1615bd6e7198d9f0ce8296381a1f01cad5e655bf463eff08b3facc
+silent 17bf05914289469cc9a99ea71cc5dd5f23c0d7d986618d7ed501b7e1b90d4bb4
+denominators per cell weak strong all-bg weak-bg 1000 1000 2000 1000
+columns E second overlap union for each of the four denominators, then weak misses
+B NF0 1 0 0 1 4 0 0 4 2 0 0 2 1 0 0 1 999
+B NF1 2 0 0 2 3 0 0 3 3 1 0 4 2 0 0 2 998
+B NF2 2 1 1 2 3 0 0 3 4 2 1 5 2 1 1 2 998
+B NF3 2 1 1 2 1 0 0 1 3 2 1 4 2 1 1 2 998
+B ND0 3 1 1 3 5 3 2 6 7 5 3 9 3 1 1 3 997
+B ND1 4 2 1 5 5 3 2 6 8 6 3 11 4 2 1 5 995
+B ND2 6 2 1 7 6 4 3 7 10 6 3 13 5 2 1 6 993
+B ND3 6 2 1 7 3 4 2 5 10 6 4 12 5 2 1 6 993
+B VF0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1000
+B VF1 0 0 0 0 0 0 0 0 1 0 0 1 1 0 0 1 1000
+B VF2 0 0 0 0 0 0 0 0 2 0 0 2 2 0 0 2 1000
+B VF3 0 0 0 0 0 0 0 0 1 0 0 1 1 0 0 1 1000
+B VD0 2 1 1 2 2 1 0 3 3 2 1 4 2 1 1 2 998
+B VD1 2 1 1 2 1 1 0 2 3 2 1 4 2 1 1 2 998
+B VD2 2 1 1 2 2 1 0 3 4 3 2 5 3 2 2 3 998
+B VD3 2 1 1 2 1 1 0 2 3 2 1 4 2 1 1 2 998
+B all 34 13 10 37 36 18 9 45 64 37 20 81 37 14 11 40 15963
+B Silent N 0 0 0 0 of 285
+B Silent V 0 0 0 0 of 306

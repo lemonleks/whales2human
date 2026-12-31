@@ -9,6 +9,15 @@ four dates where we could look for a later start. In one, both tags
 support the same later series with a single wearer credit. **Zero** have
 a noise class for both sides. The prediction remains open.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+one window has a noise class for both sides, with opposite labels, on 29
+April 2014. Neither wearer starts next in it. There are 75 windows
+instead of 73, and in two of them both tags support the same later
+series. With the joined codas cut apart too there are 76. The prediction
+remains open.
+
 This exploratory replay uses previously examined Dominica recordings.
 We knew the counts when we wrote the public plan. There is no held-out
 test here. The unit is a matched pair of annotations of a possible shared

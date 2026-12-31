@@ -1,0 +1,37 @@
+All examples synthetic. Required KL > 0.8317766166 nats each way.
+
+same pairs t 1/3 versus 5/21 switch fractions 2/3 29/33
+depth 6 KL ceilings at 50000 0.3908364814 0.3913775507 necessary n 106407
+depth 8 KL ceilings at 50000 0.3589565525 0.3595040323 necessary n 115858
+per state, KL ceiling, success ceiling, excludes .80
+0 0.3589565525 0.7055 yes
+25 0.5502830831 0.7503 yes
+100 1.1242626750 0.8397 inconclusive
+400 3.4201810423 0.9737 inconclusive
+1600 12.6038545117 1.0000 inconclusive
+depth 9 KL ceilings at 50000 0.3557899089 0.3563367919 necessary n 116889
+
+same rows t 1/3 versus 1/3 switch fractions 2/3 7/8
+depth 6 KL ceilings at 50000 9.5336606434 9.7253435857 necessary n 4364
+depth 8 KL ceilings at 50000 9.3337239908 9.5248317975 necessary n 4457
+per state, KL ceiling, success ceiling, excludes .80
+known 9.3337239908 1.0000 inconclusive
+depth 9 KL ceilings at 50000 9.3141650675 9.5052355908 necessary n 4467
+
+same pairs t 1/6 versus 5/42 switch fractions 64/95 1856/2087
+depth 6 KL ceilings at 50000 0.0288206200 0.0288322363 necessary n 1442937
+depth 8 KL ceilings at 50000 0.0236352208 0.0236462937 necessary n 1759525
+per state, KL ceiling, success ceiling, excludes .80
+0 0.0236352208 0.5543 yes
+25 0.0673669993 0.5913 yes
+100 0.1985623345 0.6550 yes
+400 0.7233436756 0.7825 yes
+1600 2.8224690401 0.9566 inconclusive
+depth 9 KL ceilings at 50000 0.0231165702 0.0231275508 necessary n 1799006
+
+same rows t 1/6 versus 1/6 switch fractions 64/95 112/125
+depth 6 KL ceilings at 50000 0.6619676366 0.6657138256 necessary n 62826
+depth 8 KL ceilings at 50000 0.6240419210 0.6277021255 necessary n 66644
+per state, KL ceiling, success ceiling, excludes .80
+known 0.6240419210 0.7648 yes
+depth 9 KL ceilings at 50000 0.6199648129 0.6236152909 necessary n 67083

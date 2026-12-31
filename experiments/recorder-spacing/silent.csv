@@ -1,0 +1,13 @@
+recorder,group,hours,hours_another_heard,of_these_within_5_km,of_these_within_10_km,median_km,quality,low_level
+ADRIFT_017,HUM 2022-04-25,72,8,0,6,7.5,good,False
+ADRIFT_019,MBY 2022-06-21,101,16,0,3,27.5,compromised,False
+ADRIFT_026,MBY 2022-06-21,95,16,0,0,19.4,compromised,False
+ADRIFT_027,SFB 2022-07-26,73,2,2,2,4.2,good,False
+ADRIFT_044,ORE 2023-03-16,96,26,0,0,13.5,compromised,True
+ADRIFT_045,ORE 2023-03-16,88,26,0,13,10.0,good,False
+ADRIFT_073,ORE 2023-05-17,83,34,34,34,3.3,good,False
+ADRIFT_078,ORE 2023-07-17,86,25,22,25,3.5,compromised,False
+ADRIFT_085,ORE 2023-08-04,147,1,0,0,12.7,compromised,False
+ADRIFT_087,ORE 2023-08-04,83,1,1,1,4.5,compromised,False
+ADRIFT_101,MBY 2023-11-06,96,24,0,0,29.5,compromised,False
+ADRIFT_102,MBY 2023-11-06,97,24,0,17,7.2,compromised,False

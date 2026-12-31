@@ -11,6 +11,8 @@ plan's default, any own coda, was frozen and scored once on the seven later date
 (m/s)², positive on 3 of 7 dates, rotation p = .344** (null mean +0.000005). That is 0.2% of the
 rival's error. Plan verdict: **NOT HELD**.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#4587](https://github.com/DenisSergeevitch/whales2human/pull/4587)):* with the [drifting posture put right](../../experiments/posture-audit/second-round.md) the gain is positive on 4 of the 7 later dates, rotation p = .357. The date that turns is 2015-04-01, +0.000011. The plan asks for 5 dates and for p of at most .2. In the checks below the later gains of P1 and P4 turn from +0.000003 and +0.000006 to −0.000009 and −0.000008. Still not held.
+
 **The start of a climb could not be tested here.** On the later dates the whale was on its way down at 634
 of the 818 points. Only **1** of the 634 was followed by net ascent, and **none of the 189** of them with an
 own coda. That one was hardly a descent: the whale was level at 21 m (−0.004 m/s). At the other 184 points it

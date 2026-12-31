@@ -1,0 +1,9 @@
+clips, joined rows, connected components: 219 218 148
+focal, groups, lines, pairs, same lag: 0 80 81 277 39
+ch 1 current, earlier, difference, min/max delete one: 0.551124687 0.529407112 0.021717575 0.009334253 0.034650709
+ch 2 current, earlier, difference, min/max delete one: 0.571663534 0.489767387 0.081896147 0.070274579 0.095591035
+focal, groups, lines, pairs, same lag: 1 104 105 637 267
+ch 1 current, earlier, difference, min/max delete one: 0.499939673 0.497574155 0.002365519 -0.007320253 0.009323298
+ch 2 current, earlier, difference, min/max delete one: 0.494717483 0.513079866 -0.018362383 -0.028249396 -0.011259105
+Excluded lines by repair, count or gaps, role 9 2 0
+914 paired scores agree for both windows and channels

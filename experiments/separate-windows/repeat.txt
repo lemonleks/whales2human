@@ -1,0 +1,42 @@
+file hashes 9
+exclusions [1, 2, 10, 11, 12, 22, 34, 41, 43, 44, 46, 60, 61, 62, 64, 65, 77, 85]
+grid seconds 2160 minimum clearance s 90.0
+grid seconds 2340 minimum clearance s 150.0
+grid seconds 2520 minimum clearance s 150.0
+grid seconds 2700 minimum clearance s 150.0
+panel new 73 59 2018-05-23 2020-05-25
+  old support, D, left, right, 3240 count, ties 79 5.94100702 3.96424825 8.77436125 8 0
+     ['slots', 'intersect', 'same', 'retained', 'rows', 'retained_rows', 'retained_with_support', 'retained_nonzero']
+     ('control', 0) 219 51 35 23 843 250 16 12
+     ('ref', 0) 219 62 48 33 1022 145 21 16
+     ('control', 1260) 163 24 19 11 411 124 7 5
+     ('ref', 1260) 163 33 25 16 491 69 11 7
+  distance support, D, left, right, 3240 count, ties 70 4.43881242 -1.11805308 9.1084473 18 0
+  2160 support, D, left, right, 3240 count, ties 45 1.58242291 0.38544469 2.77940112 0 23
+    opposite tie, any tie low/high, changed 1.58242291 1.58242291 1.58242291 0
+    CI -2.29200585 5.55640572
+    omission -1 59 0.73745039 2.57812267
+    omission 0 16 -0.1347252 2.37394088
+    omission 1 11 -0.17163137 2.92717327
+    omission 2 5 0.08404773 2.89313438
+  2340 support, D, left, right, 3240 count, ties 48 -0.79569006 -3.83925483 2.24787471 0 23
+  2520 support, D, left, right, 3240 count, ties 46 2.82771533 1.58332546 4.07210519 0 21
+  2700 support, D, left, right, 3240 count, ties 51 4.69648657 3.62198141 5.77099172 0 21
+panel known 69 57 2018-05-26 2020-06-03
+  old support, D, left, right, 3240 count, ties 75 1.03065472 1.78979322 0.11807333 8 0
+     ['slots', 'intersect', 'same', 'retained', 'rows', 'retained_rows', 'retained_with_support', 'retained_nonzero']
+     ('control', 0) 207 48 39 21 714 116 14 11
+     ('ref', 0) 207 46 35 15 449 82 8 6
+     ('control', 1260) 172 26 24 10 319 54 5 5
+     ('ref', 1260) 172 33 23 10 279 58 5 4
+  distance support, D, left, right, 3240 count, ties 71 1.24949677 4.22641513 -1.42699863 12 0
+  2160 support, D, left, right, 3240 count, ties 50 -1.5082513 1.52928732 -4.54578991 0 22
+    opposite tie, any tie low/high, changed -1.5082513 -1.5082513 -1.5082513 0
+    CI -6.99482802 3.54777258
+    omission -1 57 -2.78857048 -0.06073641
+    omission 0 14 -3.00862416 0.68565791
+    omission 1 10 -3.00862416 0.79667088
+    omission 2 5 -2.90233652 0.1072807
+  2340 support, D, left, right, 3240 count, ties 47 0.21475857 0.98449116 -0.55497402 0 24
+  2520 support, D, left, right, 3240 count, ties 48 2.08510384 3.50840199 0.66180569 0 25
+  2700 support, D, left, right, 3240 count, ties 50 1.42842017 1.97289812 0.88394223 0 29

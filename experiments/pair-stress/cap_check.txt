@@ -1,0 +1,16 @@
+original future upper m 3.782931899686
+vertical sign ±, credited 70 exact proxy adjacent failures 8 needed m >= 0.146819488 ranks (15, 16, 17)
+clicks future upper m 3.782931899686
+vertical sign ±, credited 71 exact proxy adjacent failures 9 needed m >= 0.146819488 ranks (15, 16, 17)
+sum future upper m 3.782931899686
+rank 13 converted ms 214.073764956
+minimum over mark errors ms 213.073767851 excess at cap mm 298545.282937
+minimum over mark errors ms 212.073770746 excess at cap mm 297050.287265
+minimum over mark errors ms 212.923767851 excess at cap mm 298321.032937
+vertical sign ±, credited 71 exact proxy adjacent failures 9 needed m >= 0.146819488 ranks (15, 16, 17)
+s01 future upper m 3.782931899686
+rank 13 converted ms 214.073764956
+minimum over mark errors ms 213.073767851 excess at cap mm 298545.282937
+minimum over mark errors ms 212.073770746 excess at cap mm 297050.287265
+minimum over mark errors ms 212.923767851 excess at cap mm 298321.032937
+vertical sign ±, credited 71 exact proxy adjacent failures 9 needed m >= 0.146819488 ranks (15, 16, 17)

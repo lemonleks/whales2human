@@ -171,6 +171,8 @@ holds. An echo can come from a different direction. The count concerns
 a fixed benchmark, not proof of an answer, anticipation or two
 animals. The original failed transfer to other years stands.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../../experiments/s19a-rows/README.md) it takes any seven, and with the joined codas cut apart too any nine.
+
 ## Limits
 
 - The planned test did not answer the question. The checks that do were picked after the result.

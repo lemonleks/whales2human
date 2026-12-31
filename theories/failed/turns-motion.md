@@ -103,6 +103,13 @@ from the same three days, error rises from .281345 to .281761. Without
 March 31 the main paired errors are .753826 vs .739548 on two days.
 Only one date has both initial absolute speeds ≤.10 m/s (11 windows).
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+the pair forecast loses 1.09% and wins on one of the three days. The
+verdict stays: too few paired dates.
+
 Single-tag switches win 6/13 dates, with a sign-flip tail of 7,591/8,192.
 Omitting March 2 and refitting gives .111333 vs .111777. On 465 slow
 windows over seven dates the comparison is .091125 vs .091299, with

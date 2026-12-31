@@ -4,6 +4,8 @@
 
 The planned rule was met, narrowly. It becomes inconclusive without any one of four dates, and under most other ways to draw the coda kinds. Whether whales follow each other's tempo stays **undetermined**.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired the planned rule is met without any one of the 14 dates. The deaf share is +0.125 (+0.051 to +0.283), and with the joined codas cut apart too +0.156 (+0.091 to +0.296). It is met without the near copies too. But the last way to draw the coda kinds that agreed, by label with 5R1, 5R2 and 5R3 apart, becomes inconclusive (difference +0.041). So the doubt about single dates goes, and the one about the kinds grows. The answer stays undetermined.
+
 As a forecast the other whale's coda is worth little here. It lowers the error by 0.8% beyond what both whales did before.
 
 *Corrected 24 December 2026 after review by @DenisSergeevitch, @siriusfreak and @solucas1. The first version said that this agreement "does not need listening" and that the two whales "could not have informed each other". The timing does not support that. The planned numbers are unchanged. The [review checks](#what-the-reviewers-found) are new.*

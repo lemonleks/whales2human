@@ -30,6 +30,8 @@ The frozen comparison favors same-clan history on matched catalogue cells. The s
 
 ## Replay
 
+[Follow-up #5288](pacific-outside-tempo.md) put both donors outside the target's named area and used measured distance. The farther same-clan donor gave smaller tempo errors on that reused panel.
+
 Use Hersh et al.'s pinned Pacific v2 CSV, credited in [S02](../../SOURCES.md#s02-pacific-codas) and previously used by [T-1298](longer-faster.md). The ledger identifies no separate dataset license. Both scripts verify SHA-256. Only code, aggregates and source row pointers are published.
 
 ```sh

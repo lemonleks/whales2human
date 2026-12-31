@@ -1,0 +1,11 @@
+S19A distinct target keys 3 all nonfocal
+A0/B0 n 1 median absolute IPI difference ms 1.0500000 above 1 ms 1
+shifted n 15 median absolute IPI difference ms 0.0250000 above 1 ms 0
+following n 8 median absolute IPI difference ms 1.0791667 above 1 ms 7
+S01 A/B sizes [16, 8] [15, 8] identical within-part gaps 43 maximum onset difference us 19/5
+S58B codamd.csv 1375 rows codanum target keys present 0
+S58B codasp.csv 1375 rows codanum target keys present 0
+S58B focal-coarticulation-metadata.csv 1097 rows codanum prevcodanum target keys present 0
+S82R matched rows 3 equal ICIs 44 equal IPIs 47
+S06 sw15_090aprh10.mat Hz 10 fields A Aw M Mw fs head p pitch roll
+S06 sw15_090bprh10.mat Hz 10 fields A Aw M Mw fs head p pitch roll

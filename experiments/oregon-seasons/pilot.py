@@ -211,7 +211,7 @@ def planned():
     return pd.read_csv(HERE / f"{LIST}.csv"), sorted((s, i, (i + 3 * j) % 8, level) for pair in PAIRS for s in pair for i in range(24) for j in range(2) for level in LEVELS)
 
 
-def lay(raw24, raw, out, k=0, n=1):
+def lay(raw24, raw, out, k=0, n=1, refused=lambda file, odd: odd["seconds"] < WHOLE):
     raw, out = outside(raw), outside(out)
     out.mkdir(parents=True, exist_ok=True)
     source = sources(raw24)
@@ -229,7 +229,7 @@ def lay(raw24, raw, out, k=0, n=1):
                 yes, _, knocks, about = answer(x, ping(r.date))
                 odd |= dict(noise_db=round(float(p.noise(x)), 1), floor_db=round(float(floor(x)), 1), knocks=knocks) | about
                 row = dict(season=season, hours=hours, rank=r.rank, date=r.date, time=r.time, file=r.file, bytes=file.stat().st_size, sha256=hashlib.sha256(file.read_bytes()).hexdigest())
-                if odd["seconds"] < WHOLE or yes:
+                if refused(file, odd) or yes:
                     rows = [row | dict(passed="a whale" if yes else "short") | odd]
                 else:
                     rows, i = [], 2 * done + (hours == "others")

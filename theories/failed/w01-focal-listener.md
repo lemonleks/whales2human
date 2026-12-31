@@ -94,6 +94,17 @@ would mean a sooner start.
 | 2015-03-31 | 2 | 0.71100 | 0.71840 | −0.00740 | +0.11776 |
 | **Equal scored dates** | **17** | | | **−0.02164** | **1/5 negative** |
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired 19 cues are scored
+instead of 17, still fewer than the 24 asked. Three of five coefficients
+are negative, not one, and the gain is −.0353 (with the joined codas cut
+apart too −.0333). In the looser screens below two signs turn: the
+original credit screen gains .0002 (with the joined codas cut apart too
+it loses .0013), and the screen of both roles gains .0057 (.0020). The
+evidence gap stays.
+
 The planned verdict is **evidence gap**, because 17 scored triggers sit
 below the floor of 24 and only two dates have at least three scored
 triggers. The evidence-gap check comes first, so the fail rule is not

@@ -1,0 +1,3 @@
+# After scoring, 31 December 2026
+
+The primary score was 49.1429% versus 67.9524% for movement. Count tied on 102 of 139 pairs, including three whole dates. Could a different direction or nonlinear count rule alone win? Before computing the bound, give every unequal-count pair full credit and every tied count half. Keep all weights, and repeat on clear rows. This upper bound even permits inconsistent orderings. Independently check with the two informative tags' unequal pair fractions. Separately report actual credits on unequal pairs by tag to see what the ties conceal. Preserve all planned scores.

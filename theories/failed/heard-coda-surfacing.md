@@ -67,6 +67,14 @@ coefficient is the standardized weight of H in that fold.
 | Placebo: heard coda in (t+30, t+40] | +.005353, against −.000396 for the cue on the same points. Confounded; see below |
 | Separate recount (pandas, scipy L-BFGS, 199 rotations; separately written code by the same agent) | 997 / 796 / 130 points; gain −.001232; 1/8; p = .720; NOT SUPPORTED. Date deletion and the interleaving check (−.001683, 1/7) were added after review and agree. Its rotation trains only on the eight scored dates (87 points of the two unscored dates left out), while the scorer trains on all ten |
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+deleting 2014-04-16 no longer gives a gain, −.000078 instead of +.000049.
+Without 2015-03-26 four of seven dates gain, in the scorer and in the
+recount, before one and two. The result stays: not supported, *p* = .69.
+
 ### The planned placebo does not measure what it was meant to (post hoc)
 
 The plan used a heard coda *after* the outcome window as a placebo for

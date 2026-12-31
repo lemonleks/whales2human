@@ -1,0 +1,141 @@
+Re-check of T-2647, recheck.py. Inputs: 27 S06 files
+sw14_106a fs=10 turn fit miss 0.000 deg, dives=6 readable=6 max turn of C in a dive 0.0 deg 
+sw14_106b fs=10 turn fit miss 0.000 deg, dives=8 readable=7 max turn of C in a dive 171.8 deg DRIFTS
+sw14_114a fs=10 turn fit miss 0.000 deg, dives=6 readable=6 max turn of C in a dive 0.0 deg 
+sw14_114b fs=10 turn fit miss 0.000 deg, dives=7 readable=7 max turn of C in a dive 57.1 deg DRIFTS
+sw14_119a fs=10 turn fit miss 0.000 deg, dives=9 readable=8 max turn of C in a dive 0.0 deg 
+sw14_119b fs=10 turn fit miss 0.000 deg, dives=8 readable=8 max turn of C in a dive 0.0 deg 
+sw15_061a fs=10 turn fit miss 0.000 deg, dives=5 readable=5 max turn of C in a dive 0.0 deg 
+sw15_061b fs=10 turn fit miss 0.000 deg, dives=7 readable=6 max turn of C in a dive 29.9 deg DRIFTS
+sw15_061c fs=10 turn fit miss 0.000 deg, dives=6 readable=6 max turn of C in a dive 38.5 deg DRIFTS
+sw15_078a fs=10 turn fit miss 0.000 deg, dives=8 readable=7 max turn of C in a dive 0.0 deg 
+sw15_078b fs=10 turn fit miss 0.000 deg, dives=3 readable=3 max turn of C in a dive 0.0 deg 
+sw15_078c fs=10 turn fit miss 0.000 deg, dives=9 readable=9 max turn of C in a dive 0.0 deg 
+sw15_085a fs=10 turn fit miss 0.000 deg, dives=7 readable=7 max turn of C in a dive 0.0 deg 
+sw15_090a fs=10 turn fit miss 0.000 deg, dives=7 readable=7 max turn of C in a dive 43.5 deg DRIFTS
+sw15_090b fs=10 turn fit miss 0.000 deg, dives=6 readable=6 max turn of C in a dive 0.0 deg 
+sw15_090c fs=10 turn fit miss 0.000 deg, dives=6 readable=6 max turn of C in a dive 0.0 deg 
+sw15_091a fs=10 turn fit miss 0.000 deg, dives=9 readable=9 max turn of C in a dive 34.8 deg DRIFTS
+sw15_091b fs=10 turn fit miss 0.000 deg, dives=7 readable=6 max turn of C in a dive 0.0 deg 
+sw15_097a fs=10 turn fit miss 0.000 deg, dives=7 readable=7 max turn of C in a dive 0.0 deg 
+sw15_100a fs=10 turn fit miss 0.000 deg, dives=3 readable=3 max turn of C in a dive 24.2 deg DRIFTS
+sw15_100b fs=10 turn fit miss 0.000 deg, dives=8 readable=8 max turn of C in a dive 0.0 deg 
+sw16_103a fs=10 turn fit miss 0.000 deg, dives=6 readable=6 max turn of C in a dive 21.7 deg DRIFTS
+sw16_115a fs=10 turn fit miss 0.000 deg, dives=5 readable=4 max turn of C in a dive 0.0 deg 
+sw16_115b fs=10 turn fit miss 0.000 deg, dives=1 readable=1 max turn of C in a dive 0.0 deg 
+sw16_133a fs=10 turn fit miss 0.000 deg, dives=7 readable=6 max turn of C in a dive 176.9 deg DRIFTS
+sw16_133b fs=12.5 turn fit miss 0.000 deg, dives=3 readable=2 max turn of C in a dive 1.2 deg 
+sw16_134a fs=12.5 turn fit miss 0.000 deg, dives=3 readable=3 max turn of C in a dive 14.8 deg DRIFTS
+
+Drifting files (rule 4): 10: sw14_106b sw14_114b sw15_061b sw15_061c sw15_090a sw15_091a sw15_100a sw16_103a sw16_133a sw16_134a
+Dives on all files: 167, readable 159
+Readable dives on drifting files used (halves): 46 on 8 tags; (thirds): 46
+Excluded:
+  sw14_106b dive 1 parts=2: mirrored sensor axis, said side 1.7
+  sw14_106b dive 1 parts=3: mirrored sensor axis, said side 2.2
+  sw14_106b dive 2 parts=2: mirrored sensor axis, said side -1.4
+  sw14_106b dive 2 parts=3: mirrored sensor axis, said side -1.9
+  sw14_106b dive 3 parts=2: mirrored sensor axis, said side 19.9
+  sw14_106b dive 3 parts=3: mirrored sensor axis, said side 26.6
+  sw14_106b dive 5 parts=2: mirrored sensor axis, said side -8.0
+  sw14_106b dive 5 parts=3: mirrored sensor axis, said side -10.7
+  sw14_106b dive 6 parts=2: mirrored sensor axis, said side 1.2
+  sw14_106b dive 6 parts=3: mirrored sensor axis, said side 1.6
+  sw14_106b dive 7 parts=2: mirrored sensor axis, said side 1.2
+  sw14_106b dive 7 parts=3: mirrored sensor axis, said side 1.6
+  sw14_106b dive 8 parts=2: mirrored sensor axis, said side 0.0
+  sw14_106b dive 8 parts=3: mirrored sensor axis, said side 0.0
+  sw14_114b dive 1 parts=2: mirrored sensor axis, said side 9.8
+  sw14_114b dive 1 parts=3: mirrored sensor axis, said side 13.0
+  sw14_114b dive 2 parts=2: mirrored sensor axis, said side 1.2
+  sw14_114b dive 2 parts=3: mirrored sensor axis, said side 1.6
+  sw14_114b dive 3 parts=2: mirrored sensor axis, said side -0.3
+  sw14_114b dive 3 parts=3: mirrored sensor axis, said side -0.4
+  sw14_114b dive 4 parts=2: mirrored sensor axis, said side 5.4
+  sw14_114b dive 4 parts=3: mirrored sensor axis, said side 7.2
+  sw14_114b dive 5 parts=2: mirrored sensor axis, said side 1.6
+  sw14_114b dive 5 parts=3: mirrored sensor axis, said side 2.1
+  sw14_114b dive 6 parts=2: mirrored sensor axis, said side -27.8
+  sw14_114b dive 6 parts=3: mirrored sensor axis, said side -37.1
+  sw14_114b dive 7 parts=2: mirrored sensor axis, said side 0.0
+  sw14_114b dive 7 parts=3: mirrored sensor axis, said side 0.0
+
+Planted slides (rule 9), 10 plants per readable dive of non-drifting files
+  parts=2 side real slide slope 0.722 (n=990), false slide -0.004, my line 0.359
+  parts=2 up   real slide slope nan (n=990), false slide nan, my line nan
+  parts=2 beat real slide slope 0.736 (n=823), false slide 0.021, my line 0.379
+  parts=3 side real slide slope 0.814 (n=990), false slide -0.003, my line 0.405
+  parts=3 up   real slide slope -41.391 (n=990), false slide -40.594, my line -40.993
+  parts=3 beat real slide slope 0.781 (n=771), false slide -0.000, my line 0.391
+
+R0 reproduction (halves)
+  all drifting, halves                         side slope -0.002 (-0.061 to +0.042), 46 dives, 8 tags | my line 0.359: sat still | T-2647 line 0.34: sat still
+  all drifting, halves                         up   slope +0.002 (-0.650 to +0.235), 46 dives, 8 tags | my line nan: undecided | T-2647 line 0.40: sat still
+  all drifting, halves                         beat slope +0.096 (-0.116 to +0.701), 38 dives, 8 tags | my line 0.379: undecided | T-2647 line 0.52: undecided
+
+B1a thirds (first vs last)
+  all drifting, thirds                         side slope -0.044 (-0.169 to +0.018), 46 dives, 8 tags | my line 0.405: sat still | T-2647 line 0.34: sat still
+  all drifting, thirds                         up   slope +0.024 (-0.466 to +0.982), 46 dives, 8 tags | my line -40.993: slid as published | T-2647 line 0.40: undecided
+  all drifting, thirds                         beat slope -0.446 (-0.907 to -0.058), 36 dives, 8 tags | my line 0.391: sat still | T-2647 line 0.52: sat still
+
+B1b without the four rule-setting tags of T-2647 (061b 061c 115b 134a)
+  no rule tags, parts=2                        side slope -0.007 (-0.091 to +0.036), 31 dives, 5 tags | my line 0.359: sat still | T-2647 line 0.34: sat still
+  no rule tags, parts=3                        side slope -0.077 (-1.072 to +0.018), 31 dives, 5 tags | my line 0.405: sat still | T-2647 line 0.34: sat still
+
+Leave one date out (side, halves)
+  without sw15_061                             side slope -0.014 (-0.090 to +0.035), 34 dives, 6 tags | my line 0.359: sat still | T-2647 line 0.34: sat still
+  without sw15_090                             side slope +0.016 (-0.027 to +0.052), 39 dives, 7 tags | my line 0.359: sat still | T-2647 line 0.34: sat still
+  without sw15_091                             side slope -0.016 (-0.075 to +0.042), 37 dives, 7 tags | my line 0.359: sat still | T-2647 line 0.34: sat still
+  without sw15_100                             side slope -0.002 (-0.068 to +0.050), 43 dives, 7 tags | my line 0.359: sat still | T-2647 line 0.34: sat still
+  without sw16_103                             side slope -0.007 (-0.071 to +0.042), 40 dives, 7 tags | my line 0.359: sat still | T-2647 line 0.34: sat still
+  without sw16_133                             side slope -0.002 (-0.061 to +0.046), 40 dives, 7 tags | my line 0.359: sat still | T-2647 line 0.34: sat still
+  without sw16_134                             side slope -0.000 (-0.061 to +0.049), 43 dives, 7 tags | my line 0.359: sat still | T-2647 line 0.34: sat still
+
+Dives with |said side| >= 20 deg (halves): tag dive said seen
+  seen within 1/3 of said of zero (|seen| < |said|/3) in 0 of 0
+
+B3 sliding windows (300 s, step 60 s, r2 >= 0.6): angle of window nose to first window nose, and to the file's nose
+  sw16_133a dive 6 (17095-19535 s), file turn in dive 177 deg, 30 windows; last third: to first window median 26.4 (max 61.4), to file nose median 127.4, file nose moved median 131.2 -> nearer first window
+     t=  17365  to first    0.0  to file   16.0  file moved    0.0
+     t=  17425  to first    0.6  to file   19.9  file moved    4.4
+     t=  17485  to first    2.1  to file   24.6  file moved    8.8
+     t=  17545  to first    2.7  to file   29.7  file moved   13.1
+     t=  17605  to first    3.1  to file   35.5  file moved   17.5
+     t=  17665  to first    3.8  to file   40.6  file moved   21.9
+     t=  17725  to first    4.7  to file   46.0  file moved   26.3
+     t=  17785  to first    4.4  to file   50.0  file moved   30.6
+     t=  17845  to first    4.9  to file   54.6  file moved   35.0
+     t=  17905  to first    6.3  to file   60.1  file moved   39.4
+     t=  17965  to first    5.7  to file   64.5  file moved   43.8
+     t=  18025  to first    5.9  to file   69.1  file moved   48.1
+     t=  18085  to first    6.2  to file   73.8  file moved   52.5
+     t=  18145  to first    6.3  to file   78.2  file moved   56.9
+     t=  18205  to first    5.8  to file   82.1  file moved   61.3
+     t=  18265  to first    6.6  to file   87.1  file moved   65.6
+     t=  18325  to first    5.7  to file   90.6  file moved   70.0
+     t=  18385  to first    6.5  to file   95.7  file moved   74.4
+     t=  18445  to first    6.3  to file   99.9  file moved   78.8
+     t=  18505  to first    5.9  to file  103.9  file moved   83.1
+     t=  18565  to first    5.3  to file  107.6  file moved   87.5
+     t=  18625  to first    4.9  to file  111.7  file moved   91.9
+     t=  18685  to first    6.1  to file  114.5  file moved   96.3
+     t=  18745  to first   53.1  to file  109.2  file moved  100.6
+     t=  18805  to first   61.4  to file   96.0  file moved  105.0
+     t=  19105  to first    4.2  to file  139.7  file moved  126.9
+     t=  19165  to first    3.4  to file  149.0  file moved  131.2
+     t=  19225  to first   22.9  to file  127.4  file moved  135.6
+     t=  19285  to first   48.2  to file  109.8  file moved  140.0
+     t=  19345  to first   26.4  to file  136.8  file moved  144.3
+  sw14_106b dive 3 (14240-16755 s), file turn in dive 40 deg, 37 windows; last third: to first window median 2.6 (max 6.0), to file nose median 32.0, file nose moved median 29.5 -> nearer first window
+  sw14_114b dive 6 (18845-21960 s), file turn in dive 57 deg, 47 windows; last third: to first window median 2.0 (max 37.1), to file nose median 47.8, file nose moved median 43.4 -> nearer first window
+  sw15_061b dive 2 (4265-7325 s), file turn in dive 30 deg, 38 windows; last third: to first window median 8.0 (max 10.6), to file nose median 32.5, file nose moved median 20.7 -> nearer first window
+  sw15_061b dive 3 (7970-10505 s), file turn in dive 22 deg, 38 windows; last third: to first window median 4.3 (max 20.9), to file nose median 17.4, file nose moved median 16.7 -> nearer first window
+  sw15_061b dive 5 (18785-21505 s), file turn in dive 26 deg, 31 windows; last third: to first window median 14.7 (max 65.6), to file nose median 20.6, file nose moved median 17.5 -> nearer first window
+  sw15_061c dive 4 (11550-14160 s), file turn in dive 39 deg, 36 windows; last third: to first window median 2.0 (max 106.5), to file nose median 32.0, file nose moved median 26.6 -> nearer first window
+  sw15_090a dive 6 (29780-33080 s), file turn in dive 44 deg, 49 windows; last third: to first window median 4.0 (max 12.5), to file nose median 43.7, file nose moved median 33.1 -> nearer first window
+  sw15_090a dive 7 (33595-36570 s), file turn in dive 22 deg, 45 windows; last third: to first window median 11.0 (max 12.7), to file nose median 14.5, file nose moved median 16.9 -> nearer first window
+  sw15_091a dive 2 (7805-10375 s), file turn in dive 35 deg, 28 windows; last third: to first window median 12.1 (max 15.8), to file nose median 9.0, file nose moved median 19.2 -> BREAKS
+  sw15_100a dive 2 (6825-9650 s), file turn in dive 24 deg, 36 windows; last third: to first window median 2.9 (max 13.2), to file nose median 18.9, file nose moved median 16.5 -> nearer first window
+  sw16_103a dive 1 (245-3615 s), file turn in dive 22 deg, 50 windows; last third: to first window median 52.6 (max 55.1), to file nose median 22.1, file nose moved median 16.0 -> BREAKS
+  sw16_103a dive 5 (15420-18395 s), file turn in dive 20 deg, 44 windows; last third: to first window median 11.7 (max 29.4), to file nose median 20.8, file nose moved median 15.0 -> nearer first window
+  dives where window noses follow the file in the last third: 2 of 13

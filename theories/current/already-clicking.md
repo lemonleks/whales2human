@@ -116,4 +116,6 @@ A weaker question, on listed first appearances rather than clean beginnings, [fa
 
 A later count asked a smaller listener question on the published clean list: whether a neighbour changes click pace after a clean beginning. That count, [T-4575](clean-beginning-pace.md), missed its floor and does not replace the turning test.
 
+A further count asked whether a neighbour changes depth more after a clean beginning. That count, [T-5073](clean-beginning-depth.md), missed its floor and does not replace the turning test.
+
 Sound: [ADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive), University of New Hampshire and JASCO, kept by NOAA. Single clicks: @lemonleks, [#2986](https://github.com/DenisSergeevitch/whales2human/pull/2986). No sound is published here.

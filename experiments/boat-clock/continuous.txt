@@ -1,0 +1,10 @@
+outer ms 10 r ppm -358.70161071 -137.29313942 d ms 97166.44110729 97175.25237771 candidate edges 43
+distinct counts 44 all integers True
+extrema 0 43 of 110
+fewest 0 of 110 witness r ppm -150 d s 48587/500
+most 43 of 110 witness r ppm -290 d s 97171/1000
+outer ms 11 r ppm -374.43845140 -121.21587476 d ms 97165.42374758 97176.29837007 candidate edges 43
+distinct counts 44 all integers True
+extrema 0 43 of 110
+fewest 0 of 110 witness r ppm -150 d s 48587/500
+most 43 of 110 witness r ppm -290 d s 97171/1000

@@ -1,0 +1,7 @@
+106 flags 0 affected 0 mixed 0 {'keep': 73}
+114 flags 0 affected 0 mixed 0 {'keep': 23}
+119 flags 74 affected 10 mixed 0 {'Q': 64, 'keep': 34}
+061 flags 0 affected 0 mixed 0 {'keep': 376}
+078 flags 0 affected 0 mixed 0 {'keep': 88}
+085 flags 0 affected 0 mixed 0 {'keep': 176}
+090 flags 16 affected 4 mixed 0 {'Q': 12, 'keep': 145}

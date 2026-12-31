@@ -1,0 +1,3 @@
+4 direct LP, dual, inverse and independent ranks passed
+8 direct LP, dual, inverse and independent ranks passed
+16 direct LP, dual, inverse and independent ranks passed

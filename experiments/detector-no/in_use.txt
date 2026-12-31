@@ -1,0 +1,5 @@
+round two, 18 September, 12 dB+, luck off: strict .9612 0.361 loose .4123 0.753 | minutes 117 | reports 28680 92310
+control1 with as many reports as round two makes at .9612: 0.354 minutes 117
+control2 with as many reports as round two makes at .9612: 0.338 minutes 117
+mixed1 with as many reports as round two makes at .9612: 0.436 minutes 117
+mixed2 with as many reports as round two makes at .9612: 0.446 minutes 117

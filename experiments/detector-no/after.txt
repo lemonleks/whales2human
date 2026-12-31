@@ -1,0 +1,12 @@
+mixed orca: 1.56 times the control (0.99 to 2.68), 257 against 165
+mixed sonar: 2.70 times the control (1.70 to 4.33), 146 against 54
+mixed shrimp: 3.71 times the control (0.00 to 25.00), 26 against 7
+second orca: 3.27 times the control (1.62 to 7.36), 540 against 165
+second sonar: 3.67 times the control (2.07 to 7.17), 198 against 54
+second shrimp: 3.14 times the control (0.25 to 19.00), 22 against 7
+control 1 {'own loose cut': {'orca': 2.58, 'sonar': 0.36, 'dolphin': 9.55, 'quiet': 0.79, 'shrimp': 0.07}, 'own strict cut': {'orca': 0.24, 'sonar': 0.0, 'dolphin': 1.0, 'quiet': 0.0, 'shrimp': 0.0}}
+control 2 {'own loose cut': {'orca': 1.81, 'sonar': 0.27, 'dolphin': 9.33, 'quiet': 0.86, 'shrimp': 0.17}, 'own strict cut': {'orca': 0.11, 'sonar': 0.0, 'dolphin': 0.91, 'quiet': 0.0, 'shrimp': 0.03}}
+mixed 1 {'own loose cut': {'orca': 3.58, 'sonar': 0.93, 'dolphin': 9.82, 'quiet': 2.07, 'shrimp': 0.47}, 'own strict cut': {'orca': 0.45, 'sonar': 0.01, 'dolphin': 0.94, 'quiet': 0.07, 'shrimp': 0.0}}
+mixed 2 {'own loose cut': {'orca': 2.81, 'sonar': 0.55, 'dolphin': 9.67, 'quiet': 1.0, 'shrimp': 0.4}, 'own strict cut': {'orca': 0.21, 'sonar': 0.01, 'dolphin': 1.0, 'quiet': 0.0, 'shrimp': 0.0}}
+second 1 {'own loose cut': {'orca': 6.37, 'sonar': 0.86, 'dolphin': 10.0, 'quiet': 0.5, 'shrimp': 0.23}, 'own strict cut': {'orca': 0.05, 'sonar': 0.0, 'dolphin': 0.97, 'quiet': 0.0, 'shrimp': 0.0}}
+second 2 {'own loose cut': {'orca': 8.26, 'sonar': 1.69, 'dolphin': 9.82, 'quiet': 1.0, 'shrimp': 0.43}, 'own strict cut': {'orca': 0.32, 'sonar': 0.05, 'dolphin': 1.0, 'quiet': 0.0, 'shrimp': 0.0}}

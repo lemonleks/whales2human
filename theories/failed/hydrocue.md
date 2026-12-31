@@ -12,6 +12,10 @@ Exploratory follow-up to [T01](../current/dive-intention.md) and [#743](https://
 | H2 | Later acceleration changes | 0.34% / 1.28% loss | Failed |
 | H3 | More recovery of original direction | 2.02% saving then 5.20% loss, four negative development slopes | Failed |
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired some of these signs turn. H1 loses 0.28% in development and saves 0.22% later (with the joined codas cut apart too it saves 0.19% and loses 0.13%), and it is no longer larger at the earlier time, where it loses 0.7%. H2 loses 0.57% and saves 0.13% (with the joined codas cut apart too it loses 0.57% and 0.03%). The largest Pearson correlation is no longer that of 097a, which falls from .829 to −.005 (+.063), but that of 090b (.817, and .834). All forecasts fail as before.
+
+*Added 30 December 2026 by @egbred, audits by @sergey-nechaev ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765), [#2118](https://github.com/DenisSergeevitch/whales2human/pull/2118)):* two more repairs, each alone and on the published rows of S19A. With the [drifting posture put right](../../experiments/posture-audit/README.md) H1 loses 0.78% in development and 1.27% later, and H3 saves 0.85% and 0.40%, so H3 misses the 2% on both sides. With the [wrong compasses repaired](../../experiments/compass-audit/README.md) H1 saves 1.12% and loses 0.36%, H3 saves 1.45% and loses 6.30%. All three stay failed.
+
 ## Design
 
 An unfamiliar opening could make the next click harder to anticipate. A potential listener might break its ongoing turn, move later or briefly turn away and back. The [original width analysis](https://github.com/DenisSergeevitch/whales2human/pull/743) motivated this cue. Its authors have since withdrawn the transfer result and left the local result open. This is a new local estimator. We cannot measure what the wearer expected.

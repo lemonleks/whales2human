@@ -1,0 +1,106 @@
+gap min_seconds longest can_span 2163 2166 12.80983820 12.75459885 9.71527083 False
+gap min_seconds longest can_span 2451 2453 12.81667500 12.76140830 9.71527083 False
+Joined primary
+soft False channels 1789 peaks 34408 at integer limit channels / samples 228 8433
+soft True channels 1789 peaks 71172 at integer limit channels / samples 228 8433
+line score tied keys 2163 11 1 1480
+key ch rate_ppm start_frame required_peak matched_ordinals
+1480 1 -4000.00000 24446.56066 77686 2,3,4,5,6,7,8,9,11,13,14
+reverse then nonzero rotations 2163 11 11 11 11 10 10 11 11 10 10 11 12 12
+threshold, qualifying groups 14 []
+line score tied keys 2451 12 1 1480
+key ch rate_ppm start_frame required_peak matched_ordinals
+1480 1 -4000.00000 24430.53121 77686 2,3,4,5,6,7,8,9,11,12,13,14
+reverse then nonzero rotations 2451 11 12 11 11 11 11 11 11 11 11 11 12 12
+threshold, qualifying groups 14 []
+line score tied keys 2166 11 2 840 1480
+key ch rate_ppm start_frame required_peak matched_ordinals
+840 2 -4000.00000 18804.43375 18819 1,2,3,6,7,8,9,11,12,14,15
+1480 1 -4000.00000 2780.17012 2754 1,6,7,8,9,10,11,12,13,14,15
+reverse then nonzero rotations 2166 11 11 12 14 13 12 12 12 11 10 10 12 12 12
+threshold, qualifying groups 16 []
+line score tied keys 2453 10 4 515 840 1451 1480
+key ch rate_ppm start_frame required_peak matched_ordinals
+515 1 -947.25001 47441.47463 47486 1,5,6,7,9,10,12,13,14,15
+840 2 1368.60617 16074.00000 15978 1,4,5,6,7,8,11,12,13,15
+1451 1 222.81036 11384.00000 11480 1,3,4,5,6,7,8,10,11,12
+1480 1 1553.86041 28087.00000 27991 1,4,5,6,7,8,9,10,11,14
+reverse then nonzero rotations 2453 11 11 11 13 12 11 11 11 10 11 11 11 10 10
+threshold, qualifying groups 15 []
+both views early []
+both views late []
+Calibration
+line clip group marks anchor own best_other n_other_ties success known_omission
+2 1204 1204 14 13 14 12 1 1 0
+2 1204 1204 15 1 15 12 2 1 0
+3 1205 1205 14 13 14 12 1 1 0
+3 1205 1205 15 1 15 12 1 1 0
+38 1223 1223 14 13 14 12 1 1 0
+38 1223 1223 15 1 15 11 1 1 0
+39 1224 1224 14 13 14 11 5 1 0
+39 1224 1224 15 1 15 12 2 1 0
+42 1225 1225 14 13 14 12 1 1 0
+42 1225 1225 15 1 15 12 1 1 0
+45 1226 1226 14 13 14 11 1 1 0
+45 1226 1226 15 1 15 11 4 1 0
+46 1227 1227 14 13 14 13 1 1 0
+46 1227 1227 15 1 15 14 1 1 0
+48 1228 1228 14 13 14 13 1 1 0
+48 1228 1228 15 1 15 14 1 1 0
+50 1229 1229 14 13 14 11 1 1 0
+50 1229 1229 15 1 15 11 1 1 0
+51 1230 1230 14 13 14 12 2 1 0
+51 1230 1230 15 1 15 13 1 1 0
+52 1257 1231 14 13 14 12 1 1 1
+52 1257 1231 15 1 15 12 1 1 1
+119 1305 1305 14 13 14 12 1 1 0
+119 1305 1305 15 1 15 11 4 1 0
+121 1306 1306 14 13 14 13 2 1 0
+121 1306 1306 15 1 15 14 1 1 0
+123 1307 1307 14 13 14 14 1 0 0
+123 1307 1307 15 1 15 14 1 1 0
+124 1308 1308 14 13 14 14 1 0 0
+124 1308 1308 15 1 15 14 1 1 0
+129 1335 1311 14 13 14 13 1 1 1
+129 1335 1311 15 1 15 11 1 1 1
+known omission False component wins/total 12 14
+rate and deletion range 0.857143 0.846154 0.923077
+calibration True
+known omission True component wins/total 2 2
+Joined soft
+line score tied keys 2163 14 1 480
+key ch rate_ppm start_frame required_peak matched_ordinals
+480 2 4000.00000 9033.33535 62796 1,2,3,4,5,6,7,8,9,10,11,12,13,14
+line score tied keys 2451 14 4 478 479 485 494
+key ch rate_ppm start_frame required_peak matched_ordinals
+478 2 4000.00000 22512.58881 76120 1,2,3,4,5,6,7,8,9,10,11,12,13,14
+479 2 1524.51385 24446.19906 77941 1,2,3,4,5,6,7,8,9,10,11,12,13,14
+485 2 199.68080 23149.10007 76615 1,2,3,4,5,6,7,8,9,10,11,12,13,14
+494 2 -1679.04448 32297.00000 85786 1,2,3,4,5,6,7,8,9,10,11,12,13,14
+line score tied keys 2166 14 1 518
+key ch rate_ppm start_frame required_peak matched_ordinals
+518 1 83.88447 41505.00000 41409 1,2,3,5,6,7,8,9,10,11,12,13,14,15
+line score tied keys 2453 13 3 513 515 518
+key ch rate_ppm start_frame required_peak matched_ordinals
+513 2 -62.55365 38785.88978 38692 1,2,3,4,6,7,8,10,11,12,13,14,15
+515 2 4000.00000 27276.91389 27329 1,4,5,6,7,8,9,10,11,12,13,14,15
+518 1 -1977.19935 41387.16380 41409 1,2,3,5,6,7,9,10,11,12,13,14,15
+Unjoined primary
+soft False channels 2634 peaks 45808 at integer limit channels / samples 366 11218
+line score tied keys 2163 11 1 1480
+key ch rate_ppm start_frame required_peak matched_ordinals
+1480 1 -4000.00000 24446.56066 77686 2,3,4,5,6,7,8,9,11,13,14
+line score tied keys 2451 12 1 1480
+key ch rate_ppm start_frame required_peak matched_ordinals
+1480 1 -4000.00000 24430.53121 77686 2,3,4,5,6,7,8,9,11,12,13,14
+line score tied keys 2166 11 2 840 1480
+key ch rate_ppm start_frame required_peak matched_ordinals
+840 2 -4000.00000 18804.43375 18819 1,2,3,6,7,8,9,11,12,14,15
+1480 1 -4000.00000 2780.17012 2754 1,6,7,8,9,10,11,12,13,14,15
+line score tied keys 2453 10 5 515 840 859 1451 1480
+key ch rate_ppm start_frame required_peak matched_ordinals
+515 1 -947.25001 47441.47463 47486 1,5,6,7,9,10,12,13,14,15
+840 2 1368.60617 16074.00000 15978 1,4,5,6,7,8,11,12,13,15
+859 2 -896.77156 1748.00000 1652 1,4,5,6,8,9,10,12,13,15
+1451 1 222.81036 11384.00000 11480 1,3,4,5,6,7,8,10,11,12
+1480 1 1553.86041 28087.00000 27991 1,4,5,6,7,8,9,10,11,14

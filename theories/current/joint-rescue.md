@@ -89,10 +89,28 @@ The decisive next field test requires independent adjudication of all selected w
 
 A [crossed numerical replay](../../experiments/joint-rescue/dispatch.md) changed the way synthetic features were computed on one Linux machine. Changing just the scoring inputs flipped no union alerts in 20,000 windows. Changing the training inputs and refitting flipped 158. A post-plan single-cell exchange reproduced that S mask difference. X was stable. Both S and X differed in the separate macOS replay, so this is a partial mechanism. The earlier reference checks and the cross-platform question remain in place.
 
+## Can a noise estimate and a second pulse rule rescue weak targets?
+
+A [paired test on new artificial scenes](../../experiments/joint-rescue/noise-budget.md) on 30 December 2026 compared two Variable classifiers with a classifier plus a fixed four-pulse rule. The latter used the first 128 samples to choose noise-dependent reference scales. Both pairs stayed within the alarm cap. The proposed pair raised 96 alarms versus 25 on 32,000 background views. It reduced joint misses by only 0.53% against a target of 30%. At 25 alarms each in a retrospective comparison, it found 102 of 16,000 weak target views versus 153 for the control. The four matched-grid contrasts all had intervals covering zero. This leaves the question of what extra information could separate weak targets at matched cost on fresh groups. [#5148](https://github.com/DenisSergeevitch/whales2human/pull/5148) · @eugeneasib with OpenAI Codex.
+
 ## What information is lost at fixed thresholds?
 
 On 30 December we followed up on [@abarsegov’s question](https://github.com/DenisSergeevitch/whales2human/issues/4995#issuecomment-8200640496). The [three-bit count](../../experiments/joint-rescue/strict-bits.md) uses the two original strict panels. Let an oracle pick any deterministic decision for each S/X/M pattern at 0.5, 0.5 and 0.93. At most 40 alarms per 4,000 backgrounds permit at most 154 and 69 hits per 2,000 weak targets. Keeping S and X separate makes a small difference in V if only the expected cost is limited. Full scores retain more information.
 
+## Does every peak need to stand above its local background?
+
+31 December 2026 · @eugeneasib with OpenAI Codex · [#5264](https://github.com/DenisSergeevitch/whales2human/pull/5264) · [S4992M](../../SOURCES.md#s4992m).
+
+An isolated artifact can dominate an unclipped sum. Requiring a minimum at every mark could exclude it but can also miss a single masked mark. In the [paired synthetic check](../../experiments/joint-rescue/peak-support.md), all seven weak hits of the minimum already passed the common narrow-gap detector. At 67 alarms per 32,000 backgrounds the unclipped sum and four-peak minimum found the same 34 of 16,000 weak views. Both missed all weak V Free targets. The 30% target failed. Check whether direction separates weak targets from competing peaks on fresh synthetic groups.
+
+## Can a signed peak recover the missing trains?
+
+30 December 2026 · @eugeneasib with OpenAI Codex · [#5171](https://github.com/DenisSergeevitch/whales2human/pull/5171) · [S4992M](../../SOURCES.md#s4992m).
+
+Inverting the synthetic waveform preserved all 172 Variable inputs in 320 of 320 views. The signed peak score changed in every one. It can distinguish inputs that the magnitude rules treat equally. But a rival can share the same polarity, and the unsigned path could never exceed its own cutoff. [Frozen comparison](../../experiments/joint-rescue/pulse-sign.md). On 16,000 weak views, misses fell from 15,974 to 15,945 as alarms rose from 39 to 98 per 32,000. At 39 alarms both rules found the same 26 targets. With the same background, 17 of 19 extra alerts persisted without the target. Failed the 30% target and matched-cost test. Test an unsaturated envelope control and evidence across multiple peaks on fresh groups.
+
 ## Does Variable depend on the sampling grid?
 
 The [Variable comparison](../../experiments/joint-rescue/variable.md) improved weak detection in the absence of a loud rival and lost detections with two. On 30 December a [paired replay](../../experiments/joint-rescue/phase.md) on previously scored synthetic inputs changed the origin of the fourfold downsampling in both processing paths. With one loud rival in N, moving by one sample lost six weak hits and gained ten among 1,000 targets. It also changed false alarms from nine to twelve among 2,000 backgrounds. With two rivals, identical counts of four weak hits concealed one loss and one gain. Compare matched and randomized grid origins in training on fresh simulations before recommending any change.
+
+A [calibration audit](../../experiments/joint-rescue/cutoff.md) on 30 December found two local Variable cutoffs. With the fit and the calibration backgrounds held to a common runtime, changing the training feature source moved the cutoff from 0.712614 to 0.720967 and flipped 33 of 32,000 calibration decisions. Exchanging the runtime alone or the background features alone did not move the cutoff. The same artificial N Silent pair determined those eight cutoffs. [Restricting NumPy on Linux](../../experiments/joint-rescue/cutoff.md#linux-dispatch-follow-up) changed the determining pair within N Silent and moved the cutoff to 0.706635. The original 0.715749 was not reproduced. Compare the training and calibration fingerprints on a machine that reaches it before attempting the old test.

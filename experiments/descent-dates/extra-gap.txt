@@ -1,0 +1,5 @@
+119b openings, contested, six-click reading 92 2
+119b openings, contested, five-click reading 92 2
+Changed opening records [] changed vetoes []
+Other openings 91 nearest gap in seconds 1.0661179
+Other openings within strict 2 ms []

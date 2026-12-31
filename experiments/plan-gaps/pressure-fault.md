@@ -42,6 +42,8 @@ I also smoothed every file. That changed no verdict except one, and 133b has no 
 
 **This is not support for the idea.** The rule was frozen and was applied as written, and I saw both results. It shows how little the score can carry: one dive out of the 68 development dives that are scored decides it. The page's own reading, that the sign is not identified, fits this.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../../experiments/s19a-rows/README.md) this result goes. The gain is −58 m² as recorded and −22 m² with the spike smoothed away (−55 and −17 with the joined codas cut apart too), and the program prints "inconclusive" both times.
+
 ## Limits
 
 - **Only what I ran.** I picked programs that look for dives, rests or the end of a record, by reading them. Hundreds of our programs open S06 files. Most look at seconds around a listed coda, and the last coda of this pair is 195 s before the fault.

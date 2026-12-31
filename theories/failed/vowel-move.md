@@ -16,6 +16,12 @@ found that the features could read one sensor sample after the coda ended
 ([correction](#correction-past-only-sensor-indexes)). The earlier version
 gave −0.0226 m² (2/4, p = 0.404). The verdict did not change.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with
+[two faults in the rows of S19A](../../experiments/s19a-rows/README.md)
+repaired it helped on 1 of 4 dates (p = 0.51, and 0.53 with the joined codas
+cut apart too).
+
 On two dates the recipient went deeper after *a* than after *i*. But it
 was already doing so in the 10 seconds **before** the coda ended, by almost
 the same margin. That pattern is consistent with a shared state, such as

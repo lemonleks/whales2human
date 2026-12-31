@@ -1,0 +1,55 @@
+cal sha256 c7150b64c41675d2910df030c882871be01896c8d57dc845f9048e4e99a3e731
+cuts E U P J 17.22972869873047 18.0 23.741170829711976 23.99577569310376
+cal cell E U P J B H R per 2000
+NF0 1 0 3 2 1 4 3
+NF1 1 0 2 2 1 3 3
+NF2 1 0 2 2 1 3 3
+NF3 1 0 2 3 1 3 4
+ND0 3 0 5 4 3 8 7
+ND1 3 0 3 2 3 6 5
+ND2 3 0 4 4 3 7 7
+ND3 3 0 3 5 3 6 8
+VF0 0 0 0 1 0 0 1
+VF1 0 0 2 0 0 2 0
+VF2 0 0 1 1 0 1 1
+VF3 0 0 1 3 0 1 3
+VD0 5 0 0 3 5 5 8
+VD1 4 0 5 3 4 8 7
+VD2 4 0 4 1 4 8 5
+VD3 5 0 3 5 5 8 10
+cal U at ceiling 166 of 32000
+pooled B H R per 32000 34 73 75
+check sha256 a66c81c362e352e9824ca410364a3384a3c3b61bd364b2509a26d6c5c02fd5b4
+silent sha256 9ed6e04ba4e01fb43a82fa5142a02209439778eaa14bb4e66992c351c67cee18
+primary replacement N V per panel 810 822 of 2000
+silent exclusions N V 202 202 of 500
+coverage 64000 of 64000 refusals 0
+denominators per cell weak strong bg weak-bg 1000 1000 2000 1000
+E second both OR in each of weak | strong | bg | weak-bg
+U at ceiling weak strong bg 87 125 207
+B NF0 0 0 0 0 9 0 0 9 1 0 0 1 0 0 0 0
+B NF1 0 0 0 0 8 0 0 8 0 0 0 0 0 0 0 0
+B NF2 0 0 0 0 7 0 0 7 2 0 0 2 0 0 0 0
+B NF3 0 0 0 0 6 0 0 6 2 0 0 2 0 0 0 0
+B ND0 2 0 0 2 8 0 0 8 3 0 0 3 2 0 0 2
+B ND1 2 0 0 2 7 0 0 7 3 0 0 3 2 0 0 2
+B ND2 2 0 0 2 5 0 0 5 3 0 0 3 2 0 0 2
+B ND3 3 0 0 3 5 0 0 5 3 0 0 3 2 0 0 2
+B VF0 2 0 0 2 0 0 0 0 2 0 0 2 2 0 0 2
+B VF1 2 0 0 2 0 0 0 0 2 0 0 2 2 0 0 2
+B VF2 1 0 0 1 0 0 0 0 1 0 0 1 1 0 0 1
+B VF3 2 0 0 2 0 0 0 0 2 0 0 2 2 0 0 2
+B VD0 3 0 0 3 1 0 0 1 4 0 0 4 3 0 0 3
+B VD1 3 0 0 3 1 0 0 1 4 0 0 4 3 0 0 3
+B VD2 2 0 0 2 1 0 0 1 3 0 0 3 2 0 0 2
+B VD3 2 0 0 2 0 0 0 0 4 0 0 4 3 0 0 3
+B all 26 0 0 26 58 0 0 58 39 0 0 39 26 0 0 26
+B weak misses 15974 of 16000
+B worst weak hits 0 cells NF0 NF1 NF2 NF3
+B Silent N 0 0 0 0 of 298
+B Silent V 0 0 0 0 of 298
+B alarm gates True
+B weak % 0.03125 0.3125
+B strong % 0.15 0.6126562499999992
+B alarms % 0.04375 0.2125
+baseline recount agrees 26 58 39 26

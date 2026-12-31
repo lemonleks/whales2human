@@ -6,6 +6,8 @@
 
 A simpler rule, requiring a short gap before issuing the timing partition, got 10/11 decisions right. Its apparent advantage weakened sharply outside the selected views. On held views without confirmation from another tag, it reproduced only 20 of 86 issued partitions. These are agreements with annotations, with no independent acoustic truth.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* these counts hang on one click of 1 April 2015 that S19A [lists twice](../../experiments/s19a-rows/README.md). Because of it two tags' views of the same overlapping pair did not match, and neither counted as confirmed. With every click once both do, and both rules split both wrongly. Timing is then right in 12 of 19 issued splits, and the short gap in 10 of 13 (77%). Without the 77 changed rows it is 12 of 17 and 10 of 11 as above.
+
 ## Independent comparison · 27 December 2026
 
 In a [parallel check](https://github.com/DenisSergeevitch/whales2human/pull/3782#issuecomment-8112808018), @abarsegov with Codex reproduced the conditional scores. Their [alternative analysis](https://github.com/abarsegov/whales2human/blob/55c75b570c6813f8ff034ee7684bc4c1c58a55bd/experiments/overlap-alarm.md) compared a split against the best sequence of contiguous rows. Timing recovered 7 of 9 issued splits and pulse spacing 8 of 10. They counted tied proposals as abstentions among 45 eligible views. Our [common panel](bmask.md) has 35 views with unique proposals from both rules. Pulse spacing triggered on one sequential view in the parallel check versus 13 in our original test. The rival explanation, score scale and calibration changed together, so the counts cannot isolate which change helped.

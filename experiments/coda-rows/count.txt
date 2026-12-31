@@ -1,0 +1,11 @@
+3933 rows on 14 days, written in 18 ways
+  copy            454  a second tag heard this coda, and the other row stays (T-3074)
+  no role         157  Focal is empty: nobody says whether the wearer called
+  two wearers     102  both tags credit this coda to their own wearer (#168)
+  zero gap         63  a click is entered twice, or a gap of 0 stands between others
+  joined codas     24  the row holds two or three codas, and its clicks, length and type are those of all together (T-4592)
+  tag off          59  after the tag seems to have left the whale on sw106a: a real coda, but nobody knows the caller (#4389)
+  clock jump      119  after the jump of 11.23 s on sw091a: do not set it beside another tag (#429)
+  codas with two wearers by tag: {'sw090': 8, 'sw091': 6, 'sw119': 37}
+  overlapping pairs of two voices: 967, with a shared click: 223
+  usable: 3153, with an unknown role allowed: 3409

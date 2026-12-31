@@ -1,0 +1,107 @@
+## Tags: file, sampling rate, codas, own codas, points, skipped, documented wear (s)
+  dev  sw061b sw15_061bprh10.mat fs=10 Hz codas=1270 own=407 points=1021 skipped={} wear 0 to 26738
+  dev  sw078a sw15_078aprh10.mat fs=10 Hz codas=182 own=70 points=187 skipped={} wear 0 to 35538
+  dev  sw078b sw15_078bprh10.mat fs=10 Hz codas=14 own=9 points=46 skipped={} wear 642 to 18930
+  dev  sw078c sw15_078cprh10.mat fs=10 Hz codas=58 own=22 points=97 skipped={} wear 0 to 36143
+  dev  sw085a sw15_085aprh10.mat fs=10 Hz codas=427 own=199 points=448 skipped={} wear 0 to 34153
+  dev  sw090a sw15_090aprh10.mat fs=10 Hz codas=333 own=142 points=445 skipped={} wear 0 to 36851
+  dev  sw090b sw15_090bprh10.mat fs=10 Hz codas=295 own=40 points=391 skipped={} wear 0 to 32423
+  dev  sw106a sw14_106aprh10.mat fs=10 Hz codas=105 own=50 points=55 skipped={'edge': 94} wear 9925 to 30598
+  dev  sw106b sw14_106bprh10.mat fs=10 Hz codas=68 own=35 points=89 skipped={} wear 0 to 32117
+  dev  sw114a sw14_114aprh10.mat fs=10 Hz codas=1 own=1 points=12 skipped={} wear 3050 to 27988
+  dev  sw114b sw14_114bprh10.mat fs=10 Hz codas=50 own=28 points=94 skipped={} wear 0 to 23339
+  dev  sw119a sw14_119aprh10.mat fs=10 Hz codas=95 own=59 points=152 skipped={} wear 697 to 33363
+  dev  sw119b sw14_119bprh10.mat fs=10 Hz codas=94 own=54 points=152 skipped={} wear 0 to 31572
+  held sw091a sw15_091aprh10.mat fs=10 Hz codas=119 own=56 points=174 skipped={} wear 0 to 31504
+  held sw091b sw15_091bprh10.mat fs=10 Hz codas=128 own=54 points=157 skipped={} wear 5373 to 29500
+  held sw097a sw15_097aprh10.mat fs=10 Hz codas=44 own=15 points=52 skipped={} wear 0 to 23060
+  held sw100a sw15_100aprh10.mat fs=10 Hz codas=47 own=25 points=69 skipped={} wear 0 to 20510
+  held sw100b sw15_100bprh10.mat fs=10 Hz codas=173 own=55 points=154 skipped={} wear 0 to 33917
+  held sw103a sw16_103aprh10.mat fs=10 Hz codas=134 own=47 points=218 skipped={} wear 0 to 22118
+  held sw115b sw16_115bprh10.mat fs=10 Hz codas=45 own=7 points=50 skipped={} wear 0 to 2908
+  held sw133a sw16_133aprh10.mat fs=10 Hz codas=52 own=31 points=108 skipped={} wear 0 to 22222
+  held sw133b sw16_133bprh13.mat fs=12.5 Hz codas=157 own=0 points=220 skipped={} wear 2343 to 16260
+  held sw134a sw16_134aprh13.mat fs=12.5 Hz codas=42 own=17 points=60 skipped={'edge': 2} wear 0 to 13194
+development points 3189 (tags with an own coda), 3189 with every listed tag
+
+## A. Planned run (sw133b left out): 1042 points, cue+ 274
+  2015-04-01: n=331 cue+=96 rival=0.18839 cue=0.18824 gain=+0.00015 scored
+  2015-04-07: n=52 cue+=13 rival=0.24516 cue=0.24495 gain=+0.00021 scored
+  2015-04-10: n=223 cue+=70 rival=0.16476 cue=0.16488 gain=-0.00012 scored
+  2016-04-12: n=218 cue+=45 rival=0.18198 cue=0.18179 gain=+0.00019 scored
+  2016-04-24: n=50 cue+=7 rival=0.23360 cue=0.23419 gain=-0.00059 scored
+  2016-05-12: n=108 cue+=30 rival=0.12245 cue=0.12245 gain=-0.00000 scored
+  2016-05-13: n=60 cue+=13 rival=0.16955 cue=0.17002 gain=-0.00047 scored
+  held: equal-date mean gain -0.00009; positive on 3/7 scored dates
+  rotation p=0.269, future placebo -0.00049; the plan's rule would read NOT HELD
+
+## B. sw133b kept, read as the scorer would: 1262 points, cue+ 274
+  2015-04-01: n=331 cue+=96 rival=0.18839 cue=0.18824 gain=+0.00015 scored
+  2015-04-07: n=52 cue+=13 rival=0.24516 cue=0.24495 gain=+0.00021 scored
+  2015-04-10: n=223 cue+=70 rival=0.16476 cue=0.16488 gain=-0.00012 scored
+  2016-04-12: n=218 cue+=45 rival=0.18198 cue=0.18179 gain=+0.00019 scored
+  2016-04-24: n=50 cue+=7 rival=0.23360 cue=0.23419 gain=-0.00059 scored
+  2016-05-12: n=328 cue+=30 rival=0.47945 cue=0.47717 gain=+0.00228 scored
+  2016-05-13: n=60 cue+=13 rival=0.16955 cue=0.17002 gain=-0.00047 scored
+  held: equal-date mean gain +0.00024; positive on 4/7 scored dates
+  rotation p=0.298, future placebo -0.00202; the plan's rule would read NOT HELD
+  sw133b alone: 220 points, coded cue 0, mean outcome 2.201, mean forecast rival 1.641 and cue model 1.643, gain +0.00340
+  without its date: gain -0.00011, positive on 3/6
+
+## B2. As B, with the 12.5 Hz files indexed at 10 Hz as the plan's text says: 1262 points, cue+ 274
+  2015-04-01: n=331 cue+=96 rival=0.18839 cue=0.18824 gain=+0.00015 scored
+  2015-04-07: n=52 cue+=13 rival=0.24516 cue=0.24495 gain=+0.00021 scored
+  2015-04-10: n=223 cue+=70 rival=0.16476 cue=0.16488 gain=-0.00012 scored
+  2016-04-12: n=218 cue+=45 rival=0.18198 cue=0.18179 gain=+0.00019 scored
+  2016-04-24: n=50 cue+=7 rival=0.23360 cue=0.23419 gain=-0.00059 scored
+  2016-05-12: n=328 cue+=30 rival=0.35583 cue=0.35460 gain=+0.00123 scored
+  2016-05-13: n=60 cue+=13 rival=0.18928 cue=0.18931 gain=-0.00003 scored
+  held: equal-date mean gain +0.00015; positive on 4/7 scored dates
+  rotation p=0.210, future placebo -0.00157; the plan's rule would read NOT HELD
+
+tags whose pitch sign changes when it is taken inside documented wear: ['sw133b']
+
+## B1. sw133b kept, pitch sign from a descent inside documented wear: 1262 points, cue+ 274
+  2015-04-01: n=331 cue+=96 rival=0.18839 cue=0.18824 gain=+0.00015 scored
+  2015-04-07: n=52 cue+=13 rival=0.24516 cue=0.24495 gain=+0.00021 scored
+  2015-04-10: n=223 cue+=70 rival=0.16476 cue=0.16488 gain=-0.00012 scored
+  2016-04-12: n=218 cue+=45 rival=0.18198 cue=0.18179 gain=+0.00019 scored
+  2016-04-24: n=50 cue+=7 rival=0.23360 cue=0.23419 gain=-0.00059 scored
+  2016-05-12: n=328 cue+=30 rival=0.42018 cue=0.41850 gain=+0.00169 scored
+  2016-05-13: n=60 cue+=13 rival=0.16955 cue=0.17002 gain=-0.00047 scored
+  held: equal-date mean gain +0.00015; positive on 4/7 scored dates
+  rotation p=0.298, future placebo -0.00140; the plan's rule would read NOT HELD
+  sw133b alone: 220 points, coded cue 0, mean outcome 2.201, mean forecast rival 1.680 and cue model 1.682, gain +0.00251
+  without its date: gain -0.00011, positive on 3/6
+
+points with a window (t-21, t+15] outside documented wear: held {'sw133b': 17}, development {'sw106a': 1}
+
+## C. As B1, held points inside documented wear only: 1245 points, cue+ 274
+  2015-04-01: n=331 cue+=96 rival=0.18839 cue=0.18824 gain=+0.00015 scored
+  2015-04-07: n=52 cue+=13 rival=0.24516 cue=0.24495 gain=+0.00021 scored
+  2015-04-10: n=223 cue+=70 rival=0.16476 cue=0.16488 gain=-0.00012 scored
+  2016-04-12: n=218 cue+=45 rival=0.18198 cue=0.18179 gain=+0.00019 scored
+  2016-04-24: n=50 cue+=7 rival=0.23360 cue=0.23419 gain=-0.00059 scored
+  2016-05-12: n=311 cue+=30 rival=0.39333 cue=0.39160 gain=+0.00173 scored
+  2016-05-13: n=60 cue+=13 rival=0.16955 cue=0.17002 gain=-0.00047 scored
+  held: equal-date mean gain +0.00016; positive on 4/7 scored dates
+
+## D. As C, development points inside documented wear only (refit): 1245 points, cue+ 274
+  2015-04-01: n=331 cue+=96 rival=0.18850 cue=0.18834 gain=+0.00015 scored
+  2015-04-07: n=52 cue+=13 rival=0.24530 cue=0.24508 gain=+0.00022 scored
+  2015-04-10: n=223 cue+=70 rival=0.16483 cue=0.16496 gain=-0.00013 scored
+  2016-04-12: n=218 cue+=45 rival=0.18215 cue=0.18195 gain=+0.00020 scored
+  2016-04-24: n=50 cue+=7 rival=0.23361 cue=0.23424 gain=-0.00063 scored
+  2016-05-12: n=311 cue+=30 rival=0.39342 cue=0.39155 gain=+0.00187 scored
+  2016-05-13: n=60 cue+=13 rival=0.16963 cue=0.17014 gain=-0.00051 scored
+  held: equal-date mean gain +0.00017; positive on 4/7 scored dates
+
+## E. sw133b left out, both splits inside documented wear (refit): 1042 points, cue+ 274
+  2015-04-01: n=331 cue+=96 rival=0.18850 cue=0.18834 gain=+0.00015 scored
+  2015-04-07: n=52 cue+=13 rival=0.24530 cue=0.24508 gain=+0.00022 scored
+  2015-04-10: n=223 cue+=70 rival=0.16483 cue=0.16496 gain=-0.00013 scored
+  2016-04-12: n=218 cue+=45 rival=0.18215 cue=0.18195 gain=+0.00020 scored
+  2016-04-24: n=50 cue+=7 rival=0.23361 cue=0.23424 gain=-0.00063 scored
+  2016-05-12: n=108 cue+=30 rival=0.12248 cue=0.12248 gain=-0.00000 scored
+  2016-05-13: n=60 cue+=13 rival=0.16963 cue=0.17014 gain=-0.00051 scored
+  held: equal-date mean gain -0.00010; positive on 3/7 scored dates

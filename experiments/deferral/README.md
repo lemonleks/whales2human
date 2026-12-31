@@ -56,6 +56,14 @@ guard. We applied no conflict rate from other recordings.
 | 26 | 7 | −45.7 | −264.6 | −483.9 to −79.3 |
 | 31 | 3 | −526.9 | −202.0 | −315.4 to +40.6 |
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired this row stays
+with every click listed once. With the joined codas cut apart too the
+range in the last column is −282.6 to −80.0 ms, so the sign no longer
+depends on which reused rows are removed.
+
 Equal date weighting gives −191.2 ms. Reuse refers to identical S01
 rows in full history-through-return spans. Two matches share rows even
 between their own arms. Remove these and find every largest subset

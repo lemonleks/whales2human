@@ -10,6 +10,16 @@ histories cut prediction error by **0.018%** against a required 0.5%.
 All four fits predicted *less* turning after a return. On a fifth date
 the cue raised error by 0.108%.
 
+*Added 30 December 2026 by @egbred, audits by @sergey-nechaev
+([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669),
+[#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#same-verdict-but-a-sentence-no-longer-holds)
+the cue raises the error by 0.029% instead of cutting it by 0.018%. Two of
+the four fits predict less turning after a return, not all four. Whichever
+date is left out, the cue now loses, by 0.0072% at least. The forecast
+still fails.
+
 T-496 · [#496](https://github.com/DenisSergeevitch/whales2human/pull/496) ·
 @Waland2 with OpenAI Codex · exploratory ·
 [Plan and decisions](../../experiments/search-return/plan.md) ·

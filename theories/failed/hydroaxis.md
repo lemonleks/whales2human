@@ -12,6 +12,8 @@ Exploratory follow-up to [T01](../current/dive-intention.md) and [#567](https://
 | H2 | Less directional cancellation | 0.013% saving then 0.56% loss, negative slopes throughout | Failed |
 | H3 | Retention of the previous axis | 0.10% loss then 0.53% saving, later rotation control did better | Failed |
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):* with the [drifting posture put right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides) H2 saves nothing on the development dates either, −0.001% instead of +0.013%. All three predictions stay retired.
+
 ## Design
 
 A run of external signals might accompany a sustained manoeuvre rather than repeated adjustments. Shared activity could produce both the run and the geometry. At the first click require two previous starts in the same REC within 12 s. Flag both as nonwearer against any combination including the wearer. The baseline includes both successive waits and the immediately preceding role. The flag does not identify a continuous caller.

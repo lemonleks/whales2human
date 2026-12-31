@@ -4,6 +4,8 @@
 
 **The ordered model gave slightly better probabilities for the next role and worse probabilities for the wait. The timing penalty was larger.** On three transfer dates, the two models each guessed the most likely combination correctly 20 times in 42. The ordered model paid more for its mistakes. Joint log loss rose from 1.5821 to 1.6055 bits per scored event, weighting dates equally. On the original dates it rose from 1.6271 to 1.6636. Both results fail the [planned comparison](../../experiments/context-plan.md).
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../../experiments/s19a-rows/README.md) the ordered model loses .033 bits on the original dates and .024 on the transfer dates. With the joined codas cut apart too it loses .067 on the original dates and gains .005 on the transfer dates. A loss at either stage defeats it.
+
 Consider two openings heard on the same tag. One has short intervals, the other long. One model knows their typical spacing and how different they were. The other also knows which came last. Both know when earlier series started, the wearer's recent rhythm and the beginning of the current series. This tests a particular way of representing order. It leaves open whether a longer or differently represented exchange can carry predictive information.
 
 ## What the models saw

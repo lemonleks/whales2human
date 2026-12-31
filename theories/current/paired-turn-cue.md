@@ -118,6 +118,13 @@ left only 078 scorable, with ties at .183673 or .081633 respectively.
 Allowing all movements including those already underway gave a better
 score to the shifted control than the real cue.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+the gain of .000188 is a loss of .00105. Without 078 it is a loss too,
+.239158 to .240737. The result stays inconclusive.
+
 Moving both tag windows one second earlier or later left three strict
 cases in either direction. Prior → cue losses were .183673 → .193469
 and .311224 → .311224 respectively. The broad results reversed sign

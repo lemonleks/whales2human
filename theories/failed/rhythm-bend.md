@@ -16,6 +16,8 @@ Use [Assayag et al. S19A](../../SOURCES.md#s19a-retagged-deployment), one receiv
 
 Use previous three log intervals and sign, current first two log intervals, elapsed time and counts of wearer and nonwearer starts over 10 s before the first coda. Add only the intervening start. Weight each training date equally with total weight equal to training row count. Fit weighted linear ridge models with training-only weighted standardization, free intercept and penalty 10. Clip probabilities to [0,1]. Average squared errors within held-out dates, then equally across dates. The coefficient averages −0.000496 in standardized cue units.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired the coefficient averages +0.00016, and with the joined codas cut apart too −0.0061. The last check below then changes nothing, because no opening interval is under 10 ms any more. So its coefficient, published as +0.000536, is negative with the cut. The cue is of no use, as before.
+
 | Tag | Cases | With start | Reversals | History | Added cue | Coefficient |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 061b | 356 | 247 | 31 | 0.056810 | 0.056811 | +0.000221 |

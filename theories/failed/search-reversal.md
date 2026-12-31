@@ -77,6 +77,16 @@ followed by +41.04° and the rise from .279 to .323 helped.
   inside the last step. Excluding steep endpoints after prediction
   drops 100 and 12 and flips development to +.000130 while April
   stays negative (−.001806). This diagnostic uses future pitch.
+
+  *Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+  ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+  with the [drifting posture put
+  right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+  the development gain with a last step ≥3° is above zero, +.000103. With
+  all steps, leaving out one scored date gives a development gain between
+  −.000649 and +.000269. With no date left out it is still a loss, −.0001,
+  so the forecast stays retired.
+
 - Moving the second clock −1/+1 s and rebuilding both splits gave
   development gains +.000010/−.000331 and April −.002826 (281)/
   −.002483 (286). After scoring, stress April alone by −11.27/+11.27 s

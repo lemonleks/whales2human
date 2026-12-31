@@ -1,0 +1,96 @@
+hour exclusion 2022 Aug-Oct recorded or listened count: 1620
+hour exclusion 2022 Aug-Oct week crosses period: 1
+hour exclusion 2022 Nov-Jul recorded or listened count: 6743
+hour exclusion 2022 Nov-Jul water, length or noise: 1
+hour exclusion 2022 Nov-Jul week crosses period: 5
+hour exclusion 2023 Aug-Oct recorded or listened count: 1564
+hour exclusion 2023 Aug-Oct week crosses period: 76
+hour exclusion 2023 Nov-Jul recorded or listened count: 6388
+hour exclusion 2023 Nov-Jul week crosses period: 24
+hour exclusion 2024 Aug-Oct recorded or listened count: 1840
+hour exclusion 2024 Aug-Oct water, length or noise: 1
+hour exclusion 2024 Aug-Oct week crosses period: 34
+hour exclusion 2024 Nov-Jul recorded or listened count: 6223
+hour exclusion 2024 Nov-Jul water, length or noise: 65
+hour exclusion 2024 Nov-Jul week crosses period: 22
+tallest 2022 Aug-Oct: 587 opportunities, 000=183 001=27 010=67 011=25 100=92 101=29 110=83 111=81
+  position 1: other day=0 fit=4 no eligible track=277 no qualifying peak=21 readable=285, contributes to 193 matches
+  position 2: other day=0 fit=28 no eligible track=281 no qualifying peak=22 readable=256, contributes to 164 matches
+  position 3: other day=0 fit=67 no eligible track=341 no qualifying peak=17 readable=162, contributes to 110 matches
+tallest 2022 Nov-Jul: 624 opportunities, 000=244 001=25 010=57 011=22 100=96 101=39 110=66 111=75
+  position 1: other day=0 fit=9 no eligible track=325 no qualifying peak=14 readable=276, contributes to 180 matches
+  position 2: other day=0 fit=59 no eligible track=332 no qualifying peak=13 readable=220, contributes to 141 matches
+  position 3: other day=0 fit=113 no eligible track=341 no qualifying peak=9 readable=161, contributes to 114 matches
+tallest 2023 Aug-Oct: 568 opportunities, 000=143 001=22 010=46 011=24 100=104 101=40 110=89 111=100
+  position 1: other day=0 fit=3 no eligible track=217 no qualifying peak=15 readable=333, contributes to 229 matches
+  position 2: other day=0 fit=23 no eligible track=269 no qualifying peak=17 readable=259, contributes to 189 matches
+  position 3: other day=0 fit=43 no eligible track=322 no qualifying peak=17 readable=186, contributes to 140 matches
+tallest 2023 Nov-Jul: 342 opportunities, 000=130 001=9 010=37 011=7 100=56 101=29 110=39 111=35
+  position 1: other day=0 fit=1 no eligible track=170 no qualifying peak=12 readable=159, contributes to 103 matches
+  position 2: other day=0 fit=36 no eligible track=180 no qualifying peak=8 readable=118, contributes to 74 matches
+  position 3: other day=0 fit=74 no eligible track=179 no qualifying peak=9 readable=80, contributes to 64 matches
+tallest 2024 Aug-Oct: 333 opportunities, 000=93 001=12 010=39 011=21 100=61 101=15 110=54 111=38
+  position 1: other day=0 fit=1 no eligible track=149 no qualifying peak=15 readable=168, contributes to 107 matches
+  position 2: other day=0 fit=7 no eligible track=163 no qualifying peak=11 readable=152, contributes to 92 matches
+  position 3: other day=0 fit=37 no eligible track=197 no qualifying peak=13 readable=86, contributes to 53 matches
+tallest 2024 Nov-Jul: 442 opportunities, 000=194 001=18 010=35 011=17 100=64 101=10 110=57 111=47
+  position 1: other day=0 fit=12 no eligible track=237 no qualifying peak=15 readable=178, contributes to 114 matches
+  position 2: other day=0 fit=55 no eligible track=223 no qualifying peak=8 readable=156, contributes to 104 matches
+  position 3: other day=0 fit=80 no eligible track=262 no qualifying peak=8 readable=92, contributes to 57 matches
+strict 2022 Aug-Oct: 587 opportunities, 000=328 001=31 010=56 011=16 100=75 101=11 110=45 111=25
+  position 1: other day=0 fit=4 no eligible track=277 no qualifying peak=150 readable=156, contributes to 81 matches
+  position 2: other day=0 fit=28 no eligible track=281 no qualifying peak=136 readable=142, contributes to 70 matches
+  position 3: other day=0 fit=67 no eligible track=341 no qualifying peak=96 readable=83, contributes to 36 matches
+strict 2022 Nov-Jul: 624 opportunities, 000=374 001=28 010=59 011=16 100=68 101=21 110=33 111=25
+  position 1: other day=0 fit=9 no eligible track=325 no qualifying peak=143 readable=147, contributes to 79 matches
+  position 2: other day=0 fit=59 no eligible track=332 no qualifying peak=100 readable=133, contributes to 58 matches
+  position 3: other day=0 fit=113 no eligible track=341 no qualifying peak=80 readable=90, contributes to 46 matches
+strict 2023 Aug-Oct: 568 opportunities, 000=263 001=33 010=48 011=16 100=99 101=23 110=64 111=22
+  position 1: other day=0 fit=3 no eligible track=217 no qualifying peak=140 readable=208, contributes to 109 matches
+  position 2: other day=0 fit=23 no eligible track=269 no qualifying peak=126 readable=150, contributes to 86 matches
+  position 3: other day=0 fit=43 no eligible track=322 no qualifying peak=109 readable=94, contributes to 45 matches
+strict 2023 Nov-Jul: 342 opportunities, 000=205 001=16 010=29 011=5 100=47 101=12 110=17 111=11
+  position 1: other day=0 fit=1 no eligible track=170 no qualifying peak=84 readable=87, contributes to 40 matches
+  position 2: other day=0 fit=36 no eligible track=180 no qualifying peak=64 readable=62, contributes to 28 matches
+  position 3: other day=0 fit=74 no eligible track=179 no qualifying peak=45 readable=44, contributes to 23 matches
+strict 2024 Aug-Oct: 333 opportunities, 000=166 001=15 010=38 011=10 100=64 101=7 110=25 111=8
+  position 1: other day=0 fit=1 no eligible track=149 no qualifying peak=79 readable=104, contributes to 40 matches
+  position 2: other day=0 fit=7 no eligible track=163 no qualifying peak=82 readable=81, contributes to 33 matches
+  position 3: other day=0 fit=37 no eligible track=197 no qualifying peak=59 readable=40, contributes to 15 matches
+strict 2024 Nov-Jul: 442 opportunities, 000=277 001=20 010=42 011=9 100=47 101=6 110=33 111=8
+  position 1: other day=0 fit=12 no eligible track=237 no qualifying peak=99 readable=94, contributes to 47 matches
+  position 2: other day=0 fit=55 no eligible track=223 no qualifying peak=72 readable=92, contributes to 41 matches
+  position 3: other day=0 fit=80 no eligible track=262 no qualifying peak=57 readable=43, contributes to 14 matches
+tallest 2022 Aug-Oct: 193 matched hours, 13 weeks
+tallest 2022 Nov-Jul: 180 matched hours, 19 weeks
+tallest 2022: opening -0.4293, later -0.6395, delta +0.2101 ms
+tallest 2023 Aug-Oct: 229 matched hours, 11 weeks
+tallest 2023 Nov-Jul: 103 matched hours, 17 weeks
+tallest 2023: opening -0.1599, later -0.0117, delta -0.1482 ms
+tallest 2024 Aug-Oct: 107 matched hours, 10 weeks
+tallest 2024 Nov-Jul: 114 matched hours, 15 weeks
+tallest 2024: opening -0.7857, later -0.4844, delta -0.3013 ms
+tallest main: opening -0.4728, later -0.2481, delta -0.2247 ms
+tallest delta 95% interval [-0.4319, -0.0251] ms
+tallest leave-one-week delta [-0.2610, -0.1722] ms
+tallest all-three 2022 Aug-Oct: 81 matched hours, 12 weeks
+tallest all-three 2022 Nov-Jul: 75 matched hours, 15 weeks
+tallest all-three 2022: opening -0.3519, later -0.4910, delta +0.1391 ms
+tallest all-three 2023 Aug-Oct: 100 matched hours, 10 weeks
+tallest all-three 2023 Nov-Jul: 35 matched hours, 13 weeks
+tallest all-three 2023: opening -0.2624, later -0.0489, delta -0.2135 ms
+tallest all-three 2024 Aug-Oct: 38 matched hours, 7 weeks
+tallest all-three 2024 Nov-Jul: 47 matched hours, 11 weeks
+tallest all-three 2024: opening -1.0185, later -0.6090, delta -0.4095 ms
+tallest all-three main: opening -0.6405, later -0.3290, delta -0.3115 ms
+strict 2022 Aug-Oct: 81 matched hours, 11 weeks
+strict 2022 Nov-Jul: 79 matched hours, 14 weeks
+strict 2022: opening -0.5812, later -0.6079, delta +0.0267 ms
+strict 2023 Aug-Oct: 109 matched hours, 10 weeks
+strict 2023 Nov-Jul: 40 matched hours, 14 weeks
+strict 2023: opening -0.4798, later -0.4236, delta -0.0562 ms
+strict 2024 Aug-Oct: 40 matched hours, 10 weeks
+strict 2024 Nov-Jul: 47 matched hours, 12 weeks
+strict 2024: opening -0.8068, later -0.6388, delta -0.1680 ms
+strict main: opening -0.6433, later -0.5312, delta -0.1121 ms
+Verdict: unresolved

@@ -28,6 +28,8 @@ Across the 13 primary receiver dates, 1,935 remote rows yielded 548 complete iss
 
 The four dates excluded from modeling were 2014-04-16 (6 cases), 2014-04-24 (9), 2015-04-07 (11, insufficient cue variation at the planned split), and 2016-05-13 (6). The rhythm coefficient was positive in eight of nine folds, but the added cue worsened 253 of 516 forecasts and tied three. In the largest miss, sw085a had a large normalized rhythm difference (0.307), and the observed speed change was 0.023 m/s. The rival predicted 0.042 m/s and adding rhythm raised the prediction to 0.163 m/s. Persistence scored 0.01206232 and repeating the recent absolute change scored 0.00762723. Removing sw061b, the largest date by count, gave −0.00069916 with refits. Across all nine date deletions the gains ranged from −0.00069916 to −0.00003196.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired the upper end of this range is +0.0000054 (with the joined codas cut apart too +0.0000036), without sw103a. So it is a loss in eight of nine deletions and nothing in the ninth. Fails as before.
+
 ## Timing and attribution
 
 | Pressure subgroup | Cases | Dates | Main MSE saving | Common-set forward saving | Common-set earlier saving |

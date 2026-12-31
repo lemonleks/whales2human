@@ -27,6 +27,15 @@ every variant on library labels passes (0.9064–0.9196). Hear · held is not
 broken, but this re-check does not cleanly confirm it. The progress bar does
 not move.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* the
+doubt about P1 goes. The test table [lists clicks twice and joins
+codas](../../experiments/s19a-rows/README.md) in 77 rows, and their labels
+were given to the faulty rows. Without these rows the frozen rule reaches
+92.18%. If the other labels count as misses it reaches .9082, and every
+variant of it lies above 0.90 (.9029–.9090). With the rows repaired and the
+old labels kept it is .9029 and .9043.
+
 *Replaced:* "Result: CONFIRMED. … All four pre-declared conditions passed …
 Hear · held stands."
 

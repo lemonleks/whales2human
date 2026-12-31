@@ -38,6 +38,8 @@ The [source-table audit #2762](https://github.com/DenisSergeevitch/whales2human/
 
 **Do both recorders start on the same click?** In [T-3790](alternation-cost.md), 15 of 454 scored S19A links never pair the two first marks under any longest ordered alignment with at most 5 ms delay spread. One more link is unscored. Replacing five lags admits regular alternation in all 45 blocks with one delay per series. At the same 1 ms allowance, 46 links fail on individual clicks alone. Check the measurement error within a series before interpreting switches between series.
 
+[T-4932](../failed/window-clocks.md) checks where to search a second tag for a hypothetical start. In the shortest required window from [T-4557](https://github.com/DenisSergeevitch/whales2human/pull/4557) on 2 March 2015, the same pressure records allow about 190 or 370 ms of extra travel under two local geometries. A 200 ms margin around a clock projection can miss an arrival even with the right clock.
+
 [T-4954](hourly-gaps.md) checks a recurring recorder interruption without using the target hour. For window 9 on 2 March 2015, other hours exclude ten-second breaks at a fixed period of 59 to 61 minutes under the stated clock and mark tolerances. An isolated dropout remains possible. Check raw block times and hydrophone bypass flags before interpreting an empty interval.
 
 ## Checks that answer adjacent questions
@@ -48,7 +50,9 @@ test files in one public example. [Keep training and testing apart](../../experi
 before cropping recordings or fitting the feature extractor. A label
 for an entire window cannot locate the first click.
 
-The pending [#2584](https://github.com/eugeneasib/whales2human/blob/8ebd91e12e233ee5f19e1a0a4e7ffdd54f5b4793/theories/current/blind-clip-edges.md#L31-L35) found a slope peak within 5 ms for 44/44 near and 87/90 far energy peaks, yet no groups matched at both ends with a 250 ms gap rule. The near example had too few groups. [#2587](https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/coincident-stereo.md#L5) concerns separation of constructed collisions, and [#2589](https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/one-pulse-photo.md#L5) tests recovery of a dive label from a pulse interval. Neither establishes that the first marked click belongs to a known caller.
+[T-2584](blind-clip-edges.md) found a slope peak within 5 ms of 44/44 near and 87/90 far energy peaks. No groups matched at both ends between detectors at a 250 ms gap. [T-5321](near-file.md) locates both examples, in [S04](../../SOURCES.md#s04-may-recordings) and [S62R](../../SOURCES.md#s62r-remote-codas) respectively. Within 5 ms, energy peaks matched 44/44 and 84/87 worksheet marks. Applying the 250 ms gap rule to the energy peaks recovered both endpoints for 0/8 and 2/18 worksheet rows. Applying it to pooled sheet marks recovered 0/8 and 3/18. On all nine files of 23 May 2018, energy matched 890/953 marks and 41/172 endpoint pairs at 250 ms. Keep repeated excerpts in the same split.
+
+[#2587](https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/coincident-stereo.md#L5) concerns separation of constructed collisions, and [#2589](https://github.com/DenisSergeevitch/whales2human/blob/b0a7707034a45e5b70009126d512564daf532780/theories/current/one-pulse-photo.md#L5) tests recovery of a dive label from a pulse interval. Neither establishes that the first marked click belongs to a known caller.
 
 [T-3376](bin-origin.md) adds a check for an absent peak. Moving only the energy bin boundaries by 0.25 ms changed detection of 222/2,399 weak planted pulses and 0/2,399 louder controls. For natural starts, compare the two alignments and their union at equal false detections per hour.
 

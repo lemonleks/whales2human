@@ -1,0 +1,18 @@
+old rule, mark 3 of ARRAY_PLAN.md
+   perfect [1.0, 0.998, 1.0, 0.0]
+   nothing [0.005, 0.003, 0.01, 0.0]
+   real [0.214, 0.197, 0.233, 0.0]
+   half the gain asked for (+.12), false as control [0.122, 0.108, 0.137, 0.0]
+   gain +.25, false clicks truly 1.5 times [0.006, 0.003, 0.01, 0.0]
+   gain +.25, false clicks truly twice [0.0, 0.0, 0.002, 0.0]
+   like the old arm real, planted loss mended [0.0, 0.0, 0.002, 0.0]
+   the old arm real [0.0, 0.0, 0.002, 0.0]
+changed rule, decides here
+   perfect [1.0, 0.998, 1.0, 0.0]
+   nothing [0.014, 0.01, 0.02, 0.0]
+   real [0.849, 0.833, 0.864, 0.0]
+   half the gain asked for (+.12), false as control [0.523, 0.501, 0.545, 0.0]
+   gain +.25, false clicks truly 1.5 times [0.341, 0.321, 0.362, 0.0]
+   gain +.25, false clicks truly twice [0.04, 0.032, 0.049, 0.0]
+   like the old arm real, planted loss mended [0.0, 0.0, 0.002, 0.0]
+   the old arm real [0.0, 0.0, 0.002, 0.0]

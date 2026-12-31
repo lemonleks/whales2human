@@ -1,0 +1,187 @@
+244a filled 140 excluded baseline 295
+255b filled 117 excluded baseline 192
+
+repaired right clock shift (s) 0
+241 screen {'B history': 621, 'A history': 21, 'shallow': 673, 'no recent A': 283, 'recent B': 893, 'scored': 169}
+245 screen {'B history': 528, 'recent B': 1052, 'no recent A': 120, 'scored': 71, 'shallow': 693, 'A history': 383, 'outside baseline x=1': 1}
+255 screen {'B history': 245, 'recent B': 590, 'scored': 128, 'shallow': 358, 'no recent A': 101, 'A history': 129}
+259 screen {'B history': 379, 'A history': 253, 'shallow': 313, 'no recent A': 69, 'recent B': 677, 'scored': 24}
+all {'B history': 1773, 'A history': 786, 'shallow': 2037, 'no recent A': 573, 'recent B': 3212, 'scored': 392, 'outside baseline x=1': 1}
+A,B row digest cab85a0f1ffbef5c60f4f590ec3af4a5283105777df430b2f1badd8386cba58f
+H C F G fixed-all fixed-kept rebuilt D
+241 returns after repeat/zero 14/99 15/70
+  lag 35.0 85.0
+  {'minutes': 169, 'starts': 29, 'hits': 14, 'runs': 54, 'mixed': 26, 'mixed returns': 17, 'changed': 94, 'movable returns': 13, 'rejected': 23}
+  F wins/ties/losses vs C 69 0 100 moved C/F 0.3834193639 0.3868455197
+241 0.3852324978 0.3728787267 0.3775978015 -0.0047190747 0.0008373167 -0.0028217382 -0.0034261558 -0.0012929190
+245 returns after repeat/zero 7/41 6/30
+  lag 53.8 66.2
+  {'minutes': 71, 'starts': 13, 'hits': 7, 'runs': 25, 'mixed': 11, 'mixed returns': 7, 'changed': 30, 'movable returns': 5, 'rejected': 11}
+  F wins/ties/losses vs C 31 0 40 moved C/F 0.3721584032 0.3744338956
+245 0.3719166619 0.3708469562 0.3675909877 0.0032559685 0.0015733139 -0.0023364645 -0.0022754924 0.0055314608
+255 returns after repeat/zero 11/109 1/19
+  lag 43.2 76.8
+  {'minutes': 128, 'starts': 12, 'hits': 11, 'runs': 23, 'mixed': 12, 'mixed returns': 6, 'changed': 71, 'rejected': 5, 'movable returns': 5}
+  F wins/ties/losses vs C 29 0 99 moved C/F 0.2140847162 0.2174653744
+255 0.2428493978 0.2117156328 0.2113772777 0.0003383551 -0.0020995636 -0.0028996039 -0.0033806582 0.0037190133
+259 returns after repeat/zero 6/13 0/11
+  lag 36.0 84.0
+  {'minutes': 24, 'starts': 6, 'hits': 6, 'runs': 11, 'mixed': 3, 'mixed returns': 1, 'changed': 9, 'rejected': 7, 'movable returns': 1}
+  F wins/ties/losses vs C 17 0 7 moved C/F 0.5699637329 0.5531806984
+259 0.5497532050 0.5639566373 0.5422013712 0.0217552661 0.0153754547 0.0155430978 0.0167830344 0.0049722316
+all {'minutes': 392, 'starts': 60, 'hits': 38, 'runs': 113, 'mixed': 52, 'mixed returns': 31, 'changed': 204, 'movable returns': 24, 'rejected': 46}
+equal pairs 0.3874379406 0.3798494882 0.3746918595 0.0051576287 0.0039216304 0.0018713228 0.0019251820 0.0032324467
+percent saved vs C 1.35781
+omit 241 0.3881730882 0.3821730754 0.3737232122 0.0084498632 0.0049497350 0.0034356765 0.0037089613 0.0047409019
+omit 245 0.3926117002 0.3828503323 0.3770588168 0.0057915155 0.0047044026 0.0032739186 0.0033254068 0.0024661086
+omit 255 0.4356341216 0.4358941067 0.4291300534 0.0067640533 0.0059286951 0.0034616317 0.0036937954 0.0030702578
+omit 259 0.3333328525 0.3184804386 0.3188553556 -0.0003749171 0.0001036890 -0.0026859355 -0.0030274354 0.0026525184
+PASS
+
+original right clock shift (s) 0
+241 screen {'B history': 621, 'A history': 21, 'shallow': 673, 'no recent A': 283, 'recent B': 893, 'scored': 169}
+245 screen {'B history': 528, 'recent B': 846, 'no recent A': 172, 'shallow': 693, 'scored': 84, 'A history': 524, 'outside baseline x=1': 1}
+255 screen {'B history': 245, 'recent B': 477, 'scored': 134, 'shallow': 358, 'no recent A': 179, 'A history': 158}
+259 screen {'B history': 379, 'A history': 253, 'shallow': 313, 'no recent A': 69, 'recent B': 677, 'scored': 24}
+all {'B history': 1773, 'A history': 956, 'shallow': 2037, 'no recent A': 703, 'recent B': 2893, 'scored': 411, 'outside baseline x=1': 1}
+A,B row digest 787e05c1cbcda305e3bc67af26af5572494b497d5f6ad6f0fc25bdcb7bc0d893
+H C F G fixed-all fixed-kept rebuilt D
+241 returns after repeat/zero 14/99 15/70
+  lag 35.0 85.0
+  {'minutes': 169, 'starts': 29, 'hits': 14, 'runs': 54, 'mixed': 26, 'mixed returns': 17, 'changed': 94, 'movable returns': 13, 'rejected': 23}
+  F wins/ties/losses vs C 69 0 100 moved C/F 0.4743102760 0.4789086456
+241 0.5045736226 0.4614697552 0.4672578416 -0.0057880864 0.0003602747 -0.0039391298 -0.0045983696 -0.0011897168
+245 returns after repeat/zero 4/38 5/46
+  lag 53.8 66.2
+  {'minutes': 84, 'starts': 9, 'hits': 4, 'runs': 25, 'mixed': 14, 'mixed returns': 5, 'changed': 51, 'rejected': 37, 'movable returns': 3}
+  F wins/ties/losses vs C 45 0 39 moved C/F 0.3901245519 0.3801296970
+245 0.3537062975 0.3907951445 0.3793082880 0.0114868565 0.0130828714 0.0098671890 0.0099948549 0.0014920016
+255 returns after repeat/zero 6/108 1/26
+  lag 43.2 76.8
+  {'minutes': 134, 'starts': 7, 'hits': 6, 'runs': 19, 'mixed': 10, 'mixed returns': 4, 'changed': 92, 'rejected': 55, 'movable returns': 3}
+  F wins/ties/losses vs C 31 0 103 moved C/F 0.2562190477 0.2690199305
+255 0.2743358820 0.2543853669 0.2654105669 -0.0110252000 -0.0165625826 -0.0124001003 -0.0128008828 0.0017756828
+259 returns after repeat/zero 6/13 0/11
+  lag 36.0 84.0
+  {'minutes': 24, 'starts': 6, 'hits': 6, 'runs': 11, 'mixed': 3, 'mixed returns': 1, 'changed': 9, 'rejected': 7, 'movable returns': 1}
+  F wins/ties/losses vs C 17 0 7 moved C/F 0.6017164318 0.5801136068
+259 0.5865823754 0.5929834239 0.5670027523 0.0259806715 0.0201063821 0.0199456284 0.0216028250 0.0043778465
+all {'minutes': 411, 'starts': 51, 'hits': 30, 'runs': 109, 'mixed': 53, 'mixed returns': 27, 'changed': 246, 'movable returns': 20, 'rejected': 122}
+equal pairs 0.4297995444 0.4249084226 0.4197448622 0.0051635604 0.0042467364 0.0033683968 0.0035496069 0.0016139535
+percent saved vs C 1.21522
+omit 241 0.4048748516 0.4127213117 0.4039072024 0.0088141093 0.0055422237 0.0058042390 0.0062655990 0.0025485103
+omit 245 0.4551639600 0.4362795153 0.4332237203 0.0030557950 0.0013013581 0.0012021328 0.0014011909 0.0016546042
+omit 255 0.4816207652 0.4817494412 0.4711896273 0.0105598139 0.0111831761 0.0086245625 0.0089997701 0.0015600438
+omit 259 0.3775386007 0.3688834222 0.3706588988 -0.0017754767 -0.0010398122 -0.0021573470 -0.0024681325 0.0006926559
+PASS
+
+excluded right clock shift (s) 0
+241 screen {'B history': 621, 'A history': 21, 'shallow': 673, 'no recent A': 283, 'recent B': 893, 'scored': 169}
+245 screen {'B history': 847, 'recent B': 841, 'A history': 367, 'shallow': 662, 'no recent A': 84, 'scored': 45, 'outside baseline x=1': 1, 'outside baseline x=0': 1}
+255 screen {'B history': 453, 'recent B': 472, 'scored': 72, 'shallow': 338, 'no recent A': 61, 'A history': 152, 'outside baseline x=1': 3}
+259 screen {'B history': 379, 'A history': 253, 'shallow': 313, 'no recent A': 69, 'recent B': 677, 'scored': 24}
+all {'B history': 2300, 'A history': 793, 'shallow': 1986, 'no recent A': 497, 'recent B': 2883, 'scored': 310, 'outside baseline x=1': 4, 'outside baseline x=0': 1}
+A,B row digest 6f78c3002f5eda6de0a2550bfdbc64ac9f59aa65c963219b64568983a9c61e20
+H C F G fixed-all fixed-kept rebuilt D
+241 returns after repeat/zero 14/99 15/70
+  lag 35.0 85.0
+  {'minutes': 169, 'starts': 29, 'hits': 14, 'runs': 54, 'mixed': 26, 'mixed returns': 17, 'changed': 94, 'movable returns': 13, 'rejected': 23}
+  F wins/ties/losses vs C 69 0 100 moved C/F 0.4092165785 0.4139736925
+241 0.3963096833 0.3964172697 0.4016311235 -0.0052138538 0.0004076638 -0.0037122475 -0.0047571140 -0.0004567399
+245 returns after repeat/zero 4/22 4/23
+  lag 53.8 66.2
+  {'minutes': 45, 'starts': 8, 'hits': 4, 'runs': 16, 'mixed': 8, 'mixed returns': 4, 'changed': 22, 'movable returns': 3, 'rejected': 8}
+  F wins/ties/losses vs C 23 0 22 moved C/F 0.4033258651 0.3992394075
+245 0.3841351538 0.4028882637 0.3967717394 0.0061165243 0.0071726334 0.0034442069 0.0040864576 0.0020300667
+255 returns after repeat/zero 6/63 0/9
+  lag 43.2 76.8
+  {'minutes': 72, 'starts': 6, 'hits': 6, 'runs': 13, 'mixed': 6, 'mixed returns': 3, 'changed': 38, 'rejected': 2, 'movable returns': 3}
+  F wins/ties/losses vs C 15 0 57 moved C/F 0.2024407017 0.2052418205
+255 0.2248732467 0.2004278436 0.2003566116 0.0000712319 -0.0021497014 -0.0015693568 -0.0028011188 0.0028723508
+259 returns after repeat/zero 6/13 0/11
+  lag 36.0 84.0
+  {'minutes': 24, 'starts': 6, 'hits': 6, 'runs': 11, 'mixed': 3, 'mixed returns': 1, 'changed': 9, 'rejected': 7, 'movable returns': 1}
+  F wins/ties/losses vs C 17 0 7 moved C/F 0.5349649094 0.5195984606
+259 0.5089392523 0.5309166526 0.5105081443 0.0204085083 0.0138159279 0.0138957763 0.0153664488 0.0050420594
+all {'minutes': 310, 'starts': 49, 'hits': 30, 'runs': 94, 'mixed': 43, 'mixed returns': 25, 'changed': 163, 'movable returns': 20, 'rejected': 40}
+equal pairs 0.3785643340 0.3826625074 0.3773169047 0.0053456027 0.0048116309 0.0030145947 0.0029736684 0.0023719343
+percent saved vs C 1.39695
+omit 241 0.3726492176 0.3780775866 0.3692121651 0.0088654215 0.0062796199 0.0052568755 0.0055505959 0.0033148256
+omit 245 0.3767073941 0.3759205886 0.3708319598 0.0050886288 0.0040246301 0.0028713907 0.0026027387 0.0024858901
+omit 255 0.4297946965 0.4434073953 0.4363036691 0.0071037262 0.0071320750 0.0045425786 0.0048985975 0.0022051287
+omit 259 0.3351060280 0.3332444590 0.3329198249 0.0003246341 0.0018101986 -0.0006124658 -0.0011572584 0.0014818925
+PASS
+
+repaired right clock shift (s) -15
+241 screen {'B history': 621, 'A history': 21, 'shallow': 673, 'no recent A': 283, 'recent B': 893, 'scored': 169}
+245 screen {'B history': 528, 'recent B': 1052, 'no recent A': 120, 'scored': 71, 'shallow': 693, 'A history': 383, 'outside baseline x=1': 1}
+255 screen {'B history': 245, 'recent B': 590, 'scored': 128, 'shallow': 358, 'no recent A': 101, 'A history': 129}
+259 screen {'B history': 379, 'A history': 253, 'shallow': 313, 'no recent A': 69, 'recent B': 677, 'scored': 24}
+all {'B history': 1773, 'A history': 786, 'shallow': 2037, 'no recent A': 573, 'recent B': 3212, 'scored': 392, 'outside baseline x=1': 1}
+A,B row digest cab85a0f1ffbef5c60f4f590ec3af4a5283105777df430b2f1badd8386cba58f
+H C F G fixed-all fixed-kept rebuilt D
+241 returns after repeat/zero 14/99 15/70
+  lag 50.0 70.0
+  {'minutes': 169, 'starts': 29, 'hits': 14, 'runs': 54, 'mixed': 26, 'mixed returns': 17, 'changed': 94, 'movable returns': 13, 'rejected': 23}
+  F wins/ties/losses vs C 69 0 100 moved C/F 0.3869221767 0.3905601301
+241 0.3852324978 0.3761848338 0.3811322264 -0.0049473926 0.0007390346 -0.0029550241 -0.0036379534 -0.0013094392
+245 returns after repeat/zero 7/41 6/30
+  lag 38.8 81.2
+  {'minutes': 71, 'starts': 13, 'hits': 7, 'runs': 25, 'mixed': 11, 'mixed returns': 7, 'changed': 30, 'movable returns': 5, 'rejected': 11}
+  F wins/ties/losses vs C 31 0 40 moved C/F 0.3792747281 0.3808400608
+245 0.3719166619 0.3779564424 0.3739132481 0.0040431943 0.0021822867 -0.0016373482 -0.0015653328 0.0056085271
+255 returns after repeat/zero 11/109 1/19
+  lag 58.2 61.8
+  {'minutes': 128, 'starts': 12, 'hits': 11, 'runs': 23, 'mixed': 12, 'mixed returns': 6, 'changed': 71, 'rejected': 5, 'movable returns': 5}
+  F wins/ties/losses vs C 29 0 99 moved C/F 0.2165286799 0.2200778460
+255 0.2428493978 0.2140617547 0.2139774378 0.0000843168 -0.0023091649 -0.0031185977 -0.0035491660 0.0036334828
+259 returns after repeat/zero 6/13 0/11
+  lag 51.0 69.0
+  {'minutes': 24, 'starts': 6, 'hits': 6, 'runs': 11, 'mixed': 3, 'mixed returns': 1, 'changed': 9, 'rejected': 7, 'movable returns': 1}
+  F wins/ties/losses vs C 17 0 7 moved C/F 0.5734988465 0.5569115989
+259 0.5497532050 0.5676162238 0.5460602129 0.0215560109 0.0151828793 0.0153652585 0.0165872475 0.0049687633
+all {'minutes': 392, 'starts': 60, 'hits': 38, 'runs': 113, 'mixed': 52, 'mixed returns': 31, 'changed': 204, 'movable returns': 24, 'rejected': 46}
+equal pairs 0.3874379406 0.3839548137 0.3787707813 0.0051840324 0.0039487589 0.0019135721 0.0019586988 0.0032253335
+percent saved vs C 1.35017
+omit 241 0.3881730882 0.3865448069 0.3779836330 0.0085611740 0.0050186670 0.0035364376 0.0038242496 0.0047369244
+omit 245 0.3926117002 0.3859542707 0.3803899590 0.0055643117 0.0045375830 0.0030972122 0.0031333760 0.0024309357
+omit 255 0.4356341216 0.4405858333 0.4337018958 0.0068839375 0.0060347335 0.0035909621 0.0037946538 0.0030892837
+omit 259 0.3333328525 0.3227343436 0.3230076375 -0.0002732938 0.0002040522 -0.0025703233 -0.0029174841 0.0026441902
+PASS
+
+repaired right clock shift (s) 15
+241 screen {'B history': 621, 'A history': 19, 'no recent A': 282, 'shallow': 673, 'recent B': 893, 'scored': 172}
+245 screen {'B history': 528, 'recent B': 1052, 'no recent A': 120, 'scored': 71, 'shallow': 693, 'A history': 383, 'outside baseline x=1': 1}
+255 screen {'B history': 245, 'recent B': 590, 'scored': 125, 'shallow': 358, 'no recent A': 104, 'A history': 129}
+259 screen {'B history': 379, 'no recent A': 70, 'shallow': 313, 'scored': 24, 'recent B': 677, 'A history': 252}
+all {'B history': 1773, 'A history': 783, 'no recent A': 576, 'shallow': 2037, 'recent B': 3212, 'scored': 392, 'outside baseline x=1': 1}
+A,B row digest 9a5905f98d03fa194667fd7d9a50d3ca495cb00cef1359e437a30bd41809364d
+H C F G fixed-all fixed-kept rebuilt D
+241 returns after repeat/zero 17/97 13/75
+  lag 40.0 80.0
+  {'minutes': 172, 'starts': 30, 'hits': 17, 'runs': 58, 'mixed': 27, 'mixed returns': 17, 'changed': 91, 'movable returns': 14, 'rejected': 20}
+  F wins/ties/losses vs C 79 0 93 moved C/F 0.3660651207 0.3660978747
+241 0.3528810731 0.3750377061 0.3722853304 0.0027523757 0.0027686423 -0.0005538379 -0.0000327540 0.0027851297
+245 returns after repeat/zero 7/41 6/30
+  lag 51.2 68.8
+  {'minutes': 71, 'starts': 13, 'hits': 7, 'runs': 25, 'mixed': 11, 'mixed returns': 7, 'changed': 30, 'movable returns': 5, 'rejected': 11}
+  F wins/ties/losses vs C 31 0 40 moved C/F 0.3652574754 0.3684422277
+245 0.3659099081 0.3668040237 0.3637253560 0.0030786676 0.0007298406 -0.0031525355 -0.0031847524 0.0062634200
+255 returns after repeat/zero 11/110 0/15
+  lag 31.8 88.2
+  {'minutes': 125, 'starts': 11, 'hits': 11, 'runs': 22, 'mixed': 9, 'mixed returns': 4, 'changed': 59, 'rejected': 4, 'movable returns': 4}
+  F wins/ties/losses vs C 26 0 99 moved C/F 0.2127907165 0.2144670348
+255 0.2352937228 0.2171717292 0.2153943807 0.0017773484 -0.0013239221 -0.0010614853 -0.0016763183 0.0034536668
+259 returns after repeat/zero 2/10 4/14
+  lag 39.0 81.0
+  {'minutes': 24, 'starts': 6, 'hits': 2, 'runs': 12, 'mixed': 4, 'mixed returns': 1, 'changed': 10, 'rejected': 9, 'movable returns': 1}
+  F wins/ties/losses vs C 12 0 12 moved C/F 0.5037950254 0.5174287210
+259 0.4858146176 0.5053700601 0.5268165790 -0.0214465189 -0.0141603741 -0.0131712070 -0.0136336956 -0.0078128233
+all {'minutes': 392, 'starts': 60, 'hits': 37, 'runs': 117, 'mixed': 51, 'mixed returns': 29, 'changed': 190, 'movable returns': 24, 'rejected': 44}
+equal pairs 0.3599748304 0.3660958798 0.3695554115 -0.0034595318 -0.0029964533 -0.0044847664 -0.0046318801 0.0011723483
+percent saved vs C -0.94498
+omit 241 0.3623394162 0.3631152710 0.3686454386 -0.0055301676 -0.0049181519 -0.0057950759 -0.0061649221 0.0006347545
+omit 245 0.3579964712 0.3658598318 0.3714987634 -0.0056389316 -0.0042385513 -0.0049288434 -0.0051142560 -0.0005246756
+omit 255 0.4015351996 0.4157372633 0.4209424218 -0.0052051585 -0.0035539637 -0.0056258601 -0.0056170673 0.0004119088
+omit 259 0.3180282346 0.3196711530 0.3171350224 0.0025361306 0.0007248536 -0.0015892862 -0.0016312749 0.0041674055
+FAIL

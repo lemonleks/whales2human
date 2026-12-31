@@ -1,0 +1,56 @@
+Which sizes? Of the tallest good peaks from 4.3 ms on, April to December of each year: the share of the tracks, and the mean of the shares of the days, where a day with many tracks counts no more than one with few
+  2022, April and May: 120 tracks, middle 7.0 ms. under 5 ms 4%, 5 to 6.5 ms 17%, over 6.5 ms 79% | by days 2%, 12%, 86% | 3, 9, 20 of 20 days have one. Listened to 120 of 1,464 hours, on 38 of 61 days
+  2022, June and July: 605 tracks, middle 6.7 ms. under 5 ms 14%, 5 to 6.5 ms 32%, over 6.5 ms 54% | by days 13%, 39%, 48% | 29, 45, 45 of 52 days have one. Listened to 375 of 1,464 hours, on 59 of 61 days
+  2022, August and September: 876 tracks, middle 5.7 ms. under 5 ms 32%, 5 to 6.5 ms 39%, over 6.5 ms 29% | by days 26%, 40%, 34% | 45, 48, 48 of 54 days have one. Listened to 463 of 1,464 hours, on 59 of 61 days
+  2022, October: 151 tracks, middle 5.4 ms. under 5 ms 38%, 5 to 6.5 ms 42%, over 6.5 ms 20% | by days 23%, 44%, 32% | 10, 15, 12 of 19 days have one. Listened to 125 of 744 hours, on 28 of 31 days
+  2022, November and December: 194 tracks, middle 6.3 ms. under 5 ms 15%, 5 to 6.5 ms 39%, over 6.5 ms 46% | by days 16%, 28%, 56% | 11, 12, 18 of 20 days have one. Listened to 88 of 1,464 hours, on 28 of 61 days
+  2023, April and May: 72 tracks, middle 6.9 ms. under 5 ms 17%, 5 to 6.5 ms 6%, over 6.5 ms 78% | by days 19%, 4%, 78% | 7, 2, 17 of 18 days have one. Listened to 63 of 1,464 hours, on 24 of 61 days
+  2023, June and July: 355 tracks, middle 6.4 ms. under 5 ms 16%, 5 to 6.5 ms 43%, over 6.5 ms 41% | by days 20%, 41%, 38% | 20, 26, 24 of 33 days have one. Listened to 219 of 1,464 hours, on 44 of 61 days
+  2023, August and September: 1250 tracks, middle 6.3 ms. under 5 ms 14%, 5 to 6.5 ms 47%, over 6.5 ms 39% | by days 16%, 46%, 38% | 49, 53, 52 of 56 days have one. Listened to 552 of 1,464 hours, on 57 of 61 days
+  2023, October: 80 tracks, middle 5.4 ms. under 5 ms 24%, 5 to 6.5 ms 51%, over 6.5 ms 25% | by days 20%, 47%, 33% | 8, 13, 10 of 18 days have one. Listened to 92 of 744 hours, on 29 of 31 days
+  2023, November and December: 63 tracks, middle 6.2 ms. under 5 ms 10%, 5 to 6.5 ms 48%, over 6.5 ms 43% | by days 8%, 42%, 50% | 4, 12, 13 of 18 days have one. Listened to 68 of 1,464 hours, on 27 of 61 days
+  2024, April and May: 9 tracks, middle 7.4 ms. under 5 ms 0%, 5 to 6.5 ms 22%, over 6.5 ms 78% | by days 0%, 40%, 60% | 0, 2, 2 of 3 days have one. Listened to 51 of 1,263 hours, on 23 of 53 days
+  2024, June and July: 563 tracks, middle 6.3 ms. under 5 ms 12%, 5 to 6.5 ms 42%, over 6.5 ms 46% | by days 11%, 49%, 40% | 23, 41, 38 of 50 days have one. Listened to 370 of 1,464 hours, on 60 of 61 days
+  2024, August and September: 561 tracks, middle 6.3 ms. under 5 ms 11%, 5 to 6.5 ms 50%, over 6.5 ms 39% | by days 14%, 47%, 39% | 26, 38, 34 of 42 days have one. Listened to 334 of 1,464 hours, on 50 of 61 days
+  2024, October: 32 tracks, middle 4.9 ms. under 5 ms 56%, 5 to 6.5 ms 31%, over 6.5 ms 12% | by days 38%, 32%, 30% | 5, 5, 3 of 10 days have one. Listened to 34 of 744 hours, on 19 of 31 days
+  2024, November and December: 62 tracks, middle 6.8 ms. under 5 ms 8%, 5 to 6.5 ms 37%, over 6.5 ms 55% | by days 9%, 28%, 63% | 4, 7, 10 of 13 days have one. Listened to 37 of 1,464 hours, on 18 of 61 days
+Which months carry it? 2023 and 2024 without one month, the two readings
+  without month 4: -0.41 ms, 1.6% of the turns | -0.43 ms, 2.5% of the turns
+  without month 5: -0.40 ms, 1.9% of the turns | -0.44 ms, 2.3% of the turns
+  without month 6: -0.57 ms, 0.9% of the turns | -0.52 ms, 1.4% of the turns
+  without month 7: -0.59 ms, 1.8% of the turns | -0.57 ms, 1.6% of the turns
+  without month 8: -0.61 ms, 0.9% of the turns | -0.62 ms, 1.4% of the turns
+  without month 9: -0.50 ms, 1.6% of the turns | -0.51 ms, 4.3% of the turns
+  without month 10: -0.29 ms, 9.7% of the turns | -0.29 ms, 9.6% of the turns
+  without month 11: -0.42 ms, 15.9% of the turns | -0.46 ms, 17.6% of the turns
+  without month 12: -0.53 ms, 0.8% of the turns | -0.58 ms, 0.9% of the turns
+  The same by the middle day of the week, as @cheack asked in #5152, with the two seasons apart
+  without the weeks of April and May, the tallest good peak from 4.3 ms on: -0.31 ms (-0.05, -0.56), 6.3% of the turns
+  without the weeks of April and May, the rule of T-2310: -0.33 ms (-0.11, -0.55), 5.5% of the turns
+  June to October alone, the tallest good peak from 4.3 ms on: -0.23 ms (+0.05, -0.51), 30.7% of the turns
+  June to October alone, the rule of T-2310: -0.36 ms (-0.17, -0.55), 21.8% of the turns
+Which sizes carry it?
+  without all up to 5 ms: -0.47 ms, 1.8% of the turns | -0.49 ms, 1.4% of the turns
+  without all over 6.5 ms: -0.03 ms, 45.1% of the turns | -0.14 ms, 33.1% of the turns
+One value for each recording, the middle of its tracks
+  -0.47 ms, 1.4% of the turns | -0.48 ms, 1.8% of the turns
+One value for each hour, the middle of its tracks
+  -0.42 ms, 0.3% of the turns | -0.44 ms, 0.5% of the turns
+Without the longest visit of each season (days in a row with tracks)
+  -0.61 ms, 1.1% of the turns | -0.63 ms, 0.8% of the turns, left out 2023-21, 2024-12
+Without each single visit in its turn: how many of them leave more than 5% of the turns, by reading
+  the tallest good peak from 4.3 ms on: 0 of 77 visits. 
+  the rule of T-2310: 3 of 69 visits. without 10 November 2024 to 11 November (7 tracks) -0.48 ms, 11.5%; without 27 November 2024 to 28 November (19 tracks) -0.47 ms, 9.2%; without 17 November 2023 to 18 November (5 tracks) -0.48 ms, 6.5%
+The noise, in the same weeks: tallest good peak, weeks with three tracks or more in the quieter and in the louder half
+  2022: 10 weeks of August to October and 16 others. Quieter half -0.78 ms, louder half -0.27 ms
+  2023: 10 weeks of August to October and 6 others. Quieter half -0.60 ms, louder half +0.19 ms
+  2024: 7 weeks of August to October and 10 others. Quieter half -0.28 ms, louder half -0.17 ms
+The two readings take mostly the same tracks, so they are not two proofs. By the tallest good peak from 4.3 ms on, 2023 and 2024:
+  of the 1,428 tracks that pass the rule of T-2310 1,425 are in the other reading too, 1,422 with the same spacing
+  of the 3,057 tracks of the other reading 872 have no spacing in T-2986 and 457 one up to 4.3 ms
+  tracks that pass the rule of T-2310: 1,425 tracks, -0.50 ms (-0.38, -0.62), 1.8% of the turns give as little, 98.2% as much. With both seasons turned alike 6.1% as little
+    of the tracks in other recordings within 3 hours 20.0% have the same spacing in the mean, 5 and 7 days away 7.8% (1,172 tracks)
+  tracks that do not: 1,632 tracks, -0.10 ms (+0.10, -0.30), 32.1% of the turns give as little, 68.0% as much. With both seasons turned alike 30.8% as little
+    of the tracks in other recordings within 3 hours 11.9% have the same spacing in the mean, 5 and 7 days away 6.8% (1,473 tracks)
+As the words of the plan have it: the column `pulses` of T-2986 from 4.3 ms on, in place of the tallest good peak
+  pulses: 1,728 tracks, -0.53 ms (-0.30, -0.76), 1.7% of the turns give as little, 98.4% as much. With both seasons turned alike 5.9% as little

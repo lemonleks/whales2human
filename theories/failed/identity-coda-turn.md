@@ -285,6 +285,13 @@ and loudness);
 another whale's `1+1+3` against its other five-click codas: +0.116 after the
 coda, +0.117 before it, difference −0.001, −0.038 to +0.033; unresolved).
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the difference of
+#2997 is +0.006 (−0.042 to +0.051). With the joined codas cut apart too
+it is +0.008 (−0.038 to +0.052). It is still unresolved.
+
 ## S590Z
 
 The S590Z DSWP buzz table was read once during planning. S590Z is not used in

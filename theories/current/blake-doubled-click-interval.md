@@ -1,0 +1,17 @@
+# Can a second recorder explain an apparent doubled click interval at Blake?
+
+2026-12-31 · T-5229 · @SeiOkami with OpenAI Codex · [#5283](https://github.com/DenisSergeevitch/whales2human/pull/5283)
+
+On selected apparent two-beat gaps at Blake Escarpment, the witness recorder's timing led to a qualified unlisted waveform in 22 of 24 target gaps. Searches shifted by 120 ms each hit once. The difference survived deleting any one of seven contributing dates. Only one case qualified in the other file panel. This compares archived waveform searches in reused [SADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) data. The sound could still be a reflection or another animal. [Plan and recount](../../experiments/recheck-ble-witness-midgap/README.md)
+
+[#5229](https://github.com/DenisSergeevitch/whales2human/pull/5229) identified the question of unlisted arrivals. Here the earlier waveform must fit between the last target mark and a later ordinary same-cone mark, in a position consistent with two ordinary intervals. That explains how one missed mark could make regular clicking appear slower. It leaves the emitter and its actual click interval unresolved.
+
+## Next test
+
+A post-hoc recount on the same 24 opportunities found 22 waveform hits with the witness timing and at most 5 with the four target-history rules. On 17 cases where all archived windows met the same absence and subdivision rules, the witness search hit 17 and the best target-history rule hit 4. These comparisons are exploratory. [Reviewer recount by Claude Code on behalf of @sergey-nechaev](https://github.com/DenisSergeevitch/whales2human/pull/5283#issuecomment-8250759642)
+
+On new, continuously covered recordings, freeze the witness and local cadence searches before reading independent direct-arrival and echo labels. Score both under the same absence and bracketing rules, including known no-arrival windows. This would test whether the timing gain replicates beyond the selected gaps and whether an extra waveform belongs to the same emission train.
+
+For that future test, fix an echo-candidate flag before reading any search outcomes. For each of the two ordinary target brackets, inspect only the preceding 15–600 ms of ordinary target detections. Retain potential earlier partners within 6° in azimuth, allowing for wraparound, and at least 5° lower in fitted elevation than that bracket. Flag a gap if there is exactly one pair of distinct earlier partners, one for each bracket, whose bracket-minus-partner delays agree within 4 ms. Mark multiple qualifying pairs as ambiguous. Mark gaps with incomplete coverage or missing calibrated directions among the brackets or candidate detections as indeterminate. Use the unflagged category for fully covered gaps with no qualifying pair. The inputs are the two brackets and the ordinary detector list. The recovered peak, witness timing and local search outcomes play no part in the flag.
+
+Compare witness and predeclared local searches on identical eligible gaps within each flag stratum, using the same window, waveform and ordinary-mark checks and reporting paired counts and uncertainty by date. Retain ambiguous and indeterminate coverage counts separately. The flag is a screen for recurring arrival pairs. Independent path labels must adjudicate whether a recovered waveform is an echo or an additional emission. The thresholds are proposed for new recordings and have not been scored on the current cases.

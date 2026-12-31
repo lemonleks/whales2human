@@ -1,0 +1,20 @@
+central 9 (ms) 145 required [12, 13, 16, 18, 19] others [11, 14, 15, 17]
+photo 9 (ms) 149 required [12, 13, 16, 18, 19] others [11, 14, 15, 17]
+train 9 (ms) 148 required [12, 13, 16, 18, 19] others [11, 14, 15, 17]
+all 9 (ms) 34 required [16, 18, 19] others [14, 15, 17]
+stress 9 (ms) 65 required [18, 19] others []
+9 central (s) 0.145881337
+9 static error 5 delay floors (us) 190426 369729
+  eligible / split with guard [(11, 6), (6, 2)]
+9 static error 20 delay floors (us) 170687 359272
+  eligible / split with guard [(16, 11), (16, 11)]
+Trains 20476 20233 accepted 333 bins 12 shifted hits 0
+Affine bound from two bracketing anchors alone excludes overlap
+Marks 432 train A only / B only / both / neither 0 145 188 0
+9 vetoes A / B 0 0
+9 vetoes A / B 0 3
+9 vetoes A / B 0 0
+Trains 30987 18674 accepted 398 bins 13 shifted hits 0
+Coda pairs 119 75 71 in windows 71 0 0
+Trains 25640 22961 accepted 406 bins 14 shifted hits 0
+Coda pairs 090 179 173 in windows 173 0 0

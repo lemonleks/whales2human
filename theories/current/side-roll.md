@@ -59,6 +59,15 @@ positive only without 078a and 085a. Removing the largest date 061b gave
 −.009158. Removing >5° net movement over two seconds left 4/54 banks and
 gain −.009009. Earlier movement remains plausible even inside the gate.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#same-verdict-but-a-sentence-no-longer-holds)
+no deletion of one wearer leaves a gain, the highest is −.0027. But this
+is a forecast of roll, and the roll of the repair [failed its
+checks](../../experiments/posture-audit/README.md#what-this-cannot-clear).
+So the new number is open. The result stays inconclusive.
+
 Of 2,462 development starts, 955 failed role checks, 21 the opening
 rule, 779 had competing marks, 15 failed coverage, 350 were too close
 and 268 failed posture, including all candidates on 106a and 114b.

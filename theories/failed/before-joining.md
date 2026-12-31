@@ -6,6 +6,12 @@ gave −4.52 points, but the sign changes without the single pair
 on 1 April. Pooling the 38 pairs gave +7.89 points. These data
 neither establish nor rule out a ten-point increase.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the nine dates
+give +1.0 points (−5.1 to +13.7 without one date). Ten were asked.
+
 A separate timing comparison still finds **247 cued returns
 against 149.39 expected** among 1,429 with disjoint donors
 matched on local voice and prior band. Earlier similarity alone

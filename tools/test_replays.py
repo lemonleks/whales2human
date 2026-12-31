@@ -5,6 +5,7 @@ import unittest
 from contextlib import redirect_stdout
 from io import StringIO
 from pathlib import Path
+from unittest.mock import patch
 
 checker = runpy.run_path(str(Path(__file__).with_name("check_replays.py")))
 guide_errors = checker["guide_errors"]
@@ -23,6 +24,32 @@ FILES = {
     "experiments/paired_opening.py",
     "experiments/waveforms.py",
 }
+
+
+class TestEncoding(unittest.TestCase):
+    def test_utf8_checkout_and_base_on_a_cp1251_system(self):
+        # The ledger contains Ø (C3 98 in UTF-8). CP1251 cannot decode byte 0x98.
+        guide = "## Ø\n```unknown\n".encode("utf-8")
+        ledger = "## S01 Ø\n".encode("utf-8")
+
+        def read(path, encoding="cp1251"):
+            return (ledger if path.name == "SOURCES.md" else guide).decode(encoding)
+
+        def git(args, *, cwd, encoding="cp1251", **kwargs):
+            if args[1] == "ls-tree":
+                return ""
+            return read(Path(args[-1].split(":", 1)[1]), encoding)
+
+        check = checker["check"]
+        with (
+            patch.dict(checker["EXPECTED"], clear=True),
+            patch.object(Path, "read_text", read),
+            patch("subprocess.check_output", git),
+            redirect_stdout(StringIO()) as output,
+        ):
+            check(Path("README.md"), "origin/main")
+        self.assertIn("Already present on base: Unexpected fence in Ø", output.getvalue())
+        self.assertIn("No new guide errors", output.getvalue())
 
 
 class TestSources(unittest.TestCase):

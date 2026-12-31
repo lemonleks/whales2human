@@ -293,6 +293,14 @@ close and require the full 900 s within estimated wear. With 090b
 removed, one such crossing remains on 119b. Thus even a success
 with support from a second recorder can be a repeated outcome.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired it is four of
+seven. One bout on 114b turns into `1+1+3` only, and its dive follows a
+comparison bout as well. Pooling every recorder gives 24 such bouts
+instead of 23. The answer stays "no".
+
 The [merged #474](https://github.com/DenisSergeevitch/whales2human/blob/8a9aeb99a97789171d05fa6e9f0fa75d8fbeccc7/theories/current/chorus-dive.md)
 already reports the pooled sample, 384 selections and closure
 check. Those agree with our recount. It also distinguishes the

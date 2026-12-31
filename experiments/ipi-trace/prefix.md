@@ -49,6 +49,13 @@ on the destination tag cost 25 correct agreements on the original
 queries. Another 38 queries became ambiguous and added exactly 25
 correct agreements, masking the loss in pooled counts.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the expansion
+costs 26 correct agreements and adds 25, so the pooled count goes from
+210 to 209.
+
 After seeing these results we [planned](fusion-plan.md) a softer
 combination. Divide both distances by their respective median for
 linked training pairs and add. With a cutoff learned on the other

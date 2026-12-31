@@ -1,0 +1,41 @@
+file pairs sharing 19 gaps []
+excluded opening 078c 17686 kept 0
+excluded opening 078c 21122 kept 0
+excluded opening 078c 24445 kept 0
+excluded opening 078c 27706 kept 0
+excluded opening 078c 30636 kept 0
+excluded opening 078c 33703 kept 0
+excluded opening 090c 28812 kept 0
+101 marks in 83.999875 s, 260 windows
+ms, target, other forward, reversed
+30 77 39 39
+15 68 27 28
+3 46 13 13
+3 ms: core, early, late, outside
+other ('078a', 12633) k=-2 shift=360.282672211475 13 2 2 84
+  quarter 1 5 0 0 15
+  quarter 2 2 0 0 23
+  quarter 3 2 0 0 17
+  quarter 4 4 2 2 29
+reverse ('090a', 35990) k=-31 shift=237.780270189227 13 2 5 81
+  quarter 1 5 1 1 30
+  quarter 2 1 0 1 17
+  quarter 3 5 1 1 18
+  quarter 4 2 0 2 16
+target k=-3 shift=211.983202315037 46 24 2 29
+  quarter 1 11 5 0 4
+  quarter 2 13 10 0 2
+  quarter 3 5 0 2 12
+  quarter 4 17 9 0 11
+changes, errors, baseline, verdict: 27 22 24 fails
+k=-3 optimal shifts [211.983194208165, 211.983210421909]
+  internal boundary 211.983204967575
+k=-3 optimal shifts [211.983411976916, 211.983754137534]
+  counts and step 46 24 2 29 25 22 24 fails
+  counts and step 46 24 2 29 27 22 24 fails
+  counts and step 46 25 2 28 27 22 25 fails
+across ties: fails
+omit 1 train=37/81 k=-4 shift=211.985836404116 held 7 6 0 7
+omit 2 train=36/76 k=-4 shift=211.984204585383 held 5 10 0 10
+omit 3 train=41/82 k=-3 shift=211.983202315037 held 5 0 2 12
+omit 4 train=30/64 k=-3 shift=211.983583057225 held 16 8 0 13

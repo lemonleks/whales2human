@@ -7,6 +7,16 @@ This comparison holds its 554 predictions fixed. It gives each target
 whichever of two recorded durations helps the update most, even allowing
 inconsistent choices within a conversation.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [every click listed once](../experiments/s19a-rows/README.md) in
+S19A the largest saving is 6.66% and passes the 5%. Of the 1,024 ways
+to choose the endings of 563 targets 504 reach it, and the smallest
+saving is 1.27%. With the joined codas cut apart too only four ways
+are left, from 0.90% to 6.42%. The update stays retired, because it
+still saves less than 5% on the [later
+dates](../theories/failed/duration-before-entry.md).
+
 @aumkara with OpenAI GPT-6.3 Astra · exploratory check of @vezmenov's [duration result](../theories/failed/duration-before-entry.md)
 · [plan and follow-up](duration-boundaries-plan.md) · [code](duration_boundaries.py).
 Keep the update retired. The finding here concerns sensitivity of a

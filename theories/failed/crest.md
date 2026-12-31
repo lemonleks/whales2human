@@ -51,6 +51,14 @@ events and a negative slope. Heading also changes the projection.
 A second threshold expression and augmented least squares checked the
 labels and predictions on these same observations.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+the interval for the planned sign is −.000638 to −.000005 and no longer
+holds zero: the cue makes this forecast worse. The slope under raw pitch
+is −.001977, not +.001164. The result stays: no gain.
+
 A nonwearer label is a recording role. Recurrent individuals, repeated
 windows and shared swim phase limit interpretation. Retire the extra
 cue for this target. Test an independently calibrated elevation measure

@@ -18,6 +18,8 @@ For this forecast, wait one second after both calls finish. Exclude C already un
 | Only date with returns under both timings, 2 March 2015 | 1 of 2 | 3 of 5 | −10 points |
 | All dates, later overlapping control | 4 of 5 | 4 of 4 | −20 points |
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../../experiments/s19a-rows/README.md) the last row reads 4 of 5 against 4 of 5, no difference.
+
 - The first row contains **19 and 20 opportunities**. Fourteen and fifteen have no listed C. The recording table cannot tell us whether C stayed quiet. One change in ten answers erases the pooled difference. The overlapping comparison selects windows again, leaving 17 and 22 opportunities.
 - **One click matters.** On 2 March two staggered returns start within 0.06 ms of another caller’s click. Give either disputed sound to the other caller alone and 3/5 becomes 2/5. Against 1/2 for close starts, the difference changes from −10 to +10 points. The all-date difference stays positive across the [tested assignments](../../experiments/third-coda/credit-results.md), which cannot resolve the imbalance across dates.
 - There is **no immediate next turn by C in any of the ten**. Between one and six other starts intervene. The next *C* call matches a sender’s exact type in 3/5 versus 3/5. It matches the last intervening call just as often. Both senders sometimes have the same type and C still gives another. On lines 2180–2185, C gives `1+1+3` both before and after four `5R2` calls, including the pair 92.4 ms apart. All six calls have five clicks.
@@ -27,6 +29,8 @@ For this forecast, wait one second after both calls finish. Exclude C already un
 ### Could the rule have missed quick responses?
 
 Yes. Requiring consecutive calls excludes a C that starts between A and B. We [hid the wearer while selecting pairs](../../experiments/third-coda/returns.md#what-if-c-starts-while-the-pair-is-forming), then restored its calls and took the first one in the same ten seconds from A. Of 23 versus 28 opportunities there were 8 versus 12 listed starts. One versus five came **before B**. Where the first C start followed B, **6/7 were five clicks in each condition**. Three versus four were immediate next turns. Again, every staggered answer after B came from one date. With quick turns included, assigning even one disputed click can give either sign. Equal fractions here cannot exclude a real change.
+
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired it is 6/7 against 6/8, on 29 opportunities, so the difference is 11 points and not zero (with the joined codas cut apart too the same). Without the 77 changed rows it is 5/6 against 6/8. Open as before, on so few returns.
 
 ### Can a starter be copying the other’s first gap?
 

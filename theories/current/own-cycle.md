@@ -40,6 +40,13 @@ dates stay positive. The frozen verdict below is unchanged. The positive forecas
 records does not survive this more local comparison
 ([details](#post-hoc-control-after-review-same-cluster-risk-sets)).
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in
+the rows of S19A](../../experiments/s19a-rows/README.md) repaired this gain is about nothing,
++0.0004 nats per start on 7 of 12 dates. With every click listed once and the joined codas
+left as they are it is −0.0006 on 6 of 12. The frozen verdict stays: the hazard ratio is 0.77
+on both tables, with an interval below 1.
+
 @Takexito · [#465](https://github.com/DenisSergeevitch/whales2human/pull/465) ·
 [plan, frozen before scoring](../../experiments/own-cycle-plan.md) ·
 [scorer](../../experiments/own_cycle.py) · [independent checker](../../experiments/own_cycle_check.py) ·

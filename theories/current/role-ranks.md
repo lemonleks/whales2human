@@ -6,6 +6,8 @@
 
 **Exploratory.** The expanded comparison cleared the planned date thresholds, but 11 of 19 dates contributed one excerpt pair apiece. Ten of those 11 pairs gave perfect agreement. The eight dates with multiple pairs averaged just 53.68%. In the subset allowing us to compare one role against itself, using the other role added 1.83 percentage points, with a range including zero. The evidence does not establish adjustment by either caller.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../../experiments/s19a-rows/README.md) using the other role adds 1.56 percentage points on eight dates. With the joined codas cut apart too it costs 1.10 points on nine. The dates with several pairs average 56.1% and 59.3% instead of 53.68%. Both primary estimates still clear their thresholds, on 18 dates and 12.
+
 ## What can be compared
 
 [The parent](https://github.com/DenisSergeevitch/whales2human/pull/1923) used the supplied type and click count. We recovered 149 agreements in 244 choices over 97 pairs and eight dates, 67.07% by date. That test still lacks two dates. The May sheets have no matching type field. Here we apply one relative rhythm rule to all archives, also allowing the labelled view sw133a. An earlier archive adds two reported individual codes in place of a focal and an outside pool. These design changes make this a distinct test.

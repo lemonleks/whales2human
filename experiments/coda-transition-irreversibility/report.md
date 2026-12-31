@@ -77,6 +77,8 @@ Nothing in this section is in the frozen plan. Added after review.
 | `S01_PRE2014` | 74 | 80 | 1055 | 76.50% | 0.3991 | +0.1819 [+0.0765, +0.2372] | 0.0010 | 0.0010 | 1.5810 | +0.6953 [+0.6212, +0.9863] | 0.0010 | 0.0010 |
 | `S02_ALL` | 195 | 196 | 14722 | 32.55% | 0.2126 | -0.0025 [-0.0145, +0.0095] | 0.7313 | 0.6803 | 1.5762 | +0.2822 [+0.3710, +0.4837] | 0.0010 | 0.0010 |
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired `p_rev_tv` of `S19A_FOCAL_GAP15S` is .0979, and with the joined codas cut apart too .0260. It is one of several variants, and the study's word stays.
+
 > **The intervals for `I_off` give no support.** Those of `S782M`, `S782M_CLEAN_CONF80`, `S782M_HEL` and `S02` lie above their own estimate. A date drawn twice repeats its bouts and raises `I_off`, and the faulty shuffle was used here too.
 
 ## 4. Planned results without the top date

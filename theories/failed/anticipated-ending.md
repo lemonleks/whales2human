@@ -2,6 +2,8 @@
 
 **The forecast exists. Adding it did not improve the forecast of the other whale's next start.** Two gaps into a call, a listener could already narrow down how long the call will last: on 13 of 14 dates the first two gaps improved the forecast of the caller's remaining duration, by 21.0% and 18.7%. Giving that same forecast to a model of the tag wearer's next start made it 1.34% and 0.01% worse. That model already knew the caller's two raw gaps and their span, and the forecast ending is computed from those gaps. So the test asks whether this summary adds anything to them. It does not ask whether the other whale uses the information.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired it is 2.05 and 0.26% worse, and with the joined codas cut apart too 3.05% worse and 0.04% better. The 2% that were asked are missed on every table.
+
 2026-12-21 · exploratory, on spent dates · @danissimov with an earlier agent session, packaged by Claude · [Programs, plan and output](../../experiments/anticipated-ending/README.md)
 
 ## Why ask

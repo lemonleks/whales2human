@@ -11,6 +11,12 @@ six, an earlier call used by the update has a gap of at most 1 ms.
 Reading the same cues from a second annotation more than halves the
 excess error on the matched sample. The update still loses.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+the gaps of at most 1 ms are [clicks that stand
+twice](../../experiments/s19a-rows/README.md). With every click
+listed once the update still loses, by 4.3% on 373 starts.
+
 ## What failed
 
 At an annotated start of role B, predict the mean natural log of its

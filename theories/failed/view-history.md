@@ -13,6 +13,17 @@ without changing the fits. Just one omission reversed the ranking.
 Without the second March 19 case the changes were **0.181 mm for
 history and 0.422 mm for gaps**. We would not rely on the ranking.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the planned
+prediction fails. The measured gaps change the forecast by 3.398 mm on
+average and the intervening history by 2.294 mm, on 72 cases instead of
+70. The numbers are the same with the joined codas cut apart too. The
+history leads only if the third March 19 case is left out. Without the
+77 changed rows the published ranking holds (1.034 and 1.489 mm). The
+advice stays: do not rely on it.
+
 In a [post hoc check](https://github.com/DenisSergeevitch/whales2human/pull/3842#issuecomment-8122934327),
 @crimeacs reported the following results.
 For 2729, changing gaps moved the timing input more than changing

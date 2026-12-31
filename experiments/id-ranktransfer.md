@@ -25,6 +25,8 @@ We kept the original requirement of at least nine completed earlier pairs and va
 * The timing audit found one truncated sequence in group 20. [Omitting its link](id_ranktruncate.py) reduced five tests with three disagreements to four tests with one disagreement. One of four common decisions changed. Neither fit retained any jointly stable test in this group.
 * [Continuous prediction](id-rankoffset.md) gave lower pooled mean absolute error for a simple offset than for the two groups in either direction. On ten retained series the offset cost 2.60 ticks versus 6.80 and 5.30 for the groups. A tick is 1/120 ms. Leaving out group 17 reverses the second direction on sw119.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* the sequence of group 20 was cut short by a click that stands twice, on line 3641 of S19A. With [every click listed once](../experiments/s19a-rows/README.md) nothing is cut short, and the group has five tests with two disagreements instead of three. On sw119 there are four disagreements in 18 tests instead of five. Stability still keeps ten tests with one disagreement.
+
 We had inspected counts and earlier related timing studies before this comparison. The four dates are outside the sw090 analysis, but the paired catalogue comes from the same archive. The test operates after both sides have sufficient measurements and their timing match is known. A disagreement is a difference between two measurement ranks. It cannot say which recorder is wrong or whether two whales called. Independent localization and longer paired histories remain necessary.
 
 ## Replay

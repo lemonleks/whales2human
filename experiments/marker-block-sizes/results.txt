@@ -1,0 +1,8 @@
+profiles 225132 above 5% 1286
+minimum largest period permitting a violation 53
+equal (10, 10, 10, 10, 10, 10, 10, 10) 0.034376447%
+worst below boundary (1, 1, 1, 1, 1, 11, 12, 52) 4.729409988%
+boundary witness (1, 1, 1, 1, 1, 11, 11, 53) 5.068405598%
+worst overall (1, 1, 1, 1, 1, 1, 1, 73) 19.658257045%
+period votes required 7 fair upper bound 9/256 3.515625%
+partition count and witness convolutions verified

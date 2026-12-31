@@ -4,6 +4,8 @@ T-2251 · [#3767](https://github.com/DenisSergeevitch/whales2human/pull/3767) ·
 
 **The forecast did improve on the wearer's recent posture. Its advantage over the same forecast applied before the sound depended on which stretches of movement we counted.** Among 18 ways to choose the largest set of nonoverlapping comparisons, ten favored the later movement, six tied and two favored the earlier movement. These are alternative uses of four recording dates. They give no estimate of the probability that a whale responded.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../../experiments/s19a-rows/README.md) there are 36 such sets instead of 18, and the shares stay: twenty favored the later movement, twelve tied and four favored the earlier one. With the joined codas cut apart too the sets hold seven comparisons instead of six. The answer stays.
+
 ## What was predicted
 
 [Study #3721](https://github.com/DenisSergeevitch/whales2human/pull/3721) tested a lead from [#2251](../../theories/current/date-weights.md). Would the whale carrying the recorder lie more belly down after another whale's five clicks grouped as 1+1+3? The measure is the projection of gravity on the animal's estimated vertical axis. We compared the next five seconds starting 0.2 s after the last mark with the same measurement for a different five-click rhythm in the same conversation and caller role.

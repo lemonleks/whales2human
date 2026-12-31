@@ -19,6 +19,8 @@ Click times of 87 tags in several seas, 875 rests between hunts. A hunt is click
 
 By the plan this is "little planning": the interval ends below 0.2. A slope of 0.2 would have been found in 54% of made-up sets, one of 0.3 in 88%.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):* 13 click lists [miss more than a fifth of the buzzes](../../experiments/buzz-marks/README.md#the-click-lists-of-s429c) that a person marked. Without them the interval ends at +0.30, which the plan calls undecided. On the 27 lists confirmed by a person it ends at +0.12, little planning as here. The prediction fails in all three.
+
 **The lead on depth did not hold.** It has no vote. The rest one hunt earlier, which can foretell nothing, shows about half of it (+0.08, p = .10). A second program with ranks gives r = .06 (p = .14), and records of depth, with the true stay at the surface, r = .07 on 10 tags (p = .38).
 
 ### The end of a hunt

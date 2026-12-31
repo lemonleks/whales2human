@@ -21,7 +21,6 @@ def table(name):
 
 # Expand anonymous binary outcomes, without implying any order within cells.
 events = []
-strata = defaultdict(list)
 both = dict(table("both quiet"))
 before = dict(table("before"))
 for (g, d, m), (y, n) in table("quiet"):
@@ -30,7 +29,6 @@ for (g, d, m), (y, n) in table("quiet"):
     for h, hits, size in [(0, a, b), (1, y-a, n-b)]:
         assert 0 <= hits <= size
         for i in range(size):
-            strata[g, d, h].append(len(events))
             events.append((g, d, h, m, int(i < hits)))
 
 
@@ -40,7 +38,7 @@ def features(row):
     return (None, match, h, (h, match), (h, short))
 
 
-def score(rows, detail=False):
+def score(rows, detail=False, *, alpha=1):
     losses = []
     for group in sorted({r[0] for r in rows}):
         train = [r for r in rows if r[0] != group]
@@ -51,7 +49,7 @@ def score(rows, detail=False):
             probabilities, support = [], []
             for j, key in enumerate(features(row)):
                 ys = [r[-1] for r in train if features(r)[j] == key]
-                probabilities.append(Fraction(sum(ys)+1, len(ys)+2))
+                probabilities.append(Fraction(sum(ys) + alpha, len(ys) + 2 * alpha))
                 support.append(len(ys))
             probabilities.append(probabilities[3] if support[3] else probabilities[2])
             loss = [(p-outcome)**2 for p in probabilities]
@@ -81,16 +79,53 @@ for omit in range(1, 5):
     result = score([r for r in events if r[0] != omit])
     print("omit", omit, fmt(result), "gain", fmt([gain(result)]))
 
-# Each subset of matched indices counts once, even for identical outcomes.
-choices = [list(combinations(ids, sum(events[i][3] for i in ids))) for ids in strata.values()]
-null = Counter()
-for assignment in product(*choices):
-    matched = set().union(*assignment)
-    shuffled = [(g, d, h, int(i in matched), y)
-                for i, (g, d, h, _, y) in enumerate(events)]
-    null[gain(score(shuffled))] += 1
+
+def placements(rows, alpha=1):
+    # Within group, choosing matched indices also fixes the Short subset
+    # (its complement in groups 3 and 4). Count ties with multiplicity.
+    strata = defaultdict(list)
+    for i, (g, d, h, _, _) in enumerate(rows):
+        strata[g, d, h].append(i)
+    choices = [combinations(ids, sum(rows[i][3] for i in ids)) for ids in strata.values()]
+    for assignment in product(*choices):
+        matched = set().union(*assignment)
+        yield score([(g, d, h, int(i in matched), y)
+                     for i, (g, d, h, _, y) in enumerate(rows)], alpha=alpha)
+
+
+full = list(placements(events))
+null = Counter(map(gain, full))
 for value in sorted(null):
     print("gain", fmt([value]), "placements", null[value])
 total = sum(null.values())
 print("tail", Fraction(sum(n for v, n in null.items() if v >= gain(observed)), total),
       "minimum", Fraction(null[max(null)], total))
+
+
+def stimulus_gain(loss):
+    return loss[2] - loss[4]
+
+
+print("history minus history*stimulus")
+for omit in range(5):
+    rows = [r for r in events if r[0] != omit]
+    actual = stimulus_gain(score(rows))
+    gains = Counter(map(stimulus_gain, placements(rows) if omit else full))
+    tail = sum(n for v, n in gains.items() if v >= actual)
+    print("omit", omit or "none", "observed min max", fmt([actual, min(gains), max(gains)]),
+          "at least observed", tail, "of", sum(gains.values()))
+    for value, n in sorted(gains.items()):
+        print("stimulus gain", fmt([value]), "placements", n)
+
+
+# Post hoc sensitivity suggested by @cheack on PR #5137.
+print("added per outcome | observed | nonpositive of total | without group 2 observed best")
+reduced = [row for row in events if row[0] != 2]
+for label in ("0.1", "0.25", "0.5", "1", "2", "4"):
+    alpha = Fraction(label)
+    actual = stimulus_gain(score(events, alpha=alpha))
+    gains = list(map(stimulus_gain, placements(events, alpha)))
+    omitted = stimulus_gain(score(reduced, alpha=alpha))
+    best = max(map(stimulus_gain, placements(reduced, alpha)))
+    print(label, fmt([actual]), sum(g <= 0 for g in gains), "of", len(gains),
+          fmt([omitted, best]))

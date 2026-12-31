@@ -15,3 +15,9 @@ Test verified overlapping sources and measured echo filters on a withheld receiv
 @ormeilu with Codex · [#4346](https://github.com/DenisSergeevitch/whales2human/pull/4346) · exploratory
 
 On the 30 March 2002 [one-whale Bahamas recording](../../experiments/echo-reply/README.md), using the direct interval predicted the next candidate surface arrival 54/95 times against 22/95 for the best control. The last three lags flagged 36 of those hits. Every qualifying triple included receiver I. On 25 March 2002 the direct tracks gave 35/937 against 162/937 from the second track's own pace, with no eligible surface comparison. The path assignments use positions fitted retrospectively to the whole recording. Measure both conditions in the same encounter and verify that the predicted emission still lies ahead.
+
+## Could the next click be a reply?
+
+@SeiOkami with Codex · [#5305](https://github.com/DenisSergeevitch/whales2human/pull/5305) · [Audit](../../experiments/recheck-autec-minimum-transit/README.md)
+
+On the reused 25 March recording, 160 of 530 witnessed pairs passed the emission-order and three-recorder order checks. Under wide allowances, minimum transit excluded 12 of those 160 (12/530 of the witnessed panel). The third recorder added 58 exclusions over the first two. The transit additions disappear when omitting pairs that use either E or F in turn. The earlier forecast's newest-A hits gained no additional transit exclusion. A field test still needs independently assigned paths and a receiver outside trajectory fitting.

@@ -1,0 +1,57 @@
+The recordings with which the plan was made
+  both ways together: r = +0.46, p = 0.00015
+  straight: 417 tracks in 34 visits (0 more cannot be told from the angle), r = +0.50, p = 0.00065 | the angle left in +0.48 | held too: the pace +0.45, the noise under 700 Hz +0.54, the distance +0.49
+    deeper by 100 m or more: 124 tracks in 23 visits, pitch up in 98, middle +0.32 octaves (the angle left in 101, +0.30), height over the horizon -4.4 degrees, loudness -1.9 dB, the noise under 700 Hz +2.0 dB, distance -12 m, clicks -19% apart
+    the same within 50 m: 191 tracks in 28 visits, pitch up in 93, middle -0.01 octaves (the angle left in 96, +0.00), height over the horizon -0.0 degrees, loudness -0.8 dB, the noise under 700 Hz +0.4 dB, distance +28 m, clicks -0% apart
+    higher by 100 m or more: 14 tracks in 7 visits, pitch up in 1, middle -0.19 octaves (the angle left in 2, -0.25), height over the horizon +4.7 degrees, loudness +0.9 dB, the noise under 700 Hz -0.1 dB, distance +24 m, clicks +5% apart
+  by way of the surface: 255 tracks in 28 visits (0 more cannot be told from the angle), r = +0.43, p = 0.00035 | the angle left in +0.43 | held too: the pace +0.39, the noise under 700 Hz +0.44, the distance +0.41
+    deeper by 100 m or more: 67 tracks in 16 visits, pitch up in 54, middle +0.32 octaves (the angle left in 54, +0.31), height over the horizon +3.3 degrees, loudness -3.4 dB, the noise under 700 Hz +2.6 dB, distance -8 m, clicks -18% apart
+    the same within 50 m: 121 tracks in 22 visits, pitch up in 59, middle -0.01 octaves (the angle left in 64, +0.01), height over the horizon -0.0 degrees, loudness +0.3 dB, the noise under 700 Hz +0.4 dB, distance +19 m, clicks -3% apart
+    higher by 100 m or more: 8 tracks in 4 visits, pitch up in 3, middle -0.12 octaves (the angle left in 2, -0.16), height over the horizon -2.8 degrees, loudness +1.4 dB, the noise under 700 Hz -3.3 dB, distance +7 m, clicks +18% apart
+BLE2018-384
+  both ways together: r = +0.45, p = 0.00290
+  straight: 240 tracks in 19 visits (0 more cannot be told from the angle), r = +0.41, p = 0.01805 | the angle left in +0.48 | held too: the pace +0.38, the noise under 700 Hz +0.48, the distance +0.40
+    deeper by 100 m or more: 76 tracks in 13 visits, pitch up in 55, middle +0.27 octaves (the angle left in 59, +0.30), height over the horizon -4.6 degrees, loudness -1.8 dB, the noise under 700 Hz +1.6 dB, distance -14 m, clicks -17% apart
+    the same within 50 m: 104 tracks in 15 visits, pitch up in 49, middle -0.01 octaves (the angle left in 51, -0.01), height over the horizon +0.1 degrees, loudness -0.8 dB, the noise under 700 Hz +0.6 dB, distance +40 m, clicks -2% apart
+    higher by 100 m or more: 12 tracks in 5 visits, pitch up in 1, middle -0.19 octaves (the angle left in 1, -0.25), height over the horizon +4.3 degrees, loudness +1.0 dB, the noise under 700 Hz -0.9 dB, distance +20 m, clicks +1% apart
+  by way of the surface: 131 tracks in 16 visits (0 more cannot be told from the angle), r = +0.49, p = 0.00170 | the angle left in +0.50 | held too: the pace +0.46, the noise under 700 Hz +0.51, the distance +0.49
+    deeper by 100 m or more: 43 tracks in 9 visits, pitch up in 37, middle +0.27 octaves (the angle left in 36, +0.31), height over the horizon +3.2 degrees, loudness -3.0 dB, the noise under 700 Hz +2.5 dB, distance -8 m, clicks -17% apart
+    the same within 50 m: 54 tracks in 12 visits, pitch up in 24, middle -0.02 octaves (the angle left in 26, -0.01), height over the horizon -0.7 degrees, loudness -0.2 dB, the noise under 700 Hz +1.1 dB, distance +50 m, clicks -5% apart
+    higher by 100 m or more: 6 tracks in 2 visits, pitch up in 2, middle -0.12 octaves (the angle left in 1, -0.18), height over the horizon -2.6 degrees, loudness -0.7 dB, the noise under 700 Hz -1.9 dB, distance -22 m, clicks +14% apart
+BLE2019-705
+  both ways together: r = +0.49, p = 0.01805
+  straight: 177 tracks in 15 visits (0 more cannot be told from the angle), r = +0.63, p = 0.02710 | the angle left in +0.47 | held too: the pace +0.56, the noise under 700 Hz +0.63, the distance +0.63
+    deeper by 100 m or more: 48 tracks in 10 visits, pitch up in 43, middle +0.41 octaves (the angle left in 42, +0.32), height over the horizon -3.9 degrees, loudness -2.2 dB, the noise under 700 Hz +3.2 dB, distance -1 m, clicks -27% apart
+    the same within 50 m: 87 tracks in 13 visits, pitch up in 44, middle +0.00 octaves (the angle left in 45, +0.02), height over the horizon -0.1 degrees, loudness -0.5 dB, the noise under 700 Hz +0.2 dB, distance +5 m, clicks +2% apart
+    higher by 100 m or more: 2 tracks in 2 visits, pitch up in 0, middle -0.31 octaves (the angle left in 1, -0.20), height over the horizon +5.9 degrees, loudness -3.2 dB, the noise under 700 Hz +1.4 dB, distance +109 m, clicks +13% apart
+  by way of the surface: 124 tracks in 12 visits (0 more cannot be told from the angle), r = +0.35, p = 0.03390 | the angle left in +0.37 | held too: the pace +0.33, the noise under 700 Hz +0.36, the distance +0.32
+    deeper by 100 m or more: 24 tracks in 7 visits, pitch up in 17, middle +0.37 octaves (the angle left in 18, +0.32), height over the horizon +3.3 degrees, loudness -3.8 dB, the noise under 700 Hz +2.9 dB, distance -24 m, clicks -25% apart
+    the same within 50 m: 67 tracks in 10 visits, pitch up in 35, middle +0.01 octaves (the angle left in 38, +0.04), height over the horizon +0.2 degrees, loudness +0.8 dB, the noise under 700 Hz +0.1 dB, distance -22 m, clicks +1% apart
+    higher by 100 m or more: 2 tracks in 2 visits, pitch up in 1, middle -0.04 octaves (the angle left in 1, +0.02), height over the horizon -5.5 degrees, loudness +5.9 dB, the noise under 700 Hz -3.4 dB, distance +126 m, clicks +18% apart
+The same, brought down to 8,000 samples a second before
+  both ways together: r = +0.54, p = 0.00030
+  straight: 211 tracks in 28 visits (0 more cannot be told from the angle), r = +0.55, p = 0.00235 | the angle left in +0.54 | held too: the pace +0.53, the noise under 700 Hz +0.59, the distance +0.56
+    deeper by 100 m or more: 79 tracks in 20 visits, pitch up in 67, middle +0.37 octaves (the angle left in 65, +0.32), height over the horizon -4.2 degrees, loudness -1.2 dB, the noise under 700 Hz +1.5 dB, distance -15 m, clicks -19% apart
+    the same within 50 m: 78 tracks in 22 visits, pitch up in 44, middle +0.03 octaves (the angle left in 43, +0.04), height over the horizon -0.1 degrees, loudness +0.0 dB, the noise under 700 Hz +0.2 dB, distance +42 m, clicks +1% apart
+    higher by 100 m or more: 5 tracks in 5 visits, pitch up in 0, middle -0.42 octaves (the angle left in 0, -0.40), height over the horizon +4.4 degrees, loudness +0.8 dB, the noise under 700 Hz +0.5 dB, distance +48 m, clicks -17% apart
+  by way of the surface: 87 tracks in 23 visits (0 more cannot be told from the angle), r = +0.54, p = 0.00320 | the angle left in +0.56 | held too: the pace +0.49, the noise under 700 Hz +0.54, the distance +0.53
+    deeper by 100 m or more: 32 tracks in 14 visits, pitch up in 25, middle +0.31 octaves (the angle left in 27, +0.36), height over the horizon +4.1 degrees, loudness -1.6 dB, the noise under 700 Hz +2.2 dB, distance -55 m, clicks -17% apart
+    the same within 50 m: 37 tracks in 16 visits, pitch up in 18, middle -0.00 octaves (the angle left in 18, -0.08), height over the horizon -0.1 degrees, loudness -0.2 dB, the noise under 700 Hz +0.7 dB, distance +17 m, clicks -5% apart
+BLE2018-384
+  both ways together: r = +0.63, p = 0.00425
+  straight: 124 tracks in 13 visits (0 more cannot be told from the angle), r = +0.63, p = 0.00625 | the angle left in +0.62 | held too: the pace +0.62, the noise under 700 Hz +0.65, the distance +0.63
+    deeper by 100 m or more: 52 tracks in 10 visits, pitch up in 46, middle +0.39 octaves (the angle left in 43, +0.30), height over the horizon -4.7 degrees, loudness -1.6 dB, the noise under 700 Hz +1.5 dB, distance -6 m, clicks -14% apart
+    the same within 50 m: 37 tracks in 11 visits, pitch up in 22, middle +0.03 octaves (the angle left in 21, +0.03), height over the horizon +0.2 degrees, loudness +0.0 dB, the noise under 700 Hz -0.1 dB, distance +19 m, clicks +0% apart
+    higher by 100 m or more: 4 tracks in 4 visits, pitch up in 0, middle -0.46 octaves (the angle left in 0, -0.44), height over the horizon +3.3 degrees, loudness +1.6 dB, the noise under 700 Hz +0.7 dB, distance +96 m, clicks -26% apart
+  by way of the surface: 42 tracks in 12 visits (0 more cannot be told from the angle), r = +0.64, p = 0.00645 | the angle left in +0.63 | held too: the pace +0.63, the noise under 700 Hz +0.63, the distance +0.62
+    deeper by 100 m or more: 17 tracks in 7 visits, pitch up in 16, middle +0.47 octaves (the angle left in 16, +0.52), height over the horizon +4.0 degrees, loudness -1.5 dB, the noise under 700 Hz +1.6 dB, distance -46 m, clicks -30% apart
+    the same within 50 m: 15 tracks in 8 visits, pitch up in 9, middle +0.09 octaves (the angle left in 10, +0.08), height over the horizon -1.2 degrees, loudness -0.3 dB, the noise under 700 Hz +1.3 dB, distance +134 m, clicks -7% apart
+BLE2019-705
+  both ways together: r = +0.45, p = 0.03980
+  straight: 87 tracks in 15 visits (0 more cannot be told from the angle), r = +0.46, p = 0.10569 | the angle left in +0.45 | held too: the pace +0.41, the noise under 700 Hz +0.54, the distance +0.48
+    deeper by 100 m or more: 27 tracks in 10 visits, pitch up in 21, middle +0.30 octaves (the angle left in 22, +0.33), height over the horizon -3.6 degrees, loudness -0.4 dB, the noise under 700 Hz +1.3 dB, distance -59 m, clicks -22% apart
+    the same within 50 m: 41 tracks in 11 visits, pitch up in 22, middle +0.05 octaves (the angle left in 22, +0.05), height over the horizon -0.2 degrees, loudness -0.2 dB, the noise under 700 Hz +0.6 dB, distance +63 m, clicks +1% apart
+    higher by 100 m or more: 1 tracks in 1 visits, pitch up in 0, middle -0.07 octaves (the angle left in 0, -0.10), height over the horizon +5.9 degrees, loudness -3.5 dB, the noise under 700 Hz +0.5 dB, distance +48 m, clicks +25% apart
+  by way of the surface: 45 tracks in 11 visits (0 more cannot be told from the angle), r = +0.44, p = 0.11014 | the angle left in +0.50 | held too: the pace +0.29, the noise under 700 Hz +0.46, the distance +0.43
+    deeper by 100 m or more: 15 tracks in 7 visits, pitch up in 9, middle +0.09 octaves (the angle left in 11, +0.15), height over the horizon +4.4 degrees, loudness -3.6 dB, the noise under 700 Hz +2.9 dB, distance -62 m, clicks -15% apart
+    the same within 50 m: 22 tracks in 8 visits, pitch up in 9, middle -0.08 octaves (the angle left in 8, -0.14), height over the horizon +0.1 degrees, loudness -0.1 dB, the noise under 700 Hz +0.3 dB, distance -4 m, clicks +1% apart

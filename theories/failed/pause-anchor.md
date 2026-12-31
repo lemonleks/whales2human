@@ -79,6 +79,13 @@ singleton dates outweigh the more numerous small gains.
   prediction before clipping. On 27 development cases the real
   end loses 886 vs 880 ms. On three later it wins 879 vs 1,131.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the first gain is
+27.42 ms on 38 cases. With the joined codas cut apart too it is a loss
+of 23.94 ms on 37.
+
 ## Could a mixture work?
 
 The fixed midpoint already scores 822 and 1,196 ms.

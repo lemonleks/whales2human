@@ -10,6 +10,16 @@ call per receiving tag did better still (.109208). This fails the
 [rule recorded before scoring](https://github.com/loglapa/whales2human/commit/2fdde3bad0965255a8abd52369dbbf9ccf63161e)
 even before considering the small size of the gain (.002579 against .01).
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired four more calls
+qualify, and the rule after quick repeats (.107880) is no longer worse
+than raising the forecast after every call (.108861). By the frozen rule
+the word is then "inconclusive" instead of "retire". There is still no
+support: the gain over history is .0027 and .01 was asked, and labels
+moved one call forward still do better (.107741).
+
 A constant increase matched the small gain over history. On all 78
 quick calls the two forecasts were identical. On the 24 slow calls
 the cue won 12 times and lost 12 times. The

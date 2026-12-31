@@ -1,0 +1,32 @@
+Survey sheets and peaks 33 90
+Top matches and corresponding reverse scores [(84, 14, 'CETI22-027.xls'), (15, 13, 'CETI23-224.xls'), (13, 12, 'CETI23-222.xls')]
+Best reversal and passing worksheets 14 ['CETI22-027.xls']
+Header origin date, interleaved index, channel index, name 2022-07-09 [(1, 1, 'MixL'), (2, 3, 'Track 1')]
+Query frames and SHA256 of s16le PCM 2880001 93d6dff40ed00104fd7edb81cf2d1383e990f9ddcbb1b23cd9f63fd636461d69
+Parent frames 38217638
+Channel, query, starts 1 original [1727998]
+Channel, query, starts 1 reversed []
+Channel, query, starts 1 changed []
+Channel, query, starts 2 original []
+Channel, query, starts 2 reversed []
+Channel, query, starts 2 changed []
+Channel, start and exclusive stop 1 1727998 4607999
+Worksheet groups and marks 91 453
+Offset in samples, complete, partial, marks -1 18 0 87
+Offset in samples, complete, partial, marks 0 18 0 87
+Offset in samples, complete, partial, marks 1 18 0 87
+Picker, peaks, tolerance ms, matches at 0 / -50 / +50 ms
+energy 90 2 84 1 1
+energy 90 5 84 2 2
+slope 294 2 86 1 1
+slope 294 5 86 6 6
+Input, gap ms, groups, both endpoints within 5 ms at 0 / -50 / +50 ms
+energy 150 10 0 0 0
+energy 250 14 2 0 0
+energy 400 11 2 0 0
+slope 150 25 0 0 0
+slope 250 12 0 0 0
+slope 400 4 0 0 0
+sheet 150 9 1 0 0
+sheet 250 13 3 0 0
+sheet 400 10 3 0 0

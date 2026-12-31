@@ -74,6 +74,13 @@ Both floors of 20 on three dates and eight on two are met.
   and +.000681 vs +.005787 on 20 later cases. Overlapping
   histories and shared tempo trends remain possible.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the gain with
+starts in between is .0038 on 85 cases. With the joined codas cut apart
+too it is a loss of .0052 on 91.
+
 ## Could a smaller step meet the target?
 
 [After both panels](../../experiments/double-order-check.md) we

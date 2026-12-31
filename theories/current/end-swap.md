@@ -65,6 +65,14 @@ day 119 alone changes the result to +0.00116. A common shift of
 offset within ±1 s gives −0.579 to +0.812. The primary answer
 keeps the unshifted join. It misses the planned lead criteria.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the primary
+difference is −0.0767, and removing day 119 still turns it (+0.0035).
+With the joined codas cut apart too it is −0.0850, and −0.0052 without
+that day. The planned lead criteria are missed as before.
+
 ## What could this test detect?
 
 Circularly rotate whole movement profiles within each tag and

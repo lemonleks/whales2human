@@ -1,0 +1,10 @@
+1495 S28V 6255
+alternatives 9408
+ch 1 hits 0 of 5 mean,reverse 0.433333 0.416667 at least as good 5547 pass False rank units 50 68 26 10 12
+ch 2 hits 1 of 5 mean,reverse 0.566667 0.450000 at least as good 3715 pass False rank units 0 14 46 76 58
+246 S28V 2263
+alternatives 9407
+ch 1 hits 4 of 5 mean,reverse 1.000000 0.825000 at least as good 18 pass False rank units 60 80 80 80 80
+246 S28V 9085
+alternatives 9408
+ch 1 hits 2 of 5 mean,reverse 0.591667 0.550000 at least as good 2743 pass False rank units 60 80 58 4 80

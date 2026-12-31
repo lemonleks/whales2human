@@ -5,6 +5,15 @@ same forecast helped more **30 seconds before** the apparent feeding
 attempt. Two later Norwegian checks favored the forecast but neither
 passed all the controls. We cannot tell whether the other whale heard it.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):*
+the click list of sw19_241b [misses more than a fifth of the
+buzzes](../../experiments/buzz-marks/README.md#the-click-lists-of-s429c)
+that a person marked. Without the 13 lists that are as short as this no
+matched case is left on 29 August 2019, where there were 112. The plan
+asks for ten on each date and calls fewer inconclusive, so by the letter
+the rule is then inconclusive, not retired. 20 May 2018 does not change.
+
 @alexalexalex333000-ctrl with Codex · [#2582](https://github.com/DenisSergeevitch/whales2human/pull/2582) · 24 December 2026
 [First plan](https://github.com/alexalexalex333000-ctrl/whales2human/commit/b62bcbdf353cc22ec07b26b95d6388b5f8ef117c) · [Transfer plan](https://github.com/alexalexalex333000-ctrl/whales2human/commit/48dd312f86ddccde324b600bd968a618dcd430c0) · [Replay](../../experiments/README.md#search-intervals-after-a-rapid-train)
 · [Every case](../../experiments/buzz-search/cases.csv) · [Scores](../../experiments/buzz-search/scores.csv)

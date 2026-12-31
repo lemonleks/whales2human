@@ -1,0 +1,17 @@
+# mended.py check
+largest difference in a pause from the parent 8.314682276022722e-12
+recorded gain 0.007486 on 11 dates
+short changes 259 of 415 one tag per date 230 of 356
+published shifts at or above the recorded gain 844 of 999, median 0.011888
+short changes in them 261 272 283
+shifts of this program at or above it 844 of 999, median 0.012290 short changes 262 272 284
+# mended.py run --share 0 0.5
+kind	delay	share	worlds	fit	more	fewer	scan	scan-short	moved/chosen	moved/changes	short	expected	below-all
+none	0.0	0.0	1000	61	33	40	52	0	-	-	272.4	272.3	5
+single	0.3	0.5	400	6	1	81	400	0	0.920	0.461	303.4	306.1	31
+single	0.6	0.5	400	9	3	28	400	0	0.923	0.462	309.6	310.7	4
+single	1.0	0.5	400	11	38	2	400	0	0.918	0.459	320.6	318.9	0
+single	1.5	0.5	400	3	397	0	400	0	0.896	0.449	335.8	322.1	0
+single	2.3	0.5	400	47	392	0	400	0	0.806	0.403	314.9	298.5	0
+single	3.0	0.5	400	0	0	400	400	396	0.725	0.363	204.6	229.4	400
+# mended.py after: the same bytes as after.txt

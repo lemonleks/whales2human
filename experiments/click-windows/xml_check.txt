@@ -1,0 +1,59 @@
+systematic recordings files 209
+  marks, <50 ms, =50 ms, nearest after/before ms 101055 0 0 50.041666667 50.395833333
+  year 2015
+  marks, <50 ms, =50 ms, nearest after/before ms 28116 0 0 50.041666667 50.395833333
+  year 2016
+  marks, <50 ms, =50 ms, nearest after/before ms 6804 0 0 50.416666667 52.708333333
+  year 2022
+  marks, <50 ms, =50 ms, nearest after/before ms 13667 0 0 51.020833333 52.208333333
+  year 2023
+  marks, <50 ms, =50 ms, nearest after/before ms 52468 0 0 50.041666667 50.666666667
+  radius s, inner, hits, min and sum of controls 0.042 97466 0 557 81771
+  radius s, inner, hits, min and sum of controls 0.05 97466 0 668 97455
+  period, scope, marks, hits at 0, hits at half-period 10 all 101055 0 1148
+  period, scope, marks, hits at 0, hits at half-period 10 whole 97466 0 1110
+  period, scope, marks, hits at 0, hits at half-period 20 all 101055 0 0
+  period, scope, marks, hits at 0, hits at half-period 20 whole 92447 0 0
+  grid tolerance s, on, on hits, off, off hits 1E-9 100084 0 971 0
+  grid tolerance s, on, on hits, off, off hits 0.000001 100161 0 894 0
+  occupied blocks, peak count, blocks and files >30, above 60 5791 39 196 98 0
+  adjacent pairs, shortest ms, below 25 ms less 1 ns 100846 25.083333333 0
+  separate sheets
+  occupied blocks, peak count, blocks and files >30, above 60 5824 39 193 97 0
+  adjacent pairs, shortest ms, below 25 ms less 1 ns 101199 25.083333333 0
+1st clicks files 254
+  marks, <50 ms, =50 ms, nearest after/before ms 25163 60 0 0.230200000 1.763000000
+  year 2015
+  marks, <50 ms, =50 ms, nearest after/before ms 3691 7 0 4.891200000 12.573100000
+  year 2016
+  marks, <50 ms, =50 ms, nearest after/before ms 5306 24 0 4.195500000 10.841100000
+  year 2022
+  marks, <50 ms, =50 ms, nearest after/before ms 1786 8 0 0.230200000 7.473600000
+  year 2023
+  marks, <50 ms, =50 ms, nearest after/before ms 14380 21 0 0.262100000 1.763000000
+  radius s, inner, hits, min and sum of controls 0.042 21759 44 137 18221
+  radius s, inner, hits, min and sum of controls 0.05 21759 52 165 21701
+  period, scope, marks, hits at 0, hits at half-period 10 all 25163 60 307
+  period, scope, marks, hits at 0, hits at half-period 10 whole 21759 52 268
+  period, scope, marks, hits at 0, hits at half-period 20 all 25163 23 37
+  period, scope, marks, hits at 0, hits at half-period 20 whole 17191 15 28
+  grid tolerance s, on, on hits, off, off hits 1E-9 18476 0 6687 60
+  grid tolerance s, on, on hits, off, off hits 0.000001 19012 3 6151 57
+first-exclusive files 247
+  marks, <50 ms, =50 ms, nearest after/before ms 24578 60 0 0.230200000 1.763000000
+  year 2015
+  marks, <50 ms, =50 ms, nearest after/before ms 3448 7 0 4.891200000 12.573100000
+  year 2016
+  marks, <50 ms, =50 ms, nearest after/before ms 5086 24 0 4.195500000 10.841100000
+  year 2022
+  marks, <50 ms, =50 ms, nearest after/before ms 1786 8 0 0.230200000 7.473600000
+  year 2023
+  marks, <50 ms, =50 ms, nearest after/before ms 14258 21 0 0.262100000 1.763000000
+  radius s, inner, hits, min and sum of controls 0.042 21272 44 134 17828
+  radius s, inner, hits, min and sum of controls 0.05 21272 52 162 21214
+  period, scope, marks, hits at 0, hits at half-period 10 all 24578 60 298
+  period, scope, marks, hits at 0, hits at half-period 10 whole 21272 52 261
+  period, scope, marks, hits at 0, hits at half-period 20 all 24578 23 37
+  period, scope, marks, hits at 0, hits at half-period 20 whole 16844 15 28
+  grid tolerance s, on, on hits, off, off hits 1E-9 17950 0 6628 60
+  grid tolerance s, on, on hits, off, off hits 0.000001 18486 3 6092 57

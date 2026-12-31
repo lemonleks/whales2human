@@ -110,6 +110,15 @@ depending on the rhythm. Roll has failed as an outcome before, after
 [slower openings](recipient-roll.md) and after
 [a change of rhythm](https://github.com/DenisSergeevitch/whales2human/pull/32).
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in
+the rows of S19A](../../experiments/s19a-rows/README.md) repaired the first of these three,
+all of them without sw133b, is p = .055, and .003 and .008 in the longer windows. For the
+primary sample, which includes sw133b, the largest of the five scores in five seconds has p =
+.43 instead of .29 as first scored, and .39 instead of .26 with the history ended at the
+forecast ([#2897](https://github.com/DenisSergeevitch/whales2human/pull/2897)). @gulldan
+counted all of these again with the same result. The claim stays unsupported.
+
 It leans on two dates. Without 2015-03-02 or without 2014-04-29 the five-second score falls from
 3.2 to 0.9 and 0.8. We chose this view after seeing the result, so we
 [froze one more test](https://github.com/gulldan/whales2human/commit/7b2d16513d59fae9e79128dc67e8896069412e52)

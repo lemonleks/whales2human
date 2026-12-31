@@ -22,6 +22,8 @@ A roll over is a passage from upright (within 45 degrees) to upside down (more t
 
 **Test 2 passed as filed, and we withdraw it.** Three of the tags have an axis of the wrong sign, see the next section. Without them the tags differ no more than chance allows (7.4 points against 6.4, p = .12). Nor are two tags of one whale more alike than any two. So no side of its own is shown for a whale.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):* with the [drifting posture put right](../../experiments/posture-audit/README.md#same-verdict-but-a-sentence-no-longer-holds) p falls to .047 without these three, still above the .025 that the test asks. But this is about roll, and the roll of the repair [failed its checks](../../experiments/posture-audit/README.md#what-this-cannot-clear). So the new number is open, and Test 2 stays withdrawn.
+
 ### Three tags with a turned axis
 
 Checked after the score, on the advice of @DenisSergeevitch. In sw14_106b, sw14_114b and sw14_119b one axis of the acceleration or of the compass has the wrong sign ([compass repair](../../discoveries/compass-repair.md)). Nobody can tell which. If it is the acceleration, left and right of the roll change places on these tags. They are our three lowest, with 49, 40 and 46%.

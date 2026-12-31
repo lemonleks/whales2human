@@ -2,6 +2,8 @@
 
 All 642 queries retained their designated reference through the timing screen. Of 451 originally ambiguous queries, 217 gained candidates. Another 38 became ambiguous and 153 remained singletons. Agreement lost **25 correct choices** on the original queries, exactly offset by 25 correct choices on the newly ambiguous set. Comparing only the two pooled counts of 210 would miss that change.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired agreement loses 26 correct choices on the original queries and gains 25 on the new ones. The pooled count goes from 210 to 209, so it still hides nearly the whole loss.
+
 The [frozen comparison](prepool-plan.md) uses [prefix rules](prefix-plan.md) without learned gates. Each cell gives correct / wrong / abstained and the final column counts choices after deleting the reference, in timing / pulse / agreement order. A remaining singleton can win.
 
 | Roster and queries | Timing | Pulse | Agreement | After deletion |

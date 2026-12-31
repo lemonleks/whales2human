@@ -81,6 +81,8 @@ The [plan of T-1530](../call-memory-plan.md#predictions) calls P4 **supported** 
 | **Listed types, numbers renewed** | +.014 | .010 | +.007 (−.009 to +.021), p .43 | Supported |
 | Listed types, by conversation | +.012 | .032 | +.005, p .52 | Not shown |
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../../experiments/s19a-rows/README.md) the last row passes the rule, +.014 with p = .020. With the joined codas cut apart too it does not, +.011 with p = .062. Where the outcome is a type we let the table without the 77 changed rows decide, and there it passes: +.0135, p = .0249, held-out +.006, p = .47. The other rows keep their word on that table. Both sentences below stay.
+
 - **The answer turns with the reading and the list.** The fitted gains of the four new rows are alike, +.012 to +.015, and p lies on both sides of the limit.
 - **It is no evidence of an answer between whales.** The plan of T-1530 said before any score that a hit could be a shared mood: in made-up worlds without any effect of others but with a common mood, the test found a pull in 3 of 24. T-1560 shows that whales of one episode do share kinds. With the listed types the gain on held-out dates cannot be told from zero in any of the four rows, and the dates are spent.
 

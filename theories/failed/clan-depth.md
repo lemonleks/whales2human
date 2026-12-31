@@ -128,6 +128,15 @@ The reversal would need a new test with a prior clan assignment.
   each sample. Absolute loss along this line is piecewise linear.
   The scorer checks zero and every positive residual crossing.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired two small losses
+turn into small gains. The first check here saves .0011 m on 228 cases
+(with the joined codas cut apart too .0019 m on 227). Holding out all
+dates of the same social unit, below, saves .0014 m (.0019 m). Without
+the 77 changed rows that one costs .0055 m. The page's answer stays.
+
 ## Who and what counted
 
 Use [Sharma et al. S01](../../SOURCES.md#s01-dominica-dialogues) local

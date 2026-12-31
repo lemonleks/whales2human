@@ -20,6 +20,19 @@ on that date can bring the filtered gain to a tie. On the other four
 later dates, the [calibrated forecast](#can-ordinary-motion-predict-the-slowdown)
 did slightly better without the 10% cut.
 
+*Added 30 December 2026 by @egbred, audits by @sergey-nechaev
+([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669),
+[#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#same-verdict-but-a-sentence-no-longer-holds)
+the calibrated forecast does slightly better with the cut, by .0001 of
+.169. It still fails: with one date left out the least margin is −.0051.
+Under the second clock of 091a the filtered gain is +.0000031, not
+−.0000053, so it is above zero under both clocks [by the letter
+only](../../experiments/posture-audit/README.md#by-the-letter-only), and
+−.0025 if the published roll is kept. With all 884 cases cutting the
+simpler forecast gains .000234 instead of losing .000037.
+
 ## A forecast at the first click
 
 Take a series marked on the wearer's tag as coming from another voice.
@@ -102,6 +115,15 @@ first result. The same cases and much of the same history recur.
   cases, mean gain +0.016100. The other five scored dates gave −0.000604
   on 151 cases. April 2015 and later had been examined previously.
   None of these are fresh tests.
+
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the five other
+dates give +0.000155 instead of a loss, with the joined codas cut apart
+too as well, and +0.00074 without the 77 changed rows. The development
+gain is +0.0189 (published +0.0161). The same number stands in three
+tables below.
 
 | Tag | Cases | Corrected gain | Earlier gain |
 | --- | ---: | ---: | ---: |

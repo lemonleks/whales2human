@@ -1,0 +1,157 @@
+{
+  "crowded": [
+    730,
+    213
+  ],
+  "excess_alarms": [
+    -0.009766,
+    -0.051758,
+    0.029297
+  ],
+  "five": {
+    "also_shadow": 1090,
+    "calibration": 512,
+    "cutoff": 5.320908818,
+    "duplicates": 8775,
+    "good": 1330,
+    "hits": 2420,
+    "latency_ms": [
+      153.781,
+      257.4
+    ],
+    "long_only": 0,
+    "misses": 5772,
+    "mixed_good": 1,
+    "mixed_hit": 3,
+    "negative_alarms": 1092,
+    "negative_per_hour": 117.159,
+    "noise_alarms": 0,
+    "noise_per_hour": 0.0,
+    "raw_lost": 0,
+    "raw_lost_crowded": 0,
+    "reader_only": 0,
+    "repeats": 0,
+    "shadow_hits": 1091,
+    "unmatched": 4
+  },
+  "gain": [
+    0.016479,
+    0.009888,
+    0.023071
+  ],
+  "last": {
+    "also_shadow": 209,
+    "calibration": 512,
+    "cutoff": 3.170149227,
+    "duplicates": 4,
+    "good": 0,
+    "hits": 209,
+    "latency_ms": [
+      123.938,
+      342.375
+    ],
+    "long_only": 1330,
+    "misses": 7983,
+    "mixed_good": 0,
+    "mixed_hit": 152,
+    "negative_alarms": 1135,
+    "negative_per_hour": 121.772,
+    "noise_alarms": 689,
+    "noise_per_hour": 73.922,
+    "raw_lost": 2424,
+    "raw_lost_crowded": 213,
+    "reader_only": 0,
+    "repeats": 0,
+    "shadow_hits": 209,
+    "unmatched": 930
+  },
+  "leave_one_out_gain": [
+    0.015809,
+    0.017402
+  ],
+  "long": {
+    "also_shadow": 1090,
+    "calibration": 512,
+    "cutoff": 5.320908818,
+    "duplicates": 8775,
+    "good": 1330,
+    "hits": 2420,
+    "latency_ms": [
+      153.781,
+      257.4
+    ],
+    "long_only": 0,
+    "misses": 5772,
+    "mixed_good": 1,
+    "mixed_hit": 3,
+    "negative_alarms": 1092,
+    "negative_per_hour": 117.159,
+    "noise_alarms": 0,
+    "noise_per_hour": 0.0,
+    "raw_lost": 0,
+    "raw_lost_crowded": 0,
+    "reader_only": 0,
+    "repeats": 0,
+    "shadow_hits": 1091,
+    "unmatched": 4
+  },
+  "opportunities": 8192,
+  "other": [
+    7462,
+    2211
+  ],
+  "streams": 256,
+  "three": {
+    "also_shadow": 1090,
+    "calibration": 512,
+    "cutoff": 5.320908818,
+    "duplicates": 8775,
+    "good": 1330,
+    "hits": 2420,
+    "latency_ms": [
+      153.781,
+      257.4
+    ],
+    "long_only": 0,
+    "misses": 5772,
+    "mixed_good": 1,
+    "mixed_hit": 3,
+    "negative_alarms": 1092,
+    "negative_per_hour": 117.159,
+    "noise_alarms": 0,
+    "noise_per_hour": 0.0,
+    "raw_lost": 0,
+    "raw_lost_crowded": 0,
+    "reader_only": 0,
+    "repeats": 0,
+    "shadow_hits": 1091,
+    "unmatched": 4
+  },
+  "two": {
+    "also_shadow": 1099,
+    "calibration": 512,
+    "cutoff": 5.263317058,
+    "duplicates": 7922,
+    "good": 1195,
+    "hits": 2294,
+    "latency_ms": [
+      160.062,
+      258.9
+    ],
+    "long_only": 197,
+    "misses": 5898,
+    "mixed_good": 86,
+    "mixed_hit": 154,
+    "negative_alarms": 1102,
+    "negative_per_hour": 118.232,
+    "noise_alarms": 0,
+    "noise_per_hour": 0.0,
+    "raw_lost": 214,
+    "raw_lost_crowded": 213,
+    "reader_only": 62,
+    "repeats": 0,
+    "shadow_hits": 1101,
+    "unmatched": 8
+  },
+  "verdict": "retire"
+}

@@ -42,6 +42,13 @@ all five seconds instead gave 1.943 and 1.613 mm, falling to 0.723
 and **−0.018 mm** after omission. That sensitivity limits generalization. Permutations destroy predictable trends
 within the dive too. They cannot isolate a listener response.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired it is +0.064 mm
+after the omission (with the joined codas cut apart too the same), and
++0.242 mm without the 77 changed rows. The planned rule still passes.
+
 All 68 windows reuse 2015 Dominica recordings. Wearer 5151 repeats.
 DSWP via Assayag et al. [S19A](../../SOURCES.md#s19a-retagged-deployment)
 and Jacobs et al. [S06](../../SOURCES.md#s06-depth-and-posture) v2.

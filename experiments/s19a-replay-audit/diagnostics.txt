@@ -1,0 +1,68 @@
+original
+151 827 1fa765c91a376cdf9275df5cbb24fe956a1ffad4f130ccb79bbc2eb09e51123f
+315 1/1 files passed SHA-256
+758 JSON excluding evidence.s22Sha256 42d8518d378587efca11f64f2da0e7893e8d24eb0a8502b12464c97900693282
+28 tags 22 turn marks agree 3525 other marks 2353 after gap or first 57 used 57 on tags 15
+28 published routine 57 calls, 11 dates: 16 acts after, 25 before, ratio 0.65 (0.27 to 1.55)
+51 all 456 87 0.194554 0.425841 0.505388 0.620396
+64 total {'rows': 2452, 'type': 672, 'overlap': 593, 'role': 644, 'edge': 61, 'attachment': 5, 'cells': 20, 'T': 84, 'C': 34, 'unsupported': 420, 'bouts': 17}
+64 advantage False
+67 stable improvement criterion missed
+67 stable improvement criterion missed
+109 linked 0 distinct B dives 0
+119 leave out 2015-03-02: -15.842
+119 leave out 2015-03-19: -22.879
+119 leave out 2015-03-31: 1.668
+67-relinked stable improvement criterion missed
+67-relinked stable improvement criterion missed
+clicks
+151 827 1fa765c91a376cdf9275df5cbb24fe956a1ffad4f130ccb79bbc2eb09e51123f
+315 0/1 files passed SHA-256
+758 JSON excluding evidence.s22Sha256 42d8518d378587efca11f64f2da0e7893e8d24eb0a8502b12464c97900693282
+28 tags 22 turn marks agree 3525 other marks 2353 after gap or first 57 used 57 on tags 15
+28 published routine 57 calls, 11 dates: 16 acts after, 25 before, ratio 0.65 (0.27 to 1.55)
+51 all 456 87 0.194554 0.425841 0.505388 0.620396
+64 total {'rows': 2452, 'type': 652, 'overlap': 596, 'role': 647, 'edge': 61, 'attachment': 5, 'cells': 20, 'T': 88, 'C': 35, 'unsupported': 429, 'bouts': 17}
+64 advantage False
+67 stable improvement criterion missed
+67 stable improvement criterion missed
+109 linked 0 distinct B dives 0
+119 leave out 2015-03-02: -15.842
+119 leave out 2015-03-19: -22.793
+119 leave out 2015-03-31: 1.754
+67-relinked stable improvement criterion missed
+67-relinked stable improvement criterion missed
+both
+151 827 1fa765c91a376cdf9275df5cbb24fe956a1ffad4f130ccb79bbc2eb09e51123f
+315 0/1 files passed SHA-256
+758 JSON excluding evidence.s22Sha256 42d8518d378587efca11f64f2da0e7893e8d24eb0a8502b12464c97900693282
+28 tags 22 turn marks agree 3525 other marks 2369 after gap or first 57 used 57 on tags 15
+28 published routine 57 calls, 11 dates: 16 acts after, 25 before, ratio 0.65 (0.27 to 1.55)
+51 all 456 88 0.207973 0.413516 0.507935 0.621489
+64 total {'rows': 2475, 'type': 653, 'overlap': 604, 'role': 658, 'edge': 61, 'attachment': 5, 'cells': 21, 'T': 95, 'C': 36, 'unsupported': 424, 'bouts': 18}
+64 advantage False
+67 stable improvement criterion missed
+67 stable improvement criterion missed
+109 linked 0 distinct B dives 0
+119 leave out 2015-03-02: -15.842
+119 leave out 2015-03-19: -22.724
+119 leave out 2015-03-31: 1.822
+67-relinked stable improvement criterion missed
+67-relinked stable improvement criterion missed
+exact
+151 827 1fa765c91a376cdf9275df5cbb24fe956a1ffad4f130ccb79bbc2eb09e51123f
+315 0/1 files passed SHA-256
+758 JSON excluding evidence.s22Sha256 42d8518d378587efca11f64f2da0e7893e8d24eb0a8502b12464c97900693282
+28 tags 22 turn marks agree 3525 other marks 2369 after gap or first 57 used 57 on tags 15
+28 published routine 57 calls, 11 dates: 16 acts after, 25 before, ratio 0.65 (0.27 to 1.55)
+51 all 456 88 0.207973 0.413516 0.507935 0.621489
+64 total {'rows': 2475, 'type': 653, 'overlap': 604, 'role': 658, 'edge': 61, 'attachment': 5, 'cells': 21, 'T': 95, 'C': 36, 'unsupported': 424, 'bouts': 18}
+64 advantage False
+67 stable improvement criterion missed
+67 stable improvement criterion missed
+109 linked 0 distinct B dives 0
+119 leave out 2015-03-02: -15.842
+119 leave out 2015-03-19: -22.724
+119 leave out 2015-03-31: 1.822
+67-relinked stable improvement criterion missed
+67-relinked stable improvement criterion missed

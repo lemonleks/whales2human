@@ -28,7 +28,7 @@ A line is real, but many of its clicks are not. In a typical line 44% of the mat
 | Atlantic, 4 days | 85% (67 to 93%) | 34% |
 | Gaps under .25 s, Gulf, other days | 2% | 34% |
 
-Our mark was 90%, so the slice falls short of it. Two checks against physics: only 10 of 949 windows at 440 to 712 m came later than a surface echo can (twice the depth over the speed of sound), though 54 to 72% of the search range lay beyond. But the echoes were not upside down, as a mirror at the surface would make them: 51%, where planted copies gave 99.6%. We had set that as a condition, so no slice counts as verified.
+Our mark was 90%, so the slice falls short of it. Two checks against physics: only 10 of 949 windows at 440 to 712 m came later than a surface echo can (twice the depth over the speed of sound), though 54 to 72% of the search range lay beyond. But the echoes were not upside down, as a mirror at the surface would make them: 51%, where planted copies gave 99.6%. We had set that as a condition, so no slice counts as verified. **Corrected on 27 December ([#4010](https://github.com/DenisSergeevitch/whales2human/pull/4010)):** this check cannot see real surface echoes either, so the 51% [says nothing about the route](echo-direction.md#in-the-gulf). No slice becomes verified by that.
 
 ## What this does not show
 

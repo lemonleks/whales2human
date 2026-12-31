@@ -239,6 +239,14 @@ The order rank can change with these exclusions. The two positions
 may play different roles by construction, so this is a comparison
 among orders, without an exchangeability or significance claim.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired this gain is
+.010333 (+.000348 to +.021956), and with the joined codas cut apart too
+.009922 (+.000025 to +.021622). The interval no longer includes zero, by
+very little.
+
 Each May date still missed both the two-event and five-switch
 floors. No comparison has identified a listener effect. The later
 test needs new dates with verified callers, arrivals and enough

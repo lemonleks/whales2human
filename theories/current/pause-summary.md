@@ -77,7 +77,7 @@ In 2014–2016 two of the three closer comparisons shrink the pause to 0.89, and
 | [T-124](reply-gap.md) | Do whales avoid quick replies? | Unresolved. Wearers made 0.49 times as many quick starts as in the shuffles. Travel time cannot explain this, but [its own pause](own-cycle.md) explains most of the shortage in a separate comparison |
 | [T-465](own-cycle.md) | Is it just the wearer's own rhythm? | Mostly |
 | [T-1935](one-whale-ranges.md) | Was the range of T-465 wide enough? | No. It now includes 1 |
-| [T-516](may-own-cycle.md) | Does the rest exist in 2018? | Yes, 0.68, small sample |
+| [T-516](may-own-cycle.md) | Does the rest exist in 2018? | Perhaps: 0.68, but the range from leaving out clips, 0.43 to 1.06, includes none. Small sample |
 | [T-738](own-cycle-2018.md), [T-1132](own-cycle-recount.md) | Does T-516 hold when recounted? | Yes, twice |
 | [T-888](own-cycle-2018-robust.md) | Faint codas, or the last silence? | Neither removes it in 2018 |
 | [T-997](../failed/faint-groups.md) | All possible faint codas? | They weaken it |

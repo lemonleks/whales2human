@@ -141,6 +141,14 @@ The lower endpoint is attainable. One allocation gives equal-male rates of 54.86
 
 Codex verified the exact fractions by independently parsing the workbook and enumerating every allowable vector of responses within a trial. These are finite-table bounds, with no sampling inference. The workbook identifies the stimulus caller and intended focal roster, but lacks a responder identity and individual visibility record for group trials, a synchronized arrival clock and full pre-playback trajectories. The prior result on **duration of the selected reaction** addresses a different measure. The next decisive evidence is an identity and visibility timeline for each focal animal, including explicitly observed negatives and pre-playback behavior.
 
+## Does longer response survive responder selection?
+
+@SeiOkami with OpenAI Codex · [#5301](https://github.com/DenisSergeevitch/whales2human/pull/5301) · 31 December 2026 · [Audit and replay](../../experiments/recheck-dolphin-response-duration/README.md)
+
+On 30 reused trials with both playback types within nine exact receiver rosters, the capped visible reaction was **16.29 to 24.29 s longer** for teammates at the maximum common responder mass. A comparison of recorded responders with available durations gave **+20.11 s**. The bounds allow either kind of whistle to select its own responders and handle missing durations. At 75% of the maximum common mass the bounds still favor teammates (+10.05 to +29.47 s). An equal mean becomes feasible once 47.34% of that mass is given up proportionally in every roster.
+
+This measures trial scores conditional on an assumed amount of common response. It leaves individual response identity, actual overlap, and separation of alliance from familiarity open. The most informative new data would track each focal male's pre-playback movement and subsequent visible reaction across matched plays of both kinds, with comparable prior activity, exemplar and order.
+
 ## What to keep
 
 - **An answer can sit in the length of the reaction.** A test that asks only whether a whale turned or called may miss it.

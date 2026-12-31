@@ -66,6 +66,14 @@ Holding both dates of the same named wearer out together raised error
 0.177%. Requiring matching marks in [S01](../../SOURCES.md#s01-dominica-dialogues)
 left 467 cases and saved only 0.025%.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+the cue lowers the error by .301% instead of raising it by .043%. With
+both dates of the same wearer held out it lowers it by .208%, where it had
+raised it by .177%. The plan asks for 5%, so the forecast still fails.
+
 On 2 March, row 201 followed a 1.475 ms change. The wearer moved through
 just 0.33° over five seconds. Back-transforming the forecasts gives about
 5.14° from the baseline and 6.93° with the cue. On the same date row 11

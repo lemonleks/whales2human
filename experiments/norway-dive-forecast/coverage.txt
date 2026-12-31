@@ -1,0 +1,23 @@
+UTC block sw16_134 sw16_135 sw16_136
+UTC block sw19_243 sw19_244 sw19_245
+UTC block sw19_253 sw19_254 sw19_255
+Intersecting recorder spans sw19_244a sw19_245a 448.1 min
+Intersecting recorder spans sw19_254a sw19_255b 398.57 min
+Intersecting recorder spans sw19_254a sw19_255c 364.01 min
+Intersecting recorder spans sw19_254a sw19_255d 232.0 min
+CODA rows 324 after label screen 321 missing same-ID minute record [('sw19_241b', 17), ('sw19_250a', 5)]
+entry candidate_minutes=68 known_history=66 after_prior_screen=29 at_issue=19 missing_future_marked=0 missing_future_control=134 marks=299
+UTC block, eligible, structurally pairable with unlimited training support
+sw08_152 3 0
+sw09_141 3 0
+sw16_130 1 1
+sw16_131 1 0
+sw16_134 3 2
+sw17_179 1 0
+sw17_182 4 2
+sw19_241 1 0
+sw19_259 2 1
+Both counts agree on 19 eligible minutes
+Potential pairs on observed recorders 6 minutes in 4 groups
+Grant one pair per missing recorder in sw19_241 sw19_250
+Combined group ceiling 6 required 8 cannot reach floor

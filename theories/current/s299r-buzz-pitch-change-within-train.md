@@ -36,3 +36,7 @@ python3 -I experiments/s299r-buzz-pitch-change-within-train/score.py --self-test
 python3 -I experiments/s299r-buzz-pitch-change-within-train/score.py --data-dir "$D" --json-out "$D/t4064.json"
 python3 -I experiments/s299r-buzz-pitch-change-within-train/check.py --data-dir "$D" --score-json "$D/t4064.json"
 ```
+
+## When deep regular clicking resumes
+
+A follow-up on the same tags compared mean-minus-opening pitch with matched regular click trains after subtracting the previous search train's pitch shift. The excess was −0.0665 rad in the only retained block after requiring resumed deep clicking (7 of 135 eligible buzzes). Without that requirement, it was +0.0406 rad (44 of 378, three blocks). The main comparison required six blocks, and the support changed between screens. The role of final ascent remains unresolved. Test continuous pitch and pressure on new tags with pursuit and ascent marked independently. [#4693](https://github.com/DenisSergeevitch/whales2human/pull/4693) · [Results and replay](../../experiments/s299r-nonterminal-buzz-pitch/README.md).

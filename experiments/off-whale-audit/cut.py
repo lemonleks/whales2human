@@ -76,6 +76,8 @@ def cut_table(text, off):
 
 def make(inputs, cut):
     inputs, cut, off, sums, done = Path(inputs).resolve(), Path(cut), times(), {}, {}
+    if cut.is_dir() and any(cut.iterdir()):
+        sys.exit("CUT is not empty. Take a new folder.")           # a file in it could be written over
     for folder, _, names in os.walk(inputs, followlinks=True):
         for f in map(Path(folder).joinpath, sorted(names)):
             to, real, new = cut / f.relative_to(inputs), f.resolve(), None

@@ -1,0 +1,58 @@
+S19A 3933 marks, 23 tags, exclusions ('release', 59) ('tied', 36) ('unlabelled', 157)
+All views 291 runs, 1049 targets, 415 switches
+date tag runs targets switches prefix complete missing other
+2014-04-16 sw106a 5 16 6 1 0 0 1
+2014-04-24 sw114b 6 15 7 2 1 1 0
+2014-04-29 sw119a 9 57 7 0 0 0 0
+2015-03-02 sw061b 97 347 165 15 6 5 4
+2015-03-19 sw078a 14 50 25 2 2 0 0
+2015-03-26 sw085a 28 69 31 3 2 1 0
+2015-03-31 sw090a 26 93 16 1 0 1 0
+2015-04-01 sw091b 11 57 31 3 2 1 0
+2015-04-07 sw097a 4 23 8 2 1 1 0
+2015-04-10 sw100b 14 52 28 3 2 0 1
+2016-04-12 sw103a 9 32 13 0 0 0 0
+2016-04-24 sw115b 5 24 13 1 1 0 0
+2016-05-12 sw133a 2 5 0 0 0 0 0
+2016-05-13 sw134a 4 8 6 2 0 1 1
+all dates 234 848 356 35 17 11 7
+omit 2015-03-02 137 501 191 20 11 6 3
+Independent trials 7 8 14 80
+q 0 MAE ms 600 150 100 600 1200 1200
+raw W L T 1/4 1/4 1/2
+n=7 reject=0.006042480 all_tied=7.81250e-03
+n=8 reject=0.008926392 all_tied=3.90625e-03
+n=14 reject=0.018680640 all_tied=6.10352e-05
+n=80 reject=0.036907835 all_tied=8.27181e-25
+q 1/4 MAE ms 600 275/2 225/2 600 1200 1200
+raw W L T 3/8 1/4 3/8
+n=7 reject=0.030242443 all_tied=1.04284e-03
+n=8 reject=0.038454831 all_tied=3.91066e-04
+n=14 reject=0.072352184 all_tied=1.08752e-06
+n=80 reject=0.359169550 all_tied=8.36568e-35
+q 1/2 MAE ms 600 125 125 600 1200 1200
+raw W L T 1/2 1/4 1/4
+n=7 reject=0.076171875 all_tied=6.10352e-05
+n=8 reject=0.089843750 all_tied=1.52588e-05
+n=14 reject=0.181154251 all_tied=3.72529e-09
+n=80 reject=0.806091283 all_tied=6.84228e-49
+perfect W L T 1/8 1/8 3/4
+n=7 reject=0.000380993 all_tied=1.33484e-01
+n=8 reject=0.000784457 all_tied=1.00113e-01
+n=14 reject=0.006279299 all_tied=1.78179e-02
+n=80 reject=0.032500697 all_tied=1.01135e-10
+miss20 W L T 1/5 3/20 13/20
+n=7 reject=0.003143200 all_tied=4.90223e-02
+n=8 reject=0.005762880 all_tied=3.18645e-02
+n=14 reject=0.026773373 all_tied=2.40318e-03
+n=80 reject=0.143902763 all_tied=1.07912e-15
+First 80% crossing and predecessor
+78 0.796298419
+79 0.801291017
+q 1 MAE ms 600 100 150 600 1200 1200
+raw W L T 3/4 1/4 0
+n=7 reject=0.133483887 all_tied=0.00000e+00
+n=8 reject=0.367080688 all_tied=0.00000e+00
+n=14 reject=0.521339960 all_tied=0.00000e+00
+n=80 reject=0.998956684 all_tied=0.00000e+00
+Prediction 1 True Prediction 2 True

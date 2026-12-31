@@ -32,6 +32,14 @@ reverses to −0.71% or −0.91%. Two further [post hoc checks by
 verdict at failed. Requiring the other voice's second click by t0 gives
 −0.40%. Recovering incomplete gap vectors gives +0.92% on 872 cases.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [every click listed once](../../experiments/s19a-rows/README.md) the
+frozen rule still returns "refuted" (+0.89% on 889 cases, p = 0.11). With
+the joined codas cut apart too it returns "inconclusive": on 905 cases the
+cue then adds a little to held-out forecasts (gain +0.8 × 10⁻⁵, p =
+0.042), but not without 2 March 2015.
+
 *Earlier version of this page:* title "Starting into another whale's clicks
 did not slow the wearer's coda" and "Adding the cue made held-out forecasts
 worse … Effects of a few percent either way remain possible." Narrowed

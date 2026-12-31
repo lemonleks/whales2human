@@ -45,6 +45,8 @@ A rule "after A comes B" makes a record that differs from itself read backward. 
 
 *Added 24 December 2026 ([T-2618](number-two.md)):* on 2 March 2015 the caller numbers of S19A start again in each conversation, and "one caller at a time" here joins a number over the whole day. With each number read inside one conversation, 1,690 of 2,930 calls are left. Order still takes 0.271 bits beyond repeats (0.222 above, p .005 both times), and forward against backward gives p .30 in place of .024 at seed 1. The Pacific rows have no caller numbers and do not change.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* the count of starts also hangs on 77 rows of S19A. With [every click listed once](../../experiments/s19a-rows/README.md) p lies below .025 in 8 of the 40 starts with one caller turned at a time, and in 3 with whole days turned. With the joined codas cut apart too it is 9 and 8. With these rows left out it is 34 and 20. Dominica stays undecided.
+
 ## What the order is made of
 
 Looked at after the score.

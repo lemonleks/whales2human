@@ -1,0 +1,117 @@
+Check 1. The tables as they are
+  test: A 1047 cases at 512 beginnings in 54 weeks, score -0.0099. C E -0.1029. D 275 listeners, 0.7127. E 611 cases at 246 beginnings in 47 weeks, score -0.0124. E2 514 cases, -0.0292
+  published for the test set: (1047, 512, 54, -0.01, -0.103, 275, 0.713, 611, 246, 47, -0.0124, 514, -0.0292)
+  here:                       (1047, 512, 54, -0.01, -0.103, 275, 0.713, 611, 246, 47, -0.0124, 514, -0.0292)  the same
+  development: A 559 cases at 229 beginnings in 25 weeks, score -0.0113. C E -0.0021. D 150 listeners, 0.7867. E 311 cases at 117 beginnings in 21 weeks, score +0.0038. E2 257 cases, -0.0058
+
+Check 2a. Student's t within 4.1e-09 at four known places; hand-worked J off by 1.1e-16
+
+Check 2b. Fitted state strengths and the 16 worlds
+  test (2022 with 2024 (~55 weeks))
+    excess of the minute before   -0.09 points (-0.94 to +0.82), 54 weeks with a case
+    excess of the quarter before  +0.17 points (-1.53 to +1.68)
+    R: moved bouts at their own times; U: every beginning at a second drawn evenly; M-: minute, low end of range, strength -0.596; M+: minute, high end of range, strength +0.511; Q-: quarter, low end of range, strength -0.396; Q+: quarter, high end of range, strength +0.411; M-1: minute, fixed strength -1; M+1: minute, fixed strength +1
+  development (2023 (~25 weeks))
+    excess of the minute before   +0.42 points (-0.68 to +1.50), 25 weeks with a case
+    excess of the quarter before  -0.06 points (-1.85 to +1.08)
+    R: moved bouts at their own times; U: every beginning at a second drawn evenly; M-: minute, low end of range, strength -0.508; M+: minute, high end of range, strength +1.078; Q-: quarter, low end of range, strength -0.542; Q+: quarter, high end of range, strength +0.304; M-1: minute, fixed strength -1; M+1: minute, fixed strength +1
+
+Rules for this run: FLIPS = 19,999, N_null = 35,000 (generous >= 1,865, strict <= 1,635 by 99.5% Wilson), N_sight = 5,000
+
+Check 3. Reproducing 15 kept study counts and real-table H2 of T-5134 (999 sign sets): mismatches = 0
+
+
+Nothing there: 35,000 studies per world, disjoint seeds, F (19,999 sign sets) and J beside it (reference only).
+99.5% Wilson limits in brackets. 'generous': lower limit > 5%. 'strict': upper limit < 5%.
+
+test (2022 with 2024 (~55 weeks))
+  R    W=55.5  seeds 10000000..10034999 | F  1849  5.28% (4.96 to 5.63)          below0 1316 (71.2%) | J  1957  5.59% (5.26 to 5.95) generous | agree both 1763 F-only  86 J-only 194
+  U    W=55.5  seeds 10100000..10134999 | F  1688  4.82% (4.51 to 5.15)          below0  885 (52.4%) | J  1770  5.06% (4.74 to 5.40)          | agree both 1605 F-only  83 J-only 165
+  M-   W=55.5  seeds 10200000..10234999 | F  1799  5.14% (4.82 to 5.48)          below0  955 (53.1%) | J  1889  5.40% (5.07 to 5.75) generous | agree both 1702 F-only  97 J-only 187
+  M+   W=55.5  seeds 10300000..10334999 | F  1852  5.29% (4.97 to 5.64)          below0  955 (51.6%) | J  1890  5.40% (5.07 to 5.75) generous | agree both 1749 F-only 103 J-only 141
+  Q-   W=55.5  seeds 10400000..10434999 | F  1787  5.11% (4.79 to 5.45)          below0  940 (52.6%) | J  1859  5.31% (4.98 to 5.66)          | agree both 1682 F-only 105 J-only 177
+  Q+   W=55.5  seeds 10500000..10534999 | F  1753  5.01% (4.69 to 5.35)          below0  925 (52.8%) | J  1855  5.30% (4.97 to 5.65)          | agree both 1680 F-only  73 J-only 175
+  M-1  W=55.5  seeds 10600000..10634999 | F  1850  5.29% (4.96 to 5.63)          below0 1076 (58.2%) | J  1916  5.47% (5.14 to 5.83) generous | agree both 1755 F-only  95 J-only 161
+  M+1  W=55.5  seeds 10700000..10734999 | F  1735  4.96% (4.64 to 5.29)          below0  890 (51.3%) | J  1800  5.14% (4.82 to 5.48)          | agree both 1647 F-only  88 J-only 153
+
+development (2023 (~25 weeks))
+  R    W=24.8  seeds 11000000..11034999 | F  1708  4.88% (4.57 to 5.21)          below0  901 (52.8%) | J  2113  6.04% (5.69 to 6.40) generous | agree both 1422 F-only 286 J-only 691
+  U    W=24.8  seeds 11100000..11134999 | F  1786  5.10% (4.78 to 5.44)          below0  898 (50.3%) | J  2164  6.18% (5.83 to 6.55) generous | agree both 1515 F-only 271 J-only 649
+  M-   W=24.8  seeds 11200000..11234999 | F  1716  4.90% (4.59 to 5.24)          below0  892 (52.0%) | J  2045  5.84% (5.50 to 6.20) generous | agree both 1445 F-only 271 J-only 600
+  M+   W=24.8  seeds 11300000..11334999 | F  1737  4.96% (4.65 to 5.30)          below0  822 (47.3%) | J  2126  6.07% (5.73 to 6.44) generous | agree both 1474 F-only 263 J-only 652
+  Q-   W=24.8  seeds 11400000..11434999 | F  1704  4.87% (4.56 to 5.20)          below0  888 (52.1%) | J  2061  5.89% (5.55 to 6.25) generous | agree both 1418 F-only 286 J-only 643
+  Q+   W=24.8  seeds 11500000..11534999 | F  1707  4.88% (4.56 to 5.21)          below0  865 (50.7%) | J  2052  5.86% (5.52 to 6.23) generous | agree both 1445 F-only 262 J-only 607
+  M-1  W=24.8  seeds 11600000..11634999 | F  1782  5.09% (4.77 to 5.43)          below0  939 (52.7%) | J  2210  6.31% (5.96 to 6.69) generous | agree both 1545 F-only 237 J-only 665
+  M+1  W=24.8  seeds 11700000..11734999 | F  1724  4.93% (4.61 to 5.26)          below0  873 (50.6%) | J  2096  5.99% (5.64 to 6.35) generous | agree both 1457 F-only 267 J-only 639
+
+
+silence at 5%: 5,000 studies per world, disjoint seeds. F (95% Wilson limits), diff from U (unpaired z; * >= 5 points), and J beside it.
+
+test (2022 with 2024 (~55 weeks)), silence at 5%
+  R    seeds 12000000..12004999 | F 2325  46.5% (45.1-47.9)  vs U  +374 ( +7.5 pts, z= +7.6)* | J 2352  47.0% (F-J  -27)
+  U    seeds 12100000..12104999 | F 1951  39.0% (37.7-40.4)  (reference)                     | J 1993  39.9% (F-J  -42)
+  M-   seeds 12200000..12204999 | F 1926  38.5% (37.2-39.9)  vs U   -25 ( -0.5 pts, z= -0.5)  | J 1959  39.2% (F-J  -33)
+  M+   seeds 12300000..12304999 | F 1890  37.8% (36.5-39.2)  vs U   -61 ( -1.2 pts, z= -1.3)  | J 1952  39.0% (F-J  -62)
+  Q-   seeds 12400000..12404999 | F 1859  37.2% (35.9-38.5)  vs U   -92 ( -1.8 pts, z= -1.9)  | J 1905  38.1% (F-J  -46)
+  Q+   seeds 12500000..12504999 | F 1965  39.3% (38.0-40.7)  vs U   +14 ( +0.3 pts, z= +0.3)  | J 2018  40.4% (F-J  -53)
+  M-1  seeds 12600000..12604999 | F 1981  39.6% (38.3-41.0)  vs U   +30 ( +0.6 pts, z= +0.6)  | J 2027  40.5% (F-J  -46)
+  M+1  seeds 12700000..12704999 | F 1934  38.7% (37.3-40.0)  vs U   -17 ( -0.3 pts, z= -0.3)  | J 1978  39.6% (F-J  -44)
+
+development (2023 (~25 weeks)), silence at 5%
+  R    seeds 13000000..13004999 | F 1152  23.0% (21.9-24.2)  vs U   +25 ( +0.5 pts, z= +0.6)  | J 1260  25.2% (F-J -108)
+  U    seeds 13100000..13104999 | F 1127  22.5% (21.4-23.7)  (reference)                     | J 1246  24.9% (F-J -119)
+  M-   seeds 13200000..13204999 | F 1114  22.3% (21.1-23.5)  vs U   -13 ( -0.3 pts, z= -0.3)  | J 1262  25.2% (F-J -148)
+  M+   seeds 13300000..13304999 | F 1104  22.1% (21.0-23.3)  vs U   -23 ( -0.5 pts, z= -0.6)  | J 1250  25.0% (F-J -146)
+  Q-   seeds 13400000..13404999 | F 1082  21.6% (20.5-22.8)  vs U   -45 ( -0.9 pts, z= -1.1)  | J 1199  24.0% (F-J -117)
+  Q+   seeds 13500000..13504999 | F 1116  22.3% (21.2-23.5)  vs U   -11 ( -0.2 pts, z= -0.3)  | J 1259  25.2% (F-J -143)
+  M-1  seeds 13600000..13604999 | F 1130  22.6% (21.5-23.8)  vs U    +3 ( +0.1 pts, z= +0.1)  | J 1312  26.2% (F-J -182)
+  M+1  seeds 13700000..13704999 | F 1095  21.9% (20.8-23.1)  vs U   -32 ( -0.6 pts, z= -0.8)  | J 1253  25.1% (F-J -158)
+
+
+silence at 10%: 5,000 studies per world, disjoint seeds. F (95% Wilson limits), diff from U (unpaired z; * >= 5 points), and J beside it.
+
+test (2022 with 2024 (~55 weeks)), silence at 10%
+  R    seeds 14000000..14004999 | F 4626  92.5% (91.8-93.2)  vs U  +136 ( +2.7 pts, z= +4.8)  | J 4635  92.7% (F-J   -9)
+  U    seeds 14100000..14104999 | F 4490  89.8% (88.9-90.6)  (reference)                     | J 4502  90.0% (F-J  -12)
+  M-   seeds 14200000..14204999 | F 4475  89.5% (88.6-90.3)  vs U   -15 ( -0.3 pts, z= -0.5)  | J 4509  90.2% (F-J  -34)
+  M+   seeds 14300000..14304999 | F 4440  88.8% (87.9-89.6)  vs U   -50 ( -1.0 pts, z= -1.6)  | J 4480  89.6% (F-J  -40)
+  Q-   seeds 14400000..14404999 | F 4463  89.3% (88.4-90.1)  vs U   -27 ( -0.5 pts, z= -0.9)  | J 4494  89.9% (F-J  -31)
+  Q+   seeds 14500000..14504999 | F 4472  89.4% (88.6-90.3)  vs U   -18 ( -0.4 pts, z= -0.6)  | J 4497  89.9% (F-J  -25)
+  M-1  seeds 14600000..14604999 | F 4466  89.3% (88.4-90.1)  vs U   -24 ( -0.5 pts, z= -0.8)  | J 4494  89.9% (F-J  -28)
+  M+1  seeds 14700000..14704999 | F 4507  90.1% (89.3-90.9)  vs U   +17 ( +0.3 pts, z= +0.6)  | J 4524  90.5% (F-J  -17)
+
+development (2023 (~25 weeks)), silence at 10%
+  R    seeds 15000000..15004999 | F 3188  63.8% (62.4-65.1)  vs U  +116 ( +2.3 pts, z= +2.4)  | J 3342  66.8% (F-J -154)
+  U    seeds 15100000..15104999 | F 3072  61.4% (60.1-62.8)  (reference)                     | J 3260  65.2% (F-J -188)
+  M-   seeds 15200000..15204999 | F 3144  62.9% (61.5-64.2)  vs U   +72 ( +1.4 pts, z= +1.5)  | J 3300  66.0% (F-J -156)
+  M+   seeds 15300000..15304999 | F 3054  61.1% (59.7-62.4)  vs U   -18 ( -0.4 pts, z= -0.4)  | J 3229  64.6% (F-J -175)
+  Q-   seeds 15400000..15404999 | F 3075  61.5% (60.1-62.8)  vs U    +3 ( +0.1 pts, z= +0.1)  | J 3238  64.8% (F-J -163)
+  Q+   seeds 15500000..15504999 | F 3068  61.4% (60.0-62.7)  vs U    -4 ( -0.1 pts, z= -0.1)  | J 3278  65.6% (F-J -210)
+  M-1  seeds 15600000..15604999 | F 3063  61.3% (59.9-62.6)  vs U    -9 ( -0.2 pts, z= -0.2)  | J 3211  64.2% (F-J -148)
+  M+1  seeds 15700000..15704999 | F 3083  61.7% (60.3-63.0)  vs U   +11 ( +0.2 pts, z= +0.2)  | J 3254  65.1% (F-J -171)
+
+
+Summary of the level (F, and J beside it for reference)
+  test        F: generous in 0 (none), strict in 0 (none) -> KEEPS ITS LEVEL
+              J: generous in 4 (R, M-, M+, M-1)
+  development F: generous in 0 (none), strict in 0 (none) -> KEEPS ITS LEVEL
+              J: generous in 8 (R, U, M-, M+, Q-, Q+, M-1, M+1)
+  Overall (all 16 worlds): F KEEPS ITS LEVEL
+
+Summary of the sight (H2 with F)
+  Fitted ends 5 points or more from U (of 16 cells): none
+  U non-blindness floor misses (of 4 cells): none
+  Sight verdict: KEEPS ITS SIGHT
+  Overall verdict: H2 with F is USABLE on both sizes.
+
+What the plan expected
+  1. came out          F keeps its level on 2022 with 2024 and is too strict in none: test: generous in 0 (none), strict in 0 (none)
+  2. came out          F is too generous in no 2023 world and none falls to 4.3% or below: development: generous in 0 (none), at or below 4.3% in 0 (none); strict in 0 (none)
+  3. came out          Side of F found: test R > 50% below 0; test U, dev R, dev U in 45 to 55%: below 0 of F found: test R 1316/1849 (71.2%), test U 885/1688 (52.4%), development R 901/1708 (52.8%), development U 898/1786 (50.3%)
+  4. came out          Positive control, J caught in >= 1 test world and >= 4 dev worlds incl. R: J generous in test 4 (R, M-, M+, M-1), development 8 (R, U, M-, M+, Q-, Q+, M-1, M+1)
+  5. came out          Sight of F in expected U bands and all 16 fitted ends < 5 points from U: test U silence at 5% 39.0%; test U silence at 10% 89.8%; development U silence at 5% 22.5%; development U silence at 10% 61.4%; ends 5 points or more from U: none
+
+
+Reference reading of the real tables with F (19,999 sign sets). Already known from T-5134 (.201 and .185 with 999 sets; .201 and .177 with 200,000 sets). Decides nothing.
+  test        H2 -0.66 points | F (19,999): p = 0.2029 | J: p = 0.227 | P: p = 0.156 | 1047 cases at 449 beginnings in 54 weeks
+  development H2 -0.85 points | F (19,999): p = 0.1827 | J: p = 0.126 | P: p = 0.124 | 559 cases at 210 beginnings in 25 weeks

@@ -1,0 +1,201 @@
+=== RULES AND CONSTANTS ===
+away_deg=15.0  quiet_s=90.0  window_s=60.0  steady_scatter=0.06
+fit_min=70.0  noise_max=-40.0  vac_double_interval=1.4  vac_double_low=0.9
+min_full_minutes=5  m4_candidate_mins=2  m4_df=0  m8_candidate_mins=6  min_complete_pairs=3  night_utc=23:00-11:59
+lifted_VAC2018-510=20190711T134700Z
+lifted_VAC2019-510=20200630T164700Z
+
+=== INDEPENDENCE AND OVERLAP ===
+deployments_total=32  recordings_total=58609  malformed_dates=0
+nec_same_sound: deps=3  recs=9379  in_wm_only=0  in_t2038_only=0
+uncertain_AE22023-705: deps=1  recs=1332  shared_dates_with_t2038_2023=116  cases_on_shared_dates=2/2
+independent: deps=28 (27 ADEON + 1 WIL2020-371)  recs=47898  WIL2020-371_shared_dates_with_t2038=1  WIL2020-371_raw_pairs=0
+internal_adeon_same_place_overlaps=6 (single_day=5):
+  Blake Escarpment: BLE2018-384 & BLE2019-705 share 16 dates (20191028..20191112), kept_cases_on_overlap=0
+  Blake Escarpment: BLE2017-501 & BLE2018-508 share 1 date (20180610..20180610), kept_cases_on_overlap=0
+  Jacksonville: JAX2018-494 & JAX2017-504 share 1 date (20180612..20180612), kept_cases_on_overlap=0
+  Savannah Deep: SAV2018-505 & SAV2017-510 share 1 date (20180614..20180614), kept_cases_on_overlap=0
+  Virginia Canyons: VAC2018-510 & VAC2018-506 share 1 date (20181112..20181112), kept_cases_on_overlap=0
+  Wilmington: WIL2018-379 & WIL2017-511 share 1 date (20180615..20180615), kept_cases_on_overlap=0
+
+=== T-2038 REFERENCE (FROM experiments/slow-listeners/) ===
+t2038_2022_2024_test: recs=6349  cases=1047  weeks=54
+t2038_2023_dev:       recs=3030  cases=559  weeks=25
+t2038_all_3_seasons:  recs=9379  cases=1606  weeks=79
+
+=== EXCLUSION TRACE AND MINUTE PRESENCE (29 NON-NEC DEPLOYMENTS) ===
+beg_spaced_90s_with_whale_15deg: non_nec=74  virginia_canyons=51
+raw_pairs=94  drop_vac_double=4  drop_other_screen=0  after_likely=90  drop_partial_after_min=13  after_full_mins=77  drop_m4_zero_df=7  kept_minute_h=70
+kept_minute_h_by_full_minutes: M=8:63, M=18:7
+minute_presence_non_nec_70: both=26  not_both=44  both_with_3_or_more_complete_pairs=17  both_with_fewer=9
+short_last_minute_kept_where_tables_hold_it: non_nec=83  both=36  independent=80 (50 beginnings, 24 weeks)  independent_non_vac=23
+
+=== DESIGN COUNTS BY PLACE AND SUMMARY GROUP ===
+Place / Group                            Deps   Recs  Slow      Raw (b, w)    Min-H (b, w)   Both (w) Steady (w)
+Virginia Canyons                            3  12229   871     64 (43, 18)     51 (33, 15)    20 (10)     15 (7)
+Blake Escarpment                            4   5556    31       16 (7, 4)        7 (3, 2)      5 (1)      6 (1)
+Cape Hatteras                               4  14899   100        7 (5, 2)        7 (5, 2)      1 (1)      3 (2)
+Jacksonville                                4   5088    77        3 (1, 1)        3 (1, 1)      0 (0)      3 (1)
+Gulf of Maine, second site (uncertain)      1   1332    37        3 (3, 1)        2 (2, 1)      0 (0)      0 (0)
+Savannah Deep                               4   1994    12        1 (1, 1)        0 (0, 0)      0 (0)      0 (0)
+Charleston Bump                             4   2829    27        0 (0, 0)        0 (0, 0)      0 (0)      0 (0)
+Wilmington                                  5   5303    85        0 (0, 0)        0 (0, 0)      0 (0)      0 (0)
+----------------------------------------------------------------------------------------------------------------
+All 29 non-NEC                             29  49230  1240     94 (60, 27)     70 (44, 21)    26 (12)    27 (11)
+28 independent (excl. AE22023)             28  47898  1203     91 (57, 26)     68 (42, 20)    26 (12)    27 (11)
+25 independent non-VAC                     25  35669   332      27 (14, 8)       17 (9, 5)      6 (2)     12 (4)
+13 independent non-VAC 16 kHz              13  26305   155       16 (7, 5)       10 (4, 3)      5 (1)     10 (3)
+3 NEC (spent, ref.)                         3   9379  1079   380 (291, 65)   303 (227, 62)   117 (49)   157 (51)
+
+=== CALLER-SIDE SLOW-ROW METADATA (COUNTS ONLY, NO AUDIO CHECKED) ===
+NEC 3                     : rows=1079  night_23_11UTC=472 (43.7%)  steady=584 (54.1%)
+VAC2018-510 + VAC2019-510 : rows= 832  night_23_11UTC=773 (92.9%)  steady=145 (17.4%)
+vac_16k_minute_h_cases_night_23_11UTC=48/51 (94.1%)
+
+=== SINGLE-CLICK PROJECTION (PROJECTION ONLY, NOT A COUNT) ===
+nec_scale_ratio=1606/380=4.23 (4.2263)
+All 29 non-NEC            : raw_pairs=94 -> proj_cases=397  steady_raw_pairs=35 -> proj_steady_cases=148
+28 independent            : raw_pairs=91 -> proj_cases=385  steady_raw_pairs=34 -> proj_steady_cases=144
+Virginia Canyons (3 deps) : raw_pairs=64 -> proj_cases=270  steady_raw_pairs=18 -> proj_steady_cases= 76
+25 independent non-VAC    : raw_pairs=27 -> proj_cases=114  steady_raw_pairs=16 -> proj_steady_cases= 68
+
+=== INPUT TABLE SHA-256 (139 FILES) ===
+878f60ef1afe452a83ef5816ed780e85558904712715928db47b3d4b824498c4  experiments/slow-listeners/2022-bouts.csv
+01e179d55243d1827a63ee76e056ce7fdfdd1058361b3facabc45f975d35ddc4  experiments/slow-listeners/2022-listeners.csv
+22ec33ad9579764df90b7f5d3177e659757175592b4c7417262e843241182fa0  experiments/slow-listeners/2022-recordings.csv
+173ab1419467840f841c5035e98b006350da9f2a594736bb25e9c401c1a4456b  experiments/slow-listeners/2023-bouts.csv
+43efac6587e6ae61284d1f19120b24bb905b542831c3fabddf20fc2ed9d9a919  experiments/slow-listeners/2023-listeners.csv
+fdcc87b1291b2166dc0f486262f3da84774782bb155b7d290681914793d95c4d  experiments/slow-listeners/2023-recordings.csv
+65db8ffbea482673b53457f2f982d5a8b177654b8b3011293566818ab83c1c31  experiments/slow-listeners/2024-bouts.csv
+9c61016fb902dd0abf1f399e08a63284492d5b171a97932cc2da00efd3ee6e40  experiments/slow-listeners/2024-listeners.csv
+62cef8f0a606af10ee9e07f8a38aafa64662bd86eb1b370f0af50131019fa5e9  experiments/slow-listeners/2024-recordings.csv
+9a61e5c85bd87e064be5030c5e51b713e939624bb27d5ac643f7237a7854d308  experiments/whale-minutes/days.csv
+da17bc6ce76faee02a86ae4198096d0bb5b8cddc64342a1852a9a1044734a95d  experiments/whale-minutes/minutes/2022.csv.gz
+a9b213b7d491c82a4a35931addaef401a38f00ded7b2cd4835495bf50b11cbad  experiments/whale-minutes/minutes/2023.csv.gz
+fb10733a50988245bad8b4851922f9260e6f47c5e488e72ac296ab70f4e099b3  experiments/whale-minutes/minutes/2024.csv.gz
+690558f6709f72e05b7b79968b159ec3a4ee8113c968d53f1604355138c23971  experiments/whale-minutes/minutes/AE22023-705.csv.gz
+e271a7b91bf7e43178fac221d545b9ebdf3e299eb40af7ef279419cce8c5d562  experiments/whale-minutes/minutes/BLE2017-501.csv.gz
+26b0f7f7fc9313a13c64df06d035a1c19152fd0970b50c1595fc77197136e377  experiments/whale-minutes/minutes/BLE2018-384.csv.gz
+db63030e7626142b7cd56991885730403dd3489f09484ec1b463cae8ec1e37af  experiments/whale-minutes/minutes/BLE2018-508.csv.gz
+339a5c423cd4b62cc1b1994bff5b56557b8ac04645fafcd7621d64ed6b777367  experiments/whale-minutes/minutes/BLE2019-705.csv.gz
+5db36dd81a3a426549610de832693882689321f7967a93a0da5eb324923cb379  experiments/whale-minutes/minutes/CHB2017-507.csv.gz
+a09dc59f35bd2e94345149c266943c51708d6db19631ef0771f218ad0509a9be  experiments/whale-minutes/minutes/CHB2018-493.csv.gz
+9bc46c42489b272b5a951d567cdd9d8e27b3aa9d93bc9167f8cef593bac760d7  experiments/whale-minutes/minutes/CHB2018-507.csv.gz
+491589b66c933c49b32878694de0ec59182cbb00cfd4774ca1acf4412e14348a  experiments/whale-minutes/minutes/CHB2019-706.csv.gz
+e866bd26bac90ccb7b125d90506503937d5001b8cdc6089b28340a91c44801fa  experiments/whale-minutes/minutes/HAT2017-509.csv.gz
+e7f237767d349f8496434bb363a846369cdbfb1aea11f8ce32f837d536743690  experiments/whale-minutes/minutes/HAT2018-381.csv.gz
+4d9e24a2efbd41e29b974bdd974b6eac64edd3cc7a62f9ae0bea88a829322e6a  experiments/whale-minutes/minutes/HAT2018-501.csv.gz
+bda203ab72ef67a068d72f90c212f83db2f862718e0434308f339ee22ffb1080  experiments/whale-minutes/minutes/HAT2019-378.csv.gz
+f62c97b7f47cec6828b41732e9462dfcc1def2d9ac3e20fdb8dad3f43f7d3ca0  experiments/whale-minutes/minutes/JAX2017-504.csv.gz
+0e67fe407357532aa91121d622e57b6ebf058d90afb70658704af23e80a60c67  experiments/whale-minutes/minutes/JAX2018-494.csv.gz
+4914bd6428e0882fb8e155ef7a2a45c13403cb3a515cc403f52f6d07146425b9  experiments/whale-minutes/minutes/JAX2018-511.csv.gz
+bdd756e37f9cacfdd87e34df0ea05c84ab423cde56cf631187da0afc628b55af  experiments/whale-minutes/minutes/JAX2020-495.csv.gz
+20d74d2aee88821dfffcfd6ac67b0d6854b1354e4741101c4f21ed4823993db9  experiments/whale-minutes/minutes/SAV2017-510.csv.gz
+0eb1179d9afb3049cb57249e179a5c9c401d7b5ebfb4fada334bf9dcb5d86f13  experiments/whale-minutes/minutes/SAV2018-505.csv.gz
+8a80b6ab64b226e0f4d251f0f28231c547197ee1f12833b02a1b6a80e7b931d7  experiments/whale-minutes/minutes/SAV2018-509.csv.gz
+75c1ee642612226deeae96be3d961af4a7d18070f9fa6d537b7f677a9cb8a0a7  experiments/whale-minutes/minutes/SAV2019-679.csv.gz
+08ffc674d201040e6f5136f80e9ac557bcd7ed551abe694a44120528cdda8e11  experiments/whale-minutes/minutes/VAC2018-506.csv.gz
+15bbdeaaabb80aae78844d4208a509d790cd11f71933fb9a11c0dfc7c5644a77  experiments/whale-minutes/minutes/VAC2018-510.csv.gz
+ee605a3990d7b2b0fff8f8e50597c4e73a08cbd67b132b016723332df982816b  experiments/whale-minutes/minutes/VAC2019-510.csv.gz
+2a10ca26b90a5c7e78b71ff5099e05d70a42afcfed26591fac064387179f9825  experiments/whale-minutes/minutes/WIL2017-511.csv.gz
+1fa981867c83750553134ebd5d5e96093d31f040979991a9001f2b2ddaef732a  experiments/whale-minutes/minutes/WIL2018-379.csv.gz
+e56fbde575e69c0e39bfac7cc1dac01848ad1b3c9d813f4432ba3f4d00a8f042  experiments/whale-minutes/minutes/WIL2018-504.csv.gz
+9e7a787f337ec08f8b6342169130c1acd9e2d6c90a872502f53ab674fabb4bef  experiments/whale-minutes/minutes/WIL2019-532.csv.gz
+f466c59f0e6014ff2436578007665aefe311d90ee81e79a1520dab1db0c0a251  experiments/whale-minutes/minutes/WIL2020-371.csv.gz
+5c5d41b30872180a477bbbc8db9d0e9bf4c495c75f937faf2fc815b2bcb0b12e  experiments/whale-minutes/recorders.csv
+2babd9ff9420d8ef5a14a3d12b902ef641f4056e6a796b81c2409477056c14bf  experiments/whale-minutes/recordings/2022.csv.gz
+fa271377246c60fa783e0fdff4b2eb4ec8f455230626383ccce8c1311fa7c201  experiments/whale-minutes/recordings/2023.csv.gz
+6d7df56c72851186bca5cb494dd69f4b5d56803f8bf1ebefbb9841840e2dbbd8  experiments/whale-minutes/recordings/2024.csv.gz
+f172500b46204f0919c9c47f133a1ef029edba0cba277c6ae51f1ebd0204556d  experiments/whale-minutes/recordings/AE22023-705.csv.gz
+e31a3860b1fd020433289dcb82b773e83ca926cd85b7fec1ecc375a425f49949  experiments/whale-minutes/recordings/BLE2017-501.csv.gz
+ed3d5357ed38a9100313ec22dde3f39a7c0fd5d3424cb21f1b5c4998a5c9052a  experiments/whale-minutes/recordings/BLE2018-384.csv.gz
+74ac7bf7e8d43611ffc377dd409e904f3d1c1fd254fa5f58598e7584d653b518  experiments/whale-minutes/recordings/BLE2018-508.csv.gz
+3639180914dc70eec823d85b09b988f617b3ec14ba8476a4aa2d50190af40627  experiments/whale-minutes/recordings/BLE2019-705.csv.gz
+c71b2ba74900a175a573716b69c721d599497076155023d8386f1e8e7fb0f15b  experiments/whale-minutes/recordings/CHB2017-507.csv.gz
+21e727f48673cab546b018837f6abb5f87b8c40a808b508824b142c41ee2a401  experiments/whale-minutes/recordings/CHB2018-493.csv.gz
+b6439723b4e0af2035086b63583b03a58bf62d6e26a03af89e35616c01d09dfa  experiments/whale-minutes/recordings/CHB2018-507.csv.gz
+f05e99c5e3c80eaba714f9c07d29b62c893d5a06df5bbacfe646ffb7a15d57f7  experiments/whale-minutes/recordings/CHB2019-706.csv.gz
+da610053e16c8e96f768c9cfa31268c4046f8c47bb99f2f953eb725390724144  experiments/whale-minutes/recordings/HAT2017-509.csv.gz
+49921a6cb16e937805ba094170d674dbee7ad5e8efa6d985880e8e706e90fef8  experiments/whale-minutes/recordings/HAT2018-381.csv.gz
+ff6e587853413648db771748a6904b1fce375f2ca6413f136bf2a8c783e99d82  experiments/whale-minutes/recordings/HAT2018-501.csv.gz
+452633c7f55f126a3ca858238f7955c7660cfa4b4d7ca92ef7d1f47b9586a897  experiments/whale-minutes/recordings/HAT2019-378.csv.gz
+ce5027a4dffa5ad6acff9570caa07b671a8fc91627cc42946691a391b2b2b5d3  experiments/whale-minutes/recordings/JAX2017-504.csv.gz
+20e4f48928a538d559c31cdd6fb1891d791880d43a8bf5d047300a830ab377ec  experiments/whale-minutes/recordings/JAX2018-494.csv.gz
+987edc2374c5339231240f041a510b55b71506f87606cab0c4682a0c553b6fb4  experiments/whale-minutes/recordings/JAX2018-511.csv.gz
+07a4e88b6a86a09d52663fe35d9e900fb5a5d24725a95b219c1b3d29fe545633  experiments/whale-minutes/recordings/JAX2020-495.csv.gz
+82cec82e3eb56d5750bb7ef2d60f1e1e572a3422ed36fd4906574df05db52add  experiments/whale-minutes/recordings/SAV2017-510.csv.gz
+d27920da40b5673f636697f45536f9437d7ee7674c1952d4fee4b46e812d2dd7  experiments/whale-minutes/recordings/SAV2018-505.csv.gz
+d60a80d88a271aba925eaa0ba9907e95762e0508076185078e17c355b36df2af  experiments/whale-minutes/recordings/SAV2018-509.csv.gz
+90ee3e79ca7832f3081e2a9ca98546f8182c810556c3d563b393c2886ae695e1  experiments/whale-minutes/recordings/SAV2019-679.csv.gz
+9e5c90bfdddbe26aa26c4f9feb33174aa36b814493d8d44a2664584a2278a62d  experiments/whale-minutes/recordings/VAC2018-506.csv.gz
+61bc71b71c3027447189720d205b6e7cfafe5d45650e7050c476a17c22e493f7  experiments/whale-minutes/recordings/VAC2018-510.csv.gz
+776fd29cf45dc421435c1fe1891c6a5cb44f764d95945569185fbae4706354c8  experiments/whale-minutes/recordings/VAC2019-510.csv.gz
+2d2d5dcca79c1649fbb694d36089216483ce0de9663ffdabf0a046573f261dbc  experiments/whale-minutes/recordings/WIL2017-511.csv.gz
+a265531aa930155820db32b4601181258e8d8f890999bb19e5a9e1afd4139686  experiments/whale-minutes/recordings/WIL2018-379.csv.gz
+712489168db2207ff3404985691393ad6fdbdd73afca49660ae28f2dc9d1ce8c  experiments/whale-minutes/recordings/WIL2018-504.csv.gz
+c0907055559c3d455d1f002e0a8da90027f2c5ff671f5bc413a714b23a81691d  experiments/whale-minutes/recordings/WIL2019-532.csv.gz
+3a49a6bbc3ac35267e16bbccbca529d7cb3e6a814da18f03562a06a542811fcb  experiments/whale-minutes/recordings/WIL2020-371.csv.gz
+b7fcd9d54edc153c152e2c20a80702ca43a23f6040ef965b215573fd75fa4bf7  experiments/whale-minutes/slow/2022.csv.gz
+b8f6e8d79e20839d797ba36c27a8e0dc342124aa1391c2de930de434b53c8a46  experiments/whale-minutes/slow/2023.csv.gz
+39181342d3873659dcbe44e20ec2690b48de3a44f3328665593ab44d67ee5114  experiments/whale-minutes/slow/2024.csv.gz
+cf077614ccbaad56d2d364c3f70068f0121443ea550265cbc9a4d9bce9ced911  experiments/whale-minutes/slow/AE22023-705.csv.gz
+857c6dc30571c46299610ecdb29870cceeb2990cb6fb98ede02479314de1e26e  experiments/whale-minutes/slow/BLE2017-501.csv.gz
+41487f63827bbc4092d06928448cc1823d205c597b1c9613fbdf5dee2102a5c0  experiments/whale-minutes/slow/BLE2018-384.csv.gz
+7eaef47e2fd515f3b794acd465e94e3878a5b4f88b2133cde5c724c2f484383d  experiments/whale-minutes/slow/BLE2018-508.csv.gz
+890ff18415bfc69bcf95e30ec61183269e0153ec87763442ecd060267951652a  experiments/whale-minutes/slow/BLE2019-705.csv.gz
+b75abe37d9ce6491dab39ec50daff6b4ba079d0bedb967cd21e5cc5ff7f38d56  experiments/whale-minutes/slow/CHB2017-507.csv.gz
+aed044de9f423136e51c3a9bdd3c2788e52efbec15d7a637b26c482e7cba43f1  experiments/whale-minutes/slow/CHB2018-493.csv.gz
+65cc014e25a1c4a25b696197d486ab7d0fa62858a2255ad784e7c13217d570b5  experiments/whale-minutes/slow/CHB2018-507.csv.gz
+9c56d32e34360976b26faf6d41e87c85e4dd541582eb8501f825d451c69d8a84  experiments/whale-minutes/slow/CHB2019-706.csv.gz
+55b738bd190b2559d9bf4aca2edeaadf2a24dfd5d81cbba6d82b2e6df88c7474  experiments/whale-minutes/slow/HAT2017-509.csv.gz
+53c54b924165d38d9467c5c40b85a74e9b2508037f24b3afd585a69b36d48306  experiments/whale-minutes/slow/HAT2018-381.csv.gz
+626181132f25360074e741e4ec249cb81cec00c7ad98d9a03297e4c60ca604f7  experiments/whale-minutes/slow/HAT2018-501.csv.gz
+d62583859bb50b0e57570a9d1da97e8c4a2b0a6f9fda4b6301fff0ce4a4b0d1e  experiments/whale-minutes/slow/HAT2019-378.csv.gz
+384326edbbb0f8e64316e32b7faa740997aad9589074eb9c4b10d9506eac68a4  experiments/whale-minutes/slow/JAX2017-504.csv.gz
+276b8252d88f52e345e952b292ce00832637ebacaeb403a3781f091360136170  experiments/whale-minutes/slow/JAX2018-494.csv.gz
+67b5c891533330adad62bb58d045adbdc1c31e72cdca7c9d9b73f595370cfb68  experiments/whale-minutes/slow/JAX2018-511.csv.gz
+252ed8912cfada3eaea395c0ab72aa52d9db39599a534ecb543f384e0ded54f7  experiments/whale-minutes/slow/JAX2020-495.csv.gz
+afc5c429c3b4b9dd875850dddb3751249aa866f73357d7861881d40456d41452  experiments/whale-minutes/slow/SAV2017-510.csv.gz
+64ab7bda1816c9f3cf6aca390cdd0a96e7ffe03f73348229c07a285980b5ffb9  experiments/whale-minutes/slow/SAV2018-505.csv.gz
+389e93f606f9c9f316b9c6fd8607bf26978bc3780543496ce5bfc64b72021f22  experiments/whale-minutes/slow/SAV2018-509.csv.gz
+38e9357e4474c10b02ac1da87661ea83d1d438bcb563d613845c4e402959b745  experiments/whale-minutes/slow/SAV2019-679.csv.gz
+5c6dafd84e2e7fc9d87cd2647aaf6414885ec836e43f434f55292820f510e252  experiments/whale-minutes/slow/VAC2018-506.csv.gz
+12888a25e9aa3fa8eff3c5a81c848fd5651f78f5cc56599e18a1a03618fd2044  experiments/whale-minutes/slow/VAC2018-510.csv.gz
+960fb78a5e930635e7588f11a4959b650da24649b2a8928086c37d45d86d19de  experiments/whale-minutes/slow/VAC2019-510.csv.gz
+4e6a92f1e375d3c3d733ab998eb13f2f71ada65c87ae5aff7790d6b4703a3940  experiments/whale-minutes/slow/WIL2017-511.csv.gz
+5d829de759b7860c761fc8da090927c0f57729f888293b3ee33c3cc47fb597bd  experiments/whale-minutes/slow/WIL2018-379.csv.gz
+ba313e6587d4db4ba52d76a24b76560b774cfd3ed0aca61fd34f5ff01c8006aa  experiments/whale-minutes/slow/WIL2018-504.csv.gz
+62e8e522ee7757d15f471cb596f9d70d6cdf6008483bcdc0c9fcfbac30a9899e  experiments/whale-minutes/slow/WIL2019-532.csv.gz
+7eb9ed5a88d16d464769b7b6efd17db52dcb542974a1c057b10cf25cb170bc8e  experiments/whale-minutes/slow/WIL2020-371.csv.gz
+f28967481fc7af154122cd56195a11c4021f7db333d653c1c93b7a1d7efeaffc  experiments/whale-minutes/whales/2022.csv.gz
+f05fde275dacae84679b3152b375b8f1af04cb607593359b9bfdca5ec987f644  experiments/whale-minutes/whales/2023.csv.gz
+abbf5dbfde28740fdd55a174dd18904f01ce21f6ecbd8f8125a099bf7994078c  experiments/whale-minutes/whales/2024.csv.gz
+f908caba2122f03f4294aa8c0641ec720ab6007dc89e1cd43494a2474ae38329  experiments/whale-minutes/whales/AE22023-705.csv.gz
+ca37da8e927a8fcaaabf2381826ab88ba423f7a8734eb6bc395ab9d1727870ba  experiments/whale-minutes/whales/BLE2017-501.csv.gz
+f06cf36c66e800dc89687bea73bab281bc5138633b2089e8c46201f1222369a4  experiments/whale-minutes/whales/BLE2018-384.csv.gz
+90c10e015e89ea0cf9e75825a10dff870635429542181ca4a3a0d66c3230f2b4  experiments/whale-minutes/whales/BLE2018-508.csv.gz
+db316cbfee1c328bfce056ba338da943fc9de7219ef532c56378b2973bc53f6e  experiments/whale-minutes/whales/BLE2019-705.csv.gz
+305ac6fd6152875e6447fd7c8894b64b4aac5e6bcd99d40df95a6f3371c1b285  experiments/whale-minutes/whales/CHB2017-507.csv.gz
+e29b56724457b13cf4264665e4952b4bb382bf9322783cf79f5bbc9cc6446d29  experiments/whale-minutes/whales/CHB2018-493.csv.gz
+f07baf1f0f8fb3156b95f3a0eb415e17d2864eb3fe03ff99823813fee25a0ef4  experiments/whale-minutes/whales/CHB2018-507.csv.gz
+28306465774f4af3930032e0d02b979d8b391332fc94cd34f5d1fe6ae17ca6c4  experiments/whale-minutes/whales/CHB2019-706.csv.gz
+0751496514a03089aeee87b02e0c24524cff6c8ed8ac060ea5a13c1acc489c1d  experiments/whale-minutes/whales/HAT2017-509.csv.gz
+6f2ec08c16dd4bd7aa429686af91cf31778c83ddc276116384ce55494859b0e6  experiments/whale-minutes/whales/HAT2018-381.csv.gz
+aede0fa88516a820216e7320afe9b4da544963369005088c8a5f470f5e501df2  experiments/whale-minutes/whales/HAT2018-501.csv.gz
+34d1083141bbbffe3aaec9f6c2d71eaf6b3d31c0831727046dc20b77c20ca26e  experiments/whale-minutes/whales/HAT2019-378.csv.gz
+4b45f4bf2f38c518b0a2941855d18241a8a677dc7db9b71632c0fafa3d90a33c  experiments/whale-minutes/whales/JAX2017-504.csv.gz
+20c107fb7bc5198a44fe80c557797f20986c1dc5d05bc9a36a24e842b7406d8e  experiments/whale-minutes/whales/JAX2018-494.csv.gz
+a7c30eb27e234f2a01cffdec56073fb7dff2d7c5863f86bfce1d65cef11d57b1  experiments/whale-minutes/whales/JAX2018-511.csv.gz
+d391f17833762f2134953d7f7b39c58490e8c2061edf748103af8e8cc84f95d4  experiments/whale-minutes/whales/JAX2020-495.csv.gz
+a0dfcfdd9b8d54fc896fd5fe0e85a888bd564b92d090c9bb051be7a2624a1751  experiments/whale-minutes/whales/SAV2017-510.csv.gz
+2027a8e16ab2f0a73f154c7546d2b93fb6491fbb00e9d279e10b112170b559c1  experiments/whale-minutes/whales/SAV2018-505.csv.gz
+b6d4bee424e63963bf634969441f0b8d214932bab09ec1f2b853aa3cb6149144  experiments/whale-minutes/whales/SAV2018-509.csv.gz
+f03ee1fbf3cd91da242baaaf7ecdb3f1f9a503c2ee84fb0314f4a7b1d349c943  experiments/whale-minutes/whales/SAV2019-679.csv.gz
+a574a779ca934228a50b415d0ca3f95b437bc0f4ecb8ef93fba909a4b4ddd7bf  experiments/whale-minutes/whales/VAC2018-506.csv.gz
+ac5cba2e7f6eb325f0e575dac3292d7610b33b7f6fa24ccbc338931c74e87265  experiments/whale-minutes/whales/VAC2018-510.csv.gz
+cd95f24a0752de8038da8c0f8510142795dbfb87f378fc33aa6e4365a87ab0b0  experiments/whale-minutes/whales/VAC2019-510.csv.gz
+e008e8f4f2081ad7dbbcc41403329e619074f25cf52943ca02bfcd20e7a380f5  experiments/whale-minutes/whales/WIL2017-511.csv.gz
+c0e24491df8634536e64f915d7a49224e7dd991e56e0c4edc39fff00784bff30  experiments/whale-minutes/whales/WIL2018-379.csv.gz
+2fd3e6686ee714caf626612f03eb74e6cd36145f9bf3ba56c386a9d6fd89e08e  experiments/whale-minutes/whales/WIL2018-504.csv.gz
+7a52e53d3f14c192936b191364545041124a1197c22518ef2f072fab2029d9be  experiments/whale-minutes/whales/WIL2019-532.csv.gz
+2bac52dd9b00fea36c2a479043f4693a1933bffb236e2534a3cc53c037acab97  experiments/whale-minutes/whales/WIL2020-371.csv.gz

@@ -36,6 +36,8 @@ The two after-return fits favored the marked start over the beat, the decoy and 
 | 2015-04-10 | 100b | 22 / 19 | 14 | .271743 | .270425 | .273114 | +0.49% |
 | 2016-04-12 | 103a | 5 / 5 | 8 | .099694 | .093653 | .096051 | +6.06% |
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#4587](https://github.com/DenisSergeevitch/whales2human/pull/4587)):* with the [drifting posture put right](../../experiments/posture-audit/second-round.md) the saving on 19 March 2015 is −0.11%, not +0.22%. The result stays: the forecast misses its timing check on the later dates.
+
 On removing each development group and refitting, development gain ranged from +1.48% to +2.65%. It was +2.29% without the busiest date, 061b. Leaving out each later day gave +0.12% to +2.50%. These are sensitivity ranges across dates and recurring wearers. The marked-start forecast won on 271 of 497 individual opportunities. Both individual extremes were on 061b. The largest saving was .75536 to .67024, and the largest loss was .60024 to .65272. At the date level 103a gained the most in absolute error, .00604, and 097a lost .00087.
 
 The synthetic profiles changed which clock won as planned. With the beat plant, beat versus return errors were .001835 versus .004734 in development and .001835 versus .004237 later. With the return plant they were .004825 versus .001973 and .003908 versus .001856. These are idealized shapes without observational noise. They check that the clock comparison can distinguish the two timing rules at the planted shape. They give no sensitivity bound for a biological effect.

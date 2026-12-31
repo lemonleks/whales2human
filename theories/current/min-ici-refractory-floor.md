@@ -21,3 +21,7 @@ Cross-cohort heterogeneity is very high (`Q = 279.19`, `I^2 = 96.1%`). The faste
 ## Next
 
 Test whether cohort-level excess compression scales with baseline `min_ICI` headroom above `30–45 ms` in independent multi-whale coda catalogues with known caller identities.
+
+## T-5199, 31 December 2026, tempo sensitivity
+
+The [tempo audit](../../experiments/min-ici-tempo-norm/results.md) reproduces the original slope. After dividing each gap by its own coda mean and rebuilding the reference, the pooled interval excludes a negative slope half as large as the original estimate. The shortest, average and longest gaps often shorten together. A test of a physiological floor still needs a comparison that preserves whole-call tempo and applies the same normalization to simulated calls.

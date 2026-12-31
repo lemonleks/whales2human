@@ -20,6 +20,8 @@ On 31 March 2015 the camera fits put two openings at 17:10:25, on 090a and 090b.
 
 [The 2015 timing check](../../experiments/boat-2015/README.md) by @ivanbaluta ([#4620](https://github.com/DenisSergeevitch/whales2human/pull/4620)) linked five dive openings on three days. A [post hoc search](../../experiments/boat-2015/README.md#a-match-23-minutes-into-a-dive) also linked file 27 to 090c on 31 March, 23 minutes into its dive. The clock difference was +43.5 s, close to the +40.3 s for file 29. A tighter tolerance let a recording from 11 April match all 40 marks against a dive on 31 March and beat both rivals. Checking the date removed it. A shared sequence leaves open which whale clicked.
 
+In file 27, [two groups of marks](../../experiments/timing-bands/README.md) alternate 25-27 times in 84 s (@ivanbaluta, [#5081](https://github.com/DenisSergeevitch/whales2human/pull/5081)). Of 101 marks, 46 fall within 3 ms of the fitted line and 24-25 arrive 21-38 ms earlier on the tag. Even the best cut between groups leaves 22 errors. A single persistent timing step fails to separate them. Independently marked arrivals in the audio could help distinguish annotation choices from different sound paths.
+
 ## How
 
 A whale lifts its tail as it leaves for depth. If it wears the tag, its depth record starts a dive at that second. [T-2023](dive-order.md) (@AndreyBobrov) used this to set clocks for tags with a known wearer. Here the whale is open too: of all photographed whales and all clocks, take the pair with the most photographed dives within 5 s of a dive of the tag, less those that miss.

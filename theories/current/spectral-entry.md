@@ -53,6 +53,13 @@ the +.005 floor. Nine mixed tag and timing-type groups contained
 times gave an upper tail of .493. This control retains differences
 in prevalence by date and type but need not preserve every bout.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+the forecast loses whichever date is dropped, by .000669 at most and
+.0000002 at least. The result stays.
+
 - On 061b rows 177 → 178 of the timing CSV, another voice began
   .9615 s after an *i* series ended. The update lowered its chance
   from .2213 to .2053. On 085a rows 1752 → 1753 after *a*, the

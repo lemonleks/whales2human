@@ -1,0 +1,21 @@
+raw eligible 328 0 232
+fixed subsets 6885 min R H 0.761744 0.167676
+tag feasible guarded forced_lines relaxed_R_min relaxed_R_max
+sw061b 1260 67 - -6.771136 13.212834
+sw078a 146 5 - -2.594400 5.235291
+sw085a not-enumerated -3.354421 3.541010
+sw090a 2134 108 - -2.449342 6.173222
+sw119a 6 1 3533,3557 -0.031782 4.679785
+sw119b 7 1 3628,3655 0.698910 1.821450
+lower R, relaxed large tag only 0.889367
+checked free-Hmax 5.088826 3.688435
+checked free-Hmin 0.372779 -2.028939
+checked free-Rmax 6.282595 2.549124
+checked free-Rmin -0.972991 -1.479466
+checked guard-Hmax 4.778676 3.369520
+checked guard-Hmin 1.751004 -0.748059
+checked guard-Rmax 5.659454 2.562526
+checked guard-Rmin 1.064182 -0.039366
+checked parent 2.676795 1.430904
+checked trend 4.504657 2.386622
+all keys, labels, depths, trends and residuals agree

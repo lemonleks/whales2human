@@ -1,0 +1,221 @@
+$ python3 -B a_dive.py "$IN"
+S19A aab40e2; start gaps <= 60s. Counts below are tag views, not independent observations.
+3+ marks: 128 views on 14 dates
+All 1+1+3: 23 views on 6 dates
+All long (T-474 proxy): 21 views on 6 dates
+Worn through closure: 20 views on 6 dates
+Local multiple roles: 11 views on 4 dates
+One track -60/+900 s: multiple roles: 10 views on 4 dates
+Two tracks anchored: multiple roles: 5 views on 1 dates
+Local one role: 9 views on 3 dates
+One track -60/+900 s: one role: 9 views on 3 dates
+Two tracks anchored: one role: 6 views on 2 dates
+Multiple roles plus opposite wearer credits: 0 views on 0 dates
+Worn long exchange components linked across views: 15
+Dates with both role counts before checking tracks: 1
+Dates with both role counts after paired coverage: 0
+Same track pairs with both counts before matching motion: 0
+No date, hence no fresh date, with both anchored role classes. No sign test.
+Before paired coverage, minimum two-sided p treating dates as independent: 1
+Verified caller identities and exhaustive voice coverage missing. True contrast count unknown.
+
+S19A aab40e2; start gaps <= 30s. Counts below are tag views, not independent observations.
+3+ marks: 145 views on 14 dates
+All 1+1+3: 27 views on 7 dates
+All long (T-474 proxy): 25 views on 6 dates
+Worn through closure: 23 views on 5 dates
+Local multiple roles: 13 views on 4 dates
+One track -60/+900 s: multiple roles: 12 views on 4 dates
+Two tracks anchored: multiple roles: 6 views on 1 dates
+Local one role: 10 views on 2 dates
+One track -60/+900 s: one role: 10 views on 2 dates
+Two tracks anchored: one role: 8 views on 2 dates
+Multiple roles plus opposite wearer credits: 0 views on 0 dates
+Worn long exchange components linked across views: 17
+Dates with both role counts before checking tracks: 1
+Dates with both role counts after paired coverage: 0
+Same track pairs with both counts before matching motion: 0
+No date, hence no fresh date, with both anchored role classes. No sign test.
+Before paired coverage, minimum two-sided p treating dates as independent: 1
+Verified caller identities and exhaustive voice coverage missing. True contrast count unknown.
+
+$ python3 -B b_return.py "$IN"
+S19A aab40e2 / T-3074 links: 461 multi-recorder components: 450
+Without split-mark components: 448
+Exactly one credited wearer, all other views explicitly non-focal: 213
+Both attached, 60s before start and after end: 213 cues; 16 pair runs (gap >120s starts another), 4 deployment pairs, 4 dates, 3 blocks joining dates <=3 days apart.
+Dates: 2014-04-29, 2015-03-19, 2015-03-31, 2015-04-01
+Even if all blocks yielded valid contrasts, minimum two-sided exact sign p: 0.25
+Both attached, 120s before start and after end: 213 cues; 16 pair runs (gap >120s starts another), 4 deployment pairs, 4 dates, 3 blocks joining dates <=3 days apart.
+Dates: 2014-04-29, 2015-03-19, 2015-03-31, 2015-04-01
+Even if all blocks yielded valid contrasts, minimum two-sided exact sign p: 0.25
+Credits are not verified callers. Independent range in quiet and complete coda coverage missing.
+Separated pairs not already closing, quiet matches, eligible encounters and fresh subset unknown.
+
+$ python3 -B f_alarm.py "$IN"
+Monterey, T-2734, screened alarms (not exposures at whales)
+Either window: 38 ; both blind image readers positive: 21
+Hour after: prior train, coverage and background screen: 32
+Also both readers positive: 19
+Also passes the earlier baseline and two-hour screen: 16 on UTC dates: 16
+Verification at the whale and equal coda audibility unknown; caller and join tracks missing.
+T-2734 controls lack the alarm. Matched no-coda exposures, distinct and fresh groups unknown.
+Norway, S23: tags: 12
+Killer-whale playback starts: 5 ; tagged subjects: 5 ; deployment days: 5
+Subjects also given noise (not the same threat): 2
+S23 coda and group records missing. Caller, matched, independent and fresh contrasts unknown.
+
+$ python3 -B g_slow_clicks.py "$IN"
+S09 WhaleSonic, T-1439, original holdout (real stream means not shifted, NOT verified)
+Candidate slow-click bouts: 69 ; four buoys: 30
+All active second-direction rows: 16 ; distinct date/onsets: 14 ; dates: 2023-12-01 2023-12-29 2024-01-11
+Dates also with click-rate controls: 3 (not range controls)
+Four-buoy only active second-direction rows: 4 ; distinct date/onsets: 3 ; dates: 2023-12-29 2024-01-11
+Dates also with click-rate controls: 2 (not range controls)
+No confirmed male identities or paired range histories in those rows. All dates already used by T-1439.
+S299R 2016–17 tags: 15 ; with modelled position entries: 15
+Modelled times within 30s on repeated occasions >1 min apart: 2 [('sw17_182a', 'sw17_182b'), ('sw17_186a', 'sw17_186b')]
+Modelled times within 5s on repeated occasions >1 min apart: 2 [('sw17_182a', 'sw17_182b'), ('sw17_186a', 'sw17_186b')]
+S299R has no slow-click labels. Marked S300F plots do not identify callers.
+Matched quiet ascents with known pair geometry, independent and fresh contrasts: unknown.
+
+$ python3 -B h_overlap.py "$IN"
+S19A views 3933 on 14 dates
+T-3074 links 461 on 5 dates
+One whole link only 445 on 5 dates
+Exactly one wearer credit 213 on 4 dates
+Same count, length within 5 ms, median pulse spacing within 0.10 ms (3+ per view) 159 on 4 dates
+S19A 30s blocks with two signatures: 7 on 2 dates
+  two calls each, shifts possible: 5 blocks by date {'2015-04-01': 3, '2015-03-31': 2} ; omit busiest: 1 dates
+S19A 60s blocks with two signatures: 9 on 3 dates
+  two calls each, shifts possible: 5 blocks by date {'2015-04-01': 3, '2015-03-31': 2} ; omit busiest: 1 dates
+Tag coverage outside listed marks and independent localisation missing; proxy only.
+S08 straight-leg group assignments 507 on 1 dates
+Reliable pulse spacing 233 on 1 dates
+After possible echo exclusions 232 on 1 dates
+S08 30s interior with follow-up room 198 on 1 dates
+S08 30s blocks with two signatures: 12 on 1 dates
+  two calls each, shifts possible: 0 blocks by date {} ; omit busiest: 0 dates
+S08 60s interior with follow-up room 200 on 1 dates
+S08 60s blocks with two signatures: 9 on 1 dates
+  two calls each, shifts possible: 2 blocks by date {'2017-07-19': 2} ; omit busiest: 0 dates
+S08 #1437 directions only, no second pulse measure in the table 1052 on 4 dates
+Provisional only, no gap or echo mask: #1437 30s blocks with two signatures: 67 on 4 dates
+  two calls each, shifts possible: 9 blocks by date {'2017-09-18': 5, '2017-07-16': 2, '2017-07-31': 2} ; omit busiest: 2 dates
+30 s proxy dates (not proven animals): 2 ; new: none; minimum two-sided exact sign p: 0.5
+60 s proxy dates (not proven animals): 3 ; new: none; minimum two-sided exact sign p: 0.25
+30 s plus near directions only proxy dates (not proven animals): 5 ; new: none; minimum two-sided exact sign p: 0.0625
+Schulz pp. 5–6 PDF, adjacent shares from printed counts: 6.6% 7.0%
+
+$ python3 -B i_who_answers.py "$IN"
+S19A views, tags, dates: 3933 23 14
+Days with at least three annotated tags (not evidence of synchrony): 1
+T-3074 links: 461 on 5 days
+Whole shared cues 448 on 5 dates: {'2015-03-31': 254, '2014-04-29': 94, '2015-04-01': 70, '2015-03-19': 20, '2016-05-12': 10}
+Minimum clicks on every view: 5
+Long enough 442 on 5 dates: {'2015-03-31': 251, '2014-04-29': 92, '2015-04-01': 69, '2015-03-19': 20, '2016-05-12': 10}
+External on at least two tags 172 on 4 dates: {'2015-03-31': 141, '2014-04-29': 19, '2015-03-19': 10, '2015-04-01': 2}
+Also one wearer credit on another tag 0 on 0 dates: {}
+Omit largest day, external cues: 31
+Minimum clicks on every view: 3
+Long enough 448 on 5 dates: {'2015-03-31': 254, '2014-04-29': 94, '2015-04-01': 70, '2015-03-19': 20, '2016-05-12': 10}
+External on at least two tags 174 on 4 dates: {'2015-03-31': 143, '2014-04-29': 19, '2015-03-19': 10, '2015-04-01': 2}
+Also one wearer credit on another tag 0 on 0 dates: {}
+Omit largest day, external cues: 31
+Independent caller localisation, three-whale presence and range, continuous response coverage and matched quiet: missing.
+Eligible and fresh trio-follows: unknown. Four dates in the weaker T02 #1063 screen: minimum two-sided exact sign p = 0.125
+
+$ python3 -B j_vowel.py "$IN"
+S58B metadata records: 1375 ; focal: 1375
+S19A views: 3933 ; wearer: 1423 ; wearer with manual category and duration check: 1142
+Same-day tag pairs: 10 on 8 dates
+At least five whole, equal-click links with lengths within 1 ms: ['sw078a/sw078c', 'sw078b/sw078c', 'sw090a/sw090b', 'sw091a/sw091b', 'sw119a/sw119b', 'sw133a/sw133b']
+Minimum gap 0 s; counts are nested; endpoints repeat across possible partners.
+pair-direction endpoints 832 ; unique B rows 731 ; dates 8 
+relative clock 559 ; unique B rows 537 ; dates 5 
+A ended in preceding 10 s 160 ; unique B rows 160 ; dates 3 {'2014-04-29': 82, '2015-03-31': 22, '2015-04-01': 56}
+no B active during A or since 39 ; unique B rows 39 ; dates 3 {'2014-04-29': 7, '2015-03-31': 3, '2015-04-01': 29}
+prior B in 60 s 35 ; unique B rows 35 ; dates 3 {'2014-04-29': 5, '2015-03-31': 3, '2015-04-01': 27}
+no disputed credit 33 ; unique B rows 33 ; dates 3 {'2014-04-29': 5, '2015-03-31': 2, '2015-04-01': 26}
+A and prior B labelled 28 ; unique B rows 28 ; dates 2 {'2015-03-31': 2, '2015-04-01': 26}
+next B label present 27 ; unique B rows 27 ; dates 2 {'2015-03-31': 2, '2015-04-01': 25}
+same named rhythm A and next B 25 ; unique B rows 25 ; dates 1 {'2015-04-01': 25}
+also same-rhythm A decoy 2–10 min away 3 ; unique B rows 3 ; dates 1 {'2015-04-01': 3}
+Decoy dates without largest: 0 ; minimum two-sided exact sign p: 1
+Minimum gap 1 s; counts are nested; endpoints repeat across possible partners.
+pair-direction endpoints 832 ; unique B rows 731 ; dates 8 
+relative clock 559 ; unique B rows 537 ; dates 5 
+A ended in preceding 10 s 143 ; unique B rows 143 ; dates 3 {'2014-04-29': 79, '2015-03-31': 21, '2015-04-01': 43}
+no B active during A or since 22 ; unique B rows 22 ; dates 3 {'2014-04-29': 4, '2015-03-31': 2, '2015-04-01': 16}
+prior B in 60 s 20 ; unique B rows 20 ; dates 3 {'2014-04-29': 3, '2015-03-31': 2, '2015-04-01': 15}
+no disputed credit 18 ; unique B rows 18 ; dates 3 {'2014-04-29': 3, '2015-03-31': 1, '2015-04-01': 14}
+A and prior B labelled 15 ; unique B rows 15 ; dates 2 {'2015-03-31': 1, '2015-04-01': 14}
+next B label present 14 ; unique B rows 14 ; dates 2 {'2015-03-31': 1, '2015-04-01': 13}
+same named rhythm A and next B 13 ; unique B rows 13 ; dates 1 {'2015-04-01': 13}
+also same-rhythm A decoy 2–10 min away 1 ; unique B rows 1 ; dates 1 {'2015-04-01': 1}
+Decoy dates without largest: 0 ; minimum two-sided exact sign p: 1
+No calibrated aspect or complete audibility in these tables. Decoys match rhythm, not depth or aspect.
+Prior use: compare date list to theories/current/vowel-match.md:74–75. No new recordings in this join.
+
+$ python3 -B l_rest.py "$IN"
+Dominica S06 v2 / T-1632 contiguous drift stretches (one potential edge per side): 67 on 10 tags, 7 dates, 6 blocks of dates
+Hours of labelled drift: 9.13
+Drift stretches on S01 deployments: 67 on 10 tags, 7 dates, 6 blocks of dates
+Drift stretches on S19A deployments: 67 on 10 tags, 7 dates, 6 blocks of dates
+
+start; 60 s each side. Same tag, same adjacent phases; no control reused within this test.
+On tag both sides: 67 on 10 tags, 7 dates, 6 blocks of dates
+Shallow, position ok, isolated edge: 33 on 8 tags, 7 dates, 6 blocks of dates
+Same deployment has a coda table: 33 on 8 tags, 7 dates, 6 blocks of dates
+With posture-only control: 29 on 8 tags, 7 dates, 6 blocks of dates
+Full edge audio in 47-clip S07 index: 0 on 0 tags, 0 dates, 0 blocks of dates
+Full clip audio at edge and control: 0 on 0 tags, 0 dates, 0 blocks of dates
+Posture matches without largest block: 19
+If every posture block qualified, minimum two-sided exact sign p: 0.03125
+80% power would require directional probability 0.9635 (grid 0.0001).
+S01/S19A continuous coda audit missing. True two-sided coverage, audited controls, eligible and fresh follows unknown.
+
+end; 60 s each side. Same tag, same adjacent phases; no control reused within this test.
+On tag both sides: 67 on 10 tags, 7 dates, 6 blocks of dates
+Shallow, position ok, isolated edge: 33 on 8 tags, 7 dates, 6 blocks of dates
+Same deployment has a coda table: 33 on 8 tags, 7 dates, 6 blocks of dates
+With posture-only control: 28 on 8 tags, 7 dates, 6 blocks of dates
+Full edge audio in 47-clip S07 index: 0 on 0 tags, 0 dates, 0 blocks of dates
+Full clip audio at edge and control: 0 on 0 tags, 0 dates, 0 blocks of dates
+Posture matches without largest block: 18
+If every posture block qualified, minimum two-sided exact sign p: 0.03125
+80% power would require directional probability 0.9635 (grid 0.0001).
+S01/S19A continuous coda audit missing. True two-sided coverage, audited controls, eligible and fresh follows unknown.
+
+start; 30 s each side. Same tag, same adjacent phases; no control reused within this test.
+On tag both sides: 67 on 10 tags, 7 dates, 6 blocks of dates
+Shallow, position ok, isolated edge: 51 on 8 tags, 7 dates, 6 blocks of dates
+Same deployment has a coda table: 51 on 8 tags, 7 dates, 6 blocks of dates
+With posture-only control: 47 on 8 tags, 7 dates, 6 blocks of dates
+Full edge audio in 47-clip S07 index: 0 on 0 tags, 0 dates, 0 blocks of dates
+Full clip audio at edge and control: 0 on 0 tags, 0 dates, 0 blocks of dates
+Posture matches without largest block: 32
+If every posture block qualified, minimum two-sided exact sign p: 0.03125
+80% power would require directional probability 0.9635 (grid 0.0001).
+S01/S19A continuous coda audit missing. True two-sided coverage, audited controls, eligible and fresh follows unknown.
+
+end; 30 s each side. Same tag, same adjacent phases; no control reused within this test.
+On tag both sides: 67 on 10 tags, 7 dates, 6 blocks of dates
+Shallow, position ok, isolated edge: 51 on 8 tags, 7 dates, 6 blocks of dates
+Same deployment has a coda table: 51 on 8 tags, 7 dates, 6 blocks of dates
+With posture-only control: 46 on 8 tags, 7 dates, 6 blocks of dates
+Full edge audio in 47-clip S07 index: 0 on 0 tags, 0 dates, 0 blocks of dates
+Full clip audio at edge and control: 0 on 0 tags, 0 dates, 0 blocks of dates
+Posture matches without largest block: 32
+If every posture block qualified, minimum two-sided exact sign p: 0.03125
+80% power would require directional probability 0.9635 (grid 0.0001).
+S01/S19A continuous coda audit missing. True two-sided coverage, audited controls, eligible and fresh follows unknown.
+
+Norway S148M, pre-2019 only: 28 tags. Coarse posture proxy, not T-1632.
+60 degrees: start with shallow control: 18 on 7 dates
+60 degrees: end with shallow control: 21 on 7 dates
+60 degrees: 67 stretches, 9 deployment dates; with one adjoining minute starts 67 ends 67
+70 degrees: start with shallow control: 22 on 7 dates
+70 degrees: end with shallow control: 24 on 7 dates
+70 degrees: 65 stretches, 9 deployment dates; with one adjoining minute starts 65 ends 65
+S148M lacks a coda audit. S2648R mixed archive left closed. Audited edge/control overlap unknown.

@@ -27,6 +27,8 @@ exposure suffice by a margin of only 0.002. Here are seven worth
 checking. All have exposure 0.01875. Ties are ordered by the other
 row's line. A different tie order can change a refitted result.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../../experiments/s19a-rows/README.md) it takes seven, or six chosen by effect. With the joined codas cut apart too it takes nine, or eight. The excess is 2.38 and 2.31 instead of 2.40.
+
 | Order | Tag | Wearer line | Other line |
 |---:|---|---:|---:|
 | 1 | sw061b | 384 | 383 |

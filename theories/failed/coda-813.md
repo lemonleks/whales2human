@@ -10,6 +10,14 @@ the order of last starts.** The two rules disagree on only 56 of
 694 eligible occasions. The task is to recover a masked label at
 an observed start. It cannot predict whether a start will happen.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+the ten excerpts left out for invalid trains all hold a row with a
+[click listed twice](../../experiments/s19a-rows/README.md), and
+nothing else is wrong with them. With every click once 675 starts
+through March 2015 remain instead of 441. All four tests fail as
+before.
+
 [Earlier work](https://github.com/DenisSergeevitch/whales2human/pull/765)
 compared early and late finishers. Here every rule sees the same
 candidates without requiring them to call again.

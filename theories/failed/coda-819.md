@@ -10,6 +10,8 @@ Running differences averaged 12.54 clicks versus 11.60 after rotating call lists
 
 Do two annotated roles balance cumulative clicks across a recorded excerpt? See also [#765](https://github.com/DenisSergeevitch/whales2human/pull/765). The earlier difference averaged 12.20 versus 12.61 in 33 excerpts. That 3.3% reduction missed the planned 5%. Date omissions reversed neither period’s direction. No thresholds changed.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired four earlier excerpts come back, one of them the only one of 16 April 2014. The earlier difference is then 15.30 against 16.33 (6.3%), and 15.30 against 16.30 (6.1%) with the joined codas cut apart too, so the 5% is met there. The later period still goes the other way, 13.10 against 12.21 in 24 excerpts, and the prediction fails as before.
+
 We reuse [S19A](../../SOURCES.md#s19a-retagged-deployment). Credit to Assayag et al. and DSWP (S19A). Only derived summaries are included.
 
 ## Selection
@@ -134,6 +136,8 @@ For comparison, apply the [voice-marker](../current/voice-marker.md) clock check
 |later|clear|H4|16|7|139.7344|217.0513|-91.8894 to -34.6009|
 |later|variableClear|H1|16|7|12.3929|14.1492|-0.2009 to +2.8762|
 |later|variableClear|H2|16|7|12.4511|11.4462|-1.2507 to -0.5403|
+
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired three ranges no longer include zero, and all three are losses: H3 −0.69 to −0.12, H4 −247 to −78 and H1 with variable openings −13.7 to −4.6 (with the joined codas cut apart too −0.67 to −0.10, −242 to −73 and −13.8 to −4.6).
 
 The broader exclusion leaves the direction of both H1 and H2 contrasts unchanged and takes H3 below its floor in the later period. The variableClear rows combine the broad exclusion and actual loss variation. The additional script rechecks each excerpt against the second implementation. It prints every individual score and miss and each excluded date’s paired gain, including the narrower aligned-link exclusion.
 

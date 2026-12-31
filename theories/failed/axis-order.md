@@ -13,6 +13,16 @@ was −0.006970 s per training standard deviation, opposite to the plan.
 These are averages over whole paths sampled at 10 Hz. The small score
 difference does not imply submillisecond sensor accuracy.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the average
+coefficient is +0.0155 s, the planned sign, and with the joined codas
+cut apart too +0.0167 s. The mean error then rises from 0.370900 to
+0.370944 s, or falls from 0.375378 to 0.375277 s. The interval over
+dates includes zero both times (−0.0016 to +0.0014 and −0.0015 to
++0.0016). This gives no more support than before.
+
 ## How the test can fail
 
 A bend in the opening rhythm could accompany a change in the tag wearer's
@@ -58,6 +68,15 @@ On 085a the added cue helped (0.313494 to 0.313228), but on 097a error
 rose from 0.467937 to 0.469306. The two extreme assignments are scenarios,
 not sharp bounds over mixtures. A scalar walk verifies crossing times.
 Augmented least squares verifies predictions from the same rows.
+
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides),
+on the published rows, the interval is [−.001045, +.000263] and holds
+zero. The two dates change places: on 085a the added cue hurts (.311783 to
+.312032), on 097a it helps (.470177 to .468173). On average the error
+still rises, by .00039 s instead of .00044, so the cue stays retired.
 
 These are reused dates with overlapping windows and possible recurring
 whales. Local roles do not identify a sender or establish audibility.

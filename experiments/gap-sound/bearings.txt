@@ -1,0 +1,21 @@
+Earlier visible 307 predictions, hits 297
+  hits passing residual / correlation / length / frequency / angle 294 294 293 293 285
+  within 1 ms of any listed mark / inside 3 degrees / also low / also not echo 291 286 286 286
+  among hits passing through frequency, median angle in degrees 1.531
+Gaps 65 predictions, hits 56
+  hits passing residual / correlation / length / frequency / angle 43 39 38 33 4
+  within 1 ms of any listed mark / inside 3 degrees / also low / also not echo 35 4 0 0
+  among hits passing through frequency, median angle in degrees 4.341
+Gaps, no listed mark near prediction 18 predictions, hits 15
+  hits passing residual / correlation / length / frequency / angle 7 4 3 3 2
+  within 1 ms of any listed mark / inside 3 degrees / also low / also not echo 0 0 0 0
+  among hits passing through frequency, median angle in degrees 2.793
+broad marks / gaps with insertion / flags removed of 40 56 19 14
+  flags removed at cases 2 3 8 10 12 18 19 25 26 29 30 32 33 34
+  dates with flag removed 20191028 20191030 20191031 20191101 20191102 20191104 20191105
+strict marks / gaps with insertion / flags removed of 40 2 2 2
+  flags removed at cases 18 26
+  dates with flag removed 20191101 20191102
+coda line 617 flag left broad / strict 1 1
+coda line 637 flag left broad / strict 0 1
+  peak 7456213 angle to nearest mark and new fit, degrees 8.10948 8.09785339 stage 4

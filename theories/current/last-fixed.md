@@ -27,6 +27,15 @@ resampling date scores gives −.00241 to +.01770. We **retire the
 joint prediction**. Small gains are possible. Which positions matter
 remains open.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [every click listed
+once](../../experiments/s19a-rows/README.md) the Dominica gain is
++.01715 (+.00652 to +.02854) and that archive meets its target. With
+the joined codas cut apart too it is +.01435 (−.00087 to +.02819)
+and misses again. The Pacific archive does not change, so the joint
+prediction stays retired.
+
 ## Why include the blind forecast?
 
 Consider the probability the model gives the correct target. Across

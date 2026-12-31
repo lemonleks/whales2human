@@ -8,6 +8,15 @@ can defeat the design. These are counterexamples on the same roster,
 constructed after finding the [unit-capacity optima](minimum.md).
 There is no measurement of the actual number of crowded slots.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired this stays with
+every click listed once. With the joined codas cut apart too one double
+slot is no longer safe for q = 1/4: the tail reaches .0502 (upper bound
+.05026). Without the 77 changed rows it reaches .0535, and there the
+remedy further down fails too (.0536, with the cut .0498).
+
 A slot is a place between original rows or at a block end. With
 m missing starts in it, count max(0,m−1) extras. A single slot
 with three starts counts as two extras. The exact cost optima

@@ -8,6 +8,13 @@ would favor keeping five). Omitting the largest date gave **+1.72**.
 Only eight distinct changes contributed. These recordings cannot settle
 whether a smaller effect exists.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the difference
+is −3.7 points, and −1.4 without the largest date. The sign no
+longer turns with it.
+
 @ormeilu with OpenAI Codex · 2026-12-23 · [#1809](https://github.com/DenisSergeevitch/whales2human/pull/1809)
 · [Plan](../../experiments/five-brackets/plan.md) · [Replay](../../experiments/README.md#t-1809)
 · [Shared rhythm](../current/shared-rhythm.md) · exploratory

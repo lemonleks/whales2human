@@ -9,6 +9,17 @@ The model eventually warned on four of the 14. Two warnings arrived
 after B had started and **two** beat B to the recorder. Neither early
 warning provides good evidence that B could anticipate the extension.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+**six of these 14 were no extensions.** In A's *earlier* call a click is
+[listed twice](../../experiments/s19a-rows/README.md). The program reads
+a call up to its first gap below 15 ms, so this call counted 3, 4 or 7
+clicks instead of 5 or 9, and the next one seemed to go on. Eight early
+starts are left, on lines 11, 140, 1445, 2983, 3143, 3199, 3218 and
+3903. Six of them preceded the first complete gap. The model warns on
+five of the eight, three times after B had started and twice before. In
+all, 35 prompt extensions from 32 rows remain of 42 from 39.
+
 [The deadline audit](https://github.com/DenisSergeevitch/whales2human/pull/3731)
 found 42 cases in which A repeated the rhythm of its earlier call and
 added at least one click within 400 ms. In 14, B started by that

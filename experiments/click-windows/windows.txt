@@ -1,0 +1,71 @@
+systematic rows, text numbers, duplicate marks, files 101409 0 354 209
+first rows, text numbers, duplicate marks, files 25190 4 27 254
+Shared names 7
+Mixed dates ['CETI23-171']
+systematic
+ms scope files marks files_hitting hits ties min mean +0.1 -0.1 +1 +5
+42 all 209 101055 0 0 0 571 856.182 708 729 713 970
+42 inner 207 97466 0 0 0 557 825.899 684 712 690 938
+  dated days, marks, mean hit %, min and mean control %, reduction, worst omission 51 97466 0.0 0.553635 0.846687 1.0 1.0
+  year, days, marks, hits, min, mean, reduction event, date 2015 13 26994 0 148 228.798 1.0 1.0
+  year, days, marks, hits, min, mean, reduction event, date 2016 4 6605 0 33 55.556 1.0 1.0
+  year, days, marks, hits, min, mean, reduction event, date 2022 10 13153 0 62 111.354 1.0 1.0
+  year, days, marks, hits, min, mean, reduction event, date 2023 24 50714 0 280 430.192 1.0 1.0
+  primary rule passes True
+42 2015-03-31 12 5669 0 0 0 24 48.081 44 34 43 55
+42 D15_20150331_165950 1 409 0 0 0 0 3.424 4 4 5 2
+42 D15_20150331_195623 1 528 0 0 0 0 4.455 3 0 1 8
+50 all 209 101055 0 0 0 691 1020.606 846 851 859 1148
+50 inner 207 97466 0 0 0 668 984.354 819 831 833 1110
+  dated days, marks, mean hit %, min and mean control %, reduction, worst omission 51 97466 0.0 0.640276 1.009915 1.0 1.0
+  year, days, marks, hits, min, mean, reduction event, date 2015 13 26994 0 179 272.616 1.0 1.0
+  year, days, marks, hits, min, mean, reduction event, date 2016 4 6605 0 40 66.707 1.0 1.0
+  year, days, marks, hits, min, mean, reduction event, date 2022 10 13153 0 79 132.838 1.0 1.0
+  year, days, marks, hits, min, mean, reduction event, date 2023 24 50714 0 343 512.192 1.0 1.0
+50 2015-03-31 12 5669 0 0 0 33 57.253 54 42 53 61
+50 D15_20150331_165950 1 409 0 0 0 0 4.121 4 4 5 3
+50 D15_20150331_195623 1 528 0 0 0 0 5.333 3 2 2 9
+25 all 209 101055 0 0 0 333 505.758 419 432 437 560
+25 inner 207 97466 0 0 0 320 487.96 403 422 423 538
+10 all 209 101055 0 0 0 132 202.98 172 171 191 235
+10 inner 207 97466 0 0 0 127 196.03 165 167 186 230
+first
+ms scope files marks files_hitting hits ties min mean +0.1 -0.1 +1 +5
+42 all 254 25163 31 50 0 164 212.848 198 195 181 264
+42 inner 249 21759 28 44 0 137 184.04 181 177 153 230
+  dated days, marks, mean hit %, min and mean control %, reduction, worst omission 60 21702 0.216779 0.593179 0.847576 0.744236 0.739053
+  year, days, marks, hits, min, mean, reduction event, date 2015 16 3081 7 15 25.909 0.72982 0.78006
+  year, days, marks, hits, min, mean, reduction event, date 2016 12 4533 17 24 37.97 0.55227 0.49208
+  year, days, marks, hits, min, mean, reduction event, date 2022 6 1491 4 5 12.586 0.68218 0.72279
+  year, days, marks, hits, min, mean, reduction event, date 2023 26 12597 16 71 107.091 0.85059 0.84172
+50 all 254 25163 35 60 0 193 253.495 237 235 227 307
+50 inner 249 21759 31 52 0 165 219.192 218 207 194 268
+  dated days, marks, mean hit %, min and mean control %, reduction, worst omission 60 21702 0.247521 0.699913 1.007304 0.754274 0.750098
+  year, days, marks, hits, min, mean, reduction event, date 2015 16 3081 7 18 31.03 0.77441 0.81283
+  year, days, marks, hits, min, mean, reduction event, date 2016 12 4533 19 28 45.586 0.5832 0.55706
+  year, days, marks, hits, min, mean, reduction event, date 2022 6 1491 7 6 14.98 0.5327 0.60099
+  year, days, marks, hits, min, mean, reduction event, date 2023 26 12597 19 88 127.03 0.85043 0.8443
+25 all 254 25163 21 28 0 90 125.727 116 116 115 152
+25 inner 249 21759 19 24 0 74 108.98 106 106 97 134
+10 all 254 25163 8 11 0 28 49.808 36 43 46 56
+10 inner 249 21759 7 10 0 23 42.899 32 42 40 50
+first-exclusive
+ms scope files marks files_hitting hits ties min mean +0.1 -0.1 +1 +5
+42 all 247 24578 31 50 0 158 208.01 192 192 174 257
+42 inner 242 21272 28 44 0 134 180.071 175 174 148 225
+  dated days, marks, mean hit %, min and mean control %, reduction, worst omission 60 21215 0.216987 0.591807 0.848242 0.744192 0.739012
+  year, days, marks, hits, min, mean, reduction event, date 2015 16 2874 7 13 24.263 0.71149 0.78047
+  year, days, marks, hits, min, mean, reduction event, date 2016 12 4362 17 23 36.556 0.53495 0.49135
+  year, days, marks, hits, min, mean, reduction event, date 2022 6 1491 4 5 12.586 0.68218 0.72279
+  year, days, marks, hits, min, mean, reduction event, date 2023 26 12488 16 70 106.182 0.84932 0.84175
+50 all 247 24578 35 60 0 189 247.586 229 231 218 298
+50 inner 242 21272 31 52 0 162 214.273 210 203 187 261
+  dated days, marks, mean hit %, min and mean control %, reduction, worst omission 60 21215 0.247775 0.693115 1.007292 0.754019 0.749838
+  year, days, marks, hits, min, mean, reduction event, date 2015 16 2874 7 17 28.939 0.75812 0.81282
+  year, days, marks, hits, min, mean, reduction event, date 2016 12 4362 19 27 43.859 0.56679 0.55579
+  year, days, marks, hits, min, mean, reduction event, date 2022 6 1491 7 6 14.98 0.5327 0.60099
+  year, days, marks, hits, min, mean, reduction event, date 2023 26 12488 19 87 125.929 0.84912 0.8443
+25 all 247 24578 21 28 0 89 122.758 111 115 109 149
+25 inner 242 21272 19 24 0 72 106.566 101 105 93 131
+10 all 247 24578 8 11 0 27 48.475 34 42 43 55
+10 inner 242 21272 7 10 0 23 41.838 30 41 38 49

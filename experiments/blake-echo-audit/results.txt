@@ -1,0 +1,153 @@
+verified cuts 83
+R gap cuts 23
+n, transfer, early, late 24 22 1 1
+all hits 22 fit [('in', 12), ('invalid', 10)]
+flagged hits 5 fit [('in', 2), ('invalid', 3)]
+flag n transfer early late
+none 18 17 0 0
+unique 6 5 1 1
+timing 5 0 2 aligned 2 0 0
+match R054A two input lags and observed lag(s) in ms (219.6875, 219.875, [219.25])
+match R150A two input lags and observed lag(s) in ms (382.8125, 383.375, [385.0])
+date n transfer early late flagged_hits aligned minus20 plus20
+2019-10-30 3 3 0 0 1 0 0 0
+2019-10-31 4 4 0 0 1 1 0 0
+2019-11-01 4 4 0 0 0 0 0 0
+2019-11-02 7 5 1 1 1 0 0 0
+2019-11-05 4 4 0 0 2 1 0 0
+2019-11-10 1 1 0 0 0 0 0 0
+2019-11-11 1 1 0 0 0 0 0 0
+undefined deletions 0
+fraction 0.05556 0.11765
+advantage 0.05556 0.11765
+decision descriptive excess
+setting flagged_hits timing minus20 plus20 aligned minus20 plus20
+nominal 5 5 0 2 2 0 0
+lean-5 4 4 0 2 1 0 0
+lean+5 5 5 0 2 2 0 0
+lag2 5 4 0 1 2 0 0
+lag6 5 5 2 2 2 0 0
+same match at every setting 1
+R history cuts 23
+n, transfer, early, late 24 22 1 1
+all hits 22 fit [('in', 12), ('invalid', 10)]
+flagged hits 5 fit [('in', 2), ('invalid', 3)]
+flag n transfer early late
+none 18 17 0 0
+unique 6 5 1 1
+timing 5 1 1 aligned 2 0 0
+match R054A two input lags and observed lag(s) in ms (219.0625, 219.6875, [219.25])
+match R150A two input lags and observed lag(s) in ms (384.25, 382.8125, [385.0])
+date n transfer early late flagged_hits aligned minus20 plus20
+2019-10-30 3 3 0 0 1 0 0 0
+2019-10-31 4 4 0 0 1 1 0 0
+2019-11-01 4 4 0 0 0 0 0 0
+2019-11-02 7 5 1 1 1 0 0 0
+2019-11-05 4 4 0 0 2 1 0 0
+2019-11-10 1 1 0 0 0 0 0 0
+2019-11-11 1 1 0 0 0 0 0 0
+undefined deletions 0
+fraction 0.05556 0.11765
+advantage 0.05556 0.11765
+decision descriptive excess
+setting flagged_hits timing minus20 plus20 aligned minus20 plus20
+nominal 5 5 1 1 2 0 0
+lean-5 5 5 1 1 2 0 0
+lean+5 5 5 1 1 2 0 0
+lag2 5 4 0 1 2 0 0
+lag6 5 5 2 2 2 0 0
+same match at every setting 2
+R other cuts 51
+n, transfer, early, late 76 56 4 2
+all hits 56 fit [('in', 33), ('invalid', 22), ('off', 1)]
+flagged hits 5 fit [('in', 4), ('invalid', 1)]
+flag n transfer early late
+none 69 51 4 2
+unique 7 5 0 0
+timing 4 1 1 aligned 4 1 0
+match R005A two input lags and observed lag(s) in ms (95.3125, 94.6875, [94.6875])
+match R033A two input lags and observed lag(s) in ms (172.0625, 171.875, [172.0])
+match R112A two input lags and observed lag(s) in ms (116.375, 116.625, [120.1875])
+match R146A two input lags and observed lag(s) in ms (107.375, 107.25, [108.8125])
+date n transfer early late flagged_hits aligned minus20 plus20
+2019-10-28 3 3 0 0 1 1 0 0
+2019-10-29 8 8 2 0 0 0 0 0
+2019-10-30 11 8 0 2 1 1 0 0
+2019-10-31 2 2 0 0 0 0 0 0
+2019-11-01 5 4 0 0 1 0 0 0
+2019-11-02 13 8 0 0 1 1 1 0
+2019-11-04 7 7 0 0 0 0 0 0
+2019-11-05 18 12 2 0 1 1 0 0
+2019-11-06 8 4 0 0 0 0 0 0
+2019-11-10 1 0 0 0 0 0 0 0
+undefined deletions 0
+fraction 0.0566 0.08333
+advantage 0.03774 0.0625
+decision descriptive excess
+setting flagged_hits timing minus20 plus20 aligned minus20 plus20
+nominal 5 4 1 1 4 1 0
+lean-5 5 4 1 1 4 1 0
+lean+5 5 4 1 1 4 1 0
+lag2 5 3 0 0 3 0 0
+lag6 7 6 1 2 6 1 0
+same match at every setting 3
+F gap cuts 1
+n, transfer, early, late 1 1 0 0
+all hits 1 fit [('invalid', 1)]
+flagged hits 0 fit []
+flag n transfer early late
+none 1 1 0 0
+timing 0 0 0 aligned 0 0 0
+date n transfer early late flagged_hits aligned minus20 plus20
+2019-11-11 1 1 0 0 0 0 0 0
+undefined deletions 1
+decision inconclusive
+setting flagged_hits timing minus20 plus20 aligned minus20 plus20
+nominal 0 0 0 0 0 0 0
+lean-5 0 0 0 0 0 0 0
+lean+5 0 0 0 0 0 0 0
+lag2 0 0 0 0 0 0 0
+lag6 0 0 0 0 0 0 0
+same match at every setting 0
+F history cuts 1
+n, transfer, early, late 1 1 0 0
+all hits 1 fit [('invalid', 1)]
+flagged hits 0 fit []
+flag n transfer early late
+none 1 1 0 0
+timing 0 0 0 aligned 0 0 0
+date n transfer early late flagged_hits aligned minus20 plus20
+2019-11-11 1 1 0 0 0 0 0 0
+undefined deletions 1
+decision inconclusive
+setting flagged_hits timing minus20 plus20 aligned minus20 plus20
+nominal 0 0 0 0 0 0 0
+lean-5 0 0 0 0 0 0 0
+lean+5 0 0 0 0 0 0 0
+lag2 0 0 0 0 0 0 0
+lag6 0 0 0 0 0 0 0
+same match at every setting 0
+F other cuts 8
+n, transfer, early, late 10 8 0 0
+all hits 8 fit [('in', 2), ('invalid', 5), ('off', 1)]
+flagged hits 0 fit []
+flag n transfer early late
+none 10 8 0 0
+timing 0 0 0 aligned 0 0 0
+date n transfer early late flagged_hits aligned minus20 plus20
+2019-10-29 2 2 0 0 0 0 0 0
+2019-10-30 4 2 0 0 0 0 0 0
+2019-11-02 2 2 0 0 0 0 0 0
+2019-11-04 1 1 0 0 0 0 0 0
+2019-11-06 1 1 0 0 0 0 0 0
+undefined deletions 0
+fraction 0.0 0.0
+advantage 0.0 0.0
+decision inconclusive
+setting flagged_hits timing minus20 plus20 aligned minus20 plus20
+nominal 0 0 0 0 0 0 0
+lean-5 0 0 0 0 0 0 0
+lean+5 0 0 0 0 0 0 0
+lag2 0 0 0 0 0 0 0
+lag6 0 0 0 0 0 0 0
+same match at every setting 0

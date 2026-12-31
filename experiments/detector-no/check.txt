@@ -1,0 +1,8 @@
+control1: strict cut 0.9945, 23535 clicks, found 0.231, luck 0.025, more than luck 0.211 | false a minute at the control's loose cut {'dolphin': 10.0, 'quiet': 0.8}
+control2: strict cut 0.9956, 23535 clicks, found 0.171, luck 0.017, more than luck 0.157 | false a minute at the control's loose cut {'dolphin': 10.0, 'quiet': 0.9}
+real1: strict cut 0.9985, 23535 clicks, found 0.686, luck 0.110, more than luck 0.647 | false a minute at the control's loose cut {'dolphin': 81.2, 'quiet': 21.1}
+real2: strict cut 0.9973, 23535 clicks, found 0.745, luck 0.127, more than luck 0.708 | false a minute at the control's loose cut {'dolphin': 34.5, 'quiet': 1.9}
+mixed1: strict cut 0.9872, 23535 clicks, found 0.686, luck 0.086, more than luck 0.656 | false a minute at the control's loose cut {'dolphin': 12.0, 'quiet': 2.6}
+mixed2: strict cut 0.9897, 23535 clicks, found 0.676, luck 0.082, more than luck 0.647 | false a minute at the control's loose cut {'dolphin': 9.7, 'quiet': 1.0}
+second1: strict cut 0.9950, 23535 clicks, found 0.632, luck 0.076, more than luck 0.602 | false a minute at the control's loose cut {'dolphin': 12.5, 'quiet': 1.1}
+second2: strict cut 0.9950, 23535 clicks, found 0.646, luck 0.076, more than luck 0.617 | false a minute at the control's loose cut {'dolphin': 7.5, 'quiet': 0.9}

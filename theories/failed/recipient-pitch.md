@@ -91,6 +91,14 @@ remain alternatives.
   weight. Even then 973/1,800 shifts did as well. No alignment was picked
   on this evidence.
 
+  *Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+  ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+  with the [drifting posture put
+  right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+  the gain with the last available instrument is gone, −0.065° instead of
+  +0.165°. The forecast stays retired: with the planned tags it gains
+  0.17° where 0.25° are asked.
+
 | Test | Events | History MAE | With tempo | Gain |
 | --- | ---: | ---: | ---: | ---: |
 | No interleaving, same retained events | 20 | 4.774° | 4.812° | −0.038° |

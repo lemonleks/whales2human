@@ -1,0 +1,3 @@
+Raw depth: single +7.006 pp, pooled fixed +6.915 pp, pooled refit -1.330 pp; variance identity agrees
+Distance adjusted: single +4.448 pp, pooled fixed +4.401 pp, pooled refit -4.158 pp; variance identity agrees
+Independent match: 698 fit and 1551 evaluation opportunities and all donor memberships

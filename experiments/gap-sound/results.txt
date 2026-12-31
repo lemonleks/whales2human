@@ -1,0 +1,69 @@
+Earlier visible 307 predictions, passing energy / 3-channel / fourth / clip
+transfer 307 300 297 297
+early 183 44 25 25
+late 192 56 30 30
+reverse 307 9 0 0
+plus15 307 193 14 14
+minus15 307 142 55 55
+Gap 65 predictions, passing energy / 3-channel / fourth / clip
+transfer 65 57 56 56
+early 37 8 4 4
+late 45 4 2 2
+reverse 64 3 2 2
+plus15 65 40 5 5
+minus15 65 33 19 19
+pace 33 15 13 13
+transfer and pace chose same peak 8 including 8 hits
+No 705 mark 18 predictions, passing energy / 3-channel / fourth / clip
+transfer 18 15 15 15
+early 8 2 1 1
+late 11 1 0 0
+reverse 17 1 1 1
+plus15 18 10 0 0
+minus15 18 8 4 4
+pace 9 5 5 5
+Disjoint 51 predictions, passing energy / 3-channel / fourth / clip
+transfer 51 43 42 42
+early 31 6 3 3
+late 38 4 2 2
+reverse 50 3 2 2
+plus15 51 30 3 3
+minus15 51 28 16 16
+pace 22 5 3 3
+all 40 gaps, cases with no interior prediction 18
+Primary 22 supported gaps, fractions 0.810065 0.054545 0.034091 0.022727 0.136364 0.271861 0.214502 best minus15 difference +0.538203
+No 705 mark 9 supported gaps, fractions 0.740741 0.037037 0.000000 0.055556 0.000000 0.185185 0.185185 best minus15 difference +0.555556
+Disjoint 19 supported gaps, fractions 0.757895 0.054386 0.043860 0.035088 0.096491 0.296491 0.054386 best minus15 difference +0.461404
+transfer hits in 19 gaps
+file705 groups 20 group, predictions, hits by method, difference omitting group
+20191028T175957Z 6 6 0 0 0 1 0 0 +0.516213
+20191030T043956Z 10 10 1 1 0 0 7 1 +0.562857
+20191030T053956Z 7 4 0 0 0 0 5 2 +0.570635
+20191031T085956Z 1 1 0 0 0 0 0 1 +0.516213
+20191031T135956Z 1 1 0 0 0 1 1 1 +0.563832
+20191101T215958Z 2 1 0 0 0 0 0 0 +0.542024
+20191101T233956Z 3 3 0 0 0 1 0 0 +0.516213
+20191102T065958Z 1 1 0 0 0 0 0 0 +0.516213
+20191102T093956Z 2 0 0 0 0 0 0 0 +0.563832
+20191102T103956Z 5 5 0 0 0 0 3 1 +0.544785
+20191102T105956Z 5 5 0 0 0 0 0 1 +0.516213
+20191102T113958Z 5 5 1 0 0 0 0 1 +0.516213
+20191102T153956Z 1 1 0 0 0 0 1 0 +0.563832
+20191102T183956Z 1 1 0 0 0 0 0 0 +0.516213
+20191104T055956Z 4 3 0 0 0 0 1 2 +0.540023
+20191105T173958Z 3 3 0 0 0 0 0 1 +0.516213
+20191105T175958Z 1 1 0 0 0 1 1 0 +0.563832
+20191105T193956Z 4 4 1 0 2 0 0 1 +0.516213
+20191106T033956Z 1 0 0 0 0 0 0 0 +0.563832
+20191106T035956Z 2 1 1 1 0 1 0 1 +0.540023
+day groups 8 group, predictions, hits by method, difference omitting group
+20191028 6 6 0 0 0 1 0 0 +0.516213
+20191030 17 14 1 1 0 0 12 3 +0.582456
+20191031 2 2 0 0 0 1 1 2 +0.542024
+20191101 5 4 0 0 0 1 0 0 +0.517920
+20191102 20 18 1 0 0 0 4 3 +0.496032
+20191104 4 3 0 0 0 0 1 2 +0.540023
+20191105 8 8 1 0 2 1 1 2 +0.517920
+20191106 3 1 1 1 0 1 0 1 +0.567024
+descriptive date range +0.294444 +0.652632
+decision supported here

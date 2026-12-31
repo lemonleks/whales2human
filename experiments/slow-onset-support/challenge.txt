@@ -1,0 +1,18 @@
+2022 absent bins 0 files across date / week 0 0 changed bins chance / rate 0 0
+2023 absent bins 0 files across date / week 0 0 changed bins chance / rate 0 0
+2024 absent bins 0 files across date / week 0 0 changed bins chance / rate 0 0
+2022 case flow 591 [('false outside', 34), ('no common', 108), ('no earlier', 76), ('no-pair', 49), ('none', 33), ('other bout', 17), ('paired', 132), ('real outside', 142)]
+2024 case flow 456 [('false outside', 48), ('no common', 68), ('no earlier', 77), ('no-pair', 44), ('none', 15), ('other bout', 8), ('paired', 85), ('real outside', 111)]
+joint True negative forecasts 28
+shortfall: original, clipped, recent -13.906708 10.698118 52.409879
+week deletion range -93.364335 157.559015
+joint False negative forecasts 27
+shortfall: original, clipped, recent 754.787963 811.578326 713.258606
+week deletion range 507.977066 846.413160
+range example AMAR370.20240516T012124Z 149.99 -148.0 references 3
+E L [0 6] totals of earlier pairs [9]
+joint support at real / false, count, weeks, mean shortfalls, difference, 95% interval
+(False, False) 161 35 0.661641 -0.901756 1.563398 -1.759095 5.133376
+(False, True) 92 36 2.724560 -2.139860 4.864420 0.518375 10.313516
+(True, False) 82 31 -0.896136 1.081523 -1.977660 -5.907267 1.890791
+(True, True) 217 39 0.948682 0.922105 0.026577 -1.650499 1.975224

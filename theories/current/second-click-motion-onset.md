@@ -4,6 +4,8 @@
 
 On 136 covered windows the cue improved placement by 0.00145 bits per issue, below the planned 0.01. Most of the overall gain came from forecasting how many windows contained a movement onset. The placement gain reversed on the risk set scored with a half-second later sensor clock, and the paired pre-cue test had too few informative windows. Timing specificity remains unresolved on these recordings.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired the cue improves placement by 0.0027 bits per issue, still below the planned 0.01. With the joined codas cut apart too it is 0.0107, above it. The gain is then positive on both shifted clocks (+0.0167 and +0.0047) and without any one group, and 4 of the 199 rotations reach it. One case makes this difference: sw106a gets one more window with a movement onset on 16 April 2014, and without that date the gain is 0.0027. The paired pre-cue test has the same 14 informative issues in one group as before, where 20 in three were asked. So the forecast stays inconclusive.
+
 [First plan](https://github.com/SeiOkami/whales2human/blob/92744c51a59a9287f9238bc7838b30e4a180089e/experiments/recheck-second-click-motion-onset/plan.md) · [Replay](#replay)
 
 ## What the tag recorded

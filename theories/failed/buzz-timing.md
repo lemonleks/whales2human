@@ -8,6 +8,15 @@ second minute alone **70 times**.
 The [Norwegian tags](../../SOURCES.md#s160w-norway-2019-paired-tags)
 recorded starts in both minutes 162 times and neither minute 178 times.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):*
+with the [missing feeding marks put
+back](../../experiments/buzz-marks/README.md#same-verdict-but-a-sentence-no-longer-holds)
+from the field team's plots the forecast worsens on three of the four
+pairs, with the affected dives left out on all four. With the marks put
+back it still loses on average, .0013 instead of .0016, so the rule stays
+retired.
+
 | A's earlier minute | Windows | B first only | Second only | Both | Neither |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Buzz start | 480 | 70 | 70 | 162 | 178 |

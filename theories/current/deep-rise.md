@@ -8,6 +8,16 @@
 
 @Takexito · [#362](https://github.com/DenisSergeevitch/whales2human/pull/362) · [frozen plan](../../experiments/deep-rise-plan.md) · [scorer](../../experiments/deep_rise.py) · [independent check](../../experiments/deep_rise_check.py)
 
+## Where the climbs ended
+
+**26 December 2026 · @ormeilu · [#3396](https://github.com/DenisSergeevitch/whales2human/pull/3396).** The [pressure replay](../../experiments/deep-rise-return/README.md)
+reproduced all twelve forecasts followed by a 10 m climb on 061b. After the first run the tag
+returned to its starting depth. The first two runs led to the same shallow
+crossing and the third to another. Counting recent nonwearer codas gave
+1.5 points in four informative level pairs, against 2 for a tie and 0
+for the previous window. The original evidence gap stands. The three
+runs below describe local climbs, with two distinct returns to ≤10 m.
+
 ## The question
 
 If codas help whales regroup, a deep wearer that hears another voice might start its climb sooner. The test compares the moment after another voice's coda (`Whale != 1` on the wearer's own tag, last click within 30 s) with the wearer's own state at the same moment. That state is its depth, 10 s and 30 s vertical speed, and whether it had just made its own coda. A leave-one-date-out penalized logistic model scores the Brier gain from adding the cue. Grid times are kept only when an annotated coda of any role ended in the preceding 2 min. A stretch without annotation is never treated as silence. A sound on the wearer's tag shows what the tag recorded. It does not show what the wearer attended to.

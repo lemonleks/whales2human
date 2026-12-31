@@ -136,6 +136,14 @@ in 64/64 nonoverlapping 30 s blocks with ≥20 m change, against
 100/136 in April. Nine April blanks and no April mark had opposite
 pitch. Treat April orientation cautiously. No pitch entered forecasts.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#same-verdict-but-a-sentence-no-longer-holds)
+the pitch agrees with the travel in 108 of the 136 April blocks, and five
+blanks have the opposite pitch, not nine. No pitch entered the forecasts,
+so they stay as they are.
+
 ## Which parts survive the timing checks?
 
 - **Break timing.** Joint circular shifts of the marks matched or

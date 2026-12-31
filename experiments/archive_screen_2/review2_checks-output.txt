@@ -1,0 +1,82 @@
+1. Call labels against the Results text of Ames et al. 2021 (post hoc)
+ Eistla 2016 (labels: calfContactCall 54, calfMixedCall 23, calfPulsedCall 6, calfTonalCall 21, contactCall 94, mixedCall 18, otherWhale 164, pulsedCall 98, unknownWhale 22)
+   all non-echolocation sounds in Eistla's record             paper              500   file              500   match
+   the two call types, type E + type C                        paper              148   file              148   match
+   remaining sounds (all minus the two call types)            paper              352   file              352   match
+   unstereotyped sounds of Eistla (pulsed + mixed)            paper              116   file              116   match
+      of which pulsed                                         paper               98   file               98   match
+      of which mixed                                          paper               18   file               18   match
+   further sounds likely by the calf (tonal, pulsed, mixed)   paper               50   file               50   match
+   type E (contactCall)                                       paper               94   file               94   match
+   all sounds believed produced by Eistla                     paper              210   file              210   match
+   type C (calfContactCall)                                   paper               54   file               54   match
+   possible calf sounds (all calf labels)                     paper              104   file              104   match
+   whistles of the type C contour (calfTonalCall)             paper               21   file               21   match
+   type E, % of all sounds                                    paper             18.8   file            18.80   match
+   type E, % of Eistla's sounds                               paper             44.8   file            44.76   match
+   type C, % of all sounds                                    paper             10.8   file            10.80   match
+   type C, % of possible calf sounds                          paper             51.9   file            51.92   match
+   days with type C                                           paper   25, 26, 28 Aug   file   25, 26, 28 Aug   match
+      type C per day in the file: {'2016-08-25': 16, '2016-08-26': 18, '2016-08-28': 20} (the text gives no per-day counts)
+   type E depth n, mean +- SD, range (m)                      paper 94 66.0+-111.1 0-539   file 94 66.03+-111.14 0-539.4   match
+   type C depth n, mean +- SD, range (m)                      paper 54 3.1+-5.3 0-18   file 54 3.09+-5.26 0-17.8   match
+   Eistla pulsed depth n, mean +- SD, range (m)               paper 98 21.7+-68.1 0-509.3   file 98 21.65+-68.11 0-509.3   match
+   Eistla mixed depth n, mean +- SD, range (m)                paper 18 22.4+-17.8 0-61.6   file 18 22.40+-17.81 0-61.6   match
+   record span (Methods: 24 Aug 13:07 to 28 Aug 19:47)        paper         102.67 h   file         101.08 h   NO MATCH
+      file 2016-08-24 13:09:07 to 2016-08-28 18:14:00; it ends 93 min before the stated end
+ Table 2 column sums (the Methods say one signal can count in several columns):
+      day  type E file | calls+resp+indep+series | ... + in bouts
+      24 Aug   10        |   6                     |  10
+      25 Aug   34        |  34                     |  34
+      26 Aug   14        |  13                     |  14
+      27 Aug   16        |  15                     |  16
+      28 Aug   20        |  26                     |  26
+      total   94        |  94                     | 100
+      type C: calls 7 + responses 20 + in series 46 = 73 ; + in bouts 6 = 79 ; file 54
+      the text's own shares use 94 and 54 as denominators: type E in series 39 -> 41.5% (text 41.5%), independent 40 -> 42.6% (text 42.6%); type C in series 46 -> 85.2% (text 85.2%), responses 20 -> 37.0% (text 37.0%)
+ Thora 2014 (labels: contactCall 426, mixedCall 13, otherWhale 82, pulsedCall 57, unknownWhale 8)
+   all signals in Thora's record                              paper              586   file              586   match
+   type T (contactCall)                                       paper              426   file              426   match
+   type T, % of signals                                       paper             72.7   file            72.70   match
+   first type T after release (file start taken as release)   paper            4.4 h   file           4.38 h   match
+   record from the first type T call                          paper          101.0 h   file          97.03 h   NO MATCH
+      file 2014-08-11 15:32:15 to 2014-08-15 20:56:41 (101.41 h); first type T 2014-08-11 19:54:50
+ Freya 2013 (labels: contactCall 7, otherWhale 10, pulsedCall 6, tonalCall 1, unknownWhale 2)
+   all signals in Freya's record                              paper               26   file               26   match
+   type F (contactCall)                                       paper                7   file                7   match
+   silent before any sounds                                   paper           36.8 h   file          37.16 h   NO MATCH
+   record without the initial silent period                   paper           31.4 h   file          31.06 h   NO MATCH
+   sum of the two                                             paper           68.2 h   file          68.22 h   match
+      the text's second stereotyped signal of another whale (n = 7) is not separable: the file has otherWhale 10
+
+2. Series starts of the paired whales (originaldata.txt, file clocks)
+   skipped rows without 'm/d/yy H:M:S': Balder 107702
+   Mara 2014-08-11 16:15:00 .. 2014-08-12 02:14:54 | Thora 2014-08-11 15:32:15 .. 2014-08-15 20:56:41 | starts 0 h 42 min 45 s apart | overlap 2014-08-11 16:15:00 .. 2014-08-12 02:14:54 (10.00 h)
+   Balder 2016-08-24 12:50:00 .. 2016-08-31 23:59:59 | Eistla 2016-08-24 13:16:01 .. 2016-08-28 18:14:00 | starts 0 h 26 min 01 s apart | overlap 2016-08-24 13:16:01 .. 2016-08-28 18:14:00 (100.97 h)
+   Jonas 2019-08-29 21:56:00 .. 2019-09-08 06:06:29 | Mutti 2019-08-29 23:26:00 .. 2019-09-03 05:03:04 | starts 1 h 30 min 00 s apart | overlap 2019-08-29 23:26:00 .. 2019-09-03 05:03:04 (101.62 h)
+
+3. Labelled calls inside the pair overlaps (file clocks)
+   Thora with Mara: overlap of the two click series 2014-08-11 16:15:00 .. 2014-08-12 02:14:54: 35 labels {'contactCall': 32, 'otherWhale': 3}
+      inside Mara's series alone (2014-08-11 16:15:00 .. 2014-08-12 02:14:54): 35 labels (call file starts 2014-08-11 15:32:15)
+   Eistla with Balder: overlap of the two click series 2016-08-24 13:16:01 .. 2016-08-28 18:14:00: 494 labels {'calfContactCall': 54, 'calfMixedCall': 23, 'calfPulsedCall': 6, 'calfTonalCall': 21, 'contactCall': 89, 'mixedCall': 18, 'otherWhale': 164, 'pulsedCall': 98, 'unknownWhale': 21}
+      inside Balder's series alone (2016-08-24 12:50:00 .. 2016-08-31 23:59:59): 500 labels (call file starts 2016-08-24 13:09:07)
+
+4. Catalogue queries at the one-page cap (saved replies of the reported runs)
+   hits per catalogue: {'dataone': 106, 'dryad': 156, 'figshare': 323, 'movebank': 5, 'pangaea': 116, 'zenodo': 150}
+   distinct identifiers without Dryad: 566 | in Dryad: 127
+   capped: dataone  'Risso'                              50
+   capped: dryad    'tag pair'                           50
+   capped: figshare 'DTAG'                               50
+   capped: figshare 'Risso'                              50
+   capped: figshare 'acoustic tag whale'                 50
+   capped: pangaea  'Risso'                              50
+   capped: zenodo   'Risso dolphin tag'                  25
+   capped: zenodo   'beaked whale tag'                   25
+   capped: zenodo   'beluga acoustic tag'                25
+   capped: zenodo   'bottlenose dolphin tag acoustic'    25
+   capped: zenodo   'narwhal acoustic tag'               25
+   capped: zenodo   'pilot whale tag'                    25
+   capped queries: 12
+   catalogues not in the plan's list: ['dryad']
+   terms not in the plan's fixed list (Zenodo has its own species terms): dryad 'CATS tag whale', dryad 'simultaneously tagged', dryad 'tag pair'
+   Zenodo terms used: Risso dolphin tag, beaked whale tag, beluga acoustic tag, bottlenose dolphin tag acoustic, narwhal acoustic tag, pilot whale tag

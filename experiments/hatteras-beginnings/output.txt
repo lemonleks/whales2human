@@ -1,0 +1,52 @@
+HAT2018-501: 214 beginnings in 165 recordings, 58 days, 30 weeks
+Calibration, 150 hosts: 8.8 143/150 (95.3%), 5.8 116/150 (77.3%), 2.8 48/150 (32.0%), nothing 22/150 (14.7%)
+Calibration fails
+
+A faint train before: 159 of 214, 74.3% (69.3 to 79.3)
+12 and 16 degrees beside: 100 of 795, 12.6% (9.2 to 16.1)
+Corrected share: 70.6% (64.5 to 76.5)
+VOTE 1: search not calibrated here
+
+Rule of use: 14 of 22, 63.6% (47.4 to 80.0); others 145 of 192, 75.5% (69.7 to 81.2); difference 11.9% (-6.5 to 29.5)
+VOTE 2: search not calibrated here
+
+Without a vote
+  12 degrees beside: 52 of 397, 13.1%
+  16 degrees beside: 48 of 398, 12.1%
+  20 degrees beside: 38 of 405, 9.4%
+  30 degrees beside: 42 of 405, 10.4%
+  turned 45 to 315 degrees: 150 of 1475, 10.2%; corrected with these 71.4% (65.9 to 77.1)
+  within 3 degrees: 60.3% (54.4 to 66.3); corrected with turned 57.4% (51.2 to 64.0)
+  within 8 degrees: 81.8% (77.8 to 85.7); corrected with turned 79.1% (74.6 to 83.7)
+  same whale by rhythm: 88.9% (66.8 to 111.1), read in 111 of 159; score +0.44, moved -0.17, cut +0.52
+  raw share times same whale: 66.0% (49.5 to 82.1)
+  a train planted in that minute and direction is found in 198 of 214, 92.5%
+  not after a noise, 197: raw 73.6%, corrected 69.8% (62.7 to 76.2)
+  after a noise, 17: raw 82.4%, corrected 80.2% (62.2 to 100.0)
+  with a listener, 17: raw 52.9%, corrected 45.5% (33.3 to 100.0)
+  without a listener, 197: raw 76.1%, corrected 72.7% (66.3 to 79.1)
+  days of kind sperm, 139: raw 69.1%, corrected 65.2% (55.6 to 72.6)
+  without days of empty kind, 139: raw 69.1%, corrected 65.2% (55.6 to 72.6)
+  at most 3 clicks round the mean direction, 196: raw 75.0%, corrected 71.4% (64.3 to 78.5)
+  pace under 1.2 s, 208: raw 74.5%, corrected 71.0% (64.9 to 77.2)
+  odd weeks, 104: raw 74.0%, corrected 70.5% (63.0 to 79.1)
+  even weeks, 110: raw 74.5%, corrected 70.7% (59.6 to 79.8)
+  without the largest week (25 beginnings), 189: raw 73.5%, corrected 69.9% (63.5 to 76.5)
+  without July and August 2019, 156: raw 74.4%, corrected 70.8% (63.6 to 78.2)
+  month 201811, 6: raw 83.3%, corrected 78.1%
+  month 201812, 7: raw 42.9%, corrected 32.5%
+  month 201901, 32: raw 71.9%, corrected 66.0%
+  month 201903, 19: raw 68.4%, corrected 63.2%
+  month 201904, 10: raw 80.0%, corrected 77.8%
+  month 201905, 30: raw 80.0%, corrected 77.7%
+  month 201906, 34: raw 76.5%, corrected 75.9%
+  month 201907, 39: raw 71.8%, corrected 66.1%
+  month 201908, 19: raw 78.9%, corrected 77.1%
+  month 201909, 13: raw 69.2%, corrected 64.2%
+  month 201910, 5: raw 100.0%, corrected 100.0%
+  each week once: mean corrected share 72.9% over 29 weeks
+  loudness 0 to 14 dB, 39: raw 89.7% (77.1 to 97.8), beside 16.2%
+  loudness 14 to 16 dB, 71: raw 80.3% (71.3 to 89.9), beside 13.7%
+  loudness 16 to 18 dB, 46: raw 60.9% (45.5 to 77.8), beside 6.3%
+  loudness 18 to 22 dB, 38: raw 73.7% (60.5 to 90.0), beside 14.1%
+  loudness 22 to 99 dB, 20: raw 55.0% (40.0 to 70.6), beside 11.7%

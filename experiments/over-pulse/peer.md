@@ -16,6 +16,8 @@ Use the [previously scored](blind.md) 670 held views, including those without in
 
 The shortest-gap rule withheld 656 of 670 after all checks. Of its 14 decisions, nine came from the previously confirmed subset and all nine agreed with the local reference. Only three of the other five agreed. Omitting 29 April 2014 leaves 9/10. Omitting 1 April 2015 leaves 3/4. Neither remaining date supplied any final decision. Both five-second clock shifts removed every timing match for all three rules.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired the shortest-gap rule keeps 13 exact splits of 17 with a second view, and 12 of 16 when both tags must choose the same split. Eleven of these 16 come from the confirmed subset, and nine of the eleven agree with the local reference. The two new errors are two tags' views of one overlapping pair of 1 April 2015. A click that stands twice had kept them from matching. All three targets are missed as before.
+
 ## What agreement cannot establish
 
 * [Counting each paired view once](ppair.md) leaves seven reciprocal shortest-gap pairs. Five matched both reference partitions. In two pairs the same prediction was right on one side and wrong on the other. The pulse result is only two pairs, both correct on both sides.

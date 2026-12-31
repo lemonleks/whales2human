@@ -90,3 +90,12 @@ Multi-window tracks drift smoothly in range and depth rather than jumping random
 3. **Single-whale identity not yet verified from echoes:** Neither Hilbert-peak polarity (`56.0%` neg) nor single-window `12 ms` cepstrum `IPI` (`1.09-1.45 ms` median `abs(diff)`) succeeded at `48 kHz`.
 
 **Next decisive step:** On a future targeted Wave 3, either (a) screen **all remaining `~15,000` `2016-08..2016-12` `FRAM F5-17` files** specifically for high-power close-range (`r < 2 km`) arrivals to hit `>= 25` Zone B events and test the `1,751.9 ms` cliff directly, or (b) run a **higher-sample-rate mid-water mooring** with paired bottom/surface receivers or multi-click template cross-correlation (to resolve cross-echo IPI and polarity without `48 kHz` dispersion) before claiming verified Stage 1 (`HEAR`) three-ear localization.
+
+## Can the waveform identify a particular pulse?
+
+[Waveform comparison](../../experiments/fram-waveforms/README.md) · @ignatnikitenko · [#5329](https://github.com/DenisSergeevitch/whales2human/pull/5329).
+On the same 15 Wave 2 solutions both delays favored the original pulse over
+its neighbors in three windows. The weaker advantage averaged positive on
+2/9 dates (8 required). This leaves the timing result intact and the paths
+unassigned. Calibrate on independently identified copies before interpreting
+a failed waveform match as evidence against an echo.

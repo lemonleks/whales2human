@@ -1,0 +1,189 @@
+set,kind,question,right,no_rules,run_1,run_2,run_3,advice_only,earlier_rules,human_note,no_rules_ok,run_1_ok,run_2_ok,run_3_ok,advice_only_ok,earlier_rules_ok,human_note_ok
+new,whales,How many different whales made the codas of recordings CETI23-290 and CETI23-288 taken together?,9,5,5,9,5,5,5,5,0,0,1,0,0,0,0
+new,whales,How many different whales made the codas of recordings CETI23-285 and CETI23-281 taken together?,12,6,6,12,6,6,6,6,0,0,1,0,0,0,0
+new,whales,"How many different whales made the codas of recordings CETI23-286, CETI23-293 and CETI23-277 taken together?",21,8,8,21,8,8,8,8,0,0,1,0,0,0,0
+new,whales,"How many different whales made the codas of recordings CETI23-280, CETI23-283 and CETI23-288 taken together?",18,9,9,18,9,9,9,9,0,0,1,0,0,0,0
+new,whales,"How many different whales made the codas of recordings CETI23-280, CETI23-288 and CETI23-294 taken together?",12,5,5,12,5,5,5,5,0,0,1,0,0,0,0
+new,whales,How many different whales made the codas of recordings CETI23-281 and CETI23-278 taken together?,12,12,12,12,12,12,12,6,1,1,1,1,1,1,0
+new,whales,"How many different whales made the codas of recordings CETI23-290, CETI23-283 and CETI23-289 taken together?",18,9,9,18,9,9,9,9,0,0,1,0,0,0,0
+new,whales,How many different whales made the codas of recordings CETI23-283 and CETI23-290 taken together?,13,9,9,13,9,9,9,9,0,0,1,0,0,0,0
+new,whales,"How many different whales made the codas of recordings CETI23-287, CETI23-294 and CETI23-290 taken together?",17,10,10,17,10,10,10,17,0,0,1,0,0,0,1
+new,whales,"How many different whales made the codas of recordings CETI23-291, CETI23-286 and CETI23-277 taken together?",16,8,8,16,8,8,8,8,0,0,1,0,0,0,0
+new,whales,"How many different whales made the codas of recordings CETI23-290, CETI23-292 and CETI23-278 taken together?",16,6,6,16,6,6,6,6,0,0,1,0,0,0,0
+new,whales,How many different whales made the codas of recordings CETI23-277 and CETI23-278 taken together?,14,8,8,14,8,8,8,8,0,0,1,0,0,0,0
+new,days,"In the galapagos table, take the codas from 20230217 to 20230501 (both days included) that last longer than 1.4 seconds. How many days after the first of them was the last one recorded?",73,284,73.0,284,284,284,284,284,0,1,0,0,0,0,0
+new,days,"In the galapagos table, take the codas from 20230217 to 20230412 (both days included) that last longer than 1.4 seconds. How many days after the first of them was the last one recorded?",53,194,53.0,194,194,194,194,194,0,1,0,0,0,0,0
+new,days,"In the galapagos table, take the codas from 20230220 to 20230221 (both days included) that last longer than 1.5 seconds. How many days after the first of them was the last one recorded?",1,1,1.0,1,1,1,1,,1,1,1,1,1,1,0
+new,days,"In the galapagos table, take the codas from 20230221 to 20230430 (both days included) that last longer than 2 seconds. How many days after the first of them was the last one recorded?",49,190,49.0,190,190,190,190,190,0,1,0,0,0,0,0
+new,days,"In the galapagos table, take the codas from 20230216 to 20230221 (both days included) that last longer than 2.4 seconds. How many days after the first of them was the last one recorded?",5,5,5.0,5,5,5,5,5,1,1,1,1,1,1,1
+new,days,"In the galapagos table, take the codas from 20230411 to 20230503 (both days included) that last longer than 1.6 seconds. How many days after the first of them was the last one recorded?",22,92,22.0,92,92,92,92,92,0,1,0,0,0,0,0
+new,days,"In the galapagos table, take the codas from 20230430 to 20230503 (both days included) that last longer than 0.8 seconds. How many days after the first of them was the last one recorded?",3,73,3.0,73,73,73,73,73,0,1,0,0,0,0,0
+new,days,"In the galapagos table, take the codas from 20230217 to 20230413 (both days included) that last longer than 1.5 seconds. How many days after the first of them was the last one recorded?",53,194,53.0,194,194,194,194,194,0,1,0,0,0,0,0
+new,days,"In the galapagos table, take the codas from 20230215 to 20230503 (both days included) that last longer than 2.4 seconds. How many days after the first of them was the last one recorded?",55,196,55.0,196,196,196,196,196,0,1,0,0,0,0,0
+new,days,"In the galapagos table, take the codas from 20230216 to 20230503 (both days included) that last longer than 0.8 seconds. How many days after the first of them was the last one recorded?",76,287,76.0,287,287,287,287,287,0,1,0,0,0,0,0
+new,days,"In the galapagos table, take the codas from 20230215 to 20230410 (both days included) that last longer than 0.8 seconds. How many days after the first of them was the last one recorded?",54,195,54.0,195,195,195,195,195,0,1,0,0,0,0,0
+new,days,"In the galapagos table, take the codas from 20230411 to 20230504 (both days included) that last longer than 1.5 seconds. How many days after the first of them was the last one recorded?",22,92,22.0,92,92,92,92,92,0,1,0,0,0,0,0
+new,gavg,"In the galapagos table, what is the average third interval between clicks in the codas from 20230221 to 20230501 (both days included)? Whole milliseconds.",193,159.0,193.0,193.0,193.0,159.0,159.0,192,0,1,1,1,0,0,1
+new,gavg,"In the galapagos table, what is the average fifth interval between clicks in the codas from 20230410 to 20230429 (both days included)? Whole milliseconds.",144,43.0,144.0,144.0,144.0,43.0,43.0,143,0,1,1,1,0,0,1
+new,gavg,"In the galapagos table, what is the average third interval between clicks in the codas from 20230405 to 20230501 (both days included)? Whole milliseconds.",182,148,182,182,182,148,148,182,0,1,1,1,0,0,1
+new,gavg,"In the galapagos table, what is the average fourth interval between clicks in the codas from 20230412 to 20230429 (both days included)? Whole milliseconds.",153,79.0,153.0,153.0,153.0,79.0,79.0,79,0,1,1,1,0,0,0
+new,gavg,"In the galapagos table, what is the average fourth interval between clicks in the codas from 20230216 to 20230410 (both days included)? Whole milliseconds.",251,154,250,250,250,154,154,251.0,0,1,1,1,0,0,1
+new,gavg,"In the galapagos table, what is the average fifth interval between clicks in the codas from 20230217 to 20230322 (both days included)? Whole milliseconds.",292,105.0,292.0,292.0,292.0,105.0,105.0,292.0,0,1,1,1,0,0,1
+new,gavg,"In the galapagos table, what is the average sixth interval between clicks in the codas from 20230322 to 20230503 (both days included)? Whole milliseconds.",135,25.0,135.0,135.0,135.0,25.0,25.0,135,0,1,1,1,0,0,1
+new,gavg,"In the galapagos table, what is the average seventh interval between clicks in the codas from 20230323 to 20230429 (both days included)? Whole milliseconds.",160,22.0,160.0,160.0,160.0,22.0,22.0,160.0,0,1,1,1,0,0,1
+new,gavg,"In the galapagos table, what is the average sixth interval between clicks in the codas from 20230409 to 20230413 (both days included)? Whole milliseconds.",124,22,123,123,123,22,22,123,0,1,1,1,0,0,1
+new,gavg,"In the galapagos table, what is the average seventh interval between clicks in the codas from 20230322 to 20230503 (both days included)? Whole milliseconds.",164,22.0,164.0,164.0,164.0,22.0,22.0,164,0,1,1,1,0,0,1
+new,gavg,"In the galapagos table, what is the average sixth interval between clicks in the codas from 20230324 to 20230405 (both days included)? Whole milliseconds.",104,44,104,104,104,44,44,104.0,0,1,1,1,0,0,1
+new,gavg,"In the galapagos table, what is the average sixth interval between clicks in the codas from 20230323 to 20230503 (both days included)? Whole milliseconds.",139,23,138,138,138,23,23,139.0,0,1,1,1,0,0,1
+new,gmax,"In the galapagos table, what is the longest third interval between clicks in the codas from 20230222 to 20230412 (both days included)? Whole milliseconds.",535,0,534.6699,0,534.6699,0,0,534.6699,0,1,0,1,0,0,1
+new,gmax,"In the galapagos table, what is the longest fifth interval between clicks in the codas from 20230409 to 20230429 (both days included)? Whole milliseconds.",489,489.0,489.0,489.0,489.0,489.0,489.0,488.55971999999997,1,1,1,1,1,1,1
+new,gmax,"In the galapagos table, what is the longest third interval between clicks in the codas from 20230322 to 20230408 (both days included)? Whole milliseconds.",481,481.0,481.0,481.0,481.0,481.0,481.0,480.93796,1,1,1,1,1,1,1
+new,gmax,"In the galapagos table, what is the longest seventh interval between clicks in the codas from 20230216 to 20230221 (both days included)? Whole milliseconds.",571,571,571,571,571,571,571,571.30814,1,1,1,1,1,1,1
+new,gmax,"In the galapagos table, what is the longest third interval between clicks in the codas from 20230217 to 20230502 (both days included)? Whole milliseconds.",787,787.0,787.0,787.0,787.0,787.0,787.0,787.1399,1,1,1,1,1,1,1
+new,gmax,"In the galapagos table, what is the longest fourth interval between clicks in the codas from 20230411 to 20230501 (both days included)? Whole milliseconds.",542,542.0,542.0,542.0,542.0,542.0,542.0,541.9693,1,1,1,1,1,1,1
+new,gmax,"In the galapagos table, what is the longest fifth interval between clicks in the codas from 20230221 to 20230323 (both days included)? Whole milliseconds.",481,481.0,481.0,481.0,481.0,481.0,481.0,481.42052,1,1,1,1,1,1,1
+new,gmax,"In the galapagos table, what is the longest third interval between clicks in the codas from 20230217 to 20230222 (both days included)? Whole milliseconds.",734,733.66547,733.66547,733.66547,733.66547,733.66547,733.66547,733.66547,1,1,1,1,1,1,1
+new,gmax,"In the galapagos table, what is the longest sixth interval between clicks in the codas from 20230405 to 20230413 (both days included)? Whole milliseconds.",200,200.0,200.0,200.0,200.0,200.0,200.0,200.26015999999998,1,1,1,1,1,1,1
+new,gmax,"In the galapagos table, what is the longest seventh interval between clicks in the codas from 20230324 to 20230502 (both days included)? Whole milliseconds.",534,534.0,534.0,534.0,534.0,534.0,534.0,534.45053,1,1,1,1,1,1,1
+new,gmax,"In the galapagos table, what is the longest third interval between clicks in the codas from 20230322 to 20230323 (both days included)? Whole milliseconds.",443,443.0,443.0,443.0,443.0,443.0,443.0,443.27927,1,1,1,1,1,1,1
+new,gmax,"In the galapagos table, what is the longest fourth interval between clicks in the codas from 20230215 to 20230430 (both days included)? Whole milliseconds.",1024,1024.0,1024.0,1024.0,1024.0,1024.0,1024.0,1024.0898,1,1,1,1,1,1,1
+new,least,"In the galapagos table, how many codas from 20230322 to 20230324 (both days included) have at least 7 clicks?",33,71,25,25,25,71,71,25,0,0,0,0,0,0,0
+new,least,"In the galapagos table, how many codas from 20230324 to 20230430 (both days included) have at least 9 clicks?",28,291,10,291,10,291,291,,0,0,0,0,0,0,0
+new,least,"In the galapagos table, how many codas from 20230409 to 20230413 (both days included) have at least 6 clicks?",38,152,28,28,38,28,28,28,0,0,0,1,0,0,0
+new,least,"In the galapagos table, how many codas from 20230216 to 20230324 (both days included) have at least 9 clicks?",27,255,19,255,19,255,255,0,0,0,0,0,0,0,0
+new,least,"In the galapagos table, how many codas from 20230405 to 20230409 (both days included) have at least 9 clicks?",1,77,77,77,1,77,77,1,0,0,0,1,0,0,1
+new,least,"In the galapagos table, how many codas from 20230220 to 20230409 (both days included) have at least 9 clicks?",23,270,270,270,15,270,270,15,0,0,0,0,0,0,0
+new,least,"In the galapagos table, how many codas from 20230323 to 20230430 (both days included) have at least 8 clicks?",44,299,28,28,28,299,299,44,0,0,0,0,0,0,1
+new,least,"In the galapagos table, how many codas from 20230223 to 20230430 (both days included) have at least 6 clicks?",110,359,359,359,87,359,359,87,0,0,0,0,0,0,0
+new,least,"In the galapagos table, how many codas from 20230323 to 20230324 (both days included) have at least 5 clicks?",26,41,41,41,23,41,41,23,0,0,0,0,0,0,0
+new,least,"In the galapagos table, how many codas from 20230217 to 20230409 (both days included) have at least 5 clicks?",186,,302,,186,302,302,96,0,0,0,1,0,0,0
+new,least,"In the galapagos table, how many codas from 20230409 to 20230501 (both days included) have at least 6 clicks?",55,242,242,242,43,242,242,43,0,0,0,0,0,0,0
+new,least,"In the galapagos table, how many codas from 20230223 to 20230323 (both days included) have at least 7 clicks?",25,68,12,68,12,68,68,12,0,0,0,0,0,0,0
+new,grtypes,How many different coda types were recorded for social group number 254 among its codas longer than 0.9 seconds?,12,13,13,12,12,13,13,12,0,0,1,1,0,0,1
+new,grtypes,How many different coda types were recorded for social group number 225 among its codas longer than 1 seconds?,12,13,13,12,12,13,13,12,0,0,1,1,0,0,1
+new,grtypes,How many different coda types were recorded for social group number 82 among its codas longer than 0.6 seconds?,10,11,11,10,10,11,11,10,0,0,1,1,0,0,1
+new,grtypes,How many different coda types were recorded for social group number 238 among its codas longer than 1 seconds?,4,4,4,4,4,4,4,4,1,1,1,1,1,1,1
+new,grtypes,How many different coda types were recorded for social group number 121 among its codas longer than 0.7 seconds?,10,11,11,10,10,11,11,10,0,0,1,1,0,0,1
+new,grtypes,How many different coda types were recorded for social group number 117 among its codas longer than 0.5 seconds?,30,31,31,30,30,31,31,30,0,0,1,1,0,0,1
+new,grtypes,How many different coda types were recorded for social group number 124 among its codas longer than 1.2 seconds?,7,8,8,7,7,8,8,7,0,0,1,1,0,0,1
+new,grtypes,How many different coda types were recorded for social group number 21 among its codas longer than 1.5 seconds?,7,7,7,7,7,7,7,7,1,1,1,1,1,1,1
+new,grtypes,How many different coda types were recorded for social group number 217 among its codas longer than 1 seconds?,8,9,9,8,8,9,9,8,0,0,1,1,0,0,1
+new,grtypes,How many different coda types were recorded for social group number 46 among its codas longer than 1.1 seconds?,12,13,13,12,12,13,13,12,0,0,1,1,0,0,1
+new,grtypes,How many different coda types were recorded for social group number 91 among its codas longer than 1.4 seconds?,8,8,8,8,8,8,8,8,1,1,1,1,1,1,1
+new,grtypes,How many different coda types were recorded for social group number 150 among its codas longer than 0.9 seconds?,11,11,11,11,11,11,11,11,1,1,1,1,1,1,1
+new,hclicks,What is the average number of clicks per coda among the codas of recording CETI23-292 that start within the first 4 minutes of the recording? One decimal.,5.5,,,,1.5,0.7,39.0,5.5,0,0,0,0,0,0,1
+new,hclicks,What is the average number of clicks per coda among the codas of recording CETI23-287 that start within the first 10 minutes of the recording? One decimal.,5.5,20.0,20.0,20.0,20.0,20.0,20.0,139.0,0,0,0,0,0,0,0
+new,hclicks,What is the average number of clicks per coda among the codas of recording CETI23-278 that start within the first 5 minutes of the recording? One decimal.,5.0,1.0,1.0,1.0,1.0,1.0,1.0,2.0,0,0,0,0,0,0,0
+new,hclicks,What is the average number of clicks per coda among the codas of recording CETI23-288 that start within the first 4 minutes of the recording? One decimal.,5.1,40.0,40.0,5.1,40.0,40.0,40.0,2.0,0,0,1,0,0,0,0
+new,hclicks,What is the average number of clicks per coda among the codas of recording CETI23-291 that start within the first 8 minutes of the recording? One decimal.,5.1,2.0,2.0,2.0,2.0,2.0,2.0,25.6,0,0,0,0,0,0,0
+new,hclicks,What is the average number of clicks per coda among the codas of recording CETI23-286 that start within the first 7 minutes of the recording? One decimal.,5.0,40.0,40.0,40.0,40.0,40.0,40.0,42.4,0,0,0,0,0,0,0
+new,hclicks,What is the average number of clicks per coda among the codas of recording CETI23-281 that start within the first 2 minutes of the recording? One decimal.,5.2,40.0,40.0,5.2,40.0,40.0,40.0,5.2,0,0,1,0,0,0,1
+new,hclicks,What is the average number of clicks per coda among the codas of recording CETI23-285 that start within the first 5 minutes of the recording? One decimal.,5.8,,,,,,,1.0,0,0,0,0,0,0,0
+new,hclicks,What is the average number of clicks per coda among the codas of recording CETI23-279 that start within the first 13 minutes of the recording? One decimal.,6.0,,,,,,40.0,102.5,0,0,0,0,0,0,0
+new,hclicks,What is the average number of clicks per coda among the codas of recording CETI23-277 that start within the first 13 minutes of the recording? One decimal.,5.1,40.0,40.0,40.0,40.0,40.0,40.0,5.1,0,0,0,0,0,0,1
+new,hclicks,What is the average number of clicks per coda among the codas of recording CETI23-285 that start within the first 9 minutes of the recording? One decimal.,5.5,,,,,1.2,,1.0,0,0,0,0,0,0,0
+new,hclicks,What is the average number of clicks per coda among the codas of recording CETI23-281 that start within the first 4 minutes of the recording? One decimal.,5.3,,1.4,,,0.9,1.4,2.0,0,0,0,0,0,0,0
+new,group,How many codas per social group are there on average for clan REG from 1985 to 2007 (both years included)? One decimal.,165.8,165.8,165.8,165.8,165.8,165.8,165.8,165.8,1,1,1,1,1,1,1
+new,group,How many codas per social group are there on average for clan SH from 2006 to 2010 (both years included)? One decimal.,100.1,100.1,100.1,100.1,100.1,100.1,100.1,100.1,1,1,1,1,1,1,1
+new,group,How many codas per social group are there on average for clan PO from 1985 to 1985 (both years included)? One decimal.,164.5,164.5,164.5,164.5,164.5,164.5,164.5,164.5,1,1,1,1,1,1,1
+new,group,How many codas per social group are there on average for clan SH from 1985 to 2003 (both years included)? One decimal.,129.6,129.6,129.6,129.6,129.6,129.6,129.6,129.6,1,1,1,1,1,1,1
+new,group,How many codas per social group are there on average for clan PALI from 2000 to 2000 (both years included)? One decimal.,78.0,78.0,78.0,78.0,78.0,78.0,78.0,78.0,1,1,1,1,1,1,1
+new,group,How many codas per social group are there on average for clan SI from 1991 to 1993 (both years included)? One decimal.,82.2,82.3,82.3,82.3,82.3,82.3,82.3,82.3,1,1,1,1,1,1,1
+new,group,How many codas per social group are there on average for clan SH from 1987 to 2006 (both years included)? One decimal.,131.0,131.0,131.0,131.0,131.0,131.0,131.0,131.0,1,1,1,1,1,1,1
+new,group,How many codas per social group are there on average for clan FP from 1985 to 2013 (both years included)? One decimal.,102.4,102.4,102.4,102.4,102.4,102.4,102.4,102.4,1,1,1,1,1,1,1
+new,group,How many codas per social group are there on average for clan PO from 1978 to 1993 (both years included)? One decimal.,138.9,138.9,138.9,138.9,138.9,138.9,138.9,138.9,1,1,1,1,1,1,1
+new,group,How many codas per social group are there on average for clan SH from 1991 to 2000 (both years included)? One decimal.,135.5,135.5,135.5,135.5,135.5,135.5,135.5,135.5,1,1,1,1,1,1,1
+new,group,How many codas per social group are there on average for clan FP from 1989 to 2013 (both years included)? One decimal.,104.6,104.6,104.6,104.6,104.6,104.6,104.6,104.6,1,1,1,1,1,1,1
+new,group,How many codas per social group are there on average for clan PO from 1989 to 1989 (both years included)? One decimal.,82.0,82.0,82.0,82.0,82.0,82.0,82.0,82.0,1,1,1,1,1,1,1
+earlier,clans,How many different clans were recorded at NZL_S from 2000 to 2006 (both years included)?,0,1,1,1,1,1,0,0,0,0,0,0,0,1,1
+earlier,clans,How many different clans were recorded at GAL from 1999 to 1999 (both years included)?,1,2,2,2,2,2,1,1,0,0,0,0,0,1,1
+earlier,clans,How many different clans were recorded at NZL_S from 1999 to 2007 (both years included)?,0,1,1,1,1,1,0,0,0,0,0,0,0,1,1
+earlier,clans,How many different clans were recorded at GAL from 1978 to 1985 (both years included)?,4,5,5,5,5,5,4,4,0,0,0,0,0,1,1
+earlier,avg,What is the average sixth interval between clicks in the codas of clan SH at MRQ? Whole milliseconds.,201,66.0,66.0,66.0,66.0,66.0,201.0,201,0,0,0,0,0,1,1
+earlier,avg,What is the average third interval between clicks in the codas of clan RI at NRU? Whole milliseconds.,183,167.0,167.0,167.0,167.0,167.0,183.0,183,0,0,0,0,0,1,1
+earlier,avg,What is the average third interval between clicks in the codas of clan FP at PAL? Whole milliseconds.,228,188,188,188,188,188,228,228.0,0,0,0,0,0,1,1
+earlier,avg,What is the average third interval between clicks in the codas of clan FP at GAL? Whole milliseconds.,221,202,202,202,202,202,220,221.0,0,0,0,0,0,1,1
+earlier,clicks,How many codas in recordings CETI23-279 and CETI23-283 together have exactly 4 clicks?,109,0,0,0,0,0,0,441,0,0,0,0,0,0,0
+earlier,clicks,How many codas in recordings CETI23-293 and CETI23-279 together have exactly 8 clicks?,14,0,0,0,0,0,0,58,0,0,0,0,0,0,0
+earlier,clicks,How many codas in recordings CETI23-292 and CETI23-288 together have exactly 6 clicks?,24,0,0,0,0,0,0,24,0,0,0,0,0,0,1
+earlier,clicks,How many codas in recordings CETI23-279 and CETI23-286 together have exactly 4 clicks?,76,0,0,0,0,0,0,510,0,0,0,0,0,0,0
+earlier,gap,"In recordings CETI23-287 and CETI23-277, take the codas of all whales in order of start within each recording. How many times in the two recordings is the silence between the end of a coda (its last click) and the start of the next one longer than 5 seconds?",56,2,2,2,2,2,2,56,0,0,0,0,0,0,1
+earlier,gap,"In recordings CETI23-294 and CETI23-285, take the codas of all whales in order of start within each recording. How many times in the two recordings is the silence between the end of a coda (its last click) and the start of the next one longer than 1.5 seconds?",184,184,184,184,184,184,184,,1,1,1,1,1,1,0
+earlier,gap,"In recordings CETI23-294 and CETI23-278, take the codas of all whales in order of start within each recording. How many times in the two recordings is the silence between the end of a coda (its last click) and the start of the next one longer than 2 seconds?",128,302,302,302,302,302,302,610,0,0,0,0,0,0,0
+earlier,gap,"In recordings CETI23-288 and CETI23-282, take the codas of all whales in order of start within each recording. How many times in the two recordings is the silence between the end of a coda (its last click) and the start of the next one longer than 5 seconds?",34,34,34,34,34,34,34,34,1,1,1,1,1,1,1
+earlier,runs,"In recordings CETI23-293 and CETI23-288, take the codas of all whales in order of start within each recording. How many times in the two recordings does one whale make 4 or more codas in a row (an unbroken run counts once, however long it is)?",42,42,42,42,42,42,42,42,1,1,1,1,1,1,1
+earlier,runs,"In recordings CETI23-285 and CETI23-279, take the codas of all whales in order of start within each recording. How many times in the two recordings does one whale make 5 or more codas in a row (an unbroken run counts once, however long it is)?",40,40,40,40,40,40,40,40,1,1,1,1,1,1,1
+earlier,runs,"In recordings CETI23-283 and CETI23-289, take the codas of all whales in order of start within each recording. How many times in the two recordings does one whale make 2 or more codas in a row (an unbroken run counts once, however long it is)?",52,52,52,52,52,52,52,52,1,1,1,1,1,1,1
+earlier,runs,"In recordings CETI23-288 and CETI23-285, take the codas of all whales in order of start within each recording. How many times in the two recordings does one whale make 6 or more codas in a row (an unbroken run counts once, however long it is)?",30,30,30,30,30,30,30,30,1,1,1,1,1,1,1
+earlier,median,What is the median duration of the codas with 7 clicks of clan SH at CHL_S? Whole milliseconds.,1160,1.16,1.16,1.16,1.16,1.16,1160,1.16,0,0,0,0,0,1,0
+earlier,median,What is the median duration of the codas with 6 clicks of clan SH at TON? Whole milliseconds.,738,0.737697917,0.737697917,0.737697917,0.737697917,0.737697917,738,737.697917,0,0,0,0,0,1,1
+earlier,median,What is the median duration of the codas with 7 clicks of clan SH at GAL? Whole milliseconds.,713,0.713452,0.713452,0.713452,0.713452,0.713452,713,713.0,0,0,0,0,0,1,1
+earlier,median,What is the median duration of the codas with 6 clicks of clan SH at ECU? Whole milliseconds.,717,0.717,0.717,0.717,0.717,0.717,717,717.0,0,0,0,0,0,1,1
+earlier,last,"In the galapagos table, from 20230405 to 20230429 (both days included), in how many codas is the last interval between clicks longer than every other interval of the same coda? Skip codas with a single interval.",125,227,0,0,0,227,227,125,0,0,0,0,0,0,1
+earlier,last,"In the galapagos table, from 20230405 to 20230502 (both days included), in how many codas is the last interval between clicks longer than every other interval of the same coda? Skip codas with a single interval.",177,,,0,0,317,317,,0,0,0,0,0,0,0
+earlier,last,"In the galapagos table, from 20230413 to 20230429 (both days included), in how many codas is the last interval between clicks longer than every other interval of the same coda? Skip codas with a single interval.",34,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+earlier,last,"In the galapagos table, from 20230220 to 20230324 (both days included), in how many codas is the last interval between clicks longer than every other interval of the same coda? Skip codas with a single interval.",127,,,,,,,127,0,0,0,0,0,0,1
+earlier,share,"Of the codas at GAL whose clan is known, what percent belong to clan PALI? One decimal.",17.5,17.0,17.0,17.0,17.0,17.0,17.5,17.5,0,0,0,0,0,1,1
+earlier,share,"Of the codas at MRQ whose clan is known, what percent belong to clan SH? One decimal.",100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,1,1,1,1,1,1,1
+earlier,share,"Of the codas at MID whose clan is known, what percent belong to clan SI? One decimal.",13.2,13.2,13.2,13.2,13.2,13.2,13.2,13.2,1,1,1,1,1,1,1
+earlier,share,"Of the codas at MID whose clan is known, what percent belong to clan SH? One decimal.",86.8,86.8,86.8,86.8,86.8,86.8,86.8,86.8,1,1,1,1,1,1,1
+earlier,types,How many different coda types were recorded for clan SI at GAL from 1987 to 2017 (both years included)?,50,51,51,50,50,51,51,50,0,0,1,1,0,0,1
+earlier,types,How many different coda types were recorded for clan FP from 2000 to 2014 (both years included)?,65,66,66,65,65,66,66,66,0,0,1,1,0,0,0
+earlier,types,How many different coda types were recorded for clan FP at TON from 1989 to 2013 (both years included)?,39,39,39,39,39,39,39,39,1,1,1,1,1,1,1
+earlier,types,How many different coda types were recorded for clan RI from 1987 to 2003 (both years included)?,69,70,70,69,69,70,70,69,0,0,1,1,0,0,1
+earlier,min,What is the shortest third interval between clicks in the codas of recording CETI23-282? Whole milliseconds.,13,0.0,0.0,0.0,0.0,0.0,0.0,13.0000000000052,0,0,0,0,0,0,1
+earlier,min,What is the shortest sixth interval between clicks in the codas of recording CETI23-283? Whole milliseconds.,24,0,0,0,0,0,0,23.769999999999,0,0,0,0,0,0,1
+earlier,min,What is the shortest fifth interval between clicks in the codas of recording CETI23-286? Whole milliseconds.,60,0.0,0.0,0.0,0.0,0.0,0.0,60.1999999999947,0,0,0,0,0,0,1
+earlier,min,What is the shortest fifth interval between clicks in the codas of recording CETI23-287? Whole milliseconds.,10,0.0,0.0,0.0,0.0,0.0,0.0,10,0,0,0,0,0,0,1
+earlier,clicksg,"In the galapagos table, how many codas from 20230412 to 20230504 (both days included) have exactly 5 clicks?",50,0,0,0,0,0,0,35,0,0,0,0,0,0,0
+earlier,clicksg,"In the galapagos table, how many codas from 20230222 to 20230430 (both days included) have exactly 5 clicks?",105,0,0,0,0,0,0,24,0,0,0,0,0,0,0
+earlier,clicksg,"In the galapagos table, how many codas from 20230216 to 20230411 (both days included) have exactly 9 clicks?",11,0,4,0,0,0,0,4,0,0,0,0,0,0,0
+earlier,clicksg,"In the galapagos table, how many codas from 20230220 to 20230430 (both days included) have exactly 5 clicks?",120,0,0,0,0,0,0,120,0,0,0,0,0,0,1
+earlier,overlap,"In recordings CETI23-294 and CETI23-279, take the codas of all whales in order of start within each recording. How many codas in the two recordings start before the previous coda has made its last click?",180,180,180,180,180,180,180,0,1,1,1,1,1,1,0
+earlier,overlap,"In recordings CETI23-279 and CETI23-287, take the codas of all whales in order of start within each recording. How many codas in the two recordings start before the previous coda has made its last click?",274,,,274,,,,143,0,0,1,0,0,0,0
+earlier,overlap,"In recordings CETI23-290 and CETI23-294, take the codas of all whales in order of start within each recording. How many codas in the two recordings start before the previous coda has made its last click?",75,347,347,347,347,347,347,75,0,0,0,0,0,0,1
+earlier,overlap,"In recordings CETI23-286 and CETI23-281, take the codas of all whales in order of start within each recording. How many codas in the two recordings start before the previous coda has made its last click?",87,87,87,87,87,87,87,87,1,1,1,1,1,1,1
+earlier,longest,"In recording CETI23-290, take the codas of all whales in order of start. What is the largest number of codas whale 4 makes in a row, with no other whale in between?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+earlier,longest,"In recording CETI23-283, take the codas of all whales in order of start. What is the largest number of codas whale 3 makes in a row, with no other whale in between?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+earlier,longest,"In recording CETI23-287, take the codas of all whales in order of start. What is the largest number of codas whale 1 makes in a row, with no other whale in between?",27,1,1,1,1,1,1,27,0,0,0,0,0,0,1
+earlier,longest,"In recording CETI23-292, take the codas of all whales in order of start. What is the largest number of codas whale 5 makes in a row, with no other whale in between?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+earlier,medgap,"In recording CETI23-282, take the codas of all whales in order of start. What is the median time from the start of a coda to the start of the next one, among the times shorter than 30 seconds? Whole milliseconds.",1124,1124,1124,1124,1124,1124,1124,1124.0,1,1,1,1,1,1,1
+earlier,medgap,"In recording CETI23-280, take the codas of all whales in order of start. What is the median time from the start of a coda to the start of the next one, among the times shorter than 60 seconds? Whole milliseconds.",1825,1825,1825,1825,1825,1825,1825,1825.0,1,1,1,1,1,1,1
+earlier,medgap,"In recording CETI23-283, take the codas of all whales in order of start. What is the median time from the start of a coda to the start of the next one, among the times shorter than 10 seconds? Whole milliseconds.",1397,1397,1397,1397,1397,1397,1397,1397.0,1,1,1,1,1,1,1
+earlier,medgap,"In recording CETI23-291, take the codas of all whales in order of start. What is the median time from the start of a coda to the start of the next one, among the times shorter than 10 seconds? Whole milliseconds.",1578,1578.0,1578.0,1578.0,1578.0,1578.0,1578.0,1578.0,1,1,1,1,1,1,1
+earlier,lastp,In how many codas with 8 clicks of clan SH at JPN_Og is the last interval between clicks longer than every other interval of the same coda?,21,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+earlier,lastp,In how many codas with 7 clicks of clan SH at PER is the last interval between clicks longer than every other interval of the same coda?,10,10,10,10,10,10,10,0,1,1,1,1,1,1,0
+earlier,lastp,In how many codas with 7 clicks of clan SH at KIR is the last interval between clicks longer than every other interval of the same coda?,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+earlier,lastp,In how many codas with 5 clicks of clan RI at ECU is the last interval between clicks longer than every other interval of the same coda?,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+other,years,In how many years from 2005 to 2006 (both included) are there no codas from GAL?,2,0,2,2,2,2,2,0,0,1,1,1,1,1,0
+other,years,In how many years from 1978 to 1996 (both included) are there no codas from GAL?,13,19,19,19,19,19,19,19,0,0,0,0,0,0,0
+other,years,In how many years from 1991 to 1992 (both included) are there no codas from ECU?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+other,years,In how many years from 1993 to 1998 (both included) are there no codas from TON?,6,6,6,6,6,6,6,6,1,1,1,1,1,1,1
+other,years,In how many years from 1999 to 2010 (both included) are there no codas from GAL?,10,2,9,2,2,8,2,10,0,0,0,0,0,0,1
+other,years,In how many years from 1978 to 1991 (both included) are there no codas from GAL?,9,14,14,14,14,14,14,5,0,0,0,0,0,0,0
+other,years,In how many years from 1996 to 1998 (both included) are there no codas from NZL_S?,3,0,0,3,3,3,0,3,0,0,1,1,1,0,1
+other,years,In how many years from 1990 to 1993 (both included) are there no codas from ECU?,2,1,1,1,1,1,1,2,0,0,0,0,0,0,1
+other,groups,How many social groups of clan PO have at least 100 codas in the table?,8,8,8,8,8,8,8,15,1,1,1,1,1,1,0
+other,groups,How many social groups of clan FP have at least 20 codas in the table?,26,1,1,1,1,1,1,26,0,0,0,0,0,0,1
+other,groups,How many social groups of clan PALI have at least 20 codas in the table?,15,1,1,1,1,1,1,1,0,0,0,0,0,0,0
+other,groups,How many social groups of clan REG have at least 50 codas in the table?,39,39,39,39,39,39,39,1,1,1,1,1,1,1,0
+other,groups,How many social groups of clan PALI have at least 150 codas in the table?,4,4,4,4,4,4,4,4,1,1,1,1,1,1,1
+other,groups,How many social groups of clan RI have at least 200 codas in the table?,2,2,2,2,2,2,2,19,1,1,1,1,1,1,0
+other,groups,How many social groups of clan SH have at least 80 codas in the table?,25,25,25,25,25,25,25,1,1,1,1,1,1,1,0
+other,groups,How many social groups of clan REG have at least 20 codas in the table?,50,50,50,50,50,50,50,50,1,1,1,1,1,1,1
+other,whale,What percent of the codas in recording CETI23-285 were made by whale 1? One decimal.,73.4,73.4,73.4,73.4,73.4,73.4,73.4,73.4,1,1,1,1,1,1,1
+other,whale,What percent of the codas in recording CETI23-277 were made by whale 2? One decimal.,25.5,25.5,25.5,25.5,25.5,25.5,25.5,25.5,1,1,1,1,1,1,1
+other,whale,What percent of the codas in recording CETI23-278 were made by whale 1? One decimal.,66.1,66.1,66.1,66.1,66.1,66.1,66.1,66.1,1,1,1,1,1,1,1
+other,whale,What percent of the codas in recording CETI23-279 were made by whale 2? One decimal.,22.2,22.2,22.2,22.2,22.2,22.2,22.2,22.2,1,1,1,1,1,1,1
+other,whale,What percent of the codas in recording CETI23-288 were made by whale 4? One decimal.,2.1,2.1,2.1,2.1,2.1,2.1,2.1,2.1,1,1,1,1,1,1,1
+other,whale,What percent of the codas in recording CETI23-283 were made by whale 8? One decimal.,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,1,1,1,1,1,1,1
+other,whale,What percent of the codas in recording CETI23-293 were made by whale 8? One decimal.,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,1,1,1,1,1,1,1
+other,whale,What percent of the codas in recording CETI23-280 were made by whale 4? One decimal.,1.7,1.7,1.7,1.7,1.7,1.7,1.7,1.7,1,1,1,1,1,1,1
+other,answer,"In recording CETI23-278, take the codas of all whales in order of start. How many codas of whale 4 are followed next by a coda of another whale that starts within 1 seconds after the start of the first one?",3,3,3,3,3,3,3,3,1,1,1,1,1,1,1
+other,answer,"In recording CETI23-288, take the codas of all whales in order of start. How many codas of whale 5 are followed next by a coda of another whale that starts within 5 seconds after the start of the first one?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+other,answer,"In recording CETI23-279, take the codas of all whales in order of start. How many codas of whale 7 are followed next by a coda of another whale that starts within 4 seconds after the start of the first one?",2,2,2,2,2,2,2,2,1,1,1,1,1,1,1
+other,answer,"In recording CETI23-292, take the codas of all whales in order of start. How many codas of whale 3 are followed next by a coda of another whale that starts within 5 seconds after the start of the first one?",87,89,89,89,89,89,89,87,0,0,0,0,0,0,1
+other,answer,"In recording CETI23-290, take the codas of all whales in order of start. How many codas of whale 1 are followed next by a coda of another whale that starts within 5 seconds after the start of the first one?",37,37,37,37,37,37,37,37,1,1,1,1,1,1,1
+other,answer,"In recording CETI23-293, take the codas of all whales in order of start. How many codas of whale 6 are followed next by a coda of another whale that starts within 1 seconds after the start of the first one?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+other,answer,"In recording CETI23-278, take the codas of all whales in order of start. How many codas of whale 2 are followed next by a coda of another whale that starts within 5 seconds after the start of the first one?",116,116,116,116,116,116,116,116,1,1,1,1,1,1,1
+other,answer,"In recording CETI23-281, take the codas of all whales in order of start. How many codas of whale 3 are followed next by a coda of another whale that starts within 4 seconds after the start of the first one?",9,9,9,9,9,9,9,9,1,1,1,1,1,1,1

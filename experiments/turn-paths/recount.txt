@@ -1,0 +1,26 @@
+May decision [(3691, 3886), (3692, 3887), (3693, 3888)] choose V colors [0, 1, 1]
+May series 3 lag spread in ms 61.4818
+May W, fourth to fifth, difference and limit in ms 61.4818 3.2189042
+May scale 1 one path, then 3691 separate
+intact 1 [0, 0]
+delete series, ordinal (one based) 3 5
+omit 35 [1, 1]
+rematch 25 [1, 1]
+May scale 2 one path, then 3691 separate
+intact 1 [0, 0]
+delete series, ordinal (one based) 3 5
+omit 35 [1, 1]
+rematch 25 [1, 1]
+conflict starts [2180, 2684, 2688, 2690, 2692, 2694, 3544]
+sw078 {'timed': 9, 'marks': 43, 'n': 1, 'hits': 1, 'U': 1, 'V': 0, 'floor': 6, 'paid': 6, 'full': 1}
+sw090 {'timed': 175, 'marks': 899, 'n': 55, 'hits': 26, 'U': 36, 'V': 13, 'floor': 59, 'paid': 59, 'full': 25}
+sw091 {'timed': 58, 'marks': 292, 'n': 30, 'hits': 10, 'U': 19, 'V': 4, 'floor': 0, 'paid': 0, 'full': 18}
+sw119 {'timed': 74, 'marks': 369, 'floor': 23, 'paid': 23, 'full': 18, 'n': 29, 'hits': 22, 'U': 23, 'V': 23}
+sw133 {'timed': 9, 'marks': 45, 'floor': 0, 'paid': 2, 'full': 0, 'n': 1, 'hits': 1, 'U': 0, 'V': 1}
+primary 0 -1647/15950
+primary 2 1543/15950
+no constraints 0 -1647/15950
+no constraints 2 1543/15950
+timed 0 -53/360
+timed 2 -19/180
+verified witness 1543/15950 2236/7975

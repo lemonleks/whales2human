@@ -1,0 +1,19 @@
+Limits in seconds [('078a', 35570), ('078c', 16346), ('090a', 36851), ('090b', 32455), ('119a', 33440), ('119b', 31580)]
+14 97 links
+shift (0, 0) min ticks 7060 1590 removed [] forecasts 6
+shift (-5, -5) min ticks 7010 1640 removed [] forecasts 6
+shift (-5, 5) min ticks 7010 1540 removed [] forecasts 6
+shift (5, -5) min ticks 7110 1640 removed [] forecasts 6
+shift (5, 5) min ticks 7110 1540 removed [] forecasts 6
+3074 122 links
+shift (0, 0) min ticks 7060 1590 removed [] forecasts 6
+shift (-5, -5) min ticks 7010 1640 removed [] forecasts 6
+shift (-5, 5) min ticks 7010 1540 removed [] forecasts 6
+shift (5, -5) min ticks 7110 1640 removed [] forecasts 6
+shift (5, 5) min ticks 7110 1540 removed [] forecasts 6
+union 147 links
+shift (0, 0) min ticks 7060 1590 removed [] forecasts 6
+shift (-5, -5) min ticks 7010 1640 removed [] forecasts 6
+shift (-5, 5) min ticks 7010 1540 removed [] forecasts 6
+shift (5, -5) min ticks 7110 1640 removed [] forecasts 6
+shift (5, 5) min ticks 7110 1540 removed [] forecasts 6

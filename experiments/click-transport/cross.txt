@@ -1,0 +1,20 @@
+original A links by parent B line [(2164, 2452), (2165, 2452)]
+clicks A links by parent B line [(2164, 2452), (2165, 2452)]
+sum A links by parent B line [(2164, 2452), (2165, 2452)]
+line 2164 catalogue support 15 elapsed kept 1 outside 200 ms 1 outside winning index sets 1
+line 2165 catalogue support 8 elapsed kept 8 outside 200 ms 0 outside winning index sets 0
+s01 A links by parent B line [(2164, 2452), (2165, 2452)]
+line 2164 catalogue support 15 elapsed kept 1 outside 200 ms 1 outside winning index sets 1
+line 2165 catalogue support 8 elapsed kept 8 outside 200 ms 0 outside winning index sets 0
+clicks sum changed 0
+ms 0 matches 228 conflicts 0
+ms 1/100 matches 228 conflicts 0
+ms 1 matches 228 conflicts 0
+clicks s01 changed 0
+ms 0 matches 228 conflicts 0
+ms 1/100 matches 228 conflicts 0
+ms 1 matches 228 conflicts 0
+sum s01 changed 8
+ms 0 matches 229 conflicts 0
+ms 1/100 matches 237 conflicts 0
+ms 1 matches 237 conflicts 0

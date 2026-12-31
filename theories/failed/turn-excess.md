@@ -78,6 +78,18 @@ another miss, 2.70° to 2.67° against 9.36°.
   seconds earlier gave a **.322% gain** in development for a target ending
   two seconds *before* onset. That beats the forward score. Later this
   backward check lost 1.264%. It is a retrospective control, not a forecast.
+
+  *Added 30 December 2026 by @egbred, audits by @sergey-nechaev
+  ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765),
+  [#2118](https://github.com/DenisSergeevitch/whales2human/pull/2118)):*
+  with the [drifting posture put
+  right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+  this backward check gains nothing, −.007%. The shifts of −.1 and +.1 s
+  below give −.115% and +.001% early. With the [wrong compasses
+  repaired](../../experiments/compass-audit/README.md) instead, the later
+  gain of .057% is a loss of .24% or .62%. The forecast stays retired: the
+  development dates decide, and there it loses.
+
 - **Wrong call.** In 805/999 rotations within the same tag and recording
   excerpt, refitting after moving imbalance did at least as well on
   development (add-one tail .806). Of 575 cases, 566 had a varying cue

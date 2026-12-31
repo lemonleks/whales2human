@@ -4,6 +4,8 @@
 
 **Pulse spacing failed to improve on timing on either held date.** The nine eligible tag views represent just six moments. On the development date the result ran the other way. Both rules were given the fact that exactly two codas overlap. This is a retrospective assignment problem. It cannot tell how many whales were present.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired there are eleven eligible held views instead of nine. Pulse spacing splits ten of them right and timing nine. On 1 April 2015 pulse spacing now does better, six of seven against five of seven. A click entered twice had kept two tags' views of one pair from matching. The 20 clusters on three dates that the plan asked for are still not there.
+
 ## What could the rules see?
 
 Keep the [original clusters](../hear-overlap-crossview/run.py) of clicks confirmed on another tag, before the duplicate correction. Recover the exact unordered partition of the pooled clicks. We give both new rules the number of rows and require each to have at least three clicks and to overlap the other in time. Neither gets the sizes or names. A tie counts as an abstention and stays in the denominator.

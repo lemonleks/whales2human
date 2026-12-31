@@ -64,6 +64,8 @@ Removing March 2 saved only 1.2 ms. Removing both FORK dates cost .6 ms with jus
 
 For a direct **local role** comparison, require previously observed waits ending before the cue for both the same and a different role in the excerpt. Context alone gave .876 s, adding the last same-role wait .881 s and the last other-role wait .847 s. Only 70 trials with 57 distinct target rows on **three** dates (58, 7 and 5). The four-date floor failed. No biological sender contrast was available.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired the errors are .895, .895 and .848 s on 72 trials, so the other role's last wait still helps. With the joined codas cut apart too they are 1.063, 1.080 and 1.083 s on 73 trials, and it no longer does.
+
 A variable role label, annotation boundaries, repeated activity and a shared situation can all mimic a response. No independent source tracks, sound arrival at B, echo rejection, clock calibration, masking or movement control establish a listener here. Next require two independently localized senders for the same recipient on at least three dates, repeated types and comparable prior movement and activity. Compare their endings against both earlier behavior and matched alternate senders.
 
 

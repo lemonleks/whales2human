@@ -4,6 +4,8 @@
 
 **At 1,472 of 1,477 eligible starts a shuffled split placed a row of the test window in at least one training window.** Excluding all overlapping training windows or holding out the recording date made this count zero. None of the three splits gave a positive equal-date gain from adding ten earlier partner labels to an own-history forecast.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* the type of the next coda is the outcome here, so the table without the 77 rows that [list a click twice or join codas](../../experiments/s19a-rows/README.md) decides. On it the ten labels gain a little under all three splits, +0.0022, +0.0042 and +0.0044 bits. With whole dates held out the gain runs from −0.005 to +0.015 without one date, and 0.05 was asked, so nothing passes. With the rows repaired it is −0.0058, −0.0014 and −0.0035. The first two splits deal the starts out by lot, and the lot follows the lines of the table. With the rows [in the order of time](../../experiments/s19a-rows/README.md#use-it) they give −0.0055 and +0.0035, added on 30 December.
+
 | Split | Shared test windows | One label, bits | Ten labels, bits | Dates with positive ten-label gain |
 |---|---:|---:|---:|---:|
 | Shuffle windows | 1,472 | −0.02500 | −0.00303 | 8/12 |

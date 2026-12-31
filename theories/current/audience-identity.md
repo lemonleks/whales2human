@@ -343,6 +343,16 @@ own code) prints these post hoc diagnostics after the primary verdict.
   3326, 3328, 3330) and one from sw061b (line 182). This "drop" to 0%
   is two bouts, not a pattern.
 
+  *Added 29 December 2026 by @sergey-nechaev
+  ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+  with [two faults in the rows of
+  S19A](../../experiments/s19a-rows/README.md) repaired no coda lacks its
+  end any more, and the 315 later calls of sw061b are no longer shut out.
+  The share after three voices is then 71 of 103, from 12 bouts (71 of 101
+  with [every click listed once](../../experiments/s19a-rows/README.md)
+  only). All five readings of this page become one, with 945 cases: gain
+  −0.00124, rotation p = 0.448, power 25%. The verdict stays inconclusive.
+
 ### "Voices" are annotated labels, not verified whales (post hoc)
 
 The cue counts distinct S19A `Whale` labels. The reviewer pointed out that

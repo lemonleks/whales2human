@@ -1,0 +1,170 @@
+$ python3 -I experiments/onset-level/extra.py
+
+pooled. Studies found with nothing there in the eight worlds together.
+              fresh, of 32,000      fresh and old, of 48,000
+H   P           2073     6.48%              3137       6.54%
+H   C           1355     4.23%              2074       4.32%
+H   J           1742     5.44%              2651       5.52%
+H   F           1658     5.18%              2548       5.31%
+H2  P           2005     6.27%              3085       6.43%
+H2  C           1318     4.12%              2042       4.25%
+H2  J           1672     5.22%              2578       5.37%
+H2  F           1627     5.08%              2524       5.26%
+
+agree. The first program (output.txt) and the second (recount.txt), as they are kept, with the seeds of the plan.
+  Counts of studies found in both outputs: 320, of them fresh 64, old 64, with a response 192. Only here: 0. Only there: 0. Not the same: 0.
+
+seeds. Studies found with nothing there: fresh with the seeds of the plan, fresh with those of the second program (3,000,000 onward), each of 4,000
+('generous' is of the second: 236 or more), then the two fresh sets together, of 8,000, then the four sets of a world together, of 12,000
+(the old 2,000 of each program added), each in per cent with 99% Wilson limits. * the lower limit is above 5%.
+
+H, P
+  R      290  249  generous   539   6.74% (6.05 to 7.50) *    822   6.85% (6.28 to 7.47) *
+  U      239  262  generous   501   6.26% (5.60 to 7.00) *    754   6.28% (5.74 to 6.88) *
+  M-     243  265  generous   508   6.35% (5.68 to 7.09) *    759   6.33% (5.78 to 6.92) *
+  M+     252  255  generous   507   6.34% (5.67 to 7.08) *    750   6.25% (5.70 to 6.84) *
+  Q-     279  284  generous   563   7.04% (6.34 to 7.81) *    833   6.94% (6.37 to 7.56) *
+  Q+     271  289  generous   560   7.00% (6.30 to 7.77) *    832   6.93% (6.36 to 7.55) *
+  M-1    249  257  generous   506   6.33% (5.66 to 7.06) *    758   6.32% (5.77 to 6.91) *
+  M+1    250  263  generous   513   6.41% (5.74 to 7.15) *    758   6.32% (5.77 to 6.91) *
+
+H, C
+  R      181  150             331   4.14% (3.60 to 4.75)      529   4.41% (3.95 to 4.92)
+  U      151  177             328   4.10% (3.57 to 4.71)      487   4.06% (3.62 to 4.55)
+  M-     162  176             338   4.22% (3.68 to 4.84)      514   4.28% (3.83 to 4.79)
+  M+     152  164             316   3.95% (3.43 to 4.55)      471   3.92% (3.49 to 4.41)
+  Q-     190  193             383   4.79% (4.21 to 5.44)      567   4.72% (4.25 to 5.25)
+  Q+     181  179             360   4.50% (3.94 to 5.14)      533   4.44% (3.98 to 4.95)
+  M-1    167  168             335   4.19% (3.65 to 4.80)      510   4.25% (3.80 to 4.75)
+  M+1    171  163             334   4.17% (3.64 to 4.79)      483   4.03% (3.59 to 4.51)
+
+H, J
+  R      233  203             436   5.45% (4.83 to 6.14)      677   5.64% (5.12 to 6.21) *
+  U      190  225             415   5.19% (4.59 to 5.86)      626   5.22% (4.72 to 5.76)
+  M-     211  227             438   5.47% (4.86 to 6.17)      653   5.44% (4.93 to 6.00)
+  M+     211  213             424   5.30% (4.69 to 5.98)      625   5.21% (4.71 to 5.76)
+  Q-     232  243  generous   475   5.94% (5.29 to 6.66) *    701   5.84% (5.31 to 6.42) *
+  Q+     227  237  generous   464   5.80% (5.16 to 6.51) *    695   5.79% (5.27 to 6.37) *
+  M-1    223  228             451   5.64% (5.01 to 6.34) *    668   5.57% (5.05 to 6.13) *
+  M+1    215  213             428   5.35% (4.74 to 6.04)      626   5.22% (4.72 to 5.76)
+
+H, F
+  R      224  203             427   5.34% (4.73 to 6.02)      663   5.53% (5.01 to 6.09) *
+  U      186  217             403   5.04% (4.44 to 5.71)      608   5.07% (4.58 to 5.61)
+  M-     196  224             420   5.25% (4.64 to 5.93)      626   5.22% (4.72 to 5.76)
+  M+     196  199             395   4.94% (4.35 to 5.60)      594   4.95% (4.46 to 5.49)
+  Q-     232  233             465   5.81% (5.17 to 6.52) *    683   5.69% (5.17 to 6.26) *
+  Q+     218  229             447   5.59% (4.96 to 6.29)      665   5.54% (5.03 to 6.10) *
+  M-1    204  206             410   5.12% (4.53 to 5.80)      621   5.17% (4.68 to 5.72)
+  M+1    202  205             407   5.09% (4.49 to 5.76)      605   5.04% (4.55 to 5.58)
+
+H2, P
+  R      282  248  generous   530   6.62% (5.94 to 7.38) *    817   6.81% (6.24 to 7.42) *
+  U      235  264  generous   499   6.24% (5.58 to 6.97) *    735   6.12% (5.59 to 6.71) *
+  M-     239  263  generous   502   6.28% (5.61 to 7.01) *    773   6.44% (5.89 to 7.04) *
+  M+     249  258  generous   507   6.34% (5.67 to 7.08) *    750   6.25% (5.70 to 6.84) *
+  Q-     252  264  generous   516   6.45% (5.78 to 7.19) *    780   6.50% (5.94 to 7.10) *
+  Q+     263  268  generous   531   6.64% (5.96 to 7.39) *    766   6.38% (5.83 to 6.98) *
+  M-1    251  245  generous   496   6.20% (5.54 to 6.93) *    766   6.38% (5.83 to 6.98) *
+  M+1    234  261  generous   495   6.19% (5.53 to 6.92) *    744   6.20% (5.66 to 6.79) *
+
+H2, C
+  R      177  154             331   4.14% (3.60 to 4.75)      527   4.39% (3.93 to 4.90)
+  U      155  181             336   4.20% (3.66 to 4.82)      491   4.09% (3.65 to 4.58)
+  M-     159  173             332   4.15% (3.61 to 4.76)      522   4.35% (3.90 to 4.86)
+  M+     166  177             343   4.29% (3.74 to 4.91)      503   4.19% (3.75 to 4.69)
+  Q-     154  170             324   4.05% (3.52 to 4.66)      508   4.23% (3.78 to 4.73)
+  Q+     166  174             340   4.25% (3.71 to 4.87)      507   4.22% (3.78 to 4.72)
+  M-1    175  162             337   4.21% (3.67 to 4.83)      508   4.23% (3.78 to 4.73)
+  M+1    166  163             329   4.11% (3.58 to 4.72)      482   4.02% (3.58 to 4.50)
+
+H2, J
+  R      223  211             434   5.42% (4.81 to 6.12)      676   5.63% (5.12 to 6.20) *
+  U      194  221             415   5.19% (4.59 to 5.86)      618   5.15% (4.65 to 5.69)
+  M-     202  227             429   5.36% (4.75 to 6.05)      650   5.42% (4.91 to 5.97)
+  M+     213  218             431   5.39% (4.77 to 6.08)      635   5.29% (4.79 to 5.84)
+  Q-     211  220             431   5.39% (4.77 to 6.08)      659   5.49% (4.98 to 6.05)
+  Q+     206  222             428   5.35% (4.74 to 6.04)      628   5.23% (4.73 to 5.78)
+  M-1    214  208             422   5.28% (4.67 to 5.96)      649   5.41% (4.90 to 5.97)
+  M+1    209  212             421   5.26% (4.66 to 5.94)      622   5.18% (4.69 to 5.73)
+
+H2, F
+  R      222  187             409   5.11% (4.51 to 5.78)      642   5.35% (4.85 to 5.90)
+  U      191  215             406   5.08% (4.48 to 5.75)      599   4.99% (4.50 to 5.53)
+  M-     194  219             413   5.16% (4.56 to 5.84)      631   5.26% (4.76 to 5.81)
+  M+     205  211             416   5.20% (4.60 to 5.88)      613   5.11% (4.61 to 5.65)
+  Q-     203  208             411   5.14% (4.54 to 5.81)      637   5.31% (4.81 to 5.86)
+  Q+     209  211             420   5.25% (4.64 to 5.93)      615   5.12% (4.63 to 5.67)
+  M-1    204  199             403   5.04% (4.44 to 5.71)      618   5.15% (4.65 to 5.69)
+  M+1    199  207             406   5.08% (4.48 to 5.75)      609   5.08% (4.58 to 5.62)
+
+The eight worlds together, which share their seeds and are no eight checks: fresh of both programs, of 64,000, and all sets, of 96,000
+  H   P:   4197  6.56%     6266  6.53%
+  H   C:   2725  4.26%     4094  4.26%
+  H   J:   3531  5.52%     5271  5.49%
+  H   F:   3374  5.27%     5065  5.28%
+  H2  P:   4076  6.37%     6131  6.39%
+  H2  C:   2672  4.17%     4048  4.22%
+  H2  J:   3411  5.33%     5137  5.35%
+  H2  F:   3284  5.13%     4964  5.17%
+
+Too generous with the seeds of the second program, by the rule of the plan (236 or more of 4,000):
+  H   P: 8  R, U, M-, M+, Q-, Q+, M-1, M+1
+  H   C: 0  none
+  H   J: 2  Q-, Q+
+  H   F: 0  none
+  H2  P: 8  R, U, M-, M+, Q-, Q+, M-1, M+1
+  H2  C: 0  none
+  H2  J: 0  none
+  H2  F: 0  none
+The silence at 5% in U, studies found of 5,000 with the seeds of the second program (800,000 onward): H J 2012, F 1962, C 1773; H2 J 1927, F 1871, C 1682
+
+other. The tables as they are, every bout in its own recording: the score and the p by each way. The rule chose J; found is at the way's own cut-off.
+  test         H2  -0.66 points   P p = 0.156   C p = 0.156   J p = 0.227   F p = 0.201   with any one week left out: -0.90 to -0.52
+  test         H   -0.79 points   P p = 0.130   C p = 0.130   J p = 0.171   F p = 0.151   with any one week left out: -1.03 to -0.61
+  development  H2  -0.85 points   P p = 0.124   C p = 0.124   J p = 0.126   F p = 0.185   with any one week left out: -1.12 to -0.60
+  development  H   -0.78 points   P p = 0.182   C p = 0.182   J p = 0.202   F p = 0.251   with any one week left out: -1.09 to -0.50
+  The same reading as the program prints it, with F in the place of J, whole and by the length of the recording:
+    test         all recordings  H2  -0.66 points, F: p = 0.201 | P: p = 0.156, 95% range -1.84 to +0.32 | 1047 cases at 449 beginnings in 54 weeks
+    test         all recordings  H   -0.79 points, F: p = 0.151 | P: p = 0.130, 95% range -2.07 to +0.22 | 1047 cases at 449 beginnings in 54 weeks
+    test         5 minutes       H2  -0.95 points, F: p = 0.393 | P: p = 0.390, 95% range -3.44 to +1.08 | 147 cases at 75 beginnings in 34 weeks
+    test         5 minutes       H   -0.92 points, F: p = 0.395 | P: p = 0.384, 95% range -3.45 to +1.00 | 147 cases at 75 beginnings in 34 weeks
+    test         9 minutes       H2  -0.62 points, F: p = 0.287 | P: p = 0.270, 95% range -1.88 to +0.43 | 900 cases at 374 beginnings in 53 weeks
+    test         9 minutes       H   -0.77 points, F: p = 0.205 | P: p = 0.196, 95% range -2.08 to +0.39 | 900 cases at 374 beginnings in 53 weeks
+    development  all recordings  H2  -0.85 points, F: p = 0.185 | P: p = 0.124, 95% range -1.68 to +0.28 | 559 cases at 210 beginnings in 25 weeks
+    development  all recordings  H   -0.78 points, F: p = 0.251 | P: p = 0.182, 95% range -1.67 to +0.43 | 559 cases at 210 beginnings in 25 weeks
+    development  5 minutes       H2  +0.32 points, F: p = 0.786 | P: p = 0.794, 95% range -2.03 to +2.38 | 93 cases at 40 beginnings in 16 weeks
+    development  5 minutes       H   +1.18 points, F: p = 0.367 | P: p = 0.328, 95% range -1.24 to +3.35 | 93 cases at 40 beginnings in 16 weeks
+    development  9 minutes       H2  -1.08 points, F: p = 0.108 | P: p = 0.082, 95% range -2.00 to +0.14 | 466 cases at 170 beginnings in 24 weeks
+    development  9 minutes       H   -1.17 points, F: p = 0.106 | P: p = 0.076, 95% range -2.12 to +0.22 | 466 cases at 170 beginnings in 24 weeks
+
+small. R and U made of the tables of 2023. Studies found here, and in brackets by the second program with the same seeds.
+  R fresh           of 4000, 24.8 weeks with a beginning on average:  H P 328 (328) generous  H C 235 (235)  H J 249 (249) generous  H F 206 (206)  H2 P 343 (343) generous  H2 C 217 (217)  H2 J 254 (254) generous  H2 F 197 (197)
+  U fresh           of 4000, 24.8 weeks with a beginning on average:  H P 314 (314) generous  H C 215 (215)  H J 212 (212)  H F 192 (192)  H2 P 290 (290) generous  H2 C 207 (207)  H2 J 202 (202)  H2 F 176 (176)
+  R fresh 2         of 4000, 24.8 weeks with a beginning on average:  H P 342 (342) generous  H C 221 (221)  H J 237 (237) generous  H F 194 (194)  H2 P 319 (319) generous  H2 C 200 (200)  H2 J 220 (220)  H2 F 171 (171)
+  U fresh 2         of 4000, 24.8 weeks with a beginning on average:  H P 301 (301) generous  H C 223 (223)  H J 227 (227)  H F 192 (192)  H2 P 299 (299) generous  H2 C 220 (220)  H2 J 232 (232)  H2 F 194 (194)
+  R silence at 5%   of 5000, 24.8 weeks with a beginning on average:  H P 1625 (1625)  H C 1309 (1309)  H J 1341 (1341)  H F 1209 (1209)  H2 P 1532 (1532)  H2 C 1236 (1236)  H2 J 1274 (1274)  H2 F 1124 (1124)
+  U silence at 5%   of 5000, 24.8 weeks with a beginning on average:  H P 1561 (1561)  H C 1245 (1245)  H J 1297 (1297)  H F 1168 (1168)  H2 P 1544 (1544)  H2 C 1221 (1221)  H2 J 1298 (1298)  H2 F 1137 (1137)
+  R silence at 10%  of 5000, 24.8 weeks with a beginning on average:  H P 3732 (3732)  H C 3375 (3375)  H J 3407 (3407)  H F 3253 (3253)  H2 P 3608 (3608)  H2 C 3292 (3292)  H2 J 3300 (3300)  H2 F 3165 (3165)
+  U silence at 10%  of 5000, 24.8 weeks with a beginning on average:  H P 3695 (3695)  H C 3345 (3345)  H J 3418 (3418)  H F 3186 (3186)  H2 P 3585 (3585)  H2 C 3215 (3215)  H2 J 3297 (3297)  H2 F 3053 (3053)
+  The same count in both programs: 64 of 64.
+  With nothing there, the two sets together: of 8,000 in R and in U, of 16,000 in both, per cent with 99% Wilson limits (* lower limit above 5%), and of those found in R the scores below 0
+    H   P  R   670  8.38% (7.61 to 9.21)*  U   615  7.69% (6.95 to 8.49)*  both  1285  8.03% (7.50 to 8.60)*  below 0 in R: 369 of 670
+    H   C  R   456  5.70% (5.07 to 6.41)*  U   438  5.47% (4.86 to 6.17)   both   894  5.59% (5.14 to 6.07)*  below 0 in R: 249 of 456
+    H   J  R   486  6.08% (5.42 to 6.80)*  U   439  5.49% (4.87 to 6.18)   both   925  5.78% (5.32 to 6.28)*  below 0 in R: 254 of 486
+    H   F  R   400  5.00% (4.41 to 5.67)   U   384  4.80% (4.22 to 5.45)   both   784  4.90% (4.48 to 5.36)   below 0 in R: 217 of 400
+    H2  P  R   662  8.28% (7.52 to 9.10)*  U   589  7.36% (6.65 to 8.15)*  both  1251  7.82% (7.29 to 8.38)*  below 0 in R: 337 of 662
+    H2  C  R   417  5.21% (4.61 to 5.89)   U   427  5.34% (4.73 to 6.02)   both   844  5.28% (4.84 to 5.75)   below 0 in R: 215 of 417
+    H2  J  R   474  5.92% (5.28 to 6.64)*  U   434  5.42% (4.81 to 6.12)   both   908  5.67% (5.22 to 6.16)*  below 0 in R: 242 of 474
+    H2  F  R   368  4.60% (4.03 to 5.24)   U   370  4.62% (4.06 to 5.27)   both   738  4.61% (4.20 to 5.06)   below 0 in R: 197 of 368
+  The silence at 5% in U made of the test set, for the same ways, from the first run of the second program: H2 P 2183, H2 C 1827, H2 J 2060, H2 F 1994
+
+equal. U, each way cut to the largest p at which at most 5% of the 4,000 fresh studies with nothing there are found; then the studies with the silence at 5%, of 5,000, at p <= .05 and at that cut.
+  seeds of the plan            H     P:  2225, at p <= 0.0400  2071   J:  2096, at p <= 0.0532  2145   F:  2059, at p <= 0.0530  2093
+  seeds of the plan            H2    P:  2183, at p <= 0.0380  1982   J:  2060, at p <= 0.0510  2075   F:  1994, at p <= 0.0510  2006
+  seeds of the second program  H     P:  2127, at p <= 0.0360  1888   J:  2012, at p <= 0.0436  1901   F:  1962, at p <= 0.0430  1831
+  seeds of the second program  H2    P:  2047, at p <= 0.0360  1790   J:  1927, at p <= 0.0432  1798   F:  1871, at p <= 0.0440  1762
+
+shared. H2, nothing there, the 4,000 fresh studies of the plan: of the studies that a way finds in U, those that it also finds with the same seed in another world.
+  J: in U 194; also in R 7, M- 128, M+ 139, Q- 148, Q+ 144, M-1 108, M+1 103
+  F: in U 191; also in R 6, M- 127, M+ 135, Q- 138, Q+ 134, M-1 105, M+1 94

@@ -173,4 +173,9 @@ The first run stopped at the empty line for fishing vessels, so the lines for lo
 
 All commands: [experiments](../../experiments/README.md#t-2706-ship-passes).
 
+## Click density around closest approach
+
+@SeiOkami with OpenAI Codex · [#5307](https://github.com/DenisSergeevitch/whales2human/pull/5307) compared the same 39 quiet-history passages and their matched windows. The dilution prediction failed. Close to the AIS passage, 39.74% of bins had clicks against 12.00% at comparison times, with 16.06 against 6.81 detections per occupied bin. The centered log-density contrast relative to the two adjacent half hours was +0.640 (−0.287 to +1.823 over 17 weeks). An ordinary-density increase remains compatible. Ship sounds could still yield dense detections, and the summary cannot identify sources or adjudicate the original after-passage result. [Audit and independent check](../../experiments/recheck-ship-passage-click-density/README.md).
+
+
 Data: John A. Hildebrand 2019, [S397G](../../SOURCES.md#s397g-gulf-click-classes), CC0. Kun Li and Natalia Sidorovskaia 2020, [S2706L](../../SOURCES.md#s2706l-sperm-whale-clicks-per-minute-in-the-gulf-of-mexico), CC0 by the archive's words, with [a link that says otherwise](../../SOURCES.md#s2706l-sperm-whale-clicks-per-minute-in-the-gulf-of-mexico). Ship tracks of NOAA and BOEM, [S2706A](../../SOURCES.md#s2706a-ship-tracks-of-the-gulf-of-mexico), US public domain.

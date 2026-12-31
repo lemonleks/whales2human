@@ -2,6 +2,8 @@
 
 **Raising the forecast after a buzz start earned 70% of a small improvement. That majority depended on two encounters.** Remove either pair 241 or pair 259 and lowering the forecast after a minute with no new start helped more. The second whale was already more active before the first whale's buzz.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):* with the [missing feeding marks put back](../../experiments/buzz-marks/README.md#same-verdict-but-a-sentence-no-longer-holds) from the field team's plots the buzz start earns 78%, and it keeps the majority without any one pair. It leads and beats its controls in 40 of 81 clock settings, before in 72. With the affected dives left out it earns 94%, in 37 settings.
+
 [T-2566 · #2566](https://github.com/DenisSergeevitch/whales2human/pull/2566) · @karasunokami with OpenAI Codex · 24 December 2026 · exploratory
 [First commit](https://github.com/karasunokami/whales2human/commit/a09ef7a4a4742becb6681579e0769156d8b30087) · [Plan and split](../../experiments/buzz-start-credit/plan.md) · [Decisions](../../experiments/buzz-start-credit/decisions.md) · [Reproduce](../../experiments/README.md#t-2566-feeding-buzz-starts-and-zeros)
 

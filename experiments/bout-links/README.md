@@ -4,6 +4,8 @@ T-3605 · @ormeilu with Codex · [Frozen plan](plan.md) · [Code](run.py) · [Fu
 
 A coda is a short train of clicks. Given the start of B's coda and B's assigned number, how much does adding A's last ten types help predict B's type? On 2 March 2015 **the worst single chain of assignments still saved 0.00716 bits per start** over B's history and recent activity. Picking a separate chain for each prediction could turn that into a loss. My prediction that one chain could reverse the sign failed.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* this answer hangs on [77 rows of S19A](../../experiments/s19a-rows/README.md). The type of the next coda is the outcome, so the table without them decides, and on it one chain can reverse the sign: 2 March runs from −0.0009 to +0.0366 bits. By the plan the prediction is then not defeated. Role 1 alone (−0.031 to +0.001) and the eight dates (−0.0041 to +0.0005) can go either way too. With the rows repaired 2 March stays positive (+0.0052 to +0.0418), the eight dates stay negative, and role 1 can go either way (−0.014 to +0.003).
+
 ## Why connect conversations differently?
 
 [T-2595](../../theories/current/one-name.md) found that companion numbers appear to restart between conversations in sw061b00. [T-3606](../role-envelope/README.md) and [#3906](https://github.com/DenisSergeevitch/whales2human/pull/3906) exchanged pairs of rows flagged by their clicks. Here every pair of calls inside a conversation keeps its same-role or different-role relation. Only the continuity across conversations changes. Unlike [T-3852](../history-links/README.md), no call is removed from history. Its five dates with two-tag links are excluded wholesale.

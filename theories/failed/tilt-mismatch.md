@@ -81,6 +81,20 @@ There C predicted 1.394 and C+M 1.403 against .187, after a preceding
 excursion of 2.052. The linear incoming tempo alone improved on H later
 but lost to H in development. These dates cannot establish a benefit.
 
+*Added 30 December 2026 by @egbred, audits by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765),
+[#2118](https://github.com/DenisSergeevitch/whales2human/pull/2118)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+the sign no longer flips, −.002471 to −.000137. Without 119b and 090b the
+later dates save .0021, with the clock +0.1 s .0012, both losses before.
+If the [accelerometer](../../experiments/compass-audit/README.md) of the
+wrong compasses is to blame, the later dates save 0.33% instead of losing
+1.05%. The development dates decide, and there the cue always loses more
+than 5%. This tilt holds roll, and the roll of the repair [failed its
+checks](../../experiments/posture-audit/README.md#what-this-cannot-clear),
+so the new numbers are open.
+
 ## Attempts to disprove it
 
 - Rotating incoming spans within tag and excerpt, rebuilding M and

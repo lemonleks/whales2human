@@ -54,6 +54,14 @@ Repeated events can share dive state and histories.
   and 2.612° with the cue. Rows 163, 1246 and 2258 also lost.
   Rows 155, 1218, 2189, 3165 and 3345 won. Even on 3165, the biggest
   win, the reduced 11.826° forecast overshot the observed 4.811°.
+
+  *Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+  ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+  with the [drifting posture put
+  right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+  there are four rising cases, and on average they gain .844°. The result
+  stays inconclusive, now with eight complete pairs instead of nine.
+
 - Rerun 30 s before the same openings and rematch. Gain −0.368°
   (nine pairs, three dates). This checks for earlier change on different
   eligible cycles. It cannot exclude a change during the opening.

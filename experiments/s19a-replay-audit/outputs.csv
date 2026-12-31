@@ -1,0 +1,45 @@
+id,path,version,args,sha256
+11,experiments/caller-own-reorient/score.py,original,"['--retag', 'DATA/S01/retag.csv', '--tags', 'DATA/S06', '--dev', '--out', 'OUT/dev.txt']",99ef9abcd976b17f9acea18008d38968d3ab0dd3267b0baf74e0158f474aeb4c
+11,experiments/caller-own-reorient/score.py,both,"['--retag', 'DATA/S01/retag.csv', '--tags', 'DATA/S06', '--dev', '--out', 'OUT/dev.txt']",f5a514c520e87ae04942c195cef325b3baa7491128610f984b3db4355862fc9d
+11,experiments/caller-own-reorient/score.py,exact,"['--retag', 'DATA/S01/retag.csv', '--tags', 'DATA/S06', '--dev', '--out', 'OUT/dev.txt']",f5a514c520e87ae04942c195cef325b3baa7491128610f984b3db4355862fc9d
+17,experiments/coda-clock-transfer/run.py,original,['DATA/retag.csv'],040cfe54cb593402b0f083f0eefc7372a9744ebd597319e87af48bfaaba53fb7
+17,experiments/coda-clock-transfer/run.py,clicks,['DATA/retag.csv'],d3179224e47ef38375d1fdce37b1e9b347a443e35a1cdada803803509250f416
+20,experiments/deep-coda-gap-attribution/followup.py,original,"['DATA/retag.csv', 'DATA/S06']",91df6c55f455b3a9db6db9e1729bc658e186346e7029e2bf1419df360ca7e830
+20,experiments/deep-coda-gap-attribution/followup.py,clicks,"['DATA/retag.csv', 'DATA/S06']",b7dd448601fc31401190189fd69c41f2a2edbcbf066565e3e9b88d3008ebefbf
+20,experiments/deep-coda-gap-attribution/followup.py,both,"['DATA/retag.csv', 'DATA/S06']",b7dd448601fc31401190189fd69c41f2a2edbcbf066565e3e9b88d3008ebefbf
+20,experiments/deep-coda-gap-attribution/followup.py,exact,"['DATA/retag.csv', 'DATA/S06']",b7dd448601fc31401190189fd69c41f2a2edbcbf066565e3e9b88d3008ebefbf
+24,experiments/dialogue-switch/audit.py,original,"['DATA/S01.csv', 'DATA/S19A.csv']",3efba0b350772c56e77e265176562440102fe5fa4a6151a5cfec7db15793163d
+24,experiments/dialogue-switch/audit.py,clicks,"['DATA/S01.csv', 'DATA/S19A.csv']",932fb37110dbb996235bc9ce9b4e255bb734603308b5b5c74b81097fec262ac6
+24,experiments/dialogue-switch/audit.py,both,"['DATA/S01.csv', 'DATA/S19A.csv']",482d03a84e7e16a6525969e3b306ab4cc0c45ec2388308765abbc42e32768927
+24,experiments/dialogue-switch/audit.py,exact,"['DATA/S01.csv', 'DATA/S19A.csv']",1cd1d30a5601593422fc804199309aa9c5d999eee5c06725b1a266d8d6bc321b
+33,experiments/hear_who_residual_check.py,original,['DATA/retag.csv'],51a1ce8c58ac950120ad4c40008c0f9823c2642500c76dc68617a1d81193aabf
+33,experiments/hear_who_residual_check.py,clicks,['DATA/retag.csv'],081ea73cfa6d74b021ccc87e6bdac53adbbd73bfff6afe9dd2da0aa308b46275
+33,experiments/hear_who_residual_check.py,both,['DATA/retag.csv'],4c6a86ea8c7585940de61a3c2208638a709e33fa701a1dc0be1ee2ebeab47b07
+33,experiments/hear_who_residual_check.py,exact,['DATA/retag.csv'],4c6a86ea8c7585940de61a3c2208638a709e33fa701a1dc0be1ee2ebeab47b07
+88,experiments/s19a-calendar-patches/check.py,original,"['DATA/S19A.csv', 'raw']",ab79572caa256568bd11f4b1a070ff7f792a0ca2cade77142fbd0f66c84f5b8b
+88,experiments/s19a-calendar-patches/check.py,clicks,"['DATA/S19A.csv', 'raw']",53a8d5ffb00348a1b8e56b389d4c42eda82da426f37ef73a2b8965d7b67f07d2
+88,experiments/s19a-calendar-patches/check.py,both,"['DATA/S19A.csv', 'raw']",a472503e926cd29e04b059c44bf63e3d7d01d64c48c75bc4cd312e539482f8a1
+88,experiments/s19a-calendar-patches/check.py,exact,"['DATA/S19A.csv', 'raw']",153e05059aba5e93b49310c90baa67d3487b4cefbc940f451e57ad002a9c306c
+98,experiments/shared-arrivals/score.py,original,['DATA/S19A.csv'],bdb67dc10f6a373c8e54a99e9708aeecd5ed62551fb60441bc22afe7faa69478
+98,experiments/shared-arrivals/score.py,clicks,['DATA/S19A.csv'],d1c6bcb5b721f7384728532139a1026576416dea0863570ee2735d6bd734820f
+100,experiments/shared-denominator/compare.py,original,"['DATA/retag.csv', 'tools/coda-pairs.csv']",f9d60fec1a15c31a64916637bede901b46cdc989218c63b51ec05c6c102eb4ca
+100,experiments/shared-denominator/compare.py,both,"['DATA/retag.csv', 'tools/coda-pairs.csv']",05690d80fab9c6460bd71a9a77012390570e30d63bf94f8e49c552e515cb6df3
+100,experiments/shared-denominator/compare.py,exact,"['DATA/retag.csv', 'tools/coda-pairs.csv']",05690d80fab9c6460bd71a9a77012390570e30d63bf94f8e49c552e515cb6df3
+111,experiments/switch-margin/panel.py,original,['DATA/S19A.csv'],ca3d7793c3ce8ca9734186ae7452bb3bc79814001b9dfb25a8bc594949dd56f1
+111,experiments/switch-margin/panel.py,both,['DATA/S19A.csv'],431c78e409b35d929cb52d34cb31e037f0a03559ecf764fa6568ca429ed8e552
+111,experiments/switch-margin/panel.py,exact,['DATA/S19A.csv'],431c78e409b35d929cb52d34cb31e037f0a03559ecf764fa6568ca429ed8e552
+127,experiments/turn-edges/matrix.py,original,['DATA/S19A.csv'],8496bdaa05874d58795e59c1973159f931f0be567b6b483b07ea24591d06dab1
+127,experiments/turn-edges/matrix.py,clicks,['DATA/S19A.csv'],872060250c5cba19d57882f012b7e5fe9fcb2d63e6d3e23d7ddc2a4422b95604
+128,experiments/turn-edges/support.py,original,['DATA/S19A.csv'],4b5300c192318f45f48a3ec37dd4fa95fa65e29fc7d3ecda6a0ee99dde2a0ed3
+128,experiments/turn-edges/support.py,clicks,['DATA/S19A.csv'],25dce8ef20129ca61cd8e9857870d3084d6d324e811687f470c641456339f10d
+129,experiments/turn-edges/turns.py,original,['DATA/S19A.csv'],6b60defc5ce6f1ea0f2978d7bb2e740c01235e5ea439530af3d7e8a10d2b22a7
+129,experiments/turn-edges/turns.py,clicks,['DATA/S19A.csv'],96baf0b410b403ae192b62fe525bbf34645f85a830bf8f57d39d8286ad0a842b
+130,experiments/turn-edges/verify.py,original,['DATA/S19A.csv'],a3bc9475a847642d59d36f5dcba38ce1ca366bf5e38e3ee26939aa24d0a13ba1
+130,experiments/turn-edges/verify.py,clicks,['DATA/S19A.csv'],608b9c8ebfd3b9381607e89079c374a1c0cce1a41d720dfeba084261a1ee943e
+132,experiments/unanswered-pitch-screen/run.py,original,"['--retag', 'DATA/retag.csv', '--s06', 'DATA/S06']",d06fa25f0985579f78c48eac4040e764fa9967f4c1be747ae6f1454bf3c2a1b9
+132,experiments/unanswered-pitch-screen/run.py,both,"['--retag', 'DATA/retag.csv', '--s06', 'DATA/S06']",c58c9ac022bf655a7cd178342e5c185c4f68cb677798b2f93aea27a5e77d3671
+132,experiments/unanswered-pitch-screen/run.py,exact,"['--retag', 'DATA/retag.csv', '--s06', 'DATA/S06']",c58c9ac022bf655a7cd178342e5c185c4f68cb677798b2f93aea27a5e77d3671
+134,experiments/voice-margin/coverage.py,original,['DATA/S19A.csv'],57503bb608c93661fd8cd477eaf5baee3d7cbdd0b0efbf3a731d4c1935f388c4
+134,experiments/voice-margin/coverage.py,clicks,['DATA/S19A.csv'],3729732192adee05d49b7ac4fdc2d39b8155376a611b5624d2b2f9395b9221e1
+135,experiments/voice-margin/score.py,original,['DATA/S19A.csv'],4859bdf398c0e71cdfe389bbb9488817fffd7b6dc17d87faba0fc1543c13cb0e
+135,experiments/voice-margin/score.py,clicks,['DATA/S19A.csv'],a47d6547d7f09c49d2af2941d5bfda324d61a364b247aa67305909f059a483d1

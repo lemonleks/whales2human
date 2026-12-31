@@ -5,9 +5,13 @@
   python3 audit.py table WORK                       sort the runs and compare them with commands.csv
 
 Start it in the root of a checkout. INPUTS holds the inputs under the names that the commands use, WORK is a new folder outside
-the checkout. The numbers in commands.csv are those of main at 4ba6d7d26. On macOS the programs have no network, write only to
-their own folder and cannot read keys. On other systems nothing stops them: use a container. About three hours of processor time
-for everything, and 2 GB of disk for the copies of the repository in WORK. A few of the programs start several processes of their own.
+the checkout. The numbers in commands.csv are those of main at 4ba6d7d26. About three hours of processor time for everything, and 2 GB
+of disk for the copies of the repository in WORK. A few of the programs start several processes of their own.
+
+CAUTION: this runs programs of many authors. On macOS they have no network and write only to their own folder, but they can open every file
+that you can open, except in six folders of your home (.ssh, .aws, .config, .claude, Library/Keychains, Documents), and the keychain can
+give them passwords. On other systems nothing stops them. Run only commands that you trust, on a machine or in a container without
+credentials. For a new audit take tools/rerun.py.
 """
 import csv
 import json
@@ -179,6 +183,7 @@ def once(s, mode, work, root, names, printed):
     out, repo, log, start = work / "OUT", work / "repo", work / "log", time.time()
     log.write_text("")
     args = place(s["given"], root, out, names)
+    begun = log.stat().st_ctime                                    # by the clock that gives the files their times
     stdin = subprocess.DEVNULL
     if s["stdin"]:
         (work / "in").write_text(printed if s["stdin"] == "|" else Path(place([s["stdin"]], root, out, names)[0]).read_text(errors="replace"))
@@ -207,7 +212,7 @@ def once(s, mode, work, root, names, printed):
     for base in (repo, out):
         for d, _, fs in os.walk(base):
             for f in map(Path(d).joinpath, fs):
-                if f.lstat().st_ctime < start - .01:
+                if f.lstat().st_ctime <= begun:                    # older, or put back after the command before
                     continue
                 if f.stat().st_size < 5e6:
                     files[str(f.relative_to(base))] = f.read_text(errors="replace")
@@ -259,6 +264,17 @@ def run_block(work, root, names, all_steps):
             for k, s in enumerate(todo)]
 
 
+MARK, MADE = "made-by.txt", "experiments/fault-audit/audit.py of whales2human made this folder. It writes and removes files in it.\n"
+
+
+def ours(work):
+    """Did this audit make the folder? Then MARK says so. A WORK from before 30 December 2026 has no MARK and is refused like any other folder."""
+    try:
+        return (work / MARK).read_text() == MADE
+    except (OSError, ValueError):
+        return False
+
+
 def run(root, work, part=""):
     direct, depth, programs = readers()
     all_blocks, number = blocks(depth, programs)
@@ -267,7 +283,11 @@ def run(root, work, part=""):
     for f in root.rglob("*"):
         names.setdefault(f.name, f)
     wanted = {n for k, n in number.items() if part in k[0]}
-    (work / "runs").mkdir(parents=True, exist_ok=True)
+    if work.is_dir() and any(work.iterdir()) and not ours(work):
+        sys.exit("WORK is not empty and was not made by this audit. Take a new folder.")      # the audit writes and removes files in it
+    work.mkdir(parents=True, exist_ok=True)
+    (work / MARK).write_text(MADE)
+    (work / "runs").mkdir(exist_ok=True)
     if not (work / "repo").exists():
         (work / "repo").mkdir()
         tar = subprocess.run(["git", "archive", "HEAD"], capture_output=True, check=True).stdout

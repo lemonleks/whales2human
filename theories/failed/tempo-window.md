@@ -6,6 +6,8 @@ B makes a coda. A makes one of the same type. At B's next marked start, does kno
 
 Adding the other role's duration to a forecast based on the starter's history **cut mean squared error by 33% on the development dates and increased it by 5% on later dates**. One start on 106a, line 3232, supplied **97.4% of the development saving**. Removing that start from training and scoring reduces the saving from 33.0% to 9.1%. Both panels reuse dates already studied.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* the 33% came from one row of S19A. Line 3228 holds three codas, listed as one of 2.28 s, and it was the caller's own earlier coda before the start on line 3232. With the joined codas cut apart too the saving on the development dates is 7.4%, and the later dates lose 3.0%. With [every click listed once](../../experiments/s19a-rows/README.md) only it is 30% and 4%. The forecast fails on the later dates either way.
+
 This started from a narrower problem. [#473](rubato-pull.md) used an overlapping call as a control. The outcome duration decides how much time that call has to start. Substituting the previous duration changes five cases and reverses the fitted comparison. That reversal fails its stability checks. Neither forecast rescues the original prediction.
 
 [Initial plan](../../experiments/tempo-window-plan.md) · [replay](#replay) · [sensitivity calculations](../../experiments/tempo-window-checks.md)

@@ -1,0 +1,29 @@
+Query frames and SHA256 of s16le PCM 1800001 10a5944442be7821ec1200f51094272dffb55315722a36dd63013ceb0e212a22
+Files and total frames 30 256817917
+Original 1 [('sw140b_Coda_26.flac', 9359999, 11160000, 12530387)]
+Reversed 0 []
+One sample changed 0 []
+Start and exclusive stop in seconds 155.99998333333335 186.0
+Sheet groups and marks 57 348
+Shift in samples, full, partial, marks -1 8 0 44
+Shift in samples, full, partial, marks 0 8 0 44
+Shift in samples, full, partial, marks 1 8 0 44
+Complete group sizes and counts [(5, 5), (6, 2), (7, 1)]
+Detector, peaks, tolerance ms, matches at 0 / -50 / +50 ms
+T-5235 63 2 43 0 1
+T-5235 63 5 44 1 1
+energy 44 2 43 0 1
+energy 44 5 44 1 1
+slope 225 2 43 1 3
+slope 225 5 44 4 5
+Detector, gap ms, groups, both endpoints within 5 ms at 0 / -50 / +50 ms
+energy 150 3 0 0 0
+energy 250 4 0 0 0
+energy 400 7 1 0 0
+slope 150 26 0 0 0
+slope 250 14 0 0 0
+slope 400 12 0 0 0
+worksheet 150 3 0 0 0
+worksheet 250 4 0 0 0
+worksheet 400 7 1 0 0
+Interleaved, inconsistent spacing, feasible separately, common ceiling 2 0 6 6

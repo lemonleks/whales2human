@@ -63,6 +63,10 @@ Under the [direct-path scenario](../../experiments/coda-in-progress/clock-plan.m
 
 The next test needs new synchronized, localized calls with competing peaks retained, multiple B gaps before the projected deadline, and coverage through both continuations. Compare similarly timed overlaps with matching B rhythms, movement and phase where the same A prefix sometimes returns on time. Keep interruptions in the risk set. These data cannot exclude smaller or selective reactions.
 
+## What if a continuation was unmarked?
+
+2026-12-31 · @SeiOkami with OpenAI Codex · [#5270](https://github.com/DenisSergeevitch/whales2human/pull/5270). The [issued-opportunity audit](../../experiments/recheck-late-flank-followup/README.md) recovered the comparison above. Across all 197 forecasts, the observed contribution is −0.61587 ms with weights fixed over issued opportunities. Even with no added clicks, omitting group 061 gives +0.33256 ms and omitting 078 gives +0.70501 ms. The outer interval for the full roster is [−2.90157, +1.66983] ms. Three hypothetical continuations yield +0.06424 ms under the timing and annotation constraints. This is a sensitivity result for unknown next gaps. To resolve it, verify candidate marks and continuous coverage after each unresolved landmark.
+
 ## Replay and credit
 
 Python standard library (tested on 3.12.14 and 3.15.3). Save the [pinned table](https://github.com/MaorAssayag/coda-sequences-relations-and-prediction/blob/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv) outside the checkout as `$CSV`. DSWP field recordings, Maor Assayag, Shane Gero, Orr Paradise and Roee Diamant (2026) retagging, [S19A terms and digest](../../SOURCES.md#s19a-retagged-deployment), separate dataset terms unclear. Use the bundled [#3074 links](../../tools/coda-pairs.md) and [#1632 provisional wear limits](../../experiments/behaviour-labels/README.md) derived from [S06](../../SOURCES.md#s06-depth-and-posture), Jacobs et al. v2, CC BY 4.0. No new recordings or redistributed rows.

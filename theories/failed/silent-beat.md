@@ -42,6 +42,8 @@ The first version said that silence stops the clock, and that a beat kept in mor
 
 The upper end of the interval, +0.025, is 66% of what a beat kept always would give. So a clock that runs on through half of the pauses could be there unseen. And that upper end lies on the very limit of the plan: 0.0250 as planned, 0.0251 with a centred error, against 0.025. By other fair choices the verdict of the plan would be "undecided". By the letter of the plan the answer was "does not". With the right benchmark it is **not shown, and little is excluded.**
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):* 13 click lists [miss more than a fifth of the buzzes](../../experiments/buzz-marks/README.md#the-click-lists-of-s429c) that a person marked. Without them the interval ends at .0252, on the 27 lists confirmed by a person at .070. The limit is .025, so by the plan the answer is then undecided, no longer "does not". No kept beat is found in any of them.
+
 ## What it may mean
 
 Little beyond the method. Clicks after a silence of more than five gaps cannot tell about an inner clock in this way, for the beat has lost itself by then even in sound. Only short pauses could, and there missed clicks stand in the way.

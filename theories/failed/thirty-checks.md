@@ -61,6 +61,8 @@ The [next-click test](next-click.md) found nothing at the scale of single clicks
 | E5 | on one whale with two tags, is a pause in one list a pause by the whale? | | 589 | Abstained, as it had to: only 9 dives can qualify. 1.2% filled, 5% allowed |
 | E6 | on newly clocked dates, does the listener's click lean to one place in the partner's rhythm? | | | Abstained. No new dates |
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):* A1 and A2 each rest on two dates. One of them needs a click list that [misses more than a fifth of the buzzes](../../experiments/buzz-marks/README.md#the-click-lists-of-s429c) that a person marked. Without the 13 lists as short as this one date is left, and the plan asks for two. So by its rule A1 and A2 then have no verdict, where the table says failed.
+
 Each line comes from a script in [experiments/thirty](../../experiments/thirty/) and its [score output](../../experiments/thirty/scores/). [decide.py](../../experiments/thirty/decide.py) applies the rule: no test passes Holm.
 
 ## The near misses

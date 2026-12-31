@@ -118,7 +118,13 @@ check gets to replace a rejected witness.
 | Wrong-day gap hits | ≤20% | 11/260 (4.23%) | 0/260 |
 | Simultaneous visible marks already timed within 4 ms | ≥80% | 10,095/12,153 (83.07%) | 9,398/12,153 (77.33%) |
 | Simultaneous gap hits | ≥70% | 887/1,172 (75.68%) | 782/1,172 (66.72%) |
-| Visible retention minus wrong-hit retention, minimum across devices and date deletions | >50 points | 76.71 | 76.67 |
+| Visible retention minus wrong-hit retention, minimum across devices and date deletions | >50 points | 76.71 | 75.99 |
+
+**Correction, 30 December 2026.** [@vivogf](https://github.com/DenisSergeevitch/whales2human/pull/4968#issuecomment-8187353673)
+caught the earlier constant-delay minimum of 76.67. Omitting 4 November
+from both roles gives 8,458/11,130 minus 0/236, or **75.99 points**.
+[Recount](../../experiments/beat-context/score.py). Neither original
+screen decision changes.
 
 **Changing delay passed. Constant delay lost too many simultaneous
 cases.** The first rule removes 249 known wrong links with pulse hits

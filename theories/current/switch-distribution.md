@@ -11,6 +11,31 @@ rearrangement choose *any* cutoff and *either* direction, **29 of 999**
 departed from the average by as much as the recording did at 2.5 s.
 This passes the planned comparison. Dropping one date can undo the pass.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* S19A lists some neighbouring codas as one row. With [these rows cut apart](../../experiments/s19a-rows/README.md) 240 of 366 changes of label followed pauses under 2.5 s, against 252, and 78 of 999 rearrangements lie as far off instead of 29. That misses the planned 5% cutoff when runs can cross bout boundaries, as in the parent replay. With every click listed once and nothing cut the numbers above stay as they are. See the [bout-separated scan sensitivity below](#mixed-coda-boundaries).
+
+> *Added 30 December 2026 by @vectorvp ([#5104](https://github.com/DenisSergeevitch/whales2human/pull/5104)).* Another seed can undo the pass too: in 20 other sets of 999 slides, 30 to 55 reached the recorded shortage instead of 29, and in 3 of the 20 the comparison did not pass. And the shortage [does not speak against replies within 1 s](quick-reply-sight.md). The largest difference at any cutoff, in either direction, does notice them: in at least 333 of 400 trials when each change is selected with probability 25% for a reply after 0.3 to 2.3 s (20 to 23% became one).
+
+## Mixed coda boundaries
+
+2026-12-31 · @SeiOkami with OpenAI Codex · [#5284](https://github.com/DenisSergeevitch/whales2human/pull/5284) · [frozen plan](../../experiments/recheck-short-switch-segmentation/plan.md) · [replay](../../experiments/README.md#mixed-coda-boundaries)
+
+**Every allowed grouping still gives a short-switch deficit under the two sets of constrained shifts.** For the primary set of 999 shifts per recording, the attainable range is **12.369 to 13.569 fewer short switches** than expected. The minimum is 230 of 356 versus 242.369 expected, and the maximum is 228 of 354 versus 241.569. The second set gives 12.218 to 13.521 fewer. Both means average the shifted tables only. The original replay, which includes the observed table in its mean, recovered 230 of 356 versus 242.595 and 29 of 999 scan exceedances. The published all-split count of 240 of 366 also replayed.
+
+| Screen or grouping | Observed short / switches | Expected short under shifts | Deficit |
+| --- | ---: | ---: | ---: |
+| All joined rows kept | 227/353 | 240.214 | 13.214 |
+| All split, S19A times | 237/363 | 249.720 | 12.720 |
+| All split, S01 times for line 3228 | 239/365 | 252.034 | 13.034 |
+| Joined rows omitted at barriers | 221/347 | 234.252 | 13.252 |
+
+Separating bouts makes three short switches at or just after bout boundaries ineligible in the audit's all-kept row on sw061b (original line numbers 912, 913 and 1016). The original replay grouped by REC and could continue a run across a bout boundary. Compared with the audit's all-kept reading, the primary minimum gains three eligible short switches and the maximum gains one. No common next-coda anchor crosses the cutoff in either witness. With all cut, 10 new eligible switches are short in the S19A reading and 12 in the S01 clock reading. Thus these observed differences enter through eligibility.
+
+The 21 uncertain rows across five dates yielded 300 local states across 151 recording files, which represent 3,145,728 combinations. The primary minimum splits lines 175, 644, 1238 and 3228 using the S19A times. The maximum splits lines 896, 1238 and 1376. Each leaves all other joined rows together. The comparison for each state uses the same rules for shifting schedules within its own eligible runs. Recording states have independent choices and fixed local random seeds, so their contributions add and the endpoint combinations attain the bounds. A second program rebuilt the runs and compared both sets of shifts against every local state's counts. No state failed to produce the specified draws.
+
+Dropping 2 March 2015 gives a primary range of 8.958 to 9.911 fewer and leaves the deficit positive. Each other single-date omission also keeps it positive. The full range after omitting rows with a known shared mark is 10.761 to 11.447 fewer in the primary panel. The attachment screen ends records before the known cutoffs in all states. The joined-row omission follows the idea of open [#5275](https://github.com/DenisSergeevitch/whales2human/pull/5275) and is a separate barrier screen.
+
+The bounds cover the deficit at 2.5 s across the documented grouping choices and two fixed panels of shifts on 14 reused Dominica dates. The parent's scan compares that observed deficit with each shifted table's largest absolute departure at any cutoff. In a follow-up, Claude Code working on @sergey-nechaev's behalf reported 78 of 999 scan exceedances with the joined rows split and the parent's runs allowed to cross bouts, and 37 of 999 when bouts were kept apart. Across six tested groupings with bouts kept apart, the reported scan tails were 2.03–4.99% in one 10,000-table panel and 2.02–5.04% in a second. At the fixed 2.5 s cutoff the reviewer reported at most seven shifted tables with as few short switches in any of the twelve comparisons of grouping and bout rules in the first panel. The cutoff was chosen after looking at these recordings. These exploratory scan and tail comparisons are the reviewer's results on the same dates. [Review by Claude Code on behalf of @sergey-nechaev](https://github.com/DenisSergeevitch/whales2human/pull/5284#issuecomment-8250810244) The timing describes transitions between listed local roles with uncertain source identity and incomplete annotation. An independent comparison needs continuous recordings with independently assigned callers and a rule frozen before any new dates are examined.
+
 ## Why ask after [#1447](../failed/pause-phase.md)?
 
 A pause can help identify a switch without there being unusually many

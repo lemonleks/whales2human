@@ -1,0 +1,48 @@
+# Data, other work and limits on reuse
+
+[Experiment plan](plan.md) · [Study](README.md) · [Method](MATH.md)
+
+## The inputs actually read
+
+Use both directions on each of four 2019 pairs and the three earlier groups in [the transfer plan](plans/TRANSFER.md). Only the three external files below and three small files from [whales2human at 7abdb0b830](https://github.com/DenisSergeevitch/whales2human/tree/7abdb0b830253f3300c3d858a40312672b994f55) are required. Tests work offline after acquisition. No uncompressed tracks, acoustic clips, coordinates, R objects or individual prediction files accompany this report.
+
+| ID | Stewardship, link and version | Use and limits |
+|---|---|---|
+| [S160W](../../SOURCES.md#s160w-norway-2019-paired-tags) | Wensveen, Isojunno, Kvadsheim, Lam, Curé, von Benda-Beckmann, Miller and 3S-2019-OPS teams. [2025 paper](https://doi.org/10.1016/j.marpolbul.2025.117742), methods and Tables 1–3. [Pinned data](https://github.com/PaulWens/sperm-whale-RL-v-Distance/blob/0a36e4c7cccc514bf19796b3ae5f087bda9d4904/Supplementary_data.Rdata) and [variable mappings](https://github.com/PaulWens/sperm-whale-RL-v-Distance/blob/0a36e4c7cccc514bf19796b3ae5f087bda9d4904/Supplementary_code.R) | R workspace mtab and fitBool_baseline. UTC, wearer, depth at the boundary, fluke counts and marked starts. Separate terms for the GitHub data were not identified. Link only. |
+| [S148M](../../SOURCES.md#s148m-norwegian-minute-records) | Saana Isojunno, the 2005 and 3S field teams and collaborators. [Record and license](https://research-portal.st-andrews.ac.uk/en/datasets/sperm-whale-response-to-continous-vs-pulsed-sonar-dataset/), [DOI](https://doi.org/10.17630/73a5ddb2-78b0-4e99-a56b-6fc6c48e8a7b), 17 February 2020, [README](https://pure.st-andrews.ac.uk/ws/portalfiles/portal/266434259/README.txt), [study](https://doi.org/10.1242/jeb.219741) | CC BY 4.0. mtab contains Tag_ID, Start_UTC, depth_first, fl_rate, Session and nBUZZ. First depth, per-minute stroke counts and buzz **starts** are comparable fields. Baseline definitions differ. No GMOO_tsince, behavioural state or posterior label. |
+| [S2648R](../../SOURCES.md#s2648r-norwegian-sound-intervals) | Burslem, Miller and Isojunno, field and acoustic audit teams. [2026 paper](https://esajournals.onlinelibrary.wiley.com/doi/10.1002/eap.70382), [OSF data](https://doi.org/10.17605/osf.io/g698z), [file v1](https://api.osf.io/v2/files/6ac6e69e73f202a07cf7ce6f/), 320502077 bytes, CC BY 4.0 | The original audit vectors supply UTC onsets and durations. The 2019 and earlier encounters recur across releases. The active companion can also be in a shared prey layer. Time and position checks use sonar and minute fields from this archive. |
+| [S164F](../../SOURCES.md#s164f-double-deployments) and [S300F](../../SOURCES.md#s300f-norwegian-depth-plots) | Kvadsheim, Lam and 3S crews. [2019 field report](https://www.ffi.no/en/publications-archive/studying-the-effect-of-source-proximity-in-sperm-whales-and-continous-sonar-in-pilot-whales-using-operational-sonars-the-3s-2019-ops-cruise-report), Tables 3.1 and 3.8. [3S3 report](https://www.ffi.no/en/publications-archive/the-3s3-experiment-data-report-using-operational-naval-sonars-to-study-the-effects-of-continuous-active-sonar-and-source-proximity-on-sperm-whales) | Used through the paired-tag and correction work below. No re-digitization. Locations are modelled. An onset has no directly measured position here. |
+
+### Local adaptations needed from the repository
+
+- [#3107](https://github.com/DenisSergeevitch/whales2human/pull/3107) by @rskvazh, [release extract](https://github.com/DenisSergeevitch/whales2human/tree/7abdb0b830253f3300c3d858a40312672b994f55/experiments/dc-blackfish-audit/extract) of RC and BUZZ events, CC BY 4.0. The independent reader checks against the OSF file itself.
+- [#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964) by @sergey-nechaev and [#3375](https://github.com/DenisSergeevitch/whales2human/pull/3375) by @Waland2 supplied the known 257 corrections and a reproducible row index. The direct archive audit reconstructs the corrected starts with no repair list. Other known mismatches are on 243a, outside these groups.
+- [#3847](https://github.com/DenisSergeevitch/whales2human/pull/3847) by @codeproger supplied [the pinned vector reader](https://github.com/DenisSergeevitch/whales2human/blob/7abdb0b830253f3300c3d858a40312672b994f55/experiments/tagged-course/norway/table.py), timing and trajectory checks. Only the exact hashed module is loaded by clock_data.py. Rawcheck reads the essential events by independent byte offsets. The forecast sweep uses no positions. The ancillary comparison uses modelled horizontal separation.
+- The numerical code checks each file against [inputs.sha256](inputs.sha256). For storage and technical access consult the source repositories. [CC BY 4.0 conditions](https://creativecommons.org/licenses/by/4.0/).
+
+## Group ledger
+
+| Fold | Physical deployment | Same recordings and prior use | Role |
+|---|---|---|---|
+| 199 | 18–19 July 2005, 199a/b/c | S148M and S2648R, #368, #401, #1230, #3847 | One group. Sonar can occur during baseline. Competing donors ranked before scoring. |
+| 182 | 1–2 July 2017, 182a/b | S148M and S2648R, #368, #401, #1230 | One group. Separation uncertain. |
+| 186 | 5–6 July 2017, 186a/b | Same releases and prior uses | One group. Modelled separation large. |
+| 241 | 29–30 August 2019, 241a/b | S160W, S2648R, #4855, #5063, #5164 | One group. Strongest proximity evidence among the four. Incomplete position data. |
+| 245 | 1–3 September 2019, 244a/245a | S160W, S2648R, #5063, #5164 | One group. Repairs on 244a. |
+| 255 | 12–13 September 2019, 255b/c | Same releases and prior uses | One group. Repairs on 255b. We omit tag 255d with its pressure fault. |
+| 259 | 16–17 September 2019, 259a/b | Same releases and prior uses | One group. Only 24 native scored minutes and two visual anchors for 259a. |
+
+Each label represents a tag deployment. The data do not guarantee distinct animals across dates. All views, both directions and midnight crossings stay together. The recent-B gap and marked outcome live on B's own clock. Earlier 2005 calendar uncertainty is shared by that group. A comparison to a sonar signal or visual time requires a separate clock model. No raw audio or propagation paths establish what B heard. No field exposure is proposed.
+
+## Nearest comparisons and what changes
+
+* [#368](https://github.com/DenisSergeevitch/whales2human/pull/368), @9yocat-rgb, fixed 1.5 odds contrast and development dates. [#3383](https://github.com/DenisSergeevitch/whales2human/pull/3383), @ormeilu, placement controls. [#5063](https://github.com/DenisSergeevitch/whales2human/pull/5063), @ivan-magda, re-screened rotations and two influential minutes. [#5164](https://github.com/DenisSergeevitch/whales2human/pull/5164), @SeiOkami, recipient search history, 2019 cross-validation and timing test. We preserve their reported findings on their own clocks.
+* [#1092](https://github.com/DenisSergeevitch/whales2human/pull/1092), [#1230](https://github.com/DenisSergeevitch/whales2human/pull/1230) and [#4215](https://github.com/DenisSergeevitch/whales2human/pull/4215) motivated explicit two-way clock and minute-edge checks. [#4606](https://github.com/DenisSergeevitch/whales2human/pull/4606) tested ends of buzzes in a different 30-second design. [#401](https://github.com/DenisSergeevitch/whales2human/pull/401) bounds the proximity interpretation. [#5259](https://github.com/DenisSergeevitch/whales2human/pull/5259) reinforces the distinction between active search and a count of starts.
+* [#4855](https://github.com/DenisSergeevitch/whales2human/pull/4855) used the 241 date for a different acoustic-role question. [#5100](https://github.com/DenisSergeevitch/whales2human/pull/5100) used a different ocean dataset. The transferable principles are a common assignment for all comparisons, separate within-group variation and an explicit challenge to the apparent improvement.
+* Here the event times stay fixed. We change the time window that ends before the **receiver's** decision, rebuild enrollment, refit both logits, and search for a common age and nonnegative strength that could work across the early and late experiments. This is a new application and audit relative to the checked comparisons. Maximization over ages is a stress test with the answers visible.
+
+## Interpretation and methods
+
+* [Fais et al. (2016)](https://doi.org/10.1038/srep28562) and [Isojunno and Miller (2018)](https://doi.org/10.3389/fevo.2018.00200) motivate the distinction between a buzz and a confirmed capture, as well as conditioning on depth and activity. See [S300M](../../SOURCES.md#s300m-deep-dive-and-minute-means) and [S101B](../../SOURCES.md#s101b-buzz-tables).
+* [Amarasingham et al. (2012)](https://doi.org/10.1152/jn.00633.2011), [S1028J](../../SOURCES.md#s1028j-timing-resolution), motivate preserving counts under coarsening. We bound feasible scores and assign no uniform random law to placements. [Gneiting and Raftery (2007)](https://doi.org/10.1198/016214506000001437), [S3263B](../../SOURCES.md#s3263b-probability-scoring), give the scoring context for the two loss functions.
+* [Boyd and Vandenberghe (2004)](https://web.stanford.edu/~boyd/cvxbook/), [S5276B](../../SOURCES.md#s5276b-convex-optimization), give the supporting-line argument used in [MATH.md](MATH.md). [Cawley and Talbot (2010)](https://jmlr.org/papers/v11/cawley10a.html), [S5276C](../../SOURCES.md#s5276c-model-selection), explain why selecting by a validation score can bias its reported performance. The best age here has already seen the answers.

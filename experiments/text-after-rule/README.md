@@ -79,6 +79,8 @@ The published numbers belong to the programs. With its three contrary places as 
 2. **An equal count does not prove an equal rule.** The reader of plan 9 had 100 stretches, saw that the plan prints 86, and tried "only complete dives". That gives exactly 86. It is not the program's rule: the dates differ, and the program reaches 86 by leaving out the hours with air guns.
 3. **Ask before scoring.** The readers listed about 24 points a plan and marked 6 of them as likely to move a number. Of the 16 missing or open rules they named 15 and marked 12. The one nobody named sits two plans back (the kinds of plan 16). They also named all 5 contrary places as points to settle, but a reader of the text cannot know that a program departs from it.
 
+   *Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* this limit lay so near zero because some rows of S19A [list a click twice](../../experiments/s19a-rows/README.md). With every click once it is above zero with all 1,000 seeds, and the published verdict no longer hangs on one.
+
 **Suggestion, not a rule:** before scoring, give the plan to a fresh agent with [these instructions](rules.md) up to step 2, and answer its list in the plan.
 
 ## What went wrong

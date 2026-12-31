@@ -1,0 +1,12 @@
+[package]
+name = "two-echoes"
+version = "0.1.0"
+edition = "2021"
+description = "Distance from two echoes at a deep seabed microphone, and the pulse inside a sperm whale's head"
+publish = false
+
+[dependencies]
+rustfft = "6"
+rayon = "1"
+claxon = "0.4"
+hound = "3"

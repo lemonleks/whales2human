@@ -1,0 +1,10 @@
+298 clean listed codas, 3624 pairs of two whales in 20 encounters
+7500 plants in 20 encounters
+  0 to 0.5 s: 1228 plants, earlier found 66%, later found 46%, told apart 17.9%
+  0.5 to 1 s: 1286 plants, earlier found 73%, later found 50%, told apart 23.3%
+  0 to 1 s: 2514 plants, earlier found 70%, later found 48%, told apart 20.6%
+  1 to 2 s: 2475 plants, earlier found 75%, later found 55%, told apart 29.4%
+  2 to 3 s: 2510 plants, earlier found 77%, later found 54%, told apart 31.5%
+  1 to 3 s: 4985 plants, earlier found 76%, later found 55%, told apart 30.5%
+recovery, first second over seconds 1 to 3: 0.68 (0.55 to 0.77)
+GATE 4: pass

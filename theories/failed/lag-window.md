@@ -8,6 +8,17 @@ difference came from 1 April 2015. The only other test date had three
 targets, so even the simple rule's 90.91% coverage with equal date
 weights deserves caution. Pooled across marks it covered 83.33%.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+the trend's window was too narrow. A coda with a [click that stands
+twice](../../experiments/s19a-rows/README.md) on one tag finds no
+match on the other, so its matches were missing when the width was
+set. With every click once the half-width is 3.11 ms instead of 1.93,
+the trend misses 4 of 37 later marks and the last offset 3. Its window
+then covers 94% and scores 11.6% better than holding, instead of 16.4%
+worse. Both meet the plan. The third condition fails as before:
+without 12 May 2016 the trend loses. It stays retired.
+
 This exploratory test asks where to look for a *marked onset* on
 recorder B given an onset on A and a log of prior matches. It extends
 the timing comparisons in [#638](https://github.com/DenisSergeevitch/whales2human/pull/638)

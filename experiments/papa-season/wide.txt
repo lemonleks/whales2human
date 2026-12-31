@@ -1,0 +1,12 @@
+2.07 times: the limits are widened by so much. Needed as in spring and autumn: 1.72, with long visits: 2.07
+as in spring and autumn, odds in summer 1 times those of winter: +0.1 points in the mean, "more in summer, as foretold" in 5.2%, both limits below zero in 4.4%
+as in spring and autumn, odds in summer 1.5 times those of winter: +7.4 points in the mean, "more in summer, as foretold" in 27.2%, both limits below zero in 0.0%
+as in spring and autumn, odds in summer 2 times those of winter: +13.7 points in the mean, "more in summer, as foretold" in 59.8%, both limits below zero in 0.0%
+as in spring and autumn, odds in summer 3 times those of winter: +22.4 points in the mean, "more in summer, as foretold" in 93.6%, both limits below zero in 0.0%
+as in spring and autumn, odds in summer 0.5 times those of winter: -11.4 points in the mean, "more in summer, as foretold" in 0.0%, both limits below zero in 60.4%
+with long visits, odds in summer 1 times those of winter: +0.3 points in the mean, "more in summer, as foretold" in 3.4%, both limits below zero in 4.2%
+with long visits, odds in summer 1.5 times those of winter: +8.2 points in the mean, "more in summer, as foretold" in 16.4%, both limits below zero in 0.4%
+with long visits, odds in summer 2 times those of winter: +14.0 points in the mean, "more in summer, as foretold" in 36.0%, both limits below zero in 0.0%
+with long visits, odds in summer 3 times those of winter: +22.5 points in the mean, "more in summer, as foretold" in 65.8%, both limits below zero in 0.0%
+with long visits, odds in summer 0.5 times those of winter: -11.5 points in the mean, "more in summer, as foretold" in 0.0%, both limits below zero in 33.4%
+fine: new seas without a season are called "more in summer, as foretold" in 5.2% at the most, 8% are allowed

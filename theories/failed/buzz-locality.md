@@ -10,6 +10,8 @@ gave a better forecast on average. On **all four pairs**, hiding the
 order of the first whale's marks inside short blocks while keeping
 their counts improved the two-whale forecast.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):* with the [missing feeding marks put back](../../experiments/buzz-marks/README.md#same-verdict-but-a-sentence-no-longer-holds) from the field team's plots the two-whale forecast is 0.3% better than the second whale's own history, where 1% is asked. Hiding the order helps on three pairs, not four. With the affected dives left out own history wins again. The forecast still fails.
+
 A buzz here means a rapid increase in click rate associated with a
 possible prey capture attempt. We predict a marked start, with no
 information on success. These are foraging sounds. The test leaves

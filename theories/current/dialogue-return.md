@@ -8,6 +8,15 @@ most recent opening eight times. In a separate birth recording,
 timing alone reconstructs the labels. Its scores describe the annotations
 and cannot measure a recipient’s behavior.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [every click listed
+once](../../experiments/s19a-rows/README.md) the key situation
+occurs 11 times. The next opening goes with the spacing four times,
+with the pace seven times and with the latest opening nine times.
+With the joined codas cut apart too it occurs 12 times: four, eight
+and ten. The minimum of 30 cases on four dates is still missed.
+
 [PR #355](https://github.com/DenisSergeevitch/whales2human/pull/355) · [T02](shared-rhythm.md) ·
 @ildarshidullin-png with OpenAI Codex. Codex designed the comparisons,
 wrote the analysis and checked the choices separately. Exploratory reuse

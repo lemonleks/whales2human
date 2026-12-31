@@ -1,0 +1,4 @@
+method,mode,family,pairs,forward,reverse,wrong,refused,abstain,issued_f,issued_r,right,span_ok,swap_f,swap_r,background,edges,miss1,miss2,miss3,miss4,miss5,lost,gained,RR,RC,RW,CR,CC,CW,WR,WC,WW,s12,s13,s14,s23,s24,s34
+S,equal16,P5,8,0,368,0,24,416,8,376,384,384,0,0,0,0,0,1,0,10,0,282,0,24,368,0,0,8,0,0,0,0,0,0,0,0,0,0
+S,near16,P5,17,0,359,0,24,407,17,376,393,393,0,0,0,0,0,1,0,8,1,280,3,24,359,0,0,17,0,0,0,0,0,0,0,0,0,0
+S,wide16,P5,336,4,40,0,20,84,340,376,716,716,0,0,0,0,0,1,0,6,1,29,62,20,40,0,4,336,0,0,0,0,0,0,0,0,0,0

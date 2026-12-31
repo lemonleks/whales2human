@@ -1,0 +1,65 @@
+## Points (scorer as run)
+development 3189 (cue 955), held 1042 (cue 274), prh files read 22
+
+## R1 Power of the planned score
+  frozen cue coefficient b = -0.00947 (log units per cue); held cue share p = 0.263, p(1-p) = 0.1938; per-date mean p(1-p) = 0.1805
+  expected gain for a true held effect beta: about p(1-p)(2*beta*b - b^2); zero at beta = b/2 = -0.0047; slope 2|b|p(1-p) = 0.00367 per log unit (exact slope of the frozen models on these points: 0.00228)
+  gain if beta = b: p(1-p)b^2 = 0.000017
+  simulation: beta*C1 added to held outcomes; rotation null 999 draws, seed 20261223; free = equal-date mean residual difference of the frozen rival (cue minus no cue)
+  beta +0.000: G -0.00009 (3/7; G(0) + beta*slope -0.00009); null mean -0.00019 95th pct +0.00006 p 0.269; placebo -0.00049; free -0.0557 -> NOT HELD
+  beta -0.025: G -0.00003 (4/7; G(0) + beta*slope -0.00003); null mean -0.00021 95th pct +0.00004 p 0.134; placebo -0.00052; free -0.0807 -> NOT HELD
+  beta -0.050: G +0.00002 (5/7; G(0) + beta*slope +0.00002); null mean -0.00022 95th pct +0.00003 p 0.053; placebo -0.00054; free -0.1057 -> INCONCLUSIVE
+  beta -0.060: G +0.00005 (5/7; G(0) + beta*slope +0.00005); null mean -0.00023 95th pct +0.00002 p 0.034; placebo -0.00055; free -0.1157 -> HELD
+  beta -0.070: G +0.00007 (5/7; G(0) + beta*slope +0.00007); null mean -0.00023 95th pct +0.00002 p 0.023; placebo -0.00056; free -0.1257 -> HELD
+  beta -0.075: G +0.00008 (5/7; G(0) + beta*slope +0.00008); null mean -0.00024 95th pct +0.00001 p 0.016; placebo -0.00056; free -0.1307 -> HELD
+  beta -0.080: G +0.00009 (5/7; G(0) + beta*slope +0.00009); null mean -0.00024 95th pct +0.00001 p 0.015; placebo -0.00057; free -0.1357 -> HELD
+  beta -0.100: G +0.00014 (5/7; G(0) + beta*slope +0.00014); null mean -0.00025 95th pct -0.00000 p 0.009; placebo -0.00059; free -0.1557 -> HELD
+  beta -0.150: G +0.00025 (5/7; G(0) + beta*slope +0.00025); null mean -0.00028 95th pct -0.00003 p 0.001; placebo -0.00063; free -0.2057 -> HELD
+  beta +0.050: G -0.00020 (3/7; G(0) + beta*slope -0.00020); null mean -0.00016 95th pct +0.00009 p 0.609; placebo -0.00045; free -0.0057 -> NOT HELD
+
+## R2 Without own codas credited to both wearers of a date (T-1938 R5 rule)
+  102 own codas flagged (51 pairs)
+  sw090b/sw090a: 8 matched pairs, 8 at a shared offset (median -1449.8 s)
+  sw091b/sw091a: 11 matched pairs, 6 at a shared offset (median -2000.2 s); the other 5 at -9320, +5140, +12925, +20171, +20190 s
+  sw119b/sw119a: 39 matched pairs, 37 at a shared offset (median -1870.2 s); the other 2 at -1879, -1861 s
+  development 3189 points (cue 875; 80 cue labels changed), held 1042 (cue 264; 10 changed)
+  development selection: C1 -0.00037, C2 -0.00024 -> C1
+  cue coefficient -0.0086
+  2015-04-01: n=331 cue+=86 gain=+0.00008
+  2015-04-07: n=52 cue+=13 gain=+0.00023
+  2015-04-10: n=223 cue+=70 gain=-0.00009
+  2016-04-12: n=218 cue+=45 gain=+0.00021
+  2016-04-24: n=50 cue+=7 gain=-0.00045
+  2016-05-12: n=108 cue+=30 gain=+0.00000
+  2016-05-13: n=60 cue+=13 gain=-0.00040
+  held: equal-date mean gain -0.00006; positive on 4/7 scored dates
+  G <= 0: NOT HELD under the plan rule whatever the rotation null gives (not run)
+
+## R3 What the outcome tracks, over (t+2, t+12], all development and held points
+  4231 points; 1230 shallower than 10 m; 0 with a gap in Aw z (left out of the Aw z figures)
+  median share of detrended pitch variance: below 0.12 Hz | 0.12-0.30 Hz | above 0.30 Hz
+  all (n=4231): 0.10 | 0.61 | 0.12; Spearman of the outcome with stroke-band pitch RMS +0.86, with stroke-band Aw z RMS +0.49; stroke-band pitch with Aw z +0.59
+  depth < 10 m (n=1230): 0.08 | 0.43 | 0.28; Spearman of the outcome with stroke-band pitch RMS +0.79, with stroke-band Aw z RMS +0.41; stroke-band pitch with Aw z +0.50
+  depth >= 10 m (n=3001): 0.11 | 0.71 | 0.09; Spearman of the outcome with stroke-band pitch RMS +0.89, with stroke-band Aw z RMS +0.57; stroke-band pitch with Aw z +0.63
+  tags without posture doubts (R4) (n=1751): 0.09 | 0.61 | 0.12; Spearman of the outcome with stroke-band pitch RMS +0.86, with stroke-band Aw z RMS +0.56; stroke-band pitch with Aw z +0.65
+  free held effect of C1 (log units, cue minus no cue after a rival refitted on development):
+   rival a = the 12 scorer features, whose two prior windows are measured the same way as the outcome;
+   rival b = the 12 scorer features unchanged (prior windows = planned pitch measure)
+   planned outcome, rival a: -0.0557 (95% t-interval -0.1642 to +0.0527), negative on 5/7 dates [3189 development, 1042 held points]
+   ln(0.5 + stroke-band pitch RMS), rival a: -0.0778 (95% t-interval -0.1937 to +0.0381), negative on 5/7 dates [3189 development, 1042 held points]
+   ln(0.5 + stroke-band pitch RMS), rival b: -0.0954 (95% t-interval -0.2219 to +0.0311), negative on 5/7 dates [3189 development, 1042 held points]
+   ln(stroke-band Aw z RMS), rival a: -0.0586 (95% t-interval -0.2419 to +0.1248), negative on 4/7 dates [3189 development, 1042 held points]
+   ln(stroke-band Aw z RMS), rival b: -0.0022 (95% t-interval -0.2959 to +0.2915), negative on 3/7 dates [3189 development, 1042 held points]
+
+## R4 Without tags whose published posture is in doubt (added 25 December 2026)
+  left out: drifting frame ['sw061b', 'sw090a', 'sw091a', 'sw100a', 'sw103a', 'sw106b', 'sw114b', 'sw133a', 'sw134a']; offset frame ['sw115b']; wrong axis sign ['sw106b', 'sw114b', 'sw119b']
+  development 1388 points (cue 375) on 6 dates, tags ['sw078a', 'sw078b', 'sw078c', 'sw085a', 'sw090b', 'sw106a', 'sw114a', 'sw119a']
+  held 363 points (cue 110) on 3 dates, tags ['sw091b', 'sw097a', 'sw100b']
+  development selection: C1 +0.00127, C2 -0.00076 -> C1
+  cue coefficient -0.0811
+  2015-04-01: n=157 cue+=49 gain=+0.00296
+  2015-04-07: n=52 cue+=13 gain=-0.00032
+  2015-04-10: n=154 cue+=48 gain=-0.00336
+  held: equal-date mean gain -0.00024; positive on 1/3 scored dates
+  G <= 0: NOT HELD under the plan rule whatever the rotation null gives (not run)
+  free held effect: -0.0348 (95% t-interval -0.3097 to +0.2402), negative on 2/3 dates

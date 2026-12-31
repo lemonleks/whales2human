@@ -1,0 +1,12 @@
+focal0_eligible_clicks 2353
+separated_cues 3
+scored_cues 0
+scored_dates 0
+primary nan
+interval nan nan
+without_busiest  nan
+shift_cues 0
+shift_mean nan
+VERDICT inconclusive
+abstain band=3 nearby_coda=2316 tag_off=34
+dates 

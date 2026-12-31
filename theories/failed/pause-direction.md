@@ -163,6 +163,16 @@ unordered and ordered models. Positive favors order.
   on 22. Some May variants improved (disjoint +.001051 on 52).
   Removing the two uncertain sheets left losses on both dates.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the slope is
+−.0158 per SD, still opposite to the prediction. Only with the joined
+codas cut apart too it is +.0060. The gain stays a loss (−.0040 and
+−.0022, published −.0051). With the cut one omission gives +.0024, above
+the +.002 that were asked, and the disjoint variant in May loses .0056.
+Fails as before.
+
 The hidden order itself was partly predictable. Using just the
 four N features to reconstruct it gave Brier error .0796 against
 .1569 for training prevalence, detecting 26/52 longer endings with

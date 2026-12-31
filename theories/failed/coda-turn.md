@@ -22,6 +22,8 @@ Body direction of nine tagged whales on four dates of 2015, six pairs ([S06](../
 | Before, both whales deeper than 200 m | -0.001 | .48 | 26 of 195 |
 | Before, one of them higher | -0.085 | .87 | 78 of 249 |
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#4587](https://github.com/DenisSergeevitch/whales2human/pull/4587)):* with the [drifting posture put right](../../experiments/posture-audit/second-round.md) the common part with both whales deeper than 200 m is +0.042, not -0.001. The result stays: not shown, *p* = .76 in the row that decides.
+
 Leaving out any one date changes nothing (-0.053 to -0.081). The turns are not larger after codas either, whatever their direction (p = .78).
 
 A second program shares no code and uses no forecast. It compares the change of course of both whales from one ten minutes to the next: +0.03 after codas less without, p = .40.

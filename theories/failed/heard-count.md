@@ -40,6 +40,8 @@ Without 2015-03-02 the heard-coda gain is −0.121. The wearer-only forecast M0 
 
 **Post hoc, after review (2026-12-22): disputed wearer credits.** On 2014-04-29 and 2015-03-31 some codas are marked `Focal = 1` on both tags of the day with matching intervals (for example S19A rows 3495 on sw119a and 3590 on sw119b), so at least one credit is wrong. The rules in [Which recordings count](../../experiments/README.md#which-recordings-count) say wearer studies must exclude them; the frozen plan did not. They supplied **76 of the 991 targets** (64 of 98 on 2014-04-29, 12 of 157 on 2015-03-31). Matching rule: equal click count and every gap within 2 ms on another tag of the same date. Dropping those targets (`--drop-disputed`) leaves 915 opportunities (398 with a heard cue). Heard coda M2−M1 **−0.135** (2/7 dates; 200 shifts, 95th percentile −0.020, share 0.945), placebo −0.152, sensitivity −0.081. On the reused dates 16 targets were dropped (240 left) and the heard-coda gain is −0.010 (2/7). The verdict still **fails**. The table above keeps the original 991-target scores.
 
+**31 December 2026 · [History audit](../../experiments/count-history/README.md).** In every affected recording section all focal calls were disputed. Checking both earlier focal calls therefore removed zero additional returns. The seven-date replay recovered −0.134688 bits against baseline.
+
 **Planned sensitivity.** Possible double credits and cues that started within 0.5 s of the wearer's previous start were removed, leaving 260 cues. The gain was −0.073, positive on 3 of 7 dates. It still fails.
 
 **Post hoc: is the loss just overfitting?** Rare classes make the one-hot features easy to overfit, so we reran with stronger penalties. These runs are not part of the frozen rule.

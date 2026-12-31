@@ -1,0 +1,42 @@
+date 2014-04-16 feasible states 81
+min absolute threshold margin in m 49.1026838975
+eligible union common invariant 1 1 1
+any error offset length 0 0.000000000 of 4
+any error offset length 146 0.000000000 of 4
+any error offset length 300 0.000000000 of 4
+unclipped changes for lines 0
+common worst mistakes at ticks 0 146 300 0 0 0 perfect leads 301
+invariant worst mistakes at ticks 0 146 300 0 0 0 perfect leads 301
+displacement MAE 2014-04-16 C trend hold at 0 then 30 38.95643 107.58974 51.85886 107.58974
+displacement MAE 2014-04-16 R trend hold at 0 then 30 5.85915 0.15577 4.03640 0.15577
+date 2014-04-24 feasible states 1413
+min absolute threshold margin in m 31.7165380862
+eligible union common invariant 18 17 17
+any error offset length 0 0.000000000 of 4
+any error offset length 146 0.000000000 of 4
+any error offset length 300 0.000000000 of 4
+unclipped changes for lines 0
+common worst mistakes at ticks 0 146 300 0 0 0 perfect leads 301
+invariant worst mistakes at ticks 0 146 300 0 0 0 perfect leads 301
+displacement MAE 2014-04-24 C trend hold at 0 then 30 11.05018 67.78646 12.32191 67.78646
+displacement MAE 2014-04-24 R trend hold at 0 then 30 28.41207 38.97409 26.10846 38.97409
+date 2015-04-10 feasible states 7846
+min absolute threshold margin in m 0.0000632905
+eligible union common invariant 41 38 37
+any error offset length 0 0.500000000 of 10
+any error offset length 146 1.668718600 of 10
+any error offset length 300 4.353518600 of 10
+unclipped changes for lines 0
+common worst mistakes at ticks 0 146 300 1 1 1 perfect leads 3
+invariant worst mistakes at ticks 0 146 300 0 0 1 perfect leads 245
+row 2872 always eligible True observed classes [0, 1]
+row 2874 always eligible True observed classes [0]
+error 2872 0 FP cross C seconds 0.500000000 example offset observed projected 2748.8794593000 8.71329 10.01340
+error 2872 146 FN cross C seconds 1.668718600 example offset observed projected 2749.3794593000 10.10732 5.44700
+error 2872 300 FP cross R seconds 1.568718600 example offset observed projected 2747.8294593000 5.66103 10.22770
+error 2874 300 FP cross R seconds 2.784800000 example offset observed projected 2753.2489916500 -0.19745 10.32354
+displacement MAE 2015-04-10 C trend hold at 0 then 30 5.14661 74.32903 11.84768 74.32903
+displacement MAE 2015-04-10 R trend hold at 0 then 30 11.45774 43.03648 19.90558 43.03648
+displacement MAE all C trend hold at 0 then 30 7.50048 72.96126 12.69107 72.96126
+displacement MAE all R trend hold at 0 then 30 16.41607 41.07259 21.47715 41.07259
+Independent nominal counts, MAE and all bound columns agree at 301 leads in 3 dates and pooled.

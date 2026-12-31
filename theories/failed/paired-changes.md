@@ -12,6 +12,8 @@ B is the wearer. Compare successive calls of the same local role in REC, positiv
 
 **Why revisit 0/17?** The original selection issued forecasts earlier, at the end of the third or later same-type and same-count B call. Use the latest other completion in the preceding eight seconds. Among 180 eligible forecasts B switched after 0/17 A switches vs 13/163 A repeats. Under random placement of 13 B switches the probability of zero in 17 is C(167,17)/C(180,17) = 26.26%. Fixing margins per day gives 17.09%. Circular rotations within REC and role give 11.76%. These are reference probabilities on a selected observation, not independent significance tests. The new rounds require fresh A information and allow any B run length.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired there is no zero left. By the original selection B switched after 1/20 switches and 14/179 repeats of A (with the joined codas cut apart too 1/22 and 14/184). The chances given here for a zero then no longer apply. In the paired comparison it is 6 against 5.47 expected in 216 instead of 5 against 5.10 in 204, so there is no reliable division of labor, as before.
+
 ## Four contrasts
 
 1. **Stabilizer.** After two successive A changes, B held its type 6/7 times vs 105/120 after two A repeats. In 12 groups of at least six rounds, the more changeable side stayed the same across halves in three, reversed in two and tied in at least one half in seven. With roles reversed, 19/25 vs 119/136 held. No stable specialization established.

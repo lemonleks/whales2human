@@ -1,0 +1,23 @@
+fixed by date 0 0 0 0 0 0 4 total 4 dates 1
+both by date 0 0 3 0 0 0 6 total 9 dates 2
+neither by date 0 0 0 0 1 0 12 total 13 dates 2
+primary by date 0 0 4 0 1 0 13 total 18 dates 3
+minimum 6 disputed links for ten on three dates
+individual deletions verified 6
+free by date 0 0 4 0 1 0 18 total 23 dates 3
+marks by date 0 0 4 0 1 0 14 total 19 dates 3
+outer by date 0 0 4 0 1 0 18 total 23 dates 3
+five by date 0 0 4 0 1 0 13 total 18 dates 3
+19 March primary possibilities 2 fast [(1350, 1501)]
+19 March marks possibilities 7 fast [(1350, 1501)]
+19 March free possibilities 4 fast [(1350, 1501), (1501, 1350)]
+19 March outer possibilities 14 fast [(1350, 1501), (1501, 1350)]
+29 April distinct fast links in comparisons, all double credits 17
+slower (1368, 1503) fifth mark difference (s) 51.4286111
+slower (1396, 1509) fifth mark difference (s) 82.3957757
+19 March omit (1350, 1501) remaining alternatives 0
+19 March omit (1368, 1503) remaining alternatives 1
+19 March omit (1396, 1509) remaining alternatives 1
+19 March omit (1368, 1503, 1396, 1509) remaining alternatives 0
+19 March possible differences [0, -1]
+All catalogue, graph, maximum and witness checks passed.

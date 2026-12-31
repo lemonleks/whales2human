@@ -1,0 +1,88 @@
+1. The cuts: at most 10 (loose) or 1 (strict) false a minute in the worst of four kinds, and one step lower is over the limit
+   control1  loose  0.8000  worst: dolphin 9.55, one step lower 10.03
+   control1  strict 0.9950  worst: dolphin 1.00, one step lower 1.03
+   control2  loose  0.8600  worst: dolphin 9.33, one step lower 10.12
+   control2  strict 0.9959  worst: dolphin 0.91, one step lower 1.06
+   planted1  loose  0.7700  worst: dolphin 9.76, one step lower 10.21
+   planted1  strict 0.9955  worst: dolphin 0.97, one step lower 1.06
+   planted2  loose  0.7700  worst: dolphin 9.94, one step lower 10.18
+   planted2  strict 0.9963  worst: dolphin 0.97, one step lower 1.03
+   real1     loose  0.9902  worst: dolphin 9.45, one step lower 10.06
+   real1     strict 0.9986  worst: dolphin 1.00, one step lower 1.18
+   real2     loose  0.9716  worst: dolphin 9.58, one step lower 10.55
+   real2     strict 0.9975  worst: dolphin 0.91, one step lower 1.06
+   mixed1    loose  0.8300  worst: dolphin 9.82, one step lower 10.27
+   mixed1    strict 0.9881  worst: dolphin 0.94, one step lower 1.06
+   mixed2    loose  0.8500  worst: dolphin 9.67, one step lower 10.42
+   mixed2    strict 0.9902  worst: dolphin 1.00, one step lower 1.12
+   second1   loose  0.8400  worst: dolphin 10.00, one step lower 10.58
+   second1   strict 0.9950  worst: dolphin 0.97, one step lower 1.06
+   second2   loose  0.8100  worst: dolphin 9.82, one step lower 10.30
+   second2   strict 0.9950  worst: dolphin 1.00, one step lower 1.03
+2. The shares of networks.csv, from the counts
+   all 10 networks, 10 columns each: the same
+3. 18 September, strict cut: clicks, found, reports, shifted times found of asked, share after luck
+   control1  23535   5254  15418   2097 of 167110  0.213
+   control2  23535   3896  11473   1431 of 167110  0.158
+   planted1  23535   6213  18551   2671 of 167110  0.252
+   planted2  23535   3427  10215   1355 of 167110  0.139
+   real1     23535  16079  62997  11967 of 167110  0.658
+   real2     23535  17355  71669  13991 of 167110  0.713
+   mixed1    23535  15949  50709   8346 of 167110  0.661
+   mixed2    23535  15785  48949   7935 of 167110  0.654
+   second1   23535  14838  44785   7255 of 167110  0.614
+   second2   23535  15185  45327   7166 of 167110  0.629
+   in use    23535   8865  28680   4197 of 167110  0.361
+4. The rule (three marks, all must hold)
+   planted: strict +0.039 (+0.029 to +0.049); -0.020 (-0.045 to +0.001) | loose +0.081 +0.070 | marks (False, True, True) FAILED | older mark 3: False
+      false, dolphin, both seeds: 0.80 times, 501 against 623 (0.59 to 1.04)
+      false, quiet, both seeds: 1.30 times, 30 against 23 (0.86 to 1.63)
+      false, orca, both seeds: 1.22 times, 201 against 165, no range: one total only
+      false, sonar, both seeds: 1.24 times, 67 against 54 (0.81 to 1.97)
+      false, shrimp, both seeds: 1.00 times, 7 against 7 (0.50 to 3.00)
+   real: strict +0.445 (+0.303 to +0.563); +0.555 (+0.437 to +0.639) | loose +0.188 +0.331 | marks (True, False, False) FAILED | older mark 3: False
+      false, dolphin, both seeds: 5.94 times, 3699 against 623 (2.59 to 10.73)
+      false, quiet, both seeds: 13.91 times, 320 against 23 (1.50 to 50.00)
+      false, orca, both seeds: 1.19 times, 196 against 165, no range: one total only
+      false, sonar, both seeds: 1.50 times, 81 against 54 (0.83 to 2.87)
+      false, shrimp, both seeds: 0.57 times, 4 against 7 (0.00 to 2.00)
+   mixed: strict +0.447 (+0.424 to +0.469); +0.496 (+0.447 to +0.549) | loose +0.254 +0.345 | marks (True, True, True) PASSED | older mark 3: False
+      false, dolphin, both seeds: 1.10 times, 688 against 623 (0.75 to 1.51)
+      false, quiet, both seeds: 2.09 times, 48 against 23 (0.96 to 4.15)
+      false, orca, both seeds: 1.56 times, 257 against 165, no range: one total only
+      false, sonar, both seeds: 2.70 times, 146 against 54 (1.70 to 4.33)
+      false, shrimp, both seeds: 3.71 times, 26 against 7 (0.00 to 25.00)
+      without each 10-minute block, strict: seed 1 +0.439 to +0.453; seed 2 +0.475 to +0.514 | passes in 15 of 15
+      without the dolphins of 31 July: 1.09 times | marks (True, True, True)
+      without the dolphins of 18 September: 1.55 times | marks (True, True, False)
+   second: strict +0.400 (+0.371 to +0.433); +0.471 (+0.438 to +0.511) | loose +0.277 +0.372 | marks (True, True, True) PASSED | older mark 3: False
+      false, dolphin, both seeds: 1.02 times, 638 against 623 (0.55 to 1.39)
+      false, quiet, both seeds: 1.22 times, 28 against 23 (0.71 to 2.05)
+      false, orca, both seeds: 3.27 times, 540 against 165, no range: one total only
+      false, sonar, both seeds: 3.67 times, 198 against 54 (2.07 to 7.17)
+      false, shrimp, both seeds: 3.14 times, 22 against 7 (0.25 to 19.00)
+      without each 10-minute block, strict: seed 1 +0.386 to +0.406; seed 2 +0.452 to +0.479 | passes in 15 of 15
+      without the dolphins of 31 July: 1.00 times | marks (True, True, True)
+      without the dolphins of 18 September: 1.85 times | marks (True, True, False)
+5. Each block of 18 September alone, strict: clicks, control 1, mixed 1, control 2, mixed 2
+    1    69 0.505 0.923 0.366 0.850
+    2  2212 0.129 0.563 0.087 0.479
+    3  3937 0.057 0.473 0.025 0.429
+    4  1105 0.224 0.695 0.144 0.599
+    5   399 0.368 0.847 0.350 0.868
+    6   696 0.309 0.809 0.259 0.810
+    7  2148 0.230 0.682 0.198 0.708
+    8  1790 0.312 0.775 0.257 0.791
+    9  2564 0.298 0.739 0.269 0.749
+   10   547 0.368 0.778 0.355 0.802
+   11   366 0.228 0.776 0.242 0.801
+   12  3659 0.210 0.703 0.125 0.736
+   13  2056 0.109 0.570 0.036 0.588
+   14   879 0.294 0.672 0.146 0.692
+   15  1108 0.481 0.819 0.382 0.830
+6. Equal numbers of reports on 18 September. Looked up after the score, decides nothing
+   planted with the control's number: seed 1: 15419 reports, 0.216, gain +0.002 (-0.009 to +0.012); seed 2: 11473 reports, 0.154, gain -0.005 (-0.028 to +0.016)
+   real with the control's number: seed 1: 15420 reports, 0.243, gain +0.030 (-0.063 to +0.104); seed 2: 11475 reports, 0.181, gain +0.023 (-0.041 to +0.063)
+   mixed with the control's number: seed 1: 15419 reports, 0.261, gain +0.048 (+0.022 to +0.079); seed 2: 11475 reports, 0.212, gain +0.054 (+0.020 to +0.093)
+   second with the control's number: seed 1: 15421 reports, 0.263, gain +0.049 (+0.022 to +0.080); seed 2: 11475 reports, 0.209, gain +0.051 (+0.020 to +0.084)
+   with the number of the detector in use at its counting cut: control1 0.354; control2 0.338; planted1 0.362; planted2 0.338; real1 0.402; real2 0.393; mixed1 0.436; mixed2 0.446; second1 0.440; second2 0.450 ; in use 0.361

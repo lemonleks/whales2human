@@ -1,0 +1,21 @@
+# T-4064 · Does nose-up pitch during a buzz persist when deep search resumes?
+
+29 December 2026 · @SeiOkami with OpenAI Codex · exploratory caller analysis.
+
+[#4064](https://github.com/DenisSergeevitch/whales2human/pull/4064) reports a 0.1362 rad upward shift beyond matched regular clicking. [#3915](https://github.com/DenisSergeevitch/whales2human/pull/3915) splits the excess around the first buzz mark on the same tags and finds an inconclusive difference between the two portions. Here test whether the within-buzz excess persists after subtracting the pitch shift already visible in the previous search train and restricting both cases and controls to subsequent deep regular clicking. A pursuit-associated maneuver predicts a positive excess on that subset. An already ongoing turn predicts attenuation after the subtraction. A dive-ending explanation predicts attenuation after conditioning on resumed search.
+
+## Input and eligibility
+
+Use Isojunno et al. and the 3S crews' [S299R](../../SOURCES.md#s299r-regular-search-trains), [Supplement_data.csv](https://github.com/Saana-I/MaskingIndicators/blob/e45445912aa1e1ed5793fa9ff62fbbcaf1c6232a/Supplement_data.csv), SHA-256 `6727f0d724cfdc52c54b620380b85d944ce3f41bfdc4be2b305550523005587d`. Raw rows, locations and match lists stay private. Use the 15 spent deployments in #3915: sw16_126a, 130a, 131a, 134a/b, 135a, 136a and sw17_180a, 182a/b, 184a, 186a/b, 188a, 191a. Group by deployment day (tag minus its last letter) and combine 16_134, 16_135 and 16_136 into one overlapping block. No heading, outside clock joins or fresh encounters. Published pitch summaries cannot independently validate source or time a turn.
+
+Parse numeric fields as exact decimals, rejecting missing and nonfinite values where required. Strip text. For each tag cut at the first original CAS/HPS/MPS start, or infinity if absent. At equal starts retain one label row if all fields used after the cut agree, otherwise leave an unusable barrier. Count adjacent rows before filtering. Each eligible train has BP exposure, positive duration, both ends strictly before the cut and both depths at least 200 m. Each adjacent pair needs a gap from prior end to next start in [0,60] s and agreement with the prior nextLabel. Reliable RC means at least five clicks and no more than five per second.
+
+A reliable RC must immediately precede target B (BUZZ case or reliable RC control). Require both pitches on A and B and finite A mean vertical speed. Primary support additionally requires the immediately following train C to be eligible reliable RC, with B-to-C adjacency as above and C ending at least 30 s after B ends. This is retrospective evidence of resumed deep clicking. Missing later rows cannot establish cessation or a terminal ascent.
+
+## Matched contrast and decision
+
+For each BUZZ match all RC targets on the same tag with disjoint source trains and absolute differences at most 0.1 rad in B opening pitch, 150 m in B opening depth, 0.1 rad in A mean-minus-opening pitch and 0.2 m/s in A mean vertical speed, with B durations within a factor of two inclusive. Let W and P be mean-minus-opening pitch on B and A respectively. Subtract the control mean from W, P and W−P separately. Average matched cases by tag (minimum five), tags by day, days by block, then blocks equally.
+
+Report candidate and match counts, uncovered cases, block estimates, reuse and single-block omissions. Rebuild matches without the C condition as a comparison, retaining the same minimum. Repeat primary among pairs with A absolute mean vertical speed ≤0.2 m/s, and report support. With ≥6 primary blocks, a descriptive lead requires W−P ≥0.035 rad, W positive, W−P positive under every block omission, and two-sided exact block sign-flip tail ≤0.05 (inclusive ties). Fewer blocks is inconclusive. Otherwise report the estimates against the gate. The calculation assumes symmetric independent block signs and cannot adjudicate capture or a listener response.
+
+Run `python -I experiments/s299r-nonterminal-buzz-pitch/score.py INPUT.csv` and the separate `check.py INPUT.csv`. Independently rebuild adjacency and matching, check aggregate scores and verify input hash. Test on synchronized continuous pitch, pressure and sound with an independently marked ascent and capture attempt.

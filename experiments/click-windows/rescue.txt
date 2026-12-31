@@ -1,0 +1,19 @@
+Gap marks 110 required 66
+Guard ms, possible rescues at outside tolerances 10 and 11 ms, free phase upper
+42 0 0 5
+50 0 0 5
+100 1 1 5
+Direct witness, 195623 at -290 ppm and 97.171 s 43
+File, direct upper, direct plus free phase upper, joint upper, refined upper, smaller upper
+025428 21 26 21 21 21
+055841 24 29 27 27 27
+104802 29 34 34 34 34
+115913 25 30 26 26 26
+130335 21 26 22 22 22
+140703 19 24 22 22 22
+150351 26 31 28 28 28
+165950 22 27 25 25 25
+180156 16 21 18 18 18
+190100 21 26 23 23 23
+195623 43 48 44 43 43
+205819 40 45 42 42 42

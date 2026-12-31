@@ -1,0 +1,24 @@
+Starting tracks 6691 {'unclear': 3582, 'no_distinct': 2279, 'issued': 386, 'bearing': 151, 'collision': 243, 'overlap': 50}
+Nonreciprocal directions 52
+Pairs 167 dates 92 weeks 50 {'neither': 71, 'one': 58, 'apart': 23, 'joint': 15} changed pairs under shifts {-60: 0, 60: 0}
+Joint checks 15 dates 9 weeks 9
+H G M Q gap70 gap50 gap0 swap
+12.005614 12.172940 11.951379 11.822761 6.163949 6.236122 8.027748 12.086245
+Masked 9 {'kept': 11, 'flipped': 4}
+H minus G -0.167326 win tie loss 3 9 3
+M minus Q +0.128618 win tie loss 3 10 2
+H minus M +0.054236 win tie loss 7 2 6
+H minus Q +0.182853 win tie loss 8 0 7
+Stricter returns 11 gain -0.622881
+Equal date gain -0.275839
+Date pairs gain gain_without_date
+2022-07-17 3 -0.572657 -0.065993
+2022-09-27 1 +0.000000 -0.179278
+2022-10-17 1 +0.000000 -0.179278
+2023-04-13 2 +0.043300 -0.199730
+2023-06-13 1 +0.000000 -0.179278
+2023-06-23 3 +0.537341 -0.343492
+2023-07-14 1 -2.490537 -0.001382
+2023-07-22 1 +0.000000 -0.179278
+2024-01-16 2 +0.000000 -0.193068
+95% week interval -0.711755 +0.242660 empty 1

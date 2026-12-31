@@ -13,6 +13,15 @@ It helped on none of the dates. This says little about what a whale
 could hear or use. In 45 of 69 forecasts the model made no adjustment
 because the training data pointed the other way.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the model makes no
+adjustment in any of 70 forecasts, so the error is 0.024345 with and
+without the order (with the joined codas cut apart too 0.024362). It was
+45 of 69 before. The order still helps on no date, and the forecast
+stays retired.
+
 ## What could the second whale do?
 
 A coda is a short series of clicks. Imagine the same two long and

@@ -1,0 +1,48 @@
+{'network': 'control1', 'cut_loose': 0.8, 'cut_strict': 0.995, 'sep18_loose': 0.6303, 'sep18_strict': 0.2135, 'jul31_loose': 0.9178, 'jul31_strict': 0.5022, 'planted_hunting': 0.8157, 'planted_coda': 0.7975, 'false_orca': 2.5752, 'false_sonar': 0.3647, 'false_dolphin': 9.5455, 'false_quiet': 0.7857, 'false_shrimp': 0.0667}
+{'network': 'control2', 'cut_loose': 0.86, 'cut_strict': 0.9959, 'sep18_loose': 0.5441, 'sep18_strict': 0.1584, 'jul31_loose': 0.8437, 'jul31_strict': 0.317, 'planted_hunting': 0.8009, 'planted_coda': 0.781, 'false_orca': 1.8053, 'false_sonar': 0.2706, 'false_dolphin': 9.3333, 'false_quiet': 0.8571, 'false_shrimp': 0.1667}
+{'network': 'planted1', 'cut_loose': 0.77, 'cut_strict': 0.9955, 'sep18_loose': 0.711, 'sep18_strict': 0.2521, 'jul31_loose': 0.9285, 'jul31_strict': 0.5821, 'planted_hunting': 0.8201, 'planted_coda': 0.8065, 'false_orca': 3.3982, 'false_sonar': 0.4824, 'false_dolphin': 8.4848, 'false_quiet': 1.0714, 'false_shrimp': 0.1333}
+{'network': 'planted2', 'cut_loose': 0.77, 'cut_strict': 0.9963, 'sep18_loose': 0.6143, 'sep18_strict': 0.1387, 'jul31_loose': 0.909, 'jul31_strict': 0.4986, 'planted_hunting': 0.828, 'planted_coda': 0.8095, 'false_orca': 1.9381, 'false_sonar': 0.3059, 'false_dolphin': 6.697, 'false_quiet': 1.0714, 'false_shrimp': 0.1}
+{'network': 'real1', 'cut_loose': 0.9902, 'cut_strict': 0.9986, 'sep18_loose': 0.8185, 'sep18_strict': 0.6584, 'jul31_loose': 0.847, 'jul31_strict': 0.6581, 'planted_hunting': 0.6347, 'planted_coda': 0.6376, 'false_orca': 3.3451, 'false_sonar': 0.7294, 'false_dolphin': 79.2727, 'false_quiet': 21.0, 'false_shrimp': 0.0667}
+{'network': 'real2', 'cut_loose': 0.9716, 'cut_strict': 0.9975, 'sep18_loose': 0.8747, 'sep18_strict': 0.7131, 'jul31_loose': 0.8871, 'jul31_strict': 0.7218, 'planted_hunting': 0.7032, 'planted_coda': 0.6873, 'false_orca': 1.8584, 'false_sonar': 0.2235, 'false_dolphin': 32.8182, 'false_quiet': 1.8571, 'false_shrimp': 0.0667}
+{'network': 'mixed1', 'cut_loose': 0.83, 'cut_strict': 0.9881, 'sep18_loose': 0.8846, 'sep18_strict': 0.6607, 'jul31_loose': 0.9803, 'jul31_strict': 0.8678, 'planted_hunting': 0.8131, 'planted_coda': 0.7862, 'false_orca': 4.354, 'false_sonar': 1.2118, 'false_dolphin': 11.5758, 'false_quiet': 2.4286, 'false_shrimp': 0.5}
+{'network': 'mixed2', 'cut_loose': 0.85, 'cut_strict': 0.9902, 'sep18_loose': 0.8893, 'sep18_strict': 0.6542, 'jul31_loose': 0.9875, 'jul31_strict': 0.8468, 'planted_hunting': 0.7982, 'planted_coda': 0.7778, 'false_orca': 2.469, 'false_sonar': 0.5059, 'false_dolphin': 9.2727, 'false_quiet': 1.0, 'false_shrimp': 0.3667}
+{'network': 'second1', 'cut_loose': 0.84, 'cut_strict': 0.995, 'sep18_loose': 0.9068, 'sep18_strict': 0.6136, 'jul31_loose': 0.9802, 'jul31_strict': 0.7741, 'planted_hunting': 0.7997, 'planted_coda': 0.782, 'false_orca': 8.0443, 'false_sonar': 1.2235, 'false_dolphin': 12.1515, 'false_quiet': 1.0714, 'false_shrimp': 0.4333}
+{'network': 'second2', 'cut_loose': 0.81, 'cut_strict': 0.995, 'sep18_loose': 0.9164, 'sep18_strict': 0.6293, 'jul31_loose': 0.9856, 'jul31_strict': 0.7924, 'planted_hunting': 0.8082, 'planted_coda': 0.7897, 'false_orca': 6.292, 'false_sonar': 1.1059, 'false_dolphin': 7.1818, 'false_quiet': 0.9286, 'false_shrimp': 0.3}
+
+== planted less control
+  seed 1 {'strict': 0.039, 'low': 0.029, 'high': 0.049, 'loose': 0.081, 'loose_low': 0.057, 'loose_high': 0.1, 'hunting': 0.004, 'coda': 0.009, 'arm_orca': 3.398, 'arm_sonar': 0.482, 'arm_dolphin': 8.485, 'arm_quiet': 1.071, 'arm_shrimp': 0.133, 'con_orca': 2.575, 'con_sonar': 0.365, 'con_dolphin': 9.545, 'con_quiet': 0.786, 'con_shrimp': 0.067}
+  seed 2 {'strict': -0.02, 'low': -0.045, 'high': 0.001, 'loose': 0.07, 'loose_low': 0.037, 'loose_high': 0.096, 'hunting': 0.027, 'coda': 0.028, 'arm_orca': 1.938, 'arm_sonar': 0.306, 'arm_dolphin': 6.697, 'arm_quiet': 1.071, 'arm_shrimp': 0.1, 'con_orca': 1.805, 'con_sonar': 0.271, 'con_dolphin': 9.333, 'con_quiet': 0.857, 'con_shrimp': 0.167}
+  false, dolphin, both seeds, over control: 0.80 times (0.59 to 1.04), 501 against 623
+  false, quiet, both seeds, over control: 1.30 times (0.86 to 1.63), 30 against 23
+  marks 1, 2, 3 (changed rule, decides): (False, True, True) | old mark 3: False | VERDICT: FAILED
+
+== real less control
+  seed 1 {'strict': 0.445, 'low': 0.303, 'high': 0.563, 'loose': 0.188, 'loose_low': 0.061, 'loose_high': 0.308, 'hunting': -0.181, 'coda': -0.16, 'arm_orca': 3.345, 'arm_sonar': 0.729, 'arm_dolphin': 79.273, 'arm_quiet': 21.0, 'arm_shrimp': 0.067, 'con_orca': 2.575, 'con_sonar': 0.365, 'con_dolphin': 9.545, 'con_quiet': 0.786, 'con_shrimp': 0.067}
+  seed 2 {'strict': 0.555, 'low': 0.437, 'high': 0.639, 'loose': 0.331, 'loose_low': 0.209, 'loose_high': 0.431, 'hunting': -0.098, 'coda': -0.094, 'arm_orca': 1.858, 'arm_sonar': 0.224, 'arm_dolphin': 32.818, 'arm_quiet': 1.857, 'arm_shrimp': 0.067, 'con_orca': 1.805, 'con_sonar': 0.271, 'con_dolphin': 9.333, 'con_quiet': 0.857, 'con_shrimp': 0.167}
+  false, dolphin, both seeds, over control: 5.94 times (2.59 to 10.73), 3699 against 623
+  false, quiet, both seeds, over control: 13.91 times (1.50 to 50.00), 320 against 23
+  marks 1, 2, 3 (changed rule, decides): (True, False, False) | old mark 3: False | VERDICT: FAILED
+
+== mixed less control
+  seed 1 {'strict': 0.447, 'low': 0.424, 'high': 0.469, 'loose': 0.254, 'loose_low': 0.192, 'loose_high': 0.312, 'hunting': -0.003, 'coda': -0.011, 'arm_orca': 4.354, 'arm_sonar': 1.212, 'arm_dolphin': 11.576, 'arm_quiet': 2.429, 'arm_shrimp': 0.5, 'con_orca': 2.575, 'con_sonar': 0.365, 'con_dolphin': 9.545, 'con_quiet': 0.786, 'con_shrimp': 0.067}
+  seed 2 {'strict': 0.496, 'low': 0.447, 'high': 0.549, 'loose': 0.345, 'loose_low': 0.271, 'loose_high': 0.404, 'hunting': -0.003, 'coda': -0.003, 'arm_orca': 2.469, 'arm_sonar': 0.506, 'arm_dolphin': 9.273, 'arm_quiet': 1.0, 'arm_shrimp': 0.367, 'con_orca': 1.805, 'con_sonar': 0.271, 'con_dolphin': 9.333, 'con_quiet': 0.857, 'con_shrimp': 0.167}
+  false, dolphin, both seeds, over control: 1.10 times (0.75 to 1.51), 688 against 623
+  false, quiet, both seeds, over control: 2.09 times (0.96 to 4.15), 48 against 23
+  marks 1, 2, 3 (changed rule, decides): (True, True, True) | old mark 3: False | VERDICT: PASSED, better on development sound only
+  part of the gain of the arm real, strict: [1.01, 0.89] | strict, less the arm real: [('+0.002', '-0.126', '+0.145'), ('-0.059', '-0.176', '+0.071')]
+  without each 10-minute block, strict: ['+0.439 to +0.453', '+0.475 to +0.514'] | same verdict in 15 of 15
+  without dolphin day 20170731 false over control 1.09 | marks (True, True, True)
+  without dolphin day 20170918 false over control 1.55 | marks (True, True, False)
+
+== second less control
+  seed 1 {'strict': 0.4, 'low': 0.371, 'high': 0.433, 'loose': 0.277, 'loose_low': 0.208, 'loose_high': 0.34, 'hunting': -0.016, 'coda': -0.016, 'arm_orca': 8.044, 'arm_sonar': 1.224, 'arm_dolphin': 12.152, 'arm_quiet': 1.071, 'arm_shrimp': 0.433, 'con_orca': 2.575, 'con_sonar': 0.365, 'con_dolphin': 9.545, 'con_quiet': 0.786, 'con_shrimp': 0.067}
+  seed 2 {'strict': 0.471, 'low': 0.438, 'high': 0.511, 'loose': 0.372, 'loose_low': 0.28, 'loose_high': 0.45, 'hunting': 0.007, 'coda': 0.009, 'arm_orca': 6.292, 'arm_sonar': 1.106, 'arm_dolphin': 7.182, 'arm_quiet': 0.929, 'arm_shrimp': 0.3, 'con_orca': 1.805, 'con_sonar': 0.271, 'con_dolphin': 9.333, 'con_quiet': 0.857, 'con_shrimp': 0.167}
+  false, dolphin, both seeds, over control: 1.02 times (0.55 to 1.39), 638 against 623
+  false, quiet, both seeds, over control: 1.22 times (0.71 to 2.05), 28 against 23
+  marks 1, 2, 3 (changed rule, decides): (True, True, True) | old mark 3: False | VERDICT: PASSED, better on development sound only
+  part of the gain of the arm real, strict: [0.9, 0.85] | strict, less the arm real: [('-0.045', '-0.178', '+0.105'), ('-0.084', '-0.179', '+0.030')]
+  without each 10-minute block, strict: ['+0.386 to +0.406', '+0.452 to +0.479'] | same verdict in 15 of 15
+  without dolphin day 20170731 false over control 1.0 | marks (True, True, True)
+  without dolphin day 20170918 false over control 1.85 | marks (True, True, False)
+
+second less mixed, strict (exploratory): [('-0.047', '-0.060', '-0.032'), ('-0.025', '-0.053', '+0.001')]

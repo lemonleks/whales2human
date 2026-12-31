@@ -126,6 +126,28 @@ A start. It asks if the acoustic pattern tracked earlier movement.
 | Also require complete series | 196 | −2.57% | 68 | −2.17% |
 | Three consecutive annotated starts only | 70 | +14.19% | 36 | −8.34% |
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the check with
+similar pulses for A, distinct from B, loses 2.47% on the early dates.
+Only with the joined codas cut apart too it gains 9.0% (+0.3 to +12.0%).
+The planned forecast is not rescued: frozen, it loses 0.78% and 10.2% on
+the later dates (published 3.31%).
+
+*Added 30 December 2026 by @egbred, audits by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765),
+[#2118](https://github.com/DenisSergeevitch/whales2human/pull/2118)):* two
+more repairs, each alone and on the published rows of S19A. With the
+[drifting posture put right](../../experiments/posture-audit/README.md)
+three losses on the early dates become small gains: 0.57% for the frozen
+forecast, 0.93% without gaps ≤2 ms and 0.21% with complete series as well.
+On the later dates the frozen forecast loses 3.55%. Clipped, the early
+error falls from 2.992° to 2.989°, where it rose from 2.80° to 2.86°
+(*Check the loss*, below). With the [wrong compasses
+repaired](../../experiments/compass-audit/README.md) the frozen forecast
+loses 7.01% early and 3.23% later. It stays retired.
+
 - **Break the link.** Rotate D in just the added term within date, REC,
   A role and order. The main effects, motion and call times stay fixed.
   196 early and 55 later endpoints could move. Of 999 rotations, 933
@@ -143,6 +165,14 @@ A start. It asks if the acoustic pattern tracked earlier movement.
   +4.68% and −3.32%. Restricting to adjacent starts helped on all five
   early dates with the opposite slope, then lost on both later dates.
   That post hoc restriction cannot establish a reverse response.
+
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+leaving out March 2 (*Check the loss*) gives the same gain on the later
+dates, +1.1%. With the joined codas cut apart too it gives a loss of
+10.8%, or a gain of 5.0% if the codas of line 3228 start at the times
+of S01. The verdict stays.
 
 ## Which whales were involved?
 

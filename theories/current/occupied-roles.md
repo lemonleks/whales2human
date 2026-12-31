@@ -85,6 +85,16 @@ C=141.75007. Both miss by the same amount. With free variation
 inside the slot each individual range covers its target, yet
 the simultaneous miss remains 4.37.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired this miss is 4.73.
+With the joined codas cut apart too nothing is left of it, and without
+the 77 changed rows neither. The planned miss is 16.21 of 263 (10.26 of
+266 with the cut, published 15.75 of 262), and with the cut its smallest
+value without one date is 6.58, after dropping 31 March and not 26
+March. The planned checks hold.
+
 [Full output, contrasts and nearest points](../../experiments/occupied-roles/compare.txt)
 · [Independent reconstruction and linear programs](../../experiments/occupied-roles/second.txt)
 

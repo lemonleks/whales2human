@@ -16,6 +16,12 @@ Effects use 100 × natural log interval. The main screen retained 5,188 focal mi
 
 The same autonomous detector defines both pace and company. Onsets and disappearances may reflect masking, beam direction or track splitting. [#4270](https://github.com/DenisSergeevitch/whales2human/pull/4270) found pace-dependent detection loss and [#4367](../../experiments/neighbour-level/README.md) left masking uncertain at Blake. Five switches survived the loudness check. None of the inputs identifies individuals or shows what the focal whale heard. A prospective test needs two synchronized receivers or paired tags, with a companion independently tracked through gaps at the test receiver and focal depth measured before and after the change.
 
+## Weak detections at the switch
+
+The [30 December audit](../../experiments/recheck-blake-weak-company/README.md) in [#5162](https://github.com/DenisSergeevitch/whales2human/pull/5162) found that the same companion had 1–14 assigned clicks on the apparently solo side of 14 of 95 switches, including 10 of 72 with a matched comparison. Removing those cases shifts the pooled estimate by −0.99 log points on common date support (95% block interval −3.27 to +0.81). Weak counts show that a detected switch can occur while the tracker still assigns clicks to both tracks. The effect on the pace estimate remains uncertain.
+
+
+
 ## Replay
 
 The 13 published [T-2986](../../tools/whale-minutes.md) tables were used before in [#4415](https://github.com/DenisSergeevitch/whales2human/pull/4415). [SADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) credits University of New Hampshire, JASCO, ADEON and NOAA NCEI. The programs need Python 3.11 and the local Git objects. They fetch nothing. The first execution stopped before reading the data because the manifest lives at a later revision than the inputs. [The correction](https://github.com/SeiOkami/whales2human/commit/f8b701e865f11a735ca730e08b1d65385978499b) pins the manifest separately and keeps the plan's data revision and scoring rule.

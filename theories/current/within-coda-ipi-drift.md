@@ -23,6 +23,8 @@ MAD is the median distance of the IPIs of a coda from their median. CV is their 
 | **2b.** `Focal` = 1 against 0. Same tag, date and number of clicks | MAD -0.0327 ms, CV -0.067, both p = 0.001. Lower on 12 of 13 dates | `SUPPORTED` for both |
 | **2c.** Overlapping codas against others, `Focal` = 1 only | MAD: every date alike +0.0006 ms, 95% -0.0044 to +0.0047. CV: +0.0104, p = 0.026 | MAD `NULL`, CV `MIXED` |
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired the CV of test 2c reads `NULL` too. A thirteenth date comes in, and with every date alike the difference is +0.0077 (−0.011 to +0.028). Without the 77 changed rows it stays `MIXED`. All other verdicts of the table stay.
+
 In 2b the MAD of `Focal` = 0 is 2.0 times as large by the median (0.0167 against 0.0083 ms) and 4.1 times by the mean (0.0454 against 0.0111 ms).
 
 ## The small fall (added after scoring)

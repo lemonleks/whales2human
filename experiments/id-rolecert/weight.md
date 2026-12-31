@@ -4,6 +4,8 @@
 
 A uniformly sampled retained start has positive mean gain throughout the allowed role maps. Giving every date the same weight permits either sign. This difference remains after excluding the largest date. All gains are bits per start.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired the range without the largest date is +.0032 to +.0466. With the joined codas cut apart too it is −.0011 to +.0417, so either sign is possible there and two exchanges suffice.
+
 | Weight | Starts | Recorded | All pairs exchanged | Coherent range | Minimum flip | Minimum locks |
 |---|---:|---:|---:|---:|---:|---:|
 | Date | 1,209 | −0.002471 | +0.000960 | −0.011051 to +0.009520 | 2 | 7 |

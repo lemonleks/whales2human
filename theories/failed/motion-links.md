@@ -15,6 +15,8 @@ of movement shared across seconds, mean absolute error rose from
 0.069416 with history to 0.069674 with the cue. The median gave
 0.062392. Retire these specific forecasts.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669)):* with the [drifting posture put right](../../experiments/posture-audit/README.md#same-verdict-but-a-sentence-no-longer-holds) the training median beats 15 of the 16. The other one is about roll, and the roll of the repair [failed its checks](../../experiments/posture-audit/README.md#what-this-cannot-clear), so it is open. The forecasts still fail.
+
 ## Which comparison?
 
 [#916](https://github.com/DenisSergeevitch/whales2human/pull/916)

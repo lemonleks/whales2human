@@ -10,8 +10,17 @@
 | Does one whale start within a second because it heard the other begin? | S19A and S04 | [#1408 · Joining](joining-summary.md#next-test) | Synchronized tags, or tags and a hydrophone array in the same new encounter, to tell whether the sound reached each whale before it started. |
 | Does a new arrival change an ongoing coda? | S19A and S04 | [A click still pending](coda-in-progress.md) · [The one stop also occurred in its matched control](coda-in-progress.md#did-the-only-apparent-stop-differ-from-an-ordinary-ending) | New synchronized encounters with direct arrival times and one- and two-click attempts retained. Check whether new timing helps beyond the earlier rhythms. |
 | Does an outsider interrupt more often than a usual partner? | Seven S19A development dates | [Next click after entry](third-stop.md) | Count disagreements after the shortest listed length. All three repeat matches were at two clicks, where this export already implies continuation. |
+| Does a label repeat its previous interval exactly? | The 17 completed sequences in S19A and their S01 counterparts | [Timing precision](reply-clocks.md#how-close-was-the-nearest-period-repeat) | Independent onset marks on a documented clock. The two exports agree on linked start times after a known offset. |
 
 Moving the pause cutoff from 2.0 to 2.2 seconds on S19A alone sends us back to [#1402](pause-summary.md#where-we-stop). A suspected timestamp error still merits an audit. A [ten-second count](ten-second-total.md) asked a different question on familiar recordings. Did a whale add a call or move one forward? That test was inconclusive. Check any new pair with the [data audit](../../.agents/skills/whale-data-audit/SKILL.md) before treating it as independent.
+
+[Reply clocks](reply-clocks.md) gives a synthetic example in which a
+shared change produces the same starts as following, even with both
+earlier rhythms measured. A new test also needs an independent check
+of such changes and how often that check misses one.
+[Misses clustered in one period](reply-clocks.md#what-if-a-marker-fails-for-a-whole-period)
+can defeat the pooled test. Measure the duration of outages as well as
+their rate and retain tied deviations when checking sensitivity.
 
 [A late return during an overlap](../failed/late-flanks.md) raised error on the next complete gap by 1.184 ms. The same update hurt more on the earlier gap. Test matched on-time and late returns with both voices localized and the earlier gap already measured.
 

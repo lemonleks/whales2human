@@ -7,6 +7,15 @@ minimum of five. Matched moments still give too little support to
 identify a missed stroke. See [the audit](../../experiments/posture-audit/)
 and [decision 0605](../../experiments/posture-audit/decisions.csv).
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+as well the majority rule fails again. S19A line 156 lists clicks more
+than once, so its coda was taken to end too early. Read right, its
+late crossing has a stable history and neither signal weakens. Both
+then weaken in 3 of 6, and more than half is asked. Without line 741
+it is 3 of 5. With the published posture it stays 4 of 8.
+
 This correction uses @sergey-nechaev’s [S06 reanalysis](https://github.com/DenisSergeevitch/whales2human/pull/2669),
 [updated in #3765](https://github.com/DenisSergeevitch/whales2human/pull/3765).
 It reuses the same recordings. The repaired angles are estimates.

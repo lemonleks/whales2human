@@ -2,6 +2,8 @@
 
 The full eight-date result needs two exchanges to make the gain positive, or seven confirmations of the recorded roles to guarantee a negative gain. **Neither budget is stable under date omission.** Scores and training counts stayed frozen throughout.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired one exchange makes the gain positive, and twelve confirmations are needed to guarantee a negative one. With the joined codas cut apart too it is five and three. The type is the outcome here, so the table without the 77 changed rows decides. There the gain is positive without any exchange (+0.0032), and no number of confirmations makes it negative. Neither budget is stable under date omission on any of these tables.
+
 | Omitted date | Targets removed | Unchanged gain, bits | Minimum swaps | Minimum confirmations |
 |---|---:|---:|---:|---:|
 | None | 0 | −0.002471 | 2 | 7 |

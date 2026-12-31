@@ -12,6 +12,14 @@ The manual and automated labels both say *a* for one and *i* for the
 other. But a second series was already starting during the *i* call.
 Every eligible comparison has a marked overlap on at least one side.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#same-verdict-but-a-sentence-no-longer-holds)
+there is a third pair, on 31 March 2015 (rows 2001 and 2016). It is within
+the limits by little: 14.4° apart in pitch, where 15° are allowed. The
+planned screen still fails.
+
 A linguistic minimal pair would differ in one sound property and have
 different meanings. Here we can search for close acoustic neighbors.
 We cannot show that the animals hear a contrast, use it to distinguish

@@ -4,6 +4,8 @@
 
 Outside 2 March 2015, the joint changes had a **date-balanced excess of −0.981 percentage points** against within-conversation rotations. This primary comparison had 12 joint changes in 200 annotated step pairs, against 11.56 expected in the pooled count. The pooled count weights pairs equally, so its small positive difference can coexist with a negative date-balanced result. Single-date omissions leave −1.478 to −0.032 points. The sign is unstable: the two negative dates contribute 18 pairs, and omitting both gives +0.857 points.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* the sign turns with the rows of S19A. Eleven conversations were left out for unusable marks, because one row in each [lists a click twice](../../experiments/s19a-rows/README.md). With every click once they come back, and with them 16 April 2014, 13 pairs with 4 joint changes against 2.18. The excess is then +1.25 points (−0.02 to +1.38 without one date), with 16 joint changes in 237 pairs against 12.44. With the joined codas cut apart too it is +1.26. The type is the outcome here, so the table without the 77 changed rows decides: +2.07 (+0.70 to +2.28), 17 in 229 against 10.17.
+
 | Spent group | Dates | Pairs | Joint changes | Rotation expected | Date-balanced excess, points | Minimum handoffs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Outside 2 March, primary | 10 | 200 | 12 | 11.56 | −0.981 | 0 |

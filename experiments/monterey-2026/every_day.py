@@ -150,7 +150,7 @@ def calendar(have, days, pace, spacing, used):
     q["visit"] = pd.Series(np.cumsum(np.r_[True, np.diff(at) > 2]), q.index[at], dtype="Int64")
     q["used_before"] = pd.Series(used)
     whole = ["stretches", "finds", "rows", "rows_on_a_clock", "whales", "trains", "fetched", "loud", "with_spacing", "large"]
-    return q.astype({c: "Int64" for c in whole}).round({"hours": 2, "noise": 1, "minutes_with_a_clock": 1, "pace_s": 3})[
+    return q.astype({c: "Int64" for c in whole}).round({"hours": 2, "noise": 3, "minutes_with_a_clock": 1, "pace_s": 3})[
         ["hydrophone", "sound", "bytes", "finds_of", "hours", "stretches", "noise", "finds", "rows", "rows_on_a_clock", "minutes_with_a_clock", "whales", "trains", "pace_s", "fetched", "loud", "with_spacing", "large", "visit", "used_before"]
     ]
 

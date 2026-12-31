@@ -1,0 +1,74 @@
+PLANNED (unchanged): dev 214/24, held 128 codas 18 excursions 5 dates 16 clusters | cue log_dur -0.171 | rival 0.03430 with cue 0.04832 gain -0.01402 (-0.04440 .. +0.00804) dates 2/5 FAILED
+
+What documented wear removes (tag: on..off s, window end of the planned run; codas):
+  sw106a: 9925..30598, planned end 30625; 7 -> 7
+  sw106b: 0..32117, planned end 32145; 5 -> 5
+  sw114b: 0..23339, planned end 23360; 23 -> 23
+  sw061b: 0..26738, planned end 26800; 110 -> 110
+  sw078b: 642..18930, planned end 18930; 4 -> 4
+  sw078c: 0..36143, planned end 36244; 14 -> 14
+  sw085a: 0..34153, planned end 34230; 15 -> 15
+  sw090a: 0..36851, planned end 36632; 26 -> 26
+  sw090b: 0..32423, planned end 32455; 10 -> 10
+  sw091a: 0..31504, planned end 33556; 22 -> 22
+  sw091b: 5373..29500, planned end 31758; 23 -> 18; censored 5
+      excursion returning at 31698.3 s: lines 2800, 2801, 2804, 2806, 2807, planned gain +0.06551
+  sw097a: 0..23060, planned end 25225; 6 -> 6
+  sw100a: 0..20510, planned end 19900; 11 -> 11
+  sw100b: 0..33917, planned end 36404; 19 -> 19
+  sw103a: 0..22118, planned end 22026; 26 -> 26
+  sw133a: 0..22222, planned end 23807; 21 -> 14; censored 7
+      excursion returning at 23747.2 s: lines 3718, 3719, 3723, 3724, 3725, 3730, 3732, planned gain +0.06245
+
+Cue choice again on the censored development codas:
+DEVELOPMENT leave-one-date-out (chooses the cue)
+  fast: date gains +0.0114 -0.0046 +0.0068 -0.0025 +0.0017 -0.0054 | mean +0.00123, positive 3/6
+  log_dur: date gains +0.0401 -0.0025 +0.0330 -0.0386 +0.0096 +0.0286 | mean +0.01171, positive 4/6
+  nclicks: date gains +0.0152 +0.0103 +0.0021 -0.0120 +0.0093 +0.0091 | mean +0.00566, positive 5/6
+  chosen cue: log_dur
+
+WEAR (deployments.csv): dev 214/24, held 116 codas 16 excursions 5 dates 14 clusters | cue log_dur -0.171 | rival 0.02088 with cue 0.04465 gain -0.02377 (-0.05617 .. -0.00418) dates 1/5 FAILED
+    2015-04-01: 5 excursions, 40 codas, gain +0.00237
+    2015-04-07: 1 excursions, 6 codas, gain -0.00815
+    2015-04-10: 4 excursions, 30 codas, gain -0.01626
+    2016-04-12: 4 excursions, 26 codas, gain -0.07637
+    2016-05-12: 2 excursions, 14 codas, gain -0.00676
+  leave one held-out date out: without 2015-04-01 -0.03565; without 2015-04-07 -0.02481; without 2015-04-10 -0.02627; without 2016-04-12 -0.00624; without 2016-05-12 -0.02620
+  leave one excursion out: gain from -0.02829 to -0.01187
+
+Other readings:
+  planned model, censored held-out codas only: dev 214/24, held 116 codas 16 excursions 5 dates 14 clusters | cue log_dur -0.171 | rival 0.02088 with cue 0.04465 gain -0.02377 (-0.05617 .. -0.00418) dates 1/5 FAILED
+  ends of wear from tools/s06.py: dev 214/24, held 116 codas 16 excursions 5 dates 14 clusters | cue log_dur -0.171 | rival 0.02088 with cue 0.04465 gain -0.02377 (-0.05617 .. -0.00418) dates 1/5 FAILED
+  shared-click clocks for 078 and 090: dev 210/24, held 116 codas 16 excursions 5 dates 14 clusters | cue log_dur -0.158 | rival 0.02139 with cue 0.04274 gain -0.02135 (-0.05075 .. -0.00359) dates 1/5 FAILED
+  without the repeat whales (sw091a, sw097a, sw133a): dev 214/24, held 74 codas 10 excursions 3 dates 10 clusters | cue log_dur -0.171 | rival 0.02615 with cue 0.05690 gain -0.03076 (-0.07301 .. +0.00350) dates 1/3 FAILED
+
+The page's other checks, planned run and within wear (both post hoc):
+  planned: clusters as the plan words them 15, -0.04411 .. +0.00836
+    unweighted standardization: best on development log_dur, gain -0.01398
+    without the pitch columns: best on development log_dur, gain -0.02133 (-0.06815 .. +0.01436), dates 2/5
+    codas not ascending: 100 codas, 13 excursions, gain -0.01900
+    printed by #876 (all tags but sw133a): 15 excursions, gain -0.02009
+    not printed by #876 (sw133a): 3 excursions, gain +0.01631
+  within wear: clusters as the plan words them 14, -0.05617 .. -0.00418
+    unweighted standardization: best on development log_dur, gain -0.02379
+    without the pitch columns: best on development log_dur, gain -0.03535 (-0.08644 .. -0.00237), dates 1/5
+    codas not ascending: 88 codas, 11 excursions, gain -0.03409
+    printed by #876 (all tags but sw133a): 14 excursions, gain -0.02620
+    not printed by #876 (sw133a): 2 excursions, gain -0.00676
+
+Longest time from a scored coda to a return within wear 3306 s; longest stay between two visits 3679 s
+
+Bounds for the censored held-out excursions (return any time from the end of wear to 90 min after the coda):
+  sw091b: 5 codas, 1361 to 1382 s before the end of wear; gain -0.12371 to +0.14740
+  sw133a: 7 codas, 1868 to 1938 s before the end of wear; gain -0.05079 to +0.14976
+  mean over 18 excursions with them: -0.03082 to -0.00462
+
+Annotation time and sensor time (sw091a skips 11.23 s at sensor second 6,432; sw078c skips 9 to 17 s at 16,346):
+  sw091a: 22 scored codas, 22 after the skip; first at 6786 s; time to the return spans the skip for 0, time since the surface for 3
+  sw078c: 14 scored codas, 14 after the skip; first at 21209 s; time to the return spans the skip for 0, time since the surface for 0
+  if annotations counted the skipped time, sw091a -11.23 s: dev 214/24, held 112 codas 16 excursions 5 dates 14 clusters | cue log_dur -0.171 | rival 0.02039 with cue 0.04330 gain -0.02291 (-0.05603 .. -0.00307) dates 1/5 FAILED
+  if annotations counted the skipped time, sw078c -9 s: dev 214/24, held 116 codas 16 excursions 5 dates 14 clusters | cue log_dur -0.172 | rival 0.02093 with cue 0.04513 gain -0.02420 (-0.05720 .. -0.00428) dates 1/5 FAILED
+  if annotations counted the skipped time, sw078c -17 s: dev 214/24, held 116 codas 16 excursions 5 dates 14 clusters | cue log_dur -0.172 | rival 0.02102 with cue 0.04535 gain -0.02434 (-0.05745 .. -0.00435) dates 1/5 FAILED
+  if annotations counted the skipped time, sw091a -11.23 s and sw078c -17 s: dev 214/24, held 112 codas 16 excursions 5 dates 14 clusters | cue log_dur -0.172 | rival 0.02054 with cue 0.04399 gain -0.02346 (-0.05712 .. -0.00327) dates 1/5 FAILED
+  annotations on the sensor clock, 11.23 s added to the time since the surface of 3 sw091a codas: dev 214/24, held 116 codas 16 excursions 5 dates 14 clusters | cue log_dur -0.171 | rival 0.02090 with cue 0.04467 gain -0.02377 (-0.05617 .. -0.00418) dates 1/5 FAILED
+  clusters with sw091a's clock 11.23 s later: dev 214/24, held 116 codas 16 excursions 5 dates 14 clusters | cue log_dur -0.171 | rival 0.02088 with cue 0.04465 gain -0.02377 (-0.05617 .. -0.00418) dates 1/5 FAILED

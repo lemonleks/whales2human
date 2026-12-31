@@ -11,6 +11,14 @@ already knew the recent timing and which roles had been active. Moving the
 new cue to other calls made the forecast worse still. Beating a misplaced
 cue was insufficient to show that including it helped.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+the error on the development dates falls by 0.08% instead of rising,
+and on the later dates it rises by 6.1%. With the joined codas cut
+apart too it rises by 0.81% and 3.9%. The rule asked for 2% less error
+in both, so the forecast fails either way.
+
 ## What was predictable at click four?
 
 Take three consecutive marked starts P, Q, A on one recorder. A carries a
@@ -84,6 +92,13 @@ the across-call coefficient from +0.03618 to +0.00038 probability units
 per bit before clipping. On 80 remaining development cases loss rose from
 0.216706 to 0.226766. On 49 later cases it changed from 0.181622 to
 0.181603. Even the positive change was only 0.011%.
+
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired this change is the
+same with every click listed once. With the joined codas cut apart too
+it is a loss of 0.5% (0.185145 to 0.186106), so no variant gains.
 
 ## The two controls ask different questions
 

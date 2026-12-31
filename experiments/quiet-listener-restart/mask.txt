@@ -1,0 +1,8 @@
+adjacent jitter False histories 32 matched 2 contexts 1
+joint fills per context 16 stable histories 0 conditional stable mass 0 one-arm failures 0 2 2 2
+adjacent jitter True histories 243 matched 48 contexts 2
+joint fills per context 81 stable histories 0 conditional stable mass 0 one-arm failures 0 48 48 48
+separated jitter False histories 256 matched 16 contexts 1
+joint fills per context 16 stable histories 16 conditional stable mass 1 one-arm failures 0 0 0 0
+separated jitter True histories 6561 matched 1296 contexts 16
+joint fills per context 81 stable histories 1296 conditional stable mass 1 one-arm failures 0 0 0 0

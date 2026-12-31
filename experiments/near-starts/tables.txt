@@ -1,0 +1,11 @@
+BLE2019-705_20200312T005956Z 1651 clicks same table same rows
+BLE2019-705_20191030T025956Z 2449 clicks same table same rows
+BLE2019-705_20191029T203956Z 65 clicks same table same rows
+BLE2019-705_20200326T085958Z 5 clicks same table same rows
+BLE2018-384_20190616T224618Z 6658 clicks same table same rows
+BLE2019-705_20191029T185956Z 15 clicks same table same rows
+BLE2019-705_20191028T195956Z 361 clicks same table same rows
+BLE2019-705_20200127T145958Z 523 clicks same table same rows
+BLE2019-705_20200414T095956Z 1569 clicks same table same rows
+BLE2018-384_20190630T204618Z 99 clicks same table same rows
+BLE2018-384_20191015T220618Z 7837 clicks same table same rows

@@ -1,0 +1,17 @@
+1228 encounters, 6 without a usable time
+9 weeks in which people marked sperm whales: the ear marks 12 of the 240 recordings without one
+8 weeks in which they marked none: the ear marks 0 of the 260 recordings without one
+        week               begin    people  score  clicks  interval  over  hours_to_the_next_encounter
+socal-e_32_1 2009-04-24 01:13:45      none   58.4      49     0.930   7.9                          2.2
+socal-r_38_2 2010-04-18 13:26:15      none   78.3      63     0.791   8.5                          7.1
+cinms-c_18_1 2012-04-11 00:09:03      none   38.1      70     0.528  10.9                         54.0
+cinms-c_19_2 2012-11-05 07:07:48 other: Gg   74.9      58     0.843  14.0                          1.0
+cinms-c_19_2 2012-11-05 09:19:03      none   18.4      25     1.018  11.4                          3.2
+ dcpp-c_01_1 2012-12-09 18:41:15      none   81.5     115     0.453  13.0                          3.1
+ dcpp-c_01_1 2012-12-10 07:11:15      none   56.0      67     0.661   8.9                         15.6
+ dcpp-c_01_1 2012-12-10 08:26:15      none  119.7      74     0.640  10.6                         16.8
+ dcpp-c_01_1 2012-12-12 19:48:45      none   61.1      56     0.715   8.6                          0.8
+ dcpp-c_01_2 2013-02-05 17:57:30      none   49.6      33     0.420   8.2                          4.8
+ dcpp-c_01_2 2013-02-10 18:35:00      none   21.6      23     0.487   9.3                         27.1
+ dcpp-c_01_2 2013-02-10 19:12:30      none   38.3      31     0.579   9.6                         27.7
+hours to the next encounter, in the middle: 5.9 for the 12 marked, 20.9 for the 228 others of these weeks

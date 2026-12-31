@@ -34,6 +34,8 @@ The errors are squared log ratios. A miss means the additional cue increased tha
 
 The gain (baseline minus fresh MSE) is −0.000461098, with a descriptive date-bootstrap interval of [−0.001197546, +0.000078454]. The sign coefficient is positive in one of 11 fits. Error fell on seven dates, but on 31 March it rose for each of the three examples. The within-REC and role sign rotation had 103 movable rows and an upper-tail fraction of .688.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired this interval stays with every click listed once. With the joined codas cut apart too it is −.0039 to −.00004, so it no longer includes zero. That hangs on one row: with the starting times of S01 for the codas of line 3228 it is −.0013 to +.00005. Fails as before.
+
 | Comparison on identical cases | n | Dates | Baseline | Fresh cue | Other |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Most recent and previous A sign | 118 | 11 | .013496248 | .014390513 | .013641192 (previous sign) |

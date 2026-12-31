@@ -56,6 +56,8 @@ reflection examples. A sharper joint bound also works at 60 m. At
 50 m one explicit point at the surface remains possible. These
 are predictions. No vertical receivers recorded this event.
 
+With the same nominal top and each fit’s own depth, a [follow-up by @ignatnikitenko](../../experiments/hawaii-array/placement.md) brackets the required span. Three equally spaced receivers suffice at 49.5 m. At 49.4 m a surface rival survives any placement within the segment.
+
 A decisive independent test would use passive recordings with surveyed
 positions, synchronized clocks, a measured sound-speed profile and a
 component identified across sensors without using the target delays.

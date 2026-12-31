@@ -126,6 +126,13 @@ to 25.92° saved 2.88°.
   was +5.806°, so sufficiently small reductions would help there.
   This does not rescue the frozen 10% rule.
 
+  *Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+  ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+  with the [drifting posture put
+  right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+  the April slope is −0.895°, not +5.806°. So a smaller reduction would
+  not help there either. The rule stays retired.
+
 Codex separately recomputed all 84 forecasts and best-role bounds
 from the selected source rows and sensor files. This checks arithmetic
 on the same encounters. Test a new rule on fresh synchronized pairs

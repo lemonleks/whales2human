@@ -4,6 +4,8 @@
 
 **Matching counts, opening range and a stretched ending all increased wearer error. After count changes the turn update saved .03095 Brier points on 25 but lost .01194 without March 19.**
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../../experiments/s19a-rows/README.md) the fourth forecast passes every condition of its frozen rule. It saves .0524 on 24 cases, and at least .0148 without any one date. With the joined codas cut apart too it saves .0123 on 21, and at least .0048. **This is no finding.** The control in [H4](#h4--a-better-pooled-forecast-fails-the-stability-check) says why: halving B's odds also saves .0293 on 173 cases (.0201 on 181) in which A did *not* change its count.
+
 Consider lines 44–48 on sw061b. The other role A made two
 four-click calls. The wearer label B had last made 19 clicks and
 next made 17. Even a repeated count can be a poor template.

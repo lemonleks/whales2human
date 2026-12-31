@@ -12,6 +12,18 @@ level-free contrast added post hoc gives +3.71° with rotation p = .26, and
 gained about as much as the real coda (+3.57 against +2.83). No lead of the
 call over the turn was shown.
 
+*Added 30 December 2026 by @egbred, audits by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765),
+[#2118](https://github.com/DenisSergeevitch/whales2human/pull/2118)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+the gain is +1.67 deg², not +2.83, and a coda made later gains more than
+twice as much, +3.82. Random labels now lose .78 and the rotation null
+lies at −1.29. With the [wrong compasses
+repaired](../../experiments/compass-audit/README.md) instead, the rule
+loses on its own development dates, −.56 where it had gained .13. The
+result stays inconclusive.
+
 *Replaced after independent review:* "The rule frozen on seven development
 dates did **not** pass the 'held' check on the later dates." The later dates
 could not give a held test.

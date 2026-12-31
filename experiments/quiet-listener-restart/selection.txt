@@ -1,0 +1,44 @@
+Boundary and deterministic checks passed
+p 1/2 jitter False
+  adjacent failure real/control/shift, kept 1/16 7/16 7/16 1/16
+    starts A/B, shared s, double credits 1/2 1 15 1/2
+    starts A/B, shared s, double credits 1 1 15 1
+    rates 1/30 1/15 1/15 1/15 RR 1/2 D S D-S -1/30 0 -1/30
+  separated failure real/control/shift, kept 1/2 1/16 3/8 1/16
+    starts A/B, shared s, double credits 1/2 1/2 75/4 1/4
+    starts A/B, shared s, double credits 1/2 1/2 75/4 1/4
+    rates 1/30 1/30 1/30 1/30 RR 1 D S D-S 0 0 0
+  independent redraw matches separated distribution
+p 1/4 jitter False
+  adjacent failure real/control/shift, kept 81/256 129/256 45/256 1/256
+    starts A/B, shared s, double credits 1/4 1 15 1/4
+    starts A/B, shared s, double credits 1 1 15 1
+    rates 1/60 1/15 1/15 1/15 RR 1/4 D S D-S -1/20 0 -1/20
+  separated failure real/control/shift, kept 3/4 27/256 9/64 1/256
+    starts A/B, shared s, double credits 1/4 1/4 375/16 1/16
+    starts A/B, shared s, double credits 1/4 1/4 375/16 1/16
+    rates 1/60 1/60 1/60 1/60 RR 1 D S D-S 0 0 0
+  independent redraw matches separated distribution
+p 3/4 jitter False
+  adjacent failure real/control/shift, kept 1/256 57/256 117/256 81/256
+    starts A/B, shared s, double credits 3/4 1 15 3/4
+    starts A/B, shared s, double credits 1 1 15 1
+    rates 1/20 1/15 1/15 1/15 RR 3/4 D S D-S -1/60 0 -1/60
+  separated failure real/control/shift, kept 1/4 3/256 27/64 81/256
+    starts A/B, shared s, double credits 3/4 3/4 255/16 9/16
+    starts A/B, shared s, double credits 3/4 3/4 255/16 9/16
+    rates 1/20 1/20 1/20 1/20 RR 1 D S D-S 0 0 0
+  independent redraw matches separated distribution
+p 1/2 jitter True
+  adjacent failure real/control/shift, kept 1/16 7/16 7/16 1/16
+    starts A/B, shared s, double credits 3/8 7/8 59/4 1/4
+    starts A/B, shared s, double credits 3/4 3/4 29/2 1/2
+    rates 23/896 53/896 23/448 23/448 RR 23/53 D S D-S -15/448 0 -15/448
+  separated failure real/control/shift, kept 1/2 1/16 3/8 1/16
+    starts A/B, shared s, double credits 7/16 7/16 149/8 1/8
+    starts A/B, shared s, double credits 7/16 7/16 149/8 1/8
+    rates 53/1792 53/1792 53/1792 53/1792 RR 1 D S D-S 0 0 0
+  independent redraw matches separated distribution
+24 matched components, ideal bootstrap
+  opposite at cue successes 1 through 20
+  opposite 8387445/8388608 0.999861360 unscorable 1/16777216

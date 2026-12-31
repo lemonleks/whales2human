@@ -1,0 +1,372 @@
+The tables as they are
+  test: A 1047 cases at 512 beginnings in 54 weeks, score -0.0099. C E -0.1029. D 275 listeners, 0.7127. E 611 cases at 246 beginnings in 47 weeks, score -0.0124. E2 514 cases, -0.0292
+  published for the test set: (1047, 512, 54, -0.01, -0.103, 275, 0.713, 611, 246, 47, -0.0124, 514, -0.0292)
+  here:                       (1047, 512, 54, -0.01, -0.103, 275, 0.713, 611, 246, 47, -0.0124, 514, -0.0292)  the same
+  development: A 559 cases at 229 beginnings in 25 weeks, score -0.0113. C E -0.0021. D 150 listeners, 0.7867. E 311 cases at 117 beginnings in 21 weeks, score +0.0038. E2 257 cases, -0.0058
+
+Check of the forecast: in 794 recordings of the three years the residuals of H and of H2 sum to 0 over the seconds,
+  and so do the residuals times the minute before and, for H2, times the 15 s before. The largest sum off zero: 9.7e-11
+
+The test set, 2022 with 2024
+  excess of the minute before   -0.09 points (-0.94 to +0.82), 54 weeks with a case
+  excess of the quarter before  +0.17 points (-1.53 to +1.68)
+The worlds
+  R    reference, moved bouts at their own times
+  U    every beginning at a second drawn evenly
+  M-   minute, low end of the range, strength -0.596
+  M+   minute, high end of the range, strength +0.511
+  Q-   quarter, low end of its own range, strength -0.396
+  Q+   quarter, high end of its own range, strength +0.411
+  M-1  minute, strength -1, beyond what the tables allow
+  M+1  minute, strength +1, beyond what the tables allow
+
+
+Nothing there. Studies at p <= .05 of 2000, seeds 0 to 1999
+            A      B      D      G      H     H2     G2     G3   cases left for G2   against U study by study, for H, H2, G2, G3: gained, lost, standard errors
+R         140    102    103     97    137    137   1203    104             56.1%  
+U         171    104     95    101    134    130   1197     99             58.5%  
+M-        281    348     97    122    131    142   1213    119             58.9%    H  34  37  -0.4   H2  52  40  +1.3   G2 236 220  +0.7   G3  80  60  +1.7 
+M+        495    332    102    106    127    131   1156    115             58.2%    H  32  39  -0.8   H2  43  42  +0.1   G2 207 248  -1.9   G3  79  63  +1.3 
+Q-        149    143     91    112    135    139   1250    112             58.7%    H  39  38  +0.1   H2  39  30  +1.1   G2 231 178  +2.6   G3  70  57  +1.2 
+Q+        300    177     80    115    143    132   1098    116             58.3%    H  41  32  +1.1   H2  42  40  +0.2   G2 189 288  -4.5*  G3  77  60  +1.5 
+M-1       646    780    109    115    132    142   1252    108             59.1%    H  50  52  -0.2   H2  65  53  +1.1   G2 293 238  +2.4   G3  85  76  +0.7 
+M+1      1139    918    104     96    125    127   1105    109             57.7%    H  47  56  -0.9   H2  60  63  -0.3   G2 235 327  -3.9*  G3  85  75  +0.8 
+By side: of the studies found with nothing there, those with the score below 0
+R       A  110 of  140  H   93 of  137  H2   91 of  137
+U       A  133 of  171  H   67 of  134  H2   67 of  130
+M-      A   10 of  281  H   72 of  131  H2   78 of  142
+M+      A  493 of  495  H   65 of  127  H2   68 of  131
+Q-      A   54 of  149  H   93 of  135  H2   74 of  139
+Q+      A  288 of  300  H   47 of  143  H2   68 of  132
+M-1     A    1 of  646  H   70 of  132  H2   80 of  142
+M+1     A 1139 of 1139  H   64 of  125  H2   64 of  127
+The cut-off that gives the world's own 5%
+R       A 0.030  H 0.032  H2 0.032
+U       A 0.024  H 0.036  H2 0.036
+M-      A 0.006  H 0.032  H2 0.030
+M+      A 0.000  H 0.038  H2 0.036
+Q-      A 0.028  H 0.032  H2 0.030
+Q+      A 0.004  H 0.032  H2 0.032
+M-1     A     -  H 0.030  H2 0.034
+M+1     A     -  H 0.036  H2 0.040
+
+silence at 10%, world R: 5000 studies, seeds 10000 to 14999. Cases left for G2: 56.2%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% 
+A   after minus before, against zero                      |  4553  91.1 (90.2-91.8) |  -2.815   |    4553 |   87.5
+B   against random moments                                |  4294  85.9 (84.9-86.8) |           |         |
+D   gate on the steps before, random moments              |  3523  70.5 (69.2-71.7) |           |         |
+G   score of A against equally busy moments               |  4297  85.9 (84.9-86.9) |           |         |
+H   score of A against the forecast from the minute before|  4716  94.3 (93.6-94.9) |  -2.044   |    4716 |   92.2
+H2  the same, from the minute and the 15 s before         |  4667  93.3 (92.6-94.0) |  -1.917   |    4667 |   90.5
+G2  equally busy moments away from every beginning        |  4927  98.5 (98.2-98.8) |           |         |
+G3  moments equally busy in the minute and the 15 s       |  2985  59.7 (58.3-61.1) |           |         |
+
+silence at 10%, world U: 5000 studies, seeds 10000 to 14999. Cases left for G2: 58.6%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% 
+A   after minus before, against zero                      |  4543  90.9 (90.0-91.6) |  -2.880   |    4543 |   84.9
+B   against random moments                                |  4288  85.8 (84.8-86.7) |           |         |
+D   gate on the steps before, random moments              |  3566  71.3 (70.1-72.6) |           |         |
+G   score of A against equally busy moments               |  4082  81.6 (80.5-82.7) |           |         |
+H   score of A against the forecast from the minute before|  4602  92.0 (91.3-92.8) |  -1.997   |    4602 |   90.0
+H2  the same, from the minute and the 15 s before         |  4575  91.5 (90.7-92.2) |  -1.886   |    4575 |   88.5
+G2  equally busy moments away from every beginning        |  4920  98.4 (98.0-98.7) |           |         |
+G3  moments equally busy in the minute and the 15 s       |  2503  50.1 (48.7-51.4) |           |         |
+
+silence at 10%, world M-: 5000 studies, seeds 10000 to 14999. Cases left for G2: 58.9%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% | against U, study by study: gained, lost, standard errors
+A   after minus before, against zero                      |  3239  64.8 (63.4-66.1) |  -2.020   |    3239 |   37.2 |    3 1307  -36.0 differs
+B   against random moments                                |  2669  53.4 (52.0-54.8) |           |         |        |    5 1624  -40.1 differs
+D   gate on the steps before, random moments              |  3439  68.8 (67.5-70.0) |           |         |        |  553  680   -3.6 differs
+G   score of A against equally busy moments               |  4070  81.4 (80.3-82.5) |           |         |        |  332  344   -0.5
+H   score of A against the forecast from the minute before|  4619  92.4 (91.6-93.1) |  -2.007   |    4619 |   89.1 |  116   99   +1.2
+H2  the same, from the minute and the 15 s before         |  4568  91.4 (90.5-92.1) |  -1.898   |    4568 |   87.6 |  135  142   -0.4
+G2  equally busy moments away from every beginning        |  4931  98.6 (98.3-98.9) |           |         |        |   45   34   +1.2
+G3  moments equally busy in the minute and the 15 s       |  2480  49.6 (48.2-51.0) |           |         |        |  673  696   -0.6
+
+silence at 10%, world M+: 5000 studies, seeds 10000 to 14999. Cases left for G2: 58.2%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% | against U, study by study: gained, lost, standard errors
+A   after minus before, against zero                      |  4912  98.2 (97.8-98.6) |  -3.648   |    4912 |   79.1 |  369    0  +19.2 differs
+B   against random moments                                |  4872  97.4 (97.0-97.8) |           |         |        |  585    1  +24.1 differs
+D   gate on the steps before, random moments              |  3721  74.4 (73.2-75.6) |           |         |        |  619  464   +4.7 differs
+G   score of A against equally busy moments               |  4080  81.6 (80.5-82.6) |           |         |        |  333  335   -0.1
+H   score of A against the forecast from the minute before|  4617  92.3 (91.6-93.0) |  -1.995   |    4617 |   90.5 |  100   85   +1.1
+H2  the same, from the minute and the 15 s before         |  4559  91.2 (90.4-91.9) |  -1.880   |    4559 |   89.0 |  110  126   -1.0
+G2  equally busy moments away from every beginning        |  4907  98.1 (97.7-98.5) |           |         |        |   39   52   -1.4
+G3  moments equally busy in the minute and the 15 s       |  2477  49.5 (48.2-50.9) |           |         |        |  637  663   -0.7
+
+silence at 10%, world Q-: 5000 studies, seeds 10000 to 14999. Cases left for G2: 58.8%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% | against U, study by study: gained, lost, standard errors
+A   after minus before, against zero                      |  4102  82.0 (81.0-83.1) |  -2.497   |    4102 |   75.6 |   18  459  -20.2 differs
+B   against random moments                                |  3724  74.5 (73.3-75.7) |           |         |        |   29  593  -22.6 differs
+D   gate on the steps before, random moments              |  3370  67.4 (66.1-68.7) |           |         |        |  474  670   -5.8 differs
+G   score of A against equally busy moments               |  4274  85.5 (84.5-86.4) |           |         |        |  395  203   +7.9 differs
+H   score of A against the forecast from the minute before|  4731  94.6 (94.0-95.2) |  -2.102   |    4731 |   91.9 |  155   26   +9.6 differs
+H2  the same, from the minute and the 15 s before         |  4550  91.0 (90.2-91.8) |  -1.883   |    4550 |   86.6 |  111  136   -1.6
+G2  equally busy moments away from every beginning        |  4948  99.0 (98.6-99.2) |           |         |        |   44   16   +3.6 differs
+G3  moments equally busy in the minute and the 15 s       |  2515  50.3 (48.9-51.7) |           |         |        |  628  616   +0.3
+
+silence at 10%, world Q+: 5000 studies, seeds 10000 to 14999. Cases left for G2: 58.3%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% | against U, study by study: gained, lost, standard errors
+A   after minus before, against zero                      |  4809  96.2 (95.6-96.7) |  -3.308   |    4809 |   81.8 |  269    3  +16.1 differs
+B   against random moments                                |  4716  94.3 (93.6-94.9) |           |         |        |  439   11  +20.2 differs
+D   gate on the steps before, random moments              |  3766  75.3 (74.1-76.5) |           |         |        |  632  432   +6.1 differs
+G   score of A against equally busy moments               |  3810  76.2 (75.0-77.4) |           |         |        |  216  488  -10.3 differs
+H   score of A against the forecast from the minute before|  4480  89.6 (88.7-90.4) |  -1.888   |    4480 |   86.0 |   60  182   -7.8 differs
+H2  the same, from the minute and the 15 s before         |  4565  91.3 (90.5-92.0) |  -1.894   |    4565 |   88.7 |  113  123   -0.7
+G2  equally busy moments away from every beginning        |  4881  97.6 (97.2-98.0) |           |         |        |   28   67   -4.0 differs
+G3  moments equally busy in the minute and the 15 s       |  2515  50.3 (48.9-51.7) |           |         |        |  624  612   +0.3
+
+silence at 10%, world M-1: 5000 studies, seeds 10000 to 14999. Cases left for G2: 59.1%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% | against U, study by study: gained, lost, standard errors
+A   after minus before, against zero                      |  2037  40.7 (39.4-42.1) |  -1.452   |    2034 |        |    5 2511  -50.0 differs
+B   against random moments                                |  1447  28.9 (27.7-30.2) |           |         |        |    5 2846  -53.2 differs
+D   gate on the steps before, random moments              |  3359  67.2 (65.9-68.5) |           |         |        |  644  851   -5.4 differs
+G   score of A against equally busy moments               |  4090  81.8 (80.7-82.8) |           |         |        |  371  363   +0.3
+H   score of A against the forecast from the minute before|  4604  92.1 (91.3-92.8) |  -2.008   |    4604 |   88.9 |  154  152   +0.1
+H2  the same, from the minute and the 15 s before         |  4567  91.3 (90.5-92.1) |  -1.899   |    4567 |   88.7 |  178  186   -0.4
+G2  equally busy moments away from every beginning        |  4943  98.9 (98.5-99.1) |           |         |        |   58   35   +2.4
+G3  moments equally busy in the minute and the 15 s       |  2551  51.0 (49.6-52.4) |           |         |        |  795  747   +1.2
+
+silence at 10%, world M+1: 5000 studies, seeds 10000 to 14999. Cases left for G2: 57.7%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% | against U, study by study: gained, lost, standard errors
+A   after minus before, against zero                      |  4989  99.8 (99.6-99.9) |  -4.400   |    4989 |        |  446    0  +21.1 differs
+B   against random moments                                |  4981  99.6 (99.4-99.8) |           |         |        |  694    1  +26.3 differs
+D   gate on the steps before, random moments              |  3834  76.7 (75.5-77.8) |           |         |        |  818  550   +7.2 differs
+G   score of A against equally busy moments               |  4031  80.6 (79.5-81.7) |           |         |        |  394  445   -1.8
+H   score of A against the forecast from the minute before|  4616  92.3 (91.5-93.0) |  -1.995   |    4616 |   90.2 |  148  134   +0.8
+H2  the same, from the minute and the 15 s before         |  4588  91.8 (91.0-92.5) |  -1.881   |    4588 |   90.2 |  179  166   +0.7
+G2  equally busy moments away from every beginning        |  4892  97.8 (97.4-98.2) |           |         |        |   44   72   -2.6
+G3  moments equally busy in the minute and the 15 s       |  2510  50.2 (48.8-51.6) |           |         |        |  781  774   +0.2
+
+silence at 5%, world R: 5000 studies, seeds 10000 to 14999. Cases left for G2: 56.2%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% 
+A   after minus before, against zero                      |  2325  46.5 (45.1-47.9) |  -1.528   |    2325 |   38.6
+B   against random moments                                |  1706  34.1 (32.8-35.4) |           |         |
+D   gate on the steps before, random moments              |  1274  25.5 (24.3-26.7) |           |         |
+G   score of A against equally busy moments               |  1957  39.1 (37.8-40.5) |           |         |
+H   score of A against the forecast from the minute before|  2578  51.6 (50.2-52.9) |  -1.074   |    2577 |   44.1
+H2  the same, from the minute and the 15 s before         |  2465  49.3 (47.9-50.7) |  -1.009   |    2465 |   42.7
+G2  equally busy moments away from every beginning        |  4443  88.9 (88.0-89.7) |           |         |
+G3  moments equally busy in the minute and the 15 s       |  1198  24.0 (22.8-25.2) |           |         |
+
+silence at 5%, world U: 5000 studies, seeds 10000 to 14999. Cases left for G2: 58.6%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% 
+A   after minus before, against zero                      |  2313  46.3 (44.9-47.6) |  -1.566   |    2312 |   35.5
+B   against random moments                                |  1746  34.9 (33.6-36.3) |           |         |
+D   gate on the steps before, random moments              |  1302  26.0 (24.8-27.3) |           |         |
+G   score of A against equally busy moments               |  1541  30.8 (29.6-32.1) |           |         |
+H   score of A against the forecast from the minute before|  2225  44.5 (43.1-45.9) |  -1.006   |    2225 |   40.0
+H2  the same, from the minute and the 15 s before         |  2183  43.7 (42.3-45.0) |  -0.951   |    2182 |   38.9
+G2  equally busy moments away from every beginning        |  4359  87.2 (86.2-88.1) |           |         |
+G3  moments equally busy in the minute and the 15 s       |   840  16.8 (15.8-17.9) |           |         |
+
+silence at 5%, world M-: 5000 studies, seeds 10000 to 14999. Cases left for G2: 58.9%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% | against U, study by study: gained, lost, standard errors
+A   after minus before, against zero                      |   776  15.5 (14.5-16.6) |  -0.705   |     752 |    4.8 |   25 1562  -38.6 differs
+B   against random moments                                |   433   8.7 ( 7.9- 9.5) |           |         |        |   38 1351  -35.2 differs
+D   gate on the steps before, random moments              |  1197  23.9 (22.8-25.1) |           |         |        |  523  628   -3.1 differs
+G   score of A against equally busy moments               |  1555  31.1 (29.8-32.4) |           |         |        |  462  448   +0.5
+H   score of A against the forecast from the minute before|  2266  45.3 (43.9-46.7) |  -1.013   |    2265 |   39.2 |  305  264   +1.7
+H2  the same, from the minute and the 15 s before         |  2225  44.5 (43.1-45.9) |  -0.960   |    2223 |   37.0 |  342  300   +1.7
+G2  equally busy moments away from every beginning        |  4447  88.9 (88.0-89.8) |           |         |        |  276  188   +4.1 differs
+G3  moments equally busy in the minute and the 15 s       |   874  17.5 (16.5-18.6) |           |         |        |  433  399   +1.2
+
+silence at 5%, world M+: 5000 studies, seeds 10000 to 14999. Cases left for G2: 58.1%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% | against U, study by study: gained, lost, standard errors
+A   after minus before, against zero                      |  3895  77.9 (76.7-79.0) |  -2.328   |    3895 |   32.4 | 1584    2  +39.7 differs
+B   against random moments                                |  3431  68.6 (67.3-69.9) |           |         |        | 1692    7  +40.9 differs
+D   gate on the steps before, random moments              |  1378  27.6 (26.3-28.8) |           |         |        |  598  522   +2.3
+G   score of A against equally busy moments               |  1555  31.1 (29.8-32.4) |           |         |        |  424  410   +0.5
+H   score of A against the forecast from the minute before|  2241  44.8 (43.4-46.2) |  -1.002   |    2241 |   40.3 |  260  244   +0.7
+H2  the same, from the minute and the 15 s before         |  2180  43.6 (42.2-45.0) |  -0.945   |    2180 |   38.7 |  287  290   -0.1
+G2  equally busy moments away from every beginning        |  4336  86.7 (85.8-87.6) |           |         |        |  229  252   -1.0
+G3  moments equally busy in the minute and the 15 s       |   844  16.9 (15.9-17.9) |           |         |        |  391  387   +0.1
+
+silence at 5%, world Q-: 5000 studies, seeds 10000 to 14999. Cases left for G2: 58.8%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% | against U, study by study: gained, lost, standard errors
+A   after minus before, against zero                      |  1519  30.4 (29.1-31.7) |  -1.186   |    1511 |   23.4 |   27  821  -27.3 differs
+B   against random moments                                |   997  19.9 (18.9-21.1) |           |         |        |   28  777  -26.4 differs
+D   gate on the steps before, random moments              |  1181  23.6 (22.5-24.8) |           |         |        |  448  569   -3.8 differs
+G   score of A against equally busy moments               |  1870  37.4 (36.1-38.8) |           |         |        |  597  268  +11.2 differs
+H   score of A against the forecast from the minute before|  2602  52.0 (50.7-53.4) |  -1.115   |    2602 |   45.7 |  456   79  +16.3 differs
+H2  the same, from the minute and the 15 s before         |  2191  43.8 (42.4-45.2) |  -0.952   |    2190 |   37.0 |  263  255   +0.4
+G2  equally busy moments away from every beginning        |  4515  90.3 (89.4-91.1) |           |         |        |  290  134   +7.6 differs
+G3  moments equally busy in the minute and the 15 s       |   860  17.2 (16.2-18.3) |           |         |        |  397  377   +0.7
+
+silence at 5%, world Q+: 5000 studies, seeds 10000 to 14999. Cases left for G2: 58.3%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% | against U, study by study: gained, lost, standard errors
+A   after minus before, against zero                      |  3242  64.8 (63.5-66.2) |  -1.985   |    3241 |   34.0 |  946   17  +29.9 differs
+B   against random moments                                |  2724  54.5 (53.1-55.9) |           |         |        | 1002   24  +30.5 differs
+D   gate on the steps before, random moments              |  1411  28.2 (27.0-29.5) |           |         |        |  610  501   +3.3 differs
+G   score of A against equally busy moments               |  1252  25.0 (23.9-26.3) |           |         |        |  268  557  -10.1 differs
+H   score of A against the forecast from the minute before|  1900  38.0 (36.7-39.4) |  -0.891   |    1899 |   31.4 |   84  409  -14.6 differs
+H2  the same, from the minute and the 15 s before         |  2209  44.2 (42.8-45.6) |  -0.953   |    2208 |   37.3 |  289  263   +1.1
+G2  equally busy moments away from every beginning        |  4201  84.0 (83.0-85.0) |           |         |        |  179  337   -7.0 differs
+G3  moments equally busy in the minute and the 15 s       |   845  16.9 (15.9-18.0) |           |         |        |  392  387   +0.2
+
+silence at 5%, world M-1: 5000 studies, seeds 10000 to 14999. Cases left for G2: 59.1%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% | against U, study by study: gained, lost, standard errors
+A   after minus before, against zero                      |   329   6.6 ( 5.9- 7.3) |  -0.142   |     224 |        |  105 2089  -42.4 differs
+B   against random moments                                |   294   5.9 ( 5.3- 6.6) |           |         |        |  188 1640  -34.0 differs
+D   gate on the steps before, random moments              |  1113  22.3 (21.1-23.4) |           |         |        |  558  747   -5.2 differs
+G   score of A against equally busy moments               |  1552  31.0 (29.8-32.3) |           |         |        |  562  551   +0.3
+H   score of A against the forecast from the minute before|  2278  45.6 (44.2-46.9) |  -1.018   |    2277 |   38.2 |  401  348   +1.9
+H2  the same, from the minute and the 15 s before         |  2230  44.6 (43.2-46.0) |  -0.964   |    2228 |   38.9 |  456  409   +1.6
+G2  equally busy moments away from every beginning        |  4502  90.0 (89.2-90.8) |           |         |        |  345  202   +6.1 differs
+G3  moments equally busy in the minute and the 15 s       |   837  16.7 (15.7-17.8) |           |         |        |  429  432   -0.1
+
+silence at 5%, world M+1: 5000 studies, seeds 10000 to 14999. Cases left for G2: 57.7%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% | against U, study by study: gained, lost, standard errors
+A   after minus before, against zero                      |  4729  94.6 (93.9-95.2) |  -3.079   |    4729 |        | 2417    1  +49.1 differs
+B   against random moments                                |  4571  91.4 (90.6-92.2) |           |         |        | 2826    1  +53.1 differs
+D   gate on the steps before, random moments              |  1504  30.1 (28.8-31.4) |           |         |        |  854  652   +5.2 differs
+G   score of A against equally busy moments               |  1498  30.0 (28.7-31.2) |           |         |        |  502  545   -1.3
+H   score of A against the forecast from the minute before|  2226  44.5 (43.1-45.9) |  -1.004   |    2226 |   39.7 |  378  377   +0.0
+H2  the same, from the minute and the 15 s before         |  2197  43.9 (42.6-45.3) |  -0.946   |    2197 |   40.5 |  420  406   +0.5
+G2  equally busy moments away from every beginning        |  4219  84.4 (83.3-85.4) |           |         |        |  267  407   -5.4 differs
+G3  moments equally busy in the minute and the 15 s       |   855  17.1 (16.1-18.2) |           |         |        |  501  486   +0.5
+
+exchange at 30%, world R: 5000 studies, seeds 10000 to 14999. Cases left for G2: 56.2%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% 
+A   after minus before, against zero                      |   363   7.3 ( 6.6- 8.0) |  -0.240   |     287 |    5.1
+B   against random moments                                |   250   5.0 ( 4.4- 5.6) |           |         |
+D   gate on the steps before, random moments              |  2251  45.0 (43.6-46.4) |           |         |
+G   score of A against equally busy moments               |   258   5.2 ( 4.6- 5.8) |           |         |
+H   score of A against the forecast from the minute before|   326   6.5 ( 5.9- 7.2) |  -0.107   |     237 |    4.5
+H2  the same, from the minute and the 15 s before         |   323   6.5 ( 5.8- 7.2) |  -0.102   |     230 |    4.4
+G2  equally busy moments away from every beginning        |  3084  61.7 (60.3-63.0) |           |         |
+G3  moments equally busy in the minute and the 15 s       |   262   5.2 ( 4.7- 5.9) |           |         |
+
+exchange at 30%, world U: 5000 studies, seeds 10000 to 14999. Cases left for G2: 58.5%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% 
+A   after minus before, against zero                      |   376   7.5 ( 6.8- 8.3) |  -0.249   |     299 |    4.3
+B   against random moments                                |   245   4.9 ( 4.3- 5.5) |           |         |
+D   gate on the steps before, random moments              |  2444  48.9 (47.5-50.3) |           |         |
+G   score of A against equally busy moments               |   225   4.5 ( 4.0- 5.1) |           |         |
+H   score of A against the forecast from the minute before|   316   6.3 ( 5.7- 7.0) |  -0.015   |     161 |    4.7
+H2  the same, from the minute and the 15 s before         |   302   6.0 ( 5.4- 6.7) |  -0.016   |     151 |    4.7
+G2  equally busy moments away from every beginning        |  2963  59.3 (57.9-60.6) |           |         |
+G3  moments equally busy in the minute and the 15 s       |   240   4.8 ( 4.2- 5.4) |           |         |
+
+exchange at 30%, world M-: 5000 studies, seeds 10000 to 14999. Cases left for G2: 58.9%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% | against U, study by study: gained, lost, standard errors
+A   after minus before, against zero                      |   690  13.8 (12.9-14.8) |  +0.608   |      28 |    3.5 |  585  271  +10.7 differs
+B   against random moments                                |   847  16.9 (15.9-18.0) |           |         |        |  717  115  +20.9 differs
+D   gate on the steps before, random moments              |  2319  46.4 (45.0-47.8) |           |         |        |  642  767   -3.3 differs
+G   score of A against equally busy moments               |   230   4.6 ( 4.1- 5.2) |           |         |        |  123  118   +0.3
+H   score of A against the forecast from the minute before|   303   6.1 ( 5.4- 6.8) |  -0.023   |     150 |    4.3 |   81   94   -1.0
+H2  the same, from the minute and the 15 s before         |   307   6.1 ( 5.5- 6.8) |  -0.025   |     163 |    4.3 |  102   97   +0.4
+G2  equally busy moments away from every beginning        |  3093  61.9 (60.5-63.2) |           |         |        |  641  511   +3.8 differs
+G3  moments equally busy in the minute and the 15 s       |   235   4.7 ( 4.1- 5.3) |           |         |        |  165  170   -0.3
+
+exchange at 30%, world M+: 5000 studies, seeds 10000 to 14999. Cases left for G2: 58.1%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% | against U, study by study: gained, lost, standard errors
+A   after minus before, against zero                      |  1225  24.5 (23.3-25.7) |  -1.010   |    1220 |    3.9 |  923   74  +26.9 differs
+B   against random moments                                |   767  15.3 (14.4-16.4) |           |         |        |  629  107  +19.2 differs
+D   gate on the steps before, random moments              |  2537  50.7 (49.4-52.1) |           |         |        |  719  626   +2.5
+G   score of A against equally busy moments               |   228   4.6 ( 4.0- 5.2) |           |         |        |  135  132   +0.2
+H   score of A against the forecast from the minute before|   326   6.5 ( 5.9- 7.2) |  -0.011   |     159 |    4.9 |   85   75   +0.8
+H2  the same, from the minute and the 15 s before         |   317   6.3 ( 5.7- 7.0) |  -0.012   |     154 |    4.5 |  107   92   +1.1
+G2  equally busy moments away from every beginning        |  2883  57.7 (56.3-59.0) |           |         |        |  520  600   -2.4
+G3  moments equally busy in the minute and the 15 s       |   241   4.8 ( 4.3- 5.4) |           |         |        |  165  164   +0.1
+
+exchange at 30%, world Q-: 5000 studies, seeds 10000 to 14999. Cases left for G2: 58.8%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% | against U, study by study: gained, lost, standard errors
+A   after minus before, against zero                      |   334   6.7 ( 6.0- 7.4) |  +0.124   |     118 |    4.2 |  143  185   -2.3
+B   against random moments                                |   320   6.4 ( 5.8- 7.1) |           |         |        |  166   91   +4.7 differs
+D   gate on the steps before, random moments              |  2376  47.5 (46.1-48.9) |           |         |        |  608  676   -1.9
+G   score of A against equally busy moments               |   245   4.9 ( 4.3- 5.5) |           |         |        |  130  110   +1.3
+H   score of A against the forecast from the minute before|   331   6.6 ( 6.0- 7.3) |  -0.128   |     232 |    4.8 |   98   83   +1.1
+H2  the same, from the minute and the 15 s before         |   314   6.3 ( 5.6- 7.0) |  -0.023   |     164 |    4.2 |   92   80   +0.9
+G2  equally busy moments away from every beginning        |  3207  64.1 (62.8-65.5) |           |         |        |  639  395   +7.6 differs
+G3  moments equally busy in the minute and the 15 s       |   236   4.7 ( 4.2- 5.3) |           |         |        |  153  157   -0.2
+
+exchange at 30%, world Q+: 5000 studies, seeds 10000 to 14999. Cases left for G2: 58.3%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% | against U, study by study: gained, lost, standard errors
+A   after minus before, against zero                      |   733  14.7 (13.7-15.7) |  -0.663   |     707 |    3.4 |  414   57  +16.4 differs
+B   against random moments                                |   403   8.1 ( 7.3- 8.8) |           |         |        |  247   89   +8.6 differs
+D   gate on the steps before, random moments              |  2531  50.6 (49.2-52.0) |           |         |        |  698  611   +2.4
+G   score of A against equally busy moments               |   250   5.0 ( 4.4- 5.6) |           |         |        |  150  125   +1.5
+H   score of A against the forecast from the minute before|   365   7.3 ( 6.6- 8.1) |  +0.104   |      95 |    4.8 |  131   82   +3.4 differs
+H2  the same, from the minute and the 15 s before         |   310   6.2 ( 5.6- 6.9) |  -0.014   |     151 |    4.0 |   98   90   +0.6
+G2  equally busy moments away from every beginning        |  2734  54.7 (53.3-56.1) |           |         |        |  465  694   -6.7 differs
+G3  moments equally busy in the minute and the 15 s       |   230   4.6 ( 4.1- 5.2) |           |         |        |  157  167   -0.6
+
+exchange at 30%, world M-1: 5000 studies, seeds 10000 to 14999. Cases left for G2: 59.1%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% | against U, study by study: gained, lost, standard errors
+A   after minus before, against zero                      |  1589  31.8 (30.5-33.1) |  +1.171   |       3 |        | 1509  296  +28.6 differs
+B   against random moments                                |  1945  38.9 (37.6-40.3) |           |         |        | 1826  126  +38.5 differs
+D   gate on the steps before, random moments              |  2257  45.1 (43.8-46.5) |           |         |        |  783  970   -4.5 differs
+G   score of A against equally busy moments               |   220   4.4 ( 3.9- 5.0) |           |         |        |  139  144   -0.3
+H   score of A against the forecast from the minute before|   290   5.8 ( 5.2- 6.5) |  -0.029   |     141 |    4.0 |   97  123   -1.8
+H2  the same, from the minute and the 15 s before         |   317   6.3 ( 5.7- 7.0) |  -0.029   |     166 |    4.6 |  150  135   +0.9
+G2  equally busy moments away from every beginning        |  3173  63.5 (62.1-64.8) |           |         |        |  783  573   +5.7 differs
+G3  moments equally busy in the minute and the 15 s       |   220   4.4 ( 3.9- 5.0) |           |         |        |  170  190   -1.1
+
+exchange at 30%, world M+1: 5000 studies, seeds 10000 to 14999. Cases left for G2: 57.7%
+                                                          |       found at p <= .05 | mean score | below 0 |  own 5% | against U, study by study: gained, lost, standard errors
+A   after minus before, against zero                      |  2856  57.1 (55.7-58.5) |  -1.760   |    2855 |        | 2556   76  +48.3 differs
+B   against random moments                                |  2252  45.0 (43.7-46.4) |           |         |        | 2124  117  +42.4 differs
+D   gate on the steps before, random moments              |  2636  52.7 (51.3-54.1) |           |         |        |  945  753   +4.7 differs
+G   score of A against equally busy moments               |   238   4.8 ( 4.2- 5.4) |           |         |        |  165  152   +0.7
+H   score of A against the forecast from the minute before|   339   6.8 ( 6.1- 7.5) |  -0.014   |     161 |    5.0 |  154  131   +1.4
+H2  the same, from the minute and the 15 s before         |   318   6.4 ( 5.7- 7.1) |  -0.015   |     165 |    5.1 |  169  153   +0.9
+G2  equally busy moments away from every beginning        |  2804  56.1 (54.7-57.5) |           |         |        |  653  812   -4.2 differs
+G3  moments equally busy in the minute and the 15 s       |   247   4.9 ( 4.4- 5.6) |           |         |        |  193  186   +0.4
+
+
+Check against the kept output of T-5027: the studies at p <= .05 of its twelve lines in all 32 cells are the same
+
+Summary, silence at 10%. Per cent of 5000 studies found at p <= .05. * differs from U study by study
+                                                                 R       U      M-      M+      Q-      Q+     M-1     M+1
+A   after minus before, against zero                         91.1    90.9    64.8*   98.2*   82.0*   96.2*   40.7*   99.8*
+B   against random moments                                   85.9    85.8    53.4*   97.4*   74.5*   94.3*   28.9*   99.6*
+D   gate on the steps before, random moments                 70.5    71.3    68.8*   74.4*   67.4*   75.3*   67.2*   76.7*
+G   score of A against equally busy moments                  85.9    81.6    81.4    81.6    85.5*   76.2*   81.8    80.6 
+H   score of A against the forecast from the minute before   94.3    92.0    92.4    92.3    94.6*   89.6*   92.1    92.3 
+H2  the same, from the minute and the 15 s before            93.3    91.5    91.4    91.2    91.0    91.3    91.3    91.8 
+G2  equally busy moments away from every beginning           98.5    98.4    98.6    98.1    99.0*   97.6*   98.9    97.8 
+G3  moments equally busy in the minute and the 15 s          59.7    50.1    49.6    49.5    50.3    50.3    51.0    50.2 
+
+Summary, silence at 5%. Per cent of 5000 studies found at p <= .05. * differs from U study by study
+                                                                 R       U      M-      M+      Q-      Q+     M-1     M+1
+A   after minus before, against zero                         46.5    46.3    15.5*   77.9*   30.4*   64.8*    6.6*   94.6*
+B   against random moments                                   34.1    34.9     8.7*   68.6*   19.9*   54.5*    5.9*   91.4*
+D   gate on the steps before, random moments                 25.5    26.0    23.9*   27.6    23.6*   28.2*   22.3*   30.1*
+G   score of A against equally busy moments                  39.1    30.8    31.1    31.1    37.4*   25.0*   31.0    30.0 
+H   score of A against the forecast from the minute before   51.6    44.5    45.3    44.8    52.0*   38.0*   45.6    44.5 
+H2  the same, from the minute and the 15 s before            49.3    43.7    44.5    43.6    43.8    44.2    44.6    43.9 
+G2  equally busy moments away from every beginning           88.9    87.2    88.9*   86.7    90.3*   84.0*   90.0*   84.4*
+G3  moments equally busy in the minute and the 15 s          24.0    16.8    17.5    16.9    17.2    16.9    16.7    17.1 
+
+Summary, exchange at 30%. Per cent of 5000 studies found at p <= .05. * differs from U study by study
+                                                                 R       U      M-      M+      Q-      Q+     M-1     M+1
+A   after minus before, against zero                          7.3     7.5    13.8*   24.5*    6.7    14.7*   31.8*   57.1*
+B   against random moments                                    5.0     4.9    16.9*   15.3*    6.4*    8.1*   38.9*   45.0*
+D   gate on the steps before, random moments                 45.0    48.9    46.4*   50.7    47.5    50.6    45.1*   52.7*
+G   score of A against equally busy moments                   5.2     4.5     4.6     4.6     4.9     5.0     4.4     4.8 
+H   score of A against the forecast from the minute before    6.5     6.3     6.1     6.5     6.6     7.3*    5.8     6.8 
+H2  the same, from the minute and the 15 s before             6.5     6.0     6.1     6.3     6.3     6.2     6.3     6.4 
+G2  equally busy moments away from every beginning           61.7    59.3    61.9*   57.7    64.1*   54.7*   63.5*   56.1*
+G3  moments equally busy in the minute and the 15 s           5.2     4.8     4.7     4.8     4.7     4.6     4.4     4.9 
+
+
+What the plan expected
+1. With nothing there each of the four is found in 80 to 140 of 2,000 studies in R and in U: DID NOT COME OUT. H in R 137; H in U 134; H2 in R 137; H2 in U 130; G2 in R 1203; G2 in U 1197; G3 in R 104; G3 in U 99
+2. The rate is kept under a state: DID NOT COME OUT. H in M- 131 (U 134, gained 34, lost 37); H in M+ 127 (U 134, gained 32, lost 39); H2 in M- 142 (U 130, gained 52, lost 40) NOT SO; H2 in M+ 131 (U 130, gained 43, lost 42); H2 in Q- 139 (U 130, gained 39, lost 30); H2 in Q+ 132 (U 130, gained 42, lost 40); G2 in M- 1213 (U 1197, gained 236, lost 220) NOT SO; G2 in M+ 1156 (U 1197, gained 207, lost 248) NOT SO; G3 in M- 119 (U 99, gained 80, lost 60); G3 in M+ 115 (U 99, gained 79, lost 63); G3 in Q- 112 (U 99, gained 70, lost 57); G3 in Q+ 116 (U 99, gained 77, lost 60)
+   No expectation: H in Q- 135 (U 134, gained 39, lost 38); H in Q+ 143 (U 134, gained 41, lost 32) NOT SO; G2 in Q- 1250 (U 1197, gained 231, lost 178) NOT SO; G2 in Q+ 1098 (U 1197, gained 189, lost 288) NOT SO
+3. The sight of a silence at an end is within 5 points of that with the onsets placed evenly: came out. H with the silence at 5% in M- 45.3 (U 44.5); H with the silence at 10% in M- 92.4 (U 92.0); H with the silence at 5% in M+ 44.8 (U 44.5); H with the silence at 10% in M+ 92.3 (U 92.0); H2 with the silence at 5% in M- 44.5 (U 43.7); H2 with the silence at 10% in M- 91.4 (U 91.5); H2 with the silence at 5% in M+ 43.6 (U 43.7); H2 with the silence at 10% in M+ 91.2 (U 91.5); H2 with the silence at 5% in Q- 43.8 (U 43.7); H2 with the silence at 10% in Q- 91.0 (U 91.5); H2 with the silence at 5% in Q+ 44.2 (U 43.7); H2 with the silence at 10% in Q+ 91.3 (U 91.5)
+   No expectation: H with the silence at 5% in Q- 52.0 (U 44.5) NOT SO; H with the silence at 10% in Q- 94.6 (U 92.0); H with the silence at 5% in Q+ 38.0 (U 44.5) NOT SO; H with the silence at 10% in Q+ 89.6 (U 92.0); G2 with the silence at 5% in M- 88.9 (U 87.2); G2 with the silence at 10% in M- 98.6 (U 98.4); G2 with the silence at 5% in M+ 86.7 (U 87.2); G2 with the silence at 10% in M+ 98.1 (U 98.4); G2 with the silence at 5% in Q- 90.3 (U 87.2); G2 with the silence at 10% in Q- 99.0 (U 98.4); G2 with the silence at 5% in Q+ 84.0 (U 87.2); G2 with the silence at 10% in Q+ 97.6 (U 98.4); G3 with the silence at 5% in M- 17.5 (U 16.8); G3 with the silence at 10% in M- 49.6 (U 50.1); G3 with the silence at 5% in M+ 16.9 (U 16.8); G3 with the silence at 10% in M+ 49.5 (U 50.1); G3 with the silence at 5% in Q- 17.2 (U 16.8); G3 with the silence at 10% in Q- 50.3 (U 50.1); G3 with the silence at 5% in Q+ 16.9 (U 16.8); G3 with the silence at 10% in Q+ 50.3 (U 50.1)
+4. In U the silence at 5% is found by H and by H2 in more studies than by G and than by D: came out. H 44.5 against G 30.8 (found by H alone 904, by G alone 220); H 44.5 against D 26.0 (found by H alone 1488, by D alone 565); H2 43.7 against G 30.8 (found by H2 alone 918, by G alone 276); H2 43.7 against D 26.0 (found by H2 alone 1472, by D alone 591)
+5. None of the four finds the exchange in more than 8% of studies: DID NOT COME OUT. more than 8%: G2 in R 61.7, G2 in U 59.3, G2 in M- 61.9, G2 in M+ 57.7, G2 in Q- 64.1, G2 in Q+ 54.7, G2 in M-1 63.5, G2 in M+1 56.1; the most is G2 in Q-, 64.1
+6. Beyond what the tables allow G2 and G3 keep their rate: DID NOT COME OUT. G2 in M-1 1252 (U 1197, gained 293, lost 238) NOT SO; G2 in M+1 1105 (U 1197, gained 235, lost 327) NOT SO; G3 in M-1 108 (U 99, gained 85, lost 76); G3 in M+1 109 (U 99, gained 85, lost 75)
+   No expectation: H in M-1 132 (U 134, gained 50, lost 52); H in M+1 125 (U 134, gained 47, lost 56); H2 in M-1 142 (U 130, gained 65, lost 53) NOT SO; H2 in M+1 127 (U 130, gained 60, lost 63)
+
+
+Usable by the rule of the plan: H2 no, H yes
+The reading of the tables as they are, H, against a state of the minute only. Score in points of active steps, with the 26th and the 975th of 1,000 draws of weeks
+  test         H -0.79 points (-2.07 to +0.22), p = 0.130, 1047 cases at 449 beginnings in 54 weeks. A there: -0.99 points, p = 0.178
+  development  H -0.78 points (-1.67 to +0.43), p = 0.182, 559 cases at 210 beginnings in 25 weeks. A there: -1.13 points, p = 0.318
+What H could have seen on the test set, per cent of studies found at p <= .05, in U, M-, M+, Q-, Q+
+  silence at 5%      44.5   45.3   44.8   52.0   38.0
+  silence at 10%     92.0   92.4   92.3   94.6   89.6

@@ -12,6 +12,8 @@ After a marked coda from the wearer B, several waits on that tag have lasted equ
 
 On the same 860 returns and 98,058 candidate places as [#1810](https://github.com/ormeilu/whales2human/blob/7f838bb211b5fee6f4bbb7f73576ed59fa1d696a/theories/failed/earlier-state.md), the full sensor model reproduced +.097307 just before the return and +.000366 with a 1.5 s gap. Depth and pitch without acceleration added only +.001144 at the edge. The baseline averaged −3.931465. With acceleration alone added, gain fell gradually as we moved both windows earlier.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):* with the [drifting posture put right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides) the full sensor model loses .00247 with a 1.5 s gap, where it gained .000366. Just before the return it gains .0966 instead of .0973. The answer of the page stays.
+
 | Stop reading before the mark | 0 s | .1 s | .2 s | .3 s | .5 s | 1 s |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Gain per return | .10663 | .09332 | .08297 | .07086 | .04544 | −.00094 |
@@ -74,6 +76,8 @@ If the sensor blurs each click backwards briefly, the last sample could show a l
 | Just before | .18571 | .16272 | 97/192 | .02299 | .06771 |
 | .3 s before, without 2 March | .08092 | .13357 | 63/135 | −.05265 | −.01555 |
 | Just before, without 2 March | .21108 | .22611 | 67/135 | −.01503 | .06359 |
+
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired the equal-date difference in the first row is +.0057, not −.00271, and B is larger in 99 of 197 (with the joined codas cut apart too the same). Without the 77 changed rows it is +.125. The page's answer stays: before the reading ends the rise does not tell B from A.
 
 Flipping signs of whole dates gave absolute guarded differences at least as large in 3,952/4,096 assignments. Four dates had one pair each. Dates can share animals. This cannot establish equality. On sw078a the guarded rise favored B at 1303 vs 1304 (+.835 vs −.704), A at 1416 vs 1415 (−1.064 vs +1.082). Matching cannot remove shared activity, mistaken roles or selective annotation.
 

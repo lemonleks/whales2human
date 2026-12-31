@@ -1,0 +1,386 @@
+{
+  "primary": {
+    "all_rates": [
+      0.2867714264128344,
+      0.2894095393146601,
+      0.2896672562139574
+    ],
+    "all_window_dates": 50,
+    "below_null_informative": 9,
+    "by_year": {
+      "1985": [
+        1,
+        0.1
+      ],
+      "1991": [
+        1,
+        -0.3
+      ],
+      "1999": [
+        1,
+        -0.2
+      ],
+      "2000": [
+        5,
+        -0.03857142857142857
+      ]
+    },
+    "daily_exact_sha256": "d29371068e5442edc86095ffa2b0d8cc58386512dffcc2e9f9c81a7924de473a",
+    "effect": -0.07410714285714286,
+    "eligible_dates": 51,
+    "eligible_pairs": 5409,
+    "exact_effect": "-83/1120",
+    "exclusions": {
+      "coarse_year": 2914,
+      "doubled_day": 2738,
+      "retained_rows": 10566,
+      "tie_stamps": 1197,
+      "untyped_stamps": 178,
+      "year_mismatch": 1
+    },
+    "fixed_score_windows": 492,
+    "informative_dates": 8,
+    "informative_repeat_totals": [
+      "30",
+      "65/2",
+      "109/3"
+    ],
+    "informative_windows": 18,
+    "informative_years": 4,
+    "interval": [
+      -0.25,
+      0.013392857142857142
+    ],
+    "largest_date_windows": 7,
+    "omit_largest_date": -0.09285714285714286,
+    "omit_year": {
+      "1985": -0.09897959183673469,
+      "1991": -0.04183673469387755,
+      "1999": -0.05612244897959184,
+      "2000": -0.13333333333333333
+    },
+    "positive_dates": 3,
+    "primary_rates": [
+      0.2875,
+      0.36160714285714285,
+      0.4089285714285714
+    ],
+    "sessions": 247,
+    "support_sizes": {
+      "1": 488,
+      "2": 22
+    },
+    "tail_stamps": 4427,
+    "tied_null_informative": 0,
+    "verdict": "inconclusive",
+    "windows": 510
+  },
+  "sensitivity": {
+    "click_count": {
+      "all_rates": [
+        0.2867714264128344,
+        0.2894095393146601,
+        0.2896672562139574
+      ],
+      "all_window_dates": 50,
+      "below_null_informative": 9,
+      "by_year": {
+        "1985": [
+          1,
+          0.1
+        ],
+        "1991": [
+          1,
+          -0.3
+        ],
+        "1999": [
+          1,
+          -0.2
+        ],
+        "2000": [
+          5,
+          -0.03857142857142857
+        ]
+      },
+      "daily_exact_sha256": "d29371068e5442edc86095ffa2b0d8cc58386512dffcc2e9f9c81a7924de473a",
+      "effect": -0.07410714285714286,
+      "eligible_dates": 51,
+      "eligible_pairs": 5409,
+      "exact_effect": "-83/1120",
+      "exclusions": {
+        "click_count_mismatch": 5,
+        "coarse_year": 2914,
+        "doubled_day": 2738,
+        "retained_rows": 10561,
+        "tie_stamps": 1196,
+        "untyped_stamps": 177,
+        "year_mismatch": 1
+      },
+      "fixed_score_windows": 492,
+      "informative_dates": 8,
+      "informative_repeat_totals": [
+        "30",
+        "65/2",
+        "109/3"
+      ],
+      "informative_windows": 18,
+      "informative_years": 4,
+      "interval": [
+        -0.25,
+        0.013392857142857142
+      ],
+      "largest_date_windows": 7,
+      "omit_largest_date": -0.09285714285714286,
+      "omit_year": {
+        "1985": -0.09897959183673469,
+        "1991": -0.04183673469387755,
+        "1999": -0.05612244897959184,
+        "2000": -0.13333333333333333
+      },
+      "positive_dates": 3,
+      "primary_rates": [
+        0.2875,
+        0.36160714285714285,
+        0.4089285714285714
+      ],
+      "sessions": 247,
+      "support_sizes": {
+        "1": 488,
+        "2": 22
+      },
+      "tail_stamps": 4427,
+      "tied_null_informative": 0,
+      "verdict": "inconclusive",
+      "windows": 510
+    },
+    "coarse_period": {
+      "all_rates": [
+        0.2867714264128344,
+        0.2894095393146601,
+        0.2896672562139574
+      ],
+      "all_window_dates": 50,
+      "below_null_informative": 9,
+      "by_year": {
+        "1985": [
+          1,
+          0.1
+        ],
+        "1991": [
+          1,
+          -0.3
+        ],
+        "1999": [
+          1,
+          -0.2
+        ],
+        "2000": [
+          5,
+          -0.03857142857142857
+        ]
+      },
+      "daily_exact_sha256": "d29371068e5442edc86095ffa2b0d8cc58386512dffcc2e9f9c81a7924de473a",
+      "effect": -0.07410714285714286,
+      "eligible_dates": 51,
+      "eligible_pairs": 5409,
+      "exact_effect": "-83/1120",
+      "exclusions": {
+        "coarse_year": 2914,
+        "doubled_day": 2738,
+        "retained_rows": 10566,
+        "tie_stamps": 1197,
+        "untyped_stamps": 178,
+        "year_mismatch": 1
+      },
+      "fixed_score_windows": 492,
+      "informative_dates": 8,
+      "informative_repeat_totals": [
+        "30",
+        "65/2",
+        "109/3"
+      ],
+      "informative_windows": 18,
+      "informative_years": 4,
+      "interval": [
+        -0.25,
+        0.013392857142857142
+      ],
+      "largest_date_windows": 7,
+      "omit_largest_date": -0.09285714285714286,
+      "omit_year": {
+        "1985": -0.09897959183673469,
+        "1991": -0.04183673469387755,
+        "1999": -0.05612244897959184,
+        "2000": -0.13333333333333333
+      },
+      "positive_dates": 3,
+      "primary_rates": [
+        0.2875,
+        0.36160714285714285,
+        0.4089285714285714
+      ],
+      "sessions": 247,
+      "support_sizes": {
+        "1": 488,
+        "2": 22
+      },
+      "tail_stamps": 4427,
+      "tied_null_informative": 0,
+      "verdict": "inconclusive",
+      "windows": 510
+    },
+    "decimal": {
+      "all_rates": [
+        0.28692781842175147,
+        0.28956730318330454,
+        0.2898302788782233
+      ],
+      "all_window_dates": 50,
+      "below_null_informative": 9,
+      "by_year": {
+        "1985": [
+          1,
+          0.1
+        ],
+        "1991": [
+          1,
+          -0.3
+        ],
+        "1999": [
+          1,
+          -0.2
+        ],
+        "2000": [
+          5,
+          -0.03857142857142857
+        ]
+      },
+      "daily_exact_sha256": "91b1b44726314d885c1f75c6f7d2d2dcf492bd7094e8567b8f62f8e839fcbba0",
+      "effect": -0.07410714285714286,
+      "eligible_dates": 51,
+      "eligible_pairs": 5411,
+      "exact_effect": "-83/1120",
+      "exclusions": {
+        "coarse_year": 2914,
+        "doubled_day": 2738,
+        "retained_rows": 10563,
+        "thin": 3,
+        "tie_stamps": 1195,
+        "untyped_stamps": 178,
+        "year_mismatch": 1
+      },
+      "fixed_score_windows": 494,
+      "informative_dates": 8,
+      "informative_repeat_totals": [
+        "30",
+        "65/2",
+        "109/3"
+      ],
+      "informative_windows": 18,
+      "informative_years": 4,
+      "interval": [
+        -0.25,
+        0.013392857142857142
+      ],
+      "largest_date_windows": 7,
+      "omit_largest_date": -0.09285714285714286,
+      "omit_year": {
+        "1985": -0.09897959183673469,
+        "1991": -0.04183673469387755,
+        "1999": -0.05612244897959184,
+        "2000": -0.13333333333333333
+      },
+      "positive_dates": 3,
+      "primary_rates": [
+        0.2875,
+        0.36160714285714285,
+        0.4089285714285714
+      ],
+      "sessions": 247,
+      "support_sizes": {
+        "1": 490,
+        "2": 22
+      },
+      "tail_stamps": 4416,
+      "tied_null_informative": 0,
+      "verdict": "inconclusive",
+      "windows": 512
+    },
+    "no_thin": {
+      "all_rates": [
+        0.2867714264128344,
+        0.2894095393146601,
+        0.2896672562139574
+      ],
+      "all_window_dates": 50,
+      "below_null_informative": 9,
+      "by_year": {
+        "1985": [
+          1,
+          0.1
+        ],
+        "1991": [
+          1,
+          -0.3
+        ],
+        "1999": [
+          1,
+          -0.2
+        ],
+        "2000": [
+          5,
+          -0.03857142857142857
+        ]
+      },
+      "daily_exact_sha256": "d29371068e5442edc86095ffa2b0d8cc58386512dffcc2e9f9c81a7924de473a",
+      "effect": -0.07410714285714286,
+      "eligible_dates": 51,
+      "eligible_pairs": 5409,
+      "exact_effect": "-83/1120",
+      "exclusions": {
+        "coarse_year": 2914,
+        "doubled_day": 2738,
+        "retained_rows": 10566,
+        "tie_stamps": 1197,
+        "untyped_stamps": 178,
+        "year_mismatch": 1
+      },
+      "fixed_score_windows": 492,
+      "informative_dates": 8,
+      "informative_repeat_totals": [
+        "30",
+        "65/2",
+        "109/3"
+      ],
+      "informative_windows": 18,
+      "informative_years": 4,
+      "interval": [
+        -0.25,
+        0.013392857142857142
+      ],
+      "largest_date_windows": 7,
+      "omit_largest_date": -0.09285714285714286,
+      "omit_year": {
+        "1985": -0.09897959183673469,
+        "1991": -0.04183673469387755,
+        "1999": -0.05612244897959184,
+        "2000": -0.13333333333333333
+      },
+      "positive_dates": 3,
+      "primary_rates": [
+        0.2875,
+        0.36160714285714285,
+        0.4089285714285714
+      ],
+      "sessions": 247,
+      "support_sizes": {
+        "1": 488,
+        "2": 22
+      },
+      "tail_stamps": 4427,
+      "tied_null_informative": 0,
+      "verdict": "inconclusive",
+      "windows": 510
+    }
+  }
+}

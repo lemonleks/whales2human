@@ -4,6 +4,8 @@ T-2251 · [#3721](https://github.com/DenisSergeevitch/whales2human/pull/3721) ·
 
 **Unresolved.** Could the wearer simply be returning to its usual posture after calling? On six previously examined dates, only three had both types of incoming coda after a listed call by the wearer within five seconds, in the same bout and attributed caller role. Matching depth and prior movement left **one pair on one date**. The plan required five dates. This bottleneck precedes any test of how well the magnetometer tracks roll.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../../experiments/s19a-rows/README.md) two pairs are left, both on 26 March 2015. With the joined codas cut apart too there are five on two dates, and without the 77 changed rows three on 26 March. Five dates were asked, so the question stays unresolved.
+
 [Movement guide](../../theories/current/listener-summary.md) · [T-1079](../../theories/failed/same-call.md) found no transfer to six other listeners. [T-2251](../../theories/current/date-weights.md) reported a tentative +0.024 of gravity after 1+1+3. [#2997](../recheck-belly-projection/README.md) found a similar roll contrast before and after the marks. [#3625](https://github.com/DenisSergeevitch/whales2human/pull/3625) found no isolated pairs. Here we kept neighboring calls and compared like histories. The sample and score differ from T-2251. Its future test remains open.
 
 ## What moved on 26 March 2015?
@@ -50,6 +52,8 @@ The two smallest dates earn the maximum gain. Swapping the increment to the othe
 - Omit each date in table order and the gain becomes .01156, .01704, .00459 and .00459. Removing all three Fork dates leaves only 2 March (+.00312) with its uncertain caller labels. One recent pair cannot give a between-date uncertainty estimate. Even the best case of three fair independent signs before movement matching has one-sided probability 1/8.
 - Published angles on the same pairs save .00945. The mean roll contrast changes from .17820 to .17889 with correction. Moving the sensor windows one sample earlier adds one pair (32, +.00933). One later loses one and adds five (35, +.00990).
 - The magnetic check abstains on 19 pairs without a usable fixed frame for both marks. Across the 12 remaining pairs, averaging the three dates gives +.06009 magnetic, +.07308 roll and +.06183 total change. On 19 March alone these are −.05043, −.00050 and −.00772. The field signal cannot uniquely isolate roll.
+
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired 2 March alone gives +.0028. Only with the joined codas cut apart too it is −.0005. "Unresolved" as before.
 
 These are attributed calls on the wearer's recorder. Overlaps were screened but labels can follow loudness, role 2 can combine voices on 2 March, and masking or near-surface gaps can hide own calls. No waveform or independent path check establishes who produced or received a cue, or exactly when movement began. The attachment cut and calibration are retrospective. Nearby calls and shared activity remain. New synchronized tags need verified sources, stable orientation and both types following comparable own-call counts, lags and continuous posture histories across different wearers.
 

@@ -1,0 +1,50 @@
+SYNTHETIC CUTOFF CHECK (400 cases across 10s & 60s cutoffs): future_leaks=0, past_sensitivity_misses=0
+REAL-DATA CUTOFF CHECK (100 pair-cutoffs): future_leaks=0
+
+=== S-ONC-BOX CAUSAL CLICK-PACE LISTENER TEST ===
+VERDICT: NOT_SUPPORTED (sample floor ok=True)
+Raw click rows: {'kept': 410270, 'repeats 0': 2183, 'repeats 1': 288, 'repeats 2': 652}; kept tracks=1040, valid-pace tracks=1040
+10s scored rows=2089 (1813 target moments, 25 merged runs, G_eff=10.23, df_eff=9.23); hour-matched=1890 (21 runs)
+10s exclusions: {'B_missing_target_10s': 823, 'pre_step_gt_030': 386, 'sep_lt_15deg': 2670, 'target_step_gt_030': 92}
+60s scored rows=2826 (2011 target moments, 28 merged runs); hour-matched=2469 (22 runs, G_eff=10.24, df_eff=9.24)
+60s exclusions: {'sep_lt_15deg': 2078, 'B_missing_target_60s': 662, 'causal_prefix_echo': 2}
+Dominant merged run: run 9 (20240316..20240321), share=20.0% of 10s weight
+
+--- PRIMARY 4-TEST FAMILY (Bonferroni alpha_each=0.0125, Kish df_eff) ---
+T1 Follow (10s daA->dyB)    : est=-0.01716, SE=0.01762, t=-0.974, p=0.3549 | 95% [-0.05686, +0.02254] | 98.75% [-0.07164, +0.03732] | pass=False (shift null=-0.00010+/-0.02048, p_shift=0.3993)
+T2 Converge_moment (A - H)  : est=+0.00437 (bA=-0.00991, bH=-0.01428), SE=0.01315, t=+0.332, p=0.7473 | 95% [-0.02536, +0.03410] | 98.75% [-0.03651, +0.04524] | pass=False
+T3 Converge_dynamic (A-Shf) : est=-0.00872 (bA=-0.00893, bSh=-0.00021), SE=0.00708, t=-1.231, p=0.2489 | 95% [-0.02468, +0.00725] | 98.75% [-0.03062, +0.01319] | pass=False
+T4 Forecast_moment (60s CV) : est=+0.087%, SE=0.174%, t=+0.499, p1=0.3149 (p2=0.6297) | 95% [-0.305%, +0.478%] | 98.75% [-0.450%, +0.624%] | pass=False
+
+--- SECONDARY & DIRECT-BENCHMARK COMPARISONS (NO VOTE) ---
+Raw 10s Converge (T-1171 style)     : est=-0.00893, SE=0.00552, p=0.1394
+60s CV Own vs Mean baseline         : skill=+40.18% (95% [+27.61%, +52.75%])
+60s CV Companion-alone vs Mean      : skill=+1.38% (95% [-1.26%, +4.01%])
+60s CV Own+A vs Own (rel to Own)    : skill=+0.324% (95% [-0.321%, +0.970%])
+60s CV Own+A vs Own (T-2331 scale)  : skill=+0.194% (95% [-0.187%, +0.575%])
+60s CV Own+GroupA vs Own            : skill=+0.384% (95% [-0.365%, +1.134%])
+
+--- RIVAL & SENSITIVITY CHECKS ---
+Future-cue Follow (past - future)   : diff=+0.01772 (past=-0.02903, fut=-0.04675, p=0.4963, n=1031)
+Same-10s-bin Follow (da_same->dyB)  : est=+0.04379, SE=0.03163, p=0.1986, n=1434
+Future-cue Converge (past - future) : diff=-0.01820 (past=-0.01117, fut=+0.00704, p=0.1803, n=1495)
+Leave-dominant-run-out              : T1=-0.02195 (p=0.2955), T2=+0.00872 (p=0.6389), T3=-0.00732 (p=0.4429), T4=+0.059% (p1=0.4048)
+T1 sensitivities                    : equal-run-wt=-0.06858 (p=0.1017), site-run-SE=0.01881 (p=0.3808), unclipped=-0.01538 (p=0.4598, n=2459)
+Per-site breakdown:
+  BACNH : n10= 1416, n60=1825, runs=19, T1=-0.0249, T2=+0.0177, T3=-0.0033, T4=-0.20%
+  CQSH  : n10=  555, n60= 810, runs=12, T1=+0.0389, T2=-0.0110, T3=-0.0114, T4=+2.05%
+  CBCH  : n10=   28, n60= 120, runs= 4, T1=-0.2783, T2=+nan, T3=-0.0054, T4=   n/a
+  KEMFH : n10=   90, n60=  71, runs= 3, T1=-0.1065, T2=+nan, T3=-0.0751, T4=+4.19%
+
+--- CONTEXT BENCHMARK: SHARED CLICK PACE IN S-ONC-BOX (NO VOTE) ---
+Track median ICI: 0.692 s (IQR 0.632..0.760 s, n=1040 tracks)
+  simultaneous_all            : r=+0.181 (95% [-0.079, +0.441]), pairs=  601, runs=31
+  simultaneous_15_45deg       : r=+0.259 (95% [+0.005, +0.514]), pairs=  330, runs=26
+  simultaneous_gt45deg        : r=+0.086 (95% [-0.234, +0.405]), pairs=  271, runs=24
+  simultaneous_2tracks        : r=-0.008 (95% [-0.409, +0.393]), pairs=  110, runs=27
+  simultaneous_3plus_tracks   : r=+0.223 (95% [-0.040, +0.486]), pairs=  491, runs=23
+  same_site_10m_3h_ge30deg    : r=+0.151 (95% [-0.095, +0.396]), pairs= 1553, runs=23
+  same_site_1_3d              : r=+0.275 (95% [-0.122, +0.671]), pairs= 9836, runs=22
+  same_site_gt3d              : r=+0.020 (95% [-0.218, +0.258]), pairs=242047, runs=42
+
+Largest 60s Own+A miss vs Own+HourMate: BACNH 20240313T170000 m=8 B=2 A=0 sep=26.3deg y=-0.2040 pb1=-0.8831 pa1=-0.9378 pH=-0.3930

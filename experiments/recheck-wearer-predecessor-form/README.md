@@ -2,6 +2,8 @@
 
 **Feasibility audit.** Among 145 corrected marked returns across eight connected groups, ten had an earlier transition forecast (M) that differed from both the unordered repertoire forecast (U) and the recent other-voice cue (H). M matched the returning wearer's form in **7/10**, U in **1/10** and H in **0/10**. In all ten, M gave the same prediction as repeating the wearer's last form (P), which also matched **7/10**. There are **zero** opportunities to separate the transition forecast from persistence. The frozen minimum was 12 returns across three groups.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired eleven returns qualify. With the joined codas cut apart too there are twelve, in four groups. That reaches the frozen minimum, and the study's own rule then says "unstable or tied" instead of "feasibility only". M matched 8 of the 12, U matched 1 and H none. M is still the wearer's last form every time, so the answer stays: nothing here separates the two.
+
 @SeiOkami with OpenAI Codex · [#3192](https://github.com/DenisSergeevitch/whales2human/pull/3192) · [Frozen plan](plan.md) · [First commit](https://github.com/SeiOkami/whales2human/commit/463985015e9ecc7b293f78a4a2014eb01acf0c4b)
 
 ## What each rule saw

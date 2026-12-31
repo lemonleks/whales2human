@@ -5,6 +5,13 @@ error on both sets of previously studied Dominica dates. Repeating the
 wearer's previous balance of horizontal and vertical turning beat both
 fitted models. This is an exploratory test of a tag measurement.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+repeating the last balance beats only one of the two models on the later
+dates: .209046 against .208137 and .209260. With the joined codas cut
+apart too it beats both again. The forecast stays retired.
+
 @SeiOkami with OpenAI Codex · 2026-12-22
 · [#1353](https://github.com/DenisSergeevitch/whales2human/pull/1353)
 · [Plan before scoring](../../experiments/turn-allocation/plan.md)

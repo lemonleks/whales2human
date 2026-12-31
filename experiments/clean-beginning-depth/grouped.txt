@@ -1,0 +1,15 @@
+post-review check 2026-12-30: whole beginnings keep one label
+20181129 clean 1 beginnings/2 cases, faint 1 beginnings/2 cases, assignments 2, contrast 122.000000
+20181218 clean 1 beginnings/3 cases, faint 3 beginnings/10 cases, assignments 2, contrast -2.466667
+20191003 clean 1 beginnings/1 cases, faint 2 beginnings/2 cases, assignments 3, contrast 36.000000
+20191004 clean 2 beginnings/3 cases, faint 2 beginnings/3 cases, assignments 4, contrast 5.333333
+paired days 4
+primary contrast 40.216667
+assignments 2 x 2 x 3 x 4 = 48
+at least as large 3/48
+grouped p 0.0625
+smallest possible p 0.0208
+largest contrast 46.883333
+other reading, only beginning counts kept: 12/144 = 0.0833
+planned row shuffle p 0.028 (diagnostic only, can split one beginning)
+VERDICT inconclusive (unchanged, floor missed)

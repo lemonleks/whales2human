@@ -1,0 +1,12 @@
+sum 5ms shared edges retained 15 15 15 local B-A median ms -1449676.461900
+A/B ordinals and signed converted ms 1/0:-8.396435 2/1:-8.397319 3/2:-8.214504 4/3:-8.306123 5/4:-8.111930 6/5:-8.184825 7/6:-7.741480 8/7:-7.816924 9/8:-7.775652 10/9:-8.001205 11/10:-7.993280 12/11:-7.610503 13/12:-4.766878 14/13:-4.737620 15/14:-7.737488
+sum
+distinct emissions 251 positive A marks 71 pressure per tag 1149
+minimum gap ms >= 11.069902 minimum triangle slack mm >= 1.999868
+source to A at emission, metres <= 3.126607947
+s01 5ms shared edges retained 15 15 15 local B-A median ms -1449676.461900
+A/B ordinals and signed converted ms 1/0:-8.396435 2/1:-8.397319 3/2:-8.214504 4/3:-8.306123 5/4:-8.111930 6/5:-8.184825 7/6:-7.741480 8/7:-7.816924 9/8:-7.775652 10/9:-8.001205 11/10:-7.993280 12/11:-7.610503 13/12:-4.766878 14/13:-4.737620 15/14:-7.737488
+s01
+distinct emissions 251 positive A marks 71 pressure per tag 1149
+minimum gap ms >= 11.069902 minimum triangle slack mm >= 1.999868
+source to A at emission, metres <= 3.126607947

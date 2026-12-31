@@ -126,6 +126,13 @@ None reaches the advancement rule.
   qualifying date here. Questions 1–3 have 31, 35 and 35 cases on
   four dates. The additional tags contribute no short B events.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the slope of
+question 7 is −.0300, still negative. Only with the joined codas cut
+apart too it is +.0040. The study's word stays on every table.
+
 Codex implemented both readers and checked the calculation again
 using decimal seconds, deployment-based date groups checked against
 dates, explicit pairwise substitutions and augmented least squares.

@@ -1,0 +1,57 @@
+Catalogue rows and eligible 18063 15995
+Columns n forward early late reverse clean supported final exact-cutoff-final changed-donors
+Originals 147 146 0 0 0 146 130 127 127 2
+Length 120000 nearest raw clips, rows 139 218
+all clips 138 rows 211 134 0 0 0 134 133 129 129 2
+concordant clips 131 rows 131 131 0 0 0 131 130 127 127 2
+different date clips 58 rows 73 3 0 0 0 3 3 2 2 0
+same date, discordant clips 7 rows 7 0 0 0 0 0 0 0 0 0
+Conflict 1259 8989 different date 2015 8 268 476 476 8 8 571 3 3
+Conflict 1259 7170 concordant 2015 8 0 480 480 8 8 571 0 0
+Conflict 1263 7174 concordant 2015 5 0 240 240 5 5 12494 50 50
+Conflict 1263 9908 different date 2015 5 163 240 240 5 5 12495 51 51
+After withholding multiples [('concordant', 125), ('multiple', 2)]
+Length 48000 nearest raw clips, rows 145 351
+all clips 144 rows 334 142 0 0 1 142 141 130 130 2
+concordant clips 131 rows 131 131 0 0 0 131 130 127 127 2
+different date clips 100 rows 181 10 0 0 1 10 10 3 3 0
+same date, discordant clips 22 rows 22 1 0 0 0 1 1 0 0 0
+Conflict 1313 255 different date 1981 5 79 240 240 5 5 12494 17 15
+Conflict 1313 7220 concordant 2015 5 0 240 240 5 5 12495 18 17
+After withholding multiples [('concordant', 124), ('multiple', 3)]
+Length 44100 nearest raw clips, rows 145 362
+all clips 145 rows 348 140 0 0 1 140 139 130 130 2
+concordant clips 131 rows 131 131 0 0 0 131 130 127 127 2
+different date clips 105 rows 195 8 0 0 1 8 8 3 3 0
+same date, discordant clips 21 rows 22 1 0 0 0 1 1 0 0 0
+After withholding multiples [('concordant', 124), ('multiple', 3)]
+Length 48000 floor raw clips, rows 146 359
+all clips 145 rows 340 140 0 0 1 140 139 130 130 2
+concordant clips 131 rows 131 131 0 0 0 131 130 127 127 2
+different date clips 101 rows 189 9 0 0 1 9 9 3 3 0
+same date, discordant clips 19 rows 20 0 0 0 0 0 0 0 0 0
+After withholding multiples [('concordant', 124), ('multiple', 3)]
+Length 48000 ceil raw clips, rows 145 354
+all clips 145 rows 340 142 0 0 1 142 141 130 130 2
+concordant clips 131 rows 131 131 0 0 0 131 130 127 127 2
+different date clips 100 rows 185 10 0 0 1 10 10 3 3 0
+same date, discordant clips 24 rows 24 1 0 0 0 1 1 0 0 0
+After withholding multiples [('concordant', 124), ('multiple', 3)]
+Length 44100 floor raw clips, rows 146 371
+all clips 146 rows 354 140 0 0 1 140 139 130 130 2
+concordant clips 131 rows 131 131 0 0 0 131 130 127 127 2
+different date clips 108 rows 201 9 0 0 1 9 9 3 3 0
+same date, discordant clips 21 rows 22 0 0 0 0 0 0 0 0 0
+After withholding multiples [('concordant', 124), ('multiple', 3)]
+Length 44100 ceil raw clips, rows 145 357
+all clips 145 rows 342 142 0 0 1 142 141 130 130 2
+concordant clips 131 rows 131 131 0 0 0 131 130 127 127 2
+different date clips 98 rows 187 10 0 0 1 10 10 3 3 0
+same date, discordant clips 23 rows 24 1 0 0 0 1 1 0 0 0
+After withholding multiples [('concordant', 124), ('multiple', 3)]
+Length 120000 round catalogue raw clips, rows 141 235
+all clips 140 rows 228 135 0 0 0 135 134 129 129 2
+concordant clips 131 rows 131 131 0 0 0 131 130 127 127 2
+different date clips 63 rows 88 4 0 0 0 4 4 2 2 0
+same date, discordant clips 9 rows 9 0 0 0 0 0 0 0 0 0
+After withholding multiples [('concordant', 125), ('multiple', 2)]

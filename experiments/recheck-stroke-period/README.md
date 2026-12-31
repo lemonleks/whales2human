@@ -36,6 +36,12 @@ crossings occurred at 13/82 cue ends and 477/7,655 grid moments
 without a recent or ongoing annotated coda. The grid comparison is
 unmatched and does not estimate a cue effect.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#4587](https://github.com/DenisSergeevitch/whales2human/pull/4587)):*
+with the [drifting posture put right](../posture-audit/second-round.md)
+late crossings occur at 12 of 86 cue ends, not 13 of 82. The result stays:
+none of the four is restored.
+
 | Date | Tag | Late cue ends | Late grid moments |
 | --- | --- | ---: | ---: |
 | 2014-04-16 | 106a | 0/2 | 48/970 |

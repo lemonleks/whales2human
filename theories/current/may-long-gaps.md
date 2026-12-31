@@ -11,6 +11,8 @@ fewer other calls begin near the end in May 2018. The share still
 under way is large even under rotation. This split cannot distinguish
 a change in timing from a difference in annotation.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../../experiments/s19a-rows/README.md) the screened difference is +8.79 points, with the joined codas cut apart too it is +10.002 and just reaches the criterion. Without the screen it is +14.73 and +16.04.
+
 A coda is a series of clicks. A and B here mean the local labels for
 others and the presumed tag wearer. A can pool several animals. A wait
 runs from B's last click to its next first click. We compare marks on

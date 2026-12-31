@@ -1,0 +1,16 @@
+2022
+  the tallest good peak from 4.3 ms on: 1,957 tracks, -0.76 ms (-0.76), 10.0% of the turns give as little, 92.5% as much
+  the rule of T-2310: 983 tracks, -0.97 ms (-0.97), 5.0% of the turns give as little, 97.5% as much
+Without a vote:
+  the quieter half of the recordings, the tallest good peak from 4.3 ms on: 960 tracks, -0.93 ms (-0.93), 2.6% of the turns give as little, 100.0% as much
+  the quieter half of the recordings, the rule of T-2310: 439 tracks, -1.26 ms (-1.26), 2.6% of the turns give as little, 100.0% as much
+  the louder half, the tallest good peak from 4.3 ms on: 997 tracks, -0.41 ms (-0.41), 13.2% of the turns give as little, 89.5% as much
+  the louder half, the rule of T-2310: 544 tracks, -0.43 ms (-0.43), 16.7% of the turns give as little, 86.1% as much
+  18 dB over the noise or more, the tallest good peak from 4.3 ms on: 453 tracks, -0.85 ms (-0.85), 13.5% of the turns give as little, 89.2% as much
+  18 dB over the noise or more, the rule of T-2310: 322 tracks, -0.86 ms (-0.86), 13.9% of the turns give as little, 88.9% as much
+  a click every 0.55 s or more, the tallest good peak from 4.3 ms on: 821 tracks, -0.77 ms (-0.77), 12.5% of the turns give as little, 90.0% as much
+  a click every 0.55 s or more, the rule of T-2310: 480 tracks, -0.98 ms (-0.98), 10.3% of the turns give as little, 92.3% as much
+  found again within 3 hours, the rule of T-2310: 609 tracks, -1.16 ms (-1.16), 9.1% of the turns give as little, 93.9% as much
+  2022, August to October: 73 days with tracks. Days with a tallest good peak of (4.3, 5.0] ms 55, (5.0, 6.5] ms 63, (6.5, 9.0] ms 60. The rule takes 225 of 337, 187 of 409, 103 of 281
+  2022, the other months: 100 days with tracks. Days with a tallest good peak of (4.3, 5.0] ms 43, (5.0, 6.5] ms 69, (6.5, 9.0] ms 89. The rule takes 61 of 120, 146 of 295, 261 of 515
+  2022, middle by month: 1: 7.2 (5), 2: 6.1 (6), 4: 7.1 (6), 5: 7.0 (114), 6: 6.3 (131), 7: 6.8 (474), 8: 5.8 (391), 9: 5.6 (485), 10: 5.4 (151), 11: 6.2 (156), 12: 6.7 (38)

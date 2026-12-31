@@ -9,6 +9,15 @@ respected the forecast deadline. Four dates improved, but the
 planned minimum was 1 ms and removing March 2 reversed the sign.
 Using only the wearer's opening still gave lower error.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the saving is .306
+ms and stays a saving without March 2, by .008 ms (with the joined codas
+cut apart too .294 ms, and a loss of .005 ms without that date). That is
+still less than the 1 ms the plan asked for, so the forecast stays
+retired.
+
 ## What could have arrived in time?
 
 Exploratory reuse of [T-384](third-gap.md), including its known

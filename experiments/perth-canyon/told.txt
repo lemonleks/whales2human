@@ -1,0 +1,25 @@
+48357 recordings on 2017 days of 8 instruments, 610 marked, 1.26%
+VERDICT: open. December to May less June to November in the same classes of noise: +0.26 points, ratio 1.24, p = 0.4566 from 4000 turns of the calendars
+plain shares: 1.44% and 1.03%; inside the classes the noise from December to May is -0.001 dB higher
+2823: 75 of 2014 on 84 days (3.72%), 17 of 2108 on 88 days (0.81%), in the same classes +2.39 points, ratio 3.73
+2884: 89 of 3648 on 152 days (2.44%), 49 of 1532 on 64 days (3.20%), in the same classes +0.04 points, ratio 1.01
+2962: 25 of 3450 on 144 days (0.72%), 5 of 2634 on 110 days (0.19%), in the same classes +0.64 points, ratio 4.46
+3004: 27 of 3502 on 146 days (0.77%), 25 of 2948 on 123 days (0.85%), in the same classes -0.19 points, ratio 0.79
+3154: 82 of 3596 on 150 days (2.28%), 79 of 2777 on 116 days (2.84%), in the same classes -0.81 points, ratio 0.72
+3376: 37 of 4078 on 170 days (0.91%), 27 of 3502 on 146 days (0.77%), in the same classes -0.06 points, ratio 0.93
+3444: 35 of 4078 on 170 days (0.86%), 13 of 3453 on 144 days (0.38%), in the same classes +0.41 points, ratio 2.07
+3445: 21 of 2781 on 116 days (0.76%), 4 of 2256 on 94 days (0.18%), in the same classes +0.48 points, ratio 3.89
+classes of 2 dB: +0.27 points, ratio 1.24, p = 0.4316
+classes of 3 dB: +0.27 points, ratio 1.25, p = 0.4354
+classes of 1000 dB: +0.32 points, ratio 1.30, p = 0.3317
+without 2823: +0.06 points, ratio 1.05, p = 0.8675
+without 2884: +0.29 points, ratio 1.31, p = 0.4134
+without 2962: +0.21 points, ratio 1.17, p = 0.5804
+without 3004: +0.34 points, ratio 1.30, p = 0.3919
+without 3154: +0.43 points, ratio 1.52, p = 0.1302
+without 3376: +0.32 points, ratio 1.28, p = 0.4084
+without 3444: +0.24 points, ratio 1.19, p = 0.5304
+without 3445: +0.24 points, ratio 1.20, p = 0.5331
+score of 12 or more, 1.41% marked: +0.25 points, ratio 1.20, p = 0.4841
+score of 20 or more, 1.08% marked: +0.19 points, ratio 1.20, p = 0.5221
+score of 30 or more, 0.85% marked: +0.16 points, ratio 1.22, p = 0.5471

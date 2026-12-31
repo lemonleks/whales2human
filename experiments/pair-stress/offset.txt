@@ -1,0 +1,38 @@
+closed boundary, tied peaks, repeated row, empty row, non-affine rate: passed
+sum A marks 1813 B rows 43 B marks 287 empty 0 target scan 1837 by 15
+D ppm twice_error_ms | constant hits_at_first | maximum A0/B0 best15 joint15 other | available intended | other partners by B ordinal
+20 50 1 | 43 15 | 43 37 43 43 38 | 15 | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+leftmost constant ms 1449662.633773579 intended ceilings 43 43 43 43 43 43 43 43 43 43 43 43 43 43 43
+rival indices []
+40 50 1 | 43 15 | 43 41 43 43 41 | 15 | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+100 50 1 | 43 0 | 43 43 43 43 43 | 15 | 7 9 10 11 11 12 12 12 12 11 10 9 8 7 5
+20 50 2 | 43 15 | 43 38 43 43 39 | 15 | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+20 0 1 | 43 15 | 43 30 43 43 37 | 15 | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+20 200 1 | 43 15 | 43 39 43 43 41 | 15 | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+100 200 2 | 43 0 | 43 43 43 43 43 | 15 | 8 10 11 12 12 12 13 13 13 13 12 11 10 8 7
+sum-veto A marks 1761 B rows 43 B marks 267 empty 0 target scan 1837 by 15
+D ppm twice_error_ms | constant hits_at_first | maximum A0/B0 best15 joint15 other | available intended | other partners by B ordinal
+20 50 1 | 43 15 | 43 36 43 43 36 | 15 | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+leftmost constant ms 1449662.633773579 intended ceilings 43 43 43 43 43 43 43 43 43 43 43 43 43 43 43
+rival indices []
+s01 A marks 1813 B rows 43 B marks 287 empty 0 target scan 1837 by 15
+D ppm twice_error_ms | constant hits_at_first | maximum A0/B0 best15 joint15 other | available intended | other partners by B ordinal
+20 50 1 | 43 15 | 43 37 43 43 38 | 15 | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+leftmost constant ms 1449662.633773579 intended ceilings 43 43 43 43 43 43 43 43 43 43 43 43 43 43 43
+rival indices []
+40 50 1 | 43 15 | 43 41 43 43 41 | 15 | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+100 50 1 | 43 0 | 43 43 43 43 43 | 15 | 7 9 10 11 11 12 12 12 12 11 10 9 8 7 5
+20 50 2 | 43 15 | 43 38 43 43 39 | 15 | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+20 0 1 | 43 15 | 43 30 43 43 37 | 15 | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+20 200 1 | 43 15 | 43 39 43 43 41 | 15 | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+100 200 2 | 43 0 | 43 43 43 43 43 | 15 | 8 10 11 12 12 12 13 13 13 13 12 11 10 8 7
+s01-veto A marks 1761 B rows 43 B marks 267 empty 0 target scan 1837 by 15
+D ppm twice_error_ms | constant hits_at_first | maximum A0/B0 best15 joint15 other | available intended | other partners by B ordinal
+20 50 1 | 43 15 | 43 36 43 43 36 | 15 | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+leftmost constant ms 1449662.633773579 intended ceilings 43 43 43 43 43 43 43 43 43 43 43 43 43 43 43
+rival indices []
+original A marks 1816 B rows 43 B marks 288 empty 0 target scan 1837 by 15
+D ppm twice_error_ms | constant hits_at_first | maximum A0/B0 best15 joint15 other | available intended | other partners by B ordinal
+20 50 1 | 43 15 | 43 37 43 43 38 | 15 | 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+leftmost constant ms 1449662.633773579 intended ceilings 43 43 43 43 43 43 43 43 43 43 43 43 43 43 43
+rival indices []

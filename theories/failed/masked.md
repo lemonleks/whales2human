@@ -4,6 +4,8 @@
 
 **When we hid a whole series, adding the surrounding other voices increased the error on each of three later dates.** On 63 masks the model using the same role's two neighboring rhythms got the click count right 33 times. Adding the other rhythms gave 31. Copying the closest same-role neighbor gave 49. The primary comparison scores the entire train, including the spacing between clicks.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* S19A gives the masks of 12 April 2016 here and decides which rows of S01 count as sound. With [every click listed once](../../experiments/s19a-rows/README.md) three more masks come in on 12 April. The other voices then cost accuracy on two of the three dates and save .0029 on 20 May 2018. With the joined codas cut apart too they cost .0033 on 20 May, and the title holds.
+
 Take 23 May 2018, `sw143a_Coda_7` row 24. Both models got five clicks. The series lasted 1,363 ms. The first model predicted 1,352 ms, the second 1,154 ms. The full timing loss rose from 0.061 to 0.372. The reverse also happened. On 20 May, `sw140b_Coda_25` row 31, adding the other voices recovered a sixth click and lowered loss from 0.294 to 0.175. Row numbers include headers.
 
 ## The missing part
@@ -57,6 +59,8 @@ Gain = B loss minus B with A loss. Positive favors adding A. The proposed 0.01 i
 | Separate 2023-07-08 | Haifa | 1,419 | 17 | 0.34638 | 0.34296 | +0.00342 |
 
 Gains were −0.01528 on development and −0.04653 on transfer. Descriptive 95% bootstrap ranges resampling dates were [−0.03278, +0.00639] and [−0.10405, −0.00376]. Only three dates inform the second range. Six masks on one date receive as much weight as 33 on another. Pooling masks instead still gives losses of 0.2068 → 0.2283 and 0.2413 → 0.2652. The 2023 event is a separate stress test with different label semantics, never 17 independent confirmations.
+
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired the first range is −.0289 to +.0054. With the joined codas cut apart too it is −.0419 to −.0009 and no longer includes zero. Fails as before.
 
 ## Attempts to break the result
 

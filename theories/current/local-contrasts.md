@@ -121,6 +121,15 @@ to .022599. With end status matched the two-date loss falls
 outcome. Lines 2649/2650/2651 show the reverse. All cases and
 omissions where defined are in the replay.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired no single date
+turns this gain. It is +.0193, and +.0042 to +.0333 without one date.
+With the joined codas cut apart too it is +.0531, and +.0325 to +.0775.
+The interval over dates still includes zero (−.0205 to +.0590 and −.0082
+to +.1111).
+
 ## Which sounds qualify
 
 Use unique starts and at least two eligible triples per date.

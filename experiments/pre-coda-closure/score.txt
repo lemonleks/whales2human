@@ -1,0 +1,79 @@
+gates | listed unmasked mapped full deep gap
+scores | lead_s method TP FN TN FP abstain MAE_m
+gates -1 2014-04-16 85 84 28 1 1 1
+gates -1 2014-04-24 29 28 28 28 17 17
+gates -1 2015-04-10 80 80 69 69 41 39
+sample camera -1 total positive negative dates 57 40 17 3
+end parent 40 0 17 0 0 18.446705
+0.0 both 40 0 17 0 0 18.646702
+30.0 both 40 0 17 0 0 27.327716
+perfect through / last / total 30.0 30.0 301
+gates 0 2014-04-16 85 84 28 1 1 1
+gates 0 2014-04-24 29 28 28 28 17 17
+gates 0 2015-04-10 80 80 69 69 41 39
+gates 1 2014-04-16 85 84 28 1 1 1
+gates 1 2014-04-24 29 28 28 28 18 18
+gates 1 2015-04-10 80 80 69 69 41 40
+sample camera 1 total positive negative dates 59 42 17 3
+end parent 42 0 17 0 0 18.220842
+0.0 both 42 0 17 0 0 18.439023
+30.0 both 42 0 16 1 0 26.674401
+perfect through / last / total 24.4 24.4 245
+history abstentions due to repair 0
+sample nominal total positive negative dates 57 41 16 3
+end parent 41 0 16 0 0 18.003720
+0.0 both 41 0 16 0 0 18.189657
+30.0 both 41 0 16 0 0 26.611996
+perfect through / last / total 14.5 30.0 250
+0.0 caller 41 0 12 4 0 45.831149
+30.0 caller 40 1 9 7 0 57.083872
+0.0 other 26 15 13 3 0 75.378621
+30.0 other 21 20 9 7 0 86.573110
+0.0 hold 0 41 16 0 0 98.338334
+30.0 hold 0 41 16 0 0 98.338334
+sample 2014-04-16 total positive negative dates 1 1 0 1
+end parent 1 0 0 0 0 31.635786
+0.0 both 1 0 0 0 0 33.097284
+30.0 both 1 0 0 0 0 47.822453
+perfect through / last / total 30.0 30.0 301
+0.0 caller 1 0 0 0 0 38.800663
+30.0 caller 1 0 0 0 0 51.703084
+0.0 other 0 1 0 0 0 101.730593
+30.0 other 0 1 0 0 0 103.553340
+sample 2014-04-24 total positive negative dates 17 8 9 1
+end parent 8 0 9 0 0 28.336188
+0.0 both 8 0 9 0 0 28.458366
+30.0 both 8 0 9 0 0 29.775286
+perfect through / last / total 30.0 30.0 301
+0.0 caller 8 0 9 0 0 47.970006
+30.0 caller 8 0 9 0 0 48.043782
+0.0 other 7 1 9 0 0 50.008951
+30.0 other 7 1 9 0 0 57.429784
+sample 2015-04-10 total positive negative dates 39 32 7 1
+end parent 32 0 7 0 0 13.150283
+0.0 both 32 0 7 0 0 13.331306
+30.0 both 32 0 7 0 0 24.689268
+perfect through / last / total 14.5 30.0 250
+0.0 caller 32 0 3 4 0 45.079096
+30.0 caller 31 1 0 7 0 61.162393
+0.0 other 19 13 4 3 0 85.761504
+30.0 other 14 18 0 7 0 98.841221
+sample no earlier listed onset total positive negative dates 6 3 3 3
+0.0 both 3 0 3 0 0 28.021021
+30.0 both 3 0 3 0 0 28.568582
+perfect through / last / total 14.5 30.0 250
+sample no shared samples total positive negative dates 9 6 3 3
+0.0 both 6 0 3 0 0 31.667251
+30.0 both 6 0 3 0 0 38.349045
+perfect through / last / total 14.5 30.0 250
+no shared samples by date 1 5 3
+repair C R either joint 0 0 0 0 0
+equal date error 0 omit none 0.00000000
+equal date error 0 omit 2014-04-16 0.00000000
+equal date error 0 omit 2014-04-24 0.00000000
+equal date error 0 omit 2015-04-10 0.00000000
+repair C R either joint 300 0 0 0 0
+equal date error 300 omit none 0.00000000
+equal date error 300 omit 2014-04-16 0.00000000
+equal date error 300 omit 2014-04-24 0.00000000
+equal date error 300 omit 2015-04-10 0.00000000

@@ -348,6 +348,15 @@ counts lookups on one date, with no probability assigned to a split.
   and passes all three. Dropping any one call preserves both signs
   at each one-tag shift.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the best minimum
+is −.008850 at x = 7.1007 s, with the joined codas cut apart too as
+well. G for B is −.008850 there and Δ −.001672, so B's clock no longer
+beats the prior at this point. No split meets all three conditions, as
+before. Without the 77 changed rows the published numbers come back.
+
 A separate quaternion calculation matched all six rates and Δ for
 41 pairs at each of the three tabulated joins within 1e−8. Another
 sweep computed relative rotations directly and separated whole

@@ -35,6 +35,15 @@ rotations existed. In 25 the gain was at least as large as observed
 reductions failed. With so little training data, extra inputs may
 themselves cost accuracy.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+the full model and motion alone do equally well here, 56.67% by date and
+tag. Both use roll, and the roll of the repair [failed its
+checks](../../experiments/posture-audit/README.md#what-this-cannot-clear),
+so these scores are open. The prediction still fails.
+
 ## Scope and reproducibility
 
 This tests depth history only. There are no independent prey coordinates, communicated distances or verified responses. A single coda cannot test a longer display.

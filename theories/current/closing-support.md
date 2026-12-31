@@ -9,6 +9,19 @@ the sample floor save at most 32.18 ms.** Across recordings on the same
 tag, the original 142.58 ms lead can even change sign by processing
 alarms in a different order. Neither exercise identifies a response.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired this stays with
+every click listed once. With the joined codas cut apart too there are
+17 pairs instead of 15 on the same five dates, and it no longer follows.
+Then 392,994 matchings within one recording clear the floor, they save
+−127 to +895 ms, and 354,830 of them save more than 100 ms. The matching
+with most pairs saves 392 ms instead of 24. The original lead of 142.58
+ms becomes 448 ms and keeps its sign in every processing order (164 to
+660 ms). These are the same few cases under another table. They do not
+show which matching is right.
+
 ## What was already known
 
 [#501](https://github.com/DenisSergeevitch/whales2human/pull/501)

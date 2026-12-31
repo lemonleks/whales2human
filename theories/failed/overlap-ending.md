@@ -4,6 +4,8 @@
 
 **Later, 2026-12-24.** [T-2506](called-over.md) ([#2506](https://github.com/DenisSergeevitch/whales2human/pull/2506)) matched codas on their whole rhythm and also asked about running on. It finds no early end either, for codas in which the whale made at least one more click after the entry. A stop before the next click is not tested there. The counts below are unchanged.
 
+**Follow-up, 2026-12-31.** @SeiOkami and OpenAI Codex assigned a distinct control coda to every one of the 132 published S01 targets. Across all maximum assignments, the early-ending contrast ranged from −2.27 to +1.52 points against the original +10-point gate. Control reuse cannot supply that effect within the published candidate graph. [Replay and limits](../../experiments/recheck-unique-ending-controls/README.md) · [#5268](https://github.com/DenisSergeevitch/whales2human/pull/5268)
+
 ## Observed beside the comparison
 
 At the first onset of a different local role strictly inside an ongoing focal coda, we predicted that at most two focal clicks remained after the last click before entry. The matched expectation comes from up to three gaps in the same recording and focal role, at the same click number, with similar elapsed time and previous pace, and with no different-role entry.

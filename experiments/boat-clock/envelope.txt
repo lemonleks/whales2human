@@ -1,0 +1,22 @@
+10 ms, candidate tiles 25 envelopes 3
+r left, d first/last, edges, new, missing -400 97166 97173 79 0 0
+r left, d first/last, edges, new, missing -300 97166 97175 79 0 0
+r left, d first/last, edges, new, missing -200 97169 97175 79 0 0
+same pairs forced by envelope True
+11 ms, candidate tiles 31 envelopes 3
+r left, d first/last, edges, new, missing -400 97165 97174 79 0 0
+r left, d first/last, edges, new, missing -300 97165 97176 79 0 0
+r left, d first/last, edges, new, missing -200 97168 97176 79 0 0
+same pairs forced by envelope True
+025428 inside only, 10 ms: upper 21
+055841 inside only, 10 ms: upper 24
+104802 inside only, 10 ms: upper 29
+115913 inside only, 10 ms: upper 25
+130335 inside only, 10 ms: upper 21
+140703 inside only, 10 ms: upper 19
+150351 inside only, 10 ms: upper 26
+165950 inside only, 10 ms: upper 22
+180156 inside only, 10 ms: upper 16
+190100 inside only, 10 ms: upper 21
+195623 inside only, 10 ms: upper 43 achieved 43
+205819 inside only, 10 ms: upper 40

@@ -8,6 +8,17 @@ omitting one influential score. **That prediction failed.** With the
 third March 19 score left out, the advantage of forward order was
 1.08 mm for the actual call and 1.83 mm for borrowed calls.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired both planned lines
+are met. Forward order gains 28.23 mm for the actual call and loses 8.12
+mm for borrowed calls. Without the third March 19 score it gains 0.65
+and 0.58 mm, on 70 cases instead of 68. The numbers are the same with
+the joined codas cut apart too. Without the 77 changed rows it is 1.08
+against 0.52 mm. So by the plan's rule the prediction holds, with a lead
+of 0.07 mm on one omission.
+
 In [#3636](https://github.com/DenisSergeevitch/whales2human/pull/3636),
 2729 led 20,000 components on these dates with a 27.61% reduction in
 four-second upward travel error versus speed. In 686 of 999 within-tag

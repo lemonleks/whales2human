@@ -63,6 +63,16 @@ Allow partial weight on both earlier counts and the estimate is −5.31%, or −
 * **Time order matters.** Restricting to earlier references gave −10.22% [−19.35, −1.20] in 753 cases. With all references for those same cases the estimate was −7.48% [−16.83, +1.75]. The paired difference, −2.74 percentage points [−7.23, +1.74], is uncertain. The interval below zero comes from an exploratory subset.
 * **Before the bout.** On 744 cases with common controls for two windows, the last 20 s before the first slow click gave +6.10%, the later outcome −6.43%. Their paired difference was −12.53 points [−29.96, +3.76]. There is no clear evidence of a rise before the bout.
 
+## Did predicting fewer clicks help more at the real start?
+
+29 December 2026 · @ivan-magda with OpenAI Codex · [#5067](https://github.com/DenisSergeevitch/whales2human/pull/5067) · [Audit and replay](../../experiments/slow-onset-support/README.md)
+
+The earlier-only comparison above gave −10.22% on 753 cases. In 451, a weighted average of earlier windows could reproduce both pre-call counts together. They yielded 2,908 clicks against 2,894 expected. The other 302 yielded 3,603 against 4,358. This split leaves open whether unusual histories reflect the setting or an actual change in the whale.
+
+In 217 cases we could also place a false start earlier in the same file and reproduce both histories from a common set of earlier windows. Predicting 10% fewer clicks saved 6.52 squared clicks at the real start and 6.10 at the false one. The extra saving was +0.43 (95% interval −4.92 to +5.74). We still need independent tracking and a measured arrival.
+
+The [ordered-history audit](../../experiments/recheck-slow-onset-terminal-run/README.md) by @SeiOkami ([#5160](https://github.com/DenisSergeevitch/whales2human/pull/5160), 30 December 2026) paired 96 real and false starts. Accounting for detections already falling gave +3.88 squared clicks of extra saving at real starts (95% interval −13.25 to +22.69), versus +3.86 using the two count totals alone on the same pairs. Changing the false outcome changed 11 pairings because later candidate histories reused that window. A prospective comparison needs a false start chosen before its outcome is available.
+
 ## What still needs to be measured
 
 A shared change in hunting conditions can affect both the caller's timing and the other direction. [Loud slow clicks can hide other arrivals](slow-click-beat.md). A [listener direction](https://github.com/DenisSergeevitch/whales2human/pull/3045) can qualify because of later clicks. No received sound at a particular whale, identity or decision to stop is established. A useful next test would record the second arrival on a separately identified listener, establish eligibility beforehand and use continuous coverage through the next twenty seconds. The timing and reference rule should be fixed before those outcomes are seen.

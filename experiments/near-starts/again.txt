@@ -1,0 +1,9 @@
+recovery of planted pairs less than 4 degrees apart: 0.42 (0.30 to 0.53), 12 encounters
+of all these plants told apart: 20%
+all pairs: 8 and 12 cells, as counted 1.33, corrected 3.19 (1.35 to 6.75), p 0.016 with the correction, 0.339 without
+both rows with a usual gap of 0.1 s or more: 8 and 4 cells, as counted 4.00, corrected 9.57 (4.30 to 28.67), p below 0.001 with the correction, 0.019 without
+these pairs for each second: 0 to 1 s 9, 1 to 3 s 2.0, 3 to 10 s 5.7
+0.15 to 1 s against 1 to 3 s, all pairs: 3.29 (1.40 to 7.35), p 0.018 with the correction, 0.328 without
+encounters if every recording read makes the chain, not only those with a pair: 13, [31, 11, 10, 6, 4, 3, 3, 3, 3, 2, 2, 2, 1]
+clean rows with a spacing at the lower end of the search, under 2.25 ms: 124
+false second voices, 0 of 261: upper limit 1.1% (one-sided 95%), of 1083 clean rows 12

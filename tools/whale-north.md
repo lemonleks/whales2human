@@ -158,7 +158,7 @@ python3 ships.py questions
 
 - **No north yet at 7.** At `SAV2017-510` (± 4.7°), `SAV2018-505` (± 23°), `SAV2019-679` (± 7.7°), `VAC2018-506` (± 77°) and `WIL2018-379` (± 3.1°) the ships do not agree well enough. At `WIL2020-371` not more than half of the recordings fit. At `CHB2017-507` fewer than three ships could be used.
 - **North holds while the recorder stands still.** When one is knocked over it can turn as well. Ships before and after a change of the lean give the same north at `WIL2019-532` within 0.2°, `VAC2018-510` within 1.3° and `WIL2017-511` within 2.3° ([output](../experiments/whale-minutes/ships-questions.txt)). From minute to minute there is little: take the true direction out of a pass, and at `BLE2019-705` 0.24 degrees a minute are left, with every error of the ship's place in it (root mean square of 11 passes, found by [@sergey-nechaev](https://github.com/DenisSergeevitch/whales2human/pull/3158#issuecomment-8087136191), 0.25 with our own fit).
-- **At `VAC2019-510` one close ship stood 10 degrees too high.** One ship is not enough to say that this recorder leans.
+- **At `VAC2019-510` one close ship stood 10 degrees too high.** One ship is not enough to say that this recorder leans. Nearly half of it came from [a wrong sea floor](whale-minutes.md#one-sea-floor-was-wrong): with 257 m of water in place of 212 it is 5.7 degrees.
 - **A place on the map needs the place of the recorder.** Four recorders of 2017 have none in the archive. There only the way from the recorder is known.
 - **Ranges are not checked.** The ship is at the surface, and the range of a whale comes from its echo.
 

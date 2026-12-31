@@ -90,6 +90,15 @@ The maximum won seven earlier dates but lost on average by .000702
 rose .018053 to .068821. We required eight per class earlier
 and two on each May day. No sample qualifies for this rule.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the loss is
+.000725 on seven dates, and one omission still turns it (−.000855 to
++.000108). With the joined codas cut apart too five dates are left. The
+loss is .000439 there and stays a loss without any one of them (−.000509
+to −.000119).
+
 With no sharing of rows the range losses without and with the cue
 were .278589 vs .252147 earlier (25/54), .320503 vs .275125 on May 20
 (6/13) and .234807 vs .240565 on May 23 (3/11). The last loss

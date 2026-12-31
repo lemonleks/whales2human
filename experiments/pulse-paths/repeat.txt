@@ -1,0 +1,164 @@
+T-5046: L in samples except for hit lines. Phase in half-tau units.
+group ID: valid local_A local_B both std wide rotated donor n_donors
+hit: group L_ms W_A W_B min_std_us min_wide_us
+sum: valid local_A local_B both std wide rotated donor (sum over eligible targets)
+
+ 2023-12-29
+training odd agree 0 / 2
+group 1 pairs 12 valid 6 L_A 461 L_B 484
+group 2 pairs 21 valid 10 L_A 577 L_B 604
+station B abstain_groups 0
+phase=+0 group 1 6 0 0 0 0 0 0.0000 0.0000 1
+phase=+0 group 2 10 2 2 2 2 0 0.2222 0.0000 1
+phase=+0 hit 2 6.04 2 2 +29.47305 -9.00814
+phase=+0 hit 2 6.04 2 2 +30.37461 -8.21928
+phase=+0 sum 16 2 2 2 2 0 0.2222 0.0000 no_donor 0 matched_target_hits 2
+phase=+1 group 1 6 0 2 0 0 0 0.0000 0.0000 1
+phase=+1 group 2 10 3 1 1 1 1 0.2222 2.0000 1
+phase=+1 hit 2 6.04 2 1 +59.04790 +18.11952
+phase=+1 sum 16 3 3 1 1 1 0.2222 2.0000 no_donor 0 matched_target_hits 1
+phase=-1 group 1 6 0 0 0 0 0 0.0000 0.0000 1
+phase=-1 group 2 10 0 0 0 0 0 0.0000 0.0000 1
+phase=-1 sum 16 0 0 0 0 0 0.0000 0.0000 no_donor 0 matched_target_hits 0
+station A abstain_groups 0
+phase=+0 group 1 6 0 0 0 0 0 0.0000 0.0000 1
+phase=+0 group 2 10 2 3 1 1 0 0.5556 0.0000 1
+phase=+0 hit 2 5.77 2 2 +28.70045 -9.68413
+phase=+0 sum 16 2 3 1 1 0 0.5556 0.0000 no_donor 0 matched_target_hits 1
+phase=+1 group 1 6 0 1 0 0 0 0.0000 0.0000 1
+phase=+1 group 2 10 4 2 2 2 2 0.6667 1.0000 1
+phase=+1 hit 2 5.77 2 2 +45.18420 +4.73880
+phase=+1 hit 2 5.77 2 2 +44.54045 +4.17557
+phase=+1 sum 16 4 3 2 2 2 0.6667 1.0000 no_donor 0 matched_target_hits 2
+phase=-1 group 1 6 0 0 0 0 0 0.0000 0.0000 1
+phase=-1 group 2 10 0 0 0 0 0 0.0000 0.0000 1
+phase=-1 sum 16 0 0 0 0 0 0.0000 0.0000 no_donor 0 matched_target_hits 0
+training even agree 1 / 2
+group 1 pairs 12 valid 6 L_A 455 L_B 468
+group 2 pairs 21 valid 11 L_A 710 L_B 709
+station B abstain_groups 0
+phase=+0 group 1 6 0 1 0 0 0 0.0000 0.0000 1
+phase=+0 group 2 11 6 3 2 2 2 1.6000 0.0000 1
+phase=+0 hit 2 7.09 2 1 +53.12389 +12.93611
+phase=+0 hit 2 7.09 2 2 +44.15424 +3.83767
+phase=+0 sum 17 6 4 2 2 2 1.6000 0.0000 no_donor 0 matched_target_hits 2
+phase=+1 group 1 6 0 1 0 0 0 0.0000 0.0000 1
+phase=+1 group 2 11 0 0 0 0 0 0.0000 1.0000 1
+phase=+1 sum 17 0 1 0 0 0 0.0000 1.0000 no_donor 0 matched_target_hits 0
+phase=-1 group 1 6 0 0 0 0 0 0.0000 0.0000 1
+phase=-1 group 2 11 2 3 1 1 0 0.5000 0.0000 1
+phase=-1 hit 2 7.09 1 2 +21.10230 -16.33240
+phase=-1 sum 17 2 3 1 1 0 0.5000 0.0000 no_donor 0 matched_target_hits 1
+station A abstain_groups 0
+phase=+0 group 1 6 0 1 0 0 0 0.0000 0.0000 1
+phase=+0 group 2 11 6 3 2 2 2 1.6000 0.0000 1
+phase=+0 hit 2 7.10 2 1 +53.12389 +12.93611
+phase=+0 hit 2 7.10 2 2 +44.15424 +3.83767
+phase=+0 sum 17 6 4 2 2 2 1.6000 0.0000 no_donor 0 matched_target_hits 2
+phase=+1 group 1 6 0 1 0 0 0 0.0000 0.0000 1
+phase=+1 group 2 11 0 0 0 0 0 0.0000 1.0000 1
+phase=+1 sum 17 0 1 0 0 0 0.0000 1.0000 no_donor 0 matched_target_hits 0
+phase=-1 group 1 6 0 0 0 0 0 0.0000 0.0000 1
+phase=-1 group 2 11 2 3 1 1 0 0.5000 0.0000 1
+phase=-1 hit 2 7.10 1 2 +21.10230 -16.33240
+phase=-1 sum 17 2 3 1 1 0 0.5000 0.0000 no_donor 0 matched_target_hits 1
+
+ 2024-01-02
+training odd agree 0 / 0
+station B abstain_groups 0
+phase=+0 sum 0 0 0 0 0 0 0.0000 NA no_donor 0 matched_target_hits 0
+phase=+1 sum 0 0 0 0 0 0 0.0000 NA no_donor 0 matched_target_hits 0
+phase=-1 sum 0 0 0 0 0 0 0.0000 NA no_donor 0 matched_target_hits 0
+station A abstain_groups 0
+phase=+0 sum 0 0 0 0 0 0 0.0000 NA no_donor 0 matched_target_hits 0
+phase=+1 sum 0 0 0 0 0 0 0.0000 NA no_donor 0 matched_target_hits 0
+phase=-1 sum 0 0 0 0 0 0 0.0000 NA no_donor 0 matched_target_hits 0
+training even agree 0 / 0
+station B abstain_groups 0
+phase=+0 sum 0 0 0 0 0 0 0.0000 NA no_donor 0 matched_target_hits 0
+phase=+1 sum 0 0 0 0 0 0 0.0000 NA no_donor 0 matched_target_hits 0
+phase=-1 sum 0 0 0 0 0 0 0.0000 NA no_donor 0 matched_target_hits 0
+station A abstain_groups 0
+phase=+0 sum 0 0 0 0 0 0 0.0000 NA no_donor 0 matched_target_hits 0
+phase=+1 sum 0 0 0 0 0 0 0.0000 NA no_donor 0 matched_target_hits 0
+phase=-1 sum 0 0 0 0 0 0 0.0000 NA no_donor 0 matched_target_hits 0
+
+ 2024-01-11
+training odd agree 0 / 3
+group 1 pairs 11 valid 5 L_A 424 L_B 729
+group 2 pairs 14 valid 7 L_A 414 L_B 695
+group 3 pairs 19 valid 9 L_A 433 L_B 721
+station B abstain_groups 0
+phase=+0 group 1 5 0 1 0 0 0 0.0000 0.0000 2
+phase=+0 group 2 7 3 1 0 0 0 0.5000 0.5000 2
+phase=+0 group 3 9 7 3 2 2 2 2.3750 2.0000 2
+phase=+0 hit 3 7.21 1 2 +46.40289 +5.76042
+phase=+0 hit 3 7.21 1 1 +54.73081 +14.29801
+phase=+0 sum 21 10 5 2 2 2 2.8750 2.5000 no_donor 0 matched_target_hits 2
+phase=+1 group 1 5 0 0 0 0 0 0.0000 0.0000 2
+phase=+1 group 2 7 0 0 0 0 0 0.0000 0.0000 2
+phase=+1 group 3 9 0 0 0 0 0 0.0000 0.0000 2
+phase=+1 sum 21 0 0 0 0 0 0.0000 0.0000 no_donor 0 matched_target_hits 0
+phase=-1 group 1 5 0 1 0 0 0 0.0000 0.0000 2
+phase=-1 group 2 7 0 0 0 0 0 0.0000 0.0000 2
+phase=-1 group 3 9 0 0 0 0 0 0.0000 0.0000 2
+phase=-1 sum 21 0 1 0 0 0 0.0000 0.0000 no_donor 0 matched_target_hits 0
+station A abstain_groups 0
+phase=+0 group 1 5 0 1 0 0 0 0.0000 0.0000 2
+phase=+0 group 2 7 0 1 0 0 0 0.0000 0.0000 2
+phase=+0 group 3 9 0 2 0 0 0 0.0000 0.0000 2
+phase=+0 sum 21 0 4 0 0 0 0.0000 0.0000 no_donor 0 matched_target_hits 0
+phase=+1 group 1 5 0 1 0 0 0 0.0000 0.0000 2
+phase=+1 group 2 7 0 0 0 0 0 0.0000 0.0000 2
+phase=+1 group 3 9 0 0 0 0 0 0.0000 0.0000 2
+phase=+1 sum 21 0 1 0 0 0 0.0000 0.0000 no_donor 0 matched_target_hits 0
+phase=-1 group 1 5 0 1 0 0 0 0.0000 0.0000 2
+phase=-1 group 2 7 0 0 0 0 0 0.0000 0.0000 2
+phase=-1 group 3 9 0 1 0 0 0 0.0000 0.0000 2
+phase=-1 sum 21 0 2 0 0 0 0.0000 0.0000 no_donor 0 matched_target_hits 0
+training even agree 0 / 3
+group 1 pairs 11 valid 6 L_A 422 L_B 404
+group 2 pairs 14 valid 7 L_A 426 L_B 716
+group 3 pairs 19 valid 10 L_A 426 L_B 712
+station B abstain_groups 0
+phase=+0 group 1 6 0 3 0 0 0 0.0000 0.0000 2
+phase=+0 group 2 7 3 1 1 1 1 0.3333 0.5000 2
+phase=+0 group 3 10 3 2 1 1 1 0.5556 0.5000 2
+phase=+0 hit 2 7.16 1 2 +43.83023 +3.51030
+phase=+0 hit 3 7.12 1 2 +43.70169 +3.39790
+phase=+0 sum 23 6 6 2 2 2 0.8889 1.0000 no_donor 0 matched_target_hits 2
+phase=+1 group 1 6 0 2 0 0 0 0.0000 0.0000 2
+phase=+1 group 2 7 0 0 0 0 0 0.0000 0.0000 2
+phase=+1 group 3 10 0 0 0 0 0 0.0000 0.0000 2
+phase=+1 sum 23 0 2 0 0 0 0.0000 0.0000 no_donor 0 matched_target_hits 0
+phase=-1 group 1 6 0 0 0 0 0 0.0000 0.0000 2
+phase=-1 group 2 7 0 1 0 0 0 0.0000 0.0000 2
+phase=-1 group 3 10 0 1 0 0 0 0.0000 0.0000 2
+phase=-1 sum 23 0 2 0 0 0 0.0000 0.0000 no_donor 0 matched_target_hits 0
+station A abstain_groups 0
+phase=+0 group 1 6 0 2 0 0 0 0.0000 0.0000 2
+phase=+0 group 2 7 0 2 0 0 0 0.0000 0.0000 2
+phase=+0 group 3 10 0 0 0 0 0 0.0000 0.0000 2
+phase=+0 sum 23 0 4 0 0 0 0.0000 0.0000 no_donor 0 matched_target_hits 0
+phase=+1 group 1 6 0 2 0 0 0 0.0000 0.0000 2
+phase=+1 group 2 7 0 0 0 0 0 0.0000 0.0000 2
+phase=+1 group 3 10 0 1 0 0 0 0.0000 0.0000 2
+phase=+1 sum 23 0 3 0 0 0 0.0000 0.0000 no_donor 0 matched_target_hits 0
+phase=-1 group 1 6 0 2 0 0 0 0.0000 0.0000 2
+phase=-1 group 2 7 0 2 0 0 0 0.0000 0.0000 2
+phase=-1 group 3 10 0 1 0 0 0 0.0000 0.0000 2
+phase=-1 sum 23 0 5 0 0 0 0.0000 0.0000 no_donor 0 matched_target_hits 0
+
+All dates
+odd B 0 37 12 7 4 4 2 3.0972 2.5000 no_donor 0 matched_target_hits 4
+odd B 1 37 3 3 1 1 1 0.2222 2.0000 no_donor 0 matched_target_hits 1
+odd B -1 37 0 1 0 0 0 0.0000 0.0000 no_donor 0 matched_target_hits 0
+odd A 0 37 2 7 1 1 0 0.5556 0.0000 no_donor 0 matched_target_hits 1
+odd A 1 37 4 4 2 2 2 0.6667 1.0000 no_donor 0 matched_target_hits 2
+odd A -1 37 0 2 0 0 0 0.0000 0.0000 no_donor 0 matched_target_hits 0
+even B 0 40 12 10 4 4 4 2.4889 1.0000 no_donor 0 matched_target_hits 4
+even B 1 40 0 3 0 0 0 0.0000 1.0000 no_donor 0 matched_target_hits 0
+even B -1 40 2 5 1 1 0 0.5000 0.0000 no_donor 0 matched_target_hits 1
+even A 0 40 6 8 2 2 2 1.6000 0.0000 no_donor 0 matched_target_hits 2
+even A 1 40 0 4 0 0 0 0.0000 1.0000 no_donor 0 matched_target_hits 0
+even A -1 40 2 8 1 1 0 0.5000 0.0000 no_donor 0 matched_target_hits 1

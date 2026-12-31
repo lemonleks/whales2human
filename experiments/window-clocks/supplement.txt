@@ -1,0 +1,14 @@
+Static examples at 50 and 500 m | depth error 5
+  required available / split / split with guard 11 6 6
+  other available / split / split with guard 6 2 2
+  9 delay floors (us) 190426 369729 split True with guard True
+Static examples at 50 and 500 m | depth error 20
+  required available / split / split with guard 16 11 11
+  other available / split / split with guard 16 11 11
+  9 delay floors (us) 170687 359272 split True with guard True
+Paired marks 432 with pressure 432
+Trains with pressure 333 out of 333
+  A only / B only / both / neither 0 145 188 0
+  overlapping components 9 largest 160
+Locator vertices 9 | disjoint from photo True
+  9 possible by this screen A-near / B-near 3 0

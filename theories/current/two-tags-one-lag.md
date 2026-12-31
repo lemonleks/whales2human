@@ -137,3 +137,7 @@ third session, below the planned ten. The rate remains unverified.
 Two independent time checks per recorder would help separate clock
 drift from changes in travel time
 (@ivanbaluta, [#4613](https://github.com/DenisSergeevitch/whales2human/pull/4613)).
+
+## Can changing travel time explain the fixed-lag errors?
+
+On the same 248a/b deployment, the [direct-path audit](../../experiments/same-whale-path-bound/README.md) allows up to 25 m between receivers, 10 m/s receiver motion and 10 ms marking error per tag. The fixed-lag errors exceed its 75.971 ms envelope at the median in four of six hourly bands, with at least 143 of 411 linked starts above it. The assumptions concern direct arrivals and continued attachment. A hardware log and verified direct arrivals are needed to isolate clock drift. [#4634](https://github.com/DenisSergeevitch/whales2human/pull/4634)

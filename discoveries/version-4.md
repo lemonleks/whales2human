@@ -63,6 +63,10 @@ The program had put backed lines first among lines of one score and could stop i
 
 *How to read it: the first two rows count every line, less those left in shaken sound for the last column. One whale can get several lines at once, so the rows with half-minutes say better how much more is heard.* The rules of the plan hold in every row, so no verdict changes. But "twice the lines" said too much. The mended version has the same fault: 1,909 of its 8,999 lines stand in the same six flagged recordings.
 
+## Atlantic cutoff calibrated on other dates
+
+[The T-4607 reanalysis](../experiments/recheck-atlantic-finder-cutoff/README.md) screened propeller recordings and set each v4 cutoff using other UTC date groups. V4 matched 333 of 736 reference whale-minutes and v3 matched 236 (gain +13.18 points, 95% date interval +6.19 to +22.24). Four-microphone backing among issued lines that could be judged changed by +0.21 points (−4.02 to +4.37), leaving a loss beyond the planned three-point margin possible. The joint verdict remains inconclusive on these reused recordings. [#5251](https://github.com/DenisSergeevitch/whales2human/pull/5251)
+
 ## Better and worse, both
 
 **Better.** Faint whales (middle under 21 dB): 131 of 339 minutes instead of 51. Faint strange clicks that we laid into the places of echoes are lost in 16 of 100 cases instead of 24, at the islands in 16 instead of 30. The Gulf of Maine, where no echo tool of ours had been and which had no vote: 47 of 78 minutes instead of 29.

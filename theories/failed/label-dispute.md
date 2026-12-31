@@ -37,6 +37,8 @@ At click 3 we know both opening gaps, counts of wearer and nonwearer starts duri
 
 Nine dates qualified, eight had both exposures and five had disagreements. On the two exposed disagreements (S19A data rows 213 and 1655, header excluded), adding the cue reduced predicted risk from 11.21% to 3.76% and from 11.41% to 4.00%, increasing both errors. Mean standardized coefficient was −0.03139. Omitting one date score at a time gave gains from −0.000016 to +0.001459. For 9,999 rotations of the cue within dates, the central 95% of gains was [−0.000422, +0.000460]. The observed gain of +0.000542 had a one-sided rank of 0.0119, above the batch threshold 0.05/15. It also missed the 2% improvement requirement.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):* with the [drifting posture put right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides) every omission leaves a gain, +.000003 to +.001475. The cue stays retired: it saves 1.09% where 2% are asked.
+
 | Challenge | N | History | With cue | Mean coefficient |
 | --- | ---: | ---: | ---: | ---: |
 | Exposure 2 s earlier | 723 | .051669 | .051856 | −.00855 |

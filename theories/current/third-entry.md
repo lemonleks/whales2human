@@ -10,6 +10,14 @@ seconds 3 times in 8. After a repeat by the earlier number it did so
 48 times in 61. Only one day had three scored entries. No matched
 entry could be checked on another recorder.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+these numbers hang on whether the [joined codas of
+S19A](../../experiments/s19a-rows/README.md) are cut apart. Cut, the
+wearer started again 6 times in 10 after a new number and 49 times
+in 62 after a repeat. The gap within blocks is then 30 points
+instead of 43. Still only one day has three or more scored entries.
+
 FORK has only two examples where the new number was strictly third
 since the beginning of the excerpt. **Both began during FORK's own
 call.** In neither was FORK the next to start. Requiring the same

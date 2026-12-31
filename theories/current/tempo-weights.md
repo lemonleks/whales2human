@@ -6,6 +6,8 @@
 
 **The later sample clears the original rule and its four-weight extension.** The answer to “which recording was faster?” agreed across two different coda forms on 64.62% of comparisons with equal date weights. All four planned median estimates exceeded 55%. In both earlier cohorts, pooling individual comparisons pushed the estimate below 55%. Which observations receive the most weight matters.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired the four estimates run from 59% to 69%, and the rule still holds: all four are above 55%. With equal date weights it is 58.6% on 12 dates (44.1–71.0% when dates are drawn again). The shuffle [below](#additional-checks-after-seeing-the-results) no longer supports it: .13 instead of .0168, and .14 instead of .0289 for different counts.
+
 ## What was compared
 
 Take two excerpts on one tag and date. If one has a shorter median duration for one form, does it have a shorter median for another form present in both excerpts? A form is the supplied type and number of clicks. Duration is the sum of the gaps from first to last click. Score one for agreement, zero for opposite rankings and half for any tie. Independent random directions give 50% in expectation.

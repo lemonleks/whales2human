@@ -1,0 +1,4 @@
+Synthetic high 1/2 same pair probabilities True KL ceilings in 1e-10 nats 3589565525 3595040323
+Synthetic high 1/2 same pair probabilities False KL ceilings in 1e-10 nats 93337239908 95248317975
+Synthetic high 7/16 same pair probabilities True KL ceilings in 1e-10 nats 236352208 236462937
+Synthetic high 7/16 same pair probabilities False KL ceilings in 1e-10 nats 6240419210 6277021255

@@ -1,0 +1,7 @@
+Parent 12 first-exchange and 6 unaffected pooled rates matched
+All four earlier all-common witnesses matched
+48 empty rates and 288 reference and extremum rates matched
+pooled worst null and best minimum target witnesses matched
+first worst null and best minimum target witnesses matched
+majority worst null and best minimum target witnesses matched
+diagnostic worst null and best minimum target witnesses matched

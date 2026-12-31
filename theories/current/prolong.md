@@ -13,6 +13,15 @@ expected outcome even with no effect at all (see [Power](#power-post-hoc)). This
 reanalysis of [#42](https://github.com/DenisSergeevitch/whales2human/pull/42)'s recordings
 with a different method, not an independent check.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click
+listed once](../../experiments/s19a-rows/README.md) the odds ratio is 0.94 (0.72–1.23) and
+the verdict stays. With the joined codas cut apart too it is 1.03 (0.76–1.40), which
+excludes the frozen bound of 0.75, and the program says "refuted". So the word hangs on
+where two codas in one row are parted. The split into early and late entries loses its
+contrast with the cut, too: 1.24 (0.81–1.91) and 0.61 (0.31–1.20) instead of 1.39
+(1.06–1.82) and 0.43 (0.25–0.73).
+
 Owner @Takexito · [#532](https://github.com/DenisSergeevitch/whales2human/pull/532) ·
 [frozen plan](../../experiments/prolong-plan.md) · [scorer](../../experiments/prolong.py) ·
 [independent checker](../../experiments/prolong_check.py)

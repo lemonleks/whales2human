@@ -47,6 +47,8 @@ Each track was cut into half minutes. In each we took the usual time between cli
 
 The [paired path-length audit](../../experiments/paired-echo-spreading/README.md) used the changes in both arrival angles within each track to estimate changes in spherical spreading. On 601 reused tracks, the common slope was +0.99 dB per doubling of the gap before correction and +1.05 dB after it (95% date interval +0.59 to +1.50). The audit was inconclusive after a +1° shift of both angles or exclusion of Blake Escarpment. The remaining slope can still arise from pointing or other propagation effects.
 
+A [track-weight audit](../../experiments/softer-faster-track-weight/results.md) reproduced the pooled +1.54 dB. The 295 tracks with the largest sums of squared deviations in log gap after detrending supplied 68.76% of the weight. Giving all 1,183 tracks equal weight gave +0.78 dB (95% place-week interval −0.07 to +1.63). Slopes can be very imprecise when pace hardly varies.
+
 ## Next
 
 Recorders some kilometres apart hear a whale from different sides. If the level falls on one and not on the other, once the way of the sound is allowed for, the whale turned or its beam changed its shape. If it falls alike on both, that is not yet proof of a softer click. The two at Blake Escarpment lay too close together (90 to 280 m).

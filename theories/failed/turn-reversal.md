@@ -9,6 +9,16 @@ gap information reduced date-balanced probability error by **0.76%** against
 a planned 2% minimum. One observation accounted for 90% of the net gain.
 The separate date yielded three forecasts and no reversals.
 
+*Added 30 December 2026 by @egbred, audits by @sergey-nechaev
+([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669),
+[#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#same-verdict-but-a-sentence-no-longer-holds)
+the gap raises the error by 0.43% instead of lowering it by 0.76%. Of the
+challenges below, the first is a loss of 0.447% instead of a gain of
+0.043%, and the apparent win of the second, 2.58%, is a loss of 0.41%. The
+forecast still fails.
+
 This exploratory test by @SeiOkami with OpenAI Codex
 ([PR #103](https://github.com/DenisSergeevitch/whales2human/pull/103))
 extends [T01](../current/dive-intention.md). It asks about the direction of

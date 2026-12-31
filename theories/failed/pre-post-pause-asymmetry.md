@@ -50,6 +50,8 @@ Of 10 whales with at least 30 codas, 5 have a positive and 5 a negative differen
 
 So the sign of the partial difference depends on how a few long codas are cut.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* that is the reason. With [all 24 rows of S19A that hold two or three codas](../../experiments/s19a-rows/README.md) cut apart, S19A gives `r_pre` −0.160, `r_post` −0.168, a difference of +0.008 and a partial one of +0.205 on 1,000 codas. S01 centred by tag gives −0.154, −0.171, +0.017 and +0.206. The two tables agree, and only the centring by excerpt still turns the sign. The verdict stays `SYMMETRIC_OR_NULL`.
+
 ## Earlier work
 
 [T-1105](size-wait.md) and [T-274](long-coda-long-pause.md) asked whether the length of a coda tells when another voice starts. [T-2680](coda-bout-tempo-drift.md) and [T02 pace reset](../current/pace-reset.md) ([#1748](https://github.com/DenisSergeevitch/whales2human/pull/1748)) asked whether a gap goes with a change of pace. New here: the two gaps around the same coda, both between codas labelled as one whale's, are compared by their link to the length of that coda.

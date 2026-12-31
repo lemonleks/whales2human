@@ -1,0 +1,6 @@
+excess cases clean 33 faint 18
+primary contrast 40.216667
+assignments 2 x 2 x 3 x 4 = 48
+at least as large 3/48
+grouped p 0.0625
+other reading, only beginning counts kept: 12/144 = 0.0833

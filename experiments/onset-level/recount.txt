@@ -1,0 +1,1520 @@
+$ python3 -I experiments/onset-level/recount.py
+Second count of experiments/onset-level/plan.md (T-5134)
+seeds: those of the plan: nothing there fresh 2000000 onward (4000 studies), old 0 onward (2000), with a response 10000 onward (5000)
+worlds R U M- M+ Q- Q+ M-1 M+1; responses silence10 silence5 exchange
+the nine tables have the SHA-256 of the plan of T-4217
+test set: 6349 recordings in 99 weeks; 615 with a bout in 63 weeks, in groups of 80, 281, 60, 194; 542 of them with a listener; 59 weeks hold a recording with a listener
+2023: 3030 recordings in 44 weeks; 275 with a bout in 29 weeks, in groups of 69, 206; 252 of them with a listener; 26 weeks hold a recording with a listener
+H and H2 on made-up records give the least squares done by hand and in fractions; F and P give the counts done by hand
+== check 1: the tables as they are, every bout in its own recording (test set)
+   A  1047 cases at 512 beginnings in 54 weeks, score -0.0099
+   C  -0.1029
+   D  275 listeners, 0.7127
+   E  611 cases at 246 beginnings in 47 weeks, score -0.0124
+   E2 514 cases, score -0.0292
+   the plan of T-5027: (1047, 512, 54, -0.01, -0.103, 275, 0.713, 611, 246, 47, -0.0124, 514, -0.0292)
+   here:               (1047, 512, 54, -0.01, -0.103, 275, 0.713, 611, 246, 47, -0.0124, 514, -0.0292)
+   check 1 came out
+== check 3: the p of Student's t, and J on a made-up set of weeks worked out by hand
+     1 degrees of freedom, t = 12.7062047: p = 0.050000000 (off .05 by +1.4e-10); by Simpson's rule on the density 0.050000000
+    10 degrees of freedom, t = 2.2281389: p = 0.049999996 (off .05 by -4.1e-09); by Simpson's rule on the density 0.049999996
+    53 degrees of freedom, t = 2.0057460: p = 0.049999999 (off .05 by -5.2e-10); by Simpson's rule on the density 0.049999999
+   120 degrees of freedom, t = 1.9799304: p = 0.050000001 (off .05 by +5.8e-10); by Simpson's rule on the density 0.050000001
+   with 1 and 2 degrees of freedom the p is that of the closed forms 1 - (2/pi) atan t and 1 - t / sqrt(t^2 + 2) at t = 0.3, 1, 2.5 and 30, within 1e-12: yes
+   J on weeks with sums 3, -1, 4 and cases 2, 1, 3: theta_w 0.7500000000 1.4000000000 0.6666666667, v 0.2149382716, t 2.1569651281, p 0.1637218898
+   by hand:                                         theta_w 0.7500000000 1.4000000000 0.6666666667, v 0.2149382716, t 2.1569651281, p 0.1637218898
+   one week, and three weeks that are the same (v = 0), give p = 1: yes
+   check 3 came out
+== the fitted strengths, on the tables as they are
+   1047 cases at 449 beginnings in 417 recordings and 54 weeks with a case
+   excess of the minute before   -0.0009   95% range -0.0094 to +0.0082
+   excess of the quarter before  +0.0017   95% range -0.0153 to +0.0168
+   M-  -0.596   the plan prints -0.596: the same
+   M+  +0.511   the plan prints +0.511: the same
+   Q-  -0.396   the plan prints -0.396: the same
+   Q+  +0.411   the plan prints +0.411: the same
+== check 2: the studies found for H and H2 with P at p <= .05 in the 32 cells of T-5080, against its kept output.txt
+   R    nothing there   H  137  H2  137   kept: H  137  H2  137   the same
+   U    nothing there   H  134  H2  130   kept: H  134  H2  130   the same
+   M-   nothing there   H  131  H2  142   kept: H  131  H2  142   the same
+   M+   nothing there   H  127  H2  131   kept: H  127  H2  131   the same
+   Q-   nothing there   H  135  H2  139   kept: H  135  H2  139   the same
+   Q+   nothing there   H  143  H2  132   kept: H  143  H2  132   the same
+   M-1  nothing there   H  132  H2  142   kept: H  132  H2  142   the same
+   M+1  nothing there   H  125  H2  127   kept: H  125  H2  127   the same
+   R    silence at 10%  H 4716  H2 4667   kept: H 4716  H2 4667   the same
+   U    silence at 10%  H 4602  H2 4575   kept: H 4602  H2 4575   the same
+   M-   silence at 10%  H 4619  H2 4568   kept: H 4619  H2 4568   the same
+   M+   silence at 10%  H 4617  H2 4559   kept: H 4617  H2 4559   the same
+   Q-   silence at 10%  H 4731  H2 4550   kept: H 4731  H2 4550   the same
+   Q+   silence at 10%  H 4480  H2 4565   kept: H 4480  H2 4565   the same
+   M-1  silence at 10%  H 4604  H2 4567   kept: H 4604  H2 4567   the same
+   M+1  silence at 10%  H 4616  H2 4588   kept: H 4616  H2 4588   the same
+   R    silence at 5%   H 2578  H2 2465   kept: H 2578  H2 2465   the same
+   U    silence at 5%   H 2225  H2 2183   kept: H 2225  H2 2183   the same
+   M-   silence at 5%   H 2266  H2 2225   kept: H 2266  H2 2225   the same
+   M+   silence at 5%   H 2241  H2 2180   kept: H 2241  H2 2180   the same
+   Q-   silence at 5%   H 2602  H2 2191   kept: H 2602  H2 2191   the same
+   Q+   silence at 5%   H 1900  H2 2209   kept: H 1900  H2 2209   the same
+   M-1  silence at 5%   H 2278  H2 2230   kept: H 2278  H2 2230   the same
+   M+1  silence at 5%   H 2226  H2 2197   kept: H 2226  H2 2197   the same
+   R    exchange at 30% H  326  H2  323   kept: H  326  H2  323   the same
+   U    exchange at 30% H  316  H2  302   kept: H  316  H2  302   the same
+   M-   exchange at 30% H  303  H2  307   kept: H  303  H2  307   the same
+   M+   exchange at 30% H  326  H2  317   kept: H  326  H2  317   the same
+   Q-   exchange at 30% H  331  H2  314   kept: H  331  H2  314   the same
+   Q+   exchange at 30% H  365  H2  310   kept: H  365  H2  310   the same
+   M-1  exchange at 30% H  290  H2  317   kept: H  290  H2  317   the same
+   M+1  exchange at 30% H  339  H2  318   kept: H  339  H2  318   the same
+   64 of 64 counts in 32 cells are the same
+   check 2 came out
+== the checks that stop the program: check 1 came out, check 3 came out, check 2 came out
+== R, nothing there, fresh: 4000 studies, seeds 2000000 to 2003999. Moved bouts at their own times.
+   mean cases 1069.9 in 55.5 weeks; mean score in points H -0.092, H2 -0.086
+   H  P  found   290/4000    7.25%  99% Wilson  6.26 to  8.38  too generous  score below 0: 197 of 290
+   H  C  found   181/4000    4.53%  99% Wilson  3.75 to  5.45  -             score below 0: 128 of 181
+   H  J  found   233/4000    5.83%  99% Wilson  4.94 to  6.85  -             score below 0: 161 of 233
+   H  F  found   224/4000    5.60%  99% Wilson  4.74 to  6.61  -             score below 0: 160 of 224
+   H2 P  found   282/4000    7.05%  99% Wilson  6.08 to  8.17  too generous  score below 0: 192 of 282
+   H2 C  found   177/4000    4.42%  99% Wilson  3.66 to  5.34  -             score below 0: 122 of 177
+   H2 J  found   223/4000    5.58%  99% Wilson  4.71 to  6.59  -             score below 0: 147 of 223
+   H2 F  found   222/4000    5.55%  99% Wilson  4.69 to  6.56  -             score below 0: 156 of 222
+== U, nothing there, fresh: 4000 studies, seeds 2000000 to 2003999. Every beginning at a second drawn evenly.
+   mean cases 1031.4 in 55.5 weeks; mean score in points H +0.000, H2 +0.001
+   H  P  found   239/4000    5.97%  99% Wilson  5.08 to  7.02  too generous  score below 0: 120 of 239
+   H  C  found   151/4000    3.77%  99% Wilson  3.07 to  4.63  too strict    score below 0: 74 of 151
+   H  J  found   190/4000    4.75%  99% Wilson  3.96 to  5.69  -             score below 0: 89 of 190
+   H  F  found   186/4000    4.65%  99% Wilson  3.86 to  5.59  -             score below 0: 91 of 186
+   H2 P  found   235/4000    5.88%  99% Wilson  4.99 to  6.91  -             score below 0: 114 of 235
+   H2 C  found   155/4000    3.88%  99% Wilson  3.16 to  4.74  too strict    score below 0: 73 of 155
+   H2 J  found   194/4000    4.85%  99% Wilson  4.05 to  5.80  -             score below 0: 93 of 194
+   H2 F  found   191/4000    4.78%  99% Wilson  3.98 to  5.72  -             score below 0: 94 of 191
+== M-, nothing there, fresh: 4000 studies, seeds 2000000 to 2003999. `minute`, low end, strength -0.596.
+   mean cases 1031.2 in 55.5 weeks; mean score in points H -0.009, H2 -0.005
+   H  P  found   243/4000    6.08%  99% Wilson  5.17 to  7.12  too generous  score below 0: 127 of 243
+   H  C  found   162/4000    4.05%  99% Wilson  3.32 to  4.93  too strict    score below 0: 83 of 162
+   H  J  found   211/4000    5.28%  99% Wilson  4.44 to  6.26  -             score below 0: 114 of 211
+   H  F  found   196/4000    4.90%  99% Wilson  4.09 to  5.86  -             score below 0: 106 of 196
+   H2 P  found   239/4000    5.97%  99% Wilson  5.08 to  7.02  too generous  score below 0: 122 of 239
+   H2 C  found   159/4000    3.98%  99% Wilson  3.25 to  4.85  too strict    score below 0: 80 of 159
+   H2 J  found   202/4000    5.05%  99% Wilson  4.23 to  6.02  -             score below 0: 99 of 202
+   H2 F  found   194/4000    4.85%  99% Wilson  4.05 to  5.80  -             score below 0: 94 of 194
+== M+, nothing there, fresh: 4000 studies, seeds 2000000 to 2003999. `minute`, high end, strength +0.511.
+   mean cases 1031.3 in 55.5 weeks; mean score in points H +0.003, H2 +0.003
+   H  P  found   252/4000    6.30%  99% Wilson  5.38 to  7.36  too generous  score below 0: 114 of 252
+   H  C  found   152/4000    3.80%  99% Wilson  3.09 to  4.66  too strict    score below 0: 70 of 152
+   H  J  found   211/4000    5.28%  99% Wilson  4.44 to  6.26  -             score below 0: 99 of 211
+   H  F  found   196/4000    4.90%  99% Wilson  4.09 to  5.86  -             score below 0: 97 of 196
+   H2 P  found   249/4000    6.22%  99% Wilson  5.31 to  7.28  too generous  score below 0: 114 of 249
+   H2 C  found   166/4000    4.15%  99% Wilson  3.41 to  5.04  -             score below 0: 74 of 166
+   H2 J  found   213/4000    5.33%  99% Wilson  4.48 to  6.32  -             score below 0: 99 of 213
+   H2 F  found   205/4000    5.12%  99% Wilson  4.30 to  6.10  -             score below 0: 96 of 205
+== Q-, nothing there, fresh: 4000 studies, seeds 2000000 to 2003999. `quarter`, low end, strength -0.396.
+   mean cases 1031.3 in 55.5 weeks; mean score in points H -0.112, H2 -0.001
+   H  P  found   279/4000    6.97%  99% Wilson  6.01 to  8.09  too generous  score below 0: 199 of 279
+   H  C  found   190/4000    4.75%  99% Wilson  3.96 to  5.69  -             score below 0: 132 of 190
+   H  J  found   232/4000    5.80%  99% Wilson  4.92 to  6.83  -             score below 0: 165 of 232
+   H  F  found   232/4000    5.80%  99% Wilson  4.92 to  6.83  -             score below 0: 169 of 232
+   H2 P  found   252/4000    6.30%  99% Wilson  5.38 to  7.36  too generous  score below 0: 127 of 252
+   H2 C  found   154/4000    3.85%  99% Wilson  3.14 to  4.71  too strict    score below 0: 74 of 154
+   H2 J  found   211/4000    5.28%  99% Wilson  4.44 to  6.26  -             score below 0: 103 of 211
+   H2 F  found   203/4000    5.08%  99% Wilson  4.25 to  6.05  -             score below 0: 103 of 203
+== Q+, nothing there, fresh: 4000 studies, seeds 2000000 to 2003999. `quarter`, high end, strength +0.411.
+   mean cases 1031.3 in 55.5 weeks; mean score in points H +0.120, H2 +0.002
+   H  P  found   271/4000    6.78%  99% Wilson  5.82 to  7.87  too generous  score below 0: 71 of 271
+   H  C  found   181/4000    4.53%  99% Wilson  3.75 to  5.45  -             score below 0: 42 of 181
+   H  J  found   227/4000    5.67%  99% Wilson  4.80 to  6.69  -             score below 0: 57 of 227
+   H  F  found   218/4000    5.45%  99% Wilson  4.60 to  6.45  -             score below 0: 56 of 218
+   H2 P  found   263/4000    6.58%  99% Wilson  5.64 to  7.66  too generous  score below 0: 119 of 263
+   H2 C  found   166/4000    4.15%  99% Wilson  3.41 to  5.04  -             score below 0: 77 of 166
+   H2 J  found   206/4000    5.15%  99% Wilson  4.32 to  6.13  -             score below 0: 92 of 206
+   H2 F  found   209/4000    5.22%  99% Wilson  4.39 to  6.21  -             score below 0: 92 of 209
+== M-1, nothing there, fresh: 4000 studies, seeds 2000000 to 2003999. `minute`, strength -1.
+   mean cases 1031.1 in 55.5 weeks; mean score in points H -0.015, H2 -0.013
+   H  P  found   249/4000    6.22%  99% Wilson  5.31 to  7.28  too generous  score below 0: 131 of 249
+   H  C  found   167/4000    4.17%  99% Wilson  3.43 to  5.07  -             score below 0: 84 of 167
+   H  J  found   223/4000    5.58%  99% Wilson  4.71 to  6.59  -             score below 0: 119 of 223
+   H  F  found   204/4000    5.10%  99% Wilson  4.28 to  6.07  -             score below 0: 108 of 204
+   H2 P  found   251/4000    6.28%  99% Wilson  5.36 to  7.34  too generous  score below 0: 125 of 251
+   H2 C  found   175/4000    4.38%  99% Wilson  3.61 to  5.29  -             score below 0: 86 of 175
+   H2 J  found   214/4000    5.35%  99% Wilson  4.51 to  6.34  -             score below 0: 111 of 214
+   H2 F  found   204/4000    5.10%  99% Wilson  4.28 to  6.07  -             score below 0: 108 of 204
+== M+1, nothing there, fresh: 4000 studies, seeds 2000000 to 2003999. `minute`, strength +1.
+   mean cases 1031.1 in 55.5 weeks; mean score in points H +0.001, H2 -0.001
+   H  P  found   250/4000    6.25%  99% Wilson  5.33 to  7.31  too generous  score below 0: 123 of 250
+   H  C  found   171/4000    4.28%  99% Wilson  3.52 to  5.18  -             score below 0: 84 of 171
+   H  J  found   215/4000    5.38%  99% Wilson  4.53 to  6.37  -             score below 0: 105 of 215
+   H  F  found   202/4000    5.05%  99% Wilson  4.23 to  6.02  -             score below 0: 99 of 202
+   H2 P  found   234/4000    5.85%  99% Wilson  4.97 to  6.88  -             score below 0: 108 of 234
+   H2 C  found   166/4000    4.15%  99% Wilson  3.41 to  5.04  -             score below 0: 68 of 166
+   H2 J  found   209/4000    5.22%  99% Wilson  4.39 to  6.21  -             score below 0: 97 of 209
+   H2 F  found   199/4000    4.97%  99% Wilson  4.16 to  5.94  -             score below 0: 89 of 199
+== R, nothing there, old: 2000 studies, seeds 0 to 1999. Moved bouts at their own times.
+   mean cases 1067.7 in 55.4 weeks; mean score in points H -0.080, H2 -0.077
+   H  P  found   137/2000    6.85%  99% Wilson  5.53 to  8.45                score below 0: 93 of 137
+   H  C  found    93/2000    4.65%  99% Wilson  3.58 to  6.02                score below 0: 64 of 93
+   H  J  found   114/2000    5.70%  99% Wilson  4.51 to  7.19                score below 0: 77 of 114
+   H  F  found   116/2000    5.80%  99% Wilson  4.59 to  7.30                score below 0: 78 of 116
+   H2 P  found   137/2000    6.85%  99% Wilson  5.53 to  8.45                score below 0: 91 of 137
+   H2 C  found    92/2000    4.60%  99% Wilson  3.54 to  5.96                score below 0: 64 of 92
+   H2 J  found   112/2000    5.60%  99% Wilson  4.42 to  7.08                score below 0: 78 of 112
+   H2 F  found   114/2000    5.70%  99% Wilson  4.51 to  7.19                score below 0: 80 of 114
+== U, nothing there, old: 2000 studies, seeds 0 to 1999. Every beginning at a second drawn evenly.
+   mean cases 1029.3 in 55.4 weeks; mean score in points H -0.005, H2 -0.004
+   H  P  found   134/2000    6.70%  99% Wilson  5.40 to  8.29                score below 0: 67 of 134
+   H  C  found    86/2000    4.30%  99% Wilson  3.27 to  5.63                score below 0: 47 of 86
+   H  J  found   111/2000    5.55%  99% Wilson  4.37 to  7.02                score below 0: 54 of 111
+   H  F  found   110/2000    5.50%  99% Wilson  4.33 to  6.97                score below 0: 54 of 110
+   H2 P  found   130/2000    6.50%  99% Wilson  5.22 to  8.07                score below 0: 67 of 130
+   H2 C  found    85/2000    4.25%  99% Wilson  3.23 to  5.57                score below 0: 47 of 85
+   H2 J  found   107/2000    5.35%  99% Wilson  4.20 to  6.80                score below 0: 55 of 107
+   H2 F  found   104/2000    5.20%  99% Wilson  4.06 to  6.63                score below 0: 55 of 104
+== M-, nothing there, old: 2000 studies, seeds 0 to 1999. `minute`, low end, strength -0.596.
+   mean cases 1029.2 in 55.4 weeks; mean score in points H -0.007, H2 -0.003
+   H  P  found   131/2000    6.55%  99% Wilson  5.26 to  8.12                score below 0: 72 of 131
+   H  C  found    95/2000    4.75%  99% Wilson  3.67 to  6.13                score below 0: 49 of 95
+   H  J  found   113/2000    5.65%  99% Wilson  4.46 to  7.13                score below 0: 62 of 113
+   H  F  found   112/2000    5.60%  99% Wilson  4.42 to  7.08                score below 0: 58 of 112
+   H2 P  found   142/2000    7.10%  99% Wilson  5.76 to  8.73                score below 0: 78 of 142
+   H2 C  found    98/2000    4.90%  99% Wilson  3.80 to  6.30                score below 0: 51 of 98
+   H2 J  found   120/2000    6.00%  99% Wilson  4.77 to  7.52                score below 0: 64 of 120
+   H2 F  found   120/2000    6.00%  99% Wilson  4.77 to  7.52                score below 0: 64 of 120
+== M+, nothing there, old: 2000 studies, seeds 0 to 1999. `minute`, high end, strength +0.511.
+   mean cases 1029.3 in 55.4 weeks; mean score in points H +0.000, H2 -0.003
+   H  P  found   127/2000    6.35%  99% Wilson  5.08 to  7.90                score below 0: 65 of 127
+   H  C  found    86/2000    4.30%  99% Wilson  3.27 to  5.63                score below 0: 45 of 86
+   H  J  found   111/2000    5.55%  99% Wilson  4.37 to  7.02                score below 0: 56 of 111
+   H  F  found   107/2000    5.35%  99% Wilson  4.20 to  6.80                score below 0: 52 of 107
+   H2 P  found   131/2000    6.55%  99% Wilson  5.26 to  8.12                score below 0: 68 of 131
+   H2 C  found    86/2000    4.30%  99% Wilson  3.27 to  5.63                score below 0: 43 of 86
+   H2 J  found   105/2000    5.25%  99% Wilson  4.11 to  6.69                score below 0: 55 of 105
+   H2 F  found   105/2000    5.25%  99% Wilson  4.11 to  6.69                score below 0: 54 of 105
+== Q-, nothing there, old: 2000 studies, seeds 0 to 1999. `quarter`, low end, strength -0.396.
+   mean cases 1029.3 in 55.4 weeks; mean score in points H -0.113, H2 -0.001
+   H  P  found   135/2000    6.75%  99% Wilson  5.44 to  8.34                score below 0: 93 of 135
+   H  C  found    94/2000    4.70%  99% Wilson  3.62 to  6.08                score below 0: 68 of 94
+   H  J  found   117/2000    5.85%  99% Wilson  4.64 to  7.35                score below 0: 83 of 117
+   H  F  found   110/2000    5.50%  99% Wilson  4.33 to  6.97                score below 0: 77 of 110
+   H2 P  found   139/2000    6.95%  99% Wilson  5.62 to  8.56                score below 0: 74 of 139
+   H2 C  found    99/2000    4.95%  99% Wilson  3.84 to  6.36                score below 0: 52 of 99
+   H2 J  found   122/2000    6.10%  99% Wilson  4.86 to  7.63                score below 0: 66 of 122
+   H2 F  found   123/2000    6.15%  99% Wilson  4.91 to  7.68                score below 0: 67 of 123
+== Q+, nothing there, old: 2000 studies, seeds 0 to 1999. `quarter`, high end, strength +0.411.
+   mean cases 1029.3 in 55.4 weeks; mean score in points H +0.119, H2 -0.001
+   H  P  found   143/2000    7.15%  99% Wilson  5.80 to  8.78                score below 0: 47 of 143
+   H  C  found    91/2000    4.55%  99% Wilson  3.49 to  5.91                score below 0: 24 of 91
+   H  J  found   127/2000    6.35%  99% Wilson  5.08 to  7.90                score below 0: 40 of 127
+   H  F  found   118/2000    5.90%  99% Wilson  4.68 to  7.41                score below 0: 33 of 118
+   H2 P  found   132/2000    6.60%  99% Wilson  5.31 to  8.18                score below 0: 68 of 132
+   H2 C  found    95/2000    4.75%  99% Wilson  3.67 to  6.13                score below 0: 48 of 95
+   H2 J  found   117/2000    5.85%  99% Wilson  4.64 to  7.35                score below 0: 60 of 117
+   H2 F  found   115/2000    5.75%  99% Wilson  4.55 to  7.24                score below 0: 59 of 115
+== M-1, nothing there, old: 2000 studies, seeds 0 to 1999. `minute`, strength -1.
+   mean cases 1029.1 in 55.4 weeks; mean score in points H -0.012, H2 -0.006
+   H  P  found   132/2000    6.60%  99% Wilson  5.31 to  8.18                score below 0: 70 of 132
+   H  C  found    95/2000    4.75%  99% Wilson  3.67 to  6.13                score below 0: 51 of 95
+   H  J  found   111/2000    5.55%  99% Wilson  4.37 to  7.02                score below 0: 59 of 111
+   H  F  found   113/2000    5.65%  99% Wilson  4.46 to  7.13                score below 0: 60 of 113
+   H2 P  found   142/2000    7.10%  99% Wilson  5.76 to  8.73                score below 0: 80 of 142
+   H2 C  found    88/2000    4.40%  99% Wilson  3.36 to  5.74                score below 0: 50 of 88
+   H2 J  found   121/2000    6.05%  99% Wilson  4.82 to  7.57                score below 0: 74 of 121
+   H2 F  found   116/2000    5.80%  99% Wilson  4.59 to  7.30                score below 0: 68 of 116
+== M+1, nothing there, old: 2000 studies, seeds 0 to 1999. `minute`, strength +1.
+   mean cases 1029.0 in 55.4 weeks; mean score in points H -0.005, H2 -0.012
+   H  P  found   125/2000    6.25%  99% Wilson  5.00 to  7.79                score below 0: 64 of 125
+   H  C  found    79/2000    3.95%  99% Wilson  2.97 to  5.23                score below 0: 44 of 79
+   H  J  found   105/2000    5.25%  99% Wilson  4.11 to  6.69                score below 0: 54 of 105
+   H  F  found   104/2000    5.20%  99% Wilson  4.06 to  6.63                score below 0: 53 of 104
+   H2 P  found   127/2000    6.35%  99% Wilson  5.08 to  7.90                score below 0: 64 of 127
+   H2 C  found    81/2000    4.05%  99% Wilson  3.06 to  5.35                score below 0: 40 of 81
+   H2 J  found   102/2000    5.10%  99% Wilson  3.97 to  6.52                score below 0: 53 of 102
+   H2 F  found   100/2000    5.00%  99% Wilson  3.89 to  6.41                score below 0: 55 of 100
+== R, silence at 10%: 5000 studies, seeds 10000 to 14999. Moved bouts at their own times.
+   mean cases 1068.0 in 55.5 weeks; mean score in points H -2.044, H2 -1.917
+   H  P  found  4716/5000   94.32%  score below 0: 4716 of 4716
+   H  C  found  4594/5000   91.88%  score below 0: 4594 of 4594
+   H  J  found  4683/5000   93.66%  score below 0: 4683 of 4683
+   H  F  found  4659/5000   93.18%  score below 0: 4659 of 4659
+   H2 P  found  4667/5000   93.34%  score below 0: 4667 of 4667
+   H2 C  found  4509/5000   90.18%  score below 0: 4509 of 4509
+   H2 J  found  4623/5000   92.46%  score below 0: 4623 of 4623
+   H2 F  found  4588/5000   91.76%  score below 0: 4588 of 4588
+== U, silence at 10%: 5000 studies, seeds 10000 to 14999. Every beginning at a second drawn evenly.
+   mean cases 1029.4 in 55.5 weeks; mean score in points H -1.997, H2 -1.886
+   H  P  found  4602/5000   92.04%  score below 0: 4602 of 4602
+   H  C  found  4445/5000   88.90%  score below 0: 4445 of 4445
+   H  J  found  4563/5000   91.26%  score below 0: 4563 of 4563
+   H  F  found  4527/5000   90.54%  score below 0: 4527 of 4527
+   H2 P  found  4575/5000   91.50%  score below 0: 4575 of 4575
+   H2 C  found  4359/5000   87.18%  score below 0: 4359 of 4359
+   H2 J  found  4510/5000   90.20%  score below 0: 4510 of 4510
+   H2 F  found  4461/5000   89.22%  score below 0: 4461 of 4461
+== M-, silence at 10%: 5000 studies, seeds 10000 to 14999. `minute`, low end, strength -0.596.
+   mean cases 1029.3 in 55.5 weeks; mean score in points H -2.007, H2 -1.898
+   H  P  found  4619/5000   92.38%  score below 0: 4619 of 4619
+   H  C  found  4434/5000   88.68%  score below 0: 4434 of 4434
+   H  J  found  4568/5000   91.36%  score below 0: 4568 of 4568
+   H  F  found  4541/5000   90.82%  score below 0: 4541 of 4541
+   H2 P  found  4568/5000   91.36%  score below 0: 4568 of 4568
+   H2 C  found  4380/5000   87.60%  score below 0: 4380 of 4380
+   H2 J  found  4520/5000   90.40%  score below 0: 4520 of 4520
+   H2 F  found  4483/5000   89.66%  score below 0: 4483 of 4483
+== M- against U, silence at 10%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M- and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  4619/5000  in U  4602/5000  gained  116 lost   99  3 x sqrt  44.0  no difference
+   H  C  found  4434/5000  in U  4445/5000  gained  145 lost  156  3 x sqrt  52.0  no difference
+   H  J  found  4568/5000  in U  4563/5000  gained  122 lost  117  3 x sqrt  46.4  no difference
+   H  F  found  4541/5000  in U  4527/5000  gained  131 lost  117  3 x sqrt  47.2  no difference
+   H2 P  found  4568/5000  in U  4575/5000  gained  135 lost  142  3 x sqrt  49.9  no difference
+   H2 C  found  4380/5000  in U  4359/5000  gained  189 lost  168  3 x sqrt  56.7  no difference
+   H2 J  found  4520/5000  in U  4510/5000  gained  160 lost  150  3 x sqrt  52.8  no difference
+   H2 F  found  4483/5000  in U  4461/5000  gained  169 lost  147  3 x sqrt  53.3  no difference
+== M+, silence at 10%: 5000 studies, seeds 10000 to 14999. `minute`, high end, strength +0.511.
+   mean cases 1029.4 in 55.5 weeks; mean score in points H -1.995, H2 -1.880
+   H  P  found  4617/5000   92.34%  score below 0: 4617 of 4617
+   H  C  found  4445/5000   88.90%  score below 0: 4445 of 4445
+   H  J  found  4579/5000   91.58%  score below 0: 4579 of 4579
+   H  F  found  4548/5000   90.96%  score below 0: 4548 of 4548
+   H2 P  found  4559/5000   91.18%  score below 0: 4559 of 4559
+   H2 C  found  4392/5000   87.84%  score below 0: 4392 of 4392
+   H2 J  found  4515/5000   90.30%  score below 0: 4515 of 4515
+   H2 F  found  4485/5000   89.70%  score below 0: 4485 of 4485
+== M+ against U, silence at 10%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M+ and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  4617/5000  in U  4602/5000  gained  100 lost   85  3 x sqrt  40.8  no difference
+   H  C  found  4445/5000  in U  4445/5000  gained  127 lost  127  3 x sqrt  47.8  no difference
+   H  J  found  4579/5000  in U  4563/5000  gained  107 lost   91  3 x sqrt  42.2  no difference
+   H  F  found  4548/5000  in U  4527/5000  gained  122 lost  101  3 x sqrt  44.8  no difference
+   H2 P  found  4559/5000  in U  4575/5000  gained  110 lost  126  3 x sqrt  46.1  no difference
+   H2 C  found  4392/5000  in U  4359/5000  gained  174 lost  141  3 x sqrt  53.2  no difference
+   H2 J  found  4515/5000  in U  4510/5000  gained  137 lost  132  3 x sqrt  49.2  no difference
+   H2 F  found  4485/5000  in U  4461/5000  gained  148 lost  124  3 x sqrt  49.5  no difference
+== Q-, silence at 10%: 5000 studies, seeds 10000 to 14999. `quarter`, low end, strength -0.396.
+   mean cases 1029.4 in 55.5 weeks; mean score in points H -2.102, H2 -1.883
+   H  P  found  4731/5000   94.62%  score below 0: 4731 of 4731
+   H  C  found  4582/5000   91.64%  score below 0: 4582 of 4582
+   H  J  found  4684/5000   93.68%  score below 0: 4684 of 4684
+   H  F  found  4650/5000   93.00%  score below 0: 4650 of 4650
+   H2 P  found  4550/5000   91.00%  score below 0: 4550 of 4550
+   H2 C  found  4329/5000   86.58%  score below 0: 4329 of 4329
+   H2 J  found  4487/5000   89.74%  score below 0: 4487 of 4487
+   H2 F  found  4464/5000   89.28%  score below 0: 4464 of 4464
+== Q- against U, silence at 10%: study by study, 5000 pairs of studies with the same seed
+   gained: found in Q- and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  4731/5000  in U  4602/5000  gained  155 lost   26  3 x sqrt  40.4  DIFFER, more
+   H  C  found  4582/5000  in U  4445/5000  gained  191 lost   54  3 x sqrt  47.0  DIFFER, more
+   H  J  found  4684/5000  in U  4563/5000  gained  156 lost   35  3 x sqrt  41.5  DIFFER, more
+   H  F  found  4650/5000  in U  4527/5000  gained  160 lost   37  3 x sqrt  42.1  DIFFER, more
+   H2 P  found  4550/5000  in U  4575/5000  gained  111 lost  136  3 x sqrt  47.1  no difference
+   H2 C  found  4329/5000  in U  4359/5000  gained  126 lost  156  3 x sqrt  50.4  no difference
+   H2 J  found  4487/5000  in U  4510/5000  gained  117 lost  140  3 x sqrt  48.1  no difference
+   H2 F  found  4464/5000  in U  4461/5000  gained  132 lost  129  3 x sqrt  48.5  no difference
+== Q+, silence at 10%: 5000 studies, seeds 10000 to 14999. `quarter`, high end, strength +0.411.
+   mean cases 1029.4 in 55.5 weeks; mean score in points H -1.888, H2 -1.894
+   H  P  found  4480/5000   89.60%  score below 0: 4480 of 4480
+   H  C  found  4265/5000   85.30%  score below 0: 4265 of 4265
+   H  J  found  4418/5000   88.36%  score below 0: 4418 of 4418
+   H  F  found  4371/5000   87.42%  score below 0: 4371 of 4371
+   H2 P  found  4565/5000   91.30%  score below 0: 4565 of 4565
+   H2 C  found  4406/5000   88.12%  score below 0: 4406 of 4406
+   H2 J  found  4529/5000   90.58%  score below 0: 4529 of 4529
+   H2 F  found  4491/5000   89.82%  score below 0: 4491 of 4491
+== Q+ against U, silence at 10%: study by study, 5000 pairs of studies with the same seed
+   gained: found in Q+ and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  4480/5000  in U  4602/5000  gained   60 lost  182  3 x sqrt  46.7  DIFFER, fewer
+   H  C  found  4265/5000  in U  4445/5000  gained   66 lost  246  3 x sqrt  53.0  DIFFER, fewer
+   H  J  found  4418/5000  in U  4563/5000  gained   61 lost  206  3 x sqrt  49.0  DIFFER, fewer
+   H  F  found  4371/5000  in U  4527/5000  gained   65 lost  221  3 x sqrt  50.7  DIFFER, fewer
+   H2 P  found  4565/5000  in U  4575/5000  gained  113 lost  123  3 x sqrt  46.1  no difference
+   H2 C  found  4406/5000  in U  4359/5000  gained  172 lost  125  3 x sqrt  51.7  no difference
+   H2 J  found  4529/5000  in U  4510/5000  gained  140 lost  121  3 x sqrt  48.5  no difference
+   H2 F  found  4491/5000  in U  4461/5000  gained  147 lost  117  3 x sqrt  48.7  no difference
+== M-1, silence at 10%: 5000 studies, seeds 10000 to 14999. `minute`, strength -1.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H -2.008, H2 -1.899
+   H  P  found  4604/5000   92.08%  score below 0: 4604 of 4604
+   H  C  found  4445/5000   88.90%  score below 0: 4445 of 4445
+   H  J  found  4557/5000   91.14%  score below 0: 4557 of 4557
+   H  F  found  4535/5000   90.70%  score below 0: 4535 of 4535
+   H2 P  found  4567/5000   91.34%  score below 0: 4567 of 4567
+   H2 C  found  4385/5000   87.70%  score below 0: 4385 of 4385
+   H2 J  found  4514/5000   90.28%  score below 0: 4514 of 4514
+   H2 F  found  4474/5000   89.48%  score below 0: 4474 of 4474
+== M-1 against U, silence at 10%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M-1 and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  4604/5000  in U  4602/5000  gained  154 lost  152  3 x sqrt  52.5  no difference
+   H  C  found  4445/5000  in U  4445/5000  gained  200 lost  200  3 x sqrt  60.0  no difference
+   H  J  found  4557/5000  in U  4563/5000  gained  160 lost  166  3 x sqrt  54.2  no difference
+   H  F  found  4535/5000  in U  4527/5000  gained  181 lost  173  3 x sqrt  56.4  no difference
+   H2 P  found  4567/5000  in U  4575/5000  gained  178 lost  186  3 x sqrt  57.2  no difference
+   H2 C  found  4385/5000  in U  4359/5000  gained  238 lost  212  3 x sqrt  63.6  no difference
+   H2 J  found  4514/5000  in U  4510/5000  gained  206 lost  202  3 x sqrt  60.6  no difference
+   H2 F  found  4474/5000  in U  4461/5000  gained  211 lost  198  3 x sqrt  60.7  no difference
+== M+1, silence at 10%: 5000 studies, seeds 10000 to 14999. `minute`, strength +1.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H -1.995, H2 -1.881
+   H  P  found  4616/5000   92.32%  score below 0: 4616 of 4616
+   H  C  found  4453/5000   89.06%  score below 0: 4453 of 4453
+   H  J  found  4575/5000   91.50%  score below 0: 4575 of 4575
+   H  F  found  4536/5000   90.72%  score below 0: 4536 of 4536
+   H2 P  found  4588/5000   91.76%  score below 0: 4588 of 4588
+   H2 C  found  4402/5000   88.04%  score below 0: 4402 of 4402
+   H2 J  found  4532/5000   90.64%  score below 0: 4532 of 4532
+   H2 F  found  4491/5000   89.82%  score below 0: 4491 of 4491
+== M+1 against U, silence at 10%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M+1 and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  4616/5000  in U  4602/5000  gained  148 lost  134  3 x sqrt  50.4  no difference
+   H  C  found  4453/5000  in U  4445/5000  gained  191 lost  183  3 x sqrt  58.0  no difference
+   H  J  found  4575/5000  in U  4563/5000  gained  160 lost  148  3 x sqrt  52.6  no difference
+   H  F  found  4536/5000  in U  4527/5000  gained  175 lost  166  3 x sqrt  55.4  no difference
+   H2 P  found  4588/5000  in U  4575/5000  gained  179 lost  166  3 x sqrt  55.7  no difference
+   H2 C  found  4402/5000  in U  4359/5000  gained  262 lost  219  3 x sqrt  65.8  no difference
+   H2 J  found  4532/5000  in U  4510/5000  gained  211 lost  189  3 x sqrt  60.0  no difference
+   H2 F  found  4491/5000  in U  4461/5000  gained  231 lost  201  3 x sqrt  62.4  no difference
+== R, silence at 5%: 5000 studies, seeds 10000 to 14999. Moved bouts at their own times.
+   mean cases 1068.0 in 55.5 weeks; mean score in points H -1.074, H2 -1.009
+   H  P  found  2578/5000   51.56%  score below 0: 2577 of 2578
+   H  C  found  2155/5000   43.10%  score below 0: 2154 of 2155
+   H  J  found  2416/5000   48.32%  score below 0: 2415 of 2416
+   H  F  found  2375/5000   47.50%  score below 0: 2374 of 2375
+   H2 P  found  2465/5000   49.30%  score below 0: 2465 of 2465
+   H2 C  found  2092/5000   41.84%  score below 0: 2092 of 2092
+   H2 J  found  2332/5000   46.64%  score below 0: 2332 of 2332
+   H2 F  found  2289/5000   45.78%  score below 0: 2289 of 2289
+== U, silence at 5%: 5000 studies, seeds 10000 to 14999. Every beginning at a second drawn evenly.
+   mean cases 1029.4 in 55.5 weeks; mean score in points H -1.006, H2 -0.951
+   H  P  found  2225/5000   44.50%  score below 0: 2225 of 2225
+   H  C  found  1880/5000   37.60%  score below 0: 1880 of 1880
+   H  J  found  2096/5000   41.92%  score below 0: 2096 of 2096
+   H  F  found  2059/5000   41.18%  score below 0: 2059 of 2059
+   H2 P  found  2183/5000   43.66%  score below 0: 2182 of 2183
+   H2 C  found  1827/5000   36.54%  score below 0: 1827 of 1827
+   H2 J  found  2060/5000   41.20%  score below 0: 2060 of 2060
+   H2 F  found  1994/5000   39.88%  score below 0: 1994 of 1994
+== M-, silence at 5%: 5000 studies, seeds 10000 to 14999. `minute`, low end, strength -0.596.
+   mean cases 1029.3 in 55.5 weeks; mean score in points H -1.013, H2 -0.960
+   H  P  found  2266/5000   45.32%  score below 0: 2265 of 2266
+   H  C  found  1921/5000   38.42%  score below 0: 1921 of 1921
+   H  J  found  2139/5000   42.78%  score below 0: 2139 of 2139
+   H  F  found  2093/5000   41.86%  score below 0: 2093 of 2093
+   H2 P  found  2225/5000   44.50%  score below 0: 2223 of 2225
+   H2 C  found  1851/5000   37.02%  score below 0: 1850 of 1851
+   H2 J  found  2087/5000   41.74%  score below 0: 2086 of 2087
+   H2 F  found  2040/5000   40.80%  score below 0: 2040 of 2040
+== M- against U, silence at 5%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M- and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  2266/5000  in U  2225/5000  gained  305 lost  264  3 x sqrt  71.6  no difference
+   H  C  found  1921/5000  in U  1880/5000  gained  287 lost  246  3 x sqrt  69.3  no difference
+   H  J  found  2139/5000  in U  2096/5000  gained  284 lost  241  3 x sqrt  68.7  no difference
+   H  F  found  2093/5000  in U  2059/5000  gained  275 lost  241  3 x sqrt  68.1  no difference
+   H2 P  found  2225/5000  in U  2183/5000  gained  342 lost  300  3 x sqrt  76.0  no difference
+   H2 C  found  1851/5000  in U  1827/5000  gained  315 lost  291  3 x sqrt  73.9  no difference
+   H2 J  found  2087/5000  in U  2060/5000  gained  327 lost  300  3 x sqrt  75.1  no difference
+   H2 F  found  2040/5000  in U  1994/5000  gained  327 lost  281  3 x sqrt  74.0  no difference
+== M+, silence at 5%: 5000 studies, seeds 10000 to 14999. `minute`, high end, strength +0.511.
+   mean cases 1029.4 in 55.5 weeks; mean score in points H -1.002, H2 -0.945
+   H  P  found  2241/5000   44.82%  score below 0: 2241 of 2241
+   H  C  found  1851/5000   37.02%  score below 0: 1851 of 1851
+   H  J  found  2097/5000   41.94%  score below 0: 2097 of 2097
+   H  F  found  2041/5000   40.82%  score below 0: 2041 of 2041
+   H2 P  found  2180/5000   43.60%  score below 0: 2180 of 2180
+   H2 C  found  1790/5000   35.80%  score below 0: 1790 of 1790
+   H2 J  found  2049/5000   40.98%  score below 0: 2049 of 2049
+   H2 F  found  1981/5000   39.62%  score below 0: 1981 of 1981
+== M+ against U, silence at 5%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M+ and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  2241/5000  in U  2225/5000  gained  260 lost  244  3 x sqrt  67.3  no difference
+   H  C  found  1851/5000  in U  1880/5000  gained  219 lost  248  3 x sqrt  64.8  no difference
+   H  J  found  2097/5000  in U  2096/5000  gained  242 lost  241  3 x sqrt  65.9  no difference
+   H  F  found  2041/5000  in U  2059/5000  gained  236 lost  254  3 x sqrt  66.4  no difference
+   H2 P  found  2180/5000  in U  2183/5000  gained  287 lost  290  3 x sqrt  72.1  no difference
+   H2 C  found  1790/5000  in U  1827/5000  gained  264 lost  301  3 x sqrt  71.3  no difference
+   H2 J  found  2049/5000  in U  2060/5000  gained  273 lost  284  3 x sqrt  70.8  no difference
+   H2 F  found  1981/5000  in U  1994/5000  gained  275 lost  288  3 x sqrt  71.2  no difference
+== Q-, silence at 5%: 5000 studies, seeds 10000 to 14999. `quarter`, low end, strength -0.396.
+   mean cases 1029.4 in 55.5 weeks; mean score in points H -1.115, H2 -0.952
+   H  P  found  2602/5000   52.04%  score below 0: 2602 of 2602
+   H  C  found  2238/5000   44.76%  score below 0: 2238 of 2238
+   H  J  found  2470/5000   49.40%  score below 0: 2470 of 2470
+   H  F  found  2410/5000   48.20%  score below 0: 2410 of 2410
+   H2 P  found  2191/5000   43.82%  score below 0: 2190 of 2191
+   H2 C  found  1849/5000   36.98%  score below 0: 1849 of 1849
+   H2 J  found  2042/5000   40.84%  score below 0: 2041 of 2042
+   H2 F  found  2021/5000   40.42%  score below 0: 2020 of 2021
+== Q- against U, silence at 5%: study by study, 5000 pairs of studies with the same seed
+   gained: found in Q- and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  2602/5000  in U  2225/5000  gained  456 lost   79  3 x sqrt  69.4  DIFFER, more
+   H  C  found  2238/5000  in U  1880/5000  gained  445 lost   87  3 x sqrt  69.2  DIFFER, more
+   H  J  found  2470/5000  in U  2096/5000  gained  451 lost   77  3 x sqrt  68.9  DIFFER, more
+   H  F  found  2410/5000  in U  2059/5000  gained  441 lost   90  3 x sqrt  69.1  DIFFER, more
+   H2 P  found  2191/5000  in U  2183/5000  gained  263 lost  255  3 x sqrt  68.3  no difference
+   H2 C  found  1849/5000  in U  1827/5000  gained  268 lost  246  3 x sqrt  68.0  no difference
+   H2 J  found  2042/5000  in U  2060/5000  gained  247 lost  265  3 x sqrt  67.9  no difference
+   H2 F  found  2021/5000  in U  1994/5000  gained  260 lost  233  3 x sqrt  66.6  no difference
+== Q+, silence at 5%: 5000 studies, seeds 10000 to 14999. `quarter`, high end, strength +0.411.
+   mean cases 1029.4 in 55.5 weeks; mean score in points H -0.891, H2 -0.953
+   H  P  found  1900/5000   38.00%  score below 0: 1899 of 1900
+   H  C  found  1525/5000   30.50%  score below 0: 1525 of 1525
+   H  J  found  1746/5000   34.92%  score below 0: 1746 of 1746
+   H  F  found  1695/5000   33.90%  score below 0: 1695 of 1695
+   H2 P  found  2209/5000   44.18%  score below 0: 2208 of 2209
+   H2 C  found  1821/5000   36.42%  score below 0: 1821 of 1821
+   H2 J  found  2048/5000   40.96%  score below 0: 2048 of 2048
+   H2 F  found  2015/5000   40.30%  score below 0: 2014 of 2015
+== Q+ against U, silence at 5%: study by study, 5000 pairs of studies with the same seed
+   gained: found in Q+ and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  1900/5000  in U  2225/5000  gained   84 lost  409  3 x sqrt  66.6  DIFFER, fewer
+   H  C  found  1525/5000  in U  1880/5000  gained   79 lost  434  3 x sqrt  67.9  DIFFER, fewer
+   H  J  found  1746/5000  in U  2096/5000  gained   80 lost  430  3 x sqrt  67.7  DIFFER, fewer
+   H  F  found  1695/5000  in U  2059/5000  gained   91 lost  455  3 x sqrt  70.1  DIFFER, fewer
+   H2 P  found  2209/5000  in U  2183/5000  gained  289 lost  263  3 x sqrt  70.5  no difference
+   H2 C  found  1821/5000  in U  1827/5000  gained  256 lost  262  3 x sqrt  68.3  no difference
+   H2 J  found  2048/5000  in U  2060/5000  gained  248 lost  260  3 x sqrt  67.6  no difference
+   H2 F  found  2015/5000  in U  1994/5000  gained  271 lost  250  3 x sqrt  68.5  no difference
+== M-1, silence at 5%: 5000 studies, seeds 10000 to 14999. `minute`, strength -1.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H -1.018, H2 -0.964
+   H  P  found  2278/5000   45.56%  score below 0: 2277 of 2278
+   H  C  found  1909/5000   38.18%  score below 0: 1908 of 1909
+   H  J  found  2156/5000   43.12%  score below 0: 2155 of 2156
+   H  F  found  2108/5000   42.16%  score below 0: 2107 of 2108
+   H2 P  found  2230/5000   44.60%  score below 0: 2228 of 2230
+   H2 C  found  1848/5000   36.96%  score below 0: 1847 of 1848
+   H2 J  found  2095/5000   41.90%  score below 0: 2094 of 2095
+   H2 F  found  2041/5000   40.82%  score below 0: 2039 of 2041
+== M-1 against U, silence at 5%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M-1 and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  2278/5000  in U  2225/5000  gained  401 lost  348  3 x sqrt  82.1  no difference
+   H  C  found  1909/5000  in U  1880/5000  gained  373 lost  344  3 x sqrt  80.3  no difference
+   H  J  found  2156/5000  in U  2096/5000  gained  408 lost  348  3 x sqrt  82.5  no difference
+   H  F  found  2108/5000  in U  2059/5000  gained  392 lost  343  3 x sqrt  81.3  no difference
+   H2 P  found  2230/5000  in U  2183/5000  gained  456 lost  409  3 x sqrt  88.2  no difference
+   H2 C  found  1848/5000  in U  1827/5000  gained  427 lost  406  3 x sqrt  86.6  no difference
+   H2 J  found  2095/5000  in U  2060/5000  gained  440 lost  405  3 x sqrt  87.2  no difference
+   H2 F  found  2041/5000  in U  1994/5000  gained  446 lost  399  3 x sqrt  87.2  no difference
+== M+1, silence at 5%: 5000 studies, seeds 10000 to 14999. `minute`, strength +1.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H -1.004, H2 -0.946
+   H  P  found  2226/5000   44.52%  score below 0: 2226 of 2226
+   H  C  found  1866/5000   37.32%  score below 0: 1866 of 1866
+   H  J  found  2083/5000   41.66%  score below 0: 2083 of 2083
+   H  F  found  2025/5000   40.50%  score below 0: 2025 of 2025
+   H2 P  found  2197/5000   43.94%  score below 0: 2197 of 2197
+   H2 C  found  1821/5000   36.42%  score below 0: 1821 of 1821
+   H2 J  found  2050/5000   41.00%  score below 0: 2050 of 2050
+   H2 F  found  1999/5000   39.98%  score below 0: 1999 of 1999
+== M+1 against U, silence at 5%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M+1 and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  2226/5000  in U  2225/5000  gained  378 lost  377  3 x sqrt  82.4  no difference
+   H  C  found  1866/5000  in U  1880/5000  gained  348 lost  362  3 x sqrt  79.9  no difference
+   H  J  found  2083/5000  in U  2096/5000  gained  359 lost  372  3 x sqrt  81.1  no difference
+   H  F  found  2025/5000  in U  2059/5000  gained  349 lost  383  3 x sqrt  81.2  no difference
+   H2 P  found  2197/5000  in U  2183/5000  gained  420 lost  406  3 x sqrt  86.2  no difference
+   H2 C  found  1821/5000  in U  1827/5000  gained  409 lost  415  3 x sqrt  86.1  no difference
+   H2 J  found  2050/5000  in U  2060/5000  gained  408 lost  418  3 x sqrt  86.2  no difference
+   H2 F  found  1999/5000  in U  1994/5000  gained  413 lost  408  3 x sqrt  86.0  no difference
+== R, exchange at 30%: 5000 studies, seeds 10000 to 14999. Moved bouts at their own times.
+   mean cases 1068.0 in 55.5 weeks; mean score in points H -0.107, H2 -0.102
+   H  P  found   326/5000    6.52%  score below 0: 237 of 326
+   H  C  found   211/5000    4.22%  score below 0: 155 of 211
+   H  J  found   266/5000    5.32%  score below 0: 194 of 266
+   H  F  found   261/5000    5.22%  score below 0: 189 of 261
+   H2 P  found   323/5000    6.46%  score below 0: 230 of 323
+   H2 C  found   206/5000    4.12%  score below 0: 146 of 206
+   H2 J  found   270/5000    5.40%  score below 0: 195 of 270
+   H2 F  found   270/5000    5.40%  score below 0: 191 of 270
+== U, exchange at 30%: 5000 studies, seeds 10000 to 14999. Every beginning at a second drawn evenly.
+   mean cases 1029.4 in 55.5 weeks; mean score in points H -0.015, H2 -0.016
+   H  P  found   316/5000    6.32%  score below 0: 161 of 316
+   H  C  found   196/5000    3.92%  score below 0: 97 of 196
+   H  J  found   258/5000    5.16%  score below 0: 134 of 258
+   H  F  found   244/5000    4.88%  score below 0: 121 of 244
+   H2 P  found   302/5000    6.04%  score below 0: 151 of 302
+   H2 C  found   196/5000    3.92%  score below 0: 97 of 196
+   H2 J  found   259/5000    5.18%  score below 0: 139 of 259
+   H2 F  found   247/5000    4.94%  score below 0: 124 of 247
+== M-, exchange at 30%: 5000 studies, seeds 10000 to 14999. `minute`, low end, strength -0.596.
+   mean cases 1029.3 in 55.5 weeks; mean score in points H -0.023, H2 -0.025
+   H  P  found   303/5000    6.06%  score below 0: 150 of 303
+   H  C  found   204/5000    4.08%  score below 0: 104 of 204
+   H  J  found   252/5000    5.04%  score below 0: 128 of 252
+   H  F  found   240/5000    4.80%  score below 0: 124 of 240
+   H2 P  found   307/5000    6.14%  score below 0: 163 of 307
+   H2 C  found   215/5000    4.30%  score below 0: 114 of 215
+   H2 J  found   267/5000    5.34%  score below 0: 140 of 267
+   H2 F  found   255/5000    5.10%  score below 0: 134 of 255
+== M- against U, exchange at 30%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M- and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found   303/5000  in U   316/5000  gained   81 lost   94  3 x sqrt  39.7  no difference
+   H  C  found   204/5000  in U   196/5000  gained   61 lost   53  3 x sqrt  32.0  no difference
+   H  J  found   252/5000  in U   258/5000  gained   60 lost   66  3 x sqrt  33.7  no difference
+   H  F  found   240/5000  in U   244/5000  gained   64 lost   68  3 x sqrt  34.5  no difference
+   H2 P  found   307/5000  in U   302/5000  gained  102 lost   97  3 x sqrt  42.3  no difference
+   H2 C  found   215/5000  in U   196/5000  gained   79 lost   60  3 x sqrt  35.4  no difference
+   H2 J  found   267/5000  in U   259/5000  gained   91 lost   83  3 x sqrt  39.6  no difference
+   H2 F  found   255/5000  in U   247/5000  gained   87 lost   79  3 x sqrt  38.7  no difference
+== M+, exchange at 30%: 5000 studies, seeds 10000 to 14999. `minute`, high end, strength +0.511.
+   mean cases 1029.4 in 55.5 weeks; mean score in points H -0.011, H2 -0.012
+   H  P  found   326/5000    6.52%  score below 0: 159 of 326
+   H  C  found   189/5000    3.78%  score below 0: 88 of 189
+   H  J  found   252/5000    5.04%  score below 0: 119 of 252
+   H  F  found   249/5000    4.98%  score below 0: 115 of 249
+   H2 P  found   317/5000    6.34%  score below 0: 154 of 317
+   H2 C  found   196/5000    3.92%  score below 0: 95 of 196
+   H2 J  found   265/5000    5.30%  score below 0: 123 of 265
+   H2 F  found   254/5000    5.08%  score below 0: 120 of 254
+== M+ against U, exchange at 30%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M+ and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found   326/5000  in U   316/5000  gained   85 lost   75  3 x sqrt  37.9  no difference
+   H  C  found   189/5000  in U   196/5000  gained   56 lost   63  3 x sqrt  32.7  no difference
+   H  J  found   252/5000  in U   258/5000  gained   67 lost   73  3 x sqrt  35.5  no difference
+   H  F  found   249/5000  in U   244/5000  gained   71 lost   66  3 x sqrt  35.1  no difference
+   H2 P  found   317/5000  in U   302/5000  gained  107 lost   92  3 x sqrt  42.3  no difference
+   H2 C  found   196/5000  in U   196/5000  gained   73 lost   73  3 x sqrt  36.2  no difference
+   H2 J  found   265/5000  in U   259/5000  gained   93 lost   87  3 x sqrt  40.2  no difference
+   H2 F  found   254/5000  in U   247/5000  gained   90 lost   83  3 x sqrt  39.5  no difference
+== Q-, exchange at 30%: 5000 studies, seeds 10000 to 14999. `quarter`, low end, strength -0.396.
+   mean cases 1029.4 in 55.5 weeks; mean score in points H -0.128, H2 -0.023
+   H  P  found   331/5000    6.62%  score below 0: 232 of 331
+   H  C  found   223/5000    4.46%  score below 0: 160 of 223
+   H  J  found   283/5000    5.66%  score below 0: 204 of 283
+   H  F  found   280/5000    5.60%  score below 0: 199 of 280
+   H2 P  found   314/5000    6.28%  score below 0: 164 of 314
+   H2 C  found   211/5000    4.22%  score below 0: 109 of 211
+   H2 J  found   265/5000    5.30%  score below 0: 141 of 265
+   H2 F  found   264/5000    5.28%  score below 0: 135 of 264
+== Q- against U, exchange at 30%: study by study, 5000 pairs of studies with the same seed
+   gained: found in Q- and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found   331/5000  in U   316/5000  gained   98 lost   83  3 x sqrt  40.4  no difference
+   H  C  found   223/5000  in U   196/5000  gained   79 lost   52  3 x sqrt  34.3  no difference
+   H  J  found   283/5000  in U   258/5000  gained   90 lost   65  3 x sqrt  37.3  no difference
+   H  F  found   280/5000  in U   244/5000  gained   95 lost   59  3 x sqrt  37.2  no difference
+   H2 P  found   314/5000  in U   302/5000  gained   92 lost   80  3 x sqrt  39.3  no difference
+   H2 C  found   211/5000  in U   196/5000  gained   60 lost   45  3 x sqrt  30.7  no difference
+   H2 J  found   265/5000  in U   259/5000  gained   75 lost   69  3 x sqrt  36.0  no difference
+   H2 F  found   264/5000  in U   247/5000  gained   79 lost   62  3 x sqrt  35.6  no difference
+== Q+, exchange at 30%: 5000 studies, seeds 10000 to 14999. `quarter`, high end, strength +0.411.
+   mean cases 1029.4 in 55.5 weeks; mean score in points H +0.104, H2 -0.014
+   H  P  found   365/5000    7.30%  score below 0: 95 of 365
+   H  C  found   228/5000    4.56%  score below 0: 56 of 228
+   H  J  found   304/5000    6.08%  score below 0: 79 of 304
+   H  F  found   294/5000    5.88%  score below 0: 76 of 294
+   H2 P  found   310/5000    6.20%  score below 0: 151 of 310
+   H2 C  found   189/5000    3.78%  score below 0: 90 of 189
+   H2 J  found   272/5000    5.44%  score below 0: 139 of 272
+   H2 F  found   245/5000    4.90%  score below 0: 121 of 245
+== Q+ against U, exchange at 30%: study by study, 5000 pairs of studies with the same seed
+   gained: found in Q+ and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found   365/5000  in U   316/5000  gained  131 lost   82  3 x sqrt  43.8  DIFFER, more
+   H  C  found   228/5000  in U   196/5000  gained   87 lost   55  3 x sqrt  35.7  no difference
+   H  J  found   304/5000  in U   258/5000  gained  123 lost   77  3 x sqrt  42.4  DIFFER, more
+   H  F  found   294/5000  in U   244/5000  gained  116 lost   66  3 x sqrt  40.5  DIFFER, more
+   H2 P  found   310/5000  in U   302/5000  gained   98 lost   90  3 x sqrt  41.1  no difference
+   H2 C  found   189/5000  in U   196/5000  gained   59 lost   66  3 x sqrt  33.5  no difference
+   H2 J  found   272/5000  in U   259/5000  gained   83 lost   70  3 x sqrt  37.1  no difference
+   H2 F  found   245/5000  in U   247/5000  gained   73 lost   75  3 x sqrt  36.5  no difference
+== M-1, exchange at 30%: 5000 studies, seeds 10000 to 14999. `minute`, strength -1.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H -0.029, H2 -0.029
+   H  P  found   290/5000    5.80%  score below 0: 141 of 290
+   H  C  found   202/5000    4.04%  score below 0: 99 of 202
+   H  J  found   243/5000    4.86%  score below 0: 122 of 243
+   H  F  found   239/5000    4.78%  score below 0: 119 of 239
+   H2 P  found   317/5000    6.34%  score below 0: 166 of 317
+   H2 C  found   210/5000    4.20%  score below 0: 111 of 210
+   H2 J  found   261/5000    5.22%  score below 0: 135 of 261
+   H2 F  found   252/5000    5.04%  score below 0: 135 of 252
+== M-1 against U, exchange at 30%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M-1 and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found   290/5000  in U   316/5000  gained   97 lost  123  3 x sqrt  44.5  no difference
+   H  C  found   202/5000  in U   196/5000  gained   83 lost   77  3 x sqrt  37.9  no difference
+   H  J  found   243/5000  in U   258/5000  gained   89 lost  104  3 x sqrt  41.7  no difference
+   H  F  found   239/5000  in U   244/5000  gained   95 lost  100  3 x sqrt  41.9  no difference
+   H2 P  found   317/5000  in U   302/5000  gained  150 lost  135  3 x sqrt  50.6  no difference
+   H2 C  found   210/5000  in U   196/5000  gained   99 lost   85  3 x sqrt  40.7  no difference
+   H2 J  found   261/5000  in U   259/5000  gained  126 lost  124  3 x sqrt  47.4  no difference
+   H2 F  found   252/5000  in U   247/5000  gained  116 lost  111  3 x sqrt  45.2  no difference
+== M+1, exchange at 30%: 5000 studies, seeds 10000 to 14999. `minute`, strength +1.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H -0.014, H2 -0.015
+   H  P  found   339/5000    6.78%  score below 0: 161 of 339
+   H  C  found   215/5000    4.30%  score below 0: 106 of 215
+   H  J  found   280/5000    5.60%  score below 0: 139 of 280
+   H  F  found   272/5000    5.44%  score below 0: 136 of 272
+   H2 P  found   318/5000    6.36%  score below 0: 165 of 318
+   H2 C  found   198/5000    3.96%  score below 0: 97 of 198
+   H2 J  found   267/5000    5.34%  score below 0: 133 of 267
+   H2 F  found   252/5000    5.04%  score below 0: 131 of 252
+== M+1 against U, exchange at 30%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M+1 and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found   339/5000  in U   316/5000  gained  154 lost  131  3 x sqrt  50.6  no difference
+   H  C  found   215/5000  in U   196/5000  gained  110 lost   91  3 x sqrt  42.5  no difference
+   H  J  found   280/5000  in U   258/5000  gained  127 lost  105  3 x sqrt  45.7  no difference
+   H  F  found   272/5000  in U   244/5000  gained  128 lost  100  3 x sqrt  45.3  no difference
+   H2 P  found   318/5000  in U   302/5000  gained  169 lost  153  3 x sqrt  53.8  no difference
+   H2 C  found   198/5000  in U   196/5000  gained  110 lost  108  3 x sqrt  44.3  no difference
+   H2 J  found   267/5000  in U   259/5000  gained  141 lost  133  3 x sqrt  49.7  no difference
+   H2 F  found   252/5000  in U   247/5000  gained  135 lost  130  3 x sqrt  48.8  no difference
+== how the ways agree: U, nothing there, fresh, 4000 studies. For each pair of ways: found by both, by the first alone, by the second alone
+   H  P and C  both  151/4000  P alone   88/4000  C alone    0/4000
+   H  P and J  both  186/4000  P alone   53/4000  J alone    4/4000
+   H  P and F  both  182/4000  P alone   57/4000  F alone    4/4000
+   H  C and J  both  146/4000  C alone    5/4000  J alone   44/4000
+   H  C and F  both  147/4000  C alone    4/4000  F alone   39/4000
+   H  J and F  both  173/4000  J alone   17/4000  F alone   13/4000
+   H2 P and C  both  155/4000  P alone   80/4000  C alone    0/4000
+   H2 P and J  both  189/4000  P alone   46/4000  J alone    5/4000
+   H2 P and F  both  185/4000  P alone   50/4000  F alone    6/4000
+   H2 C and J  both  151/4000  C alone    4/4000  J alone   43/4000
+   H2 C and F  both  148/4000  C alone    7/4000  F alone   43/4000
+   H2 J and F  both  173/4000  J alone   21/4000  F alone   18/4000
+== the level, judged on the fresh studies with nothing there only. Too generous: the lower limit of the 99% Wilson interval above 5%. Too strict: the upper limit below 5%. A way keeps its level for a comparison if it is too generous in none of the eight worlds
+   of 4000 studies that is 236 or more, and 164 or fewer (the plan: 236 and 164 of 4,000)
+   H  P  R 290/4000 U 239/4000 M- 243/4000 M+ 252/4000 Q- 279/4000 Q+ 271/4000 M-1 249/4000 M+1 250/4000  too generous in 8 of 8 worlds (R U M- M+ Q- Q+ M-1 M+1); too strict in 0: does NOT keep its level
+   H  C  R 181/4000 U 151/4000 M- 162/4000 M+ 152/4000 Q- 190/4000 Q+ 181/4000 M-1 167/4000 M+1 171/4000  too generous in 0 of 8 worlds; too strict in 3 (U M- M+): KEEPS its level
+   H  J  R 233/4000 U 190/4000 M- 211/4000 M+ 211/4000 Q- 232/4000 Q+ 227/4000 M-1 223/4000 M+1 215/4000  too generous in 0 of 8 worlds; too strict in 0: KEEPS its level
+   H  F  R 224/4000 U 186/4000 M- 196/4000 M+ 196/4000 Q- 232/4000 Q+ 218/4000 M-1 204/4000 M+1 202/4000  too generous in 0 of 8 worlds; too strict in 0: KEEPS its level
+   H2 P  R 282/4000 U 235/4000 M- 239/4000 M+ 249/4000 Q- 252/4000 Q+ 263/4000 M-1 251/4000 M+1 234/4000  too generous in 6 of 8 worlds (R M- M+ Q- Q+ M-1); too strict in 0: does NOT keep its level
+   H2 C  R 177/4000 U 155/4000 M- 159/4000 M+ 166/4000 Q- 154/4000 Q+ 166/4000 M-1 175/4000 M+1 166/4000  too generous in 0 of 8 worlds; too strict in 3 (U M- Q-): KEEPS its level
+   H2 J  R 223/4000 U 194/4000 M- 202/4000 M+ 213/4000 Q- 211/4000 Q+ 206/4000 M-1 214/4000 M+1 209/4000  too generous in 0 of 8 worlds; too strict in 0: KEEPS its level
+   H2 F  R 222/4000 U 191/4000 M- 194/4000 M+ 205/4000 Q- 203/4000 Q+ 209/4000 M-1 204/4000 M+1 199/4000  too generous in 0 of 8 worlds; too strict in 0: KEEPS its level
+== which way is taken: among J, F and C, the ways that keep their level; of several the one that finds the silence at 5% in U in the most studies; among equals F before J before C
+   H   keep their level: F J C. Silence at 5% in U: J 2096/5000, F 2059/5000, C 1880/5000, P 2225/5000. Chosen way: J
+   H2  keep their level: F J C. Silence at 5% in U: J 2060/5000, F 1994/5000, C 1827/5000, P 2183/5000. Chosen way: J
+   (P is printed beside and cannot be chosen. Choosing by sight among at most three makes the sight of the chosen way look a little better than it is.)
+== usable: there is a chosen way and, with it, the studies found with the silence at 5% and at 10% are fewer than 250 of 5,000 apart from those in U (H2: M- M+ Q- Q+, eight cells. H: M- and M+, four cells, deciding nothing)
+   H2  with J, silence at 5%   U 2060/5000; M- 2087/5000 (+27), M+ 2049/5000 (-11), Q- 2042/5000 (-18), Q+ 2048/5000 (-12)
+   H2  with J, silence at 10%  U 4510/5000; M- 4520/5000 (+10), M+ 4515/5000 (+5), Q- 4487/5000 (-23), Q+ 4529/5000 (+19)
+   H2  the farthest cell is 27 studies from U: USABLE
+   H   with J, silence at 5%   U 2096/5000; M- 2139/5000 (+43), M+ 2097/5000 (+1)
+   H   with J, silence at 10%  U 4563/5000; M- 4568/5000 (+5), M+ 4579/5000 (+16)
+   H   the farthest cell is 43 studies from U: USABLE
+== the reading of the tables as they are: made only after the verdicts above, and only if H2 is usable. H is not read in its place
+== the reading of the tables as they are, every bout in its own recording. The chosen way of H2 is J (one week left out at a time, Student t, p <= .05)
+   score in points; "p chosen" is the p of J and decides; the p of the other ways are beside the plan and decide nothing (C has the p of P and its cut-off .030)
+   set       part             score  p chosen             p of P 95% range of P     p of J  p of F  cases beginnings  weeks
+   test set  whole      H2    -0.66    0.2267 not found    0.156  -1.84 to  +0.32   0.2267   0.201   1047        449     54
+   test set  5 minutes  H2    -0.95    0.4163              0.390  -3.44 to  +1.08   0.4163   0.393    147         75     34
+   test set  9 minutes  H2    -0.62    0.3172              0.270  -1.88 to  +0.43   0.3172   0.287    900        374     53
+   2023      whole      H2    -0.85    0.1258 not found    0.124  -1.68 to  +0.28   0.1258   0.185    559        210     25
+   2023      5 minutes  H2    +0.32    0.7907              0.794  -2.03 to  +2.38   0.7907   0.786     93         40     16
+   2023      9 minutes  H2    -1.08    0.0527              0.082  -2.00 to  +0.14   0.0527   0.108    466        170     24
+   beside it, deciding nothing: H with the same way
+   test set  whole      H     -0.79    0.1711 not found    0.130  -2.07 to  +0.22   0.1711   0.151   1047        449     54
+   test set  5 minutes  H     -0.92    0.4185              0.384  -3.45 to  +1.00   0.4185   0.395    147         75     34
+   test set  9 minutes  H     -0.77    0.2363              0.196  -2.08 to  +0.39   0.2363   0.205    900        374     53
+   2023      whole      H     -0.78    0.2023 not found    0.182  -1.67 to  +0.43   0.2023   0.251    559        210     25
+   2023      5 minutes  H     +1.18    0.3638              0.328  -1.24 to  +3.35   0.3638   0.367     93         40     16
+   2023      9 minutes  H     -1.17    0.0496              0.076  -2.12 to  +0.22   0.0496   0.106    466        170     24
+   "found" is said of a whole set only. The four lines by length decide nothing. Beginnings are those with a listener.
+   H2 by length, test set 5 and 9 minutes, 2023 5 and 9 minutes: -0.95, -0.62, +0.32, -1.08 points. All four have one sign: NO. The two sets may NOT be called alike
+   H  by length, test set 5 and 9 minutes, 2023 5 and 9 minutes: -0.92, -0.77, +1.18, -1.17 points. All four have one sign: NO
+   what it could have seen on the test set: the studies in which H2 with J finds a silence, of 5000
+      silence at 5%   R 2332/5000 (46.6%), U 2060/5000 (41.2%), M- 2087/5000 (41.7%), M+ 2049/5000 (41.0%), Q- 2042/5000 (40.8%), Q+ 2048/5000 (41.0%)
+      silence at 10%  R 4623/5000 (92.5%), U 4510/5000 (90.2%), M- 4520/5000 (90.4%), M+ 4515/5000 (90.3%), Q- 4487/5000 (89.7%), Q+ 4529/5000 (90.6%)
+   no such number exists for 2023
+   what follows: nothing is found in the test set and nothing in 2023. A reading that holds against a state of the minute and of the last 15 s of the size the tables allow, at a level that was checked, also finds nothing
+== the six expectations of the plan, on the fresh studies unless said
+   1  came out: P is too generous in at least five of the eight worlds. H in 8 (R 290 U 239 M- 243 M+ 252 Q- 279 Q+ 271 M-1 249 M+1 250), H2 in 6 (R 282 U 235 M- 239 M+ 249 Q- 252 Q+ 263 M-1 251 M+1 234)
+   2  came out: F keeps its level for H and for H2. Too generous for H in 0 worlds (R 224 U 186 M- 196 M+ 196 Q- 232 Q+ 218 M-1 204 M+1 202), for H2 in 0 (R 222 U 191 M- 194 M+ 205 Q- 203 Q+ 209 M-1 204 M+1 199)
+   3  did not come out: J lies between: found in fewer studies than P in every world, and still too generous in at least one. H: J and P R 233 and 290 U 190 and 239 M- 211 and 243 M+ 211 and 252 Q- 232 and 279 Q+ 227 and 271 M-1 223 and 249 M+1 215 and 250; J not fewer than P in 0 worlds; J too generous in 0. H2: J and P R 223 and 282 U 194 and 235 M- 202 and 239 M+ 213 and 249 Q- 211 and 252 Q+ 206 and 263 M-1 214 and 251 M+1 209 and 234; J not fewer than P in 0 worlds; J too generous in 0
+   4  came out: C keeps its level for H and for H2. Too generous for H in 0 worlds (R 181 U 151 M- 162 M+ 152 Q- 190 Q+ 181 M-1 167 M+1 171), for H2 in 0 (R 177 U 155 M- 159 M+ 166 Q- 154 Q+ 166 M-1 175 M+1 166)
+   5  came out: the sight of H2 with the chosen way J: the silence at 5% in U in 2060/5000, 41.20%, inside 34 to 42%; H2 is usable
+   6  came out: H2 with J finds nothing in the test set and nothing in 2023, with a score below 0 in both. Test set -0.66 points, p 0.2267, not found; 2023 -0.85 points, p 0.1258, not found
+
+$ python3 -I experiments/onset-level/recount.py --own-seeds
+Second count of experiments/onset-level/plan.md (T-5134)
+seeds: of this program: nothing there fresh 3000000 onward (4000 studies), old 700000 onward (2000), with a response 800000 onward (5000)
+worlds R U M- M+ Q- Q+ M-1 M+1; responses silence10 silence5 exchange
+the nine tables have the SHA-256 of the plan of T-4217
+test set: 6349 recordings in 99 weeks; 615 with a bout in 63 weeks, in groups of 80, 281, 60, 194; 542 of them with a listener; 59 weeks hold a recording with a listener
+2023: 3030 recordings in 44 weeks; 275 with a bout in 29 weeks, in groups of 69, 206; 252 of them with a listener; 26 weeks hold a recording with a listener
+H and H2 on made-up records give the least squares done by hand and in fractions; F and P give the counts done by hand
+== check 1: the tables as they are, every bout in its own recording (test set)
+   A  1047 cases at 512 beginnings in 54 weeks, score -0.0099
+   C  -0.1029
+   D  275 listeners, 0.7127
+   E  611 cases at 246 beginnings in 47 weeks, score -0.0124
+   E2 514 cases, score -0.0292
+   the plan of T-5027: (1047, 512, 54, -0.01, -0.103, 275, 0.713, 611, 246, 47, -0.0124, 514, -0.0292)
+   here:               (1047, 512, 54, -0.01, -0.103, 275, 0.713, 611, 246, 47, -0.0124, 514, -0.0292)
+   check 1 came out
+== check 3: the p of Student's t, and J on a made-up set of weeks worked out by hand
+     1 degrees of freedom, t = 12.7062047: p = 0.050000000 (off .05 by +1.4e-10); by Simpson's rule on the density 0.050000000
+    10 degrees of freedom, t = 2.2281389: p = 0.049999996 (off .05 by -4.1e-09); by Simpson's rule on the density 0.049999996
+    53 degrees of freedom, t = 2.0057460: p = 0.049999999 (off .05 by -5.2e-10); by Simpson's rule on the density 0.049999999
+   120 degrees of freedom, t = 1.9799304: p = 0.050000001 (off .05 by +5.8e-10); by Simpson's rule on the density 0.050000001
+   with 1 and 2 degrees of freedom the p is that of the closed forms 1 - (2/pi) atan t and 1 - t / sqrt(t^2 + 2) at t = 0.3, 1, 2.5 and 30, within 1e-12: yes
+   J on weeks with sums 3, -1, 4 and cases 2, 1, 3: theta_w 0.7500000000 1.4000000000 0.6666666667, v 0.2149382716, t 2.1569651281, p 0.1637218898
+   by hand:                                         theta_w 0.7500000000 1.4000000000 0.6666666667, v 0.2149382716, t 2.1569651281, p 0.1637218898
+   one week, and three weeks that are the same (v = 0), give p = 1: yes
+   check 3 came out
+== the fitted strengths, on the tables as they are
+   1047 cases at 449 beginnings in 417 recordings and 54 weeks with a case
+   excess of the minute before   -0.0009   95% range -0.0094 to +0.0082
+   excess of the quarter before  +0.0017   95% range -0.0153 to +0.0168
+   M-  -0.596   the plan prints -0.596: the same
+   M+  +0.511   the plan prints +0.511: the same
+   Q-  -0.396   the plan prints -0.396: the same
+   Q+  +0.411   the plan prints +0.411: the same
+== check 2, with the seeds of this program: the same against recount.txt of T-5080 (its second program, 700,000 onward and 800,000 onward)
+   R    nothing there   H  146  H2  150   kept: H  146  H2  150   the same
+   U    nothing there   H  119  H2  106   kept: H  119  H2  106   the same
+   M-   nothing there   H  120  H2  129   kept: H  120  H2  129   the same
+   M+   nothing there   H  116  H2  112   kept: H  116  H2  112   the same
+   Q-   nothing there   H  135  H2  125   kept: H  135  H2  125   the same
+   Q+   nothing there   H  129  H2  103   kept: H  129  H2  103   the same
+   M-1  nothing there   H  120  H2  128   kept: H  120  H2  128   the same
+   M+1  nothing there   H  120  H2  122   kept: H  120  H2  122   the same
+   R    silence at 10%  H 4717  H2 4662   kept: H 4717  H2 4662   the same
+   U    silence at 10%  H 4630  H2 4571   kept: H 4630  H2 4571   the same
+   M-   silence at 10%  H 4621  H2 4597   kept: H 4621  H2 4597   the same
+   M+   silence at 10%  H 4630  H2 4583   kept: H 4630  H2 4583   the same
+   Q-   silence at 10%  H 4730  H2 4586   kept: H 4730  H2 4586   the same
+   Q+   silence at 10%  H 4474  H2 4604   kept: H 4474  H2 4604   the same
+   M-1  silence at 10%  H 4644  H2 4578   kept: H 4644  H2 4578   the same
+   M+1  silence at 10%  H 4651  H2 4584   kept: H 4651  H2 4584   the same
+   R    silence at 5%   H 2475  H2 2384   kept: H 2475  H2 2384   the same
+   U    silence at 5%   H 2127  H2 2047   kept: H 2127  H2 2047   the same
+   M-   silence at 5%   H 2159  H2 2070   kept: H 2159  H2 2070   the same
+   M+   silence at 5%   H 2164  H2 2084   kept: H 2164  H2 2084   the same
+   Q-   silence at 5%   H 2515  H2 2079   kept: H 2515  H2 2079   the same
+   Q+   silence at 5%   H 1795  H2 2101   kept: H 1795  H2 2101   the same
+   M-1  silence at 5%   H 2192  H2 2095   kept: H 2192  H2 2095   the same
+   M+1  silence at 5%   H 2169  H2 2094   kept: H 2169  H2 2094   the same
+   R    exchange at 30% H  315  H2  305   kept: H  315  H2  305   the same
+   U    exchange at 30% H  313  H2  295   kept: H  313  H2  295   the same
+   M-   exchange at 30% H  296  H2  310   kept: H  296  H2  310   the same
+   M+   exchange at 30% H  318  H2  276   kept: H  318  H2  276   the same
+   Q-   exchange at 30% H  341  H2  310   kept: H  341  H2  310   the same
+   Q+   exchange at 30% H  324  H2  285   kept: H  324  H2  285   the same
+   M-1  exchange at 30% H  299  H2  297   kept: H  299  H2  297   the same
+   M+1  exchange at 30% H  299  H2  286   kept: H  299  H2  286   the same
+   64 of 64 counts in 32 cells are the same
+   check 2 came out
+== the checks that stop the program: check 1 came out, check 3 came out, check 2 came out
+== R, nothing there, fresh: 4000 studies, seeds 3000000 to 3003999. Moved bouts at their own times.
+   mean cases 1070.4 in 55.5 weeks; mean score in points H -0.092, H2 -0.089
+   H  P  found   249/4000    6.22%  99% Wilson  5.31 to  7.28  too generous  score below 0: 173 of 249
+   H  C  found   150/4000    3.75%  99% Wilson  3.05 to  4.60  too strict    score below 0: 111 of 150
+   H  J  found   203/4000    5.08%  99% Wilson  4.25 to  6.05  -             score below 0: 149 of 203
+   H  F  found   203/4000    5.08%  99% Wilson  4.25 to  6.05  -             score below 0: 147 of 203
+   H2 P  found   248/4000    6.20%  99% Wilson  5.29 to  7.26  too generous  score below 0: 178 of 248
+   H2 C  found   154/4000    3.85%  99% Wilson  3.14 to  4.71  too strict    score below 0: 112 of 154
+   H2 J  found   211/4000    5.28%  99% Wilson  4.44 to  6.26  -             score below 0: 157 of 211
+   H2 F  found   187/4000    4.67%  99% Wilson  3.89 to  5.61  -             score below 0: 135 of 187
+== U, nothing there, fresh: 4000 studies, seeds 3000000 to 3003999. Every beginning at a second drawn evenly.
+   mean cases 1031.8 in 55.5 weeks; mean score in points H -0.008, H2 -0.004
+   H  P  found   262/4000    6.55%  99% Wilson  5.61 to  7.63  too generous  score below 0: 141 of 262
+   H  C  found   177/4000    4.42%  99% Wilson  3.66 to  5.34  -             score below 0: 97 of 177
+   H  J  found   225/4000    5.62%  99% Wilson  4.76 to  6.64  -             score below 0: 126 of 225
+   H  F  found   217/4000    5.42%  99% Wilson  4.57 to  6.42  -             score below 0: 118 of 217
+   H2 P  found   264/4000    6.60%  99% Wilson  5.66 to  7.68  too generous  score below 0: 137 of 264
+   H2 C  found   181/4000    4.53%  99% Wilson  3.75 to  5.45  -             score below 0: 98 of 181
+   H2 J  found   221/4000    5.53%  99% Wilson  4.67 to  6.53  -             score below 0: 117 of 221
+   H2 F  found   215/4000    5.38%  99% Wilson  4.53 to  6.37  -             score below 0: 116 of 215
+== M-, nothing there, fresh: 4000 studies, seeds 3000000 to 3003999. `minute`, low end, strength -0.596.
+   mean cases 1031.7 in 55.5 weeks; mean score in points H -0.014, H2 -0.009
+   H  P  found   265/4000    6.62%  99% Wilson  5.68 to  7.71  too generous  score below 0: 140 of 265
+   H  C  found   176/4000    4.40%  99% Wilson  3.64 to  5.31  -             score below 0: 94 of 176
+   H  J  found   227/4000    5.67%  99% Wilson  4.80 to  6.69  -             score below 0: 123 of 227
+   H  F  found   224/4000    5.60%  99% Wilson  4.74 to  6.61  -             score below 0: 118 of 224
+   H2 P  found   263/4000    6.58%  99% Wilson  5.64 to  7.66  too generous  score below 0: 146 of 263
+   H2 C  found   173/4000    4.33%  99% Wilson  3.57 to  5.23  -             score below 0: 94 of 173
+   H2 J  found   227/4000    5.67%  99% Wilson  4.80 to  6.69  -             score below 0: 126 of 227
+   H2 F  found   219/4000    5.47%  99% Wilson  4.62 to  6.48  -             score below 0: 118 of 219
+== M+, nothing there, fresh: 4000 studies, seeds 3000000 to 3003999. `minute`, high end, strength +0.511.
+   mean cases 1031.7 in 55.5 weeks; mean score in points H -0.006, H2 -0.006
+   H  P  found   255/4000    6.38%  99% Wilson  5.45 to  7.44  too generous  score below 0: 136 of 255
+   H  C  found   164/4000    4.10%  99% Wilson  3.37 to  4.99  too strict    score below 0: 82 of 164
+   H  J  found   213/4000    5.33%  99% Wilson  4.48 to  6.32  -             score below 0: 111 of 213
+   H  F  found   199/4000    4.97%  99% Wilson  4.16 to  5.94  -             score below 0: 106 of 199
+   H2 P  found   258/4000    6.45%  99% Wilson  5.52 to  7.52  too generous  score below 0: 137 of 258
+   H2 C  found   177/4000    4.42%  99% Wilson  3.66 to  5.34  -             score below 0: 99 of 177
+   H2 J  found   218/4000    5.45%  99% Wilson  4.60 to  6.45  -             score below 0: 122 of 218
+   H2 F  found   211/4000    5.28%  99% Wilson  4.44 to  6.26  -             score below 0: 111 of 211
+== Q-, nothing there, fresh: 4000 studies, seeds 3000000 to 3003999. `quarter`, low end, strength -0.396.
+   mean cases 1031.8 in 55.5 weeks; mean score in points H -0.119, H2 -0.007
+   H  P  found   284/4000    7.10%  99% Wilson  6.12 to  8.22  too generous  score below 0: 208 of 284
+   H  C  found   193/4000    4.83%  99% Wilson  4.02 to  5.78  -             score below 0: 148 of 193
+   H  J  found   243/4000    6.08%  99% Wilson  5.17 to  7.12  too generous  score below 0: 180 of 243
+   H  F  found   233/4000    5.83%  99% Wilson  4.94 to  6.85  -             score below 0: 173 of 233
+   H2 P  found   264/4000    6.60%  99% Wilson  5.66 to  7.68  too generous  score below 0: 140 of 264
+   H2 C  found   170/4000    4.25%  99% Wilson  3.50 to  5.15  -             score below 0: 91 of 170
+   H2 J  found   220/4000    5.50%  99% Wilson  4.64 to  6.50  -             score below 0: 123 of 220
+   H2 F  found   208/4000    5.20%  99% Wilson  4.37 to  6.18  -             score below 0: 110 of 208
+== Q+, nothing there, fresh: 4000 studies, seeds 3000000 to 3003999. `quarter`, high end, strength +0.411.
+   mean cases 1031.7 in 55.5 weeks; mean score in points H +0.113, H2 -0.005
+   H  P  found   289/4000    7.22%  99% Wilson  6.24 to  8.35  too generous  score below 0: 84 of 289
+   H  C  found   179/4000    4.47%  99% Wilson  3.71 to  5.40  -             score below 0: 51 of 179
+   H  J  found   237/4000    5.92%  99% Wilson  5.03 to  6.96  too generous  score below 0: 75 of 237
+   H  F  found   229/4000    5.72%  99% Wilson  4.85 to  6.75  -             score below 0: 67 of 229
+   H2 P  found   268/4000    6.70%  99% Wilson  5.75 to  7.79  too generous  score below 0: 145 of 268
+   H2 C  found   174/4000    4.35%  99% Wilson  3.59 to  5.26  -             score below 0: 94 of 174
+   H2 J  found   222/4000    5.55%  99% Wilson  4.69 to  6.56  -             score below 0: 124 of 222
+   H2 F  found   211/4000    5.28%  99% Wilson  4.44 to  6.26  -             score below 0: 112 of 211
+== M-1, nothing there, fresh: 4000 studies, seeds 3000000 to 3003999. `minute`, strength -1.
+   mean cases 1031.6 in 55.5 weeks; mean score in points H -0.021, H2 -0.016
+   H  P  found   257/4000    6.42%  99% Wilson  5.50 to  7.50  too generous  score below 0: 146 of 257
+   H  C  found   168/4000    4.20%  99% Wilson  3.46 to  5.10  -             score below 0: 90 of 168
+   H  J  found   228/4000    5.70%  99% Wilson  4.83 to  6.72  -             score below 0: 132 of 228
+   H  F  found   206/4000    5.15%  99% Wilson  4.32 to  6.13  -             score below 0: 113 of 206
+   H2 P  found   245/4000    6.12%  99% Wilson  5.22 to  7.18  too generous  score below 0: 141 of 245
+   H2 C  found   162/4000    4.05%  99% Wilson  3.32 to  4.93  too strict    score below 0: 89 of 162
+   H2 J  found   208/4000    5.20%  99% Wilson  4.37 to  6.18  -             score below 0: 124 of 208
+   H2 F  found   199/4000    4.97%  99% Wilson  4.16 to  5.94  -             score below 0: 113 of 199
+== M+1, nothing there, fresh: 4000 studies, seeds 3000000 to 3003999. `minute`, strength +1.
+   mean cases 1031.5 in 55.5 weeks; mean score in points H -0.011, H2 -0.013
+   H  P  found   263/4000    6.58%  99% Wilson  5.64 to  7.66  too generous  score below 0: 141 of 263
+   H  C  found   163/4000    4.08%  99% Wilson  3.34 to  4.96  too strict    score below 0: 88 of 163
+   H  J  found   213/4000    5.33%  99% Wilson  4.48 to  6.32  -             score below 0: 122 of 213
+   H  F  found   205/4000    5.12%  99% Wilson  4.30 to  6.10  -             score below 0: 113 of 205
+   H2 P  found   261/4000    6.53%  99% Wilson  5.59 to  7.60  too generous  score below 0: 147 of 261
+   H2 C  found   163/4000    4.08%  99% Wilson  3.34 to  4.96  too strict    score below 0: 88 of 163
+   H2 J  found   212/4000    5.30%  99% Wilson  4.46 to  6.29  -             score below 0: 123 of 212
+   H2 F  found   207/4000    5.17%  99% Wilson  4.34 to  6.15  -             score below 0: 118 of 207
+== R, nothing there, old: 2000 studies, seeds 700000 to 701999. Moved bouts at their own times.
+   mean cases 1072.3 in 55.5 weeks; mean score in points H -0.100, H2 -0.096
+   H  P  found   146/2000    7.30%  99% Wilson  5.94 to  8.94                score below 0: 103 of 146
+   H  C  found   105/2000    5.25%  99% Wilson  4.11 to  6.69                score below 0: 75 of 105
+   H  J  found   127/2000    6.35%  99% Wilson  5.08 to  7.90                score below 0: 88 of 127
+   H  F  found   120/2000    6.00%  99% Wilson  4.77 to  7.52                score below 0: 84 of 120
+   H2 P  found   150/2000    7.50%  99% Wilson  6.12 to  9.16                score below 0: 109 of 150
+   H2 C  found   104/2000    5.20%  99% Wilson  4.06 to  6.63                score below 0: 72 of 104
+   H2 J  found   130/2000    6.50%  99% Wilson  5.22 to  8.07                score below 0: 90 of 130
+   H2 F  found   119/2000    5.95%  99% Wilson  4.73 to  7.46                score below 0: 83 of 119
+== U, nothing there, old: 2000 studies, seeds 700000 to 701999. Every beginning at a second drawn evenly.
+   mean cases 1033.6 in 55.5 weeks; mean score in points H -0.012, H2 -0.014
+   H  P  found   119/2000    5.95%  99% Wilson  4.73 to  7.46                score below 0: 69 of 119
+   H  C  found    73/2000    3.65%  99% Wilson  2.71 to  4.89                score below 0: 48 of 73
+   H  J  found   100/2000    5.00%  99% Wilson  3.89 to  6.41                score below 0: 62 of 100
+   H  F  found    95/2000    4.75%  99% Wilson  3.67 to  6.13                score below 0: 57 of 95
+   H2 P  found   106/2000    5.30%  99% Wilson  4.15 to  6.74                score below 0: 63 of 106
+   H2 C  found    70/2000    3.50%  99% Wilson  2.59 to  4.72                score below 0: 46 of 70
+   H2 J  found    96/2000    4.80%  99% Wilson  3.71 to  6.19                score below 0: 64 of 96
+   H2 F  found    89/2000    4.45%  99% Wilson  3.41 to  5.80                score below 0: 59 of 89
+== M-, nothing there, old: 2000 studies, seeds 700000 to 701999. `minute`, low end, strength -0.596.
+   mean cases 1033.6 in 55.5 weeks; mean score in points H -0.015, H2 -0.013
+   H  P  found   120/2000    6.00%  99% Wilson  4.77 to  7.52                score below 0: 65 of 120
+   H  C  found    81/2000    4.05%  99% Wilson  3.06 to  5.35                score below 0: 46 of 81
+   H  J  found   102/2000    5.10%  99% Wilson  3.97 to  6.52                score below 0: 57 of 102
+   H  F  found    94/2000    4.70%  99% Wilson  3.62 to  6.08                score below 0: 55 of 94
+   H2 P  found   129/2000    6.45%  99% Wilson  5.17 to  8.01                score below 0: 73 of 129
+   H2 C  found    92/2000    4.60%  99% Wilson  3.54 to  5.96                score below 0: 54 of 92
+   H2 J  found   101/2000    5.05%  99% Wilson  3.93 to  6.47                score below 0: 59 of 101
+   H2 F  found    98/2000    4.90%  99% Wilson  3.80 to  6.30                score below 0: 58 of 98
+== M+, nothing there, old: 2000 studies, seeds 700000 to 701999. `minute`, high end, strength +0.511.
+   mean cases 1033.6 in 55.5 weeks; mean score in points H -0.007, H2 -0.010
+   H  P  found   116/2000    5.80%  99% Wilson  4.59 to  7.30                score below 0: 66 of 116
+   H  C  found    69/2000    3.45%  99% Wilson  2.54 to  4.66                score below 0: 38 of 69
+   H  J  found    90/2000    4.50%  99% Wilson  3.45 to  5.85                score below 0: 51 of 90
+   H  F  found    92/2000    4.60%  99% Wilson  3.54 to  5.96                score below 0: 52 of 92
+   H2 P  found   112/2000    5.60%  99% Wilson  4.42 to  7.08                score below 0: 73 of 112
+   H2 C  found    74/2000    3.70%  99% Wilson  2.76 to  4.95                score below 0: 50 of 74
+   H2 J  found    99/2000    4.95%  99% Wilson  3.84 to  6.36                score below 0: 67 of 99
+   H2 F  found    92/2000    4.60%  99% Wilson  3.54 to  5.96                score below 0: 61 of 92
+== Q-, nothing there, old: 2000 studies, seeds 700000 to 701999. `quarter`, low end, strength -0.396.
+   mean cases 1033.6 in 55.5 weeks; mean score in points H -0.120, H2 -0.012
+   H  P  found   135/2000    6.75%  99% Wilson  5.44 to  8.34                score below 0: 102 of 135
+   H  C  found    90/2000    4.50%  99% Wilson  3.45 to  5.85                score below 0: 69 of 90
+   H  J  found   109/2000    5.45%  99% Wilson  4.28 to  6.91                score below 0: 85 of 109
+   H  F  found   108/2000    5.40%  99% Wilson  4.24 to  6.86                score below 0: 87 of 108
+   H2 P  found   125/2000    6.25%  99% Wilson  5.00 to  7.79                score below 0: 73 of 125
+   H2 C  found    85/2000    4.25%  99% Wilson  3.23 to  5.57                score below 0: 49 of 85
+   H2 J  found   106/2000    5.30%  99% Wilson  4.15 to  6.74                score below 0: 60 of 106
+   H2 F  found   103/2000    5.15%  99% Wilson  4.02 to  6.58                score below 0: 60 of 103
+== Q+, nothing there, old: 2000 studies, seeds 700000 to 701999. `quarter`, high end, strength +0.411.
+   mean cases 1033.7 in 55.5 weeks; mean score in points H +0.108, H2 -0.012
+   H  P  found   129/2000    6.45%  99% Wilson  5.17 to  8.01                score below 0: 41 of 129
+   H  C  found    82/2000    4.10%  99% Wilson  3.10 to  5.40                score below 0: 27 of 82
+   H  J  found   104/2000    5.20%  99% Wilson  4.06 to  6.63                score below 0: 33 of 104
+   H  F  found   100/2000    5.00%  99% Wilson  3.89 to  6.41                score below 0: 32 of 100
+   H2 P  found   103/2000    5.15%  99% Wilson  4.02 to  6.58                score below 0: 67 of 103
+   H2 C  found    72/2000    3.60%  99% Wilson  2.67 to  4.84                score below 0: 47 of 72
+   H2 J  found    83/2000    4.15%  99% Wilson  3.14 to  5.46                score below 0: 55 of 83
+   H2 F  found    80/2000    4.00%  99% Wilson  3.02 to  5.29                score below 0: 53 of 80
+== M-1, nothing there, old: 2000 studies, seeds 700000 to 701999. `minute`, strength -1.
+   mean cases 1033.5 in 55.5 weeks; mean score in points H -0.027, H2 -0.023
+   H  P  found   120/2000    6.00%  99% Wilson  4.77 to  7.52                score below 0: 72 of 120
+   H  C  found    80/2000    4.00%  99% Wilson  3.02 to  5.29                score below 0: 48 of 80
+   H  J  found   106/2000    5.30%  99% Wilson  4.15 to  6.74                score below 0: 66 of 106
+   H  F  found    98/2000    4.90%  99% Wilson  3.80 to  6.30                score below 0: 59 of 98
+   H2 P  found   128/2000    6.40%  99% Wilson  5.13 to  7.96                score below 0: 70 of 128
+   H2 C  found    83/2000    4.15%  99% Wilson  3.14 to  5.46                score below 0: 47 of 83
+   H2 J  found   106/2000    5.30%  99% Wilson  4.15 to  6.74                score below 0: 61 of 106
+   H2 F  found    99/2000    4.95%  99% Wilson  3.84 to  6.36                score below 0: 55 of 99
+== M+1, nothing there, old: 2000 studies, seeds 700000 to 701999. `minute`, strength +1.
+   mean cases 1033.5 in 55.5 weeks; mean score in points H -0.006, H2 -0.009
+   H  P  found   120/2000    6.00%  99% Wilson  4.77 to  7.52                score below 0: 63 of 120
+   H  C  found    70/2000    3.50%  99% Wilson  2.59 to  4.72                score below 0: 34 of 70
+   H  J  found    93/2000    4.65%  99% Wilson  3.58 to  6.02                score below 0: 49 of 93
+   H  F  found    94/2000    4.70%  99% Wilson  3.62 to  6.08                score below 0: 48 of 94
+   H2 P  found   122/2000    6.10%  99% Wilson  4.86 to  7.63                score below 0: 70 of 122
+   H2 C  found    72/2000    3.60%  99% Wilson  2.67 to  4.84                score below 0: 45 of 72
+   H2 J  found    99/2000    4.95%  99% Wilson  3.84 to  6.36                score below 0: 57 of 99
+   H2 F  found   103/2000    5.15%  99% Wilson  4.02 to  6.58                score below 0: 59 of 103
+== R, silence at 10%: 5000 studies, seeds 800000 to 804999. Moved bouts at their own times.
+   mean cases 1067.9 in 55.5 weeks; mean score in points H -2.019, H2 -1.896
+   H  P  found  4717/5000   94.34%  score below 0: 4717 of 4717
+   H  C  found  4582/5000   91.64%  score below 0: 4582 of 4582
+   H  J  found  4671/5000   93.42%  score below 0: 4671 of 4671
+   H  F  found  4651/5000   93.02%  score below 0: 4651 of 4651
+   H2 P  found  4662/5000   93.24%  score below 0: 4662 of 4662
+   H2 C  found  4506/5000   90.12%  score below 0: 4506 of 4506
+   H2 J  found  4607/5000   92.14%  score below 0: 4607 of 4607
+   H2 F  found  4580/5000   91.60%  score below 0: 4580 of 4580
+== U, silence at 10%: 5000 studies, seeds 800000 to 804999. Every beginning at a second drawn evenly.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H -1.982, H2 -1.867
+   H  P  found  4630/5000   92.60%  score below 0: 4630 of 4630
+   H  C  found  4453/5000   89.06%  score below 0: 4453 of 4453
+   H  J  found  4558/5000   91.16%  score below 0: 4558 of 4558
+   H  F  found  4533/5000   90.66%  score below 0: 4533 of 4533
+   H2 P  found  4571/5000   91.42%  score below 0: 4571 of 4571
+   H2 C  found  4390/5000   87.80%  score below 0: 4390 of 4390
+   H2 J  found  4515/5000   90.30%  score below 0: 4515 of 4515
+   H2 F  found  4479/5000   89.58%  score below 0: 4479 of 4479
+== M-, silence at 10%: 5000 studies, seeds 800000 to 804999. `minute`, low end, strength -0.596.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H -1.987, H2 -1.874
+   H  P  found  4621/5000   92.42%  score below 0: 4621 of 4621
+   H  C  found  4455/5000   89.10%  score below 0: 4455 of 4455
+   H  J  found  4569/5000   91.38%  score below 0: 4569 of 4569
+   H  F  found  4541/5000   90.82%  score below 0: 4541 of 4541
+   H2 P  found  4597/5000   91.94%  score below 0: 4597 of 4597
+   H2 C  found  4401/5000   88.02%  score below 0: 4401 of 4401
+   H2 J  found  4538/5000   90.76%  score below 0: 4538 of 4538
+   H2 F  found  4507/5000   90.14%  score below 0: 4507 of 4507
+== M- against U, silence at 10%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M- and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  4621/5000  in U  4630/5000  gained  101 lost  110  3 x sqrt  43.6  no difference
+   H  C  found  4455/5000  in U  4453/5000  gained  134 lost  132  3 x sqrt  48.9  no difference
+   H  J  found  4569/5000  in U  4558/5000  gained  118 lost  107  3 x sqrt  45.0  no difference
+   H  F  found  4541/5000  in U  4533/5000  gained  121 lost  113  3 x sqrt  45.9  no difference
+   H2 P  found  4597/5000  in U  4571/5000  gained  136 lost  110  3 x sqrt  47.1  no difference
+   H2 C  found  4401/5000  in U  4390/5000  gained  186 lost  175  3 x sqrt  57.0  no difference
+   H2 J  found  4538/5000  in U  4515/5000  gained  154 lost  131  3 x sqrt  50.6  no difference
+   H2 F  found  4507/5000  in U  4479/5000  gained  165 lost  137  3 x sqrt  52.1  no difference
+== M+, silence at 10%: 5000 studies, seeds 800000 to 804999. `minute`, high end, strength +0.511.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H -1.986, H2 -1.871
+   H  P  found  4630/5000   92.60%  score below 0: 4630 of 4630
+   H  C  found  4461/5000   89.22%  score below 0: 4461 of 4461
+   H  J  found  4575/5000   91.50%  score below 0: 4575 of 4575
+   H  F  found  4547/5000   90.94%  score below 0: 4547 of 4547
+   H2 P  found  4583/5000   91.66%  score below 0: 4583 of 4583
+   H2 C  found  4401/5000   88.02%  score below 0: 4401 of 4401
+   H2 J  found  4510/5000   90.20%  score below 0: 4510 of 4510
+   H2 F  found  4474/5000   89.48%  score below 0: 4474 of 4474
+== M+ against U, silence at 10%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M+ and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  4630/5000  in U  4630/5000  gained   89 lost   89  3 x sqrt  40.0  no difference
+   H  C  found  4461/5000  in U  4453/5000  gained  123 lost  115  3 x sqrt  46.3  no difference
+   H  J  found  4575/5000  in U  4558/5000  gained  110 lost   93  3 x sqrt  42.7  no difference
+   H  F  found  4547/5000  in U  4533/5000  gained  117 lost  103  3 x sqrt  44.5  no difference
+   H2 P  found  4583/5000  in U  4571/5000  gained  125 lost  113  3 x sqrt  46.3  no difference
+   H2 C  found  4401/5000  in U  4390/5000  gained  170 lost  159  3 x sqrt  54.4  no difference
+   H2 J  found  4510/5000  in U  4515/5000  gained  140 lost  145  3 x sqrt  50.6  no difference
+   H2 F  found  4474/5000  in U  4479/5000  gained  150 lost  155  3 x sqrt  52.4  no difference
+== Q-, silence at 10%: 5000 studies, seeds 800000 to 804999. `quarter`, low end, strength -0.396.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H -2.085, H2 -1.862
+   H  P  found  4730/5000   94.60%  score below 0: 4730 of 4730
+   H  C  found  4582/5000   91.64%  score below 0: 4582 of 4582
+   H  J  found  4697/5000   93.94%  score below 0: 4697 of 4697
+   H  F  found  4659/5000   93.18%  score below 0: 4659 of 4659
+   H2 P  found  4586/5000   91.72%  score below 0: 4586 of 4586
+   H2 C  found  4392/5000   87.84%  score below 0: 4392 of 4392
+   H2 J  found  4526/5000   90.52%  score below 0: 4526 of 4526
+   H2 F  found  4488/5000   89.76%  score below 0: 4488 of 4488
+== Q- against U, silence at 10%: study by study, 5000 pairs of studies with the same seed
+   gained: found in Q- and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  4730/5000  in U  4630/5000  gained  134 lost   34  3 x sqrt  38.9  DIFFER, more
+   H  C  found  4582/5000  in U  4453/5000  gained  177 lost   48  3 x sqrt  45.0  DIFFER, more
+   H  J  found  4697/5000  in U  4558/5000  gained  171 lost   32  3 x sqrt  42.7  DIFFER, more
+   H  F  found  4659/5000  in U  4533/5000  gained  162 lost   36  3 x sqrt  42.2  DIFFER, more
+   H2 P  found  4586/5000  in U  4571/5000  gained  121 lost  106  3 x sqrt  45.2  no difference
+   H2 C  found  4392/5000  in U  4390/5000  gained  154 lost  152  3 x sqrt  52.5  no difference
+   H2 J  found  4526/5000  in U  4515/5000  gained  124 lost  113  3 x sqrt  46.2  no difference
+   H2 F  found  4488/5000  in U  4479/5000  gained  136 lost  127  3 x sqrt  48.7  no difference
+== Q+, silence at 10%: 5000 studies, seeds 800000 to 804999. `quarter`, high end, strength +0.411.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H -1.878, H2 -1.884
+   H  P  found  4474/5000   89.48%  score below 0: 4474 of 4474
+   H  C  found  4271/5000   85.42%  score below 0: 4271 of 4271
+   H  J  found  4404/5000   88.08%  score below 0: 4404 of 4404
+   H  F  found  4359/5000   87.18%  score below 0: 4359 of 4359
+   H2 P  found  4604/5000   92.08%  score below 0: 4604 of 4604
+   H2 C  found  4407/5000   88.14%  score below 0: 4407 of 4407
+   H2 J  found  4527/5000   90.54%  score below 0: 4527 of 4527
+   H2 F  found  4498/5000   89.96%  score below 0: 4498 of 4498
+== Q+ against U, silence at 10%: study by study, 5000 pairs of studies with the same seed
+   gained: found in Q+ and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  4474/5000  in U  4630/5000  gained   32 lost  188  3 x sqrt  44.5  DIFFER, fewer
+   H  C  found  4271/5000  in U  4453/5000  gained   59 lost  241  3 x sqrt  52.0  DIFFER, fewer
+   H  J  found  4404/5000  in U  4558/5000  gained   44 lost  198  3 x sqrt  46.7  DIFFER, fewer
+   H  F  found  4359/5000  in U  4533/5000  gained   50 lost  224  3 x sqrt  49.7  DIFFER, fewer
+   H2 P  found  4604/5000  in U  4571/5000  gained  126 lost   93  3 x sqrt  44.4  no difference
+   H2 C  found  4407/5000  in U  4390/5000  gained  161 lost  144  3 x sqrt  52.4  no difference
+   H2 J  found  4527/5000  in U  4515/5000  gained  132 lost  120  3 x sqrt  47.6  no difference
+   H2 F  found  4498/5000  in U  4479/5000  gained  143 lost  124  3 x sqrt  49.0  no difference
+== M-1, silence at 10%: 5000 studies, seeds 800000 to 804999. `minute`, strength -1.
+   mean cases 1029.1 in 55.5 weeks; mean score in points H -1.989, H2 -1.877
+   H  P  found  4644/5000   92.88%  score below 0: 4644 of 4644
+   H  C  found  4450/5000   89.00%  score below 0: 4450 of 4450
+   H  J  found  4585/5000   91.70%  score below 0: 4585 of 4585
+   H  F  found  4544/5000   90.88%  score below 0: 4544 of 4544
+   H2 P  found  4578/5000   91.56%  score below 0: 4577 of 4578
+   H2 C  found  4391/5000   87.82%  score below 0: 4390 of 4391
+   H2 J  found  4537/5000   90.74%  score below 0: 4536 of 4537
+   H2 F  found  4490/5000   89.80%  score below 0: 4490 of 4490
+== M-1 against U, silence at 10%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M-1 and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  4644/5000  in U  4630/5000  gained  152 lost  138  3 x sqrt  51.1  no difference
+   H  C  found  4450/5000  in U  4453/5000  gained  171 lost  174  3 x sqrt  55.7  no difference
+   H  J  found  4585/5000  in U  4558/5000  gained  159 lost  132  3 x sqrt  51.2  no difference
+   H  F  found  4544/5000  in U  4533/5000  gained  157 lost  146  3 x sqrt  52.2  no difference
+   H2 P  found  4578/5000  in U  4571/5000  gained  184 lost  177  3 x sqrt  57.0  no difference
+   H2 C  found  4391/5000  in U  4390/5000  gained  238 lost  237  3 x sqrt  65.4  no difference
+   H2 J  found  4537/5000  in U  4515/5000  gained  210 lost  188  3 x sqrt  59.8  no difference
+   H2 F  found  4490/5000  in U  4479/5000  gained  208 lost  197  3 x sqrt  60.4  no difference
+== M+1, silence at 10%: 5000 studies, seeds 800000 to 804999. `minute`, strength +1.
+   mean cases 1029.0 in 55.5 weeks; mean score in points H -1.986, H2 -1.871
+   H  P  found  4651/5000   93.02%  score below 0: 4651 of 4651
+   H  C  found  4448/5000   88.96%  score below 0: 4448 of 4448
+   H  J  found  4584/5000   91.68%  score below 0: 4584 of 4584
+   H  F  found  4551/5000   91.02%  score below 0: 4551 of 4551
+   H2 P  found  4584/5000   91.68%  score below 0: 4584 of 4584
+   H2 C  found  4378/5000   87.56%  score below 0: 4378 of 4378
+   H2 J  found  4519/5000   90.38%  score below 0: 4519 of 4519
+   H2 F  found  4486/5000   89.72%  score below 0: 4486 of 4486
+== M+1 against U, silence at 10%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M+1 and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  4651/5000  in U  4630/5000  gained  143 lost  122  3 x sqrt  48.8  no difference
+   H  C  found  4448/5000  in U  4453/5000  gained  188 lost  193  3 x sqrt  58.6  no difference
+   H  J  found  4584/5000  in U  4558/5000  gained  170 lost  144  3 x sqrt  53.2  no difference
+   H  F  found  4551/5000  in U  4533/5000  gained  176 lost  158  3 x sqrt  54.8  no difference
+   H2 P  found  4584/5000  in U  4571/5000  gained  186 lost  173  3 x sqrt  56.8  no difference
+   H2 C  found  4378/5000  in U  4390/5000  gained  227 lost  239  3 x sqrt  64.8  no difference
+   H2 J  found  4519/5000  in U  4515/5000  gained  206 lost  202  3 x sqrt  60.6  no difference
+   H2 F  found  4486/5000  in U  4479/5000  gained  216 lost  209  3 x sqrt  61.8  no difference
+== R, silence at 5%: 5000 studies, seeds 800000 to 804999. Moved bouts at their own times.
+   mean cases 1067.9 in 55.5 weeks; mean score in points H -1.049, H2 -0.986
+   H  P  found  2475/5000   49.50%  score below 0: 2474 of 2475
+   H  C  found  2078/5000   41.56%  score below 0: 2078 of 2078
+   H  J  found  2328/5000   46.56%  score below 0: 2327 of 2328
+   H  F  found  2290/5000   45.80%  score below 0: 2289 of 2290
+   H2 P  found  2384/5000   47.68%  score below 0: 2384 of 2384
+   H2 C  found  2018/5000   40.36%  score below 0: 2018 of 2018
+   H2 J  found  2222/5000   44.44%  score below 0: 2222 of 2222
+   H2 F  found  2204/5000   44.08%  score below 0: 2204 of 2204
+== U, silence at 5%: 5000 studies, seeds 800000 to 804999. Every beginning at a second drawn evenly.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H -0.991, H2 -0.931
+   H  P  found  2127/5000   42.54%  score below 0: 2126 of 2127
+   H  C  found  1773/5000   35.46%  score below 0: 1772 of 1773
+   H  J  found  2012/5000   40.24%  score below 0: 2011 of 2012
+   H  F  found  1962/5000   39.24%  score below 0: 1961 of 1962
+   H2 P  found  2047/5000   40.94%  score below 0: 2047 of 2047
+   H2 C  found  1682/5000   33.64%  score below 0: 1682 of 1682
+   H2 J  found  1927/5000   38.54%  score below 0: 1927 of 1927
+   H2 F  found  1871/5000   37.42%  score below 0: 1871 of 1871
+== M-, silence at 5%: 5000 studies, seeds 800000 to 804999. `minute`, low end, strength -0.596.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H -0.995, H2 -0.938
+   H  P  found  2159/5000   43.18%  score below 0: 2158 of 2159
+   H  C  found  1783/5000   35.66%  score below 0: 1782 of 1783
+   H  J  found  2006/5000   40.12%  score below 0: 2005 of 2006
+   H  F  found  1967/5000   39.34%  score below 0: 1966 of 1967
+   H2 P  found  2070/5000   41.40%  score below 0: 2069 of 2070
+   H2 C  found  1713/5000   34.26%  score below 0: 1712 of 1713
+   H2 J  found  1927/5000   38.54%  score below 0: 1926 of 1927
+   H2 F  found  1872/5000   37.44%  score below 0: 1871 of 1872
+== M- against U, silence at 5%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M- and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  2159/5000  in U  2127/5000  gained  284 lost  252  3 x sqrt  69.5  no difference
+   H  C  found  1783/5000  in U  1773/5000  gained  254 lost  244  3 x sqrt  66.9  no difference
+   H  J  found  2006/5000  in U  2012/5000  gained  248 lost  254  3 x sqrt  67.2  no difference
+   H  F  found  1967/5000  in U  1962/5000  gained  256 lost  251  3 x sqrt  67.5  no difference
+   H2 P  found  2070/5000  in U  2047/5000  gained  331 lost  308  3 x sqrt  75.8  no difference
+   H2 C  found  1713/5000  in U  1682/5000  gained  315 lost  284  3 x sqrt  73.4  no difference
+   H2 J  found  1927/5000  in U  1927/5000  gained  307 lost  307  3 x sqrt  74.3  no difference
+   H2 F  found  1872/5000  in U  1871/5000  gained  306 lost  305  3 x sqrt  74.2  no difference
+== M+, silence at 5%: 5000 studies, seeds 800000 to 804999. `minute`, high end, strength +0.511.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H -0.994, H2 -0.935
+   H  P  found  2164/5000   43.28%  score below 0: 2163 of 2164
+   H  C  found  1785/5000   35.70%  score below 0: 1785 of 1785
+   H  J  found  2040/5000   40.80%  score below 0: 2039 of 2040
+   H  F  found  1992/5000   39.84%  score below 0: 1992 of 1992
+   H2 P  found  2084/5000   41.68%  score below 0: 2084 of 2084
+   H2 C  found  1751/5000   35.02%  score below 0: 1751 of 1751
+   H2 J  found  1974/5000   39.48%  score below 0: 1974 of 1974
+   H2 F  found  1899/5000   37.98%  score below 0: 1899 of 1899
+== M+ against U, silence at 5%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M+ and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  2164/5000  in U  2127/5000  gained  275 lost  238  3 x sqrt  67.9  no difference
+   H  C  found  1785/5000  in U  1773/5000  gained  255 lost  243  3 x sqrt  66.9  no difference
+   H  J  found  2040/5000  in U  2012/5000  gained  261 lost  233  3 x sqrt  66.7  no difference
+   H  F  found  1992/5000  in U  1962/5000  gained  275 lost  245  3 x sqrt  68.4  no difference
+   H2 P  found  2084/5000  in U  2047/5000  gained  304 lost  267  3 x sqrt  71.7  no difference
+   H2 C  found  1751/5000  in U  1682/5000  gained  310 lost  241  3 x sqrt  70.4  no difference
+   H2 J  found  1974/5000  in U  1927/5000  gained  304 lost  257  3 x sqrt  71.1  no difference
+   H2 F  found  1899/5000  in U  1871/5000  gained  316 lost  288  3 x sqrt  73.7  no difference
+== Q-, silence at 5%: 5000 studies, seeds 800000 to 804999. `quarter`, low end, strength -0.396.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H -1.099, H2 -0.932
+   H  P  found  2515/5000   50.30%  score below 0: 2514 of 2515
+   H  C  found  2117/5000   42.34%  score below 0: 2117 of 2117
+   H  J  found  2362/5000   47.24%  score below 0: 2361 of 2362
+   H  F  found  2337/5000   46.74%  score below 0: 2337 of 2337
+   H2 P  found  2079/5000   41.58%  score below 0: 2078 of 2079
+   H2 C  found  1704/5000   34.08%  score below 0: 1703 of 1704
+   H2 J  found  1923/5000   38.46%  score below 0: 1922 of 1923
+   H2 F  found  1886/5000   37.72%  score below 0: 1885 of 1886
+== Q- against U, silence at 5%: study by study, 5000 pairs of studies with the same seed
+   gained: found in Q- and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  2515/5000  in U  2127/5000  gained  462 lost   74  3 x sqrt  69.5  DIFFER, more
+   H  C  found  2117/5000  in U  1773/5000  gained  435 lost   91  3 x sqrt  68.8  DIFFER, more
+   H  J  found  2362/5000  in U  2012/5000  gained  429 lost   79  3 x sqrt  67.6  DIFFER, more
+   H  F  found  2337/5000  in U  1962/5000  gained  450 lost   75  3 x sqrt  68.7  DIFFER, more
+   H2 P  found  2079/5000  in U  2047/5000  gained  277 lost  245  3 x sqrt  68.5  no difference
+   H2 C  found  1704/5000  in U  1682/5000  gained  257 lost  235  3 x sqrt  66.5  no difference
+   H2 J  found  1923/5000  in U  1927/5000  gained  255 lost  259  3 x sqrt  68.0  no difference
+   H2 F  found  1886/5000  in U  1871/5000  gained  256 lost  241  3 x sqrt  66.9  no difference
+== Q+, silence at 5%: 5000 studies, seeds 800000 to 804999. `quarter`, high end, strength +0.411.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H -0.882, H2 -0.942
+   H  P  found  1795/5000   35.90%  score below 0: 1794 of 1795
+   H  C  found  1439/5000   28.78%  score below 0: 1438 of 1439
+   H  J  found  1682/5000   33.64%  score below 0: 1681 of 1682
+   H  F  found  1613/5000   32.26%  score below 0: 1612 of 1613
+   H2 P  found  2101/5000   42.02%  score below 0: 2101 of 2101
+   H2 C  found  1724/5000   34.48%  score below 0: 1724 of 1724
+   H2 J  found  1966/5000   39.32%  score below 0: 1966 of 1966
+   H2 F  found  1927/5000   38.54%  score below 0: 1927 of 1927
+== Q+ against U, silence at 5%: study by study, 5000 pairs of studies with the same seed
+   gained: found in Q+ and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  1795/5000  in U  2127/5000  gained  109 lost  441  3 x sqrt  70.4  DIFFER, fewer
+   H  C  found  1439/5000  in U  1773/5000  gained   94 lost  428  3 x sqrt  68.5  DIFFER, fewer
+   H  J  found  1682/5000  in U  2012/5000  gained   97 lost  427  3 x sqrt  68.7  DIFFER, fewer
+   H  F  found  1613/5000  in U  1962/5000  gained   92 lost  441  3 x sqrt  69.3  DIFFER, fewer
+   H2 P  found  2101/5000  in U  2047/5000  gained  314 lost  260  3 x sqrt  71.9  no difference
+   H2 C  found  1724/5000  in U  1682/5000  gained  302 lost  260  3 x sqrt  71.1  no difference
+   H2 J  found  1966/5000  in U  1927/5000  gained  295 lost  256  3 x sqrt  70.4  no difference
+   H2 F  found  1927/5000  in U  1871/5000  gained  312 lost  256  3 x sqrt  71.5  no difference
+== M-1, silence at 5%: 5000 studies, seeds 800000 to 804999. `minute`, strength -1.
+   mean cases 1029.1 in 55.5 weeks; mean score in points H -1.000, H2 -0.941
+   H  P  found  2192/5000   43.84%  score below 0: 2191 of 2192
+   H  C  found  1807/5000   36.14%  score below 0: 1806 of 1807
+   H  J  found  2046/5000   40.92%  score below 0: 2045 of 2046
+   H  F  found  2003/5000   40.06%  score below 0: 2002 of 2003
+   H2 P  found  2095/5000   41.90%  score below 0: 2094 of 2095
+   H2 C  found  1711/5000   34.22%  score below 0: 1710 of 1711
+   H2 J  found  1939/5000   38.78%  score below 0: 1938 of 1939
+   H2 F  found  1920/5000   38.40%  score below 0: 1919 of 1920
+== M-1 against U, silence at 5%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M-1 and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  2192/5000  in U  2127/5000  gained  412 lost  347  3 x sqrt  82.6  no difference
+   H  C  found  1807/5000  in U  1773/5000  gained  375 lost  341  3 x sqrt  80.3  no difference
+   H  J  found  2046/5000  in U  2012/5000  gained  384 lost  350  3 x sqrt  81.3  no difference
+   H  F  found  2003/5000  in U  1962/5000  gained  403 lost  362  3 x sqrt  83.0  no difference
+   H2 P  found  2095/5000  in U  2047/5000  gained  459 lost  411  3 x sqrt  88.5  no difference
+   H2 C  found  1711/5000  in U  1682/5000  gained  416 lost  387  3 x sqrt  85.0  no difference
+   H2 J  found  1939/5000  in U  1927/5000  gained  436 lost  424  3 x sqrt  88.0  no difference
+   H2 F  found  1920/5000  in U  1871/5000  gained  447 lost  398  3 x sqrt  87.2  no difference
+== M+1, silence at 5%: 5000 studies, seeds 800000 to 804999. `minute`, strength +1.
+   mean cases 1029.0 in 55.5 weeks; mean score in points H -0.997, H2 -0.939
+   H  P  found  2169/5000   43.38%  score below 0: 2169 of 2169
+   H  C  found  1816/5000   36.32%  score below 0: 1816 of 1816
+   H  J  found  2045/5000   40.90%  score below 0: 2045 of 2045
+   H  F  found  2001/5000   40.02%  score below 0: 2001 of 2001
+   H2 P  found  2094/5000   41.88%  score below 0: 2094 of 2094
+   H2 C  found  1763/5000   35.26%  score below 0: 1763 of 1763
+   H2 J  found  1963/5000   39.26%  score below 0: 1963 of 1963
+   H2 F  found  1914/5000   38.28%  score below 0: 1914 of 1914
+== M+1 against U, silence at 5%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M+1 and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found  2169/5000  in U  2127/5000  gained  416 lost  374  3 x sqrt  84.3  no difference
+   H  C  found  1816/5000  in U  1773/5000  gained  392 lost  349  3 x sqrt  81.7  no difference
+   H  J  found  2045/5000  in U  2012/5000  gained  394 lost  361  3 x sqrt  82.4  no difference
+   H  F  found  2001/5000  in U  1962/5000  gained  411 lost  372  3 x sqrt  83.9  no difference
+   H2 P  found  2094/5000  in U  2047/5000  gained  470 lost  423  3 x sqrt  89.6  no difference
+   H2 C  found  1763/5000  in U  1682/5000  gained  461 lost  380  3 x sqrt  87.0  no difference
+   H2 J  found  1963/5000  in U  1927/5000  gained  441 lost  405  3 x sqrt  87.3  no difference
+   H2 F  found  1914/5000  in U  1871/5000  gained  453 lost  410  3 x sqrt  88.1  no difference
+== R, exchange at 30%: 5000 studies, seeds 800000 to 804999. Moved bouts at their own times.
+   mean cases 1067.9 in 55.5 weeks; mean score in points H -0.080, H2 -0.078
+   H  P  found   315/5000    6.30%  score below 0: 224 of 315
+   H  C  found   201/5000    4.02%  score below 0: 143 of 201
+   H  J  found   262/5000    5.24%  score below 0: 187 of 262
+   H  F  found   255/5000    5.10%  score below 0: 185 of 255
+   H2 P  found   305/5000    6.10%  score below 0: 212 of 305
+   H2 C  found   221/5000    4.42%  score below 0: 152 of 221
+   H2 J  found   259/5000    5.18%  score below 0: 180 of 259
+   H2 F  found   252/5000    5.04%  score below 0: 173 of 252
+== U, exchange at 30%: 5000 studies, seeds 800000 to 804999. Every beginning at a second drawn evenly.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H -0.007, H2 -0.003
+   H  P  found   313/5000    6.26%  score below 0: 174 of 313
+   H  C  found   205/5000    4.10%  score below 0: 111 of 205
+   H  J  found   265/5000    5.30%  score below 0: 146 of 265
+   H  F  found   255/5000    5.10%  score below 0: 134 of 255
+   H2 P  found   295/5000    5.90%  score below 0: 156 of 295
+   H2 C  found   188/5000    3.76%  score below 0: 95 of 188
+   H2 J  found   239/5000    4.78%  score below 0: 123 of 239
+   H2 F  found   239/5000    4.78%  score below 0: 125 of 239
+== M-, exchange at 30%: 5000 studies, seeds 800000 to 804999. `minute`, low end, strength -0.596.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H -0.013, H2 -0.009
+   H  P  found   296/5000    5.92%  score below 0: 171 of 296
+   H  C  found   198/5000    3.96%  score below 0: 110 of 198
+   H  J  found   248/5000    4.96%  score below 0: 138 of 248
+   H  F  found   230/5000    4.60%  score below 0: 131 of 230
+   H2 P  found   310/5000    6.20%  score below 0: 159 of 310
+   H2 C  found   188/5000    3.76%  score below 0: 96 of 188
+   H2 J  found   255/5000    5.10%  score below 0: 133 of 255
+   H2 F  found   244/5000    4.88%  score below 0: 129 of 244
+== M- against U, exchange at 30%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M- and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found   296/5000  in U   313/5000  gained   75 lost   92  3 x sqrt  38.8  no difference
+   H  C  found   198/5000  in U   205/5000  gained   61 lost   68  3 x sqrt  34.1  no difference
+   H  J  found   248/5000  in U   265/5000  gained   66 lost   83  3 x sqrt  36.6  no difference
+   H  F  found   230/5000  in U   255/5000  gained   58 lost   83  3 x sqrt  35.6  no difference
+   H2 P  found   310/5000  in U   295/5000  gained  122 lost  107  3 x sqrt  45.4  no difference
+   H2 C  found   188/5000  in U   188/5000  gained   73 lost   73  3 x sqrt  36.2  no difference
+   H2 J  found   255/5000  in U   239/5000  gained  104 lost   88  3 x sqrt  41.6  no difference
+   H2 F  found   244/5000  in U   239/5000  gained   97 lost   92  3 x sqrt  41.2  no difference
+== M+, exchange at 30%: 5000 studies, seeds 800000 to 804999. `minute`, high end, strength +0.511.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H -0.009, H2 -0.006
+   H  P  found   318/5000    6.36%  score below 0: 169 of 318
+   H  C  found   203/5000    4.06%  score below 0: 116 of 203
+   H  J  found   259/5000    5.18%  score below 0: 141 of 259
+   H  F  found   255/5000    5.10%  score below 0: 143 of 255
+   H2 P  found   276/5000    5.52%  score below 0: 154 of 276
+   H2 C  found   171/5000    3.42%  score below 0: 93 of 171
+   H2 J  found   236/5000    4.72%  score below 0: 130 of 236
+   H2 F  found   234/5000    4.68%  score below 0: 130 of 234
+== M+ against U, exchange at 30%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M+ and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found   318/5000  in U   313/5000  gained   85 lost   80  3 x sqrt  38.5  no difference
+   H  C  found   203/5000  in U   205/5000  gained   52 lost   54  3 x sqrt  30.9  no difference
+   H  J  found   259/5000  in U   265/5000  gained   64 lost   70  3 x sqrt  34.7  no difference
+   H  F  found   255/5000  in U   255/5000  gained   66 lost   66  3 x sqrt  34.5  no difference
+   H2 P  found   276/5000  in U   295/5000  gained   82 lost  101  3 x sqrt  40.6  no difference
+   H2 C  found   171/5000  in U   188/5000  gained   50 lost   67  3 x sqrt  32.4  no difference
+   H2 J  found   236/5000  in U   239/5000  gained   74 lost   77  3 x sqrt  36.9  no difference
+   H2 F  found   234/5000  in U   239/5000  gained   68 lost   73  3 x sqrt  35.6  no difference
+== Q-, exchange at 30%: 5000 studies, seeds 800000 to 804999. `quarter`, low end, strength -0.396.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H -0.119, H2 -0.009
+   H  P  found   341/5000    6.82%  score below 0: 255 of 341
+   H  C  found   233/5000    4.66%  score below 0: 178 of 233
+   H  J  found   287/5000    5.74%  score below 0: 218 of 287
+   H  F  found   275/5000    5.50%  score below 0: 203 of 275
+   H2 P  found   310/5000    6.20%  score below 0: 160 of 310
+   H2 C  found   195/5000    3.90%  score below 0: 103 of 195
+   H2 J  found   260/5000    5.20%  score below 0: 137 of 260
+   H2 F  found   241/5000    4.82%  score below 0: 131 of 241
+== Q- against U, exchange at 30%: study by study, 5000 pairs of studies with the same seed
+   gained: found in Q- and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found   341/5000  in U   313/5000  gained  103 lost   75  3 x sqrt  40.0  no difference
+   H  C  found   233/5000  in U   205/5000  gained   82 lost   54  3 x sqrt  35.0  no difference
+   H  J  found   287/5000  in U   265/5000  gained   93 lost   71  3 x sqrt  38.4  no difference
+   H  F  found   275/5000  in U   255/5000  gained   85 lost   65  3 x sqrt  36.7  no difference
+   H2 P  found   310/5000  in U   295/5000  gained  104 lost   89  3 x sqrt  41.7  no difference
+   H2 C  found   195/5000  in U   188/5000  gained   66 lost   59  3 x sqrt  33.5  no difference
+   H2 J  found   260/5000  in U   239/5000  gained   92 lost   71  3 x sqrt  38.3  no difference
+   H2 F  found   241/5000  in U   239/5000  gained   79 lost   77  3 x sqrt  37.5  no difference
+== Q+, exchange at 30%: 5000 studies, seeds 800000 to 804999. `quarter`, high end, strength +0.411.
+   mean cases 1029.2 in 55.5 weeks; mean score in points H +0.109, H2 -0.006
+   H  P  found   324/5000    6.48%  score below 0: 103 of 324
+   H  C  found   228/5000    4.56%  score below 0: 74 of 228
+   H  J  found   278/5000    5.56%  score below 0: 90 of 278
+   H  F  found   269/5000    5.38%  score below 0: 90 of 269
+   H2 P  found   285/5000    5.70%  score below 0: 152 of 285
+   H2 C  found   173/5000    3.46%  score below 0: 94 of 173
+   H2 J  found   235/5000    4.70%  score below 0: 124 of 235
+   H2 F  found   240/5000    4.80%  score below 0: 129 of 240
+== Q+ against U, exchange at 30%: study by study, 5000 pairs of studies with the same seed
+   gained: found in Q+ and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found   324/5000  in U   313/5000  gained  101 lost   90  3 x sqrt  41.5  no difference
+   H  C  found   228/5000  in U   205/5000  gained   74 lost   51  3 x sqrt  33.5  no difference
+   H  J  found   278/5000  in U   265/5000  gained   91 lost   78  3 x sqrt  39.0  no difference
+   H  F  found   269/5000  in U   255/5000  gained   80 lost   66  3 x sqrt  36.2  no difference
+   H2 P  found   285/5000  in U   295/5000  gained   77 lost   87  3 x sqrt  38.4  no difference
+   H2 C  found   173/5000  in U   188/5000  gained   52 lost   67  3 x sqrt  32.7  no difference
+   H2 J  found   235/5000  in U   239/5000  gained   68 lost   72  3 x sqrt  35.5  no difference
+   H2 F  found   240/5000  in U   239/5000  gained   72 lost   71  3 x sqrt  35.9  no difference
+== M-1, exchange at 30%: 5000 studies, seeds 800000 to 804999. `minute`, strength -1.
+   mean cases 1029.1 in 55.5 weeks; mean score in points H -0.019, H2 -0.014
+   H  P  found   299/5000    5.98%  score below 0: 174 of 299
+   H  C  found   192/5000    3.84%  score below 0: 115 of 192
+   H  J  found   247/5000    4.94%  score below 0: 142 of 247
+   H  F  found   238/5000    4.76%  score below 0: 137 of 238
+   H2 P  found   297/5000    5.94%  score below 0: 155 of 297
+   H2 C  found   195/5000    3.90%  score below 0: 108 of 195
+   H2 J  found   244/5000    4.88%  score below 0: 129 of 244
+   H2 F  found   235/5000    4.70%  score below 0: 129 of 235
+== M-1 against U, exchange at 30%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M-1 and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found   299/5000  in U   313/5000  gained  113 lost  127  3 x sqrt  46.5  no difference
+   H  C  found   192/5000  in U   205/5000  gained   73 lost   86  3 x sqrt  37.8  no difference
+   H  J  found   247/5000  in U   265/5000  gained   93 lost  111  3 x sqrt  42.8  no difference
+   H  F  found   238/5000  in U   255/5000  gained   91 lost  108  3 x sqrt  42.3  no difference
+   H2 P  found   297/5000  in U   295/5000  gained  142 lost  140  3 x sqrt  50.4  no difference
+   H2 C  found   195/5000  in U   188/5000  gained  102 lost   95  3 x sqrt  42.1  no difference
+   H2 J  found   244/5000  in U   239/5000  gained  125 lost  120  3 x sqrt  47.0  no difference
+   H2 F  found   235/5000  in U   239/5000  gained  116 lost  120  3 x sqrt  46.1  no difference
+== M+1, exchange at 30%: 5000 studies, seeds 800000 to 804999. `minute`, strength +1.
+   mean cases 1029.0 in 55.5 weeks; mean score in points H -0.012, H2 -0.011
+   H  P  found   299/5000    5.98%  score below 0: 170 of 299
+   H  C  found   203/5000    4.06%  score below 0: 114 of 203
+   H  J  found   258/5000    5.16%  score below 0: 143 of 258
+   H  F  found   256/5000    5.12%  score below 0: 149 of 256
+   H2 P  found   286/5000    5.72%  score below 0: 171 of 286
+   H2 C  found   188/5000    3.76%  score below 0: 109 of 188
+   H2 J  found   237/5000    4.74%  score below 0: 144 of 237
+   H2 F  found   234/5000    4.68%  score below 0: 141 of 234
+== M+1 against U, exchange at 30%: study by study, 5000 pairs of studies with the same seed
+   gained: found in M+1 and not in U; lost: the reverse; they differ if |gained - lost| > 3 x sqrt(gained + lost)
+   H  P  found   299/5000  in U   313/5000  gained  112 lost  126  3 x sqrt  46.3  no difference
+   H  C  found   203/5000  in U   205/5000  gained   85 lost   87  3 x sqrt  39.3  no difference
+   H  J  found   258/5000  in U   265/5000  gained  102 lost  109  3 x sqrt  43.6  no difference
+   H  F  found   256/5000  in U   255/5000  gained  104 lost  103  3 x sqrt  43.2  no difference
+   H2 P  found   286/5000  in U   295/5000  gained  130 lost  139  3 x sqrt  49.2  no difference
+   H2 C  found   188/5000  in U   188/5000  gained   96 lost   96  3 x sqrt  41.6  no difference
+   H2 J  found   237/5000  in U   239/5000  gained  115 lost  117  3 x sqrt  45.7  no difference
+   H2 F  found   234/5000  in U   239/5000  gained  115 lost  120  3 x sqrt  46.0  no difference
+== how the ways agree: U, nothing there, fresh, 4000 studies. For each pair of ways: found by both, by the first alone, by the second alone
+   H  P and C  both  177/4000  P alone   85/4000  C alone    0/4000
+   H  P and J  both  217/4000  P alone   45/4000  J alone    8/4000
+   H  P and F  both  214/4000  P alone   48/4000  F alone    3/4000
+   H  C and J  both  175/4000  C alone    2/4000  J alone   50/4000
+   H  C and F  both  171/4000  C alone    6/4000  F alone   46/4000
+   H  J and F  both  197/4000  J alone   28/4000  F alone   20/4000
+   H2 P and C  both  181/4000  P alone   83/4000  C alone    0/4000
+   H2 P and J  both  215/4000  P alone   49/4000  J alone    6/4000
+   H2 P and F  both  208/4000  P alone   56/4000  F alone    7/4000
+   H2 C and J  both  171/4000  C alone   10/4000  J alone   50/4000
+   H2 C and F  both  173/4000  C alone    8/4000  F alone   42/4000
+   H2 J and F  both  199/4000  J alone   22/4000  F alone   16/4000
+== the level, judged on the fresh studies with nothing there only. Too generous: the lower limit of the 99% Wilson interval above 5%. Too strict: the upper limit below 5%. A way keeps its level for a comparison if it is too generous in none of the eight worlds
+   of 4000 studies that is 236 or more, and 164 or fewer (the plan: 236 and 164 of 4,000)
+   H  P  R 249/4000 U 262/4000 M- 265/4000 M+ 255/4000 Q- 284/4000 Q+ 289/4000 M-1 257/4000 M+1 263/4000  too generous in 8 of 8 worlds (R U M- M+ Q- Q+ M-1 M+1); too strict in 0: does NOT keep its level
+   H  C  R 150/4000 U 177/4000 M- 176/4000 M+ 164/4000 Q- 193/4000 Q+ 179/4000 M-1 168/4000 M+1 163/4000  too generous in 0 of 8 worlds; too strict in 3 (R M+ M+1): KEEPS its level
+   H  J  R 203/4000 U 225/4000 M- 227/4000 M+ 213/4000 Q- 243/4000 Q+ 237/4000 M-1 228/4000 M+1 213/4000  too generous in 2 of 8 worlds (Q- Q+); too strict in 0: does NOT keep its level
+   H  F  R 203/4000 U 217/4000 M- 224/4000 M+ 199/4000 Q- 233/4000 Q+ 229/4000 M-1 206/4000 M+1 205/4000  too generous in 0 of 8 worlds; too strict in 0: KEEPS its level
+   H2 P  R 248/4000 U 264/4000 M- 263/4000 M+ 258/4000 Q- 264/4000 Q+ 268/4000 M-1 245/4000 M+1 261/4000  too generous in 8 of 8 worlds (R U M- M+ Q- Q+ M-1 M+1); too strict in 0: does NOT keep its level
+   H2 C  R 154/4000 U 181/4000 M- 173/4000 M+ 177/4000 Q- 170/4000 Q+ 174/4000 M-1 162/4000 M+1 163/4000  too generous in 0 of 8 worlds; too strict in 3 (R M-1 M+1): KEEPS its level
+   H2 J  R 211/4000 U 221/4000 M- 227/4000 M+ 218/4000 Q- 220/4000 Q+ 222/4000 M-1 208/4000 M+1 212/4000  too generous in 0 of 8 worlds; too strict in 0: KEEPS its level
+   H2 F  R 187/4000 U 215/4000 M- 219/4000 M+ 211/4000 Q- 208/4000 Q+ 211/4000 M-1 199/4000 M+1 207/4000  too generous in 0 of 8 worlds; too strict in 0: KEEPS its level
+== which way is taken: among J, F and C, the ways that keep their level; of several the one that finds the silence at 5% in U in the most studies; among equals F before J before C
+   H   keep their level: F C. Silence at 5% in U: J 2012/5000, F 1962/5000, C 1773/5000, P 2127/5000. Chosen way: F
+   H2  keep their level: F J C. Silence at 5% in U: J 1927/5000, F 1871/5000, C 1682/5000, P 2047/5000. Chosen way: J
+   (P is printed beside and cannot be chosen. Choosing by sight among at most three makes the sight of the chosen way look a little better than it is.)
+== usable: there is a chosen way and, with it, the studies found with the silence at 5% and at 10% are fewer than 250 of 5,000 apart from those in U (H2: M- M+ Q- Q+, eight cells. H: M- and M+, four cells, deciding nothing)
+   H2  with J, silence at 5%   U 1927/5000; M- 1927/5000 (+0), M+ 1974/5000 (+47), Q- 1923/5000 (-4), Q+ 1966/5000 (+39)
+   H2  with J, silence at 10%  U 4515/5000; M- 4538/5000 (+23), M+ 4510/5000 (-5), Q- 4526/5000 (+11), Q+ 4527/5000 (+12)
+   H2  the farthest cell is 47 studies from U: USABLE
+   H   with F, silence at 5%   U 1962/5000; M- 1967/5000 (+5), M+ 1992/5000 (+30)
+   H   with F, silence at 10%  U 4533/5000; M- 4541/5000 (+8), M+ 4547/5000 (+14)
+   H   the farthest cell is 30 studies from U: USABLE
+== the reading of the tables as they are: made only after the verdicts above, and only if H2 is usable. H is not read in its place
+   not made: this run is not the run of the plan (its seeds, every cell, 4,000, 2,000 and 5,000 studies), and only that run may allow the reading. With these seeds H2 would be usable with J.
+== the six expectations of the plan, on the fresh studies unless said
+   1  came out: P is too generous in at least five of the eight worlds. H in 8 (R 249 U 262 M- 265 M+ 255 Q- 284 Q+ 289 M-1 257 M+1 263), H2 in 8 (R 248 U 264 M- 263 M+ 258 Q- 264 Q+ 268 M-1 245 M+1 261)
+   2  came out: F keeps its level for H and for H2. Too generous for H in 0 worlds (R 203 U 217 M- 224 M+ 199 Q- 233 Q+ 229 M-1 206 M+1 205), for H2 in 0 (R 187 U 215 M- 219 M+ 211 Q- 208 Q+ 211 M-1 199 M+1 207)
+   3  did not come out: J lies between: found in fewer studies than P in every world, and still too generous in at least one. H: J and P R 203 and 249 U 225 and 262 M- 227 and 265 M+ 213 and 255 Q- 243 and 284 Q+ 237 and 289 M-1 228 and 257 M+1 213 and 263; J not fewer than P in 0 worlds; J too generous in 2 (Q- Q+). H2: J and P R 211 and 248 U 221 and 264 M- 227 and 263 M+ 218 and 258 Q- 220 and 264 Q+ 222 and 268 M-1 208 and 245 M+1 212 and 261; J not fewer than P in 0 worlds; J too generous in 0
+   4  came out: C keeps its level for H and for H2. Too generous for H in 0 worlds (R 150 U 177 M- 176 M+ 164 Q- 193 Q+ 179 M-1 168 M+1 163), for H2 in 0 (R 154 U 181 M- 173 M+ 177 Q- 170 Q+ 174 M-1 162 M+1 163)
+   5  came out: the sight of H2 with the chosen way J: the silence at 5% in U in 1927/5000, 38.54%, inside 34 to 42%; H2 is usable
+   6  no expectation: the reading was not made
+
+$ python3 -I experiments/onset-level/recount.py --beside-2023
+Second count of experiments/onset-level/plan.md (T-5134)
+beside the plan: R and U made of the tables of 2023, seeds of this program
+the nine tables have the SHA-256 of the plan of T-4217
+test set: 6349 recordings in 99 weeks; 615 with a bout in 63 weeks, in groups of 80, 281, 60, 194; 542 of them with a listener; 59 weeks hold a recording with a listener
+2023: 3030 recordings in 44 weeks; 275 with a bout in 29 weeks, in groups of 69, 206; 252 of them with a listener; 26 weeks hold a recording with a listener
+H and H2 on made-up records give the least squares done by hand and in fractions; F and P give the counts done by hand
+== check 1: the tables as they are, every bout in its own recording (test set)
+   A  1047 cases at 512 beginnings in 54 weeks, score -0.0099
+   C  -0.1029
+   D  275 listeners, 0.7127
+   E  611 cases at 246 beginnings in 47 weeks, score -0.0124
+   E2 514 cases, score -0.0292
+   the plan of T-5027: (1047, 512, 54, -0.01, -0.103, 275, 0.713, 611, 246, 47, -0.0124, 514, -0.0292)
+   here:               (1047, 512, 54, -0.01, -0.103, 275, 0.713, 611, 246, 47, -0.0124, 514, -0.0292)
+   check 1 came out
+== check 3: the p of Student's t, and J on a made-up set of weeks worked out by hand
+     1 degrees of freedom, t = 12.7062047: p = 0.050000000 (off .05 by +1.4e-10); by Simpson's rule on the density 0.050000000
+    10 degrees of freedom, t = 2.2281389: p = 0.049999996 (off .05 by -4.1e-09); by Simpson's rule on the density 0.049999996
+    53 degrees of freedom, t = 2.0057460: p = 0.049999999 (off .05 by -5.2e-10); by Simpson's rule on the density 0.049999999
+   120 degrees of freedom, t = 1.9799304: p = 0.050000001 (off .05 by +5.8e-10); by Simpson's rule on the density 0.050000001
+   with 1 and 2 degrees of freedom the p is that of the closed forms 1 - (2/pi) atan t and 1 - t / sqrt(t^2 + 2) at t = 0.3, 1, 2.5 and 30, within 1e-12: yes
+   J on weeks with sums 3, -1, 4 and cases 2, 1, 3: theta_w 0.7500000000 1.4000000000 0.6666666667, v 0.2149382716, t 2.1569651281, p 0.1637218898
+   by hand:                                         theta_w 0.7500000000 1.4000000000 0.6666666667, v 0.2149382716, t 2.1569651281, p 0.1637218898
+   one week, and three weeks that are the same (v = 0), give p = 1: yes
+   check 3 came out
+== beside the plan, and no rule of it: the worlds R and U made of the tables of 2023 in place of the test set. The plan reads 2023 and checks no level and no sight on it. Nothing here enters a verdict. No strength is fitted, so no other world
+== R, nothing there, fresh: 4000 studies, seeds 4000000 to 4003999. Moved bouts at their own times, 2023.
+   mean cases 557.0 in 24.8 weeks; mean score in points H -0.017, H2 -0.009
+   H  P  found   328/4000    8.20%  99% Wilson  7.15 to  9.39  too generous  score below 0: 177 of 328
+   H  C  found   235/4000    5.88%  99% Wilson  4.99 to  6.91  -             score below 0: 129 of 235
+   H  J  found   249/4000    6.22%  99% Wilson  5.31 to  7.28  too generous  score below 0: 125 of 249
+   H  F  found   206/4000    5.15%  99% Wilson  4.32 to  6.13  -             score below 0: 106 of 206
+   H2 P  found   343/4000    8.57%  99% Wilson  7.50 to  9.79  too generous  score below 0: 177 of 343
+   H2 C  found   217/4000    5.42%  99% Wilson  4.57 to  6.42  -             score below 0: 113 of 217
+   H2 J  found   254/4000    6.35%  99% Wilson  5.43 to  7.42  too generous  score below 0: 134 of 254
+   H2 F  found   197/4000    4.92%  99% Wilson  4.12 to  5.88  -             score below 0: 108 of 197
+== U, nothing there, fresh: 4000 studies, seeds 4000000 to 4003999. Every beginning at a second drawn evenly, 2023.
+   mean cases 536.2 in 24.8 weeks; mean score in points H +0.025, H2 +0.022
+   H  P  found   314/4000    7.85%  99% Wilson  6.82 to  9.02  too generous  score below 0: 154 of 314
+   H  C  found   215/4000    5.38%  99% Wilson  4.53 to  6.37  -             score below 0: 100 of 215
+   H  J  found   212/4000    5.30%  99% Wilson  4.46 to  6.29  -             score below 0: 94 of 212
+   H  F  found   192/4000    4.80%  99% Wilson  4.00 to  5.75  -             score below 0: 90 of 192
+   H2 P  found   290/4000    7.25%  99% Wilson  6.26 to  8.38  too generous  score below 0: 142 of 290
+   H2 C  found   207/4000    5.17%  99% Wilson  4.34 to  6.15  -             score below 0: 101 of 207
+   H2 J  found   202/4000    5.05%  99% Wilson  4.23 to  6.02  -             score below 0: 92 of 202
+   H2 F  found   176/4000    4.40%  99% Wilson  3.64 to  5.31  -             score below 0: 79 of 176
+== R, nothing there, a second set of seeds: 4000 studies, seeds 4010000 to 4013999. Moved bouts at their own times, 2023.
+   mean cases 558.9 in 24.8 weeks; mean score in points H -0.016, H2 -0.000
+   H  P  found   342/4000    8.55%  99% Wilson  7.48 to  9.76  too generous  score below 0: 192 of 342
+   H  C  found   221/4000    5.53%  99% Wilson  4.67 to  6.53  -             score below 0: 120 of 221
+   H  J  found   237/4000    5.92%  99% Wilson  5.03 to  6.96  too generous  score below 0: 129 of 237
+   H  F  found   194/4000    4.85%  99% Wilson  4.05 to  5.80  -             score below 0: 111 of 194
+   H2 P  found   319/4000    7.97%  99% Wilson  6.94 to  9.15  too generous  score below 0: 160 of 319
+   H2 C  found   200/4000    5.00%  99% Wilson  4.18 to  5.96  -             score below 0: 102 of 200
+   H2 J  found   220/4000    5.50%  99% Wilson  4.64 to  6.50  -             score below 0: 108 of 220
+   H2 F  found   171/4000    4.28%  99% Wilson  3.52 to  5.18  -             score below 0: 89 of 171
+== U, nothing there, a second set of seeds: 4000 studies, seeds 4010000 to 4013999. Every beginning at a second drawn evenly, 2023.
+   mean cases 538.1 in 24.8 weeks; mean score in points H +0.016, H2 +0.010
+   H  P  found   301/4000    7.53%  99% Wilson  6.52 to  8.67  too generous  score below 0: 142 of 301
+   H  C  found   223/4000    5.58%  99% Wilson  4.71 to  6.59  -             score below 0: 105 of 223
+   H  J  found   227/4000    5.67%  99% Wilson  4.80 to  6.69  -             score below 0: 114 of 227
+   H  F  found   192/4000    4.80%  99% Wilson  4.00 to  5.75  -             score below 0: 88 of 192
+   H2 P  found   299/4000    7.47%  99% Wilson  6.47 to  8.62  too generous  score below 0: 145 of 299
+   H2 C  found   220/4000    5.50%  99% Wilson  4.64 to  6.50  -             score below 0: 110 of 220
+   H2 J  found   232/4000    5.80%  99% Wilson  4.92 to  6.83  -             score below 0: 116 of 232
+   H2 F  found   194/4000    4.85%  99% Wilson  4.05 to  5.80  -             score below 0: 93 of 194
+== R, silence at 5%: 5000 studies, seeds 4100000 to 4104999. Moved bouts at their own times, 2023.
+   mean cases 557.6 in 24.8 weeks; mean score in points H -1.033, H2 -0.965
+   H  P  found  1625/5000   32.50%  score below 0: 1620 of 1625
+   H  C  found  1309/5000   26.18%  score below 0: 1306 of 1309
+   H  J  found  1341/5000   26.82%  score below 0: 1335 of 1341
+   H  F  found  1209/5000   24.18%  score below 0: 1206 of 1209
+   H2 P  found  1532/5000   30.64%  score below 0: 1526 of 1532
+   H2 C  found  1236/5000   24.72%  score below 0: 1233 of 1236
+   H2 J  found  1274/5000   25.48%  score below 0: 1269 of 1274
+   H2 F  found  1124/5000   22.48%  score below 0: 1123 of 1124
+== U, silence at 5%: 5000 studies, seeds 4100000 to 4104999. Every beginning at a second drawn evenly, 2023.
+   mean cases 536.8 in 24.8 weeks; mean score in points H -1.028, H2 -0.971
+   H  P  found  1561/5000   31.22%  score below 0: 1554 of 1561
+   H  C  found  1245/5000   24.90%  score below 0: 1241 of 1245
+   H  J  found  1297/5000   25.94%  score below 0: 1292 of 1297
+   H  F  found  1168/5000   23.36%  score below 0: 1165 of 1168
+   H2 P  found  1544/5000   30.88%  score below 0: 1539 of 1544
+   H2 C  found  1221/5000   24.42%  score below 0: 1219 of 1221
+   H2 J  found  1298/5000   25.96%  score below 0: 1292 of 1298
+   H2 F  found  1137/5000   22.74%  score below 0: 1135 of 1137
+== R, silence at 10%: 5000 studies, seeds 4100000 to 4104999. Moved bouts at their own times, 2023.
+   mean cases 557.6 in 24.8 weeks; mean score in points H -2.056, H2 -1.925
+   H  P  found  3732/5000   74.64%  score below 0: 3732 of 3732
+   H  C  found  3375/5000   67.50%  score below 0: 3375 of 3375
+   H  J  found  3407/5000   68.14%  score below 0: 3407 of 3407
+   H  F  found  3253/5000   65.06%  score below 0: 3253 of 3253
+   H2 P  found  3608/5000   72.16%  score below 0: 3608 of 3608
+   H2 C  found  3292/5000   65.84%  score below 0: 3292 of 3292
+   H2 J  found  3300/5000   66.00%  score below 0: 3300 of 3300
+   H2 F  found  3165/5000   63.30%  score below 0: 3165 of 3165
+== U, silence at 10%: 5000 studies, seeds 4100000 to 4104999. Every beginning at a second drawn evenly, 2023.
+   mean cases 536.8 in 24.8 weeks; mean score in points H -2.057, H2 -1.942
+   H  P  found  3695/5000   73.90%  score below 0: 3695 of 3695
+   H  C  found  3345/5000   66.90%  score below 0: 3345 of 3345
+   H  J  found  3418/5000   68.36%  score below 0: 3418 of 3418
+   H  F  found  3186/5000   63.72%  score below 0: 3186 of 3186
+   H2 P  found  3585/5000   71.70%  score below 0: 3585 of 3585
+   H2 C  found  3215/5000   64.30%  score below 0: 3215 of 3215
+   H2 J  found  3297/5000   65.94%  score below 0: 3297 of 3297
+   H2 F  found  3053/5000   61.06%  score below 0: 3053 of 3053

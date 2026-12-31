@@ -1,0 +1,20 @@
+Mode predicted length
+rate ch clips links eligible exact 50ms supported -1 +1 reverse
+44100 1 368 26 0 0 0 0 0 0 0
+44100 2 26 0 0 0 0 0 0 0 0
+48000 2 846 73 1 0 0 0 0 0 0
+96000 2 42 3 0 0 0 0 0 0 0
+120000 2 219 226 71 71 70 137 0 0 0
+Length links, rows, files, mutual singletons 328 318 313 285
+With overlap links, rows, files, mutual singletons 137 137 137 137
+Mode within two frames
+rate ch clips links eligible exact 50ms supported -1 +1 reverse
+44100 1 368 98 0 0 0 0 0 0 0
+44100 2 26 2 0 0 0 0 0 0 0
+48000 2 846 277 4 0 0 0 0 0 0
+96000 2 42 5 0 0 0 0 0 0 0
+120000 2 219 250 71 71 70 137 0 0 0
+Length links, rows, files, mutual singletons 632 578 514 378
+With overlap links, rows, files, mutual singletons 137 137 137 137
+exact known lengths, other lengths, known supported, unknown supported, uncovered 218 110 137 0 81
+wide known lengths, other lengths, known supported, unknown supported, uncovered 218 414 137 0 81

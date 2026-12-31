@@ -28,6 +28,10 @@ Along the catalogue order within each recording date across four ocean catalogue
 
 **Interval range, ordering fallback, complete-date, and `S01` one-copy sensitivities:** Both `score.py` and `check.py` read all recorded intervals (`ICI1`–`ICI30`) and normalize `/` and `-` date separators in `S01` (`91` calendar dates, `8583` pairs, `S01 = 0.5768`, `p = 0.0001`). In `S02`, nonnumeric `coda_number` entries (e.g., `WatGal001`) fall back to file order, and the year-only date key `1992` groups `36` rows; restricting `S02` to complete dates gives `225` dates and `0.3393` (`p = 0.0001`). Keeping one copy per linked `S01` call in `tools/coda-pairs.csv` (`445` later-listed duplicate rows dropped) yields `S01 = 0.5778` across `8138` pairs (`91` dates, `p = 0.0001`). Because catalogue IDs and file order do not independently verify acoustic onset sequence, all findings are strictly bounded to catalogue adjacency.
 
+## Pacific exact-type follow-up
+
+[#5271](https://github.com/DenisSergeevitch/whales2human/pull/5271) by @SeiOkami with Codex used held survey blocks and 1,912 shared target rows to compare a template given the coda type with pooled and clan-specific neighbor corrections. The clan gain over pooled was +0.00284 in catalogue order and +0.00453 using linked seconds. Four blocks and one sufficiently covered clan left the comparison inconclusive. Type and clan can use acoustic information from the evaluation catalogue. A new comparison needs clock-checked, source-separated recordings from several independently assigned clans. [Evidence and replay](../../experiments/recheck-pacific-opening-gap-order/README.md).
+
 ## Reproduction
 
 ```bash

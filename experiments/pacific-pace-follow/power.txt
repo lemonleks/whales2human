@@ -1,0 +1,20 @@
+S-ONC-BOX Outcome-Blind Calibration & Power Simulation
+Manifest verified: 31 files (0 real click intervals read)
+Skeleton: 1040 kept tracks, 45 total merged runs, 10s candidate rows=21184, 60s candidate rows=3788, dominant run=9 (21.1% of 10s rows)
+Rule: 4-test primary family (T1 Follow, T2 Converge_moment, T3 Converge_dynamic, T4 Forecast_moment), Bonferroni alpha_each=0.0125 (2-sided for T1-T3, 1-sided 0.00625 for T4), Kish df_eff = max(2, G_eff - 1), N_MC=250, seed=20261231
+
+Scenario                                     | df_e | T1_fol    P1 | T2_cMo    P2 | T3_cDy    P3 | T4_skM    P4 |  Fam4 | Fail
+--------------------------------------------------------------------------------------------------------------------------------------
+H0a: Zero shared pace (r=0.00, NO listen)    | 10.1 | -0.000  1.6% | +0.000  0.4% | +0.000  0.8% | +0.01%  0.0% |  2.8% |    0
+H0b: Shared pace (r~0.43, NO listening)      | 10.1 | +0.001  2.0% | -0.000  2.0% | +0.000  0.4% | -0.01%  0.4% |  4.8% |    0
+H0c: Strong shared pace (r~0.68, NO listen)  | 10.1 | +0.001  2.4% | -0.000  0.4% | +0.000  0.0% | -0.01%  0.4% |  3.2% |    0
+H1a: Follow=0.05 (10s)                       | 10.1 | +0.028 76.0% | +0.001  0.8% | +0.001  3.6% | -0.11%  0.0% | 76.8% |    0
+H1a: Follow=0.06 (10s)                       | 10.1 | +0.034 93.6% | +0.001  1.6% | +0.001  2.4% | -0.10%  0.0% | 93.6% |    0
+H1a: Follow=0.08 (10s)                       | 10.1 | +0.044 100.0% | +0.001  0.8% | +0.001  2.8% | -0.17%  0.0% | 100.0% |    0
+H1b: Converge=0.03 per 10s                   | 10.1 | +0.007  3.6% | +0.011 32.0% | +0.004 47.2% | +1.08% 14.8% | 69.2% |    0
+H1b: Converge=0.04 per 10s                   | 10.1 | +0.008  6.4% | +0.015 64.0% | +0.006 78.0% | +1.52% 31.2% | 93.6% |    0
+H1c: Close 20% gap per 60s (T-2331 scale)    | 10.1 | +0.008  8.0% | +0.014 60.4% | +0.005 72.8% | +1.28% 21.2% | 89.2% |    0
+H1c: Close 20% gap/60s, NO dominant run      | 10.2 | +0.009  3.2% | +0.014 46.8% | +0.005 60.8% | +1.30% 19.2% | 78.8% |    0
+H1a: Follow=0.06, 20% missing bins           |  9.4 | +0.035 46.4% | +0.001  0.0% | +0.001  1.6% | -0.07%  0.0% | 47.6% |    0
+
+Completed in 114.9s

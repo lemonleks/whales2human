@@ -127,6 +127,13 @@ from 0.183682 to 0.187827. Pitch drift and pitch replay also beat
 history on average. Both lost to the training median. All 16 rules
 failed again on the 106 first windows.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+pitch replay no longer beats history, 2.8102 against 2.8066. Pitch drift
+still does. All 16 rules still fail.
+
 ## Pressure drift by date
 
 | Held-out date | Windows | History | With cue | Prior | Swap |

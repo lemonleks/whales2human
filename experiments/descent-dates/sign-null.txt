@@ -1,0 +1,9 @@
+symmetric zero mean day effect mean 0 positive day probability 1/2
+  original: pass 1/1024 (0.097656%), inconclusive 0, retire 1023/1024
+  sign: pass 11/1024 (1.074219%), inconclusive 0, retire 1013/1024
+asymmetric zero mean day effect mean 0 positive day probability 4/5
+  original: pass 1048576/9765625 (10.737418%), inconclusive 0, retire 8717049/9765625
+  sign: pass 3670016/9765625 (37.580964%), inconclusive 0, retire 6095609/9765625
+asymmetric negative mean day effect mean -1/16 positive day probability 3/4
+  original: pass 59049/1048576 (5.631351%), inconclusive 0, retire 989527/1048576
+  sign: pass 255879/1048576 (24.402523%), inconclusive 0, retire 792697/1048576

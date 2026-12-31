@@ -54,6 +54,9 @@ The first version of this page said that the vote hangs on a straight line laid 
 
 - The upper rows give a slope stretched from fully belly up to fully back up, and windows on a side count in it. The lower rows compare clear windows. So part of the way from 6% to 2% is the measure.
 - The closer the comparison is kept within one dive, the smaller the difference and the fewer the windows. Matching keeps 939 of 1,908 windows with the belly up. Its interval still allows a modest effect in the planned direction. So it fails to confirm the vote and does not refute it.
+
+  *Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):* with the [drifting posture put right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides) the three lowest rows give +3.5%, +4.2% and +3.0%, so the difference no longer gets smaller from row to row. But this study rests on roll, and the roll of the repair [failed its checks](../../experiments/posture-audit/README.md#what-this-cannot-clear). So the new differences are open. The planned vote still passes, and still not about the belly.
+
 - Tilt and posture are tangled: the nose moves the gap by 9% from level to straight up, and whales are belly up when it points down. Without the tilt in the fit the sign turns round (−1.6%, p = .08, and −0.8% when the side stays in the fit, by @siriusfreak).
 
 ## What it means

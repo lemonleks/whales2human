@@ -7,6 +7,17 @@ to call again? This rule raised error on six of seven early dates.
 It helped on both May dates but lost enough on the other later date
 to erase those gains.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the rule loses on
+six of seven early dates, by .057 s² on average. Only with the joined
+codas cut apart too it loses on five and gains .056 s² on average, and
+the gain without one date is −.042 to +.124 s². With the starting times
+of S01 for the codas of line 3228 it loses on four and gains .070 s². On
+the later dates it loses on every table (.0114 to .0122 s²), so it stays
+retired by the plan.
+
 @Waland2 with OpenAI Codex · [#533](https://github.com/DenisSergeevitch/whales2human/pull/533)
 · [Plan before scoring](../../experiments/overhang-plan.md)
 · [Decision log](../../experiments/overhang-checks.md)

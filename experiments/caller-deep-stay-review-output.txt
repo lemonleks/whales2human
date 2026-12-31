@@ -1,0 +1,47 @@
+post hoc after the second independent review; the verdict is caller_deep_stay.py --held
+check: held-out 128 codas, 18 excursions, gain -0.01402 (planned run: 128, 18, -0.01402)
+
+1. #876 overlap (excursion = tag and the start of its closing surface visit, s)
+  sw091a closing visit 6994 s, 3 codas, gain -0.00344: #876 --later dialogue row 2622, printed return 3.4 min, visit differs by +0.0 s
+  sw091a closing visit 10374 s, 4 codas, gain -0.01704: #876 --later dialogue row 2645, printed return 41.8 min, visit differs by +0.0 s
+  sw091a closing visit 17364 s, 15 codas, gain -0.03061: #876 --later dialogue row 2702, printed return 37.5 min, visit differs by +0.0 s
+  sw091b closing visit 8876 s, 2 codas, gain +0.01887: #876 --later dialogue row 2740, printed return 50.0 min, visit differs by +0.0 s
+  sw091b closing visit 16168 s, 16 codas, gain +0.04409: #876 --later dialogue row 2765, printed return 51.7 min, visit differs by +0.0 s
+  sw091b closing visit 31698 s, 5 codas, gain +0.06551: #876 --later dialogue row 2827, printed return 60.2 min, visit differs by +0.0 s
+  sw097a closing visit 3376 s, 6 codas, gain -0.00815: #876 --later dialogue row 2866, printed return 48.2 min, visit differs by +0.0 s
+  sw100a closing visit 9652 s, 6 codas, gain +0.01306: #876 --later dialogue row 2910, printed return 2.6 min, visit differs by +0.0 s
+  sw100a closing visit 12679 s, 5 codas, gain -0.02910: #876 --later dialogue row 2937, printed return 41.6 min, visit differs by +0.0 s
+  sw100b closing visit 2336 s, 14 codas, gain -0.00865: #876 --later dialogue row 2968, printed return 36.7 min, visit differs by +0.0 s
+  sw100b closing visit 21576 s, 5 codas, gain -0.04035: #876 --later dialogue row 3112, printed return 42.1 min, visit differs by +0.0 s
+  sw103a closing visit 3617 s, 5 codas, gain +0.00071: #876 --a1 S19A line 3092, printed return 5.8 min, visit differs by +0.0 s
+  sw103a closing visit 7206 s, 9 codas, gain -0.20228: #876 --a1 S19A line 3120, printed return 47.7 min, visit differs by +0.0 s
+  sw103a closing visit 10954 s, 4 codas, gain -0.03316: #876 --a1 S19A line 3173, printed return 3.6 min, visit differs by +0.0 s
+  sw103a closing visit 14512 s, 8 codas, gain -0.07076: #876 --a1 S19A line 3189, printed return 45.3 min, visit differs by +0.0 s
+  sw133a closing visit 3069 s, 7 codas, gain -0.01327: not printed by #876
+  sw133a closing visit 16547 s, 7 codas, gain -0.00025: not printed by #876
+  sw133a closing visit 23747 s, 7 codas, gain +0.06245: not printed by #876
+  excursions whose closing visit #876 printed: 15/18 (107 of 128 codas); gain over them -0.02009
+  not printed: 3 (sw133a; 21 codas); gain over them +0.01631
+  #876 trips that close no excursion scored here: sw091b 2815; sw133a 3590; sw134a 3817
+
+2a. clusters for the bootstrap
+  scorer (excursion from the last 5 s window start before the coda): 16 clusters, -0.04440 .. +0.00804
+  plan text (interval between surface-visit starts): 15 clusters, -0.04411 .. +0.00836
+
+2b. weighting of the column standardization
+  excursion-weighted (scorer): development fast +0.00123 (3/6), log_dur +0.01171 (4/6), nclicks +0.00566 (5/6); log_dur coefficient -0.171; held-out gain -0.01402
+  unweighted: development fast +0.00107 (3/6), log_dur +0.01050 (4/6), nclicks +0.00532 (5/6); log_dur coefficient -0.190; held-out gain -0.01398
+
+2c. development tags without a release flag (window ends 60 s after the last sample deeper than 10 m)
+  sw078b, sw078c, sw090a: 44 of 214 development codas, 7 of 24 excursions
+
+3. whales and callers (S19A Name, median IPI in ms)
+  development: sw106a FRUIT, sw106b SOURSOP, sw114b JOCASTA, sw119a SALLY, sw119b TBB, sw061b ATWOOD, sw078a FORK, sw078b NALGENE, sw078c TWEAK, sw085a FORK, sw090a PINCHY, sw090b FORK
+  held out: sw091a TBB, sw091b SAM, sw097a TBB, sw100a LAIUS, sw100b SOPH, sw103a UNID, sw115b LADYO, sw133a JOCASTA, sw134a LAIUS
+  names in both splits: JOCASTA, TBB; sw103a is UNID
+  sw103a wearer codas (Focal 1) with IPI: 47, median of medians 3.05 ms (10th-90th percentile 2.77-3.07)
+  largest held-out costs: line 3133 3.05 ms, line 3135 3.02 ms, line 3141 3.07 ms, line 3144 3.06 ms, line 3145 2.07 ms
+
+4. posture: rival without the pitch columns (pitch, hspeed)
+  development fast +0.00276 (3/6), log_dur +0.01124 (5/6), nclicks +0.00554 (4/6); chosen log_dur
+  log_dur: rival 0.04508, with cue 0.06640, gain -0.02133, 16 clusters -0.06815 .. +0.01436

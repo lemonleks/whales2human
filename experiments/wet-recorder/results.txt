@@ -1,0 +1,46 @@
+HISTORICAL   pair ticks / events / cued ticks / cued events
+T-1577 2708 31 172 0 expected 3.987002 simulated 0.0195 independent-row P(0) 0.017239
+distinct B ticks/events 2590 29
+pooled expected 3.987002
+date expected 0.947093
+A depth expected 1.159640
+date + A depth expected 0.012428
+plus B recency expected 0.000000
+A stayed <50 484 2 142 0 pooled 3.918157 conditioned 0.000000
+A reached 50 2224 29 30 0 pooled 0.068845 conditioned 0.012428
+pending B 315 0 71 0 pooled 2.224019 conditioned 0.000000
+not pending 2393 31 101 0 pooled 1.762983 conditioned 0.012428
+any ticks events pooled conditioned 172 0 3.987002 0.012428
+focal A ticks events pooled conditioned 101 0 2.162843 0.010164
+earlier ticks events pooled conditioned 35 0 0.291541 0.001120
+earlier full history 2708
+date ticks events cued hits pooled conditioned | refit without date: pooled conditioned reduction%
+sw14_119 633 13 0 0 0.000000 0.000000 | 3.245841 0.012428 99.617
+sw15_061 92 0 62 0 1.162881 0.000000 | 2.936590 0.012428 99.577
+sw15_078 367 7 0 0 0.000000 0.000000 | 3.684710 0.012428 99.663
+sw15_090 583 2 104 0 2.813045 0.000000 | 1.364309 0.012428 99.089
+sw15_091 481 7 6 0 0.011075 0.012428 | 3.868132 0.000000 100.000
+sw16_133 552 2 0 0 0.000000 0.000000 | 4.208606 0.012428 99.705
+event cells with both cue states 0 one event per cell expected 0.000000
+primary reduction 99.688% majority True
+both attached 2675 31 172 0 pooled 4.010125 conditioned 0.012428
+no 078/091 1860 17 166 0 pooled 3.442165 conditioned 0.000000
+FORWARD issued scored deep local local-cross local-deep 8334 8269 100 259 9 0
+paired clocks, common prior minute / wet A / with B follow-up
+4084 2454 2454 unique scored B ticks / deep before and after wet screen
+3764 49
+2252 31
+rows deep local A A-only A-only-descending A-only-shallow-cross A-only-deep
+before-wet 4051 55 129 131 38 0 0 0
+wet 2454 35 38 41 8 0 0 0
+A-focal 2454 35 38 27 5 0 0 0
+earlier 2454 35 38 6 3 0 0 0
+earlier-complete 2454 35 38 6 3 0 0 0
+no-fault 2454 35 38 41 8 0 0 0
+sw14_119 596 13 0 0 0 0 0 0
+sw15_078 547 11 0 0 0 0 0 0
+sw15_090 330 2 34 34 1 0 0 0
+sw15_091 484 7 0 7 7 0 0 0
+sw16_133 497 2 4 0 0 0 0 0
+offset-3 2446 35 36 37 6 0 0 0
+offset+3 2453 35 39 40 7 0 0 0

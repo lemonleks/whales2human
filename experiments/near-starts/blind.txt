@@ -1,0 +1,5 @@
+13075 recordings. Later codas with another voice in the 10 s before: 81 in 17 encounters, [20, 11, 10, 9, 5, 4, 3, 3, 3, 3, 2, 2, 2, 1, 1, 1, 1]
+GATE 1: pass
+the same with shuffled cepstra: 1 0 1
+GATE 2: pass
+GATE 5: pass

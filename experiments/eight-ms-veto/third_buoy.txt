@@ -1,0 +1,7 @@
+date target anchor third, distance in ms to w1 and w2, supports, right
+2023-12-29 B 2562802 A 0.00 8.06 C C
+2023-12-29 C 2570009 B 7.94 0.12 D A A
+2024-01-02 A 3015453 D 8.69 0.44 C C
+2024-01-02 D 3020950 C 0.69 9.12 A A
+2023-12-15 C 768304 B 0.06 8.19 D none
+{'conflicts': 23, 'offers': 5, 'supports_right': 3, 'supports_both': 1, 'other': 0, 'no_one_right': 1}

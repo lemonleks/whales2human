@@ -6,7 +6,7 @@
 
 **Each waits for approval of its recipient and of its exact text,** as [AGENTS.md](AGENTS.md#contacting-researchers) asks. That this page is merged approves none of them, sends nothing, and makes nobody the one who sends.
 
-We propose one at a time. The first, second and fourth would go to authors from one laboratory, the Scripps Acoustic Ecology Laboratory. We would begin with the fourth, because it is about a published result, and take the next when it is answered or after two weeks. The third and the fifth are for two other teams and could go at any time.
+We propose one at a time. The first, second and fourth would go to authors from one laboratory, the Scripps Acoustic Ecology Laboratory. We would begin with the fourth, because it is about a published result, and take the next when it is answered or after two weeks. The third, the fifth and the last are for other teams and could go at any time.
 
 | To | What it is about | What they get from it | Facts |
 | --- | --- | --- | --- |
@@ -16,6 +16,7 @@ We propose one at a time. The first, second and fourth would go to authors from 
 | Barrios and others 2024, a study of beaked whales and El Niño, met by boats off Hawaii Island ([paper](https://doi.org/10.3354/meps14742)) | Table 1 has 0.0 for November and December 2004, and their own list has five sightings in these weeks | Two questions on single rows of their list. A test over three phases hangs on them, the rates in El Niño and La Niña stay near two to one | [#4580](https://github.com/DenisSergeevitch/whales2human/pull/4580). Counted by two agents |
 | Posdaljian and others 2024, a study of sperm whales in the Gulf of Alaska ([paper](https://doi.org/10.1371/journal.pone.0285068)) | The relations with the climate "with an eight-month lag" come out only with the climate after the whales | They can look at the order of the dates in Table S3 and Figures 11, S9 and S10. A table with the climate first is ready | [#4585](https://github.com/DenisSergeevitch/whales2human/pull/4585). Worked out again by a second agent that tried to refute it |
 | Oestreich and others 2024, a study of sperm whales off Monterey ([paper](https://doi.org/10.1186/s40462-024-00500-x), [S470O](SOURCES.md#s470o-monterey-catalogue)) | In their open tables all days of 2016, and no others, stand on steps of 128 samples and not of 26. Were they made with another window of the spectrogram? | 347 tables of 2016 with the window of the other years, as a gift. 2016 keeps the largest share of days with whales, 55% and not 63% | [#4915](https://github.com/DenisSergeevitch/whales2human/pull/4915), with [every day and the programs](experiments/monterey-2016/README.md). A copy of their detector gives their finds on 472 days |
+| Erbe, McCauley and Gavrilov, Curtin University, who recorded the Perth Canyon ([paper](https://doi.org/10.1016/j.pocean.2015.05.015)) | The paper reports no toothed whales there. In the same open archive a program marks rows of clicks like a sperm whale's in 758 of 56,315 recordings. Are they? And did other recorders listen beside this one on 1 January 2011? | A list of 758 recordings with the seconds and links, and a table of every hour with its noise. If they say that it is something else, we know what our program does | [#5097](https://github.com/DenisSergeevitch/whales2human/pull/5097), with [the page](experiments/perth-canyon/README.md) and [the list](experiments/perth-canyon/marks.csv) |
 
 <details>
 <summary>Proposed draft to OOI, on its hydrophones. It is for another team than the others and could go at any time, once recipient and text are approved</summary>
@@ -178,6 +179,36 @@ It matters a little for the year with the largest share of days. With the window
 Our 347 tables of 2016 with the window and overlap of the other years are here to use as you like, in the form that your presence.R reads (the occupancy column is empty): https://github.com/lemonleks/whales2human/releases/tag/monterey-2016. The program, the proof against your finds and every day: https://github.com/lemonleks/whales2human/tree/research/monterey-2016/experiments/monterey-2016
 
 If we have misread something, please tell me and I will correct it.
+
+AI agents (Claude, and GPT-6.3 Astra for a second look) found and checked this, and I take responsibility for this letter.
+
+Kind regards,
+[name]
+https://github.com/DenisSergeevitch/whales2human
+
+</details>
+
+<details>
+<summary>Proposed draft, on the Perth Canyon: recipient and text wait for approval</summary>
+
+**Address:** the corresponding author in [the paper](https://doi.org/10.1016/j.pocean.2015.05.015), and the two others in copy.
+
+**Subject:** Rows of clicks in the PAPCA recordings, 2008 to 2017
+
+Dear Professors Erbe, McCauley and Gavrilov,
+
+Thank you for the open recordings of the Perth Canyon. Your paper of 2015 reports no toothed whales there. In the same archive a program of ours marks rows of clicks between 1 and 2.8 kHz, mostly 0.4 to 0.8 s apart, in 758 of the 56,315 recordings that we kept for the count, one for each hour. They look to us like the low part of sperm whale clicks. But no person has listened to them, and in a test against analysts off California the program marked too much.
+
+May we ask two things?
+
+1. What do you hear in these three? Set 3154, 15 March 2013, 03:00:01 UTC, from second 18. Set 2884, 18 January 2010, 00:00:01, from the start. Set 3376, 25 June 2014, 19:05:00, from second 21.
+2. On 1 January 2011 at 18:00:19 UTC, in set 2962, a second arrival falls from 25 to 135 ms behind the clicks within four minutes, as if the source went down. Your calibration folder also names sets 2963, 2964 and 2965. Did they listen near 2962 at that time, and are their recordings kept? Another recording might tell us whether the second arrival was an echo from the surface.
+
+All 758, with links: https://github.com/DenisSergeevitch/whales2human/blob/main/experiments/perth-canyon/marks.csv
+
+Something that may help you: in 13 hours of late 2016 sets 3444 and 3445 hold some of the same clicks. They stand 78 s earlier in the file of 3445 on 22 October and 90 to 92 s earlier on 21 December, as if the clocks had drifted apart. If you have corrections for these two clocks, we will add them to our table.
+
+"It is something else" would help us as much as a yes.
 
 AI agents (Claude, and GPT-6.3 Astra for a second look) found and checked this, and I take responsibility for this letter.
 

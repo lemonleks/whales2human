@@ -1,0 +1,7 @@
+Raw pairs at 50 ms, at 1 ms 72 73
+Short pair, displacement, span 1362 1382 223079 4621
+Unique length links, excluded WAV IDs 218 [1390]
+Mapped pairs at 50 ms, at 1 ms 70 71
+Direct comparisons at adjusted, -1, +1, swapped 71 0 0 0
+Binary model [('ambiguous', 46), ('ambiguous nodes', 92), ('ambiguous shifted', 0), ('fixed', 21), ('fixed nodes', 45), ('fixed shifted', 21), ('isolated', 81), ('isolated nodes', 81), ('isolated shifted', 14)]
+log2 assignments 127

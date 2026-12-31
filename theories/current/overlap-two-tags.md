@@ -299,6 +299,20 @@ The rule to beat there should use level or spectrum as well as timing (#3276,
 #3292). The dev setting τ 1.1 accepts any next gap from one third to three
 times the last one, and no setting in the grid did better on overlaps.
 
+### When a shared mark lies at the overlap boundary
+
+[T-5019 follow-up](../../experiments/recheck-cross-tag-endpoint-overlap/README.md)
+found 0 of 94 shared-mark pairs within 25 ms of the boundary between
+overlap and gap on five reused paired-tag dates. The closest margin was
+59.203 ms. Whether a shared endpoint can reverse that classification
+across tags remains open. Select events near the overlap boundary in
+synchronized recordings. Localize both click sources independently and
+check the direct arrivals and surrounding coverage on both tags.
+Estimate each coda's relative arrival shift from its interior clicks.
+Compare the overlap classification on the first tag with the second tag
+before and after applying those shifts. @SeiOkami ·
+[#5169](https://github.com/DenisSergeevitch/whales2human/pull/5169).
+
 ## If the number of overlapping rows is given
 
 A [separate partition test](../../experiments/over-pulse/README.md)
@@ -313,6 +327,11 @@ recovered 12 of 13 confirmed overlaps but split four singles incorrectly.
 A minimum-gap screen gave 10 exact decisions in 11 on confirmed views
 and 30 in 97 across all scorable held views. The larger comparison
 includes reference rows without cross-tag confirmation.
+
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with
+[every click listed once](../../experiments/s19a-rows/README.md) the minimum
+gap gives 10 of 13 and timing 12 of 19.
 
 [Checking the proposed split on a second tag](../../experiments/over-pulse/peer.md)
 left seven reciprocal pairs under the minimum-gap rule. In five the

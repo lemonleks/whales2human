@@ -1,0 +1,14 @@
+251 cases on 10 days
+  repeated coda     2  codas with more than one row in the study, one row for each tag (T-3074)
+  extra rows        2  rows to leave out if each of these codas may count once
+  full links        2  pairs of rows that match in full. Three tags give three links for one coda: do not count links as codas
+  partial links     0
+  no role          11  Focal is empty: nobody says whether the wearer called
+  two wearers       0
+  zero gap          0
+  joined codas      0
+  tag off           0
+  clock jump        2  after the jump of 11.23 s on sw091a: do not set it beside another tag (#429)
+  same coda         0
+  part of other     0
+  shared click      0

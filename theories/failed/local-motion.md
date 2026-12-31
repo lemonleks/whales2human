@@ -75,6 +75,14 @@ between -0.20762 and -0.10616 and overall gains between -0.04141 and
 -0.01605. At rows 2118/2403 the i label raised contrast error from
 10.107 to 11.519. At 2180/2467 it cut it from 1.613 to 1.081.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#same-verdict-but-a-sentence-no-longer-holds)
+no single date reverses the contrast. Without March 31 it is −.00204, not
++.01399. Two of its three small gains become losses, −.00053 on April 29
+and −.00507 on April 1. The forecast still fails.
+
 Full-clock retiming on these same calls gave -0.11239 and -0.02728.
 Earlier changes over -20, -10 and 0 seconds gave -0.13383 and -0.18410
 with the current design. That diagnostic uses overlapping history and

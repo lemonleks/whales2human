@@ -77,6 +77,15 @@ a **gain of 53.6 ms** without 19 March. Without 2 March, which supplied
 110 returns, the gain was 0.55 ms. Dates can share animals. These
 deletions measure influence, not uncertainty across new populations.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the gain without 2
+March stays 0.55 ms with every click listed once. With the joined codas
+cut apart too it is a loss of 21.8 ms, and under the strict screen the
+clock is no longer better than the median (1.4025 against 1.3704 s). The
+forecast stays retired.
+
 ## Does the pairing matter?
 
 Pair P's gaps 1, 2, 3 with A's positions as shown. Only the extra

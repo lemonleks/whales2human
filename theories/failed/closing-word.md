@@ -34,6 +34,8 @@ The largest of the four differences is ordinary, **p = .80**. The kind heard cos
 
 Read backwards in time, long codas of others (6 clicks or more) stood before the wearer's *first* coda after a silence more often: +9 points, p = .058, and +12 points, p = .012, with the coverage rule off. That could be an *opening* word. So after the score we asked it forwards: does a wearer that has been silent for a minute start to call after a long coda? In [six variants](../../experiments/closing-word/break-silence-output.txt) the smallest p is .18, the difference runs from −7 to +13 points, and the kind heard worsens the forecast in five of them. The backward excess is not a forecast of a listener.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired this lead is weaker still. The +12 points, p = .012, become +10, p = .049, and +8, p = .23 with the joined codas cut apart too. The planned test gives p = .94 and .95.
+
 ## What this cannot say
 
 - **Rare or weak words.** A silence added after 10% of the codas of one kind is found in 34 to 56% of tries, after 20% in 82 to 99%. The kinds are broad. A single rare type could hide in them.

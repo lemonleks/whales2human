@@ -10,6 +10,19 @@ inside that grid gives 13.88 pairs and a larger apparent advantage,
 202.92 ms versus the uncut 142.58 ms.** The comparison has changed.
 Requiring the same recording identifier (REC) gives only 24.18 ms.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired this page stays
+with every click listed once. With the joined codas cut apart too there
+are 17 pairs instead of 15, and the cut comparison gives 446 ms against
+448 ms uncut, so the title no longer follows. The same recording
+identifier alone gives 375 ms instead of 24. In the table of durations
+below, both restrictions together can then be met (15.95 s and 13,751
+s), and the same recording identifier alone needs 268.83 s for one
+window per tag, not more than four hours. That the choice of comparisons
+moves the result stays.
+
 ## What was measured
 
 [@AlexVolkov31's #501](https://github.com/DenisSergeevitch/whales2human/pull/501)

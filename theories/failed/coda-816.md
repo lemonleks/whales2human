@@ -76,6 +76,14 @@ exceed 20 files over at least three dates for each main test.
    extension. In sw106a004_30637 the contrast was −279.69 ms vs
    +156.72 ms for the first matched call.
 
+   *Added 29 December 2026 by @sergey-nechaev
+   ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+   with [every click listed
+   once](../../experiments/s19a-rows/README.md) the final extension of
+   the earlier period is longer than the first one, 8.07 against 3.91
+   ms (8.55 against 4.43 ms with the joined codas cut apart too). It
+   still falls short of 50 ms, and the later period is as published.
+
 ## Excluding possible coincidences
 
 Drop the 36 retained excerpts with any cross-role marks within

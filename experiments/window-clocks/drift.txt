@@ -1,0 +1,65 @@
+061
+Trains 20476 20233 accepted 333 bins 12 shifted hits 0
+  anchors 432 L s 0.145881337
+  A bracket distances s 11127.812825 6480.7732416667
+  guard ms 0 signed margins ms (O / fixed / affine / varying) 366.900000 253.491667 221.107210 -70.524321
+    max overlap ms 70.524321 threshold ppm@anchor 39.117154@221
+  guard ms 1 signed margins ms (O / fixed / affine / varying) 364.900000 251.491667 219.107205 -72.524371
+    max overlap ms 72.524371 threshold ppm@anchor 38.808521@221
+  photo marks 3
+    mark 1 A / B threshold ppm@anchor 0.000000@0 115.541647@221
+    mark 2 A / B threshold ppm@anchor 0.000000@0 180.915148@221
+    mark 3 A / B threshold ppm@anchor 0.000000@0 245.082743@221
+    possible A / B at O 3 0 varying 3 0
+  train marks 4
+    mark 1 A / B threshold ppm@anchor 0.000000@0 0.000000@0
+    mark 2 A / B threshold ppm@anchor 0.000000@0 0.000000@0
+    mark 3 A / B threshold ppm@anchor 0.000000@0 0.000000@0
+    mark 4 A / B threshold ppm@anchor 0.000000@0 0.000000@0
+    possible A / B at O 3 3 varying 4 4
+119
+Trains 30987 18674 accepted 398 bins 13 shifted hits 0
+  anchors / span s / widest gap s 476 347.923325 17.083600
+  before / after 71 0
+  smallest early / late slack ms 1.010261 0.332601
+  inside 0 nearest s range - -
+    shift ms 0 every/some/none 0 0 0
+    shift ms -1840 every/some/none 0 0 0
+    shift ms 1840 every/some/none 0 0 0
+  outside 71 nearest s range 13.538558 2544.038458
+    shift ms 0 every/some/none 0 71 0
+    shift ms -1840 every/some/none 0 0 71
+    shift ms 1840 every/some/none 0 0 71
+  early / late options, disjoint conflicts 71 71 71
+  early / late misses, min / max hits, majority 0 71 0 71 False
+  witness hit ranks
+  top anchors (rank, votes) [(1, 71), (2, 71)]
+  disturbed 1 relaxed / tightened minima 0 3
+    endpoint minima and frequencies [(0, 4)]
+    either the early or late envelope still misses all
+  disturbed 2 relaxed / tightened minima 0 3
+    endpoint minima and frequencies [(0, 14), (3, 2)]
+    opposite shifts us 600 minimum 1
+    opposite shifts us 800 minimum 2
+090
+Trains 25640 22961 accepted 406 bins 14 shifted hits 0
+  anchors / span s / widest gap s 472 24086.998500 15524.187150
+  before / after 35 30
+  smallest early / late slack ms -0.200356 -2.061419
+  inside 108 nearest s range 0.206517 7081.046617
+    shift ms 0 every/some/none 0 108 0
+    shift ms -1840 every/some/none 0 0 108
+    shift ms 1840 every/some/none 0 0 108
+  outside 65 nearest s range 9.665650 3725.094350
+    shift ms 0 every/some/none 0 65 0
+    shift ms -1840 every/some/none 0 0 65
+    shift ms 1840 every/some/none 0 0 65
+  forced hit among 138 143 need more than / allowed ms 396.600000 2.922445
+  forced hit among 139 143 need more than / allowed ms 397.400000 2.659940
+  forced hit among 140 143 need more than / allowed ms 397.700000 2.416300
+  early / late options, disjoint conflicts 172 166 166
+  early / late misses, min / max hits, majority 172 0 1 173 False
+  witness hit ranks 143
+  top anchors (rank, votes) [(251, 64), (202, 48)]
+  disturbed 1 relaxed / tightened minima 1 1
+  disturbed 2 relaxed / tightened minima 1 1

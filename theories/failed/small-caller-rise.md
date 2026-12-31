@@ -180,6 +180,16 @@ output and the verdict are unchanged.
 | R4 · Attrition | 2,310 heard codas on the 19 tags. 386 candidate anchors after the 30 s rule. 347 eligible. 39 dropped for depth outside 2–300 m, missing depth or pitch, or the end of the prh |
 | R5 · Short-coda IPIs on 061b (signature 3.09 ms) | 170 codas, spread from 1.10 to 2.50 ms. 121 fall in the bins up to 2.00 ms (0.05 ms bins). Replaced reading: "So this is not one cluster just under the adult range", taken earlier to mean calf or juvenile range. The second review shows they come from adult-sized callers and sit where #748 finds this tag's table often too low (Q1) |
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+R1 is positive on one of three dates, not two. R3 is positive on three of
+four, not one, with a coefficient of −0.035 m. In the check that deletes
+each scored date, two of three dates gain without 19 March 2015, before
+none. The planned forecast still loses .107 on average, so the result
+stays: not supported.
+
 R2 shows no date where the label clearly worked. With 5 to 34 labelled
 anchors per date and p 0.56–0.78, it cannot rule one out either. On
 2016-04-12 the residual contrast points the predicted way (−2.28 m), but only

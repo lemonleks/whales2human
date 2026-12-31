@@ -1,0 +1,33 @@
+What is left: 331 recordings, 2792 tracks. Their half minutes: 19025 with 8 clicks or more, 10973 with 8 clean ones, 10624 with the height of 5 echoes too
+  straight: in a regular train 5717, no copy of another track 4540, two readings of the depth within 50 m 2592, nearer than 5 km 2541, loud enough 1794. Tracks with four of them 181, that can be told from the angle 172, with one half minute at each end 85
+  by way of the surface: in a regular train 5717, no copy of another track 4540, two readings of the depth within 50 m 2592, nearer than 5 km 2541, 5 clean echoes 50 ms late 1148, loud enough 996. Tracks with four of them 111, that can be told from the angle 111, with one half minute at each end 66
+Octaves for each doubling of the pressure, tracks that go 100 m down or up or more. Between 200 and 400 m the curves of the strongest tones in Zimmer and others 2005 rise by 0.43 and 0.48 for each doubling
+  straight, all: +0.32 (+0.22 to +0.39), 69 tracks in 15 visits
+  straight, that begin above 300 m: +0.31 (+0.19 to +0.41), 45 tracks in 12 visits
+  straight, that begin deeper: +0.35 (+0.23 to +0.50), 24 tracks in 9 visits
+  by way of the surface, all: +0.33 (+0.20 to +0.48), 47 tracks in 16 visits
+  by way of the surface, that begin above 300 m: +0.41 (+0.26 to +0.51), 28 tracks in 12 visits
+  by way of the surface, that begin deeper: +0.16 (-0.09 to +0.69), 19 tracks in 10 visits
+The edge at the upper hydrophone against that at the lower ones in octaves, middle in each step of 5 degrees over the horizon with 20 half minutes or more
+  BLE2017-501, straight: 315 half minutes, from -0.10 to -0.03: 5 to 10 -0.09, 10 to 15 -0.10, 15 to 20 -0.08, 20 to 25 -0.03
+  BLE2018-508, straight: 1108 half minutes, from -0.11 to -0.02: 0 to 5 -0.07, 5 to 10 -0.11, 10 to 15 -0.06, 15 to 20 -0.03, 20 to 25 -0.02
+  BLE2017-501, by way of the surface: 276 half minutes, from -0.04 to -0.00: 15 to 20 -0.02, 20 to 25 -0.02, 25 to 30 -0.01, 30 to 35 -0.00, 35 to 40 -0.04
+  BLE2018-508, by way of the surface: 612 half minutes, from -0.03 to +0.02: 15 to 20 -0.03, 20 to 25 -0.03, 25 to 30 +0.01, 30 to 35 +0.02, 55 to 60 -0.03, 60 to 65 -0.03, 65 to 70 -0.01
+The longer window, which holds the whole click: both ways together r = +0.49, p = 0.00020
+  straight: 172 tracks in 21 visits, r = +0.56, p = 0.00305. 100 m deeper or more: up in 59 of 66, middle +0.30 octaves
+  by way of the surface: 111 tracks in 21 visits, r = +0.42, p = 0.00725. 100 m deeper or more: up in 36 of 45, middle +0.29 octaves
+The middle of the low part in place of its lower edge: both ways together r = +0.23, p = 0.15879
+  straight: 172 tracks in 21 visits, r = +0.43, p = 0.03315. 100 m deeper or more: up in 58 of 66, middle +0.27 octaves
+  by way of the surface: 111 tracks in 21 visits, r = +0.03, p = 0.89371. 100 m deeper or more: up in 32 of 45, middle +0.13 octaves
+The same clicks both ways: both ways together r = +0.40, p = 0.09775
+  straight: 65 tracks in 18 visits, r = +0.37, p = 0.35248. 100 m deeper or more: up in 25 of 34, middle +0.24 octaves
+  by way of the surface: 68 tracks in 20 visits, r = +0.44, p = 0.02510. 100 m deeper or more: up in 25 of 34, middle +0.24 octaves
+The same clicks both ways: 34 tracks that go 100 m deeper or more by both ways, up on both in 20, on one in 10, on none in 4
+All that count: 33 tracks that go 100 m deeper or more by both ways, up on both in 24, on one in 8, on none in 1
+The upper hydrophone: both ways together r = +0.44, p = 0.00690
+  straight: 172 tracks in 21 visits, r = +0.57, p = 0.01020. 100 m deeper or more: up in 62 of 66, middle +0.37 octaves
+  by way of the surface: 111 tracks in 21 visits, r = +0.32, p = 0.07525. 100 m deeper or more: up in 33 of 45, middle +0.31 octaves
+Without the rules for regular trains and copies: both ways together r = +0.46, p = 0.00110
+  straight: 354 tracks in 22 visits, r = +0.49, p = 0.00390. 100 m deeper or more: up in 98 of 115, middle +0.31 octaves
+  by way of the surface: 188 tracks in 22 visits, r = +0.44, p = 0.00720. 100 m deeper or more: up in 47 of 60, middle +0.23 octaves
+Without each visit in turn, r at the least: straight +0.43, by way of the surface +0.30

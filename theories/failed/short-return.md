@@ -130,6 +130,15 @@ The last gap is 1.9 µs vs 117.9403 ms. Requiring all A gaps ≥1 ms
 as a stress test yields +.001096 on 329 S01 pairs and −.001900 on
 315 S19A pairs. No source values were corrected.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired B loses .0023 on
+325 pairs. Only with the joined codas cut apart too it gains .0011 on
+331. The stress test further down then gives the same numbers for S19A,
+because no gap is below 1 ms any more. With the cut it agrees with S01
+there (+.0011).
+
 Four of the five changed cues can be explained by one extra gap as
 in [#506](https://github.com/DenisSergeevitch/whales2human/pull/506).
 For the fifth, removing two gaps restores the vector. Extending

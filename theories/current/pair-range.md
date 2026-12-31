@@ -59,6 +59,8 @@ An [onset audit](../../experiments/which-side-onset-bound/README.md) reproduces 
 
 **Reciprocal timing check, [#3004](https://github.com/DenisSergeevitch/whales2human/pull/3004) (@SeiOkami).** Two-way local interpolation gave −0.074 m in the one April 1 comparison supported by pulse intervals on both tags. The timing bounds [−3.204, +3.056] m include zero and the six lags fit a constant common-source path. Local interpolation removes affine drift from this acoustic proxy. Direct arrivals and inter-animal movement remain unmeasured. [Method and replay](../../experiments/recheck-reciprocal-range/README.md)
 
+**Continuous paths, [#3741](https://github.com/DenisSergeevitch/whales2human/pull/3741) (@ormeilu).** [In two blocks on 1 April](../failed/continuous-range.md), all four five-second changes can reverse together while keeping the same 13 fitted arrivals and clock. The caller alone can supply the horizontal movement. Independent positions between calls would distinguish these paths.
+
 ## Idea
 
 A coda from the whale wearing tag a reaches its own tag almost at once. It

@@ -4,6 +4,8 @@
 
 The [earlier analysis](../role-envelope/README.md) found that adding another role's ten recent labels could help or hurt prediction depending on speaker assignments. **Two paired exchanges suffice to turn the equal-date gain positive.** If the recorded assignments instead prove correct for seven carefully chosen pairs, all remaining allowed exchanges leave that gain negative. No pair has actually been confirmed here.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* both counts move with the rows of S19A. With [every click listed once](../../experiments/s19a-rows/README.md) one exchange turns the gain positive and twelve confirmed pairs are needed to rule that out. With the joined codas cut apart too it is five and three. The type is the outcome here, so the table without the 77 changed rows decides. There the recorded assignments already give a gain (+0.0032), one exchange turns it negative, and three confirmed pairs keep it.
+
 ## How close is the boundary?
 
 Gain measures improvement in log probability, in bits per retained start. Give each of eight dates equal weight. The recorded assignments give −0.002471. Each exchange interchanges two rows' recorded roles within one scene for all its predictions.

@@ -1,0 +1,14 @@
+replay 2089 1813 -0.01716023 -0.01716023
+large 2181 1896 -0.00877600 -0.00877600
+short 2493 2160 -0.03145709 -0.03145709
+bridge 2640 2291 -0.05229777 -0.00904258
+bridge5 2460 2140 -0.05419373 +0.03171491
+all 3004 2603 -0.40652485 +0.35472392
+21 inadequate, 22 suffice. Minimum RMS 0.040270
+Run omissions 27, maximum between -0.01440369 and -0.00135629
+Masked 1322 outside 708 second cap 45 union 727
+Second cap True q 0.1553667075 minimum 39, larger errors 19, maximum at p90 +0.01598330
+Second cap False q 0.1331773628 minimum 26, larger errors 38, maximum at p90 +0.01980345
+Rotation contrast 1355 -0.10230570 -0.04293774
+Rotation contrast 1476 -0.48462499 +0.36174644
+Enumerated synthetic problems 2187

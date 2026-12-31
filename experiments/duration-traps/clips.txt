@@ -1,0 +1,30 @@
+Silent and impulse checks passed
+Controls 1204-1213 17/17 20/20 5/5 5/5 5/5 5/5 5/5 5/5 1/4 1/5
+Controls at >=80% of marks 8 of 10
+Columns nominal/constrained/free at 1, 2 and 5 ms
+clip 1495 S01-2486 marks 15
+main channel max peaks 10 0/1/3 0/1/3 1/1/4
+main channel 1 peaks 10 0/1/3 0/1/3 1/1/4
+main channel 2 peaks 9 0/1/2 0/1/3 1/1/4
+soft channel max peaks 18 0/1/4 0/1/4 1/1/4
+soft channel 1 peaks 18 0/1/4 0/1/4 1/1/4
+soft channel 2 peaks 16 0/1/3 0/1/4 1/1/4
+free comparison original reversal permutation-median p99 maximum >=original/999 3 4 3 4 4 909
+constrained criterion False
+clip 246 S19A-2166 marks 15
+main channel max peaks 18 1/2/3 2/2/3 3/3/4
+soft channel max peaks 41 1/2/5 3/3/7 4/4/9
+free comparison original reversal permutation-median p99 maximum >=original/999 3 4 4 5 5 999
+constrained criterion False
+clip 246 S19A-2035 marks 5
+main channel max peaks 18 0/2/4 2/4/4 4/5/5
+soft channel max peaks 41 0/2/4 2/4/4 4/5/5
+free comparison original reversal permutation-median p99 maximum >=original/999 4 3 3 4 4 247
+at least as high among all 24 permutations 6
+constrained criterion False
+clip 246 Dominica-856 marks 5
+main channel max peaks 18 0/4/4 4/5/5 5/5/5
+soft channel max peaks 41 0/4/4 4/5/5 5/5/5
+free comparison original reversal permutation-median p99 maximum >=original/999 5 3 3 5 5 77
+at least as high among all 24 permutations 2
+constrained criterion True

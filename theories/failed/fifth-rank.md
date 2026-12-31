@@ -126,6 +126,17 @@ best possible saving of 3.20% would still lose to repeating prior motion.
   early gain of 2.50% (175 cases) became a 1.73% loss (32). A post hoc
   audit excluding steep pitch throughout follow-up retained 408 and 67
   cases with gains of +1.80% and −4.08%.
+
+  *Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+  ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+  with the [drifting posture put
+  right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+  the windows 12 seconds earlier give +1.63% on the later dates, not
+  −0.32%. Without 061b the early dates give +0.06%, not −0.12%. This is a
+  forecast of roll, and the roll of the repair [failed its
+  checks](../../experiments/posture-audit/README.md#what-this-cannot-clear),
+  so the new numbers are open. The forecast still fails.
+
 - **Right event?** The table rotates ranks one place per date, including
   in training. A [second control](https://github.com/Waland2/whales2human/commit/c1573ec33c10820fa9bb668d8853b4ef16daf1ae)
   added after development keeps fits fixed and averages loss across

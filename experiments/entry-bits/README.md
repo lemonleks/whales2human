@@ -4,6 +4,8 @@
 
 **We stopped before fitting.** At clicks four through six of a focal coda we wanted to ask whether knowing which interval came last improves prediction of the first role marked in the next two seconds. Only four dates had both possible starting roles. The plan required five. There is no estimate of information gain here.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../../experiments/s19a-rows/README.md) the title's counts stay. With the joined codas cut apart too it is 31 forecasts and 14 later starts, because a second coda inside a row now has a start of its own. Still only four dates have both kinds of start, so the study would stop at the same place.
+
 [Third-click acceleration](../../theories/failed/three-click-acceleration.md) and [second-gap surprise](../../theories/failed/second-gap-surprise.md) required a later start. [Paired prefix order](../../theories/current/paired-ordered-prefix.md) required agreement between tags. Here we retain windows without a later mark, including near recording boundaries. The target is a table entry. A blank window cannot establish silence.
 
 ## Where the count contracts

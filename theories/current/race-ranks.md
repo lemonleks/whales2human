@@ -9,6 +9,20 @@ observed counts to numerical precision, even if neither side changes
 its own clock. The rule must treat the two sides differently. And it
 cannot also match the number of early wins.**
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [every click listed once](../../experiments/s19a-rows/README.md)
+all three sentences hold. With the joined codas cut apart too the last
+one no longer follows: the marginal-only bound, now 40.03, does not
+exclude the 41 early wins that are seen. A narrower model, which keeps
+each starter's delay the same with or without the other, may still do
+so. @weals-theater checks that in
+[#4977](https://github.com/DenisSergeevitch/whales2human/pull/4977).
+The planned 64-bin fit, which missed by 0.185 points, then matches
+both counts too. Two different sides stay necessary: a rule that
+treats them alike gives C at least 43.9% of the joined cases, and
+37.6% are seen.
+
 ## What changes when two waits are paired?
 
 In [@venglov’s T-1806](after-overlap.md) a coda marked as coming from

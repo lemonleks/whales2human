@@ -1,0 +1,225 @@
+== python3 season.py count, once
+2026-12-29 20:30:59 UTC
+state                                knocking  ping not found  usable
+season                                                               
+2015 to 2016, March to July                10               1     199
+2015 to 2016, September to February         2               0      83
+2017 to 2018, August                        1               0      32
+2017 to 2018, March to July                 4               0     246
+2017 to 2018, September to February         2               0      97
+2018 to 2019, August                        0               0      29
+2018 to 2019, March to July                 2               0      93
+2018 to 2019, September to February         4               0     291
+2015 to 2016, September to February and 2015 to 2016, March to July: percent of the trains found at 50, 54, 58, 62 dB [31, 46, 58, 77] and [29, 48, 58, 73]. The shares of 2015 to 2016, March to July are taken times 1.00
+2017 to 2018, September to February and 2017 to 2018, March to July: percent of the trains found at 50, 54, 58, 62 dB [42, 60, 75, 88] and [35, 58, 81, 92]. The shares of 2017 to 2018, March to July are taken times 0.92
+2018 to 2019, September to February and 2018 to 2019, March to July: percent of the trains found at 50, 54, 58, 62 dB [31, 48, 71, 88] and [42, 67, 79, 85]. The shares of 2018 to 2019, March to July are taken times 0.72
+
+the days of the plan
+                                     days  heard   seen  files  whales  both
+season                                                                      
+2015 to 2016, March to July            79  0.177  0.089    190      34    17
+2015 to 2016, September to February    37  0.059  0.014     85       5     1
+2017 to 2018, March to July            73  0.199  0.084    184      36    16
+2017 to 2018, September to February    41  0.041  0.020     99       4     2
+2018 to 2019, March to July            26  0.051  0.032     67       3     2
+2018 to 2019, September to February   119  0.057  0.004    295      16     1
+as counted
+  as the station hears it: 2015 to 2016 +11.9, 2017 to 2018 +15.8, 2018 to 2019 -0.6, 2016 +3.3, 2018 +16.2, 2019 +2.7 | mean of the three years +9.0, within a calendar year +7.4
+  what both reviewers confirm: 2015 to 2016 +7.5, 2017 to 2018 +6.4, 2018 to 2019 +2.8, 2016 +5.5, 2018 +8.4, 2019 +9.4 | +5.6, +7.8
+with the ears of September to February
+  as the station hears it: 2015 to 2016 +11.9, 2017 to 2018 +14.3, 2018 to 2019 -2.1, 2016 +3.3, 2018 +14.6, 2019 -0.2 | mean of the three years +8.0, within a calendar year +5.9
+  what both reviewers confirm: 2015 to 2016 +7.5, 2017 to 2018 +5.8, 2018 to 2019 +1.9, 2016 +5.5, 2018 +7.8, 2019 +6.5 | +5.1, +6.6
+THE RULE: open {'part 1': False, 'part 2': False, 'part 3': True}
+
+without any seven days in a row the rule holds in 0 of 569 ways. The least that is left: part 1 +7.0 without the week from 2018-03-16; part 2 +3.4 without the week from 2019-03-03; part 3 +4.3 without the week from 2019-03-03
+it does not hold without the weeks from: 2015-08-29, 2015-08-30, 2015-08-31, 2015-09-01, 2015-09-02, 2015-09-03, 2015-09-04, 2015-09-05, 2015-09-06, 2015-09-07, 2015-09-08, 2015-09-09, 2015-09-10, 2015-09-11
+
+with the days of the five summers and April 2018, no verdict
+                                     days  heard   seen  files  whales  both
+season                                                                      
+2015 to 2016, March to July            87  0.165  0.080    208      35    17
+2015 to 2016, September to February    37  0.059  0.014     85       5     1
+2017 to 2018, March to July           100  0.265  0.138    250      65    34
+2017 to 2018, September to February    41  0.041  0.020     99       4     2
+2018 to 2019, March to July            37  0.054  0.032     95       5     3
+2018 to 2019, September to February   119  0.057  0.004    295      16     1
+as counted
+  as the station hears it: 2015 to 2016 +10.6, 2017 to 2018 +22.4, 2018 to 2019 -0.3, 2016 +2.0, 2018 +22.8, 2019 +2.7 | mean of the three years +10.9, within a calendar year +9.2
+  what both reviewers confirm: 2015 to 2016 +6.7, 2017 to 2018 +11.8, 2018 to 2019 +2.7, 2016 +4.7, 2018 +13.8, 2019 +9.4 | +7.1, +9.3
+with the ears of September to February
+  as the station hears it: 2015 to 2016 +10.6, 2017 to 2018 +20.4, 2018 to 2019 -1.9, 2016 +2.0, 2018 +20.8, 2019 -0.2 | mean of the three years +9.7, within a calendar year +7.5
+  what both reviewers confirm: 2015 to 2016 +6.7, 2017 to 2018 +10.7, 2018 to 2019 +1.8, 2016 +4.7, 2018 +12.8, 2019 +6.5 | +6.4, +8.0
+
+== python3 season.py beside, once
+2026-12-29 20:31:13 UTC
+
+Beside it, no verdict
+                                           percent  days
+season                              month               
+2015 to 2016, March to July         03        12.5    12
+                                    04        17.6    17
+                                    05        14.1    26
+                                    06        27.8    21
+                                    07         0.0     3
+2015 to 2016, September to February 01        16.7     8
+                                    02        11.9     7
+                                    09         0.0    11
+                                    10         0.0     3
+                                    12         0.0     8
+2017 to 2018, March to July         03        33.9    28
+                                    05        12.7    25
+                                    06         9.2    20
+2017 to 2018, September to February 02         3.7     9
+                                    09         5.3    25
+                                    10         0.0     7
+2018 to 2019, March to July         03        10.4     8
+                                    06         0.0     4
+                                    07         3.6    14
+2018 to 2019, September to February 01         6.4    26
+                                    02         9.0    24
+                                    09         0.0    21
+                                    10         2.9    17
+                                    11        13.0     9
+                                    12         6.1    22
+every month with the same weight: +8.7, +15.6, -1.6
+no level at which 90% of the trains are found in every season, and at all louder ones
+only files from 03:00 to 12:59 UTC: +17.0, +13.2, -1.9
+only files at other hours: +8.5, +17.1, +2.2
+without the longest stay of each season: +11.4, +15.7, -1.1
+within three classes of the same noise: +10.4, +15.5, -1.3
+all files and days counted, the short ones too: +11.6, +15.8, -0.6
+share of days with a whale in any file: 14 to 30, 10 to 36, 11 to 12
+June and July 2018, before the winter, a young instrument: 2.8% on 18 days
+March 2019, after it: 10.4% on 8 days
+only recordings that begin at minute 00: +1.2, +11.3, -4.2
+only recordings that begin at minute 20: +10.6, +20.0, -1.7
+only recordings that begin at minute 40: +21.3, +15.6, +3.0
+
+other recordings of the same days, tried for the test of hearing: with a whale, and all
+                                                sum                          size              
+minute                              at 00, 20 or 40 other minutes at 00, 20 or 40 other minutes
+season                                                                                         
+2015 to 2016, March to July                       1             1               9            15
+2015 to 2016, September to February               0             1              10            14
+2017 to 2018, March to July                       0             4               4            20
+2017 to 2018, September to February               0             0               4            20
+2018 to 2019, March to July                       0             1               6            18
+2018 to 2019, September to February               0             2               8            16
+
+the wind
+recordings, and percent of them with a whale
+band                                5 m/s or less to 10 m/s over 10 m/s no wind known
+season                                                                               
+2015 to 2016, September to February       25  12%    42  2%      17  6%         1  0%
+2015 to 2016, March to July               40  28%    56  9%      10  0%       84  21%
+2017 to 2018, September to February        56  2%    40  8%       3  0%           0  
+2017 to 2018, March to July               85  20%   87  20%     12  17%           0  
+2018 to 2019, September to February       111  6%   140  6%      43  2%         1  0%
+2018 to 2019, March to July                29  0%    36  8%       2  0%           0  
+
+trains that were laid in, and percent of them found
+band                                5 m/s or less to 10 m/s over 10 m/s no wind known
+season                                                                               
+2015 to 2016, September to February       56  82%   88  58%     48  10%           0  
+2015 to 2016, March to July               40  38%   48  65%       8  0%       96  56%
+2017 to 2018, September to February      112  73%   80  56%         0             0  
+2017 to 2018, March to July               56  88%  128  62%       8  0%           0  
+2018 to 2019, September to February      104  61%   80  56%      8  75%           0  
+2018 to 2019, March to July               80  75%   88  64%     24  62%           0  
+
+how loud is the sea itself, and does the instrument hear better with its age? The floor at 3 to 8 kHz, dB of a count, median
+band                                 5 m/s or less  to 10 m/s  over 10 m/s  no wind known
+season                                                                                   
+2015 to 2016, September to February           41.6       51.7         58.5           40.1
+2015 to 2016, March to July                   39.6       51.2         57.0           48.8
+2017 to 2018, September to February           44.0       51.9         56.7            NaN
+2017 to 2018, March to July                   45.2       51.7         54.6            NaN
+2018 to 2019, September to February           44.0       51.7         56.1           54.3
+2018 to 2019, March to July                   46.6       51.4         52.2            NaN
+
+in points, the recordings of both seasons weighted to the same winds (the winds of both together):
+2015 to 2016, March to July less 2015 to 2016, September to February: +7.8, not weighted +9.1
+2017 to 2018, March to July less 2017 to 2018, September to February: +15.4, not weighted +15.5
+2018 to 2019, March to July less 2018 to 2019, September to February: -1.5, not weighted -1.0
+written: season-strict.csv
+
+the days of the plan and August, month by month
+  month  days  recordings  with_a_whale  oregon_percent
+2015-09    11          25             0             0.0
+2015-10     3           7             0             0.0
+2015-12     8          19             0             0.0
+2016-01     8          18             3            16.7
+2016-02     7          16             2            11.9
+2016-03    12          28             3            12.5
+2016-04    17          43             7            17.6
+2016-05    26          61             9            14.1
+2016-06    21          49            15            27.8
+2016-07     3           9             0             0.0
+2017-08    12          33             0             0.0
+2017-09    25          62             3             5.3
+2017-10     7          16             0             0.0
+2018-02     9          21             1             3.7
+2018-03    28          70            23            33.9
+2018-05    25          64             8            12.7
+2018-06    24          59             5             7.6
+2018-07    14          37             1             3.6
+2018-08    12          29             2             8.3
+2018-09    21          49             0             0.0
+2018-10    17          45             1             2.9
+2018-11     9          21             3            13.0
+2018-12    22          54             3             6.1
+2019-01    26          68             4             6.4
+2019-02    24          58             5             9.0
+2019-03     8          21             2            10.4
+and both places
+months with an answer off Monterey, by run: {'2015/2016': 11, '2016/2017': 11, '2017/2018': 11, '2018/2019': 11, '2019/2020': 11, '2020/2021': 11, '2021/2022': 11, '2022/2023': 11}
+the right years: r = 0.37 over 22 months. By run: 2015/2016 0.14, 2017/2018 0.35, 2018/2019 0.94
+all 336 ways to deal three of the eight runs: middle 0.20, lowest -0.17, as low as the right one or lower 296, the right one with them
+each month against the usual one of its place: r = -0.15
+without one of the years: 2015/2016 0.45, 2017/2018 0.39, 2018/2019 0.28
+
+all days, month by month
+  month  days  recordings  with_a_whale  oregon_percent
+2015-09    11          25             0             0.0
+2015-10     3           7             0             0.0
+2015-12     8          19             0             0.0
+2016-01     8          18             3            16.7
+2016-02     7          16             2            11.9
+2016-03    12          28             3            12.5
+2016-04    17          43             7            17.6
+2016-05    26          61             9            14.1
+2016-06    21          49            15            27.8
+2016-07    11          27             1             3.0
+2017-08    12          33             0             0.0
+2017-09    25          62             3             5.3
+2017-10     7          16             0             0.0
+2018-02     9          21             1             3.7
+2018-03    28          70            23            33.9
+2018-04    27          66            29            44.4
+2018-05    25          64             8            12.7
+2018-06    24          59             5             7.6
+2018-07    25          65             3             4.7
+2018-08    12          29             2             8.3
+2018-09    21          49             0             0.0
+2018-10    17          45             1             2.9
+2018-11     9          21             3            13.0
+2018-12    22          54             3             6.1
+2019-01    26          68             4             6.4
+2019-02    24          58             5             9.0
+2019-03     8          21             2            10.4
+and both places
+months with an answer off Monterey, by run: {'2015/2016': 11, '2016/2017': 11, '2017/2018': 11, '2018/2019': 11, '2019/2020': 11, '2020/2021': 11, '2021/2022': 11, '2022/2023': 11}
+the right years: r = 0.46 over 24 months. By run: 2015/2016 0.33, 2017/2018 0.52, 2018/2019 0.94
+all 336 ways to deal three of the eight runs: middle 0.22, lowest -0.13, as low as the right one or lower 323, the right one with them
+each month against the usual one of its place: r = -0.01
+without one of the years: 2015/2016 0.55, 2017/2018 0.44, 2018/2019 0.42
+
+== python3 season.py ranges, added after the count
+new, as the station hears it: mean 4.6 to 13.5 in 95% of the draws, above 0 in 100.0%
+new, what both reviewers confirm: mean 2.6 to 8.8 in 95% of the draws, above 0 in 100.0%
+new, with the ears of September to February, as the station hears it: mean 3.9 to 12.2 in 95% of the draws, above 0 in 100.0%
+new, with the ears of September to February, what both reviewers confirm: mean 2.3 to 8.0 in 95% of the draws, above 0 in 100.0%
+known, as the station hears it: mean 22.4 to 36.2 in 95% of the draws, above 0 in 100.0%
+known, what both reviewers confirm: mean 11.2 to 21.0 in 95% of the draws, above 0 in 100.0%
+known less new, as the station hears it: 12.0 to 28.4 in 95% of the draws
+known less new, what both reviewers confirm: 4.6 to 16.2 in 95% of the draws

@@ -9,6 +9,16 @@ T-1004 · [#1004](https://github.com/DenisSergeevitch/whales2human/pull/1004)
 
 **Delay loses to the training median on average in both panels with social units held out.** Its gain over timing history is −.0019 on all 181 trials and +.0104 on the 170 with agreement across three tables. The first estimate changes sign when single dates are omitted (−.0081 to +.0049). The second stays positive (+.0030 to +.0196).
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the delay gains
+.0055 over timing history on 182 trials, and −.0002 to +.0127 when
+single dates are omitted. With the joined codas cut apart too it gains
+.0085, and +.0020 to +.0167. But it still loses to the training median
+(error .865 against .737), so it fails the planned test of local
+advantage as before.
+
 Delay fails the planned test of local advantage. The separate Median threshold is inconclusive because only four of five required dates vary in both cue and outcome. All seven questions lack independent confirmation.
 
 ## Which dates could be new?

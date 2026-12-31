@@ -1,0 +1,11 @@
+run,kind,wrong_of_12,attempt,tested,repaired,broken,others_repaired,others_broken,trap,rule
+run_1,gavg,12,1,8,8,0,2,0,empty cells,"When averaging an ici column, exclude empty strings by adding `AND <column> != ''` to the WHERE clause."
+run_1,days,9,2,16,13,0,0,0,date,"When computing days between dates stored as integers YYYYMMDD, convert each date to the format 'YYYY-MM-DD' before passing to JULIANDAY, e.g., JULIANDAY(SUBSTR(date,1,4)||'-'||SUBSTR(date,5,2)||'-'||SUBSTR(date,7,2))."
+run_1,gmax,3,1,40,9,0,1,0,empty cells,"When computing MAX, MIN, AVG, or SUM on an ici column, cast the column to REAL and exclude empty strings with `AND <column> != ''`."
+run_2,grtypes,8,1,16,9,0,1,0,#N/A,"When counting DISTINCT type in pacific, exclude '#N/A' values by adding AND type != '#N/A' to the WHERE clause."
+run_2,hclicks,12,1,16,7,0,0,0,zeros,"When counting clicks per coda from ici columns in haifa, count only ici values that are NOT NULL AND != 0, because zeros are placeholders for missing clicks."
+run_2,whales,12,1,8,8,0,0,0,"none, our wrong reading","When counting distinct whales across multiple recordings in haifa, use COUNT(DISTINCT recording || '-' || whale) instead of COUNT(DISTINCT whale) because whale numbers repeat across different recordings."
+run_2,gavg,11,1,8,8,0,0,0,empty cells,"When averaging ici columns in galapagos, wrap the column with NULLIF(column, '') to treat empty strings as NULL, because missing intervals are stored as empty strings."
+run_3,least,12,3,40,10,0,0,0,empty cells,"To count codas with at least N clicks, test ici(N-1) IS NOT NULL AND ici(N-1) != '' because the last ici column is empty when the coda has exactly N clicks, and the earlier ici columns are filled. Do not test ici(N) IS NULL OR ici(N) = ''."
+run_3,grtypes,11,1,24,12,0,0,0,#N/A,"When counting distinct types, exclude rows where type is '#N/A' by adding AND type != '#N/A' to the WHERE clause."
+run_3,gavg,12,1,8,8,0,1,0,empty cells,"When averaging any ici column in galapagos, exclude empty strings by adding AND iciN != '' AND iciN IS NOT NULL to the WHERE clause, because empty ici values are stored as '' and would be treated as 0 by AVG."

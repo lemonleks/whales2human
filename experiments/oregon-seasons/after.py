@@ -73,9 +73,11 @@ def all_seen(q, w, k):
     spread("the same, the days redrawn", w, {s: redrawn(r, v.to_numpy()) for s, v in seen.groupby(["season", "date"]).yes.mean().groupby("season")}, one)
 
 
-def rhythm(out, winter=""):
+def rhythm(out, winter="", name="strict.csv"):
     if winter:
         import winter  # noqa: F401  it puts its own lists into pilot and tell
+
+        name = "winter-strict.csv"
     rows = []
     for r in tell.heard()[1].query("yes == 1").itertuples():
         z = np.load(pathlib.Path(out) / f"{r.date}T{r.time[:5].replace(':', '')}.npz")
@@ -90,7 +92,7 @@ def rhythm(out, winter=""):
                 if n >= 8:
                     rows.append((r.season, r.date, r.time, k, round(float(at[first]), 1), n, round(float(gap[first : first + n].mean()), 4)))
                 first += n if n >= 8 else 1
-    save(pd.DataFrame(rows, columns=["season", "date", "time", "train", "from_s", "gaps", "gap_s"]), "winter-strict.csv" if winter else "strict.csv")
+    save(pd.DataFrame(rows, columns=["season", "date", "time", "train", "from_s", "gaps", "gap_s"]), name)
 
 
 def pictures(every):

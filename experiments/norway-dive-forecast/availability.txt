@@ -1,0 +1,26 @@
+UTC block sw16_134 sw16_135 sw16_136
+UTC block sw19_243 sw19_244 sw19_245
+UTC block sw19_253 sw19_254 sw19_255
+Intersecting recorder spans sw19_244a sw19_245a 448.1 min
+Intersecting recorder spans sw19_254a sw19_255b 398.57 min
+Intersecting recorder spans sw19_254a sw19_255c 364.01 min
+Intersecting recorder spans sw19_254a sw19_255d 232.0 min
+indexed minutes 68 completed 64 late_only 4 unverified_with_unknown 0 rows 210 late 7 unknown 0 exact 1 min_median_slack_s 0.000000 41.328266
+movement candidate_minutes=68 known_history=66 after_prior_screen=29 at_issue=29 missing_future_marked=0 missing_future_control=810 marks=299
+Excluded at eligible sw08_152=3 sw09_141=22 sw10_149=2 sw16_134=4 sw17_182=2 sw19_241=2 sw19_253=3 sw19_259=1
+eligible minutes 29 completed 27 late_only 2 unverified_with_unknown 0 rows 74 late 4 unknown 0 exact 1 min_median_slack_s 0.000000 23.170000
+Excluded at scored sw16_131=1
+scored minutes 28 completed 26 late_only 2 unverified_with_unknown 0 rows 72 late 4 unknown 0 exact 1 min_median_slack_s 0.000000 22.635000
+Excluded at paired sw08_152=2 sw09_141=4 sw09_160=1 sw10_149=1 sw16_134=1 sw17_182=2 sw19_241=1 sw19_259=1
+paired minutes 15 completed 15 late_only 0 unverified_with_unknown 0 rows 44 late 1 unknown 0 exact 1 min_median_slack_s 0.000000 25.000000
+entry candidate_minutes=68 known_history=66 after_prior_screen=29 at_issue=19 missing_future_marked=0 missing_future_control=134 marks=299
+Excluded at eligible sw08_152=3 sw09_141=23 sw09_160=1 sw10_149=3 sw16_134=5 sw17_182=2 sw17_186=1 sw19_241=4 sw19_248=1 sw19_253=5 sw19_259=1
+eligible minutes 19 completed 18 late_only 1 unverified_with_unknown 0 rows 54 late 2 unknown 0 exact 1 min_median_slack_s 0.000000 26.150000
+Excluded at scored sw16_131=1
+scored minutes 18 completed 17 late_only 1 unverified_with_unknown 0 rows 52 late 2 unknown 0 exact 1 min_median_slack_s 0.000000 25.900000
+Excluded at paired sw08_152=3 sw09_141=3 sw16_134=1 sw17_179=1 sw17_182=2 sw19_241=1 sw19_259=1
+paired minutes 6 completed 6 late_only 0 unverified_with_unknown 0 rows 25 late 0 unknown 0 exact 0 min_median_slack_s 10.100000 34.550000
+recount movement scored 26 of 28 min_median_slack_s 0.000000 22.635000
+recount movement paired 15 of 15 min_median_slack_s 0.000000 25.000000
+recount entry scored 17 of 18 min_median_slack_s 0.000000 25.900000
+recount entry paired 6 of 6 min_median_slack_s 10.100000 34.550000

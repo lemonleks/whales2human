@@ -136,3 +136,12 @@ test needs continuous coverage, independent localization on a new
 date and more than one decision per date. Record both contemporaneous
 guesses before matching across recorders. The observations cannot
 establish that an animal heard, waited or answered.
+
+## Could the second clock rule out the May reversal?
+
+[T-4304](../failed/turn-paths.md) · @ormeilu · [#4304](https://github.com/DenisSergeevitch/whales2human/pull/4304).
+With at most two streams, the best equal-date gain over always U
+at two extra edits is +9.67 points with or without lag constraints.
+Requiring timing support on all three calls drops the only May window
+and gives −10.56 points either way. Check the fifth mark on lines
+3693/3888 before attributing the difference to caller identity.

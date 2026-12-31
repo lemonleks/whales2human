@@ -116,6 +116,18 @@ unequal histories can make assignments nonexchangeable.
   B started later. Loss rose .330 bits. The largest development date
   win, 090b, contains only early cues. It cannot compare both halves.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the development
+gain is .0115 bits, and with the joined codas cut apart too .0105. It
+then hangs on one row: with the starting times of S01 for the codas of
+line 3228 it is .0072 and misses the .01 that were asked. The reassigned
+labels give .0119, .0091 and .0060, so the forecast beats them or not
+depending on that row too. It beats 811, 815 and 681 of 999 shifts
+(published 837). We cannot separate a response from shared timing, as
+before.
+
 ### Why the crude difference can mislead
 
 **Post hoc diagnostic** [specified after both scores](https://github.com/artkruglov/whales2human/commit/58169b94319939990735154e0037074643242f3d).

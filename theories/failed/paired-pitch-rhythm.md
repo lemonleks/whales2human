@@ -4,6 +4,8 @@
 
 **Retire this forecast.** After a regular opening, giving the caller's prior rhythm a fifth of the forecast made the other tag's next five seconds of pitch harder to predict. It helped 38 times and hurt 59 times. Mean correlation fell on every date. Only six openings were irregular, too few to say whether regularity itself matters.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired, on 1 April 2015 it rose, by .0019 instead of falling by .0024. It helped 40 times and hurt 59 times, and the grouped loss is .0248 instead of .0254.
+
 ## Timing without copying the angle
 
 Two whales could tilt up and down together while pointing in different directions. [#1361](even-pitch.md) found that predicting a shift toward the caller's angle increased error. [#653](pitch-continuity.md) tested disruption of one animal's pitch cycle. Here we strip out the angle, trend and size of the swing and ask whether adding the **other tag's rhythm** helps.

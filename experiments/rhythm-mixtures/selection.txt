@@ -1,0 +1,21 @@
+{
+  "hashes": {
+    "compare.py": "7638fed51bf5ec103188371ecb5477e9e95aa99bb3d3a2750dc88663b007c6c9",
+    "cross_reader.py": "4d2b3ae5af8abbd44ca5071839e72cfed2fd3ae9f9c6defcbf3fb2bb276621fb",
+    "d3.py": "0557f79cfabae9ca524a4ca2d41889f918e76200d28b3fc8c184d1b9b3c2f5d6",
+    "decisions.md": "d9d7fcb89b2d5512d41d9a42f2e78831e0f7f181acf99c4e1209349763ccabdf",
+    "estimate.py": "91ae842920d9e2159feec4c80298038734f0c42e8208b51b289b2ff5c394266a",
+    "independent.py": "90c5f103d754b152de2e0093b0d68efa3df298fdc41fa88b6e3e8e1bc0dcf480",
+    "panels.py": "07b14ba5876c42f076ed1112f0697a389a15a42f39b3e493ba207f89b8ce6783",
+    "plan.md": "7f0ccdfd5b8ae8e7b6534ef7efa5f8bf9389deae02f12de0525dbd7fb47a0e3d",
+    "recount.py": "94cdc6722e5196d7fe0a732af8afca21caad04e948b9e2a2b906451ed9d2843b",
+    "scenes.py": "4b93763921d4d1bce14cf04298efde34580e547bb50713af522e096abb6a019d",
+    "score.py": "7640b658e14f444a92a431be939be8e720b8332858635bb02ca425e347207aa0"
+  },
+  "readers": [
+    [
+      "B",
+      4.25
+    ]
+  ]
+}

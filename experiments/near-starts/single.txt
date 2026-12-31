@@ -1,0 +1,3 @@
+471 listed codas alone: found 382, clean 261, found as two rows 2, with a false second voice 0
+put into 2352 stretches of other recordings: found 1921, clean 1312, with a pair of two whales 0
+GATE 3: pass

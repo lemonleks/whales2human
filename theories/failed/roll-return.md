@@ -72,6 +72,18 @@ folds. Repeating recent movement still beat that augmented model.
 This diagnostic can pick up prior motion, selection or differences
 between recordings. It cannot establish which produced the pattern.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+repeating the recent movement loses to that model, .8746 against .7133. In
+the rechecks below the 246 cases gain +.001160 forward instead of losing
+.002154. But this is a forecast of roll, and the roll of the repair
+[failed its
+checks](../../experiments/posture-audit/README.md#what-this-cannot-clear).
+So both new numbers are open. The frozen forecast still loses, .0237
+instead of .0334.
+
 | Tag | Pairs | Flagged | Forward gain | Earlier gain |
 | --- | ---: | ---: | ---: | ---: |
 | 106a | 3 | 0 | −.04534 | +.06329 |
@@ -129,6 +141,16 @@ The planned last-to-first rotation gave −.011054 with ten positive
 slopes. Moving the first to last instead gives −.018880 with none.
 We kept the original control. An independent implementation
 reproduced the shuffle means, tail counts and both rotations.
+
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired three checks turn.
+Calls rotated from last to first gain .0015 (with the joined codas cut
+apart too .0068), where they had lost. No omission of a date turns the
+loss into a gain any more, not that of 100a either (−.0098 and −.0140).
+And equal weight for every case loses forward too (−.0032 and −.0035).
+All of it speaks against the forecast, which fails as before.
 
 **One small date changes the result.** On 100a, S19A lines 2916 → 2917,
 the observed value was 3.1590. The baseline predicted 2.2382. Adding

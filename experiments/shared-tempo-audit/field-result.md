@@ -4,6 +4,8 @@
 
 **The forecast failed.** At one second after another voice started, adding its first two intervals to the wearer's recent history and motion **raised error by 10.71%** on 161 marked returns. A single opening differs sharply across releases. Using the earlier version for that one predictor changed the loss to a **1.25% gain**. Neither result meets the planned 5% improvement. Where we could compare the latest and an older opening, the older one did better even after screening short intervals.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* that opening [lists two clicks twice](../../experiments/s19a-rows/README.md), S19A line 3462. With every click once the two intervals lower the error by 1.4%, and by 0.6% to 2.2% without any one group. By the plan that is "inconclusive": it asks for 5% and calls only a loss a failure.
+
 ## What was predictable in principle?
 
 The [simulation](README.md) shows how a shared change can give a cue predictive value. Here we test whether there is a useful gain to explain when a forecast already knows something about the wearer's activity. [T-269](../../theories/current/tempo-following.md) knew the delay to the marked return. [#9](../../theories/failed/tempo-forecast.md) required five clicks. We reuse their seven development dates plus six studied dates. [#2100](../../theories/failed/body-clocks.md) measured the time between starts on overlapping deployments. Our outcome is the **mean of the first two intervals within** the next marked wearer coda. We condition on a later start and ask how fast it opens.

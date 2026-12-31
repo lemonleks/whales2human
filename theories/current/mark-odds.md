@@ -10,6 +10,15 @@ the clocks separately for each date, without using the joining
 indicator, beat that rule in hindsight. And on the last year's 17
 joined opportunities the proposed adjustment lost.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [every click listed
+once](../../experiments/s19a-rows/README.md) halving the odds
+improves the score on seven of ten dates, and the same with the
+joined codas cut apart. The count is 92 of 249 against 135.0, and 93
+of 251 against 134.4. The planned test passes as before, and the
+rule still loses to a separate correction per date.
+
 **The same forecasts need no joining label.** On all 767 decisions
 with an outcome, the rule can instead halve the odds of another
 non-wearer start if the last start was credited to a non-wearer.

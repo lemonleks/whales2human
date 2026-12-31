@@ -4,6 +4,8 @@
 
 **Inconclusive.** In the [Dominica annotations](../../SOURCES.md#s19a-retagged-deployment), B continued past five in 6/18 returns after A reached six, against 29/171 after A stopped earlier. But once we knew B's first four intervals, previous length category and time away, adding A's length cut mean squared probability error by just **0.000165**. We wanted 0.005. Both forecasts missed 33 of 189 at a half-probability threshold.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired the tiny gain is a tiny loss, −0.00057, −0.00047 with the joined codas cut apart too and −0.00017 without the 77 changed rows. The verdict stays.
+
 **Only 18 returns followed long calls.** Even strong synthetic associations often missed the threshold in the [review checks](#how-much-could-this-comparison-detect).
 
 This extends the [coda choice guide](coda-choice-summary.md), [T-896](../failed/heard-count.md) and [#235](../failed/sixth.md). [#3092](https://github.com/DenisSergeevitch/whales2human/pull/3092) shows the appeal of guessing five. Here we wait until click five, when B's rhythm is already observable. We can ask about finishing the current coda only. The comparison cannot detect an influence already expressed in B's opening.

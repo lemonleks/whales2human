@@ -116,6 +116,14 @@ error from 13.472° to 14.239°. At +1 s, 24 changed. Error fell from
 win status at −1 s and 1478 at +1 s. These are stress tests with
 fixed links, outside the nominal forecast.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+the error at +1 s falls from 8.851° to 8.476°, which is below holding at
+8.733°. At the planned time the forecast still loses, by 1.15°, so it
+stays retired.
+
 After seeing that reversal, Codex recorded a follow-up and rebuilt
 the errors from each pair of source lines and sensor arrays with a
 second calculation. All 142 nominal forecasts agreed within 1e−9°.

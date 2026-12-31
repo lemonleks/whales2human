@@ -16,6 +16,17 @@ keep its number of changes gives **.097**. Letting the first voice
 move too brings that last tail back to **.044**. The apparent
 coordination remains an open lead.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired 120 joint changes
+are left, and the five tails are .034, .051, .068, .031 and .038 in the
+order of the table below, so they still fall on both sides of .05. With
+the joined codas cut apart too 109 are left, and all five lie above it
+(.062, .081, .098, .059 and .067). Without the 77 changed rows they are
+.030, .044, .070, .028 and .027. The apparent coordination remains no
+more than an open lead.
+
 ## What changes in the comparison?
 
 A step runs from a recorded voice's coda to its next one. A pair
@@ -49,6 +60,13 @@ interval lies above .05 as predicted. Freeing the first voice
 assumes its starting point too is random. Shared activity, real
 beginnings of exchanges and annotation choices can break the
 random-start assumption in either comparison.
+
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the primary
+interval is .0474 to .0535, which includes .05. With the joined codas
+cut apart too it is .0770 to .0846, above it as predicted.
 
 A [separate implementation](../../experiments/switch-cuts/README.md#independent-reconstruction)
 gets the same score and a primary tail of .05605 in 39,999 new

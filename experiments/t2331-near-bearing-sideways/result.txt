@@ -1,0 +1,42 @@
+2017-2018 eligible 38 169 exclusions {'candidate_under_5_degrees': 48, 'missing_candidate_history': 236, 'missing_target_bearing_or_range': 10, 'missing_target_speed': 19793, 'no_near_candidate': 445, 'no_wide_candidate': 314, 'recording_start_excluded': 9}
+2018-2019 eligible 12 34 exclusions {'candidate_under_5_degrees': 7, 'missing_candidate_history': 51, 'missing_target_bearing_or_range': 5, 'missing_target_speed': 26980, 'no_near_candidate': 74, 'no_wide_candidate': 52, 'recording_start_excluded': 11}
+2019-2020 eligible 29 54 exclusions {'candidate_under_5_degrees': 8, 'missing_candidate_history': 60, 'missing_target_bearing_or_range': 2, 'missing_target_speed': 16813, 'no_near_candidate': 84, 'no_wide_candidate': 59, 'recording_start_excluded': 10}
+near: fit=12/6 dates evaluation=67/13 dates
+MSE own/older/recent 0.555074 0.549740 0.433000
+gain vs own/older +21.992% [+0.480, +38.617] +21.235% [-8.272, +46.580]
+omission ranges [+15.003, +29.722] [+2.767, +27.798]
+largest 2018-09-11 12
+recent loses vs own/older 26 34 of 67
+2018-07-14 8 0.889737 0.456490 0.549345
+2018-09-10 9 0.753255 1.138913 1.087164
+2018-09-11 12 0.761242 0.460227 0.565142
+2018-10-04 3 0.426092 0.131734 0.184334
+2018-10-06 6 1.289099 0.892272 1.113228
+2020-06-07 2 0.318689 0.269479 0.284990
+2020-06-09 2 1.375015 2.040740 0.664397
+2020-06-12 2 0.259437 0.290100 0.267360
+2020-06-15 4 0.346463 0.351839 0.163559
+2020-06-21 2 0.312006 0.206544 0.234472
+2020-06-26 10 0.264668 0.315455 0.253315
+2020-07-06 6 0.215604 0.474410 0.249347
+2020-08-17 1 0.004654 0.118413 0.012353
+near: insufficient coverage
+wide: fit=34/10 dates evaluation=223/12 dates
+MSE own/older/recent 0.607836 0.599239 0.578322
+gain vs own/older +4.856% [-6.407, +14.519] +3.491% [-4.617, +9.669]
+omission ranges [+2.452, +7.863] [+1.345, +6.760]
+largest 2018-09-10 88
+recent loses vs own/older 99 109 of 223
+2018-09-10 88 0.890934 0.861167 0.787341
+2018-09-11 42 0.755300 0.722858 0.741674
+2018-10-04 14 0.555325 0.760070 0.731017
+2018-10-06 25 0.747980 0.703302 0.609276
+2020-06-07 1 0.039906 0.073419 0.116685
+2020-06-08 2 1.259866 1.253226 1.082081
+2020-06-09 3 0.983007 0.946958 1.118012
+2020-06-15 10 0.545275 0.565672 0.525435
+2020-06-26 15 0.325633 0.297037 0.261567
+2020-07-03 1 0.425268 0.407852 0.374859
+2020-07-04 6 0.440884 0.302850 0.254742
+2020-07-06 16 0.324655 0.296460 0.337171
+wide: insufficient coverage

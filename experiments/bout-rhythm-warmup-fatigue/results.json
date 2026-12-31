@@ -1,0 +1,2604 @@
+{
+  "experiment": "bout-rhythm-warmup-fatigue",
+  "frozen_plan_commit": "26b91b028c",
+  "seeds": {
+    "bootstrap": 202612291,
+    "permutation": 202612292
+  },
+  "draws": {
+    "bootstrap": 4000,
+    "permutation": 4000
+  },
+  "verified_sha256": {
+    "S19A": "17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856",
+    "S782M": "67148f6eed6d8373755eabe9409941e4fc033d34c365949d3a77897f5ebe2d71",
+    "coda_pairs": "61ef598949fd2ba1bf3dacbc674aa67f7cd0dfe9d4046959bfd87bea0fb45c8b"
+  },
+  "hygiene_counts": {
+    "S19A": {
+      "raw_rows": 3933,
+      "raw_focal_rows": 1423,
+      "valid_all_rows": 3813,
+      "valid_focal_before_dedup": 1385,
+      "dropped_ici_hygiene": 60,
+      "dropped_ici_hygiene_focal": 12,
+      "dropped_nclicks_lt3_or_gt41": 1,
+      "dropped_nclicks_lt3_or_gt41_focal": 1,
+      "dropped_sw106a_cutoff": 59,
+      "dropped_sw106a_cutoff_focal": 25,
+      "canonical_dates": [
+        "2014-04-16",
+        "2014-04-24",
+        "2014-04-29",
+        "2015-03-02",
+        "2015-03-19",
+        "2015-03-26",
+        "2015-03-31",
+        "2015-04-01",
+        "2015-04-07",
+        "2015-04-10",
+        "2016-04-12",
+        "2016-04-24",
+        "2016-05-12",
+        "2016-05-13"
+      ],
+      "n_canonical_dates": 14,
+      "n_raw_tags": 23,
+      "raw_dual_focal_pairs_count": 51,
+      "valid_dual_focal_pairs_count": 51,
+      "drop_second_dual_lines": [
+        2344,
+        2345,
+        2348,
+        2350,
+        2351,
+        2512,
+        2514,
+        2516,
+        2713,
+        2714,
+        2715,
+        2716,
+        2717,
+        2718,
+        3590,
+        3591,
+        3592,
+        3593,
+        3594,
+        3595,
+        3596,
+        3597,
+        3598,
+        3599,
+        3600,
+        3601,
+        3623,
+        3624,
+        3625,
+        3626,
+        3627,
+        3628,
+        3629,
+        3630,
+        3667,
+        3668,
+        3669,
+        3670,
+        3671,
+        3672,
+        3673,
+        3674,
+        3675,
+        3676,
+        3677,
+        3678,
+        3679,
+        3680,
+        3681,
+        3682,
+        3683
+      ],
+      "drop_both_dual_lines_count": 102,
+      "drop_global_second_in_valid_focal": 121,
+      "retained_focal_coda_pairs_dedup": 1334,
+      "retained_focal_drop_both_dual": 1283,
+      "retained_focal_single_tag": 1156,
+      "single_tag_chosen": {
+        "2014-04-16": "sw106b",
+        "2014-04-24": "sw114b",
+        "2014-04-29": "sw119a",
+        "2015-03-02": "sw061b",
+        "2015-03-19": "sw078a",
+        "2015-03-26": "sw085a",
+        "2015-03-31": "sw090a",
+        "2015-04-01": "sw091a",
+        "2015-04-07": "sw097a",
+        "2015-04-10": "sw100b",
+        "2016-04-12": "sw103a",
+        "2016-04-24": "sw115b",
+        "2016-05-12": "sw133a",
+        "2016-05-13": "sw134a"
+      }
+    },
+    "S782M": {
+      "raw_rows": 5291,
+      "clean_valid_rows": 4878,
+      "clean_dedup_rows": 4861,
+      "clean_t3340_dedup_rows": 4848,
+      "dropped_contam": 412,
+      "raw_exact_dups": 19,
+      "raw_exact_dups_BAL": 19,
+      "clean_exact_dups_removed": 17,
+      "dropped_ici_hygiene": 1
+    }
+  },
+  "verdict": "HETEROGENEOUS_OR_NULL",
+  "destination": "theories/failed/bout-rhythm-warmup-fatigue.md",
+  "decision_checks": {
+    "warmup": {
+      "s19a_clear": false,
+      "s782m_clear": false,
+      "cross_ocean_clear": false
+    },
+    "fatigue": {
+      "s19a_clear": false,
+      "s782m_clear": false,
+      "cross_ocean_clear": false
+    }
+  },
+  "S19A_primary": {
+    "n_codas": 863,
+    "n_obs": 863,
+    "n_runs": 114,
+    "n_dates": 14,
+    "median_run_len": 6.0,
+    "max_run_len": 27,
+    "beta_pooled": -0.003979,
+    "beta_eq_date": -0.001148,
+    "n_dates_neg": 9,
+    "n_dates_pos": 5,
+    "boot_ci95_pooled": [
+      -0.008675,
+      0.002268
+    ],
+    "boot_ci95_eq_date": [
+      -0.007245,
+      0.005599
+    ],
+    "perm_p_pooled": 0.014496,
+    "perm_p_eq_date": 0.63984,
+    "lodo_pooled": {
+      "min": -0.005859,
+      "min_drop_date": "2015-03-31",
+      "max": -0.001259,
+      "max_drop_date": "2015-03-02",
+      "all_same_sign": true
+    },
+    "lodo_eq_date": {
+      "min": -0.00355,
+      "min_drop_date": "2016-04-24",
+      "max": 0.000413,
+      "max_drop_date": "2016-05-12",
+      "all_same_sign": false
+    }
+  },
+  "S19A_sensitivities": {
+    "unnormalized_k": {
+      "n_codas": 863,
+      "n_obs": 863,
+      "n_runs": 114,
+      "n_dates": 14,
+      "median_run_len": 6.0,
+      "max_run_len": 27,
+      "beta_pooled": -0.000399,
+      "beta_eq_date": -6.1e-05,
+      "n_dates_neg": 10,
+      "n_dates_pos": 4,
+      "boot_ci95_pooled": [
+        -0.000866,
+        0.000111
+      ],
+      "boot_ci95_eq_date": [
+        -0.001168,
+        0.001362
+      ],
+      "perm_p_pooled": 0.013247,
+      "perm_p_eq_date": 0.92027,
+      "lodo_pooled": {
+        "min": -0.000515,
+        "min_drop_date": "2015-03-26",
+        "max": -0.000217,
+        "max_drop_date": "2015-03-02",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.000644,
+        "min_drop_date": "2016-04-24",
+        "max": 0.000145,
+        "max_drop_date": "2016-05-12",
+        "all_same_sign": false
+      }
+    },
+    "pos_ge_1_guard": {
+      "n_codas": 863,
+      "n_obs": 749,
+      "n_runs": 114,
+      "n_dates": 14,
+      "median_run_len": 6.0,
+      "max_run_len": 27,
+      "beta_pooled": -0.000438,
+      "beta_eq_date": 0.00279,
+      "n_dates_neg": 6,
+      "n_dates_pos": 8,
+      "boot_ci95_pooled": [
+        -0.003139,
+        0.003731
+      ],
+      "boot_ci95_eq_date": [
+        -0.002632,
+        0.008551
+      ],
+      "perm_p_pooled": 0.797801,
+      "perm_p_eq_date": 0.379155,
+      "lodo_pooled": {
+        "min": -0.001757,
+        "min_drop_date": "2015-03-31",
+        "max": 0.000914,
+        "max_drop_date": "2015-03-02",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": 0.000893,
+        "min_drop_date": "2016-04-24",
+        "max": 0.004345,
+        "max_drop_date": "2016-05-12",
+        "all_same_sign": true
+      }
+    },
+    "drop_both_dual_focal": {
+      "n_codas": 821,
+      "n_obs": 821,
+      "n_runs": 108,
+      "n_dates": 14,
+      "median_run_len": 6.0,
+      "max_run_len": 27,
+      "beta_pooled": -0.004228,
+      "beta_eq_date": -0.001196,
+      "n_dates_neg": 9,
+      "n_dates_pos": 5,
+      "boot_ci95_pooled": [
+        -0.009078,
+        0.002407
+      ],
+      "boot_ci95_eq_date": [
+        -0.007344,
+        0.005561
+      ],
+      "perm_p_pooled": 0.008248,
+      "perm_p_eq_date": 0.603599,
+      "lodo_pooled": {
+        "min": -0.00618,
+        "min_drop_date": "2015-03-31",
+        "max": -0.001409,
+        "max_drop_date": "2015-03-02",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.003601,
+        "min_drop_date": "2016-04-24",
+        "max": 0.000361,
+        "max_drop_date": "2016-05-12",
+        "all_same_sign": false
+      }
+    },
+    "single_tag_per_day": {
+      "n_codas": 737,
+      "n_obs": 737,
+      "n_runs": 97,
+      "n_dates": 14,
+      "median_run_len": 6.0,
+      "max_run_len": 27,
+      "beta_pooled": -0.004464,
+      "beta_eq_date": -0.001826,
+      "n_dates_neg": 9,
+      "n_dates_pos": 5,
+      "boot_ci95_pooled": [
+        -0.008969,
+        0.001821
+      ],
+      "boot_ci95_eq_date": [
+        -0.007666,
+        0.004766
+      ],
+      "perm_p_pooled": 0.010747,
+      "perm_p_eq_date": 0.484629,
+      "lodo_pooled": {
+        "min": -0.00637,
+        "min_drop_date": "2015-03-31",
+        "max": -0.001282,
+        "max_drop_date": "2015-03-02",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.00428,
+        "min_drop_date": "2016-04-24",
+        "max": -0.000317,
+        "max_drop_date": "2016-05-12",
+        "all_same_sign": true
+      }
+    },
+    "global_coda_pairs_second": {
+      "n_codas": 811,
+      "n_obs": 811,
+      "n_runs": 107,
+      "n_dates": 14,
+      "median_run_len": 6.0,
+      "max_run_len": 27,
+      "beta_pooled": -0.003582,
+      "beta_eq_date": -0.000989,
+      "n_dates_neg": 9,
+      "n_dates_pos": 5,
+      "boot_ci95_pooled": [
+        -0.008387,
+        0.002937
+      ],
+      "boot_ci95_eq_date": [
+        -0.007116,
+        0.005764
+      ],
+      "perm_p_pooled": 0.031742,
+      "perm_p_eq_date": 0.705824,
+      "lodo_pooled": {
+        "min": -0.005586,
+        "min_drop_date": "2015-03-31",
+        "max": -0.000445,
+        "max_drop_date": "2015-03-02",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.003377,
+        "min_drop_date": "2016-04-24",
+        "max": 0.000585,
+        "max_drop_date": "2016-05-12",
+        "all_same_sign": false
+      }
+    },
+    "T_bout_5s": {
+      "n_codas": 730,
+      "n_obs": 730,
+      "n_runs": 108,
+      "n_dates": 14,
+      "median_run_len": 6.0,
+      "max_run_len": 22,
+      "beta_pooled": -0.001542,
+      "beta_eq_date": 0.000342,
+      "n_dates_neg": 8,
+      "n_dates_pos": 6,
+      "boot_ci95_pooled": [
+        -0.003941,
+        0.001822
+      ],
+      "boot_ci95_eq_date": [
+        -0.004188,
+        0.005978
+      ],
+      "perm_p_pooled": 0.335916,
+      "perm_p_eq_date": 0.885529,
+      "lodo_pooled": {
+        "min": -0.002497,
+        "min_drop_date": "2015-03-31",
+        "max": 5.5e-05,
+        "max_drop_date": "2015-03-02",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.001945,
+        "min_drop_date": "2016-04-24",
+        "max": 0.001165,
+        "max_drop_date": "2016-05-13",
+        "all_same_sign": false
+      }
+    },
+    "T_bout_20s": {
+      "n_codas": 933,
+      "n_obs": 933,
+      "n_runs": 109,
+      "n_dates": 14,
+      "median_run_len": 7.0,
+      "max_run_len": 27,
+      "beta_pooled": -0.005167,
+      "beta_eq_date": -0.004288,
+      "n_dates_neg": 9,
+      "n_dates_pos": 5,
+      "boot_ci95_pooled": [
+        -0.00938,
+        0.001469
+      ],
+      "boot_ci95_eq_date": [
+        -0.009417,
+        0.000588
+      ],
+      "perm_p_pooled": 0.001,
+      "perm_p_eq_date": 0.037741,
+      "lodo_pooled": {
+        "min": -0.007391,
+        "min_drop_date": "2015-03-31",
+        "max": -0.002945,
+        "max_drop_date": "2015-03-02",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.005566,
+        "min_drop_date": "2014-04-24",
+        "max": -0.00246,
+        "max_drop_date": "2016-05-12",
+        "all_same_sign": true
+      }
+    },
+    "onset_gap_10s": {
+      "n_codas": 854,
+      "n_obs": 854,
+      "n_runs": 116,
+      "n_dates": 14,
+      "median_run_len": 6.0,
+      "max_run_len": 23,
+      "beta_pooled": -0.003509,
+      "beta_eq_date": -0.001056,
+      "n_dates_neg": 9,
+      "n_dates_pos": 5,
+      "boot_ci95_pooled": [
+        -0.007695,
+        0.002255
+      ],
+      "boot_ci95_eq_date": [
+        -0.00711,
+        0.00562
+      ],
+      "perm_p_pooled": 0.026493,
+      "perm_p_eq_date": 0.667083,
+      "lodo_pooled": {
+        "min": -0.005307,
+        "min_drop_date": "2015-03-31",
+        "max": -0.001386,
+        "max_drop_date": "2015-03-02",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.00345,
+        "min_drop_date": "2016-04-24",
+        "max": 0.000512,
+        "max_drop_date": "2016-05-12",
+        "all_same_sign": false
+      }
+    },
+    "decision_tree_type": {
+      "n_codas": 857,
+      "n_obs": 857,
+      "n_runs": 113,
+      "n_dates": 14,
+      "median_run_len": 6.0,
+      "max_run_len": 27,
+      "beta_pooled": -0.003931,
+      "beta_eq_date": -0.001301,
+      "n_dates_neg": 9,
+      "n_dates_pos": 5,
+      "boot_ci95_pooled": [
+        -0.008414,
+        0.002095
+      ],
+      "boot_ci95_eq_date": [
+        -0.007333,
+        0.005465
+      ],
+      "perm_p_pooled": 0.012997,
+      "perm_p_eq_date": 0.582854,
+      "lodo_pooled": {
+        "min": -0.005818,
+        "min_drop_date": "2015-03-31",
+        "max": -0.001476,
+        "max_drop_date": "2015-03-02",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.003713,
+        "min_drop_date": "2016-04-24",
+        "max": 0.000249,
+        "max_drop_date": "2016-05-12",
+        "all_same_sign": false
+      }
+    },
+    "all_whales_no_focal": {
+      "n_codas": 1758,
+      "n_obs": 1758,
+      "n_runs": 176,
+      "n_dates": 14,
+      "median_run_len": 7.0,
+      "max_run_len": 62,
+      "beta_pooled": 0.000421,
+      "beta_eq_date": 0.000513,
+      "n_dates_neg": 7,
+      "n_dates_pos": 7,
+      "boot_ci95_pooled": [
+        -0.002407,
+        0.003577
+      ],
+      "boot_ci95_eq_date": [
+        -0.003341,
+        0.004561
+      ],
+      "perm_p_pooled": 0.771807,
+      "perm_p_eq_date": 0.75906,
+      "lodo_pooled": {
+        "min": -0.000423,
+        "min_drop_date": "2016-05-12",
+        "max": 0.001118,
+        "max_drop_date": "2015-04-01",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.000583,
+        "min_drop_date": "2014-04-24",
+        "max": 0.001462,
+        "max_drop_date": "2016-04-24",
+        "all_same_sign": false
+      }
+    }
+  },
+  "S19A_per_type": {
+    "1+1+3": {
+      "n_codas": 636,
+      "n_obs": 636,
+      "n_runs": 78,
+      "n_dates": 10,
+      "median_run_len": 6.0,
+      "max_run_len": 27,
+      "beta_pooled": -0.003907,
+      "beta_eq_date": -0.001696,
+      "n_dates_neg": 5,
+      "n_dates_pos": 5,
+      "boot_ci95_pooled": [
+        -0.009428,
+        0.003291
+      ],
+      "boot_ci95_eq_date": [
+        -0.005741,
+        0.00204
+      ],
+      "perm_p_pooled": 0.034991,
+      "perm_p_eq_date": 0.28043,
+      "lodo_pooled": {
+        "min": -0.005914,
+        "min_drop_date": "2015-03-31",
+        "max": 0.000669,
+        "max_drop_date": "2015-03-02",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.002654,
+        "min_drop_date": "2014-04-24",
+        "max": -0.000498,
+        "max_drop_date": "2015-03-02",
+        "all_same_sign": true
+      }
+    },
+    "3D": {
+      "n_codas": 9,
+      "n_obs": 9,
+      "n_runs": 2,
+      "n_dates": 2,
+      "median_run_len": 4.5,
+      "max_run_len": 5,
+      "beta_pooled": 0.027203,
+      "beta_eq_date": 0.027024,
+      "n_dates_neg": 0,
+      "n_dates_pos": 2,
+      "boot_ci95_pooled": [
+        0.023983,
+        0.030066
+      ],
+      "boot_ci95_eq_date": [
+        0.023983,
+        0.030066
+      ],
+      "perm_p_pooled": 0.223194,
+      "perm_p_eq_date": 0.235691,
+      "lodo_pooled": {
+        "min": 0.023983,
+        "min_drop_date": "2016-04-24",
+        "max": 0.030066,
+        "max_drop_date": "2015-03-19",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": 0.023983,
+        "min_drop_date": "2016-04-24",
+        "max": 0.030066,
+        "max_drop_date": "2015-03-19",
+        "all_same_sign": true
+      }
+    },
+    "4R2": {
+      "n_codas": 13,
+      "n_obs": 13,
+      "n_runs": 2,
+      "n_dates": 1,
+      "median_run_len": 6.5,
+      "max_run_len": 7,
+      "beta_pooled": 0.013066,
+      "beta_eq_date": 0.013066,
+      "n_dates_neg": 0,
+      "n_dates_pos": 1
+    },
+    "5R1": {
+      "n_codas": 163,
+      "n_obs": 163,
+      "n_runs": 24,
+      "n_dates": 9,
+      "median_run_len": 6.0,
+      "max_run_len": 14,
+      "beta_pooled": -0.008376,
+      "beta_eq_date": -0.006873,
+      "n_dates_neg": 6,
+      "n_dates_pos": 3,
+      "boot_ci95_pooled": [
+        -0.016539,
+        0.005219
+      ],
+      "boot_ci95_eq_date": [
+        -0.018654,
+        0.004365
+      ],
+      "perm_p_pooled": 0.035741,
+      "perm_p_eq_date": 0.195951,
+      "lodo_pooled": {
+        "min": -0.011521,
+        "min_drop_date": "2015-03-31",
+        "max": -0.001315,
+        "max_drop_date": "2015-04-01",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.010301,
+        "min_drop_date": "2014-04-24",
+        "max": -0.003372,
+        "max_drop_date": "2015-03-19",
+        "all_same_sign": true
+      }
+    },
+    "5R2": {
+      "n_codas": 22,
+      "n_obs": 22,
+      "n_runs": 4,
+      "n_dates": 3,
+      "median_run_len": 5.5,
+      "max_run_len": 7,
+      "beta_pooled": -0.001786,
+      "beta_eq_date": 0.0007,
+      "n_dates_neg": 1,
+      "n_dates_pos": 2,
+      "boot_ci95_pooled": [
+        -0.008815,
+        0.008473
+      ],
+      "boot_ci95_eq_date": [
+        -0.008815,
+        0.008473
+      ],
+      "perm_p_pooled": 0.741315,
+      "perm_p_eq_date": 0.903774,
+      "lodo_pooled": {
+        "min": -0.004939,
+        "min_drop_date": "2014-04-29",
+        "max": 0.005288,
+        "max_drop_date": "2015-03-31",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.003186,
+        "min_drop_date": "2014-04-29",
+        "max": 0.005458,
+        "max_drop_date": "2015-03-31",
+        "all_same_sign": false
+      }
+    },
+    "5R3": {
+      "n_codas": 16,
+      "n_obs": 16,
+      "n_runs": 3,
+      "n_dates": 1,
+      "median_run_len": 6.0,
+      "max_run_len": 6,
+      "beta_pooled": -0.002125,
+      "beta_eq_date": -0.002125,
+      "n_dates_neg": 1,
+      "n_dates_pos": 0
+    },
+    "9i": {
+      "n_codas": 4,
+      "n_obs": 4,
+      "n_runs": 1,
+      "n_dates": 1,
+      "median_run_len": 4.0,
+      "max_run_len": 4,
+      "beta_pooled": 0.004312,
+      "beta_eq_date": 0.004312,
+      "n_dates_neg": 0,
+      "n_dates_pos": 1
+    }
+  },
+  "S19A_per_unit": {
+    "A": {
+      "n_codas": 273,
+      "n_obs": 273,
+      "n_runs": 35,
+      "n_dates": 3,
+      "median_run_len": 6.0,
+      "max_run_len": 23,
+      "beta_pooled": -0.008526,
+      "beta_eq_date": 0.008442,
+      "n_dates_neg": 1,
+      "n_dates_pos": 2,
+      "boot_ci95_pooled": [
+        -0.011073,
+        0.030066
+      ],
+      "boot_ci95_eq_date": [
+        -0.011073,
+        0.030066
+      ],
+      "perm_p_pooled": 0.022744,
+      "perm_p_eq_date": 0.36016,
+      "lodo_pooled": {
+        "min": -0.010117,
+        "min_drop_date": "2014-04-16",
+        "max": 0.010566,
+        "max_drop_date": "2015-03-02",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.002369,
+        "min_drop_date": "2016-04-24",
+        "max": 0.0182,
+        "max_drop_date": "2015-03-02",
+        "all_same_sign": false
+      }
+    },
+    "F": {
+      "n_codas": 118,
+      "n_obs": 118,
+      "n_runs": 18,
+      "n_dates": 2,
+      "median_run_len": 6.0,
+      "max_run_len": 12,
+      "beta_pooled": 0.005465,
+      "beta_eq_date": 0.002092,
+      "n_dates_neg": 1,
+      "n_dates_pos": 1,
+      "boot_ci95_pooled": [
+        -0.001999,
+        0.006183
+      ],
+      "boot_ci95_eq_date": [
+        -0.001999,
+        0.006183
+      ],
+      "perm_p_pooled": 0.066233,
+      "perm_p_eq_date": 0.83979,
+      "lodo_pooled": {
+        "min": -0.001999,
+        "min_drop_date": "2015-03-31",
+        "max": 0.006183,
+        "max_drop_date": "2015-03-19",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.001999,
+        "min_drop_date": "2015-03-31",
+        "max": 0.006183,
+        "max_drop_date": "2015-03-19",
+        "all_same_sign": false
+      }
+    },
+    "J": {
+      "n_codas": 108,
+      "n_obs": 108,
+      "n_runs": 11,
+      "n_dates": 4,
+      "median_run_len": 8.0,
+      "max_run_len": 23,
+      "beta_pooled": -0.002943,
+      "beta_eq_date": -0.004885,
+      "n_dates_neg": 3,
+      "n_dates_pos": 1,
+      "boot_ci95_pooled": [
+        -0.016418,
+        0.006229
+      ],
+      "boot_ci95_eq_date": [
+        -0.016099,
+        0.006659
+      ],
+      "perm_p_pooled": 0.276181,
+      "perm_p_eq_date": 0.155711,
+      "lodo_pooled": {
+        "min": -0.006223,
+        "min_drop_date": "2014-04-24",
+        "max": 0.00083,
+        "max_drop_date": "2016-05-12",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.010623,
+        "min_drop_date": "2014-04-24",
+        "max": 0.000634,
+        "max_drop_date": "2016-05-12",
+        "all_same_sign": false
+      }
+    },
+    "N": {
+      "n_codas": 4,
+      "n_obs": 4,
+      "n_runs": 1,
+      "n_dates": 1,
+      "median_run_len": 4.0,
+      "max_run_len": 4,
+      "beta_pooled": 0.023983,
+      "beta_eq_date": 0.023983,
+      "n_dates_neg": 0,
+      "n_dates_pos": 1
+    },
+    "S": {
+      "n_codas": 153,
+      "n_obs": 153,
+      "n_runs": 20,
+      "n_dates": 3,
+      "median_run_len": 6.0,
+      "max_run_len": 16,
+      "beta_pooled": -0.008379,
+      "beta_eq_date": -0.00762,
+      "n_dates_neg": 2,
+      "n_dates_pos": 1,
+      "boot_ci95_pooled": [
+        -0.014645,
+        0.000462
+      ],
+      "boot_ci95_eq_date": [
+        -0.014645,
+        0.000462
+      ],
+      "perm_p_pooled": 0.017746,
+      "perm_p_eq_date": 0.064234,
+      "lodo_pooled": {
+        "min": -0.014274,
+        "min_drop_date": "2014-04-29",
+        "max": -0.000319,
+        "max_drop_date": "2015-04-01",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.011661,
+        "min_drop_date": "2014-04-29",
+        "max": -0.004107,
+        "max_drop_date": "2015-04-01",
+        "all_same_sign": true
+      }
+    },
+    "U": {
+      "n_codas": 191,
+      "n_obs": 191,
+      "n_runs": 26,
+      "n_dates": 3,
+      "median_run_len": 6.0,
+      "max_run_len": 27,
+      "beta_pooled": -0.001564,
+      "beta_eq_date": -0.000114,
+      "n_dates_neg": 2,
+      "n_dates_pos": 1,
+      "boot_ci95_pooled": [
+        -0.003882,
+        0.005788
+      ],
+      "boot_ci95_eq_date": [
+        -0.003882,
+        0.005788
+      ],
+      "perm_p_pooled": 0.550362,
+      "perm_p_eq_date": 0.974756,
+      "lodo_pooled": {
+        "min": -0.00259,
+        "min_drop_date": "2015-03-31",
+        "max": -2.6e-05,
+        "max_drop_date": "2015-03-26",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.003064,
+        "min_drop_date": "2015-03-31",
+        "max": 0.001771,
+        "max_drop_date": "2015-03-19",
+        "all_same_sign": false
+      }
+    },
+    "ZZZ": {
+      "n_codas": 16,
+      "n_obs": 16,
+      "n_runs": 3,
+      "n_dates": 1,
+      "median_run_len": 6.0,
+      "max_run_len": 6,
+      "beta_pooled": -0.002125,
+      "beta_eq_date": -0.002125,
+      "n_dates_neg": 1,
+      "n_dates_pos": 0
+    }
+  },
+  "S782M_primary": {
+    "n_codas": 1273,
+    "n_obs": 1273,
+    "n_runs": 209,
+    "n_dates": 70,
+    "median_run_len": 5.0,
+    "max_run_len": 30,
+    "beta_pooled": 0.000253,
+    "beta_eq_date": -0.000585,
+    "n_dates_neg": 43,
+    "n_dates_pos": 27,
+    "boot_ci95_pooled": [
+      -0.003806,
+      0.004414
+    ],
+    "boot_ci95_eq_date": [
+      -0.006733,
+      0.00563
+    ],
+    "perm_p_pooled": 0.890777,
+    "perm_p_eq_date": 0.83879,
+    "lodo_pooled": {
+      "min": -0.000581,
+      "min_drop_date": "2004-08-02",
+      "max": 0.000822,
+      "max_drop_date": "2007-07-25",
+      "all_same_sign": false
+    },
+    "lodo_eq_date": {
+      "min": -0.002054,
+      "min_drop_date": "2008-08-15",
+      "max": 0.000709,
+      "max_drop_date": "2007-07-25",
+      "all_same_sign": false
+    }
+  },
+  "S782M_sensitivities": {
+    "BAL": {
+      "n_codas": 906,
+      "n_obs": 906,
+      "n_runs": 142,
+      "n_dates": 43,
+      "median_run_len": 5.0,
+      "max_run_len": 30,
+      "beta_pooled": -0.000405,
+      "beta_eq_date": -0.002979,
+      "n_dates_neg": 25,
+      "n_dates_pos": 18,
+      "boot_ci95_pooled": [
+        -0.00442,
+        0.00367
+      ],
+      "boot_ci95_eq_date": [
+        -0.008977,
+        0.002762
+      ],
+      "perm_p_pooled": 0.819045,
+      "perm_p_eq_date": 0.236691,
+      "lodo_pooled": {
+        "min": -0.001711,
+        "min_drop_date": "2004-08-02",
+        "max": 0.000182,
+        "max_drop_date": "2020-06-25",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.003941,
+        "min_drop_date": "2013-08-01",
+        "max": -0.001379,
+        "max_drop_date": "2021-06-09",
+        "all_same_sign": true
+      }
+    },
+    "HEL": {
+      "n_codas": 367,
+      "n_obs": 367,
+      "n_runs": 67,
+      "n_dates": 28,
+      "median_run_len": 5.0,
+      "max_run_len": 16,
+      "beta_pooled": 0.001796,
+      "beta_eq_date": 0.002137,
+      "n_dates_neg": 19,
+      "n_dates_pos": 9,
+      "boot_ci95_pooled": [
+        -0.007227,
+        0.011634
+      ],
+      "boot_ci95_eq_date": [
+        -0.010165,
+        0.015033
+      ],
+      "perm_p_pooled": 0.705324,
+      "perm_p_eq_date": 0.710322,
+      "lodo_pooled": {
+        "min": -0.000731,
+        "min_drop_date": "2008-08-15",
+        "max": 0.003763,
+        "max_drop_date": "2007-07-25",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.001515,
+        "min_drop_date": "2008-08-15",
+        "max": 0.005545,
+        "max_drop_date": "2007-07-25",
+        "all_same_sign": false
+      }
+    },
+    "codamax_ge_080": {
+      "n_codas": 1053,
+      "n_obs": 1053,
+      "n_runs": 158,
+      "n_dates": 68,
+      "median_run_len": 5.0,
+      "max_run_len": 42,
+      "beta_pooled": 0.000212,
+      "beta_eq_date": 0.001197,
+      "n_dates_neg": 35,
+      "n_dates_pos": 33,
+      "boot_ci95_pooled": [
+        -0.00447,
+        0.005429
+      ],
+      "boot_ci95_eq_date": [
+        -0.004563,
+        0.007391
+      ],
+      "perm_p_pooled": 0.917521,
+      "perm_p_eq_date": 0.700575,
+      "lodo_pooled": {
+        "min": -0.000816,
+        "min_drop_date": "2014-07-30",
+        "max": 0.001546,
+        "max_drop_date": "2019-05-15",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.000483,
+        "min_drop_date": "2006-07-25",
+        "max": 0.002262,
+        "max_drop_date": "2021-06-09",
+        "all_same_sign": false
+      }
+    },
+    "unnormalized_k": {
+      "n_codas": 1273,
+      "n_obs": 1273,
+      "n_runs": 209,
+      "n_dates": 70,
+      "median_run_len": 5.0,
+      "max_run_len": 30,
+      "beta_pooled": -6.7e-05,
+      "beta_eq_date": 0.000124,
+      "n_dates_neg": 45,
+      "n_dates_pos": 25,
+      "boot_ci95_pooled": [
+        -0.000537,
+        0.00041
+      ],
+      "boot_ci95_eq_date": [
+        -0.001461,
+        0.0018
+      ],
+      "perm_p_pooled": 0.715071,
+      "perm_p_eq_date": 0.876531,
+      "lodo_pooled": {
+        "min": -0.000143,
+        "min_drop_date": "2004-08-02",
+        "max": 6e-06,
+        "max_drop_date": "2007-07-25",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.000361,
+        "min_drop_date": "2008-08-15",
+        "max": 0.000465,
+        "max_drop_date": "2021-06-09",
+        "all_same_sign": false
+      }
+    },
+    "pos_ge_1_guard": {
+      "n_codas": 1273,
+      "n_obs": 1064,
+      "n_runs": 209,
+      "n_dates": 70,
+      "median_run_len": 5.0,
+      "max_run_len": 30,
+      "beta_pooled": -0.000559,
+      "beta_eq_date": 0.000726,
+      "n_dates_neg": 35,
+      "n_dates_pos": 35,
+      "boot_ci95_pooled": [
+        -0.0051,
+        0.00386
+      ],
+      "boot_ci95_eq_date": [
+        -0.005325,
+        0.006914
+      ],
+      "perm_p_pooled": 0.812297,
+      "perm_p_eq_date": 0.806298,
+      "lodo_pooled": {
+        "min": -0.001402,
+        "min_drop_date": "2006-07-27",
+        "max": 0.000262,
+        "max_drop_date": "2014-07-24",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.000464,
+        "min_drop_date": "2006-07-27",
+        "max": 0.001898,
+        "max_drop_date": "2006-07-12",
+        "all_same_sign": false
+      }
+    },
+    "T3340_dedup": {
+      "n_codas": 1261,
+      "n_obs": 1261,
+      "n_runs": 208,
+      "n_dates": 70,
+      "median_run_len": 5.0,
+      "max_run_len": 30,
+      "beta_pooled": 8.2e-05,
+      "beta_eq_date": -0.0007,
+      "n_dates_neg": 43,
+      "n_dates_pos": 27,
+      "boot_ci95_pooled": [
+        -0.003962,
+        0.004192
+      ],
+      "boot_ci95_eq_date": [
+        -0.00678,
+        0.005504
+      ],
+      "perm_p_pooled": 0.963009,
+      "perm_p_eq_date": 0.790802,
+      "lodo_pooled": {
+        "min": -0.000773,
+        "min_drop_date": "2004-08-02",
+        "max": 0.000655,
+        "max_drop_date": "2007-07-25",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.00217,
+        "min_drop_date": "2008-08-15",
+        "max": 0.000592,
+        "max_drop_date": "2007-07-25",
+        "all_same_sign": false
+      }
+    },
+    "with_exact_dups": {
+      "n_codas": 1271,
+      "n_obs": 1271,
+      "n_runs": 209,
+      "n_dates": 70,
+      "median_run_len": 5.0,
+      "max_run_len": 30,
+      "beta_pooled": 0.000233,
+      "beta_eq_date": -0.000592,
+      "n_dates_neg": 43,
+      "n_dates_pos": 27,
+      "boot_ci95_pooled": [
+        -0.003825,
+        0.004407
+      ],
+      "boot_ci95_eq_date": [
+        -0.00674,
+        0.005619
+      ],
+      "perm_p_pooled": 0.896776,
+      "perm_p_eq_date": 0.829793,
+      "lodo_pooled": {
+        "min": -0.000604,
+        "min_drop_date": "2004-08-02",
+        "max": 0.000802,
+        "max_drop_date": "2007-07-25",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.002061,
+        "min_drop_date": "2008-08-15",
+        "max": 0.000702,
+        "max_drop_date": "2007-07-25",
+        "all_same_sign": false
+      }
+    }
+  },
+  "S782M_per_type": {
+    "31": {
+      "n_codas": 45,
+      "n_obs": 45,
+      "n_runs": 8,
+      "n_dates": 8,
+      "median_run_len": 5.0,
+      "max_run_len": 10,
+      "beta_pooled": -0.003465,
+      "beta_eq_date": -0.000656,
+      "n_dates_neg": 4,
+      "n_dates_pos": 4,
+      "boot_ci95_pooled": [
+        -0.019932,
+        0.015469
+      ],
+      "boot_ci95_eq_date": [
+        -0.018309,
+        0.016696
+      ],
+      "perm_p_pooled": 0.649088,
+      "perm_p_eq_date": 0.928268,
+      "lodo_pooled": {
+        "min": -0.008302,
+        "min_drop_date": "2005-07-22",
+        "max": 0.002295,
+        "max_drop_date": "2020-06-25",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.005549,
+        "min_drop_date": "2005-07-22",
+        "max": 0.005286,
+        "max_drop_date": "2020-06-25",
+        "all_same_sign": false
+      }
+    },
+    "32": {
+      "n_codas": 14,
+      "n_obs": 14,
+      "n_runs": 3,
+      "n_dates": 2,
+      "median_run_len": 5.0,
+      "max_run_len": 5,
+      "beta_pooled": 0.02235,
+      "beta_eq_date": 0.00735,
+      "n_dates_neg": 1,
+      "n_dates_pos": 1,
+      "boot_ci95_pooled": [
+        -0.031652,
+        0.046351
+      ],
+      "boot_ci95_eq_date": [
+        -0.031652,
+        0.046351
+      ],
+      "perm_p_pooled": 0.330417,
+      "perm_p_eq_date": 0.791052,
+      "lodo_pooled": {
+        "min": -0.031652,
+        "min_drop_date": "2006-08-09",
+        "max": 0.046351,
+        "max_drop_date": "2005-07-24",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.031652,
+        "min_drop_date": "2006-08-09",
+        "max": 0.046351,
+        "max_drop_date": "2005-07-24",
+        "all_same_sign": false
+      }
+    },
+    "33": {
+      "n_codas": 27,
+      "n_obs": 27,
+      "n_runs": 5,
+      "n_dates": 5,
+      "median_run_len": 5.0,
+      "max_run_len": 7,
+      "beta_pooled": -0.013558,
+      "beta_eq_date": -0.012403,
+      "n_dates_neg": 3,
+      "n_dates_pos": 2,
+      "boot_ci95_pooled": [
+        -0.034657,
+        0.009345
+      ],
+      "boot_ci95_eq_date": [
+        -0.033379,
+        0.008573
+      ],
+      "perm_p_pooled": 0.263184,
+      "perm_p_eq_date": 0.262684,
+      "lodo_pooled": {
+        "min": -0.023272,
+        "min_drop_date": "2019-09-03",
+        "max": -0.003516,
+        "max_drop_date": "2006-07-23",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.021077,
+        "min_drop_date": "2019-09-03",
+        "max": -0.004027,
+        "max_drop_date": "2006-07-23",
+        "all_same_sign": true
+      }
+    },
+    "41": {
+      "n_codas": 226,
+      "n_obs": 226,
+      "n_runs": 33,
+      "n_dates": 21,
+      "median_run_len": 6.0,
+      "max_run_len": 13,
+      "beta_pooled": -0.005483,
+      "beta_eq_date": -0.00472,
+      "n_dates_neg": 14,
+      "n_dates_pos": 7,
+      "boot_ci95_pooled": [
+        -0.009504,
+        -0.001015
+      ],
+      "boot_ci95_eq_date": [
+        -0.009957,
+        0.00045
+      ],
+      "perm_p_pooled": 0.024494,
+      "perm_p_eq_date": 0.08073,
+      "lodo_pooled": {
+        "min": -0.006504,
+        "min_drop_date": "2006-07-23",
+        "max": -0.004393,
+        "max_drop_date": "2007-07-11",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.005809,
+        "min_drop_date": "2013-07-10",
+        "max": -0.003473,
+        "max_drop_date": "2020-07-19",
+        "all_same_sign": true
+      }
+    },
+    "42": {
+      "n_codas": 88,
+      "n_obs": 88,
+      "n_runs": 19,
+      "n_dates": 11,
+      "median_run_len": 4.0,
+      "max_run_len": 7,
+      "beta_pooled": -0.003411,
+      "beta_eq_date": -0.003033,
+      "n_dates_neg": 7,
+      "n_dates_pos": 4,
+      "boot_ci95_pooled": [
+        -0.014349,
+        0.005414
+      ],
+      "boot_ci95_eq_date": [
+        -0.013094,
+        0.008084
+      ],
+      "perm_p_pooled": 0.44039,
+      "perm_p_eq_date": 0.564859,
+      "lodo_pooled": {
+        "min": -0.005872,
+        "min_drop_date": "2005-07-19",
+        "max": -0.000107,
+        "max_drop_date": "2005-07-22",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.00615,
+        "min_drop_date": "2004-07-31",
+        "max": 6.8e-05,
+        "max_drop_date": "2005-07-22",
+        "all_same_sign": false
+      }
+    },
+    "43": {
+      "n_codas": 472,
+      "n_obs": 472,
+      "n_runs": 66,
+      "n_dates": 22,
+      "median_run_len": 6.0,
+      "max_run_len": 30,
+      "beta_pooled": 0.00062,
+      "beta_eq_date": -0.001464,
+      "n_dates_neg": 11,
+      "n_dates_pos": 11,
+      "boot_ci95_pooled": [
+        -0.00558,
+        0.005733
+      ],
+      "boot_ci95_eq_date": [
+        -0.007099,
+        0.003715
+      ],
+      "perm_p_pooled": 0.772557,
+      "perm_p_eq_date": 0.591602,
+      "lodo_pooled": {
+        "min": -0.002038,
+        "min_drop_date": "2004-08-02",
+        "max": 0.001775,
+        "max_drop_date": "2005-07-19",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.002824,
+        "min_drop_date": "2018-09-22",
+        "max": -0.000134,
+        "max_drop_date": "2005-07-19",
+        "all_same_sign": true
+      }
+    },
+    "44": {
+      "n_codas": 4,
+      "n_obs": 4,
+      "n_runs": 1,
+      "n_dates": 1,
+      "median_run_len": 4.0,
+      "max_run_len": 4,
+      "beta_pooled": -0.031684,
+      "beta_eq_date": -0.031684,
+      "n_dates_neg": 1,
+      "n_dates_pos": 0
+    },
+    "45": {
+      "n_codas": 66,
+      "n_obs": 66,
+      "n_runs": 12,
+      "n_dates": 11,
+      "median_run_len": 5.0,
+      "max_run_len": 9,
+      "beta_pooled": 0.008939,
+      "beta_eq_date": 0.010384,
+      "n_dates_neg": 4,
+      "n_dates_pos": 7,
+      "boot_ci95_pooled": [
+        -0.003131,
+        0.021218
+      ],
+      "boot_ci95_eq_date": [
+        -0.002528,
+        0.02311
+      ],
+      "perm_p_pooled": 0.090727,
+      "perm_p_eq_date": 0.077231,
+      "lodo_pooled": {
+        "min": 0.005822,
+        "min_drop_date": "2008-07-20",
+        "max": 0.012329,
+        "max_drop_date": "2005-07-22",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": 0.006851,
+        "min_drop_date": "2008-07-20",
+        "max": 0.013676,
+        "max_drop_date": "2005-07-22",
+        "all_same_sign": true
+      }
+    },
+    "46": {
+      "n_codas": 47,
+      "n_obs": 47,
+      "n_runs": 9,
+      "n_dates": 6,
+      "median_run_len": 5.0,
+      "max_run_len": 7,
+      "beta_pooled": 0.019885,
+      "beta_eq_date": 0.020188,
+      "n_dates_neg": 1,
+      "n_dates_pos": 5,
+      "boot_ci95_pooled": [
+        -0.004114,
+        0.052494
+      ],
+      "boot_ci95_eq_date": [
+        -0.012039,
+        0.058706
+      ],
+      "perm_p_pooled": 0.286928,
+      "perm_p_eq_date": 0.284679,
+      "lodo_pooled": {
+        "min": 0.006924,
+        "min_drop_date": "2013-08-01",
+        "max": 0.026322,
+        "max_drop_date": "2019-08-04",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": 0.003529,
+        "min_drop_date": "2013-08-01",
+        "max": 0.032389,
+        "max_drop_date": "2019-08-04",
+        "all_same_sign": true
+      }
+    },
+    "47": {
+      "n_codas": 72,
+      "n_obs": 72,
+      "n_runs": 14,
+      "n_dates": 10,
+      "median_run_len": 4.0,
+      "max_run_len": 9,
+      "beta_pooled": 0.026352,
+      "beta_eq_date": 0.022473,
+      "n_dates_neg": 4,
+      "n_dates_pos": 6,
+      "boot_ci95_pooled": [
+        -0.017611,
+        0.067452
+      ],
+      "boot_ci95_eq_date": [
+        -0.022104,
+        0.067148
+      ],
+      "perm_p_pooled": 0.204699,
+      "perm_p_eq_date": 0.28093,
+      "lodo_pooled": {
+        "min": 0.015824,
+        "min_drop_date": "2014-07-30",
+        "max": 0.039913,
+        "max_drop_date": "2007-07-25",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": 0.009717,
+        "min_drop_date": "2014-07-30",
+        "max": 0.034955,
+        "max_drop_date": "2007-07-25",
+        "all_same_sign": true
+      }
+    },
+    "48": {
+      "n_codas": 6,
+      "n_obs": 6,
+      "n_runs": 1,
+      "n_dates": 1,
+      "median_run_len": 6.0,
+      "max_run_len": 6,
+      "beta_pooled": -0.006366,
+      "beta_eq_date": -0.006366,
+      "n_dates_neg": 1,
+      "n_dates_pos": 0
+    },
+    "49": {
+      "n_codas": 177,
+      "n_obs": 177,
+      "n_runs": 31,
+      "n_dates": 15,
+      "median_run_len": 5.0,
+      "max_run_len": 16,
+      "beta_pooled": -0.003995,
+      "beta_eq_date": -0.004498,
+      "n_dates_neg": 10,
+      "n_dates_pos": 5,
+      "boot_ci95_pooled": [
+        -0.007498,
+        -0.001177
+      ],
+      "boot_ci95_eq_date": [
+        -0.008531,
+        -0.000489
+      ],
+      "perm_p_pooled": 0.244689,
+      "perm_p_eq_date": 0.204449,
+      "lodo_pooled": {
+        "min": -0.004852,
+        "min_drop_date": "2007-07-20",
+        "max": -0.002966,
+        "max_drop_date": "2014-07-24",
+        "all_same_sign": true
+      },
+      "lodo_eq_date": {
+        "min": -0.005795,
+        "min_drop_date": "2019-08-08",
+        "max": -0.003361,
+        "max_drop_date": "2006-07-27",
+        "all_same_sign": true
+      }
+    },
+    "52": {
+      "n_codas": 4,
+      "n_obs": 4,
+      "n_runs": 1,
+      "n_dates": 1,
+      "median_run_len": 4.0,
+      "max_run_len": 4,
+      "beta_pooled": -0.065952,
+      "beta_eq_date": -0.065952,
+      "n_dates_neg": 1,
+      "n_dates_pos": 0
+    },
+    "54": {
+      "n_codas": 5,
+      "n_obs": 5,
+      "n_runs": 1,
+      "n_dates": 1,
+      "median_run_len": 5.0,
+      "max_run_len": 5,
+      "beta_pooled": -0.004679,
+      "beta_eq_date": -0.004679,
+      "n_dates_neg": 1,
+      "n_dates_pos": 0
+    },
+    "55": {
+      "n_codas": 4,
+      "n_obs": 4,
+      "n_runs": 1,
+      "n_dates": 1,
+      "median_run_len": 4.0,
+      "max_run_len": 4,
+      "beta_pooled": -0.070177,
+      "beta_eq_date": -0.070177,
+      "n_dates_neg": 1,
+      "n_dates_pos": 0
+    },
+    "61": {
+      "n_codas": 8,
+      "n_obs": 8,
+      "n_runs": 2,
+      "n_dates": 2,
+      "median_run_len": 4.0,
+      "max_run_len": 4,
+      "beta_pooled": -0.008681,
+      "beta_eq_date": -0.008681,
+      "n_dates_neg": 1,
+      "n_dates_pos": 1,
+      "boot_ci95_pooled": [
+        -0.02352,
+        0.006159
+      ],
+      "boot_ci95_eq_date": [
+        -0.02352,
+        0.006159
+      ],
+      "perm_p_pooled": 0.603349,
+      "perm_p_eq_date": 0.603349,
+      "lodo_pooled": {
+        "min": -0.02352,
+        "min_drop_date": "2008-08-03",
+        "max": 0.006159,
+        "max_drop_date": "2004-07-31",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.02352,
+        "min_drop_date": "2008-08-03",
+        "max": 0.006159,
+        "max_drop_date": "2004-07-31",
+        "all_same_sign": false
+      }
+    },
+    "71": {
+      "n_codas": 4,
+      "n_obs": 4,
+      "n_runs": 1,
+      "n_dates": 1,
+      "median_run_len": 4.0,
+      "max_run_len": 4,
+      "beta_pooled": -0.024724,
+      "beta_eq_date": -0.024724,
+      "n_dates_neg": 1,
+      "n_dates_pos": 0
+    },
+    "82": {
+      "n_codas": 4,
+      "n_obs": 4,
+      "n_runs": 1,
+      "n_dates": 1,
+      "median_run_len": 4.0,
+      "max_run_len": 4,
+      "beta_pooled": -0.01467,
+      "beta_eq_date": -0.01467,
+      "n_dates_neg": 1,
+      "n_dates_pos": 0
+    }
+  },
+  "corrected_t3340": {
+    "hygiene_counts": {
+      "S19A": {
+        "raw_rows": 3933,
+        "raw_focal_rows": 1423,
+        "valid_all_rows": 3813,
+        "valid_focal_before_dedup": 1385,
+        "dropped_ici_hygiene": 60,
+        "dropped_ici_hygiene_focal": 12,
+        "dropped_nclicks_lt3_or_gt41": 1,
+        "dropped_nclicks_lt3_or_gt41_focal": 1,
+        "dropped_sw106a_cutoff": 59,
+        "dropped_sw106a_cutoff_focal": 25,
+        "canonical_dates": [
+          "2014-04-16",
+          "2014-04-24",
+          "2014-04-29",
+          "2015-03-02",
+          "2015-03-19",
+          "2015-03-26",
+          "2015-03-31",
+          "2015-04-01",
+          "2015-04-07",
+          "2015-04-10",
+          "2016-04-12",
+          "2016-04-24",
+          "2016-05-12",
+          "2016-05-13"
+        ],
+        "n_canonical_dates": 14,
+        "n_raw_tags": 23,
+        "raw_dual_focal_pairs_count": 51,
+        "valid_dual_focal_pairs_count": 51,
+        "drop_second_dual_lines": [
+          2344,
+          2345,
+          2348,
+          2350,
+          2351,
+          2512,
+          2514,
+          2516,
+          2713,
+          2714,
+          2715,
+          2716,
+          2717,
+          2718,
+          3590,
+          3591,
+          3592,
+          3593,
+          3594,
+          3595,
+          3596,
+          3597,
+          3598,
+          3599,
+          3600,
+          3601,
+          3623,
+          3624,
+          3625,
+          3626,
+          3627,
+          3628,
+          3629,
+          3630,
+          3667,
+          3668,
+          3669,
+          3670,
+          3671,
+          3672,
+          3673,
+          3674,
+          3675,
+          3676,
+          3677,
+          3678,
+          3679,
+          3680,
+          3681,
+          3682,
+          3683
+        ],
+        "drop_both_dual_lines_count": 102,
+        "drop_global_second_in_valid_focal": 121,
+        "retained_focal_coda_pairs_dedup": 1334,
+        "retained_focal_drop_both_dual": 1283,
+        "retained_focal_single_tag": 1156,
+        "single_tag_chosen": {
+          "2014-04-16": "sw106b",
+          "2014-04-24": "sw114b",
+          "2014-04-29": "sw119a",
+          "2015-03-02": "sw061b",
+          "2015-03-19": "sw078a",
+          "2015-03-26": "sw085a",
+          "2015-03-31": "sw090a",
+          "2015-04-01": "sw091a",
+          "2015-04-07": "sw097a",
+          "2015-04-10": "sw100b",
+          "2016-04-12": "sw103a",
+          "2016-04-24": "sw115b",
+          "2016-05-12": "sw133a",
+          "2016-05-13": "sw134a"
+        }
+      },
+      "S782M": {
+        "raw_rows": 5291,
+        "clean_valid_rows": 4848,
+        "clean_dedup_rows": 4848,
+        "clean_t3340_dedup_rows": 4848,
+        "dropped_contam": 412,
+        "raw_exact_dups": 19,
+        "raw_exact_dups_BAL": 19,
+        "dropped_t3340_second": 30,
+        "dropped_ici_hygiene": 1,
+        "clean_exact_dups_removed": 0
+      }
+    },
+    "verdict": "HETEROGENEOUS_OR_NULL",
+    "destination": "theories/failed/bout-rhythm-warmup-fatigue.md",
+    "S782M_primary": {
+      "n_codas": 1261,
+      "n_obs": 1261,
+      "n_runs": 208,
+      "n_dates": 70,
+      "median_run_len": 5.0,
+      "max_run_len": 30,
+      "beta_pooled": 8.2e-05,
+      "beta_eq_date": -0.0007,
+      "n_dates_neg": 43,
+      "n_dates_pos": 27,
+      "boot_ci95_pooled": [
+        -0.003962,
+        0.004192
+      ],
+      "boot_ci95_eq_date": [
+        -0.00678,
+        0.005504
+      ],
+      "perm_p_pooled": 0.963009,
+      "perm_p_eq_date": 0.790802,
+      "lodo_pooled": {
+        "min": -0.000773,
+        "min_drop_date": "2004-08-02",
+        "max": 0.000655,
+        "max_drop_date": "2007-07-25",
+        "all_same_sign": false
+      },
+      "lodo_eq_date": {
+        "min": -0.00217,
+        "min_drop_date": "2008-08-15",
+        "max": 0.000592,
+        "max_drop_date": "2007-07-25",
+        "all_same_sign": false
+      }
+    },
+    "S782M_sensitivities": {
+      "BAL": {
+        "n_codas": 895,
+        "n_obs": 895,
+        "n_runs": 141,
+        "n_dates": 43,
+        "median_run_len": 5.0,
+        "max_run_len": 30,
+        "beta_pooled": -0.000498,
+        "beta_eq_date": -0.003066,
+        "n_dates_neg": 25,
+        "n_dates_pos": 18,
+        "boot_ci95_pooled": [
+          -0.004623,
+          0.003658
+        ],
+        "boot_ci95_eq_date": [
+          -0.009074,
+          0.00267
+        ],
+        "perm_p_pooled": 0.786553,
+        "perm_p_eq_date": 0.216196,
+        "lodo_pooled": {
+          "min": -0.001831,
+          "min_drop_date": "2004-08-02",
+          "max": 0.000157,
+          "max_drop_date": "2005-07-19",
+          "all_same_sign": false
+        },
+        "lodo_eq_date": {
+          "min": -0.00403,
+          "min_drop_date": "2013-08-01",
+          "max": -0.001468,
+          "max_drop_date": "2021-06-09",
+          "all_same_sign": true
+        }
+      },
+      "HEL": {
+        "n_codas": 366,
+        "n_obs": 366,
+        "n_runs": 67,
+        "n_dates": 28,
+        "median_run_len": 5.0,
+        "max_run_len": 16,
+        "beta_pooled": 0.001433,
+        "beta_eq_date": 0.001984,
+        "n_dates_neg": 19,
+        "n_dates_pos": 9,
+        "boot_ci95_pooled": [
+          -0.007366,
+          0.011069
+        ],
+        "boot_ci95_eq_date": [
+          -0.010261,
+          0.01488
+        ],
+        "perm_p_pooled": 0.771307,
+        "perm_p_eq_date": 0.739065,
+        "lodo_pooled": {
+          "min": -0.001108,
+          "min_drop_date": "2008-08-15",
+          "max": 0.003396,
+          "max_drop_date": "2007-07-25",
+          "all_same_sign": false
+        },
+        "lodo_eq_date": {
+          "min": -0.001673,
+          "min_drop_date": "2008-08-15",
+          "max": 0.005386,
+          "max_drop_date": "2007-07-25",
+          "all_same_sign": false
+        }
+      },
+      "codamax_ge_080": {
+        "n_codas": 1047,
+        "n_obs": 1047,
+        "n_runs": 157,
+        "n_dates": 68,
+        "median_run_len": 5.0,
+        "max_run_len": 42,
+        "beta_pooled": 0.000167,
+        "beta_eq_date": 0.001148,
+        "n_dates_neg": 35,
+        "n_dates_pos": 33,
+        "boot_ci95_pooled": [
+          -0.004541,
+          0.005362
+        ],
+        "boot_ci95_eq_date": [
+          -0.004623,
+          0.007364
+        ],
+        "perm_p_pooled": 0.929768,
+        "perm_p_eq_date": 0.700825,
+        "lodo_pooled": {
+          "min": -0.000854,
+          "min_drop_date": "2004-08-02",
+          "max": 0.001504,
+          "max_drop_date": "2019-05-15",
+          "all_same_sign": false
+        },
+        "lodo_eq_date": {
+          "min": -0.000532,
+          "min_drop_date": "2006-07-25",
+          "max": 0.002213,
+          "max_drop_date": "2021-06-09",
+          "all_same_sign": false
+        }
+      },
+      "unnormalized_k": {
+        "n_codas": 1261,
+        "n_obs": 1261,
+        "n_runs": 208,
+        "n_dates": 70,
+        "median_run_len": 5.0,
+        "max_run_len": 30,
+        "beta_pooled": -8.5e-05,
+        "beta_eq_date": 0.000111,
+        "n_dates_neg": 45,
+        "n_dates_pos": 25,
+        "boot_ci95_pooled": [
+          -0.000607,
+          0.00039
+        ],
+        "boot_ci95_eq_date": [
+          -0.001473,
+          0.00178
+        ],
+        "perm_p_pooled": 0.651587,
+        "perm_p_eq_date": 0.87878,
+        "lodo_pooled": {
+          "min": -0.000166,
+          "min_drop_date": "2004-08-02",
+          "max": -1.1e-05,
+          "max_drop_date": "2007-07-25",
+          "all_same_sign": true
+        },
+        "lodo_eq_date": {
+          "min": -0.000374,
+          "min_drop_date": "2008-08-15",
+          "max": 0.000451,
+          "max_drop_date": "2021-06-09",
+          "all_same_sign": false
+        }
+      },
+      "pos_ge_1_guard": {
+        "n_codas": 1261,
+        "n_obs": 1053,
+        "n_runs": 208,
+        "n_dates": 70,
+        "median_run_len": 5.0,
+        "max_run_len": 30,
+        "beta_pooled": -0.000924,
+        "beta_eq_date": 0.000471,
+        "n_dates_neg": 35,
+        "n_dates_pos": 35,
+        "boot_ci95_pooled": [
+          -0.005501,
+          0.003493
+        ],
+        "boot_ci95_eq_date": [
+          -0.005535,
+          0.006677
+        ],
+        "perm_p_pooled": 0.710322,
+        "perm_p_eq_date": 0.88128,
+        "lodo_pooled": {
+          "min": -0.001779,
+          "min_drop_date": "2006-07-27",
+          "max": -0.000104,
+          "max_drop_date": "2014-07-24",
+          "all_same_sign": true
+        },
+        "lodo_eq_date": {
+          "min": -0.000723,
+          "min_drop_date": "2006-07-27",
+          "max": 0.001639,
+          "max_drop_date": "2006-07-12",
+          "all_same_sign": false
+        }
+      },
+      "T3340_dedup": {
+        "n_codas": 1261,
+        "n_obs": 1261,
+        "n_runs": 208,
+        "n_dates": 70,
+        "median_run_len": 5.0,
+        "max_run_len": 30,
+        "beta_pooled": 8.2e-05,
+        "beta_eq_date": -0.0007,
+        "n_dates_neg": 43,
+        "n_dates_pos": 27,
+        "boot_ci95_pooled": [
+          -0.003962,
+          0.004192
+        ],
+        "boot_ci95_eq_date": [
+          -0.00678,
+          0.005504
+        ],
+        "perm_p_pooled": 0.963009,
+        "perm_p_eq_date": 0.790802,
+        "lodo_pooled": {
+          "min": -0.000773,
+          "min_drop_date": "2004-08-02",
+          "max": 0.000655,
+          "max_drop_date": "2007-07-25",
+          "all_same_sign": false
+        },
+        "lodo_eq_date": {
+          "min": -0.00217,
+          "min_drop_date": "2008-08-15",
+          "max": 0.000592,
+          "max_drop_date": "2007-07-25",
+          "all_same_sign": false
+        }
+      },
+      "with_exact_dups": {
+        "n_codas": 1261,
+        "n_obs": 1261,
+        "n_runs": 208,
+        "n_dates": 70,
+        "median_run_len": 5.0,
+        "max_run_len": 30,
+        "beta_pooled": 8.2e-05,
+        "beta_eq_date": -0.0007,
+        "n_dates_neg": 43,
+        "n_dates_pos": 27,
+        "boot_ci95_pooled": [
+          -0.003962,
+          0.004192
+        ],
+        "boot_ci95_eq_date": [
+          -0.00678,
+          0.005504
+        ],
+        "perm_p_pooled": 0.963009,
+        "perm_p_eq_date": 0.790802,
+        "lodo_pooled": {
+          "min": -0.000773,
+          "min_drop_date": "2004-08-02",
+          "max": 0.000655,
+          "max_drop_date": "2007-07-25",
+          "all_same_sign": false
+        },
+        "lodo_eq_date": {
+          "min": -0.00217,
+          "min_drop_date": "2008-08-15",
+          "max": 0.000592,
+          "max_drop_date": "2007-07-25",
+          "all_same_sign": false
+        }
+      }
+    },
+    "S782M_per_type": {
+      "31": {
+        "n_codas": 45,
+        "n_obs": 45,
+        "n_runs": 8,
+        "n_dates": 8,
+        "median_run_len": 5.0,
+        "max_run_len": 10,
+        "beta_pooled": -0.003465,
+        "beta_eq_date": -0.000656,
+        "n_dates_neg": 4,
+        "n_dates_pos": 4,
+        "boot_ci95_pooled": [
+          -0.019932,
+          0.015469
+        ],
+        "boot_ci95_eq_date": [
+          -0.018309,
+          0.016696
+        ],
+        "perm_p_pooled": 0.649088,
+        "perm_p_eq_date": 0.928268,
+        "lodo_pooled": {
+          "min": -0.008302,
+          "min_drop_date": "2005-07-22",
+          "max": 0.002295,
+          "max_drop_date": "2020-06-25",
+          "all_same_sign": false
+        },
+        "lodo_eq_date": {
+          "min": -0.005549,
+          "min_drop_date": "2005-07-22",
+          "max": 0.005286,
+          "max_drop_date": "2020-06-25",
+          "all_same_sign": false
+        }
+      },
+      "32": {
+        "n_codas": 14,
+        "n_obs": 14,
+        "n_runs": 3,
+        "n_dates": 2,
+        "median_run_len": 5.0,
+        "max_run_len": 5,
+        "beta_pooled": 0.02235,
+        "beta_eq_date": 0.00735,
+        "n_dates_neg": 1,
+        "n_dates_pos": 1,
+        "boot_ci95_pooled": [
+          -0.031652,
+          0.046351
+        ],
+        "boot_ci95_eq_date": [
+          -0.031652,
+          0.046351
+        ],
+        "perm_p_pooled": 0.330417,
+        "perm_p_eq_date": 0.791052,
+        "lodo_pooled": {
+          "min": -0.031652,
+          "min_drop_date": "2006-08-09",
+          "max": 0.046351,
+          "max_drop_date": "2005-07-24",
+          "all_same_sign": false
+        },
+        "lodo_eq_date": {
+          "min": -0.031652,
+          "min_drop_date": "2006-08-09",
+          "max": 0.046351,
+          "max_drop_date": "2005-07-24",
+          "all_same_sign": false
+        }
+      },
+      "33": {
+        "n_codas": 27,
+        "n_obs": 27,
+        "n_runs": 5,
+        "n_dates": 5,
+        "median_run_len": 5.0,
+        "max_run_len": 7,
+        "beta_pooled": -0.013558,
+        "beta_eq_date": -0.012403,
+        "n_dates_neg": 3,
+        "n_dates_pos": 2,
+        "boot_ci95_pooled": [
+          -0.034657,
+          0.009345
+        ],
+        "boot_ci95_eq_date": [
+          -0.033379,
+          0.008573
+        ],
+        "perm_p_pooled": 0.263184,
+        "perm_p_eq_date": 0.262684,
+        "lodo_pooled": {
+          "min": -0.023272,
+          "min_drop_date": "2019-09-03",
+          "max": -0.003516,
+          "max_drop_date": "2006-07-23",
+          "all_same_sign": true
+        },
+        "lodo_eq_date": {
+          "min": -0.021077,
+          "min_drop_date": "2019-09-03",
+          "max": -0.004027,
+          "max_drop_date": "2006-07-23",
+          "all_same_sign": true
+        }
+      },
+      "41": {
+        "n_codas": 226,
+        "n_obs": 226,
+        "n_runs": 33,
+        "n_dates": 21,
+        "median_run_len": 6.0,
+        "max_run_len": 13,
+        "beta_pooled": -0.005485,
+        "beta_eq_date": -0.004724,
+        "n_dates_neg": 14,
+        "n_dates_pos": 7,
+        "boot_ci95_pooled": [
+          -0.009505,
+          -0.001022
+        ],
+        "boot_ci95_eq_date": [
+          -0.00996,
+          0.000446
+        ],
+        "perm_p_pooled": 0.024244,
+        "perm_p_eq_date": 0.082229,
+        "lodo_pooled": {
+          "min": -0.006506,
+          "min_drop_date": "2006-07-23",
+          "max": -0.004395,
+          "max_drop_date": "2007-07-11",
+          "all_same_sign": true
+        },
+        "lodo_eq_date": {
+          "min": -0.005812,
+          "min_drop_date": "2013-07-10",
+          "max": -0.003477,
+          "max_drop_date": "2020-07-19",
+          "all_same_sign": true
+        }
+      },
+      "42": {
+        "n_codas": 82,
+        "n_obs": 82,
+        "n_runs": 18,
+        "n_dates": 11,
+        "median_run_len": 4.0,
+        "max_run_len": 7,
+        "beta_pooled": -0.004369,
+        "beta_eq_date": -0.003202,
+        "n_dates_neg": 7,
+        "n_dates_pos": 4,
+        "boot_ci95_pooled": [
+          -0.01442,
+          0.005116
+        ],
+        "boot_ci95_eq_date": [
+          -0.013158,
+          0.008006
+        ],
+        "perm_p_pooled": 0.345664,
+        "perm_p_eq_date": 0.517621,
+        "lodo_pooled": {
+          "min": -0.006383,
+          "min_drop_date": "2004-07-31",
+          "max": -0.000936,
+          "max_drop_date": "2005-07-22",
+          "all_same_sign": true
+        },
+        "lodo_eq_date": {
+          "min": -0.006337,
+          "min_drop_date": "2004-07-31",
+          "max": -0.000118,
+          "max_drop_date": "2005-07-22",
+          "all_same_sign": true
+        }
+      },
+      "43": {
+        "n_codas": 467,
+        "n_obs": 467,
+        "n_runs": 66,
+        "n_dates": 22,
+        "median_run_len": 6.0,
+        "max_run_len": 30,
+        "beta_pooled": 0.0006,
+        "beta_eq_date": -0.00156,
+        "n_dates_neg": 11,
+        "n_dates_pos": 11,
+        "boot_ci95_pooled": [
+          -0.005719,
+          0.005751
+        ],
+        "boot_ci95_eq_date": [
+          -0.007184,
+          0.003591
+        ],
+        "perm_p_pooled": 0.772057,
+        "perm_p_eq_date": 0.574106,
+        "lodo_pooled": {
+          "min": -0.002089,
+          "min_drop_date": "2004-08-02",
+          "max": 0.001763,
+          "max_drop_date": "2005-07-19",
+          "all_same_sign": false
+        },
+        "lodo_eq_date": {
+          "min": -0.002924,
+          "min_drop_date": "2018-09-22",
+          "max": -0.000235,
+          "max_drop_date": "2005-07-19",
+          "all_same_sign": true
+        }
+      },
+      "44": {
+        "n_codas": 4,
+        "n_obs": 4,
+        "n_runs": 1,
+        "n_dates": 1,
+        "median_run_len": 4.0,
+        "max_run_len": 4,
+        "beta_pooled": -0.031684,
+        "beta_eq_date": -0.031684,
+        "n_dates_neg": 1,
+        "n_dates_pos": 0
+      },
+      "45": {
+        "n_codas": 66,
+        "n_obs": 66,
+        "n_runs": 12,
+        "n_dates": 11,
+        "median_run_len": 5.0,
+        "max_run_len": 9,
+        "beta_pooled": 0.008939,
+        "beta_eq_date": 0.010384,
+        "n_dates_neg": 4,
+        "n_dates_pos": 7,
+        "boot_ci95_pooled": [
+          -0.003131,
+          0.021218
+        ],
+        "boot_ci95_eq_date": [
+          -0.002528,
+          0.02311
+        ],
+        "perm_p_pooled": 0.090727,
+        "perm_p_eq_date": 0.077231,
+        "lodo_pooled": {
+          "min": 0.005822,
+          "min_drop_date": "2008-07-20",
+          "max": 0.012329,
+          "max_drop_date": "2005-07-22",
+          "all_same_sign": true
+        },
+        "lodo_eq_date": {
+          "min": 0.006851,
+          "min_drop_date": "2008-07-20",
+          "max": 0.013676,
+          "max_drop_date": "2005-07-22",
+          "all_same_sign": true
+        }
+      },
+      "46": {
+        "n_codas": 47,
+        "n_obs": 47,
+        "n_runs": 9,
+        "n_dates": 6,
+        "median_run_len": 5.0,
+        "max_run_len": 7,
+        "beta_pooled": 0.019885,
+        "beta_eq_date": 0.020188,
+        "n_dates_neg": 1,
+        "n_dates_pos": 5,
+        "boot_ci95_pooled": [
+          -0.004114,
+          0.052494
+        ],
+        "boot_ci95_eq_date": [
+          -0.012039,
+          0.058706
+        ],
+        "perm_p_pooled": 0.286928,
+        "perm_p_eq_date": 0.284679,
+        "lodo_pooled": {
+          "min": 0.006924,
+          "min_drop_date": "2013-08-01",
+          "max": 0.026322,
+          "max_drop_date": "2019-08-04",
+          "all_same_sign": true
+        },
+        "lodo_eq_date": {
+          "min": 0.003529,
+          "min_drop_date": "2013-08-01",
+          "max": 0.032389,
+          "max_drop_date": "2019-08-04",
+          "all_same_sign": true
+        }
+      },
+      "47": {
+        "n_codas": 72,
+        "n_obs": 72,
+        "n_runs": 14,
+        "n_dates": 10,
+        "median_run_len": 4.0,
+        "max_run_len": 9,
+        "beta_pooled": 0.026352,
+        "beta_eq_date": 0.022473,
+        "n_dates_neg": 4,
+        "n_dates_pos": 6,
+        "boot_ci95_pooled": [
+          -0.017611,
+          0.067452
+        ],
+        "boot_ci95_eq_date": [
+          -0.022104,
+          0.067148
+        ],
+        "perm_p_pooled": 0.204699,
+        "perm_p_eq_date": 0.28093,
+        "lodo_pooled": {
+          "min": 0.015824,
+          "min_drop_date": "2014-07-30",
+          "max": 0.039913,
+          "max_drop_date": "2007-07-25",
+          "all_same_sign": true
+        },
+        "lodo_eq_date": {
+          "min": 0.009717,
+          "min_drop_date": "2014-07-30",
+          "max": 0.034955,
+          "max_drop_date": "2007-07-25",
+          "all_same_sign": true
+        }
+      },
+      "48": {
+        "n_codas": 6,
+        "n_obs": 6,
+        "n_runs": 1,
+        "n_dates": 1,
+        "median_run_len": 6.0,
+        "max_run_len": 6,
+        "beta_pooled": -0.006366,
+        "beta_eq_date": -0.006366,
+        "n_dates_neg": 1,
+        "n_dates_pos": 0
+      },
+      "49": {
+        "n_codas": 176,
+        "n_obs": 176,
+        "n_runs": 31,
+        "n_dates": 15,
+        "median_run_len": 5.0,
+        "max_run_len": 16,
+        "beta_pooled": -0.004784,
+        "beta_eq_date": -0.005059,
+        "n_dates_neg": 10,
+        "n_dates_pos": 5,
+        "boot_ci95_pooled": [
+          -0.008473,
+          -0.001696
+        ],
+        "boot_ci95_eq_date": [
+          -0.009042,
+          -0.000973
+        ],
+        "perm_p_pooled": 0.15946,
+        "perm_p_eq_date": 0.154461,
+        "lodo_pooled": {
+          "min": -0.005782,
+          "min_drop_date": "2007-07-20",
+          "max": -0.003838,
+          "max_drop_date": "2014-07-24",
+          "all_same_sign": true
+        },
+        "lodo_eq_date": {
+          "min": -0.006396,
+          "min_drop_date": "2019-08-08",
+          "max": -0.003962,
+          "max_drop_date": "2006-07-27",
+          "all_same_sign": true
+        }
+      },
+      "52": {
+        "n_codas": 4,
+        "n_obs": 4,
+        "n_runs": 1,
+        "n_dates": 1,
+        "median_run_len": 4.0,
+        "max_run_len": 4,
+        "beta_pooled": -0.065952,
+        "beta_eq_date": -0.065952,
+        "n_dates_neg": 1,
+        "n_dates_pos": 0
+      },
+      "54": {
+        "n_codas": 5,
+        "n_obs": 5,
+        "n_runs": 1,
+        "n_dates": 1,
+        "median_run_len": 5.0,
+        "max_run_len": 5,
+        "beta_pooled": -0.004679,
+        "beta_eq_date": -0.004679,
+        "n_dates_neg": 1,
+        "n_dates_pos": 0
+      },
+      "55": {
+        "n_codas": 4,
+        "n_obs": 4,
+        "n_runs": 1,
+        "n_dates": 1,
+        "median_run_len": 4.0,
+        "max_run_len": 4,
+        "beta_pooled": -0.070177,
+        "beta_eq_date": -0.070177,
+        "n_dates_neg": 1,
+        "n_dates_pos": 0
+      },
+      "61": {
+        "n_codas": 8,
+        "n_obs": 8,
+        "n_runs": 2,
+        "n_dates": 2,
+        "median_run_len": 4.0,
+        "max_run_len": 4,
+        "beta_pooled": -0.008681,
+        "beta_eq_date": -0.008681,
+        "n_dates_neg": 1,
+        "n_dates_pos": 1,
+        "boot_ci95_pooled": [
+          -0.02352,
+          0.006159
+        ],
+        "boot_ci95_eq_date": [
+          -0.02352,
+          0.006159
+        ],
+        "perm_p_pooled": 0.603349,
+        "perm_p_eq_date": 0.603349,
+        "lodo_pooled": {
+          "min": -0.02352,
+          "min_drop_date": "2008-08-03",
+          "max": 0.006159,
+          "max_drop_date": "2004-07-31",
+          "all_same_sign": false
+        },
+        "lodo_eq_date": {
+          "min": -0.02352,
+          "min_drop_date": "2008-08-03",
+          "max": 0.006159,
+          "max_drop_date": "2004-07-31",
+          "all_same_sign": false
+        }
+      },
+      "71": {
+        "n_codas": 4,
+        "n_obs": 4,
+        "n_runs": 1,
+        "n_dates": 1,
+        "median_run_len": 4.0,
+        "max_run_len": 4,
+        "beta_pooled": -0.024724,
+        "beta_eq_date": -0.024724,
+        "n_dates_neg": 1,
+        "n_dates_pos": 0
+      },
+      "82": {
+        "n_codas": 4,
+        "n_obs": 4,
+        "n_runs": 1,
+        "n_dates": 1,
+        "median_run_len": 4.0,
+        "max_run_len": 4,
+        "beta_pooled": -0.01467,
+        "beta_eq_date": -0.01467,
+        "n_dates_neg": 1,
+        "n_dates_pos": 0
+      }
+    }
+  }
+}

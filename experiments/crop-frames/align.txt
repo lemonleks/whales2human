@@ -1,0 +1,13 @@
+mapped, pairs, signed observed minus nominal 218 71 [(-1, 11), (0, 48), (1, 12)]
+one-frame corrections 35
+REC suffix, clips, pairs, nominal hits, adjusted hits, shifted mean, shifted best
+124 54 18 11 18 8.0377 12
+3872 45 18 15 18 13.0909 15
+4333 18 4 2 4 1.5294 3
+513 27 9 7 9 5.0769 7
+629 6 2 1 2 0.6 1
+7071 32 12 7 12 5.7419 8
+7223 31 8 5 8 3.7333 5
+shifted total 37.8102
+adjusted, opposite adjustment 71 48
+complete PCM comparisons [('adjusted', 71), ('early', 0), ('late', 0), ('plain', 48), ('reversed', 0)]

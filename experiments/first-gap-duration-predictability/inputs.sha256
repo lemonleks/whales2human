@@ -1,0 +1,7 @@
+# Pinned external dataset SHA-256 digests for experiments/first-gap-duration-predictability
+# Raw CSVs are stored externally outside the git tree; never redistribute them.
+96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf  S02/pacific_coda_data.csv
+67148f6eed6d8373755eabe9409941e4fc033d34c365949d3a77897f5ebe2d71  S782M/data_MedSpermWhales_AnalysedCodas.csv
+53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45  S01/DominicaCodas.csv
+7836c5e6c051927f2f4ead31414ad3250603664ceaadcb43edde3c5aa34c638d  S03/codasp.galapagos.20260423.csv
+17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856  S19A/dswp-2014-2016-retagged-maor-2025.csv

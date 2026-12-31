@@ -60,6 +60,8 @@ Removing this date gives **−.005866**. Only dropping 115b, or its sole contrib
 
 The planned update strength was .5. For a common strength λ between 0 and 1, the gain is a weighted mean of log(1+λr) with r fixed per observation. This is concave. A nonpositive derivative at zero rules out improvement at every positive strength. Exact rational derivatives were negative on **each primary May date** and, after dropping 115b, on **all four** later tag choices. The alternative May panel peaks at only .000158, below the .001 target. The separate date and leverage bounds are retrospective.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../../experiments/s19a-rows/README.md) the derivative without 115b is negative on two of the four later tag choices, not on all four. With the alternate tag 100, alone or with 091b, the best common strength gains .0002 or .0001 nats, below the .001 target. The forecast stays retired.
+
 ## What would be more informative?
 
 Use a clock independent of either animal's click positions and record all potential trials, including quiet windows. Record the same stream from a second position to distinguish an actual ending from an annotation loss. Reserve new dates with both timings, multiple independently attributed callers and no single-call dates. An improved forecast on the present records would still leave the mechanism uncertain.

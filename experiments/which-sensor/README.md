@@ -4,6 +4,8 @@
 
 **The accelerometer is wrong, not the magnetometer: on sw14_114b nearly without doubt. On sw14_119b the evidence leans that way without settling it, on sw14_106b it cannot be told.** The planned clue, the side by which a hunting sperm whale turns about its long axis, says 896 to 1, 54 to 1 and 1.4 to 1. By the planned rule, which takes one cause for all three tags, it is the accelerometer on all three. These odds lean on the tail of a curve drawn through 19 tags, so read them as strong, weak and none, not as exact numbers ([below](#how-much-of-the-odds-is-the-model)).
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#4587](https://github.com/DenisSergeevitch/whales2human/pull/4587)):* with the [drifting posture put right](../posture-audit/second-round.md) the planned clue says 926 to 1 for 114b, 62 to 1 for 119b and 16.5 to 1 for 106b, where 20 are asked. So 106b stays open. On 106b and 114b that repair was itself worked out beside a sensor with a wrong sign, so it cannot decide here. These odds also rest on roll, and the roll of the repair [failed its checks](../posture-audit/README.md#what-this-cannot-clear), so they are open. The check without the published posture, [below](#trying-to-break-it), does not need it.
+
 **On 119b there is evidence against.** The tag would have sat back to front when it was put on, which none of 23 sound tags did in their first ten minutes, though 15_061c turned round after about an hour ([#1613](https://github.com/DenisSergeevitch/whales2human/pull/1613) by @abarsegov). With that counted about 2 to 1 remain, or 25 to 1 with the drift of the tracks, which is itself a clue about course ([all clues together](#all-clues-together)).
 
 This is about data files, not about whales.

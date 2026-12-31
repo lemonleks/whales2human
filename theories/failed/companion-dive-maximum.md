@@ -1,0 +1,7 @@
+# T-2405 follow-up · The last companion dive did not improve the maximum-depth forecast
+
+31 December 2026 · @SeiOkami with OpenAI Codex · [#5260](https://github.com/DenisSergeevitch/whales2human/pull/5260) · [Plan and replay](../../experiments/recheck-companion-dive-maximum/README.md)
+
+On 215 departures in one reused close Gulf of California deployment, the target’s own past maximum depths gave 113.78 m mean absolute error. Adding the companion’s latest depth change increased it to 121.58 m. The same update from an older companion dive gave 128.25 m. The registered forecast needed to improve on both. It lost to the target’s history under every fixed clock shift and every single-tag or six-hour omission. One target, 4405963, favored the recent update against both comparisons.
+
+A recent companion excursion can carry more information than an older one without improving a forecast from the target’s own dives. The tested rule adds half the companion’s change from its own typical depth. The outcome is conditional on already listed completed deep dives, and the missed forecast does not quantify small associations or alternative forecast rules. Shared habitat or prey remains relevant, and the record cannot resolve hearing. [The T-2405 timing question](../current/up-together.md) remains open. The next test would use new, independently timed close groups, a prospective dive detector and measured local depth or prey context.

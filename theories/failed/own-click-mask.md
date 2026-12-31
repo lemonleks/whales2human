@@ -6,6 +6,8 @@ Stage 5 · Cause · exploratory · 26 December 2026, [corrected the same day](#c
 
 **The S19A tag table has too few overlaps for it.** Of 673 overlaps on 14 dates 281 can be scored. The wearer's next coda has the other coda's type in 10.7% of them, where codas of other whales far away in time on the same tag would give 8.2%. That is an excess of 2.5 points (+0.9 to +6.1). If collisions removed all copying, the fall would be about 6.2 points (2.1 to 14.9, [below](#how-much-room-is-there-for-an-effect)). The smallest fall this sample could detect is 15.3 points by the planned error and 10.8 to 12.0 by a later check. The planned power check, F, compares 2.5 with 15.3 and says "too weak". Only near the top of the range would the sample do.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired the excess is 1.8 points (+0.4 to +4.4), and 1.0 (−1.2 to +3.3) with the joined codas cut apart too. The type is the outcome here, so the table without the 77 changed rows decides: 1.9 points (+0.2 to +4.4) in 262 overlaps. "Too weak" stays.
+
 **By the planned rule Stage 5 `found` is not passed, and the progress bar does not move.** The rule needs four conditions, and two fail. F is not one of them.
 
 | Condition of the planned rule | Result | |

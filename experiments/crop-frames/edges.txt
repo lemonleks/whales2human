@@ -1,0 +1,49 @@
+seconds, frame phase, rounding, relative hits, length by difference, length direct
+decimal -1/2 floor 48 121 179
+decimal -1/2 ceil 48 121 60
+decimal -1/2 even 48 163 121
+decimal -1/2 half-up 48 179 121
+decimal 0 floor 48 179 179
+decimal 0 ceil 48 60 60
+decimal 0 even 48 121 121
+decimal 0 half-up 48 121 121
+decimal 1/2 floor 48 121 179
+decimal 1/2 ceil 48 121 60
+decimal 1/2 even 48 47 121
+decimal 1/2 half-up 48 179 121
+absolute -1/2 floor 48 121 176
+absolute -1/2 ceil 48 121 58
+absolute -1/2 even 48 171 121
+absolute -1/2 half-up 48 181 121
+absolute 0 floor 48 181 176
+absolute 0 ceil 47 66 58
+absolute 0 even 48 121 121
+absolute 0 half-up 48 121 121
+absolute 1/2 floor 48 121 176
+absolute 1/2 ceil 48 121 58
+absolute 1/2 even 47 58 121
+absolute 1/2 half-up 48 181 121
+local -1/2 floor 48 121 176
+local -1/2 ceil 48 121 58
+local -1/2 even 45 147 121
+local -1/2 half-up 45 149 121
+local 0 floor 45 149 176
+local 0 ceil 39 133 58
+local 0 even 48 121 121
+local 0 half-up 48 121 121
+local 1/2 floor 48 121 176
+local 1/2 ceil 48 121 58
+local 1/2 even 39 131 121
+local 1/2 half-up 45 149 121
+duration, end rule, adjustment frequencies, hits, opposite, mean shifted
+original floor [(-2, 1), (-1, 34), (0, 179), (1, 4)] 69 46 36.1063
+original ceil [(-1, 5), (0, 60), (1, 152), (2, 1)] 53 40 33.1118
+original even [(-1, 19), (0, 121), (1, 78)] 33 23 26.6502
+original sign [(-1, 35), (0, 183)] 71 48 37.8102
+seven-decimal floor [(-1, 34), (0, 180), (1, 4)] 69 46 36.5069
+seven-decimal ceil [(-1, 5), (0, 61), (1, 152)] 53 41 33.4093
+seven-decimal even [(-1, 19), (0, 121), (1, 78)] 33 23 26.6502
+seven-decimal sign [(-1, 34), (0, 184)] 71 48 38.0933
+variable decisions at +/-50 ns, affected edges 68 35
+hits at -50 ns, original, +50 ns 39 71 67
+all starts translated by one frame 71

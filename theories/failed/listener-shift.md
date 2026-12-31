@@ -81,6 +81,16 @@ On 100b, S19A line 2970 came early but the difference was +22.66,
 and the sign moved the forecast from −9.28 to −10.63. Line 3047
 came late, and moving from −4.03 to −1.83 helped against +27.19.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#4587](https://github.com/DenisSergeevitch/whales2human/pull/4587)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/second-round.md) history alone
+loses to zero on 106a too, 9.29 against 7.46. Deleting a training group
+gives −3.98% to +0.0008%, and the +0.0008% is the one without 114b. Two
+small later gains below turn into losses: earlier motion with the future
+sign −0.11%, and far pulse spacing in the strict screen −0.57%. The
+forecast stays unsupported: the error rises by 1.73% and 1.48%.
+
 | Planned challenge | Development gain | Later gain |
 | --- | ---: | ---: |
 | Motion ending before the band | −1.52% | +1.72% |

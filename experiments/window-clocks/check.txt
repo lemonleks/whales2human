@@ -1,0 +1,84 @@
+Pressure test on sw15_061b/c
+rank needed width_s central_ms photo_ms train_ms all_modes_ms stress_ms
+1 0 9.8208 -14 -14 -14 -14 -35
+2 1 9.1106 86 86 86 84 3
+3 0 8.8130 -14 -14 -14 -14 -35
+4 0 9.1659 -14 -14 -14 -14 -35
+5 1 8.1522 -14 -14 -14 -14 -35
+6 0 7.4973 -14 -14 -14 -14 -35
+7 0 8.6217 -14 -14 -14 -14 -35
+8 1 2.2135 129 133 132 5 47
+9 1 1.4731 145 149 148 34 65
+10 0 6.3709 196 198 197 126 116
+11 0 0.1559 208 209 209 167 129
+12 1 5.1875 229 230 230 183 148
+13 1 2.2462 241 242 242 193 161
+14 0 8.6996 247 250 251 213 166
+15 0 7.3816 245 250 251 225 163
+16 1 2.5468 250 252 252 250 170
+17 0 8.0349 256 256 256 256 177
+18 1 8.4687 354 354 354 354 276
+19 1 9.8589 358 360 359 358 279
+20 1 9.5144 77 83 84 -14 -5
+21 1 8.0392 3 10 12 -14 -35
+22 1 9.5769 -13 -5 -4 -14 -35
+23 1 4.4281 -14 -14 -14 -14 -35
+24 1 9.2711 -14 -14 -14 -14 -35
+25 0 9.2024 -14 -14 -14 -14 -35
+26 0 9.2096 -14 -14 -14 -14 -35
+27 0 8.6809 -14 -14 -14 -14 -35
+28 0 9.1265 -14 -14 -14 -14 -35
+29 1 5.5705 -14 -14 -14 -14 -35
+30 1 4.1838 -14 -14 -14 -14 -35
+31 0 4.4517 8 8 8 -14 -35
+32 0 4.7192 -14 -14 -14 -14 -35
+required L > 0.2 / scored
+  central 5 16
+  photo 5 16
+  train 5 16
+  all 3 16
+  stress 2 16
+other L > 0.2 / scored
+  central 4 16
+  photo 4 16
+  train 4 16
+  all 3 16
+  stress 0 16
+9 central L (s) 0.145881337 over 0.2 False
+9 required span for both endpoints (s), rounded down 1.764774
+9 marked B clicks 3 | excluded if A-near / B-near / both
+photo 0 0 0
+train 0 3 0
+central 0 0 0
+Timing controls
+sw15_061b marks 22812 24058 eligible trains 20476 20233 guard exclusions 157 1745
+  origin shift 0 matching pairs 333 unique 333
+  at +0.00 trains 333 bins 12
+  trains before / after 9 188 145 bracket True
+  at -1.84 trains 0 bins 0
+  at +1.84 trains 0 bins 0
+  origin shift -60 matching pairs 0 unique 0
+  at -60.00 trains 0 bins 0
+  origin shift 60 matching pairs 0 unique 0
+  at +60.00 trains 0 bins 0
+sw14_119a marks 34648 23139 eligible trains 30987 18674 guard exclusions 0 0
+  origin shift 0 matching pairs 406 unique 398
+  at +0.00 trains 398 bins 13
+  at -1.84 trains 0 bins 0
+  at +1.84 trains 0 bins 0
+  origin shift -60 matching pairs 0 unique 0
+  at -60.00 trains 0 bins 0
+  origin shift 60 matching pairs 0 unique 0
+  at +60.00 trains 0 bins 0
+sw119a sw119b eligible codas 93 91 excluded 2 3 pairs 75 unique 71 at O / O-1.84 / O+1.84 71 0 0
+sw15_090a marks 28071 25531 eligible trains 25640 22961 guard exclusions 0 0
+  origin shift 0 matching pairs 406 unique 406
+  at +0.00 trains 406 bins 14
+  at -1.84 trains 0 bins 0
+  at +1.84 trains 0 bins 0
+  origin shift -60 matching pairs 0 unique 0
+  at -60.00 trains 0 bins 0
+  origin shift 60 matching pairs 0 unique 0
+  at +60.00 trains 0 bins 0
+sw090a sw090b eligible codas 332 293 excluded 1 2 pairs 179 unique 173 at O / O-1.84 / O+1.84 173 0 0
+Timing controls in order True True True True True | overall True

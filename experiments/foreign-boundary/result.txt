@@ -1,0 +1,53 @@
+version hits eligible prior_same_tag wins rivals expected total_weight
+original 4 162 3 1 75 457/210 3131/105
+original-without-sw061b 4 92 3 1 36 9/14 937/70
+added 0 lost 0
+clicks 4 161 3 1 73 61/30 589/20
+clicks-without-sw061b 4 91 3 1 35 1/2 197/15
+added 0 lost 0
+full 5 163 4 2 76 157/60 303/10
+full-without-sw061b 4 91 3 1 37 5/6 853/60
+added 1 lost 0
+175 1+1+3 [('1+1+3', 5)]
+176 1+1+3 [('1+1+3', 5)]
+mask (175,) 4 162 3 1 75 71/30 601/20 same hits as original True
+mask (176,) 4 162 3 1 75 77/30 30 same hits as original True
+mask (175, 176) 4 162 3 1 75 77/30 30 same hits as original True
+S01 5 163 4 2 76 157/60 303/10
+S01-without-sw061b 4 91 3 1 37 5/6 853/60
+added 1 lost 0
+175 1+1+3 [('1+1+3', 5)]
+176 1+1+3 [('1+1+3', 5)]
+mask (175,) 4 162 3 1 75 71/30 601/20 same hits as original True
+mask (176,) 4 162 3 1 75 77/30 30 same hits as original True
+mask (175, 176) 4 162 3 1 75 77/30 30 same hits as original True
+omit 4 153 3 1 66 38/15 161/6
+omit-without-sw061b 4 84 3 1 30 1 691/60
+added 0 lost 0
+Post hoc checks on the full repair
+eligible pairs retained 158 added 5 lost 4
+earlier focal rows 86 same form 36 unchanged 36
+excluded rows across both date spellings 1270
+excluding 2 March 2015 175 [('1+1+3', 5)]
+excluding 2 March 2015 176 [('1+1+3', 5)]
+earlier focal fives 57 same form 36
+other-date donors 2138 test 832 source positives 738
+unanimous calls for 1+1+3 735 source labels [('1+1+3', 733), ('5R3', 2)]
+C line 166 lead seconds 31.4308 same recording True original form 6i unchanged row False
+C line 168 lead seconds 23.5882 same recording True original form 1+1+3 unchanged row True
+mask changed and appended 77 27 4 152 3 1 65 61/30 79/3 same hits as original True
+earlier same-tag donors 70
+same-tag before A 175 [('1+1+3', 5)]
+same-tag before A 176 [('1+1+3', 5)]
+parent original pairs 162 hits 4 added 0 lost 0 changed options 0
+parent clicks pairs 161 hits 4 added 1 lost 2 changed options 7
+parent full pairs 163 hits 5 added 5 lost 4 changed options 12
+extra pair options ['1+1+3', '2+3', '4R2', '5R3'] recent B ['6i', '6R']
+parent S01 pairs 163 hits 5 added 5 lost 4 changed options 12
+parent omit pairs 153 hits 4 added 1 lost 10 changed options 7
+S01 distinct fragments 4 largest start difference ms 0.27 largest gap difference s 0.0
+same-day source forms [('1+1+3', 738), ('5R1', 73), ('5R2', 14), ('5R3', 6), ('2+3', 1)]
+earlier focal five-click forms [('1+1+3', 36), ('5R1', 20), ('5R2', 1)]
+other-date donor forms [('1+1+3', 1440), ('5R1', 441), ('5R2', 147), ('5R3', 81), ('2+3', 28), ('6R', 1)]
+other-date neighbours ms 175 [(36.511, '26-03-2015'), (41.562, '12-05-2016'), (48.339, '16-04-2014'), (52.462, '07-04-2015'), (53.3, '26-03-2015')]
+other-date neighbours ms 176 [(25.563, '16-04-2014'), (26.951, '13-05-2016'), (28.843, '19-03-2015'), (29.479, '26-03-2015'), (30.533, '26-03-2015')]

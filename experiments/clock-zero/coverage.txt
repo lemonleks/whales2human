@@ -1,0 +1,5 @@
+sample triples zero one two three
+all 17 15 0 0 2
+March_2 6 4 0 0 2
+minimum 1 1 0 0 0
+closest fully linked ms 89.8

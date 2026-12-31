@@ -71,6 +71,14 @@ For nearest the gain changes from +.000627 to −.000311 on omitting
 16 April 2014. For bearing it changes from +.002968 to −.000288
 on omitting 24 April 2014.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the bearing loses
+with all dates already (−.00005), and more without 24 April 2014
+(−.0044). With the joined codas cut apart too it is −.0033 and −.0077.
+The page keeps its answer.
+
 For the planned challenge add the six squared distances and
 T-946's slot indicator, log slot and log count of other slots plus
 one. Project nearest predictions to at most zero and cosines to

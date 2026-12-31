@@ -173,6 +173,8 @@ history of calls from the program of T-866, as ours does. A slip there would be 
 
 [PR #2997](https://github.com/DenisSergeevitch/whales2human/pull/2997) decomposed the projection into pitch and roll on 84 marked 1+1+3 codas and 34 other marked five-click codas from six spent dates. The roll contribution was +0.116 after the coda and +0.117 before (difference −0.001, descriptive 95% interval −0.038 to +0.033). The point estimate leaves prior movement as a rival and the interval is too broad to distinguish the explanations. This [diagnostic](../../experiments/recheck-belly-projection/README.md) does not revise the original verdict or frozen test for new data.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired that recheck gives +0.116 after the coda and +0.110 before, a difference of +0.006 (−0.042 to +0.051). With the joined codas cut apart too it is +0.008 (−0.038 to +0.052). Prior movement stays a rival, and the interval is still too broad.
+
 ## Recovery after a recent own call, 27 December 2026
 
 [The recovery audit](../../experiments/roll-return/README.md) matched the recent calling and movement of the wearer in the six dates above. Of 31 matched comparisons, only one followed recent own calls on both sides. Adding .024 saved the same .024 of absolute error before and after the marks in that pair. The role of recovery remains unresolved.

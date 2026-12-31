@@ -48,6 +48,13 @@ minimum is met. The .005 saving fails. Date deletion gives savings
 between −.030536 and +.007114. Removing the lone April 10 case makes
 the descriptive later gain negative.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the range is
+−.0495 to −.0118 (with the joined codas cut apart too −.0485 to −.0109),
+so no omission turns the loss into a gain. Fails as before.
+
 ## Can the discrepancy be explained?
 
 - Taking each role's median log gap over its last three entries
@@ -70,6 +77,14 @@ the descriptive later gain negative.
   and maximum possible gains are +.002444 and +.003382. Both miss
   the target. These endpoints select on errors, so they bound
   sensitivity only. Retire this quarter-step rule.
+
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired there are 88
+pairs, and both ends are losses, −.0111 and −.0102 (with the joined
+codas cut apart too 89 pairs, −.0104 and −.0095). So no choice among the
+repeats gives a gain.
 
 ## Scope and replay
 

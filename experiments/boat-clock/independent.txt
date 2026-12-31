@@ -1,0 +1,30 @@
+small shift tests, required-match tests 4704 1176
+C outside, before, after, hidden 193 190 3 110
+file 195623 orientation 1 boat times 549
+hits zero-rate winner-r-d extrema-r extrema-d ties 79 55 -200 97170 -300 -200 97167 97175 14
+r d earlier later hidden -300 97167 77 2 43
+r d earlier later hidden -300 97168 77 2 43
+r d earlier later hidden -300 97169 77 2 43
+r d earlier later hidden -300 97170 77 2 43
+r d earlier later hidden -300 97171 77 2 43
+r d earlier later hidden -300 97172 77 2 43
+r d earlier later hidden -300 97173 77 2 43
+r d earlier later hidden -300 97174 77 2 43
+r d earlier later hidden -200 97170 77 2 4
+r d earlier later hidden -200 97171 77 2 11
+r d earlier later hidden -200 97172 77 2 14
+r d earlier later hidden -200 97173 77 2 19
+r d earlier later hidden -200 97174 77 2 31
+r d earlier later hidden -200 97175 77 2 35
+file 195623 orientation -1 boat times 549
+hits zero-rate winner-r-d extrema-r extrema-d ties 29 25 -2800 26651 -3000 -2800 26638 26651 3
+forced A pairs best 21 5
+within 5 s A pairs best 0 0
+forced B pairs best 20 5
+within 5 s B pairs best 0 0
+file 165950 orientation 1 boat times 431
+hits zero-rate winner-r-d extrema-r extrema-d ties 22 18 -3800 161665 -3900 -3800 161654 161665 3
+file 165950 orientation -1 boat times 431
+hits zero-rate winner-r-d extrema-r extrema-d ties 22 18 2800 26203 2800 2900 26203 26209 3
+forced A pairs best 11 3
+forced B pairs best 19 4

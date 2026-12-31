@@ -1,0 +1,20 @@
+1259 8989 ms 4 ch 1 error samples 5.0 111.5 win
+1259 8989 ms 4 ch 2 error samples 5.0 111.5 win
+1259 8989 ms 8 ch 1 error samples 5.0 137.5 win
+1259 8989 ms 8 ch 2 error samples 5.0 136.0 win
+1259 8989 ms 12 ch 1 error samples 5.0 137.5 win
+1259 8989 ms 12 ch 2 error samples 5.0 136.0 win
+1263 9908 ms 4 ch 1 error samples 4 155 win
+1263 9908 ms 4 ch 2 error samples 4 155 win
+1263 9908 ms 8 ch 1 error samples 4 155 win
+1263 9908 ms 8 ch 2 error samples 4 155 win
+1263 9908 ms 12 ch 1 error samples 4 155 win
+1263 9908 ms 12 ch 2 error samples 4 155 win
+roster 147 clips with rivals 42 rivals 47
+ms 4 ch 1 win tie loss 47 0 0
+ms 4 ch 2 win tie loss 47 0 0
+ms 8 ch 1 win tie loss 47 0 0
+ms 8 ch 2 win tie loss 47 0 0
+ms 12 ch 1 win tie loss 47 0 0
+ms 12 ch 2 win tie loss 47 0 0
+robust 47

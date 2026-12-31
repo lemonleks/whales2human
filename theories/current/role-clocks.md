@@ -114,6 +114,14 @@ All models refit on the same 344 starts, 166 changes across 13 dates.
 | Previous v to actual v | .134410 | .133596 | +.000814 | 6/13 | −.000270 to +.001900 |
 | V to V+I | .133596 | .133521 | +.000075 | 8/13 | −.000510 to +.001405 |
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the first row is
++.0001 (−.0005 to +.0008), a tiny gain instead of a tiny loss. With the
+joined codas cut apart too the program stops at a check of its own. None
+passes the consistency rule, as before.
+
 None passes the original consistency rule. The current v beats the earlier
 one on average but on fewer than half the dates. With the original
 predictions and original date weights held fixed, the 177 first starts

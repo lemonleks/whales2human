@@ -4,6 +4,8 @@
 
 The roll contribution that distinguished 1+1+3 from other five-click codas was **+0.116 after the last mark and +0.117 before the first** on the same 118 marked codas. The difference was **−0.001** (descriptive 95% date bootstrap −0.038 to +0.033). The raw post-coda contrast was largely in the roll term, while an equally large point estimate was already present before the cue. The interval spans changes of practical interest on both sides. The frozen verdict is **unresolved**. The lead of [T-2251](../../theories/current/date-weights.md) remains open.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired the roll contribution is +0.116 after the last mark and +0.110 before the first. The difference is then +0.006 (−0.042 to +0.051). With the joined codas cut apart too it is +0.008 (−0.038 to +0.052). The verdict stays unresolved. The post-total interval leaves zero with every click listed once (+0.0012 to +0.2632) and includes it again with the cut (−0.0027 to +0.2615).
+
 ## Same rows, three components
 
 Values are in units of the gravity projection. The contrast in each window is 1+1+3 minus other named five-click codas, with the same local attributed caller role, bout and recorder. The [frozen plan](plan.md) defines the split of cosine of pitch times cosine of roll and uses identical sample spacing for the before and after changes. The raw post contrast and the original +0.024 estimate use different filters, comparators, windows and weights. Their sizes are not directly comparable.

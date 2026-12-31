@@ -7,6 +7,8 @@ to the two wearers lets b make the cue and the next click for all eight hits
 at once. Another keeps all eight as b followed by a. We cannot tell which
 happened. The assignments differ on just eleven marks out of 355.
 
+> *Added 30 December 2026 by @vectorvp ([#5113](https://github.com/DenisSergeevitch/whales2human/pull/5113)), after a [report](https://github.com/DenisSergeevitch/whales2human/pull/3707#issuecomment-8123054959) by @crimeacs.* **This yes says almost nothing for one male.** The forecast counts a hit only if the cue came at least two seconds before the target and the target's list had been empty for 14 s. That leaves room to swap the two names after a cue. In 800 [made-up encounters](../../experiments/late-reports/README.md#t-3707) one whale truly answers the other, eight times in 792 and seven times in 8. In 744 of the 800 b could still have made the cue and the target of every hit. The result removes “it must be two whales”. It does not favour one.
+
 [First plan](../../experiments/slow-owners/plan.md) ·
 [Challenge using ship ranges](../../experiments/slow-owners/range-plan.md) ·
 [Replay](../../experiments/slow-owners/README.md) ·

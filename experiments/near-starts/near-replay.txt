@@ -1,0 +1,20 @@
+5000 plants. Planted in second:                    0 to 1 s        1 to 2 s        2 to 3 s
+all                                                    1704            1625            1671
+first coda not matched                         199 (11.7%)     89 ( 5.5%)     98 ( 5.9%)
+planted coda not matched                       574 (33.7%)    382 (23.5%)    414 (24.8%)
+neither matched                                195 (11.4%)    198 (12.2%)    202 (12.1%)
+both in one row                                400 (23.5%)    346 (21.3%)     19 ( 1.1%)
+pulses not told apart                          155 ( 9.1%)    273 (16.8%)    437 (26.2%)
+same rhythm                                      0 ( 0.0%)      0 ( 0.0%)      0 ( 0.0%)
+4 degrees or more                                0 ( 0.0%)      0 ( 0.0%)      0 ( 0.0%)
+a pair, 0 to 1 s                               160 ( 9.4%)      2 ( 0.1%)      0 ( 0.0%)
+a pair, 1 to 2 s                                 5 ( 0.3%)    309 (19.0%)      9 ( 0.5%)
+a pair, 2 to 3 s                                 0 ( 0.0%)     13 ( 0.8%)    480 (28.7%)
+a pair, later                                    0 ( 0.0%)      0 ( 0.0%)     12 ( 0.7%)
+a pair, reversed, 0 to 1 s                      11 ( 0.6%)     13 ( 0.8%)      0 ( 0.0%)
+a pair, reversed, 1 to 2 s                       5 ( 0.3%)      0 ( 0.0%)      0 ( 0.0%)
+a pair, reversed, 2 to 3 s                       0 ( 0.0%)      0 ( 0.0%)      0 ( 0.0%)
+a pair, reversed, later                          0 ( 0.0%)      0 ( 0.0%)      0 ( 0.0%)
+recovery with the whole pair rule, second as planted: 0.418
+recovery with the whole pair rule, second as found: 0.438 (0.29 to 0.59)
+all pairs, 8 and 12 cells, corrected with it: 3.04 (1.22 to 7.07), p 0.022 with the correction, 0.339 without

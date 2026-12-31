@@ -1,0 +1,20 @@
+Exact true surface images 128
+standard false exclusions 0 largest margin_us -29.147288
+wide false exclusions 0 largest margin_us -57.438889
+Injected L_ms class long missing diagnostic short diagnostic_std diagnostic_wide short_std short_wide
+test 5 short 1 0 1 1 0 0 0 0
+test 7 short 1 0 1 1 1 0 1 0
+test 8 short 1 0 1 1 1 0 1 0
+recovered 2 of 3 pass
+test 5 long 1 1 0 0 0 0 0 0
+test 7 long 1 1 0 0 0 0 0 0
+test 8 long 1 1 0 0 0 0 0 0
+recovered 3 of 3 pass
+Upper limit on rejection margin_us, nominal windows, maximum L=9 ms
+comparison max_gap_ms station standard wide
+anchor-to-tau 4.62 A 75.550903 25.887533
+anchor-to-tau 4.62 B 33.007533 -3.347082
+2tau-to-3tau 4.74 A 78.228635 28.036766
+2tau-to-3tau 4.74 B 34.555795 -1.991549
+anchor-to-L 9.12 A 175.965862 106.483750
+anchor-to-L 9.12 B 91.067367 47.485387

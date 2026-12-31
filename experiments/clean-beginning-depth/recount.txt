@@ -1,0 +1,13 @@
+clean beginnings after screen 104
+faint beginnings after screen 89
+clean listener cases 40
+faint listener cases 29
+clean excess cases 33
+faint excess cases 18
+paired days 4
+primary contrast 40.21666666666667
+bootstrap 1.433333333333333 92.83333333333333
+shift p 0.028
+floor missed
+VERDICT inconclusive
+hand 20181125T050618Z begin 264.92 whale 1 change 36.000000 excess 24.000000

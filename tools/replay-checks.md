@@ -39,6 +39,12 @@ the manual review and isolated original-file replay in REVIEW.md.
 python3 -I tools/check_replays.py --base origin/main
 ```
 
+The checker reads the guide and source ledger as UTF-8 in both the
+checkout and the Git base. On Windows with a legacy code page, run
+`python -I -X utf8=0 tools/check_replays.py --base origin/main` to check
+that the comparison works with Python's UTF-8 mode disabled. The same
+checkout should report the same findings with `-X utf8=1`.
+
 ## Repeated source IDs
 
 The checker counts the first token of each level-two heading in

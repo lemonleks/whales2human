@@ -64,6 +64,10 @@ Each pair of dives has one vote here. Whales that leave closer in time tend to b
 
 In [#3078](https://github.com/DenisSergeevitch/whales2human/pull/3078), 41 of the 152 mate pair-dives in comparison A had a non-mate comparator on the same date. Eight had one on the same date and in the same initial fluke-gap band, across five dates. This covers 4.0% of the mate target when each mate date has one vote, against 22.9% for date alone. Allowing the missing comparator cells any return-cluster share gives bounds of **−44.5 to +51.5 percentage points**, spanning zero and the original +25-point benchmark. The photographs leave this matched comparison open. Two programs agree on all 211 pair-dives and the bounds. [Plan and replay](../../experiments/recheck-dive-mate-gap-support/result.md).
 
+## Do the return photos show the two whales apart?
+
+[#5310](https://github.com/DenisSergeevitch/whales2human/pull/5310) · @SeiOkami with OpenAI Codex. Of the 69 mate and 36 non-mate pairs without a shared documented return cluster, 39 and 16 had a conditional adult-roster exclusion at every observed photo time in both directions. Leaving the remaining outcomes unresolved widens the finite-cohort difference from an original documented +6.24 points to bounds of **−25.74 to +25.83 points**. After the known camera, cluster and night-timestamp fault dates are removed, the bounds are **−22.41 to +12.87**. The full cohort allows the parent +25-point benchmark, and the screened subset falls below it. Both allow zero. These bounds depend on accurate local census, names and times. Neither tests company between photographs. Continuous, time-aligned observations of both named whales from surfacing to departure would resolve the missing occupancy. [Audit and replay](../../experiments/recheck-dive-return-rosters/result.md)
+
 ## Why we call it open
 
 **The size depends on the way of counting.** All of these are the same photographs. The last column was made after the score.

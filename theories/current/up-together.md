@@ -2,6 +2,8 @@
 
 **Unclear. A lead from one group of whales, and no finding.**
 
+The [maximum-depth follow-up](../failed/companion-dive-maximum.md) tested a different endpoint on the same listed dives. The recent companion update lost to the target's own depth history. [#5260](https://github.com/DenisSergeevitch/whales2human/pull/5260)
+
 Four sperm whales that hunted close together often came back to the surface within two minutes of each other. That was [known](gulf-clocks.md). It could be left over from the start: they leave together, dive for about as long, and return together. So we counted the returns after dives begun **more than five minutes apart**. There were 30.
 
 - By the chance we fixed beforehand 19 are expected (p = .010, limit .025). By that rule the whales "meet".
@@ -68,6 +70,14 @@ The plan said that a meeting after dives begun at different times cannot be agre
 | **still below on its dive before** | **21** | **14.7 (p = .05)** | **19.0 (p = .32)** |
 
 The second row is the one that would point to the time below. Under the stricter chance it shows nothing. For dives begun more than 10 minutes apart it is 22 against 18.5 (p = .19).
+
+## Can the earlier diver's expected return improve the forecast at departure?
+
+[T-2405 follow-up · #5306](https://github.com/DenisSergeevitch/whales2human/pull/5306) · 31 December 2026 · @SeiOkami with OpenAI Codex.
+
+At the later whale's departure, a fixed rule moved its own-history return forecast halfway toward an estimate from the earlier diver's completed dives. The actual return of the earlier diver was still in the future. On the reused March close cohort, mean absolute error rose from 6.78 to 9.52 minutes for 26 cases with overlapping preceding gaps and from 5.97 to 8.44 minutes for 105 disjoint cases. The overlap-minus-disjoint gain was −1.59 minutes after matching by whale and elapsed companion-dive phase. Removing one tag in both roles and reissuing yielded a positive gain of 1.34 minutes in 11 overlap cases.
+
+The published forecast missed its target, while the broader question remains open. The gap overlap permits a surface meeting and gives no observation of one. A decisive next test would require another close group with independently synchronized pressure and observations of the preceding interaction. [Plan, sensitivity checks and separate recount](../../experiments/recheck-companion-return-at-departure/README.md).
 
 ## Other attempts to break it
 

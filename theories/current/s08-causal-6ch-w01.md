@@ -98,6 +98,10 @@ Verdict (`UNDERPOWERED / INCONCLUSIVE`) and progress bar (`Hear 3/4`, `Pattern 3
 
 [W01 audit #4635](../../experiments/w01-r2-coverage/README.md) showed that Reader 2 can look past a 600 ms pause after its own slowdown trigger while stopping before the same pause has ended after an ordinary click. The same three planted arrivals were counted as 3 vs 0, against 3 vs 3 under equal one-second windows. No matched peers were available in these S08 strata and the underpowered verdict stands. A new matched analysis needs the same one-second follow-up from each control and forecast anchor.
 
+### Reader 2 channel-support diagnostic
+
+In a [paired synthetic replay](../../experiments/s08-reader2-channel-support/README.md), Reader 2 returned exactly the same three continuation times and loudness scores for pulses confirmed at all three phones and pulses present on only one phone. Its template vote uses the aligned channel average. The follower's output cannot certify simultaneous support across phones after the first nine seeded clicks. Field prevalence remains unknown.
+
 ## Strongest limitation and next decisive test
 
 **Strongest limitation.** Rapid-opening (`30–60 ms`), `>= 9`-click codas are far too rare in public `S08` Hawaiian towed-array recordings outside `2017-07-19` (`DEV`) to power a strictly causal W01 test (`5` eligible trains across `556` minutes / `18` encounters; `0` matched peers). Note also that `2/4` (`r1`) and `2/5` (`r2`) triggers still saw at least one rival-bearing click within `1.00 s`, confirming why single-channel tests cannot trust endings without multi-hydrophone bearing separation.

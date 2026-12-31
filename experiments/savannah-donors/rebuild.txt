@@ -1,0 +1,5 @@
+51 recordings with 69 beginnings, 51 hosts, 6 whales to plant, 6 used, at most 14 times
+77 recordings with 111 beginnings, 75 hosts, 14 whales to plant, 14 used, at most 6 times
+126 hosts and 20 donors as in T-4957; 1884 of 2520 pairs kept
+132 recordings 3.15 GB
+rebuilt: 106 of 126 found at 5.8 dB; 0 of 504 rows differ from the published tables

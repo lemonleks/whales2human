@@ -23,6 +23,8 @@ The [clock fault list](../tools/known-faults.csv) puts a skip at 6,432 s on sw09
 
 An additional check traced one truncated sw119 interval chain. Its zero interval stopped reconstruction at three of five marks. It contributed training data to five full predictions and no split predictions. No scored row itself used that shortened series as target. This affects comparability. Missing surface calls, echo ambiguity and uncertain IPI quality also limit interpretation. No source was assigned from wearer labels.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../experiments/s19a-rows/README.md) repaired no chain is cut short. It was line 3641 of S19A, which holds a click twice. The full fit then has four disagreements on 29 April instead of five. Split 0 still raises them from one to two on the seven retained series, and split 1 still has none.
+
 ## Replay
 
 Use the [#3321 inputs and credits](paired-profiles/README.md#inputs) for the Dominica Sperm Whale Project recordings, Assayag et al. [S19A](../SOURCES.md#s19a-retagged-deployment) table and @lemonleks' [#3074 catalogue](https://github.com/DenisSergeevitch/whales2human/pull/3074). Place the table under S19A and catalogue as `coda-pairs-62225543.csv`. Run `python3 -IB experiments/id_rankmask.py "$INPUTS"` with Python 3.11. An optional second argument specifies the [transfer helper](id_ranktransfer.py). This audit independently verifies timing matches and uses the shared forward fit and stability scorer. Common columns compare each mask to full on identical targets while allowing different training histories.

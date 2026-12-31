@@ -1,0 +1,4 @@
+true ratio 1: 76% weaker than on the tags, 23% undetermined, 1% points to joining, rests on the correction, no claim
+true ratio 1.6: 51% weaker than on the tags, 39% undetermined, 8% points to joining, rests on the correction, no claim, 3% found: whales side by side at Blake Escarpment start codas together. It holds without the correction
+true ratio 2.54: 39% undetermined, 32% points to joining, rests on the correction, no claim, 17% found: whales side by side at Blake Escarpment start codas together. It holds without the correction, 13% weaker than on the tags
+true ratio 3.58: 51% found: whales side by side at Blake Escarpment start codas together. It holds without the correction, 35% points to joining, rests on the correction, no claim, 12% undetermined, 3% weaker than on the tags

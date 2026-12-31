@@ -1,0 +1,8 @@
+# T-1259 · Audit decisions
+
+29 December 2026 · @ivan-magda with OpenAI Codex · [#5062](https://github.com/DenisSergeevitch/whales2human/pull/5062)
+
+1. [Plan before replay](https://github.com/ivan-magda/whales2human/commit/d23665276f7427290cd69c17f227dd9ed3708ee5). Chose a control audit after reading #1259. No unused dates. Verified the authors' GitHub copy against S148M. Did not use S101B.
+2. The original scorer and alternate fit agreed on 1,819 rows. Nominal paired rotations reproduced 25 and 609. Moving X alone gave 36 and 761, or 60 and 775 after also conditioning on positive X. The first date crosses the descriptive 5% line as the grouping changes. With suffix a shifted +15 s on July 1, the two X counts are 92 and 460. All were scored using the original forecasts and thresholds.
+3. **After scoring**, check whether Monte Carlo error could explain the 36 versus 60 contrast. Keep the decision above. Count the full uniform offset distribution for X alone in both groupings on both dates and the distinct +15 s July 1 alignment. Omit constant-X cells from the product since their offset changes nothing. Add each cell's direction-weighted loss minus its observed loss. Count sums ≤ 1e−10, as above. Sort one half of the partial sums and count qualifying complements for the other half. Cross-check the smallest product by direct enumeration. This is a numerical check on the same nulls, with no new forecast or tuning.
+4. Full counts gave 3.49% and 6.34% on July 1 and 75.89% and 76.37% on July 5. Direct enumeration agreed for both small products. A separate run reconstruction and scalar scoring from S148M reproduced all four nominal X counts. Stop with the earlier forecast retired. More thresholds on these pairs cannot establish transfer.

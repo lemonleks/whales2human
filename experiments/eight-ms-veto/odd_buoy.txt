@@ -1,0 +1,8 @@
+T-4710 dates, by file date
+  2023-12-18 conflicts with one buoy right 5 | odd buoy Ax5 | separate clicks at the odd buoy 3 | targets BCD
+  2023-12-29 conflicts with one buoy right 8 | odd buoy Dx8 | separate clicks at the odd buoy 4 | targets ABC
+  2024-01-02 conflicts with one buoy right 2 | odd buoy Bx2 | separate clicks at the odd buoy 1 | targets AD
+  neither right 1 | total one right 15 | separate odd clicks 8
+six other dates, by file date
+  2023-12-15 conflicts with one buoy right 4 | odd buoy Bx2 Cx2 | separate clicks at the odd buoy 2 | targets BCD
+  neither right 3 | total one right 4 | separate odd clicks 2

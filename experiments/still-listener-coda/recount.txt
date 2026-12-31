@@ -1,0 +1,8 @@
+focal0_eligible_clicks 2353
+separated_cues 3
+scored_cues 0
+VERDICT inconclusive
+abstain band=3 moved=0 nearby_coda=2316 spacing=0 tag_off=34 uncovered=0
+kept sw061b 2015-03-02 6946.80 641.079 band
+kept sw091a 2015-04-01 7000.43 2.304 band
+kept sw133a 2016-05-12 19652.32 1.443 band

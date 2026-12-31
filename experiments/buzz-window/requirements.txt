@@ -1,0 +1,5 @@
+numpy==2.2.6
+scipy==1.16.3
+pandas==2.3.3
+rdata==1.1.0
+xarray==2025.6.1

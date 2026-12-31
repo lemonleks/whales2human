@@ -1,0 +1,10 @@
+A whale stays as long as its spacing comes back within 3 hours: 1,419 tracks of 477 whales. 1,000 draws
+  nothing there, the rule of T-2310 takes all sizes alike: 2.0% shorter, 2.6% longer. In the mean -0.05 and -0.06 ms
+  nothing there, it takes them as at the entrance in 2022: 4.5% shorter, 0.3% longer. In the mean -0.06 and -0.28 ms
+  15% of the whales of August to October replaced by some under 5 ms: 13.9% shorter, 0.0% longer. In the mean -0.39 and -0.38 ms
+  30%: 39.0% shorter, 0.0% longer. In the mean -0.82 and -0.81 ms
+A whale stays as long as its spacing comes back within 168 hours: 1,419 tracks of 169 whales. 1,000 draws
+  nothing there, the rule of T-2310 takes all sizes alike: 4.4% shorter, 1.8% longer. In the mean -0.06 and -0.05 ms
+  nothing there, it takes them as at the entrance in 2022: 3.4% shorter, 1.2% longer. In the mean -0.03 and -0.16 ms
+  15% of the whales of August to October replaced by some under 5 ms: 9.6% shorter, 0.2% longer. In the mean -0.37 and -0.36 ms
+  30%: 24.3% shorter, 0.0% longer. In the mean -0.75 and -0.74 ms

@@ -1,0 +1,40 @@
+3933 rows. 53 hold a click twice, 24 hold two or three codas, 76 have one of the two faults.
+
+A click twice. 88 gaps are shorter than 1 ms, in 50 rows. 86 of these gaps are shorter than 0.01 ms. The next longer gap in the table is 2.83 ms.
+In 48 of the 50 rows at least one of the gaps is above zero. In the other 2 (lines 156, 3641) they are exactly zero.
+In 3 more rows no such gap is listed, but nClicks is higher than the listed gaps allow: line 396 by 14, line 1637 by 1, line 1802 by 1. Line 396 lists 54 clicks, and a row has 40 gap fields.
+So the column twice of rows.csv adds up to 104: 88 clicks seen as a short gap and 16 inferred from the count.
+In 51 of the 53 rows nClicks is higher than the clicks of the coda or its parts. On the other 2 (lines 156, 3641) it is right, as in S01. There only the gaps need the repair.
+In 11 of the rows nClicks stops before the last gap, so a program that reads nClicks - 1 gaps loses the end of the coda.
+
+Clicks as listed -> clicks of the coda or its parts, number of rows
+  6+ -> 5            32
+  6+ -> 6+           16
+  6+ -> 5 + 5        9
+  6+ -> 6+ + 6+      6
+  6+ -> 5 + 6+       4
+   5 -> 4            2
+  6+ -> 4 + 4        2
+  6+ -> 6+ + 6+ + 5  1
+  6+ -> 5 + 5 + 5    1
+   4 -> 3            1
+  6+ -> 6+ + 6+ + 6+ 1
+   5 -> 5            1
+
+By type as listed (guy_coda_type): rows, a click twice, joined, either
+  6i       126  23   0  23  18%
+  10i      164  11   8  18  11%
+  10R       30   3  14  17  57%
+  7i        35   6   0   6  17%
+  8R        87   3   2   5  6%
+  1+1+3   2181   3   0   3  0%
+  7C         8   2   0   2  25%
+  4D         3   1   0   1  33%
+  5R1      515   1   0   1  0%
+
+By tag: 061b 33, 085a 12, 078a 6, 090b 5, 091b 3, 090a 3, 097a 2, 106b 2, 103a 2, 106a 2, 091a 1, 119b 1, 114b 1, 115b 1, 078b 1, 078c 1
+By caller: another whale 57 of 2353, wearer 19 of 1423
+
+Joined codas. The 27 pauses where they are cut last 0.30 to 0.77 s.
+Elsewhere 0 of 3417 pauses between two codas of one voice in one bout are as short. One in ten is shorter than 2.4 s, half are shorter than 3.5 s.
+Clicks of their 51 parts: 4: 4, 5: 26, 6: 4, 7: 4, 8: 2, 9: 3, 10: 1, 12: 1, 14: 1, 15: 1, 17: 1, 18: 2, 21: 1

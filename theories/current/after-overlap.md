@@ -19,6 +19,8 @@ The gap between the rows is −0.89 in log odds. Beyond the clocks −0.52 is le
 
 If joining costs a turn, it should also cost the *wearer* its turn when the wearer joins. In the [frozen test](../../experiments/after-overlap/output.txt) the order of the two starts mattered (−0.55, −1.02 to −0.08), and by the rule fixed in advance this read "turn rule supported". The table shows why that is too generous: the shortfall sits in one row.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../../experiments/s19a-rows/README.md) the frozen test gives −0.57 (−1.13 to +0.003) and no longer reads "turn rule supported". With the joined codas cut apart too it gives −0.60 (−1.18 to −0.03) and does. The answer above does not rest on it.
+
 | Who joined | Companion next | Clocks expect |
 | --- | ---: | ---: |
 | Companion joined the wearer | 86 of 246 (35%) | 126.0 (51%) |
@@ -43,6 +45,8 @@ Three checks named in the plan bring the overlap effect's interval to zero: join
 After a joint start companions that joined kept their usual time: 226 own returns in 30 s, 228 expected. The *wearer* came back early, within 4 s 157 times against 72 expected.
 
 That lead is thin. The same wearers are also quick after codas that nobody joined. Compared within dates and only with codas in company, the early return is × 1.30 (1.02 to 2.09), down from × 1.72 in my first version, which pooled the dates. On invented whales that interval was a little too narrow.
+
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../../experiments/s19a-rows/README.md) it is × 1.27 (0.99 to 2.09). With the joined codas cut apart too it is × 1.10 (0.89 to 1.76). The lead was to stay only if the interval lies above 1, so by that rule it goes.
 
 **May 2018.** I froze one prediction for the two dates of S04: the wearer returns early there too. Result **undecided**, × 1.61 (0.77 to 3.03, [corrected](#corrections)), all from 20 May, none on 23 May. Within dates and in company it is × 0.91 (0.41 to 2.06), so nothing speaks for it there. There the companions came back relatively early (× 1.56, 1.08 to 10.14), which the lead does not predict.
 

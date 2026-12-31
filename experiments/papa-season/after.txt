@@ -1,0 +1,56 @@
+Pieces and marked pieces, % at each noise, all summers and all winters
+                      size          mean       
+warm                winter summer winter summer
+deployment       dB                            
+nrs_02_2018-2020 38    NaN   18.0    NaN   66.7
+                 40   12.0  189.0   25.0   76.7
+                 42   54.0  291.0   74.1   76.6
+                 44   90.0  374.0   68.9   58.3
+                 46  129.0  438.0   63.6   56.8
+                 48  124.0  498.0   46.0   33.9
+                 50  295.0  364.0   34.6   32.1
+                 52  458.0  299.0   20.3   23.1
+                 54  489.0   90.0   10.8    5.6
+                 56  261.0   40.0   12.6   32.5
+                 58  185.0   16.0    3.2    0.0
+                 60   57.0    NaN    0.0    NaN
+                 62    8.0    NaN    0.0    NaN
+                 64   15.0    NaN    0.0    NaN
+nrs_02_2020-2022 34    NaN    5.0    NaN  100.0
+                 36   18.0   59.0   50.0   84.7
+                 38   52.0  189.0   67.3   84.7
+                 40   52.0  319.0   71.2   90.6
+                 42  116.0  467.0   42.2   82.9
+                 44  135.0  532.0   43.0   67.9
+                 46  182.0  590.0   42.3   61.2
+                 48  419.0  828.0   28.4   46.9
+                 50  544.0  632.0   20.2   33.2
+                 52  836.0  388.0   16.1   21.4
+                 54  884.0  131.0   11.0   17.6
+                 56  564.0   23.0    6.4    4.3
+                 58  344.0    7.0    4.4    0.0
+                 60  112.0    2.0    1.8    0.0
+                 62   48.0    NaN    0.0    NaN
+                 64    9.0    NaN    0.0    NaN
+
+The shares weighted anew: what the marks of a season would be with the noise of the other one, from its own share at each dB
+nrs_02_2018-2020, summer: 46.6% with its own noise, 27.8% with that of the other season, which had 24.4%
+nrs_02_2018-2020, winter: 24.4% with its own noise, 52.6% with that of the other season, which had 46.6%
+nrs_02_2020-2022, summer: 55.6% with its own noise, 30.6% with that of the other season, which had 18.1%
+nrs_02_2020-2022, winter: 18.1% with its own noise, 37.1% with that of the other season, which had 55.6%
+
+noise not held, summer minus winter: +32.4 points (+22.1 to +42.5), the winters +22.2, +35.4, +39.6
+noise held: +8.3 points (-3.6 to +19.2), the winters -2.3, +7.4, +19.9
+Matched for noise the difference is 74% smaller (49 to 109%, the same draws of fortnights for both). Over 100% it turns round
+
+Days, as the older papers count them: a day with six files has at least one mark
+all pieces of the day: warm   winter   summer | size  270.000  282.000 | mean    0.733    0.947
+four pieces of 44 to 48 dB from each day that has them: season  summer  winter | size    188.00  71.000 | mean      0.89   0.694
+four pieces of 48 to 52 dB from each day that has them: season   summer   winter | size    196.000  157.000 | mean      0.682    0.519
+four pieces of 52 to 56 dB from each day that has them: season  summer   winter | size    90.000  223.000 | mean     0.392    0.351
+
+The rule of the thump set aside 30 pieces, 27 of them from 21 July to 20 August 2021, during a seismic survey. Without this rule:
+summer minus winter at equal noise: +8.5 points (-3.5 to +19.4), the winters -2.3, +7.6, +20.1
+
+The middle noise of the season, dB: {'summer 2019': 46.32, 'summer 2020': 49.28, 'summer 2021': 48.38, 'summer 2022': 47.185, 'winter 2019/20': 53.7, 'winter 2020/21': 54.195, 'winter 2021/22': 53.01}
+Middle height of the clicks of a marked piece, dB over the noise and dB of counts as they arrive: {'winter': (np.float64(11.5), np.float64(62.0)), 'summer': (np.float64(12.3), np.float64(58.5))}

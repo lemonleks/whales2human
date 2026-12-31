@@ -1,0 +1,23 @@
+clean beginnings after screen 104
+faint beginnings after screen 89
+clean listener cases 40
+faint listener cases 29
+clean excess cases 33
+faint excess cases 18
+paired days 4
+clean equal-day excess 24.803968253968254
+faint equal-day excess 8.893333333333334
+primary contrast 40.21666666666667
+bootstrap 1.433333333333333 92.83333333333333
+day spread -1.8816666666666664 115.54999999999998
+shift p 0.028
+clean arm excess alone 28.303030303030305
+faint arm excess alone 6.666666666666667
+check raw absolute change: 36.07900432900433 on 8 days
+check without busiest day 20181129: 12.955555555555556 on 3 days
+check without empty kind: 40.21666666666667 on 4 days
+check odd weeks: None on 0 days
+check even weeks: 40.21666666666667 on 4 days
+floor missed
+VERDICT inconclusive
+reason floor missed

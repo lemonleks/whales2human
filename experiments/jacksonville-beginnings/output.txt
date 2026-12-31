@@ -1,0 +1,50 @@
+JAX2020-495: 181 beginnings in 134 recordings, 47 days, 27 weeks
+Calibration, 129 hosts: 8.8 128/129 (99.2%), 5.8 111/129 (86.0%), 2.8 24/129 (18.6%), nothing 13/129 (10.1%)
+Calibration fails
+
+A faint train before: 105 of 181, 58.0% (46.4 to 68.2)
+12 and 16 degrees beside: 65 of 641, 10.1% (5.3 to 14.8)
+Corrected share: 53.3% (41.1 to 64.1)
+VOTE 1: search not calibrated here
+
+Rule of use: 14 of 46, 30.4% (10.0 to 45.2); others 91 of 135, 67.4% (57.5 to 75.7); difference 37.0% (23.1 to 57.3)
+VOTE 2: search not calibrated here
+
+Without a vote
+  12 degrees beside: 35 of 318, 11.0%
+  16 degrees beside: 30 of 323, 9.3%
+  20 degrees beside: 31 of 327, 9.5%
+  30 degrees beside: 38 of 326, 11.7%
+  turned 45 to 315 degrees: 149 of 1216, 12.3%; corrected with these 52.1% (39.4 to 62.9)
+  within 3 degrees: 47.0% (34.5 to 58.3); corrected with turned 42.2% (28.3 to 54.3)
+  within 8 degrees: 61.3% (49.7 to 72.6); corrected with turned 55.0% (42.3 to 66.9)
+  same whale by rhythm: 89.2% (69.0 to 126.2), read in 74 of 105; score +0.45, moved -0.14, cut +0.52
+  raw share times same whale: 51.7% (36.1 to 75.0)
+  a train planted in that minute and direction is found in 172 of 181, 95.0%
+  not after a noise, 181: raw 58.0%, corrected 53.3% (41.1 to 64.1)
+  with a listener, 12: raw 66.7%, corrected 56.3% (0.0 to 100.0)
+  without a listener, 169: raw 57.4%, corrected 53.0% (40.9 to 63.1)
+  days of kind sperm, 133: raw 57.9%, corrected 54.2% (40.8 to 67.4)
+  without days of empty kind, 133: raw 57.9%, corrected 54.2% (40.8 to 67.4)
+  at most 3 clicks round the mean direction, 169: raw 55.6%, corrected 50.8% (38.7 to 61.6)
+  pace under 1.2 s, 180: raw 58.3%, corrected 53.6% (41.3 to 64.5)
+  odd weeks, 109: raw 57.8%, corrected 54.1% (42.2 to 68.6)
+  even weeks, 72: raw 58.3%, corrected 51.9% (17.6 to 68.7)
+  without the largest week (36 beginnings), 145: raw 60.0%, corrected 55.8% (40.7 to 66.3)
+  without July and August 2020, 147: raw 61.9%, corrected 57.7% (44.8 to 70.9)
+  month 202002, 9: raw 33.3%, corrected 26.4%
+  month 202003, 1: raw 100.0%, corrected 100.0%
+  month 202004, 1: raw 0.0%, corrected 0.0%
+  month 202005, 22: raw 59.1%, corrected 56.7%
+  month 202006, 73: raw 56.2%, corrected 51.6%
+  month 202007, 20: raw 40.0%, corrected 34.2%
+  month 202008, 14: raw 42.9%, corrected 34.0%
+  month 202009, 15: raw 86.7%, corrected 86.4%
+  month 202010, 3: raw 33.3%, corrected 6.7%
+  month 202012, 23: raw 82.6%, corrected 77.5%
+  each week once: mean corrected share -inf% over 26 weeks
+  loudness 0 to 14 dB, 20: raw 80.0% (50.0 to 100.0), beside 9.6%
+  loudness 14 to 16 dB, 47: raw 74.5% (57.5 to 88.6), beside 15.3%
+  loudness 16 to 18 dB, 43: raw 62.8% (50.0 to 75.0), beside 12.9%
+  loudness 18 to 22 dB, 36: raw 50.0% (36.4 to 57.5), beside 7.3%
+  loudness 22 to 99 dB, 35: raw 25.7% (10.7 to 41.4), beside 2.5%

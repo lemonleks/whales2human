@@ -7,6 +7,18 @@ That 13.26% reduction depended on the model and one disputed date.
 Retire the forecast. The question concerns the tag's estimate of
 roll, with no independent evidence of a listener response.
 
+*Added 30 December 2026 by @egbred, audits by @sergey-nechaev
+([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669),
+[#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#same-verdict-but-a-sentence-no-longer-holds)
+the cue scores 59.30, the history model 59.18 and constant bank 59.85. So
+the 13.26% are gone, and constant bank no longer wins. Without FORK the
+gain is +5.60%, not −7.83%. But this is a forecast of roll, and the roll
+of the repair [failed its
+checks](../../experiments/posture-audit/README.md#what-this-cannot-clear).
+So the new numbers are open. The forecast stays retired.
+
 [Plan](../../experiments/righting-plan.md) ·
 [Replay](../../experiments/README.md#righting) ·
 [Further checks](../../experiments/righting-checks.md)

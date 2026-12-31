@@ -46,7 +46,7 @@ def scans(first, second):
                 n = [z[f"NEW_{k}"].shape for k in ("start", "length", "noise")]
             if n[0] != n[1] or len(n[2]) != 1 or not n[2][0]:
                 raise SystemExit(f"{d}: the scan is not whole")
-        print(f"{folder}: {len(there):,} days, each planned, each younger than its file")
+        print(f"{pathlib.Path(folder).name}: {len(there):,} days, each planned, each younger than its file")
 
 
 def pull(tables, out, processes=6):

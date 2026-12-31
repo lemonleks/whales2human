@@ -1,0 +1,17 @@
+readable contrast (pp) 15
+k,b 0 0 attainable (pp) [8, 10, 12, 14, 16]
+ endpoint 8 unread dives L+,L-,H+,H- 0 2 8 10
+ endpoint 16 unread dives L+,L-,H+,H- 2 0 10 8
+k,b 18 0 attainable (pp) [-8, -6, -4, -2, 0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32]
+ endpoint -8 unread dives L+,L-,H+,H- 0 10 0 10
+ endpoint 32 unread dives L+,L-,H+,H- 10 0 10 0
+verified error budgets 171
+at most 5 first k / b / k+b 2 2 2
+zero first k / b / k+b 4 4 4
+negative first k / b / k+b 5 5 5
+risk allowance 0 causal limits (pp) 8 16
+risk allowance 3 causal limits (pp) 5 19
+risk allowance 8 causal limits (pp) 0 24
+risk allowance 9 causal limits (pp) -1 25
+risk allowance 100 causal limits (pp) -46 58
+first allowance (pp) {'at most 5': 3, 'zero': 8, 'negative': 9}

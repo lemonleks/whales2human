@@ -124,6 +124,14 @@ grids. It does not forecast when B begins.
 | Full, history | +.000906 | −.002009 to +.004127 | −.000186 to +.001718 | 6/12 |
 | Full, zero | −.048878 | −.071097 to −.029163 | −.053308 to −.041560 | 0/12 |
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired this row stays
+with every click listed once. Only with the joined codas cut apart too
+the full pattern loses .0002 against history. Both forecasts stay
+retired.
+
 Intervals resample the 12 scored dates 9,999 times without refitting.
 On S19A lines 2780–2782 (header included), 1 April 2015, the pair
 grids tied and the cue lost .469986. On lines 232–234, 2 March

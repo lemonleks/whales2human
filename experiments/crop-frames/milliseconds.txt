@@ -1,0 +1,18 @@
+Trials, distinct starts+lengths, distinct relative offsets+lengths, score pairs 585 210 198 154
+Perfect relative, perfect length, both 6 2 2
+Best remaining counts (59, 202) (59, 202)
+Match, extra frames ('1000 float multiply floor', 0) corrections [(-1, 35), (0, 183)]
+Differences from length rule, mapped and covered 2 0
+Opposite sign, mean rotation, common shift +1 48 37.8102 71
+Match, extra frames ('1000 float sample floor', 0) corrections [(-1, 35), (0, 183)]
+Differences from length rule, mapped and covered 2 0
+Opposite sign, mean rotation, common shift +1 48 37.8102 71
+Distinct starts among matches 1
+Change, affected starts, relative hits, length hits
+unchanged 0 71 218
+t down 158 39 73
+t up 35 48 180
+d down 0 71 218
+d up 0 71 218
+direct 33 48 181
+padding last 0 71 218

@@ -7,9 +7,11 @@ import contextlib
 import io
 import pathlib
 
-import beside as b
 import numpy as np
 import pandas as pd
+
+# isort: split
+import beside as b
 
 r = np.random.default_rng(7)
 

@@ -6,6 +6,8 @@
 
 [Follow-up on possible shared views](#multiple-views-of-the-same-start) · The gain at 250 ms changed sign after leaving out one date under one choice of tag.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../../experiments/s19a-rows/README.md) the gain at 250 ms changes sign without one date under three of the four choices in that table, not one. The tests stay inconclusive.
+
 ## Two chances to predict
 
 Take four consecutive annotated calls P, Q, A, X. A repeat means Q and A share a role label. Pick B as the most recent earlier call from a role other than A in this stretch, without looking at X. A long run by A gives B more time to return. Following [#465](https://github.com/DenisSergeevitch/whales2human/pull/465) and the [turn-order test](../failed/turn-memory.md), give both models the elapsed times since A and B finished. Does allowing different timing effects after repeats help?

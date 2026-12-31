@@ -1,0 +1,97 @@
+first drop none pairs 156 new 0
+D 2092.json
+ certified accounts 3 n 156 pressure_m 0.997001 separation_m 7.993958 time_error_ms 0.385252 min_same_source_gap_ms 1820.112132 returns_A_B 0 3
+S 2092-3.json
+budget 5 2 checked 156 H_ms 500 source_m 25.0 returns_A_B 0 3
+peak_speed_m_s 1.637851 1.641469 peak_accel_m_s2 0.453115 0.453200
+pressure_error_m 0.204853 0.204850 time_error_ms 0.473734
+range_m 990.497673 1012.660558 all_time_radius_floor_m 979
+gap_ms 31.347230124 pair_indices 71 74 A_line_ordinal (2100, 2) (2101, 2)
+original drop none pairs 226 new 0
+D 2173.json
+ certified accounts 3 n 226 pressure_m 0.997001 separation_m 19.876158 time_error_ms 0.471732 min_same_source_gap_ms 142.944216 returns_A_B 37 0
+D 2173-third.json
+ certified accounts 5 n 226 pressure_m 0.997001 separation_m 19.876158 time_error_ms 0.468049 min_same_source_gap_ms 142.939115 returns_A_B 37 0
+S 2173-14.json
+budget 5 2 checked 226 H_ms 500 source_m 840.0 returns_A_B 8 6
+peak_speed_m_s 2.114600 2.114600 peak_accel_m_s2 1.990648 1.990648
+pressure_error_m 0.437881 0.437872 time_error_ms 0.483966
+range_m 1177.752432 1207.009396 all_time_radius_floor_m 836
+gap_ms 11.453586225 pair_indices 37 33 A_line_ordinal (2169, 3) (2168, 13)
+S 2173-15.json
+budget 5 2 checked 226 H_ms 500 source_m 840.0 returns_A_B 8 7
+peak_speed_m_s 2.058268 2.068800 peak_accel_m_s2 1.990648 1.990401
+pressure_error_m 0.211557 0.211554 time_error_ms 0.487002
+range_m 1177.913718 1201.453600 all_time_radius_floor_m 836
+gap_ms 11.359476501 pair_indices 37 33 A_line_ordinal (2169, 3) (2168, 13)
+clicks drop none pairs 228 new 2
+D 2173.json
+ direct compatible new marks by source 2 2 one source by DD DR RD RR 2 1 0 1
+ certified accounts 3 n 228 pressure_m 0.997001 separation_m 19.876158 time_error_ms 0.471732 min_same_source_gap_ms 142.944216 returns_A_B 37 0
+D 2173-third.json
+ direct compatible new marks by source 2 2 one source by DD DR RD RR 2 1 0 1
+ certified accounts 5 n 228 pressure_m 0.997001 separation_m 19.876158 time_error_ms 0.468049 min_same_source_gap_ms 142.939115 returns_A_B 37 0
+S 2173-14.json
+ smooth compatible new marks by DD DR RD RR 2 1 0 0
+budget 5 2 checked 228 H_ms 500 source_m 840.0 returns_A_B 8 6
+peak_speed_m_s 2.114600 2.114600 peak_accel_m_s2 1.990648 1.990648
+pressure_error_m 0.437881 0.437872 time_error_ms 0.483966
+range_m 1177.752432 1207.009396 all_time_radius_floor_m 836
+gap_ms 11.453586225 pair_indices 37 33 A_line_ordinal (2169, 3) (2168, 13)
+S 2173-15.json
+ smooth compatible new marks by DD DR RD RR 2 1 0 1
+budget 5 2 checked 228 H_ms 500 source_m 840.0 returns_A_B 8 7
+peak_speed_m_s 2.058268 2.068800 peak_accel_m_s2 1.990648 1.990401
+pressure_error_m 0.211557 0.211554 time_error_ms 0.487002
+range_m 1177.913718 1201.453600 all_time_radius_floor_m 836
+gap_ms 11.359476501 pair_indices 37 33 A_line_ordinal (2169, 3) (2168, 13)
+sum drop 13 pairs 236 new 10
+D 2173.json
+ direct compatible new marks by source 2 2 one source by DD DR RD RR 2 1 0 1
+ new rational controls
+ certified accounts 3 n 236 pressure_m 0.997001 separation_m 19.819598 time_error_ms 0.488400 min_same_source_gap_ms 142.944697 returns_A_B 37 0
+D 2173-third.json
+ direct compatible new marks by source 2 2 one source by DD DR RD RR 2 1 0 1
+ new rational controls
+ certified accounts 5 n 236 pressure_m 0.997001 separation_m 19.819598 time_error_ms 0.488400 min_same_source_gap_ms 142.943390 returns_A_B 37 0
+S 2173-14.json
+ smooth compatible new marks by DD DR RD RR 2 1 0 0
+ new rational controls
+budget 5 2 checked 236 H_ms 500 source_m 840.0 returns_A_B 8 6
+peak_speed_m_s 2.114533 2.114533 peak_accel_m_s2 1.990648 1.990648
+pressure_error_m 0.437875 0.437875 time_error_ms 0.486819
+range_m 1178.365086 1200.903669 all_time_radius_floor_m 836
+gap_ms 11.453586225 pair_indices 45 41 A_line_ordinal (2169, 3) (2168, 13)
+S 2173-15.json
+ smooth compatible new marks by DD DR RD RR 2 1 0 1
+ new rational controls
+budget 5 2 checked 236 H_ms 500 source_m 840.0 returns_A_B 8 7
+peak_speed_m_s 2.071000 2.071000 peak_accel_m_s2 1.990648 1.990648
+pressure_error_m 0.212370 0.212374 time_error_ms 0.490825
+range_m 1181.043380 1198.936020 all_time_radius_floor_m 836
+gap_ms 11.359776889 pair_indices 45 41 A_line_ordinal (2169, 3) (2168, 13)
+s01 drop 13 pairs 236 new 10
+D 2173.json
+ direct compatible new marks by source 2 2 one source by DD DR RD RR 2 1 0 1
+ new rational controls
+ certified accounts 3 n 236 pressure_m 0.997001 separation_m 19.818884 time_error_ms 0.488608 min_same_source_gap_ms 142.948850 returns_A_B 37 0
+D 2173-third.json
+ direct compatible new marks by source 2 2 one source by DD DR RD RR 2 1 0 1
+ new rational controls
+ certified accounts 5 n 236 pressure_m 0.997001 separation_m 19.818884 time_error_ms 0.488926 min_same_source_gap_ms 142.945723 returns_A_B 37 0
+S 2173-14.json
+ smooth compatible new marks by DD DR RD RR 2 1 0 0
+ new rational controls
+budget 5 2 checked 236 H_ms 500 source_m 840.0 returns_A_B 8 6
+peak_speed_m_s 2.114600 2.105126 peak_accel_m_s2 1.990648 1.990648
+pressure_error_m 0.437873 0.437876 time_error_ms 0.491453
+range_m 1178.033146 1197.132202 all_time_radius_floor_m 836
+gap_ms 11.453586225 pair_indices 45 41 A_line_ordinal (2169, 3) (2168, 13)
+S 2173-15.json
+ smooth compatible new marks by DD DR RD RR 2 1 0 1
+ new rational controls
+budget 5 2 checked 236 H_ms 500 source_m 840.0 returns_A_B 8 7
+peak_speed_m_s 2.071000 2.071000 peak_accel_m_s2 1.990648 1.990401
+pressure_error_m 0.212375 0.212381 time_error_ms 0.485230
+range_m 1176.509314 1197.731196 all_time_radius_floor_m 836
+gap_ms 11.359776228 pair_indices 45 41 A_line_ordinal (2169, 3) (2168, 13)

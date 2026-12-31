@@ -53,6 +53,8 @@ None of the four stands out from what chance gives. Each number is small against
 
 One side number leans and has no vote. Against the two minutes *before* the call the lines are a little fainter after it (−.25, p = .041). The training encounters lean the same way (−.11, p = .05), as @solucas1 [points out](https://github.com/DenisSergeevitch/whales2human/pull/2886#issuecomment-8066798118). All 82 together give −.16, p = .004, and −.09, p = .03 without the three that weigh most. But against quiet moments of the same hours the lines are as usual after the call (−.01, p = .66) and a little stronger two minutes before it (+.10, p = .03). **So lines are stronger than usual before a call, not weaker than usual after it.** Nobody falls silent.
 
+**29 December, [#5058](https://github.com/DenisSergeevitch/whales2human/pull/5058).** A [check of the two-minute comparison](../current/echo-pair-selection.md) reproduced −0.196 on 168 pairs with the corrected detector. In encounters also supporting quiet pairs the drop was 0.199 requiring both scores and 0.211 counting each end separately. Which whale supplied each line stays open.
+
 ## Whales at the surface
 
 Here the question is another one. Whales gather at the surface, call, and then dive. Do more of them leave in the quarter hour after a call than their own movement before it foretells? The first one to leave may be the caller, so only whales beyond the first count.

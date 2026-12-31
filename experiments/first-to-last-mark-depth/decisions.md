@@ -1,0 +1,3 @@
+# 2026-12-29 · Extract coverage before scoring
+
+The first replay stopped at the named-tag inventory check before extracting any outcome. The [pinned minute extract](../dc-blackfish-audit/extract/README.md) has no separate `sw19_241b` or `sw19_255b`. It has a combined `sw19_255ab` label. The extract cannot isolate the planned 255b record under that label, so exclude the combined view. Retain only the six exactly named views across the same four encounters. A clock-only inventory found exact 60 s intervals in those views. The forecast, support threshold and decision rule stay as frozen. The missing coverage may make the test inconclusive.

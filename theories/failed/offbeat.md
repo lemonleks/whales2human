@@ -6,6 +6,14 @@ each sample. In both cases with the biggest gains on the separate date,
 the wearer's pitch showed a net decrease over the half-second before
 the first click.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#same-verdict-but-a-sentence-no-longer-holds)
+the order of the gaps saves 0.61 ms on the seven dates and 10.29 ms on the
+separate one. So the separate date now reaches 10 ms. The plan asks for
+that on each sample, so the rule stays retired.
+
 @Waland2 with OpenAI Codex · [PR #186](https://github.com/DenisSergeevitch/whales2human/pull/186)
 · [Initial plan](https://github.com/Waland2/whales2human/blob/c666f1f99a526ac2d6f826833ff8624f73d96dfe/experiments/offbeat-plan.md)
 · [Challenges and decisions](../../experiments/offbeat-plan.md)

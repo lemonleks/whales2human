@@ -1,0 +1,4 @@
+3933 excluded 429 unmatched 114 ambiguous 20
+3840 excluded 367 unmatched 83 ambiguous 20
+Linkage and rotation tallies matched for 23 tags and 3370 pairs
+Timing, grid and error-corner checks matched for 14 dates and 17 triples

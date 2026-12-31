@@ -1,0 +1,20 @@
+48357 recordings on 2017 days of 8 instruments
+noise in the middle, December to May and June to November: 2823 23.1 and 24.1; 2884 23.4 and 22.1; 2962 23.9 and 23.3; 3004 23.1 and 23.4; 3154 22.9 and 23.2; 3376 24.5 and 25.0; 3444 25.0 and 25.4; 3445 24.6 and 25.6
+inside the classes of 1 dB the noise from December to May is -0.001 dB higher
+largest difference in hearing between the halves: 4.9 points
+300 worlds of each kind, 400 turns of the calendars in each
+whales on 12 and 12 of 100 days, visits of 1.5 days, 1.3% marked: more from December to May 1%, more from June to November 1% | without classes of noise: more from December to May 1%, more from June to November 1%
+whales on 12 and 12 of 100 days, visits of 3 days, 1.3% marked: more from December to May 2%, more from June to November 2% | without classes of noise: more from December to May 3%, more from June to November 1%
+whales on 12 and 12 of 100 days, visits of 6 days, 1.4% marked: more from December to May 3%, more from June to November 2% | without classes of noise: more from December to May 4%, more from June to November 2%
+whales on 30 and 30 of 100 days, visits of 1.5 days, 3.3% marked: more from December to May 0%, more from June to November 0% | without classes of noise: more from December to May 0%, more from June to November 0%
+whales on 30 and 30 of 100 days, visits of 3 days, 3.3% marked: more from December to May 1%, more from June to November 0% | without classes of noise: more from December to May 1%, more from June to November 0%
+whales on 30 and 30 of 100 days, visits of 6 days, 3.3% marked: more from December to May 1%, more from June to November 1% | without classes of noise: more from December to May 1%, more from June to November 1%
+whales on 15 and 8 of 100 days, visits of 1.5 days, 1.3% marked: more from December to May 87%, more from June to November 0% | without classes of noise: more from December to May 89%, more from June to November 0%
+whales on 15 and 8 of 100 days, visits of 3 days, 1.3% marked: more from December to May 57%, more from June to November 0% | without classes of noise: more from December to May 61%, more from June to November 0%
+whales on 15 and 8 of 100 days, visits of 6 days, 1.4% marked: more from December to May 33%, more from June to November 0% | without classes of noise: more from December to May 35%, more from June to November 0%
+whales on 20 and 8 of 100 days, visits of 1.5 days, 1.7% marked: more from December to May 100%, more from June to November 0% | without classes of noise: more from December to May 100%, more from June to November 0%
+whales on 20 and 8 of 100 days, visits of 3 days, 1.7% marked: more from December to May 94%, more from June to November 0% | without classes of noise: more from December to May 94%, more from June to November 0%
+whales on 20 and 8 of 100 days, visits of 6 days, 1.6% marked: more from December to May 67%, more from June to November 0% | without classes of noise: more from December to May 69%, more from June to November 0%
+whales on 8 and 20 of 100 days, visits of 1.5 days, 1.4% marked: more from December to May 0%, more from June to November 100% | without classes of noise: more from December to May 0%, more from June to November 100%
+whales on 8 and 20 of 100 days, visits of 3 days, 1.5% marked: more from December to May 0%, more from June to November 92% | without classes of noise: more from December to May 0%, more from June to November 90%
+whales on 8 and 20 of 100 days, visits of 6 days, 1.4% marked: more from December to May 0%, more from June to November 69% | without classes of noise: more from December to May 0%, more from June to November 65%

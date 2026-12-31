@@ -137,6 +137,20 @@ B turned **18.37°**. The common **12** also missed in row 1839 on
   among the first five clicks, more than .10 ms from the median of
   at least three earlier wearer medians, following [#71](https://github.com/DenisSergeevitch/whales2human/pull/71).
   All subsets keep the original fits.
+
+  *Added 30 December 2026 by @egbred, audits by @sergey-nechaev
+  ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765),
+  [#2118](https://github.com/DenisSergeevitch/whales2human/pull/2118)):*
+  with the [drifting posture put
+  right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+  not all of these savings stay negative. With no other click marked
+  between the arrivals it is +.00005. In the item above, reversing the
+  four gaps saves +.00039 and moving the motion clock by −1 s saves
+  +.00005. All three are next to nothing. The order still raises the
+  error, by 0.16% instead of 0.46%, and by 0.80% if only the [wrong
+  compasses are repaired](../../experiments/compass-audit/README.md). The
+  forecast stays retired.
+
 - **Too little variety.** Of 572 openings, 446 were 12 and 106 were
   unresolved. Only 20 had another resolved order (11 improved,
   saving −.02054). Duplicating the resolution flag saved −.00004.
@@ -145,6 +159,14 @@ B turned **18.37°**. The common **12** also missed in row 1839 on
   multiplying 1 + degrees by 1.5 after 12 improved .22376 to .22037
   when both models were refit. A 1.2 multiplier failed (.22107 to
   .22111). This design can miss real effects.
+
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the multiplier of
+1.2 lowers the error a little, .21929 to .21907 (with the joined codas
+cut apart too .21974 to .21938). This design can still miss real
+effects.
 
 ## Did the later gain require knowing the order?
 

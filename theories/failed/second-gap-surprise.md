@@ -27,6 +27,8 @@ At A's third click the surprise is −log2 of the smoothed share of A's earlier 
 | Brier error without and with the surprise | .029805 and .029877 | .166124 and .166019 |
 | **Gain from the surprise, 2% needed** | **−0.24%** | +0.06%, too few switches to judge |
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired the later gain is +0.02%, and with the joined codas cut apart too −0.02%. In development it is −0.21 and −0.22% (published −0.24%). "No" to both questions stays.
+
 The slope for timing was +0.019 ln seconds per bit, opposite to the prediction, and turned to −0.033 without the largest date. All 13 development switches came from one date, 2 March 2015.
 
 **The cue itself is real.** Knowing the first gap lowered the log loss for the second gap of the same call on all 14 dates. A listener could hear the surprise. The wearer's next start and rhythm did not follow it.

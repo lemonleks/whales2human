@@ -1,0 +1,87 @@
+T-4258 Pairwise Neighbour Coordination on Blake Escarpment (SADEON)
+===================================================================
+Input SHA-256 verification: OK
+  experiments/turn-to-hunter/minutes.csv: 4aace657af55a490e94b0aa9767f7eb5203352ba5b83f72771f0da766f43cad3
+  experiments/whale-minutes/days.csv: 9a61e5c85bd87e064be5030c5e51b713e939624bb27d5ac643f7237a7854d308
+  tools/known-faults.csv: ed537ed2999cc279830cafca421fe6d26ceda0210f13296c2ba57771d68d4049
+
+Row filtering & stretch construction:
+  Total minutes.csv rows: 6457
+  Excluded other_site: 467, day_screen: 2
+  Retained BLE rows: 5988 (buzz=762, calm=4432, silent=794)
+  All BLE UTC dates (before day screen): 37 -> stretches(gap<=1)=24, stretches(gap<=7)=14
+
+Qualifying pair support (sep >= 20 deg):
+  buzz:   171 events,  367 pairs, 23 dates, 16 stretches (zero-delta pairs: 0/367)
+  firm:   106 events,  236 pairs, 16 stretches (both_say_buzz == yes)
+  calm:   493 events, 1104 pairs, 14 stretches (zero-delta pairs: 0/1104)
+  silent: 155 events,  478 pairs, 14 stretches (zero-delta pairs: 0/478)
+  event-locked buzz: 169 events,  364 pairs, 21 dates, 14 stretches
+
+PRIMARY CONTRAST A: buzz vs calm (same_sign_delta, sep >= 20 deg, paired stretches)
+  Shared stretches: 13
+  buzz= 48.67%, calm= 50.90%, diff= -2.23 pp (95% boot CI: -14.93 to  +9.99 pp)
+  Exact paired sign-flip p (1-sided upper): 0.623779, (2-sided): 0.752930
+  LOSO diff range:  -4.90 to  +2.21 pp
+  Raw pooled pairs on shared 13 stretches: buzz=159/321 ( 49.53%), calm=528/1099 ( 48.04%), diff= +1.49 pp
+
+PRIMARY CONTRAST B: event-locked buzz vs cross-event control (same_sign_delta, sep >= 20 deg)
+  Eligible stretches: 14 (169 events, 364 pairs)
+  obs_buzz= 47.81%, exact_cross_event= 54.22%, excess= -6.41 pp (95% boot CI: -13.51 to  +1.09 pp)
+  Exact paired sign-flip p (1-sided upper): 0.936157, (2-sided): 0.127808
+  LOSO excess range:  -8.61 to  -4.74 pp
+  MC event-shuffle (M=2000, seed=2026123101): null_mean= 54.19% (95% null:  48.74% to  59.65%), ge=1982/2000, p_shuf=0.991004
+
+SECONDARY & SENSITIVITY CONTRASTS (paired stretches, equal stretch weight):
+contrast             n_st   arm1%   arm2%   diff_pp       95%_boot_CI_pp    p_1s     p_2s          LOSO_pp
+primary_buzz_vs_calm   13  48.67%  50.90%  -2.23  [-14.93,  +9.99]  0.62378  0.75293  [ -4.90,  +2.21]
+both_toward            13  29.74%  32.22%  -2.48  [-18.29, +12.23]  0.61621  0.76855  [ -6.83,  +2.99]
+both_away              13  18.93%  18.68%  +0.25  [ -9.43, +10.60]  0.48096  0.96191  [ -2.96,  +2.36]
+both_rev               13   8.69%   8.75%  -0.05  [ -9.34,  +8.78]  0.50684  0.98730  [ -2.99,  +3.23]
+firm_both_say_buzz     13  46.56%  50.90%  -4.34  [-18.59,  +8.84]  0.71045  0.57959  [ -7.88,  +0.61]
+silent_vs_calm         13  59.29%  47.83% +11.47  [ +1.04, +24.09]  0.03711  0.07422  [ +6.87, +13.18]
+buzz_vs_silent         13  49.63%  55.45%  -5.82  [-18.37,  +4.77]  0.79736  0.40576  [ -7.72,  -1.44]
+sep_ge_30              13  49.75%  51.83%  -2.08  [-16.86, +11.61]  0.60889  0.78320  [ -5.73,  +2.88]
+sep_ge_0               14  48.17%  50.16%  -1.99  [-14.37,  +9.09]  0.61969  0.76074  [ -4.58,  +2.00]
+week_gap_7              8  47.95%  52.81%  -4.87  [-24.22, +12.62]  0.68750  0.63281  [ -9.83,  +2.36]
+no_hum                 12  47.85%  52.84%  -4.99  [-20.84,  +8.68]  0.73096  0.53906  [ -7.91,  -0.20]
+nonzero_delta          13  48.67%  50.90%  -2.23  [-15.54,  +9.58]  0.62378  0.75293  [ -4.90,  +2.21]
+unpaired_all_stretch  16/14  51.21%  51.55%  -0.34  [-12.61, +11.64]  (unpaired, seed=20261246)  [ -3.60,  +3.83]
+
+SYMMETRIC PAIRWISE CORRELATION r_sym(delta_B, delta_C):
+  Shared 13 stretches (raw):        buzz=-0.0870, calm=-0.0372, diff=-0.0498 (95% boot CI: -0.1389 to +0.0561, valid=10000/10000)
+    arm-swap sign-flip p (1s/2s):   0.800415 / 0.399414, LOSO diff: -0.0929 to +0.0011
+  Shared 13 stretches (clip +-5):   buzz=-0.0589, calm=-0.0341, diff=-0.0248 (95% boot CI: -0.1795 to +0.0569, valid=10000/10000)
+    arm-swap sign-flip p (1s/2s):   0.686768 / 0.626709, LOSO diff: -0.0948 to +0.0054
+  All stretches (raw):              buzz=-0.0931, calm=-0.0296, diff=-0.0635
+  All stretches (clip +-5):         buzz=-0.0792, calm=-0.0260, diff=-0.0531
+
+PER-STRETCH BREAKDOWN (same_sign_delta, sep >= 20 deg, gap <= 1):
+stretch    buzz%    calm%   b-c_pp  silent%   el_obs%  el_null%   el_pp
+20181125   50.00%   33.33%  +16.67   33.33%       --        --       --
+20181129   38.89%   40.00%   -1.11   37.04%    38.89%    53.22%  -14.34
+20181218   37.18%   47.88%  -10.70   40.55%    37.18%    49.44%  -12.26
+20190410   56.97%      --       --   50.00%    56.97%    62.71%   -5.74
+20190616   25.00%   57.58%  -32.58   83.33%    25.00%    53.12%  -28.12
+20190826   44.55%  100.00%  -55.45      --     44.55%    49.98%   -5.43
+20191003   76.39%   46.53%  +29.86   59.38%    76.39%    61.62%  +14.77
+20191015   55.56%   33.33%  +22.22  100.00%    55.56%    50.19%   +5.36
+20191030   49.79%   51.69%   -1.90   46.15%    49.79%    49.41%   +0.38
+20191104   68.61%   39.33%  +29.28   54.11%    68.61%    46.35%  +22.27
+20200126      --    60.00%      --  100.00%       --        --       --
+20200414  100.00%      --       --      --        --        --       --
+20200607   50.00%   63.04%  -13.04   60.29%    50.00%    52.12%   -2.12
+20200615   29.63%      --       --      --     29.63%    55.86%  -26.23
+20200625   49.28%   50.00%   -0.72   50.00%    49.28%    50.93%   -1.65
+20200703   37.50%   49.02%  -11.52   40.00%    37.50%    61.12%  -23.62
+20200706   50.00%   50.00%   +0.00   66.67%    50.00%    62.95%  -12.95
+
+FROZEN VERDICT EVALUATION:
+  Support gate (n_shared>=10, n_el>=10, n_firm>=10): PASS (13, 14, 13)
+  G1 (buzz-calm >= +5pp, CI_lo>0, p_1s<=0.05):       FAIL
+  G2 (event-locked >= +5pp, CI_lo>0, p_shuf<=0.05):  FAIL
+  G3 (both_say_buzz - calm > 0):                     FAIL
+  G4 (LOSO min > 0 for both primary contrasts):      FAIL
+  G5 (buzz-calm > silent-calm):                      FAIL
+  VERDICT: FAIL
+  REASON:  PASS gates failed and at least one primary 95% CI upper bound lies below +20.0 pp (rules out a large >= +20 pp buzz-locked pairwise shift on these tracks).

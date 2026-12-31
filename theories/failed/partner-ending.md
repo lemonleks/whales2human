@@ -121,6 +121,16 @@ adding A cost 2.86 or 14.11 ms. Reducing the weight on A from
 A separate ridge correction to broad B scored 109.20 ms without
 A and 110.92 with it. These variants cannot rescue the planned test.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired adding A gains
+1.45 ms with 7 neighbours and costs 13.44 ms with 51 (with the joined
+codas cut apart too it costs 0.41 and 12.96 ms). In the ridge correction
+A helps now, 117.77 to 113.88 ms (94.24 to 90.47 ms), where it had cost
+1.72 ms. That is still worse than the context alone (84.07 and 80.79
+ms), so the answer stays.
+
 For 232 cases, we could substitute another opening from the same
 section and ordered role pair while respecting the 50 ms budget.
 Averaging 901 such substitutions first within target, then date,

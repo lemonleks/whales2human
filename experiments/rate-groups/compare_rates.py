@@ -85,8 +85,10 @@ def compare(early, free, moved, d, u):
                      for (weights, _), v in zip(early, both, strict=True)])
 
 
-def cell(rate, rep, assignments, labels):
-    times = base.schedule(rep, 0)
+def cell(rate, rep, assignments, labels, *, origin=0.):
+    # Translate both streams before planting and reading. Keep masks by ordinal.
+    schedules = [tuple(block - origin for block in base.schedule(rep, c)) for c in (0, 1)]
+    times = schedules[0]
     train, test, _ = readout.indices(*times, rate)
     inputs = rate, *times, train[0], test[:, :, :2]
     noise = next(readout.records(rep, rate))
@@ -99,7 +101,7 @@ def cell(rate, rep, assignments, labels):
         return [parent.parts(op, *inputs) for op in ops], [terms.units(op, at) for op in ops], raw
 
     def signals(stream):
-        schedule = base.schedule(rep, stream)
+        schedule = schedules[stream]
         pos = np.floor(rate * schedule[1]).astype(int)
         focal = (ix == pos[..., None]) | (ix == pos[..., None]+1)
         for pair in assignments[stream]:

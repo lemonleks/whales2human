@@ -1,0 +1,37 @@
+# Does the observed angle beat a shuffle at similar RMS gaps?
+
+T-2648 · @ivanbaluta · 31 December 2026 · before simulation
+
+[In #5238](https://github.com/ivanbaluta/whales2human/blob/9c4137e74775c9f43dc4ebb0146f9d4470a9713d/theories/current/split-direction.md) adding direction agreement left the overall gain unresolved. No field encounters are shared. A separate recount confirmed the table checksum, RMSE gain 0.0000007469 and 3,842 views where disagreement led to dropping older noise at large gaps. Does the observed pairing lower error there beyond how often the rule drops older noise? If disagreement identifies misleading older segments, the observed rule should beat shuffled agreement at similar gaps. If the RMS gap and the frequency of dropping suffice, it should not.
+
+This tests the noise calibration step of the [click imprint study](../../discoveries/click-imprint.md). No click, caller, recipient, behavior or translation milestone is tested. The four-second target is the known lag-one correlation in simulated noise.
+
+## Independent histories, one view each
+
+1. Keep the [fitted rule](https://github.com/ivanbaluta/whales2human/blob/ae8683ee5a0292d8e618d1e876ce56acd4de4740/experiments/noise-borrow/heading-fit.txt) and [shift distribution](https://github.com/ivanbaluta/whales2human/blob/33a9f46239ba0ef6032dbbddf2338ead0ac83e36/experiments/noise-borrow/heading-plan.md). All IDs through 493631 are spent. Take 1,048,576 new IDs 493632-1542207 in order. Retain only g >= 0.475, including equality, the region where the angle can change the decision. In #5238 about 0.266% of all weighted views were in this region and lacked agreement. Choose the larger sample before scoring to cover this rare group. No other exclusions, retraining, substitutions or optional stopping.
+2. Use Python 3.12.10 and NumPy 2.2.6 in binary64 with one BLAS thread. Initialize four separate NumPy default_rng (PCG64) streams once with [seed,493632,25]. Consume each in row order across IDs without restarting at batch boundaries. Per ID take standard_normal arrays u of shape (500,3) for seed 5135, v of shape (50,3) for 5143 and z of shape (3,) for 5214. At 12.5 Hz on each axis start x[0] = u[0] and use x[i] = 0.5 x[i-1] + sqrt(0.75) u[i]. Continue with y[0] = 0.5 x[499] + sqrt(0.75) v[0] and y[i] = 0.5 y[i-1] + sqrt(0.75) v[i].
+3. With seed 5238 draw one int64 per ID via integers(0,22). Map slots 0 and 1 to zero, 2k to +k/20 and 2k+1 to -k/20 for k = 1 through 10. This preserves equal magnitude weights in expectation and prevents one history from donating a label to another view of itself. Set d = z / sqrt(sum(z²)). Add sqrt(3) times signed step times d to x rows 0-374 after generation. Check unit direction and displacement length sqrt(3) times absolute step within 1e-12. Stop on zero norm. Keep rows 375-499 and y unchanged.
+
+## Frozen choices
+
+At the end of x let A and B be three-axis means over the first 375 and last 125 rows. Take S as the square root of the mean squared residual over all 1,500 values after subtracting each segment's own axis means. Use the [RMS gap](rms.py) g = sqrt(mean((A-B)²))/S across axes. The rule sees neither the imposed shift nor its direction, y or the true correlation.
+
+For the direction feature only, omit the middle row of each odd-length segment. With zero-based half-open slices take U = mean(x[0:187]) - mean(x[375:437]) and V = mean(x[188:375]) - mean(x[438:500]), averaging over rows. Use c = dot(U,V) / (norm(U) norm(V)) clipped to [-1,1]. Assign c = 0 if either vector has zero length. Agreement means c >= 0.5, an angle at most 60 degrees. No other angle will be tried. Keep rows 187 and 437 for g, S and both references.
+
+On eligible histories use w = 0.24691 for agreement and w = 0 otherwise. Form w A + (1-w) B from all segment rows and subtract it from every row of y. Compute both reference estimates on the same y for the counterfactual. At the end of those four seconds [estimate lag-one correlation](borrow.py) by 2 sum(p q) / E, where p and q are respectively the first and last 49 centered rows and E = sum(p²) + sum(q²) across all axes and pairs. Keep negative estimates. Check against 1 - sum((p-q)²)/E to absolute tolerance 1e-12. Stop on wrong shape, nonfinite values, nonpositive scale or energy, absolute estimate at least one, changed recent or fresh samples or failed checks.
+
+## One conditional comparison
+
+Assign eligible IDs to narrow bins b = floor(200 g) - 95 using the unrounded binary64 gap. Each bin spans 0.005. Uniformly permute the binary agreement labels within each bin, independently across bins. Allow unchanged assignments. Keep the estimates and the number of drops in each bin fixed. Retain singleton and homogeneous bins. They contribute zero to the difference in mean squared error.
+
+Square errors against 0.5. Let p be the fraction agreeing in a bin. Each ID's expected shuffled loss is p times its loss with weight 0.24691 plus (1-p) times its loss with weight zero. Pool over eligible IDs equally. The sole gain is the square root of the exact mean shuffled loss minus the square root of the mean observed loss. Positive favors the observed pairing. Take the root after averaging permutations. The shuffle is a diagnostic control using other histories, unavailable as a live forecast.
+
+Draw 10,000 bootstrap samples of n eligible IDs with replacement, n the observed eligible count. Index in increasing ID order using one row-major int64 stream default_rng([5135,493632,90]).integers(0,n). Recompute bin frequencies and both errors in each draw. Use linear percentiles 2.5 and 97.5. A strictly positive lower limit supports a gain, a strictly negative upper limit contradicts it. Otherwise unresolved. Stop if n < 2.
+
+## Checks and descriptive results
+
+- To check the exact average, simulate 999 shuffles from default_rng([5238,493632,91]). For each draw visit mixed bins in ascending order. Call rng.permutation on each original binary vector in ascending ID order. Verify counts and report the mean shuffled MSE and its Monte Carlo standard error (sample standard deviation divided by sqrt(999)). No selection by simulation.
+- Report eligible and excluded counts, drops, occupied and mixed bins, IDs in mixed bins and expected changed decisions summed as 2 n_b p (1-p) over bins of size n_b. Show both constant RMSEs, wins, ties and losses by expected shuffled loss minus observed loss, best and worst cases and the range of gains omitting each ID in turn with recomputed bin frequencies. Identify the most influential ID by absolute change, using the first ID for ties. Report absent wins or losses explicitly.
+- A fresh reader noted residual gap differences within bins. Repeat the point estimate only with b = floor(400 g) - 190 for bins of width 0.0025. Keep the original decision criterion. The test allows residual variation in g within each bin.
+
+Commit code before generation. Check the angle boundary, all 22 slots, bins, constant and mixed labels, the exact permutation mean by enumeration, resampling and omissions with fixtures. Recount independently. Run `python3 -I experiments/noise-borrow/test_shuffle.py` and `python3 -I experiments/noise-borrow/shuffle.py` from the root. Append `records` for eligible IDs, steps, directions, gaps, cosines, bins, labels and both estimates. Score at full precision. Publish the table SHA-256 with header, ascending IDs, twelve decimal measurements, UTF-8, LF endings and a final newline.

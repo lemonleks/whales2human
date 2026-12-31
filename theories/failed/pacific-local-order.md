@@ -8,6 +8,8 @@ On 5,409 strictly singleton forecasts across 51 dates/seven held years, prior co
 
 ## What to preserve
 
+The [within-window drift follow-up](../../experiments/pacific-repeat-type-drift/README.md) held fixed the count and summed clock seconds of each type. Only 18 of 510 windows could vary the repeat count under those conditions. Eight dates fell below the coverage rule, leaving the local-mixture result above in place.
+
 The original session-null repetition excess stands. Short-scale composition matters for the comparison, and symmetric affinities convey held-year information in this estimator. Direction-specific estimation has less pooling; this does not establish absence of syntax. Nothing here identifies an emitter or recipient, direct arrival, actual hearing or a behavioral response. Require independent incoming/current caller assignments, clock/arrival bounds, new encounters and a prospective local-context/affinity baseline, with sufficient off-diagonal type pairs. No discovery change.
 
 Credit Hersh et al. [S02](../../SOURCES.md#s02-pacific-codas), Bermant et al. [S20](../../SOURCES.md#s20-final-interval-pretraining), Pacific field and archive groups and @crimeacs's T4403 join. Link-only inputs, hashes and terms in report.

@@ -1,0 +1,116 @@
+Verified 219 WAVs. Joined clips, overlap groups 218 148
+Excluded lines by repair, count or gaps, role 9 2 0
+Focal 0
+Marks in main pairs 359 columns current1 current2 earlier1 earlier2
+Median mean -0.060070 -0.059832 -0.060053 -0.059826
+Median peak 0.147675 0.142395 0.061157 0.060852
+Median centered peak 0.099744 0.105871 0.000575 0.000577
+Median centered RMS 0.009751 0.009872 0.000179 0.000188
+Negative means 359 359 359 359
+Absolute mean >= 90% of peak 2 2 316 318
+Main and low marks, erased, erased first, erased crowded 468 34 1 24
+Erased windows with nonzero raw peak, min/median/max envelope peak over floor 60 0.243318 0.569953 0.991590
+band
+main items 277 lines 81 groups 80
+Mean 0.524776 0.547014 0.486821 0.520657 0.037955 0.026357
+Omit one group, delta minima 0.025777 0.014033 maxima 0.051094 0.039349
+isolated items 158 lines 69 groups 68
+Mean 0.530760 0.549142 0.478309 0.558456 0.052451 -0.009314
+Omit one group, delta minima 0.038308 -0.024378 maxima 0.068159 0.005473
+donors items 203 lines 72 groups 71
+Mean 0.534742 0.565258 0.518500 0.527600 0.016242 0.037658
+Omit one group, delta minima 0.006270 0.025696 maxima 0.027585 0.047720
+low items 109 lines 44 groups 43
+Mean 0.703101 0.578682 0.525194 0.499225 0.177907 0.079457
+Omit one group, delta minima 0.158333 0.057540 maxima 0.205952 0.105159
+envelope
+main items 277 lines 81 groups 80
+Mean 0.599330 0.618947 0.448128 0.486777 0.151202 0.132169
+Omit one group, delta minima 0.140458 0.121184 maxima 0.165774 0.146501
+isolated items 158 lines 69 groups 68
+Mean 0.572426 0.573652 0.410907 0.464583 0.161520 0.109069
+Omit one group, delta minima 0.149005 0.095771 maxima 0.178856 0.125622
+donors items 203 lines 72 groups 71
+Mean 0.600469 0.620423 0.488728 0.505783 0.111741 0.114640
+Omit one group, delta minima 0.102226 0.105167 maxima 0.123078 0.127317
+low items 109 lines 44 groups 43
+Mean 0.870155 0.901163 0.634884 0.631395 0.235271 0.269767
+Omit one group, delta minima 0.217063 0.252381 maxima 0.264683 0.300000
+floor
+main 39 missing earlier as 0 items 277 lines 81 groups 80
+Mean 0.621324 0.639780 0.453142 0.496829 0.168183 0.142951
+Omit one group, delta minima 0.157653 0.132102 maxima 0.182970 0.157418
+main 39 missing earlier as 1 items 277 lines 81 groups 80
+Mean 0.621324 0.639780 0.528745 0.572432 0.092579 0.067348
+Omit one group, delta minima 0.081093 0.055542 maxima 0.106410 0.080858
+isolated 8 missing earlier as 0 items 158 lines 69 groups 68
+Mean 0.609191 0.626348 0.457475 0.494975 0.151716 0.131373
+Omit one group, delta minima 0.139055 0.118408 maxima 0.168905 0.148259
+isolated 8 missing earlier as 1 items 158 lines 69 groups 68
+Mean 0.609191 0.626348 0.528554 0.566054 0.080637 0.060294
+Omit one group, delta minima 0.066915 0.046269 maxima 0.096766 0.076119
+donors items 203 lines 72 groups 71
+Mean 0.623944 0.643897 0.485578 0.501515 0.138366 0.142381
+Omit one group, delta minima 0.130342 0.134891 maxima 0.147485 0.153344
+low 3 missing earlier as 0 items 109 lines 44 groups 43
+Mean 0.916667 0.905039 0.737403 0.754845 0.179264 0.150194
+Omit one group, delta minima 0.159722 0.129960 maxima 0.207341 0.177579
+low 3 missing earlier as 1 items 109 lines 44 groups 43
+Mean 0.916667 0.905039 0.759496 0.776938 0.157171 0.128101
+Omit one group, delta minima 0.137103 0.107341 maxima 0.184722 0.154960
+Focal 1
+Marks in main pairs 743 columns current1 current2 earlier1 earlier2
+Median mean -0.059857 -0.059645 -0.059837 -0.059634
+Median peak 0.594452 0.593903 0.061096 0.060791
+Median centered peak 0.601845 0.592500 0.000896 0.000791
+Median centered RMS 0.048357 0.048359 0.000238 0.000230
+Negative means 743 743 743 743
+Absolute mean >= 90% of peak 0 0 606 601
+Main and low marks, erased, erased first, erased crowded 745 78 4 45
+Erased windows with nonzero raw peak, min/median/max envelope peak over floor 141 0.198541 0.741825 0.999080
+band
+main items 637 lines 105 groups 104
+Mean 0.500607 0.499860 0.485597 0.507182 0.015011 -0.007321
+Omit one group, delta minima 0.010302 -0.012247 maxima 0.022438 -0.000111
+isolated items 321 lines 98 groups 97
+Mean 0.503289 0.479578 0.473417 0.503486 0.029872 -0.023908
+Omit one group, delta minima 0.019767 -0.034573 maxima 0.040600 -0.013740
+donors items 565 lines 96 groups 95
+Mean 0.500852 0.499846 0.504308 0.500919 -0.003456 -0.001073
+Omit one group, delta minima -0.008313 -0.006071 maxima 0.003008 0.005121
+low items 2 lines 2 groups 2
+Mean 0.500000 0.500000 1.000000 0.000000 -0.500000 0.500000
+Omit one group, delta minima -1.000000 0.000000 maxima 0.000000 1.000000
+envelope
+main items 637 lines 105 groups 104
+Mean 0.612766 0.594938 0.480797 0.490594 0.131969 0.104344
+Omit one group, delta minima 0.125969 0.098075 maxima 0.138104 0.110211
+isolated items 321 lines 98 groups 97
+Mean 0.602626 0.575650 0.478473 0.507094 0.124153 0.068557
+Omit one group, delta minima 0.115030 0.058854 maxima 0.135863 0.079687
+donors items 565 lines 96 groups 95
+Mean 0.609494 0.595238 0.510371 0.512861 0.099123 0.082377
+Omit one group, delta minima 0.094942 0.078183 maxima 0.103502 0.088277
+low items 2 lines 2 groups 2
+Mean 0.500000 0.500000 1.000000 0.500000 -0.500000 0.000000
+Omit one group, delta minima -1.000000 -1.000000 maxima 0.000000 1.000000
+floor
+main 113 missing earlier as 0 items 637 lines 105 groups 104
+Mean 0.620296 0.599692 0.417718 0.404158 0.202578 0.195534
+Omit one group, delta minima 0.197263 0.189804 maxima 0.209399 0.202287
+main 113 missing earlier as 1 items 637 lines 105 groups 104
+Mean 0.620296 0.599692 0.558505 0.544944 0.061791 0.054748
+Omit one group, delta minima 0.055595 0.050425 maxima 0.068459 0.060827
+isolated 38 missing earlier as 0 items 321 lines 98 groups 97
+Mean 0.594894 0.573589 0.459438 0.409340 0.135457 0.164249
+Omit one group, delta minima 0.126451 0.155543 maxima 0.147284 0.171168
+isolated 38 missing earlier as 1 items 321 lines 98 groups 97
+Mean 0.594894 0.573589 0.578535 0.528436 0.016360 0.045152
+Omit one group, delta minima 0.006114 0.035206 maxima 0.026947 0.056039
+donors items 565 lines 96 groups 95
+Mean 0.616234 0.600443 0.514391 0.515877 0.101843 0.084566
+Omit one group, delta minima 0.097607 0.080442 maxima 0.106251 0.089086
+low items 2 lines 2 groups 2
+Mean 0.500000 0.500000 1.000000 0.500000 -0.500000 0.000000
+Omit one group, delta minima -1.000000 -1.000000 maxima 0.000000 1.000000
+Direct values checked against FFT with error <1e-11 100870

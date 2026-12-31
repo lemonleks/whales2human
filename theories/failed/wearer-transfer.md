@@ -14,6 +14,30 @@ tags, training without the scored wearers or dates gave an error of
 of the three gaps labeled first gave .091601. The difference is
 small and uncertain. A restricted comparison reverses the ranking.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+the word "retire" hangs on a few faulty rows. With [every click listed
+once](../../experiments/s19a-rows/README.md) the first gap beats all
+four controls on both full panels, the average order by .001323 on the
+46 other windows (.000154 with the joined codas cut apart too). By the
+frozen rule the prediction would be open, still far from the 1% over
+each control that it needs to advance. But this forecast also reads
+the drifting posture. With [that put
+right](../../experiments/posture-audit/README.md) as well the first
+gap loses to the average order on all three tables, by .0016 to .0022.
+On the better records it stays retired.
+
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2118](https://github.com/DenisSergeevitch/whales2human/pull/2118)):* on
+the published rows the word also hangs on [which sensor was
+wrong](../../experiments/compass-audit/README.md#five-verdicts-hang-on-the-sensor)
+on 106b and 114b. If it was the accelerometer, the first gap beats all
+four controls, the average order by .000434, and is open by the rule. If
+it was the magnetometer, it loses to the average order by .002614 and to
+the whale's own history by .000757, and is retired. The audit thinks the
+accelerometer more likely. With the drifting posture put right it is
+retired, as the note above says.
+
 ## Why check both identity and order?
 
 [#916](https://github.com/DenisSergeevitch/whales2human/pull/916) found a

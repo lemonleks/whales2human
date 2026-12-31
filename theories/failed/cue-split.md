@@ -40,6 +40,14 @@ the speed forecast already made zero error. All three dates were used
 previously. The omission removes a test score only. That case can still
 enter training or supply borrowed timing.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired this no longer
+holds without March 19: it is 0.273 against 0.480 mm (with the joined
+codas cut apart too the same). Both planned checks still pass. Without
+the 77 changed rows the published numbers come back.
+
 In a post hoc comparison, [@crimeacs](https://github.com/DenisSergeevitch/whales2human/pull/3764#issuecomment-8122931762)
 reported that 115 of the 133 supported components with a combined
 advantage at least as large as rule 2729’s passed both checks.

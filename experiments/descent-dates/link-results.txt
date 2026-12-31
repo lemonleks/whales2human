@@ -1,0 +1,51 @@
+14 linked 273 excluded {'both': 45, 'competing': 17, 'neither': 114} kept 97
+3074 linked 371 excluded {'both': 45, 'competing': 25, 'neither': 171, 'part/repeat': 2, 'short': 5, 'tempo': 1} kept 122
+3074 relaxed linked 371 excluded {'both': 45, 'neither': 173, 'short': 5, 'tempo': 1} kept 147
+shared A and B 97 A only 0 B only 25
+14 historical directed 97 six retained 6 missing views []
+sha256 3003102e557cfb1984de9ed2bfd715da246ff59921b386ec47baa037fe1ae7f1
+A B fast slow edges matching spaced_fast spaced_slow cap
+078a 078c 1 0 0 0 0 0 0
+078c 078a 0 3 0 0 0 0 0
+090a 090b 15 44 117 12 4 7 4
+090b 090a 9 4 13 3 1 1 1
+119a 119b 0 6 0 0 0 0 0
+119b 119a 0 15 0 0 0 0 0
+by date {'119': 0, '078': 0, '090': 5} total 5 dates with capacity 1
+without 090 pairs at most 0 dates at most 0
+cutoffs {} retained 97
+14 directed 97 six retained 6 missing views []
+sha256 3003102e557cfb1984de9ed2bfd715da246ff59921b386ec47baa037fe1ae7f1
+A B fast slow edges matching spaced_fast spaced_slow cap
+078a 078c 1 0 0 0 0 0 0
+078c 078a 0 3 0 0 0 0 0
+090a 090b 15 44 117 12 4 7 4
+090b 090a 9 4 13 3 1 1 1
+119a 119b 0 6 0 0 0 0 0
+119b 119a 0 15 0 0 0 0 0
+by date {'119': 0, '078': 0, '090': 5} total 5 dates with capacity 1
+without 090 pairs at most 0 dates at most 0
+cutoffs {} retained 122
+3074 directed 122 six retained 6 missing views []
+sha256 cc97b7254d8de96be4f914f16ad15b3456457d3c90d4f55063aa56dc36b97ea3
+A B fast slow edges matching spaced_fast spaced_slow cap
+078a 078c 1 0 0 0 0 0 0
+078c 078a 0 3 0 0 0 0 0
+090a 090b 18 50 161 14 4 7 4
+090b 090a 11 5 15 3 1 1 1
+119a 119b 0 18 0 0 0 0 0
+119b 119a 0 16 0 0 0 0 0
+by date {'119': 0, '078': 0, '090': 5} total 5 dates with capacity 1
+without 090 pairs at most 0 dates at most 0
+cutoffs {} retained 147
+union directed 147 six retained 6 missing views []
+sha256 c3313b03e885f1aa8e604f1511ba97f18738b81f3b01852be8097d2efbae0cda
+A B fast slow edges matching spaced_fast spaced_slow cap
+078a 078c 1 5 5 1 1 2 1
+078c 078a 0 3 0 0 0 0 0
+090a 090b 24 59 273 21 4 8 4
+090b 090a 14 5 15 3 1 1 1
+119a 119b 0 19 0 0 0 0 0
+119b 119a 0 17 0 0 0 0 0
+by date {'119': 0, '078': 1, '090': 5} total 6 dates with capacity 2
+without 090 pairs at most 1 dates at most 1

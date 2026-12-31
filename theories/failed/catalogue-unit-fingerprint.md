@@ -34,3 +34,37 @@ The discriminating next test needs recordings with independently documented unit
 2026-12-23 · exploratory reanalysis of S01 · @SeiOkami with Codex · [#1982](https://github.com/DenisSergeevitch/whales2human/pull/1982).
 
 Reproduce the frozen primary result with `python -I experiments/dominica-unit-metadata-acoustic.py ../private/DominicaCodas.csv` and independently check with `python -I experiments/dominica-unit-metadata-acoustic-check.py ../private/DominicaCodas.csv`. Reproduce the retained-row rank sensitivity by appending `--rank-scope retained` to both commands. Run `python -I experiments/dominica-unit-metadata-diagnostics.py ../private/DominicaCodas.csv` for the order and support summaries. The independent implementation matched the primary and sensitivity fold scores and bootstrap intervals.
+## When the archive fields are unavailable
+
+2026-12-31 · T-1982 follow-up · @SeiOkami with Codex · [#5304](https://github.com/DenisSergeevitch/whales2human/pull/5304) · [Frozen plan](../../experiments/recheck-unit-forecast-issue-fields/plan.md).
+
+A catalogue ID and the completed date's fractional row rank help recover the recorded unit in this archive. A forecaster listening to a completed coda can use the field date and the annotated timing. The code for the original [#1982](https://github.com/DenisSergeevitch/whales2human/pull/1982) replay gave the published metadata and acoustic balanced accuracies of .234260 and .179279. The new comparison fits each model on strictly earlier chains of field dates and contrasts the available inputs on common calls. The retrospective arms add the archive fields on those same calls with training and evaluation support held fixed.
+
+| Inputs and fixed rule | Balanced accuracy | Raw correct out of 5,069 |
+| --- | ---: | ---: |
+| Date only | .12400 | 1,387 |
+| Most frequent label on the latest eligible earlier date | .14867 | 1,356 |
+| Date plus acoustics | .16792 | 1,314 |
+| Acoustics alone | .20500 | 920 |
+| Date plus archive ID and rank | .38423 | 2,087 |
+| Date, acoustics, archive ID and rank | .28706 | 1,582 |
+
+Each of the 25 scored chains has equal weight. Recall first averages across the recorded labels on a day and then across the chain's scored days. Consequently the raw hit totals can point in a different direction. For example, adding sound to date changes a wrong guess into a right one on 650 calls and changes a right guess to a wrong one on 723. The balanced accuracy gain remains positive when each chain is omitted in turn.
+
+| Paired change | Balanced accuracy gain | 95% resampling interval across chains | Leave-one-chain-out gain range |
+| --- | ---: | ---: | ---: |
+| Add acoustics to date | +.04392 | [−.07386, +.15110] | [+.01352, +.08463] |
+| Date plus acoustics versus latest eligible earlier date | +.01926 | [−.13119, +.16008] | [−.01217, +.05893] |
+| Restore archive fields to date | +.26023 | [+.12870, +.39983] | [+.22941, +.28343] |
+| Restore archive fields to date plus acoustics | +.11914 | [+.04075, +.22174] | [+.08504, +.12656] |
+
+The planned acoustic gain is **inconclusive**. Neither comparison reaches the +.05 point-estimate requirement, and both intervals allow gains of that size. Omitting the largest chain (854 calls) leaves +.05941 against date alone and −.00795 against the latest earlier date. Restoring archive fields changes 2,582 date-only guesses and 1,059 date-plus-acoustic guesses. The archival fields improve the frozen rules on these reused opportunities. The source-order dependence limits what an archival score says about identifying a unit at the end of a coda. [#1459](https://github.com/DenisSergeevitch/whales2human/pull/1459) explains the ordering of the historical marks.
+
+The final common support is 5,069 codas on 55 dates in 25 chains with 10 recorded labels. The structural screen quoted in the immutable plan counted 5,143 calls on 62 dates in 29 chains because it applied the two-earlier-chains threshold for each label but omitted the separate minimum of two candidate labels. The fixed scorer applies both requirements. Across the full 8,719-row source, 2,118 otherwise eligible calls fell outside the chronological support (395 small roster, 1,723 at least one unenrolled label on the date). A further 1,532 were excluded from the clean pool by the reference and duplicate screens. The two repeated timing fingerprints occurred within, rather than across, date chains. Removing the duplicate screen restores four calls on the common dates. The scores with those calls were .16809 for date plus acoustics, .12400 for date and .14867 for latest earlier date.
+
+Eighteen of the 25 scored chains had at least one nominal caller code seen in an earlier chain. The overlap audit covers all source rows on the scored chains, including 4,502 of 6,905 with no usable caller code. These scores describe one reused catalogue and the supplied unit labels. The same callers and research practices may recur across chains, and all bootstrap replicates condition on predictions fit from overlapping earlier histories. Independently documented unit labels and completed-call boundaries from separate encounters would allow a field test.
+
+Replay from the repository root with Python 3.11 and a local copy of the [pinned S01 source](../../SOURCES.md#s01-dominica-dialogues). The first command replays the historical estimate before scoring the chronologically supported comparison. The second calculates raw centroid distances independently, checks synthetic agreement and disagreement cases, and matches all 5,069 predictions for each of six models as well as the four gain estimates and intervals. The cases are retained privately. Only code and aggregate results are shared.
+
+    python -I -B experiments/recheck-unit-forecast-issue-fields/score.py ../private/DominicaCodas.csv
+    python -I -B experiments/recheck-unit-forecast-issue-fields/check.py ../private/DominicaCodas.csv

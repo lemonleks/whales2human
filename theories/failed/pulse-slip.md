@@ -85,6 +85,14 @@ loss meets the planned retirement rule. The stronger baseline also
 scored worse than the original. No model was selected after comparing
 these errors.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired this range is
++.0005 to +.0061 (with the joined codas cut apart too +.0004 to +.0060),
+so it is a gain against every substitute, a tiny one. The page's answer
+stays.
+
 Dropping shared calls in B time order reversed the gain over history.
 The 0.5 ms restriction applies only to values already observed in
 P, A and B1–3. Neither sensitivity beat training prevalence. Separate

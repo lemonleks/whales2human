@@ -41,6 +41,8 @@ The 806 published commands that read S06 at `4ba6d7d26`, each as it is and with 
 - **What it means.** Dropping a dive whose depth is unknown is right. But most dives after a coda come from 061b on one day, so the cue works as a mark for that whale and day. Its effect is not identified, as the page of T-428 already said. We add a dated note there and change neither its status nor its entries in LOG and index.
 - **The paired dive** that the page puts back as a check (090a and 090b) has the same flaw: the tag of 090b came off during it.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired the table above reads the same, "inconclusive" as published and "refuted" with the records cut, and the dive of 061b still does it all. Two sentences change. Taking out only the dive of 106a gives "inconclusive", not "supported". And of 1,000 draws of eight dives without a coda 0.3% read "supported", 86% "inconclusive" and 13% "refuted" (0.6%, 86% and 13% with the joined codas cut apart too).
+
 ### T-509, fast search clicks before a departure
 
 [T-509](../../theories/current/shallow-search.md) by @Waland2 asks whether fast search clicks foretell that a shallow companion leaves. Its [plan](../shallow-search/plan.md) says to "retire this adjustment here for no saving or a loss" once the minimum counts are met.

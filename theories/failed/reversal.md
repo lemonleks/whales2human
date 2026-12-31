@@ -75,6 +75,13 @@ removed, any positive gain needs a weight below 1.010%. These intervals
 do not overlap. All six turns on that date have an unidentified focal
 animal and none passed the pulse check below.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+no weight gives a gain without 12 April 2016: the limit is −9.856%, not
+1.010%. The rule stays retired.
+
 For outcome y, disagreement D (one or zero) and weight w, gain is
 2w times the date-balanced mean of (D−p)(y−p) minus w² times the
 mean of (D−p)². The two means later are .0362011 and .2384786.

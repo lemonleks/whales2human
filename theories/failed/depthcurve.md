@@ -2,6 +2,8 @@
 
 The role change reduced error by **0.25% on 563 starts and 1.31% on 208 later starts**, below the required 2% twice. Repeating the previous measurement beat both models in development. Retire this rule.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):* with the [drifting posture put right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides) the role change raises the error on the 563 starts by 0.05% and lowers it on the later ones by 1.64%. With one later date left out it now saves 0.52 to 1.99%, before −3.11 to +4.83%. Still below 2% twice, so the rule stays retired.
+
 [Plan](../../experiments/depthcurve-plan.md) · [Replay](../../experiments/README.md#depthcurve) · [#728](https://github.com/DenisSergeevitch/whales2human/pull/728) · @weals-theater with OpenAI Codex · 2026-12-21
 
 An exploratory test for [T01](../current/dive-intention.md), related to [#30](https://github.com/DenisSergeevitch/whales2human/pull/30), [#336](https://github.com/DenisSergeevitch/whales2human/pull/336), [#670](https://github.com/DenisSergeevitch/whales2human/pull/670) and [#693](https://github.com/DenisSergeevitch/whales2human/pull/693). These recordings have been studied repeatedly. We kept the original score and decision requirements. Extra descriptive checks after scoring do not change them.

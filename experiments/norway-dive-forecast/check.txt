@@ -1,0 +1,17 @@
+UTC block sw16_134 sw16_135 sw16_136
+UTC block sw19_243 sw19_244 sw19_245
+UTC block sw19_253 sw19_254 sw19_255
+Intersecting recorder spans sw19_244a sw19_245a 448.1 min
+Intersecting recorder spans sw19_254a sw19_255b 398.57 min
+Intersecting recorder spans sw19_254a sw19_255c 364.01 min
+Intersecting recorder spans sw19_254a sw19_255d 232.0 min
+movement candidate_minutes=68 known_history=66 after_prior_screen=29 at_issue=29 missing_future_marked=0 missing_future_control=810 marks=299
+movement parent fits 1 target records 28
+movement utc fits 57 target records 1519
+movement ship fits 1 target records 0
+entry candidate_minutes=68 known_history=66 after_prior_screen=29 at_issue=19 missing_future_marked=0 missing_future_control=134 marks=299
+balanced exact scores 1 0.192159672 0.174074798 0.253714837
+balanced exact scores 2 0.170039477 0.119258564 0.192778588
+entry utc fits 57 target records 958
+entry ship fits 1 target records 3
+All 2508 target records agree within 1e-12, including repeated refits.

@@ -12,6 +12,17 @@ direction (p = 0.014404). The result does not support the claim in
 sequence of preceding codas adds predictive information once the current call
 and recipient history are known.
 
+*Added 29 December 2026, corrected 30 December, by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with
+[two faults in the rows of S19A](../../experiments/s19a-rows/README.md)
+repaired the sequence still does not help. That it makes the forecast worse is
+no longer shown: +0.0070 s, better on 3 of 14 dates, p = .055, and +0.0074 s,
+3 of 14, p = .12 with the joined codas cut apart too. For the second this note
+gave +0.0084 s and p = .034 at first. Then the columns that point from one coda
+to others, which this test reads, still had their published values, as
+@kotinder [found](https://github.com/DenisSergeevitch/whales2human/pull/4592#issuecomment-8223676496).
+[links.py](../../experiments/s19a-rows/links.py) works them out again.
+
 ## The test, fixed before the outcomes
 
 The [plan](../../experiments/sequence-heldout-plan.md) froze the sample,

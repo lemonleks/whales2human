@@ -1,0 +1,82 @@
+=== original series 42 pairs 226 focal 70
+direct-coverage full-window obstructions 0
+minimum 8
+ray-curvature speed edges 19
+clock-free-ray no loss m/s 36.173
+smooth-source 2173-14 counts verified
+smooth-source 2173-15 counts verified
+smooth-source 2173-14 mapped verified
+smooth-source 2173-15 mapped verified
+direct-worlds 2173 counts verified
+direct-worlds 2173-third counts verified
+direct-worlds 2173 mapped verified
+direct-worlds 2173-third mapped verified
+emission-schedule counts verified
+emission-schedule mapped verified
+attached-source direct verified
+attached-source echo verified
+focal-radius direct verified
+focal-radius echo verified
+axis-tolerance -1 verified
+axis-tolerance 1 verified
+=== clicks series 42 pairs 228 focal 71
+direct-coverage full-window obstructions 0
+minimum 8
+ray-curvature speed edges 19
+clock-free-ray no loss m/s 36.173
+smooth-source 2173-14 counts stopped verify.py 113
+smooth-source 2173-15 counts stopped verify.py 113
+smooth-source 2173-14 mapped verified
+smooth-source 2173-15 mapped verified
+direct-worlds 2173 counts stopped proof.py 226
+direct-worlds 2173-third counts stopped proof.py 226
+direct-worlds 2173 mapped verified
+direct-worlds 2173-third mapped verified
+emission-schedule counts stopped model.py 153
+emission-schedule mapped verified
+attached-source direct verified
+attached-source echo verified
+focal-radius direct verified
+focal-radius echo verified
+axis-tolerance -1 verified
+axis-tolerance 1 verified
+=== sum series 44 pairs 237 focal 71
+direct-coverage full-window obstructions 119
+ray-curvature speed edges 143
+clock-free-ray no loss m/s 40.494
+smooth-source 2173-14 counts stopped verify.py 113
+smooth-source 2173-15 counts stopped verify.py 113
+smooth-source 2173-14 mapped stopped verify.py 113
+smooth-source 2173-15 mapped stopped verify.py 113
+direct-worlds 2173 counts stopped proof.py 226
+direct-worlds 2173-third counts stopped proof.py 226
+direct-worlds 2173 mapped stopped proof.py 113
+direct-worlds 2173-third mapped stopped proof.py 113
+emission-schedule counts stopped model.py 153
+emission-schedule mapped stopped model.py 153
+attached-source direct stopped verify.py 105
+attached-source echo stopped verify.py 105
+focal-radius direct stopped verify.py 65
+focal-radius echo stopped verify.py 65
+axis-tolerance -1 stopped verify.py 223
+axis-tolerance 1 stopped verify.py 223
+=== s01 series 44 pairs 237 focal 71
+direct-coverage full-window obstructions 119
+ray-curvature speed edges 143
+clock-free-ray no loss m/s 40.493
+smooth-source 2173-14 counts stopped verify.py 113
+smooth-source 2173-15 counts stopped verify.py 113
+smooth-source 2173-14 mapped stopped verify.py 113
+smooth-source 2173-15 mapped stopped verify.py 113
+direct-worlds 2173 counts stopped proof.py 226
+direct-worlds 2173-third counts stopped proof.py 226
+direct-worlds 2173 mapped stopped proof.py 113
+direct-worlds 2173-third mapped stopped proof.py 113
+emission-schedule counts stopped model.py 153
+emission-schedule mapped stopped model.py 153
+attached-source direct stopped verify.py 105
+attached-source echo stopped verify.py 105
+focal-radius direct stopped verify.py 65
+focal-radius echo stopped verify.py 65
+axis-tolerance -1 stopped verify.py 223
+axis-tolerance 1 stopped verify.py 223

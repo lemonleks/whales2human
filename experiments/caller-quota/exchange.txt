@@ -1,0 +1,39 @@
+links, eligible rows, dropped, screened 462 1369 51 1318
+links, eligible rows, dropped, screened 462 1369 51 1318
+clicks and splits
+groups, mobile, mobile rows 88 18 508
+mixed groups, their rows, listed targets 11 430 183
+maximum simultaneous losses, minimum retained 118 348
+changed names, lost targets, added targets, retained 196 75 75 391
+date rank, scored, listed and reassigned gains in billionths rounded down
+2 28 58243979 57594580
+3 17 88259784 38504162
+5 65 70434036 49334650
+6 197 64727070 59473258
+7 32 52380753 -42021449
+8 48 2803819 -30837019
+9 12 39638557 11004305
+10 25 173054951 -17058456
+12 28 -2663121 -2575149
+13 14 163317142 -1338288
+listed, reassigned, fraction retained 0.071019697447 0.012208059735 0.171896814179
+upper bound in billionths rounded up 12208060
+same with S01 times
+groups, mobile, mobile rows 88 18 508
+mixed groups, their rows, listed targets 11 430 183
+maximum simultaneous losses, minimum retained 118 348
+changed names, lost targets, added targets, retained 196 75 75 391
+date rank, scored, listed and reassigned gains in billionths rounded down
+2 28 58243979 57594580
+3 17 88259784 38504162
+5 65 70434036 49334650
+6 197 64727070 59473258
+7 32 52380753 -42021449
+8 48 2803819 -30837019
+9 12 39638557 11004305
+10 25 173054951 -17058456
+12 28 -2663121 -2575149
+13 14 163317142 -1338288
+listed, reassigned, fraction retained 0.071019697447 0.012208059735 0.171896814179
+upper bound in billionths rounded up 12208060
+unequal swaps, strictly better, tied 5464 0 2

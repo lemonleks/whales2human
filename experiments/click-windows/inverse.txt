@@ -1,0 +1,16 @@
+Gap 110 files 12
+Direct witness at -290 ppm and 97.171 s 43
+Only edge intervals, 50 ms, upper 5
+File, direct upper, augmented upper
+025428 18 20
+055841 19 20
+104802 25 29
+115913 26 26
+130335 20 22
+140703 17 19
+150351 21 23
+165950 19 21
+180156 16 19
+190100 19 22
+195623 43 43
+205819 24 26

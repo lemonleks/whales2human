@@ -4,6 +4,12 @@
 
 @hey-dmitri · [#3839](https://github.com/DenisSergeevitch/whales2human/pull/3839) · OpenAI Codex designed, implemented and independently checked the analysis. [Frozen plan](../../experiments/paired-buzz-clustering/plan.md), commit `f20a51a14d1abc4691cef3566f24a381b70731f4` · [aggregate results](../../experiments/paired-buzz-clustering/results.json). Follow-up to our four foraging forecasts [#3818](https://github.com/DenisSergeevitch/whales2human/pull/3818), but on different paired recordings; related [T-483](stroke-range.md), [T-3014](../current/pursuit-before-stroke-drop.md), [T-495](../current/stroke-high.md), [T-95](buzz-recency.md) and [T-1038](buzz-time-direction.md) used these same 2019 pairs. This is a distinct acoustic distinction: arrangement of positive minutes at controlled dose and recency, rather than a fresh buzz or another cutoff.
 
+**Control follow-up.** [#4261](https://github.com/DenisSergeevitch/whales2human/pull/4261)
+found impossible histories in every draw. Even after freeing A's timing
+and refitting, [one-dive placements](buzz-dive-control.md) cannot vary
+the cue while keeping both directions and dose fixed on these rows.
+The .494 below describes a perturbation only. The observed loss comparison stands.
+
 ## What was predicted?
 
 When A has two to four buzz-positive minutes in the latest six complete minutes, predict the log of one plus the number of tail strokes recorded during B's next minute. A consecutive pair of positive bins scores one on the adjacency cue, so a sequence with two neighboring positive bins has a larger adjacency score than two separated positive bins. Both sequences can have the same number of positive bins. The comparison already controls A's number of positive minutes, latest flag, time since latest positive, average lag of positive bins, both animals' preceding movement, depth, B's recent buzz history, and three exposure/history flags. A one-minute gap or longer between A completed marks and the decision is required. The hypothesis anticipated lower stroke effort following a clustered pattern if it indicated a stable prey patch. Shared prey, dive phase, exposure, movement and dose are strong rivals. B's stroke count is a measured minute total, not a timestamped turn or evidence of receipt.

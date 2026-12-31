@@ -1,0 +1,21 @@
+# T-2660 · Does early marked depth help forecast the last marked depth?
+
+2026-12-29 · @SeiOkami with Codex · Frozen exploratory plan
+
+[Parent](../../theories/current/last-tactic.md) and [#3017](https://github.com/DenisSergeevitch/whales2human/pull/3017) examined buzz opening and a depth departure. [#4419](https://github.com/DenisSergeevitch/whales2human/pull/4419) compared coda target reassignments and a companion's movement. Here a wearer's early buzz minute may mark a layer it later revisits. If ordinary dive progression explains the pattern, depth from that minute should add little to recent movement and a nearby depth anchor. The outcome is the wearer's own last listed depth proxy. No listener is assigned.
+
+## Reused observations
+
+Use only the [#3107 S2648R minute extract](../dc-blackfish-audit/extract/README.md) by Burslem, Miller and Isojunno with the Norwegian 3S field and annotation teams, CC BY 4.0. Read `s2648r_mtabs_c2b.csv.gz` from commit `6f11254c38c61fefe76c474b21d72c472bc13606`, SHA-256 `e4277e3ffa4b596f8182f6c03256f9ea474e1e279bdf199ca0366647d6e74c77`. Use the four already studied 2019 Norwegian encounters, grouped across midnight and both wearers: `sw19_241a/b` Aug 29–30, `sw19_244a/245a` Sep 1–3, `sw19_255b/c` Sep 12–13 and `sw19_259a/b` Sep 16–17. These are #3107's observations and the deployments also used in [T-442](../buzz-layer/README.md) and [T-1636](../landing/README.md). Prior exposure is to their public results and schema. The one-region restriction holds geography fixed at the regional level. No clock joins, heading, blackfish fields or inferred absence outside annotated minutes.
+
+## Forecast
+
+Sort by exact decimal `sfromtot` per tag. Fail on duplicate time. For each nonmissing `dive` identifier, take its first finite `depth_mean` at least 100 m as the start. Require an immediately preceding shallow bin. A bin is usable with finite depth, nonnegative integer `nBUZZ`, and `Session == "Baseline"`; adjacent bins must be exactly 60 s apart. Follow the consecutive usable bins of that dive at or below the 100 m depth boundary until the first usable shallow bin, which closes the run. An incompatible dive, missing or restricted bin, clock gap, or record edge before closure censors follow-up. A positive count denotes a marked minute and its mean depth is the proxy.
+
+Let `f` be the first positive deep bin. Require at least one usable, zero-count deep bin immediately before it. Issue at the start of bin `f+4`, using bins only through `f+3`. Report unsupported history separately. Score conditional on a positive bin at or after issue and a covered shallow exit at most 30 minutes after issue. The target is the last positive bin before exit. Keep issued but censored, too-long and no-later-mark cases in the flow counts. Never substitute another issue.
+
+## Comparison and decision
+
+Fit three 9-nearest-neighbor median forecasts, leaving one encounter out. Use all training cases if fewer than nine. Sum absolute feature distances after dividing each difference by its specified scale. H uses latest available depth (100 m), its change from two bins earlier (50 m), completed deep-run age (5 min), and number of positive bins among the latest three bins (one). U adds the pre-mark bin depth (100 m). M adds the marked bin depth to U (100 m). Break ties by encounter order above, tag lexically, then issue time. Compare equal-encounter MAE, individual misses and gain U minus M. Report each leave-one-encounter-out summary without refitting. Repeat with one and five fully completed minutes after the first marked minute, reporting gains on both full and common dive panels. Require at least five primary scores per encounter; expect limited support on eight reused tags. Keep a candidate only if primary gain is at least 5 m, all deletion gains are positive and both common-panel stress gains are positive with every encounter represented. Absent coverage is inconclusive; a supported miss retires this forecast on reused data.
+
+Run `python -I experiments/first-to-last-mark-depth/check.py` for an independent rebuild and comparison against the scorer. Expect `CHECK PASS`. Minute means, conditional follow-up and shared prey limit interpretation. A new test needs continuous depth and independently marked buzz onsets on fresh dives and across regions. No evidence-stage check is targeted.

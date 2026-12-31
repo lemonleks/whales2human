@@ -138,6 +138,14 @@ agree on every prediction within 1e-10.
   opportunity. The new number still occurs at 3.3541 s in both.
   [Locator and timing checks](../../experiments/before-third/audit.txt)
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired these numbers stay
+with every click listed once. With the joined codas cut apart too the
+range over single dates is −0.000044 to +0.000011, so it includes zero.
+No gain, as before.
+
 ## What would resolve it?
 
 Retire this specific shortening rule. In future synchronized

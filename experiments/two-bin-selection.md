@@ -52,6 +52,8 @@ Require one fixed strength to admit the selection-only explanation in **every** 
 
 strictly below the planned .001 target. This last comparison followed inspection of the fitted bound. The constraint uses the fitted missing probabilities as exact. Smoothing a small training neighborhood can itself make missing outcomes rare. It would be wrong to infer that missing clicks cannot explain an observed score of this size.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [every click listed once](../experiments/s19a-rows/README.md) this bound is .00111 nats, above the target. A common strength of 1/22 then gains .00108 and fits every later history, so the "at least ten of the 202" below do not have to fall outside. Selection alone can reach the target on the primary panel as well, not only with tag 100b.
+
 ## Exactly how narrow is that conclusion?
 
 These checks followed the original fit. On the primary later panel, **at least ten of the 202** fitted laws for active decisions must fall outside the selection-only family for any one common strength meeting .001. The ten include the influential decision on 115b. This lower bound is attainable.

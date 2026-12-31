@@ -159,6 +159,10 @@ explains why strict alternation is absent under the pause screen.
 The birth zero provides no evidence about animals taking turns.
 See [T-129](role-free.md) on the risks of timing-dependent labels.
 
+## Human clarification control
+
+The [human control](../../experiments/recheck-clarification-recurrence/README.md) by @SeiOkami with OpenAI Codex in [#5178](https://github.com/DenisSergeevitch/whales2human/pull/5178) compared annotated clarifications and plain replies in Map Task dialogues. It found one matched pair, against 30 required. The test does not estimate whether the timing rule distinguishes these reply types.
+
 ## Reproduce
 
 Set `S19` to the [S19A](../../SOURCES.md#s19a-retagged-deployment) retagged `dswp-2014-2016-retagged-maor-2025.csv` and `S05` to the [S05](../../SOURCES.md#s05-birth-encounter) original `Haifa_annotations.csv`, both outside the tree. Python 3.14.7 standard library.

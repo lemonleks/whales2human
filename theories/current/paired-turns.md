@@ -58,6 +58,8 @@ Allowing intervening events up to 120 s in the same segments gives 99 overlappin
 
 There is no observed excess with larger turns. Assigning turns from 30 s earlier gives 37/70 reversals at ≥30°. Time between calls, recording conditions and repeated use of the same codas differ across groups. One probable 17-coda block alone supplies 82/99 comparisons. [Beguš et al., Figure S10](../../SOURCES.md#s293p-paired-click-spectra) attribute that sequence to TBB recorded on both tags. All 15 definite automated pairs there agree. Treat the two dates as development examples. There are too few independent encounters for a useful population interval.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#2118](https://github.com/DenisSergeevitch/whales2human/pull/2118)):* with the [wrong compasses repaired](../../experiments/compass-audit/README.md#same-verdict-but-a-number-to-know) this table does show more reversals after larger turns. If the magnetometer was wrong, the order reverses in 18 of 31 comparisons after a rotation of 30° or more and in 2 of 12 after 10° or less. If the accelerometer was wrong, it is 22 of 40 and 7 of 18. This check has no limit set beforehand and reuses the same codas, so it cannot establish an effect of turning. The page stays exploratory.
+
 The striking +435 → −1,587 Hz switch (8475 to 8477) accompanies a 35.24° change in forward-axis separation. It crosses segments and an intervening six-click series over 76.22 s. A gap changed by 26.94 ms. Separation also changed by 43.73° in the earlier control. It fails the primary comparison and the source could have changed.
 
 ## What would settle it?

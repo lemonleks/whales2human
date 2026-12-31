@@ -42,6 +42,13 @@ It reduced error relative to fitted history on both May dates. On
 May 20, error fell from .096146 to .093836, yet repetition scored
 .044475. On May 23 the three losses were .103022, .101693 and .081112.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the mean slope is
+positive, +.0058 on 81 cases (with the joined codas cut apart too +.0052
+on 82). The model fails as before.
+
 On 31 March 2015, [S19A](../../SOURCES.md#s19a-retagged-deployment)
 line 2197 has a **4.8 microsecond third gap**. The opening two gaps
 pass the timing check. The primary value is 4.201243. Another possible

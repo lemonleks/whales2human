@@ -23,6 +23,8 @@ At each eligible coda end with the tag shallower than 20 m, predict a crossing t
 
 The first two reproduce the parent's 0.03914 gain. Opportunity alone recovers almost the same gain. Adding O−Q to M and Q cost 0.014691 nats against a required gain above 0.010. Only four of eight slopes had the expected negative sign. Each date lost ground. Dates with no variable windows can still change prediction because training on the other dates changes the fit.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):* with the [drifting posture put right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides) one date gains, 19 March 2015, by .00018 where it had lost .0005. The prediction still fails.
+
 | Date | Shallow tags (sw prefix omitted) | Windows | Dive positive | O | Can change | Gain from O−Q |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | 2014-04-16 | 106b | 1 | 1 | 0 | 0 | −.007389 |

@@ -34,6 +34,8 @@ The cue is how unlikely A's type was after A's previous type, in bits, from a ta
 | Target more than 0.6 s after the last click | −0.066%, 138 cases | −6.467%, 27 cases |
 | Gain from a surprise **inside** the call instead | −3.858% | −0.910% |
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired the cue loses more clearly. The mean gain by date is −.0020 (−.0030 to −.0011 after deleting one date) in development and −.022 (−.027 to −.011) later, and with the joined codas cut apart too −.0016 (−.0034 to −.00005) and −.020 (−.025 to −.010). With the starting times of S01 for the codas of line 3228 it is −.0011 (−.0036 to +.0003) and −.025 (−.031 to −.012).
+
 The slope of the cue on all development cases is −0.037 per bit, against the predicted direction. Without the largest date, `sw061b` with 93 cases, the gain is −2.794% and −5.747%. Both panels meet the plan's support rule. By the frozen rule this is a **fail**: no gain on a supported panel and a slope of the wrong sign.
 
 **By date** (cases, B next, flagged, flagged and B next). Development: `106a` 7, 3, 4, 2 · `114b` 5, 3, 0, 0 · `119a` 6, 2, 0, 0 · `061b` 93, 45, 35, 18 · `078a` 17, 9, 3, 0 · `085a` 24, 11, 4, 3 · `090a` 11, 6, 0, 0. Later: `091a` 11, 11, 1, 1 · `097a` 7, 4, 1, 0 · `100b` 8, 5, 4, 4 · `103a` 4, 1, 3, 1 · `115b` 3, 3, 0, 0 · `133a` 1, 0, 0, 0 · `134a` 3, 1, 2, 1.

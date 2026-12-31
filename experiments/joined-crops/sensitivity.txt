@@ -1,0 +1,90 @@
+new pairs at 1 ms 19 [(66, 77, 84321), (247, 250, -73457), (599, 711, 104972), (601, 710, -90714), (617, 664, -55425), (633, 664, 57645), (638, 687, -77871), (667, 699, 58410), (669, 681, 60180), (695, 1471, 99321), (830, 852, -87613), (836, 858, 117119), (864, 876, 115109), (930, 947, -96859), (930, 948, 80809), (1128, 1184, 62737), (1162, 1188, -63038), (1168, 1189, 61736), (1362, 1382, 223079)]
+files, translations, components, non-singleton components, files with partners
+1501 618 1015 322 808
+Hz channels files edges groups max_file_frames max_joined_frames group max_seconds
+44100 1 368 117 268 108367 199229 59 4.5176644
+44100 2 26 6 20 85289 118904 372 2.6962358
+48000 2 846 415 544 263069 466333 602 9.7152708
+96000 2 42 7 35 224948 330615 779 3.4439062
+120000 2 219 73 148 356334 618168 1360 5.1514000
+raw seconds 2694.1947407
+union seconds 2138.2039262
+sizes [(1, 693), (2, 245), (3, 47), (4, 11), (5, 7), (6, 4), (7, 2), (8, 1), (9, 1), (10, 2), (11, 1), (12, 1)]
+longest group start frames
+602:326173 609:0 621:274255 637:1531 638:380049 648:175452 686:105231 687:302178 721:131562 732:304383
+placement SHA256 2543f0508fc3776bc1396c09669755d0efb4acd7073f8c17ca5ba01424347d2c
+gap min_seconds longest can_span 2163 2166 12.80983820 12.75459885 9.71527083 False
+gap min_seconds longest can_span 2451 2453 12.81667500 12.76140830 9.71527083 False
+soft False channels 1762 peaks 34308 at integer limit channels / samples 226 8433
+line score tied keys 2163 11 1 1480
+key ch rate_ppm start_frame required_peak matched_ordinals
+1480 1 -4000.00000 24446.56066 77686 2,3,4,5,6,7,8,9,11,13,14
+line score tied keys 2451 12 1 1480
+key ch rate_ppm start_frame required_peak matched_ordinals
+1480 1 -4000.00000 24430.53121 77686 2,3,4,5,6,7,8,9,11,12,13,14
+line score tied keys 2166 11 2 840 1480
+key ch rate_ppm start_frame required_peak matched_ordinals
+840 2 -4000.00000 18804.43375 18819 1,2,3,6,7,8,9,11,12,14,15
+1480 1 -4000.00000 2780.17012 2754 1,6,7,8,9,10,11,12,13,14,15
+line score tied keys 2453 10 4 515 840 1451 1480
+key ch rate_ppm start_frame required_peak matched_ordinals
+515 1 -947.25001 47441.47463 47486 1,5,6,7,9,10,12,13,14,15
+840 2 1368.60617 16074.00000 15978 1,4,5,6,7,8,11,12,13,15
+1451 1 222.81036 11384.00000 11480 1,3,4,5,6,7,8,10,11,12
+1480 1 1553.86041 28087.00000 27991 1,4,5,6,7,8,9,10,11,14
+soft False channels 1789 peaks 34408 at integer limit channels / samples 228 8433
+soft True channels 1789 peaks 71172 at integer limit channels / samples 228 8433
+Additional search, soft False
+line, max, number reaching 12 2163 11 0
+key, peaks, number of limit samples by channel 1480 [(1, 86), (2, 77)] [0, 0]
+line, max, number reaching 12 2451 12 1
+key, peaks, number of limit samples by channel 1480 [(1, 86), (2, 77)] [0, 0]
+line, max, number reaching 12 2166 11 0
+key, peaks, number of limit samples by channel 840 [(1, 105), (2, 106)] [0, 0]
+key, peaks, number of limit samples by channel 1480 [(1, 86), (2, 77)] [0, 0]
+line, max, number reaching 12 2453 10 0
+key, peaks, number of limit samples by channel 515 [(1, 83), (2, 84)] [53, 10]
+key, peaks, number of limit samples by channel 840 [(1, 105), (2, 106)] [0, 0]
+key, peaks, number of limit samples by channel 1451 [(1, 74), (2, 66)] [0, 0]
+key, peaks, number of limit samples by channel 1480 [(1, 86), (2, 77)] [0, 0]
+Additional search, soft True
+line score tied keys 2163 14 1 480
+key ch rate_ppm start_frame required_peak matched_ordinals
+480 2 4000.00000 9033.33535 62796 1,2,3,4,5,6,7,8,9,10,11,12,13,14
+reverse then nonzero rotations 2163 14 14 14 14 14 14 14 14 14 14 14 14 14
+threshold, qualifying groups 16 []
+line score tied keys 2451 14 4 478 479 485 494
+key ch rate_ppm start_frame required_peak matched_ordinals
+478 2 4000.00000 22512.58881 76120 1,2,3,4,5,6,7,8,9,10,11,12,13,14
+479 2 1524.51385 24446.19906 77941 1,2,3,4,5,6,7,8,9,10,11,12,13,14
+485 2 199.68080 23149.10007 76615 1,2,3,4,5,6,7,8,9,10,11,12,13,14
+494 2 -1679.04448 32297.00000 85786 1,2,3,4,5,6,7,8,9,10,11,12,13,14
+reverse then nonzero rotations 2451 14 14 14 14 14 14 14 14 14 14 14 14 14
+threshold, qualifying groups 16 []
+line score tied keys 2166 14 1 518
+key ch rate_ppm start_frame required_peak matched_ordinals
+518 1 83.88447 41505.00000 41409 1,2,3,5,6,7,8,9,10,11,12,13,14,15
+reverse then nonzero rotations 2166 14 13 14 14 13 13 14 14 14 13 14 14 13 13
+threshold, qualifying groups 16 []
+line score tied keys 2453 13 3 513 515 518
+key ch rate_ppm start_frame required_peak matched_ordinals
+513 2 -62.55365 38785.88978 38692 1,2,3,4,6,7,8,10,11,12,13,14,15
+515 2 4000.00000 27276.91389 27329 1,4,5,6,7,8,9,10,11,12,13,14,15
+518 1 -1977.19935 41387.16380 41409 1,2,3,5,6,7,9,10,11,12,13,14,15
+reverse then nonzero rotations 2453 14 14 14 13 13 13 13 13 14 13 13 13 13 13
+threshold, qualifying groups 16 []
+both views early []
+both views late []
+line, max, number reaching 12 2163 14 23
+key, peaks, number of limit samples by channel 480 [(1, 140), (2, 191)] [0, 0]
+line, max, number reaching 12 2451 14 24
+key, peaks, number of limit samples by channel 478 [(1, 199), (2, 235)] [0, 0]
+key, peaks, number of limit samples by channel 479 [(1, 148), (2, 187)] [0, 0]
+key, peaks, number of limit samples by channel 485 [(1, 148), (2, 192)] [0, 0]
+key, peaks, number of limit samples by channel 494 [(1, 125), (2, 147)] [0, 0]
+line, max, number reaching 12 2166 14 18
+key, peaks, number of limit samples by channel 518 [(1, 212), (2, 219)] [236, 124]
+line, max, number reaching 12 2453 13 13
+key, peaks, number of limit samples by channel 513 [(1, 173), (2, 201)] [37, 4]
+key, peaks, number of limit samples by channel 515 [(1, 162), (2, 199)] [53, 10]
+key, peaks, number of limit samples by channel 518 [(1, 212), (2, 219)] [236, 124]

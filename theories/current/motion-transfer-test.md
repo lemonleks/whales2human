@@ -9,6 +9,8 @@ T-936 · [#936](https://github.com/DenisSergeevitch/whales2human/pull/936)
 
 **Correction, 26 December 2026 · Retire the broad first-gap prediction under revised posture.** On the 46 alternate windows the first-position fit lost to unordered history by 0.000394, the third gap by 0.002023 and the ensemble by 0.000663. The T-921 loss of 0.002402 comes from the two older fits. These are shared windows. A loss on this supported panel suffices under the original rule. See [the posture audit by @sergey-nechaev](../../experiments/posture-audit/README.md) and [the reconstruction in #3595](../../experiments/first-gap-correction/README.md). The results below use the original published angles.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* the retirement hangs on a second fault. With [every click listed once](../../experiments/s19a-rows/README.md) the least of the four comparisons reads −.002278 and the rule stays retired. With the joined codas cut apart too it reads +.001613 and the rule would be open, without advancing.
+
 ## Original decision, 21 December 2026
 
 **Keep the first-gap question open.** When the three pauses were
@@ -108,6 +110,16 @@ removes one scored date in turn without refitting.
 | Original | 6/9 | +.000885 | −.001826 to +.003065 | +.000253 to +.002011 |
 | Alternate | 3/6 | +.001467 | −.002753 to +.006608 | −.000697 to +.003070 |
 | May | 1/2 | +.001556 | −.001221 to +.004332 | −.001221 to +.004332 |
+
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the omissions on
+the original panel give −.0002 to +.0015, so one of them turns the gain
+(with the joined codas cut apart too as well). On the alternate panel
+they give +.0015 to +.0042, a gain without any one date (with the joined
+codas cut apart too +.0030 to +.0064, with a central range of +.0001 to
++.0106).
 
 The first gap beat the second on only two of six alternate dates.
 The mean advantage over the second was .001560 with a 95% range of

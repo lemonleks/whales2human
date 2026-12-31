@@ -7,6 +7,13 @@ in both signals lost to matched controls in both date groups.
 The only later joint delay crossed the magnetic threshold just
 three samples beyond the last allowed sample.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired it is five
+of 15. The new one follows line 156 and could not be checked, like
+two others.
+
 [PR #427](https://github.com/DenisSergeevitch/whales2human/pull/427) ·
 @vezmenov with OpenAI Codex for design, implementation, replay
 and verification. [Plan and decisions](../../experiments/second-sensor-plan.md)
@@ -112,6 +119,23 @@ Removing April 12 alone gives +.00765 later. Joint labels rotated
 in time order within each tag give a later tail of .314 with
 999 draws and the observed statistic included. Shifts break
 alignment with dive state too.
+
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the later range is
+−.0845 to +.0002, and without April 12 it is −.0211, a loss. The numbers
+are the same with the joined codas cut apart too. Fails as before.
+
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides),
+on the published rows, the later gain in this table is +.00450, not
+−.00153. The earlier one stays below zero, −.01869, so the forecast still
+fails its rule. Two later gains in the list below turn too: pitch alone
+gives −.00064, not +.02963, and no new marked click during the wait gives
++.00210, not −.00219.
 
 ## Denominators and counterexamples
 

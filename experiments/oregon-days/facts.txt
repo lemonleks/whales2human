@@ -1,0 +1,73 @@
+---- how much
+read 3928, count 3881, enter a day 3866, days with an answer 1525
+of the recordings that count: marked 742, both models too 337, with a spacing 236, both 180
+of the recordings that enter a day: marked 738, both models too 336, with a spacing 235, both 179
+days with a mark 487, with a spacing 192, states {'usable': 3709, 'knocking': 172, 'short': 31, 'other or more sound than five minutes of this hydrophone': 15, 'ping not found': 1}
+days with two that count 709: two scheduled 292, the third not in the archive 400, the third does not count 17
+without the knocking recordings two or more are left on 1459 days
+trains 1437, marked recordings with more than one 404 of 742. Of the 180 with both models and a spacing the train in the picture has it in 146
+0 although a train passes, because of the flag for knocking: 36. Recordings with a spacing in trains.csv that are not marked: 8
+of those that count no wind of one buoy or both 798, of both 108, not shown to the models 2897
+another date by the clock of Oregon 1217, clock times 36, begin 0.2 s late or more 37, the sun is up in June in 61%, in December in 33%
+
+---- the seasons, seen in the finished table
+                       marked  both  loud  with_spacing  five_of_7_ms  no_echo  recordings
+half                                                                                      
+August                     60    28    40            26            15       26         323
+March to July             523   261   337           184            95       99        1629
+September to February     159    48    70            26            11       26        1929
+in percent
+                       marked  both  loud  with_spacing  five_of_7_ms  no_echo
+half                                                                          
+August                   18.6   8.7  12.4           8.0           4.6      8.0
+March to July            32.1  16.0  20.7          11.3           5.8      6.1
+September to February     8.2   2.5   3.6           1.3           0.6      1.3
+with a spacing, of all, by deployment
+                     sum                                size                      
+half       March to July September to February March to July September to February
+deployment                                                                        
+2                      6                     0           209                    85
+3                     42                     2           291                   337
+4                     20                     0           250                    99
+5                      2                     0            95                   295
+8                     42                     3           234                   300
+9                     29                    14           283                   350
+10                    43                     3           267                   163
+11                     0                     4             0                   300
+with a spacing, of all, by year, January and February with the year before
+               sum                                size                      
+half March to July September to February March to July September to February
+year                                                                        
+2015             0                     0             0                    85
+2016             6                     2           214                   337
+2017            42                     0           286                    99
+2018            21                     0           324                   295
+2019             1                     0            21                     0
+2021             0                     3             0                   300
+2022            42                    14           234                   350
+2023            29                     3           283                   163
+2024            43                     4           267                   300
+with a spacing, of all, by the level at 3 to 8 kHz in the first minute, dB, five parts of one size
+                         sum                                size                      
+half           March to July September to February March to July September to February
+noise                                                                                 
+(31.599, 44.1]            58                     4           350                   368
+(44.1, 49.0]              49                     8           343                   375
+(49.0, 51.8]              36                     3           338                   363
+(51.8, 54.6]              29                     7           348                   368
+(54.6, 78.1]              12                     4           250                   455
+
+---- how good is a mark
+marked: shown 742, both models say sperm whale 337, one 140
+marked, with a spacing: shown 236, both models say sperm whale 180, one 34
+not marked, quiet: shown 130, both models say sperm whale 0, one 1
+not marked, knocking or many clicks: shown 112, both models say sperm whale 6, one 6
+cut alike, marked 60: both 38, one 5. On the first pictures of the same recordings both 26
+cut alike, not marked 60: both 1, one 0
+knocking: of 60 recordings 12 have 16 loud sounds. Spacing under 5 ms 5 (2.0 to 3.0), none 4, more 3 (7.6 to 8.5)
+the sound between the clicks: of 324 trains with a spacing 70 (22%) have a peak within 0.08 ms of it in one of five places or more, with the spacings of all trains mixed 7%, of those of one instrument and month 13%. In none 254, of these measured in all five 250
+   recordings with a train that has it in none: {'March to July': 157, 'September to February': 23, 'August': 23}
+   recordings without any train that has it in one: {'March to July': 141, 'September to February': 18, 'August': 18}
+two hydrophones (T-1778), 1113 slots: marked by one 269, of them by both together 268, by both together alone 116, of these flagged as knocking by the one 38
+the spacing with two hydrophones (T-4927): 49 marked recordings are in both, 26 have a spacing here, 24 the same within 0.08 ms there. 6 have one there and none here. Not the same: 2024-07-18T08:00:00Z, 2024-07-22T07:20:00Z
+trains laid into the sound of 18 parts of a year: found 46 to 68% of all, 15 to 42% at 50 dB, 27 to 67% at 54 dB, 52 to 81% at 58 dB, 71 to 94% at 62 dB

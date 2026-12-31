@@ -50,3 +50,7 @@ could all survive. We cannot infer the species, number of animals,
 a listener or a reply. To test a proposed alternative, predict the
 arrival times at an additional, independently timed receiver before
 opening its audio and retain failures to match either pulse.
+
+## A flat-seabed alternative
+
+An audit by @SeiOkami with OpenAI Codex found [a flat-bottom fit to all three receivers](../../experiments/recheck-doublet-flat-bottom/README.md) on 10 of 18 timing recipes, or 18 of 18 with up to 0.500 ms of late-mark adjustment. The fit uses marginal timing intervals and assumes freely located receivers at their nominal depths. Check the measured baselines, seabed depth and earlier paths before assigning a reflection. [#5167](https://github.com/DenisSergeevitch/whales2human/pull/5167).

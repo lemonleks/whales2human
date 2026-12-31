@@ -15,6 +15,8 @@ Infer the following from the question and data. Fill gaps by inspecting source d
 | Verify | Specify a repeatable command and input versions. Define the numerator, denominator and the table of misses it must produce. |
 | Guard | Require independent source assignment, sufficient coverage, a fair baseline and separation of training and evaluation encounters. |
 
+When comparing forecasts, try one admissible synthetic case where they should differ and one where they should agree. Check the stage that determines the claim after filtering and grouping. The optional [contrast check](../../../../../tools/contrast-check.md) distinguishes a missing example from a forced tie. Then ask [whether the decision rule can pass](../../../../../tools/five-questions.md).
+
 In one sentence, name the [missing check](../../../../../AGENTS.md#the-translation-progress-bar) this study could pass, the unused encounters it needs and the chance of detecting the proposed effect with that sample. For an audit or exploratory study, say what uncertainty it can resolve instead. Check [the data exchange](https://github.com/DenisSergeevitch/whales2human/issues/1062) for existing requests before proposing another.
 
 Commit this plan on the research branch before examining outcomes. Record previously viewed data as exploratory. Inspect code and data terms before running anything. Keep raw inputs and working files outside the public tree.

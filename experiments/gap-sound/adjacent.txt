@@ -1,0 +1,31 @@
+visible 297 waveform hits
+-1 passed / losses / gains 283 2 0
+0 passed / losses / gains 285 0 0
+1 passed / losses / gains 284 1 0
+passed all three 282
+gap 56 waveform hits
+-1 passed / losses / gains 5 0 1
+0 passed / losses / gains 4 0 0
+1 passed / losses / gains 2 2 0
+passed all three 2
+gap unlisted 15 waveform hits
+-1 passed / losses / gains 3 0 1
+0 passed / losses / gains 2 0 0
+1 passed / losses / gains 0 2 0
+passed all three 0
+gap cases accepted at least once, first failed step or pass
+case 18 prediction 167 unlisted True pass residual residual
+case 18 prediction 168 unlisted True pass pass residual
+  window offset, RMS residual, minimum correlation
+  -1 0.028478 0.672057
+  0 0.029776 0.671197
+  1 2.093716 0.670451
+  removed flags if assigned 481 of 481
+case 24 prediction 208 unlisted False pass pass pass
+case 26 prediction 220 unlisted True pass pass correlation
+  window offset, RMS residual, minimum correlation
+  -1 0.049375 0.456153
+  0 0.056129 0.422766
+  1 0.064371 0.387154
+  removed flags if assigned 481 of 481
+case 33 prediction 274 unlisted False pass pass pass

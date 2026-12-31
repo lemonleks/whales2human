@@ -1,0 +1,38 @@
+Dates, runs before screening 101 45
+Site stretch track bin median_ms restored_ms n_before n_after kept_median_ms_before after
+BACNH 20240122T232000 0 13 704.0 880 11 12 700 702.0
+BACNH 20240313T164000 2 50 576.0 432 6 7 576.0 536
+BACNH 20240313T165000 0 42 432.0 324 7 8 379 374.0
+BACNH 20240917T193000 1 31 940.0 1175 1 2 705 940.0
+CQSH 20240124T232000 0 28 824.0 618 8 9 824.0 774
+CQSH 20240418T162000 0 1 560.0 420 6 7 455.5 452
+Site stretch target bin field before after
+BACNH 20240313T164000 1 52 companion 2 -0.03533937 +0.03663413
+BACNH 20240313T164000 2 52 prior -0.03533937 +0.03663413
+CQSH 20240124T232000 0 28 n +8.00000000 +9.00000000
+CQSH 20240124T232000 0 28 step -0.05202118 -0.11461984
+Seconds, T-5205 convention
+Before outcome screen, primary, replay (targets and pairs)
+2603 3004
+2291 2640
+1813 2089
+Masked, missed 1322 727
+Replay -0.0171602290
+Primary low, high -0.0522977699 -0.0090425788
+Both caps, required q, masked distances above q, minimum departures at q=.30 0.1553667075 19 39
+Contributing runs 27
+Omit 20240627 upper -0.0144036936
+Omit 20240410 upper -0.0013562881
+Integer milliseconds for the inclusive band
+Before outcome screen, primary, replay (targets and pairs)
+2603 3004
+2291 2640
+1813 2089
+Masked, missed 1322 727
+Replay -0.0160243908
+Primary low, high -0.0513671935 -0.0081117334
+Both caps, required q, masked distances above q, minimum departures at q=.30 0.1521217634 20 38
+Contributing runs 27
+Omit 20240627 upper -0.0134294746
+Omit 20240410 upper -0.0003721400
+Same eligible pairs and same primary and replay target sets

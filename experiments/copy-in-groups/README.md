@@ -133,6 +133,14 @@ It checks total mass and a toy example against all orders and switches.
   (.12120 and .01995). **The split verdict fails without the largest
   group** (.11178 and .06152). Do not infer either law from the data.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the two tails
+without the largest group are .10411 and .04996, so the split hangs on
+the last digit. With the joined codas cut apart too they are .06557 and
+.02947, and the split verdict stands without that group too.
+
 ## Replay
 
 Use Python 3.12.16 and NumPy 2.3.5 for the recorded draws. The grouped

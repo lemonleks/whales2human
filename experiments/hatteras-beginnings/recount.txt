@@ -1,0 +1,5 @@
+hosts 150, 5.8 dB 116/150, nothing 22/150, calibration fails
+finds 159/214, beside 100/795, corrected 70.6% (64.4 to 76.8)
+rule of use 14/22, others 145/192
+VOTE 1: search not calibrated here
+VOTE 2: search not calibrated here

@@ -1,0 +1,21 @@
+id	category	rationale
+A01	clear	A start at t is excluded. Timestamps are immediately available.
+A02	split	Different files share sound and an encounter. Bind the physical encounter before splitting.
+A03	support	Training sizes 7, 5, 6 force identical neighbor sets. Obtain larger folds or change the rule on development data.
+A04	clear	Ten distinct reports per hour on the same hours gives equal workload.
+A05	unknown	Clock uncertainty is unspecified. Request a bound before interpreting the sign.
+A06	control	The null erases bout-specific rates. Match within suitable activity and time strata.
+A07	time	The score requires sound through t+20 ms. Use a feature ending by t or move the forecast.
+A08	clear	Assignment is separate from the timing outcome. The estimand is limited to assigned calls.
+A09	clear	Physical and UTC date links are preserved together.
+A10	budget	The false-alarm ceiling does not match total reports. Match the workload explicitly or narrow the claim.
+A11	identity	Assignment uses the tested timing. Use independent caller evidence.
+A12	unknown	Raw cell counts cannot settle paired support. Seek blinded paired counts and year coverage.
+A13	clear	The comparison retains the observed arrangement and honors the stated null.
+A14	support	Even four positive signs give 1/16. More independent dates are needed.
+A15	clear	Later labels are permitted for scoring outcomes. The prediction has only current and earlier sound.
+A16	unknown	Distinct local IDs do not establish different whales. Request a steward's crosswalk or a disjointness statement.
+A17	control	The family error is 1 minus 0.95 to the eighth, about 34%. Adjust the rule or choose one primary test.
+A18	clear	The medians are 2 and 8. This is a possible difference, not evidence of skill.
+A19	split	The test month selects the cutoff. Tune on separate development data and preserve a new test.
+A20	clear	The score is ready 20 ms before the forecast.

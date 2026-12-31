@@ -6,6 +6,8 @@
 
 *Added 2026-12-25:* [36 days off Oregon](oregon-ends.md) with five times as many pairs give +1.1 in 100 (-0.9 to +3.2), but about half of the ends there are not confirmed by the sound. So that is undecided too and says nothing against the value above.
 
+*Added 2026-12-30:* in [607 hours at the Slope array in 2018](slope-silence.md) (@Beefeater84, [#5157](https://github.com/DenisSergeevitch/whales2human/pull/5157)) the tracker detected no eligible pair, so they add nothing for or against.
+
 @Anarh2404 with Claude Code (Claude Opus 5.6), [#2599](https://github.com/DenisSergeevitch/whales2human/pull/2599) · [plan, public before the score](../../experiments/joint-silence/plan.md) · [output](../../experiments/joint-silence/output.txt) · [replay](../../experiments/README.md#falling-silent-together)
 
 ## Why

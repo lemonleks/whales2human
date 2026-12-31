@@ -68,6 +68,9 @@ All of this was chosen after the score, except the second program.
 
 - Three pairs, one of which shows nothing. All off Dominica. The dates are new to this question only.
 - Two of six compasses are repaired, and the repair was chosen because these companions then swim alike ([#2118](https://github.com/DenisSergeevitch/whales2human/pull/2118)). For 106 and 114 the score is therefore partly circular. Only 100a/b is free of it: +.25, p = .042. With the other repair p is .053.
+
+  *Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):* with the [drifting posture put right](../../experiments/posture-audit/README.md#same-verdict-but-a-sentence-no-longer-holds) 100a/b gives +.18, p = .074, for the course within ten minutes. The planned test asks for the three pairs together. That still holds, p = .014.
+
 - **The half-hour reading rests on 100a/b alone** among the new pairs. For 106 and 114 the choice of repair decides the sign of their turns.
 - Shared prey, one current or the shape of the coast would give the same.
 - One agent wrote the plan and both programs.

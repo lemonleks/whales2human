@@ -39,6 +39,17 @@ FENCE = ('(version 1)(allow default)(deny network*)(deny file-write*)(allow file
          + "".join(f'(subpath "{HOME}/{x}")' for x in (".ssh", ".aws", ".config", ".claude", "Library/Keychains", "Documents")) + ")")
 
 
+def closed(work):
+    """Rules to add to FENCE: the keychain gives out no password, and in the reader's home nothing can be opened but WORK, this tool and the
+    folders of Python. A guard against accidents: what lies outside the home stays open, and a program can still ask for the size of
+    a file in the home whose name it knows."""
+    python = {Path(p).resolve() for p in (sys.prefix, sys.base_prefix, *sys.path) if p and Path(p).exists()}
+    may = {str(p) for p in (Path(work).resolve(), *python) if not Path(HOME).resolve().is_relative_to(p)}
+    return ('(deny mach-lookup (global-name "com.apple.SecurityServer")(global-name "com.apple.securityd.xpc"))'
+            f'(deny file-read-data (subpath "{Path(HOME).resolve()}"))(allow file-read-data (literal "{HERE}")'
+            + "".join(f'(subpath "{p}")' for p in sorted(may)) + ")")
+
+
 # ---- inside the process of a program
 
 def child(log, hashes, program, *arguments):
@@ -66,10 +77,11 @@ def child(log, hashes, program, *arguments):
         for kind in (*KINDS, "new"):
             setattr(hashlib, kind, lambda *a, _real=getattr(hashlib, kind), **k: Hash(_real(*a, **k)))
         real = os.stat
+        sizes = {(r.st_dev, r.st_ino): size for path, size in published.items() if os.path.isabs(path) and os.path.exists(path) for r in [real(path)]}
 
         def stat(path, *a, **k):
             r = real(path, *a, **k)
-            size = None if isinstance(path, int) else published.get(os.path.abspath(os.fsdecode(path)))
+            size = None if isinstance(path, int) else sizes.get((r.st_dev, r.st_ino))
             if size is None:
                 return r
             held = "st_mode st_ino st_dev st_nlink st_uid st_gid st_size".split()  # in the first ten already, and Python 3.14 refuses them twice
@@ -219,6 +231,34 @@ def digests(path):
     return [h.hexdigest() for h in made]
 
 
+def answers(root, files):
+    """What NAME.hashes has to hold for the corrected files {name: (published, corrected)} that stand in `root`: the size of every published
+    file, and its four digests beside those of the corrected one."""
+    pairs = {str(root / k): p.stat().st_size for k, (p, _) in files.items()}
+    for p, q in dict.fromkeys(files[k] for k in sorted(files, key=Path)):      # one input can have several names
+        pairs.update(zip(digests(q), digests(p)))
+    return pairs
+
+
+def held(f):
+    """What a JSON file holds. None if it is missing or cannot be read."""
+    try:
+        return json.loads(f.read_text())
+    except (OSError, ValueError):
+        return None
+
+
+def save(f, x):
+    """Write x as JSON. The file gets its name only when it is whole: a run can break off at any time."""
+    part = f.with_name(f.name + ".part")
+    part.write_text(json.dumps(x))
+    part.replace(f)
+
+
+def files_in(folder):
+    return sorted(str(f.relative_to(folder)) for f in folder.rglob("*") if f.is_file())
+
+
 def trees(inputs, fixes, work):
     """One folder of inputs per correction and a plain one, all alike but for the corrected files. No symbolic links: some programs
     refuse them. Returns the folders, and for each correction its files."""
@@ -231,8 +271,14 @@ def trees(inputs, fixes, work):
             sys.exit(f"{name}: not in INPUTS: {extra}")
         by_file = {files[k]: p for k, p in new.items()}            # one input can have several names
         changed[name] = sorted(k for k, p in files.items() if p in by_file)
-        if root.exists():
+        pairs, hashes = answers(root, {k: (files[k], by_file[files[k]]) for k in changed[name]}), work / f"{name}.hashes"
+        there = held(hashes)
+        if there not in (None, pairs):                             # its results would be those of other files
+            sys.exit(f"{name}: WORK holds other files under this name, or not all of their hashes. Give this correction a new name.")
+        if there == pairs and root.exists():
             continue
+        hashes.unlink(missing_ok=True)                             # they are written last: without them a run was broken off here
+        shutil.rmtree(root, ignore_errors=True)
         for k, p in files.items():
             to, p = root / k, by_file.get(p, p)
             to.parent.mkdir(parents=True, exist_ok=True)
@@ -242,10 +288,7 @@ def trees(inputs, fixes, work):
                 os.link(p, to)
             except OSError:
                 shutil.copyfile(p, to)
-        pairs = {str(root / k): p.stat().st_size for k, p in files.items() if p in by_file}
-        for p, q in by_file.items():
-            pairs.update(zip(digests(q), digests(p)))
-        (work / f"{name}.hashes").write_text(json.dumps(pairs))
+        save(hashes, pairs)
     return place, changed
 
 
@@ -285,22 +328,39 @@ def put(given, root, out, names):
 
 # ---- running them
 
+def listed(root, name):
+    """The name of an opened file as it stands in the folder. A Mac opens S19A.csv for a program that asks for s19a.csv."""
+    at = root
+    for part in Path(name).parts:
+        if not (at / part).exists():
+            return name
+        there = os.listdir(at)
+        at /= part if part in there else next((n for n in there if n.casefold() == part.casefold()), part)
+    return str(at.relative_to(root))
+
+
 def once(s, name, home, work, names, printed, limit):
     """Run one step on the inputs called `name`. Returns its exit code, text, files and the inputs it opened."""
     out, repo, log, root, start = home / "OUT", home / "repo", home / "log", work / "in" / name, time.time()
+    said, wrong, asked = (work / f"{home.name}.{x}" for x in "oei")    # beside its folder: a program cannot put a link there
+    log.unlink(missing_ok=True)                                        # nor is a link followed that an earlier one has left
     log.write_text("")
     args = put(s["given"], root, out, names)
+    begun = log.stat().st_ctime                                    # by the clock that gives the files their times
     stdin = subprocess.DEVNULL
     if s["stdin"]:
-        (home / "in").write_text(printed if s["stdin"] == "|" else Path(put([s["stdin"]], root, out, names)[0]).read_text(errors="replace"))
-        stdin = open(home / "in")
+        given = Path(put([s["stdin"]], root, out, names)[0])
+        if s["stdin"] != "|" and not any(given.resolve().is_relative_to(d.resolve()) for d in (out, root, repo)):
+            raise ValueError(f"{given.name}: not a file of this run")
+        asked.write_text(printed if s["stdin"] == "|" else given.read_text(errors="replace"))
+        stdin = open(asked)
     command = [sys.executable, "-P", "-s", "-B", str(HERE), "--child", str(log), str(work / f"{name}.hashes"), s["program"], *args]
     if sys.platform == "darwin":
-        command = ["/usr/bin/sandbox-exec", "-p", FENCE % home.resolve(), *command]
+        command = ["/usr/bin/sandbox-exec", "-p", FENCE % home.resolve() + closed(work), *command]
     env = dict(PATH="/usr/bin:/bin", HOME=str(home / "home"), TMPDIR=str(out), PYTHONDONTWRITEBYTECODE="1", OMP_NUM_THREADS="1",
                OPENBLAS_NUM_THREADS="1", VECLIB_MAXIMUM_THREADS="1", LANG="en_US.UTF-8", MPLBACKEND="Agg",
                PYTHONHASHSEED="0")                                      # a set prints in the same order in every run
-    with open(home / "o", "wb") as o, open(home / "e", "wb") as e:
+    with open(said, "wb") as o, open(wrong, "wb") as e:
         p = subprocess.Popen(command, cwd=repo, env=env, stdin=stdin, stdout=o, stderr=e, start_new_session=True)
         try:
             code = p.wait(limit)
@@ -311,17 +371,18 @@ def once(s, name, home, work, names, printed, limit):
         except (ProcessLookupError, PermissionError):
             pass
         p.wait()
-    printed, files = (home / "o").read_text(errors="replace"), {}
+    printed, files = said.read_text(errors="replace"), {}
     if s["stdout"]:
         to = Path(put([s["stdout"]], root, out, names)[0])
-        if to.is_relative_to(out):
+        if to.parent.resolve().is_relative_to(out.resolve()):
+            to.unlink(missing_ok=True)
             to.write_text(printed)
     for base in (repo, out):
-        for d, _, fs in os.walk(base):
+        for d, _, fs in () if base.is_symlink() else os.walk(base):
             for f in map(Path(d).joinpath, fs):
-                if f.lstat().st_ctime < start - .01:
+                if f.lstat().st_ctime <= begun:                    # older, or put back after the command before
                     continue
-                if f.stat().st_size < 5e6:
+                if f.is_file() and not f.is_symlink() and f.stat().st_size < 5e6:   # a link can lead to any file of the reader
                     files[str(f.relative_to(base))] = f.read_text(errors="replace")
                 if base == repo:                                   # the next command sees the published file again
                     f.unlink()
@@ -329,9 +390,9 @@ def once(s, name, home, work, names, printed, limit):
                     if first.exists():
                         shutil.copy2(first, f)
     clean = lambda t: t.replace(str(out), "$O").replace(str(home), "W").replace(str(root), "$D").replace(HOME, "~")
-    paths = set(log.read_text(errors="replace").splitlines())
-    opened = sorted(x[len(str(root)) + 1:] for x in paths if x.startswith(f"{root}/"))
-    return dict(code=code, sec=round(time.time() - start, 1), out=clean(printed), err=clean((home / "e").read_text(errors="replace"))[-2000:],
+    paths = set() if log.is_symlink() else set(log.read_text(errors="replace").splitlines())
+    opened = sorted({listed(root, x[len(str(root)) + 1:]) for x in paths if x.startswith(f"{root}/")})
+    return dict(code=code, sec=round(time.time() - start, 1), out=clean(printed), err=clean(wrong.read_text(errors="replace"))[-2000:],
                 files={k: clean(v) for k, v in files.items()}, opened=opened, other="[another program]" in paths, args=clean(" ".join(args))), printed
 
 
@@ -351,19 +412,30 @@ def late(steps, k):
     return any(steps[j]["code"] == "time" or late(steps, j) for j in steps[k]["first"])
 
 
-def run_block(home, work, names, all_steps, changed, limit, passes):
-    """The wanted steps of a block, and before them the steps that write a file they name. Plain, corrected and, if needed, plain again.
-    `passes` holds what an earlier call has done."""
+def due(name, passes, changed):
+    """Does a block need this pass? The plain one always, that of a correction if a step has opened one of its files, and `again`, a second plain
+    one, if another pass shows something else."""
+    plain, shown = passes.get("plain", []), lambda p: [(r["out"], r["files"]) for r in p]
+    if name in ("plain", "again"):
+        return name == "plain" or any(shown(p) != shown(plain) for p in passes.values())
+    return any(reached(plain, k, set(changed[name])) for k in range(len(plain)))
+
+
+def needed(all_steps):
+    """The wanted steps of a block, and before them the steps that write a file they name."""
     todo = []
     for k in range(len(all_steps) - 1, -1, -1):
         s = all_steps[k]
         if s["id"] is not None or any(tail(s) & tail(t) for t in todo if t["id"] is not None) or any(t["stdin"] == "|" for t in todo[-1:]):
             todo.append(s)
-    todo, same = todo[::-1], lambda a, b: all((x["out"], x["files"]) == (y["out"], y["files"]) for x, y in zip(a, b))
+    return todo[::-1]
+
+
+def run_block(home, work, names, all_steps, changed, limit, passes):
+    """The needed steps of a block. Plain, corrected and, if needed, plain again. `passes` holds what an earlier call has done."""
+    todo = needed(all_steps)
     for name in ("plain", *changed, "again"):
-        if name in passes or name == "again" and all(same(passes["plain"], p) for p in passes.values()):
-            continue
-        if name in changed and not any(reached(passes["plain"], k, set(changed[name])) for k in range(len(todo))):
+        if name in passes or not due(name, passes, changed):
             continue
         shutil.rmtree(home / "OUT", ignore_errors=True)
         (home / "OUT").mkdir()
@@ -385,50 +457,112 @@ def run_block(home, work, names, all_steps, changed, limit, passes):
     return dict(steps=[dict(id=s["id"], program=s["program"]) for s in todo], passes=passes)
 
 
+MARK, MADE = "made-by.txt", "tools/rerun.py of whales2human made this folder. It writes and removes files in it.\n"
+
+
+ONE = dict(code=(int, "time", "stdin"), sec=(int, float), out=str, err=str, files={str: str}, opened=[str], other=bool, args=str, first=[int])
+RESULT = dict(page=str, line=int, done=[str], steps=[dict(id=(int, None), program=str)], passes={str: [ONE]})
+
+
+def fits(x, form):
+    """Has x this form? A type or a value, (one, of, these), [form] for a list, {str: form} for a mapping, or a form for each field that must be there."""
+    if isinstance(form, tuple):
+        return any(fits(x, f) for f in form)
+    if isinstance(form, list):
+        return isinstance(x, list) and all(fits(y, form[0]) for y in x)
+    if isinstance(form, dict):
+        return isinstance(x, dict) and all(k in x and fits(x[k], f) for k, f in (dict.fromkeys(x, form[str]) if str in form else form).items())
+    return type(x) is form or x == form
+
+
+def whole(r, changed):
+    """Is r a result as a run leaves it, with nothing missing? It has every field, a plain pass, every other pass that is due for the corrections in
+    `done`, and in each pass one entry for every step. Whether a program has printed, written or opened more than stands there cannot be seen."""
+    if not fits(r, RESULT) or not r["steps"] or not {*r["done"]} <= {*changed} - {"plain"} or "plain" not in r["passes"]:
+        return False
+    passes = r["passes"]
+    return (all(len(p) == len(r["steps"]) and all(0 <= j < k for k, x in enumerate(p) for j in x["first"]) for p in passes.values())
+            and passes.keys() - {"again"} == {"plain", *(k for k in r["done"] if due(k, passes, changed))}
+            and ("again" in passes or not due("again", passes, changed)))
+
+
+def ours(work):
+    """Did this tool make the folder? Then MARK says so. A WORK from before 30 December 2026 has no MARK. It is taken only if nothing is missing in
+    it: the two lists, for every correction the same input files and the hashes that these files give now, and every result in `runs`."""
+    try:
+        if (work / MARK).exists():
+            return (work / MARK).read_text() == MADE
+        changed, inputs, root = held(work / "changed.json"), held(work / "inputs.json"), work / "in"
+        good = lambda k, v: (files_in(root / k) == inputs
+                             and held(work / f"{k}.hashes") == answers(root / k, {f: (root / "plain" / f, root / k / f) for f in v}))
+        return (fits(changed, {str: [str]}) and changed.get("plain") == [] and all(good(*x) for x in changed.items())
+                and all(whole(held(f), changed) for f in (work / "runs").glob("*.json")))
+    except (OSError, ValueError):
+        return False
+
+
 def run(work, inputs, fixes, reads, only, limit, jobs):
     programs, wanted, alone = chosen(reads, only)
     all_blocks, number = blocks(wanted, programs)
+    if work.is_dir() and any(work.iterdir()) and not ours(work):
+        sys.exit("WORK was not made by this tool, or something in it is missing or broken. Take a new folder.")   # the tool writes and removes files there
+    file = [work / "runs" / f"{n:04d}.json" for n in range(len(all_blocks))]
+    empty = [dict(page=page, line=line, done=[], steps=needed(all_steps), passes={}) for page, line, all_steps in all_blocks]
+    earlier = [json.loads(f.read_text()) if f.exists() else r for f, r in zip(file, empty)]
+    which = lambda r: (r["page"], r["line"], [(s["program"], s["id"] is None) for s in r["steps"]])
+    if {*(work / "runs").glob("*.json")} - {*file} or [*map(which, earlier)] != [*map(which, empty)]:
+        sys.exit("WORK holds runs of another revision or another --reads or --only. Take a new folder.")
+    if not (work / MARK).exists():                                 # an older one: a half-made copy of the repository had the name of a whole one
+        for d in work.glob("w[0-9]*"):
+            shutil.rmtree(d / "repo", ignore_errors=True)
     work.mkdir(parents=True, exist_ok=True)
+    (work / MARK).write_text(MADE)
+    (work / "runs").mkdir(exist_ok=True)
     place, changed = trees(inputs, fixes, work)
     old = work / "changed.json"
-    old.write_text(json.dumps({**(json.loads(old.read_text()) if old.exists() else {}), **changed}))
+    known = {**(json.loads(old.read_text()) if old.exists() else {}), **changed}
+    save(old, known)
     names = {}
     for f in sorted(place["plain"].rglob("*"), key=lambda p: (len(p.parts), p)):
         names.setdefault(f.name, str(f.relative_to(place["plain"])))
-    (work / "runs").mkdir(exist_ok=True)
     if not (work / "repo").exists():
-        (work / "repo").mkdir()
+        shutil.rmtree(work / "part", ignore_errors=True)
+        (work / "part").mkdir()
         tar = subprocess.run(["git", "archive", "HEAD"], capture_output=True, check=True).stdout
-        subprocess.run(["tar", "-x", "-C", str(work / "repo")], input=tar, check=True)
-    (work / "inputs.json").write_text(json.dumps(sorted(str(f.relative_to(place["plain"])) for f in place["plain"].rglob("*") if f.is_file())))
+        subprocess.run(["tar", "-x", "-C", str(work / "part")], input=tar, check=True)
+        (work / "part").rename(work / "repo")                      # a copy gets its name only when it is whole
+    save(work / "inputs.json", files_in(place["plain"]))
     corrected, todo = {k: v for k, v in changed.items() if k != "plain"}, queue.Queue()
-    for n, (page, line, all_steps) in enumerate(all_blocks):
-        f = work / "runs" / f"{n:04d}.json"
-        before = json.loads(f.read_text()) if f.exists() else dict(page=page, line=line, done=[], passes={})
-        if (before["page"], before["line"]) != (page, line):
-            sys.exit("WORK holds runs of another revision or another --reads or --only. Take a new folder.")
+    for f, (_, _, all_steps), before in zip(file, all_blocks, earlier):
+        passes = before["passes"]
+        opened = [sorted({listed(place["plain"], x) for x in r["opened"]}) for r in passes.get("plain", [])]
+        if opened != [r["opened"] for r in passes.get("plain", [])]:         # until #4618 a name stood there as the program had asked for it
+            passes["plain"] = [r | dict(opened=x) for r, x in zip(passes["plain"], opened)]
+            before["done"] = [k for k in before["done"] if k in passes or not due(k, passes, known)]     # the others were passed over for that
         if set(corrected) - set(before["done"]):                   # a correction can be added later
-            todo.put((n, all_steps, before))
+            todo.put((f, all_steps, before))
     print(f"{len(number)} commands in {len(all_blocks)} blocks, {todo.qsize()} blocks to run", flush=True)
     print(f"not run, no command in a page: {len(alone)} programs", *alone, sep="\n  ", flush=True)
 
     def worker(i):
         home = work / f"w{i}"
         if not (home / "repo").exists():
-            shutil.copytree(work / "repo", home / "repo")
+            shutil.rmtree(home / "part", ignore_errors=True)
+            shutil.copytree(work / "repo", home / "part")
+            (home / "part").rename(home / "repo")
             time.sleep(1)
         (home / "home").mkdir(exist_ok=True)
         while True:
             try:
-                n, all_steps, before = todo.get_nowait()
+                f, all_steps, before = todo.get_nowait()
             except queue.Empty:
                 return
             try:
                 now = run_block(home, work, names, all_steps, corrected, limit, before["passes"])
             except Exception as e:                                 # one odd block must not stop the others
-                print("block", n, before["page"], before["line"], repr(e), flush=True)
+                print("block", f.stem, before["page"], before["line"], repr(e), flush=True)
                 continue
-            (work / "runs" / f"{n:04d}.json").write_text(json.dumps({**before, **now, "done": sorted({*before["done"], *corrected})}))
+            save(f, {**before, **now, "done": sorted({*before["done"], *corrected})})
 
     threads = [threading.Thread(target=worker, args=(i,)) for i in range(jobs)]
     for t in threads:

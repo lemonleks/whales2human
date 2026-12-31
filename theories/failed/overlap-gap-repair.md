@@ -47,6 +47,14 @@ date gave −1.165 to −0.081 ms. Removing 16 Apr alone changed the gain
 against C from +0.707 to −0.367 ms. On only two April cases the latter
 adjustment had saved the full 5 ms each.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired these numbers stay
+with every click listed once. With the joined codas cut apart too the
+range is −1.056 to +0.028 ms, so one omission turns the loss into a gain
+of a hair. The prediction fails as before.
+
 The later gain against the mean reversed to −0.224 ms after omitting
 13 May 2016 (two cases). All 19 May 2018 cases came from 20 May, with
 zero on 23 May. A recording date can contain several calls from one

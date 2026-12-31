@@ -7,6 +7,17 @@ only calls that could be paired across both lists reversed the result
 of [#3842](https://github.com/DenisSergeevitch/whales2human/pull/3842).
 Restoring the full lists for **that case alone** brought it back.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired nothing is
+reversed any more: the measured gaps change the forecast more than the
+history in every row of the table, with the original lists too (3.398
+against 2.294 mm, with the joined codas cut apart too the same). With
+one common list the history counts for 0.14 mm. The planned prediction
+still holds. Without the 77 changed rows the program stops at a check of
+its own.
+
 **Post hoc check** ([@crimeacs with Claude Code](https://github.com/DenisSergeevitch/whales2human/pull/3860#issuecomment-8122935582)).
 Of 18,000 supported components, 6,045 went from a larger history effect on
 the original lists to a larger gap effect on common pairs. In 6,018 of those,

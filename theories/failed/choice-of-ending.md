@@ -11,6 +11,16 @@ ends evenly. Even if the wearer changes to even, that might already
 be its most likely alternative. Give two forecasts the same chance
 of a change. Does steering that change toward the other ending help?
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [every click listed
+once](../../experiments/s19a-rows/README.md) it is 27 of 35 and
+three wins out of nine. With the joined codas cut apart too it is
+26 of 34 and two out of seven. The early panel beats 985 of 999
+shifts with every click listed once, 962 with the cut and 835
+without the changed rows. The cutoff of 975 was chosen after the
+results, and the two later panels miss it each time.
+
 We tested this after [#1853](../current/intervening-call.md) on
 the same 16 Dominica dates. The two analyses below use exactly the
 same starts. They share one outcome and cannot replicate each other.

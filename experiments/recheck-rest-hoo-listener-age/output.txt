@@ -1,0 +1,23 @@
+Synthetic checks passed: age alignment, strict risk tie and later-call invariance
+Inputs verified: 1513 bout rows, 457 RH rows, 922 raw rows
+Usable bouts: 1454; exposed cues: 43
+Input audit: {'cue_missing_rh_counterpart': 8, 'unmarked_with_rh_call': 2, 'valid_other_mark_before_cue_checks': 93}
+Exclusions: {'cue-caller-or-raw-confirmation': 41, 'cue-earlier-or-conflicting-rh': 5, 'cue-not-at-risk': 4, 'date-or-focal': 19, 'malformed-unmarked-bout': 24, 'roster': 16}
+Primary: 12 candidate cues on 11 dates; 12 pairs
+Primary: cue 11/12; comparison 11/12; discordant 0 vs 0; difference +0.00 pp
+Primary: 6 focals; 10 date components; largest component 2/12
+Primary: date-component sizes [2, 2, 1, 1, 1, 1, 1, 1, 1, 1]
+Primary: 95% intervals cue [+76.92, +100.00] pp; comparison [+76.92, +100.00] pp; difference [+0.00, +0.00] pp
+Primary: difference at 59 s +0.00 pp; at 61 s +0.00 pp; 0 endpoints within 1 s
+Primary: without largest date component +0.00 pp; focal omission range [+0.00, +0.00] pp
+Primary: support floor failed; inconclusive for a 15-point gain
+Identical roster: 5 candidate cues on 5 dates; 5 pairs
+Identical roster: cue 5/5; comparison 5/5; discordant 0 vs 0; difference +0.00 pp
+Identical roster: 4 focals; 5 date components; largest component 1/5
+Identical roster: date-component sizes [1, 1, 1, 1, 1]
+Identical roster: 95% intervals cue [+100.00, +100.00] pp; comparison [+100.00, +100.00] pp; difference [+0.00, +0.00] pp
+Identical roster: difference at 59 s +0.00 pp; at 61 s +0.00 pp; 0 endpoints within 1 s
+Identical roster: without largest date component +0.00 pp; focal omission range [+0.00, +0.00] pp
+Identical roster: support floor failed; inconclusive for a 15-point gain
+Independent primary recount: 11/12 vs 11/12; 0 vs 0 discordant; 10 date components
+Independent identical-roster recount: 5/5 vs 5/5; 0 vs 0 discordant; 5 date components

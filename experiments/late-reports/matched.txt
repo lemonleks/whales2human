@@ -1,0 +1,7 @@
+all cells: 26 cells, 4 whales. Others same depth 0.10614, others other depth 0.13747, own other depth 0.18585. Own better than others same / other depth: 0 0
+at most as many as own: 26 cells, 4 whales. Others same depth 0.17015, others other depth 0.18177, own other depth 0.18585. Own better than others same / other depth: 2 3
+all three equal: 26 cells, 4 whales. Others same depth 0.17015, others other depth 0.18349, own other depth 0.18585. Own better than others same / other depth: 2 3
+own history, all cells: same depth 0.19277, both depths together 0.13471
+own history, as many as own same depth: same depth 0.19277, both depths together 0.18807
+cells in which a pool of others is smaller than the own pool: 2
+reference cells, median: 8.0 8.0 1.0 own from one cell: 18

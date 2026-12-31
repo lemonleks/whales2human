@@ -31,31 +31,39 @@ def main() -> None:
     # 1. --list prints curated checks
     ls = run([sys.executable, "-I", str(TOOL), "--list"])
     assert ls.returncode == 0
+    listed = ls.stdout.splitlines()
     for expected in (
         "tools/check_guide_numbers.py --accepted --note-numbers",
         "tools/test_affected.py",
+        "tools/test_answer_faults.py",
         "tools/test_blinded_pilot.py",
         "tools/test_check_guide_numbers.py",
         "tools/test_check_skill_sources.py",
+        "tools/test_coda_rows.py",
         "tools/test_coda_pairs.py",
+        "tools/test_contrast_check.py",
         "tools/test_corpus_hygiene.py",
         "tools/test_cutoff_check.py",
         "tools/test_encounters.py",
         "tools/test_five_questions.py",
         "tools/test_ledger_pilot.py",
         "tools/test_listener_family.py",
+        "tools/test_no_answer.py",
         "tools/test_onset_bench.py",
         "tools/test_originals.py",
         "tools/test_pair_inventory.py",
+        "tools/test_post_merge.py",
         "tools/test_pr_hygiene.py",
         "tools/test_prior_work_scan.py",
         "tools/test_recheck.py",
         "tools/test_relations.py",
+        "tools/test_replay_merges.py",
         "tools/test_replays.py",
+        "tools/test_shared_clicks.py",
         "tools/test_source_wear.py",
         "tools/test_who_was_asked.py",
     ):
-        assert expected in ls.stdout, f"missing {expected} in {ls.stdout}"
+        assert listed.count(expected) == 1, f"expected exactly one {expected} in {listed}"
 
     # 2. --only filters cleanly and returns 2 on no match
     filt = run([sys.executable, "-I", str(TOOL), "--root", str(REPO_ROOT), "--only", "check_whale_guides"])

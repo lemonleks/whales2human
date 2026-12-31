@@ -1,0 +1,6 @@
+full Brier 0.198837673375 0.183804760927 0.328246451263 0.277684120064 0.328246451263
+D positive 27 of 27 undefined 0 range +0.013971530068 +0.129015229709
+transfer advantage positive 0 of 27 undefined 0 range -0.213221006519 -0.023990503666
+specificity positive 27 of 27 undefined 0 range +0.037691906892 +0.223053476400
+matched keys, controls, estimates and gains within 1e-12 on 478 records including refits
+own-outcome flip left all 18 predictions unchanged

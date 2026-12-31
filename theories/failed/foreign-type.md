@@ -139,6 +139,8 @@ We found no other study that restricts the cue to types outside the recipient's 
 
 **Which changes are new?** In the [history audit](../../experiments/foreign-history/README.md) ([#4340](https://github.com/DenisSergeevitch/whales2human/pull/4340)), three of the four matches already appeared in earlier B marks. The remaining case had only two prior B marks. In the sole match with another candidate, B had 11 earlier marks of this form in 19 and C had it first in the current bout. This limits a reading of first use. The original comparison stands.
 
+The [#5066 boundary audit](../../experiments/foreign-boundary/README.md) retains the four original matches. The repaired table adds one on mixed tag sw061b. Hiding either assigned label removes that match.
+
 Condition on the switch. Among wearer codas whose type is new to the wearer, ask whether the new type is the latest foreign cue's type more often than the types of the other foreign codas of the minute, with a chance level for 4 of 24. Use new encounters with each whale credited on its own tag, since every S19A date is spent for this question. First work out how many such changes are needed under decisions shared within a tag. In S19A there are 24, of which 15 have another foreign type to compare.
 
 ## Corrected on 26 December 2026

@@ -47,6 +47,8 @@ Uniform odds give mean losses of 2.85851 and 2.42311 nats. The full fit was wors
 | Later | H3 | 2.344019 | 2.184579 | 2.343367 | +0.159440 | +0.13227 / +0.23118 | 4 |
 | Later | H4 | 2.221316 | 2.184579 | 2.224995 | +0.036737 | +0.03027 / +0.04753 | 4 |
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../../experiments/s19a-rows/README.md) repaired the last H2 range is −0.0024 to +0.0179. Only with the joined codas cut apart too it is +0.0006 to +0.0163, a gain without any one date.
+
 Per-date gains in nats and slopes per training standard deviation follow.
 
 | Date and tag | N | H1 | H2 | H3 | H4 | Slopes in order |

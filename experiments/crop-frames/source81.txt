@@ -1,0 +1,14 @@
+Keyed rows, empty rows, zero durations 3948 3 9
+Length candidates, supported links, pairs at 1 ms and 50 ms 235 138 73 72
+Shared frames with 1390 [92777, 120000]
+All at -1, +1, reversed 1390 0 0 0
+Consecutive key windows, best two counts, tied maxima 3730 [219, 1] 1
+Adjacent windows, earlier and later None 0
+Shift -1 over comparable slots, exact 218 0
+Shift 1 over comparable slots, exact 218 0
+T-748 keys, agree with window 218 218
+Zer0dot keys, agree with window 199 199
+PCM keys, agree with window 138 138
+Zer0dot with direct PCM links, agreed 124 124
+1390 same key by PCM, sequence and Zer0dot True
+1390 single mark, zero duration True True

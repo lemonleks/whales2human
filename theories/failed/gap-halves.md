@@ -9,6 +9,14 @@ it was 0.754 mm smaller. We predicted that changing **which two gaps**
 the forecast uses would explain most of the drop. That prediction
 failed on both ways of reversing the call.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired it is 0.072 mm
+larger, not 0.754 mm smaller (with the joined codas cut apart too the
+same), and without the 77 changed rows 0.560 mm larger. The prediction
+still fails.
+
 ## Separating the two changes
 
 Forecast 2729 uses the ratio of the last two gaps in a five-click

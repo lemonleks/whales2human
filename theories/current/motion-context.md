@@ -9,6 +9,8 @@ T-921 · [#921](https://github.com/DenisSergeevitch/whales2human/pull/921)
 
 **Correction, 26 December 2026 · Retire the broad first-gap prediction under revised posture.** On the 46 alternate windows the first-gap gain against history changed from +0.000266 to −0.002402. Revisit stays retired. Under whole posture Return and Cross move to open, but excluding correction edges retires them again. Neither advances. A loss on this supported panel suffices under the original rule. See [the posture audit by @sergey-nechaev](../../experiments/posture-audit/README.md) and [the reconstruction in #3595](../../experiments/first-gap-correction/README.md). The results below use the original published angles.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* the retirement hangs on a second fault. With [every click listed once](../../experiments/s19a-rows/README.md) the gain against history reads −.001439 and the rule stays retired. With the joined codas cut apart too it reads +.002580 and the rule would be open, without advancing.
+
 ## Original decision, 21 December 2026
 
 **Keep first-gap timing open. Retire the three broad transfer claims.**
@@ -119,6 +121,14 @@ With predictions fixed, 9,999 draws of alternate dates give central
 | Return | −.000155 | −.007860 to +.009708 | −.004502 to +.002822 |
 | Cross | −.001594 | −.004394 to +.000698 | −.002425 to −.000351 |
 | Revisit | −.009782 | −.015833 to −.003739 | −.011779 to −.007733 |
+
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the radius row
+still includes zero in both ranges. Only with the joined codas cut apart
+too it is +.0051 (+.00004 to +.0122), and +.0018 to +.0064 without one
+date.
 
 On the original panel the radius gain was .000412 (−.002841 to
 +.002963). Omitting the strongest alternate date, 16 April, reverses

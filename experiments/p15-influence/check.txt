@@ -1,0 +1,23 @@
+choices (sender/pre/post)    before    after   change (m/s)
+intact   SSS             -1.17224 -1.37689 -0.20466
+intact   SSJ             -1.17224 -1.18213 -0.00989
+intact   SJS             -1.16274 -1.28400 -0.12126
+intact   SJJ             -1.16274 -1.06755 +0.09519
+intact   JSS             -1.17102 -1.37603 -0.20501
+intact   JSJ             -1.17102 -1.18047 -0.00945
+intact   JJS             -1.16095 -1.28186 -0.12091
+intact   JJJ             -1.16095 -1.06452 +0.09643
+intact   later           -1.17224 -0.84469 +0.32754
+anchor shift (m) A=6.479 E=42.988 M=39.205 L=34.684
+deleted  SSS             -1.22943 -1.34907 -0.11965
+deleted  SSJ             -1.22943 -1.15303 +0.07640
+deleted  SJS             -1.23632 -1.33259 -0.09627
+deleted  SJJ             -1.23632 -1.12701 +0.10931
+deleted  JSS             -1.22883 -1.34813 -0.11930
+deleted  JSJ             -1.22883 -1.15128 +0.07755
+deleted  JJS             -1.23556 -1.33112 -0.09556
+deleted  JJJ             -1.23556 -1.12470 +0.11086
+deleted  later           -1.22943 -0.83925 +0.39017
+anchor shift (m) A=6.479 E=17.430 M=17.116 L=34.684
+ordinary deletions: 29, range -0.25607 to -0.13768
+All positions agree within 1 mm and projections within 0.0001 m/s.

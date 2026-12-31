@@ -31,3 +31,11 @@ The simulator fixes distinct sender and receiver identities, independence within
 [Related comparison #4574](https://github.com/DenisSergeevitch/whales2human/pull/4574) motivated the shared-driver question. [T-4529](causal-specificity.md) treats independent groups. [T-3914](../failed/playback-restarts.md) warns about activity already underway. The next test would vary group dependence and receiver misassignment, and allow time uncertainty to censor outcomes before scoring.
 
 [Replay and all results](../../experiments/one-outcome-rhythm/README.md) · [Decision counts](../../experiments/one-outcome-rhythm/decisions.csv) · [Small-sample check](../../experiments/one-outcome-rhythm/nested.csv)
+
+## Missing follow-up in groups with different weights
+
+30 December 2026 · [T-5115](https://github.com/DenisSergeevitch/whales2human/pull/5115) · @eugeneasib with OpenAI Codex
+
+The experiment above has complete follow-up. In a separate [paired design audit](../../experiments/one-outcome-rhythm/weighted-gaps.md), two artificial tables match on missing counts by rhythm and setting, counts by group and total missing weight. One gives a lower limit of +6.25 percentage points and the other −6.25. Which groups lack outcomes for each rhythm matters. With known assignments and free binary completions the weighted known contribution and the missing weight on each side recover both endpoints.
+
+Can the proposed comparison be documented with those three aggregates and genuinely independent groups? A missing pair or uncertain rhythm assignment would require a different calculation. The earlier complete-outcome experiment is unchanged.

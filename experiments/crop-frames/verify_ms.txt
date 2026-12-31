@@ -1,0 +1,6 @@
+multiply start error in frames -1.1920929e-07 1.1920929e-07
+multiply stop error in frames -1.35421753e-07 1.1920929e-07
+sample start error in frames -1.1920929e-07 1.1920929e-07
+sample stop error in frames -1.77371423e-07 1.80244446e-07
+Endpoints checked, unequal before and after floor 436 45 0
+Synthetic TsTo, first path, second path 0.5343 4116 4115

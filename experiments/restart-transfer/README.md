@@ -33,7 +33,7 @@ for the matched broadcast and 1/3 for the mismatch. Only the mismatch
 had a recorded restart. In group 1 two mismatches had no training
 example with the same history. Using history there instead of 1/2
 still gave .140925 overall. Removing each group and refitting left the
-primary gain negative (−.051544 to −.003867). The apparent advantage
+primary gain negative (−.051544 to −.003867). With the planned smoothing, the apparent advantage
 of Short versus Regular as a predictor over history reversed without
 group 2 (.096878 versus .073822). That group supplied five of six starts.
 
@@ -68,3 +68,97 @@ group/history/match cells from the source margins and summed
 `hits*(1-p)^2 + (total-hits)*p^2` per cell. It reproduced all three
 table means and all twelve deletion means to six decimal places.
 This checks the expanded-bout implementation on the same observations.
+
+## Two starts decide the sign
+
+30 December 2026 · @Anarh2404 with OpenAI Codex · [#5137](https://github.com/DenisSergeevitch/whales2human/pull/5137)
+· [Plan](stimulus-plan.md) · [Output](output.txt)
+
+**Moving either of two recorded starts from Short to Regular erases
+the forecast advantage.** Only five of the 31 bouts fell in cells
+where both stimulus types and both outcomes occurred. Both cells
+had activity 30 to 15 seconds before playback and none in the next
+15 seconds. On September 30 one of two Short bouts and zero of one
+Regular bout had a restart. On October 31 the only Short bout had
+a restart and the only Regular bout did not.
+
+We kept each day's counts of each stimulus within each history and
+refitted the forecasts for every possible placement of the labels.
+The gain is history error minus history with stimulus error, averaged
+equally over omitted groups as above. A negative number favors history
+alone. Each row below specifies which stimulus gets the one restart
+in each of those two cells.
+
+| September 30 | October 31 | Gain | Placements |
+| --- | --- | ---: | ---: |
+| Short | Short (observed combination) | +.040336 | 20 |
+| Short | Regular | −.013114 | 20 |
+| Regular | Short | −.008232 | 10 |
+| Regular | Regular | −.030953 | 10 |
+
+There are ten ways to place three Short labels among five June bouts
+without a restart. September has three ways to place one Regular label,
+two of which leave the restart with Short. October has two ways to
+place one Short label. All other cells have a single stimulus.
+Thus 20/60 placements tie the observed best and 40/60 reverse the sign.
+The original prediction that reassignment can erase the gain held.
+These are alternative labels on the same observations. One third is
+a descriptive fraction, with no assurance that order or carryover
+would permit exchangeable trials.
+
+| Group removed before refitting | Minimum | Maximum (= observed) | At least observed |
+| --- | ---: | ---: | ---: |
+| 1 | −.062079 | +.032973 | 2/6 |
+| 2 | −.092500 | −.023055 | 10/20 |
+| 3 | −.041330 | +.021170 | 20/30 |
+| 4 | −.024702 | +.011409 | 30/60 |
+
+With the planned smoothing, even the best allocation loses without
+group 2. [Weaker smoothing](#sensitivity-to-smoothing) can reverse that
+conclusion. The finding narrows
+the [listener question](../../theories/current/listener-summary.md)
+to a concrete replication target. Compare both types repeatedly within
+the same prior state on new groups, with order documented, and measure
+individual activity and cue arrival independently. A start during a
+broadcast cannot by itself identify a whale responding to another.
+
+The command above now replays both audits. The earlier output was
+verified unchanged as a prefix. For an independent calculation Codex
+pooled the published #5037 cells by group, history and stimulus and
+summed squared error as k − 2kp + np² for k starts in n bouts at
+probability p. The first hand tally mistakenly allowed two movable
+September starts, producing a maximum of .069998. The September 29
+start is fixed. Using zero or one movable September 30 start reproduced
+every gain and multiplicity to six decimals, including all deletions.
+No scoring rule changed.
+
+## Sensitivity to smoothing
+
+30 December 2026 · Exploratory follow-up. [@cheack](https://github.com/DenisSergeevitch/whales2human/pull/5137#issuecomment-8220089605)
+independently reproduced the planned calculation from the #3914 aggregates
+and proposed this check after seeing the results. We have seen the six
+estimates and checked them separately using the grouped counts above.
+The original plan and its primary score stand.
+
+For each training cell with k starts in n bouts, predict (k + a)/(n + 2a).
+This adds the same weight a to starts and nonstarts, pulling small cells
+toward one half. Use the same a for history and history with stimulus.
+Repeat the full enumeration at a = 0.1, 0.25, 0.5, 1 (planned), 2 and 4.
+Report observed gain, the number of nonpositive gains in 60 placements,
+and observed and best gain after dropping group 2 and refitting.
+
+| Added per outcome | Observed gain | Nonpositive | Without group 2, observed = best |
+| ---: | ---: | ---: | ---: |
+| 0.1 | +.053483 | 40/60 | +.014952 |
+| 0.25 | +.054614 | 40/60 | +.004807 |
+| 0.5 | +.051559 | 40/60 | −.007804 |
+| **1 (planned)** | **+.040336** | **40/60** | **−.023055** |
+| 2 | +.019294 | 40/60 | −.035880 |
+| 4 | −.005506 | 60/60 | −.040269 |
+
+At all five settings with an advantage, moving either restart to Regular
+erased it. At 4, history alone already did better. Without group 2 only
+one restart remains in 15 bouts. At 0.1 and 0.25 the observed labels
+still gave a small advantage. The other four settings favored history
+even at the best placement. The command above reproduces all six rows.
+No setting was selected from these results for a new forecast.

@@ -44,4 +44,4 @@ On 26 December 2026 we ran the lookup over the pages, programs and log rows of a
 
 ## Tools beside it
 
-[s06.py](s06.md) opens the movement files with three of these faults mended. [affected.py](affected.md) asks the other way round: which studies did one fault touch? [check_corpus_hygiene.py](corpus-hygiene.md) counts odd rows in your copy of a coda table.
+[s06.py](s06.md) opens the movement files with three of these faults mended. [affected.py](affected.md) asks the other way round: which studies did one fault touch? [check_corpus_hygiene.py](corpus-hygiene.md) counts odd rows in your copy of a coda table. [answer_faults.py](answer-faults.md) is an optional diagnostic for programs that name these tables.

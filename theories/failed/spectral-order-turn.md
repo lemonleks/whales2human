@@ -59,6 +59,15 @@ turn beat both forecasts overall. Only the smallest date improved.
 The rule needed a 2% saving, improvement on three dates, four negative
 slopes and gains over repetition and without March 31. It missed all five.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#same-verdict-but-a-sentence-no-longer-holds)
+it is the other way round. Both forecasts beat repeating B's last turn,
+.5090 and .5144 against .5545. The click positions still raise the error,
+by 1.05% instead of 1.93%. The rule now gains over repetition, one of the
+five demands it had missed. It stays retired.
+
 In **799 of 999** refits with positions randomized separately inside
 each call, error was as low or lower. The middle 95% of these scores
 ran from .53016 to .57849 (median .55520). This is a comparison with

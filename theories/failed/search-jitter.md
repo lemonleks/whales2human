@@ -68,6 +68,13 @@ fixed scores with overlapping training sets. Four dates and
 [repeated wearers](../../experiments/recipient-sex-plan.md) give little
 precision about new animals.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+the central 95% of the date resamples is −.003687 to +.000087 and holds
+zero. The forecast stays retired: the mean is still a loss, .001734.
+
 Across 271,929 marks on ten tags, 31,146 directed grid positions lost
 24 to short history, 936 to possible shared trains, 21,632 to posture
 or depth and 5,921 to prior bins (2,285 sparse, 54 short gaps, 839 long,

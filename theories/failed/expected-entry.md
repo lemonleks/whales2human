@@ -104,6 +104,16 @@ The May gain is a secondary result. All dates have been studied before.
   Marked slots contributed +.007751 of May 20's +.007777 and +.008680
   of May 23's +.012468, dividing each sum by all forecasts that day.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the gain in May is
++.0044, and with the joined codas cut apart too −.0015. The offline
+forecast in the table below, for the half second that ends 0.5 s before
+the expected start, loses .0004 on the later dates and .0004 in May,
+where it had gained .0016 and .0009 (with the joined codas cut apart too
++.0003 and −.0002).
+
 ## How much do the raw rates tell us?
 
 These post hoc comparisons count quick returns without fitting a forecast.

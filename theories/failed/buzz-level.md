@@ -7,6 +7,15 @@ and **53 of 1,180** without a marked start (4.5%). Giving the buzz
 extra weight made the prediction worse on **three of four tag pairs**.
 The second whale's own history gave the lowest average error.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):*
+with the [missing feeding marks put
+back](../../experiments/buzz-marks/README.md#same-verdict-but-a-sentence-no-longer-holds)
+from the field team's plots the buzz makes the forecast worse on two
+pairs, and on average it saves .0006 instead of costing .0002. With the
+affected dives left out it is three pairs again, and a cost of .0003. Two
+losing pairs retire the rule, so it stays retired.
+
 Retire this specific adjustment. The [continuous turn test](#does-the-other-whale-reverse-direction)
 below found five informative comparisons. Prior slowing made the same
 choices as the buzz in all five. [Matching on earlier slowing](#does-the-buzz-add-anything-beyond-prior-slowing)

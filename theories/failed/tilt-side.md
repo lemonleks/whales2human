@@ -12,6 +12,13 @@ whether two measurements change together became a 5.72% loss on
 alternate tags. Giving the model the timing change of each role
 separately made the cost of adding their similarity even larger.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2669](https://github.com/DenisSergeevitch/whales2human/pull/2669)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#same-verdict-but-a-sentence-no-longer-holds)
+there is no improvement on the original tags either. The error grows from
+.18221 to .18335, by 0.62%. The claim stays retired.
+
 ## Prediction
 
 Of [twelve screened questions](https://github.com/weals-theater/whales2human/tree/3ab08fd6a9de78584d13dfb9b923c949a0951c0f/experiments/call-probes/dynamics)
@@ -117,6 +124,13 @@ retains the loss on alternate tags.
 | Original | 6/9 | +.002051 | −.008164 to +.011206 | +.000038 to +.005861 |
 | Alternate | 2/6 | −.007064 | −.020099 to +.005397 | −.011649 to −.001504 |
 | May | 1/2 | +.000660 | −.000652 to +.001972 | −.000652 to +.001972 |
+
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the gain in May is
+−.0004 (with the joined codas cut apart too −.0001), a tiny loss instead
+of a tiny gain.
 
 With both ratios already present the alternate gain was −.016547
 (central range −.039372 to +.005319). On 1 April 2015 lines 2780

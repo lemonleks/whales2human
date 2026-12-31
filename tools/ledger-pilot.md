@@ -74,6 +74,7 @@ If the check fails on a row you did not write, say so in the pull request. Someo
 
 ```sh
 python3 -I tools/test_ledger_pilot.py
+python3 -I tools/test_replay_merges.py
 python3 -I tools/ledger_pilot.py preflight --base main --head HEAD
 python3 -I tools/ledger_pilot.py audit --pr 1290
 python3 -I tools/ledger_pilot.py check-tables

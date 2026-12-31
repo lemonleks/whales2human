@@ -111,6 +111,13 @@ omission range was .003326 to .008228. For the additions alone
 it was −.026899 to −.009642. On S19A rows 3227–3229 A did not
 cross and B did. Adding the flag increased loss .336193 to .469520.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired this range is
+−.0288 to −.0090. With the joined codas cut apart too it is −.0162 to
++.0068, so one omission turns the loss into a gain.
+
 Against the donor the full opening median gain was .002525,
 range −.001969 to .007525. Against the simpler flag forecast
 it lost .000206, gain range −.000440 to −.000009. Retire the claim

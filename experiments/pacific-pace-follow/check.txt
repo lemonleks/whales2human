@@ -1,0 +1,7 @@
+INDEPENDENT STDLIB VERIFIER (T-5205): verified 31 SHA-256 inputs, 0 imports from score.py
+Exact count matches: raw_counts={'kept': 410270, 'repeats 0': 2183, 'repeats 1': 288, 'repeats 2': 652}, tracks=1040, 10s=2089 (1813 moments), 60s=2826 (2011 moments)
+Exact exclusion matches: excl_10s={'B_missing_target_10s': 823, 'pre_step_gt_030': 386, 'sep_lt_15deg': 2670, 'target_step_gt_030': 92}, excl_60s={'sep_lt_15deg': 2078, 'B_missing_target_60s': 662, 'causal_prefix_echo': 2}
+Primary estimates: T1=-0.01716 (p=0.3549), T2=+0.00437 (p=0.7473), T3=-0.00872 (p=0.2489), T4=+0.087% (p1=0.3149)
+Independent stdlib shift permutation (500 reps, Python MT19937): null=-0.00006, p_shift=0.4112 (score.py 2000-rep PCG64 p_shift=0.3993)
+VERDICT match: NOT_SUPPORTED
+CHECK_PASS: 102 scalar metrics verified against results.json, max_abs_diff=8.904e-13 (at f60_own_vs_mean.ci95_hi)

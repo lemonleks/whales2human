@@ -1,0 +1,358 @@
+dev | one row per rule and cell | weak and strong each /500, all backgrounds /1000
+Rule Cell k Weak Miss Strong Alarms WeakBG LostWeak NewWeak LostStrong NewStrong LostBG NewBG
+F0 N-Free 0 19 481 58 3 0 0 8 7 14 0 3
+F0 N-Free 1 17 483 62 2 1 0 5 3 21 0 2
+F0 N-Free 2 17 483 55 2 1 3 6 2 11 0 1
+F0 N-Free 3 16 484 66 0 0 3 5 2 18 0 0
+F0 N-Double 0 0 500 12 0 0 0 0 1 7 0 0
+F0 N-Double 1 1 499 16 0 0 0 1 1 9 0 0
+F0 N-Double 2 2 498 14 0 0 0 2 0 7 0 0
+F0 N-Double 3 3 497 17 1 0 0 3 1 12 0 0
+F0 V-Free 0 5 495 20 2 1 1 1 2 5 0 1
+F0 V-Free 1 3 497 19 2 0 0 0 5 4 0 1
+F0 V-Free 2 2 498 18 1 0 0 0 2 6 0 1
+F0 V-Free 3 3 497 19 1 0 1 1 2 5 0 0
+F0 V-Double 0 1 499 5 0 0 0 0 0 3 0 0
+F0 V-Double 1 1 499 4 0 0 0 0 0 1 0 0
+F0 V-Double 2 1 499 3 0 0 0 0 0 2 0 0
+F0 V-Double 3 1 499 2 0 0 0 0 0 2 0 0
+F1 N-Free 0 20 480 72 4 2 0 9 2 23 0 4
+F1 N-Free 1 19 481 69 2 1 0 7 2 27 0 2
+F1 N-Free 2 22 478 66 1 0 1 9 3 23 0 0
+F1 N-Free 3 22 478 68 1 1 1 9 4 22 0 1
+F1 N-Double 0 1 499 14 2 0 0 1 0 8 0 2
+F1 N-Double 1 2 498 15 1 0 0 2 2 9 0 1
+F1 N-Double 2 2 498 12 1 0 0 2 2 7 0 1
+F1 N-Double 3 4 496 16 1 0 0 4 2 12 0 0
+F1 V-Free 0 7 493 20 2 1 0 2 2 5 0 1
+F1 V-Free 1 3 497 22 1 0 0 0 4 6 0 0
+F1 V-Free 2 3 497 18 0 0 0 1 3 7 0 0
+F1 V-Free 3 4 496 18 0 0 1 2 3 5 1 0
+F1 V-Double 0 1 499 6 0 0 0 0 0 4 0 0
+F1 V-Double 1 1 499 5 0 0 0 0 0 2 0 0
+F1 V-Double 2 1 499 4 0 0 0 0 0 3 0 0
+F1 V-Double 3 1 499 2 0 0 0 0 0 2 0 0
+F2 N-Free 0 22 478 62 0 0 0 11 5 16 0 0
+F2 N-Free 1 15 485 54 1 1 0 3 6 16 0 1
+F2 N-Free 2 14 486 51 1 0 4 4 5 10 0 0
+F2 N-Free 3 15 485 55 0 0 2 3 8 13 0 0
+F2 N-Double 0 0 500 7 0 0 0 0 4 5 0 0
+F2 N-Double 1 0 500 7 0 0 0 0 5 4 0 0
+F2 N-Double 2 1 499 4 0 0 0 1 4 1 0 0
+F2 N-Double 3 0 500 6 0 0 0 0 2 2 1 0
+F2 V-Free 0 4 496 14 1 1 1 0 4 1 0 0
+F2 V-Free 1 3 497 11 0 0 0 0 10 1 1 0
+F2 V-Free 2 2 498 12 0 0 0 0 3 1 0 0
+F2 V-Free 3 3 497 15 1 0 1 1 3 2 0 0
+F2 V-Double 0 1 499 1 0 0 0 0 2 1 0 0
+F2 V-Double 1 1 499 0 0 0 0 0 3 0 0 0
+F2 V-Double 2 1 499 1 0 0 0 0 0 0 0 0
+F2 V-Double 3 0 500 0 0 0 1 0 0 0 0 0
+F3 N-Free 0 17 483 52 0 0 2 8 9 10 0 0
+F3 N-Free 1 14 486 52 1 1 2 4 7 15 0 1
+F3 N-Free 2 16 484 48 1 0 3 5 8 10 0 0
+F3 N-Free 3 16 484 51 0 0 1 3 7 8 0 0
+F3 N-Double 0 0 500 12 0 0 0 0 2 8 0 0
+F3 N-Double 1 1 499 7 0 0 0 1 6 5 0 0
+F3 N-Double 2 1 499 11 0 0 0 1 4 8 0 0
+F3 N-Double 3 3 497 11 0 0 0 3 3 8 1 0
+F3 V-Free 0 6 494 16 0 0 1 2 3 2 1 0
+F3 V-Free 1 3 497 12 1 0 0 0 8 0 1 1
+F3 V-Free 2 2 498 14 0 0 0 0 1 1 0 0
+F3 V-Free 3 2 498 18 1 0 1 0 2 4 0 0
+F3 V-Double 0 2 498 2 0 0 0 1 2 2 0 0
+F3 V-Double 1 2 498 1 0 0 0 1 2 0 0 0
+F3 V-Double 2 1 499 1 0 0 0 0 0 0 0 0
+F3 V-Double 3 1 499 0 0 0 1 1 0 0 0 0
+R N-Free 0 10 490 50 0 0 1 0 1 0 0 0
+R N-Free 1 11 489 42 0 0 1 0 2 0 0 0
+R N-Free 2 14 486 42 1 0 0 0 4 0 0 0
+R N-Free 3 12 488 46 0 0 2 0 4 0 0 0
+R N-Double 0 0 500 6 0 0 0 0 0 0 0 0
+R N-Double 1 0 500 7 0 0 0 0 1 0 0 0
+R N-Double 2 0 500 5 0 0 0 0 2 0 0 0
+R N-Double 3 0 500 4 1 0 0 0 2 0 0 0
+R V-Free 0 5 495 14 1 1 0 0 3 0 0 0
+R V-Free 1 3 497 15 0 0 0 0 5 0 1 0
+R V-Free 2 2 498 13 0 0 0 0 1 0 0 0
+R V-Free 3 3 497 13 0 0 0 0 3 0 1 0
+R V-Double 0 1 499 0 0 0 0 0 2 0 0 0
+R V-Double 1 1 499 2 0 0 0 0 1 0 0 0
+R V-Double 2 1 499 1 0 0 0 0 0 0 0 0
+R V-Double 3 0 500 0 0 0 1 0 0 0 0 0
+E N-Free 0 0 500 6 1 0 11 0 51 6 0 1
+E N-Free 1 0 500 5 1 0 12 0 44 5 0 1
+E N-Free 2 0 500 6 0 0 14 0 46 6 1 0
+E N-Free 3 0 500 6 0 0 14 0 50 6 0 0
+E N-Double 0 3 497 7 6 3 0 3 6 7 0 6
+E N-Double 1 1 499 6 5 2 0 1 8 6 0 5
+E N-Double 2 3 497 6 5 3 0 3 7 6 0 5
+E N-Double 3 3 497 6 5 3 0 3 6 6 1 5
+E V-Free 0 3 497 0 3 3 5 3 17 0 1 3
+E V-Free 1 3 497 0 3 3 3 3 20 0 1 3
+E V-Free 2 3 497 0 3 3 2 3 14 0 0 3
+E V-Free 3 3 497 0 3 3 3 3 16 0 1 3
+E V-Double 0 4 496 1 5 4 1 4 2 1 0 5
+E V-Double 1 3 497 2 5 4 1 3 3 2 0 5
+E V-Double 2 5 495 1 6 5 1 5 1 1 0 6
+E V-Double 3 4 496 2 6 4 1 4 0 2 0 6
+F0n N-Free 0 22 478 55 2 0 0 11 5 9 0 2
+F0n N-Free 1 17 483 62 1 1 0 5 4 22 0 1
+F0n N-Free 2 19 481 54 2 0 2 7 3 11 0 1
+F0n N-Free 3 18 482 63 1 0 2 6 3 16 0 1
+F0n N-Double 0 0 500 16 0 0 0 0 1 11 0 0
+F0n N-Double 1 1 499 20 0 0 0 1 1 13 0 0
+F0n N-Double 2 3 497 16 0 0 0 3 1 10 0 0
+F0n N-Double 3 3 497 19 1 0 0 3 1 14 0 0
+F0n V-Free 0 6 494 18 2 1 0 1 3 4 0 1
+F0n V-Free 1 3 497 20 4 1 0 0 3 3 0 3
+F0n V-Free 2 2 498 16 1 0 0 0 4 6 0 1
+F0n V-Free 3 4 496 18 1 0 0 1 3 5 0 0
+F0n V-Double 0 1 499 5 0 0 0 0 0 3 0 0
+F0n V-Double 1 1 499 4 0 0 0 0 0 1 0 0
+F0n V-Double 2 1 499 4 0 0 0 0 0 3 0 0
+F0n V-Double 3 2 498 3 0 0 0 1 0 3 0 0
+Rn N-Free 0 10 490 45 0 0 1 0 6 0 0 0
+Rn N-Free 1 11 489 39 0 0 1 0 5 0 0 0
+Rn N-Free 2 12 488 39 0 0 2 0 7 0 1 0
+Rn N-Free 3 11 489 42 0 0 3 0 8 0 0 0
+Rn N-Double 0 0 500 5 0 0 0 0 1 0 0 0
+Rn N-Double 1 0 500 6 0 0 0 0 2 0 0 0
+Rn N-Double 2 0 500 4 0 0 0 0 3 0 0 0
+Rn N-Double 3 0 500 4 1 0 0 0 2 0 0 0
+Rn V-Free 0 5 495 13 1 1 0 0 4 0 0 0
+Rn V-Free 1 3 497 14 0 0 0 0 6 0 1 0
+Rn V-Free 2 2 498 10 0 0 0 0 4 0 0 0
+Rn V-Free 3 3 497 12 0 0 0 0 4 0 1 0
+Rn V-Double 0 1 499 0 0 0 0 0 2 0 0 0
+Rn V-Double 1 1 499 2 0 0 0 0 1 0 0 0
+Rn V-Double 2 1 499 1 0 0 0 0 0 0 0 0
+Rn V-Double 3 0 500 0 0 0 1 0 0 0 0 0
+En N-Free 0 0 500 5 2 0 11 0 51 5 0 2
+En N-Free 1 0 500 5 2 0 12 0 44 5 0 2
+En N-Free 2 0 500 5 2 0 14 0 46 5 1 2
+En N-Free 3 0 500 7 2 0 14 0 49 6 0 2
+En N-Double 0 3 497 6 4 3 0 3 6 6 0 4
+En N-Double 1 4 496 6 5 4 0 4 8 6 0 5
+En N-Double 2 3 497 5 5 3 0 3 7 5 0 5
+En N-Double 3 2 498 5 4 2 0 2 6 5 1 4
+En V-Free 0 1 499 1 1 1 5 1 17 1 1 1
+En V-Free 1 1 499 0 1 1 3 1 20 0 1 1
+En V-Free 2 1 499 0 1 1 2 1 14 0 0 1
+En V-Free 3 1 499 0 1 1 3 1 16 0 1 1
+En V-Double 0 5 495 3 8 5 1 5 2 3 0 8
+En V-Double 1 5 495 3 8 5 1 5 3 3 0 8
+En V-Double 2 5 495 3 8 5 1 5 1 3 0 8
+En V-Double 3 5 495 2 7 5 1 5 0 2 0 7
+C N-Free 0 11 489 51 0 0 0 0 0 0 0 0
+C N-Free 1 12 488 44 0 0 0 0 0 0 0 0
+C N-Free 2 14 486 46 1 0 0 0 0 0 0 0
+C N-Free 3 14 486 50 0 0 0 0 0 0 0 0
+C N-Double 0 0 500 6 0 0 0 0 0 0 0 0
+C N-Double 1 0 500 8 0 0 0 0 0 0 0 0
+C N-Double 2 0 500 7 0 0 0 0 0 0 0 0
+C N-Double 3 0 500 6 1 0 0 0 0 0 0 0
+C V-Free 0 5 495 17 1 1 0 0 0 0 0 0
+C V-Free 1 3 497 20 1 0 0 0 0 0 0 0
+C V-Free 2 2 498 14 0 0 0 0 0 0 0 0
+C V-Free 3 3 497 16 1 0 0 0 0 0 0 0
+C V-Double 0 1 499 2 0 0 0 0 0 0 0 0
+C V-Double 1 1 499 3 0 0 0 0 0 0 0 0
+C V-Double 2 1 499 1 0 0 0 0 0 0 0 0
+C V-Double 3 1 499 0 0 0 0 0 0 0 0 0
+N N-Free 0 11 489 47 0 0 0 0 5 1 0 0
+N N-Free 1 11 489 40 0 0 1 0 4 0 0 0
+N N-Free 2 14 486 41 0 0 1 1 5 0 1 0
+N N-Free 3 12 488 44 0 0 2 0 6 0 0 0
+N N-Double 0 0 500 7 0 0 0 0 1 2 0 0
+N N-Double 1 0 500 7 0 0 0 0 1 0 0 0
+N N-Double 2 0 500 5 0 0 0 0 2 0 0 0
+N N-Double 3 1 499 6 1 0 0 1 1 1 0 0
+N V-Free 0 5 495 16 1 1 0 0 1 0 0 0
+N V-Free 1 3 497 19 1 0 0 0 1 0 0 0
+N V-Free 2 2 498 11 0 0 0 0 3 0 0 0
+N V-Free 3 3 497 15 1 0 0 0 2 1 0 0
+N V-Double 0 1 499 1 0 0 0 0 1 0 0 0
+N V-Double 1 1 499 3 0 0 0 0 0 0 0 0
+N V-Double 2 1 499 1 0 0 0 0 0 0 0 0
+N V-Double 3 1 499 1 0 0 0 0 0 1 0 0
+B N-Free 0 19 481 58 3 0 0 8 7 14 0 3
+B N-Free 1 17 483 62 2 1 0 5 3 21 0 2
+B N-Free 2 17 483 55 2 1 3 6 2 11 0 1
+B N-Free 3 16 484 66 0 0 3 5 2 18 0 0
+B N-Double 0 0 500 12 0 0 0 0 1 7 0 0
+B N-Double 1 1 499 16 0 0 0 1 1 9 0 0
+B N-Double 2 2 498 14 0 0 0 2 0 7 0 0
+B N-Double 3 3 497 17 1 0 0 3 1 12 0 0
+B V-Free 0 5 495 20 2 1 1 1 2 5 0 1
+B V-Free 1 3 497 19 2 0 0 0 5 4 0 1
+B V-Free 2 2 498 18 1 0 0 0 2 6 0 1
+B V-Free 3 3 497 19 1 0 1 1 2 5 0 0
+B V-Double 0 1 499 5 0 0 0 0 0 3 0 0
+B V-Double 1 1 499 4 0 0 0 0 0 1 0 0
+B V-Double 2 1 499 3 0 0 0 0 0 2 0 0
+B V-Double 3 1 499 2 0 0 0 0 0 2 0 0
+H N-Free 0 22 478 58 3 0 0 11 5 12 0 3
+H N-Free 1 17 483 65 2 1 0 5 4 25 0 2
+H N-Free 2 19 481 56 2 0 2 7 3 13 0 1
+H N-Free 3 18 482 65 1 0 2 6 3 18 0 1
+H N-Double 0 2 498 18 3 2 0 2 1 13 0 3
+H N-Double 1 1 499 22 2 1 0 1 1 15 0 2
+H N-Double 2 5 495 17 2 2 0 5 1 11 0 2
+H N-Double 3 5 495 20 3 2 0 5 1 15 0 2
+H V-Free 0 7 493 18 3 2 0 2 3 4 0 2
+H V-Free 1 4 496 20 5 2 0 1 3 3 0 4
+H V-Free 2 3 497 16 2 1 0 1 4 6 0 2
+H V-Free 3 5 495 18 2 1 0 2 3 5 0 1
+H V-Double 0 3 497 5 2 2 0 2 0 3 0 2
+H V-Double 1 3 497 4 2 2 0 2 0 1 0 2
+H V-Double 2 3 497 4 2 2 0 2 0 3 0 2
+H V-Double 3 4 496 3 2 2 0 3 0 3 0 2
+
+Pair Cell k Left Right Both Neither | left right both neither at separate cuts | BG left right both neither at joint cut | BG union at separate cuts
+C N-Free 0 7 10 6 489 | 19 10 10 481 | 0 0 0 1000 | 3
+C N-Free 1 7 11 6 488 | 17 11 11 483 | 0 0 0 1000 | 2
+C N-Free 2 6 14 6 486 | 17 14 11 480 | 0 1 0 999 | 2
+C N-Free 3 10 12 8 486 | 16 12 9 481 | 0 0 0 1000 | 0
+C N-Double 0 0 0 0 500 | 0 0 0 500 | 0 0 0 1000 | 0
+C N-Double 1 0 0 0 500 | 1 0 0 499 | 0 0 0 1000 | 0
+C N-Double 2 0 0 0 500 | 2 0 0 498 | 0 0 0 1000 | 0
+C N-Double 3 0 0 0 500 | 3 0 0 497 | 0 1 0 999 | 1
+C V-Free 0 3 5 3 495 | 5 5 4 494 | 0 1 0 999 | 2
+C V-Free 1 2 3 2 497 | 3 3 3 497 | 1 0 0 999 | 2
+C V-Free 2 2 2 2 498 | 2 2 2 498 | 0 0 0 1000 | 1
+C V-Free 3 2 3 2 497 | 3 3 2 496 | 1 0 0 999 | 1
+C V-Double 0 1 1 1 499 | 1 1 1 499 | 0 0 0 1000 | 0
+C V-Double 1 1 1 1 499 | 1 1 1 499 | 0 0 0 1000 | 0
+C V-Double 2 1 1 1 499 | 1 1 1 499 | 0 0 0 1000 | 0
+C V-Double 3 1 0 0 499 | 1 0 0 499 | 0 0 0 1000 | 0
+N N-Free 0 5 10 4 489 | 22 10 10 478 | 0 0 0 1000 | 2
+N N-Free 1 6 11 6 489 | 17 11 11 483 | 0 0 0 1000 | 1
+N N-Free 2 6 12 4 486 | 19 12 11 480 | 0 0 0 1000 | 2
+N N-Free 3 7 11 6 488 | 18 11 10 481 | 0 0 0 1000 | 1
+N N-Double 0 0 0 0 500 | 0 0 0 500 | 0 0 0 1000 | 0
+N N-Double 1 0 0 0 500 | 1 0 0 499 | 0 0 0 1000 | 0
+N N-Double 2 0 0 0 500 | 3 0 0 497 | 0 0 0 1000 | 0
+N N-Double 3 1 0 0 499 | 3 0 0 497 | 0 1 0 999 | 1
+N V-Free 0 3 5 3 495 | 6 5 5 494 | 0 1 0 999 | 2
+N V-Free 1 3 3 3 497 | 3 3 3 497 | 1 0 0 999 | 4
+N V-Free 2 2 2 2 498 | 2 2 2 498 | 0 0 0 1000 | 1
+N V-Free 3 2 3 2 497 | 4 3 3 496 | 1 0 0 999 | 1
+N V-Double 0 1 1 1 499 | 1 1 1 499 | 0 0 0 1000 | 0
+N V-Double 1 1 1 1 499 | 1 1 1 499 | 0 0 0 1000 | 0
+N V-Double 2 1 1 1 499 | 1 1 1 499 | 0 0 0 1000 | 0
+N V-Double 3 1 0 0 499 | 2 0 0 498 | 0 0 0 1000 | 0
+B N-Free 0 19 0 0 481 | 19 0 0 481 | 3 0 0 997 | 4
+B N-Free 1 17 0 0 483 | 17 0 0 483 | 2 0 0 998 | 3
+B N-Free 2 17 0 0 483 | 17 0 0 483 | 2 0 0 998 | 2
+B N-Free 3 16 0 0 484 | 16 0 0 484 | 0 0 0 1000 | 0
+B N-Double 0 0 0 0 500 | 0 3 0 497 | 0 0 0 1000 | 6
+B N-Double 1 1 0 0 499 | 1 1 0 498 | 0 0 0 1000 | 5
+B N-Double 2 2 0 0 498 | 2 3 0 495 | 0 0 0 1000 | 5
+B N-Double 3 3 0 0 497 | 3 3 0 494 | 1 0 0 999 | 6
+B V-Free 0 5 0 0 495 | 5 3 0 492 | 2 0 0 998 | 5
+B V-Free 1 3 0 0 497 | 3 3 0 494 | 2 0 0 998 | 5
+B V-Free 2 2 0 0 498 | 2 3 0 495 | 1 0 0 999 | 4
+B V-Free 3 3 0 0 497 | 3 3 0 494 | 1 0 0 999 | 4
+B V-Double 0 1 0 0 499 | 1 4 0 495 | 0 0 0 1000 | 5
+B V-Double 1 1 0 0 499 | 1 3 0 496 | 0 0 0 1000 | 5
+B V-Double 2 1 0 0 499 | 1 5 0 494 | 0 0 0 1000 | 6
+B V-Double 3 1 0 0 499 | 1 4 0 495 | 0 0 0 1000 | 6
+H N-Free 0 22 0 0 478 | 22 0 0 478 | 2 1 0 997 | 4
+H N-Free 1 17 0 0 483 | 17 0 0 483 | 1 1 0 998 | 3
+H N-Free 2 19 0 0 481 | 19 0 0 481 | 2 0 0 998 | 4
+H N-Free 3 18 0 0 482 | 18 0 0 482 | 1 0 0 999 | 3
+H N-Double 0 0 2 0 498 | 0 3 0 497 | 0 3 0 997 | 4
+H N-Double 1 1 0 0 499 | 1 4 0 495 | 0 2 0 998 | 5
+H N-Double 2 3 2 0 495 | 3 3 0 494 | 0 2 0 998 | 5
+H N-Double 3 3 2 0 495 | 3 2 0 495 | 1 2 0 997 | 5
+H V-Free 0 6 1 0 493 | 6 1 0 493 | 2 1 0 997 | 3
+H V-Free 1 3 1 0 496 | 3 1 0 496 | 4 1 0 995 | 5
+H V-Free 2 2 1 0 497 | 2 1 0 497 | 1 1 0 998 | 2
+H V-Free 3 4 1 0 495 | 4 1 0 495 | 1 1 0 998 | 2
+H V-Double 0 1 2 0 497 | 1 5 0 494 | 0 2 0 998 | 8
+H V-Double 1 1 2 0 497 | 1 5 0 494 | 0 2 0 998 | 8
+H V-Double 2 1 2 0 497 | 1 5 0 494 | 0 2 0 998 | 8
+H V-Double 3 2 2 0 496 | 2 5 0 493 | 0 2 0 998 | 7
+
+Mode Model Offset WeakHits LostVsOwn0 GainedVsOwn0 Alarms LostBGvs0 NewBGvs0
+N-Free F0 0 19 0 0 3 0 0
+N-Free F0 1 17 7 5 2 2 1
+N-Free F0 2 17 8 6 2 3 2
+N-Free F0 3 16 9 6 0 3 0
+N-Double F0 0 0 0 0 0 0 0
+N-Double F0 1 1 0 1 0 0 0
+N-Double F0 2 2 0 2 0 0 0
+N-Double F0 3 3 0 3 1 0 1
+V-Free F0 0 5 0 0 2 0 0
+V-Free F0 1 3 2 0 2 1 1
+V-Free F0 2 2 3 0 1 1 0
+V-Free F0 3 3 3 1 1 1 0
+V-Double F0 0 1 0 0 0 0 0
+V-Double F0 1 1 0 0 0 0 0
+V-Double F0 2 1 0 0 0 0 0
+V-Double F0 3 1 0 0 0 0 0
+N-Free F1 0 20 0 0 4 0 0
+N-Free F1 1 19 6 5 2 2 0
+N-Free F1 2 22 8 10 1 4 1
+N-Free F1 3 22 6 8 1 4 1
+N-Double F1 0 1 0 0 2 0 0
+N-Double F1 1 2 0 1 1 1 0
+N-Double F1 2 2 0 1 1 1 0
+N-Double F1 3 4 0 3 1 1 0
+V-Free F1 0 7 0 0 2 0 0
+V-Free F1 1 3 4 0 1 1 0
+V-Free F1 2 3 4 0 0 2 0
+V-Free F1 3 4 4 1 0 2 0
+V-Double F1 0 1 0 0 0 0 0
+V-Double F1 1 1 0 0 0 0 0
+V-Double F1 2 1 0 0 0 0 0
+V-Double F1 3 1 0 0 0 0 0
+N-Free F2 0 22 0 0 0 0 0
+N-Free F2 1 15 9 2 1 0 1
+N-Free F2 2 14 11 3 1 0 1
+N-Free F2 3 15 9 2 0 0 0
+N-Double F2 0 0 0 0 0 0 0
+N-Double F2 1 0 0 0 0 0 0
+N-Double F2 2 1 0 1 0 0 0
+N-Double F2 3 0 0 0 0 0 0
+V-Free F2 0 4 0 0 1 0 0
+V-Free F2 1 3 2 1 0 1 0
+V-Free F2 2 2 2 0 0 1 0
+V-Free F2 3 3 2 1 1 1 1
+V-Double F2 0 1 0 0 0 0 0
+V-Double F2 1 1 0 0 0 0 0
+V-Double F2 2 1 0 0 0 0 0
+V-Double F2 3 0 1 0 0 0 0
+N-Free F3 0 17 0 0 0 0 0
+N-Free F3 1 14 8 5 1 0 1
+N-Free F3 2 16 9 8 1 0 1
+N-Free F3 3 16 9 8 0 0 0
+N-Double F3 0 0 0 0 0 0 0
+N-Double F3 1 1 0 1 0 0 0
+N-Double F3 2 1 0 1 0 0 0
+N-Double F3 3 3 0 3 0 0 0
+V-Free F3 0 6 0 0 0 0 0
+V-Free F3 1 3 3 0 1 0 1
+V-Free F3 2 2 4 0 0 0 0
+V-Free F3 3 2 4 0 1 0 1
+V-Double F3 0 2 0 0 0 0 0
+V-Double F3 1 2 0 0 0 0 0
+V-Double F3 2 1 1 0 0 0 0
+V-Double F3 3 1 1 0 0 0 0
+N-Free R 0 10 0 0 0 0 0
+N-Free R 1 11 2 3 0 0 0
+N-Free R 2 14 2 6 1 0 1
+N-Free R 3 12 5 7 0 0 0
+N-Double R 0 0 0 0 0 0 0
+N-Double R 1 0 0 0 0 0 0
+N-Double R 2 0 0 0 0 0 0
+N-Double R 3 0 0 0 1 0 1
+V-Free R 0 5 0 0 1 0 0
+V-Free R 1 3 3 1 0 1 0
+V-Free R 2 2 3 0 0 1 0
+V-Free R 3 3 2 0 0 1 0
+V-Double R 0 1 0 0 0 0 0
+V-Double R 1 1 0 0 0 0 0
+V-Double R 2 1 0 0 0 0 0
+V-Double R 3 0 1 0 0 0 0

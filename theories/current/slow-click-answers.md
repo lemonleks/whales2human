@@ -1,6 +1,6 @@
 # T-2619 · Does a second male make slow clicks soon after the first? Undecided
 
-Male sperm whales make *slow clicks*, loud ones, one every 5 to 8 seconds, thought to be a signal to other whales. The [README](../../README.md#discoveries-so-far) says that other whales do not answer them in kind ([T-2038](../../discoveries/slow-click-listeners.md)). We gave that sentence a harder test.
+Male sperm whales make *slow clicks*, loud ones, one every 5 to 8 seconds, thought to be a signal to other whales. The [README](../../README.md#discoveries-so-far) originally said that other whales did not answer them in kind ([T-2038](../../discoveries/slow-click-listeners.md)). We gave that sentence a harder test.
 
 **It neither fell nor became firm.** When two males slow-click in one recording, two of them begin at most a minute apart in **18 of 56** recordings. Callers of different days, put on one clock, do so in **15.4** (p .25: so many would come by chance in one study of four). The surplus is small and not clear. If the recorder misses close pairs as often as our plan assumes, chance would give only 12.5 (p .054, or .12 without the week that helps most, still short of our rule). Our rule for "not answered" was missed as well: up to 32% of the second callers may be answering within a minute, or 35% without the week that helps most, so a third is not excluded. **The data lean neither way firmly.**
 
@@ -8,7 +8,7 @@ Owner @NikitaZhidkov, with Claude Code (Opus 5.6). [Plan](../../experiments/slow
 
 ## Why the published test was not enough
 
-It counts. Another whale slow-clicks in 13.2% of the recordings with a caller and in 14.3% of the recordings 15 to 45 minutes away. Our own program gives the same two numbers.
+Our own program reproduced the two published percentages. [A later recount](../../experiments/slow-count/README.md) clarifies the units for the two test seasons. Another direction was present for 13.2% of bouts and 14.3% of bout–recording comparisons 15 to 45 minutes away. The file count is 42/615. The timing test below uses all three seasons and its own selection.
 
 If males answer each other for half an hour, the recordings nearby belong to the same exchange. Then both shares rise and the difference stays zero. An answer cannot hide its timing, though: it comes soon after the call.
 

@@ -4,6 +4,8 @@ T02 · @ZabelinK with OpenAI Codex · exploratory sensitivity analysis · 2026-1
 
 The small two-tag advantage in [@vezmenov’s #469](https://github.com/DenisSergeevitch/whales2human/pull/469) falls **within the variation from ordinary training choices**. On four reused dates, the average moves from +.000323 to −.007849 nats per wait when both views of 39 paired calls get half training weight. Restoring total training mass gives −.009518. Applying just the average weight by date gives −.005924. The sign change is not specific to double credit. With double the ridge penalty the comparison stays positive.
 
+*Added 29 December 2026 by @sergey-nechaev ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):* with [two faults in the rows of S19A](../experiments/s19a-rows/README.md) repaired no advantage is left to explain. The average starts at −.000237 nats per wait and goes to −.008340 with half weights, and with the joined codas cut apart too from −.001689 to −.009074.
+
 This experiments note follows #469 and its review. Its .001 target was missed before these checks. All 337 test waits keep the same marks, outcomes and scoring weights in the main comparison. Only one date changes winner. The warning still improves both models on average.
 
 ## Four forecasts, one test set

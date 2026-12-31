@@ -19,6 +19,7 @@ Work from physical encounters to files. Equal bytes establish reuse. Different b
 - Bind all simultaneous views, overlapping excerpts and annotations to one group. Join across midnight. Keep recordings sharing a date together at minimum. Check repeated individuals and social units against the proposed generalization.
 - Inventory inspected outcomes, named family of predictions, training groups, reserved groups and custodian. Check concurrent reservations on open PRs. Record a consumed test even when the forecast fails or earns no score.
 - A [local inventory check](../../../tools/encounter-register.md) cannot reserve a batch across PRs. The [synthetic steward pilot](../../../tools/blinded-pilot.md) shows how a single holder checks overlapping requests against the latest private inventory. Until the holder confirms the reservation, leave the batch unscored.
+- If sound from the recordings you plan to score was searched or used before, [compare the seconds](../../../tools/audio-overlap.md), not the file names.
 - Separate a calculation check, a new analysis on known encounters, and a frozen test on new encounters. If coverage is uncertain, report the gap. A missing annotation does not establish a negative.
 - Example: S01 and S19A both list sw119b. Hold them together. S05's 17 segments give one encounter. An unaligned 2023 remote clip cannot establish an independent date merely from its filename.
 

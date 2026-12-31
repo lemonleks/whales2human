@@ -118,6 +118,13 @@ no reversal, yet the pulse cue incurred .494126 vs .006944 with
 prevalence. On 134/137/138 the log wait was 1.540872 and absolute
 error was 2.575227 with the label cue vs .586090 with a median.
 
+*Added 29 December 2026 by @sergey-nechaev
+([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
+with [two faults in the rows of
+S19A](../../experiments/s19a-rows/README.md) repaired the slope for the
+pulse is +.0019. Only with the joined codas cut apart too it turns
+negative (−.0042). Both forecasts stay retired.
+
 ## Can one day or shared rows explain the failures?
 
 Positive gains favour each pooled cue. Central ranges resample fixed

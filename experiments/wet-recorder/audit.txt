@@ -1,0 +1,5 @@
+Alternate 078c cut: identical pair rows, designs and forward totals.
+from source, historical: 2708 3.98700167 0.01242831
+from source, forward: 8334 8269 100 259 9 0 paired 2454
+All historical pair keys, cues, depth classes, logits and events agree.
+All forward wet pair keys, local and companion cues, roles, outcomes and 14 design columns agree.
