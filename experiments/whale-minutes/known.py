@@ -17,8 +17,10 @@ import pathlib
 import sys
 
 import numpy as np
-import tables
 from numpy.lib.stride_tricks import sliding_window_view
+
+# isort: split
+import tables
 from tables import listen
 
 lander = listen.lander
