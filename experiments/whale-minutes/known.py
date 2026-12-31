@@ -131,10 +131,10 @@ def check():
                 turn.append(abs((float(t["bearing"]) - float(r["bearing"]) + 180) % 360 - 180))
     print(f"{tracks} times a whale was followed at the end of a minute, {lost / tracks:.1%} of them are in no finished track")
     for age in range(6):
-        print(f"minute {age + 1}{' or later' if age == 5 else ''} of a finished track: known at its end in {late[age, 'known'] / late[age, 'all']:.1%} of {late[age, 'all']}")
+        print(f"minute {age + 1}{' or later' if age == 5 else ''} of a finished track: known at its end in {late[age, 'known']} of {late[age, 'all']}, {late[age, 'known'] / late[age, 'all']:.1%}")
     pace, turn = np.array(pace), np.array(turn)
     print(f"{len(pace)} minutes with a pace then and in the finished table: the same in {np.mean(pace < 0.0005):.1%}, more than 5% apart in {np.mean(pace > 0.05):.1%}")
-    print(f"their bearings: the same within 1 degree in {np.mean(turn <= 1):.1%}, more than 3 apart in {np.mean(turn > 3):.1%}")
+    print(f"their bearings: within 1 degree in {(turn <= 1).sum()} of them, {turn.max():.1f} apart at the most")
 
 
 if __name__ == "__main__":

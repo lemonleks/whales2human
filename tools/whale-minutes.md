@@ -171,7 +171,7 @@ These are 12,848 pairs in 2,970 recordings, and 4,814 of them have a distance. A
 
 ### What was known at the end of a minute?
 
-**A forecast must not take its whales from `whales` or `minutes`.** A track is complete with its fifth window only, so nobody could know a whale at the end of its first two minutes. At the end of the third it was known in 66% of 15,541 cases, from the fourth on in 98%. @ormeilu had [shown it on nine forecasts](../experiments/track-at-issue/README.md), and @eugeneasib [on 641](../theories/current/prefix-replay.md) and asked for tracks made from past data alone. Here they are. [`known.py`](../experiments/whale-minutes/known.py) took the clicks of all 58,609 recordings, cut them off at the end of each minute, and let the same program follow the whales anew:
+**A forecast must not take its whales from `whales` or `minutes`.** A track is complete with its fifth window only. So at the end of the first two minutes of a finished track the whale was almost never known, in 3 of 30,832 cases, at the end of the third in 66% of 15,541, from the fourth on in 98%. @ormeilu had [shown it on nine forecasts](../experiments/track-at-issue/README.md), and @eugeneasib [on 641](../theories/current/prefix-replay.md) and asked for tracks made from past data alone. Here they are. [`known.py`](../experiments/whale-minutes/known.py) took the clicks of all 58,609 recordings, cut them off at the end of each minute, and let the same program follow the whales anew:
 
 ```python
 known = wm.known()                                       # each whale at the end of minute `known`, minute by minute so far
@@ -185,7 +185,7 @@ score.why.value_counts()
 - **A whale that is followed has already clicked for two and a half minutes or more.** So "a new whale" is no news when it appears here
 - **A whale that seems alone may not be.** In 23% of 26,253 moments the finished table has more whales in that minute than were known, and of 19,122 whales known alone 18% were not
 - **Do not drop the forecasts without an answer.** Of 38,082 times that a whale was known and clicking, 22,318 have a next minute in the finished table. For the others `why` says it: the recording ends (7,930), the whale is not followed any more (6,901), it is in no finished track (882) or silent (51). Nobody knows this before
-- **What was known is nearly right.** 2% of all these tracks are in no finished one. The pace of the last minute is the same as in the finished table in 74% of cases and more than 5% off in 2%, the bearing always within 1 degree
+- **What was known is nearly right.** 2% of all these tracks are in no finished one. The pace of the last minute is the same as in the finished table in 74% of 36,158 cases and more than 5% off in 2%. The bearing is within 1 degree in all but 10, and 5.8 degrees off at the most
 - **`likely` and `kind` use earlier recordings of the day only,** by the rule of @weals-theater ([T-3774](../experiments/day-at-start/README.md)), without the double clicks. `fit` is that of the clicks so far
 - **What still comes from later:** the shape of the array, its lean and north were measured with the whole season, and the hours were chosen by the first 45 seconds of their first recording. And this is a replay of the clicks that we had kept, not of the sound. In [one case](../experiments/track-at-issue/sound.txt) that @ormeilu tried with both, cutting the sound gave the same
 
