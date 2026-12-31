@@ -4,7 +4,6 @@ import re
 import sys
 import tempfile
 import unittest
-from contextlib import chdir
 from pathlib import Path
 from unittest import mock
 
@@ -17,23 +16,38 @@ from tools import whale_minutes as wm
 PLACE = ["depth", "range"]
 
 
+def by_hand():
+    """The first joins once more, without the program and without the text of the guide"""
+
+    def table(kind):
+        files = sorted((wm.DATA / kind).glob("*.csv.gz"))
+        return pd.concat([pd.read_csv(f).assign(recorder=f.name.removesuffix(".csv.gz")) for f in files])
+
+    days = pd.read_csv(wm.DATA / "days.csv", dtype=str, keep_default_na=False)
+    whales = table("whales")
+    whales["day"] = whales.recording.str[:8]
+    whales = whales.merge(days[["recorder", "day", "kind"]], how="left", on=["recorder", "day"], validate="many_to_one")
+    whales = whales.merge(table("recordings")[["recorder", "recording", "fit"]], how="left", on=["recorder", "recording"], validate="many_to_one")
+    double = whales.recorder.isin(["VAC2018-510", "VAC2019-510"]) & (whales.interval >= 1.4) & (whales.low >= 0.9)
+    share = whales[~double].groupby(["recorder", "day"]).pulses.transform(lambda x: x.notna().mean())
+    whales.loc[share.index[(whales.kind[share.index] == "sperm") & (share < 0.15)], "kind"] = ""
+    likely = (whales.kind != "other") & (whales.fit >= 70) & ~double
+    return whales, likely, likely & (whales.uneven >= 0.5) & (whales.uneven < 10) & (whales.steady >= 60)
+
+
 class WhaleMinutes(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.w, cls.m, cls.p, cls.h = wm.whales(), wm.minutes(), wm.pairs(), wm.hours()
 
     def test_same_rows_as_by_hand(self):
-        page = (ROOT / "tools/whale-minutes.md").read_text(encoding="utf-8").split("<b>The same by hand,", 1)[1].split("</details>", 1)[0]
-        by_hand = {}
-        with chdir(ROOT):
-            for block in re.findall(r"```python\n(.*?)\n```", page, re.S):
-                exec(block, by_hand)
-        old, w = by_hand["whales"].reset_index(drop=True), self.w
+        (old, likely, paced), w = by_hand(), self.w
         pd.testing.assert_frame_equal(w[old.columns.drop(["kind", *PLACE])], old.drop(columns=["kind", *PLACE]))
         same = w.recorder.ne(wm.DEEPER)
         pd.testing.assert_frame_equal(w.loc[same, PLACE], old.loc[same, PLACE])
         pd.testing.assert_series_equal(w.kind[~w.double], old.kind[~w.double])
-        self.assertEqual([w.likely.sum(), w.paced.sum()], [len(by_hand["likely"]), len(by_hand["paced"])])
+        self.assertTrue(w.likely.eq(likely).all() and w.paced.eq(paced).all())
+        self.assertEqual([len(w), w.likely.sum(), w.paced.sum()], [15832, 15527, 13341])
 
     def test_the_19_days_of_the_double_click(self):
         listed = re.findall(r"^(VAC\S+) (\d{8}): loses the mark", (ROOT / "experiments/virginia-ticks/results/later.txt").read_text(encoding="utf-8"), re.M)

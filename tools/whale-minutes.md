@@ -233,20 +233,29 @@ This counts `days.csv` as it is. Without the double clicks, as in `wm.whales()`,
 
 **Three recorders went on recording for days after they had been lifted.** When a recorder leaves the sea floor, sound under 90 Hz gets louder by 8 to 47 dB from one recording to the next. And its four hydrophones, half a metre apart, no longer hear the same: between 90 and 700 Hz the loudest and the faintest are 0.7 dB apart in the middle of our recordings from the water, and 14 dB in those from the deck. We read five seconds of 2,941 recordings near both ends of all 32 deployments ([levels](../experiments/whale-minutes/water.csv.gz), [program](../experiments/whale-minutes/water.py)). [lays.csv](../experiments/whale-minutes/lays.csv) has the first and the last recording in the water of each, and place, depth and end by the archive.
 
-| Recorder | Last recording in the water, UTC | The archive's record ends | Files go on until | Later hours in `hours` | Later recordings that we listened to |
+| Recorder | Last recording in the water, UTC | The archive's record ends | Files go on until | Later hours in `hours`, without that of the last recording in the water and with it | Later recordings that we listened to |
 | --- | --- | --- | --- | ---: | ---: |
-| `VAC2018-510` | 11 July 2019, 14:21 | 7 July, 09:00 | 17 July | 145 | 0 |
-| `VAC2019-510` | 30 June 2020, 17:02 | 1 July, 12:18 | 22 July | 524 | 6 |
-| `2024` | 12 April 2025, 04:21 | 15 April, 11:30 | 17 April | 132 | 196 |
+| `VAC2018-510` | 11 July 2019, 14:21 | 7 July, 09:00 | 17 July | 145, 146 | 0 |
+| `VAC2019-510` | 30 June 2020, 17:02 | 1 July, 12:18 | 22 July | 524, 525 | 6 |
+| `2024` | 12 April 2025, 04:21 | 15 April, 11:30 | 17 April | 132, 133 | 196 |
 
 - **Is this really the deck?** The files of 15 other recorders go on for up to a day, too. There the change in the sound comes within half an hour of the end that the archive gives. Off Virginia it comes in the same hour in which the thermometers on the frame jump, as @codeproger [had found](../experiments/virginia-warmth/plan.md). For `2024` we have the sound alone. Its nearest neighbour, 85 km away, was lifted on 10 April 2025 by its record and by its sound
+- **Why two numbers of hours?** The recorders were lifted within an hour, between two of its three recordings. The first number leaves this hour out, as `in_water` does, which is still true for it. The second has it, as the [list of known faults](known-faults.md) had it first
 - **No whale of the tables is from these hours,** but whoever counts hours without whales counts them. The other 29 recorders have up to 13 such hours, both ends together. `in_water` marks them all
+- **See for yourself:** `python3 pins.py sea` in `experiments/whale-minutes` fetches the first 1.3 MB of the two recordings of `2024` between which the sound changes, by 20.85 dB, and the archive's record of the depth of `VAC2019-510`. [pins.csv](../experiments/whale-minutes/pins.csv) has the address, the bytes and the SHA-256 of each
 
 ## One sea floor was wrong
 
 **At `VAC2019-510` the tables put whales a fifth too near.** They were made with 212 m of water, the depth of the year before. But this recorder lay 4 km farther south, at 257 m by the archive's metadata and 260 m on the [map of GMRT](https://doi.org/10.1029/2008GC002332). With 257 m the middle range of the same 78 whale-minutes is 1,123 m in place of 897, and their depths grow by 4 m in the middle. One ship passed close by. In the same 12 directions its sound comes in 10.4° too high for 212 m of water and 5.7° for 257, where −1.6 to +3.3° are usual. So something else is wrong there, too, perhaps [the vertical](whale-north.md#which-recorders-lean-every-ship-tells-near-or-far). At all other recorders our depth is within 4% of the archive's.
 
 The program above takes [the right ones](../experiments/whale-minutes/depths-VAC2019-510.csv), 104 whale-minutes in place of 82. The old files stay, because other programs check their bytes. No pair of whales there has a distance, before or after.
+
+**Do it again,** in `experiments/whale-minutes`, with numpy, scipy, numba and soundfile. [The program](../experiments/whale-minutes/pins.py) checks the SHA-256 of all that it fetches, and stops at the first number that differs from the files here:
+
+```sh
+python3 pins.py depths    # 48 MB, a minute: the 82 old depths and the 104 new ones, from the clicks that we had kept. One recording goes all the way from the sound at NOAA
+python3 pins.py ship      # nothing is fetched: the 10.4 and 5.7 degrees of the ship
+```
 
 ## Is a whale found again in a crowd?
 
