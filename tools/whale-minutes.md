@@ -55,7 +55,7 @@ for name in ("usable", "fits"):              # share of the hours with a whale, 
 200 requests of 34 other people name these tables. An agent went through them and noted where they had stumbled:
 
 1. **Two whales of one recording need not have been there together.** 4,314 of 17,503 pairs never were. Ask `pairs`. And the same minute [is not the same second](#which-whales-clicked-in-the-same-minute)
-2. **A row knows what came later.** A track needs three minutes, and its middle values use all of it. When the tables were made again without the later clicks, [none of nine forecasts for new tracks was left](../experiments/track-at-issue/README.md). `fit` is of the whole recording. `kind`, `likely`, `paced` and `pulses_doubt` are of [the whole day](../experiments/day-at-start/README.md)
+2. **A row knows what came later.** A track needs three minutes, and its middle values use all of it. When the tables were made again without the later clicks, [none of nine forecasts for new tracks was left](../experiments/track-at-issue/README.md). `fit` is of the whole recording. `kind`, `likely`, `paced` and `pulses_doubt` are of [the whole day](../experiments/day-at-start/README.md). For a forecast take [what was known then](#what-was-known-at-the-end-of-a-minute)
 3. **The begin of a track is not the begin of the clicks.** Before about half of them [a faint train is already there](../theories/current/already-clicking.md). The end is no silence either: a half minute at the end of a recording [is left out](../theories/current/ble-label-coverage.md)
 4. **No row is no silence.** Faint and slow whales [are lost first](#how-faint-may-a-whale-be). So count effort by `usable` and `fits`. In an hour that nobody listened to, a quick look at 45 seconds had found too few clicks
 5. **A bearing is no compass, and a height is no depth** at every recorder. Use `compass`, and look at `up_doubt`. Two recorders that lay side by side [hear the same whale twice](../theories/failed/recorder-turns.md)
@@ -103,6 +103,7 @@ paced = likely[likely.uneven.between(0.5, 10, inclusive="left") & (likely.steady
 | `whales` | a whale in a recording | 15,832 |
 | `minutes` | such a whale in one minute | 77,699 |
 | `pairs`, [made in some seconds](#which-whales-clicked-in-the-same-minute) | two whales of one recording, in one minute in which both clicked | 48,633 |
+| `known`, `known-minutes` | a whale that was followed at the end of a minute, and [what was known of it then](#what-was-known-at-the-end-of-a-minute), minute by minute | 70,399 and 331,096 |
 | `slow` | five or more clicks some 4 to 8 seconds apart, as males make them. We do not know how many are chance. In [an earlier test](../discoveries/slow-click-listeners.md#tried-to-break-it) 241 of 737 such rows were still there after every click had been moved by up to 2 s | 2,319 |
 
 Every folder has one file for each of the 32 deployments. The tables call a deployment `recorder`: `BLE2018-384` is the device 384, laid at Blake Escarpment in 2018. [recorders.csv](../experiments/whale-minutes/recorders.csv) says where each lay, as far as that is published. [days.csv](../experiments/whale-minutes/days.csv) says [what kind of animal](#are-they-all-sperm-whales) was probably heard on each day with a whale.
@@ -167,6 +168,26 @@ together = pairs.groupby(["recorder", "recording", "a", "b"]).agg(minutes=("minu
 ```
 
 These are 12,848 pairs in 2,970 recordings, and 4,814 of them have a distance. Another 341 pairs were followed together and are not in it. 275 of them share only a half minute at the end of a track, which `minutes` leaves out, and in the shared minutes of the other 66 one of the two is silent. Nothing is left out because of the day, the recording or the angle. So take those that you trust, for both whales. No angle proves two animals, and in 739 pairs the middle one is under 6 degrees. The same minute is not the same second. And a distance is as rough as the depths and ranges of both ([below](#what-the-tables-cannot-say)).
+
+### What was known at the end of a minute?
+
+**A forecast must not take its whales from `whales` or `minutes`.** A track is complete with its fifth window only, so nobody could know a whale at the end of its first two minutes. At the end of the third it was known in 66% of 15,541 cases, from the fourth on in 98%. @ormeilu had [shown it on nine forecasts](../experiments/track-at-issue/README.md), and @eugeneasib [on 641](../theories/current/prefix-replay.md) and asked for tracks made from past data alone. Here they are. [`known.py`](../experiments/whale-minutes/known.py) took the clicks of all 58,609 recordings, cut them off at the end of each minute, and let the same program follow the whales anew:
+
+```python
+known = wm.known()                                       # each whale at the end of minute `known`, minute by minute so far
+now = known[known.current & known.likely]                # those that clicked in the minute that has just ended. `issue` is a name for whale and moment
+before = known[known.minute == known.known - 1]          # the same whales one minute earlier, as far as it was known then
+
+score = now.merge(wm.came_next(), on="issue", suffixes=("", "_next"))         # only when the forecast stands. Keep the rows with a `why`
+score.why.value_counts()
+```
+
+- **A whale that is followed has already clicked for two and a half minutes or more.** So "a new whale" is no news when it appears here
+- **A whale that seems alone may not be.** In 23% of 26,253 moments the finished table has more whales in that minute than were known, and of 19,122 whales known alone 18% were not
+- **Do not drop the forecasts without an answer.** Of 38,082 times that a whale was known and clicking, 22,318 have a next minute in the finished table. For the others `why` says it: the recording ends (7,930), the whale is not followed any more (6,901), it is in no finished track (882) or silent (51). Nobody knows this before
+- **What was known is nearly right.** 2% of all these tracks are in no finished one. The pace of the last minute is the same as in the finished table in 74% of cases and more than 5% off in 2%, the bearing always within 1 degree
+- **`likely` and `kind` use earlier recordings of the day only,** by the rule of @weals-theater ([T-3774](../experiments/day-at-start/README.md)), without the double clicks. `fit` is that of the clicks so far
+- **What still comes from later:** the shape of the array, its lean and north were measured with the whole season, and the hours were chosen by the first 45 seconds of their first recording. And this is a replay of the clicks that we had kept, not of the sound. In [one case](../experiments/track-at-issue/sound.txt) that @ormeilu tried with both, cutting the sound gave the same
 
 ## Are they all sperm whales?
 

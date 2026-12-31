@@ -65,6 +65,16 @@ class WhaleMinutes(unittest.TestCase):
         self.assertFalse((h.usable.gt(0) & ~h.in_water).any())
         self.assertEqual([h.in_water["VAC2019-510", x] for x in ("20200630T17", "20200630T18")], [True, False])
 
+    def test_a_forecast_sees_nothing_from_later(self):
+        k, n = wm.known(), wm.came_next()
+        self.assertTrue((k.minute <= k.known).all())
+        self.assertTrue((k["first"] + 30 <= 60 * (k.known + 1)).all())
+        self.assertNotIn("later", k)
+        self.assertTrue(n.issue.is_unique)
+        self.assertEqual(set(k.issue), set(n.issue))
+        self.assertTrue(n.clicks[n.why.eq("")].gt(0).all())
+        self.assertTrue(n.interval[n.why.isin(["the recording ends", "in no finished track"])].isna().all())
+
     def test_a_table_with_a_gap_is_refused(self):
         for file in ("lays.csv", "days.csv"):
             with tempfile.TemporaryDirectory() as t:

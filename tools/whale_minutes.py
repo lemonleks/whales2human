@@ -1,7 +1,7 @@
 """The whale-minute tables with their joins, the compass and the most common faults as columns. Page: tools/whale-minutes.md
 
 from tools import whale_minutes as wm      # from the root of the repository, with pandas
-wm.whales(), wm.minutes(), wm.pairs(), wm.hours()
+wm.whales(), wm.minutes(), wm.pairs(), wm.hours()      # and for forecasts wm.known(), wm.came_next()
 
 No row is dropped. Old columns stay as they are, but for depth and range at VAC2019-510, where the tables were made with a wrong sea floor.
 python3 -m tools.whale_minutes prints the number of rows and stops if one is new.
@@ -64,6 +64,10 @@ def _compass(rows):
     return ((rows.bearing - rows.recorder.map(r.north)).fillna(rows.recorder.map(MIRRORED) - rows.bearing) % 360).where(known)
 
 
+def _up_doubt(rows):
+    return rows.recorder.isin(UP_DOUBT) | (rows.recorder.eq("BLE2018-384") & rows.day.between("20191028", "20191104"))
+
+
 def whales():
     """A whale in a recording: 15,832 rows."""
     days = pd.read_csv(DATA / "days.csv", dtype=str, keep_default_na=False, usecols=[*DAY, "kind"])
@@ -89,7 +93,7 @@ def whales():
     w["likely"] = w.kind.ne("other") & w.fit.ge(70) & ~w.double
     w["paced"] = w.likely & w.uneven.between(0.5, 10, inclusive="left") & w.steady.ge(60)
     w["pulses_doubt"] = w.kind.ne("sperm") | w.double
-    w["up_doubt"] = w.recorder.isin(UP_DOUBT) | (w.recorder.eq("BLE2018-384") & w.day.between("20191028", "20191104"))
+    w["up_doubt"] = _up_doubt(w)
     w["compass"] = _compass(w)
     return w
 
@@ -119,6 +123,67 @@ def pairs():
     return p
 
 
+def _kind_so_far(recordings):
+    """The mark of the day as the earlier recordings of this UTC day tell it: rule P of experiments/day-at-start/README.md by @weals-theater, without the double clicks."""
+    w = whales()
+    w = w[~w.double].merge(table("recordings", usecols=["recording", "seconds"]), on=RECORDING, validate="many_to_one")
+    w["over"] = w.time + pd.to_timedelta(w.seconds + 1, unit="s")
+    fast = recorders().samples_per_s.eq(16000)
+    before, out = dict(list(w.groupby(DAY))), []
+    for recorder, recording in recordings.itertuples(index=False):
+        b = before.get((recorder, recording[:8]))
+        b = b[b.over <= pd.Timestamp(recording)] if b is not None and fast[recorder] else ()
+        if len(b) and b.pulses.notna().mean() >= 0.15:
+            out.append("sperm")
+        else:
+            out.append("other" if len(b) >= 4 and b.low.median() < 0.68 else "")
+    return out
+
+
+def _followed():
+    k = table("known")
+    k["issue"] = k.recorder + "/" + k.recording + "/" + k.known.astype(str) + "/" + k.whale.astype(str)
+    return k
+
+
+def known():
+    """For forecasts: each whale that was followed at the end of minute `known` of a recording, minute by minute so far. No later sound is in it.
+
+    `issue` names one whale at one such moment. The numbers in `whale` hold for this moment only. `current` is the minute that has just ended: a whale that fell silent has none.
+    tools/whale-minutes.md#what-was-known-at-the-end-of-a-minute says what still comes from the whole season.
+    """
+    k = _followed()
+    k["double"] = k.recorder.isin(["VAC2018-510", "VAC2019-510"]) & k.interval.ge(1.4) & k.low.ge(0.9)
+    files = k[RECORDING].drop_duplicates()
+    k = k.merge(files.assign(kind=_kind_so_far(files)), on=RECORDING, validate="many_to_one")
+    k["likely"] = k.kind.ne("other") & k.fit.ge(70) & ~k.double
+    k["paced"] = k.likely & k.uneven.between(0.5, 10, inclusive="left") & k.steady.ge(60)
+    key = [*RECORDING, "known", "whale"]
+    m = table("known-minutes").merge(k[[*key, "issue", "first", "last", "steady", "uneven", "low", "fit", "kind", "double", "likely", "paced"]], on=key, how="left", validate="many_to_one")
+    whole(m.issue, "the folder known")
+    m["current"] = m.minute.eq(m.known) & m.clicks.gt(0)
+    m["day"] = m.recording.str[:8]
+    m["compass"], m["up_doubt"] = _compass(m), _up_doubt(m)
+    return m
+
+
+def came_next():
+    """What the finished tables say of each `issue` in the minute after it, one row for each, also where there is nothing to compare: `why` says why. For the score only."""
+    k = _followed()[["issue", *RECORDING, "known", "later"]]
+    k = k.merge(table("recordings", usecols=["recording", "seconds"]), on=RECORDING, validate="many_to_one")
+    m = minutes().rename(columns={"whale": "later"}).set_index([*RECORDING, "later", "minute"])[["clicks", "interval", "bearing", "depth", "range"]]
+    after = k.assign(minute=k.known + 1, later=k.later.fillna(-1).astype(int))
+    k[m.columns] = m.reindex(pd.MultiIndex.from_frame(after[[*RECORDING, "later", "minute"]])).to_numpy()
+    k["why"] = np.select(
+        [k.seconds < 60 * (k.known + 2), k.later.isna(), k.clicks.isna(), k.clicks.eq(0)],
+        ["the recording ends", "in no finished track", "not followed any more", "silent"],
+        "",
+    )
+    k.loc[~k.why.isin(["", "silent"]), m.columns] = np.nan  # also the begin of a minute that the recording cut short
+    k["later"] = k.later.astype("Int64")
+    return k.drop(columns="seconds")
+
+
 def hours():
     """An hour in which recordings began: 216,901 rows. `usable` of the recordings `listened` to could have shown a whale, and `fits` of these a `likely` one.
 
@@ -145,6 +210,7 @@ def main():
         ("minutes", len(minutes()), 77699),
         ("pairs", len(p), 48633),
         ("hours", len(hours()), 216901),
+        ("known", known().issue.nunique(), 70399),
     ):
         print(f"{name:10}{rows:8,}")
         if rows != expected:
