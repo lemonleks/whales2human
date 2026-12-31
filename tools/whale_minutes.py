@@ -28,21 +28,28 @@ MIRRORED = {"2022": 231.9, "2023": 326.8, "2024": 232.8, "AE22023-705": 3.2}
 UP_DOUBT = "HAT2018-381 JAX2018-494 CHB2018-493 CHB2017-507 VAC2018-510 VAC2019-510 2022 HAT2019-378 HAT2018-501 HAT2017-509 JAX2020-495 JAX2017-504".split()
 
 
-def table(folder, **options):
-    files = sorted((DATA / folder).glob("*.csv.gz"))
-    return pd.concat((pd.read_csv(f, **options).assign(recorder=f.name[:-7]) for f in files), ignore_index=True)
-
-
 def whole(column, file):
     if column.isna().any():
         raise ValueError(f"{file} has gaps")
 
 
+def same_recorders(names, file):
+    """A recorder that is missing in one file would else be lost in silence."""
+    if differ := set(names) ^ set(pd.read_csv(DATA / "recorders.csv").recorder):
+        raise ValueError(f"not the recorders of recorders.csv in {file}: {', '.join(sorted(differ))}")
+
+
+def table(folder, **options):
+    files = sorted((DATA / folder).glob("*.csv.gz"))
+    same_recorders((f.name[:-7] for f in files), f"the folder {folder}")
+    return pd.concat((pd.read_csv(f, **options).assign(recorder=f.name[:-7]) for f in files), ignore_index=True)
+
+
 def recorders():
     """One row for each recorder: its array, its place and when it was in the water. Two files, because others pin the old one."""
-    old = pd.read_csv(DATA / "recorders.csv", dtype={"north_until": str}).drop(columns=["latitude", "longitude"])
-    r = old.merge(pd.read_csv(DATA / "lays.csv"), on="recorder", how="left", validate="one_to_one").set_index("recorder")
-    whole(r.water_from, "lays.csv")
+    old, lays = pd.read_csv(DATA / "recorders.csv", dtype={"north_until": str}).drop(columns=["latitude", "longitude"]), pd.read_csv(DATA / "lays.csv")
+    same_recorders(lays.recorder, "lays.csv")
+    r = old.merge(lays, on="recorder", validate="one_to_one").set_index("recorder")
     r.loc[DEEPER, "depth_m"] = 257  # the tables were made with 212, the depth of the lay before
     return r
 
@@ -191,7 +198,7 @@ def hours():
     """
     h, r = table("hours"), table("recordings", usecols=["recording", "noise", "fit"])
     begin, end = (recorders()[c] for c in ("water_from", "water_until"))
-    # tools/whale-minutes.md#what-the-tables-cannot-say: too loud for any whale, or the array of VAC2018-506 no longer fits
+    # tools/whale-minutes.md#what-the-tables-cannot-say: too loud for any whale, or the array of VAC2018-506 no longer fits. 39 later recordings there still do
     broken = r.recorder.eq("VAC2018-506") & r.recording.ge("20180626T2130") & ~r.fit.ge(70)
     good = ~r.noise.gt(-40) & ~broken & r.recording.between(r.recorder.map(begin), r.recorder.map(end))
     for name, some in (("usable", good), ("fits", good & r.fit.ge(70))):

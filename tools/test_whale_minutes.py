@@ -4,6 +4,7 @@ import re
 import sys
 import tempfile
 import unittest
+from contextlib import contextmanager
 from pathlib import Path
 from unittest import mock
 
@@ -33,6 +34,21 @@ def by_hand():
     whales.loc[share.index[(whales.kind[share.index] == "sperm") & (share < 0.15)], "kind"] = ""
     likely = (whales.kind != "other") & (whales.fit >= 70) & ~double
     return whales, likely, likely & (whales.uneven >= 0.5) & (whales.uneven < 10) & (whales.steady >= 60)
+
+
+@contextmanager
+def damaged(file, change=None):
+    """The tables in another place, as links, but for one file: changed, or gone"""
+    with tempfile.TemporaryDirectory() as t:
+        for part in [*wm.DATA.glob("*.csv"), *(f for folder in ("hours", "whales", "minutes", "recordings", "known", "known-minutes") for f in (wm.DATA / folder).iterdir())]:
+            copy = Path(t) / part.relative_to(wm.DATA)
+            copy.parent.mkdir(exist_ok=True)
+            if part != wm.DATA / file:
+                copy.symlink_to(part)
+            elif change:
+                copy.write_text(change(part.read_text(encoding="utf-8")), encoding="utf-8")
+        with mock.patch.object(wm, "DATA", Path(t)):
+            yield
 
 
 class WhaleMinutes(unittest.TestCase):
@@ -89,17 +105,26 @@ class WhaleMinutes(unittest.TestCase):
         self.assertTrue(n.clicks[n.why.eq("")].gt(0).all())
         self.assertTrue(n.interval[n.why.isin(["the recording ends", "in no finished track"])].isna().all())
 
-    def test_a_table_with_a_gap_is_refused(self):
+    def test_a_table_without_its_last_row_is_refused(self):
         for file in ("lays.csv", "days.csv"):
-            with tempfile.TemporaryDirectory() as t:
-                for part in wm.DATA.iterdir():
-                    if part.name in (file, "whales", "minutes", "recordings") or part.suffix == ".csv":
-                        (Path(t) / part.name).symlink_to(part)
-                (Path(t) / file).unlink()
-                lines = (wm.DATA / file).read_text(encoding="utf-8").splitlines(keepends=True)
-                (Path(t) / file).write_text("".join(lines[:-1]), encoding="utf-8")
-                with mock.patch.object(wm, "DATA", Path(t)), self.assertRaisesRegex(ValueError, file):
-                    wm.whales()
+            with damaged(file, lambda text: text[: text.rstrip().rindex("\n") + 1]), self.assertRaisesRegex(ValueError, file):
+                wm.whales()
+
+    def test_a_missing_recorder_is_refused(self):
+        without = lambda text: "".join(x for x in text.splitlines(keepends=True) if not x.startswith("2024,"))
+        for file, change, load in (
+            ("recorders.csv", without, wm.whales),
+            ("recorders.csv", without, wm.hours),
+            ("lays.csv", without, wm.hours),
+            ("whales/2024.csv.gz", None, wm.minutes),
+            ("minutes/2024.csv.gz", None, wm.pairs),
+            ("recordings/2024.csv.gz", None, wm.hours),
+            ("hours/2024.csv.gz", None, wm.hours),
+            ("known/2024.csv.gz", None, wm.came_next),
+            ("known-minutes/2024.csv.gz", None, wm.known),
+        ):
+            with self.subTest(file), damaged(file, change), self.assertRaisesRegex(ValueError, ": 2024$"):
+                load()
 
 
 if __name__ == "__main__":
