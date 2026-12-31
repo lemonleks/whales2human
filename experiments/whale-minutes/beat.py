@@ -5,6 +5,7 @@ fades 4 to 42 times a second. The finder takes some of these peaks for clicks, t
   python3 beat.py sound [N]      a check on the sound itself: does it beat between the clicks, too? For the first N whales of each side in beats-sample.csv, 110 MB for each N, or for all 44, 1.2 GB.
                                  Each file is held against its SHA-256 before it is read, and none is kept. Stops if a number is not the one of beats-sample.csv
   python3 beat.py echoes         the condition of T-4607 (@Tenischev) that hangs on such recordings: whale-minutes found at equal reliability by the old and the new echo tool, with them and without, in seconds
+  python3 beat.py sounder CLICKS    which hours were chosen by the pings of an echosounder and not by whales: the hours at the three recorders where @Tenischev heard it, with its pings and without
   python3 beat.py read CLICKS    how beats.csv.gz was made: the best beat of each whale, from the clicks of the release `whale-minutes` in the folder CLICKS (870 MB, 6 minutes)
   python3 beat.py draw CLICKS FILES.json    how the sample was drawn. FILES.json is the list that listen.py makes
 
@@ -57,6 +58,27 @@ def clicks(file, **options):
 
     d = pq.read_table(file, columns=["recording", "second", "whale"], **options).to_pandas()
     return d.assign(recording=d.recording.astype(str))
+
+
+def sounder(folder):
+    """An hour was chosen if the first 45 s of its first recording had 15 clicks or more, with a middle of under 4.4 kHz. The sounder pings every 3 s: ten loud clicks or more at one time of these 3 s"""
+    import pyarrow.parquet as pq
+
+    for name in ("HAT2019-378", "HAT2018-501", "JAX2018-511"):
+        d = pq.read_table(pathlib.Path(folder) / f"{name}.parquet", columns=["recording", "second", "loud", "khz"]).to_pandas()
+        d["recording"] = d.recording.astype(str)
+        whales = pd.read_csv(HERE / "whales" / f"{name}.csv.gz", dtype=NAMES)
+        chosen, clean, heard, lost = 0, 0, 0, 0
+        for recording, g in d[d.recording.str[11:13].astype(int) < 20].groupby("recording"):
+            t = g.second.to_numpy(float) % 3
+            loud = np.sort(t[g.loud > 25])
+            ping = (g.loud > 25).to_numpy() & (np.searchsorted(loud, t + 0.004, "right") - np.searchsorted(loud, t - 0.004) >= 10)
+            passes = lambda k: k.sum() >= 15 and np.median(g.khz[k]) < 4.4
+            first = g.second.to_numpy() < 45
+            whale = whales.recording.str.startswith(recording[:11]).any()
+            chosen, clean = chosen + passes(first), clean + passes(first & ~ping)
+            heard, lost = heard + whale, lost + (whale and not passes(first & ~ping))
+        print(f"{name}: {chosen:,} hours chosen by this rule, {clean:,} without the pings. {heard} have a whale in the tables, {lost} of them only thanks to the pings")
 
 
 def read(folder):
@@ -203,6 +225,8 @@ if __name__ == "__main__":
         sound(int(rest[0]) if rest else 14)
     elif step == ["echoes"] and not rest:
         echoes()
+    elif step == ["sounder"] and len(rest) == 1:
+        sounder(*rest)
     elif step == ["read"] and len(rest) == 1:
         read(*rest)
     elif step == ["draw"] and len(rest) == 2:
