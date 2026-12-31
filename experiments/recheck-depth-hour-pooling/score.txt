@@ -1,0 +1,71 @@
+Raw depth
+fit: 698 forecasts, 96 recordings, 18 recorder dates
+  Exclusions: {'missing outcome': 1121, 'tracks without baseline': 79, 'without companion': 1300, 'without either source': 812, 'without hour': 153}
+  hour donor ends after issue: 0
+  usual-depth source ends after issue: 0
+  past-bearing companion membership differs: 20
+  Cohort fingerprint d686f4d821c34957a6afbba0f6bcabe90d2183eb6b0e1b2a7e1f58445e75a001
+evaluation: 1551 forecasts, 138 recordings, 26 recorder dates
+  Exclusions: {'missing outcome': 1742, 'tracks without baseline': 139, 'without companion': 1968, 'without either source': 1161, 'without hour': 142}
+  hour donor ends after issue: 0
+  usual-depth source ends after issue: 0
+  past-bearing companion membership differs: 118
+  Cohort fingerprint 8e01aa1c059c6667b847b569213851bed9c8a3f9465c6dd72b84687517b8b28f
+Slopes companion/hour single 0.493159/0.275140, pooled 0.557522/0.550092
+Single donor: gap +7.006 pp; companion +19.473%, hour +12.466%; weighted loss 4447859.23/4834840.81
+Pooled fixed slopes: gap +6.915 pp; companion +23.563%, hour +16.647%; weighted loss 4221951.96/4603923.00
+Pooled refitted: gap -1.330 pp; companion +23.041%, hour +24.371%; weighted loss 4250759.29/4177313.25
+Change from single donor: variance -0.091 pp, refit -8.245 pp
+Pooled 95% interval: -9.360 to +7.640 pp (22 UTC blocks)
+Without largest block 2018-09-09 (644 forecasts): -0.846 pp
+Pooled forecast winners: {'companion': 864, 'hour': 687}
+Donor-count frequencies: [{1: 561, 2: 481, 3: 286, 4: 152, 5: 54, 6: 10, 7: 7}, {1: 33, 2: 31, 3: 73, 4: 117, 5: 61, 6: 61, 7: 83, 8: 59, 9: 85, 10: 119, 11: 24, 12: 54, 13: 52, 14: 51, 15: 30, 16: 14, 17: 9, 18: 27, 19: 41, 20: 48, 21: 38, 22: 35, 23: 32, 24: 42, 25: 42, 26: 17, 27: 84, 28: 63, 29: 4, 30: 2, 31: 13, 32: 45, 33: 1, 34: 2, 35: 2, 36: 6, 37: 24, 38: 17, 39: 10}]
+
+Distance adjusted
+fit: 698 forecasts, 96 recordings, 18 recorder dates
+  Exclusions: {'missing outcome': 1121, 'tracks without baseline': 79, 'without companion': 1300, 'without either source': 812, 'without hour': 153}
+  hour donor ends after issue: 0
+  usual-depth source ends after issue: 0
+  past-bearing companion membership differs: 20
+  Cohort fingerprint d686f4d821c34957a6afbba0f6bcabe90d2183eb6b0e1b2a7e1f58445e75a001
+evaluation: 1551 forecasts, 138 recordings, 26 recorder dates
+  Exclusions: {'missing outcome': 1742, 'tracks without baseline': 139, 'without companion': 1968, 'without either source': 1161, 'without hour': 142}
+  hour donor ends after issue: 0
+  usual-depth source ends after issue: 0
+  past-bearing companion membership differs: 118
+  Cohort fingerprint 8e01aa1c059c6667b847b569213851bed9c8a3f9465c6dd72b84687517b8b28f
+Slopes companion/hour single 0.446831/0.249344, pooled 0.509409/0.511904
+Single donor: gap +4.448 pp; companion +15.494%, hour +11.046%; weighted loss 3791140.71/3990686.81
+Pooled fixed slopes: gap +4.401 pp; companion +19.233%, hour +14.832%; weighted loss 3623395.08/3820837.63
+Pooled refitted: gap -4.158 pp; companion +18.665%, hour +22.823%; weighted loss 3648873.52/3462334.89
+Change from single donor: variance -0.047 pp, refit -8.559 pp
+Pooled 95% interval: -14.157 to +4.795 pp (22 UTC blocks)
+Without largest block 2018-09-09 (644 forecasts): -5.958 pp
+Pooled forecast winners: {'companion': 858, 'hour': 693}
+Donor-count frequencies: [{1: 561, 2: 481, 3: 286, 4: 152, 5: 54, 6: 10, 7: 7}, {1: 33, 2: 31, 3: 73, 4: 117, 5: 61, 6: 61, 7: 83, 8: 59, 9: 85, 10: 119, 11: 24, 12: 54, 13: 52, 14: 51, 15: 30, 16: 14, 17: 9, 18: 27, 19: 41, 20: 48, 21: 38, 22: 35, 23: 32, 24: 42, 25: 42, 26: 17, 27: 84, 28: 63, 29: 4, 30: 2, 31: 13, 32: 45, 33: 1, 34: 2, 35: 2, 36: 6, 37: 24, 38: 17, 39: 10}]
+2017-12-25: 2 65041.59 60290.16
+2018-02-06: 8 149123.93 94614.08
+2018-02-17: 7 78643.05 123281.71
+2018-03-30: 1 61108.80 9598.97
+2018-03-31: 29 314764.44 239677.40
+2018-04-30: 12 306847.26 240319.38
+2018-07-10: 4 50015.68 63530.55
+2018-09-09: 1 36.75 17219.73
+2018-09-10: 440 700115.57 711446.00
+2018-09-11: 203 170591.94 158800.86
+2018-10-04: 60 60924.21 63807.11
+2018-10-06: 35 65745.84 78682.23
+2020-03-17: 4 10681.54 27686.70
+2020-03-24: 1 46734.79 25512.69
+2020-04-15: 9 47622.72 50151.88
+2020-05-03: 15 54795.05 119755.44
+2020-06-07: 26 200651.89 116207.05
+2020-06-08: 42 62130.34 58795.72
+2020-06-09: 90 194032.65 208579.96
+2020-06-12: 6 94057.80 81703.77
+2020-06-15: 81 121010.98 197216.93
+2020-06-21: 7 2354.00 1329.77
+2020-06-26: 185 231144.27 212123.83
+2020-07-03: 37 45783.66 32978.74
+2020-07-04: 45 42430.84 38762.58
+2020-07-06: 201 472483.91 430261.66

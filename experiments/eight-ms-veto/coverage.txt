@@ -1,0 +1,6 @@
+2023-11-30 anchors 0 pairs 0 {} causes {}
+2023-12-07 anchors 155 pairs 3 {'agree': 1, 'conflict': 2} causes {'apart': 2}
+2023-12-10 anchors 0 pairs 0 {} causes {}
+2023-12-11 anchors 0 pairs 0 {} causes {}
+2023-12-14 anchors 0 pairs 0 {} causes {}
+2023-12-15 anchors 553 pairs 134 {'agree': 100, 'conflict': 5, 'first': 9, 'neither': 10, 'second': 10} causes {'apart': 5}

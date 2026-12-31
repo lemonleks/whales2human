@@ -1,0 +1,9 @@
+P5 at 202 ms, missing 4 or 5 per 2000 in each condition
+Lag -1 (absent), 0..10: 10 89 391 424 421 365 75 58 10 2 8 2
+8 to 4 ms added lost both neither changed_label_among_both: 365 2 0 1633 0
+4 minus 8 in pp, interval, delete-one range: 18.15 16.25 20.05 18.036072 18.236473 held
+Backgrounds with more / equal / fewer at 4: 220 278 2
+Difference histogram (-4..4): 0 0 0 2 278 115 65 40 0
+By target level, low then high (4 / 8): [(76, 2), (289, 0)]
+Cells meeting all pilot diagnostics: 1 of 72
+Deletion violations: 60 of 360

@@ -1,0 +1,29 @@
+56315 hours in the sea, 2388 days of 10 instruments, 758 marked on 276 days
+different days: 269 of 2289 with a mark
+203 visits (no pause of a day), marks in one: middle 2, most 30; hours from first to last: middle 1, most 133
+months with 480 hours or more: 71, without a mark 7, with 4866 hours
+most marks for their hours: 2012-10 (3154) 6.7%, 2009-03 (2823) 6.6%, 2013-03 (3154) 6.5%, 2013-02 (3154) 6.3%, 2010-06 (2884) 6.0%, 2009-05 (2823) 5.5%
+month of the year: 1: 1.7% of 5097 (noise 24), 2: 1.0% of 4679 (noise 24), 3: 2.3% of 5760 (noise 24), 4: 1.1% of 5633 (noise 23), 5: 2.0% of 4961 (noise 23), 6: 1.9% of 4370 (noise 24), 7: 0.3% of 3745 (noise 25), 8: 0.3% of 3358 (noise 24), 9: 0.3% of 4311 (noise 24), 10: 1.5% of 4711 (noise 23), 11: 1.4% of 4193 (noise 24), 12: 1.5% of 5497 (noise 24)
+hour of the day, UTC and 8 hours: 0 to 3: 1.2% (noise 25), 3 to 6: 1.2% (noise 24), 6 to 9: 1.0% (noise 23), 9 to 12: 1.6% (noise 22), 12 to 15: 2.0% (noise 21), 15 to 18: 1.9% (noise 22), 18 to 21: 0.9% (noise 26), 21 to 24: 1.0% (noise 28)
+2008, December to May: 32 of 1033 hours, 3.10%
+2008, June to November: 0 of 3 hours, 0.00%
+2009, December to May: 100 of 2268 hours, 4.41%
+2009, June to November: 28 of 2810 hours, 1.00%
+2010, December to May: 105 of 3959 hours, 2.65%
+2010, June to November: 50 of 4039 hours, 1.24%
+2011, December to May: 32 of 3782 hours, 0.85%
+2011, June to November: 25 of 2754 hours, 0.91%
+2012, December to May: 27 of 3818 hours, 0.71%
+2012, June to November: 89 of 3109 hours, 2.86%
+2013, December to May: 98 of 3916 hours, 2.50%
+2013, June to November: 2 of 378 hours, 0.53%
+2014, December to May: 38 of 4366 hours, 0.87%
+2014, June to November: 27 of 3778 hours, 0.71%
+2015, December to May: 1 of 316 hours, 0.32%
+2016, December to May: 22 of 3085 hours, 0.71%
+2016, June to November: 18 of 5746 hours, 0.31%
+2017, December to May: 56 of 5084 hours, 1.10%
+2017, June to November: 8 of 2071 hours, 0.39%
+two instruments, 24 September to 30 December 2016: 2350 and 2350 hours, marked 24 and 27
+3444 marked, then 3445: -72 h 0 of 24, -24 h 1 of 24, -6 h 2 of 24, -3 h 5 of 24, -1 h 10 of 24, +0 h 14 of 24, +1 h 10 of 24, +3 h 6 of 24, +6 h 2 of 24, +24 h 0 of 24, +72 h 0 of 22
+3445 marked, then 3444: -72 h 0 of 27, -24 h 0 of 27, -6 h 2 of 27, -3 h 6 of 27, -1 h 10 of 27, +0 h 14 of 27, +1 h 10 of 27, +3 h 5 of 27, +6 h 2 of 27, +24 h 1 of 26, +72 h 0 of 24

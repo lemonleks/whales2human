@@ -1,0 +1,2 @@
+second two-day calculation matched 528 refits
+repeated 28 9 9 +0.009578193 +0.005602329 +0.024797345 +0.019195016

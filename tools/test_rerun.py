@@ -21,6 +21,8 @@ PROGRAMS = {
                 "assert f.stat().st_size==os.path.getsize(f)==6 and f.stat().st_mtime>0 and f.is_file()\nprint(f.read_text())\n",
     "count.py": "import sys\nprint(len(open(sys.argv[1]).readlines()),'lines')\n",
     "other.py": "import sys\nprint(open(sys.argv[1]).read())\n",
+    # writes over a file of the repository: the tool puts it back, and no command after it may be credited with that file
+    "rewrite.py": "import sys\nopen(sys.argv[1]).read()\nopen('page.md','a').write('more')\n",
     "chance.py": "import sys,random\nopen(sys.argv[1]).read()\nprint(random.random())\nprint('the same')\n",
     "make.py": "import sys\nopen(sys.argv[2],'w').write(open(sys.argv[1]).read().replace('\\n',' '))\n",
     "use.py": "import sys\nprint('from',open(sys.argv[1]).read())\n",

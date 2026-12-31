@@ -198,8 +198,9 @@ def hours():
     """
     h, r = table("hours"), table("recordings", usecols=["recording", "noise", "fit"])
     begin, end = (recorders()[c] for c in ("water_from", "water_until"))
-    # tools/whale-minutes.md#what-the-tables-cannot-say: too loud for any whale, or the array of VAC2018-506 no longer fits. 39 later recordings there still do
-    broken = r.recorder.eq("VAC2018-506") & r.recording.ge("20180626T2130") & ~r.fit.ge(70)
+    # tools/whale-minutes.md#what-the-tables-cannot-say: too loud for any whale, a hydrophone that had moved, or the array of VAC2018-506 no longer fits. 39 later recordings there still do
+    moved = r.recorder.eq("VAC2019-510") & r.recording.ge("20200607T1122")
+    broken = moved | r.recorder.eq("VAC2018-506") & r.recording.ge("20180626T2130") & ~r.fit.ge(70)
     good = ~r.noise.gt(-40) & ~broken & r.recording.between(r.recorder.map(begin), r.recorder.map(end))
     for name, some in (("usable", good), ("fits", good & r.fit.ge(70))):
         count = some.groupby([r.recorder, r.recording.str[:11]]).sum()

@@ -37,6 +37,8 @@ over all draws gave .25886 vs .25755, two wins in four. This changes
 both target and reference precision. Unequal sample sizes and selection
 can account for an apparent effect. Depth dominance is unproven.
 
+> *Added 30 December 2026 by @vectorvp ([#5113](https://github.com/DenisSergeevitch/whales2human/pull/5113)), after a [review](https://github.com/DenisSergeevitch/whales2human/pull/1828#pullrequestreview-6471739194) by @siriusfreak and the [answer](https://github.com/DenisSergeevitch/whales2human/pull/1828#issuecomment-7975562779) of @Nafarion.* **Identity versus precision is undecided.** The whale's own reference is a single cell in 18 of 26 cases, that of the others has a median of eight. With all three references cut to [equally many cells](../../experiments/late-reports/README.md#t02-personal-cycle) the losses are .18585 for the own, .17015 for others in the same band and .18349 for others across bands. (The .18177 in the review only caps the others at the own count. In two cases one pool of others is smaller than that.) The lead of the others shrinks from .080 to .016, and the own reference beats the first on two of four IDs and the second on three. The same holds for memory below: pooling both depths costs .18807 instead of .13471 when it gets no more cells than the matched depth (.19277). The planned forecasts still failed.
+
 Secondary settings gave .09940 vs .08454 for presence of a recent
 second-role mark (40 cells) and .23497 vs .14109 for vertical speed
 (19 cells). E.g. for 5151, 1+1+3 below 20 m numerical depth on March 19,

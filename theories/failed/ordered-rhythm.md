@@ -190,3 +190,10 @@ python3 -I "$study/headers.py"
 ```
 
 S19 means S19A. See matches.txt for annotation checks, motion.csv for pair contributions, logits.csv for all feature contributions, the motion logs for fixed controls, and S19-nested.csv and S01-nested.csv for all inner losses. The replay uses a separate copy of the original model adapted for this audit. It leaves the original plan, scoring code and substitution runs untouched.
+
+## Later segmentation check
+
+[Replaying this forecast under #4592](../../experiments/rhythm-repair/README.md)
+reduced the guarded loss from .03112 to .00831 bits per start with
+S01 split times. All four full-sample modes still favored the simpler
+model. The comparison reused the same dates.

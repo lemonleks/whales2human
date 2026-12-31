@@ -93,6 +93,8 @@ class WhaleMinutes(unittest.TestCase):
         self.assertTrue((h.fits.reindex(heard.index) >= heard).all())
         self.assertTrue(((h.fits <= h.usable) & (h.usable <= h.listened)).all())
         self.assertFalse((h.usable.gt(0) & ~h.in_water).any())
+        moved = h.loc["VAC2019-510"].loc["20200607T12":]
+        self.assertEqual((int(moved.usable.sum()), bool(moved.listened.gt(0).any())), (0, True))
         self.assertEqual([h.in_water["VAC2019-510", x] for x in ("20200630T17", "20200630T18")], [True, False])
 
     def test_a_forecast_sees_nothing_from_later(self):

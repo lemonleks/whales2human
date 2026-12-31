@@ -1,0 +1,10 @@
+kept 1884, found 1662, original found 106
+D 30.8 H 2.7 source donors
+each donor once 88.0, each donor day once 85.5
+without 20200106: 87.4, D 30.5, H 2.8
+without 20200219: 87.4, D 30.5, H 2.8
+without 20200402: 90.3, D 22.2, H 1.7
+without 20200503: 93.2, D 52.1, H 3.0
+without 20200608: 87.4, D 30.6, H 2.8
+without 20200817: 78.6, D 33.7, H 3.1
+verdict: fragile

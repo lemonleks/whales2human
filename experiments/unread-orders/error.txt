@@ -1,0 +1,13 @@
+pooled True
+best first 95% 39 previous 29/38 at target 1 [(19, 20), (20, 19)]
+balanced first 95% 39 previous 3/4 at target 1 [(19, 20), (20, 19)]
+L first first 95% 39 previous 29/38 at target 1 [(20, 19)]
+H first first 95% 39 previous 29/38 at target 1 [(19, 20)]
+naive failure 19 0 truth, contrast, inspected +, reported + ((12, 8), Fraction(29, 624), (11, 0), (10, 0))
+naive failure 0 19 truth, contrast, inspected +, reported + ((12, 8), Fraction(29, 624), (0, 8), (0, 9))
+pooled False
+best first 95% 39 previous 29/38 at target 1 [(19, 20)]
+balanced first 95% 39 previous 1/2 at target 1 [(19, 20)]
+L first first 95% 40 previous 1/2 at target 1 [(20, 20)]
+H first first 95% 39 previous 29/38 at target 1 [(19, 20)]
+naive failure 11 20 truth, contrast, inspected +, reported + ((9, 7), Fraction(43426, 889287), (0, 7), (0, 8))

@@ -1,0 +1,19 @@
+pairs 137 dates 2 outcomes {'early': 6, 'missing': 15, 'valid': 116}
+date pairs apart old new2 new1 first second median last
+2023-12-07 3 2 1 0 0 0 0 1 0
+2023-12-15 134 5 102 104 104 102 102 15 22
+total 137 7 103 104 104 102 102 16 22
+equal dates, % 54.73 38.81 38.81 38.06 38.06 22.26 8.21
+by policy: trials and hits
+  agree 101 93 93 93 93 93 10 19
+  first 9 4 4 4 4 2 2 0
+  second 10 5 5 5 3 5 3 1
+  neither 10 0 0 0 0 0 0 1
+  conflict 7 1 2 2 2 2 1 1
+causes {'apart': 7}
+Q1 new2 - old -15.920 new1 - old -15.920 random pick - old -15.920
+   leaving out each date +1.493 -33.333
+   decision inconclusive
+Q2 new2 - best single +0.746 old - best single +16.667
+   leaving out each date +1.493 -33.333
+   decision inconclusive

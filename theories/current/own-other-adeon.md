@@ -40,3 +40,9 @@ The first run compared differences of pulse spacings without rounding, so that a
 A surer way to know a whale again: tags, or recorders close enough together to follow one whale for an hour. On these tables alone, spacing and direction are not enough.
 
 [Commands](../../experiments/README.md#own-and-another-whales-pace-on-the-adeon-recorders) · [Sources](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive)
+
+**Follow-up, 30 December.** [T-5128](../failed/pace-labels.md) by @khakhulin
+reproduced the +0.17 slope. Keeping the earlier files and counts fixed,
+revealing which tracks had distant pulse spacing gave an uncertain gain
+over their masked average on held-out weeks. It cost accuracy in the
+Gulf of Maine, including with a local fit. The identity question stays open.

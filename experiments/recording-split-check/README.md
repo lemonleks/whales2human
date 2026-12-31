@@ -178,3 +178,11 @@ only registered dates and states. Codex implemented the checker,
 tested it on public metadata and generated proposals, and checked the
 optional name display on the pinned S19A CSV. Separate dataset terms
 are unclear. No source rows are included.
+
+## Backgrounds shared across synthetic detector studies
+
+[T-5127 · Can two clean detector splits reuse the same background?](background-split.md) · [Plan](background-plan.md) · [Code](background_split.py) · [#5127](https://github.com/DenisSergeevitch/whales2human/pull/5127)
+
+For a rule calibrated on both methods, link views to the original draw across methods before assigning parts. In a separate synthetic grid both local checks pass, yet 720 of 864 configurations reuse a draw. This example tests a split rule. It does not show that the motivating studies shared any backgrounds.
+
+Run `python3 -IB experiments/recording-split-check/background_split.py` from the repository root with Python 3.11+ and no input files.

@@ -1,0 +1,57 @@
+2-24 kHz 51 samples A aligned
+  0.000 ms late allowance | no witness
+  0.500 ms late allowance | T_D=0.918992265s | H=988.102645m | z=980.102645m | B range=821.630m bottom=8.273548ms surface=19.846048ms (after) | C range=720.865m bottom=8.702252ms surface=21.189696ms (after) | D range=946.331m bottom=7.797360ms surface=9.364182ms (after)
+2-24 kHz 51 samples best aligned
+  0.000 ms late allowance | T_D=1.907412805s | H=737.349232m | z=714.349232m | B range=2632.001m bottom=8.210006ms surface=6.783470ms (before) | C range=2566.580m bottom=8.400985ms surface=7.053147ms (before) | D range=2723.736m bottom=8.049991ms surface=3.302230ms (before)
+  0.500 ms late allowance | T_D=0.735718831s | H=888.225840m | z=881.225840m | B range=494.808m bottom=8.248394ms surface=22.581005ms (after) | C range=351.507m bottom=8.798671ms surface=24.432350ms (after) | D range=646.448m bottom=7.645141ms surface=10.495564ms (after)
+2-24 kHz 51 samples best own
+  0.000 ms late allowance | T_D=1.968667195s | H=967.083979m | z=949.083979m | B range=2654.433m bottom=8.208527ms surface=8.719102ms (after) | C range=2587.397m bottom=8.393961ms surface=9.058578ms (after) | D range=2747.605m bottom=8.031427ms surface=4.249922ms (before)
+  0.500 ms late allowance | T_D=0.734262894s | H=884.755035m | z=877.755035m | B range=496.531m bottom=8.233226ms surface=22.540626ms (after) | C range=354.308m bottom=8.783752ms surface=24.392094ms (after) | D range=647.517m bottom=7.630039ms surface=10.474954ms (after)
+2-24 kHz 81 samples A aligned
+  0.000 ms late allowance | no witness
+  0.500 ms late allowance | T_D=0.818966715s | H=995.335687m | z=988.335687m | B range=554.861m bottom=8.251769ms surface=22.582073ms (after) | C range=413.663m bottom=8.738887ms surface=24.264808ms (after) | D range=708.013m bottom=7.709017ms surface=10.581779ms (after)
+2-24 kHz 81 samples best aligned
+  0.000 ms late allowance | no witness
+  0.500 ms late allowance | T_D=0.818045250s | H=977.767695m | z=970.767695m | B range=581.879m bottom=8.113829ms surface=22.212644ms (after) | C range=449.434m bottom=8.593465ms surface=23.870256ms (after) | D range=729.439m bottom=7.580706ms surface=10.406425ms (after)
+2-24 kHz 81 samples best own
+  0.000 ms late allowance | T_D=1.989871491s | H=914.940304m | z=895.940304m | B range=2705.356m bottom=8.098338ms surface=8.141778ms (after) | C range=2638.857m bottom=8.279064ms surface=8.456738ms (after) | D range=2798.032m bottom=7.930887ms surface=3.969523ms (before)
+  0.500 ms late allowance | T_D=0.740082490s | H=880.369054m | z=873.369054m | B range=520.728m bottom=8.122312ms surface=22.243502ms (after) | C range=386.083m bottom=8.660571ms surface=24.058302ms (after) | D range=667.489m bottom=7.532901ms surface=10.342152ms (after)
+3-15 kHz 51 samples A aligned
+  0.000 ms late allowance | no witness
+  0.500 ms late allowance | T_D=1.306399349s | H=964.374952m | z=952.374952m | B range=1580.854m bottom=8.350286ms surface=13.363873ms (after) | C range=1507.096m bottom=8.643559ms surface=14.051674ms (after) | D range=1680.556m bottom=8.037451ms surface=6.417764ms (before)
+3-15 kHz 51 samples best aligned
+  0.000 ms late allowance | no witness
+  0.500 ms late allowance | T_D=0.827989084s | H=984.552186m | z=977.552186m | B range=598.799m bottom=8.066011ms surface=22.083568ms (after) | C range=469.166m bottom=8.536358ms surface=23.714493ms (after) | D range=744.717m bottom=7.542738ms surface=10.354412ms (after)
+3-15 kHz 51 samples best own
+  0.000 ms late allowance | T_D=1.992770963s | H=415.254357m | z=372.254357m | B range=2826.203m bottom=8.092710ms surface=3.381919ms (before) | C range=2762.460m bottom=8.269543ms surface=3.512896ms (before) | D range=2916.879m bottom=8.030434ms surface=1.647859ms (before)
+  0.500 ms late allowance | T_D=0.762048139s | H=913.497199m | z=906.497199m | B range=528.525m bottom=8.171389ms surface=22.372318ms (after) | C range=391.357m bottom=8.695017ms surface=24.149798ms (after) | D range=677.494m bottom=7.594896ms surface=10.426542ms (after)
+3-15 kHz 81 samples A aligned
+  0.000 ms late allowance | T_D=1.229497421s | H=179.723514m | z=114.723514m | B range=1719.697m bottom=8.190636ms surface=1.723777ms (before) | C range=1656.335m bottom=8.484910ms surface=1.817503ms (before) | D range=1810.459m bottom=8.240302ms surface=0.823183ms (before)
+  0.500 ms late allowance | T_D=0.756357125s | H=929.978470m | z=922.978470m | B range=482.230m bottom=8.388451ms surface=22.953315ms (after) | C range=327.781m bottom=8.930515ms surface=24.787790ms (after) | D range=640.596m bottom=7.790274ms surface=10.693567ms (after)
+3-15 kHz 81 samples best aligned
+  0.000 ms late allowance | T_D=1.598999387s | H=244.249224m | z=183.249224m | B range=2261.419m bottom=8.191444ms surface=2.091683ms (before) | C range=2197.993m bottom=8.414117ms surface=2.185419ms (before) | D range=2352.123m bottom=8.207925ms surface=1.011053ms (before)
+  0.500 ms late allowance | T_D=0.766851088s | H=937.978348m | z=930.978348m | B range=499.975m bottom=8.337219ms surface=22.815379ms (after) | C range=350.592m bottom=8.867572ms surface=24.616789ms (after) | D range=656.095m bottom=7.751194ms surface=10.640039ms (after)
+3-15 kHz 81 samples best own
+  0.000 ms late allowance | T_D=1.996499061s | H=813.832928m | z=791.832928m | B range=2747.067m bottom=8.289856ms surface=7.172906ms (before) | C range=2681.362m bottom=8.473821ms surface=7.449926ms (before) | D range=2839.044m bottom=8.130140ms surface=3.497047ms (before)
+  0.500 ms late allowance | T_D=0.736446105s | H=897.305878m | z=890.305878m | B range=480.864m bottom=8.325167ms surface=22.786082ms (after) | C range=331.394m bottom=8.879895ms surface=24.652015ms (after) | D range=635.857m bottom=7.716189ms surface=10.592618ms (after)
+10-24 kHz 51 samples A aligned
+  0.000 ms late allowance | no witness
+  0.500 ms late allowance | T_D=1.642086564s | H=993.714154m | z=978.714154m | B range=2124.227m bottom=8.481452ms surface=10.837092ms (after) | C range=2054.734m bottom=8.714131ms surface=11.311643ms (after) | D range=2219.747m bottom=8.243240ms surface=5.251497ms (before)
+10-24 kHz 51 samples best aligned
+  0.000 ms late allowance | no witness
+  0.500 ms late allowance | T_D=0.693507670s | H=814.155415m | z=807.155415m | B range=497.154m bottom=8.047624ms surface=22.049876ms (after) | C range=365.675m bottom=8.622549ms surface=23.959839ms (after) | D range=640.530m bottom=7.425571ms surface=10.196289ms (after)
+10-24 kHz 51 samples best own
+  0.000 ms late allowance | T_D=1.973006435s | H=420.842988m | z=378.842988m | B range=2795.981m bottom=8.098727ms surface=3.477251ms (before) | C range=2732.210m bottom=8.277706ms surface=3.612760ms (before) | D range=2886.665m bottom=8.031233ms surface=1.693798ms (before)
+  0.500 ms late allowance | T_D=0.759705869s | H=911.046420m | z=904.046420m | B range=525.887m bottom=8.176160ms surface=22.385328ms (after) | C range=388.349m bottom=8.701941ms surface=24.168730ms (after) | D range=675.007m bottom=7.597527ms surface=10.430169ms (after)
+10-24 kHz 81 samples A aligned
+  0.000 ms late allowance | no witness
+  0.500 ms late allowance | T_D=1.996667962s | H=944.582201m | z=925.582201m | B range=2706.143m bottom=8.336461ms surface=8.381146ms (after) | C range=2639.427m bottom=8.521893ms surface=8.704643ms (after) | D range=2799.018m bottom=8.162257ms surface=4.086788ms (before)
+10-24 kHz 81 samples best aligned
+  0.000 ms late allowance | T_D=0.899153253s | H=139.998639m | z=77.998639m | B range=1233.691m bottom=8.189019ms surface=1.633933ms (before) | C range=1170.352m bottom=8.605299ms surface=1.748995ms (before) | D range=1324.486m bottom=8.228003ms surface=0.765219ms (before)
+  0.500 ms late allowance | T_D=0.723707343s | H=893.869025m | z=886.869025m | B range=447.398m bottom=8.450390ms surface=23.121802ms (after) | C range=284.837m bottom=9.024813ms surface=25.044562ms (after) | D range=608.184m bottom=7.820333ms surface=10.735062ms (after)
+10-24 kHz 81 samples best own
+  0.000 ms late allowance | T_D=0.789944990s | H=101.563576m | z=23.563576m | B range=1074.005m bottom=8.075755ms surface=0.567980ms (before) | C range=1010.728m bottom=8.544267ms surface=0.612984ms (before) | D range=1165.085m bottom=8.303915ms surface=0.263202ms (before)
+  0.500 ms late allowance | T_D=0.756162278s | H=936.434353m | z=929.434353m | B range=469.303m bottom=8.449889ms surface=23.117555ms (after) | C range=308.512m bottom=8.996054ms surface=24.965162ms (after) | D range=630.783m bottom=7.846638ms surface=10.770575ms (after)
+Flat-bottom witnesses: 10/18 at zero allowance; 18/18 at 0.500 ms
+Six duplicate own recipes omitted. One reused doublet.
+First joint witness: 2-24 kHz 51 samples A aligned, 0.500 ms, d=8 m

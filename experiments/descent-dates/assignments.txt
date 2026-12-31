@@ -1,0 +1,25 @@
+S01 views [2100, 2386] [2152, 2437]
+14 3003102e557cfb1984de9ed2bfd715da246ff59921b386ec47baa037fe1ae7f1
+min seconds: start 706.0119 end/step 183.9485291 078c step 15565.7580333 at risk at +/-5s 0
+omit none links 97 forecast links 6 119/078/090 0 0 4 sum 4
+omit 2100 links 96 forecast links 6 119/078/090 0 0 4 sum 4
+omit 2152 links 96 forecast links 6 119/078/090 0 0 4 sum 4
+omit both links 95 forecast links 6 119/078/090 0 0 4 sum 4
+example 2102/2388:2065/2351 2266/2554:2210/2498 2303/2600:2275/2563 2472/2184:2480/2192
+necessary none
+3074 cc97b7254d8de96be4f914f16ad15b3456457d3c90d4f55063aa56dc36b97ea3
+min seconds: start 706.0119 end/step 183.9485291 078c step 15565.7580333 at risk at +/-5s 0
+omit none links 122 forecast links 6 119/078/090 0 0 4 sum 4
+omit 2100 links 121 forecast links 6 119/078/090 0 0 4 sum 4
+omit 2152 links 121 forecast links 6 119/078/090 0 0 4 sum 4
+omit both links 120 forecast links 6 119/078/090 0 0 4 sum 4
+example 2101/2387:2065/2351 2266/2554:2210/2498 2303/2600:2275/2563 2472/2184:2480/2192
+necessary none
+union c3313b03e885f1aa8e604f1511ba97f18738b81f3b01852be8097d2efbae0cda
+min seconds: start 706.0119 end/step 183.9485291 078c step 15435.4287064 at risk at +/-5s 0
+omit none links 147 forecast links 6 119/078/090 0 1 5 sum 6
+omit 2100 links 146 forecast links 6 119/078/090 0 1 5 sum 6
+omit 2152 links 146 forecast links 6 119/078/090 0 1 5 sum 6
+omit both links 145 forecast links 6 119/078/090 0 1 5 sum 6
+example 1350/1501:1366/1502 2101/2387:2063/2349 2107/2393:2079/2365 2266/2554:2210/2498 2300/2597:2273/2561 2472/2184:2480/2192
+necessary 1350/1501 2063/2349 2079/2365

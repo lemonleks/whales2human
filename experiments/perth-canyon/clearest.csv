@@ -1,0 +1,21 @@
+deployment,begin,score,clicks,interval,start,end,over,url
+3154,2013-03-15 03:00:01,432.2,197,0.654,17.6,156.9,18.3,https://imos-data.s3.ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/PAPCA/3154/20130315/raw/51428EA1.DAT
+3154,2013-02-27 08:00:01,391.6,279,0.687,0.3,199.5,15.0,https://imos-data.s3.ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/PAPCA/3154/20130227/raw/512DBCF1.DAT
+2884,2010-01-18 00:00:01,339.2,211,0.427,0.4,93.3,20.2,https://imos-data.s3.ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/PAPCA/2884/20100118/raw/4B53A471.DAT
+2884,2010-01-17 07:00:01,326.6,240,0.456,83.3,199.6,12.8,https://imos-data.s3.ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/PAPCA/2884/20100117/raw/4B52B561.DAT
+3376,2014-06-25 19:05:00,323.5,235,0.497,21.1,140.6,11.5,https://imos-data.s3.ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/PAPCA/3376/20140625/raw/53AB1D4C.DAT
+2884,2010-05-19 06:00:01,317.6,315,0.586,0.2,198.9,12.6,https://imos-data.s3.ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/PAPCA/2884/20100519/raw/4BF37E51.DAT
+3444,2016-12-21 06:00:00,311.6,318,0.543,0.4,194.6,14.2,https://imos-data.s3.ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/PAPCA/3444/20161221/raw/585A1A51.DAT
+3154,2013-03-08 05:00:01,309.0,244,0.729,2.5,190.3,14.5,https://imos-data.s3.ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/PAPCA/3154/20130308/raw/51397041.DAT
+2884,2010-04-15 17:00:01,308.0,321,0.59,0.1,199.7,15.1,https://imos-data.s3.ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/PAPCA/2884/20100415/raw/4BC74601.DAT
+3154,2013-03-05 04:00:01,306.1,310,0.622,0.2,199.5,14.1,https://imos-data.s3.ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/PAPCA/3154/20130305/raw/51356DB1.DAT
+3004,2011-10-17 16:00:00,299.6,304,0.587,0.4,200.0,10.6,https://imos-data.s3.ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/PAPCA/3004/20111017/raw/4E9C50F1.DAT
+2884,2010-01-05 22:00:01,286.4,196,0.562,63.2,190.4,26.8,https://imos-data.s3.ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/PAPCA/2884/20100105/raw/4B43B651.DAT
+2884,2010-04-16 05:00:00,273.9,328,0.549,0.2,199.8,15.8,https://imos-data.s3.ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/PAPCA/2884/20100416/raw/4BC7EEC1.DAT
+3154,2013-03-03 06:00:01,266.4,251,0.65,0.7,176.4,17.2,https://imos-data.s3.ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/PAPCA/3154/20130303/raw/5132E6D1.DAT
+3154,2012-11-15 05:00:01,260.7,234,0.671,0.8,163.6,13.1,https://imos-data.s3.ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/PAPCA/3154/20121115/raw/50A476C1.DAT
+3444,2016-12-10 04:00:01,258.6,234,0.539,64.4,198.2,15.0,https://imos-data.s3.ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/PAPCA/3444/20161210/raw/584B7DB0.DAT
+3154,2012-10-26 02:00:01,257.0,302,0.56,23.1,190.2,11.7,https://imos-data.s3.ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/PAPCA/3154/20121026/raw/5089EE91.DAT
+3154,2012-11-09 02:00:01,253.8,279,0.646,0.5,191.7,25.4,https://imos-data.s3.ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/PAPCA/3154/20121109/raw/509C6391.DAT
+2884,2010-06-27 14:00:01,252.2,203,0.611,71.7,199.7,16.0,https://imos-data.s3.ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/PAPCA/2884/20100627/raw/4C275951.DAT
+3445,2016-12-21 10:00:01,250.4,228,0.679,51.7,199.9,18.5,https://imos-data.s3.ap-southeast-2.amazonaws.com/IMOS/ANMN/Acoustic/PAPCA/3445/20161221/raw/585A5291.DAT

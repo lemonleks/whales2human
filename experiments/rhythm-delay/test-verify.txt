@@ -1,0 +1,5 @@
+All 12000 schedules and 360 rows x 21 fields verified.
+Rows absent/issued at 4, columns absent/issued at 8: [[1633, 2], [365, 0]]
+Difference and limits in percentage points: 18.15 16.25 20.05
+Omit one: 18.03607214428858 18.236472945891784
+Pass: True

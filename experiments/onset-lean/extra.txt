@@ -1,0 +1,59 @@
+$ python3 -I experiments/onset-lean/extra.py
+
+bands. U, nobody responding, 500 studies. Points of active steps.
+          score minus the middle of its band     how that varies over studies (sd)     width of the band (mean sd of its sets)   ratio
+G                                     -0.043                                 0.440                                       0.464    0.95
+G2                                    -1.036                                 1.177                                       0.429    2.74
+G3                                    -0.022                                 0.353                                       0.329    1.07
+G2: of 129322 beginnings with a second to draw from, 28949 have all of them in one step and 52167 in two or fewer. Median: 15 seconds in 3 steps.
+
+away. U, nobody responding, 120 studies. Points of active steps.
+                                beginnings   change at the onset    mean change at its moments  difference
+all that G2 keeps                    30978                 +0.69                         +1.86       -1.18
+recordings of 293 s                   1345                 +0.06                         +2.42       -2.36
+recordings of 533 s                  29633                 +0.71                         +1.84       -1.13
+silent in the minute before           4799                +10.32                        +15.11       -4.79
+not silent before                    26179                 -0.20                         +0.65       -0.84
+its moments all later                14200                 +0.80                         +1.64       -0.84
+all earlier                          13458                 +0.30                         +2.14       -1.84
+on both sides                         3320                 +1.92                         +1.71       +0.21
+
+share. Mean score in points of active steps, and what a silence moves it by.
+                                      A        H       H2
+R, nobody responding             -0.225   -0.080   -0.077   from study to study (sd):   0.817  0.531  0.511
+R, silence at 5%                 -1.528   -1.074   -1.009   from study to study (sd):   0.836  0.552  0.531
+R, silence at 10%                -2.815   -2.044   -1.917   from study to study (sd):   0.858  0.575  0.554
+R, moved by the silence at 5%    -1.303   -0.994   -0.932   H keeps 76% of what A is moved by, H2 72%
+R, moved by the silence at 10%   -2.589   -1.963   -1.840   H keeps 76% of what A is moved by, H2 71%
+U, nobody responding             -0.254   -0.005   -0.004   from study to study (sd):   0.848  0.560  0.542
+U, silence at 5%                 -1.566   -1.006   -0.951   from study to study (sd):   0.860  0.568  0.545
+U, silence at 10%                -2.880   -1.997   -1.886   from study to study (sd):   0.876  0.586  0.564
+U, moved by the silence at 5%    -1.312   -1.002   -0.947   H keeps 76% of what A is moved by, H2 72%
+U, moved by the silence at 10%   -2.626   -1.993   -1.882   H keeps 76% of what A is moved by, H2 72%
+
+agree. The first program (output.txt) and the second (recount.txt), as they are kept.
+
+  With the seeds of the plan: 128 counts of studies found at p <= .05 for H, H2, G2 and G3 in both outputs, 32 of them with nothing there. Not the same: 0.
+  With nothing there, studies found of 2,000: seeds of the plan, seeds of the second program, and both as per cent of 4,000
+                         R                   U                  M-                  M+                  Q-                  Q+                 M-1                 M+1
+  H      137   146   7.08%   134   119   6.33%   131   120   6.28%   127   116   6.08%   135   135   6.75%   143   129   6.80%   132   120   6.30%   125   120   6.12%
+  H2     137   150   7.17%   130   106   5.90%   142   129   6.78%   131   112   6.08%   139   125   6.60%   132   103   5.88%   142   128   6.75%   127   122   6.22%
+  G3     104   102   5.15%    99    86   4.62%   119   106   5.62%   115    96   5.28%   112    98   5.25%   116    98   5.35%   108   104   5.30%   109    85   4.85%
+  G2    1203  1242  61.12%  1197  1142  58.48%  1213  1178  59.77%  1156  1122  56.95%  1250  1242  62.30%  1098  1096  54.85%  1252  1244  62.40%  1105  1096  55.02%
+  Above 140 with the seeds of the second program: H in R; H2 in R; G3 in no world
+  silence at 5%, studies found of 5,000: seeds of the plan, then seeds of the second program
+  H         2578  2475          2225  2127          2266  2159          2241  2164          2602  2515          1900  1795          2278  2192          2226  2169    
+  H2        2465  2384          2183  2047          2225  2070          2180  2084          2191  2079          2209  2101          2230  2095          2197  2094    
+  G3        1198  1106           840   816           874   852           844   803           860   839           845   827           837   805           855   817    
+  silence at 10%, studies found of 5,000: seeds of the plan, then seeds of the second program
+  H         4716  4717          4602  4630          4619  4621          4617  4630          4731  4730          4480  4474          4604  4644          4616  4651    
+  H2        4667  4662          4575  4571          4568  4597          4559  4583          4550  4586          4565  4604          4567  4578          4588  4584    
+  G3        2985  2846          2503  2479          2480  2545          2477  2446          2515  2496          2515  2481          2551  2483          2510  2445    
+
+length. H on the tables as they are, by the length of the recording. Points of active steps.
+  test         recordings of 533 s  H -0.77 points,  900 cases at 374 beginnings
+  test         recordings of 293 s  H -0.92 points,  147 cases at  75 beginnings
+  test         all                  H -0.79 points, 1047 cases at 449 beginnings
+  development  recordings of 533 s  H -1.17 points,  466 cases at 170 beginnings
+  development  recordings of 293 s  H +1.18 points,   93 cases at  40 beginnings
+  development  all                  H -0.78 points,  559 cases at 210 beginnings

@@ -31,6 +31,7 @@ The first analysis runs the stages `train`, `trial`, `evaluate` and `check`, als
 
 ## Additional experiments
 
+- [Variable cutoff across platforms](cutoff.md) · [Plan](cutoff-plan.md) · [Crossed replay](cutoff_cross.py) · [Recount](cutoff_recount.py). The cutoff followed the training feature source in eight local combinations. Neither local endpoint reproduced the original Linux value. A [Linux dispatch check](cutoff.md#linux-dispatch-follow-up) changed 37 of 32,000 decisions.
 - [Sampling grid](phase.md) · [Code](phase_probe.py) · [Counts](phase.txt). From this directory run `python3 -IB phase_probe.py --jobs 4`. The diagnostic reuses the [Variable](variable.md) panels, holding the fit fixed over four grid offsets.
 - [Three alert bits](strict-bits.md) · [Code](strict_bits.py) · [Counts](strict_bits.txt). After the main run, `python3 -IB strict_bits.py "$work"` checks the two strict digests and reports the eight pattern counts requested in [#4995](https://github.com/DenisSergeevitch/whales2human/issues/4995#issuecomment-8200640496).
 

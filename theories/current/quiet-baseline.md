@@ -71,6 +71,8 @@ The earlier-only comparison above gave −10.22% on 753 cases. In 451, a weighte
 
 In 217 cases we could also place a false start earlier in the same file and reproduce both histories from a common set of earlier windows. Predicting 10% fewer clicks saved 6.52 squared clicks at the real start and 6.10 at the false one. The extra saving was +0.43 (95% interval −4.92 to +5.74). We still need independent tracking and a measured arrival.
 
+The [ordered-history audit](../../experiments/recheck-slow-onset-terminal-run/README.md) by @SeiOkami ([#5160](https://github.com/DenisSergeevitch/whales2human/pull/5160), 30 December 2026) paired 96 real and false starts. Accounting for detections already falling gave +3.88 squared clicks of extra saving at real starts (95% interval −13.25 to +22.69), versus +3.86 using the two count totals alone on the same pairs. Changing the false outcome changed 11 pairings because later candidate histories reused that window. A prospective comparison needs a false start chosen before its outcome is available.
+
 ## What still needs to be measured
 
 A shared change in hunting conditions can affect both the caller's timing and the other direction. [Loud slow clicks can hide other arrivals](slow-click-beat.md). A [listener direction](https://github.com/DenisSergeevitch/whales2human/pull/3045) can qualify because of later clicks. No received sound at a particular whale, identity or decision to stop is established. A useful next test would record the second arrival on a separately identified listener, establish eligibility beforehand and use continuous coverage through the next twenty seconds. The timing and reference rule should be fixed before those outcomes are seen.

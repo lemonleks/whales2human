@@ -130,3 +130,5 @@ with history, but lost its advantage when the group with five of six
 restarts was removed. The forecast failed on these reused groups.
 New groups need both stimuli in both prior states and independent
 recipient tracking to distinguish type, match and prior behavior.
+
+In the [stimulus audit](../../experiments/restart-transfer/README.md#two-starts-decide-the-sign) ([#5137](https://github.com/DenisSergeevitch/whales2human/pull/5137)), only two starts could change stimulus within day and prior activity. Moving either from Short to Regular erased the advantage at [all five settings where it occurred](../../experiments/restart-transfer/README.md#sensitivity-to-smoothing).

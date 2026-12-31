@@ -1,0 +1,1 @@
+200 pairs at 5.8 dB: finds ours 179, second program 180, agree 199, only ours 0, only second 1

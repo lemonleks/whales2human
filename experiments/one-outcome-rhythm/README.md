@@ -33,3 +33,7 @@ python3 -I -B recount.py draws
 [Independent recount](recount.py) uses the generated arrays without importing the estimator or reading its intermediate moments. It checks all 40,000 decisions using integer counts, 52 bounds by direct binomial tails, selected generator replays and 80 individual repeats by a scalar calculation. Analytic expectations check P, Q and first stage. This is a second implementation within the same project, without an external replication team.
 
 No outside source data, reused outcomes, animals, live playbacks or interventions. All encounter rows are symbolic. [Plan revision](https://github.com/eugeneasib/whales2human/blob/fece3a70367c35ad51a9d342c3cfc415afd70266/experiments/one-outcome-rhythm/plan.md) preceded generation of these outcomes. Previous artificial paired examples informed the design.
+
+## Follow-up audit
+
+[T-5115 · Weighted missing outcomes](weighted-gaps.md) · [Plan](weighted-gaps-plan.md) · [Exact enumeration](weighted_gaps.py). Run `python3 -IB experiments/one-outcome-rhythm/weighted_gaps.py` from the repository root. This separate synthetic check has no input files. Equal missing counts admit different lower limits (+1/16 and −1/16).

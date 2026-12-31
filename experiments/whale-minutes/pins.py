@@ -1,8 +1,10 @@
-"""Three statements of tools/whale-minutes.md again, from sealed inputs. pins.csv has the address, the exact bytes and the SHA-256 of each, and nothing is read before its hash is right
+"""Four statements of tools/whale-minutes.md again, from sealed inputs. pins.csv has the address, the exact bytes and the SHA-256 of each, and nothing is read before its hash is right
 
   python3 pins.py sea       3 MB from NOAA. Between which two recordings did the recorder `2024` leave the water, by the levels of water.py? And how deep did VAC2019-510 lie, by the archive's record?
   python3 pins.py depths    48 MB from NOAA and GitHub, a minute. The depths and ranges at VAC2019-510 with 212 m of water, as in the tables, and with 257, as in depths-VAC2019-510.csv, from the
                             clicks that listen.py had kept. For one recording also the way before that, from the sound to the clicks
+  python3 pins.py june      40 MB from NOAA and GitHub, a minute. On 7 June 2020 a hydrophone of VAC2019-510 came nearer to the others. How much is left of its arm, by the clicks that listen.py had
+                            kept, and which whales are there with the arm as it stood then? For one recording also the way from the sound to the clicks
   python3 pins.py ship      nothing is fetched. How high above the straight line does the ship that passed close to VAC2019-510 seem to be, with both depths?
 
 It needs numpy, scipy, numba and soundfile, and stops at the first number that is not the one in the files here."""
@@ -22,6 +24,7 @@ import numpy as np
 
 HERE = pathlib.Path(__file__).resolve().parent
 RECORDER, OLD, NEW = "VAC2019-510", 212, 257  # m of water over it, in the tables and by the archive
+BENT, HALF, LIFTED = "20200607T1122", "20200619", "20200630T1703"  # the first recording with the short arm, a day in the middle, and the end on the sea floor
 
 
 def sealed(use):
@@ -30,7 +33,7 @@ def sealed(use):
         if r["use"] == use:
             ask = urllib.request.Request(r["url"], headers={"Range": f"bytes={r['first_byte']}-{r['last_byte']}"})
             raw = urllib.request.urlopen(ask, timeout=120).read()
-            if hashlib.sha256(raw).hexdigest() != r["sha256"]:
+            if hashlib.sha256(raw).hexdigest() != r["sha256"] or f"/{r['name']}?" not in r["url"] + "?":
                 raise SystemExit(f"{r['url']}: these bytes are not those of pins.csv")
             print(f"{r['name']}: bytes {r['first_byte']} to {r['last_byte']}, SHA-256 as in pins.csv")
             yield r["name"], raw
@@ -66,29 +69,35 @@ def sea():
     print(f"  {RECORDER} at {d['DEPLOY_LAT']}, {d['DEPLOY_LON']}: {abs(d['MIN_BOTTOM']):.0f} m, from {d['START_TIME']} to {d['END_TIME']}")
 
 
+def kept(work, use):
+    """Unpacks the clicks that listen.py had kept, and makes those of one recording again from the sound"""
+    import listen
+
+    (_, packed), (name, raw) = *sealed(f"{use}clicks"), *sealed(f"{use}sound")
+    listen.lander.fetch = lambda _: raw
+    zipfile.ZipFile(io.BytesIO(packed)).extractall(work)
+    (work / RECORDER).mkdir()
+    stamp = pathlib.PurePath(name).name.removesuffix(".flac")
+    md5 = listen.base64.b64encode(hashlib.md5(raw).digest()).decode()
+    if problem := listen.one((RECORDER, stamp, [[name, md5, len(raw)]], work)):
+        raise SystemExit(problem)
+    with np.load(work / RECORDER / f"{stamp}.npz") as a, np.load(work / f"{stamp}.npz") as b:
+        here, there = ([z[k] for k in ("d", "noise", "background")] for z in (a, b))  # the rest is not used here, and the kept file has it by an older vertical
+        same("the size of what is kept", [x.shape for x in here], [x.shape for x in there])
+        apart = max(float(np.nanmax(np.abs(x - y))) for x, y in zip(here, there))
+        if apart > 1e-3:
+            raise SystemExit(f"{stamp}: a number is {apart} from what was kept")
+        print(f"  {stamp} from the sound: {len(here[0])} clicks with their delays and the background, no number is more than {apart:.0e} from what was kept")
+    return sorted(work.glob("*.npz"))
+
+
 def depths():
     import listen
     import tables
 
-    (_, kept), (name, raw) = *sealed("clicks"), *sealed("sound")
-    listen.lander.fetch = lambda _: raw
     with tempfile.TemporaryDirectory() as folder:
-        work = pathlib.Path(folder)
-        zipfile.ZipFile(io.BytesIO(kept)).extractall(work)
-        (work / RECORDER).mkdir()
-        stamp = pathlib.PurePath(name).name.removesuffix(".flac")
-        md5 = listen.base64.b64encode(hashlib.md5(raw).digest()).decode()
-        if problem := listen.one((RECORDER, stamp, [[name, md5, len(raw)]], work)):
-            raise SystemExit(problem)
-        with np.load(work / RECORDER / f"{stamp}.npz") as a, np.load(work / f"{stamp}.npz") as b:
-            here, there = ([z[k] for k in ("d", "noise", "background")] for z in (a, b))  # the rest is not used for depths, and the kept file has it by an older vertical
-            same("the size of what is kept", [x.shape for x in here], [x.shape for x in there])
-            apart = max(float(np.nanmax(np.abs(x - y))) for x, y in zip(here, there))
-            if apart > 1e-3:
-                raise SystemExit(f"{stamp}: a number is {apart} from what was kept")
-            print(f"  {stamp} from the sound: {len(here[0])} clicks with their delays and the background, no number is more than {apart:.0e} from what was kept")
+        files = kept(pathlib.Path(folder), "")
         whales = rows(f"whales/{RECORDER}.csv.gz")
-        files = sorted(p for p in work.glob("*.npz"))
         same("the recordings with a whale", [p.name.split(".")[1] for p in files], sorted({r["recording"] for r in whales}))
         old = [r for r in rows(f"minutes/{RECORDER}.csv.gz") if r["depth"]]
         found = {}
@@ -101,6 +110,50 @@ def depths():
         both = [k for k in found[OLD] if k in found[NEW]]
         a, b = (np.array([found[w][k] for k in both], float) for w in (OLD, NEW))
         print(f"  in the {len(both)} minutes with both the middle range goes from {np.median(a[:, 1]):.0f} to {np.median(b[:, 1]):.0f} m, and the depths grow by {np.median(b[:, 0] - a[:, 0]):.0f} m in the middle")
+
+
+def june():
+    import listen
+    import tables
+
+    old = listen.array(RECORDER, BENT)
+    with tempfile.TemporaryDirectory() as folder:
+        files = {p.name.split(".")[1]: p for p in kept(pathlib.Path(folder), "june ")}
+        heard = {stamp: (z["d"], len(z["noise"])) for stamp, p in files.items() for z in [np.load(p)]}
+    table = {r["recording"]: r["fit"] for r in rows(f"recordings/{RECORDER}.csv.gz") if r["recording"].startswith("202006")}
+    text = lambda v: "" if np.isnan(v) else f"{v:.0f}"
+    same("the fit in the table", {stamp: text(tables.fit(d, old)) for stamp, (d, _) in heard.items()}, table)
+
+    # The delays along the arms x, y and up in lengths of the arms: for a click from afar the three make a vector of length 1. So y and up say what x has to be
+    along = {stamp: d[(d[:, 6] < 0.2) & (d[:, 7] > 0.65) & (d[:, 1] > 15), 2:5].astype(float) @ old["T"].T for stamp, (d, _) in heard.items()}
+    left = {}
+    for stamp, p in along.items():
+        rest = 1 - (p[:, 1:] ** 2).sum(1)
+        if (rest > 0.3).sum() >= 10:
+            left[stamp] = np.median(np.abs(p[rest > 0.3, 0]) / np.sqrt(rest[rest > 0.3]))
+    for title, some in (("1 June to 7 June, 10:42", [v for k, v in left.items() if k < BENT]), ("7 June, 11:22, to 18 June", [v for k, v in left.items() if BENT <= k < HALF]), ("19 to 30 June", [v for k, v in left.items() if HALF <= k < LIFTED])):
+        print(f"  {title}: {len(some)} recordings with ten clicks or more from the side of arm x. In the middle one {100 * np.median(some):.0f}% of the arm is left, in half of them {100 * np.percentile(some, 25):.0f} to {100 * np.percentile(some, 75):.0f}%")
+
+    # The end of arm x by the clicks up to 18 June, 200 of each recording at most, in lengths of the old arms
+    rng = np.random.default_rng(0)
+    p = np.concatenate([v[rng.permutation(len(v))[:200]] for k, v in along.items() if BENT <= k < HALF])
+    p = p[(p[:, 1:] ** 2).sum(1) < 0.94]
+    side, end = np.sqrt(1 - (p[:, 1:] ** 2).sum(1)), np.array([0.7, 0, 0])
+    for _ in range(100):
+        level = p[:, 1:] @ end[1:]
+        a = np.column_stack([np.where(np.abs(p[:, 0] - level - end[0] * side) < np.abs(p[:, 0] - level + end[0] * side), side, -side), p[:, 1:]])
+        w = 1 / (1 + ((p[:, 0] - a @ end) / 0.05) ** 2)
+        end = np.linalg.lstsq(a * w[:, None], p[:, 0] * w, rcond=None)[0]
+    size = float(listen.recorders()[RECORDER]["x_cm"])
+    print(f"  by {len(p):,} clicks up to 18 June arm x ends at {', '.join(f'{v:+.2f}' for v in end)} along x, y and up, in lengths of the old arm: {size * np.linalg.norm(end):.0f} cm in place of {size:.0f}")
+    new = old | {"T": np.linalg.inv(np.array([end, [0, 1, 0], [0, 0, 1]])) @ old["T"]}
+    for title, a, b in (("7 June, 11:22, to 18 June", BENT, HALF), ("19 to 30 June", HALF, LIFTED)):
+        some = [v for k, v in heard.items() if a <= k < b]
+        fits = [[tables.fit(d, cal) for d, _ in some] for cal in (old, new)]
+        print(f"  {title}: {len(some)} recordings, {np.isfinite(fits[0]).sum()} with a fit, in the middle {np.nanmedian(fits[0]):.0f} with the old arm and {np.nanmedian(fits[1]):.0f} with this one")
+    for title, cal in (("the old arm", old), ("this arm", new)):
+        found = {k: w for k, (d, seconds) in heard.items() if BENT <= k < LIFTED and (w := listen.whales(d, cal, seconds))}
+        print(f"  with {title} the finder has {sum(map(len, found.values()))} whales in {len(found)} recordings: " + ", ".join(f"{k[4:13]} ({' and '.join(str(len(x[2])) for x in w)} clicks)" for k, w in found.items()))
 
 
 def ship():
@@ -117,7 +170,7 @@ def ship():
 
 
 if __name__ == "__main__":
-    steps = {"sea": sea, "depths": depths, "ship": ship}
+    steps = {"sea": sea, "depths": depths, "june": june, "ship": ship}
     if len(sys.argv) != 2 or sys.argv[1] not in steps:
         raise SystemExit(__doc__)
     steps[sys.argv[1]]()

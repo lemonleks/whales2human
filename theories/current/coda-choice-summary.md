@@ -14,6 +14,8 @@ These tests copy only the class of A’s clicks visible strictly before B starts
 
 [Estimating the ending before B’s first click](../failed/unfinished-count.md) improved the estimate of A’s own count. For B’s count it gained .0094 bits per return over B’s recent history. Giving the same weight to five on those same cued returns gained .0293. Both scores average over all 991 returns by date.
 
+[A comparison with the same donors given the visible count alone](../../experiments/recheck-count-before-wait/README.md) isolated the elapsed wait. It further improved A’s ending estimate but cost 0.00275 bits per cued return for B across the seven reused dates. Both estimates lost to five.
+
 [Row repair sensitivity](../../experiments/count-repair/README.md) · On the same seven dates, the proposed S19A repairs leave the best constant copying weight at zero and reduce the context loss to .00229 bits with S01 starts.
 
 [T-4576](../failed/ordered-rhythm.md) used the most recent eligible nonfocal prefix. Only clicks before the focal onset counted, with a required gap of 0.35 to 5 seconds since the last visible click. Adding its ordered interval shares to count, duration and recency cost 0.025 bits per focal onset on 595 pairs across 14 reused dates.

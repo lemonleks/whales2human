@@ -1,0 +1,50 @@
+people marked sperm whales: the ear marks 78 of 105 (74%), on 12 of 20 days
+people marked none within 30 minutes: the ear marks 12 of 500 (2.4%)
+THE EAR FAILS (half or more of the first, 1% or less of the second)
+               size  sum
+people
+none            400   11
+other: Bb         1    0
+other: Gg        24    1
+other: Lo         5    0
+other: UO        54    0
+other: UO+UPP     1    0
+other: UO+Zc      2    0
+other: UPP        3    0
+other: Zc        10    0
+sperm whale     105   78
+             size                    sum
+kind         none other sperm whale none other sperm whale
+week
+cinms-b_17_1   20     6           0    0     0           0
+cinms-b_18_2   15     5           3    0     0           0
+cinms-c_18_1   31     0          10    1     0           9
+cinms-c_19_2   33    12           0    1     1           0
+dcpp-a_01_1    37     6           0    0     0           0
+dcpp-a_01_2    34     5           0    0     0           0
+dcpp-a_02_3    36     1           0    0     0           0
+dcpp-b_01_1    39     3           0    0     0           0
+dcpp-b_01_2    17     1           0    0     0           0
+dcpp-b_01_3    39     3           0    0     0           0
+dcpp-c_01_1    13     6          49    4     0          43
+dcpp-c_01_2    17     0          27    3     0          17
+dcpp-c_01_3     8     7           1    0     0           0
+socal-e_32_1   15    20           5    1     0           5
+socal-e_33_2   10     3           0    0     0           0
+socal-r_35_1   19     8           7    0     0           3
+socal-r_38_2   17    14           3    1     0           1
+score of 12, 20 and 30: [(78, 13), (76, 11), (73, 10)]
+marked where people marked no sperm whale:
+   people         week               begin  score  clicks  interval  change  over
+     none  dcpp-c_01_1 2012-12-10 08:26:15  119.7      74     0.640  0.0303  10.6
+     none  dcpp-c_01_1 2012-12-09 18:41:15   81.5     115     0.453  0.0256  13.0
+     none socal-r_38_2 2010-04-18 13:26:15   78.3      63     0.791  0.0188   8.5
+other: Gg cinms-c_19_2 2012-11-05 07:07:48   74.9      58     0.843  0.0175  14.0
+     none  dcpp-c_01_1 2012-12-12 19:48:45   61.1      56     0.715  0.0232   8.6
+     none socal-e_32_1 2009-04-24 01:13:45   58.4      49     0.930  0.0275   7.9
+     none  dcpp-c_01_1 2012-12-10 07:11:15   56.0      67     0.661  0.0180   8.9
+     none  dcpp-c_01_2 2013-02-05 17:57:30   49.6      33     0.420  0.0100   8.2
+     none  dcpp-c_01_2 2013-02-10 19:12:30   38.3      31     0.579  0.0311   9.6
+     none cinms-c_18_1 2012-04-11 00:09:03   38.1      70     0.528  0.0147  10.9
+     none  dcpp-c_01_2 2013-02-10 18:35:00   21.6      23     0.487  0.0424   9.3
+     none cinms-c_19_2 2012-11-05 09:19:03   18.4      25     1.018  0.0325  11.4

@@ -179,6 +179,7 @@ def once(s, mode, work, root, names, printed):
     out, repo, log, start = work / "OUT", work / "repo", work / "log", time.time()
     log.write_text("")
     args = place(s["given"], root, out, names)
+    begun = log.stat().st_ctime                                    # by the clock that gives the files their times
     stdin = subprocess.DEVNULL
     if s["stdin"]:
         (work / "in").write_text(printed if s["stdin"] == "|" else Path(place([s["stdin"]], root, out, names)[0]).read_text(errors="replace"))
@@ -207,7 +208,7 @@ def once(s, mode, work, root, names, printed):
     for base in (repo, out):
         for d, _, fs in os.walk(base):
             for f in map(Path(d).joinpath, fs):
-                if f.lstat().st_ctime < start - .01:
+                if f.lstat().st_ctime <= begun:                    # older, or put back after the command before
                     continue
                 if f.stat().st_size < 5e6:
                     files[str(f.relative_to(base))] = f.read_text(errors="replace")

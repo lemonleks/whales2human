@@ -1,0 +1,67 @@
+$ python3 chance.py rivals
+The opened recordings, 16 kHz
+  the pitch hangs on the angle alone, up with it: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = -0.02 straight and +0.06 by way of the surface
+  the pitch hangs on the angle alone, down with it: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = +0.08 straight and -0.03 by way of the surface
+  the pitch hangs on the angle alone, a dip at 10 degrees: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = -0.06 straight and -0.03 by way of the surface
+  the pitch hangs on the angle alone, a dip at 20 degrees: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = +0.05 straight and -0.00 by way of the surface
+  the pitch hangs on the angle alone, a dip at 30 degrees: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = +0.01 straight and -0.03 by way of the surface
+  the pitch hangs on the angle alone, a dip at 40 degrees: the rule holds in 1 of 20 drawings with enough tracks, of 20 made, r = +0.00 straight and +0.01 by way of the surface
+  the pitch hangs on the angle alone, a bounce from 0.75 m under it: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = +0.02 straight and -0.03 by way of the surface
+  the pitch hangs on the angle alone, a bounce from 1.25 m under it: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = +0.06 straight and +0.04 by way of the surface
+  the pitch hangs on the angle alone, a bounce from 2 m under it: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = -0.02 straight and -0.00 by way of the surface
+  the pitch hangs on the time in the recording: the rule holds in 0 of 20, r = -0.11 straight and +0.14 by way of the surface
+  the pitch hangs on the loudness at the lander: the rule holds in 0 of 20, r = -0.26 straight and +0.08 by way of the surface
+  the pitch hangs on the noise under 700 Hz: the rule holds in 0 of 20, r = +0.28 straight and -0.10 by way of the surface
+  the pitch hangs on the distance: the rule holds in 0 of 20, r = -0.35 straight and +0.21 by way of the surface
+  the pitch hangs on the track: each keeps one pitch, higher for deeper whales: the rule holds in 0 of 20, r = +0.01 straight and -0.03 by way of the surface
+The opened recordings, 8 kHz
+  the pitch hangs on the angle alone, up with it: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = -0.08 straight and +0.10 by way of the surface
+  the pitch hangs on the angle alone, down with it: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = -0.00 straight and +0.01 by way of the surface
+  the pitch hangs on the angle alone, a dip at 10 degrees: the rule holds in 1 of 20 drawings with enough tracks, of 20 made, r = -0.06 straight and +0.14 by way of the surface
+  the pitch hangs on the angle alone, a dip at 20 degrees: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = +0.02 straight and -0.05 by way of the surface
+  the pitch hangs on the angle alone, a dip at 30 degrees: the rule holds in 1 of 20 drawings with enough tracks, of 20 made, r = +0.05 straight and +0.05 by way of the surface
+  the pitch hangs on the angle alone, a dip at 40 degrees: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = +0.04 straight and -0.08 by way of the surface
+  the pitch hangs on the angle alone, a bounce from 0.75 m under it: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = +0.03 straight and +0.04 by way of the surface
+  the pitch hangs on the angle alone, a bounce from 1.25 m under it: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = +0.03 straight and +0.02 by way of the surface
+  the pitch hangs on the angle alone, a bounce from 2 m under it: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = +0.06 straight and -0.06 by way of the surface
+  the pitch hangs on the time in the recording: the rule holds in 0 of 20, r = +0.01 straight and +0.15 by way of the surface
+  the pitch hangs on the loudness at the lander: the rule holds in 0 of 20, r = -0.29 straight and +0.06 by way of the surface
+  the pitch hangs on the noise under 700 Hz: the rule holds in 0 of 20, r = +0.20 straight and -0.02 by way of the surface
+  the pitch hangs on the distance: the rule holds in 0 of 20, r = -0.39 straight and +0.25 by way of the surface
+  the pitch hangs on the track: each keeps one pitch, higher for deeper whales: the rule holds in 0 of 20, r = -0.01 straight and -0.05 by way of the surface
+
+$ python3 chance.py traps
+all at one distance, so that angle and depth are one, and the angle alone does it: holds in 51 of 100, 186 of 188 answers can be told from the angle, p < 0.05 straight in 43% and by way of the surface in 25%
+straight the pitch hangs on the angle, by way of the surface it never changes: holds in 4 of 100, 184 of 184 answers can be told from the angle, p < 0.05 straight in 6% and by way of the surface in 1%
+the other way round: holds in 5 of 100, 184 of 184 answers can be told from the angle, p < 0.05 straight in 6% and by way of the surface in 10%
+every pitch falls, the more so the less a whale goes down: holds in 0 of 100, 184 of 184 answers can be told from the angle, p < 0.05 straight in 14% and by way of the surface in 8%
+7 to 12 September alone have the rise: holds in 0 of 100, 536 of 536 answers can be told from the angle, p < 0.05 straight in 0% and by way of the surface in 0%
+no change at all: holds in 1 of 100, 184 of 184 answers can be told from the angle, p < 0.05 straight in 3% and by way of the surface in 6%
+TO BE FOUND: half an octave for each doubling of the pressure: holds in 99 of 100, 184 of 184 answers can be told from the angle, p < 0.05 straight in 58% and by way of the surface in 98%
+TO BE FOUND: the same under a bounce from 1.25 m under it: holds in 99 of 100, 184 of 184 answers can be told from the angle, p < 0.05 straight in 78% and by way of the surface in 98%
+The last part of the rule, for whales all at one distance:
+  the pitch hangs on the angle alone, up with it: the rule holds in 2 of 20 drawings with enough tracks, of 20 made, r = -0.06 straight and +0.02 by way of the surface
+  the pitch hangs on the angle alone, down with it: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = +0.06 straight and -0.09 by way of the surface
+  the pitch hangs on the angle alone, a dip at 10 degrees: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = +0.05 straight and +0.07 by way of the surface
+  the pitch hangs on the angle alone, a dip at 20 degrees: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = +0.40 straight and +0.09 by way of the surface
+  the pitch hangs on the angle alone, a dip at 30 degrees: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = +0.10 straight and -0.09 by way of the surface
+  the pitch hangs on the angle alone, a dip at 40 degrees: the rule holds in 1 of 20 drawings with enough tracks, of 20 made, r = -0.16 straight and +0.01 by way of the surface
+  the pitch hangs on the angle alone, a bounce from 0.75 m under it: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = +0.06 straight and +0.06 by way of the surface
+  the pitch hangs on the angle alone, a bounce from 1.25 m under it: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = -0.07 straight and +0.03 by way of the surface
+  the pitch hangs on the angle alone, a bounce from 2 m under it: the rule holds in 0 of 20 drawings with enough tracks, of 20 made, r = +0.13 straight and -0.08 by way of the surface
+  passed
+
+$ python3 chance.py clicks
+the low tone 7.5 ms late, the detector sets the time 0.6 ms later as a whale goes deeper: the rule holds in 0 of 50, both ways together r = -0.61, in the longer window -0.04, 100 m deeper -0.007 and -0.008 octaves
+the low tone 7.5 ms late, the detector sets the time 0.6 ms earlier as a whale goes deeper: the rule holds in 0 of 50, both ways together r = +0.62, in the longer window +0.02, 100 m deeper +0.004 and +0.005 octaves
+the low tone 9.5 ms late, the detector sets the time 0.6 ms later as a whale goes deeper: the rule holds in 0 of 50, both ways together r = -0.67, in the longer window +0.03, 100 m deeper -0.003 and -0.003 octaves
+the low tone 9.5 ms late, the detector sets the time 0.6 ms earlier as a whale goes deeper: the rule holds in 0 of 50, both ways together r = +0.32, in the longer window -0.01, 100 m deeper +0.001 and +0.001 octaves
+the low tone 9.5 ms late, softer and longer, the detector sets the time 0.6 ms later as a whale goes deeper: the rule holds in 0 of 50, both ways together r = -0.60, in the longer window -0.06, 100 m deeper -0.004 and -0.004 octaves
+the low tone 9.5 ms late, softer and longer, the detector sets the time 0.6 ms earlier as a whale goes deeper: the rule holds in 0 of 50, both ways together r = +0.46, in the longer window +0.14, 100 m deeper +0.002 and +0.002 octaves
+the noise at 500 Hz grows weaker as a whale goes deeper: the rule holds in 0 of 50, both ways together r = -0.10, in the longer window +0.09, 100 m deeper -0.001 and -0.001 octaves
+
+$ python3 chance.py power
+901 tracks of the open table in 26 visits, 540 of them from 7 to 12 September 2018. 869 such tracks in 46 visits of the opened recordings
+as in the opened ones: parts 1 to 4 of the rule hold in 78%. Both ways together 81%. Straight: r > 0 99%, up in those that go deeper 99%, without September 98%. By way of the surface: 98%, 98%, 97%. The longer window 96%. Too few tracks in 1%. 221 tracks in 18 visits and 100 in 14
+the pitches of the tracks dealt anew: parts 1 to 4 of the rule hold in 0%. Both ways together 1%. Straight: r > 0 50%, up in those that go deeper 72%, without September 52%. By way of the surface: 52%, 66%, 52%. The longer window 37%. Too few tracks in 1%. 226 tracks in 18 visits and 100 in 14
+

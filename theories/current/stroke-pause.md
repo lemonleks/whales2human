@@ -534,6 +534,13 @@ earlier amplitudes. Both oscillations weakened by more than half in
 already overdue line 741 post hoc gives 4/7. The stroke interpretation
 remains open.
 
+[Earlier pitch troughs](../../experiments/recheck-pitch-trough-order/README.md)
+found that 51 of 211 later crests followed troughs already confirmed
+before the decision on two reused dates. Seven kept that order under
+±0.5 s shifts. No nominal coda case had a confirmed earlier trough
+(0/5). The timing of a crest alone cannot date the start of its
+upswing or establish when the fluke moved.
+
 ## Next test
 
 Freeze the plan rule unchanged, for listeners in every direction, and
