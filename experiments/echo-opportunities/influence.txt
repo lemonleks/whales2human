@@ -1,0 +1,24 @@
+new 73 mean in points +5.94100702
+k, drop highest, drop lowest, trim k each end
+3 +3.00099288 +7.55925797 +4.56006040
+5 +1.47636863 +8.01730586 +3.36311672
+encounters 73
+minimum units 9 IDs 35 9 20 5 12 14 15 40 36 remaining encounters 64 before and after (same order) +0.01389387 -0.42502303
+delete 1 range +4.87603423 +6.94944693
+delete 2 range +3.88949056 +7.28206825
+UTC components 59
+minimum units 8 IDs 20 35 9 5 12 14 15 40 remaining encounters 61 before and after (same order) +0.02654546 -0.44592580
+delete 1 range +4.78175505 +6.94944693
+delete 2 range +3.66979373 +7.28206825
+known 69 mean in points +1.03065472
+k, drop highest, drop lowest, trim k each end
+3 -1.84767103 +3.18157751 +0.26861352
+5 -3.08754459 +4.19646536 -0.00244485
+encounters 69
+minimum units 1 IDs 37 remaining encounters 68 before and after (same order) +1.03065472 -0.23092656
+delete 1 range -0.23092656 +1.88614754
+delete 2 range -1.08014437 +2.63569203
+UTC components 57
+minimum units 1 IDs 37 remaining encounters 67 before and after (same order) +1.03065472 -0.23437323
+delete 1 range -0.23437323 +1.75659572
+delete 2 range -0.98908517 +2.28121281

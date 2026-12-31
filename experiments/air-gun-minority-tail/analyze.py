@@ -2069,8 +2069,9 @@ def main() -> int:
         if not SUMMARY_PATH.exists():
             print("ERROR: summary.txt does not exist", file=sys.stderr)
             return 1
-        existing = SUMMARY_PATH.read_text(encoding="utf-8")
-        if existing != text:
+        raw = SUMMARY_PATH.read_bytes()
+        if raw != text.encode("utf-8"):
+            existing = raw.decode("utf-8", errors="replace")
             print("ERROR: --no-write output differs from summary.txt", file=sys.stderr)
             for i, (a_l, b_l) in enumerate(zip(existing.splitlines(), text.splitlines()), 1):
                 if a_l != b_l:
@@ -2080,7 +2081,7 @@ def main() -> int:
         print("NO_WRITE_CHECK PASS: 0 differences from summary.txt")
         return 0
 
-    SUMMARY_PATH.write_text(text, encoding="utf-8")
+    SUMMARY_PATH.write_bytes(text.encode("utf-8"))
     print(f"Wrote {SUMMARY_PATH.relative_to(ROOT)} ({len(text.splitlines())} lines)")
     return 0
 

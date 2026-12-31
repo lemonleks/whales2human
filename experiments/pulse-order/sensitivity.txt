@@ -1,0 +1,42 @@
+Verified 219 WAVs. Joined clips, overlap groups 218 148
+Excluded lines by repair, count or gaps, role 9 2 0
+Focal 0
+Same sign required False ordered substitutions 1016
+Current sound, listed versus within-line donor items 204 lines 52 groups 52
+Mean 0.535384 0.595829 0.511243 0.473338 0.024141 0.122491
+Omit one group, delta minima 0.007457 0.107736 maxima 0.044222 0.144501
+Earlier sound, listed versus within-line donor items 204 lines 52 groups 52
+Mean 0.517998 0.495475 0.572330 0.471213 -0.054332 0.024262
+Omit one group, delta minima -0.075005 0.005130 maxima -0.035789 0.044346
+Same sign required True ordered substitutions 400
+Current sound, listed versus within-line donor items 112 lines 23 groups 23
+Mean 0.603104 0.577228 0.484999 0.485099 0.118105 0.092129
+Omit one group, delta minima 0.078018 0.062225 maxima 0.146200 0.119044
+Earlier sound, listed versus within-line donor items 112 lines 23 groups 23
+Mean 0.493273 0.496444 0.647715 0.494800 -0.154442 0.001643
+Omit one group, delta minima -0.176613 -0.021009 maxima -0.116007 0.047173
+Other line within overlap group, eligible targets, ordered donors 2 2
+Low marks, regular neighbour, one within .10 ms of double 109 44 7
+Equal counts, shorter versus twice items 109 lines 44 groups 43
+Mean 0.611628 0.468992 0.708527 0.714341 -0.096899 -0.245349
+Omit one group, delta minima -0.123016 -0.275000 maxima -0.075397 -0.227381
+Focal 1
+Same sign required False ordered substitutions 4236
+Current sound, listed versus within-line donor items 637 lines 105 groups 104
+Mean 0.499940 0.494717 0.495930 0.493958 0.004010 0.000760
+Omit one group, delta minima -0.002626 -0.007121 maxima 0.009510 0.005015
+Earlier sound, listed versus within-line donor items 637 lines 105 groups 104
+Mean 0.497574 0.513080 0.531812 0.519121 -0.034238 -0.006041
+Omit one group, delta minima -0.041852 -0.012774 maxima -0.027895 0.000575
+Same sign required True ordered substitutions 684
+Current sound, listed versus within-line donor items 253 lines 61 groups 61
+Mean 0.429087 0.424872 0.439614 0.451098 -0.010527 -0.026226
+Omit one group, delta minima -0.019036 -0.032219 maxima 0.005964 -0.009996
+Earlier sound, listed versus within-line donor items 253 lines 61 groups 61
+Mean 0.529368 0.551962 0.535999 0.551867 -0.006631 0.000094
+Omit one group, delta minima -0.015472 -0.008237 maxima 0.001592 0.008429
+Other line within overlap group, eligible targets, ordered donors 8 8
+Low marks, regular neighbour, one within .10 ms of double 2 2 1
+Equal counts, shorter versus twice items 2 lines 2 groups 2
+Mean 0.500000 0.500000 1.000000 1.000000 -0.500000 -0.500000
+Omit one group, delta minima -1.000000 -1.000000 maxima 0.000000 0.000000

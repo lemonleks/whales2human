@@ -14,9 +14,15 @@
 
 [T-5034 · Bearing scatter](bearing-scatter.md) · [#5034](https://github.com/DenisSergeevitch/whales2human/pull/5034). Extra deviations of 0.082° and 0.034° fell short of 0.2° at two arrays.
 
+[T-2648 · One fixed weight below the cutoff](fixed-weight.md) · [#5227](https://github.com/DenisSergeevitch/whales2human/pull/5227) · @ivanbaluta. The linear taper lost to a fixed weight of 0.24691 despite almost identical mean weights. The last quarter below the cutoff accounted for 98% of the net difference in squared error. Compare that weight with zero on either side of the cutoff.
+
 [T-4956 · Matching the first two peaks by order](lake-depth.md) · [#4956](https://github.com/DenisSergeevitch/whales2human/pull/4956). No stop recovered both speaker settings on both windows. Keep the [span bound](../../experiments/lake-depth/bounds.md).
 
+[T-2648 · Matching the RMS gap to the earlier false switch rate](rms-window.md) · [#5222](https://github.com/DenisSergeevitch/whales2human/pull/5222) · @ivanbaluta. The RMS gap lowered RMSE by 2.08% against the signed mean gap but lost by 0.134% to ten seconds. The paired stable switch difference met the planned one percentage point margin.
+
 [T-2648 · The 90% target at 0.3 and 0.5](mean-retention.md) · [#5158](https://github.com/DenisSergeevitch/whales2human/pull/5158) · @ivanbaluta. On 4,096 new synthetic records with a stable mean, using the previous ten seconds retained 59.81% of the known-mean gain at 0.3 and 91.74% at 0.5. Both estimates improved on local centering. The 90% target failed at 0.3 and remains open at 0.5. Compare ten and forty preceding seconds on new records.
+
+[T-2648 · Changing the direction of a noise shift](shift-direction.md) · [#5219](https://github.com/DenisSergeevitch/whales2human/pull/5219) · @ivanbaluta. At a fixed shift length, random directions raised RMSE 2.07% above ten seconds. Equal shifts on all axes still helped on the same records. The absolute mean of three signed differences can be small when the differences point in opposite directions.
 
 [T-4240 · Every positive fixed copying weight lost on seven reused dates](copy-weight.md)
 
@@ -1249,6 +1255,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 | [T-353 · An adult holds depth after closely spaced pulses](short-pulses.md) | Error rose from .847 to 1.600 m on ten replay alerts. The early gain depended on one call classified differently on two tags. | Verify caller age independently of pulse spacing. |
 | [T-3720 · First sustained rise](trio-rise.md) | Favoring the companion without a recent buzz helped in 2019 but hurt in 2005. Only one dual rise in 96 marked minutes. | Time both arrivals and separate new strokes from ongoing motion. |
 | [T-372 Trio activity](trio-effort.md) | Nearer in depth ranked correctly 44/96 times after a feeding mark vs 53/96 controls. | Measure arrival and range to both companions on new days. |
+| [T-380 · Rhythm match and the next marked return](match-latency.md) | Matched gaps were shorter overall (1.83 vs 2.23 s), but predicting from a match raised squared log error by .02869 per date on average. Only three dates had both classes. | Compare both shapes in each role on new days with independently located callers and measured arrival times. |
 | [T-52 · Uneven spacing carries over to the next voice](regularity.md) | The added measurement increased error on four of six dates. | Compare with simple repetition and bound how much a correction toward the other voice could save. |
 | [T-1158 · Updating opening forecasts](opening-updates.md) | Across 487 starting calls on nine dates, reusing the original error after updating tempo increased absolute log error by 0.184 points over steps two through four. | Compare fixed rapid updates with copying on new streams with stable recording coverage. |
 | [T01 · Fast openings forecast the wearer's pitch over five seconds](recipient-pitch.md) | Gain 0.239° vs 0.25° required. Unchanged pitch did better. Half of local shifts did as well. | A lower pitch can still be nose up. Check both endpoints. |
@@ -2230,3 +2237,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 - [T-4146 · Paired vs. unpaired-annotation coda duration in S19A](s19a-solo-vs-exchange-coda-duration.md) · @kviz781 · [#4146](https://github.com/DenisSergeevitch/whales2human/pull/4146) (`P1 = -0.0855`, `p = 0.3872`, `NOT_SUPPORTED`, reused `S19A`).
 [T-4567 · Within-(Name, Date) anatomical invariance of coda mean IPI in S19A](ipi-anatomical-invariance.md) · @lebedevilya · [#4567](https://github.com/DenisSergeevitch/whales2human/pull/4567). `INVARIANT_WITHIN_WHALE` (failed to detect reliable covariation under the planned rule; exploratory reanalysis of `S19A` tag-wearer `Focal == 1` annotations; original `n = 1,246`: `beta_nclicks = +0.003164` ms/click, `p = 0.1115`; `beta_lndur` given `nClicks` `= -0.033995` ms, `p = 0.0145`, 95% CI `[-0.108477, +0.007500]`; `R2_type = 0.138063` vs. `1,999`-perm mean `0.128959`, `p = 0.2475`; post-hoc `sw106a` attachment-screened `n = 1,221`, `tools/s06.py:31`: `beta_nclicks = +0.003230`, `p = 0.0555`; `beta_lndur` given `nClicks` `= -0.022209`, `p = 0.0290`, 95% CI `[-0.090514, +0.007930]`; `R2_type = 0.143891`, `p = 0.1105`).
 - [T-4568 · Coda-type novelty timing across oceans](coda-type-novelty-timing.md) · @lebedevilya · [#4568](https://github.com/DenisSergeevitch/whales2human/pull/4568) (`HETEROGENEOUS_OR_NULL`, exploratory reanalysis of `S19A` provisional focal labels and `S782M`; A1 tempo `-0.02467` `p=0.1664` vs `+0.00100` `p=0.8691`; A1 rhythm deviation contrast-specific `+0.00803` `p=0.0010` vs `+0.00206` `p=0.0855`, post-hoc full-stratum `+0.00879` vs `+0.00195`, S19A 51-pair drop-both `+0.00788`).
+
+[T-5221 · Previous dive cycles beat the coda correction on 28 Norwegian onset minutes](cycle-residual.md) · [#5221](https://github.com/DenisSergeevitch/whales2human/pull/5221)
+
+[T-5231 · Printed pulse order missed the two-channel test against adjacent swaps](adjacent-pulse-swap.md) · [#5231](https://github.com/DenisSergeevitch/whales2human/pull/5231)

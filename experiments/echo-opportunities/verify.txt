@@ -1,0 +1,32 @@
+new 73 encounters 59 date groups 219 slots
+R minus control, split into no support, count and D +17.351598174 +5.936073059 +5.474518097 +5.941007018
+D split into missing overlap, availability and conditional +1.048540426 +0.065995329 +4.826471262
+raw call control difference +34.246575342 +16.894977169 +17.351598174 conditional 79 +31.645569620
+fits call control difference +18.842383130 +12.901376112 +5.941007018 conditional 79 +16.469373884
+time call control difference +27.278039972 +26.032010751 +1.246029221 conditional 79 +3.454182270
+two call control difference +2.028221820 +0.907013751 +1.121208069 conditional 79 +3.108159077
+edges call control difference +18.516436465 +13.477377722 +5.039058743 conditional 56 +19.706319014
+prior D -1.945995318 far D 163 +5.855399532
+sign counts Counter({0: 46, 1: 18, -1: 9})
+date interval +1.274130084 +10.863852769
+omit date +4.781755052 +6.949446930
+omit deployment +3.600551860 +7.088961130
+omit recorder +4.536354837 +7.047326464
+omit site +3.589146383 +6.693187722
+PASS
+known 69 encounters 57 date groups 207 slots
+R minus control, split into no support, count and D +12.077294686 +5.314009662 +5.732630304 +1.030654720
+D split into missing overlap, availability and conditional -0.440705408 +0.526190192 +0.945169936
+raw call control difference +30.434782609 +18.357487923 +12.077294686 conditional 75 +18.666666667
+fits call control difference +11.440995855 +10.410341135 +1.030654720 conditional 75 +2.844607026
+time call control difference +26.601670499 +22.748302422 +3.853368077 conditional 75 +10.635295892
+two call control difference +1.447524940 +1.455115072 -0.007590132 conditional 75 -0.020948765
+edges call control difference +11.674804090 +11.458477111 +0.216326979 conditional 55 +0.814176085
+prior D +0.239155678 far D 172 +0.148424512
+sign counts Counter({0: 49, 1: 11, -1: 9})
+date interval -2.791453889 +5.118407339
+omit date -0.234373226 +1.756595720
+omit deployment -1.305072923 +2.927302854
+omit recorder -1.305072923 +4.064242902
+omit site -1.074975871 +1.958265004
+INCONCLUSIVE

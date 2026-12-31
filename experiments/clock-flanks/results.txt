@@ -1,0 +1,36 @@
+768 small envelopes and all associated matchings passed
+repair m ppm error veto A Bpre Bpost cap0pre cap0post cap1pre cap1post fixed_pre fixed_post total margin offset_ms
+sum 20 50 1/2 0 1813 14 273 8 81 14 271 14 271 285 6 4334505891/2990
+rows available before/after, contributing before/after 1 42 1 42
+drop one rows margin:count 0:1 6:42
+clusters available before/after, contributing before/after 1 23 1 23
+drop one clusters margin:count 0:1 6:23
+two-step corrected adjacent gaps ms 22065112317/2990000 2187317/5980
+metric observed median p95 max n_ge
+margin 6 -63.0 -46 -30 0
+total 285 19.0 35 51 0
+before 14 0.0 5 10 0
+after 271 18.0 35 51 0
+sum 40 50 1/2 0 1813 14 273 11 141 14 272 14 272 286 3 4334465891/2990
+sum 100 50 1/2 0 1813 14 273 13 197 14 272 14 272 286 1 4334345891/2990
+sum 20 0 1/2 0 1813 14 273 8 74 14 271 14 271 285 6 4334505891/2990
+sum 20 200 1/2 0 1813 14 273 8 100 14 272 14 271 285 6 4334505891/2990
+sum 20 50 1 0 1813 14 273 8 85 14 271 14 271 285 6 4334502901/2990
+sum 20 50 1/2 1 1761 14 253 8 69 14 248 14 248 262 6 4334505891/2990
+s01 20 50 1/2 0 1813 14 273 8 81 14 271 14 271 285 6 4334505891/2990
+rows available before/after, contributing before/after 1 42 1 42
+drop one rows margin:count 0:1 6:42
+clusters available before/after, contributing before/after 1 23 1 23
+drop one clusters margin:count 0:1 6:23
+two-step corrected adjacent gaps ms 22065112317/2990000 2187317/5980
+metric observed median p95 max n_ge
+margin 6 -63.0 -46 -30 0
+total 285 19.0 35 51 0
+before 14 0.0 5 10 0
+after 271 18.0 35 51 0
+s01 40 50 1/2 0 1813 14 273 11 141 14 272 14 272 286 3 4334465891/2990
+s01 100 50 1/2 0 1813 14 273 13 197 14 272 14 272 286 1 4334345891/2990
+s01 20 0 1/2 0 1813 14 273 8 74 14 271 14 271 285 6 4334505891/2990
+s01 20 200 1/2 0 1813 14 273 8 100 14 272 14 271 285 6 4334505891/2990
+s01 20 50 1 0 1813 14 273 8 85 14 271 14 271 285 6 4334502901/2990
+s01 20 50 1/2 1 1761 14 253 8 69 14 248 14 248 262 6 4334505891/2990

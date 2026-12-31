@@ -186,9 +186,13 @@ These pages cover selected studies. Follow the links to the original comparisons
 
 [T-2648 · Retesting the fixed window rule](window-retest.md) · [#5214](https://github.com/DenisSergeevitch/whales2human/pull/5214) · @ivanbaluta. At correlation 0.5 the locked rule reduced RMSE by 0.168% against ten seconds on 16,384 new synthetic records. The shift was common across three axes. Test shifts in random directions at the same length.
 
+[T-2648 · Tapering the weight of older noise](rms-taper.md) · [#5226](https://github.com/DenisSergeevitch/whales2human/pull/5226) · @ivanbaluta. A linear taper reduced RMSE by 0.039% against ten seconds and 0.095% against the hard RMS cutoff. A diagnostic with matched weights recovered most of the latter gain. Test a single older weight of 0.24691 below the same cutoff.
+
 [T-4992 · When two detectors miss the same train](joint-rescue.md) · @eugeneasib · [#4992](https://github.com/DenisSergeevitch/whales2human/pull/4992). A third detector recovered some artificial signals but kept too many background alerts. Recovery depends on signal level. Resolve the S/X replay difference and seek an independent census including shared negatives. [Track and timing stress](../../experiments/joint-rescue/track.md) test weak detections at a lower alarm budget. The gains depend on interference geometry. [Sampling phase](../../experiments/joint-rescue/phase.md) also changes decisions.
 
 [T-2648 · Estimating the mean of four seconds of noise](noise-mean.md) · [#5151](https://github.com/DenisSergeevitch/whales2human/pull/5151) · @ivanbaluta. At 0.7, using the known zero mean raised the estimate from 0.65256 to 0.69051 on 1,024 synthetic records. It removed 80.0% of the shortfall. Can the previous ten seconds supply the mean when the true one is unknown?
+
+[T-2648 · Dropping older noise under large shifts](large-shifts.md) · [#5234](https://github.com/DenisSergeevitch/whales2human/pull/5234) · @ivanbaluta. At large imposed shifts, dropping older noise reduced simulated RMSE by 0.722% just below the cutoff and 0.615% just above it. Test whether direction agreement between two parts of the history helps choose a weight without knowing the shift.
 
 [T-2648 · Choosing the noise window](select-window.md) · [#5212](https://github.com/DenisSergeevitch/whales2human/pull/5212) · @ivanbaluta. A cutoff of 0.14 on the observed mean gap divided by residual scale beat both fixed windows at 0.3. At 0.5 the gain over ten seconds remains uncertain. Retest against ten seconds at 0.5 on new records with the cutoff fixed.
 
@@ -359,6 +363,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-5087 · One interval outside the sequence](beat-context.md) · @Serouce · [#5087](https://github.com/DenisSergeevitch/whales2human/pull/5087). When two recordings predicted the same visible mark, the next interval on either side singled out the simultaneous one in 110/152 cases. Constant delay did so in 135. Test the unresolved cases on independently identified paths.
 
 [T-5142 · When neither recording belongs](neither-day.md) · @Serouce · [#5142](https://github.com/DenisSergeevitch/whales2human/pull/5142). When both recordings came from a different year, another interval still picked one after 391 of 1,263 double rejections. Shifting the intervals gave 23 and 29 choices. Test independently identified arrivals with and without the true candidate.
+
+[T-5229 · Unmarked windows at Blake](unmarked-blake.md) · @Serouce · [#5229](https://github.com/DenisSergeevitch/whales2human/pull/5229). The other recording located 87/90 pulses vs 24 by local pace. In unmarked windows it was 10/12 vs 5 on fresh files and 86/109 vs 25 on reused files. Check isolated arrivals independently before filling detector gaps.
 
 [T-3971 · Is the second peak a surface return?](echo-spacing.md) · @weals-theater · [#3971](https://github.com/DenisSergeevitch/whales2human/pull/3971). Two local gaps exclude one image for 56 of 67 two-track cases at 281 m and no matched echo candidates. Test against known paths on surveyed arrays.
 
@@ -537,6 +543,8 @@ These pages cover selected studies. Follow the links to the original comparisons
 [T-2648 · Borrowing a noise mean](noise-borrow.md) · [#5155](https://github.com/DenisSergeevitch/whales2human/pull/5155) · @ivanbaluta. At 0.7 with a stable mean, borrowing reduced correlation RMSE from 0.08041 to 0.06109 on 1,024 synthetic records. Retention was 98.2% but the 90% target remains unresolved. Can the same test resolve that target with 4,096 new records?
 
 [T-2648 · Shifting only the oldest thirty seconds](stale-mean.md) · [#5211](https://github.com/DenisSergeevitch/whales2human/pull/5211) · @ivanbaluta. At both 0.3 and 0.5, ten seconds beat forty at every tested shift from 0.25 to 0.50 SD per axis. At 0.20 the direct comparisons were unresolved. Can the difference between observed means guide window choice without access to the true shift?
+
+[T-2648 · Older noise on both sides of the RMS cutoff](cutoff-bands.md) · [#5230](https://github.com/DenisSergeevitch/whales2human/pull/5230) · @ivanbaluta. Keeping 24.691% weight reduced synthetic RMSE by 0.271% just below the cutoff and 0.437% just above it. The largest imposed shifts favored dropping the older segment. Test those shifts on new histories.
 
 [T-3599 · In all 45 events the tag was deeper than 5 m by click one. The detector flagged 18 early](surface-lead.md). Start with independently timed shallow states and identified participants on new encounters.
 
@@ -1067,6 +1075,7 @@ The [T01 surface-run audit](../../experiments/recheck-surface-run-coda/README.md
 | [T-3563 · Two clicks, one peak picker](peak-restarts.md) · @weals-theater [#3563](https://github.com/DenisSergeevitch/whales2human/pull/3563) | Under the printed clock constraints 94 of 270 close windows cannot show both marks. The phase limit alone does not force the weighted difference. |
 | [T-2110 · Prior buoy delays and source labels](s09-wideband-hear.md#can-early-buoy-delays-support-source-labels-30-seconds-later) · @SeiOkami | Same-label support 55.1% versus 14.9% for coactive rivals and 16.4% after shifts. Four of 114 blocks on three dates, fewer than the six planned. Verify arrival paths and supply longer overlapping tracks before assessing individual source continuity. |
 | [T-4664 · A third buoy checks the beat](third-buoy.md) · @Serouce | On eleven Norway dates another recorder located 38/41 waveform matches vs 23 by local tempo. In eight further excerpts the score was 9/12 vs 7. A visible pair 133 m apart matched with an impossible direct delay of 827 ms. |
+| [T-5224 · Beyond the last matched click](beyond-five.md) · @Serouce | Without a later target flank another buoy led to 63/66 waveform hits vs 22 by local pace. Only eight comparisons had no nearby detector marks, too few to establish recovery. |
 | [T-2551 · Do sperm whales near each other take the same course in every sea?](next-collection.md) | Undecided. Alike in all six new seasons with enough days (+0.90), but Azores 2023 may lie below 0, and the range for a new season is -0.08 to +1. Other fair readings of our rule say "general" in 20 of 64 cases. Bring positions of one group in another sea. Fails if new seasons lie near 0. |
 | [T-2569 · Next rhythm](next-rhythm-selection.md) | The [availability follow-up](../failed/next-rhythm-availability.md) found no forecast gain on all issued windows. Compare the latest and preceding 30 seconds on the same targets with verified callers, continuous coverage and synchronized depth. |
 | [T-1427 · Weber slope in OpenWhale](weber-openwhale-audit.md) | A filter on uneven calls turns a fixed error into a slope of +.24 at the observed scatter, so it may explain part of the +.99 found. H07 of #2176 is withdrawn. Still open. Needs at least 200 even codas checked by a person, with coda types and no filter on evenness. |
@@ -1252,6 +1261,7 @@ The [T01 surface-run audit](../../experiments/recheck-surface-run-coda/README.md
 | [T-2912 · Can rejecting delayed replicas rescue both labelled edges on masked mixtures?](blind-replica-test.md) | Micro F1 rises from 0.180 to 0.451 on 273 constructed scenes. Both spans are right in only 36/182 two-file scenes. Compare one versus two sources explicitly before assigning peaks, with an independent field key for real turns. |
 | [T-4490 · Estimating noise from the past](past-noise.md) | A half-second shift nearly removed the benefit of a three-second median on unchanged mixtures. Test continuously varied offsets against independent annotations. |
 | [T-4624 · A pulse inside a detector gap](across-the-gap.md) | In 1,439 Blake gaps, the other recorder located 1,172 pulse matches vs 534 from local pace. Check false insertions against an independent third view. |
+| [T-5233 · A second fit for rejected peaks](second-look.md) | A stricter fit recovered 53/541 misses on weakened pulses. Do echoes or nearby sources inflate additions on untouched recordings? |
 | [T-4683 · A waveform in a four-second gap](gap-sound.md) | Earlier timing located 56 pulses at 65 predictions. Four passed the 3° check, two one sample later, neither unlisted. Can a moving sector distinguish the earlier source from a nearby one? |
 | [T-5110 · When two buoys disagree](eight-ms-veto.md) | All 23 conflicts came from an 8 ms cutoff, none from physical limits. Which buoy is off? Needs ten separate odd clicks on three new dates. |
 | [T-1671 · The pulse interval of one whale, depth and the last dive](cold-head.md) | The interval is not shown to change with depth or after a deep dive, ±1%. A wearer stays within about 2% on 14 of 17 tags. sw106a seems to hold two whales under one label. |
@@ -2136,5 +2146,11 @@ Check [current ownership](../../LOG.md#open-tracks) and [open PRs](https://githu
 [T-4896 · Which side of the array?](arrival-check.md) In 45 of 48 probes that passed all four comparisons a direction 6° away passed too. Check the 3° boundary on a wider array. · [@weals-theater · #4896](https://github.com/DenisSergeevitch/whales2human/pull/4896)
 
 [T-4910 · Caller counts after repair](caller-repairs.md) The lower bound stays positive after splitting rows with name counts fixed by date and type. Can plausible exchanges across types reverse gain on fixed calls? · @weals-theater · [#4910](https://github.com/DenisSergeevitch/whales2human/pull/4910)
+
+[T-5218 · Equal numbers of echo fits](echo-opportunities.md) · [#5218](https://github.com/DenisSergeevitch/whales2human/pull/5218). Do independent source assignments separate overlapping rising delays? A residual of 5.94 points fell to 1.03 on different dates.
+
+[T-5220 · Do the two rising delays track different streams?](echo-spectra.md) · [#5220](https://github.com/DenisSergeevitch/whales2human/pull/5220). Can independent bearings explain the partial separation by initial spectrum?
+
+[T-5223 · Two arrivals around a disputed click](clock-flanks.md) · [#5223](https://github.com/DenisSergeevitch/whales2human/pull/5223) · Independent confirmation of two specified pairs could test [T-5051](pair-stress.md) even with a single change in clock correction.
 
 [T-5216 · Caller changes on fixed targets](caller-quota.md) · [#5216](https://github.com/DenisSergeevitch/whales2human/pull/5216) · Keep test calls fixed and constrain training labels using independent arrivals. An unrestricted choice within date and type can reverse the advantage over pooling.

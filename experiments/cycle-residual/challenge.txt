@@ -1,0 +1,184 @@
+descriptive checks, attachment margins at first and last edges s +120.033984182 +62.759362343
+target tags minutes marks multiple first-duration-missing first-crosses-issue 16 29 74 17 0 2
+original mark categories [('', 21), ('coda', 50), ('coda?', 3)]
+missing GMT / maximum discrepancy s 0 +0.040634680
+deployment pairs sharing UTC dates 6 across blocks 0 blocks 23
+16_134 16_135 spans overlap 0 same block 1
+16_135 16_136 spans overlap 0 same block 1
+19_243 19_244 spans overlap 0 same block 1
+19_244 19_245 spans overlap 1 same block 1
+19_253 19_254 spans overlap 0 same block 1
+19_254 19_255 spans overlap 1 same block 1
+influential sw17_186b reference minute 521 earlier matches 5
+depth m, a-3 a-2 a-1 a a+1 a+2 29.97 118.24 196.45 271.52 347.87 433.35
+relative to issue s, first mark, last earlier endpoint -44.600000000 -2940.000000000
+time since earlier reference minutes 454 386 314 151 67
+prior ship history 0
+ship changes relative to issue s, Session UPAS SON-positive flag
+-120.00 Post NSS - 0 0
+360.00 HPAS - 0 1
+480.00 HPAS - 1 1
+gap targets links unique reused peak multiplicity 54 15 57 57 0 1
+overlapping pairs of distinct earlier outcomes 4
+earlier outcomes with new mark between their issue and endpoint 1
+min seconds to issue / mark / 30m / 3m histories +2220.000000000 +2168.000000000 +300.000000000 +1920.000000000
+overlap history minutes / links / max seconds 60 3 +720.000000000
+overlap history minutes / links / max seconds 30 0 +0.000000000
+overlap history minutes / links / max seconds 3 0 +0.000000000
+overlaps with ship flag 0 largest grid deviation s / UTC discrepancy s +0.000000000 +0.000000000
+
+ gap 54 n days changed earlier-days 28 14 15 11
+rule MSE relative-to-offset outside clipped-MSE wins/ties/losses vs offset
+baseline +0.206137008 +0.018138228 0 +0.206137008 5 3 6
+offset +0.187998780 +0.000000000 0 +0.187998780 0 14 0
+copy +0.119459240 -0.068539540 0 +0.119459240 7 3 4
+plus +0.114331041 -0.073667739 0 +0.114331041 7 3 4
+transfer +0.115574698 -0.072424082 0 +0.115574698 7 3 4
+fitted +0.129600038 -0.058398742 0 +0.129600038 7 3 4
+D optimal-lambda paired A0 A1 trained-gain recalibrated-gain copy-gain -0.072424082 +1.000000000 +0.028291800 +0.018138228 +0.001147019 +0.003253356 +0.000816807 +0.005128200
+influential y b b+c b+h copy b+learned*h share-of-D +1.000000000 -0.061916184 +0.009847236 +0.624882095 +0.633333333 +0.419424249 +0.828147044
+excluded additional omissions / eligible / minimum days 33 33 10
+difference negative zero positive min max additional-day-at-min at-max
+D 33 0 0 -0.090249354 -0.024865327 16_135 17_186
+full 33 0 0 -0.090249354 -0.019751853 16_135 17_186
+trained 33 0 0 -0.077743308 -0.023728998 16_135 17_186
+copy 33 0 0 -0.087347129 -0.014883700 16_134 17_186
+copy_gain 2 0 31 -0.001078099 +0.010339540 16_134 19_254
+A1 5 0 28 -0.004676987 +0.006226987 16_135 19_254
+trained_gain 3 0 30 -0.003105785 +0.008237446 16_135 19_254
+clip_copy 33 0 0 -0.087347129 -0.014883700 16_134 17_186
+clip_transfer 33 0 0 -0.090249354 -0.019751853 16_135 17_186
+clip_fitted 33 0 0 -0.077743308 -0.023728998 16_135 17_186
+clip_copy_gain 2 0 31 -0.001078099 +0.010339540 16_134 19_254
+excluded 17_186 additional omissions / eligible / minimum days 32 32 9
+difference negative zero positive min max additional-day-at-min at-max
+D 32 0 0 -0.033437311 -0.003393238 16_135 16_130
+full 31 0 1 -0.029689197 +0.003276041 16_135 16_130
+trained 32 0 0 -0.032623840 -0.001659761 16_135 16_130
+copy 31 0 1 -0.025065681 +0.008739956 16_135 16_130
+copy_gain 3 0 29 -0.001188797 +0.004391603 16_135 19_254
+A1 24 0 8 -0.003010381 +0.002206580 16_135 19_254
+trained_gain 6 0 26 -0.003154227 +0.007033410 16_135 16_130
+clip_copy 31 0 1 -0.025065681 +0.008739956 16_135 16_130
+clip_transfer 31 0 1 -0.029689197 +0.003276041 16_135 16_130
+clip_fitted 32 0 0 -0.032623840 -0.001659761 16_135 16_130
+clip_copy_gain 3 0 29 -0.001188797 +0.004391603 16_135 19_254
+
+ gap 54 omit 17_186 n days changed earlier-days 27 13 14 10
+rule MSE relative-to-offset outside clipped-MSE wins/ties/losses vs offset
+baseline +0.136161252 +0.003200335 0 +0.136161252 4 3 6
+offset +0.132960917 +0.000000000 0 +0.132960917 0 13 0
+copy +0.118077217 -0.014883700 0 +0.118077217 5 3 5
+plus +0.116093229 -0.016867688 0 +0.116093229 6 3 4
+transfer +0.113209064 -0.019751853 0 +0.113209064 6 3 4
+fitted +0.109231919 -0.023728998 0 +0.109231919 6 3 4
+D optimal-lambda paired A0 A1 trained-gain recalibrated-gain copy-gain -0.024865327 +0.700846884 +0.009320027 +0.003200335 -0.000159605 +0.000492160 -0.001282495 +0.001983989
+gap targets links unique reused peak multiplicity 80 15 54 54 0 1
+overlapping pairs of distinct earlier outcomes 4
+earlier outcomes with new mark between their issue and endpoint 1
+min seconds to issue / mark / 30m / 3m histories +3780.000000000 +3767.700000000 +1860.000000000 +3480.000000000
+overlap history minutes / links / max seconds 60 0 +0.000000000
+overlap history minutes / links / max seconds 30 0 +0.000000000
+overlap history minutes / links / max seconds 3 0 +0.000000000
+overlaps with ship flag 0 largest grid deviation s / UTC discrepancy s +0.000000000 +0.000000000
+
+ gap 80 n days changed earlier-days 28 14 15 11
+rule MSE relative-to-offset outside clipped-MSE wins/ties/losses vs offset
+baseline +0.206137008 +0.018138228 0 +0.206137008 5 3 6
+offset +0.187998780 +0.000000000 0 +0.187998780 0 14 0
+copy +0.120001155 -0.067997625 0 +0.120001155 7 3 4
+plus +0.113276253 -0.074722527 0 +0.113276253 7 3 4
+transfer +0.116086854 -0.071911925 0 +0.116086854 7 3 4
+fitted +0.130479823 -0.057518957 0 +0.130479823 7 3 4
+D optimal-lambda paired A0 A1 trained-gain recalibrated-gain copy-gain -0.071911925 +1.000000000 +0.030783645 +0.018138228 +0.002736262 +0.004860190 +0.001857100 +0.006724902
+
+ gap 80 omit 17_186 n days changed earlier-days 27 13 14 10
+rule MSE relative-to-offset outside clipped-MSE wins/ties/losses vs offset
+baseline +0.136161252 +0.003200335 0 +0.136161252 4 3 6
+offset +0.132960917 +0.000000000 0 +0.132960917 0 13 0
+copy +0.118185390 -0.014775527 0 +0.118185390 5 3 5
+plus +0.115245142 -0.017715775 0 +0.115245142 6 3 4
+transfer +0.113317237 -0.019643680 0 +0.113317237 6 3 4
+fitted +0.108916372 -0.024044545 0 +0.108916372 6 3 4
+D optimal-lambda paired A0 A1 trained-gain recalibrated-gain copy-gain -0.025094442 +0.694970507 +0.010836781 +0.003200335 +0.000796655 +0.001227185 -0.000462530 +0.002940249
+first annotations still open s +17.745000000 +32.340000000
+
+ completed first mark n days changed earlier-days 26 13 15 11
+rule MSE relative-to-offset outside clipped-MSE wins/ties/losses vs offset
+baseline +0.217873958 +0.016820802 0 +0.217873958 5 2 6
+offset +0.201053156 +0.000000000 0 +0.201053156 0 13 0
+copy +0.125138200 -0.075914956 0 +0.125138200 7 2 4
+plus +0.118366124 -0.082687032 0 +0.118366124 7 2 4
+transfer +0.120954847 -0.080098309 0 +0.120954847 7 2 4
+fitted +0.136367873 -0.064685282 0 +0.136367873 7 2 4
+D optimal-lambda paired A0 A1 trained-gain recalibrated-gain copy-gain -0.080098309 +1.000000000 +0.023621262 +0.016820802 +0.003011254 +0.004570015 -0.002805821 +0.006772076
+
+ completed first mark omit 17_186 n days changed earlier-days 25 12 14 10
+rule MSE relative-to-offset outside clipped-MSE wins/ties/losses vs offset
+baseline +0.143160164 +0.000132508 0 +0.143160164 4 2 6
+offset +0.143027656 +0.000000000 0 +0.143027656 0 12 0
+copy +0.124184928 -0.018842729 0 +0.124184928 5 2 5
+plus +0.123057031 -0.019970625 0 +0.123057031 5 2 5
+transfer +0.118911095 -0.024116562 0 +0.118911095 7 2 3
+fitted +0.114481912 -0.028545745 0 +0.114481912 7 2 3
+D optimal-lambda paired A0 A1 trained-gain recalibrated-gain copy-gain -0.029844923 +0.695827675 +0.004117942 +0.000132508 -0.000317955 -0.000508029 -0.004632547 +0.001127897
+
+ earlier n days changed earlier-days 28 14 15 11
+rule MSE relative-to-offset outside clipped-MSE wins/ties/losses vs offset
+baseline +0.032081019 +0.001293098 0 +0.032081019 5 3 6
+offset +0.030787921 +0.000000000 0 +0.030787921 0 14 0
+copy +0.038793755 +0.008005834 0 +0.038793755 6 3 5
+plus +0.037410154 +0.006622233 0 +0.037410154 5 3 6
+transfer +0.031509697 +0.000721775 0 +0.031509697 6 3 5
+fitted +0.034052144 +0.003264222 0 +0.034052144 5 3 6
+D optimal-lambda paired A0 A1 trained-gain recalibrated-gain copy-gain -0.001605760 +0.527410869 +0.000053870 +0.001293098 -0.000137563 +0.000802347 -0.000703216 +0.001383602
+
+ earlier omit 17_186 n days changed earlier-days 27 13 14 10
+rule MSE relative-to-offset outside clipped-MSE wins/ties/losses vs offset
+baseline +0.035210066 +0.001649365 0 +0.035210066 4 3 6
+offset +0.033560701 +0.000000000 0 +0.033560701 0 13 0
+copy +0.041453761 +0.007893060 0 +0.041453761 6 3 4
+plus +0.039361547 +0.005800846 0 +0.039361547 4 3 6
+transfer +0.033705015 +0.000144314 0 +0.033705015 6 3 4
+fitted +0.037105059 +0.003544358 0 +0.037105059 5 3 5
+D optimal-lambda paired A0 A1 trained-gain recalibrated-gain copy-gain -0.001885127 +0.568909793 +0.000627392 +0.001649365 +0.000352014 +0.001235808 -0.000580179 +0.002092214
+
+ years n days changed earlier-days 7 4 6 4
+rule MSE relative-to-offset outside clipped-MSE wins/ties/losses vs offset
+baseline +0.158850922 +0.046944394 0 +0.158850922 2 0 2
+offset +0.111906528 +0.000000000 0 +0.111906528 0 4 0
+copy +0.069428830 -0.042477698 0 +0.069428830 3 0 1
+plus +0.115467075 +0.003560547 1 +0.114778357 2 0 2
+transfer +0.066236489 -0.045670039 0 +0.066236489 3 0 1
+fitted +0.066236489 -0.045670039 0 +0.066236489 3 0 1
+D optimal-lambda paired A0 A1 trained-gain recalibrated-gain copy-gain -0.057065701 +0.751313059 -0.030740351 +0.046944394 -0.054596915 -0.054596915 -0.028471888 -0.046038246
+
+ years omit 17_186 n days changed earlier-days 7 4 6 4
+rule MSE relative-to-offset outside clipped-MSE wins/ties/losses vs offset
+baseline +0.162420876 +0.027156215 0 +0.162420876 1 0 3
+offset +0.135264662 +0.000000000 0 +0.135264662 0 4 0
+copy +0.064918302 -0.070346359 0 +0.064918302 2 0 2
+plus +0.076800202 -0.058464459 0 +0.076800202 3 0 1
+transfer +0.061046721 -0.074217940 0 +0.061046721 3 0 1
+fitted +0.050643683 -0.084620979 0 +0.050643683 3 0 1
+D optimal-lambda paired A0 A1 trained-gain recalibrated-gain copy-gain -0.085125658 +0.762379738 -0.012526059 +0.027156215 -0.015491862 -0.003177980 -0.004502225 -0.011881900
+
+ neighbours n days changed earlier-days 28 14 15 11
+rule MSE relative-to-offset outside clipped-MSE wins/ties/losses vs offset
+baseline +0.204122624 +0.013739120 0 +0.204122624 5 3 6
+offset +0.190383503 +0.000000000 0 +0.190383503 0 14 0
+copy +0.119666154 -0.070717350 0 +0.119666154 7 3 4
+plus +0.117106876 -0.073276628 0 +0.117106876 7 3 4
+transfer +0.116013717 -0.074369786 0 +0.116013717 7 3 4
+fitted +0.131500173 -0.058883330 0 +0.131500173 7 3 4
+D optimal-lambda paired A0 A1 trained-gain recalibrated-gain copy-gain -0.074369786 +1.000000000 +0.022061747 +0.013739120 -0.001448409 +0.000670984 -0.002137990 +0.002559278
+
+ neighbours omit 17_186 n days changed earlier-days 27 13 14 10
+rule MSE relative-to-offset outside clipped-MSE wins/ties/losses vs offset
+baseline +0.134084302 -0.001852645 0 +0.134084302 4 3 6
+offset +0.135936947 +0.000000000 0 +0.135936947 0 13 0
+copy +0.118383644 -0.017553303 0 +0.118383644 5 3 5
+plus +0.120524956 -0.015411991 0 +0.120524956 6 3 4
+transfer +0.113781744 -0.022155203 0 +0.113781744 6 3 4
+fitted +0.109240327 -0.026696620 0 +0.109240327 6 3 4
+D optimal-lambda paired A0 A1 trained-gain recalibrated-gain copy-gain -0.028240624 +0.675574238 +0.001620114 -0.001852645 -0.004076884 -0.003759303 -0.005505881 -0.002141312

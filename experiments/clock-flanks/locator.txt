@@ -1,0 +1,65 @@
+original full A and B pools 1840 1763
+before ceilings A0/A1 excluding two A rows, then all A 8 14 8 14
+before B marks, impossible A0, multiple A at A1, mutual single, eligible 14 5 0 14 5
+after ceilings A0/A1 excluding two A rows, then all A 81 272 81 272
+after B marks, impossible A0, multiple A at A1, mutual single, eligible 274 145 57 200 116
+sum full A and B pools 1837 1759
+chain before/after 14 271 common interval ms 4334505891/2990 108363210879/74750 width ms 281802/37375
+fixed contacts, B with multiple A, A with multiple B, mutually single 314 29 28 254
+before ceilings A0/A1 excluding two A rows, then all A 8 14 8 14
+before B marks, impossible A0, multiple A at A1, mutual single, eligible 14 5 0 14 5
+after ceilings A0/A1 excluding two A rows, then all A 81 271 81 271
+after B marks, impossible A0, multiple A at A1, mutual single, eligible 273 144 56 202 118
+s01 full A and B pools 1837 1759
+chain before/after 14 271 common interval ms 4334505891/2990 108363210879/74750 width ms 281802/37375
+fixed contacts, B with multiple A, A with multiple B, mutually single 314 29 28 254
+before ceilings A0/A1 excluding two A rows, then all A 8 14 8 14
+before B marks, impossible A0, multiple A at A1, mutual single, eligible 14 5 0 14 5
+after ceilings A0/A1 excluding two A rows, then all A 81 271 81 271
+after B marks, impossible A0, multiple A at A1, mutual single, eligible 273 144 56 202 118
+stable locators before 5
+stable locators after 116
+locator A line/zero-based ordinal B line/zero-based ordinal 2163 12 2451 12
+B elapsed ms, contrast ms, maximum drift ms 7709.775000 227.036800 0.385489
+excess ms, primary and joint broad 197.895408 87.715181
+break-even ppm and spacing m 25714.788352 167.926818
+early-line error ms and worst of ten omissions 4.783333 6.761218
+locator A line/zero-based ordinal B line/zero-based ordinal 2166 0 2453 0
+B elapsed ms, contrast ms, maximum drift ms 5106.900000 220.200000 0.255345
+excess ms, primary and joint broad 191.188752 81.398956
+break-even ppm and spacing m 37480.010798 162.913592
+early-line error ms and worst of ten omissions 1.984547 2.698777
+A1 and both locators constant intersection ms 270906531627/186875 2167285022/1495
+A1 and both pass primary fixed offset 1
+sum
+far shifts, any two, named B with any A, fixed edges 582 149 5 0
+near shifts, any two, named B with any A, fixed edges 942 903 0 0
+s01
+far shifts, any two, named B with any A, fixed edges 582 149 5 0
+near shifts, any two, named B with any A, fixed edges 942 903 0 0
+post hoc
+original
+B0 scan m ppm error n A1 20 50 1/2 1 1
+B0 scan m ppm error n A1 40 50 1/2 1 1
+B0 scan m ppm error n A1 100 50 1/2 1 1
+first rival in union m line ordinal 108.909151 2164 2
+B0 scan m ppm error n A1 100 200 1 1 1
+first rival in union m line ordinal 106.549431 2164 2
+sum
+B0 scan m ppm error n A1 20 50 1/2 1 1
+B0 scan m ppm error n A1 40 50 1/2 1 1
+B0 scan m ppm error n A1 100 50 1/2 1 1
+first rival in union m line ordinal 108.909151 2164 2
+B0 scan m ppm error n A1 100 200 1 1 1
+first rival in union m line ordinal 106.549431 2164 2
+links order A-before A-target A-after B-before B-target B-after 2185 2186 2188 2473 2474 2476
+mend --by-time 2185 2186 2188 2473 2474 2476
+s01
+B0 scan m ppm error n A1 20 50 1/2 1 1
+B0 scan m ppm error n A1 40 50 1/2 1 1
+B0 scan m ppm error n A1 100 50 1/2 1 1
+first rival in union m line ordinal 108.909151 2164 2
+B0 scan m ppm error n A1 100 200 1 1 1
+first rival in union m line ordinal 106.549431 2164 2
+links order A-before A-target A-after B-before B-target B-after 2185 2186 2188 2473 2474 2476
+mend --by-time 2185 2186 2188 2473 2474 2476
