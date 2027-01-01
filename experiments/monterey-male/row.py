@@ -97,6 +97,14 @@ def tell():
     print(f"   from one visit to the next the spacing changed by more than 0.25 ms in {100 * np.mean(np.abs(np.diff(visits)) > 0.25):.0f}% of {len(visits) - 1} cases")
     late = d[(d.date >= "2026-09-01") & (d.date <= "2026-11-30")]
     print(f"September to November 2026: {len(late)} measured days, {int(late.ms.between(LOW, HIGH).sum())} with {LOW} to {HIGH} ms")
+    june = d[d.date.between("2026-06-11", "2026-06-25")]
+    print(f"11 to 25 June 2026: {len(june)} measured days, {int(june.ms.between(7.4, 8.0).sum())} with 7.4 to 8.0 ms")
+    print(f"{int((q.spacing_ms > 9.6).sum())} of {len(q):,} trains are over 9.6 ms, outside of the picture")
+    x = row.ms.median()
+    print(f"the middle of the row, {x:.2f} ms, is a whale of {5.736 + 1.258 * x:.1f} or {8.593 + 0.9016 * x:.1f} m by the two formulas of ../monterey-lengths/lengths.py")
+    full = days[days.date.between("2025-10-01", "2026-01-31")]
+    ms = d.set_index("date").ms.reindex(full.date[full.whales == 1])
+    print(f"October 2025 to January 2026: {len(full)} days with sound, {len(ms)} with whales. Of these {int(ms.between(LOW, HIGH).sum())} have the band, {int((ms.notna() & ~ms.between(LOW, HIGH)).sum())} another large spacing and {int(ms.isna().sum())} none")
     sizes, wander = before(d)
     print(
         f"made-up years: {len(sizes)} visits before the row give the sizes, {100 * np.mean((sizes >= LOW) & (sizes <= HIGH)):.0f}% of them {LOW} to {HIGH} ms. A day wanders by {wander:.2f} ms. A row like this is one of {n} measured days on one hydrophone with {hit} within {BAND} ms, anywhere in the eleven years"

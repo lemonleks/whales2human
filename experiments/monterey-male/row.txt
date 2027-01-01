@@ -10,6 +10,10 @@ earlier times of 155 days: at most 29 measured days. Of those with 20 or more th
    most measured days one after the other with it: 16 before, 2023-04-15 to 2023-08-31, and 38 in the row, 2025-10-05 to 2025-12-02
    from one visit to the next the spacing changed by more than 0.25 ms in 74% of 180 cases
 September to November 2026: 38 measured days, 26 with 8.5 to 9.0 ms
+11 to 25 June 2026: 14 measured days, 13 with 7.4 to 8.0 ms
+46 of 1,993 trains are over 9.6 ms, outside of the picture
+the middle of the row, 8.80 ms, is a whale of 16.8 or 16.5 m by the two formulas of ../monterey-lengths/lengths.py
+October 2025 to January 2026: 123 days with sound, 115 with whales. Of these 63 have the band, 8 another large spacing and 44 none
 made-up years: 181 visits before the row give the sizes, 39% of them 8.5 to 9.0 ms. A day wanders by 0.09 ms. A row like this is one of 95 measured days on one hydrophone with 87 within 0.5 ms, anywhere in the eleven years
    one male at a time, sizes that have nothing to do with each other
       stay   2 days on average:  0.0% of 4,000 histories

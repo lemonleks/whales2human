@@ -2,7 +2,7 @@
 
 31 December 2026, @lemonleks, [#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN). We saw this in a table that was made for [other questions](../../experiments/monterey-2026/README.md). So it is a lead and no result. A forecast for this winter is fixed below.
 
-**From 9 September 2025 to 10 February 2026 MBARI's hydrophone off Monterey, California, could measure large sperm whales on 95 of 155 days. On 87 of these 95 the time between the pulses of their clicks, the median of the day, was 8.5 to 9.0 ms.** This time grows with the head, and here it is that of a male of about 16.5 m. Large means 7 ms or more. In the ten years before, large whales were measured on 29 days at most in as long a time, and from one visit to the next the spacing mostly changed.
+**From 9 September 2025 to 10 February 2026 MBARI's hydrophone off Monterey, California, could measure large sperm whales on 95 of 155 days. On 87 of these 95 the time between the pulses of their clicks, the median of the day, was 8.5 to 9.0 ms.** This time grows with the head, and here it is that of a male of 16.5 or 16.8 m, by two formulas. Large means 7 ms or more. In the ten years before, large whales were measured on 29 days at most in as long a time, and from one visit to the next the spacing mostly changed.
 
 **The size is not new, only how long it lasts.** 8.5 to 9.0 ms is the commonest large spacing here: 116 of the 323 measured days before had it. In 2023, on the second hydrophone, 16 measured days one after the other had it, from 15 April to 31 August, and that was the most. In the row it was 38.
 
