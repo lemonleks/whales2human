@@ -109,17 +109,26 @@ def rows(path):
 
 
 def check():
-    """Of each finished whale and minute: was it known at the end of that minute, and with the same pace?"""
-    tracks, lost, pace, turn, late = 0, 0, [], [], collections.Counter()
+    """Of each finished whale and minute: was it known at the end of that minute, and with the same pace? And of each known whale: was it alone, and what came next?"""
+    tracks, lost, pace, turn, late, after, seen = 0, 0, [], [], collections.Counter(), collections.Counter(), []
     for path in sorted((HERE / "minutes").glob("*.csv.gz")):
-        now = {}
+        now, later = {}, {}
         for r in rows(HERE / "known" / path.name):
             tracks += 1
             lost += r["later"] == ""
+            later[r["recording"], r["known"], r["whale"]] = r["later"]
             if r["later"]:
                 now[r["recording"], r["later"], r["known"]] = r["whale"]
         then = {(r["recording"], r["whale"], r["minute"]): r for r in rows(HERE / "known-minutes" / path.name) if r["minute"] == r["known"]}
-        begin, full = {}, {r["recording"]: int(r["seconds"]) // 60 for r in rows(HERE / "recordings" / path.name)}
+        seconds = {r["recording"]: int(r["seconds"]) for r in rows(HERE / "recordings" / path.name)}
+        begin, full = {}, {k: n // 60 for k, n in seconds.items()}
+        finished = {(r["recording"], r["whale"], int(r["minute"])): r["clicks"] != "0" for r in rows(path)}
+        many = collections.Counter((recording, minute) for (recording, _, minute), clicks in finished.items() if clicks)
+        clicking = [(recording, int(minute), later[recording, minute, whale]) for (recording, whale, minute), r in then.items() if r["clicks"] != "0"]
+        for recording, minute, name in clicking:
+            end = seconds[recording] < 60 * (minute + 2)
+            after["the recording ends" if end else "in no finished track" if not name else {None: "not followed any more", False: "silent", True: "has a next minute"}[finished.get((recording, name, minute + 1))]] += 1
+        seen += [(n, many[k]) for k, n in collections.Counter(c[:2] for c in clicking).items()]
         for r in rows(path):
             first = begin.setdefault((r["recording"], r["whale"]), int(r["minute"]))
             if r["clicks"] == "0" or int(r["minute"]) >= full[r["recording"]]:
@@ -137,6 +146,9 @@ def check():
     pace, turn = np.array(pace), np.array(turn)
     print(f"{len(pace)} minutes with a pace then and in the finished table: the same in {np.mean(pace < 0.0005):.1%}, more than 5% apart in {np.mean(pace > 0.05):.1%}")
     print(f"their bearings: within 1 degree in {(turn <= 1).sum()} of them, {turn.max():.1f} apart at the most")
+    known, there = np.array(seen).T
+    print(f"{len(known)} moments with a whale that is known and clicking: in {np.mean(there > known):.0%} the finished table has more in that minute. Of {(known == 1).sum()} known alone {np.mean(there[known == 1] > 1):.0%} were not")
+    print(f"{after.total()} times a whale was known and clicking, and the minute after: " + ", ".join(f"{k} {n}" for k, n in after.most_common()))
 
 
 if __name__ == "__main__":
