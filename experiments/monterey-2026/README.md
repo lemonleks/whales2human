@@ -21,7 +21,7 @@ The rules were fixed before a day was counted, and each question was counted onc
 | **Are there more days with whales after El Niño?** February to July 2024 against 2023, the same dates | On 6.8 points more of the dates of 2024 than of 2023 the detector found rows of clicks, 82 against 71 of 162 | **The line was not reached.** We had asked for 16 points, and for more days with whales in four of the six months. It was three |
 | **Are the clicks faster in winter?** Winter is November to April | The trains of clicks that we can follow were faster in winter in the new years, too: 0.77 s from click to click, in summer 0.85. That is 0.906 times the summer, 9,696 of 10,000 drawings are below 1 | **Held, but the season is not told apart from the change of the hydrophone.** Within each of the two, taken together, it is 0.933 times the summer, and 9,033 of 10,000 are below 1. We had asked for 9,500 |
 | **Do we measure large whales again?** | Large spacings that agree within a day were measured again in winter and in summer: 59% of the pairs agree, by chance it would be 31% at most | **Held in both seasons** |
-| Are they smaller in winter? | The spacings did not differ beyond doubt: −0.13 ms (−0.41 to +0.18) | **Open** |
+| Are they smaller in winter? | The spacings did not differ beyond doubt: −0.13 ms (−0.41 to +0.18). Until August 2024 winter has 0.8 ms less, since April 2025 0.1 ms more | **Open** |
 | Do fast clicks mean a small whale? | Large spacings are seen less often in fast trains, 0.52 times as often (0.34 to 0.71). Among the trains with a large spacing more than one in ten has a pace of 0.8 s or less, 33% (28 to 39) | **Held, both.** The same if drawings without an answer count against it, there were none |
 | **Is the large male that we hear later the same one?** | Of the pairs of trains with a large spacing 52% fit the narrow part of our model if they are 6 to 18 hours apart (40 to 65), and 38% if they are 2 to 5 days apart (20 to 56) | **Neither rule held.** We had asked for more than 50% and less than 40%, limits included |
 
@@ -37,7 +37,7 @@ The rules were fixed before a day was counted, and each question was counted onc
 
 **The pace: it hangs on a few visits.**
 
-- All six visits slower than 1.2 s were in summer. Without them winter is 0.964 times the summer, and without the visit of 22 August 2025 alone the rule would say "open"
+- All six visits slower than 1.2 s were in summer. Without them winter is 0.964 times the summer, 7,691 of 10,000, and without the visit of 22 August 2025 alone the rule would say "open"
 - We looked at the gaps of 202 of the 679 trains of these six. In two of them clicks may have been missed ([`between.txt`](between.txt))
 - By hydrophone winter is 0.933 and 0.932 times the summer, in the two full years 0.86 and 0.88. None of these alone reaches 9,500 of 10,000
 
