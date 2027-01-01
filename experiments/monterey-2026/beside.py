@@ -83,6 +83,10 @@ def pace(path):
         k = v[(v["first"] >= a) & (v["first"] < b)]
         p.compare(k, title) if k.winter.nunique() == 2 else print(f"{title}: one season has no visit")
     other = {v["first"][i]: k for i in v.index if (k := silent(p.compare, v.drop(i), "")) != said}
+    days = pd.read_csv(path).query("trains > 0").sort_values("date")
+    days["visit"] = np.cumsum(np.r_[True, np.diff((pd.to_datetime(days.date) - pd.Timestamp("2015-01-01")).dt.days) > 2])  # as in pace.py
+    slow = days[days.visit.isin(v.index[v.log > np.log(1.2)])]
+    print(f"the {slow.visit.nunique()} visits slower than 1.2 s have {slow.trains.sum()} trains on {len(slow)} days")
     print(f"by the rule: {said}. Without one of the {len(v)} visits it would be something else {len(other)} times: {other or 'never'}")
 
 

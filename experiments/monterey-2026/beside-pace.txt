@@ -2,4 +2,5 @@ All, as in the count: 47 visits in winter and 54 in summer, 0.77 and 0.85 s, win
 within each of the two hydrophones, together: 0.933 (95% limits 0.840 to 1.038), 9,033 of 10,000 drawings below 1
 May 2023 to April 2024: 21 visits in winter and 18 in summer, 0.71 and 0.83 s, winter over summer 0.858 (95% limits 0.718 to 1.037), 9,455 of 10,000 drawings below 1
 May 2025 to April 2026: 11 visits in winter and 14 in summer, 0.85 and 0.96 s, winter over summer 0.884 (95% limits 0.743 to 1.055), 9,212 of 10,000 drawings below 1
+the 6 visits slower than 1.2 s have 679 trains on 17 days
 by the rule: held. Without one of the 101 visits it would be something else 1 times: {'2025-08-22': 'open'}

@@ -1,4 +1,4 @@
-"""python3 months.py: months.png, the share of the counted days with whales in each month, from every-day.csv"""
+"""python3 months.py: months.png, the share of the counted days with whales in each month, from every-day.csv, and what the page says of the months (months.txt)"""
 
 import pathlib
 
@@ -37,4 +37,13 @@ for s in ax.spines.values():
     s.set_visible(False)
 f.subplots_adjust(left=0.06, right=0.84, top=0.94, bottom=0.02)
 f.savefig(HERE / "months.png", dpi=110)
-print(f"{len(q):,} days, {int(q.whales.sum()):,} with whales")
+new = q[q.date >= "2023"]
+print(f"{len(q):,} days, {int(q.whales.sum()):,} with whales. Since 2023 {len(new):,} and {int(new.whales.sum())}")
+month = q.assign(m=q.date.str[:7]).groupby("m").whales.agg(["sum", "size"])
+late, before = month.loc["2025-10":"2026-01"], month.loc[:"2024-08"]
+print(f"October 2025 to January 2026: {int(late['sum'].sum())} of {late['size'].sum()} days, by month {', '.join(f'{100 * x:.0f}' for x in late['sum'] / late['size'])}%")
+full = before.reindex(pd.period_range(before.index[0], before.index[-1], freq="M").astype(str)).rolling(4).sum()  # empty if one of the four has no sound
+best = (full["sum"] / full["size"]).idxmax()
+print(f"the best four months in a row on the first two hydrophones, to {best}: {full['sum'][best]:.0f} of {full['size'][best]:.0f} days")
+high = (month["sum"] / month["size"])[month["size"] >= LEAST].loc[:"2025-09"]
+print(f"the highest month before October 2025: {100 * high.max():.0f}%, {high.idxmax()}")

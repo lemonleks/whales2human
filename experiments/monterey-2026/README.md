@@ -83,7 +83,7 @@ python3 replay.py pace                       # from new-pace.csv
 python3 replay.py lengths                    # from trains.csv.gz
 python3 replay.py stay                       # the same, four minutes
 python3 beside.py pace new-pace.csv
-python3 months.py                            # the picture, with matplotlib
+python3 months.py                            # the picture and what is said of the months (months.txt), with matplotlib
 ```
 
 The four counts give the lines of `days.txt`, `pace.txt`, `lengths.txt` and `stay.txt`, `days` with three more that were added after it. From the sound it takes three days: [`scan.py`](../monterey-2016/scan.py) finds the clicks of a day, [`tables.py`](../monterey-2016/tables.py) writes the table, and [plan.md](plan.md#the-order) has the order of the steps. [`files.csv`](files.csv) names each file of MBARI with its size and ETag, and [`new-days.sha256`](new-days.sha256) the digest of each table.
