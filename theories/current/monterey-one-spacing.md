@@ -2,7 +2,9 @@
 
 31 December 2026, @lemonleks, [#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN). We saw this in a table that was made for [other questions](../../experiments/monterey-2026/README.md). So it is a lead and no result. A forecast for this winter is fixed below.
 
-**From 9 September 2025 to 10 February 2026 MBARI's hydrophone off Monterey, California, could measure large sperm whales on 95 of 155 days. On 87 of these 95 the time between the pulses of their clicks, the median of the day, was 8.5 to 9.0 ms.** This time grows with the head, and here it is that of a male of about 16.5 m. Large means 7 ms or more. In the ten years before, large whales were measured on 29 days at most in as long a time, and mostly each few days brought another spacing.
+**From 9 September 2025 to 10 February 2026 MBARI's hydrophone off Monterey, California, could measure large sperm whales on 95 of 155 days. On 87 of these 95 the time between the pulses of their clicks, the median of the day, was 8.5 to 9.0 ms.** This time grows with the head, and here it is that of a male of about 16.5 m. Large means 7 ms or more. In the ten years before, large whales were measured on 29 days at most in as long a time, and from one visit to the next the spacing mostly changed.
+
+**The size is not new, only how long it lasts.** 8.5 to 9.0 ms is the commonest large spacing here: 116 of the 323 measured days before had it. In 2023, on the second hydrophone, 16 measured days one after the other had it, from 15 April to 31 August, and that was the most. In the row it was 38.
 
 ![Each dot is a train of clicks with a large time between the pulses, July 2015 to December 2026, one line for each year. In most years a few dots stand together for a day or two, and the next ones stand at another height. From September 2025 to February 2026 they form one band at 8.5 to 9 ms](../../experiments/monterey-male/row.png)
 
@@ -10,7 +12,7 @@
 
 ## What must males do to make this?
 
-We made up our eleven years thousands of times, with the same measured days and with the sizes of the visits before, and looked for such a row anywhere in them.
+We made up our eleven years thousands of times, with the same measured days and with the sizes of the visits before, 39% of them in the band, and looked for such a row anywhere in them.
 
 | If the males | A row like this |
 | --- | ---: |
@@ -24,11 +26,14 @@ Both would be new to us. At known gathering places males were found to stay [for
 
 ## Is it the hydrophone?
 
-It has been there since April 2025, so this was our first thought. Three things speak against it:
+It has been there since April 2025, so this was our first thought. Four things speak against it:
 
+- **The second hydrophone heard the same spacing,** on 84 of 211 measured days, and for 16 of them one after the other
 - **Other large whales on it have other spacings.** From 11 to 25 June 2026 the middle was 7.4 to 8.0 ms on 13 of 14 measured days. In the clicks of all whales with another large spacing nothing stands at 8.65 to 8.95 ms ([`trace.txt`](../../experiments/monterey-male/trace.txt))
 - **There is a third pulse** at twice the time, in 228 trains of 79 days. With the time of another day it never comes out as high in 1,000 drawings. A single echo gives none
 - **Other loud sounds do not have it.** On days without a row of clicks one of 69 stretches has a large spacing
+
+What may come from the hydrophone is that there are so many more measured days than before. We do not know whether it hears farther than the second.
 
 ## Whose clicks?
 
@@ -38,7 +43,7 @@ What would tell is a dive. If you photographed a sperm whale in Monterey Bay whe
 
 ## The forecast, fixed now
 
-**From 2 December 2026 to 28 February 2027 at least 70% of the measured days will have their middle at 8.5 to 9.0 ms.** And there must be more of them than in 95 of 100 made-up winters with the same measured days, in which one male at a time stays for a week on average.
+**From 2 December 2026 to 28 February 2027 at least 70% of the measured days will have their middle at 8.5 to 9.0 ms.** And there must be more of them than in 95 of 100 made-up winters with the same measured days, in which one male at a time stays for a week on average. Before the row 36% of the measured days had the band.
 
 - With fewer than 20 measured days there is no answer. The program works out the second limit from the dates alone. Last winter it would have asked for 31 of 43 days, and there were 34
 - **If it holds,** the same size fills a second winter. That is not yet the same whale. **If not,** the band did not meet both limits, and this does not say who made the first one

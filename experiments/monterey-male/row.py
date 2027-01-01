@@ -88,6 +88,13 @@ def tell():
     print(
         f"earlier times of {len(inside)} days: at most {max(map(len, windows))} measured days. Of those with {LEAST} or more the best has {max((together(g.ms) / len(g), together(g.ms), len(g)) for g in windows)[1:]} within {BAND} ms, from {max(windows, key=lambda g: together(g.ms) / len(g)).date.iloc[0]}"
     )
+    band = old.ms.between(LOW, HIGH)
+    runs = [g for _, g in old[band].groupby((~band).cumsum()[band])]  # measured days one after the other
+    longest, now = max(runs, key=len), max((g for _, g in row[row.ms.between(LOW, HIGH)].groupby((~row.ms.between(LOW, HIGH)).cumsum()[row.ms.between(LOW, HIGH)])), key=len)
+    print(f"{LOW} to {HIGH} ms is no new size: {int(band.sum())} of {len(old)} measured days before had it, " + ", ".join(f"on hydrophone {h} {int(g.sum())} of {len(g)}" for h, g in band.groupby(old.hydrophone)))
+    print(f"   most measured days one after the other with it: {len(longest)} before, {longest.date.iloc[0]} to {longest.date.iloc[-1]}, and {len(now)} in the row, {now.date.iloc[0]} to {now.date.iloc[-1]}")
+    visits = before(d)[0]
+    print(f"   from one visit to the next the spacing changed by more than 0.25 ms in {100 * np.mean(np.abs(np.diff(visits)) > 0.25):.0f}% of {len(visits) - 1} cases")
     late = d[(d.date >= "2026-09-01") & (d.date <= "2026-11-30")]
     print(f"September to November 2026: {len(late)} measured days, {int(late.ms.between(LOW, HIGH).sum())} with {LOW} to {HIGH} ms")
     sizes, wander = before(d)

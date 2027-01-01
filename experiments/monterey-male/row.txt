@@ -6,6 +6,9 @@
    2026-01: 15 measured days, middle 8.87 ms
    2026-02: 9 measured days, middle 8.88 ms
 earlier times of 155 days: at most 29 measured days. Of those with 20 or more the best has (18, 21) within 0.5 ms, from 2023-03-21
+8.5 to 9.0 ms is no new size: 116 of 323 measured days before had it, on hydrophone 1 25 of 91, on hydrophone 2 84 of 211, on hydrophone 3 7 of 21
+   most measured days one after the other with it: 16 before, 2023-04-15 to 2023-08-31, and 38 in the row, 2025-10-05 to 2025-12-02
+   from one visit to the next the spacing changed by more than 0.25 ms in 74% of 180 cases
 September to November 2026: 38 measured days, 26 with 8.5 to 9.0 ms
 made-up years: 181 visits before the row give the sizes, 39% of them 8.5 to 9.0 ms. A day wanders by 0.09 ms. A row like this is one of 95 measured days on one hydrophone with 87 within 0.5 ms, anywhere in the eleven years
    one male at a time, sizes that have nothing to do with each other
