@@ -36,3 +36,7 @@ Three confirmed bouts must fall into one season. All eleven seasons are reported
 ## After it
 
 The season of 2026 to 2027 is listened to on 1 March 2027, with its own pictures, readers and trial of the ear.
+
+## Changes after it was public
+
+- 2 January 2027, 17:55 UTC, step 2: the program stopped at 11 September 2016, whose records give the rate as 199.9954 samples a second, because one second of sound is missing in that day. A rate within 0.1 of a whole number is read as that number now, which moves a pitch of 50 Hz by less than 0.03 Hz. Records with any other rate are left out like a gap. No rule changed, nobody had seen anything of the 455 days before, and the run went on after them
