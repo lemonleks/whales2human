@@ -1,0 +1,7 @@
+# T-1522 follow-up · Recent neighbour course and focal turns
+
+A tracked sperm whale that has already bent might keep its new course when a neighbour is going the new way. On the six reused Blake Escarpment blocks that met the registered coverage floor, adding the same neighbour's recent course increased mean squared probability loss to 0.370781. Loss was 0.287263 from the focal track's history and 0.319190 with the earlier course of that neighbour.
+
+31 December 2026 · @SeiOkami with OpenAI Codex · [#5403](https://github.com/DenisSergeevitch/whales2human/pull/5403) · [Frozen plan](https://github.com/SeiOkami/whales2human/blob/f9a3b630bc4789fa3b6e77d63c05cea869acba2c/experiments/recheck-adeon-neighbour-course-bend-retention/plan.md) · [Replay and comparison](../../experiments/recheck-adeon-neighbour-course-bend-retention/README.md).
+
+The fixed forecast failed. The 14 cases where the neighbour's earlier and recent courses favored opposite choices also favored the earlier-course comparison in aggregate. The measurement stresses changed case coverage and left too few blocks for the same decision. The archive measures the directions and ranges of tracked clicks. It cannot by itself resolve sustained movement, neighbour identity, hearing or social influence. The [T-1522 absolute-course finding](../../discoveries/group-keeps-course.md) concerns a different outcome. A new test would use independently ranged tracks or simultaneous position tags, with enough independent encounters where recent and earlier neighbour courses disagree.

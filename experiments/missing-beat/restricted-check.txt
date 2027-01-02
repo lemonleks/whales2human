@@ -1,0 +1,11 @@
+BLE2018-384 121708 rows agree
+(334, 6161, 530, 773, 502) double files, gaps, left, centre, right
+2022 15308 rows agree
+(94, 487, 41, 68, 25) double files, gaps, left, centre, right
+2023 8414 rows agree
+(62, 278, 17, 46, 7) double files, gaps, left, centre, right
+2024 12618 rows agree
+(85, 380, 29, 60, 18) double files, gaps, left, centre, right
+BLE 95% limits [2.9731 6.2075]
+NEC 95% limits [ 6.5642 11.8853]
+(2877, 2877) lists with at least four assigned marks, distinct lists

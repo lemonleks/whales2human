@@ -1,0 +1,51 @@
+depth 199a 1055
+depth 199b 799
+depth 199c 772
+depth 182a 1208
+depth 182b 752
+depth 186a 1004
+depth 186b 828
+depth 241a 1257
+depth 241b 0
+depth 244a 1890
+depth 245a 748
+depth 255b 1036
+depth 255c 491
+depth 259a 346
+depth 259b 1298
+parent 199a 199b 199c cases 18 depth 9 matched 9
+parent 182a 182b cases 15 depth 12 matched 11
+parent 186a 186b cases 1 depth 0 matched 0
+parent 241a 241b cases 15 depth 0 matched 0
+parent 244a 245a cases 1 depth 0 matched 0
+parent 255b 255c cases 3 depth 2 matched 2
+parent 259a 259b cases 1 depth 0 matched 0
+Nonfinite click rows {}
+tag 199a 7252
+tag 199b 22212
+tag 199c 28882
+tag 182a 143245
+tag 182b 71430
+tag 255b 130500
+tag 255c 105481
+coverage 199a 225 False 0 0 False
+coverage 199a 228 False 0 0 False
+coverage 199a 248 False 0 0 False
+coverage 199a 252 False 0 0 False
+coverage 199a 467 False 0 0 False
+lateness 199c 153 -0.53 266.88
+lateness 199c 104 -0.51 -0.46
+0 199a 199b 199c {('199a', 'short'): 5, ('199b', 'valid'): 1, ('199c', 'valid'): 3} (4, 1, 1) case/control totals [(1, 0)]
+lateness 182a 12 -0.53 -0.51
+lateness 182a 11 -0.31 0.06
+0 182a 182b {('182a', 'valid'): 5, ('182a', 'overdue'): 1, ('182b', 'valid'): 6} (9, -1, -1) case/control totals [(0, 1)]
+0 255b 255c {('255b', 'valid'): 1, ('255c', 'valid'): 1} (2, 0, 0) case/control totals [(0, 0)]
+-5000 199a 199b 199c {('199a', 'short'): 5, ('199b', 'valid'): 1, ('199c', 'valid'): 3} (4, 0, 0) case/control totals [(0, 0)]
+-5000 182a 182b {('182a', 'valid'): 6, ('182b', 'valid'): 6} (9, 1, 2) case/control totals [(1, 0), (2, 0)]
+-5000 255b 255c {('255b', 'valid'): 1, ('255c', 'valid'): 1} (2, 0, 0) case/control totals [(0, 0)]
+-500 199a 199b 199c {('199a', 'short'): 5, ('199b', 'valid'): 1, ('199c', 'valid'): 3} (4, 1, 1) case/control totals [(1, 0)]
+-500 182a 182b {('182a', 'valid'): 5, ('182a', 'overdue'): 1, ('182b', 'valid'): 6} (9, -1, -1) case/control totals [(0, 1)]
+-500 255b 255c {('255b', 'valid'): 1, ('255c', 'valid'): 1} (2, 0, 0) case/control totals [(0, 0)]
+500 199a 199b 199c {('199a', 'short'): 5, ('199b', 'valid'): 1, ('199c', 'outside'): 1, ('199c', 'valid'): 2} (3, 0, 0) case/control totals [(0, 0)]
+500 182a 182b {('182a', 'valid'): 5, ('182a', 'overdue'): 1, ('182b', 'valid'): 6} (9, -1, -1) case/control totals [(0, 1)]
+500 255b 255c {('255b', 'valid'): 1, ('255c', 'valid'): 1} (2, 0, 0) case/control totals [(0, 0)]

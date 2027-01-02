@@ -2,6 +2,7 @@
 from collections import defaultdict, Counter
 from datetime import date, timedelta
 from pathlib import Path
+from runpy import run_path
 import csv
 import hashlib
 import os
@@ -13,6 +14,8 @@ from scipy.stats import t as student
 HERE = Path(__file__).resolve().parent
 PARENT = HERE.parent/"largest-hidden-effect"
 ROOT = HERE.parents[1]
+as_published = run_path(str(ROOT/"tools/as_published.py"))["as_published"]
+MANIFEST = as_published(HERE.parent/"inputs.sha256", "8b8f1088ce7c7d3f60a476c839350a12c2680c49f4d7087fe890307aaebb742e")
 ACT = "turns sharply"
 START = {"sw14_106a": 9925, "sw14_114a": 3050, "sw14_119a": 697, "sw15_078b": 642,
          "sw15_091b": 5373}
@@ -30,9 +33,9 @@ def check(file, expected):
 def verified_source(codas, folder):
     for line in (HERE/"inputs.txt").read_text().splitlines():
         digest, name = line.split()
-        check(ROOT/name, digest)
+        check(MANIFEST if name == "experiments/inputs.sha256" else ROOT/name, digest)
     manifest = dict(line.split("  ", 1)[::-1] for line in
-                    (HERE.parent/"inputs.sha256").read_text().splitlines() if "  " in line)
+                    MANIFEST.read_text().splitlines() if "  " in line)
     check(Path(codas), manifest["retag.csv"])
     source = {}
     for suffix in TAGS:

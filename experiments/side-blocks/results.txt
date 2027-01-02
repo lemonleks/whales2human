@@ -1,0 +1,150 @@
+broadband BCDA 6333 6275 6364 6424
+marked B peaks, unambiguous 467 463
+ambiguous histories, unique, A confirmed, in range, clear B, distinct ends, kept, blocks
+11 121 112 102 102 100 99 7
+shifts_s -10 -9 -8 -7 -6 -5 -4 -3 -2 -1 1 2 3 4 5 6 7 8 9 10
+C 8 4 2 2 2 7 4 7 0 0 2 7 0 9 6 2 2 8 3 7 mean 4.1 max 9
+D 2 7 4 2 2 10 4 8 6 4 6 11 4 4 12 6 8 8 5 8 mean 6.05 max 12
+A 0 4 5 4 6 2 0 2 7 6 0 2 2 4 2 9 0 5 0 3 mean 3.15 max 9
+CDA 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 mean 0.0 max 0
+Link screen passed
+full marks uses low 759 1584 12
+F 647 1412 6
+O 4 4 0
+X 87 115 5
+XF 9 21 0
+XO 12 32 1
+occupied_cells matched_cells blocks buoys pairs 32 20 5 4 1474
+group paired unpaired paired_low represented_histories max_pair_uses
+X 87 0 5 9 54
+F 507 140 0 74 10
+dB centre background deficit min_centre min_background min_deficit
+full -1.038081 -0.189683 -1.227764 -0.862182 -0.101454 -0.963636
+block_s cells pairs 92 4 288
+buoys unique_X unique_F ABCD 16 72
+block_92 -9.272768 0.888629 -8.384139 -9.412609 0.747238 -8.665371
+block_s cells pairs 121 4 157
+buoys unique_X unique_F ABCD 37 17
+block_121 1.921565 -1.935737 -0.014172 2.070746 -1.876422 0.194324
+block_s cells pairs 179 4 176
+buoys unique_X unique_F ABCD 16 44
+block_179 -1.201275 1.426016 0.224741 -0.791608 1.711747 0.920140
+block_s cells pairs 208 4 326
+buoys unique_X unique_F ABCD 8 163
+block_208 2.215594 -0.490447 1.725146 2.448600 -0.544459 1.904141
+block_s cells pairs 237 4 527
+buoys unique_X unique_F ABCD 10 211
+block_237 1.146478 -0.836874 0.309604 1.373960 -0.545373 0.828587
+omit_block_92 1.020590 -0.459261 0.561330 1.275424 -0.313627 0.961798
+omit_block_121 -1.777993 0.246831 -1.531162 -1.595414 0.342288 -1.253126
+omit_block_179 -0.997283 -0.593608 -1.590890 -0.879826 -0.554754 -1.434580
+omit_block_208 -1.851500 -0.114492 -1.965992 -1.689878 0.009298 -1.680580
+omit_block_237 -1.584221 -0.027885 -1.612106 -1.421218 0.009526 -1.411692
+omit_buoy_A -0.354069 -0.190978 -0.545047 -0.102220 -0.139917 -0.242137
+omit_buoy_B -0.386423 -0.169787 -0.556210 -0.191103 -0.088862 -0.279965
+omit_buoy_C -1.806909 -0.133700 -1.940608 -1.636491 -0.038610 -1.675101
+omit_buoy_D -1.604924 -0.264267 -1.869191 -1.518915 -0.138426 -1.657341
+nearest marks uses low 759 1584 12
+F 647 1412 6
+O 4 4 0
+X 87 115 5
+XF 9 21 0
+XO 12 32 1
+occupied_cells matched_cells blocks buoys pairs 32 20 5 4 67
+group paired unpaired paired_low represented_histories max_pair_uses
+X 67 20 4 7 1
+F 67 580 0 11 1
+dB centre background deficit min_centre min_background min_deficit
+nearest -0.380814 -0.524332 -0.905146 -0.094945 -0.385983 -0.480928
+block_s cells pairs 92 4 16
+buoys unique_X unique_F ABCD 16 16
+block_92 -3.478666 0.232174 -3.246492 -3.447804 0.187612 -3.260193
+block_s cells pairs 121 4 17
+buoys unique_X unique_F ABCD 17 17
+block_121 1.509876 -2.030218 -0.520342 1.548092 -2.124620 -0.576529
+block_s cells pairs 179 4 16
+buoys unique_X unique_F ABCD 16 16
+block_179 -0.195983 1.359606 1.163623 0.300653 1.598040 1.898693
+block_s cells pairs 208 4 8
+buoys unique_X unique_F ABCD 8 8
+block_208 -2.839199 -0.156890 -2.996089 -2.462280 -0.120409 -2.582690
+block_s cells pairs 237 4 10
+buoys unique_X unique_F ABCD 10 10
+block_237 3.099902 -2.026334 1.073569 3.586616 -1.470539 2.116077
+omit_block_92 0.393649 -0.713459 -0.319810 0.743270 -0.529382 0.213888
+omit_block_121 -0.853486 -0.147861 -1.001347 -0.505704 0.048676 -0.457028
+omit_block_179 -0.427021 -0.995317 -1.422338 -0.193844 -0.881989 -1.075833
+omit_block_208 0.233782 -0.616193 -0.382410 0.496889 -0.452377 0.044512
+omit_block_237 -1.250993 -0.148832 -1.399825 -1.015335 -0.114844 -1.130179
+omit_buoy_A 0.193336 -0.450729 -0.257393 0.599636 -0.403744 0.195892
+omit_buoy_B 0.018999 -0.446086 -0.427087 0.329046 -0.303909 0.025137
+omit_buoy_C -1.342383 -0.555589 -1.897973 -1.088170 -0.387443 -1.475613
+omit_buoy_D -0.393207 -0.644925 -1.038131 -0.220291 -0.448837 -0.669128
+fourth marks uses low 396 396 7
+F 353 353 4
+X 33 33 2
+XF 6 6 0
+XO 4 4 1
+occupied_cells matched_cells blocks buoys pairs 28 17 5 4 276
+group paired unpaired paired_low represented_histories max_pair_uses
+X 33 0 2 9 38
+F 178 175 0 74 4
+dB centre background deficit min_centre min_background min_deficit
+fourth 3.437698 -0.298393 3.139305 3.638426 -0.156903 3.481523
+block_s cells pairs 92 4 36
+buoys unique_X unique_F ABCD 4 36
+block_92 -10.351699 1.818289 -8.533410 -10.320551 1.859401 -8.461150
+block_s cells pairs 121 4 20
+buoys unique_X unique_F ABCD 16 5
+block_121 7.009902 -3.670309 3.339592 6.891768 -3.366628 3.525140
+block_s cells pairs 179 4 16
+buoys unique_X unique_F ABCD 4 16
+block_179 -0.142899 2.109942 1.967044 -0.251408 2.484287 2.232880
+block_s cells pairs 208 4 166
+buoys unique_X unique_F ABCD 8 83
+block_208 1.957792 -0.220820 1.736972 2.181246 -0.258576 1.922670
+block_s cells pairs 237 1 38
+buoys unique_X unique_F C 1 38
+block_237 18.715393 -1.529066 17.186327 19.691074 -1.502997 18.188077
+omit_block_92 6.885047 -0.827563 6.057484 7.128170 -0.660978 6.467192
+omit_block_121 2.544647 0.544586 3.089233 2.825090 0.645529 3.470619
+omit_block_179 4.332847 -0.900477 3.432370 4.610884 -0.817200 3.793684
+omit_block_208 3.807674 -0.317786 3.489888 4.002721 -0.131484 3.871237
+omit_block_237 -0.381726 0.009276 -0.372450 -0.374736 0.179621 -0.195115
+omit_buoy_A 3.715301 -0.313441 3.401860 4.063211 -0.201359 3.861852
+omit_buoy_B 3.873548 -0.267556 3.605992 4.023815 -0.126214 3.897600
+omit_buoy_C -0.749195 0.025911 -0.723284 -0.701363 0.200219 -0.501144
+omit_buoy_D 3.018220 -0.327490 2.690729 3.089553 -0.159612 2.929941
+disjoint marks uses low 624 624 12
+F 528 528 6
+O 4 4 0
+X 71 71 5
+XF 9 9 0
+XO 12 12 1
+occupied_cells matched_cells blocks buoys pairs 32 16 4 4 923
+group paired unpaired paired_low represented_histories max_pair_uses
+X 71 0 5 5 40
+F 277 251 0 18 8
+dB centre background deficit min_centre min_background min_deficit
+disjoint -1.622039 -0.087633 -1.709672 -1.463473 -0.014407 -1.477880
+block_s cells pairs 92 4 256
+buoys unique_X unique_F ABCD 16 64
+block_92 -9.338550 0.997024 -8.341526 -9.466887 0.832521 -8.634365
+block_s cells pairs 121 4 116
+buoys unique_X unique_F ABCD 29 16
+block_121 1.989610 -1.944980 0.044631 2.120791 -1.953596 0.167195
+block_s cells pairs 179 4 160
+buoys unique_X unique_F ABCD 16 40
+block_179 -0.559406 1.256611 0.697205 -0.165465 1.532484 1.367020
+block_s cells pairs 237 4 391
+buoys unique_X unique_F ABCD 10 157
+block_237 1.420189 -0.659189 0.761001 1.657667 -0.469038 1.188629
+omit_block_92 0.950131 -0.449186 0.500946 1.204331 -0.296717 0.907614
+omit_block_121 -2.825922 0.531482 -2.294440 -2.658228 0.631989 -2.026239
+omit_block_179 -1.976250 -0.535715 -2.511965 -1.896143 -0.530038 -2.426180
+omit_block_237 -2.636115 0.102885 -2.533230 -2.503853 0.137136 -2.366717
+omit_buoy_A -1.002814 -0.106938 -1.109752 -0.758655 -0.075417 -0.834072
+omit_buoy_B -0.907988 -0.071913 -0.979902 -0.744640 -0.005764 -0.750405
+omit_buoy_C -2.650985 0.019121 -2.631865 -2.527370 0.109014 -2.418357
+omit_buoy_D -1.926369 -0.190802 -2.117171 -1.823227 -0.085462 -1.908688
+Within-block prediction unresolved

@@ -6,6 +6,8 @@ from functools import lru_cache
 from hashlib import sha256
 from itertools import accumulate, combinations
 from pathlib import Path
+from runpy import run_path
+as_published = run_path(str(Path(__file__).resolve().parents[2] / 'tools/as_published.py'))['as_published']
 import csv
 import io
 import sys
@@ -22,7 +24,7 @@ FILES = {
 
 
 def data(path, key):
-    raw = Path(path).read_bytes()
+    raw = as_published(path, FILES[key]).read_bytes()
     if key != 'S19A':
         raw = raw.replace(b'\r\n', b'\n')
     if sha256(raw).hexdigest() != FILES[key]:

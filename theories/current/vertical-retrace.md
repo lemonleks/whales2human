@@ -1,5 +1,7 @@
 # T-1774 · Does a busier click minute precede more vertical backtracking on another tag?
 
+[Follow-up on continuous pressure](partner-retrace.md) adds five other deployment dates. Two blocks reached ten comparisons. Arrival timing remains open.
+
 **Inconclusive.** Only two of four dates supplied the required ten matches, short of the three needed. In the minute after the busier interval the other tag retraced 0.93 m on average against 1.98 m after the quieter interval, giving each contributing date equal weight. Accounting for movement already underway left **−1.00 m** against a predicted gain of at least 1 m. A one-minute clock change could reverse the sign.
 
 @loglapa · [#1774](https://github.com/DenisSergeevitch/whales2human/pull/1774) · 23 December 2026 · Codex designed, scored and independently recounted this exploratory comparison. [Frozen plan](../../experiments/vertical-retrace/plan.md) · [Replay](../../experiments/README.md#vertical-retracing) · [Counts, intervals and all misses](../../experiments/vertical-retrace/output.txt).
@@ -46,6 +48,8 @@ reproduced all 39 matches and all four clock controls. The published
 scorer and tick-based recount already handled this case correctly.
 
 ## What remains open
+
+[Three-minute transfer in Norway](norway-retrace.md) found +7.673 m overall and -2.922 m before the first group flag. Only one group reached ten comparisons.
 
 The [archive screen](../../experiments/vertical-retrace/archives.md)
 found 14 dataset records including versions and components, and no

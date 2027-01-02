@@ -245,3 +245,16 @@ Repeat and the blend using the 25 nearest P spans. Keep the same
 0.25 saving and 5% rotation limits against both in each clan, with
 positive gains after dropping each date. Include cases where forecasts
 disagree and retain every unexpected change.
+
+## Same-event annotation-boundary audit
+
+The [T-338 S01/S19A reanalysis](../../experiments/within-rhythm-boundary-s25/checks.md)
+originally matched 64 triads with identical recording labels. A 24 December
+correction found 13 fused S01 openings after restoring full S19A marks.
+None entered a scored triad. The unique onset-and-interval credit screen
+excludes these changed boundaries by design. Pairing the original cohorts
+by tag, role, onset and intervals recovered 96 of 97 S01 trials. Copy lost
+to Repeat (5.739922 vs 5.620372). With full marks the native cohorts had
+97 and 98 trials, and 97 pairs yielded 5.667738 vs 5.684847. The sign
+changes with the eligibility of one 31 March trial. The effect of changed
+boundaries remains unresolved, and the T-338 result remains exploratory.

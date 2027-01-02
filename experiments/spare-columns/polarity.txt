@@ -1,0 +1,70 @@
+timing [[2463, 2494], [-2001, -2028]]
+081356 extra candidates, retained, close 698 314 1
+081356 4->2,4->3 positive 329 55
+085315 extra candidates, retained, close 928 311 0
+085315 4->2,4->3 positive 365 108
+085452 extra candidates, retained, close 458 127 0
+085452 4->2,4->3 positive 183 3
+n train 274
+0 normal 0 absolute 0 -12.5701 51.3963 -2.2903 34.111/29.430/20 35.159/25.169/17 31.181/37.959/13
+0 normal 0 absolute 1 -27.5063 -14.3217 -0.5588 25.320/13.740/7 34.609/22.236/73 24.778/27.556/8
+0 normal 1 absolute 0 1.1538 43.7882 -7.5214 -14.7659 32.417/29.240/18 34.281/27.564/10 29.913/37.777/19
+0 normal 1 absolute 1 -14.8786 -30.3514 -7.4411 -11.2074 26.038/14.997/13 33.841/22.784/62 24.986/26.590/8
+1 normal 0 absolute 0 -18.4635 -41.3505 -8.8525 13.990/6.510/100 18.993/16.315/39 15.208/13.426/8
+1 normal 0 absolute 1 -45.5346 7.1705 19.1306 15.694/3.769/146 16.429/8.436/120 5.159/2.505/109
+1 normal 1 absolute 0 15.4945 -60.1757 -21.7959 -36.5360 18.050/7.961/71 14.133/10.575/57 12.164/9.769/14
+1 normal 1 absolute 1 15.6314 0.3877 -11.8291 -55.2763 10.608/1.575/234 9.986/2.803/210 4.741/1.667/137
+2 normal 1 absolute 1 -64.4413 159.1949 14.5450 42.5137 48.174/30.285/15 40.010/33.698/20 33.347/24.783/3
+3 normal 1 absolute 1 -69.2144 134.4421 14.8034 63.1034 46.944/33.765/15 37.088/28.397/20 30.152/23.499/9
+4 normal 1 absolute 1 -108.3350 222.9483 33.6811 105.8433 58.787/39.387/7 49.325/38.679/8 41.338/35.441/7
+median 0 -27.8013 26.473/14.615/10 34.397/21.427/73 24.560/27.708/11
+median 1 -32.7329 14.510/5.360/115 18.001/12.208/83 7.031/4.722/40
+081356 hits, outside 344 19
+joint 344 model median previous next prior first-bad-k/error 10.608/1.575/234 14.510/5.360/115 12.533/3.169/165 12.517/3.185/168 15.514/2.156/185 8899261/56.60
+pairs 343 no-change 15.543/2.144/185 level 10.636/1.589/233 4.907/178.0 change 14.826/1.655/223 0.717/183.0
+disk 325 model median previous next prior first-bad-k/error 10.335/1.477/234 13.116/5.003/114 11.755/2.921/166 11.568/2.683/169 15.214/2.421/171 8899261/56.60
+miss 39 model median previous next prior first-bad-k/error 15.168/3.519/18 22.973/6.184/12 17.939/6.504/11 18.866/6.422/13 26.471/5.980/17 11126436/-52.23
+additional 314 model median previous next prior first-bad-k/error 18.366/9.149/64 19.630/7.152/77 20.292/10.457/61 20.503/10.026/60 18.679/1.571/183 8870588/50.46
+additional joint 143 model median previous next prior first-bad-k/error 19.704/9.787/19 18.493/5.165/42 20.891/9.535/23 21.610/9.315/16 22.126/2.615/74 8870588/50.46
+named 297 model median previous next prior first-bad-k/error 11.121/1.485/216 13.240/4.750/111 11.814/1.744/186 11.774/1.846/190 14.252/1.115/215 10103638/50.24
+pairs 291 no-change 14.473/1.093/211 level 11.330/1.530/210 3.143/130.0 change 14.498/1.023/217 -0.025/153.0
+085315 hits, outside 400 85
+joint 400 model median previous next prior first-bad-k/error 9.986/2.803/210 18.001/12.208/83 15.379/5.294/141 14.815/4.850/150 16.555/2.591/213 8223089/-29.25
+pairs 399 no-change 16.594/2.638/212 level 10.007/2.803/209 6.587/190.0 change 14.147/2.815/208 2.447/203.0
+disk 315 model median previous next prior first-bad-k/error 10.634/2.611/174 14.388/7.235/82 14.144/4.169/127 13.463/4.094/132 17.043/2.232/176 8223089/-29.25
+miss 212 model median previous next prior first-bad-k/error 24.942/7.667/66 31.008/23.477/16 28.709/21.837/41 26.643/19.991/55 34.308/29.831/55 8197770/35.40
+additional 311 model median previous next prior first-bad-k/error 23.849/15.545/51 22.386/12.550/39 23.963/15.906/49 23.545/17.442/49 28.440/20.841/110 8233687/-10.07
+additional joint 162 model median previous next prior first-bad-k/error 19.249/15.406/20 16.446/8.433/21 18.944/15.325/25 19.392/17.202/21 15.945/3.272/80 8233687/-10.07
+085452 hits, outside 189 1
+joint 189 model median previous next prior first-bad-k/error 4.741/1.667/137 7.031/4.722/40 4.961/1.758/125 4.745/1.691/137 6.769/1.435/134 5387422/13.26
+pairs 188 no-change 6.799/1.467/133 level 4.755/1.619/136 2.044/96.0 change 7.392/1.662/129 -0.593/83.0
+disk 188 model median previous next prior first-bad-k/error 4.509/1.619/137 7.012/4.713/40 4.731/1.743/125 4.514/1.680/138 6.784/1.430/133 5387422/13.26
+miss 142 model median previous next prior first-bad-k/error 21.014/3.250/69 21.564/6.460/22 20.921/2.980/71 21.550/3.282/66 33.259/22.820/45 123206/46.14
+additional 127 model median previous next prior first-bad-k/error 16.495/8.026/28 13.934/4.685/33 17.297/8.879/31 15.655/7.150/32 22.875/4.823/43 1423958/-14.35
+additional joint 66 model median previous next prior first-bad-k/error 13.510/7.841/16 9.745/4.593/17 14.387/9.868/14 14.806/8.605/15 13.726/3.189/28 1423958/-14.35
+named 156 model median previous next prior first-bad-k/error 3.504/1.465/114 5.994/4.490/36 3.730/1.529/107 3.523/1.514/113 4.735/1.277/111 5387422/13.26
+pairs 151 no-change 4.472/1.271/109 level 3.263/1.561/110 1.209/74.0 change 4.583/1.337/107 -0.111/68.0
+081356 near, gap 366 18
+original joint disk both 344 325 325
+original screened 325 model median previous next prior first-bad-k/error 10.335/1.477/234 13.116/5.003/114 11.755/2.921/166 11.568/2.683/169 15.214/2.421/171 8899261/56.60
+near joint disk both 316 299 295
+near joint 316 model median previous next prior first-bad-k/error 10.821/1.589/217 14.525/5.145/105 12.358/3.453/147 12.193/3.450/150 15.182/2.512/165 8899260/56.62
+near screened 295 model median previous next prior first-bad-k/error 10.274/1.476/217 13.145/4.816/104 11.891/2.958/150 11.595/2.713/152 15.321/2.894/151 8899260/56.62
+far joint disk both 143 136 3
+far screened 3 model median previous next prior first-bad-k/error 13.669/7.003/1 21.576/3.435/1 28.476/22.211/1 27.889/21.331/0 37.456/55.304/1 17058567/33.97
+085315 near, gap 593 24
+original joint disk both 400 315 315
+original screened 315 model median previous next prior first-bad-k/error 10.634/2.611/174 14.388/7.235/82 14.144/4.169/127 13.463/4.094/132 17.043/2.232/176 8223089/-29.25
+near joint disk both 400 314 314
+near joint 400 model median previous next prior first-bad-k/error 9.731/2.882/207 17.743/11.294/83 15.126/5.177/139 14.513/4.836/148 16.087/2.548/215 8223085/-28.96
+near screened 314 model median previous next prior first-bad-k/error 10.221/2.757/172 13.871/7.180/82 13.745/4.180/125 13.000/4.139/131 16.279/2.153/177 8223085/-28.96
+far joint disk both 162 145 5
+far screened 5 model median previous next prior first-bad-k/error 18.495/22.410/1 24.596/27.919/0 23.801/32.202/1 23.480/22.573/0 20.340/9.906/1 13681528/29.75
+085452 near, gap 287 44
+original joint disk both 189 188 188
+original screened 188 model median previous next prior first-bad-k/error 4.509/1.619/137 7.012/4.713/40 4.731/1.743/125 4.514/1.680/138 6.784/1.430/133 5387422/13.26
+near joint disk both 185 184 184
+near joint 185 model median previous next prior first-bad-k/error 4.946/1.691/130 7.019/4.520/42 5.155/1.785/120 4.907/1.604/134 6.874/1.354/132 5387410/13.25
+near screened 184 model median previous next prior first-bad-k/error 4.711/1.628/130 7.000/4.511/42 4.921/1.775/120 4.671/1.582/135 6.890/1.353/131 5387410/13.25
+far joint disk both 66 62 2
+far screened 2 model median previous next prior first-bad-k/error 1.271/1.271/2 5.585/5.585/0 3.187/3.187/1 3.187/3.187/1 4.458/4.458/0 none

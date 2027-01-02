@@ -1,0 +1,4 @@
+forward keys ff448825d7f8a1becfbc53b8f15a1e0e86cfb145fd70f72e6dc5366585770bbb
+minimum sw119b001_1020 role 2 start_ns 1033423091700 changed 2 gain=-0.0098458482
+maximum sw106a002_9999 role 1 start_ns 10028076874300 changed 1 gain=+0.0013890586
+CHECK OK: 598 predictions; max difference 7.73e-12 ; bounds, all-candidate extrema, signs and 397-target subset agree

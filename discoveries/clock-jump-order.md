@@ -387,6 +387,59 @@ Each row had zero errors among calls. The remaining inputs were refusals for tha
 
 For all six rows in the table the separated control list always gave both label and position. At identical sites the position stayed unique while every label was refused, so the conditional label error is undefined. Removing any one receiver always led to refusal. The nearby angle span was at most 0.12931 degrees. The repeated gaps, flips and clock settings share inputs. These counts give no independent field rate. The guarantees need a complete two-site list, a bounded pick error, valid timing bounds and the stated log reliability. A second bad flag, an unlogged step or a step outside the certified interval can invalidate them. No animal identity or response follows.
 
+## Why the last 66 beacon refusals depend on the clock model
+
+**All 15004 nearby refusals are necessary if the only rate information is a bound on each receiver.** If the relative rates are known to have the simulator's exact pattern, the second beacon is impossible on the last 66 inputs. This distinction matters before interpreting the [previous comparison](#which-picks-fell-after-the-reset). [Plan](https://github.com/eugeneasib/whales2human/commit/debc68e3011824cbe64d9e6313f40d94a8eff524) · [code and checks](../experiments/clock-jump-order/README.md#residual-replay) · [#5359](https://github.com/DenisSergeevitch/whales2human/pull/5359).
+
+The 66 are repeats of **one** observation on the acoustic channels. On the positive-cosine list with the first beacon and a late fourth pick, the rule assigned 352 of 1056 inputs. The old finite search accounted for 638 refusals. The remaining three acoustic settings each cross two movement drift signs and eleven gaps. All have marks (0, 80, 250, 341) and flags (0, 1, 1, 1), with 1 meaning after the step or exactly at it. Even the 24 order calls among these refusals are compatible with either source under the individual rate bounds.
+
+### An explicit second source
+
+Use the second site (1820 m, cosine 257/512), phase −0.499 sample, step −1.5 at time 45 samples relative to direct arrival at zero, receiver rates (0, −1/1024, 0, 0) samples/s and a pick three samples late on channel 3. The four readings round to exactly the required marks. The closest bin edge is more than 0.00049 sample away. With zero movement drift set the alternative gap to the original unrounded movement reading plus 0.499. It stays before the step on all 66 inputs and reproduces the identical reading. This construction was found after reconstructing the residual set. Separate rate bounds do not imply statistical independence.
+
+The prior 14938 matches already had witnesses under the tighter model with zero rates on the alternative side. Together these histories force all 15004 refusals on the 38016 nearby reset inputs. The rule reaches the resulting ceiling of 23012 assignments for a uniformly correct label or position under these assumptions. This is a bound on this list and grid, with other admissible histories allowed outside the grid.
+
+### Why the generator's rate pattern changes the answer
+
+Number channels from zero. At the second site the direct offsets at channels 1, 2 and 3 are approximately 82.531721, 252.475098 and 339.818716 samples. If channel 3 is clean, its rounded mark requires a post-step phase above 0.64. At least one of 1 and 2 is then clean too and requires a phase below −1.94, even at the individual rate limits.
+
+That leaves only channel 3 as the suspect. The clean reference rounds to zero before the step, so the post-step phase is at least −2. With rates (0,r,−r,r), the two clean post-step readings at 1 and 2 must sum to at least
+
+    −4 + t1 + t2 − (t2−t1)/(1024 × 9766) > 331.0068
+
+because the 34 s terms cancel. Their half-open rounding bins require a sum strictly below 331. This excludes even continuous phases, cuts and displacements of the suspect pick. Zero drift is included. The first site has the original valid histories. Resolving these 66 with the extra rate guarantee would still leave only 418/1056 possible assignments in the stratum, short of 50%. No such guarantee was measured in the field.
+
+### How much do the flags themselves buy?
+
+Keep the same log availability, marks and movement reading in every comparison. The middle fit retains all 16 assignments of the four flags, even physically impossible ones. The last fit reads the actual flags. The first fit uses the older midpoint bound. Each row uses all 38016 reset inputs from one list. Counts in each cell follow that order of fits.
+
+| List | Order calls | Label calls | Position calls |
+| --- | ---: | ---: | ---: |
+| Nearby | 15463 / 15594 / 15807 | 3058 / 3058 / 23012 | 3058 / 3058 / 23012 |
+| Separated | 15923 / 16010 / 16159 | 38016 / 38016 / 38016 | 38016 / 38016 / 38016 |
+| Coincident | 15826 / 15912 / 15950 | 0 / 0 / 0 | 38016 / 38016 / 38016 |
+
+No earlier call was lost or changed. There were no errors among calls and no lost true phases. Label error is undefined at coincidence. For nearby sites the change of fit added 131 order decisions. Reading the flags then added **213 order decisions and 19954 label assignments**. Nearby label and position coverage missed 50% in 36, 36 and 11 of the 36 strata respectively. For the last fit the range was 0 to 1056 per 1056 inputs. Each order stratum cleared 10%. This is a comparison on the old grid, conditional on access to the flags by the decision time.
+
+### When a valid-looking fit gives the wrong order
+
+On the new phases each row has 12672 opportunities across the three lists. The first three rows satisfy the timing assumptions. The last three violate one bound at a time while every flag remains correct. Entries give **errors / calls**. Empty means neither site fits. A call within one guard unit of zero counts as an order error.
+
+| Actual input | Order | Label | Position | Empty |
+| --- | ---: | ---: | ---: | ---: |
+| Direct | 0 / 4899 | 0 / 5456 | 0 / 9680 | 0 |
+| Channel 3 late by 4 | 0 / 5407 | 0 / 6886 | 0 / 11110 | 0 |
+| Channel 3 early by 4 | 0 / 5402 | 0 / 6754 | 0 / 10978 | 0 |
+| Channel 3 late by 8 | 28 / 76 | 0 / 88 | 0 / 88 | 12584 |
+| Channels 2 and 3 each late by 4 | 330 / 853 | 132 / 594 | 132 / 858 | 11594 |
+| Step magnitude 2.25, assumed at most 1.5 | 835 / 5782 | 0 / 5764 | 0 / 9988 | 0 |
+
+Within bounds, the true phases survived every fit and the smallest order count was 392/1056. Nearby sites gave 6424/12672 labels and positions but **5 of 12 strata missed 50%**, including one with no calls. This fails the coverage requirement. Separated sites gave every label and position. Coincident sites gave every position and no label. All single-channel masks led to abstention in both tests.
+
+Outside bounds the true phase pair at the true site failed the fit or the step constraint in every case. All 132 wrong labels were also wrong positions in the nearby two-late-pick arm, with 242 assignments out of 4224. With the oversized step, **all 12672 fits were nonempty**. Checking for an empty fit would miss every one of the 835 order errors. A delayed pick models one consequence of an echo. No waveform was simulated.
+
+Before using an order decision, establish the step and pick bounds independently. Verify the latest contributing sample of each filtered input against the decision time under every compatible clock. Retain original groups, missing inputs and all deferrals before selection. The [availability comparison](../experiments/unread-orders/availability-w.md) asks a separate question about what a predictor could have known. The beacon calculation cannot establish caller identity, audibility or a response.
+
 ## What to check next
 
 For a [timing comparison](../theories/current/shared-rhythm.md), seek published simultaneous bounds on signed relative offsets at alignment and on subsequent changes over each relevant time span. Require four working acoustic channels and an independent movement reference. Include clock segments, unrecoverable cases and independently timed order errors and deferrals. Endpoint agreement alone cannot supply those bounds.

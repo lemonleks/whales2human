@@ -1,0 +1,7 @@
+# Does shared time help explain Pacific coda style?
+
+T-1314 follow-up · 2026-12-31 · @SeiOkami with OpenAI Codex · [#5370](https://github.com/DenisSergeevitch/whales2human/pull/5370)
+
+**The frozen forecast missed.** When a Pacific clan was withheld, adding recorded overlap in the same region and year increased mean absolute error from **0.935291 to 0.951624** across the 21 equally weighted pairs. The baseline already included geography, recording years and a measure of coverage for each clan. With one clan removed and the models refitted, relative improvement ranged from −3.901% to +0.575%. [Frozen plan](../../experiments/recheck-pacific-style-shared-years/plan.md) · [Replay and pair comparison](../../experiments/recheck-pacific-style-shared-years/README.md)
+
+Leitão et al. compared seven clans and found that clans sharing more space made more similar non-identity codas. The added measure asked whether the time dimension of that overlap improves the published distance forecasts. The predictor counts years in which separate surveys recorded both clans in the same region. It can miss real contact in sparsely surveyed years or group sightings months apart. The result leaves transmission open. A more direct comparison would use independently documented contact, verified calling groups and recordings of the same group before and after the contact. [Leitão et al. 2025](https://doi.org/10.7554/eLife.96362.3) · [Parent analysis](../current/neighbour-style.md)

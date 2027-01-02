@@ -1,0 +1,1679 @@
+{
+ "check_windows": 720,
+ "diagnosis": {
+  "J1-H400": {
+   "both/P5": {
+    "all": {
+     "candidate_pairs": 190,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 190
+    },
+    "even": {
+     "candidate_pairs": 20,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 20
+    },
+    "odd": {
+     "candidate_pairs": 170,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 170
+    }
+   },
+   "both/W2": {
+    "all": {
+     "candidate_pairs": 187,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 187
+    },
+    "even": {
+     "candidate_pairs": 18,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 18
+    },
+    "odd": {
+     "candidate_pairs": 169,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 169
+    }
+   },
+   "both_to_mixed/P5": {
+    "all": {
+     "delta_pp": 0.0,
+     "hi": 0.0,
+     "lo": 0.0
+    },
+    "even": {
+     "delta_pp": 0.0,
+     "hi": 0.0,
+     "lo": 0.0
+    },
+    "odd": {
+     "delta_pp": 0.0,
+     "hi": 0.0,
+     "lo": 0.0
+    }
+   },
+   "both_to_mixed/W2": {
+    "all": {
+     "delta_pp": 0.0,
+     "hi": 0.0,
+     "lo": 0.0
+    },
+    "even": {
+     "delta_pp": 0.0,
+     "hi": 0.0,
+     "lo": 0.0
+    },
+    "odd": {
+     "delta_pp": 0.0,
+     "hi": 0.0,
+     "lo": 0.0
+    }
+   },
+   "drift/P5": {
+    "all": {
+     "candidate_pairs": 297,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 297
+    },
+    "even": {
+     "candidate_pairs": 103,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 103
+    },
+    "odd": {
+     "candidate_pairs": 194,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 194
+    }
+   },
+   "drift/W2": {
+    "all": {
+     "candidate_pairs": 299,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 299
+    },
+    "even": {
+     "candidate_pairs": 104,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 104
+    },
+    "odd": {
+     "candidate_pairs": 195,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 195
+    }
+   },
+   "mixed/P5": {
+    "all": {
+     "candidate_pairs": 180,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 180
+    },
+    "even": {
+     "candidate_pairs": 17,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 17
+    },
+    "odd": {
+     "candidate_pairs": 163,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 163
+    }
+   },
+   "mixed/W2": {
+    "all": {
+     "candidate_pairs": 181,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 181
+    },
+    "even": {
+     "candidate_pairs": 17,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 17
+    },
+    "odd": {
+     "candidate_pairs": 164,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 164
+    }
+   },
+   "weak/P5": {
+    "all": {
+     "candidate_pairs": 306,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 306
+    },
+    "even": {
+     "candidate_pairs": 109,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 109
+    },
+    "odd": {
+     "candidate_pairs": 197,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 197
+    }
+   },
+   "weak/W2": {
+    "all": {
+     "candidate_pairs": 307,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 307
+    },
+    "even": {
+     "candidate_pairs": 110,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 110
+    },
+    "odd": {
+     "candidate_pairs": 197,
+     "delta_pp": 0.0,
+     "gained": 0,
+     "hi": 0.0,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 197
+    }
+   },
+   "weak_to_drift/P5": {
+    "all": {
+     "delta_pp": 0.0,
+     "hi": 0.0,
+     "lo": 0.0
+    },
+    "even": {
+     "delta_pp": 0.0,
+     "hi": 0.0,
+     "lo": 0.0
+    },
+    "odd": {
+     "delta_pp": 0.0,
+     "hi": 0.0,
+     "lo": 0.0
+    }
+   },
+   "weak_to_drift/W2": {
+    "all": {
+     "delta_pp": 0.0,
+     "hi": 0.0,
+     "lo": 0.0
+    },
+    "even": {
+     "delta_pp": 0.0,
+     "hi": 0.0,
+     "lo": 0.0
+    },
+    "odd": {
+     "delta_pp": 0.0,
+     "hi": 0.0,
+     "lo": 0.0
+    }
+   }
+  },
+  "J2-H400": {
+   "both/P5": {
+    "all": {
+     "candidate_pairs": 184,
+     "delta_pp": -1.5,
+     "gained": 10,
+     "hi": 1.0,
+     "lo": -4.0,
+     "lost": 16,
+     "reference_pairs": 190
+    },
+    "even": {
+     "candidate_pairs": 18,
+     "delta_pp": -1.0,
+     "gained": 4,
+     "hi": 2.0,
+     "lo": -4.0,
+     "lost": 6,
+     "reference_pairs": 20
+    },
+    "odd": {
+     "candidate_pairs": 166,
+     "delta_pp": -2.0,
+     "gained": 6,
+     "hi": 2.0,
+     "lo": -6.0,
+     "lost": 10,
+     "reference_pairs": 170
+    }
+   },
+   "both/W2": {
+    "all": {
+     "candidate_pairs": 188,
+     "delta_pp": 0.25,
+     "gained": 16,
+     "hi": 3.0,
+     "lo": -2.5,
+     "lost": 15,
+     "reference_pairs": 187
+    },
+    "even": {
+     "candidate_pairs": 20,
+     "delta_pp": 1.0,
+     "gained": 8,
+     "hi": 4.5,
+     "lo": -2.5,
+     "lost": 6,
+     "reference_pairs": 18
+    },
+    "odd": {
+     "candidate_pairs": 168,
+     "delta_pp": -0.5,
+     "gained": 8,
+     "hi": 3.5,
+     "lo": -4.5,
+     "lost": 9,
+     "reference_pairs": 169
+    }
+   },
+   "both_to_mixed/P5": {
+    "all": {
+     "delta_pp": -8.0,
+     "hi": -3.75,
+     "lo": -12.25
+    },
+    "even": {
+     "delta_pp": -3.5,
+     "hi": 0.5,
+     "lo": -8.0
+    },
+    "odd": {
+     "delta_pp": -12.5,
+     "hi": -5.5,
+     "lo": -19.5
+    }
+   },
+   "both_to_mixed/W2": {
+    "all": {
+     "delta_pp": -9.25,
+     "hi": -5.5,
+     "lo": -13.0
+    },
+    "even": {
+     "delta_pp": -4.0,
+     "hi": 0.0,
+     "lo": -8.0
+    },
+    "odd": {
+     "delta_pp": -14.5,
+     "hi": -7.5,
+     "lo": -21.0
+    }
+   },
+   "drift/P5": {
+    "all": {
+     "candidate_pairs": 251,
+     "delta_pp": -11.5,
+     "gained": 9,
+     "hi": -7.75,
+     "lo": -15.25,
+     "lost": 55,
+     "reference_pairs": 297
+    },
+    "even": {
+     "candidate_pairs": 85,
+     "delta_pp": -9.0,
+     "gained": 9,
+     "hi": -3.0,
+     "lo": -14.5,
+     "lost": 27,
+     "reference_pairs": 103
+    },
+    "odd": {
+     "candidate_pairs": 166,
+     "delta_pp": -14.0,
+     "gained": 0,
+     "hi": -9.5,
+     "lo": -19.0,
+     "lost": 28,
+     "reference_pairs": 194
+    }
+   },
+   "drift/W2": {
+    "all": {
+     "candidate_pairs": 251,
+     "delta_pp": -12.0,
+     "gained": 10,
+     "hi": -8.0,
+     "lo": -15.75,
+     "lost": 58,
+     "reference_pairs": 299
+    },
+    "even": {
+     "candidate_pairs": 86,
+     "delta_pp": -9.0,
+     "gained": 9,
+     "hi": -3.0,
+     "lo": -15.0,
+     "lost": 27,
+     "reference_pairs": 104
+    },
+    "odd": {
+     "candidate_pairs": 165,
+     "delta_pp": -15.0,
+     "gained": 1,
+     "hi": -10.0,
+     "lo": -20.0,
+     "lost": 31,
+     "reference_pairs": 195
+    }
+   },
+   "mixed/P5": {
+    "all": {
+     "candidate_pairs": 142,
+     "delta_pp": -9.5,
+     "gained": 8,
+     "hi": -6.0,
+     "lo": -13.0,
+     "lost": 46,
+     "reference_pairs": 180
+    },
+    "even": {
+     "candidate_pairs": 8,
+     "delta_pp": -4.5,
+     "gained": 1,
+     "hi": -1.5,
+     "lo": -8.0,
+     "lost": 10,
+     "reference_pairs": 17
+    },
+    "odd": {
+     "candidate_pairs": 134,
+     "delta_pp": -14.5,
+     "gained": 7,
+     "hi": -8.5,
+     "lo": -20.5,
+     "lost": 36,
+     "reference_pairs": 163
+    }
+   },
+   "mixed/W2": {
+    "all": {
+     "candidate_pairs": 145,
+     "delta_pp": -9.0,
+     "gained": 6,
+     "hi": -5.75,
+     "lo": -12.25,
+     "lost": 42,
+     "reference_pairs": 181
+    },
+    "even": {
+     "candidate_pairs": 11,
+     "delta_pp": -3.0,
+     "gained": 1,
+     "hi": -0.5,
+     "lo": -6.0,
+     "lost": 7,
+     "reference_pairs": 17
+    },
+    "odd": {
+     "candidate_pairs": 134,
+     "delta_pp": -15.0,
+     "gained": 5,
+     "hi": -9.0,
+     "lo": -21.0,
+     "lost": 35,
+     "reference_pairs": 164
+    }
+   },
+   "weak/P5": {
+    "all": {
+     "candidate_pairs": 298,
+     "delta_pp": -2.0,
+     "gained": 13,
+     "hi": 0.75,
+     "lo": -5.0,
+     "lost": 21,
+     "reference_pairs": 306
+    },
+    "even": {
+     "candidate_pairs": 107,
+     "delta_pp": -1.0,
+     "gained": 12,
+     "hi": 4.0,
+     "lo": -6.0,
+     "lost": 14,
+     "reference_pairs": 109
+    },
+    "odd": {
+     "candidate_pairs": 191,
+     "delta_pp": -3.0,
+     "gained": 1,
+     "hi": -0.5,
+     "lo": -6.0,
+     "lost": 7,
+     "reference_pairs": 197
+    }
+   },
+   "weak/W2": {
+    "all": {
+     "candidate_pairs": 305,
+     "delta_pp": -0.5,
+     "gained": 15,
+     "hi": 2.25,
+     "lo": -3.25,
+     "lost": 17,
+     "reference_pairs": 307
+    },
+    "even": {
+     "candidate_pairs": 112,
+     "delta_pp": 1.0,
+     "gained": 14,
+     "hi": 6.0,
+     "lo": -4.0,
+     "lost": 12,
+     "reference_pairs": 110
+    },
+    "odd": {
+     "candidate_pairs": 193,
+     "delta_pp": -2.0,
+     "gained": 1,
+     "hi": 0.0,
+     "lo": -4.5,
+     "lost": 5,
+     "reference_pairs": 197
+    }
+   },
+   "weak_to_drift/P5": {
+    "all": {
+     "delta_pp": -9.5,
+     "hi": -5.0,
+     "lo": -14.0
+    },
+    "even": {
+     "delta_pp": -8.0,
+     "hi": -0.5,
+     "lo": -15.5
+    },
+    "odd": {
+     "delta_pp": -11.0,
+     "hi": -6.5,
+     "lo": -16.0
+    }
+   },
+   "weak_to_drift/W2": {
+    "all": {
+     "delta_pp": -11.5,
+     "hi": -6.75,
+     "lo": -16.25
+    },
+    "even": {
+     "delta_pp": -10.0,
+     "hi": -2.5,
+     "lo": -17.5
+    },
+    "odd": {
+     "delta_pp": -13.0,
+     "hi": -7.5,
+     "lo": -18.5
+    }
+   }
+  },
+  "J2-L": {
+   "both/P5": {
+    "all": {
+     "candidate_pairs": 184,
+     "delta_pp": -8.75,
+     "gained": 0,
+     "hi": -6.0,
+     "lo": -11.5,
+     "lost": 35,
+     "reference_pairs": 219
+    },
+    "even": {
+     "candidate_pairs": 18,
+     "delta_pp": -7.0,
+     "gained": 0,
+     "hi": -3.5,
+     "lo": -11.0,
+     "lost": 14,
+     "reference_pairs": 32
+    },
+    "odd": {
+     "candidate_pairs": 166,
+     "delta_pp": -10.5,
+     "gained": 0,
+     "hi": -6.5,
+     "lo": -15.0,
+     "lost": 21,
+     "reference_pairs": 187
+    }
+   },
+   "both/W2": {
+    "all": {
+     "candidate_pairs": 188,
+     "delta_pp": -9.0,
+     "gained": 0,
+     "hi": -6.25,
+     "lo": -12.0,
+     "lost": 36,
+     "reference_pairs": 224
+    },
+    "even": {
+     "candidate_pairs": 20,
+     "delta_pp": -8.0,
+     "gained": 0,
+     "hi": -4.5,
+     "lo": -12.0,
+     "lost": 16,
+     "reference_pairs": 36
+    },
+    "odd": {
+     "candidate_pairs": 168,
+     "delta_pp": -10.0,
+     "gained": 0,
+     "hi": -6.0,
+     "lo": -14.5,
+     "lost": 20,
+     "reference_pairs": 188
+    }
+   },
+   "both_to_mixed/P5": {
+    "all": {
+     "delta_pp": -7.25,
+     "hi": -3.25,
+     "lo": -11.25
+    },
+    "even": {
+     "delta_pp": -3.5,
+     "hi": 1.0,
+     "lo": -8.5
+    },
+    "odd": {
+     "delta_pp": -11.0,
+     "hi": -4.5,
+     "lo": -17.5
+    }
+   },
+   "both_to_mixed/W2": {
+    "all": {
+     "delta_pp": -5.75,
+     "hi": -2.0,
+     "lo": -9.5
+    },
+    "even": {
+     "delta_pp": 0.0,
+     "hi": 4.0,
+     "lo": -4.0
+    },
+    "odd": {
+     "delta_pp": -11.5,
+     "hi": -5.0,
+     "lo": -18.0
+    }
+   },
+   "drift/P5": {
+    "all": {
+     "candidate_pairs": 251,
+     "delta_pp": -20.25,
+     "gained": 1,
+     "hi": -16.5,
+     "lo": -24.25,
+     "lost": 82,
+     "reference_pairs": 332
+    },
+    "even": {
+     "candidate_pairs": 85,
+     "delta_pp": -25.5,
+     "gained": 1,
+     "hi": -19.5,
+     "lo": -31.5,
+     "lost": 52,
+     "reference_pairs": 136
+    },
+    "odd": {
+     "candidate_pairs": 166,
+     "delta_pp": -15.0,
+     "gained": 0,
+     "hi": -10.0,
+     "lo": -20.0,
+     "lost": 30,
+     "reference_pairs": 196
+    }
+   },
+   "drift/W2": {
+    "all": {
+     "candidate_pairs": 251,
+     "delta_pp": -20.75,
+     "gained": 1,
+     "hi": -16.75,
+     "lo": -24.75,
+     "lost": 84,
+     "reference_pairs": 334
+    },
+    "even": {
+     "candidate_pairs": 86,
+     "delta_pp": -25.5,
+     "gained": 1,
+     "hi": -19.5,
+     "lo": -32.0,
+     "lost": 52,
+     "reference_pairs": 137
+    },
+    "odd": {
+     "candidate_pairs": 165,
+     "delta_pp": -16.0,
+     "gained": 0,
+     "hi": -11.0,
+     "lo": -21.0,
+     "lost": 32,
+     "reference_pairs": 197
+    }
+   },
+   "mixed/P5": {
+    "all": {
+     "candidate_pairs": 142,
+     "delta_pp": -16.0,
+     "gained": 0,
+     "hi": -12.5,
+     "lo": -19.5,
+     "lost": 64,
+     "reference_pairs": 206
+    },
+    "even": {
+     "candidate_pairs": 8,
+     "delta_pp": -10.5,
+     "gained": 0,
+     "hi": -6.5,
+     "lo": -15.0,
+     "lost": 21,
+     "reference_pairs": 29
+    },
+    "odd": {
+     "candidate_pairs": 134,
+     "delta_pp": -21.5,
+     "gained": 0,
+     "hi": -16.0,
+     "lo": -27.5,
+     "lost": 43,
+     "reference_pairs": 177
+    }
+   },
+   "mixed/W2": {
+    "all": {
+     "candidate_pairs": 145,
+     "delta_pp": -14.75,
+     "gained": 1,
+     "hi": -11.25,
+     "lo": -18.25,
+     "lost": 60,
+     "reference_pairs": 204
+    },
+    "even": {
+     "candidate_pairs": 11,
+     "delta_pp": -8.0,
+     "gained": 0,
+     "hi": -4.5,
+     "lo": -12.0,
+     "lost": 16,
+     "reference_pairs": 27
+    },
+    "odd": {
+     "candidate_pairs": 134,
+     "delta_pp": -21.5,
+     "gained": 1,
+     "hi": -15.5,
+     "lo": -27.5,
+     "lost": 44,
+     "reference_pairs": 177
+    }
+   },
+   "weak/P5": {
+    "all": {
+     "candidate_pairs": 298,
+     "delta_pp": -10.5,
+     "gained": 0,
+     "hi": -7.75,
+     "lo": -13.5,
+     "lost": 42,
+     "reference_pairs": 340
+    },
+    "even": {
+     "candidate_pairs": 107,
+     "delta_pp": -17.0,
+     "gained": 0,
+     "hi": -12.0,
+     "lo": -22.5,
+     "lost": 34,
+     "reference_pairs": 141
+    },
+    "odd": {
+     "candidate_pairs": 191,
+     "delta_pp": -4.0,
+     "gained": 0,
+     "hi": -1.5,
+     "lo": -7.0,
+     "lost": 8,
+     "reference_pairs": 199
+    }
+   },
+   "weak/W2": {
+    "all": {
+     "candidate_pairs": 305,
+     "delta_pp": -9.0,
+     "gained": 1,
+     "hi": -6.25,
+     "lo": -12.0,
+     "lost": 37,
+     "reference_pairs": 341
+    },
+    "even": {
+     "candidate_pairs": 112,
+     "delta_pp": -15.0,
+     "gained": 1,
+     "hi": -10.0,
+     "lo": -20.5,
+     "lost": 31,
+     "reference_pairs": 142
+    },
+    "odd": {
+     "candidate_pairs": 193,
+     "delta_pp": -3.0,
+     "gained": 0,
+     "hi": -1.0,
+     "lo": -5.5,
+     "lost": 6,
+     "reference_pairs": 199
+    }
+   },
+   "weak_to_drift/P5": {
+    "all": {
+     "delta_pp": -9.75,
+     "hi": -5.25,
+     "lo": -14.0
+    },
+    "even": {
+     "delta_pp": -8.5,
+     "hi": -1.0,
+     "lo": -15.5
+    },
+    "odd": {
+     "delta_pp": -11.0,
+     "hi": -6.0,
+     "lo": -16.0
+    }
+   },
+   "weak_to_drift/W2": {
+    "all": {
+     "delta_pp": -11.75,
+     "hi": -7.25,
+     "lo": -16.5
+    },
+    "even": {
+     "delta_pp": -10.5,
+     "hi": -3.0,
+     "lo": -18.5
+    },
+    "odd": {
+     "delta_pp": -13.0,
+     "hi": -7.5,
+     "lo": -18.5
+    }
+   }
+  },
+  "J3-H400": {
+   "both/P5": {
+    "all": {
+     "candidate_pairs": 158,
+     "delta_pp": -8.0,
+     "gained": 2,
+     "hi": -5.25,
+     "lo": -11.0,
+     "lost": 34,
+     "reference_pairs": 190
+    },
+    "even": {
+     "candidate_pairs": 10,
+     "delta_pp": -5.0,
+     "gained": 2,
+     "hi": -1.5,
+     "lo": -8.5125,
+     "lost": 12,
+     "reference_pairs": 20
+    },
+    "odd": {
+     "candidate_pairs": 148,
+     "delta_pp": -11.0,
+     "gained": 0,
+     "hi": -7.0,
+     "lo": -15.5,
+     "lost": 22,
+     "reference_pairs": 170
+    }
+   },
+   "both/W2": {
+    "all": {
+     "candidate_pairs": 166,
+     "delta_pp": -5.25,
+     "gained": 6,
+     "hi": -2.5,
+     "lo": -8.0,
+     "lost": 27,
+     "reference_pairs": 187
+    },
+    "even": {
+     "candidate_pairs": 16,
+     "delta_pp": -1.0,
+     "gained": 6,
+     "hi": 2.5,
+     "lo": -4.5125,
+     "lost": 8,
+     "reference_pairs": 18
+    },
+    "odd": {
+     "candidate_pairs": 150,
+     "delta_pp": -9.5,
+     "gained": 0,
+     "hi": -5.5,
+     "lo": -13.5,
+     "lost": 19,
+     "reference_pairs": 169
+    }
+   },
+   "both_to_mixed/P5": {
+    "all": {
+     "delta_pp": -9.25,
+     "hi": -5.0,
+     "lo": -13.5
+    },
+    "even": {
+     "delta_pp": -0.5,
+     "hi": 3.512499999999818,
+     "lo": -5.0
+    },
+    "odd": {
+     "delta_pp": -18.0,
+     "hi": -11.0,
+     "lo": -25.0
+    }
+   },
+   "both_to_mixed/W2": {
+    "all": {
+     "delta_pp": -10.5,
+     "hi": -6.5,
+     "lo": -14.5
+    },
+    "even": {
+     "delta_pp": -2.5,
+     "hi": 2.0,
+     "lo": -7.0
+    },
+    "odd": {
+     "delta_pp": -18.5,
+     "hi": -12.0,
+     "lo": -25.0
+    }
+   },
+   "drift/P5": {
+    "all": {
+     "candidate_pairs": 223,
+     "delta_pp": -18.5,
+     "gained": 0,
+     "hi": -14.75,
+     "lo": -22.25,
+     "lost": 74,
+     "reference_pairs": 297
+    },
+    "even": {
+     "candidate_pairs": 59,
+     "delta_pp": -22.0,
+     "gained": 0,
+     "hi": -16.5,
+     "lo": -28.0,
+     "lost": 44,
+     "reference_pairs": 103
+    },
+    "odd": {
+     "candidate_pairs": 164,
+     "delta_pp": -15.0,
+     "gained": 0,
+     "hi": -10.5,
+     "lo": -20.0,
+     "lost": 30,
+     "reference_pairs": 194
+    }
+   },
+   "drift/W2": {
+    "all": {
+     "candidate_pairs": 220,
+     "delta_pp": -19.75,
+     "gained": 0,
+     "hi": -15.75,
+     "lo": -23.75,
+     "lost": 79,
+     "reference_pairs": 299
+    },
+    "even": {
+     "candidate_pairs": 57,
+     "delta_pp": -23.5,
+     "gained": 0,
+     "hi": -17.5,
+     "lo": -29.5,
+     "lost": 47,
+     "reference_pairs": 104
+    },
+    "odd": {
+     "candidate_pairs": 163,
+     "delta_pp": -16.0,
+     "gained": 0,
+     "hi": -11.0,
+     "lo": -21.0,
+     "lost": 32,
+     "reference_pairs": 195
+    }
+   },
+   "mixed/P5": {
+    "all": {
+     "candidate_pairs": 111,
+     "delta_pp": -17.25,
+     "gained": 2,
+     "hi": -13.5,
+     "lo": -21.0,
+     "lost": 71,
+     "reference_pairs": 180
+    },
+    "even": {
+     "candidate_pairs": 6,
+     "delta_pp": -5.5,
+     "gained": 2,
+     "hi": -2.0,
+     "lo": -9.5,
+     "lost": 13,
+     "reference_pairs": 17
+    },
+    "odd": {
+     "candidate_pairs": 105,
+     "delta_pp": -29.0,
+     "gained": 0,
+     "hi": -23.0,
+     "lo": -35.5,
+     "lost": 58,
+     "reference_pairs": 163
+    }
+   },
+   "mixed/W2": {
+    "all": {
+     "candidate_pairs": 118,
+     "delta_pp": -15.75,
+     "gained": 3,
+     "hi": -12.25,
+     "lo": -19.5,
+     "lost": 66,
+     "reference_pairs": 181
+    },
+    "even": {
+     "candidate_pairs": 10,
+     "delta_pp": -3.5,
+     "gained": 3,
+     "hi": 0.0,
+     "lo": -7.0,
+     "lost": 10,
+     "reference_pairs": 17
+    },
+    "odd": {
+     "candidate_pairs": 108,
+     "delta_pp": -28.0,
+     "gained": 0,
+     "hi": -22.0,
+     "lo": -34.0,
+     "lost": 56,
+     "reference_pairs": 164
+    }
+   },
+   "weak/P5": {
+    "all": {
+     "candidate_pairs": 271,
+     "delta_pp": -8.75,
+     "gained": 1,
+     "hi": -6.0,
+     "lo": -11.75,
+     "lost": 36,
+     "reference_pairs": 306
+    },
+    "even": {
+     "candidate_pairs": 82,
+     "delta_pp": -13.5,
+     "gained": 1,
+     "hi": -9.0,
+     "lo": -18.5,
+     "lost": 28,
+     "reference_pairs": 109
+    },
+    "odd": {
+     "candidate_pairs": 189,
+     "delta_pp": -4.0,
+     "gained": 0,
+     "hi": -1.5,
+     "lo": -7.0,
+     "lost": 8,
+     "reference_pairs": 197
+    }
+   },
+   "weak/W2": {
+    "all": {
+     "candidate_pairs": 275,
+     "delta_pp": -8.0,
+     "gained": 0,
+     "hi": -5.5,
+     "lo": -10.75,
+     "lost": 32,
+     "reference_pairs": 307
+    },
+    "even": {
+     "candidate_pairs": 83,
+     "delta_pp": -13.5,
+     "gained": 0,
+     "hi": -9.0,
+     "lo": -18.5,
+     "lost": 27,
+     "reference_pairs": 110
+    },
+    "odd": {
+     "candidate_pairs": 192,
+     "delta_pp": -2.5,
+     "gained": 0,
+     "hi": -0.5,
+     "lo": -5.0,
+     "lost": 5,
+     "reference_pairs": 197
+    }
+   },
+   "weak_to_drift/P5": {
+    "all": {
+     "delta_pp": -9.75,
+     "hi": -5.5,
+     "lo": -13.756249999999996
+    },
+    "even": {
+     "delta_pp": -8.5,
+     "hi": -2.0,
+     "lo": -15.0
+    },
+    "odd": {
+     "delta_pp": -11.0,
+     "hi": -6.0,
+     "lo": -16.0
+    }
+   },
+   "weak_to_drift/W2": {
+    "all": {
+     "delta_pp": -11.75,
+     "hi": -7.25,
+     "lo": -16.0
+    },
+    "even": {
+     "delta_pp": -10.0,
+     "hi": -3.0,
+     "lo": -17.0
+    },
+    "odd": {
+     "delta_pp": -13.5,
+     "hi": -8.0,
+     "lo": -19.0
+    }
+   }
+  },
+  "L-H400": {
+   "both/P5": {
+    "all": {
+     "candidate_pairs": 219,
+     "delta_pp": 7.25,
+     "gained": 29,
+     "hi": 10.0,
+     "lo": 4.75,
+     "lost": 0,
+     "reference_pairs": 190
+    },
+    "even": {
+     "candidate_pairs": 32,
+     "delta_pp": 6.0,
+     "gained": 12,
+     "hi": 9.5,
+     "lo": 3.0,
+     "lost": 0,
+     "reference_pairs": 20
+    },
+    "odd": {
+     "candidate_pairs": 187,
+     "delta_pp": 8.5,
+     "gained": 17,
+     "hi": 12.5,
+     "lo": 5.0,
+     "lost": 0,
+     "reference_pairs": 170
+    }
+   },
+   "both/W2": {
+    "all": {
+     "candidate_pairs": 224,
+     "delta_pp": 9.25,
+     "gained": 37,
+     "hi": 12.25,
+     "lo": 6.5,
+     "lost": 0,
+     "reference_pairs": 187
+    },
+    "even": {
+     "candidate_pairs": 36,
+     "delta_pp": 9.0,
+     "gained": 18,
+     "hi": 13.0,
+     "lo": 5.0,
+     "lost": 0,
+     "reference_pairs": 18
+    },
+    "odd": {
+     "candidate_pairs": 188,
+     "delta_pp": 9.5,
+     "gained": 19,
+     "hi": 14.0,
+     "lo": 5.5,
+     "lost": 0,
+     "reference_pairs": 169
+    }
+   },
+   "both_to_mixed/P5": {
+    "all": {
+     "delta_pp": -0.75,
+     "hi": 2.5,
+     "lo": -4.0
+    },
+    "even": {
+     "delta_pp": 0.0,
+     "hi": 4.0,
+     "lo": -4.0
+    },
+    "odd": {
+     "delta_pp": -1.5,
+     "hi": 3.5,
+     "lo": -6.5
+    }
+   },
+   "both_to_mixed/W2": {
+    "all": {
+     "delta_pp": -3.5,
+     "hi": 0.0,
+     "lo": -6.75
+    },
+    "even": {
+     "delta_pp": -4.0,
+     "hi": 0.5,
+     "lo": -8.5
+    },
+    "odd": {
+     "delta_pp": -3.0,
+     "hi": 2.0,
+     "lo": -8.5
+    }
+   },
+   "drift/P5": {
+    "all": {
+     "candidate_pairs": 332,
+     "delta_pp": 8.75,
+     "gained": 35,
+     "hi": 11.5,
+     "lo": 6.25,
+     "lost": 0,
+     "reference_pairs": 297
+    },
+    "even": {
+     "candidate_pairs": 136,
+     "delta_pp": 16.5,
+     "gained": 33,
+     "hi": 22.0,
+     "lo": 11.5,
+     "lost": 0,
+     "reference_pairs": 103
+    },
+    "odd": {
+     "candidate_pairs": 196,
+     "delta_pp": 1.0,
+     "gained": 2,
+     "hi": 2.5,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 194
+    }
+   },
+   "drift/W2": {
+    "all": {
+     "candidate_pairs": 334,
+     "delta_pp": 8.75,
+     "gained": 35,
+     "hi": 11.5,
+     "lo": 6.25,
+     "lost": 0,
+     "reference_pairs": 299
+    },
+    "even": {
+     "candidate_pairs": 137,
+     "delta_pp": 16.5,
+     "gained": 33,
+     "hi": 22.0,
+     "lo": 11.5,
+     "lost": 0,
+     "reference_pairs": 104
+    },
+    "odd": {
+     "candidate_pairs": 197,
+     "delta_pp": 1.0,
+     "gained": 2,
+     "hi": 2.5,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 195
+    }
+   },
+   "mixed/P5": {
+    "all": {
+     "candidate_pairs": 206,
+     "delta_pp": 6.5,
+     "gained": 26,
+     "hi": 9.0,
+     "lo": 4.25,
+     "lost": 0,
+     "reference_pairs": 180
+    },
+    "even": {
+     "candidate_pairs": 29,
+     "delta_pp": 6.0,
+     "gained": 12,
+     "hi": 9.5,
+     "lo": 3.0,
+     "lost": 0,
+     "reference_pairs": 17
+    },
+    "odd": {
+     "candidate_pairs": 177,
+     "delta_pp": 7.0,
+     "gained": 14,
+     "hi": 10.5,
+     "lo": 3.5,
+     "lost": 0,
+     "reference_pairs": 163
+    }
+   },
+   "mixed/W2": {
+    "all": {
+     "candidate_pairs": 204,
+     "delta_pp": 5.75,
+     "gained": 24,
+     "hi": 8.25,
+     "lo": 3.5,
+     "lost": 1,
+     "reference_pairs": 181
+    },
+    "even": {
+     "candidate_pairs": 27,
+     "delta_pp": 5.0,
+     "gained": 10,
+     "hi": 8.5,
+     "lo": 2.0,
+     "lost": 0,
+     "reference_pairs": 17
+    },
+    "odd": {
+     "candidate_pairs": 177,
+     "delta_pp": 6.5,
+     "gained": 14,
+     "hi": 10.5,
+     "lo": 3.0,
+     "lost": 1,
+     "reference_pairs": 164
+    }
+   },
+   "weak/P5": {
+    "all": {
+     "candidate_pairs": 340,
+     "delta_pp": 8.5,
+     "gained": 34,
+     "hi": 11.25,
+     "lo": 6.0,
+     "lost": 0,
+     "reference_pairs": 306
+    },
+    "even": {
+     "candidate_pairs": 141,
+     "delta_pp": 16.0,
+     "gained": 32,
+     "hi": 21.0,
+     "lo": 11.0,
+     "lost": 0,
+     "reference_pairs": 109
+    },
+    "odd": {
+     "candidate_pairs": 199,
+     "delta_pp": 1.0,
+     "gained": 2,
+     "hi": 2.5,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 197
+    }
+   },
+   "weak/W2": {
+    "all": {
+     "candidate_pairs": 341,
+     "delta_pp": 8.5,
+     "gained": 34,
+     "hi": 11.25,
+     "lo": 6.0,
+     "lost": 0,
+     "reference_pairs": 307
+    },
+    "even": {
+     "candidate_pairs": 142,
+     "delta_pp": 16.0,
+     "gained": 32,
+     "hi": 21.0,
+     "lo": 11.0,
+     "lost": 0,
+     "reference_pairs": 110
+    },
+    "odd": {
+     "candidate_pairs": 199,
+     "delta_pp": 1.0,
+     "gained": 2,
+     "hi": 2.5,
+     "lo": 0.0,
+     "lost": 0,
+     "reference_pairs": 197
+    }
+   },
+   "weak_to_drift/P5": {
+    "all": {
+     "delta_pp": 0.25,
+     "hi": 3.75,
+     "lo": -3.25
+    },
+    "even": {
+     "delta_pp": 0.5,
+     "hi": 7.0,
+     "lo": -6.0
+    },
+    "odd": {
+     "delta_pp": 0.0,
+     "hi": 1.5,
+     "lo": -1.5
+    }
+   },
+   "weak_to_drift/W2": {
+    "all": {
+     "delta_pp": 0.25,
+     "hi": 3.75,
+     "lo": -3.25
+    },
+    "even": {
+     "delta_pp": 0.5,
+     "hi": 7.5,
+     "lo": -6.0
+    },
+    "odd": {
+     "delta_pp": 0.0,
+     "hi": 1.5,
+     "lo": -1.5
+    }
+   }
+  },
+  "frequency": {
+   "both/P5": {
+    "at_least_3385": {
+     "H400": 98,
+     "J1": 98,
+     "J2": 95,
+     "J3": 80,
+     "L": 116,
+     "n": 197
+    },
+    "below_3385": {
+     "H400": 92,
+     "J1": 92,
+     "J2": 89,
+     "J3": 78,
+     "L": 103,
+     "n": 203
+    }
+   },
+   "both/W2": {
+    "at_least_3385": {
+     "H400": 95,
+     "J1": 95,
+     "J2": 99,
+     "J3": 87,
+     "L": 118,
+     "n": 197
+    },
+    "below_3385": {
+     "H400": 92,
+     "J1": 92,
+     "J2": 89,
+     "J3": 79,
+     "L": 106,
+     "n": 203
+    }
+   },
+   "drift/P5": {
+    "at_least_3385": {
+     "H400": 148,
+     "J1": 148,
+     "J2": 125,
+     "J3": 107,
+     "L": 171,
+     "n": 197
+    },
+    "below_3385": {
+     "H400": 149,
+     "J1": 149,
+     "J2": 126,
+     "J3": 116,
+     "L": 161,
+     "n": 203
+    }
+   },
+   "drift/W2": {
+    "at_least_3385": {
+     "H400": 149,
+     "J1": 149,
+     "J2": 123,
+     "J3": 102,
+     "L": 171,
+     "n": 197
+    },
+    "below_3385": {
+     "H400": 150,
+     "J1": 150,
+     "J2": 128,
+     "J3": 118,
+     "L": 163,
+     "n": 203
+    }
+   },
+   "mixed/P5": {
+    "at_least_3385": {
+     "H400": 91,
+     "J1": 91,
+     "J2": 67,
+     "J3": 55,
+     "L": 103,
+     "n": 197
+    },
+    "below_3385": {
+     "H400": 89,
+     "J1": 89,
+     "J2": 75,
+     "J3": 56,
+     "L": 103,
+     "n": 203
+    }
+   },
+   "mixed/W2": {
+    "at_least_3385": {
+     "H400": 92,
+     "J1": 92,
+     "J2": 69,
+     "J3": 58,
+     "L": 104,
+     "n": 197
+    },
+    "below_3385": {
+     "H400": 89,
+     "J1": 89,
+     "J2": 76,
+     "J3": 60,
+     "L": 100,
+     "n": 203
+    }
+   },
+   "weak/P5": {
+    "at_least_3385": {
+     "H400": 156,
+     "J1": 156,
+     "J2": 153,
+     "J3": 141,
+     "L": 172,
+     "n": 197
+    },
+    "below_3385": {
+     "H400": 150,
+     "J1": 150,
+     "J2": 145,
+     "J3": 130,
+     "L": 168,
+     "n": 203
+    }
+   },
+   "weak/W2": {
+    "at_least_3385": {
+     "H400": 158,
+     "J1": 158,
+     "J2": 158,
+     "J3": 145,
+     "L": 174,
+     "n": 197
+    },
+    "below_3385": {
+     "H400": 149,
+     "J1": 149,
+     "J2": 147,
+     "J3": 130,
+     "L": 167,
+     "n": 203
+    }
+   }
+  }
+ },
+ "hashes": {
+  "conditions.py": "1f3a5071a3723d7f905d3d2ad6face3d246074cadff6cddc4c35e522cd4c402f",
+  "d3.py": "0557f79cfabae9ca524a4ca2d41889f918e76200d28b3fc8c184d1b9b3c2f5d6",
+  "diagnostics.py": "f3c4ee214a9fa8090061ecf021c3fd0da6e3c79d2916b12ce6bc566b6f8f93bf",
+  "estimate.py": "91ae842920d9e2159feec4c80298038734f0c42e8208b51b289b2ff5c394266a",
+  "independent.py": "90c5f103d754b152de2e0093b0d68efa3df298fdc41fa88b6e3e8e1bc0dcf480",
+  "peak_audit.py": "8a9aec261fe1b0cca8fb855043d6e30586a9fd81c628e4ec29679d20fed7f523",
+  "plan.md": "62ab8a2fbd46045a0bac0d879ad83b90ad77326d0810c084054d55a3544b9593",
+  "reader_check.py": "c2a0140f234b2b120c0f34045e0c8bba90f7c9b6421d2fe0fc6eb57d1cfae318",
+  "recount.py": "45cb6e05dc406a7cacd6718c10fcb78c63b3afc7dee9140029e9f4bfe7738149",
+  "run.py": "0f7eb90d16e93219f73efdf0ac7f3824b4985f9a2eff0af7b42865f061c99d6f",
+  "scenes.py": "4b93763921d4d1bce14cf04298efde34580e547bb50713af522e096abb6a019d",
+  "score.py": "7e67d62e219e3b4e30689eb445b48fe048b997ff3c366ac057458544fe951dc4"
+ },
+ "key": 26371301,
+ "n": 400,
+ "task": "drift",
+ "verified_windows": 1600
+}

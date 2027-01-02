@@ -1,0 +1,11 @@
+# after.py learner both.csv.gz depth
+9. depth, 20% always: as published  +3.2% (+1.6 to +5.2, 99%: +1.2 to +6.0), 445 forecasts, 20 days | error once more  +2.5% (+0.3 to +4.7, 99%: -0.5 to +5.7), 445 forecasts, 20 days | found at most 0.1%
+9. depth, 40% close: as published  +2.7% (+0.2 to +5.7, 99%: -0.6 to +6.8), 445 forecasts, 20 days | error once more  +3.2% (-0.3 to +7.4, 99%: -1.5 to +9.2), 445 forecasts, 20 days | found at most 0.1%
+9. depth, 40% above: as published  +4.6% (+2.8 to +7.8, 99%: +2.5 to +9.1), 445 forecasts, 20 days | error once more  +6.2% (+3.8 to +10.5, 99%: +3.4 to +12.8), 445 forecasts, 20 days | found at most 0.1%
+# after.py learner both.csv.gz, pace after depth: other made-up errors than below. Stopped there
+9. pace, 20% always: as published  +9.2% (+6.5 to +11.8, 99%: +5.7 to +12.6), 10886 forecasts, 200 days | error once more  +8.7% (+6.2 to +11.3, 99%: +5.4 to +12.1), 10886 forecasts, 200 days | found at most 0.9%
+# after.py learner both.csv.gz pace. Stopped after two
+9. pace, 20% always: error once more  +9.0% (+6.5 to +11.7, 99%: +5.8 to +12.5), 10886 forecasts, 200 days | found at most 0.9%
+9. pace, 40% close: error once more +13.6% (+10.9 to +16.3, 99%: +10.0 to +17.2), 10886 forecasts, 200 days | found at most 0.9%
+# after.py learner both.csv.gz pace above
+9. pace, 40% above: error once more +12.2% (+9.6 to +15.1, 99%: +8.9 to +16.1), 10886 forecasts, 200 days | found at most 0.9%

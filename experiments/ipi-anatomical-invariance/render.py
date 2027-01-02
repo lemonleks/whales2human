@@ -11,6 +11,13 @@ from pathlib import Path
 from typing import Any
 
 
+CORRECTION = (
+    "> **Corrected on 1 January 2027.** With the known faults of `S19A` repaired, the click-count test turns borderline and the verdict "
+    "becomes `MIXED_OR_OVERLAP_ARTIFACT`. No effect is shown. [The corrected page](../../theories/current/ipi-anatomical-invariance.md) "
+    "leads. Below is the first result as published."
+)
+
+
 def repo_root() -> Path:
     return Path(__file__).resolve().parents[2]
 
@@ -84,6 +91,8 @@ def render_report(data: dict[str, Any]) -> str:
 
     lines: list[str] = []
     lines.append("# T-4567 · Within-`(Name, Date)` Anatomical Invariance of Coda Mean IPI in `S19A`")
+    lines.append("")
+    lines.append(CORRECTION)
     lines.append("")
     lines.append(
         f"- **Pre-registered verdict (original `n = {p['n_codas']:,}`):** `{dec['verdict']}` "
@@ -387,6 +396,8 @@ def render_theory_note(data: dict[str, Any]) -> str:
 
     lines: list[str] = []
     lines.append("# T-4567 · Within-`(Name, Date)` Anatomical Invariance of Coda Mean IPI in `S19A`")
+    lines.append("")
+    lines.append(CORRECTION)
     lines.append("")
     lines.append(
         f"**Verdict: `{dec['verdict']}` (failed to detect reliable covariation under the planned rule; exploratory reanalysis of "

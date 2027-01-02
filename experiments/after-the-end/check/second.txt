@@ -1,0 +1,13 @@
+as in the table 846 of 846 = 100.00% -> True; false ends of real rows 96.6% of 800 -> True, of laid ones 95.6% of 542; lost whales are taken to be seen 1.000 times as often
+   long  16 of 171 = 0.094 (0.020 to 0.244), 29 encounters like 6.1 equal ones; less before +0.000 (-0.130 to +0.097); no answer 0
+   short 36 of 624 = 0.058 (0.021 to 0.122), 62 encounters like 17.6 equal ones; less before -0.030 (-0.072 to +0.016); no answer 0
+   louder10         at most lost: long 0.344, short 0.250; still right 0.685 of all, 0.581 of the long -> the difference stays
+   louder20         at most lost: long 0.305, short 0.170; still right 0.753 of all, 0.616 of the long -> the difference stays
+   other_louder10   at most lost: long 0.347, short 0.195; still right 0.726 of all, 0.579 of the long -> the difference stays
+   other_louder20   at most lost: long 0.318, short 0.171; still right 0.750 of all, 0.604 of the long -> the difference stays
+   fainter10        at most lost: long 0.415, short 0.220; still right 0.693 of all, 0.518 of the long -> the difference stays
+   other            at most lost: long 1.000, short 1.000; still right 0.000 of all, 0.000 of the long -> open (shown)
+   other_fainter10  at most lost: long 1.000, short 0.471; still right 0.390 of all, 0.000 of the long -> open (shown)
+   fainter20        at most lost: long 1.000, short 0.573; still right 0.315 of all, 0.000 of the long -> open (shown)
+   real             at most lost: long 1.000, short 1.000; still right 0.000 of all, 0.000 of the long -> open (shown)
+   ANSWER, any mixture of the five: at most lost 0.286 (long 0.415, short 0.250); W01 right in 0.671 of all, 0.518 of the long -> THE DIFFERENCE STAYS; by the upper ends with all rows together: open

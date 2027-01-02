@@ -6,6 +6,8 @@ from hashlib import sha256
 from io import StringIO
 from itertools import accumulate
 from pathlib import Path
+from runpy import run_path
+as_published = run_path(str(Path(__file__).resolve().parents[2] / 'tools/as_published.py'))['as_published']
 import csv
 
 
@@ -19,7 +21,7 @@ MS = F(1,1000)
 
 
 def read(path,key):
-    b = Path(path).read_bytes()
+    b = as_published(path, PINS[key]).read_bytes()
     if key!='S19A':
         b = b.replace(b'\r\n',b'\n')
     if sha256(b).hexdigest()!=PINS[key]:

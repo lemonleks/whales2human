@@ -1,0 +1,63 @@
+input 182a 1208 142 max_clock_gap_s 0.040635
+input 182b 752 88 max_clock_gap_s 0.040637
+input 186a 1004 192 max_clock_gap_s 0.040638
+input 186b 828 279 max_clock_gap_s 0.040632
+last BUZZ end h 199a 18.02106
+input 199a 1055 150 max_clock_gap_s 1.3e-05
+last BUZZ end h 199b 13.77286
+input 199b 799 201 max_clock_gap_s 9e-06
+last BUZZ end h 199c 13.39475
+event 3301 elapsed s 47916.0
+input 199c 772 245 max_clock_gap_s 9e-06
+input 244a 1890 637 max_clock_gap_s 0.040634
+input 245a 748 194 max_clock_gap_s 0.040638
+input 255b 1036 358 max_clock_gap_s 0.040636
+input 255c 491 296 max_clock_gap_s 0.040632
+input 259a 346 169 max_clock_gap_s 0.040637
+input 259b 1298 422 max_clock_gap_s 0.040634
+input 241a 1257 448 max_clock_gap_s 0.040632
+input 241b chart only, marks 388
+screen 182a 182b 752 A_shallow=57 A_steep=6 B_shallow=144 B_short=3 O_graded=12 R_graded=11 both=3 neither=36 no_A=1 session=334 sonar=145
+screen 182b 182a 1208 A_shallow=81 B_shallow=112 B_short=4 B_steep=15 O_graded=8 R_graded=13 both=2 neither=37 session=790 sonar=146
+screen 186a 186b 828 A_shallow=27 A_steep=15 B_shallow=66 B_short=4 B_steep=105 O_graded=8 O_session=1 R_graded=6 neither=37 session=559
+screen 186b 186a 1004 A_shallow=47 A_short=4 A_steep=60 B_shallow=58 B_steep=48 O_graded=2 R_graded=4 both=42 neither=4 no_A=283 session=452
+screen 199a 199b 799 A_shallow=132 A_steep=8 B_shallow=99 B_steep=96 O_graded=6 R_graded=11 both=5 neither=21 sonar=421
+screen 199b 199c 772 A_shallow=12 A_steep=14 B_shallow=265 B_steep=54 O_graded=3 R_graded=4 both=6 neither=20 no_A=106 sonar=288
+screen 199c 199a 1055 A_shallow=127 A_steep=15 B_shallow=288 B_steep=19 O_graded=1 R_graded=1 both=14 neither=20 no_A=51 sonar=519
+screen 244a 245a 748 A_shallow=35 A_steep=40 B_shallow=51 B_short=4 B_steep=19 O_graded=7 R_graded=14 both=21 neither=5 session=552
+screen 245a 244a 1890 A_shallow=24 A_short=1 A_steep=12 B_shallow=40 B_steep=66 O_graded=13 R_graded=9 both=12 neither=18 no_A=1381 session=253 sonar=61
+screen 255b 255c 491 A_shallow=49 A_steep=43 B_shallow=93 B_steep=123 O_graded=3 R_graded=5 both=13 neither=6 session=49 sonar=107
+screen 255c 255b 1036 A_shallow=47 A_steep=52 B_shallow=90 B_steep=115 R_graded=1 both=27 neither=2 session=560 sonar=142
+screen 259a 259b 1298 A_shallow=2 A_steep=37 B_shallow=53 B_short=4 B_steep=56 O_graded=13 R_graded=19 both=46 neither=9 no_A=493 session=564 shared=2
+screen 259b 259a 346 A_shallow=1 A_steep=27 B_shallow=55 B_steep=67 O_graded=12 R_graded=18 both=52 neither=8 no_A=106
+clock 0 issued 205 [('graded', 204), ('session', 1)]
+label n recent persistence own context recent_step old_step always level
+main 204 116 14.655196 16.449092 16.743150 17.347633 17.409001 18.013484 17.855703 gain -0.604483
+distinct ends 215 directions 13
+182 44 24 7.923786 13.601771 11.573646 13.003503 12.464597 13.894454 11.805582 gain -1.429856
+186 20 10 10.405525 14.639330 14.696994 14.822521 14.788342 14.913869 15.541153 gain -0.125527
+199 26 16 13.265479 11.673195 12.982619 14.701937 14.013513 15.732832 14.953062 gain -1.719319
+244 43 23 16.319621 15.841339 16.942345 16.964323 18.197534 18.219512 16.584548 gain -0.021978
+255 9 6 22.989702 25.453412 25.062763 24.274520 25.591173 24.802930 29.409183 gain 0.788243
+259 62 37 17.027064 17.485503 19.200532 20.318992 19.398848 20.517308 18.840693 gain -1.118460
+recent 116 116 15.567076 18.109402 18.159579 19.226120 18.159579 19.226120 19.920118 gain -1.066542
+steeper 67 67 15.930640 19.038012 17.866761 19.341952 17.866761 19.341952 18.500584 gain -1.475192
+flatter 49 49 13.115045 16.702986 18.290938 19.447627 18.290938 19.447627 22.165855 gain -1.156689
+no_overlap 161 90 12.616580 15.316223 15.433421 16.350929 16.400260 17.317768 16.965372 gain -0.917508
+prior matched 116 prior 0.198902 now -0.089098
+better worse ties 45 71 0
+hindsight last weight 0.11165438 error 14.49871686 saved 0.15647947
+hindsight context weight 0.00000000 error 16.74315001 saved 0.00000000
+example 199a 199b 1652 41600 2.5214 59.3167 46.6561 32.4573 71.2979
+example 255b 255c 47636 62479 59.0354 6.1948 7.1190 20.3292 48.8433
+omit182 160 92 16.001478 17.334203 18.897609 19.353657 19.427848 19.883896 20.007134 gain -0.456048
+omit186 184 106 15.505131 17.077428 17.711630 18.453728 18.612878 19.354975 18.821549 gain -0.742098
+omit199 178 100 14.933140 17.788881 17.787090 18.031890 18.338602 18.583402 18.702757 gain -0.244800
+omit244 161 93 14.322311 16.292872 18.354272 18.691512 18.693177 19.030417 19.319452 gain -0.337241
+omit255 195 110 12.988295 14.515227 15.277898 16.103887 15.885761 16.711750 15.746148 gain -0.825988
+omit259 142 79 14.180823 16.283685 16.270081 16.609057 17.122157 17.461134 17.469792 gain -0.338977
+no_B_recent 91 50 9.806578 11.356973 13.228431 13.886921 14.651634 15.310124 13.553340 gain -0.658490
+clock -15000 issued 205 [('graded', 205)]
+-15000 205 120 14.371302 15.849992 16.217235 17.048283 16.933064 17.764111 17.645913 gain -0.831048
+clock 15000 issued 209 [('graded', 208), ('session', 1)]
+15000 208 115 15.221390 16.459526 16.755250 17.161360 17.543388 17.949498 17.194668 gain -0.406110

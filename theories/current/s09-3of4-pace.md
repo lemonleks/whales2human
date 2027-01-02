@@ -161,3 +161,12 @@ With `140` windows on `4` dates, this design detects strong positive coupling (`
 ## Next decisive test
 
 Adding a fifth scored date on S09 requires genuinely unscored 4-buoy sperm-whale dates (for example `2023-12-14--10-49-51`, `2023-12-19--10-45-27`, or `2024-01-05--11-30-00`, or unscored deployments on zero-window dates such as `2023-12-11--22-17-30`, noting that `T-1030` already tracked part of `2023-12-19--21-55-13` with no scored window, the S09 overview lists only isolated sperm whale clicks for `2024-01-08--09-30-47`, and several remaining S09 dates have narrower `100–300 m` baselines with weaker 3D range conditioning) — NOT additional hours of `2024-01-11`, which is already one of the four scored dates. Even with a 5th S09 date, detecting weak coupling (`beta <= 0.05–0.10`) requires moving to **continuous synchronized multi-whale tags (DTAGs)** or **large towed arrays** with verified individual click separation, `>= 10` independent encounters, non-reference decoy shifting on every segment, mandatory `--no-score` wave gating, and an explicit power floor on any fail rule.
+
+## One track assignment
+
+[Fixed-track stress test](../../experiments/one-assignment/README.md)
+by @TeaOwl with Codex, [#5427](https://github.com/DenisSergeevitch/whales2human/pull/5427). Four of 332 admissible three-buoy deletions
+reversed the gain while retaining all 140 windows. All were on 11 January.
+Matched four-buoy deletions also reversed the gain in three of 304 comparisons.
+One assignment can enter a response and later predict the other track.
+Would the gain survive independently checked arrivals on new dates?

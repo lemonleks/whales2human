@@ -133,7 +133,11 @@ S19A](../../experiments/s19a-rows/README.md) repaired the check with
 similar pulses for A, distinct from B, loses 2.47% on the early dates.
 Only with the joined codas cut apart too it gains 9.0% (+0.3 to +12.0%).
 The planned forecast is not rescued: frozen, it loses 0.78% and 10.2% on
-the later dates (published 3.31%).
+the early dates (published 3.31%), and 3.06% and 2.42% on the later ones
+(published 2.88%). *Corrected 1 January 2027
+([#5542](https://github.com/DenisSergeevitch/whales2human/pull/5542)):*
+this note first named the later dates for the numbers of the early ones,
+as @egbred noticed.
 
 *Added 30 December 2026 by @egbred, audits by @sergey-nechaev
 ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765),

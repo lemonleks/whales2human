@@ -1,0 +1,21 @@
+Hunting rows of T-4390, all: W01 is right in 44% (30% to 59%), every tag alike, and in 51% (27% to 71%), all rows together. 313 rows of 35 tags
+Hunting rows of T-4390, 26 clicks and more: W01 is right in 32% (17% to 48%), every tag alike, and in 40% (13% to 67%), all rows together. 234 rows of 31 tags
+Hunting rows of T-4390, 9 to 25 clicks: W01 is right in 84% (68% to 99%), every tag alike, and in 84% (54% to 100%), all rows together. 79 rows of 15 tags
+Right forecasts of T-3250 in the Gulf, long rows: 171 in 29 encounters, the biggest ones [60, 20, 19]
+Right forecasts of T-3250 in the Gulf, short rows: 624 in 62 encounters, the biggest ones [102, 50, 47]
+
+400 made-up tests for each share. Rows of one encounter are alike by 0.15. How often the answer is: the difference stays
+   somebody goes on after so many of the rows:   1%    3%    5%    7%   10%   13%   16%   20%   30%
+   10 dB louder: 100%   96%   89%   66%   24%    3%    0%    0%    0%
+   20 dB louder: 100%  100%   99%   94%   90%   75%   46%   15%    0%
+   10 dB louder, another voice: 100%   97%   98%   86%   72%   41%   14%    2%    0%
+   20 dB louder, another voice: 100%  100%   99%   94%   88%   72%   42%   12%    0%
+   10 dB fainter: 100%   96%   96%   82%   63%   33%    8%    0%    0%
+   any mixture of the five, the answer: 100%   94%   88%   62%   20%    2%    0%    0%    0%
+   the answer by the two lines with all hunting rows together:  92%   54%   21%    4%    0%    0%    0%    0%    0%
+
+The same if so many of the right forecasts are lost hunts, an equal mixture of the five changes. We see 68% of such whales. How often the answer is: the difference stays, or: somebody does go on
+   lost hunts:         0%         10%         20%         30%         37%         50%
+   by chance somebody after 0% of the rows: 100%    0%   67%   32%    1%   99%    0%  100%    0%  100%    0%  100%
+   by chance somebody after 3% of the rows:  96%    0%   26%   47%    0%   92%    0%   98%    0%  100%    0%  100%
+   by chance somebody after 7% of the rows:  62%    0%    2%   35%    0%   77%    0%   94%    0%   98%    0%  100%

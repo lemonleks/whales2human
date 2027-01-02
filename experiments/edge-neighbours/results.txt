@@ -1,0 +1,44 @@
+broadband BCDA 6333 6275 6364 6424
+marked B peaks, unambiguous 467 463
+ambiguous histories, unique, A confirmed, in range, clear B, distinct ends, kept, blocks
+11 121 112 102 102 100 99 7
+shifts_s -10 -9 -8 -7 -6 -5 -4 -3 -2 -1 1 2 3 4 5 6 7 8 9 10
+C 8 4 2 2 2 7 4 7 0 0 2 7 0 9 6 2 2 8 3 7 mean 4.1 max 9
+D 2 7 4 2 2 10 4 8 6 4 6 11 4 4 12 6 8 8 5 8 mean 6.05 max 12
+A 0 4 5 4 6 2 0 2 7 6 0 2 2 4 2 9 0 5 0 3 mean 3.15 max 9
+CDA 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 mean 0.0 max 0
+Link screen passed
+side slots B_pairs exact_pairs extra_pairs B_slots exact_slots multiple_exact
+1 99 66 66 0 66 66 0
+4 99 66 66 0 66 66 0
+unique_keys keys_sharing_local_marks 192 6
+panel slots keys covered low failed inside_fail outside_fail known_fail_without_link missing ambiguous masked lower upper verdict
+adjusted first_last_overlap 0
+adjusted_first 10 10 6 0 6 1 5 0 4 0 0 0 4 no_majority
+adjusted_last 7 7 3 0 3 1 2 0 4 0 0 0 4 open
+adjusted_pooled 17 17 9 0 9 2 7 0 8 0 0 0 8 no_majority
+prior_adjusted 8 8 2 0 2 1 1 0 6 0 0 0 6 open
+interior 17 17 9 0 9 2 7 0 8 0 0 0 8 no_majority
+collision_mask 17 17 8 0 8 2 6 0 8 0 1 0 9 open
+disjoint 9 9 5 0 5 1 4 0 4 0 0 0 4 no_majority
+disjoint_first_last_slots 9 0
+omit_34 13 13 7 0 7 1 6 0 6 0 0 0 6 no_majority
+omit_92 14 14 7 0 7 1 6 0 7 0 0 0 7 no_majority
+omit_179 15 15 9 0 9 2 7 0 6 0 0 0 6 no_majority
+omit_208 12 12 6 0 6 2 4 0 6 0 0 0 6 no_majority
+omit_237 14 14 7 0 7 2 5 0 7 0 0 0 7 no_majority
+original first_last_overlap 0
+original_first 14 14 11 2 9 1 8 0 3 0 0 2 5 no_majority
+original_last 18 18 10 1 9 1 8 0 8 0 0 1 9 no_majority
+original_pooled 32 32 21 3 18 2 16 0 11 0 0 3 14 no_majority
+prior_original 10 10 5 1 4 0 4 0 5 0 0 1 6 open
+inward first_last_overlap 0
+inward_first 9 9 5 0 5 0 5 0 4 0 0 0 4 no_majority
+inward_last 6 6 2 0 2 0 2 0 4 0 0 0 4 open
+inward_pooled 15 15 7 0 7 0 7 0 8 0 0 0 8 open
+prior_inward 7 7 1 0 1 0 1 0 6 0 0 0 6 open
+all first_last_overlap 36
+all_first 99 99 66 4 62 34 28 16 17 0 0 4 21 no_majority
+all_last 99 99 66 4 62 43 19 15 18 0 0 4 22 no_majority
+all_pooled 198 162 100 6 94 72 22 28 34 0 0 6 40 no_majority
+prior_all 78 78 36 1 35 25 10 18 24 0 0 1 25 no_majority

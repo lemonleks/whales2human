@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="600" viewBox="0 0 1120 600" role="img">
+<title>Two contributions to the change in mean squared error</title>
+<desc>Each run starts from its own constant. Positive values favor the change. The last row in each group sums the two contributions. See sides45.txt for exact values.</desc>
+<rect width="1120" height="600" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#172f42" font-size="18">
+<text x="32" y="50" text-anchor="start" font-weight="bold" font-size="32">Where does the error change?</text>
+<text x="32" y="88" text-anchor="start" >Gain relative to each fitted constant, in billionths of mean squared error. Positive values mean less error.</text>
+<text x="32" y="132" text-anchor="start" font-weight="bold">RMS gap</text>
+<text x="886" y="132" text-anchor="end" font-weight="bold">Gain</text>
+<text x="1088" y="132" text-anchor="end" font-weight="bold">95% interval</text>
+<rect x="18" y="289" width="1084" height="46" fill="#eef4f6"/>
+<rect x="18" y="473" width="1084" height="46" fill="#eef4f6"/>
+<path d="M234.0 147V523" stroke="#d2e0e8" stroke-width="1"/>
+<text x="234.0" y="132" text-anchor="middle" >-600</text>
+<path d="M328.0 147V523" stroke="#d2e0e8" stroke-width="1"/>
+<text x="328.0" y="132" text-anchor="middle" >-400</text>
+<path d="M422.0 147V523" stroke="#d2e0e8" stroke-width="1"/>
+<text x="422.0" y="132" text-anchor="middle" >-200</text>
+<path d="M516.0 147V523" stroke="#314e65" stroke-width="2"/>
+<text x="516.0" y="132" text-anchor="middle" >0</text>
+<path d="M610.0 147V523" stroke="#d2e0e8" stroke-width="1"/>
+<text x="610.0" y="132" text-anchor="middle" >200</text>
+<path d="M704.0 147V523" stroke="#d2e0e8" stroke-width="1"/>
+<text x="704.0" y="132" text-anchor="middle" >400</text>
+<path d="M798.0 147V523" stroke="#d2e0e8" stroke-width="1"/>
+<text x="798.0" y="132" text-anchor="middle" >600</text>
+<text x="32" y="181" text-anchor="start" font-weight="bold" font-size="20">Run 11</text>
+<text x="32" y="218" text-anchor="start" >Below 0.580</text>
+<path d="M386.15 212H420.67" stroke="#a43f17" stroke-width="5" stroke-linecap="round"/>
+<circle cx="403.41" cy="212" r="7" fill="#a43f17" stroke="white"/>
+<text x="886" y="218" text-anchor="end" >-239.5</text>
+<text x="1088" y="218" text-anchor="end" >[-276.3, -202.8]</text>
+<text x="32" y="268" text-anchor="start" >At least 0.580</text>
+<path d="M546.5 262H644.19" stroke="#006f73" stroke-width="5" stroke-linecap="round"/>
+<circle cx="595.35" cy="262" r="7" fill="#006f73" stroke="white"/>
+<text x="886" y="268" text-anchor="end" >+168.8</text>
+<text x="1088" y="268" text-anchor="end" >[+64.9, +272.7]</text>
+<text x="32" y="318" text-anchor="start" font-weight="bold">Both changes</text>
+<path d="M431.34 312H534.18" stroke="#616674" stroke-width="5" stroke-linecap="round"/>
+<circle cx="482.76" cy="312" r="7" fill="#616674" stroke="white"/>
+<text x="886" y="318" text-anchor="end" font-weight="bold">-70.7</text>
+<text x="1088" y="318" text-anchor="end" font-weight="bold">[-180.1, +38.7]</text>
+<text x="32" y="365" text-anchor="start" font-weight="bold" font-size="20">Run 22</text>
+<text x="32" y="402" text-anchor="start" >Below 0.580</text>
+<path d="M506.61 396H524.99" stroke="#616674" stroke-width="5" stroke-linecap="round"/>
+<circle cx="515.8" cy="396" r="7" fill="#616674" stroke="white"/>
+<text x="886" y="402" text-anchor="end" >-0.4</text>
+<text x="1088" y="402" text-anchor="end" >[-20.0, +19.1]</text>
+<text x="32" y="452" text-anchor="start" >At least 0.580</text>
+<path d="M678.28 446H761.83" stroke="#006f73" stroke-width="5" stroke-linecap="round"/>
+<circle cx="720.05" cy="446" r="7" fill="#006f73" stroke="white"/>
+<text x="886" y="452" text-anchor="end" >+434.2</text>
+<text x="1088" y="452" text-anchor="end" >[+345.3, +523.0]</text>
+<text x="32" y="502" text-anchor="start" font-weight="bold">Both changes</text>
+<path d="M677.27 496H762.43" stroke="#006f73" stroke-width="5" stroke-linecap="round"/>
+<circle cx="719.85" cy="496" r="7" fill="#006f73" stroke="white"/>
+<text x="886" y="502" text-anchor="end" font-weight="bold">+433.7</text>
+<text x="1088" y="502" text-anchor="end" font-weight="bold">[+343.1, +524.3]</text>
+<text x="32" y="567" text-anchor="start" >Simultaneous 95% intervals across ten comparisons. All gains use the full sample as the denominator.</text>
+</g>
+</svg>

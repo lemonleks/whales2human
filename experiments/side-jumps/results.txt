@@ -1,0 +1,80 @@
+broadband BCDA 6333 6275 6364 6424
+marked B peaks, unambiguous 467 463
+ambiguous histories, unique, A confirmed, in range, clear B, distinct ends, kept, blocks
+11 121 112 102 102 100 99 7
+shifts_s -10 -9 -8 -7 -6 -5 -4 -3 -2 -1 1 2 3 4 5 6 7 8 9 10
+C 8 4 2 2 2 7 4 7 0 0 2 7 0 9 6 2 2 8 3 7 mean 4.1 max 9
+D 2 7 4 2 2 10 4 8 6 4 6 11 4 4 12 6 8 8 5 8 mean 6.05 max 12
+A 0 4 5 4 6 2 0 2 7 6 0 2 2 4 2 9 0 5 0 3 mean 3.15 max 9
+CDA 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 mean 0.0 max 0
+Link screen passed
+unique_marks supported with_alternatives 759 741 708
+supported_final 389 complete_final 95
+group step uses unique measured median_J max_J at_least_7
+excluded 12 36 36 31 0 1 0
+excluded 23 36 36 33 0 1 0
+excluded 34 36 36 33 0 1 0
+feasible 12 356 356 348 0.0 3 0
+feasible 23 356 356 352 0.0 3 0
+feasible 34 356 356 350 0.0 3 0
+open 12 4 4 4 0.0 0 0
+open 23 4 4 4 0.0 1 0
+open 34 4 4 3 0 1 0
+transition_uses distinct measured_distinct 1188 645 622
+group n complete minE maxE complete_hits main_lo hi cut9_lo hi cut22_lo hi rivals_lo hi
+full_excluded 9 2 0 0 0 0 3 0 3 0 3 0 3
+full_feasible 89 81 0 1 0 0 3 0 3 0 3 0 3
+full_open 1 0 - - 0 0 1 0 1 0 1 0 1
+full_5_feasible 5 4 0 0 0 0 1 0 1 0 1 0 1
+full_34_feasible 10 10 0 1 0 0 0 0 0 0 0 0 0
+full_92_excluded 1 1 0 0 0 0 0 0 0 0 0 0 0
+full_92_feasible 9 7 0 1 0 0 1 0 1 0 1 0 1
+full_121_excluded 4 1 0 0 0 0 1 0 1 0 1 0 1
+full_121_feasible 2 2 0 0 0 0 0 0 0 0 0 0 0
+full_179_excluded 1 0 - - 0 0 0 0 0 0 0 0 0
+full_179_feasible 4 2 0 0 0 0 0 0 0 0 0 0 0
+full_208_excluded 2 0 - - 0 0 1 0 1 0 1 0 1
+full_208_feasible 21 20 0 1 0 0 1 0 1 0 1 0 1
+full_208_open 1 0 - - 0 0 1 0 1 0 1 0 1
+full_237_excluded 1 0 - - 0 0 1 0 1 0 1 0 1
+full_237_feasible 38 36 0 1 0 0 0 0 0 0 0 0 0
+comparison blocks with_guaranteed_hit full 5 0
+rule low_pp high_pp
+primary -3.1746 35.0000
+cut9 -3.1746 35.0000
+cut22 -3.1746 35.0000
+rivals -3.1746 35.0000
+block low_pp high_pp omit_low_pp omit_high_pp
+92 -11.1111 0.0000 -1.1905 43.7500
+121 0.0000 25.0000 -3.9683 37.5000
+179 0.0000 0.0000 -3.9683 43.7500
+208 -4.7619 50.0000 -2.7778 31.2500
+237 0.0000 100.0000 -3.9683 18.7500
+group n complete minE maxE complete_hits main_lo hi cut9_lo hi cut22_lo hi rivals_lo hi
+disjoint_excluded 5 1 0 0 0 0 2 0 2 0 2 0 2
+disjoint_feasible 33 28 0 1 0 0 2 0 2 0 2 0 2
+disjoint_open 1 0 - - 0 0 1 0 1 0 1 0 1
+disjoint_5_feasible 4 3 0 0 0 0 1 0 1 0 1 0 1
+disjoint_34_feasible 3 3 0 0 0 0 0 0 0 0 0 0 0
+disjoint_92_excluded 1 1 0 0 0 0 0 0 0 0 0 0 0
+disjoint_92_feasible 4 3 0 1 0 0 1 0 1 0 1 0 1
+disjoint_121_excluded 2 0 - - 0 0 1 0 1 0 1 0 1
+disjoint_121_feasible 1 1 0 0 0 0 0 0 0 0 0 0 0
+disjoint_179_excluded 1 0 - - 0 0 0 0 0 0 0 0 0
+disjoint_179_feasible 3 1 0 0 0 0 0 0 0 0 0 0 0
+disjoint_208_feasible 8 8 0 1 0 0 0 0 0 0 0 0 0
+disjoint_208_open 1 0 - - 0 0 1 0 1 0 1 0 1
+disjoint_237_excluded 1 0 - - 0 0 1 0 1 0 1 0 1
+disjoint_237_feasible 10 9 0 1 0 0 0 0 0 0 0 0 0
+comparison blocks with_guaranteed_hit disjoint 4 0
+rule low_pp high_pp
+primary -6.2500 37.5000
+cut9 -6.2500 37.5000
+cut22 -6.2500 37.5000
+rivals -6.2500 37.5000
+block low_pp high_pp omit_low_pp omit_high_pp
+92 -25.0000 0.0000 0.0000 50.0000
+121 0.0000 50.0000 -8.3333 33.3333
+179 0.0000 0.0000 -8.3333 50.0000
+237 0.0000 100.0000 -8.3333 16.6667
+Resolved excess prediction unresolved

@@ -1,0 +1,13 @@
+reader both soft_only below_both no_directional_pair
+mean 359 1028 145 0
+median 1421 1 110 0
+fixed 1288 0 244 0
+first case seed trial onset scale cue echo strength soft_power_x2048 loud_power_x2048
+fixed below_both 722000 9 2788 2 136 51 15 18432 18432
+fixed both 722000 0 2770 2 136 51 30 18432 18432
+mean below_both 722000 9 2788 2 136 51 15 20314 94794
+mean both 722000 8 2632 2 136 51 38 20112 97672
+mean soft_only 722000 0 2770 2 136 51 30 20096 95360
+median below_both 722001 6 2512 2 128 61 12 17712 17712
+median both 722000 0 2770 2 136 51 30 18064 18064
+median soft_only 722061 8 2774 2 160 92 15 18304 18816

@@ -1,0 +1,6 @@
+Daily_activity_2015_W.csv 850 starts matched, 44 late
+95% pp 0.07385524372230429 4.627659574468085
+fraction >= 3 pp, sampled 0.3197 exact 0.3193572946357706
+Daily_activity_2016_S.csv 907 starts matched, 42 late
+95% pp -1.7718715393133997 3.010625737898465
+fraction >= 3 pp, sampled 0.026 exact 0.027650814407044255

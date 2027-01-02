@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="520" viewBox="0 0 1220 520" role="img">
+<title>Does choosing a weight by noise scale reduce error?</title>
+<desc>Gain against each fixed choice with simultaneous 95% intervals. Positive favors the scale rule. See select29.txt for all numbers.</desc>
+<rect width="1220" height="520" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#17324d" font-size="18">
+<text x="28" y="48" text-anchor="start" font-size="31" font-weight="bold">Does choosing the weight by noise scale reduce error?</text>
+<text x="28" y="86" text-anchor="start" font-size="18" font-weight="normal">Gain is fixed RMSE minus rule RMSE, in millionths of a correlation unit. Positive favors the rule.</text>
+<text x="28" y="116" text-anchor="start" font-size="18" font-weight="normal">The rule uses the constant below a residual RMS of one and the upper weight otherwise.</text>
+<text x="960" y="171" text-anchor="end" font-size="18" font-weight="bold">Mean gain</text>
+<text x="1192" y="171" text-anchor="end" font-size="18" font-weight="bold">95% interval</text>
+<text x="278.0" y="171" text-anchor="middle" font-size="18" font-weight="normal">-10</text>
+<path d="M278.0 186V392" stroke="#d3dfe9" stroke-width="1"/>
+<text x="346.75" y="171" text-anchor="middle" font-size="18" font-weight="normal">-5</text>
+<path d="M346.75 186V392" stroke="#d3dfe9" stroke-width="1"/>
+<text x="415.5" y="171" text-anchor="middle" font-size="18" font-weight="normal">0</text>
+<path d="M415.5 186V392" stroke="#425970" stroke-width="2"/>
+<text x="484.25" y="171" text-anchor="middle" font-size="18" font-weight="normal">5</text>
+<path d="M484.25 186V392" stroke="#d3dfe9" stroke-width="1"/>
+<text x="553.0" y="171" text-anchor="middle" font-size="18" font-weight="normal">10</text>
+<path d="M553.0 186V392" stroke="#d3dfe9" stroke-width="1"/>
+<text x="621.75" y="171" text-anchor="middle" font-size="18" font-weight="normal">15</text>
+<path d="M621.75 186V392" stroke="#d3dfe9" stroke-width="1"/>
+<text x="690.5" y="171" text-anchor="middle" font-size="18" font-weight="normal">20</text>
+<path d="M690.5 186V392" stroke="#d3dfe9" stroke-width="1"/>
+<text x="759.25" y="171" text-anchor="middle" font-size="18" font-weight="normal">25</text>
+<path d="M759.25 186V392" stroke="#d3dfe9" stroke-width="1"/>
+<text x="828.0" y="171" text-anchor="middle" font-size="18" font-weight="normal">30</text>
+<path d="M828.0 186V392" stroke="#d3dfe9" stroke-width="1"/>
+<text x="28" y="225" text-anchor="start" font-size="18" font-weight="bold">Against the constant</text>
+<text x="28" y="261" text-anchor="start" font-size="16" font-weight="normal">Training exclusions</text>
+<path d="M305.0 219H471.3" stroke="#116c78" stroke-width="5" stroke-linecap="round"/>
+<circle cx="388.15" cy="219" r="8" fill="#116c78" stroke="white"/>
+<path d="M405.54 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M401.21 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M397.53 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M388.52 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M388.48 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M369.52 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M377.36 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M397.14 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M393.27 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M382.13 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M403.15 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M390.99 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M396.4 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M389.93 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M384.12 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M399.95 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M372.62 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M378.73 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M384.16 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M396.15 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M392.48 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M399.21 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M391.25 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M380.74 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M376.5 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M385.79 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M378.76 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M380.78 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M378.42 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M383.7 247V265" stroke="#ad481c" stroke-width="1.5"/>
+<text x="960" y="225" text-anchor="end" font-size="18" font-weight="bold">-1.989</text>
+<text x="1192" y="225" text-anchor="end" font-size="18" font-weight="normal">[-8.036, +4.058]</text>
+<text x="28" y="340" text-anchor="start" font-size="18" font-weight="bold">Against the upper weight</text>
+<text x="28" y="376" text-anchor="start" font-size="16" font-weight="normal">Training exclusions</text>
+<path d="M607.57 334H789.61" stroke="#116c78" stroke-width="5" stroke-linecap="round"/>
+<circle cx="698.59" cy="334" r="8" fill="#116c78" stroke="white"/>
+<path d="M667.21 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M671.97 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M683.46 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M696.89 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M698.93 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M731.86 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M719.33 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M682.84 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M690.56 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M709.4 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M668.64 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M693.43 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M683.98 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M696.47 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M707.91 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M674.64 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M726.78 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M716.8 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M704.34 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M682.22 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M689.23 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M676.77 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M691.75 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M714.53 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M717.39 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M702.19 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M719.01 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M715.1 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M717.05 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<path d="M707.04 362V380" stroke="#ad481c" stroke-width="1.5"/>
+<text x="960" y="340" text-anchor="end" font-size="18" font-weight="bold">+20.588</text>
+<text x="1192" y="340" text-anchor="end" font-size="18" font-weight="normal">[+13.969, +27.208]</text>
+<text x="28" y="445" text-anchor="start" font-size="18" font-weight="normal">Each orange mark omits one training run. Marks may overlap. All 30 choices use the same test histories.</text>
+<text x="28" y="479" text-anchor="start" font-size="18" font-weight="normal">Intervals account for 62 comparisons. Both mean intervals must be above zero for the rule to win.</text>
+</g>
+</svg>

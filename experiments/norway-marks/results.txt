@@ -1,0 +1,25 @@
+task 1 marked 527 eligible 506 excluded 21
+ms both wide_only narrow_only neither | wide narrow total | delta_pp
+2 139 19 54 294 | 158 193 506 | -6.9170
+0 128 17 49 312 | 145 177 506 | -6.3241
+5 142 19 53 292 | 161 195 506 | -6.7194
+wrong 2 1 2 501 | 3 4 506 | -0.1976
+primary unmatched at 2 ms (wide narrow) 103 68
+start_s both wide_only narrow_only neither | wide narrow total
+5 13 3 9 32 | 16 22 57
+34 18 1 7 15 | 19 25 41
+63 8 1 7 37 | 9 15 53
+92 17 0 11 22 | 17 28 50
+121 18 1 1 17 | 19 19 37
+150 1 1 2 28 | 2 3 32
+179 15 3 9 45 | 18 24 72
+208 21 8 7 44 | 29 28 80
+237 28 1 1 54 | 29 29 84
+omit one block (pp) -8.4507 -5.2632
+task 2 marked 14 eligible 14 excluded 0
+ms both wide_only narrow_only neither | wide narrow total | delta_pp
+2 2 3 3 6 | 5 5 14 | 0.0000
+0 2 2 2 8 | 4 4 14 | 0.0000
+5 2 3 3 6 | 5 5 14 | 0.0000
+wrong 0 0 0 14 | 0 0 14 | 0.0000
+Wider band advantage failed

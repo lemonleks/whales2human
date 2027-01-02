@@ -1,7 +1,7 @@
 """Does the short list of borrowed_faults.py ask about the faults that change what a program says? Plan: plan.md beside this file.
 
-    git fetch origin pull/5294/head
-    git show 404eadde37:experiments/try-faults/results.csv > RESULTS.csv        outside the repository
+    RESULTS.csv is experiments/try-faults/results.csv. For the first score, outside the repository:
+    git show 404eadde37:experiments/try-faults/results.csv > RESULTS.csv
     python3 -I tools/borrowed-faults/score.py RESULTS.csv [--first 21 --last 60] [--each]
 
 Programs 1 to 20 were for building the tool, 21 to 60 count. Reads programs as text and runs none."""
@@ -72,6 +72,8 @@ for r in lot:
             by_fault[f][3] += f in asked
 matter, missed, idle_all, idle_short = (sum(v[i] for v in by_fault.values()) for i in range(4))
 print(f"programs {args.first} to {args.last}: {seen} read, {len(absent)} not on main {absent or ''}")
+if not matter or not idle_all:
+    sys.exit("Nothing to score. If your checkout is partial, get the programs first: git sparse-checkout add experiments")
 print(f"pairs of program and fault: {matter} matter, {idle_all} do not, {unknown} unknown")
 print(f"missed by the short list: {missed} of {matter}, {missed / matter:.1%} (at most 5%)")
 print(f"questions that do not matter: {idle_short} instead of {idle_all}, {1 - idle_short / idle_all:.1%} fewer (at least 25%)")

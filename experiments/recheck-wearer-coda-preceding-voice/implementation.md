@@ -1,0 +1,5 @@
+# Pre-score implementation note · 2026-12-26
+
+Local scoring cleared by the coordinator while public Draft creation was blocked. The frozen plan precedes all scoring. Work stays outside the branch until a real number is confirmed.
+
+Use the closed overlap interval for cue and target, and half-open lookback interval. Same-tag shared-click flags use reconstructed complete vectors, including those with a short gap. For cross-tag flags use all linked dates, including linked EC2 or other excluded tags, and modal dates only for unlinked rows on retained tags. No imputation for a missing onset: targets on that tag abstain. A cue at t0 is an overlap, not history. Use the consecutive positive prefix for a censored end bound. Compare inclusive timing cutoffs with 1 ps allowance for binary float arithmetic; sort timing edge keys to 12 decimal places. Independent recomputation uses Decimal. If a target is excluded for overlap before a cue is determined, report its cue as unknown. For the repeated wearer omission use exact non-unknown Name on focal rows when it is unique per tag and shared by at least two tags. Omissions keep the frozen pairs.

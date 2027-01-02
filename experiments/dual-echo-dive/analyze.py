@@ -10,6 +10,8 @@ from datetime import date, timedelta
 from fractions import Fraction
 from itertools import combinations
 from pathlib import Path
+from runpy import run_path
+as_published = run_path(str(Path(__file__).resolve().parents[2] / 'tools/as_published.py'))['as_published']
 from statistics import pvariance
 
 HERE = Path(__file__).resolve().parent
@@ -18,7 +20,7 @@ CONTROLS = (*range(-2880, -899, 180), *range(900, 3241, 180))
 
 
 def checked(path, digest):
-    data = path.read_bytes()
+    data = as_published(path, digest).read_bytes()
     if hashlib.sha256(data).hexdigest() != digest:
         raise ValueError(f"SHA-256 mismatch: {path.name}")
     return data.decode("utf-8")

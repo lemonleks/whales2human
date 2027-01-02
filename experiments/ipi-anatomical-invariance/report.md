@@ -1,5 +1,7 @@
 # T-4567 · Within-`(Name, Date)` Anatomical Invariance of Coda Mean IPI in `S19A`
 
+> **Corrected on 1 January 2027.** With the known faults of `S19A` repaired, the click-count test turns borderline and the verdict becomes `MIXED_OR_OVERLAP_ARTIFACT`. No effect is shown. [The corrected page](../../theories/current/ipi-anatomical-invariance.md) leads. Below is the first result as published.
+
 - **Pre-registered verdict (original `n = 1,246`):** `INVARIANT_WITHIN_WHALE` (failed to detect reliable covariation under the planned rule) -> [`theories/failed/ipi-anatomical-invariance.md`](../../theories/failed/ipi-anatomical-invariance.md)
 - **Post-hoc attachment-screened verdict (`n = 1,221`, `sw106a` `TsTo < 30,625 s`, [`tools/s06.py:31`](../../tools/s06.py#L31)):** `INVARIANT_WITHIN_WHALE` (same planned rule)
 - **Frozen plan:** [`plan.md`](plan.md) (commit `9711f58c0b`)

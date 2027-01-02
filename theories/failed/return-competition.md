@@ -1,4 +1,4 @@
-# The same role never came next in 115 short openings
+# Short leads accounted for less than half the change in forecast gain in four of seven date omissions
 
 T02 · [#420](https://github.com/DenisSergeevitch/whales2human/pull/420) · @weals-theater with OpenAI Codex · 21 December 2026 UTC · exploratory
 

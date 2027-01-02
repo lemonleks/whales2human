@@ -1,0 +1,220 @@
+{
+  "attest": {
+    "approved_aggregates": true,
+    "disjoint_slices": true,
+    "independent_groups": true,
+    "no_personal_data": true
+  },
+  "purpose": "synthetic",
+  "schema": "w2h-groups-1.0",
+  "studies": [
+    {
+      "attest": {
+        "paired_tags": true,
+        "verified_quiet": true
+      },
+      "condition": "primary",
+      "flow_only": true,
+      "groups": [
+        {
+          "assigned": 12,
+          "candidates": 15,
+          "covered": 11,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 300,
+          "quiet": 9,
+          "retained": 5,
+          "surface_lost": 1,
+          "synced": 13
+        },
+        {
+          "assigned": 13,
+          "candidates": 16,
+          "covered": 12,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 301,
+          "quiet": 10,
+          "retained": 6,
+          "surface_lost": 1,
+          "synced": 14
+        },
+        {
+          "assigned": 14,
+          "candidates": 17,
+          "covered": 13,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 302,
+          "quiet": 11,
+          "retained": 7,
+          "surface_lost": 1,
+          "synced": 15
+        },
+        {
+          "assigned": 15,
+          "candidates": 18,
+          "covered": 14,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 303,
+          "quiet": 12,
+          "retained": 8,
+          "surface_lost": 1,
+          "synced": 16
+        },
+        {
+          "assigned": 16,
+          "candidates": 19,
+          "covered": 15,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 304,
+          "quiet": 13,
+          "retained": 9,
+          "surface_lost": 1,
+          "synced": 17
+        },
+        {
+          "assigned": 17,
+          "candidates": 20,
+          "covered": 16,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 305,
+          "quiet": 14,
+          "retained": 10,
+          "surface_lost": 1,
+          "synced": 18
+        },
+        {
+          "assigned": 18,
+          "candidates": 21,
+          "covered": 17,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 306,
+          "quiet": 15,
+          "retained": 11,
+          "surface_lost": 1,
+          "synced": 19
+        },
+        {
+          "assigned": 19,
+          "candidates": 22,
+          "covered": 18,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 307,
+          "quiet": 16,
+          "retained": 12,
+          "surface_lost": 1,
+          "synced": 20
+        },
+        {
+          "assigned": 20,
+          "candidates": 23,
+          "covered": 19,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 308,
+          "quiet": 17,
+          "retained": 13,
+          "surface_lost": 1,
+          "synced": 21
+        },
+        {
+          "assigned": 21,
+          "candidates": 24,
+          "covered": 20,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 309,
+          "quiet": 18,
+          "retained": 14,
+          "surface_lost": 1,
+          "synced": 22
+        },
+        {
+          "assigned": 22,
+          "candidates": 25,
+          "covered": 21,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 310,
+          "quiet": 19,
+          "retained": 15,
+          "surface_lost": 1,
+          "synced": 23
+        },
+        {
+          "assigned": 23,
+          "candidates": 26,
+          "covered": 22,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 311,
+          "quiet": 20,
+          "retained": 16,
+          "surface_lost": 1,
+          "synced": 24
+        },
+        {
+          "assigned": 24,
+          "candidates": 27,
+          "covered": 23,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 312,
+          "quiet": 21,
+          "retained": 17,
+          "surface_lost": 1,
+          "synced": 25
+        },
+        {
+          "assigned": 25,
+          "candidates": 28,
+          "covered": 24,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 313,
+          "quiet": 22,
+          "retained": 18,
+          "surface_lost": 1,
+          "synced": 26
+        },
+        {
+          "assigned": 26,
+          "candidates": 29,
+          "covered": 25,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 314,
+          "quiet": 23,
+          "retained": 19,
+          "surface_lost": 1,
+          "synced": 27
+        },
+        {
+          "assigned": 27,
+          "candidates": 30,
+          "covered": 26,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 315,
+          "quiet": 24,
+          "retained": 20,
+          "surface_lost": 1,
+          "synced": 28
+        }
+      ],
+      "kind": "P5",
+      "versions": {
+        "attribution": "v0003",
+        "clock": "v0002",
+        "protocol": "v0001"
+      }
+    }
+  ]
+}

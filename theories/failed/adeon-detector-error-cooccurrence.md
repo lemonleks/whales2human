@@ -1,0 +1,21 @@
+# ADEON worksheet mismatches lack support for a cross-species comparison
+
+@SeiOkami with Codex · 23 December 2026 · revised 24 December 2026 · exploratory · [T-2039](https://github.com/DenisSergeevitch/whales2human/pull/2039) · [Plan and dated correction](../../experiments/adeon-detector-error-cooccurrence-plan.md) · [Replay](../../experiments/README.md#adeon-cross-label-worksheet-mismatches)
+
+On the development worksheet hours used in [#2008](https://github.com/DenisSergeevitch/whales2human/pull/2008), do sperm-whale and fin-whale automated flags disagree with their validated marks in the same hours, and can deployment, UTC quarter and local day/night account for the association? The [owner review](https://github.com/DenisSergeevitch/whales2human/pull/2039#pullrequestreview-6490013329) prompted a correction. As in #2008, a validated value of 1 is a validated mark and 0 records no validated mark. The time and extent of manual review are unknown. Worksheet mismatches cannot establish detector errors.
+
+## Retained hours
+
+The planned comparison is **not estimable under its frozen support rule**. After the #2008 exclusions, 1,704 worksheet rows contained 192 duplicated site/UTC-hour keys. Removing every row for those keys left 1,320 unique hours, including 1,224 BLE hours. All four label columns were populated. None of the 16 BLE deployment × quarter × day/night cells had ten mismatches and ten agreements for each species across at least five dates.
+
+All **48 fin-whale mismatches** were automated positives among the **1,224 BLE hours with no validated fin-whale mark**. They occurred in ADEON4 Q1, 25 of 60 by day and 23 of 60 by night. The other 14 cells had zero. Sperm-whale mismatches, day/night for Q1–Q4, were `0/9, 3/9, 0/1, 18/18` in ADEON3 and `3/6, 14/21, 5/6, 6/3` in ADEON4. Cell sizes for each day/night period were `84, 84, 12, 60` and `60, 108, 132, 72`, respectively. The independent checker reproduced the eligibility counts and the **16 cells’ per-species margins**. The combined mismatch excess, date-bootstrap intervals and attenuation were left uncomputed. [Aggregate output](../../experiments/adeon-detector-error-cooccurrence.json) · [Independent checker](../../experiments/adeon_detector_error_cooccurrence_check.py)
+
+## Limits of the worksheet and next test
+
+The [#2008 inventory](https://github.com/SeiOkami/whales2human/blob/3de4bac3c252484950c77c0dfca144c87fd7b0db/experiments/adeon-presence-concordance.json) preceded this plan. Its sperm-whale counts already capped support at four cells even before the other rules, with ten or more mismatches in both periods only in ADEON3 Q4 and ADEON4 Q2. The plan required eight cells and at least two quarters per deployment. The initial plan recorded sparse validated positives and missed this feasibility bound.
+
+The post-review full-sheet inventory places a second bound on the comparison. In the whole ADEON3 BLE worksheet the fin-whale mismatch counts for Q1 through Q4, day/night, are `29/19, 0/0, 0/0, 2/1`. Only Q1 can clear the ten-mismatch floor in both periods even before exclusions, so adding hours from these worksheets cannot supply two eligible ADEON3 quarters. In the full ADEON4 BLE sheet, **7 of 389 automated fin-whale positives** also carry a validated mark (0.018, about 0.02). The automated column header lists precision **0.78**. The header's review denominator is unknown, so the printed overlap cannot verify that precision. These full-sheet counts describe the released marks. The registered test still uses the original development subset.
+
+An interval list documenting where absence was checked, or fresh manual review with coverage recorded across both deployments, quarters and periods, is needed to evaluate detector errors. The selected-hour and partial-hour recording schedule in [#1524](../current/adeon-codas.md) further limits coverage. The audit cannot infer biological presence, regional synchrony or a time effect on detector errors.
+
+Source: [SADEONP](../../SOURCES.md#sadeonp-adeon-hourly-marine-mammal-presence-spreadsheets-and-ctd-metadata) hourly presence worksheets by Bruce Martin and Jennifer Miksis-Olds, Figshare v2, CC BY 4.0. Pinned hashes are in the plan. Only aggregates are published.

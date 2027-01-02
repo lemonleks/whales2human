@@ -61,24 +61,31 @@ def projection():
     return l, p, np.linalg.cholesky(k)
 
 
-def cosine(d):
+def check_shift(shift):
+    if shift.shape != (3,) or not np.isfinite(shift).all():
+        raise ValueError("expected one finite three-axis shift")
+
+
+def cosine(d, shift=SHIFT):
+    check_shift(shift)
     if d.shape != (len(d), 2, 3) or not np.isfinite(d).all():
         raise ValueError("invalid mean differences")
-    a, b = d[:, 0]+SHIFT, d[:, 1]+SHIFT
+    a, b = d[:, 0]+shift, d[:, 1]+shift
     norm = np.linalg.norm(a, axis=1)*np.linalg.norm(b, axis=1)
     if (norm <= 0).any() or not np.isfinite(norm).all():
         raise ValueError("undefined angle")
     return np.clip((a*b).sum(axis=1)/norm, -1., 1.)
 
 
-def restore(d, u):
+def restore(d, u, shift=SHIFT):
+    check_shift(shift)
     if u.shape != (len(d), 4*OLD, 3) or d.shape != (len(d), 2, 3):
         raise ValueError("wrong history dimensions")
     l, p, _ = projection()
     x0 = ar1(u, H)
     x = x0 + p @ (d - l @ x0)
     check(l @ x, d)
-    x[:, :3*OLD] += SHIFT
+    x[:, :3*OLD] += shift
     return x
 
 

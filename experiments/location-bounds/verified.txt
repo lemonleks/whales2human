@@ -1,0 +1,25 @@
+w 0.5 reverse order impossible/boundary/strict 30656 12 19847
+shift -1 reverse order 7747 6 12094
+shift 1 reverse order 7747 6 12094
+w 0.5 forward controls 8040 distinct tuples 2145 excluded angle or range 0
+closed only: marks, metres, alpha degrees
+0 -7 -6 -1 119272445/117192 92.8159525586
+0 -6 -5 -1 23851189/19532 92.3466631039
+0 -5 -4 -1 119242445/78128 91.8773540532
+0 -4 -3 -1 119231945/58596 91.4080293008
+0 -3 -2 -1 119224445/39064 90.9386927575
+0 -2 -1 -1 119219945/19532 90.4693483467
+0 -5 -6 1 119272445/117192 92.8159525586
+0 -4 -5 1 23851189/19532 92.3466631039
+0 -3 -4 1 119242445/78128 91.8773540532
+0 -2 -3 1 119231945/58596 91.4080293008
+0 -1 -2 1 119224445/39064 90.9386927575
+0 0 -1 1 119219945/19532 90.4693483467
+w 0.5 checked strict marks 19847 four within degree 18323
+fixed range counts [4562, 4562, 4562] four within degree [4528, 4528, 4528]
+w 0.5 outside squared-range checks near/far 15297 15297
+w 0.6 reverse order impossible/boundary/strict 32801 0 24945
+w 0.6 forward controls 8040 distinct tuples 2145 excluded angle or range 0
+w 0.6 checked strict marks 24945 four within degree 20742
+w 0.6 outside squared-range checks near/far 18361 18758
+all checks passed

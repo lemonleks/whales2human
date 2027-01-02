@@ -1,0 +1,16 @@
+By how many errors the share with shots stands above 80% of the share without them. The rule asks for 2.24, both ways.
+all starts: 4.46 errors by itself, 3.27 with all corrections at once: no loss of a fifth
+
+without one week: -0.5 (without that of 2015-10-04, 7 starts) to +0.4 points (without that of 2015-09-13, 10 starts)
+no loss of a fifth in 46 of 46, at least 4.02 errors by itself and 2.89 with all corrections at once
+
+without one station: -1.4 (without stn19, 103 starts) to +1.8 points (without stn15, 121 starts)
+without stn13, 46 starts: +0.2 points, 4.98 errors by itself, 3.56 with all corrections at once: no loss of a fifth
+without stn15, 121 starts: +1.8 points, 5.47 errors by itself, 4.20 with all corrections at once: no loss of a fifth
+without stn17, 85 starts: -0.8 points, 3.03 errors by itself, 2.14 with all corrections at once: undecided
+without stn19, 103 starts: -1.4 points, 2.26 errors by itself, 1.43 with all corrections at once: undecided
+
+without one season: -0.6 (without 2016, 179 starts) to +0.1 points (without 2017, 79 starts)
+without 2015, 97 starts: +0.0 points, 4.06 errors by itself, 2.81 with all corrections at once: no loss of a fifth
+without 2016, 179 starts: -0.6 points, 2.57 errors by itself, 1.92 with all corrections at once: undecided
+without 2017, 79 starts: +0.1 points, 4.22 errors by itself, 3.20 with all corrections at once: no loss of a fifth

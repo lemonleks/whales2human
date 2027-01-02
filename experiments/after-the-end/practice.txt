@@ -1,0 +1,65 @@
+PRACTICE. 129 rows of the practice recorder that begin in a way that W01 can use and are no dolphins, whatever became of their forecast. 13 have a right one
+False ends: we say that a row ends in its middle. The whale is seen to go on in 107 of 113 real rows, 95% (80% are asked for), and in 484 of 507 laid ones, 95%. So we take a lost whale to be seen 0.99 times as often as a laid one
+
+The whale of the row or somebody louder goes on
+   long rows: 3 in 2 encounters, worth 2 even ones. After the end 0% (0% to 74%), before the start 33% (0% to 100%), the one less the other -33 (-100 to +100)
+   short rows: 126 in 9 encounters, worth 2 even ones. After the end 7% (0% to 34%), before the start 10% (1% to 38%), the one less the other -3 (-30 to +9)
+
+The changes that we ask about
+   10 dB louder: after long rows 107 of 150 lost whales seen, 71% (52% to 88%), at most 100% of the right forecasts, after short rows 80 of 142 lost whales seen, 56% (29% to 77%), at most 70% of the right forecasts
+      W01 is right in at least 27% of all rows, 0% of the long and 28% of the short ones
+   20 dB louder: after long rows 220 of 276 lost whales seen, 79% (64% to 94%), at most 100% of the right forecasts, after short rows 240 of 311 lost whales seen, 77% (60% to 88%), at most 46% of the right forecasts
+      W01 is right in at least 50% of all rows, 0% of the long and 52% of the short ones
+   10 dB louder, another voice: after long rows 204 of 302 lost whales seen, 67% (52% to 81%), at most 100% of the right forecasts, after short rows 257 of 389 lost whales seen, 66% (48% to 78%), at most 54% of the right forecasts
+      W01 is right in at least 42% of all rows, 0% of the long and 44% of the short ones
+   20 dB louder, another voice: after long rows 254 of 324 lost whales seen, 78% (63% to 89%), at most 100% of the right forecasts, after short rows 316 of 421 lost whales seen, 74% (59% to 84%), at most 47% of the right forecasts
+      W01 is right in at least 49% of all rows, 0% of the long and 51% of the short ones
+   10 dB fainter: after long rows 156 of 245 lost whales seen, 63% (47% to 78%), at most 100% of the right forecasts, after short rows 187 of 295 lost whales seen, 63% (47% to 77%), at most 56% of the right forecasts
+      W01 is right in at least 41% of all rows, 0% of the long and 42% of the short ones
+   Any mixture of them: at most 100% of the right forecasts of long rows and 70% of the short ones are lost hunts. W01 is right in at least 27% of all rows, 0% of the long and 28% of the short ones
+   Hunting rows: at most 59% of all and 48% of the long ones
+
+ANSWER: none, this is practice
+
+Shown without a say
+   With all hunting rows of T-4390 together the two lines are 71% and 67%. Then the difference does not stay for certain
+   Changes that we do not ask about:
+   as loud, another voice: after long rows 2 of 50 lost whales seen, 4% (0% to 19%), at most 100% of the right forecasts, after short rows 5 of 79 lost whales seen, 6% (0% to 19%), at most 100% of the right forecasts
+      W01 is right in at least 0% of all rows, 0% of the long and 0% of the short ones
+   10 dB fainter, another voice: after long rows 23 of 69 lost whales seen, 33% (18% to 53%), at most 100% of the right forecasts, after short rows 30 of 109 lost whales seen, 27% (15% to 43%), at most 100% of the right forecasts
+      W01 is right in at least 0% of all rows, 0% of the long and 0% of the short ones
+   20 dB fainter: after long rows 21 of 77 lost whales seen, 27% (13% to 45%), at most 100% of the right forecasts, after short rows 22 of 112 lost whales seen, 19% (9% to 34%), at most 100% of the right forecasts
+      W01 is right in at least 0% of all rows, 0% of the long and 0% of the short ones
+   as whales off Norway: after long rows 4 of 14 lost whales seen, 28% (0% to 78%), at most 100% of the right forecasts, after short rows 3 of 12 lost whales seen, 25% (0% to 60%), at most 100% of the right forecasts
+      W01 is right in at least 0% of all rows, 0% of the long and 0% of the short ones
+   no change: after long rows 1 of 14 lost whales seen, 7% (0% to 57%), at most 100% of the right forecasts, after short rows 0 of 14 lost whales seen, 0% (0% to 26%), at most 100% of the right forecasts
+      W01 is right in at least 0% of all rows, 0% of the long and 0% of the short ones
+   A second measure: anybody at all starts a row of five clicks or more. long rows: after the end 0% (0% to 74%), before the start 33% (0% to 100%), the one less the other -33 (-100 to +100). short rows: after the end 7% (0% to 34%), before the start 17% (2% to 47%), the one less the other -10 (-20 to +11)
+   10 dB louder: after long rows 91 of 150 lost whales seen, 60% (40% to 79%), at most 100% of the right forecasts, after short rows 54 of 142 lost whales seen, 38% (16% to 56%), at most 100% of the right forecasts
+      W01 is right in at least 0% of all rows, 0% of the long and 0% of the short ones
+   20 dB louder: after long rows 191 of 276 lost whales seen, 69% (51% to 85%), at most 100% of the right forecasts, after short rows 191 of 311 lost whales seen, 61% (44% to 74%), at most 58% of the right forecasts
+      W01 is right in at least 38% of all rows, 0% of the long and 40% of the short ones
+   10 dB louder, another voice: after long rows 176 of 302 lost whales seen, 58% (42% to 74%), at most 100% of the right forecasts, after short rows 219 of 389 lost whales seen, 56% (41% to 69%), at most 63% of the right forecasts
+      W01 is right in at least 34% of all rows, 0% of the long and 35% of the short ones
+   20 dB louder, another voice: after long rows 214 of 324 lost whales seen, 66% (48% to 80%), at most 100% of the right forecasts, after short rows 270 of 421 lost whales seen, 64% (49% to 75%), at most 55% of the right forecasts
+      W01 is right in at least 41% of all rows, 0% of the long and 43% of the short ones
+   10 dB fainter: after long rows 141 of 245 lost whales seen, 57% (39% to 73%), at most 100% of the right forecasts, after short rows 162 of 295 lost whales seen, 54% (40% to 68%), at most 65% of the right forecasts
+      W01 is right in at least 32% of all rows, 0% of the long and 34% of the short ones
+   as loud, another voice: after long rows 21 of 50 lost whales seen, 42% (18% to 62%), at most 100% of the right forecasts, after short rows 37 of 79 lost whales seen, 46% (28% to 63%), at most 79% of the right forecasts
+      W01 is right in at least 19% of all rows, 0% of the long and 20% of the short ones
+   10 dB fainter, another voice: after long rows 31 of 69 lost whales seen, 45% (27% to 63%), at most 100% of the right forecasts, after short rows 51 of 109 lost whales seen, 46% (31% to 62%), at most 77% of the right forecasts
+      W01 is right in at least 21% of all rows, 0% of the long and 22% of the short ones
+   20 dB fainter: after long rows 18 of 77 lost whales seen, 23% (10% to 43%), at most 100% of the right forecasts, after short rows 24 of 112 lost whales seen, 21% (9% to 36%), at most 100% of the right forecasts
+      W01 is right in at least 0% of all rows, 0% of the long and 0% of the short ones
+   as whales off Norway: after long rows 5 of 14 lost whales seen, 35% (0% to 98%), at most 100% of the right forecasts, after short rows 1 of 12 lost whales seen, 8% (0% to 40%), at most 100% of the right forecasts
+      W01 is right in at least 0% of all rows, 0% of the long and 0% of the short ones
+   no change: after long rows 0 of 14 lost whales seen, 0% (0% to 30%), at most 100% of the right forecasts, after short rows 2 of 14 lost whales seen, 14% (0% to 45%), at most 100% of the right forecasts
+      W01 is right in at least 0% of all rows, 0% of the long and 0% of the short ones
+   By the second measure, any mixture of the five changes and the two with another voice: W01 is right in at least 0% of all rows and 0% of the long ones. Then the difference does not stay for certain
+   Laid rows that do end where the program says so, without a change: somebody is found after 10 of 43, by the second measure after 6
+   The voice of the row: after the end 7%, before the start 9%. The loud newcomer: after the end 0%, before the start 2%
+   22 to 26 dB over the noise: after 10%, before 10% of 49
+   26 to 32 dB: after 7%, before 9% of 58
+   32 dB and more: after 0%, before 18% of 22
+   without the biggest encounter: after 6%, before 15% of 47
+   Rows for which the measure had no answer: 0

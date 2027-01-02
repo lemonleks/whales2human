@@ -1,0 +1,18 @@
+# head_tail_check.py output
+tau 0.5310  in main: True
+PRIMARY S19A all dates p (wearer): wearer N5=819 n4=36 H=0 L=0 I=21  match=True
+PRIMARY S19A all dates p (other): other  N5=1246 n4=239 H=0 L=5 I=156  match=True
+  Delta -0.0040 E +0.1479  match=True
+S19A later dates p (wearer): wearer N5=102 n4=0 H=0 L=0 I=0  match=True
+S19A later dates p (other): other  N5=126 n4=3 H=0 L=0 I=0  match=True
+  Delta +0.0000 E +0.0238  match=True
+May 2018 p (wearer): wearer N5=92 n4=37 H=0 L=5 I=2  match=True
+May 2018 p (other): other  N5=83 n4=54 H=0 L=7 I=32  match=True
+  Delta -0.0300 E +0.2484  match=True
+S19A all dates q (wearer): wearer N5=819 n4=36 H=1 L=0 I=21  match=True
+S19A all dates q (other): other  N5=1246 n4=239 H=2 L=2 I=141  match=True
+  Delta -0.0012 E +0.1479  match=True
+May 2018 q (wearer): wearer N5=92 n4=37 H=0 L=0 I=2  match=True
+May 2018 q (other): other  N5=83 n4=54 H=0 L=0 I=33  match=True
+  Delta +0.0000 E +0.2484  match=True
+ALL MATCH

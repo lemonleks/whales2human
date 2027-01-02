@@ -20,4 +20,4 @@ if [ -n "$WEATHER" ]; then
   $P recount_here.py $L $T > $T/recount.txt
 fi
 # afterwards, no vote
-# $P after_here.py $L $T > after_here.txt; $P beats_check.py $T > beats_check.txt; $P two_heard.py > two_heard.txt; $P ship_rows.py sound $L ship_rows.csv.gz; $P ship_rows.py count $L $T > ship_rows.txt; $P coverage.py $L $T > coverage.txt; $P figure_here.py $L $T california-test.png
+# $P after_here.py $L $T > after_here.txt; $P beats_check.py $T > beats_check.txt; $P two_heard.py > two_heard.txt; $P ship_rows.py sound $L ship_rows.csv.gz; $P ship_rows.py count $L $T > ship_rows.txt; $P covered_days.py $L $T > coverage.txt; $P figure_here.py $L $T california-test.png

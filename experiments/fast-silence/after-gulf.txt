@@ -1,0 +1,19 @@
+3. joint: 12, clicks elsewhere afterwards, as a share of before: middle 0.21 (quartiles 0.06 to 0.47, 12 with 10 a minute or more before), background +2.86 dB
+3. single: 30, clicks elsewhere afterwards, as a share of before: middle 0.88 (quartiles 0.59 to 1.25, 30 with 10 a minute or more before), background +0.05 dB
+   rest2018/2018_0626_151208 6150 and 6180 s, sines -0.025 and 0.068: elsewhere 58.000 to 24.000, background +1.5 dB, repeats 0.137, moved 0.131
+   rest2018/2018_0703_224907 2700 and 2760 s, sines -0.063 and 0.051: elsewhere 47.000 to 35.000, background -0.6 dB, repeats 0.125, moved 0.135
+   rest2018/2018_0707_065929 6060 and 6090 s, sines -0.170 and -0.017: elsewhere 550.000 to 720.000, background +2.5 dB, repeats 0.130, moved 0.139
+   rest2018/2018_0707_065929 7980 and 8100 s, sines 0.164 and 0.038: elsewhere 626.000 to 40.000, background +5.6 dB, repeats 0.128, moved 0.147
+   rest2018/2018_0707_065929 8100 and 8100 s, sines 0.258 and 0.038: elsewhere 394.000 to 14.000, background +5.8 dB, repeats 0.256, moved 0.237
+   rest2018/2018_0707_065929 7980 and 8100 s, sines 0.164 and 0.258: elsewhere 564.000 to 13.000, background +5.6 dB, repeats 0.237, moved 0.233
+   rest2018/2018_0707_065929 8010 and 8100 s, sines 0.109 and 0.258: elsewhere 564.000 to 14.000, background +5.6 dB, repeats 0.375, moved 0.229
+   rest2018/2018_0710_224758 6840 and 6870 s, sines -0.129 and 0.007: elsewhere 96.000 to 19.000, background +0.0 dB, repeats 0.225, moved 0.110
+   rest2018/2018_0710_224758 6840 and 6900 s, sines -0.129 and -0.024: elsewhere 112.000 to 24.000, background +0.2 dB, repeats 0.129, moved 0.126
+   rest2018/2018_0711_023702 3690 and 3780 s, sines 0.016 and -0.065: elsewhere 69.000 to 15.000, background +3.2 dB, repeats 0.129, moved 0.144
+   rest2018/2018_0717_185746 10260 and 10260 s, sines -0.108 and 0.034: elsewhere 26.000 to 3.000, background -0.4 dB, repeats 0.171, moved 0.139
+   canyon2019/2019_1209_025259 4680 and 4710 s, sines -0.075 and 0.022: elsewhere 27.000 to 17.000, background +6.3 dB, repeats 0.137, moved 0.123
+2. may be a whale and its echo: 0 of 12
+4. separate moments: 8
+   confirmed ends alone, drawn on 30 s: +21.5 in 100 (+4.9 to +39.0), p 0.000, near ends 12 of 35 pairs, 4.5 expected, 14 groups
+   one day left out: +14.1 (+2.2) without 20180707 to +25.6, lower end above 0 in 44 of 44
+5. labels dealt anew within days: near share 21% in the middle of 36 pairs, as high as 12 of 35 in 2.2% of 2000

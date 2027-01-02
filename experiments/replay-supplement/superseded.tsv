@@ -1,0 +1,5 @@
+source	join	same_A	N	contribution
+incomplete-399	both	False	6	0.0015166641019119984
+incomplete-399	both	True	380	0.014935905696524605
+incomplete-399	left_only	False	198	0.013259179779160437
+incomplete-399	right_only	False	13	-0.01172835496925934

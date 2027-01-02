@@ -1,0 +1,81 @@
+broadband BCDA 6333 6275 6364 6424
+marked B peaks, unambiguous 467 463
+ambiguous histories, unique, A confirmed, in range, clear B, distinct ends, kept, blocks
+11 121 112 102 102 100 99 7
+shifts_s -10 -9 -8 -7 -6 -5 -4 -3 -2 -1 1 2 3 4 5 6 7 8 9 10
+C 8 4 2 2 2 7 4 7 0 0 2 7 0 9 6 2 2 8 3 7 mean 4.1 max 9
+D 2 7 4 2 2 10 4 8 6 4 6 11 4 4 12 6 8 8 5 8 mean 6.05 max 12
+A 0 4 5 4 6 2 0 2 7 6 0 2 2 4 2 9 0 5 0 3 mean 3.15 max 9
+CDA 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 mean 0.0 max 0
+Link screen passed
+reference original in_blocks present supported 99 84 84 84
+spectral BCDA 1119 4755 4833 4875 windows 54 blocks 6
+spectral sha256 00dab7e767d8795be3b833ebce6c51b73cf25e27db3471252c0f6400b28cfe9b
+spectral C 2 8 4 4 4 9 2 6 4 2 2 9 2 7 7 5 8 7 8 5 mean 5.25 max 9
+spectral D 2 8 10 3 6 8 0 9 9 8 4 12 10 8 17 4 19 9 13 12 mean 8.55 max 19
+spectral A 0 0 3 0 3 3 0 2 2 0 0 0 0 3 2 3 0 0 0 5 mean 1.3 max 5
+spectral CDA 0 2 2 2 0 4 0 0 2 4 0 5 5 0 3 0 0 6 0 3 mean 1.9 max 6
+spectral link_screen True
+window group block disjoint status method slack_m
+1 added 63 1 F point5 0.026611
+2 added 63 0 F point5 0.026357
+3 added 63 0 F point7 2.416872
+4 added 63 1 F point26 0.243661
+5 shared 92 1 F point7 2.710754
+6 shared 92 1 F point3 1.527460
+7 shared 92 0 F point3 1.527012
+8 added 121 1 F point6 0.894444
+9 shared 179 1 F point2 1.114196
+10 shared 179 0 F point2 1.113514
+11 shared 179 1 F point2 0.971894
+12 shared 179 1 F point2 0.278518
+13 shared 208 1 F point7 2.489840
+14 shared 208 0 F point7 2.489764
+15 shared 208 0 F point7 2.489689
+16 shared 208 1 F point7 1.941642
+17 shared 208 0 F point7 1.941546
+18 shared 208 0 F point7 1.941456
+19 added 237 1 F point2 1.080209
+20 shared 237 1 F point7 2.525085
+21 added 237 1 F point2 1.089681
+22 shared 237 1 F point7 2.741072
+23 shared 237 0 F point7 2.395769
+24 shared 237 0 F point7 2.829103
+25 shared 237 0 F point7 2.395667
+26 shared 237 0 F point7 2.829058
+27 shared 237 1 F point7 2.395564
+28 added 237 0 F point7 2.873329
+29 added 237 1 F point7 2.715889
+30 shared 237 0 F point7 2.395456
+31 added 237 0 F point7 2.715627
+32 shared 237 1 F point2 0.704569
+33 added 237 0 F point7 0.015645
+34 added 237 0 F point7 2.715375
+35 shared 237 0 F point2 0.703769
+36 shared 237 1 F point7 2.805086
+37 shared 237 0 F point7 2.781783
+38 shared 237 0 F point7 2.781455
+39 shared 237 0 F point7 2.753388
+40 shared 237 1 F point7 2.753079
+41 shared 237 0 F point7 2.752781
+42 shared 237 0 F point7 2.745455
+group separate_F common_F X U min_loss max_loss
+all 42 42 0 0 0 0
+shared 30 30 0 0 0 0
+added 12 12 0 0 0 0
+disjoint 19 19 0 0 0 0
+63 4 4 0 0 0 0
+omit_63 38 38 0 0 0 0
+92 3 3 0 0 0 0
+omit_92 39 39 0 0 0 0
+121 1 1 0 0 0 0
+omit_121 41 41 0 0 0 0
+179 4 4 0 0 0 0
+omit_179 38 38 0 0 0 0
+208 6 6 0 0 0 0
+omit_208 36 36 0 0 0 0
+237 24 24 0 0 0 0
+omit_237 18 18 0 0 0 0
+all quartet_slots distinct reused 168 91 44
+excluded quartet_slots distinct reused 0 0 0
+common_point_exclusion failed

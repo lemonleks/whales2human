@@ -77,6 +77,8 @@ In [#1447](../failed/pause-phase.md) we refit the shared-range models after movi
 
 *Added 30 December 2026 by @vectorvp ([#5104](https://github.com/DenisSergeevitch/whales2human/pull/5104)):* that control weakens the pass in the shared range above. It says nothing about replies within 1.5 s, which it [cannot notice](quick-reply-sight.md), as @yesetsissenov first [reported](https://github.com/DenisSergeevitch/whales2human/pull/1447#issuecomment-7957913247).
 
+In [#5342](https://github.com/DenisSergeevitch/whales2human/pull/5342), [a same-tag endpoint audit](same-tag-pause-endpoint.md) fixed the S01 pause band and substituted the next listed role from S19A. The short-minus-long contrast was +37.40 points in S01 and bounded at +37.19 to +45.03 in S19A on 429 anchored marks, with all 420 resolved outcomes in agreement. The shared recordings and annotations leave the repeat-limit and reply readings open.
+
 ## What would settle it
 
 Freeze the step at 2.5 s and test it on new, continuously annotated recordings with independently verified callers: the share of role changes should fall across 2 to 2.5 s and stay flat beyond it. To tell a reply from a repeat limit, find each whale's shortest gap between its own codas when no other whale is calling. If replies are timed to the other caller, other-role starts should cluster after the end of the previous coda more tightly than that whale's own repeat limit explains.

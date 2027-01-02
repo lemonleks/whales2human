@@ -117,6 +117,8 @@ The original human samples remain available without words or source rows:
 
 **What would settle more:** about three times as many pairs from new encounters, or callers confirmed on two tags so that copying can be tested as well.
 
+Human methods follow-up: [Map Task follower gaze](../../experiments/maptask-look-up/report.md) asks whether the giver yields the floor after the follower looks up. The released gaze times cluster at speech-annotation boundaries and cannot support the registered comparison. That forecast needs independently timed gaze from the source video or another corpus.
+
 ## Role-direction check (#2010)
 
 @SeiOkami with Codex · [#2010](https://github.com/DenisSergeevitch/whales2human/pull/2010) · 23 December 2026 · [Frozen plan](../../experiments/task-role-control-plan.md) · [Replay](../../experiments/README.md#t-2010-map-task-role-direction-control)

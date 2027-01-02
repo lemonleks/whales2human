@@ -6,6 +6,8 @@ from dataclasses import dataclass
 from decimal import Decimal
 from hashlib import sha256
 from pathlib import Path
+from runpy import run_path
+as_published = run_path(str(Path(__file__).resolve().parents[2] / 'tools/as_published.py'))['as_published']
 
 M = 10**6
 G = 60*M
@@ -17,7 +19,7 @@ def ticks(x):
 
 
 def text(path, digest):
-    data = Path(path).read_bytes().replace(b"\r\n",b"\n")
+    data = as_published(path, digest).read_bytes().replace(b"\r\n",b"\n")
     assert sha256(data).hexdigest()==digest
     return data.decode("utf-8-sig")
 

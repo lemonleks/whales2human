@@ -1,0 +1,334 @@
+{
+  "codas": 25,
+  "a_codas": 18,
+  "i_codas": 9,
+  "clicks": 136,
+  "groups": 25,
+  "coverage_gate": false,
+  "synthetic_correct": [
+    [
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    [
+      16,
+      16,
+      16,
+      16,
+      16
+    ]
+  ],
+  "summary": {
+    "all": {
+      "errors": {
+        "n": 136,
+        "codas": 25,
+        "groups": 25,
+        "counts": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "pooled": {
+          "primary": 0.007352941176470588,
+          "physical512": 0.007352941176470588,
+          "physical2048": 0.007352941176470588,
+          "resample512": 0.007352941176470588,
+          "resample2048": 0.007352941176470588
+        },
+        "equal_coda": {
+          "primary": 0.008,
+          "physical512": 0.008,
+          "physical2048": 0.008,
+          "resample512": 0.008,
+          "resample2048": 0.008
+        },
+        "equal_group": {
+          "primary": 0.008,
+          "physical512": 0.008,
+          "physical2048": 0.008,
+          "resample512": 0.008,
+          "resample2048": 0.008
+        }
+      },
+      "flips": {
+        "n": 136,
+        "codas": 25,
+        "groups": 25,
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pooled": {
+          "primary→physical512": 0,
+          "physical512→physical2048": 0,
+          "physical512→resample512": 0,
+          "physical2048→resample2048": 0
+        },
+        "equal_coda": {
+          "primary→physical512": 0.0,
+          "physical512→physical2048": 0.0,
+          "physical512→resample512": 0.0,
+          "physical2048→resample2048": 0.0
+        },
+        "equal_group": {
+          "primary→physical512": 0.0,
+          "physical512→physical2048": 0.0,
+          "physical512→resample512": 0.0,
+          "physical2048→resample2048": 0.0
+        }
+      }
+    },
+    "nonterminal": {
+      "errors": {
+        "n": 111,
+        "codas": 25,
+        "groups": 25,
+        "counts": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "pooled": {
+          "primary": 0.009009009009009009,
+          "physical512": 0.009009009009009009,
+          "physical2048": 0.009009009009009009,
+          "resample512": 0.009009009009009009,
+          "resample2048": 0.009009009009009009
+        },
+        "equal_coda": {
+          "primary": 0.01,
+          "physical512": 0.01,
+          "physical2048": 0.01,
+          "resample512": 0.01,
+          "resample2048": 0.01
+        },
+        "equal_group": {
+          "primary": 0.01,
+          "physical512": 0.01,
+          "physical2048": 0.01,
+          "resample512": 0.01,
+          "resample2048": 0.01
+        }
+      },
+      "flips": {
+        "n": 111,
+        "codas": 25,
+        "groups": 25,
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pooled": {
+          "primary→physical512": 0,
+          "physical512→physical2048": 0,
+          "physical512→resample512": 0,
+          "physical2048→resample2048": 0
+        },
+        "equal_coda": {
+          "primary→physical512": 0.0,
+          "physical512→physical2048": 0.0,
+          "physical512→resample512": 0.0,
+          "physical2048→resample2048": 0.0
+        },
+        "equal_group": {
+          "primary→physical512": 0.0,
+          "physical512→physical2048": 0.0,
+          "physical512→resample512": 0.0,
+          "physical2048→resample2048": 0.0
+        }
+      }
+    },
+    "edge": {
+      "errors": {
+        "n": 50,
+        "codas": 25,
+        "groups": 25,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pooled": {
+          "primary": 0,
+          "physical512": 0,
+          "physical2048": 0,
+          "resample512": 0,
+          "resample2048": 0
+        },
+        "equal_coda": {
+          "primary": 0.0,
+          "physical512": 0.0,
+          "physical2048": 0.0,
+          "resample512": 0.0,
+          "resample2048": 0.0
+        },
+        "equal_group": {
+          "primary": 0.0,
+          "physical512": 0.0,
+          "physical2048": 0.0,
+          "resample512": 0.0,
+          "resample2048": 0.0
+        }
+      },
+      "flips": {
+        "n": 50,
+        "codas": 25,
+        "groups": 25,
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pooled": {
+          "primary→physical512": 0,
+          "physical512→physical2048": 0,
+          "physical512→resample512": 0,
+          "physical2048→resample2048": 0
+        },
+        "equal_coda": {
+          "primary→physical512": 0.0,
+          "physical512→physical2048": 0.0,
+          "physical512→resample512": 0.0,
+          "physical2048→resample2048": 0.0
+        },
+        "equal_group": {
+          "primary→physical512": 0.0,
+          "physical512→physical2048": 0.0,
+          "physical512→resample512": 0.0,
+          "physical2048→resample2048": 0.0
+        }
+      }
+    },
+    "interior": {
+      "errors": {
+        "n": 86,
+        "codas": 25,
+        "groups": 25,
+        "counts": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "pooled": {
+          "primary": 0.011627906976744186,
+          "physical512": 0.011627906976744186,
+          "physical2048": 0.011627906976744186,
+          "resample512": 0.011627906976744186,
+          "resample2048": 0.011627906976744186
+        },
+        "equal_coda": {
+          "primary": 0.013333333333333332,
+          "physical512": 0.013333333333333332,
+          "physical2048": 0.013333333333333332,
+          "resample512": 0.013333333333333332,
+          "resample2048": 0.013333333333333332
+        },
+        "equal_group": {
+          "primary": 0.013333333333333332,
+          "physical512": 0.013333333333333332,
+          "physical2048": 0.013333333333333332,
+          "resample512": 0.013333333333333332,
+          "resample2048": 0.013333333333333332
+        }
+      },
+      "flips": {
+        "n": 86,
+        "codas": 25,
+        "groups": 25,
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pooled": {
+          "primary→physical512": 0,
+          "physical512→physical2048": 0,
+          "physical512→resample512": 0,
+          "physical2048→resample2048": 0
+        },
+        "equal_coda": {
+          "primary→physical512": 0.0,
+          "physical512→physical2048": 0.0,
+          "physical512→resample512": 0.0,
+          "physical2048→resample2048": 0.0
+        },
+        "equal_group": {
+          "primary→physical512": 0.0,
+          "physical512→physical2048": 0.0,
+          "physical512→resample512": 0.0,
+          "physical2048→resample2048": 0.0
+        }
+      }
+    }
+  },
+  "copy": {
+    "n": 86,
+    "codas": 25,
+    "groups": 25,
+    "counts": [
+      1,
+      1
+    ],
+    "pooled": {
+      "primary": 0.011627906976744186,
+      "copy": 0.011627906976744186
+    },
+    "equal_coda": {
+      "primary": 0.013333333333333332,
+      "copy": 0.013333333333333332
+    },
+    "equal_group": {
+      "primary": 0.013333333333333332,
+      "copy": 0.013333333333333332
+    }
+  },
+  "timing_min_median_max": {
+    "delay_mark_samples": [
+      241.0,
+      241.0,
+      241.0
+    ],
+    "delay_peak_samples": [
+      236.0,
+      247.0,
+      279.0
+    ],
+    "snr": [
+      8.152864334069214,
+      11.08026437182486,
+      16.67274513515643
+    ]
+  },
+  "consistency_pass": false,
+  "stability_pass": false,
+  "flow": {
+    "ok": 25,
+    "clipped": 3,
+    "overlap": 48,
+    "missing_label": 100,
+    "snr": 16,
+    "gaps": 4,
+    "count": 3,
+    "label_length": 1
+  },
+  "numpy": "2.3.5",
+  "scipy": "1.17.0"
+}

@@ -1,0 +1,13 @@
+183 calls, 19 dives, 9 whales; spread inside a dive: speed 0.137 m/s, length 4.8%, first gap 2.07 points
+the real calls, 4,000 turns, p for the largest of three: length on speed -0.08, p 1.00; first gap on speed -0.13, p 1.00; first gap on depth -0.57, p 0.60
+2000 made-up studies a line. Share found: length on speed, first gap on speed, first gap on depth
+planted                          turned (the plan)     range (the page)
+nothing                          0.015 0.019 0.015     0.104 0.116 0.118
+length 10% per m/s               0.615 0.020 0.015     0.693 0.116 0.118
+length 20% per m/s               0.980 0.018 0.015     0.970 0.116 0.118
+length 40% per m/s               1.000 0.019 0.017     0.998 0.116 0.118
+first gap 5 points per m/s       0.015 0.759 0.029     0.104 0.794 0.131
+first gap 10 points per m/s      0.015 0.993 0.052     0.104 0.989 0.141
+first gap 1 point per 100 m      0.015 0.023 0.297     0.104 0.131 0.477
+first gap 2 points per 100 m     0.015 0.041 0.844     0.104 0.140 0.856
+perfect                          1.000 0.019 0.011     1.000 0.116 0.105

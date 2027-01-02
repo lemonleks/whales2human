@@ -1,0 +1,53 @@
+1. WHO GOES ON after the end, and before the start, of so many right forecasts
+   long rows: 16 and 16 of 171. By the second measure 17 and 33. The rows with somebody after them come from 8 encounters, most of them [4, 4, 3]
+   short rows: 36 and 55 of 624. By the second measure 51 and 88. The rows with somebody after them come from 18 encounters, most of them [8, 6, 3]
+   all: 52 and 71 of 795. By the second measure 68 and 121. The rows with somebody after them come from 20 encounters, most of them [10, 9, 4]
+   after the wrong forecasts: 10 of 51, 20%, after the right ones 6.5%. The one less the other +13% (+4% to +26%, encounters drawn anew)
+
+2. THE MIDDLE, without the ends of the ranges
+   86 lost hunts, 11% of the right forecasts, 15% in long rows. W01 is then right in 84% of all rows and 75% of the long ones
+
+3. A SECOND LINE: how often is W01 really right in hunting rows that change, as the microphone hears them? Really right means right, and the whale is not lost. Of all sure forecasts
+   10 dB louder: all rows 28% (16% to 41%), with all tags together 33% (12% to 53%); long rows 26% (13% to 41%), with all tags together 30% (8% to 58%)
+   20 dB louder: all rows 24% (12% to 37%), with all tags together 28% (10% to 48%); long rows 26% (12% to 41%), with all tags together 30% (6% to 60%)
+   10 dB louder, another voice: all rows 23% (11% to 36%), with all tags together 27% (9% to 45%); long rows 27% (12% to 42%), with all tags together 30% (7% to 60%)
+   20 dB louder, another voice: all rows 23% (12% to 36%), with all tags together 26% (9% to 44%); long rows 27% (12% to 44%), with all tags together 30% (6% to 62%)
+   10 dB fainter: all rows 24% (13% to 36%), with all tags together 31% (12% to 51%); long rows 23% (11% to 37%), with all tags together 34% (9% to 63%)
+   all rows: 23% to 28%, at most 41.2%. With all tags together at most 53.3%
+   long rows: 23% to 27%, at most 43.9%. With all tags together at most 62.6%
+
+4. HOW FIRM IS THE ANSWER? One thing is changed at a time. W01 is right in the Gulf in at least
+   nothing changed: 67.2% of all rows, 51.8% of the long ones. Above both lines of the plan, and above those of 3
+   we see real lost whales 1.05 times less often than ours: 65.8% of all rows, 50.0% of the long ones. Above both lines of the plan, and above those of 3
+   we see real lost whales 1.1 times less often than ours: 64.5% of all rows, 48.1% of the long ones. Above both lines of the plan, and above those of 3
+   we see real lost whales 1.15 times less often than ours: 63.2% of all rows, 46.3% of the long ones. All rows above their line, the long ones not, and above those of 3
+   we see real lost whales 1.2 times less often than ours: 61.8% of all rows, 44.5% of the long ones. All rows above their line, the long ones not, and above those of 3
+   we see real lost whales 1.3 times less often than ours: 59.1% of all rows, 40.8% of the long ones. All rows above their line, the long ones not, and not above those of 3
+   we see real lost whales 1.35 times less often than ours: 57.8% of all rows, 38.9% of the long ones. Not above the lines of the plan, and not above those of 3
+   we see real lost whales 2 times less often than ours: 40.4% of all rows, 15.0% of the long ones. Not above the lines of the plan, and not above those of 3
+   10% of the lost whales go on slowly, with 250 ms and more: 66.7% of all rows, 48.9% of the long ones. Above both lines of the plan, and above those of 3
+   20% of the lost whales go on slowly, with 250 ms and more: 63.9% of all rows, 43.9% of the long ones. All rows above their line, the long ones not, and not above those of 3
+   30% of the lost whales go on slowly, with 250 ms and more: 60.5% of all rows, 37.5% of the long ones. All rows above their line, the long ones not, and not above those of 3
+   40% of the lost whales go on slowly, with 250 ms and more: 56.1% of all rows, 29.0% of the long ones. Not above the lines of the plan, and not above those of 3
+   lost whales are as loud as the rows of the Gulf: 67.5% of all rows, 48.8% of the long ones. Above both lines of the plan, and above those of 3
+   rows of one encounter are alike by 0.2 and not 0.15: 64.8% of all rows, 47.5% of the long ones. All rows above their line, the long ones not, and above those of 3
+   rows are drawn by recorder and not by encounter: 60.6% of all rows, 45.6% of the long ones. All rows above their line, the long ones not, and above those of 3
+   without one encounter: above both lines of the plan in 66 of 68 cases, above those of 3 in 68. The least is 65.8% of all rows and 46.7% of the long ones
+      without 82, 31 right forecasts, 20 of them long, somebody goes on after 3: 67.0% and 47.8%
+      without 86, 48 right forecasts, 19 of them long, somebody goes on after 1: 65.8% and 46.7%
+   without one recorder: above both lines of the plan in 14 of 16 cases, above those of 3 in 16. The least is 64.6% of all rows and 45.8% of the long ones
+      without dep03_s6, 194 right forecasts, 80 of them long, somebody goes on after 13: 69.3% and 45.8%
+      without dep03_s7, 48 right forecasts, 19 of them long, somebody goes on after 1: 65.9% and 47.0%
+   without one tag: above both lines of the plan in 37 of 37 cases, above those of 3 in 37. The least is 64.8% of all rows and 48.9% of the long ones
+   somebody goes on after two more long rows of one encounter: above both lines of the plan in 10 of 12 cases, above those of 3 in 12. The least is 65.9% of all rows and 46.1% of the long ones
+
+5. WHICH LOST WHALES DO WE SEE? All five changes together
+   by the middle one of the next three gaps, below 150 ms: 2030 of 2543, 80%. After long rows 1077 of 1344, after short ones 953 of 1199
+   by the middle one of the next three gaps, 150 to 250 ms: 237 of 396, 60%. After long rows 34 of 94, after short ones 203 of 302
+   by the middle one of the next three gaps, 250 ms and more: 34 of 236, 14%. After long rows 0 of 41, after short ones 34 of 195
+   by loudness over the noise, 22 to 24 dB: 58 of 91, 64%. After long rows 25 of 50, after short ones 33 of 41
+   by loudness over the noise, 24 to 26 dB: 256 of 348, 74%. After long rows 148 of 189, after short ones 108 of 159
+   by loudness over the noise, 26 to 32 dB: 1074 of 1489, 72%. After long rows 543 of 712, after short ones 531 of 777
+   by loudness over the noise, 32 dB and more: 931 of 1311, 71%. After long rows 408 of 570, after short ones 523 of 741
+   left out of the first three lines, because the program took another gap for the wide one: 64
+   below 26 dB lie 36% of the right forecasts of the Gulf and 14% of our lost whales

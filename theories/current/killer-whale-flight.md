@@ -106,6 +106,10 @@ These checks were chosen after the score, except the 18% and a swap test that ig
 
 On six usable tags and dates from this same panel, [#3055](https://github.com/DenisSergeevitch/whales2human/pull/3055) matched each 15-minute playback window to ordinary windows with similar earlier movement. Of the +0.473 m/s chord-speed gain, +0.402 m/s came from faster steps between five-minute fixes and +0.072 m/s from a straighter sampled route. The contributions differed by +0.330 m/s (frozen 95% date interval +0.042 to +0.615). An expanded interval computed after scoring spans −0.077 to +0.708 m/s, and a Student t interval spans −0.098 to +0.759 m/s. The ordering beyond these six trials remains undecided. Noise showed the same ordering in four trials (+0.426 m/s speed, +0.147 m/s straightness). The short and interpolated tracks fell outside matching support. The measurement covers sampled geometry, with sub-grid movement and stimulus specificity still open. [Result and replay](../../experiments/recheck-killer-whale-path-components/result.md).
 
+## Did the whales sustain a new course?
+
+In [#5362](https://github.com/DenisSergeevitch/whales2human/pull/5362), five pilot whale playbacks gave a post-onset course-change score of 82.45° against 45.67° at movement-matched ordinary times of the same whales, a difference of +36.78° (95% date interval −31.94° to +105.50°). The course measure compares the last two step directions with the pre-playback course and discounts steps pointing in different directions. Four trials had a matched pre-cue comparison, below the planned five. Only three tags had matched outcomes for both sounds, below the four-date floor for stimulus specificity. [Results and replay](../../experiments/recheck-killer-whale-course-reset/README.md).
+
 ## What would settle it
 
 More whales with both sounds, in both orders. If noise also moves the whales, five are too few. The place of the loudspeaker and the second-by-second track, which the authors reconstructed but which their tables lack, would give the direction and a real delay.

@@ -1,0 +1,6 @@
+ships: {'asked': 5561, 'none': 4546, 'first': 4606, 'mended': 4673, 'lost': 106, 'x_none': 1324, 'x_first': 1135, 'x_mended': 984}
+quiet: 2.14 other lines in a mix, worst 7.88
+mark 1 gain 2.28 0.51 4.38 held
+mark 2 ships that harm 8, left 46.1 held
+mark 3 lost 2.33 1.09 3.92 held
+mark 4 rows {'quick': 1.94, 'steady': 2.54} held

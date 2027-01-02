@@ -1,0 +1,153 @@
+Outside sonar list ['sw19_259a']
+tag rows unique minutes valid depth-check-n median p90(m)
+Nonfinite click rows {}
+sw05_199a 7252 7252 1055 799 57 0.657 1.304
+sw05_199b 22212 22212 799 586 190 0.486 1.284
+sw05_199c 28882 28882 772 544 229 10.616 14.867
+sw17_182a 143245 143245 1208 428 681 1.949 4.583
+sw17_182b 71430 71430 752 281 518 0.314 0.793
+sw17_186a 78438 78438 1004 811 583 0.518 1.239
+sw17_186b 88235 80149 828 269 425 0.699 2.002
+sw19_241a 168025 168025 1257 346 683 0.526 1.209
+sw19_241b 91942 no minutes
+sw19_255b 130500 130500 1036 473 512 0.532 1.239
+sw19_255c 105481 105481 491 439 347 0.559 1.470
+sw19_259a 54580 54580 346 346 210 0.484 1.098
+sw19_259b 155863 155863 1298 734 728 0.299 1.021
+primary
+A>B ticks history shallow marks copy eligible matched lost complete mean
+sw05_199a>sw05_199b 799 219 478 102 0 0 0 0 0 -
+sw05_199a>sw05_199c 772 234 478 60 0 0 0 0 0 -
+sw05_199b>sw05_199a 1055 470 480 105 0 0 0 0 0 -
+case sw05_199b sw05_199c high/low B indices, A B counts, three grades (304, 98, 100, '0.000 71.238 94.808') (307, 88, 99, '71.238 94.808 0.000')
+sw05_199b>sw05_199c 772 340 355 54 0 23 1 0 1 118.379
+sw05_199c>sw05_199a 1055 512 485 58 0 0 0 0 0 -
+case sw05_199c sw05_199b high/low B indices, A B counts, three grades (440, 83, 66, '0.000 0.000 0.000') (436, 68, 78, '0.000 0.000 0.000')
+case sw05_199c sw05_199b high/low B indices, A B counts, three grades (442, 99, 81, '0.000 0.000 0.000') (439, 68, 71, '0.000 0.000 0.000')
+sw05_199c>sw05_199b 799 363 358 42 0 36 2 0 2 0.000
+sw05_199 3 positive negative 1 0 past current future net -23.746 -7.857 31.603 39.460
+case sw17_182a sw17_182b high/low B indices, A B counts, three grades (20, 67, 57, '8.547 18.873 0.000') (15, 56, 48, '0.000 0.000 18.263')
+sw17_182a>sw17_182b 752 481 215 10 4 42 8 0 8 -0.169
+sw17_182b>sw17_182a 1208 942 211 18 2 35 0 0 0 -
+sw17_182 8 positive negative 6 2 past current future net 0.466 1.438 1.269 -0.169
+case sw17_186a sw17_186b high/low B indices, A B counts, three grades (156, 106, 96, '12.586 2.339 1.614') (160, 90, 77, '3.753 11.429 17.241')
+sw17_186a>sw17_186b 828 565 120 96 0 47 6 0 6 -3.036
+case sw17_186b sw17_186a high/low B indices, A B counts, three grades (437, 132, 99, '0.000 0.098 0.161') (441, 51, 79, '2.722 0.161 1.366')
+sw17_186b>sw17_186a 1004 736 120 94 0 54 4 0 4 -0.897
+sw17_186 10 positive negative 4 6 past current future net 8.387 -1.394 -3.574 -2.180
+sw19_255b>sw19_255c 491 66 230 100 7 88 0 0 0 -
+sw19_255c>sw19_255b 1036 606 233 111 7 79 0 0 0 -
+sw19_255 empty
+case sw19_259a sw19_259b high/low B indices, A B counts, three grades (33, 78, 88, '0.000 18.266 3.072') (37, 53, 85, '0.000 3.072 1.903')
+sw19_259a>sw19_259b 1298 1063 68 71 13 83 5 0 5 -16.131
+case sw19_259b sw19_259a high/low B indices, A B counts, three grades (142, 82, 82, '0.392 21.513 3.303') (139, 71, 77, '0.000 0.392 21.513')
+sw19_259b>sw19_259a 346 107 71 68 14 86 4 0 4 5.723
+sw19_259 9 positive negative 2 7 past current future net -6.822 1.417 -5.001 -6.418
+total ('complete', 30) ('copy', 47) ('eligible', 573) ('history', 6704) ('marks', 989) ('matched', 30) ('shallow', 3902) ('ticks', 12215)
+equal groups -5.429 -1.599 6.074 7.673
+omit in order -2.922 10.287 10.958 12.370
+two-sided 16 / 16
+shift -60
+sw05_199 1 positive negative 0 0 past current future net 0.000 0.000 0.000 0.000
+sw17_182 8 positive negative 4 4 past current future net -2.175 4.911 3.008 -1.904
+sw17_186 12 positive negative 7 5 past current future net 4.869 -2.706 -1.709 0.997
+sw19_255 empty
+sw19_259 7 positive negative 3 4 past current future net -11.837 9.872 -0.161 -10.033
+total ('complete', 28) ('copy', 48) ('eligible', 584) ('history', 6704) ('marks', 978) ('matched', 28) ('shallow', 3901) ('ticks', 12215)
+equal groups -2.286 3.019 0.285 -2.735
+shift 60
+sw05_199 4 positive negative 3 0 past current future net -28.867 -20.806 58.204 79.010
+sw17_182 10 positive negative 3 6 past current future net -5.437 4.433 -2.547 -6.980
+sw17_186 9 positive negative 6 3 past current future net -1.868 -1.389 -1.892 -0.502
+sw19_255 empty
+sw19_259 8 positive negative 0 8 past current future net 7.249 18.322 -16.603 -34.924
+total ('complete', 31) ('copy', 42) ('eligible', 574) ('history', 6704) ('marks', 995) ('matched', 31) ('shallow', 3900) ('ticks', 12215)
+equal groups -7.231 0.140 9.291 9.151
+shift -300
+sw05_199 1 positive negative 0 0 past current future net 0.000 0.000 0.000 0.000
+sw17_182 8 positive negative 4 4 past current future net 1.949 4.564 3.869 -0.695
+sw17_186 9 positive negative 3 6 past current future net -3.595 6.035 -1.864 -7.899
+sw19_255 empty
+sw19_259 9 positive negative 7 2 past current future net -8.078 -3.480 7.706 11.186
+total ('complete', 27) ('copy', 67) ('eligible', 556) ('history', 6708) ('marks', 976) ('matched', 27) ('shallow', 3908) ('ticks', 12215)
+equal groups -2.431 1.780 2.428 0.648
+shift 300
+sw05_199 2 positive negative 1 1 past current future net -44.467 54.389 12.193 -42.195
+sw17_182 7 positive negative 2 5 past current future net -3.716 1.733 -4.944 -6.677
+sw17_186 9 positive negative 5 4 past current future net -7.600 3.381 7.884 4.504
+sw19_255 1 positive negative 0 1 past current future net 0.000 88.900 -70.317 -159.217
+sw19_259 9 positive negative 4 5 past current future net -1.205 4.122 0.246 -3.876
+total ('complete', 28) ('copy', 56) ('eligible', 564) ('history', 6704) ('marks', 971) ('matched', 28) ('shallow', 3920) ('ticks', 12215)
+equal groups -11.398 30.505 -10.988 -41.492
+raw
+sw05_199 3 positive negative 0 0 past current future net 0.000 0.000 0.000 0.000
+sw17_182 8 positive negative 4 4 past current future net -3.716 -10.568 -11.776 -1.208
+sw17_186 9 positive negative 3 6 past current future net 4.727 -0.058 -0.733 -0.675
+sw19_255 empty
+sw19_259 9 positive negative 5 4 past current future net -1.623 7.059 1.755 -5.304
+total ('complete', 29) ('copy', 47) ('eligible', 573) ('history', 6704) ('marks', 989) ('matched', 29) ('shallow', 3902) ('ticks', 12215)
+equal groups -0.153 -0.892 -2.688 -1.797
+wide
+sw05_199 3 positive negative 1 0 past current future net -23.746 -7.857 31.603 39.460
+sw17_182 7 positive negative 5 2 past current future net 3.550 1.912 1.451 -0.461
+sw17_186 10 positive negative 4 6 past current future net 8.387 -1.394 -3.574 -2.180
+sw19_255 empty
+sw19_259 7 positive negative 3 4 past current future net -9.678 0.675 3.349 2.675
+total ('complete', 27) ('copy', 105) ('eligible', 515) ('history', 6704) ('marks', 989) ('matched', 27) ('shallow', 3902) ('ticks', 12215)
+equal groups -5.372 -1.666 8.207 9.873
+before
+sw05_199 empty
+sw17_182 8 positive negative 6 2 past current future net 0.466 1.438 1.269 -0.169
+sw17_186 10 positive negative 4 6 past current future net 8.387 -1.394 -3.574 -2.180
+sw19_255 empty
+sw19_259 9 positive negative 2 7 past current future net -6.822 1.417 -5.001 -6.418
+total ('complete', 27) ('copy', 47) ('eligible', 573) ('history', 6704) ('lost', 3) ('marks', 989) ('matched', 30) ('shallow', 3902) ('ticks', 12215)
+equal groups 0.677 0.487 -2.435 -2.922
+depth agreement
+sw05_199 empty
+sw17_182 empty
+sw17_186 10 positive negative 4 6 past current future net 8.387 -1.394 -3.574 -2.180
+sw19_255 empty
+sw19_259 9 positive negative 2 7 past current future net -6.822 1.417 -5.001 -6.418
+total ('complete', 19) ('copy', 41) ('eligible', 437) ('history', 3143) ('marks', 540) ('matched', 19) ('shallow', 842) ('ticks', 5003)
+equal groups 0.782 0.012 -4.288 -4.299
+259a later by 150 s
+sw05_199 3 positive negative 1 0 past current future net -23.746 -7.857 31.603 39.460
+sw17_182 8 positive negative 6 2 past current future net 0.466 1.438 1.269 -0.169
+sw17_186 10 positive negative 4 6 past current future net 8.387 -1.394 -3.574 -2.180
+sw19_255 empty
+sw19_259 9 positive negative 4 5 past current future net -12.850 6.108 -0.682 -6.790
+total ('complete', 30) ('copy', 42) ('eligible', 569) ('history', 6698) ('marks', 986) ('matched', 30) ('shallow', 3920) ('ticks', 12215)
+equal groups -6.936 -0.426 7.154 7.580
+shift -15
+sw05_199 1 positive negative 1 0 past current future net 0.000 0.000 34.127 34.127
+sw17_182 8 positive negative 4 4 past current future net 3.393 1.845 0.047 -1.798
+sw17_186 8 positive negative 4 4 past current future net 2.552 -8.356 7.291 15.647
+sw19_255 empty
+sw19_259 10 positive negative 2 8 past current future net 0.362 8.510 -1.648 -10.158
+total ('complete', 27) ('copy', 50) ('eligible', 580) ('history', 6705) ('marks', 980) ('matched', 27) ('shallow', 3900) ('ticks', 12215)
+equal groups 1.577 0.500 9.954 9.455
+shift 15
+sw05_199 4 positive negative 2 1 past current future net -6.752 9.021 6.263 -2.758
+sw17_182 9 positive negative 6 3 past current future net -1.815 -6.464 4.695 11.159
+sw17_186 10 positive negative 5 5 past current future net 7.056 0.919 -2.101 -3.019
+sw19_255 empty
+sw19_259 5 positive negative 3 2 past current future net -2.031 1.763 -5.404 -7.167
+total ('complete', 28) ('copy', 57) ('eligible', 569) ('history', 6705) ('marks', 984) ('matched', 28) ('shallow', 3900) ('ticks', 12215)
+equal groups -0.886 1.310 0.863 -0.446
+spacing 6
+sw05_199 empty
+sw17_182 3 positive negative 3 0 past current future net -9.639 -6.917 7.200 14.117
+sw17_186 9 positive negative 4 5 past current future net 5.939 -1.757 -0.626 1.131
+sw19_255 empty
+sw19_259 10 positive negative 4 6 past current future net 1.602 0.124 3.557 3.433
+total ('complete', 22) ('copy', 47) ('eligible', 573) ('history', 6704) ('marks', 989) ('matched', 22) ('shallow', 3902) ('ticks', 12215)
+equal groups -0.700 -2.850 3.377 6.227
+spacing 9
+sw05_199 empty
+sw17_182 empty
+sw17_186 8 positive negative 4 4 past current future net 5.802 -0.041 4.268 4.309
+sw19_255 empty
+sw19_259 7 positive negative 3 4 past current future net 1.902 8.367 -7.446 -15.813
+total ('complete', 15) ('copy', 47) ('eligible', 573) ('history', 6704) ('marks', 989) ('matched', 15) ('shallow', 3902) ('ticks', 12215)
+equal groups 3.852 4.163 -1.589 -5.752

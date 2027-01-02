@@ -1,0 +1,386 @@
+{
+  "ble_cells": [
+    {
+      "counts": {
+        "automated_positive_no_validated_mark": 0,
+        "automated_positive_validated_mark": 0,
+        "automated_zero_no_validated_mark": 84,
+        "automated_zero_validated_mark": 0
+      },
+      "dates": 7,
+      "deployment": "ADEON3",
+      "local_daypart": "day",
+      "meets_marked_hour_minimum": false,
+      "quarter": 1,
+      "validated_marked": 0
+    },
+    {
+      "counts": {
+        "automated_positive_no_validated_mark": 9,
+        "automated_positive_validated_mark": 1,
+        "automated_zero_no_validated_mark": 74,
+        "automated_zero_validated_mark": 0
+      },
+      "dates": 7,
+      "deployment": "ADEON3",
+      "local_daypart": "night",
+      "meets_marked_hour_minimum": false,
+      "quarter": 1,
+      "validated_marked": 1
+    },
+    {
+      "counts": {
+        "automated_positive_no_validated_mark": 3,
+        "automated_positive_validated_mark": 1,
+        "automated_zero_no_validated_mark": 80,
+        "automated_zero_validated_mark": 0
+      },
+      "dates": 7,
+      "deployment": "ADEON3",
+      "local_daypart": "day",
+      "meets_marked_hour_minimum": false,
+      "quarter": 2,
+      "validated_marked": 1
+    },
+    {
+      "counts": {
+        "automated_positive_no_validated_mark": 9,
+        "automated_positive_validated_mark": 1,
+        "automated_zero_no_validated_mark": 74,
+        "automated_zero_validated_mark": 0
+      },
+      "dates": 7,
+      "deployment": "ADEON3",
+      "local_daypart": "night",
+      "meets_marked_hour_minimum": false,
+      "quarter": 2,
+      "validated_marked": 1
+    },
+    {
+      "counts": {
+        "automated_positive_no_validated_mark": 0,
+        "automated_positive_validated_mark": 0,
+        "automated_zero_no_validated_mark": 12,
+        "automated_zero_validated_mark": 0
+      },
+      "dates": 1,
+      "deployment": "ADEON3",
+      "local_daypart": "day",
+      "meets_marked_hour_minimum": false,
+      "quarter": 3,
+      "validated_marked": 0
+    },
+    {
+      "counts": {
+        "automated_positive_no_validated_mark": 0,
+        "automated_positive_validated_mark": 0,
+        "automated_zero_no_validated_mark": 11,
+        "automated_zero_validated_mark": 1
+      },
+      "dates": 1,
+      "deployment": "ADEON3",
+      "local_daypart": "night",
+      "meets_marked_hour_minimum": false,
+      "quarter": 3,
+      "validated_marked": 1
+    },
+    {
+      "counts": {
+        "automated_positive_no_validated_mark": 17,
+        "automated_positive_validated_mark": 0,
+        "automated_zero_no_validated_mark": 42,
+        "automated_zero_validated_mark": 1
+      },
+      "dates": 5,
+      "deployment": "ADEON3",
+      "local_daypart": "day",
+      "meets_marked_hour_minimum": false,
+      "quarter": 4,
+      "validated_marked": 1
+    },
+    {
+      "counts": {
+        "automated_positive_no_validated_mark": 18,
+        "automated_positive_validated_mark": 2,
+        "automated_zero_no_validated_mark": 40,
+        "automated_zero_validated_mark": 0
+      },
+      "dates": 5,
+      "deployment": "ADEON3",
+      "local_daypart": "night",
+      "meets_marked_hour_minimum": false,
+      "quarter": 4,
+      "validated_marked": 2
+    },
+    {
+      "counts": {
+        "automated_positive_no_validated_mark": 3,
+        "automated_positive_validated_mark": 0,
+        "automated_zero_no_validated_mark": 57,
+        "automated_zero_validated_mark": 0
+      },
+      "dates": 5,
+      "deployment": "ADEON4",
+      "local_daypart": "day",
+      "meets_marked_hour_minimum": false,
+      "quarter": 1,
+      "validated_marked": 0
+    },
+    {
+      "counts": {
+        "automated_positive_no_validated_mark": 6,
+        "automated_positive_validated_mark": 1,
+        "automated_zero_no_validated_mark": 53,
+        "automated_zero_validated_mark": 0
+      },
+      "dates": 5,
+      "deployment": "ADEON4",
+      "local_daypart": "night",
+      "meets_marked_hour_minimum": false,
+      "quarter": 1,
+      "validated_marked": 1
+    },
+    {
+      "counts": {
+        "automated_positive_no_validated_mark": 14,
+        "automated_positive_validated_mark": 0,
+        "automated_zero_no_validated_mark": 94,
+        "automated_zero_validated_mark": 0
+      },
+      "dates": 9,
+      "deployment": "ADEON4",
+      "local_daypart": "day",
+      "meets_marked_hour_minimum": false,
+      "quarter": 2,
+      "validated_marked": 0
+    },
+    {
+      "counts": {
+        "automated_positive_no_validated_mark": 21,
+        "automated_positive_validated_mark": 0,
+        "automated_zero_no_validated_mark": 87,
+        "automated_zero_validated_mark": 0
+      },
+      "dates": 9,
+      "deployment": "ADEON4",
+      "local_daypart": "night",
+      "meets_marked_hour_minimum": false,
+      "quarter": 2,
+      "validated_marked": 0
+    },
+    {
+      "counts": {
+        "automated_positive_no_validated_mark": 5,
+        "automated_positive_validated_mark": 1,
+        "automated_zero_no_validated_mark": 126,
+        "automated_zero_validated_mark": 0
+      },
+      "dates": 11,
+      "deployment": "ADEON4",
+      "local_daypart": "day",
+      "meets_marked_hour_minimum": false,
+      "quarter": 3,
+      "validated_marked": 1
+    },
+    {
+      "counts": {
+        "automated_positive_no_validated_mark": 6,
+        "automated_positive_validated_mark": 0,
+        "automated_zero_no_validated_mark": 126,
+        "automated_zero_validated_mark": 0
+      },
+      "dates": 11,
+      "deployment": "ADEON4",
+      "local_daypart": "night",
+      "meets_marked_hour_minimum": false,
+      "quarter": 3,
+      "validated_marked": 0
+    },
+    {
+      "counts": {
+        "automated_positive_no_validated_mark": 6,
+        "automated_positive_validated_mark": 1,
+        "automated_zero_no_validated_mark": 65,
+        "automated_zero_validated_mark": 0
+      },
+      "dates": 6,
+      "deployment": "ADEON4",
+      "local_daypart": "day",
+      "meets_marked_hour_minimum": false,
+      "quarter": 4,
+      "validated_marked": 1
+    },
+    {
+      "counts": {
+        "automated_positive_no_validated_mark": 3,
+        "automated_positive_validated_mark": 1,
+        "automated_zero_no_validated_mark": 68,
+        "automated_zero_validated_mark": 0
+      },
+      "dates": 6,
+      "deployment": "ADEON4",
+      "local_daypart": "night",
+      "meets_marked_hour_minimum": false,
+      "quarter": 4,
+      "validated_marked": 1
+    }
+  ],
+  "ble_primary_site_dates": 51,
+  "full_ble_worksheet_audit": {
+    "validated_marks_by_cell": [
+      {
+        "deployment": "ADEON3",
+        "local_daypart": "day",
+        "quarter": 1,
+        "validated_marked": 1
+      },
+      {
+        "deployment": "ADEON3",
+        "local_daypart": "night",
+        "quarter": 1,
+        "validated_marked": 4
+      },
+      {
+        "deployment": "ADEON3",
+        "local_daypart": "day",
+        "quarter": 2,
+        "validated_marked": 4
+      },
+      {
+        "deployment": "ADEON3",
+        "local_daypart": "night",
+        "quarter": 2,
+        "validated_marked": 2
+      },
+      {
+        "deployment": "ADEON3",
+        "local_daypart": "day",
+        "quarter": 3,
+        "validated_marked": 0
+      },
+      {
+        "deployment": "ADEON3",
+        "local_daypart": "night",
+        "quarter": 3,
+        "validated_marked": 4
+      },
+      {
+        "deployment": "ADEON3",
+        "local_daypart": "day",
+        "quarter": 4,
+        "validated_marked": 9
+      },
+      {
+        "deployment": "ADEON3",
+        "local_daypart": "night",
+        "quarter": 4,
+        "validated_marked": 6
+      },
+      {
+        "deployment": "ADEON4",
+        "local_daypart": "day",
+        "quarter": 1,
+        "validated_marked": 2
+      },
+      {
+        "deployment": "ADEON4",
+        "local_daypart": "night",
+        "quarter": 1,
+        "validated_marked": 1
+      },
+      {
+        "deployment": "ADEON4",
+        "local_daypart": "day",
+        "quarter": 2,
+        "validated_marked": 2
+      },
+      {
+        "deployment": "ADEON4",
+        "local_daypart": "night",
+        "quarter": 2,
+        "validated_marked": 7
+      },
+      {
+        "deployment": "ADEON4",
+        "local_daypart": "day",
+        "quarter": 3,
+        "validated_marked": 2
+      },
+      {
+        "deployment": "ADEON4",
+        "local_daypart": "night",
+        "quarter": 3,
+        "validated_marked": 2
+      },
+      {
+        "deployment": "ADEON4",
+        "local_daypart": "day",
+        "quarter": 4,
+        "validated_marked": 2
+      },
+      {
+        "deployment": "ADEON4",
+        "local_daypart": "night",
+        "quarter": 4,
+        "validated_marked": 5
+      }
+    ],
+    "worksheet_header_check": {
+      "ADEON3_PorpoiseKogia": {
+        "automated_positive": 768,
+        "both_marked": 43,
+        "validated_marked": 43,
+        "worksheet_header": "AutomatedPorpoiseKogia(P:1.00_R:1.00)"
+      },
+      "ADEON3_SpermWhale": {
+        "automated_positive": 245,
+        "both_marked": 23,
+        "validated_marked": 30,
+        "worksheet_header": "AutomatedSpermWhale(P:0.94_R:0.81)"
+      },
+      "ADEON4_PorpoiseKogia": {
+        "automated_positive": 622,
+        "both_marked": 43,
+        "validated_marked": 44,
+        "worksheet_header": "AutomatedPorpoiseKogia(P:0.98_R:0.98)"
+      },
+      "ADEON4_SpermWhale": {
+        "automated_positive": 376,
+        "both_marked": 21,
+        "validated_marked": 23,
+        "worksheet_header": "AutomatedSpermWhale(P:0.63_R:0.85)"
+      }
+    }
+  },
+  "grouping": "#1857 dev only; \u00b12 days from any held date excluded; duplicate site/UTC-hour keys all excluded",
+  "inputs_verified": true,
+  "inventory": {
+    "dev_dates_excluded_near_held": 0,
+    "dev_site_dates": 63,
+    "duplicate_site_hour_keys_excluded": 192,
+    "retained_calendar_date_clusters": 53,
+    "retained_site_dates": 55,
+    "retained_unique_site_hours": 1320,
+    "selected_rows_by_deployment_site": {
+      "ADEON3_BLE": 672,
+      "ADEON3_SAV": 24,
+      "ADEON4_BLE": 936,
+      "ADEON4_SAV": 72
+    },
+    "selected_source_rows": 1704,
+    "source_rows_removed_for_duplicate_keys": 384
+  },
+  "paired_rows": 1320,
+  "planned_marked_hour_minimum_per_cell": 10,
+  "sav_descriptive_only": {
+    "counts": {
+      "automated_positive_no_validated_mark": 9,
+      "automated_positive_validated_mark": 6,
+      "automated_zero_no_validated_mark": 81,
+      "automated_zero_validated_mark": 0
+    },
+    "dates": 4
+  },
+  "status": "worksheet mark counts; manual-review coverage unavailable; detector contrasts not estimable",
+  "validated_zero": "no validated mark in the worksheet; review status unknown"
+}

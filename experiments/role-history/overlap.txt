@@ -1,0 +1,13 @@
+day paired condition a b both either
+090 87 multiple 33 2 2 33
+090 87 structural 8 2 0 10
+090 87 realized 8 2 0 10
+091 15 multiple 0 0 0 0
+091 15 structural 0 0 0 0
+091 15 realized 0 0 0 0
+119 21 multiple 9 10 9 10
+119 21 structural 0 0 0 0
+119 21 realized 0 0 0 0
+all 123 multiple 42 12 11 43
+all 123 structural 8 2 0 10
+all 123 realized 8 2 0 10

@@ -74,3 +74,13 @@ Added on 2026-12-23 in [#1953](https://github.com/DenisSergeevitch/whales2human/
 ## Credit
 
 Clicks: Marques and colleagues, [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales). An AI coding agent wrote the programs and the page under the direction of @boris-timofeenko.
+
+## Exploratory covariance reanalysis · #2281
+
+The all-tag S429C reanalysis used within-tag intervals only. Of 150 tags, 144 met the frozen support rule. The fitted slope for the SD of all eligible local residuals `u` was 0.488 (tag-bootstrap 95% 0.377–0.605); the SD of neighbor innovation `e` on the narrower same-bin neighbor intersection was 0.407 (0.246–0.574), difference +0.082 (−0.018 to +0.179). **Ten eligible scale bins had q ≤ 0, so the frozen gate failed and the result is inconclusive.** These numbers do not replace the original T-1842 result.
+
+Changing only the spread measure on T-1842’s original gap errors moves the slope from 0.859 for median absolute error to 0.309 for SD. Comparing 0.86 directly with the follow-up SD slopes confounds this change with other differences. In the follow-up, replacing both SDs with median absolute deviations gives a contrast of −0.099 (tag interval −0.178 to −0.021).
+
+The two primary scales use different centers, so the difference cannot be attributed to covariance alone. A post-score same-center, same-bin diagnostic gave beta 0.462 for `u` and 0.407 for `e`, difference +0.056 (−0.035 to +0.140); using literal valid neighbors across bins gave +0.115 (0.037–0.188). Direct variance on complete triplets of locally centered residuals gave +0.028 (−0.060 to +0.113), and omitting the 32 listed sonar-exposed tags gave −0.025 (−0.135 to +0.081). Requiring at least 60 centers for `e` as well as `u` gave +0.090 (−0.009 to +0.186) across 139 tags; omitting the 32 listed tags gave +0.128 (0.008 to 0.248) across 107. Every absolute difference is below 0.20. All 10 nonpositive q bins have positive directly measured Var(e), so the q failure concerns mixed-set lag estimates; it remains a failed gate. With the original q gate and the 32 listed tags removed, restricting both scales to the same centers reduced the difference from +0.118 to +0.008 (−0.104 to +0.115). Future tests should use common centers from the outset. See the [sensitivity checks](../../experiments/hunt-weber-covariance/results/posthoc.txt). The tags can share whales or recordings, and click source identity is unknown. This same-source analysis is exploratory and makes no whale-level or causal claim.
+
+Replays and aggregate outputs: [covariance experiment](../../experiments/hunt-weber-covariance/README.md). The #1953 sonar exposure list is linked in its pre-score clarification.

@@ -1,0 +1,25 @@
+AMAR377.9.20151006T195611Z.flac overlap kept | SHA-256 True MD5 True | trains 5 same
+AMAR383.9.20151103T044759Z.flac overlap kept | SHA-256 True MD5 True | trains 2 same
+AMAR383.9.20160224T130759Z.flac overlap kept | SHA-256 True MD5 True | trains 3 same
+AMAR505.9.20170329T123922Z.flac overlap kept | SHA-256 True MD5 True | trains 3 same
+AMAR509.9.20161107T135852Z.flac overlap kept | SHA-256 True MD5 True | trains 3 same
+AMAR511.9.20170617T115527Z.flac overlap kept | SHA-256 True MD5 True | trains 3 same
+AMAR505.9.20170212T051922Z.flac overlap left out as a copy | SHA-256 True MD5 True | trains 2 same
+AMAR505.9.20170714T101922Z.flac overlap left out as a copy | SHA-256 True MD5 True | trains 3 same
+AMAR385.9.20151210T201619Z.flac overlap left out as a copy | SHA-256 True MD5 True | trains 4 same
+AMAR373.9.20150905T211516Z.flac overlap left out as a copy | SHA-256 True MD5 True | trains 4 same
+AMAR501.9.20170603T110629Z.flac overlap left out as a copy | SHA-256 True MD5 True | trains 2 same
+AMAR508.9.20170508T060205Z.flac overlap left out as a copy | SHA-256 True MD5 True | trains 3 same
+AMAR386.9.20151001T113632Z.flac more than 600 clicks | SHA-256 True MD5 True | trains 7 same
+AMAR505.9.20160921T185922Z.flac more than 600 clicks | SHA-256 True MD5 True | trains 6 same
+AMAR511.9.20160912T021527Z.flac more than 600 clicks | SHA-256 True MD5 True | trains 5 same
+AMAR501.9.20160801T134629Z.flac more than 600 clicks | SHA-256 True MD5 True | trains 7 same
+AMAR506.9.20160818T053031Z.flac only chance trains | SHA-256 True MD5 True | trains 3 same
+AMAR510.9.20161220T155723Z.flac only chance trains | SHA-256 True MD5 True | trains 1 same
+AMAR511.9.20161014T145527Z.flac only chance trains | SHA-256 True MD5 True | trains 3 same
+AMAR501.9.20160726T154629Z.flac only chance trains | SHA-256 True MD5 True | trains 1 same
+AMAR506.9.20160821T015031Z.flac no train | SHA-256 True MD5 True | trains 0 same
+AMAR383.9.20160116T092759Z.flac no train | SHA-256 True MD5 True | trains 0 same
+AMAR505.9.20161126T151922Z.flac no train | SHA-256 True MD5 True | trains 0 same
+AMAR505.9.20170712T001922Z.flac no train | SHA-256 True MD5 True | trains 0 same
+all the same

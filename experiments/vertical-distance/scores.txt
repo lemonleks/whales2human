@@ -1,0 +1,49 @@
+2017-2018 626 rows, ordered pairs 208 dates 4 {'B_past': 3851, 'blank_or_outside': 382, 'files': 21, 'input': 3356, 'kept_larger': 301, 'kept_smaller_or_tied': 325, 'lost_B': 426, 'lost_larger': 415, 'lost_smaller_or_tied': 393, 'no_U': 248, 'no_partner': 997, 'scored_B': 348, 'short_or_far': 1832, 'tracks': 793}
+2018-2019 391 rows, ordered pairs 211 dates 15 {'B_past': 4010, 'blank_or_outside': 336, 'files': 50, 'input': 3510, 'kept_larger': 206, 'kept_smaller_or_tied': 185, 'lost_B': 547, 'lost_larger': 444, 'lost_smaller_or_tied': 469, 'no_U': 279, 'no_partner': 909, 'other': 224, 'scored_B': 232, 'short_or_far': 2043, 'tracks': 992}
+2019-2020 470 rows, ordered pairs 207 dates 10 {'B_past': 2949, 'blank_or_outside': 192, 'files': 42, 'input': 2647, 'kept_larger': 224, 'kept_smaller_or_tied': 246, 'lost_B': 488, 'lost_larger': 436, 'lost_smaller_or_tied': 420, 'no_U': 217, 'no_partner': 660, 'other': 168, 'scored_B': 277, 'short_or_far': 1307, 'tracks': 622}
+coefficient per metre 0.10059091
+memory changed steps 691
+rotation changed steps 939
+evaluation by recorder {'AMAR508': 626, 'AMAR705': 470}
+wins ties losses 565 2 529
+AMAR508.20181004T112934Z 3 0 12 observed and forecasts 1.15000 106.92143 111.74499 107.88315 113.43577 109.09024
+AMAR508.20180910T012934Z 0 1 6 observed and forecasts 20.85000 146.65334 148.80865 155.83476 154.04425 155.40222
+vs memory wins ties losses 339 406 351
+AMAR508.20181006T150934Z 0 1 12 observed full memory 18.45000 126.72929 134.08249
+AMAR508.20180910T010934Z 1 0 10 observed full memory 50.55000 25.96386 38.34660
+RMSE history context full memory rotation 33.29982 32.19431 32.13095 32.06679 32.01210
+gain vs context, memory, rotation (points of context MSE)
+pooled 0.39321 -0.39741 -0.73553
+2018-09-10 367 rows 11 files -0.08687 -2.96663 -2.30065
+2018-09-11 180 rows 5 files 0.02638 -0.71345 -0.94891
+2018-10-04 40 rows 2 files 2.81690 2.45058 1.13928
+2018-10-06 39 rows 3 files -3.25131 0.35159 -2.23634
+2020-04-15 2 rows 1 files 72.60127 0.00000 0.00000
+2020-06-07 14 rows 3 files -1.04773 3.58405 2.34825
+2020-06-08 13 rows 3 files -1.88479 0.00989 0.53547
+2020-06-09 30 rows 4 files -2.30355 0.67466 0.25782
+2020-06-12 2 rows 2 files 3.16624 0.00000 0.00000
+2020-06-15 54 rows 4 files 1.13836 0.57639 0.34693
+2020-06-26 155 rows 10 files 1.72028 0.19210 -0.40493
+2020-07-03 21 rows 3 files 5.82828 2.08696 0.71148
+2020-07-04 30 rows 2 files 2.45140 -2.61843 -1.83954
+2020-07-06 149 rows 10 files 0.33548 -1.26948 -0.03562
+season 626 -0.61308 -1.17565 -1.69475
+season 470 1.40210 0.38284 0.22617
+blocks 10 equal 1.17071 0.28007 -0.47017
+95% -0.84995 -1.40902 -1.45420 to 2.08388 0.92496 0.42781
+delete 0.11998 -0.60972 -0.92859 to 0.91830 0.50762 -0.18073
+After scoring: blend vs memory, linear and quadratic terms in m^2
+all 1.12688 2.99218 better fractions in (0,1] none
+2017-2018 11.54854 6.75302 better fractions in (0,1] none
+2019-2020 -4.08396 1.11176 better fractions in (0,1] all
+omit 2018-09-10 -6.30694 1.59970 better fractions in (0,1] all
+omit 2018-10-04 2.39595 2.96466 better fractions in (0,1] none
+omit 2018-10-06 2.01223 2.79465 better fractions in (0,1] none
+omit 2020-04-15 1.14505 3.04044 better fractions in (0,1] none
+omit 2020-06-07 3.34837 3.44888 better fractions in (0,1] none
+omit 2020-06-12 1.16382 3.09029 better fractions in (0,1] none
+omit 2020-06-15 2.02556 3.11842 better fractions in (0,1] none
+omit 2020-06-26 1.80856 3.30695 better fractions in (0,1] none
+omit 2020-07-03 1.79059 3.13835 better fractions in (0,1] none
+omit 2020-07-06 0.56251 3.24100 better fractions in (0,1] none

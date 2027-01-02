@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1210" height="856" viewBox="0 0 1210 856" role="img">
+<title>Changing only the lower weight at two shifts</title>
+<desc>Mean gains over a constant and over the full rule, then changes between shifts. Intervals are simultaneous over 434 comparisons. See lower29.txt for all estimates.</desc>
+<rect width="1210" height="856" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#193551" font-size="18">
+<text x="28" y="43" text-anchor="start" font-size="30" font-weight="bold">Changing only the lower weight</text>
+<text x="28" y="77" text-anchor="start" font-size="18" font-weight="normal">L changes the lower weight only. P keeps the constant. B changes both weights.</text>
+<text x="28" y="105" text-anchor="start" font-size="18" font-weight="normal">Positive gains favor L. All differences in RMSE are in millionths of a correlation unit.</text>
+<text x="28" y="151" text-anchor="start" font-size="18" font-weight="bold">Gain by population</text>
+<text x="974" y="151" text-anchor="end" font-size="18" font-weight="bold">Estimate</text>
+<text x="1184" y="151" text-anchor="end" font-size="18" font-weight="bold">95% interval</text>
+<text x="28" y="506" text-anchor="start" font-size="20" font-weight="bold">Change in gain from 0.45 to 0.50 and the difference between changes</text>
+<path d="M315.0 166V461" stroke="#d5e1ec" stroke-width="1"/>
+<text x="315.0" y="151" text-anchor="middle" font-size="18" font-weight="normal">-5</text>
+<path d="M391.43 166V461" stroke="#d5e1ec" stroke-width="1"/>
+<text x="391.43" y="151" text-anchor="middle" font-size="18" font-weight="normal">-2.5</text>
+<path d="M467.86 166V461" stroke="#465d75" stroke-width="2"/>
+<text x="467.86" y="151" text-anchor="middle" font-size="18" font-weight="normal">0</text>
+<path d="M544.29 166V461" stroke="#d5e1ec" stroke-width="1"/>
+<text x="544.29" y="151" text-anchor="middle" font-size="18" font-weight="normal">2.5</text>
+<path d="M620.71 166V461" stroke="#d5e1ec" stroke-width="1"/>
+<text x="620.71" y="151" text-anchor="middle" font-size="18" font-weight="normal">5</text>
+<path d="M697.14 166V461" stroke="#d5e1ec" stroke-width="1"/>
+<text x="697.14" y="151" text-anchor="middle" font-size="18" font-weight="normal">7.5</text>
+<path d="M773.57 166V461" stroke="#d5e1ec" stroke-width="1"/>
+<text x="773.57" y="151" text-anchor="middle" font-size="18" font-weight="normal">10</text>
+<path d="M850.0 166V461" stroke="#d5e1ec" stroke-width="1"/>
+<text x="850.0" y="151" text-anchor="middle" font-size="18" font-weight="normal">12.5</text>
+<path d="M315.0 528V746" stroke="#d5e1ec" stroke-width="1"/>
+<text x="315.0" y="775" text-anchor="middle" font-size="18" font-weight="normal">-5</text>
+<path d="M391.43 528V746" stroke="#d5e1ec" stroke-width="1"/>
+<text x="391.43" y="775" text-anchor="middle" font-size="18" font-weight="normal">-2.5</text>
+<path d="M467.86 528V746" stroke="#465d75" stroke-width="2"/>
+<text x="467.86" y="775" text-anchor="middle" font-size="18" font-weight="normal">0</text>
+<path d="M544.29 528V746" stroke="#d5e1ec" stroke-width="1"/>
+<text x="544.29" y="775" text-anchor="middle" font-size="18" font-weight="normal">2.5</text>
+<path d="M620.71 528V746" stroke="#d5e1ec" stroke-width="1"/>
+<text x="620.71" y="775" text-anchor="middle" font-size="18" font-weight="normal">5</text>
+<path d="M697.14 528V746" stroke="#d5e1ec" stroke-width="1"/>
+<text x="697.14" y="775" text-anchor="middle" font-size="18" font-weight="normal">7.5</text>
+<path d="M773.57 528V746" stroke="#d5e1ec" stroke-width="1"/>
+<text x="773.57" y="775" text-anchor="middle" font-size="18" font-weight="normal">10</text>
+<path d="M850.0 528V746" stroke="#d5e1ec" stroke-width="1"/>
+<text x="850.0" y="775" text-anchor="middle" font-size="18" font-weight="normal">12.5</text>
+<text x="28" y="206" text-anchor="start" font-size="17" font-weight="bold">Separate at 0.45</text>
+<text x="257" y="191" text-anchor="middle" font-size="18" font-weight="normal">P - L</text>
+<path d="M477.24 185H486.31" stroke="#006c6b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="481.78" cy="185" r="5" fill="#006c6b"/>
+<text x="974" y="191" text-anchor="end" font-size="18" font-weight="normal">+0.455</text>
+<text x="1184" y="191" text-anchor="end" font-size="18" font-weight="normal">[+0.307, +0.604]</text>
+<text x="257" y="221" text-anchor="middle" font-size="18" font-weight="normal">B - L</text>
+<path d="M324.92 215H356.33" stroke="#ad471a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="340.62" cy="215" r="5" fill="#ad471a"/>
+<text x="974" y="221" text-anchor="end" font-size="18" font-weight="normal">-4.162</text>
+<text x="1184" y="221" text-anchor="end" font-size="18" font-weight="normal">[-4.676, -3.648]</text>
+<text x="28" y="282" text-anchor="start" font-size="17" font-weight="bold">Separate at 0.50</text>
+<text x="257" y="267" text-anchor="middle" font-size="18" font-weight="normal">P - L</text>
+<path d="M778.67 261H787.95" stroke="#006c6b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="783.31" cy="261" r="5" fill="#006c6b"/>
+<text x="974" y="267" text-anchor="end" font-size="18" font-weight="normal">+10.319</text>
+<text x="1184" y="267" text-anchor="end" font-size="18" font-weight="normal">[+10.167, +10.470]</text>
+<text x="257" y="297" text-anchor="middle" font-size="18" font-weight="normal">B - L</text>
+<path d="M537.61 291H573.16" stroke="#ad471a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="555.38" cy="291" r="5" fill="#ad471a"/>
+<text x="974" y="297" text-anchor="end" font-size="18" font-weight="normal">+2.863</text>
+<text x="1184" y="297" text-anchor="end" font-size="18" font-weight="normal">[+2.281, +3.444]</text>
+<text x="28" y="358" text-anchor="start" font-size="17" font-weight="bold">Shared at 0.45</text>
+<text x="257" y="343" text-anchor="middle" font-size="18" font-weight="normal">P - L</text>
+<path d="M469.75 337H483.52" stroke="#006c6b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="476.64" cy="337" r="5" fill="#006c6b"/>
+<text x="974" y="343" text-anchor="end" font-size="18" font-weight="normal">+0.287</text>
+<text x="1184" y="343" text-anchor="end" font-size="18" font-weight="normal">[+0.062, +0.512]</text>
+<text x="257" y="373" text-anchor="middle" font-size="18" font-weight="normal">B - L</text>
+<path d="M338.67 367H381.12" stroke="#ad471a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="359.9" cy="367" r="5" fill="#ad471a"/>
+<text x="974" y="373" text-anchor="end" font-size="18" font-weight="normal">-3.531</text>
+<text x="1184" y="373" text-anchor="end" font-size="18" font-weight="normal">[-4.226, -2.837]</text>
+<text x="28" y="434" text-anchor="start" font-size="17" font-weight="bold">Shared at 0.50</text>
+<text x="257" y="419" text-anchor="middle" font-size="18" font-weight="normal">P - L</text>
+<path d="M577.14 413H590.41" stroke="#006c6b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="583.78" cy="413" r="5" fill="#006c6b"/>
+<text x="974" y="419" text-anchor="end" font-size="18" font-weight="normal">+3.792</text>
+<text x="1184" y="419" text-anchor="end" font-size="18" font-weight="normal">[+3.575, +4.009]</text>
+<text x="257" y="449" text-anchor="middle" font-size="18" font-weight="normal">B - L</text>
+<path d="M643.02 443H732.28" stroke="#ad471a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="687.65" cy="443" r="5" fill="#ad471a"/>
+<text x="974" y="449" text-anchor="end" font-size="18" font-weight="normal">+7.189</text>
+<text x="1184" y="449" text-anchor="end" font-size="18" font-weight="normal">[+5.730, +8.649]</text>
+<text x="28" y="568" text-anchor="start" font-size="17" font-weight="bold">Separate change</text>
+<text x="257" y="553" text-anchor="middle" font-size="18" font-weight="normal">P - L</text>
+<path d="M764.17 547H774.6" stroke="#006c6b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="769.39" cy="547" r="5" fill="#006c6b"/>
+<text x="974" y="553" text-anchor="end" font-size="18" font-weight="normal">+9.863</text>
+<text x="1184" y="553" text-anchor="end" font-size="18" font-weight="normal">[+9.693, +10.034]</text>
+<text x="257" y="583" text-anchor="middle" font-size="18" font-weight="normal">B - L</text>
+<path d="M662.66 577H702.57" stroke="#ad471a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="682.61" cy="577" r="5" fill="#ad471a"/>
+<text x="974" y="583" text-anchor="end" font-size="18" font-weight="normal">+7.025</text>
+<text x="1184" y="583" text-anchor="end" font-size="18" font-weight="normal">[+6.372, +7.678]</text>
+<text x="28" y="644" text-anchor="start" font-size="17" font-weight="bold">Shared change</text>
+<text x="257" y="629" text-anchor="middle" font-size="18" font-weight="normal">P - L</text>
+<path d="M571.69 623H578.3" stroke="#006c6b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="574.99" cy="623" r="5" fill="#006c6b"/>
+<text x="974" y="629" text-anchor="end" font-size="18" font-weight="normal">+3.505</text>
+<text x="1184" y="629" text-anchor="end" font-size="18" font-weight="normal">[+3.396, +3.613]</text>
+<text x="257" y="659" text-anchor="middle" font-size="18" font-weight="normal">B - L</text>
+<path d="M756.9 653H834.31" stroke="#ad471a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="795.61" cy="653" r="5" fill="#ad471a"/>
+<text x="974" y="659" text-anchor="end" font-size="18" font-weight="normal">+10.721</text>
+<text x="1184" y="659" text-anchor="end" font-size="18" font-weight="normal">[+9.455, +11.987]</text>
+<text x="28" y="720" text-anchor="start" font-size="17" font-weight="bold">Separate minus shared</text>
+<text x="257" y="705" text-anchor="middle" font-size="18" font-weight="normal">P - L</text>
+<path d="M656.94 699H667.56" stroke="#006c6b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="662.25" cy="699" r="5" fill="#006c6b"/>
+<text x="974" y="705" text-anchor="end" font-size="18" font-weight="normal">+6.359</text>
+<text x="1184" y="705" text-anchor="end" font-size="18" font-weight="normal">[+6.185, +6.532]</text>
+<text x="257" y="735" text-anchor="middle" font-size="18" font-weight="normal">B - L</text>
+<path d="M328.59 729H381.13" stroke="#ad471a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="354.86" cy="729" r="5" fill="#ad471a"/>
+<text x="974" y="735" text-anchor="end" font-size="18" font-weight="normal">-3.696</text>
+<text x="1184" y="735" text-anchor="end" font-size="18" font-weight="normal">[-4.555, -2.837]</text>
+<text x="28" y="817" text-anchor="start" font-size="18" font-weight="normal">Shared histories pass both screens at both shifts. Each interval accounts for 434 comparisons.</text>
+</g>
+</svg>

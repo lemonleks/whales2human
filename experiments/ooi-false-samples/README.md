@@ -6,7 +6,7 @@
 
 **Whom it concerns:** everybody who uses these two weeks for sound levels, spectrograms, or the calls of whales. Please mend the files first, or leave them out.
 
-We found it because a program that listens for [sperm whales off Oregon](https://github.com/lemonleks/whales2human/blob/research/oregon-seasons/experiments/oregon-seasons/plan-winter.md#what-the-test-of-hearing-said-and-what-we-add-before-the-count) heard none of 72 trains of clicks that we had laid into nine files of these weeks, and not even the station's own ping. We found no note of it in [OOI's list of known issues](https://github.com/ooi-data/ooi-hyd-tools#known-issues-to-fix) for these files, nor by a search of the web. OOI's annotations need an account, we have not read them. OOI has not been told yet. The [draft of a letter](../../LETTERS.md) waits for approval.
+We found it because a program that listens for [sperm whales off Oregon](https://github.com/lemonleks/whales2human/blob/research/oregon-seasons/experiments/oregon-seasons/plan-winter.md#what-the-test-of-hearing-said-and-what-we-add-before-the-count) heard none of 72 trains of clicks that we had laid into nine files of these weeks, and not even the station's own ping. We found no note of it in [OOI's list of known issues](https://github.com/ooi-data/ooi-hyd-tools#known-issues-to-fix) for these files, nor by a search of the web. OOI's annotations need an account, we have not read them. We told the makers of OOI's tools on 1 January 2027, [in their repository](https://github.com/ooi-data/ooi-hyd-tools/issues/6).
 
 ## Which files
 
@@ -64,7 +64,15 @@ Or in Python, for the samples of one trace: `sound, places = mend.mend(samples)`
 
 *Drawn by [`figure.py`](figure.py) from OOI's [spectrogram of HYDBBA302](https://ooi-hmb-data.s3.us-west-2.amazonaws.com/hmb/2022/HYDBBA302/HYDBBA302_20220210.nc). At 134 Hz the medians are 113.2 and 51.9 dB re 1 µPa²/Hz, near 5,000 Hz 81.6 and 51.0. The lines are those that 135 false samples a second must give. The sea can have changed as well between the two hours, so the difference is no measure of the fault alone.*
 
-We looked at this one day. For HYDBBA102, 105 and 302 the archive has such spectrograms of all 15 days with the fault.
+**At two of three hydrophones it is so on every day of the fault.** *(Added on 1 January 2027, [#5558](https://github.com/DenisSergeevitch/whales2human/pull/5558). Before, we had looked at this one day only.)* For HYDBBA102, 105 and 302 the archive has spectrograms of all 15 days from 27 January to 10 February. For each minute we took the mean level at 134, 269 and 403 Hz, less the mean level at 202 and 336 Hz between them:
+
+| Hydrophone | Days with the fault | With lines more than 20 dB above the levels between | Daily median on these days | Days before and after, 23 January to 15 February | With such lines |
+| --- | ---: | --- | --- | ---: | ---: |
+| HYDBBA105 | 15 | 15, in every minute until the fault ends | 38.7 to 42.2 dB | 8 | 0 |
+| HYDBBA302 | 15 | 15, in every minute until the fault ends | 40.6 to 40.8 dB | 6 | 0 |
+| HYDBBA102 | 15 | 12, in part of the minutes | 1.6 to 41.9 dB | 8 | 0 |
+
+HYDBBA102 has a very loud signal of another kind in these weeks, which can hide the lines. The [repair in OOI's tools](https://github.com/ooi-data/ooi-hyd-tools#how-the-repair-works) mends time stamps and gaps, not values, so the same files would give the same lines again. [`spectrograms.py`](spectrograms.py) read the 67 daily files, [`spectrograms.csv`](spectrograms.csv) has each day with its SHA-256: `python3 spectrograms.py OUT.csv`, 0.6 GB, needs numpy and h5py.
 
 ## What it does not do
 

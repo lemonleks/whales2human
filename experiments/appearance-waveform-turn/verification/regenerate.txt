@@ -1,0 +1,32 @@
+short exact input waveform digest True 30bb0453b0b722efce7d99c3fa71ce3457d4309c9974f8aca42da678da4571f9
+high-195-30-+1 exact input waveform digest True 9b5e8e9ffd315dda8de483afadbf44c54d491f2e2fe7265285e87a93abda350f
+high-195-30--1 exact input waveform digest True 6c30229da781e1ef713aca28c34042afbe989e1db567386b44c68e024543268a
+high-195-60-+1 exact input waveform digest True 0d98513664a56a9a08d5355d0299802495f3ebc1a22a649328c3f78ab3d08d01
+high-195-60--1 exact input waveform digest True 43aa057a8aecc23f6271072b3902da4a48035bd5a8cbf15d282eff061b4867b8
+high-195-null-+0 exact input waveform digest True 02bd57c4599a1832c78cfab1b1d4a573bbc2d6c0ecf8d2f929f863beb729e4bd
+high-195-ramp-+1 exact input waveform digest True 6a87a8e9024812227d2fbeae68f9bc7a4a111584fd2e429b7cbd2d0d6772f59f
+high-195-ramp--1 exact input waveform digest True 8847658eb1a3631132cf512a3dcf24e23cdb06330c1e2009cdb897217e7b5406
+high-210-30-+1 exact input waveform digest True 1908ba4ca5930a23f418ad4bf1f7798b4b0b050fcd11a1864fb585738e6d9d0c
+high-210-30--1 exact input waveform digest True 84b4214a52c1d500b669b00168685443e86a08b661909dfe0841c478176adbe2
+high-210-60-+1 exact input waveform digest True c8a6b61ef89de9f4d396d5959f2b05fc5ebc0f718b6318b31fe444455b00398d
+high-210-60--1 exact input waveform digest True e97f65e2cda4e65918c86232d9a808eaee71e81e39c186f68d2bad682e136705
+high-210-null-+0 exact input waveform digest True a8ed06997082db1f90283364a33afbcb0623820a5dea5289fa4e6c77882d55d5
+high-210-ramp-+1 exact input waveform digest False 935bbb8dd7c7965e299cb20d9db19ed7b5067c7c2aa123755ea855d76551ddf6
+high-210-ramp-+1 frozen arithmetic expression regenerated exact hash; direct-solve differing float32 samples 2 max absolute difference 2.910383e-11
+high-210-ramp--1 exact input waveform digest True 02ce16a69c5f1bea950fe679d58f9687f638c762c258c9a4db28011db18c7665
+noisy-195-30-+1 exact input waveform digest True f4f55d29dc2fa54dbd009c095f9269b41235c510b4b4c93ee181ba82b7b20497
+noisy-195-30--1 exact input waveform digest True e3d7815299029a45cf04c9f45a12265f2c75b1df3147237f55d2dae0470ade04
+noisy-195-60-+1 exact input waveform digest True 2be4ff0bc0a39bdfe1116cb7fa5c24e62121e8c2136426347eb2cdb03a3eceec
+noisy-195-60--1 exact input waveform digest True ac424cb955cbc0a6b631646f481eabf1af6323e5cb6ce8382303dc7ea6280e0d
+noisy-195-null-+0 exact input waveform digest True 830130f88c982256462970b5b56c43769d174914778d9fc0d704febfbe875eaf
+noisy-195-ramp-+1 exact input waveform digest True c465e0dd17a660c5d928b33543fd9e8f210d19d0ed39491781c8cbc02ea54e18
+noisy-195-ramp--1 exact input waveform digest True 5a5d8b9b0be8a438c5c041bfbdd7a0da726008273c332ce00ab3c58b2ac424d9
+noisy-210-30-+1 exact input waveform digest True c3d8ab02b37958bde7e67612466d4ae3711b7d566e974d1aed1db5de3fdb7e87
+noisy-210-30--1 exact input waveform digest True 4f3a153ba9ebae34ff1085d8c198b692f786e3ce38d2d3d6e2dd5f4f39b9796d
+noisy-210-60-+1 exact input waveform digest True fc2b2998bef17e4373fd67abcc92db0c3ff481a6f2ba5f974e33755facdc68e1
+noisy-210-60--1 exact input waveform digest True d35635b1043b41fb166768a217fad15f9a3714eb8a80eb689b35048dbfaf603d
+noisy-210-null-+0 exact input waveform digest True 4400071a71f50f86b3a4194b5f7494384f8f804422bfd347f34bacf175636e88
+noisy-210-ramp-+1 exact input waveform digest True 350e4894cb7f490025e84ce9efb6e1abb60bbdda6f91681e3549101ceafb51b0
+noisy-210-ramp--1 exact input waveform digest True a4d1a63ecf6f2aab30b685839b6a5eb0eeb19e5c9bd7e9c97f73f6b3c21230fb
+29 waveform digests verified; direct-solve exact 28 floating arithmetic variants 1 cases ['high-210-ramp-+1']
+No primary generator imported, no independent detector invocation.

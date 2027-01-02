@@ -1,0 +1,20 @@
+lines with a tail: version 3 1851, without ships 1571; newest 1939, without ships 1533
+4 WAVES without the half-minutes of ships
+   all lines, old: 49 days of 9 recorders; steepness +0.24, chance 0.06456; height +0.15, chance 0.17279; wind +0.20
+   all lines, new: 48 days of 9 recorders; steepness +0.26, chance 0.05006; height +0.22, chance 0.08859; wind +0.19
+   confirmed lines only, old: 42 days of 9 recorders; steepness +0.31, chance 0.03893; height +0.32, chance 0.03113; wind +0.31
+   confirmed lines only, new: 45 days of 9 recorders; steepness +0.25, chance 0.06556; height +0.21, chance 0.10104; wind +0.24
+   passed: no
+
+DATES
+   whales, all regions: 120 recordings of 12 recorders, 117 recorder-days on 117 different dates, 2007-02-01 to 2024-05-03
+   whales, American Samoa: 30 recordings of 1 recorders, 28 recorder-days on 28 different dates, 2023-07-21 to 2024-05-03
+   whales, Blake Plateau: 30 recordings of 1 recorders, 30 recorder-days on 30 different dates, 2017-07-12 to 2018-06-08
+   whales, Onslow Bay: 30 recordings of 2 recorders, 29 recorder-days on 29 different dates, 2011-08-19 to 2012-09-17
+   whales, Point Sur: 30 recordings of 8 recorders, 30 recorder-days on 30 different dates, 2007-02-01 to 2012-03-28
+   quiet, all regions: 20 recordings of 8 recorders, 20 recorder-days on 20 different dates, 2008-10-10 to 2024-04-14
+   quiet, American Samoa: 5 recordings of 1 recorders, 5 recorder-days on 5 different dates, 2023-08-10 to 2024-04-14
+   quiet, Blake Plateau: 5 recordings of 1 recorders, 5 recorder-days on 5 different dates, 2017-08-04 to 2018-05-02
+   quiet, Onslow Bay: 5 recordings of 2 recorders, 5 recorder-days on 5 different dates, 2011-08-30 to 2012-07-21
+   quiet, Point Sur: 5 recordings of 4 recorders, 5 recorder-days on 5 different dates, 2008-10-10 to 2012-06-13
+   both together: 135 recorder-days on 135 different dates

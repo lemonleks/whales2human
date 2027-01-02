@@ -1,0 +1,7 @@
+rows split 838 conversations 37
+history sw061b00 {'cases': 207, 'A': 159, 'B': 142, 'both': 132, 'either': 169, 'cue': 0}
+original split shared lost added 628 536 533 95 3
+changed on shared forms 10
+changed on shared roles 0
+changed on shared x 79
+changed on shared y 8

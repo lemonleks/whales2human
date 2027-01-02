@@ -110,3 +110,5 @@ units on comparable windows with independently verified membership.
 ## Follow-up with disjoint named rosters
 
 [#2518](https://github.com/DenisSergeevitch/whales2human/pull/2518) used [S01](../../SOURCES.md#s01-dominica-dialogues) to compare two earlier donors disjoint from the target’s supplied five-click caller codes. Brier loss was .63628 for the same-unit donor versus .87082 for a date-matched other unit on 267 marks across ten reused dates. The all-length roster check had five date groups against six required. [Evidence and replay](../../experiments/disjoint-roster-repertoire/README.md).
+
+[#4948](https://github.com/DenisSergeevitch/whales2human/pull/4948) measured total span within an exact five-click type with disjoint recorded name rosters. [Errors were .082573 versus .090558](../../experiments/s01-disjoint-roster-exact-form-span-transfer/README.md) for same-unit and matched other-unit histories. Two units qualified against three required. A test on separate dates needs independently verified callers making the same type in comparable recording windows.

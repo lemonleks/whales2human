@@ -179,6 +179,8 @@ def render_theory(r: dict) -> str:
         f"- **Inputs:** Reused `S19A` (`dswp-2014-2016-retagged-maor-2025.csv`, SHA-256 `{r['sha256']['S19A']}`, canonical ISO calendar dates, deduplicated via `tools/coda-pairs.csv` + single-tag duplicate check) and `S01` (`sperm-whale-dialogues.csv` `{r['sha256']['S01_dialogues']}`, `DominicaCodas.csv` `{r['sha256']['S01_dominica']}` for `tools/no_answer.py` null-world generation)."
     )
     lines.append("")
+    lines.append("**Added 1 January 2027** (post hoc, [#5472](https://github.com/DenisSergeevitch/whales2human/pull/5472)): [S19A's known faults repaired](../../experiments/s19a-faults-own-studies/README.md), one at a time and together. The verdict stays: no interval excludes zero and p is never below .55. The sign of a near-zero slope can flip, and `type_match` keeps its sign under leave-one-date-out once the codas after the tag came off are removed. We rebuilt no null world. @sergey-nechaev [rebuilt them with the joined rows cut apart](https://github.com/DenisSergeevitch/whales2human/pull/5472#issuecomment-8277008695): every calibration gate still passes.")
+    lines.append("")
     lines.append("## Summary")
     lines.append("")
     lines.append(

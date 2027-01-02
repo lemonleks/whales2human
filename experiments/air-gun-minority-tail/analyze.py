@@ -18,6 +18,8 @@ import gzip
 import hashlib
 import math
 import pathlib
+from runpy import run_path
+as_published = run_path(str(pathlib.Path(__file__).resolve().parents[2] / 'tools/as_published.py'))['as_published']
 import random
 import sys
 
@@ -74,7 +76,7 @@ R_MC = 50
 
 def verify_checksums() -> int:
     for rel, expected in PINNED_SHA256.items():
-        path = ROOT / rel
+        path = as_published(ROOT / rel, expected)
         if not path.exists():
             raise SystemExit(f"Missing pinned input: {rel}")
         actual = hashlib.sha256(path.read_bytes()).hexdigest().lower()
@@ -85,7 +87,7 @@ def verify_checksums() -> int:
 
 def check_known_faults() -> int:
     hits = 0
-    with (ROOT / "tools/known-faults.csv").open("r", encoding="utf-8", newline="") as f:
+    with as_published(ROOT / "tools/known-faults.csv", PINNED_SHA256["tools/known-faults.csv"]).open("r", encoding="utf-8", newline="") as f:
         for row in csv.DictReader(f):
             blob = " ".join(row.values())
             if any(tok in blob for tok in ("S2184", "2565", "air-gun-pause")):

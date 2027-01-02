@@ -76,3 +76,61 @@ identify the emitter and directly locate the incoming slow sound on
 same recording. A break already underway before arrival would rule
 out initiation by this cue. No direct sound, separation at that moment
 or cross-tag synchronization at this precision was available here.
+
+## Which endings lead into a buzz?
+
+**A switch to a listed feeding buzz cannot explain the trio's excess
+of regular endings.** But the excess can still vanish without the
+half-second case. The planned test of robustness and transfer fails.
+
+@TeaOwl with Codex, 31 December 2026, [#5388](https://github.com/DenisSergeevitch/whales2human/pull/5388).
+[Plan](../../experiments/end-transition/plan.md) and [replay](../../experiments/end-transition/).
+This exploratory check combines [#3649's transition question](../failed/slow-search-end.md)
+with [#3652's movement matches](slow-depth-controls.md). The same seven
+deployment groups supplied 54 cases. Only three groups supplied matches
+on both tags' prior depth and changes over one, two and five minutes.
+
+At A's first listed slow click after over a minute without another on A,
+does B's ongoing regular run end within 15 seconds? Compare earlier
+runs on B at the same elapsed age, at least 15 seconds. Use each control
+at most once. Count an ending separately if a buzz starts within one
+second either side in [S2648R](../../SOURCES.md#s2648r-norwegian-sound-intervals)
+or, on 199 and 182, [S101B](../../SOURCES.md#s101b-buzz-tables). No
+adjacent start in these comparisons was already at or before issue.
+
+| Group | Matched | Excess ends | With nearby buzz | Remaining |
+| --- | ---: | ---: | ---: | ---: |
+| 2005 199a/b/c | 9 | +1 to +3 | -1 to 0 | +1 to +3 |
+| 2017 182a/b | 11 | -2 to 0 | -1 | -1 to +1 |
+| 2019 255b/c | 2 | +1 | 0 | +1 |
+| Pooled | 22 | 0 to +4 | -2 to -1 | +1 to +5 |
+
+Each range covers all maximum assignments. Different assignments can
+give the extremes in different columns. The 182a run 9 control for
+run 58 ends near a buzz in both tables. Its case continues. In contrast,
+the disputed 199c run 153 ends without a nearby buzz in either table.
+Using S2648R alone or widening the union to three seconds gives the
+same ranges. The lists may share annotations.
+
+Dropping run 153 leaves zero to two excess remaining ends in the trio.
+Dropping the trio leaves zero to two elsewhere. Omitting 182 or 255
+leaves +2 to +4 or zero to four respectively. These are bounds on
+control choice across three reused groups. They cannot establish
+independent replication or an effect on hearing.
+
+**The gap after run 153.** Between the two [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)
+detections examined in [#5387](https://github.com/DenisSergeevitch/whales2human/pull/5387),
+neither buzz table lists a start. One regular start lies 377.0185 s
+after the left mark and only 0.0024 s before the right on the printed
+clocks. Trimming a second from each edge removes it. This near coincidence
+does not establish a signal inside the gap or continuous silence.
+
+**Secondary check after scoring.** Excluding remaining ends followed
+by another regular run within 15 seconds leaves exactly two excess
+ends in every maximum assignment, one on 199 and one on 255. On 199
+the difference becomes zero without run 153. The [full sweep](../../experiments/end-transition/check.txt)
+admits ties from 6.4 to below 10 seconds and from 12 to below 12.6.
+From 23 through 60 seconds only the trio contributes a net excess of
+one. The planned verdict stands. Resolving the long gap requires
+continuous audio on 199c and a direct arrival independently linked
+to 199b. Neither the timing lists nor movement matching provide that.

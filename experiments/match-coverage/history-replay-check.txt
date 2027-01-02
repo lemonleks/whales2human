@@ -1,0 +1,11 @@
+omit/omit issued 1256 scored 598 gains all/first/common -0.0015949086 -0.0009843249 +0.0031470149
+omit/six issued 1254 scored 596 gains all/first/common -0.0030460755 -0.0017294607 -0.0030460755
+omit/five issued 1256 scored 598 gains all/first/common -0.0022502886 -0.0018456160 -0.0030460755
+listed/omit issued 1250 scored 599 gains all/first/common -0.0016020928 -0.0010530399 +0.0031470149
+listed/six issued 1248 scored 597 gains all/first/common -0.0030216714 -0.0016594008 -0.0030460755
+listed/five issued 1250 scored 599 gains all/first/common -0.0022457454 -0.0018314441 -0.0030460755
+add/omit issued 1250 scored 599 gains all/first/common -0.0016020928 -0.0010530399 +0.0031470149
+add/six issued 1248 scored 597 gains all/first/common -0.0030216714 -0.0016594008 -0.0030460755
+add/five issued 1250 scored 599 gains all/first/common -0.0022457454 -0.0018314441 -0.0030460755
+CHECK OK: nine complete ledgers, all targets/features, all/first/common fits, largest-date and all common-date refits
+common keys 596 compared prediction pairs 47976 maximum feature difference 4.67e-11 maximum prediction difference 1.05e-11

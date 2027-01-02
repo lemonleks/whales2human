@@ -1,0 +1,230 @@
+hash file=BLE2018-384.parquet status=ok
+hash file=BLE2019-705.parquet status=ok
+hash file=HAT2018-501.parquet status=ok
+hash file=HAT2019-378.parquet status=ok
+hash file=JAX2018-511.parquet status=ok
+hash file=JAX2020-495.parquet status=ok
+hash file=SAV2018-509.parquet status=ok
+hash file=SAV2019-679.parquet status=ok
+hash file=CHB2018-507.parquet status=ok
+hash file=CHB2019-706.parquet status=ok
+hash file=WIL2018-504.parquet status=ok
+hash file=WIL2019-532.parquet status=ok
+hash file=WIL2020-371.parquet status=ok
+hash file=BLE2017-501.parquet status=ok
+hash file=BLE2018-508.parquet status=ok
+hash file=HAT2017-509.parquet status=ok
+hash file=HAT2018-381.parquet status=ok
+hash file=JAX2017-504.parquet status=ok
+hash file=JAX2018-494.parquet status=ok
+hash file=SAV2017-510.parquet status=ok
+hash file=SAV2018-505.parquet status=ok
+hash file=CHB2017-507.parquet status=ok
+hash file=CHB2018-493.parquet status=ok
+hash file=WIL2017-511.parquet status=ok
+hash file=WIL2018-379.parquet status=ok
+hash file=VAC2018-510.parquet status=ok
+hash file=VAC2019-510.parquet status=ok
+hash file=VAC2018-506.parquet status=ok
+hash file=AE22023-705.parquet status=ok
+hash file=BLE2018-384.csv.gz status=ok
+hash file=BLE2019-705.csv.gz status=ok
+hash file=HAT2018-501.csv.gz status=ok
+hash file=HAT2019-378.csv.gz status=ok
+hash file=JAX2018-511.csv.gz status=ok
+hash file=JAX2020-495.csv.gz status=ok
+hash file=SAV2018-509.csv.gz status=ok
+hash file=SAV2019-679.csv.gz status=ok
+hash file=CHB2018-507.csv.gz status=ok
+hash file=CHB2019-706.csv.gz status=ok
+hash file=WIL2018-504.csv.gz status=ok
+hash file=WIL2019-532.csv.gz status=ok
+hash file=WIL2020-371.csv.gz status=ok
+hash file=BLE2017-501.csv.gz status=ok
+hash file=BLE2018-508.csv.gz status=ok
+hash file=HAT2017-509.csv.gz status=ok
+hash file=HAT2018-381.csv.gz status=ok
+hash file=JAX2017-504.csv.gz status=ok
+hash file=JAX2018-494.csv.gz status=ok
+hash file=SAV2017-510.csv.gz status=ok
+hash file=SAV2018-505.csv.gz status=ok
+hash file=CHB2017-507.csv.gz status=ok
+hash file=CHB2018-493.csv.gz status=ok
+hash file=WIL2017-511.csv.gz status=ok
+hash file=WIL2018-379.csv.gz status=ok
+hash file=VAC2018-510.csv.gz status=ok
+hash file=VAC2019-510.csv.gz status=ok
+hash file=VAC2018-506.csv.gz status=ok
+hash file=AE22023-705.csv.gz status=ok
+callers deployment=BLE2018-384 set=primary applied=yes committed=2 sounder=0 marked=0 steady=0 caller=2
+frame deployment=BLE2018-384 rows=2 mean=1.0000 status=pass
+reading deployment=BLE2018-384 which=deciding cases=0 beginnings=0 beginnings_total=1 listeners=4438 rows=2 recordings=1705 recordings_with_case=0 weeks=0
+callers deployment=BLE2019-705 set=primary applied=yes committed=15 sounder=0 marked=0 steady=0 caller=15
+frame deployment=BLE2019-705 rows=15 mean=1.0000 status=pass
+reading deployment=BLE2019-705 which=deciding cases=9 beginnings=4 beginnings_total=6 listeners=3699 rows=15 recordings=1358 recordings_with_case=4 weeks=4
+callers deployment=HAT2018-501 set=primary applied=yes committed=7 sounder=4 marked=0 steady=0 caller=3
+frame deployment=HAT2018-501 rows=7 mean=1.0000 status=pass
+reading deployment=HAT2018-501 which=deciding cases=5 beginnings=1 beginnings_total=2 listeners=1799 rows=3 recordings=1036 recordings_with_case=1 weeks=1
+callers deployment=HAT2019-378 set=primary applied=yes committed=19 sounder=6 marked=0 steady=0 caller=13
+frame deployment=HAT2019-378 rows=19 mean=1.0000 status=pass
+reading deployment=HAT2019-378 which=deciding cases=2 beginnings=2 beginnings_total=9 listeners=2921 rows=13 recordings=2086 recordings_with_case=2 weeks=2
+callers deployment=JAX2018-511 set=primary applied=yes committed=6 sounder=3 marked=0 steady=0 caller=3
+frame deployment=JAX2018-511 rows=6 mean=1.0000 status=pass
+reading deployment=JAX2018-511 which=deciding cases=1 beginnings=1 beginnings_total=3 listeners=2064 rows=3 recordings=972 recordings_with_case=1 weeks=1
+callers deployment=JAX2020-495 set=primary applied=yes committed=35 sounder=0 marked=0 steady=0 caller=35
+frame deployment=JAX2020-495 rows=35 mean=1.0000 status=pass
+reading deployment=JAX2020-495 which=deciding cases=30 beginnings=15 beginnings_total=24 listeners=2100 rows=35 recordings=965 recordings_with_case=10 weeks=6
+callers deployment=SAV2018-509 set=primary applied=yes committed=2 sounder=0 marked=0 steady=0 caller=2
+frame deployment=SAV2018-509 rows=2 mean=1.0000 status=pass
+reading deployment=SAV2018-509 which=deciding cases=0 beginnings=0 beginnings_total=1 listeners=893 rows=2 recordings=506 recordings_with_case=0 weeks=0
+callers deployment=SAV2019-679 set=primary applied=yes committed=4 sounder=0 marked=0 steady=0 caller=4
+frame deployment=SAV2019-679 rows=4 mean=1.0000 status=pass
+reading deployment=SAV2019-679 which=deciding cases=0 beginnings=0 beginnings_total=2 listeners=718 rows=4 recordings=478 recordings_with_case=0 weeks=0
+callers deployment=CHB2018-507 set=primary applied=yes committed=6 sounder=0 marked=0 steady=0 caller=6
+frame deployment=CHB2018-507 rows=6 mean=1.0000 status=pass
+reading deployment=CHB2018-507 which=deciding cases=3 beginnings=2 beginnings_total=5 listeners=1940 rows=6 recordings=862 recordings_with_case=2 weeks=1
+callers deployment=CHB2019-706 set=primary applied=yes committed=10 sounder=0 marked=0 steady=0 caller=10
+frame deployment=CHB2019-706 rows=10 mean=1.0000 status=pass
+reading deployment=CHB2019-706 which=deciding cases=11 beginnings=3 beginnings_total=7 listeners=1535 rows=10 recordings=738 recordings_with_case=2 weeks=2
+callers deployment=WIL2018-504 set=primary applied=yes committed=4 sounder=0 marked=0 steady=0 caller=4
+frame deployment=WIL2018-504 rows=4 mean=1.0000 status=pass
+reading deployment=WIL2018-504 which=deciding cases=1 beginnings=1 beginnings_total=2 listeners=2165 rows=4 recordings=950 recordings_with_case=1 weeks=1
+callers deployment=WIL2019-532 set=primary applied=yes committed=2 sounder=0 marked=0 steady=0 caller=2
+frame deployment=WIL2019-532 rows=2 mean=1.0000 status=pass
+reading deployment=WIL2019-532 which=deciding cases=0 beginnings=0 beginnings_total=1 listeners=2065 rows=2 recordings=921 recordings_with_case=0 weeks=0
+callers deployment=WIL2020-371 set=primary applied=yes committed=5 sounder=0 marked=0 steady=0 caller=5
+frame deployment=WIL2020-371 rows=5 mean=1.0000 status=pass
+reading deployment=WIL2020-371 which=deciding cases=6 beginnings=2 beginnings_total=4 listeners=1870 rows=5 recordings=900 recordings_with_case=2 weeks=2
+callers deployment=BLE2017-501 set=primary applied=yes committed=6 sounder=0 marked=0 steady=0 caller=6
+frame deployment=BLE2017-501 rows=6 mean=1.0000 status=pass
+reading deployment=BLE2017-501 which=deciding cases=0 beginnings=0 beginnings_total=1 listeners=1455 rows=6 recordings=677 recordings_with_case=0 weeks=0
+callers deployment=BLE2018-508 set=primary applied=yes committed=8 sounder=0 marked=0 steady=0 caller=8
+frame deployment=BLE2018-508 rows=8 mean=1.0000 status=pass
+reading deployment=BLE2018-508 which=deciding cases=3 beginnings=2 beginnings_total=4 listeners=2436 rows=8 recordings=776 recordings_with_case=2 weeks=2
+callers deployment=HAT2017-509 set=primary applied=yes committed=2 sounder=1 marked=0 steady=0 caller=1
+frame deployment=HAT2017-509 rows=2 mean=1.0000 status=pass
+reading deployment=HAT2017-509 which=deciding cases=0 beginnings=0 beginnings_total=1 listeners=630 rows=1 recordings=630 recordings_with_case=0 weeks=0
+callers deployment=HAT2018-381 set=primary applied=yes committed=36 sounder=2 marked=0 steady=0 caller=34
+frame deployment=HAT2018-381 rows=36 mean=1.0000 status=pass
+reading deployment=HAT2018-381 which=deciding cases=68 beginnings=22 beginnings_total=28 listeners=1950 rows=34 recordings=903 recordings_with_case=18 weeks=8
+callers deployment=JAX2017-504 set=primary applied=yes committed=2 sounder=0 marked=0 steady=0 caller=2
+frame deployment=JAX2017-504 rows=2 mean=1.0000 status=pass
+reading deployment=JAX2017-504 which=deciding cases=0 beginnings=0 beginnings_total=2 listeners=205 rows=2 recordings=200 recordings_with_case=0 weeks=0
+callers deployment=JAX2018-494 set=primary applied=yes committed=27 sounder=0 marked=0 steady=0 caller=27
+frame deployment=JAX2018-494 rows=27 mean=1.0000 status=pass
+reading deployment=JAX2018-494 which=deciding cases=35 beginnings=13 beginnings_total=21 listeners=1826 rows=27 recordings=753 recordings_with_case=10 weeks=3
+callers deployment=SAV2017-510 set=primary applied=yes committed=3 sounder=0 marked=0 steady=0 caller=3
+frame deployment=SAV2017-510 rows=3 mean=1.0000 status=pass
+reading deployment=SAV2017-510 which=deciding cases=0 beginnings=0 beginnings_total=2 listeners=509 rows=3 recordings=318 recordings_with_case=0 weeks=0
+callers deployment=SAV2018-505 set=primary applied=yes committed=2 sounder=0 marked=0 steady=0 caller=2
+frame deployment=SAV2018-505 rows=2 mean=1.0000 status=pass
+reading deployment=SAV2018-505 which=deciding cases=1 beginnings=1 beginnings_total=2 listeners=317 rows=2 recordings=194 recordings_with_case=1 weeks=1
+callers deployment=CHB2017-507 set=primary applied=yes committed=0 sounder=0 marked=0 steady=0 caller=0
+frame deployment=CHB2017-507 rows=0 mean=none status=pass
+reading deployment=CHB2017-507 which=deciding cases=0 beginnings=0 beginnings_total=0 listeners=111 rows=0 recordings=81 recordings_with_case=0 weeks=0
+callers deployment=CHB2018-493 set=primary applied=yes committed=9 sounder=0 marked=0 steady=0 caller=9
+frame deployment=CHB2018-493 rows=9 mean=1.0000 status=pass
+reading deployment=CHB2018-493 which=deciding cases=16 beginnings=5 beginnings_total=5 listeners=1259 rows=9 recordings=499 recordings_with_case=5 weeks=5
+callers deployment=WIL2017-511 set=primary applied=yes committed=34 sounder=0 marked=0 steady=0 caller=34
+frame deployment=WIL2017-511 rows=34 mean=1.0000 status=pass
+reading deployment=WIL2017-511 which=deciding cases=19 beginnings=9 beginnings_total=19 listeners=664 rows=34 recordings=439 recordings_with_case=9 weeks=2
+callers deployment=WIL2018-379 set=primary applied=yes committed=38 sounder=0 marked=0 steady=0 caller=38
+frame deployment=WIL2018-379 rows=38 mean=1.0000 status=pass
+reading deployment=WIL2018-379 which=deciding cases=141 beginnings=25 beginnings_total=33 listeners=1605 rows=38 recordings=732 recordings_with_case=19 weeks=3
+callers deployment=VAC2018-510 set=virginia applied=yes committed=477 sounder=13 marked=0 steady=400 caller=64
+frame deployment=VAC2018-510 rows=477 mean=0.9992 status=pass
+reading deployment=VAC2018-510 which=deciding cases=45 beginnings=21 beginnings_total=42 listeners=6685 rows=64 recordings=4354 recordings_with_case=21 weeks=9
+callers deployment=VAC2019-510 set=virginia applied=yes committed=321 sounder=1 marked=0 steady=264 caller=56
+frame deployment=VAC2019-510 rows=321 mean=1.0000 status=pass
+reading deployment=VAC2019-510 which=deciding cases=34 beginnings=16 beginnings_total=44 listeners=4569 rows=56 recordings=3756 recordings_with_case=16 weeks=12
+callers deployment=VAC2018-506 set=virginia applied=yes committed=33 sounder=0 marked=0 steady=29 caller=4
+frame deployment=VAC2018-506 rows=33 mean=1.0000 status=pass
+reading deployment=VAC2018-506 which=deciding cases=11 beginnings=3 beginnings_total=4 listeners=378 rows=4 recordings=235 recordings_with_case=3 weeks=1
+callers deployment=AE22023-705 set=uncertain applied=yes committed=29 sounder=0 marked=0 steady=0 caller=29
+frame deployment=AE22023-705 rows=29 mean=1.0000 status=pass
+reading deployment=AE22023-705 which=deciding cases=9 beginnings=7 beginnings_total=20 listeners=1730 rows=29 recordings=933 recordings_with_case=7 weeks=6
+funnel set=primary screen=bad_stamp recordings=0 clicks=0
+funnel set=primary screen=no_lays recordings=0 clicks=0
+funnel set=primary screen=no_length recordings=0 clicks=0
+funnel set=primary screen=out_of_water recordings=54 clicks=22862
+funnel set=primary screen=named_lift recordings=0 clicks=0
+funnel set=primary screen=moved_hydrophone recordings=0 clicks=0
+funnel set=primary screen=noise recordings=234 clicks=359
+funnel set=primary screen=fit recordings=15365 clicks=1042030
+funnel set=primary screen=day_kind recordings=336 clicks=705651
+funnel set=primary screen=kept recordings=19680 clicks=33223147
+funnel set=primary screen=no_metadata recordings=0 clicks=0
+callers set=primary committed=284 sounder=16 marked=0 steady=0 caller=268
+clicks set=primary admitted=26564665 propeller_kept=26534516 double_kept=26534516 echo_admitted=2003098 whale_unassigned_admitted=23400283
+centres set=primary without_whale_row=34974 of=41183
+reading set=primary which=all cases=398 beginnings=120 beginnings_total=197 listeners=41183 rows=268 recordings=19680 recordings_with_case=99 weeks=36
+reading set=primary which=unexamined cases=351 beginnings=108 beginnings_total=185 listeners=41183 rows=268 recordings=19680 recordings_with_case=89 weeks=33
+reading set=primary which=deciding cases=351 beginnings=108 beginnings_total=185 listeners=41174 rows=268 recordings=19679 recordings_with_case=89 weeks=33
+recomputed_beginnings set=primary cases=351 beginnings=108 beginnings_total=185 listeners=41174 rows=268 recordings=19679 recordings_with_case=89 weeks=33
+funnel set=virginia screen=bad_stamp recordings=0 clicks=0
+funnel set=virginia screen=no_lays recordings=0 clicks=0
+funnel set=virginia screen=no_length recordings=0 clicks=0
+funnel set=virginia screen=out_of_water recordings=9 clicks=2377
+funnel set=virginia screen=named_lift recordings=0 clicks=0
+funnel set=virginia screen=moved_hydrophone recordings=810 clicks=291661
+funnel set=virginia screen=noise recordings=141 clicks=1353
+funnel set=virginia screen=fit recordings=2924 clicks=855025
+funnel set=virginia screen=day_kind recordings=0 clicks=0
+funnel set=virginia screen=kept recordings=8345 clicks=6462877
+funnel set=virginia screen=no_metadata recordings=0 clicks=0
+callers set=virginia committed=831 sounder=14 marked=0 steady=693 caller=124
+clicks set=virginia admitted=5532781 propeller_kept=5515899 double_kept=5510917 echo_admitted=76511 whale_unassigned_admitted=5196831
+centres set=virginia without_whale_row=10621 of=11632
+reading set=virginia which=all cases=125 beginnings=48 beginnings_total=98 listeners=11632 rows=124 recordings=8345 recordings_with_case=48 weeks=27
+reading set=virginia which=unexamined cases=90 beginnings=40 beginnings_total=90 listeners=11632 rows=124 recordings=8345 recordings_with_case=40 weeks=22
+reading set=virginia which=deciding cases=90 beginnings=40 beginnings_total=90 listeners=11632 rows=124 recordings=8345 recordings_with_case=40 weeks=22
+recomputed_beginnings set=virginia cases=93 beginnings=41 beginnings_total=92 listeners=11632 rows=124 recordings=8345 recordings_with_case=41 weeks=23
+funnel set=uncertain screen=bad_stamp recordings=0 clicks=0
+funnel set=uncertain screen=no_lays recordings=0 clicks=0
+funnel set=uncertain screen=no_length recordings=0 clicks=0
+funnel set=uncertain screen=out_of_water recordings=0 clicks=0
+funnel set=uncertain screen=named_lift recordings=0 clicks=0
+funnel set=uncertain screen=moved_hydrophone recordings=0 clicks=0
+funnel set=uncertain screen=noise recordings=0 clicks=0
+funnel set=uncertain screen=fit recordings=399 clicks=52740
+funnel set=uncertain screen=day_kind recordings=0 clicks=0
+funnel set=uncertain screen=kept recordings=933 clicks=951706
+funnel set=uncertain screen=no_metadata recordings=0 clicks=0
+callers set=uncertain committed=29 sounder=0 marked=0 steady=0 caller=29
+clicks set=uncertain admitted=904413 propeller_kept=886939 double_kept=886939 echo_admitted=46512 whale_unassigned_admitted=847149
+centres set=uncertain without_whale_row=1538 of=1730
+reading set=uncertain which=all cases=13 beginnings=10 beginnings_total=23 listeners=1730 rows=29 recordings=933 recordings_with_case=10 weeks=7
+reading set=uncertain which=unexamined cases=9 beginnings=7 beginnings_total=20 listeners=1730 rows=29 recordings=933 recordings_with_case=7 weeks=6
+reading set=uncertain which=deciding cases=9 beginnings=7 beginnings_total=20 listeners=1730 rows=29 recordings=933 recordings_with_case=7 weeks=6
+recomputed_beginnings set=uncertain cases=9 beginnings=7 beginnings_total=20 listeners=1730 rows=29 recordings=933 recordings_with_case=7 weeks=6
+reading set=primary which=deciding rate=8000 cases=283 beginnings=77 beginnings_total=118 listeners=12967 rows=164 recordings=6202 recordings_with_case=64 weeks=17
+reading set=primary which=deciding rate=16000 cases=68 beginnings=31 beginnings_total=67 listeners=28207 rows=104 recordings=13477 recordings_with_case=25 weeks=16
+reading place=Blake Escarpment which=deciding cases=12 beginnings=6 beginnings_total=12 listeners=12028 rows=31 recordings=4516 recordings_with_case=6 weeks=6
+reading place=Blake Escarpment which=all cases=39 beginnings=12 beginnings_total=18 listeners=12028 rows=31 recordings=4516 recordings_with_case=12 weeks=8
+reading place=Cape Hatteras which=deciding cases=75 beginnings=25 beginnings_total=40 listeners=7300 rows=51 recordings=4655 recordings_with_case=21 weeks=11
+reading place=Cape Hatteras which=all cases=88 beginnings=29 beginnings_total=44 listeners=7300 rows=51 recordings=4655 recordings_with_case=23 weeks=11
+reading place=Charleston Bump which=deciding cases=30 beginnings=10 beginnings_total=17 listeners=4845 rows=25 recordings=2180 recordings_with_case=9 weeks=8
+reading place=Charleston Bump which=all cases=30 beginnings=10 beginnings_total=17 listeners=4845 rows=25 recordings=2180 recordings_with_case=9 weeks=8
+reading place=Gulf of Maine, second site which=deciding cases=9 beginnings=7 beginnings_total=20 listeners=1730 rows=29 recordings=933 recordings_with_case=7 weeks=6
+reading place=Gulf of Maine, second site which=all cases=13 beginnings=10 beginnings_total=23 listeners=1730 rows=29 recordings=933 recordings_with_case=10 weeks=7
+reading place=Jacksonville which=deciding cases=66 beginnings=29 beginnings_total=50 listeners=6195 rows=67 recordings=2890 recordings_with_case=21 weeks=10
+reading place=Jacksonville which=all cases=71 beginnings=30 beginnings_total=51 listeners=6195 rows=67 recordings=2890 recordings_with_case=22 weeks=11
+reading place=Savannah Deep which=deciding cases=1 beginnings=1 beginnings_total=7 listeners=2437 rows=11 recordings=1496 recordings_with_case=1 weeks=1
+reading place=Savannah Deep which=all cases=3 beginnings=2 beginnings_total=8 listeners=2437 rows=11 recordings=1496 recordings_with_case=2 weeks=2
+reading place=Virginia Canyons which=deciding cases=90 beginnings=40 beginnings_total=90 listeners=11632 rows=124 recordings=8345 recordings_with_case=40 weeks=22
+reading place=Virginia Canyons which=all cases=125 beginnings=48 beginnings_total=98 listeners=11632 rows=124 recordings=8345 recordings_with_case=48 weeks=27
+reading place=Wilmington which=deciding cases=167 beginnings=37 beginnings_total=59 listeners=8369 rows=83 recordings=3942 recordings_with_case=31 weeks=8
+reading place=Wilmington which=all cases=167 beginnings=37 beginnings_total=59 listeners=8378 rows=83 recordings=3943 recordings_with_case=31 weeks=8
+reading set=all_other which=deciding cases=450 beginnings=155 beginnings_total=295 listeners=54536 rows=421 recordings=28957 recordings_with_case=136 weeks=57
+examined_cases total=83 independent=80 outside_virginia=23 published_83_recovered=yes
+overlap place=Blake Escarpment a=BLE2017-501 b=BLE2018-508 dates=1
+overlap place=Blake Escarpment a=BLE2018-384 b=BLE2019-705 dates=16
+overlap place=Jacksonville a=JAX2017-504 b=JAX2018-494 dates=1
+overlap place=Savannah Deep a=SAV2017-510 b=SAV2018-505 dates=1
+overlap place=Virginia Canyons a=VAC2018-506 b=VAC2018-510 dates=1
+overlap place=Wilmington a=WIL2017-511 b=WIL2018-379 dates=1
+overlap a=AE22023-705 b=2023 dates=116
+wil2020_shared_dates=1 wil2020_dates_with_spent=20220109
+virginia night_rows=106 night_cases_deciding=77 rows_all=124 cases_all=125
+cases_file=cases.csv
+count residual=none

@@ -1,6 +1,6 @@
 # Sperm whales off Monterey: the calendar goes on to December 2026, and four questions were counted once
 
-31 December 2026, @lemonleks, [#NNNN](https://github.com/DenisSergeevitch/whales2human/pull/NNNN). [The rules](plan.md) were public before the count.
+31 December 2026, @lemonleks, [#5612](https://github.com/DenisSergeevitch/whales2human/pull/5612). [The rules](plan.md) were public before the count.
 
 **A hydrophone 891 m deep off Monterey, California, hears sperm whales. A study counted the days with whales up to 2022 ([Oestreich and others 2024](https://doi.org/10.1186/s40462-024-00500-x)). We went on with the same settings of the same detector: 1,159 more days, to 1 December 2026, 630 of them with whales. From October 2025 to January 2026, on a third hydrophone, it was 115 of 123 days. The best four months in a row on the first two had 91 of 117.**
 
@@ -11,6 +11,15 @@ The four questions in one line each. After El Niño the line was not reached: 6.
 *Percent of the recorded days on which the detector found a row of even clicks. Months with fewer than ten days are empty. Red: another hydrophone. The third one may hear better or worse than the second, so 2025 and 2026 are not to be compared with the years above them. The detector tells days with a row of even clicks, not how many whales there are.*
 
 **[`every-day.csv`](every-day.csv) has all 4,141 dates since August 2015**, also those without sound, with the hydrophone, the hours of sound, the noise, the finds, the pace of the clicks and the times between their pulses. An empty field means not measured, never zero.
+
+**Two rules read the same finds, and they can disagree about a day:**
+
+| Column | Rule | Used for |
+| --- | --- | --- |
+| `rows`, and from it `whales` | That of the study: six distances or more in a row, from one find to the next, are the same to a quarter of a second and lie between 0.5 and 2 s. Distances under 0.4 s are left out | Days with whales |
+| `trains` | Ours, [T-1651](../monterey_pace.py): 20 clicks or more at a distance of 0.35 to 2.5 s that may drift slowly. Some other finds may lie between them, but no second row, and the beat is not as even as a machine's | Pace and spacings |
+
+Of the 3,799 days 1,275 have both and 1,954 neither. 567 have a row and no train that can be followed. **Three have a train and no row, so `whales` is 0 there and `trains` is 1:** 19 July 2018 (24 clicks, 2.09 s apart, at most three distances alike in a row), 7 May 2023 (31 clicks, 0.93 s, drifting, at most five) and 24 August 2023 (45 clicks, 0.39 s, so the first rule leaves most of its distances out). We changed neither rule after the count ([output](rules.txt)).
 
 ## The four questions
 
@@ -46,7 +55,7 @@ The rules were fixed before a day was counted, and each question was counted onc
 - **On days on which other trains show a large whale, a fast train shows it as often as a slow one:** 1.00 times (0.74 to 1.25). In 2019 to 2022 it was 0.67 (0.24 to 1.14). So we see no sign here that a fast pace hides the spacing, and the fast trains without one come more from other days, perhaps from other whales
 - If the spacings change places only within the same hydrophone, 36% would agree by chance at most. 59% is above it
 - **A third pulse** at twice the spacing speaks for a whale and against a single echo. It is there on the third hydrophone (228 trains of 79 days, as high in none of 1,000 drawings), and not shown on the second (60 trains of 22 days in 2023 and 2024, 334 of 1,000)
-- Other loud sounds, on days without an even train, have a large spacing in none of 151 stretches until 2024 and in two of 111 from 2025. Some of these days still have a row of clicks. Without them it is none of 108 and one of 69
+- Other loud sounds, a sample: of 162 days without an even train until 2024, and of 148 from 2025, we drew five stretches of 40 s each. Of those with 16 loud sounds or more none of 151 has a large spacing until 2024 and two of 111 from 2025. Some of these days still have a row of clicks. Without them it is none of 108 and one of 69
 
 **The same male: why so different from the years before?** There 78% of the pairs 6 to 18 hours apart fitted, and none 2 to 5 days apart. With the other choices that we had listed both answers stay open. *Seen after the count:* from September 2025 to February 2026 most large spacings are 8.5 to 9.0 ms. When one spacing makes most of them, trains that lie weeks apart agree as well, and the model cannot tell one male from the next. One male who stays for months would look like this, and so would several of one size. That is a question of its own, and we are writing it down apart.
 
@@ -79,6 +88,7 @@ Without sound, in the folder `experiments/monterey-2026`, with numpy, pandas, sc
 ```sh
 python3 replay.py days                       # El Niño, from every-day.csv
 python3 replay.py quiet                      # the other loud sounds
+python3 replay.py rules                      # on which days the two rules agree
 python3 replay.py pace                       # from new-pace.csv
 python3 replay.py lengths                    # from trains.csv.gz
 python3 replay.py stay                       # the same, four minutes
@@ -86,6 +96,16 @@ python3 beside.py pace new-pace.csv
 python3 months.py                            # the picture and what is said of the months (months.txt), with matplotlib
 ```
 
-The four counts give the lines of `days.txt`, `pace.txt`, `lengths.txt` and `stay.txt`, `days` with three more that were added after it. From the sound it takes three days: [`scan.py`](../monterey-2016/scan.py) finds the clicks of a day, [`tables.py`](../monterey-2016/tables.py) writes the table, and [plan.md](plan.md#the-order) has the order of the steps. [`files.csv`](files.csv) names each file of MBARI with its size and ETag, and [`new-days.sha256`](new-days.sha256) the digest of each table.
+The four counts give the lines of `days.txt`, `pace.txt`, `lengths.txt` and `stay.txt`, `days` with three more that were added after it. **From the sound, three examples in ten seconds** *(added after the review of 1 January 2027, no count changed)***:** `python3 sample.py` reads three pieces of MBARI's files, 12 MB. [`sample.csv`](sample.csv) has their keys, bytes and SHA-256. From them it makes the finds again ([`sample-finds.csv`](sample-finds.csv)) and then the rows of `trains.csv.gz` and of the control, with the programs of the count:
+
+| Day and second of MBARI's file | Bytes | What comes out again |
+| --- | --- | --- |
+| 9 May 2024, 51,286 s | 2,460,647,612 to 2,464,782,391 | A train of 42 clicks, 1.07 s apart, all 42 loud, 9.09 ms between the pulses. 56 finds round it |
+| 22 August 2025, 24,272 s | 1,163,926,082 to 1,167,867,265 | The one train of the slow visit on which the pace hangs: 21 clicks, 1.90 s apart, 16 loud, no time between pulses. 44 finds |
+| 25 June 2025, 51,960 s | 2,493,002,012 to 2,497,044,439 | A control, drawn by lot from the 177 stretches on days without a row: 53 loud sounds, no time between pulses. 172 finds |
+
+For the same three days [`sample-days.csv`](sample-days.csv) has the SHA-256 of the whole file of 4.1 GB. `python3 sample.py day 2024-05-09` reads it and makes the table of all finds of the day again, with the digest of `new-days.sha256`. It works for each new day. It also works out MBARI's ETag, which is no SHA-256 but the MD5 of the MD5s of parts of 8 MiB. For the other days we have kept only this ETag, not a SHA-256 of the sound.
+
+The whole count from the sound takes three days: [`scan.py`](../monterey-2016/scan.py) finds the clicks of a day, [`tables.py`](../monterey-2016/tables.py) writes the table, and [plan.md](plan.md#the-order) has the order of the steps. [`files.csv`](files.csv) names each file of MBARI with its size and ETag, and [`new-days.sha256`](new-days.sha256) the digest of each table.
 
 **How it was counted.** On 31 December 2026 between 15:16 and 16:49 UTC, each step public before the next: the hours of sound (72cd5bc160), the digests of the tables (4916c12943), days (fdf4a574c2), pace (7bb054d93e), lengths (0daf937dd4), the same male (14dd441ac4), what stands beside them (587b11a546), the calendar (b9404d5477). At 20:15 UTC we wrote these commits again, with the same dates, to take a path of our own computer out of `scans.txt`. No number changed. GitHub's [list of pushes](https://github.com/lemonleks/whales2human/activity?ref=research/monterey-2026) shows the first ones and their times. The plans: [days](../monterey-days/plan.md), [pace](../monterey-sizes/plan-pace.md), [lengths](../monterey-lengths/plan.md), [the same male](../monterey-stay/plan.md), and [what is told beside them](plan.md). GPT-6.3 Astra read the plans before the count and stopped a first version.

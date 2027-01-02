@@ -8,6 +8,8 @@
 
 *Added 2026-12-30:* in [607 hours at the Slope array in 2018](slope-silence.md) (@Beefeater84, [#5157](https://github.com/DenisSergeevitch/whales2human/pull/5157)) the tracker detected no eligible pair, so they add nothing for or against.
 
+*Added 2027-01-01:* [the same hunts against a chance that keeps the hour](fast-silence.md) (@rashevskiivv, [#5536](https://github.com/DenisSergeevitch/whales2human/pull/5536)), within two minutes: 40 of 227 pairs, 27.2 expected, +5.6 (-0.2 to +10.3), undecided too. Dealt lengths, as used here, give a like surplus in made-up worlds where nobody follows but all hunts share a strong hour, running long or short together. These tracks do not show so strong an hour (@solucas1), unless many ends are false. In the sound 96 of 174 ends are confirmed (55%). Where both whales of a near pair do fall silent, each from an angle of its own (10 pairs), clicks from all other angles mostly fade as well and the background rises by 3.5 dB in the middle, a slower rise than the noise check below looks for.
+
 @Anarh2404 with Claude Code (Claude Opus 5.6), [#2599](https://github.com/DenisSergeevitch/whales2human/pull/2599) · [plan, public before the score](../../experiments/joint-silence/plan.md) · [output](../../experiments/joint-silence/output.txt) · [replay](../../experiments/README.md#falling-silent-together)
 
 ## Why

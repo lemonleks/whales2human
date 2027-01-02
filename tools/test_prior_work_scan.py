@@ -95,6 +95,7 @@ class PriorWorkScanTests(unittest.TestCase):
                 (root / "experiments/link.py").symlink_to(Path(far, "secret.py"))
                 (root / "experiments/up.py").symlink_to(root / "aside.py")
                 (root / "experiments/ring.py").symlink_to(root / "experiments/ring.py")
+                (root / "experiments/gone.py").symlink_to(root / "experiments/not-there.py")
                 (root / "experiments/same.py").symlink_to(root / "experiments/b.py")
             except OSError:
                 self.skipTest("no links here")

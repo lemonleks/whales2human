@@ -1,0 +1,141 @@
+A01 #2991 0.995 stated   elsewhere        0.00:0.01 0.50:0.97 1.00:0.99 | whales on the way up click faster at one depth
+A02 #2745 0.969 at least elsewhere        0.00:0.02 0.27:0.36 0.40:0.71 0.50:0.90 0.66:0.97 1.00:0.97 | a bonobo's yelp foretells a change
+A03 #2842 0.960 stated   elsewhere        0.00:0.01 0.37:0.26 0.68:0.81 1.00:0.96 1.16:0.99 | more large meetings after 14:00
+A04 #2906 0.990 stated   elsewhere        0.00:0.05 0.53:0.57 0.79:0.88 1.00:0.99 | fewer whales in the three days before a gale
+A05 #2751 0.910 stated   elsewhere        0.00:0.03 0.56:0.46 0.72:0.64 0.86:0.80 1.00:0.91 1.41:0.98 | a Bryde's whale waits after a neighbour's call
+A06 #3287 0.870 stated   elsewhere        0.00:0.01 0.25:0.11 0.50:0.38 0.75:0.64 1.00:0.87 | buzzes end less steadily in the sound too
+A07 #3287 0.740 stated   same place       0.00:0.01 0.25:0.08 0.50:0.23 0.75:0.47 1.00:0.74 | the same on 14 unread ends
+A08 #3801 0.510 stated   some new places  0.00:0.01 1.00:0.51 | tagged whales end buzzes less steadily, probably the whales
+A09 #2791 0.975 stated   elsewhere        0.00:0.01 0.49:0.64 1.00:0.97 1.24:0.99 | a humpback calf lunges in step with its mother
+A10 #4223 0.640 stated   elsewhere        0.00:0.01 0.23:0.12 0.46:0.30 1.00:0.64 | a hunt begins where a call ends
+A11 #4223 0.280 stated   elsewhere        0.00:0.01 0.23:0.06 0.46:0.08 1.00:0.28 | the hunt is foretold after any row
+A12 #3770 0.795 stated   same place       0.00:0.04 0.33:0.21 0.67:0.56 1.00:0.80 1.67:0.99 | a partner follows the wearer's slips click by click
+A13 #5133 0.780 stated   same place       0.00:0.01 1.00:0.78 | the low part of a click goes up in pitch with depth
+A14 #2852 0.660 stated   same place       0.00:0.04 1.00:0.66 | whales in company click faster, deep recorders
+A15 #2564 0.720 stated   same place       0.00:0.02 0.61:0.35 1.00:0.72 | whales in company click faster
+A16 #4060 0.984 read     elsewhere        0.00:0.01 0.32:0.29 0.57:0.93 1.00:0.98 1.29:0.99 | hunting whales click faster by day
+A17 #2273 0.750 stated   elsewhere        0.00:0.03 1.00:0.75 | whales hunt deeper by day
+A18 #2994 0.760 stated   elsewhere        0.00:0.02 1.00:0.76 | deep callers are on the move
+A19 #2666 0.995 stated   same place       0.00:0.04 0.31:0.70 1.00:0.99 | different whales hours apart have a similar pace
+A20 #2559 0.830 stated   some new places  0.00:0.04 1.00:0.83 | the shared depth fades with distance
+A21 #2559 0.995 stated   elsewhere        0.00:0.01 1.00:0.99 | whales heard together share a depth elsewhere
+A22 #3108 0.230 stated   elsewhere        0.00:0.06 1.00:0.23 | a shared depth an hour apart elsewhere
+A23 #3412 0.990 stated   same place       0.00:0.01 0.75:0.29 0.82:0.75 0.88:0.94 1.00:0.99 | one whale gives the same pulse interval from two sides
+A24 #4244 0.995 stated   same place       1.00:0.99 | echo lines are true
+A25 #4244 0.995 stated   same place       1.00:0.99 | echoes are taken out
+A26 #4244 0.995 stated   same place       0.00:0.01 0.50:0.99 1.00:0.99 | the echo tells the distance
+A27 #4244 0.950 stated   same place       0.00:0.01 0.50:0.36 1.00:0.95 | the echo tells the waves
+A28 #4244 0.840 stated   same place       1.00:0.84 | a hydrophone gives the same return of the ground again
+A29 #4244 0.550 stated   same place       1.00:0.55 | a hydrophone gives the same stretch of the ground again
+A30 #4386 0.995 stated   same place       0.00:0.01 0.50:0.71 0.75:0.96 1.00:0.99 | a whale goes down 6 to 18 minutes after a call
+A31 #4386 0.895 stated   same place       0.00:0.01 0.50:0.49 0.75:0.75 1.00:0.90 | whales leave the surface 6 to 12 minutes after a call
+A32 #2871 0.850 stated   elsewhere        0.00:0.05 1.00:0.85 | a fast call goes with the way down
+A33 #2560 0.895 read     elsewhere        0.00:0.03 0.62:0.57 1.00:0.89 1.38:0.99 | hunting whales click faster by day
+A34 #2560 0.820 stated   same place       0.00:0.02 0.62:0.55 1.00:0.82 | whales heard at once click at a similar pace
+A35 #5152 0.158 read     elsewhere        0.00:0.04 0.80:0.12 1.00:0.16 1.60:0.32 | shorter pulse spacings from August to October, inside
+A36 #5152 0.995 stated   same place       0.00:0.02 0.35:0.53 0.70:0.99 1.00:0.99 | shorter pulse spacings from August to October
+A37 #3145 0.938 stated   elsewhere        0.00:0.01 0.33:0.16 0.50:0.75 0.68:0.99 1.00:0.94 | a click that arrives shifts the next click
+A38 #2851 0.930 stated   same place       0.00:0.01 0.80:0.74 1.00:0.93 | fewer clicks before sunrise over 1,000 m
+A39 #2837 0.790 stated   elsewhere        0.00:0.01 0.50:0.28 1.00:0.79 2.00:0.98 | female lemurs keep an order of leaving
+A40 #4610 0.560 stated   same place       0.00:0.05 1.00:0.56 | whales off Monterey click faster in winter
+A41 #2859 0.680 stated   elsewhere        0.00:0.04 0.27:0.14 0.60:0.39 1.00:0.68 1.53:0.98 | a whale with a near one makes fewer slow clicks
+A42 #5055 0.645 stated   elsewhere        0.00:0.01 0.43:0.11 0.83:0.45 1.00:0.65 1.16:0.80 | codas of two whales start within 3 s of each other
+A43 #2632 0.900 stated   same place       0.00:0.05 0.32:0.23 0.65:0.57 1.00:0.90 | a mother loses company when a calf is born
+A44 #3175 0.900 stated   some new places  0.00:0.03 0.48:0.38 0.71:0.67 1.00:0.90 | hunters foretell the way of a newcomer
+A45 #3175 0.790 stated   some new places  0.00:0.04 0.55:0.28 0.82:0.55 1.00:0.79 | hunters 200 m deeper foretell it too
+A46 #2551 0.720 stated   some new places  0.00:0.01 1.00:0.72 | near whales take the same course in every sea
+A47 #3642 0.920 stated   elsewhere        0.00:0.02 0.26:0.13 0.50:0.39 0.66:0.60 1.00:0.92 | neighbours foretell the next way elsewhere
+A48 #5314 0.800 at least same place       0.00:0.03 0.39:0.80 1.00:0.80 | a switch beats both constant weights
+A49 #5326 0.990 stated   same place       0.00:0.03 0.50:0.59 1.00:0.99 | a tuned constant weight beats the switch
+A50 #5331 0.980 at least same place       0.00:0.03 0.25:0.51 0.50:0.98 1.00:0.98 | two weights beat one
+A51 #4255 0.995 stated   same place       1.00:0.99 | echo lines are true, judged by four microphones
+A52 #4255 0.980 stated   same place       1.00:0.98 | echoes are taken out, judged by four microphones
+A53 #4255 0.995 stated   same place       1.00:0.99 | the echo tells the distance, judged by four microphones
+A54 #4255 0.995 stated   same place       0.00:0.01 0.50:0.72 1.00:0.99 | the echo tells the waves
+A55 #2782 0.741 read     elsewhere        0.00:0.03 1.00:0.74 1.25:0.90 | hunts off Oregon end together
+A56 #5004 0.975 stated   same place       0.00:0.01 0.50:0.36 1.00:0.97 | whales are heard less in winter off Oregon
+A57 #5004 0.990 stated   same place       0.00:0.01 0.50:0.43 1.00:0.99 | whales are heard more in spring than in autumn off Oregon
+A58 #5040 0.880 stated   same place       0.00:0.01 0.40:0.06 0.60:0.15 1.00:0.88 | large males are heard off Oregon in most summers
+A59 #4480 0.970 stated   elsewhere        0.00:0.01 0.33:0.24 0.50:0.57 1.00:0.97 | the others click more slowly after a call
+A60 #2768 0.640 stated   elsewhere        0.00:0.06 0.53:0.37 1.00:0.64 1.67:0.92 2.93:0.99 | whales of one day click at one pace
+A61 #4020 0.995 at least elsewhere        0.00:0.01 0.20:0.99 1.00:0.99 | whales hours apart have a similar pace
+A62 #4259 0.915 stated   elsewhere        0.00:0.03 0.50:0.61 1.00:0.92 | whales heard together swim the same way
+A63 #2639 0.990 stated   elsewhere        0.00:0.05 1.00:0.99 | a fast call goes with the way down
+A64 #2636 0.995 read     elsewhere        0.00:0.02 0.46:0.76 0.62:0.95 0.77:0.99 1.00:0.99 1.31:0.99 | hunting whales click faster by day
+A65 #2785 0.950 stated   elsewhere        0.00:0.01 0.40:0.10 0.60:0.35 0.80:0.72 1.00:0.95 | a Bryde's whale is quiet after a neighbour's call
+A66 #2765 0.995 stated   elsewhere        0.00:0.02 0.33:0.42 0.50:0.74 0.67:0.92 1.00:0.99 | a penguin group that answers a call then comes
+A67 #2789 0.640 stated   elsewhere        0.00:0.03 0.50:0.20 1.00:0.64 1.50:0.90 2.08:0.98 | sperm whales are rarer after pilot whales
+A68 #2652 0.750 stated   elsewhere        0.00:0.03 0.45:0.23 1.00:0.75 1.82:0.98 | click trains start in step with sonar pings
+A69 #3886 0.810 stated   elsewhere        0.00:0.01 0.63:0.37 0.83:0.64 1.00:0.81 1.14:0.91 | whales leave the surface 6 to 12 minutes after a coda
+A70 #2593 0.950 stated   elsewhere        0.00:0.04 0.50:0.42 1.00:0.95 | whales swim side by side elsewhere
+A71 #2609 0.962 stated   elsewhere        0.00:0.03 0.50:0.44 1.00:0.96 | right whales got harder to strike
+A72 #3987 0.930 stated   same place       0.00:0.03 0.50:0.58 1.00:0.93 | places differ in what comes back from the ground
+A73 #3421 0.700 stated   elsewhere        0.00:0.03 1.00:0.70 1.47:0.97 | beaked whales fall silent after pilot whales
+A74 #3421 0.757 read     elsewhere        0.00:0.05 1.00:0.76 1.25:0.90 1.67:0.99 | sperm whales fall silent after pilot whales
+A75 #2706 0.960 stated   same place       0.00:0.01 0.52:0.43 1.00:0.96 1.39:0.99 | fewer clicks after a ship has passed
+A76 #3271 0.110 stated   same place       0.00:0.05 1.00:0.11 | a slow click tells of the next deep dive
+A77 #1681 0.575 stated   elsewhere        0.00:0.01 0.67:0.24 1.00:0.57 1.33:0.92 | slow clicks come in groups of one size
+A78 #2759 0.865 stated   elsewhere        0.00:0.02 0.47:0.34 1.00:0.86 1.45:0.96 | whales hunt again less often after a slow click
+A79 #3173 0.670 stated   some new places  0.00:0.01 0.50:0.12 0.83:0.41 1.00:0.67 1.67:0.98 | water alone does not carry the whales
+A80 #3847 0.795 stated   elsewhere        0.00:0.10 0.62:0.52 0.88:0.72 1.00:0.79 | whales off Norway share a course
+A81 #3821 0.990 stated   same place       0.00:0.05 0.50:0.83 1.00:0.99 | a place sends back as much on other days
+A82 #3821 0.990 stated   same place       0.00:0.05 0.50:0.65 1.00:0.99 | a place stretches a click as much on other days
+A83 #2892 0.920 stated   same place       0.00:0.04 0.36:0.33 0.59:0.60 0.74:0.76 1.00:0.92 | untagged whales leave less often after a call
+A84 #3830 0.995 stated   same place       0.00:0.01 0.49:0.12 0.74:0.76 1.00:0.99 | the temperature foretells the gap in a new summer
+A85 #3830 0.995 stated   elsewhere        0.00:0.01 0.37:0.56 0.73:0.96 1.00:0.99 1.34:0.99 | the double click follows the temperature
+A86 #4413 0.380 stated   elsewhere        0.00:0.03 1.00:0.38 2.00:0.80 | the caller goes down after its call
+A87 #4413 0.350 stated   elsewhere        0.00:0.02 1.00:0.35 2.00:0.84 | a whale whose tag recorded a call goes down
+A88 #3166 0.850 stated   some new places  0.00:0.01 0.33:0.55 0.50:0.74 1.00:0.85 | others foretell how fast a whale comes nearer
+A89 #4255 0.995 stated   same place       1.00:0.99 | all four microphones cleaned keep the direction
+A90 #4430 0.180 stated   elsewhere        0.00:0.01 1.00:0.18 2.00:0.65 4.00:0.99 | the wearer goes down after a coda on its tag, Norway
+A91 #2842 0.490 at least elsewhere        0.00:0.01 0.68:0.49 1.00:0.49 | more large meetings after 14:00, table of another crew
+A92 #2789 0.580 stated   elsewhere        0.00:0.01 0.50:0.12 1.00:0.58 1.50:0.90 2.08:0.98 | the same by the older rule of T-2752
+A93 #3642 0.980 stated   elsewhere        0.00:0.03 0.26:0.13 0.50:0.38 0.66:0.64 1.00:0.98 | neighbours foretell the next way, Northeast Channel
+A94 #3830 0.995 stated   same place       1.00:0.99 | the level of the gap in a new summer is the same
+A95 #4480 0.830 stated   elsewhere        0.00:0.03 0.33:0.19 0.50:0.40 1.00:0.83 | the others click more slowly after a call, second count
+A96 #4259 0.850 stated   elsewhere        0.00:0.03 1.00:0.85 | earlier and later whales share a course
+A97 #4259 0.980 stated   elsewhere        0.00:0.03 0.50:0.72 1.00:0.98 | whales heard together swim the same way, Barkley in other years
+X1 #2991 0.995 stated   elsewhere        0.00:0.04 0.50:0.89 1.00:0.99 | whales on the way up click faster above 600 m
+X2 #3830 0.995 stated   elsewhere        0.00:0.05 0.37:0.80 0.73:0.99 1.00:0.99 1.34:0.99 | the double click follows the temperature among callers of one place
+X3 #4386 0.990 stated   same place       0.00:0.01 0.50:0.50 0.75:0.89 1.00:0.99 | more than one whale goes down 6 to 18 minutes after a call
+X4 #5017 0.280 stated   elsewhere        0.00:0.10 1.00:0.28 2.00:0.59 4.00:0.99 | the caller goes down after its call, Azores
+X5 #3175 0.790 stated   elsewhere        0.00:0.03 0.60:0.37 0.80:0.58 1.00:0.79 | a newcomer swims the way of the hunters, seven other places
+X6 #2886 0.920 at least same place       0.00:0.01 0.25:0.31 0.50:0.92 1.00:0.92 | more whales than one leave the surface in the quarter hour after a call
+X7 #2560 0.970 stated   same place       0.00:0.02 0.62:0.85 1.00:0.97 | whales heard at once click at a similar pace, new hours
+X8 #2560 0.995 stated   same place       0.00:0.03 1.00:0.99 | the pace of the others tells of a whale 15 minutes ahead, new hours
+A98 #2620 0.827 stated   elsewhere        0.00:0.02 0.50:0.17 0.67:0.33 1.00:0.83 1.80:0.99 | the 12.42 h tide moves the hunting depth
+A99 #2686 0.850 stated   same place       0.00:0.01 0.62:0.48 0.78:0.72 1.00:0.85 | the spacing of the pulses names the caller of a coda
+A100 #2767 0.995 stated   elsewhere        0.00:0.03 0.06:0.11 0.16:0.30 1.00:0.99 | Pacific calls of like pace stand together
+A101 #3410 0.820 stated   elsewhere        0.00:0.03 1.00:0.82 | whales go along with the measured tide
+A102 #3834 0.933 read     elsewhere        0.00:0.01 0.44:0.35 0.89:0.90 1.00:0.93 1.56:0.99 | pace of two whales of different size heard one after the other
+A103 #2655 0.995 stated   elsewhere        0.00:0.01 0.19:0.23 0.25:0.47 0.38:0.97 0.62:0.99 1.00:0.99 | a whale shifts its next click after a near-collision
+A104 #2750 0.940 read     elsewhere        0.00:0.01 0.05:0.06 0.19:0.26 0.22:0.36 0.44:0.56 1.00:0.94 1.41:0.99 | a companion's last move helps the forecast, goose-beaked whales
+A105 #3086 0.990 stated   elsewhere        0.00:0.01 0.50:0.57 0.78:0.90 1.00:0.99 | the same whale calls next after a long pause
+A106 #4510 0.977 stated   elsewhere        0.00:0.03 0.60:0.05 0.80:0.66 1.00:0.98 | a faint train before about half of the beginnings
+A107 #4510 0.963 stated   elsewhere        0.00:0.03 1.00:0.96 | a rougher rule finds the beginnings without a faint train
+A108 #4329 0.980 stated   same place       0.00:0.01 0.20:0.01 0.40:0.01 0.80:0.89 1.00:0.98 | a table of heard humpbacks misses calls
+A109 #2692 0.900 stated   same place       0.00:0.01 0.65:0.76 1.00:0.90 1.29:0.85 | sperm whales go along with the survey ship
+A110 #2803 0.995 stated   same place       0.00:0.02 0.71:0.90 1.00:0.99 1.43:0.99 | a company makes more slow clicks than one whale
+A111 #2803 0.440 stated   same place       0.00:0.03 1.00:0.44 1.67:0.82 3.33:0.99 | each whale makes fewer slow clicks in company
+A112 #2672 0.850 stated   elsewhere        0.00:0.01 0.67:0.59 1.00:0.85 1.33:0.86 2.00:0.99 | sperm whales fall silent when killer whales are heard
+A113 #2719 0.758 read     elsewhere        0.00:0.03 0.71:0.50 1.00:0.76 1.43:0.96 | a newcomer takes up the pace of the whale heard first
+A114 #2595 0.760 stated   same place       0.00:0.05 1.00:0.76 2.06:0.99 | on one day a whale changes its kind of call with the other, read by conversation
+A115 #2707 0.648 stated   elsewhere        0.00:0.01 1.00:0.65 1.50:0.85 2.00:0.99 2.50:0.99 | a stranding is followed by others
+A116 #2597 0.840 stated   same place       0.00:0.01 0.54:0.01 0.78:0.06 1.00:0.84 | quick even fives are rare outside the way down
+A117 #2830 0.150 stated   elsewhere        0.00:0.01 1.00:0.15 3.67:0.77 7.33:0.97 | whales side by side once are side by side again years later
+A118 #2804 0.995 at least same place       0.00:0.01 0.08:0.32 0.13:0.90 0.21:0.99 0.35:0.99 0.63:0.99 0.81:0.99 1.00:0.99 | Bryde's whales fall quiet after a minke whale's call
+A119 #5079 0.750 stated   same place       0.00:0.03 0.50:0.25 1.00:0.75 | more recordings with whales from March to July, three other years
+A120 #2831 0.995 stated   same place       0.00:0.01 0.30:0.19 0.50:0.72 1.00:0.99 2.00:0.99 | right whales answer a call within 10 to 30 seconds
+A121 #2686 0.755 stated   same place       0.00:0.06 0.42:0.34 1.00:0.76 | the same males stay for some nights
+A122 #2686 0.460 stated   same place       0.00:0.01 0.50:0.13 1.00:0.46 1.50:0.67 2.50:0.94 | two males fall silent together
+A123 #2733 0.995 stated   elsewhere        0.00:0.04 0.17:0.20 0.70:0.92 1.00:0.99 | kinds of call keep apart the more they differ in pace
+A124 #5293 0.800 stated   same place       0.00:0.01 1.00:0.80 | the entrants gain more, at like gaps
+A125 #2763 0.811 read     elsewhere        0.00:0.01 0.44:0.41 1.00:0.81 1.84:0.99 5.29:0.99 | the grunt foretells a friendly act
+A126 #2687 0.995 at least elsewhere        0.00:0.01 0.19:0.93 0.23:0.99 1.00:0.99 | minke whales answer a boing
+X9 #4565 0.927 stated   elsewhere        0.00:0.03 0.60:0.05 0.80:0.61 1.00:0.93 | a faint train before about half of the beginnings, Savannah Deep
+X10 #4957 0.953 stated   elsewhere        0.00:0.03 0.60:0.06 0.80:0.59 1.00:0.95 | the same, a later recorder at Savannah Deep
+X11 #4981 0.960 stated   elsewhere        0.00:0.03 0.60:0.05 0.80:0.57 1.00:0.96 | the same, Jacksonville
+X12 #4988 0.993 stated   elsewhere        0.00:0.03 0.60:0.03 0.80:0.67 1.00:0.99 | the same, Cape Hatteras
+X13 #2559 0.840 stated   some new places  0.00:0.04 0.60:0.52 1.00:0.84 | the depth of the hunters foretells where a newcomer stops
+X14 #4429 0.990 at least elsewhere        0.00:0.01 0.35:0.67 0.56:0.97 0.69:0.99 1.00:0.99 | a whale's own earlier pace tells more than another's
+X15 #5149 0.840 at least elsewhere        0.00:0.04 0.35:0.40 0.56:0.75 0.69:0.84 1.00:0.84 | the same, whales told apart in another way

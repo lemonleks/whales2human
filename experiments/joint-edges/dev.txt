@@ -1,0 +1,2839 @@
+{
+ "check_windows": 720,
+ "contrasts": {
+  "J1-H400": {
+   "cells": {
+    "both/P5": {
+     "delta_pp": {
+      "background": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "edges": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss1": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss2": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss3": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss4": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss5": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "pairs": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "swap": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "gained": 0,
+     "lost": 0
+    },
+    "both/W2": {
+     "delta_pp": {
+      "background": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "edges": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss1": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss2": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss3": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss4": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss5": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "pairs": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "swap": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "gained": 0,
+     "lost": 0
+    },
+    "burst/P5": {
+     "delta_pp": {
+      "background": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "edges": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss1": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss2": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss3": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss4": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss5": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "pairs": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "swap": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "gained": 0,
+     "lost": 0
+    },
+    "burst/W2": {
+     "delta_pp": {
+      "background": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "edges": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss1": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss2": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss3": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss4": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss5": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "pairs": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "swap": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "gained": 0,
+     "lost": 0
+    },
+    "drift/P5": {
+     "delta_pp": {
+      "background": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "edges": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss1": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss2": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss3": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss4": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss5": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "pairs": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "swap": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "gained": 0,
+     "lost": 0
+    },
+    "drift/W2": {
+     "delta_pp": {
+      "background": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "edges": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss1": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss2": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss3": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss4": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss5": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "pairs": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "swap": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "gained": 0,
+     "lost": 0
+    },
+    "mixed/P5": {
+     "delta_pp": {
+      "background": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "edges": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss1": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss2": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss3": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss4": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss5": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "pairs": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "swap": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "gained": 0,
+     "lost": 0
+    },
+    "mixed/W2": {
+     "delta_pp": {
+      "background": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "edges": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss1": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss2": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss3": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss4": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss5": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "pairs": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "swap": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "gained": 0,
+     "lost": 0
+    },
+    "solo/P5": {
+     "delta_pp": {
+      "background": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "edges": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss1": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss2": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss3": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss4": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss5": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "pairs": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "swap": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "gained": 0,
+     "lost": 0
+    },
+    "solo/W2": {
+     "delta_pp": {
+      "background": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "edges": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss1": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss2": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss3": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss4": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss5": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "pairs": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "swap": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "gained": 0,
+     "lost": 0
+    },
+    "weak/P5": {
+     "delta_pp": {
+      "background": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "edges": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss1": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss2": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss3": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss4": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss5": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "pairs": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "swap": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "gained": 0,
+     "lost": 0
+    },
+    "weak/W2": {
+     "delta_pp": {
+      "background": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "edges": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss1": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss2": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss3": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss4": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "miss5": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "pairs": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "swap": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "gained": 0,
+     "lost": 0
+    }
+   },
+   "increased": {
+    "both/P5": [],
+    "both/W2": [],
+    "weak/P5": [],
+    "weak/W2": []
+   },
+   "minimum_pp": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "passed": false
+  }
+ },
+ "hashes": {
+  "conditions.py": "1f3a5071a3723d7f905d3d2ad6face3d246074cadff6cddc4c35e522cd4c402f",
+  "d3.py": "0557f79cfabae9ca524a4ca2d41889f918e76200d28b3fc8c184d1b9b3c2f5d6",
+  "diagnostics.py": "f3c4ee214a9fa8090061ecf021c3fd0da6e3c79d2916b12ce6bc566b6f8f93bf",
+  "estimate.py": "91ae842920d9e2159feec4c80298038734f0c42e8208b51b289b2ff5c394266a",
+  "independent.py": "90c5f103d754b152de2e0093b0d68efa3df298fdc41fa88b6e3e8e1bc0dcf480",
+  "peak_audit.py": "8a9aec261fe1b0cca8fb855043d6e30586a9fd81c628e4ec29679d20fed7f523",
+  "plan.md": "62ab8a2fbd46045a0bac0d879ad83b90ad77326d0810c084054d55a3544b9593",
+  "reader_check.py": "c2a0140f234b2b120c0f34045e0c8bba90f7c9b6421d2fe0fc6eb57d1cfae318",
+  "recount.py": "45cb6e05dc406a7cacd6718c10fcb78c63b3afc7dee9140029e9f4bfe7738149",
+  "run.py": "0f7eb90d16e93219f73efdf0ac7f3824b4985f9a2eff0af7b42865f061c99d6f",
+  "scenes.py": "4b93763921d4d1bce14cf04298efde34580e547bb50713af522e096abb6a019d",
+  "score.py": "7e67d62e219e3b4e30689eb445b48fe048b997ff3c366ac057458544fe951dc4"
+ },
+ "key": 26371201,
+ "n": 80,
+ "tables": {
+  "H400": {
+   "both/P5": {
+    "counts": {
+     "CC": 37,
+     "CR": 0,
+     "CW": 0,
+     "RC": 0,
+     "RR": 43,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 86,
+     "background": 0,
+     "edges": 0,
+     "forward": 0,
+     "issued_f": 37,
+     "issued_r": 37,
+     "miss1": 0,
+     "miss2": 1,
+     "miss3": 2,
+     "miss4": 1,
+     "miss5": 0,
+     "pairs": 37,
+     "refused": 43,
+     "reverse": 0,
+     "right": 74,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 74,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [
+     "pairs"
+    ],
+    "intervals_pp": {
+     "abstain": [
+      46.25,
+      61.25
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      1.875
+     ],
+     "miss3": [
+      0.0,
+      3.125
+     ],
+     "miss4": [
+      0.0,
+      1.875
+     ],
+     "miss5": [
+      0.0,
+      0.0
+     ],
+     "omissions": [
+      0.125,
+      1.0
+     ],
+     "one": [
+      0.0,
+      0.0
+     ],
+     "pairs": [
+      38.75,
+      53.75
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "both/W2": {
+    "counts": {
+     "CC": 37,
+     "CR": 0,
+     "CW": 0,
+     "RC": 0,
+     "RR": 43,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 86,
+     "background": 0,
+     "edges": 0,
+     "forward": 0,
+     "issued_f": 37,
+     "issued_r": 37,
+     "miss1": 0,
+     "miss2": 1,
+     "miss3": 0,
+     "miss4": 1,
+     "miss5": 0,
+     "pairs": 37,
+     "refused": 43,
+     "reverse": 0,
+     "right": 74,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 74,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [
+     "pairs"
+    ],
+    "intervals_pp": {
+     "abstain": [
+      46.25,
+      61.25
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      1.875
+     ],
+     "miss3": [
+      0.0,
+      0.0
+     ],
+     "miss4": [
+      0.0,
+      1.875
+     ],
+     "miss5": [
+      0.0,
+      0.0
+     ],
+     "omissions": [
+      0.0,
+      0.625
+     ],
+     "one": [
+      0.0,
+      0.0
+     ],
+     "pairs": [
+      38.75,
+      53.75
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "burst/P5": {
+    "counts": {
+     "CC": 55,
+     "CR": 4,
+     "CW": 0,
+     "RC": 4,
+     "RR": 17,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 42,
+     "background": 0,
+     "edges": 0,
+     "forward": 4,
+     "issued_f": 59,
+     "issued_r": 59,
+     "miss1": 0,
+     "miss2": 1,
+     "miss3": 1,
+     "miss4": 1,
+     "miss5": 1,
+     "pairs": 55,
+     "refused": 17,
+     "reverse": 4,
+     "right": 118,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 118,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [
+     "pairs",
+     "unilateral"
+    ],
+    "intervals_pp": {
+     "abstain": [
+      19.375,
+      33.125
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      1.875
+     ],
+     "miss3": [
+      0.0,
+      1.875
+     ],
+     "miss4": [
+      0.0,
+      1.875
+     ],
+     "miss5": [
+      0.0,
+      1.875
+     ],
+     "omissions": [
+      0.125,
+      1.0
+     ],
+     "one": [
+      3.75,
+      16.25
+     ],
+     "pairs": [
+      61.25,
+      76.25
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "burst/W2": {
+    "counts": {
+     "CC": 58,
+     "CR": 5,
+     "CW": 0,
+     "RC": 1,
+     "RR": 16,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 38,
+     "background": 0,
+     "edges": 0,
+     "forward": 5,
+     "issued_f": 63,
+     "issued_r": 59,
+     "miss1": 0,
+     "miss2": 1,
+     "miss3": 3,
+     "miss4": 2,
+     "miss5": 1,
+     "pairs": 58,
+     "refused": 16,
+     "reverse": 1,
+     "right": 122,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 122,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [
+     "direction",
+     "pairs",
+     "unilateral"
+    ],
+    "intervals_pp": {
+     "abstain": [
+      16.875,
+      31.25
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      1.875
+     ],
+     "miss3": [
+      0.0,
+      5.0
+     ],
+     "miss4": [
+      0.0,
+      3.125
+     ],
+     "miss5": [
+      0.0,
+      1.875
+     ],
+     "omissions": [
+      0.25,
+      1.625
+     ],
+     "one": [
+      2.5,
+      13.75
+     ],
+     "pairs": [
+      65.0,
+      80.0
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "drift/P5": {
+    "counts": {
+     "CC": 55,
+     "CR": 0,
+     "CW": 0,
+     "RC": 0,
+     "RR": 25,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 50,
+     "background": 0,
+     "edges": 0,
+     "forward": 0,
+     "issued_f": 55,
+     "issued_r": 55,
+     "miss1": 0,
+     "miss2": 1,
+     "miss3": 2,
+     "miss4": 2,
+     "miss5": 1,
+     "pairs": 55,
+     "refused": 25,
+     "reverse": 0,
+     "right": 110,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 110,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [
+     "pairs"
+    ],
+    "intervals_pp": {
+     "abstain": [
+      23.75,
+      38.75
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      1.875
+     ],
+     "miss3": [
+      0.0,
+      3.125
+     ],
+     "miss4": [
+      0.0,
+      3.125
+     ],
+     "miss5": [
+      0.0,
+      1.875
+     ],
+     "omissions": [
+      0.25,
+      1.375
+     ],
+     "one": [
+      0.0,
+      0.0
+     ],
+     "pairs": [
+      61.25,
+      76.25
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "drift/W2": {
+    "counts": {
+     "CC": 54,
+     "CR": 0,
+     "CW": 0,
+     "RC": 0,
+     "RR": 26,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 52,
+     "background": 0,
+     "edges": 0,
+     "forward": 0,
+     "issued_f": 54,
+     "issued_r": 54,
+     "miss1": 0,
+     "miss2": 0,
+     "miss3": 3,
+     "miss4": 1,
+     "miss5": 1,
+     "pairs": 54,
+     "refused": 26,
+     "reverse": 0,
+     "right": 108,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 108,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [
+     "pairs"
+    ],
+    "intervals_pp": {
+     "abstain": [
+      25.0,
+      40.0
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      0.0
+     ],
+     "miss3": [
+      0.0,
+      5.0
+     ],
+     "miss4": [
+      0.0,
+      1.875
+     ],
+     "miss5": [
+      0.0,
+      1.875
+     ],
+     "omissions": [
+      0.125,
+      1.375
+     ],
+     "one": [
+      0.0,
+      0.0
+     ],
+     "pairs": [
+      60.0,
+      75.0
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "mixed/P5": {
+    "counts": {
+     "CC": 37,
+     "CR": 0,
+     "CW": 0,
+     "RC": 1,
+     "RR": 42,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 85,
+     "background": 0,
+     "edges": 0,
+     "forward": 0,
+     "issued_f": 37,
+     "issued_r": 38,
+     "miss1": 0,
+     "miss2": 1,
+     "miss3": 1,
+     "miss4": 1,
+     "miss5": 1,
+     "pairs": 37,
+     "refused": 42,
+     "reverse": 1,
+     "right": 75,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 75,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [
+     "pairs"
+    ],
+    "intervals_pp": {
+     "abstain": [
+      46.25,
+      60.0
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      1.875
+     ],
+     "miss3": [
+      0.0,
+      1.875
+     ],
+     "miss4": [
+      0.0,
+      1.875
+     ],
+     "miss5": [
+      0.0,
+      1.875
+     ],
+     "omissions": [
+      0.125,
+      1.0
+     ],
+     "one": [
+      0.0,
+      3.75
+     ],
+     "pairs": [
+      38.75,
+      52.5
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "mixed/W2": {
+    "counts": {
+     "CC": 37,
+     "CR": 0,
+     "CW": 0,
+     "RC": 1,
+     "RR": 42,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 85,
+     "background": 0,
+     "edges": 0,
+     "forward": 0,
+     "issued_f": 37,
+     "issued_r": 38,
+     "miss1": 0,
+     "miss2": 1,
+     "miss3": 0,
+     "miss4": 1,
+     "miss5": 1,
+     "pairs": 37,
+     "refused": 42,
+     "reverse": 1,
+     "right": 75,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 75,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [
+     "pairs"
+    ],
+    "intervals_pp": {
+     "abstain": [
+      46.25,
+      60.0
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      1.875
+     ],
+     "miss3": [
+      0.0,
+      0.0
+     ],
+     "miss4": [
+      0.0,
+      1.875
+     ],
+     "miss5": [
+      0.0,
+      1.875
+     ],
+     "omissions": [
+      0.0,
+      0.875
+     ],
+     "one": [
+      0.0,
+      3.75
+     ],
+     "pairs": [
+      38.75,
+      52.5
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "solo/P5": {
+    "counts": {
+     "CC": 75,
+     "CR": 1,
+     "CW": 0,
+     "RC": 0,
+     "RR": 4,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 9,
+     "background": 0,
+     "edges": 0,
+     "forward": 1,
+     "issued_f": 76,
+     "issued_r": 75,
+     "miss1": 0,
+     "miss2": 0,
+     "miss3": 0,
+     "miss4": 1,
+     "miss5": 1,
+     "pairs": 75,
+     "refused": 4,
+     "reverse": 0,
+     "right": 151,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 151,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [],
+    "intervals_pp": {
+     "abstain": [
+      1.25,
+      10.625
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      0.0
+     ],
+     "miss3": [
+      0.0,
+      0.0
+     ],
+     "miss4": [
+      0.0,
+      1.875
+     ],
+     "miss5": [
+      0.0,
+      1.875
+     ],
+     "omissions": [
+      0.0,
+      0.625
+     ],
+     "one": [
+      0.0,
+      3.75
+     ],
+     "pairs": [
+      88.75,
+      98.75
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "solo/W2": {
+    "counts": {
+     "CC": 74,
+     "CR": 1,
+     "CW": 0,
+     "RC": 1,
+     "RR": 4,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 10,
+     "background": 0,
+     "edges": 0,
+     "forward": 1,
+     "issued_f": 75,
+     "issued_r": 75,
+     "miss1": 0,
+     "miss2": 0,
+     "miss3": 2,
+     "miss4": 1,
+     "miss5": 1,
+     "pairs": 74,
+     "refused": 4,
+     "reverse": 1,
+     "right": 150,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 150,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [],
+    "intervals_pp": {
+     "abstain": [
+      1.875,
+      11.25
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      0.0
+     ],
+     "miss3": [
+      0.0,
+      3.75
+     ],
+     "miss4": [
+      0.0,
+      1.875
+     ],
+     "miss5": [
+      0.0,
+      1.875
+     ],
+     "omissions": [
+      0.0,
+      1.125
+     ],
+     "one": [
+      0.0,
+      6.25
+     ],
+     "pairs": [
+      86.25,
+      97.5
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "weak/P5": {
+    "counts": {
+     "CC": 61,
+     "CR": 0,
+     "CW": 0,
+     "RC": 0,
+     "RR": 19,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 38,
+     "background": 0,
+     "edges": 0,
+     "forward": 0,
+     "issued_f": 61,
+     "issued_r": 61,
+     "miss1": 0,
+     "miss2": 1,
+     "miss3": 2,
+     "miss4": 2,
+     "miss5": 1,
+     "pairs": 61,
+     "refused": 19,
+     "reverse": 0,
+     "right": 122,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 122,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [
+     "pairs"
+    ],
+    "intervals_pp": {
+     "abstain": [
+      16.25,
+      31.25
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      1.875
+     ],
+     "miss3": [
+      0.0,
+      3.125
+     ],
+     "miss4": [
+      0.0,
+      3.125
+     ],
+     "miss5": [
+      0.0,
+      1.875
+     ],
+     "omissions": [
+      0.25,
+      1.375
+     ],
+     "one": [
+      0.0,
+      0.0
+     ],
+     "pairs": [
+      68.75,
+      83.75
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "weak/W2": {
+    "counts": {
+     "CC": 60,
+     "CR": 0,
+     "CW": 0,
+     "RC": 1,
+     "RR": 19,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 39,
+     "background": 0,
+     "edges": 0,
+     "forward": 0,
+     "issued_f": 60,
+     "issued_r": 61,
+     "miss1": 0,
+     "miss2": 0,
+     "miss3": 3,
+     "miss4": 1,
+     "miss5": 1,
+     "pairs": 60,
+     "refused": 19,
+     "reverse": 1,
+     "right": 121,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 121,
+     "swap_f": 1,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [
+     "pairs"
+    ],
+    "intervals_pp": {
+     "abstain": [
+      16.875,
+      31.875
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      0.0
+     ],
+     "miss3": [
+      0.0,
+      5.0
+     ],
+     "miss4": [
+      0.0,
+      1.875
+     ],
+     "miss5": [
+      0.0,
+      1.875
+     ],
+     "omissions": [
+      0.125,
+      1.375
+     ],
+     "one": [
+      0.0,
+      3.75
+     ],
+     "pairs": [
+      67.5,
+      82.5
+     ],
+     "swap": [
+      0.0,
+      1.875
+     ]
+    }
+   }
+  },
+  "J1": {
+   "both/P5": {
+    "counts": {
+     "CC": 37,
+     "CR": 0,
+     "CW": 0,
+     "RC": 0,
+     "RR": 43,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 86,
+     "background": 0,
+     "edges": 0,
+     "forward": 0,
+     "issued_f": 37,
+     "issued_r": 37,
+     "miss1": 0,
+     "miss2": 1,
+     "miss3": 2,
+     "miss4": 1,
+     "miss5": 0,
+     "pairs": 37,
+     "refused": 43,
+     "reverse": 0,
+     "right": 74,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 74,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [
+     "pairs"
+    ],
+    "intervals_pp": {
+     "abstain": [
+      46.25,
+      61.25
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      1.875
+     ],
+     "miss3": [
+      0.0,
+      3.125
+     ],
+     "miss4": [
+      0.0,
+      1.875
+     ],
+     "miss5": [
+      0.0,
+      0.0
+     ],
+     "omissions": [
+      0.125,
+      1.0
+     ],
+     "one": [
+      0.0,
+      0.0
+     ],
+     "pairs": [
+      38.75,
+      53.75
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "both/W2": {
+    "counts": {
+     "CC": 37,
+     "CR": 0,
+     "CW": 0,
+     "RC": 0,
+     "RR": 43,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 86,
+     "background": 0,
+     "edges": 0,
+     "forward": 0,
+     "issued_f": 37,
+     "issued_r": 37,
+     "miss1": 0,
+     "miss2": 1,
+     "miss3": 0,
+     "miss4": 1,
+     "miss5": 0,
+     "pairs": 37,
+     "refused": 43,
+     "reverse": 0,
+     "right": 74,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 74,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [
+     "pairs"
+    ],
+    "intervals_pp": {
+     "abstain": [
+      46.25,
+      61.25
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      1.875
+     ],
+     "miss3": [
+      0.0,
+      0.0
+     ],
+     "miss4": [
+      0.0,
+      1.875
+     ],
+     "miss5": [
+      0.0,
+      0.0
+     ],
+     "omissions": [
+      0.0,
+      0.625
+     ],
+     "one": [
+      0.0,
+      0.0
+     ],
+     "pairs": [
+      38.75,
+      53.75
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "burst/P5": {
+    "counts": {
+     "CC": 55,
+     "CR": 4,
+     "CW": 0,
+     "RC": 4,
+     "RR": 17,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 42,
+     "background": 0,
+     "edges": 0,
+     "forward": 4,
+     "issued_f": 59,
+     "issued_r": 59,
+     "miss1": 0,
+     "miss2": 1,
+     "miss3": 1,
+     "miss4": 1,
+     "miss5": 1,
+     "pairs": 55,
+     "refused": 17,
+     "reverse": 4,
+     "right": 118,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 118,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [
+     "pairs",
+     "unilateral"
+    ],
+    "intervals_pp": {
+     "abstain": [
+      19.375,
+      33.125
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      1.875
+     ],
+     "miss3": [
+      0.0,
+      1.875
+     ],
+     "miss4": [
+      0.0,
+      1.875
+     ],
+     "miss5": [
+      0.0,
+      1.875
+     ],
+     "omissions": [
+      0.125,
+      1.0
+     ],
+     "one": [
+      3.75,
+      16.25
+     ],
+     "pairs": [
+      61.25,
+      76.25
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "burst/W2": {
+    "counts": {
+     "CC": 58,
+     "CR": 5,
+     "CW": 0,
+     "RC": 1,
+     "RR": 16,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 38,
+     "background": 0,
+     "edges": 0,
+     "forward": 5,
+     "issued_f": 63,
+     "issued_r": 59,
+     "miss1": 0,
+     "miss2": 1,
+     "miss3": 3,
+     "miss4": 2,
+     "miss5": 1,
+     "pairs": 58,
+     "refused": 16,
+     "reverse": 1,
+     "right": 122,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 122,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [
+     "direction",
+     "pairs",
+     "unilateral"
+    ],
+    "intervals_pp": {
+     "abstain": [
+      16.875,
+      31.25
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      1.875
+     ],
+     "miss3": [
+      0.0,
+      5.0
+     ],
+     "miss4": [
+      0.0,
+      3.125
+     ],
+     "miss5": [
+      0.0,
+      1.875
+     ],
+     "omissions": [
+      0.25,
+      1.625
+     ],
+     "one": [
+      2.5,
+      13.75
+     ],
+     "pairs": [
+      65.0,
+      80.0
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "drift/P5": {
+    "counts": {
+     "CC": 55,
+     "CR": 0,
+     "CW": 0,
+     "RC": 0,
+     "RR": 25,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 50,
+     "background": 0,
+     "edges": 0,
+     "forward": 0,
+     "issued_f": 55,
+     "issued_r": 55,
+     "miss1": 0,
+     "miss2": 1,
+     "miss3": 2,
+     "miss4": 2,
+     "miss5": 1,
+     "pairs": 55,
+     "refused": 25,
+     "reverse": 0,
+     "right": 110,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 110,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [
+     "pairs"
+    ],
+    "intervals_pp": {
+     "abstain": [
+      23.75,
+      38.75
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      1.875
+     ],
+     "miss3": [
+      0.0,
+      3.125
+     ],
+     "miss4": [
+      0.0,
+      3.125
+     ],
+     "miss5": [
+      0.0,
+      1.875
+     ],
+     "omissions": [
+      0.25,
+      1.375
+     ],
+     "one": [
+      0.0,
+      0.0
+     ],
+     "pairs": [
+      61.25,
+      76.25
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "drift/W2": {
+    "counts": {
+     "CC": 54,
+     "CR": 0,
+     "CW": 0,
+     "RC": 0,
+     "RR": 26,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 52,
+     "background": 0,
+     "edges": 0,
+     "forward": 0,
+     "issued_f": 54,
+     "issued_r": 54,
+     "miss1": 0,
+     "miss2": 0,
+     "miss3": 3,
+     "miss4": 1,
+     "miss5": 1,
+     "pairs": 54,
+     "refused": 26,
+     "reverse": 0,
+     "right": 108,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 108,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [
+     "pairs"
+    ],
+    "intervals_pp": {
+     "abstain": [
+      25.0,
+      40.0
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      0.0
+     ],
+     "miss3": [
+      0.0,
+      5.0
+     ],
+     "miss4": [
+      0.0,
+      1.875
+     ],
+     "miss5": [
+      0.0,
+      1.875
+     ],
+     "omissions": [
+      0.125,
+      1.375
+     ],
+     "one": [
+      0.0,
+      0.0
+     ],
+     "pairs": [
+      60.0,
+      75.0
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "mixed/P5": {
+    "counts": {
+     "CC": 37,
+     "CR": 0,
+     "CW": 0,
+     "RC": 1,
+     "RR": 42,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 85,
+     "background": 0,
+     "edges": 0,
+     "forward": 0,
+     "issued_f": 37,
+     "issued_r": 38,
+     "miss1": 0,
+     "miss2": 1,
+     "miss3": 1,
+     "miss4": 1,
+     "miss5": 1,
+     "pairs": 37,
+     "refused": 42,
+     "reverse": 1,
+     "right": 75,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 75,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [
+     "pairs"
+    ],
+    "intervals_pp": {
+     "abstain": [
+      46.25,
+      60.0
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      1.875
+     ],
+     "miss3": [
+      0.0,
+      1.875
+     ],
+     "miss4": [
+      0.0,
+      1.875
+     ],
+     "miss5": [
+      0.0,
+      1.875
+     ],
+     "omissions": [
+      0.125,
+      1.0
+     ],
+     "one": [
+      0.0,
+      3.75
+     ],
+     "pairs": [
+      38.75,
+      52.5
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "mixed/W2": {
+    "counts": {
+     "CC": 37,
+     "CR": 0,
+     "CW": 0,
+     "RC": 1,
+     "RR": 42,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 85,
+     "background": 0,
+     "edges": 0,
+     "forward": 0,
+     "issued_f": 37,
+     "issued_r": 38,
+     "miss1": 0,
+     "miss2": 1,
+     "miss3": 0,
+     "miss4": 1,
+     "miss5": 1,
+     "pairs": 37,
+     "refused": 42,
+     "reverse": 1,
+     "right": 75,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 75,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [
+     "pairs"
+    ],
+    "intervals_pp": {
+     "abstain": [
+      46.25,
+      60.0
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      1.875
+     ],
+     "miss3": [
+      0.0,
+      0.0
+     ],
+     "miss4": [
+      0.0,
+      1.875
+     ],
+     "miss5": [
+      0.0,
+      1.875
+     ],
+     "omissions": [
+      0.0,
+      0.875
+     ],
+     "one": [
+      0.0,
+      3.75
+     ],
+     "pairs": [
+      38.75,
+      52.5
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "solo/P5": {
+    "counts": {
+     "CC": 75,
+     "CR": 1,
+     "CW": 0,
+     "RC": 0,
+     "RR": 4,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 9,
+     "background": 0,
+     "edges": 0,
+     "forward": 1,
+     "issued_f": 76,
+     "issued_r": 75,
+     "miss1": 0,
+     "miss2": 0,
+     "miss3": 0,
+     "miss4": 1,
+     "miss5": 1,
+     "pairs": 75,
+     "refused": 4,
+     "reverse": 0,
+     "right": 151,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 151,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [],
+    "intervals_pp": {
+     "abstain": [
+      1.25,
+      10.625
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      0.0
+     ],
+     "miss3": [
+      0.0,
+      0.0
+     ],
+     "miss4": [
+      0.0,
+      1.875
+     ],
+     "miss5": [
+      0.0,
+      1.875
+     ],
+     "omissions": [
+      0.0,
+      0.625
+     ],
+     "one": [
+      0.0,
+      3.75
+     ],
+     "pairs": [
+      88.75,
+      98.75
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "solo/W2": {
+    "counts": {
+     "CC": 74,
+     "CR": 1,
+     "CW": 0,
+     "RC": 1,
+     "RR": 4,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 10,
+     "background": 0,
+     "edges": 0,
+     "forward": 1,
+     "issued_f": 75,
+     "issued_r": 75,
+     "miss1": 0,
+     "miss2": 0,
+     "miss3": 2,
+     "miss4": 1,
+     "miss5": 1,
+     "pairs": 74,
+     "refused": 4,
+     "reverse": 1,
+     "right": 150,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 150,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [],
+    "intervals_pp": {
+     "abstain": [
+      1.875,
+      11.25
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      0.0
+     ],
+     "miss3": [
+      0.0,
+      3.75
+     ],
+     "miss4": [
+      0.0,
+      1.875
+     ],
+     "miss5": [
+      0.0,
+      1.875
+     ],
+     "omissions": [
+      0.0,
+      1.125
+     ],
+     "one": [
+      0.0,
+      6.25
+     ],
+     "pairs": [
+      86.25,
+      97.5
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "weak/P5": {
+    "counts": {
+     "CC": 61,
+     "CR": 0,
+     "CW": 0,
+     "RC": 0,
+     "RR": 19,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 38,
+     "background": 0,
+     "edges": 0,
+     "forward": 0,
+     "issued_f": 61,
+     "issued_r": 61,
+     "miss1": 0,
+     "miss2": 1,
+     "miss3": 2,
+     "miss4": 2,
+     "miss5": 1,
+     "pairs": 61,
+     "refused": 19,
+     "reverse": 0,
+     "right": 122,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 122,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [
+     "pairs"
+    ],
+    "intervals_pp": {
+     "abstain": [
+      16.25,
+      31.25
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      1.875
+     ],
+     "miss3": [
+      0.0,
+      3.125
+     ],
+     "miss4": [
+      0.0,
+      3.125
+     ],
+     "miss5": [
+      0.0,
+      1.875
+     ],
+     "omissions": [
+      0.25,
+      1.375
+     ],
+     "one": [
+      0.0,
+      0.0
+     ],
+     "pairs": [
+      68.75,
+      83.75
+     ],
+     "swap": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "weak/W2": {
+    "counts": {
+     "CC": 60,
+     "CR": 0,
+     "CW": 0,
+     "RC": 1,
+     "RR": 19,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 39,
+     "background": 0,
+     "edges": 0,
+     "forward": 0,
+     "issued_f": 60,
+     "issued_r": 61,
+     "miss1": 0,
+     "miss2": 0,
+     "miss3": 3,
+     "miss4": 1,
+     "miss5": 1,
+     "pairs": 60,
+     "refused": 19,
+     "reverse": 1,
+     "right": 121,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 121,
+     "swap_f": 1,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "failed": [
+     "pairs"
+    ],
+    "intervals_pp": {
+     "abstain": [
+      16.875,
+      31.875
+     ],
+     "background": [
+      0.0,
+      0.0
+     ],
+     "edges": [
+      0.0,
+      0.0
+     ],
+     "miss1": [
+      0.0,
+      0.0
+     ],
+     "miss2": [
+      0.0,
+      0.0
+     ],
+     "miss3": [
+      0.0,
+      5.0
+     ],
+     "miss4": [
+      0.0,
+      1.875
+     ],
+     "miss5": [
+      0.0,
+      1.875
+     ],
+     "omissions": [
+      0.125,
+      1.375
+     ],
+     "one": [
+      0.0,
+      3.75
+     ],
+     "pairs": [
+      67.5,
+      82.5
+     ],
+     "swap": [
+      0.0,
+      1.875
+     ]
+    }
+   }
+  }
+ },
+ "task": "dev",
+ "verified_windows": 320
+}

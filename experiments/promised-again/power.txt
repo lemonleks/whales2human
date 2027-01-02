@@ -1,0 +1,22 @@
+88 tests of 74 plans and 18 owners, 73.4 passes promised if all are scored
+places: {'elsewhere': 44, 'same place': 36, 'some new places': 8} | known: {'no': 54, 'yes': 22, 'hint': 12}
+read as: {'stated': 77, 'at least': 4, 'read': 7} | covers: {'rule': 50, 'limit': 38}
+
+First question, 400 made-up samples a line, whole owners drawn 400 times in each.
+"with spread": every owner has a part of its own, drawn evenly from f - .3 to f + .3 and kept in 0 to 1
+  100% of the tests scored, true part 1                   73.3 pass; Promises are right now 97%, Still too high, by another amount 3%
+  100% of the tests scored, true part 0.7                 57.4 pass; Still too high, by another amount 99%, Promises are right now 1%
+  100% of the tests scored, true part 0.5                 42.3 pass; Still too high, by another amount 90%, Repeats 10%
+  100% of the tests scored, true part 0.368               30.1 pass; Repeats 92%, Still too high, by another amount 8%
+  100% of the tests scored, true part 0.368 with spread   31.0 pass; Repeats 90%, Still too high, by another amount 10%
+  100% of the tests scored, true part 0.2                 16.3 pass; Still too high, by another amount 97%, Repeats 3%
+  60% of the tests scored, true part 1                   44.0 pass; Promises are right now 97%, Still too high, by another amount 3%
+  60% of the tests scored, true part 0.7                 34.4 pass; Still too high, by another amount 88%, Promises are right now 12%
+  60% of the tests scored, true part 0.5                 25.3 pass; Still too high, by another amount 69%, Repeats 31%
+  60% of the tests scored, true part 0.368               18.0 pass; Repeats 94%, Still too high, by another amount 6%
+  60% of the tests scored, true part 0.368 with spread   18.8 pass; Repeats 94%, Still too high, by another amount 6%
+  60% of the tests scored, true part 0.2                  9.8 pass; Still too high, by another amount 87%, Repeats 13%
+
+Second question: true parts elsewhere and at the same place, all tests scored
+  0.368 and 0.368: shown in 3%
+  0.18 and 0.58: shown in 97%

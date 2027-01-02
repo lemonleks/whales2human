@@ -10,6 +10,8 @@ from json import loads
 from math import factorial, log, sqrt
 from os import environ
 from pathlib import Path
+from runpy import run_path
+as_published = run_path(str(Path(__file__).resolve().parents[2] / 'tools/as_published.py'))['as_published']
 from random import Random
 from statistics import quantiles
 
@@ -25,7 +27,7 @@ def guard(condition, label):
 
 def verify_file(path, digest):
     guard(path.is_file(), path.name)
-    with path.open("rb") as stream:
+    with as_published(path, digest).open("rb") as stream:
         guard(file_digest(stream, "sha256").hexdigest() == digest, path.name)
 
 
@@ -38,7 +40,8 @@ def inputs():
     for item in manifest:
         digest, rel = item.split()
         verify_file((directory if rel.startswith("S02/") else FOLDER.parents[1]) / rel, digest)
-    with (FOLDER.parents[1] / "tools/known-faults.csv").open() as f:
+    with as_published(FOLDER.parents[1] / "tools/known-faults.csv",
+                      "ed537ed2999cc279830cafca421fe6d26ceda0210f13296c2ba57771d68d4049").open() as f:
         listed = sorted(row[0] for row in reader(f) if "S02" in row[1].split())
     guard(set(listed) == {"pacific-coarse-days", "pacific-coda-number",
                           "pacific-dates", "coda-odd-rows"}, "register")

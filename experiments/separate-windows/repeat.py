@@ -158,6 +158,21 @@ def ci(groups,votes):
     return quant[0],quant[-1]
 
 
+def panel_rows(ref, panel):
+    header = 'panel design '+panel+' 2160'
+    lines = ref.splitlines()
+    assert lines.count(header)==1
+    lines = lines[lines.index(header)+1:]
+    lines = lines[:next((i for i,line in enumerate(lines)
+                        if line.startswith('panel design ')),len(lines))]
+    start = lines.index('ID group earlier later Qdifferences and mean in points')+1
+    stop = next(i for i,line in enumerate(lines) if i>=start and line.startswith('D lower upper '))
+    rows = lines[start:stop]
+    keyed = {int(row.split()[0]):row for row in rows}
+    assert len(keyed)==len(rows)
+    return keyed
+
+
 def run(rows):
     split={p:{k:r for k,r in rows.items() if k[0]==p}for p in ['new','known']}
     H={(k,m):history(r['fits'],m)for k,r in rows.items()for m in FULL+[0]}
@@ -177,6 +192,8 @@ def run(rows):
         print('grid seconds',shift,'minimum clearance s',float(nearest-870))
     ref=(Path(__file__).with_name('results.txt')).read_text(encoding='utf8')
     for p,data in split.items():
+        saved = panel_rows(ref,p)
+        assert set(saved)=={k[1] for k in data}
         groups=dates(data)
         times=[datetime.datetime.fromtimestamp(r['time'].numerator/r['time'].denominator,datetime.timezone.utc) for r in data.values()]
         print('panel',p,len(data),len(groups),min(times).date(),max(times).date())
@@ -240,7 +257,7 @@ def run(rows):
                 if scenario==2160:
                     group=min(g for g in groups if k in g)[0][1]
                     expected=' '.join(map(str,[k[1],group,*chosen]))+' '+' '.join(f'{100*float(v):+.8f}' for v in values+[votes[k]])
-                    assert expected in ref,expected
+                    assert saved[k[1]]==expected,expected
             stat=lambda v:round(100*float(statistics.mean(v)),8)
             print(' ',scenario,'support, D, left, right, 3240 count, ties',supported,stat(votes.values()),stat(earlier),stat(later),last,ties)
             if scenario=='old':

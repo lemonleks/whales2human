@@ -17,6 +17,7 @@ The reading of commands and the comparison come from experiments/fault-audit/aud
 """
 import csv
 import difflib
+import functools
 import hashlib
 import json
 import os
@@ -26,6 +27,7 @@ import shlex
 import shutil
 import subprocess
 import sys
+import tempfile
 import threading
 import time
 from collections import Counter, defaultdict
@@ -39,15 +41,54 @@ FENCE = ('(version 1)(allow default)(deny network*)(deny file-write*)(allow file
          + "".join(f'(subpath "{HOME}/{x}")' for x in (".ssh", ".aws", ".config", ".claude", "Library/Keychains", "Documents")) + ")")
 
 
+def git(at, *words, given=None, **names):
+    """What git prints in the folder `at`. It follows no GIT_DIR of a hook and no replacement of an object that the reader has noted."""
+    env = {k: v for k, v in os.environ.items() if not k.startswith("GIT_")} | names
+    little = ["-c", "core.packedGitLimit=256m", "-c", "core.packedGitWindowSize=16m"]           # of a pack in memory at a time
+    p = subprocess.run(["git", "--no-replace-objects", *little, "-C", str(at), *words], env=env, input=given, capture_output=True, text=True)
+    if p.returncode:
+        raise RuntimeError(f"git {words[0]}: {p.stderr.strip()}")
+    return p.stdout.strip()
+
+
+@functools.cache
+def stores(top="."):
+    """The folders of the reader's own git: .git of the checkout `top`, its objects, and those that it borrows from another repository."""
+    lent = re.findall("(?m)^alternate: (.+)", git(top, "count-objects", "-v"))
+    return [Path(top, x).resolve() for x in (git(top, "rev-parse", "--git-common-dir"), git(top, "rev-parse", "--git-path", "objects"), *lent)]
+
+
 def closed(work):
-    """Rules to add to FENCE: the keychain gives out no password, and in the reader's home nothing can be opened but WORK, this tool and the
-    folders of Python. A guard against accidents: what lies outside the home stays open, and a program can still ask for the size of
-    a file in the home whose name it knows."""
-    python = {Path(p).resolve() for p in (sys.prefix, sys.base_prefix, *sys.path) if p and Path(p).exists()}
-    may = {str(p) for p in (Path(work).resolve(), *python) if not Path(HOME).resolve().is_relative_to(p)}
+    """Rules to add to FENCE: the keychain gives out no password, in the reader's home nothing can be opened but WORK, this tool and the folders
+    of Python, and the reader's own git stays closed wherever it lies. A guard against accidents: what else lies outside the home stays open,
+    and a program can still ask for the size of a file in the home whose name it knows."""
+    home, python = Path(HOME).resolve(), {Path(p).resolve() for p in (sys.prefix, sys.base_prefix, *sys.path) if p and Path(p).exists()}
+    under = lambda folders: "".join(f'(subpath "{p}")' for p in sorted(folders))
+    may = lambda folders: f'(allow file-read-data (literal "{HERE}"){under(p for p in folders if not home.is_relative_to(p))})'
     return ('(deny mach-lookup (global-name "com.apple.SecurityServer")(global-name "com.apple.securityd.xpc"))'
-            f'(deny file-read-data (subpath "{Path(HOME).resolve()}"))(allow file-read-data (literal "{HERE}")'
-            + "".join(f'(subpath "{p}")' for p in sorted(may)) + ")")
+            f"(deny file-read-data {under([home])}){may(python)}(deny file-read* {under(stores())}){may([Path(work).resolve()])}")      # the last rule that fits counts
+
+
+def history(repo, work, top="."):
+    """Gives `repo`, a copy of the checkout `top` without its .git, a new .git, so that a program can read an older file with git. It knows the
+    commit of HEAD and the names of its files, but no branch, setting or remote of the reader. Its objects lie in WORK/history: the commit of
+    HEAD with all that came before it, and nothing else that the reader's git holds, such as a branch that was never published."""
+    commit = git(top, "rev-parse", "HEAD")
+    store = Path(work, "history", commit).resolve()
+    if not store.exists():
+        with tempfile.TemporaryDirectory(prefix="part-", dir=work) as new:         # it gets its name only when it is whole
+            part = Path(new, "store").resolve()
+            (part / "pack").mkdir(parents=True)
+            git(top, "pack-objects", "--revs", "--missing=allow-any", "--threads=2", "-q", str(part / "pack/pack"), given=commit,
+                GIT_OBJECT_DIRECTORY=str(part), GIT_ALTERNATE_OBJECT_DIRECTORIES=str(stores(top)[1]))         # git writes here, and only reads there
+            store.parent.mkdir(exist_ok=True)
+            part.rename(store)
+    new = Path(repo, ".git")
+    for folder in ("objects/info", "refs"):
+        (new / folder).mkdir(parents=True)
+    (new / "objects/info/alternates").write_text(f"{store}\n")      # git's own list of folders with further objects
+    (new / "HEAD").write_text(commit + "\n")
+    git(repo, "read-tree", "HEAD")
 
 
 # ---- inside the process of a program
@@ -382,8 +423,9 @@ def once(s, name, home, work, names, printed, limit):
             for f in map(Path(d).joinpath, fs):
                 if f.lstat().st_ctime <= begun:                    # older, or put back after the command before
                     continue
-                if f.is_file() and not f.is_symlink() and f.stat().st_size < 5e6:   # a link can lead to any file of the reader
-                    files[str(f.relative_to(base))] = f.read_text(errors="replace")
+                name = f.relative_to(base)                         # what git notes for itself is not a result
+                if name.parts[0] != ".git" and f.is_file() and not f.is_symlink():       # a link can lead to any file of the reader
+                    files[str(name)] = content(f)
                 if base == repo:                                   # the next command sees the published file again
                     f.unlink()
                     first = work / "repo" / f.relative_to(repo)
@@ -396,26 +438,44 @@ def once(s, name, home, work, names, printed, limit):
                 files={k: clean(v) for k, v in files.items()}, opened=opened, other="[another program]" in paths, args=clean(" ".join(args))), printed
 
 
+def content(f):
+    """The text of a file. One that is not only text also gets its size and digest, because other bytes can give the same text. One of 5 MB or more
+    has nothing else."""
+    small = f.stat().st_size < 5e6
+    try:
+        return f.read_text(encoding="utf-8") if small else digest(f)
+    except UnicodeDecodeError:
+        return f.read_text(encoding="utf-8", errors="replace") + "\n" + digest(f)
+
+
+def digest(f):
+    with open(f, "rb") as b:
+        return f"{f.stat().st_size} bytes, SHA-256 {hashlib.file_digest(b, 'sha256').hexdigest()}\n"
+
+
 def tail(s):
     """Names of the files that a step mentions: those with an ending and those in a temporary folder, such as "$(mktemp -d)/dev"."""
     words = [re.sub(r"^--[\w-]+=", "", a) for a in [*s["given"], s["stdin"] or "", s["stdout"] or ""]]
     return {Path(a).name for a in words if Path(a).suffix or "mktemp/" in a}
 
 
-def reached(plain, k, changed):
-    """Did step k open a corrected file, itself or through a step whose output it reads?"""
-    return bool(changed & set(plain[k]["opened"])) or any(reached(plain, j, changed) for j in plain[k]["first"])
+def chain(steps, k):
+    """Step k and every step whose output it reads, directly or through another."""
+    found = {k}
+    while more := {j for i in found for j in steps[i]["first"]} - found:
+        found |= more
+    return sorted(found, reverse=True)
 
 
-def late(steps, k):
-    """Did a step whose output step k reads run out of time?"""
-    return any(steps[j]["code"] == "time" or late(steps, j) for j in steps[k]["first"])
+def reached(steps, k, changed):
+    """Has step k opened a changed file, or a step whose output it reads?"""
+    return any(changed & set(steps[j]["opened"]) for j in chain(steps, k))
 
 
 def due(name, passes, changed):
     """Does a block need this pass? The plain one always, that of a correction if a step has opened one of its files, and `again`, a second plain
     one, if another pass shows something else."""
-    plain, shown = passes.get("plain", []), lambda p: [(r["out"], r["files"]) for r in p]
+    plain, shown = passes.get("plain", []), lambda p: [(r["out"], r["files"], last(r) if r["code"] or not gave(r) else "") for r in p]
     if name in ("plain", "again"):
         return name == "plain" or any(shown(p) != shown(plain) for p in passes.values())
     return any(reached(plain, k, set(changed[name])) for k in range(len(plain)))
@@ -528,16 +588,19 @@ def run(work, inputs, fixes, reads, only, limit, jobs):
     if not (work / "repo").exists():
         shutil.rmtree(work / "part", ignore_errors=True)
         (work / "part").mkdir()
-        tar = subprocess.run(["git", "archive", "HEAD"], capture_output=True, check=True).stdout
-        subprocess.run(["tar", "-x", "-C", str(work / "part")], input=tar, check=True)
+        with subprocess.Popen(["git", "archive", "HEAD"], stdout=subprocess.PIPE) as head:     # more than 1 GB: straight on to tar, not into our memory
+            subprocess.run(["tar", "-x", "-C", str(work / "part")], stdin=head.stdout, check=True)
+        if head.returncode:
+            sys.exit("git archive HEAD failed")
+        history(work / "part", work)
         (work / "part").rename(work / "repo")                      # a copy gets its name only when it is whole
     save(work / "inputs.json", files_in(place["plain"]))
     corrected, todo = {k: v for k, v in changed.items() if k != "plain"}, queue.Queue()
     for f, (_, _, all_steps), before in zip(file, all_blocks, earlier):
         passes = before["passes"]
-        opened = [sorted({listed(place["plain"], x) for x in r["opened"]}) for r in passes.get("plain", [])]
-        if opened != [r["opened"] for r in passes.get("plain", [])]:         # until #4618 a name stood there as the program had asked for it
-            passes["plain"] = [r | dict(opened=x) for r, x in zip(passes["plain"], opened)]
+        opened = {n: [r | dict(opened=sorted({listed(place["plain"], x) for x in r["opened"]})) for r in p] for n, p in passes.items()}
+        if opened != passes:                                       # until #4618 a name stood there as the program had asked for it
+            passes.update(opened)
             before["done"] = [k for k in before["done"] if k in passes or not due(k, passes, known)]     # the others were passed over for that
         if set(corrected) - set(before["done"]):                   # a correction can be added later
             todo.put((f, all_steps, before))
@@ -576,6 +639,7 @@ def run(work, inputs, fixes, reads, only, limit, jobs):
 TEMP = re.compile(r"\btmp[a-z0-9_]{8}\b")
 LONG = re.compile(r"-?\d+\.\d{8,}(?:[eE][-+]?\d+)?|-?\d(?:\.\d+)?[eE]-\d+")
 NUMBER = re.compile(r"[-+]?\d*\.?\d+(?:[eE][-+]?\d+)?")
+PIECE = re.compile(NUMBER.pattern + r"(?![^\W_]*\d)|[^\W_]+|\S")           # a number, a word such as held or sw061b, or a sign
 P = re.compile(r"(?i)\bp(?:[ _=:<≤]|\s(?:shift|value)\s?)+\s*(0?\.\d+|1\.0+|[\d.]+e-\d+)")
 WORD = re.compile(r"(?i)\b(not shown|shown|pass(?:es|ed)?|fail(?:s|ed)?|held|holds|supported|retired?|inconclusive|undecided|unclear|open|true|false|yes|no|"
                   r"confirmed|refuted|transferred|repeated|advances?|rejected|not met|met)\b")
@@ -586,30 +650,54 @@ def lines(text):
     return LONG.sub(lambda m: f"{float(m[0]):.9g}", text).splitlines()
 
 
-def texts(r):
-    """What a run printed and wrote, by file. The random part of the name of a temporary file is cut."""
-    found = {"": [r["out"]]}
+def texts(r, words=False):
+    """What a run printed and wrote, by file, and if asked its last words. The random part of the name of a temporary file is cut."""
+    found = {"": [r["out"]]} | ({"its last words": [last(r)]} if words else {})
     for name, text in r["files"].items():
         found.setdefault(TEMP.sub("tmp", name), []).append(text)
     return {name: "\n".join(sorted(t)) for name, t in found.items()}
 
 
+def spoken(a, b):
+    """Do the last words of two runs count? If both give up, or if neither gives any text."""
+    return bool(a["code"] and b["code"]) or not (gave(a) or gave(b))
+
+
+def agree(p, q, r):
+    """Does line q of a corrected run say what the lines p and r of two plain runs say? If these two are equal it has to be the same line. If not, as with
+    a running time, q has to keep every number, word and sign that both have, and where both have another number it has to have a number too. If one of
+    them has more of these, as with 59 s and 1 min 1 s, what both have can stand anywhere, and q may bring in no word or sign that neither has."""
+    if p == r:
+        return p == q
+    p, q, r = (PIECE.findall(TEMP.sub("tmp", line)) for line in (p, q, r))
+    if len(p) == len(r):
+        return len(p) == len(q) and all(u == v if u == w else numeric(v) or not (numeric(u) and numeric(w)) for u, v, w in zip(p, q, r))
+    p, q, r = map(Counter, (p, q, r))
+    return not (p & r) - q and all(map(numeric, q - (p | r)))
+
+
+def numeric(piece):
+    return NUMBER.fullmatch(piece) is not None
+
+
 def moved(a, b, c):
-    """Does the corrected run b change a line that the two plain runs a and c share?"""
-    a, b, c = texts(a), texts(b), texts(c or a)
+    """Does the corrected run b change what the two plain runs a and c share? A line that both have has to be there, wherever it stands. If both have as
+    many lines, each line of b also has to agree with theirs in the same place. If not, and b has a line that neither has, nobody can say: None."""
+    words, unclear = spoken(a, b), False
+    a, b, c = (texts(r, words) for r in (a, b, c or a))
     for name in set(a) | set(b):
         x, y, z = (lines(t.get(name, "")) for t in (a, b, c))
-        if len(x) == len(y) == len(z):
-            if any(p != q for p, q, r in zip(x, y, z) if p == r):
-                return True
-        elif x != y:
+        every, mine, other = map(Counter, (x, y, z))
+        if (every & other) - mine or len(x) == len(z) and (len(x) != len(y) or not all(map(agree, x, y, z))):
             return True
-    return False
+        unclear = unclear or len(x) != len(z) and bool(mine - (every | other))
+    return None if unclear else False
 
 
 def difference(a, b):
     """The lines that differ, and what to look at first: a word of verdict, a p across .05, .025 or .01, a sign."""
-    found, kind, a, b = [], set(), texts(a), texts(b)
+    words = spoken(a, b)
+    found, kind, a, b = [], set(), texts(a, words), texts(b, words)
     for name in sorted({*a, *b}):
         x, y = (lines(t.get(name, "")) for t in (a, b))
         d = [l for l in difflib.unified_diff(x, y, n=0, lineterm="") if not l.startswith(("---", "+++", "@@"))]
@@ -624,29 +712,89 @@ def difference(a, b):
     return found, " ".join(sorted(kind))
 
 
+def last(r):
+    """The last line that a run prints, its message if it has one."""
+    return (r["err"].strip().splitlines() or r["out"].strip().splitlines() or [""])[-1][:110]
+
+
 def crashed(r):
     """Did the program end with an error message of Python? The start of a long one is cut."""
     return r["code"] not in (0, "time", "stdin") and re.search(r'Traceback|^  File "', r["err"], re.M) is not None
 
 
+def gave(r):
+    """Has a run given any text? An empty file is none: for a command that prints into a file the tool makes one itself."""
+    return any(t.strip() for t in (r["out"], *r["files"].values()))
+
+
+def failed(r):
+    """Is a run no result? It broke off with an error message of Python or by a signal, or the file of an earlier step was missing. Or it ended with
+    another code than 0 and had read no input or given no text: sys.exit("missing input") leaves no error message of Python."""
+    return r["code"] == "stdin" or r["code"] not in (0, "time") and (r["code"] < 0 or crashed(r) or not (r["opened"] and gave(r)))
+
+
+def share(a, c):
+    """Have two plain runs a line of text in common?"""
+    a, c = texts(a), texts(c)
+    return any(line.strip() for name in a for line in {*lines(a[name])} & {*lines(c.get(name, ""))})
+
+
+def unlike(plain, again, k):
+    """Why the second plain run of step k cannot say what changes by itself: it or a step whose output it reads ended otherwise than in the first. "" if it can."""
+    for j in sorted({*chain(plain, k), *chain(again, k)}, reverse=True):
+        a, c = plain[j], again[j]
+        if failed(c) or c["code"] != a["code"]:
+            return f"a second plain run{' of an earlier step' * (j != k)} " + ("is too slow" if c["code"] == "time" else f"ends with {c['code']}: {last(c)}")
+    return ""
+
+
+def partly(steps, k):
+    """Why the published run of step k holds only in part, or a step whose output it reads."""
+    found = []
+    for j in chain(steps, k):
+        r, which = steps[j], "an earlier step " * (j != k)
+        found += [f"{which}{' '.join(own)} not filled in"] if (own := OWN.findall(r["args"])) else []
+        found += [f"{which}ends with {r['code']} on the published files: {last(r)}"] if r["code"] else []
+    return found
+
+
 def verdict(block, k, name, changed):
-    """(result, note) of one step under one correction."""
-    plain = block["passes"]["plain"]
-    a, b = plain[k], block["passes"].get(name, plain)[k]
-    last = lambda r: (r["err"].strip().splitlines() or r["out"].strip().splitlines() or [""])[-1][:110]
-    if a["code"] == "time":
-        return "too slow", ""
-    if a["code"] == "stdin" or isinstance(a["code"], int) and (a["code"] < 0 or crashed(a) or a["code"] and not a["opened"]):
-        return "error", last(a)
-    if not reached(plain, k, changed):
-        return ("not known", "it starts another program") if a["other"] else ("not read", "")
-    if b["code"] == "time" or late(block["passes"].get(name, plain), k):
-        return "too slow", "on the corrected inputs only" if b["code"] == "time" else "an earlier step, on the corrected inputs only"
-    if b["code"] != a["code"] and crashed(b):
-        return "stops", last(b)
-    if not moved(a, b, block["passes"].get("again", [None] * len(plain))[k]):
+    """(result, note) of one step under one correction. What reads the output of an earlier step is worth no more than that step."""
+    plain, again = block["passes"]["plain"], block["passes"].get("again")
+    new = block["passes"].get(name, plain)
+
+    @functools.cache
+    def one(k):
+        a, b = plain[k], new[k]
+        if a["code"] == "time":
+            return "too slow", ""
+        if failed(a):
+            return "error", last(a)
+        first = [one(j) for j in sorted({*a["first"], *b["first"]})]      # a step that breaks off on one of the two may leave no file there
+        for word in ("error", "too slow", "stops", "not known"):
+            for result, note in first:
+                if result == word and (word != "not known" or not changed & set(a["opened"])):
+                    return word, note if note.startswith("an earlier step") else "an earlier step" + f": {note}" * bool(note)
+        if not reached(plain, k, changed):
+            return ("not known", "it starts another program") if a["other"] else ("not read", "")
+        if b["code"] == "time":
+            return "too slow", "on the corrected inputs only"
+        why = unlike(plain, again, k) if again else ""
+        if why and (b["code"] != a["code"] or moved(a, b, None)):  # what differs can change by itself, and the second plain run does not tell
+            return "not known", why
+        if failed(b) or a["code"] == 0 != b["code"]:
+            return "stops", last(b)
+        change = moved(a, b, again and again[k])
+        if b["code"] != a["code"] or change:
+            return "differs", difference(a, b)[1]
+        if change is None:
+            return "not known", "two plain runs do not have as many lines"
+        if again and not why and gave(a) and not share(a, again[k]):
+            return "not known", "no line is the same in two plain runs"
+        if not reached(new, k, changed):                           # it may have kept what it read in the plain run
+            return "not known", "it opened no corrected file in the corrected run"
         return "same", ""
-    return "differs", difference(a, b)[1]
+    return one(k)
 
 
 def results(work, name):
@@ -659,10 +807,14 @@ def results(work, name):
         for k, s in enumerate(block["steps"]):
             if s["id"] is None or name not in block["done"]:
                 continue
-            a = block["passes"]["plain"][k]
+            plain = block["passes"]["plain"]
+            a, half = plain[k], partly(plain, k)
             result, note = verdict(block, k, name, changed)
-            if result in (*rank, "not read") and (own := OWN.findall(a["args"])):
-                note = f"partly tested: {' '.join(own)} not filled in" + (f"; {note}" if note else "")
+            if result == "same":
+                half += ["what changes between two plain runs is not compared"] * moved(a, block["passes"].get(name, plain)[k], None)
+                half += [f"it gives no text, only its exit code and last words are compared: {last(a)}".removesuffix(": ")] * (not gave(a))
+            if result in (*rank, "not read") and half:
+                note = "; ".join([f"partly tested: {', '.join(half)}", *[note] * bool(note)])
             row = dict(program=s["program"], arguments=a["args"], result=result, note=note, opened=" ".join(Path(x).name for x in a["opened"] if x in real),
                        page=block["page"], seconds=a["sec"], file=f.name, step=k)
             key = row["program"], row["arguments"]
@@ -673,7 +825,8 @@ def results(work, name):
 
 def table(work, name, out=None):
     rows = results(work, name)
-    print(f"{name}: {len(rows)} commands,", ", ".join(f"{n} {k}" for k, n in Counter(r["result"] for r in rows).most_common()))
+    half = sum(r["note"].startswith("partly tested") for r in rows)
+    print(f"{name}: {len(rows)} commands,", ", ".join(f"{n} {k}" for k, n in Counter(r["result"] for r in rows).most_common()) + f"; {half} only partly tested" * bool(half))
     for r in rows:
         if r["result"] in ("differs", "stops"):
             print(f'  {r["result"]:8}{r["program"]} {r["arguments"]}' + (f'  [{r["note"]}]' if r["note"] else ""))

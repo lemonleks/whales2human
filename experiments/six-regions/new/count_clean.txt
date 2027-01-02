@@ -1,0 +1,65 @@
+all regions (vote): 87 recordings, 75 weeks of a recorder; clicks of 18 dB or more: 10407 in half-minutes of ships, left out, 77899 others
+   gone at a confirmed line   of  12207: old 31.3 (21.5 to 45.0), new 37.4 (27.8 to 51.0), difference +6.0 (+3.0 to +9.6)
+   gone 40 ms later           of   1607: old 2.5 (0.8 to 3.9), new 3.3 (0.9 to 4.9), difference +0.8 (-0.8 to +1.8)
+   lost at no line            of  56593: old 0.8 (0.2 to 1.5), new 1.0 (0.4 to 2.0), difference +0.3 (+0.1 to +0.5)
+   more gone at a confirmed line, less what is more gone 40 ms later: +5.2 (+2.6 to +9.3)
+   at a confirmed line by chance: 35 of 100; gone for each 100 that are more than chance: old 48.3 (33.7 to 70.0), new 57.6 (43.0 to 80.2)
+2 take out: yes {'more, whole range above 0': True, 'at most 3 of 100 lost': True, 'surely not 1 more lost': True}
+American Samoa: 23 recordings, 16 weeks of a recorder; clicks of 18 dB or more: 4139 in half-minutes of ships, left out, 37026 others
+   gone at a confirmed line   of   6322: old 13.7 (3.6 to 18.1), new 21.6 (12.9 to 29.2), difference +8.0 (+5.2 to +17.0)
+   gone 40 ms later           of   1023: old 2.6 (0.3 to 3.7), new 4.3 (0.6 to 5.9), difference +1.7 (+0.2 to +2.3)
+   lost at no line            of  26836: old 1.1 (0.1 to 2.5), new 1.5 (0.1 to 3.2), difference +0.4 (+0.0 to +0.7)
+   more gone at a confirmed line, less what is more gone 40 ms later: +6.3 (+3.3 to +16.3)
+   at a confirmed line by chance: 39 of 100; gone for each 100 that are more than chance: old 22.4 (8.4 to 31.3), new 35.5 (24.5 to 68.9)
+   yes
+Blake Plateau: 21 recordings, 20 weeks of a recorder; clicks of 18 dB or more: 3245 in half-minutes of ships, left out, 13052 others
+   gone at a confirmed line   of   1768: old 45.2 (17.2 to 66.9), new 53.7 (20.7 to 76.4), difference +8.4 (+0.9 to +16.8)
+   gone 40 ms later           of    204: old 0.5 (0.0 to 1.0), new 1.5 (0.0 to 4.8), difference +1.0 (+0.0 to +4.8)
+   lost at no line            of   8999: old 0.5 (0.1 to 1.4), new 0.6 (0.1 to 1.6), difference +0.1 (-0.2 to +0.4)
+   more gone at a confirmed line, less what is more gone 40 ms later: +7.4 (-2.3 to +16.4)
+   at a confirmed line by chance: 38 of 100; gone for each 100 that are more than chance: old 72.6 (32.9 to 104.0), new 86.2 (37.2 to 140.2)
+   no
+Onslow Bay: 18 recordings, 14 weeks of a recorder; clicks of 18 dB or more: 413 in half-minutes of ships, left out, 11535 others
+   gone at a confirmed line   of   1131: old 48.6 (4.5 to 63.0), new 50.5 (13.8 to 70.5), difference +1.9 (-4.4 to +13.6)
+   gone 40 ms later           of    108: old 8.3 (0.0 to 15.1), new 4.6 (0.0 to 7.5), difference -3.7 (-7.5 to +0.0)
+   lost at no line            of   9069: old 0.3 (0.0 to 0.8), new 0.3 (0.0 to 0.7), difference +0.0 (-0.1 to +0.1)
+   more gone at a confirmed line, less what is more gone 40 ms later: +5.6 (+1.9 to +13.6)
+   at a confirmed line by chance: 21 of 100; gone for each 100 that are more than chance: old 61.4 (6.3 to 76.6), new 63.7 (19.4 to 87.2)
+   yes
+Point Sur: 25 recordings, 25 weeks of a recorder; clicks of 18 dB or more: 2610 in half-minutes of ships, left out, 16286 others
+   gone at a confirmed line   of   2986: old 54.0 (38.8 to 65.3), new 56.0 (42.0 to 66.7), difference +2.0 (-3.6 to +10.8)
+   gone 40 ms later           of    272: old 1.1 (0.0 to 4.5), new 0.4 (0.0 to 0.5), difference -0.7 (-4.5 to +0.0)
+   lost at no line            of  11689: old 0.5 (0.2 to 1.0), new 1.0 (0.3 to 1.8), difference +0.5 (-0.0 to +1.1)
+   more gone at a confirmed line, less what is more gone 40 ms later: +2.8 (-1.7 to +11.7)
+   at a confirmed line by chance: 31 of 100; gone for each 100 that are more than chance: old 78.1 (55.0 to 98.4), new 81.0 (58.9 to 99.2)
+   no
+without p_amsam_a_01_20240313_042000, which has the most such clicks: 86 recordings, 75 weeks of a recorder; clicks of 18 dB or more: 8939 in half-minutes of ships, left out, 73381 others
+   gone at a confirmed line   of  10480: old 35.5 (25.0 to 46.0), new 42.4 (32.2 to 52.2), difference +6.9 (+3.1 to +10.7)
+   gone 40 ms later           of   1243: old 2.2 (0.8 to 4.0), new 2.3 (0.9 to 4.0), difference +0.2 (-0.9 to +1.0)
+   lost at no line            of  54398: old 0.7 (0.2 to 1.5), new 1.0 (0.4 to 2.0), difference +0.3 (+0.1 to +0.6)
+   more gone at a confirmed line, less what is more gone 40 ms later: +6.7 (+3.3 to +10.5)
+   at a confirmed line by chance: 34 of 100; gone for each 100 that are more than chance: old 53.9 (39.3 to 70.4), new 64.4 (50.5 to 80.8)
+without American Samoa: 64 recordings, 59 weeks of a recorder; clicks of 18 dB or more: 6268 in half-minutes of ships, left out, 40873 others
+   gone at a confirmed line   of   5885: old 50.3 (37.6 to 59.9), new 54.3 (41.3 to 64.5), difference +3.9 (-0.2 to +8.8)
+   gone 40 ms later           of    584: old 2.2 (0.5 to 6.0), new 1.5 (0.4 to 3.5), difference -0.7 (-2.9 to +0.8)
+   lost at no line            of  29757: old 0.5 (0.2 to 0.8), new 0.7 (0.3 to 1.1), difference +0.2 (-0.0 to +0.5)
+   more gone at a confirmed line, less what is more gone 40 ms later: +4.6 (+1.2 to +9.1)
+   at a confirmed line by chance: 31 of 100; gone for each 100 that are more than chance: old 72.9 (57.2 to 86.3), new 78.6 (61.9 to 93.1)
+without Blake Plateau: 66 recordings, 55 weeks of a recorder; clicks of 18 dB or more: 7162 in half-minutes of ships, left out, 64847 others
+   gone at a confirmed line   of  10439: old 29.0 (19.0 to 43.5), new 34.6 (25.6 to 48.3), difference +5.6 (+2.3 to +9.8)
+   gone 40 ms later           of   1403: old 2.8 (0.9 to 4.4), new 3.6 (0.8 to 5.2), difference +0.8 (-1.2 to +1.8)
+   lost at no line            of  47594: old 0.8 (0.2 to 1.7), new 1.1 (0.3 to 2.2), difference +0.3 (+0.1 to +0.6)
+   more gone at a confirmed line, less what is more gone 40 ms later: +4.8 (+2.2 to +9.6)
+   at a confirmed line by chance: 35 of 100; gone for each 100 that are more than chance: old 44.4 (29.9 to 68.0), new 53.0 (39.2 to 77.3)
+without Onslow Bay: 69 recordings, 61 weeks of a recorder; clicks of 18 dB or more: 9994 in half-minutes of ships, left out, 66364 others
+   gone at a confirmed line   of  11076: old 29.6 (19.3 to 44.3), new 36.0 (26.2 to 50.6), difference +6.4 (+3.3 to +10.8)
+   gone 40 ms later           of   1499: old 2.1 (0.5 to 3.1), new 3.2 (0.6 to 4.9), difference +1.1 (-0.1 to +1.9)
+   lost at no line            of  47524: old 0.9 (0.2 to 1.7), new 1.2 (0.4 to 2.3), difference +0.3 (+0.1 to +0.6)
+   more gone at a confirmed line, less what is more gone 40 ms later: +5.3 (+2.5 to +10.2)
+   at a confirmed line by chance: 37 of 100; gone for each 100 that are more than chance: old 46.6 (31.1 to 71.4), new 56.8 (41.5 to 84.1)
+without Point Sur: 62 recordings, 50 weeks of a recorder; clicks of 18 dB or more: 7797 in half-minutes of ships, left out, 61613 others
+   gone at a confirmed line   of   9221: old 24.0 (14.6 to 38.4), new 31.3 (21.8 to 46.9), difference +7.3 (+4.5 to +12.0)
+   gone 40 ms later           of   1335: old 2.8 (0.7 to 4.4), new 3.9 (1.2 to 5.4), difference +1.1 (-0.7 to +2.1)
+   lost at no line            of  44904: old 0.8 (0.2 to 1.8), new 1.1 (0.2 to 2.3), difference +0.2 (+0.0 to +0.5)
+   more gone at a confirmed line, less what is more gone 40 ms later: +6.2 (+3.5 to +11.6)
+   at a confirmed line by chance: 37 of 100; gone for each 100 that are more than chance: old 37.8 (24.8 to 61.0), new 49.3 (35.4 to 77.8)

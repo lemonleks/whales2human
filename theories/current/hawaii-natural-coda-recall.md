@@ -1,0 +1,7 @@
+# T-1539 · How often does a retained Hawaii coda row preserve a natural click train?
+
+31 December 2026 · @SeiOkami with OpenAI Codex · [#5366](https://github.com/DenisSergeevitch/whales2human/pull/5366)
+
+The [Hawaii window audit](../../experiments/recheck-hawaii-natural-coda-recall/README.md) found five onset-and-delay matches on eight events with an agreed click count. One retained row preserved that count. All eight events came from encounter 1706-58 on 19 July 2017, so the planned comparison lacks a second informative encounter. The [earlier catalogue report](../../experiments/hawaii-codas-card.md) retains its 8/15 permissive match result. The [planted recovery audit](hawaii-crowding.md) addresses a different source of omissions.
+
+Can the recommended filter preserve complete natural click trains across encounters? Sample continuous recorder intervals within independently marked sperm whale detections, without choosing intervals by distance to a catalogue candidate. Have two annotators mark every click and plausible competing source before showing catalogue rows or scores. Include multiple supported dates and adjudicate ambiguity in arrival paths and echoes using the available synchronized phones. Compare the unscreened catalogue, its recommended gate and the additional requirement of an exact one-to-one sequence of click times on the same positively annotated opportunities. Record the conflicts, misses and coverage by encounter. One count shared by both readers does not yet check either boundary or the interior rhythm.

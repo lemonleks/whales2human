@@ -1,0 +1,31 @@
+Local options in 150 lists: 1 31 1 75
+Common list from separate first motifs: sw15_061a
+1378 alone, free placements of H and L: 233 1153
+REC 124 | ordinary fit: 47 of 47 above median, 7 above all.
+Two fragments, 180 us on calibration and validation: 42 of 42 guaranteed.
+500 us, all : ≥ 32 of 42 above fourfold, shift cap 21 or 31 with separate shifts in 13 components, per event cap 42
+500 us, clean : ≥ 24 of 32 above fourfold, shift cap 15 or 26 with separate shifts in 11 components, per event cap 32
+REC 7071 | ordinary fit: 32 of 32 above median, 13 above all.
+Two fragments, 180 us on calibration and validation: 29 of 29 guaranteed.
+500 us, all : ≥ 28 of 29 above fourfold, shift cap 16 or 27 with separate shifts in 9 components, per event cap 29
+500 us, clean : ≥ 18 of 19 above fourfold, shift cap 12 or 18 with separate shifts in 8 components, per event cap 19
+1378 H and L lag ranges (us): 24.04 to 25.19 10.09 to 11.54
+1378 gate 120 frames, guaranteed / center / possible by peak (H, L): (4, 4, 4) (0, 0, 0)
+1378 gate 300 frames, guaranteed / center / possible by peak (H, L): (4, 4, 4) (0, 0, 0)
+1378 gate 600 frames, guaranteed / center / possible by peak (H, L): (4, 4, 4) (0, 0, 0)
+1378 rows, feasible, simultaneous, two disjoint: 320 1 1 False
+1378 H at ±1 ms with variable rate: a zero-hit example.
+1374 H and L lag ranges (us): 21.21 to 21.88 10.49 to 11.47
+1374 gate 120 frames, guaranteed / center / possible by peak (H, L): (0, 4, 4) (0, 0, 0)
+1374 gate 300 frames, guaranteed / center / possible by peak (H, L): (4, 4, 4) (0, 0, 0)
+1374 gate 600 frames, guaranteed / center / possible by peak (H, L): (4, 4, 4) (0, 0, 0)
+1374 rows, feasible, simultaneous, two disjoint: 51 1 1 False
+1380 H and L lag ranges (us): 24.00 to 25.79 16.13 to 19.56
+1380 gate 120 frames, guaranteed / center / possible by peak (H, L): (0, 4, 4) (0, 0, 0)
+1380 gate 300 frames, guaranteed / center / possible by peak (H, L): (3, 4, 4) (0, 0, 0)
+1380 gate 600 frames, guaranteed / center / possible by peak (H, L): (4, 4, 4) (0, 0, 0)
+1380 rows, feasible, simultaneous, two disjoint: 7976 9 7 True
+1380 without final 50439 frames: 7067 6 5 False
+Outer pair of fragments, translated and reselected cap: 3 of 8
+Outer H and L can both score zero with ±30-frame errors throughout.
+All checks passed. One day only. No emitter, path or response labels inferred.

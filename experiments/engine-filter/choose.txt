@@ -1,0 +1,4 @@
+deep: 38 recordings, 24 ships, 20 dates, 22 recorder-days, 3 recorders, ship within 5 km in 23, 0.96 GB
+shallow: 60 recordings, 60 ships, 38 dates, 56 recorder-days, 10 recorders, ship within 5 km in 53, 1.84 GB
+whale: 3 recordings, 2 ships, 2 dates, 2 recorder-days, 2 recorders, ship within 5 km in 2, 0.07 GB
+quiet: 30 recordings, 0 ships, 30 dates, 30 recorder-days, 13 recorders, ship within 5 km in 0, 0.58 GB

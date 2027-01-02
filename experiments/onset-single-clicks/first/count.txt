@@ -1,0 +1,149 @@
+hash file=BLE2018-384.parquet status=ok
+hash file=BLE2019-705.parquet status=ok
+hash file=HAT2018-501.parquet status=ok
+hash file=HAT2019-378.parquet status=ok
+hash file=JAX2018-511.parquet status=ok
+hash file=JAX2020-495.parquet status=ok
+hash file=SAV2018-509.parquet status=ok
+hash file=SAV2019-679.parquet status=ok
+hash file=CHB2018-507.parquet status=ok
+hash file=CHB2019-706.parquet status=ok
+hash file=WIL2018-504.parquet status=ok
+hash file=WIL2019-532.parquet status=ok
+hash file=WIL2020-371.parquet status=ok
+hash file=BLE2017-501.parquet status=ok
+hash file=BLE2018-508.parquet status=ok
+hash file=HAT2017-509.parquet status=ok
+hash file=HAT2018-381.parquet status=ok
+hash file=JAX2017-504.parquet status=ok
+hash file=JAX2018-494.parquet status=ok
+hash file=SAV2017-510.parquet status=ok
+hash file=SAV2018-505.parquet status=ok
+hash file=CHB2017-507.parquet status=ok
+hash file=CHB2018-493.parquet status=ok
+hash file=WIL2017-511.parquet status=ok
+hash file=WIL2018-379.parquet status=ok
+hash file=VAC2018-510.parquet status=ok
+hash file=VAC2019-510.parquet status=ok
+hash file=VAC2018-506.parquet status=ok
+hash file=AE22023-705.parquet status=ok
+reading deployment=BLE2018-384 which=deciding cases=8 beginnings=1 beginnings_total=2 listeners=4437 rows=3 recordings=1705 recordings_with_case=1 weeks=1
+reading deployment=BLE2019-705 which=deciding cases=19 beginnings=7 beginnings_total=8 listeners=3695 rows=17 recordings=1358 recordings_with_case=7 weeks=5
+reading deployment=HAT2018-501 which=deciding cases=6 beginnings=5 beginnings_total=5 listeners=1801 rows=9 recordings=1036 recordings_with_case=5 weeks=4
+reading deployment=HAT2019-378 which=deciding cases=11 beginnings=8 beginnings_total=22 listeners=2918 rows=29 recordings=2086 recordings_with_case=8 weeks=7
+reading deployment=JAX2018-511 which=deciding cases=1 beginnings=1 beginnings_total=4 listeners=2062 rows=5 recordings=972 recordings_with_case=1 weeks=1
+reading deployment=JAX2020-495 which=deciding cases=13 beginnings=9 beginnings_total=18 listeners=2103 rows=35 recordings=965 recordings_with_case=7 weeks=3
+reading deployment=SAV2018-509 which=deciding cases=0 beginnings=0 beginnings_total=1 listeners=895 rows=1 recordings=506 recordings_with_case=0 weeks=0
+reading deployment=SAV2019-679 which=deciding cases=0 beginnings=0 beginnings_total=2 listeners=718 rows=3 recordings=478 recordings_with_case=0 weeks=0
+reading deployment=CHB2018-507 which=deciding cases=8 beginnings=3 beginnings_total=5 listeners=1940 rows=7 recordings=862 recordings_with_case=3 weeks=2
+reading deployment=CHB2019-706 which=deciding cases=14 beginnings=4 beginnings_total=7 listeners=1535 rows=9 recordings=738 recordings_with_case=3 weeks=2
+reading deployment=WIL2018-504 which=deciding cases=1 beginnings=1 beginnings_total=2 listeners=2167 rows=4 recordings=950 recordings_with_case=1 weeks=1
+reading deployment=WIL2019-532 which=deciding cases=1 beginnings=1 beginnings_total=2 listeners=2064 rows=3 recordings=921 recordings_with_case=1 weeks=1
+reading deployment=WIL2020-371 which=deciding cases=12 beginnings=4 beginnings_total=6 listeners=1868 rows=6 recordings=900 recordings_with_case=4 weeks=4
+reading deployment=BLE2017-501 which=deciding cases=13 beginnings=2 beginnings_total=2 listeners=1453 rows=3 recordings=677 recordings_with_case=2 weeks=2
+reading deployment=BLE2018-508 which=deciding cases=30 beginnings=4 beginnings_total=8 listeners=2432 rows=11 recordings=776 recordings_with_case=4 weeks=2
+reading deployment=HAT2017-509 which=deciding cases=0 beginnings=0 beginnings_total=3 listeners=629 rows=5 recordings=630 recordings_with_case=0 weeks=0
+reading deployment=HAT2018-381 which=deciding cases=67 beginnings=23 beginnings_total=25 listeners=1954 rows=30 recordings=903 recordings_with_case=19 weeks=10
+reading deployment=JAX2017-504 which=deciding cases=0 beginnings=0 beginnings_total=2 listeners=204 rows=2 recordings=200 recordings_with_case=0 weeks=0
+reading deployment=JAX2018-494 which=deciding cases=59 beginnings=16 beginnings_total=26 listeners=1819 rows=36 recordings=753 recordings_with_case=15 weeks=7
+reading deployment=SAV2017-510 which=deciding cases=0 beginnings=0 beginnings_total=2 listeners=508 rows=4 recordings=318 recordings_with_case=0 weeks=0
+reading deployment=SAV2018-505 which=deciding cases=4 beginnings=2 beginnings_total=4 listeners=315 rows=4 recordings=194 recordings_with_case=2 weeks=2
+reading deployment=CHB2017-507 which=deciding cases=0 beginnings=0 beginnings_total=0 listeners=111 rows=0 recordings=81 recordings_with_case=0 weeks=0
+reading deployment=CHB2018-493 which=deciding cases=10 beginnings=5 beginnings_total=7 listeners=1263 rows=9 recordings=499 recordings_with_case=4 weeks=3
+reading deployment=WIL2017-511 which=deciding cases=32 beginnings=10 beginnings_total=17 listeners=661 rows=34 recordings=439 recordings_with_case=10 weeks=3
+reading deployment=WIL2018-379 which=deciding cases=145 beginnings=26 beginnings_total=32 listeners=1605 rows=37 recordings=732 recordings_with_case=19 weeks=6
+reading deployment=VAC2018-510 which=deciding cases=84 beginnings=29 beginnings_total=54 listeners=6686 rows=80 recordings=4354 recordings_with_case=29 weeks=16
+reading deployment=VAC2019-510 which=deciding cases=20 beginnings=13 beginnings_total=40 listeners=4570 rows=62 recordings=3756 recordings_with_case=13 weeks=8
+reading deployment=VAC2018-506 which=deciding cases=6 beginnings=2 beginnings_total=4 listeners=377 rows=9 recordings=235 recordings_with_case=2 weeks=1
+reading deployment=AE22023-705 which=deciding cases=12 beginnings=10 beginnings_total=24 listeners=1727 rows=32 recordings=933 recordings_with_case=10 weeks=7
+funnel set=primary screen=bad_stamp recordings=0 clicks=0
+funnel set=primary screen=no_lays recordings=0 clicks=0
+funnel set=primary screen=no_length recordings=0 clicks=0
+funnel set=primary screen=out_of_water recordings=54 clicks=22862
+funnel set=primary screen=named_lift recordings=0 clicks=0
+funnel set=primary screen=moved_hydrophone recordings=0 clicks=0
+funnel set=primary screen=noise recordings=234 clicks=359
+funnel set=primary screen=fit recordings=15365 clicks=1042030
+funnel set=primary screen=day_kind recordings=336 clicks=705651
+funnel set=primary screen=kept recordings=19680 clicks=33223147
+funnel set=primary screen=no_metadata recordings=0 clicks=0
+funnel set=primary stage=admitted rows=306 rows_before_scatter=306 beginnings=139 beginnings_total=219 listeners=41171 cases=478 weeks=49
+funnel set=primary stage=propeller rows=306 rows_before_scatter=306 beginnings=139 beginnings_total=219 listeners=41166 cases=478 weeks=49
+funnel set=primary stage=final rows=306 rows_before_scatter=306 beginnings=139 beginnings_total=219 listeners=41166 cases=478 weeks=49
+clicks set=primary admitted=26564665 propeller_kept=26534516 double_kept=26534516 echo_admitted=2003098 whale_unassigned_admitted=23400283
+centres set=primary without_whale_row=34956 of=41166
+reading set=primary which=all cases=478 beginnings=139 beginnings_total=219 listeners=41166 rows=306 recordings=19680 recordings_with_case=123 weeks=49
+reading set=primary which=unexamined cases=454 beginnings=132 beginnings_total=212 listeners=41166 rows=306 recordings=19680 recordings_with_case=116 weeks=47
+reading set=primary which=deciding cases=454 beginnings=132 beginnings_total=212 listeners=41157 rows=306 recordings=19679 recordings_with_case=116 weeks=47
+recomputed_beginnings set=primary cases=457 beginnings=133 beginnings_total=213 listeners=41157 rows=306 recordings=19679 recordings_with_case=117 weeks=47
+funnel set=virginia screen=bad_stamp recordings=0 clicks=0
+funnel set=virginia screen=no_lays recordings=0 clicks=0
+funnel set=virginia screen=no_length recordings=0 clicks=0
+funnel set=virginia screen=out_of_water recordings=9 clicks=2377
+funnel set=virginia screen=named_lift recordings=0 clicks=0
+funnel set=virginia screen=moved_hydrophone recordings=810 clicks=291661
+funnel set=virginia screen=noise recordings=141 clicks=1353
+funnel set=virginia screen=fit recordings=2924 clicks=855025
+funnel set=virginia screen=day_kind recordings=0 clicks=0
+funnel set=virginia screen=kept recordings=8345 clicks=6462877
+funnel set=virginia screen=no_metadata recordings=0 clicks=0
+funnel set=virginia stage=admitted rows=152 rows_before_scatter=857 beginnings=47 beginnings_total=101 listeners=11648 cases=117 weeks=26
+funnel set=virginia stage=propeller rows=152 rows_before_scatter=857 beginnings=47 beginnings_total=101 listeners=11648 cases=117 weeks=26
+funnel set=virginia stage=final rows=151 rows_before_scatter=856 beginnings=46 beginnings_total=100 listeners=11633 cases=115 weeks=26
+clicks set=virginia admitted=5532781 propeller_kept=5515899 double_kept=5510917 echo_admitted=76511 whale_unassigned_admitted=5196831
+centres set=virginia without_whale_row=10622 of=11633
+reading set=virginia which=all cases=115 beginnings=46 beginnings_total=100 listeners=11633 rows=151 recordings=8345 recordings_with_case=46 weeks=26
+reading set=virginia which=unexamined cases=110 beginnings=44 beginnings_total=98 listeners=11633 rows=151 recordings=8345 recordings_with_case=44 weeks=25
+reading set=virginia which=deciding cases=110 beginnings=44 beginnings_total=98 listeners=11633 rows=151 recordings=8345 recordings_with_case=44 weeks=25
+recomputed_beginnings set=virginia cases=110 beginnings=44 beginnings_total=98 listeners=11633 rows=151 recordings=8345 recordings_with_case=44 weeks=25
+funnel set=uncertain screen=bad_stamp recordings=0 clicks=0
+funnel set=uncertain screen=no_lays recordings=0 clicks=0
+funnel set=uncertain screen=no_length recordings=0 clicks=0
+funnel set=uncertain screen=out_of_water recordings=0 clicks=0
+funnel set=uncertain screen=named_lift recordings=0 clicks=0
+funnel set=uncertain screen=moved_hydrophone recordings=0 clicks=0
+funnel set=uncertain screen=noise recordings=0 clicks=0
+funnel set=uncertain screen=fit recordings=399 clicks=52740
+funnel set=uncertain screen=day_kind recordings=0 clicks=0
+funnel set=uncertain screen=kept recordings=933 clicks=951706
+funnel set=uncertain screen=no_metadata recordings=0 clicks=0
+funnel set=uncertain stage=admitted rows=32 rows_before_scatter=32 beginnings=12 beginnings_total=26 listeners=1727 cases=14 weeks=8
+funnel set=uncertain stage=propeller rows=32 rows_before_scatter=32 beginnings=12 beginnings_total=26 listeners=1727 cases=14 weeks=8
+funnel set=uncertain stage=final rows=32 rows_before_scatter=32 beginnings=12 beginnings_total=26 listeners=1727 cases=14 weeks=8
+clicks set=uncertain admitted=904413 propeller_kept=886939 double_kept=886939 echo_admitted=46512 whale_unassigned_admitted=847149
+centres set=uncertain without_whale_row=1535 of=1727
+reading set=uncertain which=all cases=14 beginnings=12 beginnings_total=26 listeners=1727 rows=32 recordings=933 recordings_with_case=12 weeks=8
+reading set=uncertain which=unexamined cases=12 beginnings=10 beginnings_total=24 listeners=1727 rows=32 recordings=933 recordings_with_case=10 weeks=7
+reading set=uncertain which=deciding cases=12 beginnings=10 beginnings_total=24 listeners=1727 rows=32 recordings=933 recordings_with_case=10 weeks=7
+recomputed_beginnings set=uncertain cases=12 beginnings=10 beginnings_total=24 listeners=1727 rows=32 recordings=933 recordings_with_case=10 weeks=7
+reading set=primary which=deciding rate=8000 cases=360 beginnings=88 beginnings_total=128 listeners=12954 rows=175 recordings=6202 recordings_with_case=75 weeks=21
+reading set=primary which=deciding rate=16000 cases=94 beginnings=44 beginnings_total=84 listeners=28203 rows=131 recordings=13477 recordings_with_case=41 weeks=26
+reading place=Blake Escarpment which=deciding cases=70 beginnings=14 beginnings_total=20 listeners=12017 rows=34 recordings=4516 recordings_with_case=14 weeks=10
+reading place=Blake Escarpment which=all cases=82 beginnings=18 beginnings_total=24 listeners=12017 rows=34 recordings=4516 recordings_with_case=18 weeks=11
+reading place=Cape Hatteras which=deciding cases=84 beginnings=36 beginnings_total=55 listeners=7302 rows=73 recordings=4655 recordings_with_case=32 weeks=21
+reading place=Cape Hatteras which=all cases=91 beginnings=38 beginnings_total=57 listeners=7302 rows=73 recordings=4655 recordings_with_case=34 weeks=21
+reading place=Charleston Bump which=deciding cases=32 beginnings=12 beginnings_total=19 listeners=4849 rows=25 recordings=2180 recordings_with_case=10 weeks=7
+reading place=Charleston Bump which=all cases=32 beginnings=12 beginnings_total=19 listeners=4849 rows=25 recordings=2180 recordings_with_case=10 weeks=7
+reading place=Gulf of Maine, second site which=deciding cases=12 beginnings=10 beginnings_total=24 listeners=1727 rows=32 recordings=933 recordings_with_case=10 weeks=7
+reading place=Gulf of Maine, second site which=all cases=14 beginnings=12 beginnings_total=26 listeners=1727 rows=32 recordings=933 recordings_with_case=12 weeks=8
+reading place=Jacksonville which=deciding cases=73 beginnings=26 beginnings_total=50 listeners=6188 rows=78 recordings=2890 recordings_with_case=23 weeks=11
+reading place=Jacksonville which=all cases=78 beginnings=27 beginnings_total=51 listeners=6188 rows=78 recordings=2890 recordings_with_case=24 weeks=12
+reading place=Savannah Deep which=deciding cases=4 beginnings=2 beginnings_total=9 listeners=2436 rows=12 recordings=1496 recordings_with_case=2 weeks=2
+reading place=Savannah Deep which=all cases=4 beginnings=2 beginnings_total=9 listeners=2436 rows=12 recordings=1496 recordings_with_case=2 weeks=2
+reading place=Virginia Canyons which=deciding cases=110 beginnings=44 beginnings_total=98 listeners=11633 rows=151 recordings=8345 recordings_with_case=44 weeks=25
+reading place=Virginia Canyons which=all cases=115 beginnings=46 beginnings_total=100 listeners=11633 rows=151 recordings=8345 recordings_with_case=46 weeks=26
+reading place=Wilmington which=deciding cases=191 beginnings=42 beginnings_total=59 listeners=8365 rows=84 recordings=3942 recordings_with_case=35 weeks=15
+reading place=Wilmington which=all cases=191 beginnings=42 beginnings_total=59 listeners=8374 rows=84 recordings=3943 recordings_with_case=35 weeks=15
+reading set=all_other which=deciding cases=576 beginnings=186 beginnings_total=334 listeners=54517 rows=489 recordings=28957 recordings_with_case=170 weeks=75
+examined_cases total=83 independent=80 outside_virginia=23 published_83_recovered=yes
+overlap place=Blake Escarpment a=BLE2017-501 b=BLE2018-508 dates=1
+overlap place=Blake Escarpment a=BLE2018-384 b=BLE2019-705 dates=16
+overlap place=Jacksonville a=JAX2017-504 b=JAX2018-494 dates=1
+overlap place=Savannah Deep a=SAV2017-510 b=SAV2018-505 dates=1
+overlap place=Virginia Canyons a=VAC2018-506 b=VAC2018-510 dates=1
+overlap place=Wilmington a=WIL2017-511 b=WIL2018-379 dates=1
+overlap a=AE22023-705 b=2023 dates=116
+wil2020_shared_dates=1 wil2020_dates_with_spent=20220109
+virginia night_rows=128 night_cases_deciding=97 rows_all=151 cases_all=115
+cases_file=cases.csv
+count residual=none

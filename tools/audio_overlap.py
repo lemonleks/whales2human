@@ -24,10 +24,11 @@ from __future__ import annotations
 
 import argparse
 import csv
+import re
 import sys
 from collections import defaultdict
 from datetime import datetime
-from decimal import Decimal, InvalidOperation
+from decimal import Decimal, DecimalException, InvalidOperation, ROUND_HALF_EVEN, localcontext
 from pathlib import Path
 
 TICKS = 1_000_000                                   # whole microseconds, so that touching ends give exactly zero
@@ -40,22 +41,49 @@ class Fault(ValueError):
     pass
 
 
+def rounded_us(seconds: Decimal) -> int:
+    """Keep all supplied digits until the single rounding step."""
+    if not seconds.is_finite():
+        raise ValueError
+    with localcontext() as ctx:
+        ctx.prec = max(ctx.prec, len(seconds.as_tuple().digits))
+        return int(seconds.scaleb(6).to_integral_value(rounding=ROUND_HALF_EVEN))
+
+
 def ticks(text: str, where: str) -> int:
-    """A time as whole microseconds since 1970."""
+    """Whole microseconds since 1970, rounded to nearest with ties to even."""
     try:
-        value = Decimal(text) * TICKS
-    except InvalidOperation:
         try:
-            at = datetime.fromisoformat(text.replace("Z", "+00:00"))
-        except ValueError:
-            raise Fault(f"{where}: cannot read the time {text!r}") from None
-        if at.tzinfo is None:
-            raise Fault(f"{where}: the time {text!r} has no zone, add Z for UTC") from None
-        span = at - datetime.fromisoformat("1970-01-01T00:00:00+00:00")
-        return (span.days * 86400 + span.seconds) * TICKS + span.microseconds
-    if not value.is_finite():
-        raise Fault(f"{where}: cannot read the time {text!r}")
-    return int(value.to_integral_value())
+            value = Decimal(text)
+        except InvalidOperation:
+            # Remove fractional seconds before fromisoformat can truncate or reject them.
+            # Offsets must be whole seconds. A whole second is an even number of ticks,
+            # so rounding the fraction alone works before 1970 and across a second.
+            stamp = text
+            fraction = 0
+            if "." in text or "," in text:
+                match = re.fullmatch(
+                    r"(.+?[Tt ]\d{2}:?\d{2}:?\d{2})[.,](\d+)(Z|[+-]\d{2}(?::?[0-5]\d){0,2})?", text)
+                if not match:
+                    raise ValueError
+                whole, digits, zone = match.groups()
+                stamp = whole + (zone or "")
+                fraction = rounded_us(Decimal("0." + digits))
+            # fromisoformat normalizes +00:60 to +01:00 and +00:00:60 to +00:01.
+            # Reject these typos even when the local time has no fractional part.
+            zone_parts = re.search(r"[+-]\d{2}:?(\d{2})(?::?(\d{2}))?$", stamp)
+            if zone_parts and any(int(part) >= 60 for part in zone_parts.groups("0")):
+                raise ValueError
+            at = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+            if at.tzinfo is None:
+                raise Fault(f"{where}: the time {text!r} has no zone, add Z for UTC")
+            span = at - datetime.fromisoformat("1970-01-01T00:00:00+00:00")
+            return (span.days * 86400 + span.seconds) * TICKS + fraction
+        return rounded_us(value)
+    except Fault:
+        raise
+    except (DecimalException, ValueError, OverflowError):
+        raise Fault(f"{where}: cannot read the time {text!r}") from None
 
 
 def table(path: Path, need: tuple[str, ...]) -> list[dict]:
@@ -76,9 +104,18 @@ def table(path: Path, need: tuple[str, ...]) -> list[dict]:
             rows.append(r)
             if "start" not in need:
                 continue
-            r["clock"] = ticks(r.get("clock_s") or "0", where)
-            if r["clock"] < 0:
-                raise Fault(f"{where}: clock_s is below zero")
+            # A clock error is a duration. Check its sign before rounding to ticks.
+            try:
+                error = Decimal(r.get("clock_s") or "0")
+                if not error.is_finite():
+                    raise ValueError
+                if error < 0:
+                    raise Fault(f"{where}: clock_s is below zero")
+                r["clock"] = rounded_us(error)
+            except Fault:
+                raise
+            except (DecimalException, ValueError, OverflowError):
+                raise Fault(f"{where}: clock_s must be finite numeric seconds") from None
             if r["start"] and r["end"]:
                 r["a"], r["b"] = ticks(r["start"], where), ticks(r["end"], where)
                 if r["b"] <= r["a"]:

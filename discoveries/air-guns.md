@@ -12,7 +12,7 @@ This came out as we had predicted.
 
 [T-2184](../theories/current/air-gun-beat.md) had one minute and about six shots for each whale. It ruled out a delay of 20 ms and left pauses open. Here each whale has about 60 shots, so much smaller reactions would show. If a loud sound from outside moved the next click, the same measure could ask whether the sound of another whale does.
 
-**Known before.** Reports differ. In the Indian Ocean male sperm whales [fell silent](https://doi.org/10.1121/1.410120) at times when faint shots were heard (Bowles and colleagues 1994). Off Norway they [clicked on](https://marinebioacoustics.wordpress.com/wp-content/uploads/2018/04/madsen_et_al_2002c1.pdf) through 13 days of shots, and one whale clicked as fast in the 10 s after the first shot as before (Madsen and colleagues 2002).
+**Known before.** Reports differ. In the Indian Ocean sperm whales [may have stopped clicking](https://doi.org/10.1121/1.410120) when faint shots came from a ship more than 300 km away (Bowles and colleagues 1994, as Madsen and colleagues cite it). Off Norway males [clicked on](https://marinebioacoustics.wordpress.com/wp-content/uploads/2018/04/madsen_et_al_2002c1.pdf) in five hours of recordings with shots, made on three days. For one of them the rate of clicks did not differ clearly between the 10 s before and after the first shot (P = 0.53). Whales were seen there on 13 days with shots (Madsen and colleagues 2002).
 
 ## What we did
 
@@ -76,7 +76,7 @@ So the changes of 12:16 and later came after an answer was public, but before we
 ## What it means
 
 - **Between whales,** the beat of hunting clicks is a poor place to look for answers. [T-1171](../theories/current/side-by-side.md) found no push of the neighbours' clicks above about 4 ms, and here even an air gun does not move the beat by 8 ms.
-- **It does not show that air guns are harmless.** A whale that stops hunting or swims away is not in these recordings.
+- **It does not show that air guns are harmless.** A whale that stops hunting or swims away is not in these recordings. [T-5446](air-gun-starts.md) asks at 355 starts of the shooting whether fewer minutes have a loud whale after them.
 
 ## What is left
 

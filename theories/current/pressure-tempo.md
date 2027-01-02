@@ -43,6 +43,11 @@ A slope of +0.96 would make a call 2.7 times as long at 100 m as at the surface.
 
 **Next decisive test.** Freeze "`1+1+3` gets longer with depth below 5 m" and score it on new tags. Use whales that repeat this rhythm at both 10 and 100 m within one dive.
 
+[The matched dive-leg follow-up](matched-dive-tempo.md) found only seven
+depth- and speed-matched `1+1+3` pairs in one dive across 12 reused
+deployments. The data leave open whether duration varies by dive phase
+at comparable depth.
+
 ## Corrected before review
 
 The first version scored 51 codas that the source credits to both wearers of a date (37 on sw119a/b, 8 on sw090a/b, 6 on sw091a/b). The [data rules](../../experiments/README.md#which-recordings-count) exclude them. @DenisSergeevitch pointed this out on [#1335](https://github.com/DenisSergeevitch/whales2human/pull/1335), which shares the input. With them the slope was +.020 (−.075 to +.116) on 1,103 calls and 13 dates. The verdict is the same.

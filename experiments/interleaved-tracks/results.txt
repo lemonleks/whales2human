@@ -1,0 +1,126 @@
+S07 {'bad_line': 9, 'candidates': 136, 'clip_components': 148, 'coincident': 7, 'disjoint': 7, 'joined': 58, 'multi_clip': 3, 'pairs': 44, 'short': 53, 'singles': 24, 'tiny': 1}
+S130 {'candidates': 70, 'focal': 882, 'listed': 1293, 'other_bin': 41, 'pairs': 27, 'short': 30, 'singles': 13}
+S04 {'candidates': 147, 'files': 9, 'pairs': 25, 'rows': 172, 'short': 102, 'singles': 18, 'tiny': 2}
+S62R {'candidates': 896, 'coincident': 10, 'crowded': 12, 'disjoint': 1, 'duplicates': 78, 'files': 33, 'pairs': 166, 'rows': 1184, 'short': 500, 'singles': 154, 'tiny': 53}
+Integer vs floating medoid objective (case changes) []
+S07 marks exact 44 LSMDFPG 40 24 41 26 40 30 0 timed 44 skip 0
+  marks 520 peaks 520 surplus windows 0 clip 2
+  assigned 505 463 517 473 516 462 338
+  F vs L wins/losses 3 3 e.g. ['1254+1226', '1389+1366'] ['1241+1217', '1224+1251']
+  F vs M wins/losses 0 1 e.g. [] ['1241+1217']
+  F vs P wins/losses 10 0 e.g. ['1215+1239', '1240+1216'] []
+S07 marks split 24 LSMDFPG 0 0 0 0 0 0 0 timed 24 skip 0
+  marks 221 peaks 221 surplus windows 0 clip 1
+  no rails exact 42 LSMDFPG 38 23 39 24 38 28 0 timed 42 skip 0
+  no rails split 23 LSMDFPG 0 0 0 0 0 0 0 timed 23 skip 0
+S07 detector exact 44 LSMDFPG 0 0 0 0 0 0 0 timed 0 skip 19
+  marks 520 peaks 2220 surplus windows 44 clip 2
+  F vs L wins/losses 0 0 e.g. [] []
+  F vs M wins/losses 0 0 e.g. [] []
+  F vs P wins/losses 0 0 e.g. [] []
+S07 detector split 24 LSMDFPG 19 5 15 6 15 14 0 timed 0 skip 5
+  marks 221 peaks 854 surplus windows 24 clip 1
+  no rails exact 42 LSMDFPG 0 0 0 0 0 0 0 timed 0 skip 19
+  no rails split 23 LSMDFPG 18 4 15 5 14 14 0 timed 0 skip 5
+S130 marks exact 27 LSMDFPG 6 2 5 0 1 0 0 timed 27 skip 0
+  marks 408 peaks 408 surplus windows 0 clip 0
+  assigned 283 254 262 248 245 241 240
+  F vs L wins/losses 1 6 e.g. ['scene4.49'] ['scene8.13', 'scene9.28']
+  F vs M wins/losses 0 4 e.g. [] ['scene3.42', 'scene8.14']
+  F vs P wins/losses 1 0 e.g. ['scene4.49'] []
+S130 marks split 13 LSMDFPG 0 1 1 2 2 2 0 timed 13 skip 0
+  marks 112 peaks 112 surplus windows 0 clip 0
+  omit scene3 exact 16 LSMDFPG 6 1 4 0 1 0 0 timed 16 skip 0
+  omit scene4 exact 21 LSMDFPG 6 1 4 0 0 0 0 timed 21 skip 0
+  omit scene8 exact 23 LSMDFPG 5 2 4 0 1 0 0 timed 23 skip 0
+  omit scene9 exact 21 LSMDFPG 1 2 3 0 1 0 0 timed 21 skip 0
+S130 detector exact 27 LSMDFPG 0 0 0 0 0 0 0 timed 0 skip 0
+  marks 408 peaks 920 surplus windows 27 clip 0
+  F vs L wins/losses 0 0 e.g. [] []
+  F vs M wins/losses 0 0 e.g. [] []
+  F vs P wins/losses 0 0 e.g. [] []
+S130 detector split 13 LSMDFPG 13 1 7 13 8 7 0 timed 0 skip 0
+  marks 112 peaks 307 surplus windows 13 clip 0
+  omit scene3 exact 16 LSMDFPG 0 0 0 0 0 0 0 timed 0 skip 0
+  omit scene4 exact 21 LSMDFPG 0 0 0 0 0 0 0 timed 0 skip 0
+  omit scene8 exact 23 LSMDFPG 0 0 0 0 0 0 0 timed 0 skip 0
+  omit scene9 exact 21 LSMDFPG 0 0 0 0 0 0 0 timed 0 skip 0
+S04 marks exact 25 LSMG 19 15 23 0 timed 25 skip 0
+  marks 248 peaks 248 surplus windows 0 clip 24
+  assigned 224 216 240 144
+S04 marks split 18 LSMG 0 0 0 0 timed 18 skip 0
+  marks 168 peaks 168 surplus windows 0 clip 15
+  no rails exact 1 LSMG 1 0 1 0 timed 1 skip 0
+  no rails split 3 LSMG 0 0 0 0 timed 3 skip 0
+S04 detector exact 25 LSMG 0 0 0 0 timed 0 skip 6
+  marks 248 peaks 1096 surplus windows 25 clip 24
+S04 detector split 18 LSMG 14 4 10 0 timed 1 skip 3
+  marks 168 peaks 646 surplus windows 17 clip 15
+  no rails exact 1 LSMG 0 0 0 0 timed 0 skip 0
+  no rails split 3 LSMG 2 1 2 0 timed 1 skip 0
+S62R marks exact 166 LSMG 76 88 112 0 timed 166 skip 0
+  marks 1684 peaks 1684 surplus windows 0 clip 0
+  assigned 1269 1376 1458 894
+S62R marks split 154 LSMG 0 4 5 0 timed 154 skip 0
+  marks 1030 peaks 1030 surplus windows 0 clip 0
+  known exact 40 LSMG 18 24 31 0 timed 40 skip 0
+  known split 21 LSMG 0 1 1 0 timed 21 skip 0
+  omit 037/224 exact 148 LSMG 64 80 100 0 timed 148 skip 0
+  omit 037/224 split 147 LSMG 0 4 5 0 timed 147 skip 0
+  2022-07-09 exact 24 LSMG 12 19 20 0 timed 24 skip 0
+  2022-07-09 split 3 LSMG 0 0 0 0 timed 3 skip 0
+  2023-03-01 split 2 LSMG 0 0 0 0 timed 2 skip 0
+  2023-03-02 exact 2 LSMG 2 2 2 0 timed 2 skip 0
+  2023-03-02 split 2 LSMG 0 0 0 0 timed 2 skip 0
+  2023-03-03 split 4 LSMG 0 0 0 0 timed 4 skip 0
+  2023-03-04 exact 2 LSMG 0 0 1 0 timed 2 skip 0
+  2023-03-04 split 4 LSMG 0 1 1 0 timed 4 skip 0
+  2023-03-07 exact 3 LSMG 1 1 2 0 timed 3 skip 0
+  2023-03-07 split 3 LSMG 0 0 0 0 timed 3 skip 0
+  2023-03-10 exact 3 LSMG 3 0 3 0 timed 3 skip 0
+  2023-03-10 split 1 LSMG 0 0 0 0 timed 1 skip 0
+  2023-03-13 exact 6 LSMG 0 2 3 0 timed 6 skip 0
+  2023-03-13 split 2 LSMG 0 0 0 0 timed 2 skip 0
+  unknown exact 126 LSMG 58 64 81 0 timed 126 skip 0
+  unknown split 133 LSMG 0 3 4 0 timed 133 skip 0
+S62R detector exact 166 LSMG 3 6 7 0 timed 9 skip 2
+  marks 1684 peaks 3471 surplus windows 155 clip 0
+S62R detector split 154 LSMG 92 39 40 0 timed 3 skip 3
+  marks 1030 peaks 2811 surplus windows 148 clip 0
+  known exact 40 LSMG 0 3 3 0 timed 4 skip 0
+  known split 21 LSMG 11 4 3 0 timed 0 skip 0
+  omit 037/224 exact 148 LSMG 3 6 7 0 timed 9 skip 2
+  omit 037/224 split 147 LSMG 90 38 39 0 timed 2 skip 3
+  2022-07-09 exact 24 LSMG 0 3 3 0 timed 4 skip 0
+  2022-07-09 split 3 LSMG 0 0 0 0 timed 0 skip 0
+  2023-03-01 split 2 LSMG 0 0 0 0 timed 0 skip 0
+  2023-03-02 exact 2 LSMG 0 0 0 0 timed 0 skip 0
+  2023-03-02 split 2 LSMG 1 1 0 0 timed 0 skip 0
+  2023-03-03 split 4 LSMG 1 1 1 0 timed 0 skip 0
+  2023-03-04 exact 2 LSMG 0 0 0 0 timed 0 skip 0
+  2023-03-04 split 4 LSMG 3 0 0 0 timed 0 skip 0
+  2023-03-07 exact 3 LSMG 0 0 0 0 timed 0 skip 0
+  2023-03-07 split 3 LSMG 3 2 2 0 timed 0 skip 0
+  2023-03-10 exact 3 LSMG 0 0 0 0 timed 0 skip 0
+  2023-03-10 split 1 LSMG 1 0 0 0 timed 0 skip 0
+  2023-03-13 exact 6 LSMG 0 0 0 0 timed 0 skip 0
+  2023-03-13 split 2 LSMG 2 0 0 0 timed 0 skip 0
+  unknown exact 126 LSMG 3 3 4 0 timed 5 skip 2
+  unknown split 133 LSMG 81 35 37 0 timed 3 skip 3
+mix apart exact 9 LSMDFPG 0 7 7 9 9 9 0 timed 9 skip 0
+  marks 90 peaks 90 surplus windows 0 clip 9
+  F vs L wins/losses 9 0 e.g. ['1', '2'] []
+  F vs M wins/losses 2 0 e.g. ['2', '9'] []
+  F vs P wins/losses 0 0 e.g. [] []
+mix same exact 9 LSMDFPG 0 7 7 0 7 7 0 timed 9 skip 0
+  marks 90 peaks 90 surplus windows 0 clip 9
+  F vs L wins/losses 7 0 e.g. ['1', '3'] []
+  F vs M wins/losses 0 0 e.g. [] []
+  F vs P wins/losses 0 0 e.g. [] []
+mix collision exact 9 LSMDFPG 0 0 0 0 0 0 0 timed 0 skip 0
+  marks 90 peaks 45 surplus windows 0 clip 9
+  F vs L wins/losses 0 0 e.g. [] []
+  F vs M wins/losses 0 0 e.g. [] []
+  F vs P wins/losses 0 0 e.g. [] []
+mix echo split 9 LSMDFPG 9 0 5 9 9 9 0 timed 9 skip 0
+  marks 90 peaks 90 surplus windows 0 clip 9

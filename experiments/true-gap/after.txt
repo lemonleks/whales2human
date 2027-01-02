@@ -1,0 +1,33 @@
+1. which way round
+   the same way round: half of 434 whale-minutes within 63 degrees of a fixed turn
+   the other way round: half of 434 whale-minutes within 1 degrees of a fixed turn
+
+SIDEWAYS SPEED, M/S: found at most 3.9%. As scored wrong by 0.679, a fifth 3.0%, a tenth 2.5%
+1. published values, sign +1: likeness to the second lander -0.42 (73), wrong by 1.87, a fifth 1.0%, a tenth 1.5%
+1. published values, sign -1: likeness to the second lander +0.42 (73), wrong by 1.07, a fifth 1.0%, a tenth 1.5%
+2. without the cap: a fifth CANNOT TELL, a tenth COULD HAVE HIDDEN, error 0.573 to 0.805
+3. published table, 1795 changes on 54 days: all of it 0.718. Real part of its square, from 205 changes on both landers, 10% (3% to 16%). So wrong by 0.682, a fifth 3.0%, a tenth 2.4%. Range 0.627 to 0.74: a fifth 2.2 to 3.7%, a tenth 2.1 to 2.8%
+5. without the largest twentieth: wrong by 0.572, a fifth 4.4%, a tenth 3.1%
+6. own range on both (294): wrong by 0.681, a fifth 3.0%, a tenth 2.5%
+   nearer than 2 km (84): wrong by 0.648, a fifth 3.4%, a tenth 2.7%. In m/s where they are 0.53
+   farther (272): wrong by 0.682, a fifth 3.0%, a tenth 2.4%. In m/s where they are 0.95
+7. shared errors of -0.12: a fifth 2.5%, a tenth 2.2%, +0.12: a fifth 3.6%, a tenth 2.7%
+8. against 4.2%, without the cap: a fifth CANNOT TELL, a tenth COULD HAVE HIDDEN
+
+SPEED UP OR DOWN, M/S: found at most 0.1%. As scored wrong by 0.326, a fifth 3.0%, a tenth 0.4%
+2. without the cap: a fifth STILL EXCLUDED, a tenth CANNOT TELL, error 0.189 to 0.508
+   errors that last: a fifth 2.2% (-0.1 to 4.0), a tenth 0.2% (-0.4 to 0.7)
+3. published table, 1711 changes on 49 days: all of it 0.421. Real part of its square, from 126 changes on both landers, 71% (34% to 114%). So wrong by 0.226, a fifth 4.0%, a tenth 0.7%. Range 0 to 0.353: a fifth 2.6 to 5.1%, a tenth 0.3 to 0.9%
+5. without the largest twentieth: wrong by 0.169, a fifth 4.5%, a tenth 0.8%
+8. against 0.0%, without the cap: a fifth STILL EXCLUDED, a tenth CANNOT TELL
+
+DEPTH, M: found at most 2.4%. As scored wrong by 63.6, a fifth 7.6%, a tenth 3.2%
+2. without the cap: a fifth STILL EXCLUDED, a tenth STILL EXCLUDED, error 37 to 93.6
+   errors that last: a fifth 7.1% (5.4 to 8.2), a tenth 3.0% (2.5 to 3.4)
+5. without the largest twentieth: wrong by 33.5, a fifth 8.5%, a tenth 3.4%
+8. against 3.1%, without the cap: a fifth STILL EXCLUDED, a tenth CANNOT TELL
+
+CLICK PACE, LOG: found at most 0.7%. As scored wrong by 0.0609, a fifth 9.6%, a tenth 4.3%
+2. without the cap: a fifth STILL EXCLUDED, a tenth STILL EXCLUDED, error 0.0479 to 0.0736
+   errors that last: a fifth 8.8% (8.1 to 9.5), a tenth 4.0% (3.8 to 4.2)
+5. without the largest twentieth: wrong by 0.0389, a fifth 10.2%, a tenth 4.5%

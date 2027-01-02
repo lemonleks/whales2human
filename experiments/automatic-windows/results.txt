@@ -1,0 +1,43 @@
+BCDA 6333 6275 6364 6424
+ambiguous unique confirmed in_range distinct_ends kept blocks
+81 619 84 80 80 80 9
+automatic_sha256 b74388e9e3bf29e9a20e1e18e27ed5c0ce31bac2a086a35cdb5aeb605ccdb253
+direct_replay identical
+shift_s -10 -9 -8 -7 -6 -5 -4 -3 -2 -1 1 2 3 4 5 6 7 8 9 10
+C 68 58 63 69 73 50 78 82 81 83 70 67 70 85 71 73 69 67 64 60 mean 70.05 max 85
+D 54 61 58 53 69 51 46 71 57 67 65 63 79 57 45 51 56 51 54 61 mean 58.45 max 79
+A 15 19 26 25 27 17 20 18 27 30 21 22 24 19 19 27 21 17 22 21 mean 21.85 max 30
+CDA 34 41 38 38 44 32 29 54 53 66 51 43 35 45 53 36 43 43 47 42 mean 43.35 max 66
+link_screen False
+reference_sha256 081b451efa0e0242e73c9ef32893668dca85a8f54dbb1626947135bb6eb78256
+marked unique_B 467 463
+reference_stages 11 121 112 102 102 100 99 7
+old automatic matched lost added
+99 80 13 86 67
+changed_at_same_last_B 0
+first_loss [('ambiguous_BCD', 4), ('changed_BCD', 7), ('no_BCD', 75)]
+lost_with_newer_predecessor distinct_blocking_B 85 61
+added_with_0_to_4_marked_B 44 12 4 5 2
+added_marked_last_B 10
+lost block 0 B_mark_mask 1111 no_BCD
+lost block 0 B_mark_mask 1111 no_BCD
+lost block 0 B_mark_mask 1111 no_BCD
+added block 0 B_mark_mask 0000 new
+added block 0 B_mark_mask 0000 new
+added block 0 B_mark_mask 1000 new
+disjoint recovered total 3 39
+block_index old automatic matched omit_recovered_pct omit_shared_pct
+0 5 7 0 13.83 17.808
+1 10 12 0 14.607 19.118
+2 0 7 0 13.131 17.808
+3 10 5 0 14.607 17.333
+4 6 14 2 11.828 16.667
+5 0 6 0 13.131 17.568
+6 5 9 2 11.702 15.493
+7 24 5 1 16.0 16.0
+8 39 15 8 8.333 7.692
+identical False
+full_fractions False
+all_omissions False
+disjoint_screen False
+practical_substitute False

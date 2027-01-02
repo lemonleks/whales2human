@@ -1,0 +1,112 @@
+broadband BCDA 6333 6275 6364 6424
+marked B peaks, unambiguous 467 463
+ambiguous histories, unique, A confirmed, in range, clear B, distinct ends, kept, blocks
+11 121 112 102 102 100 99 7
+shifts_s -10 -9 -8 -7 -6 -5 -4 -3 -2 -1 1 2 3 4 5 6 7 8 9 10
+C 8 4 2 2 2 7 4 7 0 0 2 7 0 9 6 2 2 8 3 7 mean 4.1 max 9
+D 2 7 4 2 2 10 4 8 6 4 6 11 4 4 12 6 8 8 5 8 mean 6.05 max 12
+A 0 4 5 4 6 2 0 2 7 6 0 2 2 4 2 9 0 5 0 3 mean 3.15 max 9
+CDA 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 mean 0.0 max 0
+Link screen passed
+Top alignment B median 0.99991 min 0.99645
+Top alignment C median 0.99990 min 0.99928
+Top alignment D median 0.99991 min 0.99188
+Top alignment A median 0.99992 min 0.99711
+shift_ticks 0
+events n sides4 below_only above_only mixed neither strict signed2 mixed_given_signed2_pct
+all 99 95 0 0 0 99 0 0 NA
+excluded 9 7 0 0 0 9 0 0 NA
+feasible 89 88 0 0 0 89 0 0 NA
+open 1 0 0 0 0 1 0 0 NA
+marks n sides below above neutral unusable
+B 99 98 0 0 98 1
+C 99 97 0 0 96 3
+D 99 96 0 0 95 4
+A 99 98 0 0 97 2
+excluded 36 34 0 0 33 3
+feasible 356 352 0 0 350 6
+open 4 3 0 0 3 1
+contrast blocks pp
+main 5 0.0000
+strict 5 0.0000
+disjoint 4 0.0000
+events n sides4 below_only above_only mixed neither strict signed2 mixed_given_signed2_pct
+disjoint_excluded 5 3 0 0 0 5 0 0 NA
+disjoint_feasible 33 32 0 0 0 33 0 0 NA
+disjoint_open 1 0 0 0 0 1 0 0 NA
+5_feasible 5 4 0 0 0 5 0 0 NA
+34_feasible 10 10 0 0 0 10 0 0 NA
+92_excluded 1 1 0 0 0 1 0 0 NA
+92_feasible 9 9 0 0 0 9 0 0 NA
+121_excluded 4 3 0 0 0 4 0 0 NA
+121_feasible 2 2 0 0 0 2 0 0 NA
+179_excluded 1 1 0 0 0 1 0 0 NA
+179_feasible 4 4 0 0 0 4 0 0 NA
+208_excluded 2 2 0 0 0 2 0 0 NA
+208_feasible 21 21 0 0 0 21 0 0 NA
+208_open 1 0 0 0 0 1 0 0 NA
+237_excluded 1 0 0 0 0 1 0 0 NA
+237_feasible 38 38 0 0 0 38 0 0 NA
+block difference_pp omit_pp
+92 0.0000 0.0000
+121 0.0000 0.0000
+179 0.0000 0.0000
+208 0.0000 0.0000
+237 0.0000 0.0000
+earlier: each column is marks/events, in order centre, -250, +250
+group eligible flip0 flip- flip+ same0 same- same+
+excluded 0/0 0/0 0/0 0/0 0/0 0/0 0/0
+feasible 0/0 0/0 0/0 0/0 0/0 0/0 0/0
+open 0/0 0/0 0/0 0/0 0/0 0/0 0/0
+usable distinct_lag_triples 386 190
+3*delta_ticks count
+-6 3
+-5 17
+-4 29
+-3 34
+-2 26
+-1 49
+0 52
+1 81
+2 61
+3 20
+4 9
+5 4
+6 1
+shift_ticks -13700
+events n sides4 below_only above_only mixed neither strict signed2 mixed_given_signed2_pct
+all 99 0 0 0 0 99 0 0 NA
+excluded 9 0 0 0 0 9 0 0 NA
+feasible 89 0 0 0 0 89 0 0 NA
+open 1 0 0 0 0 1 0 0 NA
+marks n sides below above neutral unusable
+B 99 3 0 0 3 96
+C 99 4 0 0 3 96
+D 99 1 0 0 1 98
+A 99 4 0 0 3 96
+excluded 36 0 0 0 0 36
+feasible 356 12 0 0 10 346
+open 4 0 0 0 0 4
+contrast blocks pp
+main 5 0.0000
+strict 5 0.0000
+disjoint 4 0.0000
+shift_ticks 13700
+events n sides4 below_only above_only mixed neither strict signed2 mixed_given_signed2_pct
+all 99 0 0 0 0 99 0 0 NA
+excluded 9 0 0 0 0 9 0 0 NA
+feasible 89 0 0 0 0 89 0 0 NA
+open 1 0 0 0 0 1 0 0 NA
+marks n sides below above neutral unusable
+B 99 3 0 0 3 96
+C 99 2 0 0 1 98
+D 99 2 0 0 2 97
+A 99 4 0 0 3 96
+excluded 36 0 0 0 0 36
+feasible 356 10 0 0 8 348
+open 4 1 0 0 1 3
+contrast blocks pp
+main 5 0.0000
+strict 5 0.0000
+disjoint 4 0.0000
+Mixed direction prediction failed

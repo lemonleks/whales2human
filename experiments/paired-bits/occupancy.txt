@@ -1,0 +1,9 @@
+day candidates left-only right-only both neither kept
+2014-04-29 8 1 1 6 0 0
+drop sensor/cue/other 0 8 0 kept 0
+2015-03-19 2 1 1 0 0 0
+drop sensor/cue/other 0 2 0 kept 0
+2015-03-31 40 8 8 18 6 6
+drop sensor/cue/other 0 34 0 kept 6
+2015-04-01 1 0 0 0 1 1
+drop sensor/cue/other 0 0 0 kept 1

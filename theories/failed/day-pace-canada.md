@@ -32,6 +32,7 @@ The plan asks that the lower end of the range stay above −3.5% after two corre
 - **Company decides.** A second whale in a recording shortens the time between clicks that our program reads. One is noticed less often by day than in the evening: in 2.1 of 100 minutes with a whale fewer (4.0 to 0.2). So company may hide some of a faster pace by day, and the plan takes the worst end, 4.02. At 4.19 the answer would be "not clear".
 - **The random draw hardly matters.** The plan fixes it. With 200 draws, the planned one among them, the answer is "no" 197 times and "not clear" 3 times.
 - **The way of counting does.** Of seven other planned readings of all six stations four would say "no" and three "not clear": every day counted once, without intervals of 1.4 s or more, and without the fullest week. The last two miss by less than 0.1%, every day once by 1%.
+- **The day on which a week starts does not.** Added on 2 January 2027 by @chiliec: all seven starts say "no". Blocks of 14 days, without a vote, say "not clear" ([check](../../experiments/day-pace-weeks/README.md), [#5540](https://github.com/DenisSergeevitch/whales2human/pull/5540)).
 - **The second program agrees:** −0.9% (−2.4 to +0.5), the same recordings and weeks, "no", by 0.09% ([program](../../experiments/day-pace-canada/second.py), [output](../../experiments/day-pace-canada/second-score.txt)).
 
 ([Score](../../experiments/day-pace-canada/score.txt), committed before anybody read it, and [what we ran after it](../../experiments/day-pace-canada/after.txt).)

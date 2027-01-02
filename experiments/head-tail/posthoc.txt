@@ -1,0 +1,33 @@
+# head_tail_posthoc.py output (POST HOC)
+nearest candidate, best distance <= 0.25, runner-up at least 0.1 farther
+## S19A all dates
+  wearer N5=819 n4=36 H=1 L=0 I=21 ambiguous=0 unmatched=14 r_H=0.0012 r_L=0.0000
+  other  N5=1246 n4=239 H=2 L=2 I=141 ambiguous=0 unmatched=94 r_H=0.0016 r_L=0.0016
+  Delta -0.0012
+  2014-04-16: wearer n4=30 H=0 L=0 I=21 | other n4=21 H=0 L=0 I=15 amb=0 unm=6
+  2014-04-24: wearer n4=1 H=0 L=0 I=0 | other n4=0 H=0 L=0 I=0 amb=0 unm=0
+  2015-03-02: wearer n4=3 H=0 L=0 I=0 | other n4=207 H=1 L=1 I=125 amb=0 unm=80
+  2015-03-19: wearer n4=1 H=0 L=0 I=0 | other n4=3 H=0 L=0 I=0 amb=0 unm=3
+  2015-03-26: wearer n4=0 H=0 L=0 I=0 | other n4=3 H=0 L=1 I=0 amb=0 unm=2
+  2015-03-31: wearer n4=1 H=1 L=0 I=0 | other n4=2 H=0 L=0 I=1 amb=0 unm=1
+  2015-04-01: wearer n4=0 H=0 L=0 I=0 | other n4=1 H=0 L=0 I=0 amb=0 unm=1
+  2015-04-10: wearer n4=0 H=0 L=0 I=0 | other n4=1 H=0 L=0 I=0 amb=0 unm=1
+  2016-05-13: wearer n4=0 H=0 L=0 I=0 | other n4=1 H=1 L=0 I=0 amb=0 unm=0
+if 61 non-wearer 1+1+3 had lost the last click (a third of the excess, as planned), this rule would add about 35.4 H rows; observed non-wearer H = 2
+planted last-click losses (50 x 61): H 0.580, I 0.005, L 0.004, ambiguous 0.090, unmatched 0.321; want H
+planted first-click losses (50 x 61): L 0.694, unmatched 0.306; want L
+planned rule (tau 0.5310) on planted last-click losses (20 x 61): classes H 0.016, I 0.002, L 0.030, ambiguous 0.927, unmatched 0.025; share within tau of each candidate H 0.943, L 0.256, I2 0.001, I3 0.706, I4 0.126
+# authors' labels of 4-click rows by role and post hoc class
+  wearer H: n=1 labels {'4R2': 1} median gaps 438, 404, 180 ms
+  wearer I: n=21 labels {'4R2': 21} median gaps 382, 360, 374 ms
+  wearer unmatched: n=14 labels {'4R2': 13, '1+31': 1} median gaps 255, 269, 260 ms
+  other H: n=2 labels {'1+31': 2} median gaps 308, 292, 171 ms
+  other L: n=2 labels {'4D': 1, '1+31': 1} median gaps 360, 181, 172 ms
+  other I: n=141 labels {'4R2': 141} median gaps 342, 325, 320 ms
+  other unmatched: n=94 labels {'4R2': 75, '4R1': 17, '1+31': 1, '4D': 1} median gaps 258, 260, 264 ms
+# 2015-03-02: 4-click rows by tag and role: {('sw061b', 'other'): 207, ('sw061b', 'wearer'): 3}
+  template 351, 323, 168, 152 ms; candidates H 351, 323, 168; L 323, 168, 152; I2 674, 168, 152; I3 351, 491, 152; I4 351, 323, 320 ms
+## May 2018
+  wearer N5=92 n4=37 H=0 L=0 I=2 ambiguous=0 unmatched=35 r_H=0.0000 r_L=0.0000
+  other  N5=83 n4=54 H=0 L=0 I=33 ambiguous=0 unmatched=21 r_H=0.0000 r_L=0.0000
+  Delta +0.0000

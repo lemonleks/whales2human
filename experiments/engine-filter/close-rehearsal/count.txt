@@ -1,0 +1,48 @@
+41 recordings, could not be read: none; 328 mixes
+
+SHIPS WITHIN 1 KM: 11 recordings, 10 dates | known whale lines 1489: none 1168, first 1225, mended 1249; mended less none +5.4 (+0.7 to +12.1) points, lost 36 (first: 12) | other lines: none 1633, first 157, mended 167
+  within 500 m: 6 recordings, 6 dates | known whale lines 844: none 621, first 677, mended 684; mended less none +7.5 (+0.2 to +17.7) points, lost 24 (first: 11) | other lines: none 1555, first 84, mended 93
+  500 m to 1 km: 5 recordings, 5 dates | known whale lines 645: none 547, first 548, mended 565; mended less none +2.8 (-0.9 to +8.2) points, lost 12 (first: 1) | other lines: none 78, first 73, mended 74
+  the mended filter hears an engine: 8 recordings, 8 dates | known whale lines 1142: none 860, first 917, mended 941; mended less none +7.1 (+1.1 to +14.9) points, lost 36 (first: 12) | other lines: none 1598, first 122, mended 132
+  it hears none: 3 recordings, 3 dates | known whale lines 347: none 308, first 308, mended 308; mended less none +0.0 (+0.0 to +0.0) points, lost 0 (first: 0) | other lines: none 35, first 35, mended 35
+  without Cape Hatteras: 5 recordings, 5 dates | known whale lines 745: none 532, first 589, mended 615; mended less none +11.1 (+3.1 to +21.2) points, lost 27 (first: 12) | other lines: none 1548, first 72, mended 81
+  without Charleston Bump: 10 recordings, 9 dates | known whale lines 1340: none 1028, first 1085, mended 1109; mended less none +6.0 (+0.8 to +13.3) points, lost 36 (first: 12) | other lines: none 1610, first 134, mended 144
+  without Savannah Deep: 10 recordings, 9 dates | known whale lines 1340: none 1053, first 1106, mended 1130; mended less none +5.7 (+0.6 to +13.1) points, lost 29 (first: 12) | other lines: none 1624, first 148, mended 158
+  without Virginia Canyons: 9 recordings, 8 dates | known whale lines 1191: none 989, first 998, mended 1006; mended less none +1.4 (-0.4 to +4.2) points, lost 23 (first: 4) | other lines: none 140, first 130, mended 130
+  without Wilmington: 10 recordings, 9 dates | known whale lines 1340: none 1070, first 1122, mended 1136; mended less none +4.9 (-0.1 to +12.2) points, lost 29 (first: 8) | other lines: none 1610, first 144, mended 155
+  without VAC2018-510_20190702T230139Z, which weighs most: 10 recordings, 9 dates | known whale lines 1340: none 1092, first 1102, mended 1128; mended less none +2.7 (-0.1 to +6.1) points, lost 28 (first: 5) | other lines: none 163, first 148, mended 149
+  mended less first filter: known lines +1.6 (-0.5 to +4.5) points
+QUIET: 30 recordings, 30 dates | known whale lines 4020: none 3420, first 3420, mended 3420; mended less none +0.0 (+0.0 to +0.0) points, lost 0 (first: 0) | other lines: none 513, first 513, mended 513
+  other lines in a mix without a ship: 2.14, in the worst quiet recording 7.88; an engine heard in 0 of 30
+
+SHIPS THAT HARM (more than 8.0 other lines in a mix without a filter): 1
+  VAC2018-510_20190702T230139Z, 218 m: other lines in a mix none 183.8, first 1.1, mended 2.2
+  lines over those of quiet recordings: none 1453, first -8, mended 1; left 0 of 100
+
+known lines found without a filter and lost with the mended one: 3.1 (1.5 to 5.1) of 100
+made-up hunting rows while a ship passes, quick: 21037 clicks, 20715 heard, lost: first 2.67, mended 2.73 of 100; worst recording 16.9
+made-up hunting rows while a ship passes, steady: 116652 clicks, 114776 heard, lost: first 2.82, mended 3.64 of 100; worst recording 14.2
+
+MARK 1 more known whale lines than without a filter, whole range above 0: HELD
+MARK 2 where a ship harms, at most half of the lines over those of quiet recordings are left: OPEN, too few ships that harm
+MARK 3 at most 5 of 100 found whale lines lost, also at the upper end: NOT HELD
+MARK 4 made-up hunting rows while a ship passes, at most 5 of 100 clicks lost, for both kinds: HELD
+
+BESIDE, no vote
+first filter: an engine in 6 of 11 ship recordings alone, and in 26 of 48 mixes of these with a whale; whole turns a second 5.34, 5.79, 6.1, 6.48, 7.18, 18.63
+mended filter: an engine in 8 of 11 ship recordings alone, and in 52 of 64 mixes of these with a whale; whole turns a second 4.01, 5.28, 5.72, 6.04, 6.48, 7.12, 10.11, 18.63
+sounds kept by the mended filter where it hears an engine, with a direction: 7766, from within 20 degrees of the ship 6436 = 83 of 100 (chance 11)
+sounds gone by the mended filter where it hears an engine, with a direction: 8916, from within 20 degrees of the ship 8311 = 93 of 100 (chance 11)
+
+each ship recording: known lines asked, found none, first, mended; other lines none, first, mended; blocks with an engine first, mended; nearest m
+  SAV2018-509_20190217T230141Z    149  115 119 119      9    9    9   133 164 of 178   180
+  HAT2019-378_20191102T022103Z    149  126 126 126     12   12   12     0  80 of 177    27
+  HAT2018-501_20190410T024105Z     99   81  81  81      5    5    5     0   0 of 98    381
+  HAT2018-501_20190410T062105Z    149  137 137 138     20   20   21    79  86 of 178   612
+  HAT2019-378_20200330T084103Z     99   80  80  78      5    5    4    34  96 of 97    712
+  HAT2018-501_20190602T194105Z     99   87  87  87      7    7    7     0   0 of 98    740
+  HAT2019-378_20200123T102101Z    149  125 125 124     36   36   37     0  16 of 178    97
+  CHB2018-507_20190320T025913Z    149  140 140 140     23   23   23     0   0 of 178   994
+  VAC2018-510_20190702T230139Z    149   76 123 121   1470    9   18   178 178 of 178   218
+  VAC2018-510_20190424T070139Z    149  103 104 122     23   18   19    48 133 of 178   521
+  WIL2018-504_20190528T115454Z    149   98 103 113     23   13   12   141 177 of 178   330

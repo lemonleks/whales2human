@@ -1,0 +1,35 @@
+flow [(('D', 'fixed'), 11), (('D', 'free'), 4), (('D', 'roles'), 5), (('D', 'visual'), 6), (('M', 'fixed'), 4), (('M', 'free'), 3), (('M', 'roles'), 2)]
+free D398.3 D468.5 D583 D765 M3 M4 M8 assignments 128 binding 4
+D n25 prior informative within/all 31 31 fixed B within 26
+D n80 prior informative within/all 29 29 fixed B within 26
+M n25 prior informative within/all 0 5 fixed B within 2
+earlier later delta early delta late [('M9', 'M7', 6, 7), ('M3', 'M4', 8, 1)]
+M n80 prior informative within/all 0 5 fixed B within 2
+earlier later delta early delta late [('M9', 'M7', 4, 5), ('M3', 'M4', 6, 2)]
+cuts 37 -1 -3/4 -1/2 -1/4 0 1/11 1/10 1/9 1/8 1/7 1/6 3/17 2/11 1/5 2/9 3/13 1/4 2/7 7/22 1/3 5/14 4/11 2/5 5/12 3/7 7/16 1/2 4/7 3/5 2/3 3/4 4/5 1 7/6 5/4 4/3 3/2
+regions including ties 75
+D n25 order total rate ranges (-2, 4) (1, 8) (-4, 4) no outcome contrast 0
+D n80 order total rate ranges (-2, 4) (0, 8) (-5, 2) no outcome contrast 0
+M n25 order total rate ranges (0, 2) (0, 2) (0, 2) no outcome contrast 0
+M n80 order total rate ranges (0, 2) (0, 2) (0, 2) no outcome contrast 0
+positive total 84 4
+rate wins per cell [16, 0, 32, 32] joint 0 0
+unsupported D n25 5/12 16
+unsupported D n80 3/4 16
+unsupported M n25 7/6 64
+unsupported M n80 5/4 64
+support scan complete
+winning point 1/3 8 0 fixed [('D398.3', 0), ('D765', 1), ('M3', 1), ('M4', 0)]
+winning interval sample 29/84 8 0 fixed [('D398.3', 0), ('D765', 1), ('M3', 1), ('M4', 0)]
+winning point 5/14 8 0 fixed [('D398.3', 0), ('D765', 1), ('M3', 1), ('M4', 0)]
+winning interval sample 111/308 8 0 fixed [('D398.3', 0), ('D765', 1), ('M3', 1), ('M4', 0)]
+winning point 4/11 8 0 fixed [('D398.3', 0), ('D765', 1), ('M3', 1), ('M4', 0)]
+winning interval sample 21/55 8 0 fixed [('D398.3', 0), ('D765', 1), ('M3', 1), ('M4', 0)]
+winning point 2/5 8 0 fixed [('D398.3', 0), ('D765', 1), ('M3', 1), ('M4', 0)]
+winning interval sample 49/120 4 0 fixed [('D398.3', 0), ('D468.5', 0), ('D765', 1), ('M3', 1), ('M4', 0)]
+winning point 5/12 4 0 fixed [('D398.3', 0), ('D468.5', 0), ('D765', 1), ('M3', 1), ('M4', 0)]
+winning interval sample 71/168 4 0 fixed [('D398.3', 0), ('D468.5', 0), ('D765', 1), ('M3', 1), ('M4', 0)]
+winning point 3/7 4 0 fixed [('D398.3', 0), ('D468.5', 0), ('D765', 1), ('M3', 1), ('M4', 0)]
+ever 8 0
+rate forced labels []
+ever forced labels [('D398.3', 0), ('D765', 1), ('M3', 1), ('M4', 0)]

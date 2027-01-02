@@ -1,0 +1,2 @@
+each station counts the same: 24.0% of the minutes without shots and 23.9% with them, -0.1 points (-2.8 to +2.7)
+the geometric mean of the four relative changes: -6% (-21% to +13%)

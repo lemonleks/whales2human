@@ -1,0 +1,3 @@
+addendum check: S02 23429 codas, S03 659 codas, 1933 opps, 23 dates
+R2 2.40930 T 2.24841 gain +0.16088 (+6.68%) 95% -0.01647 to +0.31422
+addendum check VERDICT: INCONCLUSIVE

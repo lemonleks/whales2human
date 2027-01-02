@@ -1,0 +1,79 @@
+Stations 14 and 16, where we looked at everything. TABLES is the folder development/ of the branch data/air-gun-pause of lemonleks/whales2human.
+
+$ python3 starts.py table TABLES
+stn14 4320 recordings
+stn16 19870 recordings
+
+$ python3 loud.py read OUT TABLES 0 1 development     (7 GB of sound)
+$ python3 loud.py table OUT development
+70 starts
+
+$ python3 starts.py made development
+silent recordings | says a loss | says no loss of a fifth
+  0% |  1.80% | 26.10%
+  5% |  3.90% | 16.00%
+ 10% |  7.05% |  7.35%
+ 15% | 15.90% |  4.00%
+ 20% | 24.75% |  1.35%
+ 25% | 37.75% |  0.70%
+ 30% | 52.75% |  0.20%
+ 40% | 81.75% |  0.00%
+
+$ python3 starts.py tell development
+24190 recordings of 8 stretches: 5687 with shots, 14490 without, 4013 unclear
+THE COUNT, whales of 14 dB or more: 70 changes in 31 weeks, 22.8% of the minutes without shots and 19.0% with them, -3.8 points (-9.1 to +1.4), -17% of them (-40% to +6%)
+  by itself: undecided
+  all whales: 70 changes in 31 weeks, 30.5% of the minutes without shots and 27.7% with them, -2.8 points (-8.5 to +2.9), -9% of them (-28% to +9%)
+  all whales of other days: +0.49 points, spread 3.98, 44 starts on average, 20.4% of them as low as those of these days
+  laid whales that count: 78.6% without shots and 80.5% with them, 1.024 times as many (0.959 to 1.089)
+  shallow station: 0 starts in 0 weeks, 0.00% of the minutes without shots and 0.00% with them. False whales can take -0.00 points away and add 0.00
+  with all of this at once: undecided
+  mistakes of the rule with the sides of each week turned by a coin: a loss without one in 1.80% of the trials, no loss of a fifth where a fifth is lost in 1.35%
+ANSWER: undecided
+
+Beside it, no verdict. Whales of 14 dB or more, if not said otherwise:
+whales of 12 dB or more: 70 changes in 31 weeks, 26.6% of the minutes without shots and 23.3% with them, -3.3 points (-8.4 to +1.7), -13% of them (-32% to +7%)
+whales of 16 dB or more: 70 changes in 31 weeks, 18.0% of the minutes without shots and 14.5% with them, -3.5 points (-9.2 to +2.3), -19% of them (-51% to +13%)
+station 14: 4 changes in 4 weeks, 3.0% of the minutes without shots and 12.5% with them, +9.5 points (-4.3 to +23.2), +312% of them (-141% to +766%)
+station 16: 66 changes in 29 weeks, 24.0% of the minutes without shots and 19.4% with them, -4.6 points (-10.2 to +0.9), -19% of them (-43% to +4%)
+year 2015: 17 changes in 10 weeks, 22.2% of the minutes without shots and 18.3% with them, -3.9 points (-13.5 to +5.7), -18% of them (-61% to +26%)
+year 2016: 37 changes in 12 weeks, 19.0% of the minutes without shots and 13.4% with them, -5.6 points (-13.3 to +2.2), -29% of them (-70% to +11%)
+year 2017: 16 changes in 9 weeks, 32.3% of the minutes without shots and 32.6% with them, +0.3 points (-9.9 to +10.4), +1% of them (-31% to +32%)
+the louder half, shots of 16 dB and more over the background: 35 changes in 16 weeks, 23.8% of the minutes without shots and 19.8% with them, -4.0 points (-13.9 to +5.9), -17% of them (-58% to +25%)
+the fainter half: 35 changes in 25 weeks, 21.8% of the minutes without shots and 18.1% with them, -3.7 points (-10.3 to +2.9), -17% of them (-47% to +13%)
+no shot heard in the click band: 63 changes in 31 weeks, 21.5% of the minutes without shots and 16.8% with them, -4.7 points (-9.7 to +0.3), -22% of them (-45% to +1%)
+the click band within 1 dB of before: 32 changes in 19 weeks, 15.2% of the minutes without shots and 9.1% with them, -6.1 points (-12.9 to +0.8), -40% of them (-85% to +5%)
+after eight hours or more without shots: 17 changes in 15 weeks, 32.1% of the minutes without shots and 31.3% with them, -0.8 points (-13.3 to +11.7), -3% of them (-41% to +36%)
+only days that T-2565 has: 70 changes in 31 weeks, 22.8% of the minutes without shots and 19.0% with them, -3.8 points (-9.1 to +1.4), -17% of them (-40% to +6%)
+
+All whales that the program finds:
+stops: 79 changes in 31 weeks, 23.2% of the minutes without shots and 24.9% with them, +1.6 points (-3.3 to +6.6), +7% of them (-14% to +28%)
+slow: after four hours of shooting, against eight without, blocks of two hours: 63 changes in 10 weeks, 44.1% of the minutes without shots and 27.7% with them, -16.5 points (-39.1 to +6.2), -37% of them (-89% to +14%)
+hours two to six after a start, against the two before it: 38 changes in 15 weeks, 32.7% of the minutes without shots and 33.4% with them, +0.7 points (-12.3 to +13.7), +2% of them (-38% to +42%)
+starts, no unclear recording bridged: 33 changes in 19 weeks, 32.1% of the minutes without shots and 30.3% with them, -1.8 points (-11.7 to +8.0), -6% of them (-37% to +25%)
+starts, no unclear recording between the sides: 32 changes in 17 weeks, 32.0% of the minutes without shots and 32.4% with them, +0.4 points (-10.3 to +11.0), +1% of them (-32% to +35%)
+the click band, 2 to 3.15 kHz, at the starts: 87.3 dB re 1 uPa in the middle without shots, 86.9 with them. The difference at each start: -0.3 dB (quarters -1.1 and +1.2)
+the band of the shots, 40 to 160 Hz, at the starts: 96.6 dB re 1 uPa in the middle without shots, 102.9 with them. The difference at each start: +5.3 dB (quarters +3.2 and +9.4)
+
+$ python3 look.py draw FOLDER 24 development     (48 pictures, two readers of two makers, GPT-6.3 Astra and Claude Fable 5.2, with brief.md and nothing else)
+$ python3 look.py told FOLDER development
+one, with a loud whale, before the shots: 10 row, 1 none, 1 cannot tell
+one, with a loud whale, with shots: 7 row, 1 none, 4 cannot tell
+one, without a whale, before the shots: 0 row, 12 none, 0 cannot tell
+one, without a whale, with shots: 0 row, 11 none, 1 cannot tell
+two, with a loud whale, before the shots: 11 row, 0 none, 1 cannot tell
+two, with a loud whale, with shots: 6 row, 1 none, 5 cannot tell
+two, without a whale, before the shots: 0 row, 12 none, 0 cannot tell
+two, without a whale, with shots: 0 row, 11 none, 1 cannot tell
+
+$ python3 beside.py turn development
+1053 minutes with a loud whale without shots and 876 with them, of 4620 each
+a loss, by itself: not said
+a loss, with the laid whales: not said
+no loss of a fifth, by itself: not said
+no loss of a fifth, with the laid whales: not said
+
+$ python3 beside.py readers looks-development.csv
+one: a row in 10 of 12 before the shots and 7 of 12 with them, 17 in all. As far apart by chance: 0.370, within weeks 0.670
+two: a row in 11 of 12 before the shots and 6 of 12 with them, 17 in all. As far apart by chance: 0.072, within weeks 0.332
+both: a row in 9 of 12 before the shots and 4 of 12 with them, 13 in all. As far apart by chance: 0.098, within weeks 0.170

@@ -6,6 +6,8 @@
 
 **This page first said "not as strongly as the Gulf suggested".** That is withdrawn. The maintainer asked for the comparison with the sound, and rightly.
 
+*Added 2027-01-01:* [against a chance that keeps the hour](fast-silence.md) (@rashevskiivv, [#5536](https://github.com/DenisSergeevitch/whales2human/pull/5536)) 130 of 1,268 pairs end within two minutes, 121.9 expected, +0.6 (-0.3 to +3.1). Still undecided. In made-up worlds where nobody follows but all hunts share a strong hour, running long or short together, dealt lengths as used here give +5.8. A shared hour that strong does not fit these tracks: @solucas1 [pointed out](https://github.com/DenisSergeevitch/whales2human/pull/5536) the second mark that it would leave, more ends 5 to 15 minutes apart, and it is not there.
+
 @solucas1 with Claude Code (Claude designed and ran it, separate Claude agents looked for errors), [#2782](https://github.com/DenisSergeevitch/whales2human/pull/2782) · [plan, public before the score](../../experiments/oregon-ends/plan.md) · [output](../../experiments/oregon-ends/output.txt) · [replay](../../experiments/README.md#hunts-off-oregon-ending-together)
 
 ## Why

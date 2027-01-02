@@ -9,6 +9,7 @@ pub mod ear;
 pub mod gate;
 pub mod head;
 pub mod mark;
+pub mod place;
 pub mod ship;
 
 #[cfg(test)]
@@ -297,4 +298,38 @@ mod traps {
         assert!(l.p < 0.01 && (l.delay - 400.0).abs() <= 2.0 && !l.next, "{l:?}");
         assert!(l.control.iter().flatten().all(|&p| p > 0.01), "{l:?}");
     }
+    fn found_in(p: &[f32], fs: f64) -> usize { place::clicks(p, fs).len() }
+    #[test]
+    fn three_microphones_place_a_whale_and_find_its_clicks() {
+        let (fs, c) = (50_000.0, 1480.0);
+        let map = place::Map::rows(&(0..61).flat_map(|i| (0..61).map(move |j| [-3000.0 + 100.0 * i as f64, -3000.0 + 100.0 * j as f64, 250.0])).collect::<Vec<_>>()).unwrap();
+        let (w, at) = ([700.0, 400.0, 120.0f64], [(0.0, 0.0, 10.0), (600.0, 0.0, 20.0), (0.0, 600.0, 20.0f64)]);
+        let mut seed = 7u64; let mut u = || { seed = seed.wrapping_mul(6364136223846793005).wrapping_add(1442695040888963407); (seed >> 40) as f64 / 16777216.0 };
+        let mut t = 1.5; let mut clicks = vec![]; while t < 28.0 { clicks.push(t); t += 0.8 + 0.2 * u(); }
+        let mics = at.map(|(x, y, z)| {
+            let mut p: Vec<f32> = (0..(31.0 * fs) as usize).map(|_| (0.5 + u()) as f32).collect();
+            let r = (w[0] - x).hypot(w[1] - y); let h = 250.0;
+            for t in &clicks { for (l, a) in [((w[2] - z).abs(), 4000.0), (w[2] + z, 400.0), (2.0 * h - w[2] - z, 12.0), (2.0 * h + w[2] - z, 9.0), (2.0 * h - w[2] + z, 9.0), (2.0 * h + w[2] + z, 6.0)] {
+                let i = ((t + r.hypot(l) / c) * fs) as usize; let n = if a > 100.0 { 10 } else { 500 };
+                for v in &mut p[i..i + n] { *v += a as f32; } } }
+            place::Mic { way: vec![(0.0, x, y)], depth: z, power: p }
+        });
+        let s = place::Set { speed: c, half: 1500.0, ..Default::default() };
+        let found = [0, 1, 2].map(|k: usize| place::clicks(&mics[k].power, fs));
+        let g = place::sort(found, &at, &s);
+        assert!(g.len() == 1 && g[0].len() >= 25, "{} whales", g.len());
+        let v = place::whales(&[(15.0, g[0].clone())], &mics, fs, &map, (200.0, 200.0), &s);
+        let v = v[0].as_ref().unwrap();
+        assert!((v.echoes.x - w[0]).hypot(v.echoes.y - w[1]) < 40.0 && !v.echoes.edge, "{:?}", v.echoes);
+        assert!(v.echoes.area < v.control.area * 1.05, "echoes {} control {}", v.echoes.area, v.control.area);
+        let dry = place::Map::rows(&(0..61).flat_map(|i| (0..61).map(move |j| [-3000.0 + 100.0 * i as f64, -3000.0 + 100.0 * j as f64, 0.0])).collect::<Vec<_>>()).unwrap();
+        let missing = place::whales(&[(15.0, g[0].clone())], &mics, fs, &dry, (200.0, 200.0), &s);
+        assert!(missing[0].is_none(), "an all-zero map must give no location");
+        assert!(map.inside(2900.0, 0.0) && !map.inside(3200.0, 0.0), "off the map is not land");
+        let mut gap = mics[0].power.clone(); let n = found_in(&gap, fs); gap[(12.0 * fs) as usize..(29.0 * fs) as usize].fill(0.0);
+        assert!(found_in(&gap, fs) < n, "a dropout must not turn noise into clicks");
+    }
 }
+
+pub mod ipi;
+pub mod calibration;

@@ -1,0 +1,17 @@
+a15 b19 frames 10143647 13445304 A templates 17
+a16 b21 frames 8552487 7292818 A templates 8
+a16:7 3000 residual_samples 0 0 0 1 1 1 45 -45 -36 wide_peak_shift 0 0 0 0 0 0 -346 -51 0
+a16:7 5000 residual_samples 0 0 0 1 1 1 45 -45 -36 wide_peak_shift 4 0 0 4 0 0 -346 -51 0
+a16:7 3000 closest_any_label_samples 350
+a16:7 5000 closest_any_label_samples 350
+A B low_Hz shifted_s in_bounds reference detected five_ok fifth_ok clipped no_reference_detected
+a15 b19 3000 0 17 9 17 9 9 3 8
+a15 b19 3000 -1 17 0 0 0 0 0 0
+a15 b19 3000 1 17 0 0 0 0 0 0
+a15 b19 5000 0 17 9 17 9 9 3 8
+a16 b21 3000 0 6 3 6 3 3 0 3
+a16 b21 3000 -1 6 0 0 0 0 0 0
+a16 b21 3000 1 6 0 0 0 0 0 0
+a16 b21 5000 0 6 3 6 3 3 0 3
+low_Hz 3000 unmatched near_any / near_fifth 18 4 max_ref_fifth_error_samples 9
+low_Hz 5000 unmatched near_any / near_fifth 18 4 max_ref_fifth_error_samples 12

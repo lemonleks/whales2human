@@ -1,0 +1,6 @@
+nominal 3399 within2ms False sign -1 toward -1 projected, actual 547.402786 546.477801
+nominal 57 checked
+early 3399 within2ms False sign -1 toward -1 projected, actual 546.342439 545.627047
+early 57 checked
+late 3399 within2ms False sign -1 toward -1 projected, actual 548.128096 547.367207
+late 59 checked

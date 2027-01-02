@@ -1,0 +1,1136 @@
+{
+ "against": {
+  "B": {
+   "both/P5": {
+    "gained": 30,
+    "lost": 7,
+    "pp": [
+     5.75,
+     3.0,
+     8.75
+    ]
+   },
+   "both/W2": {
+    "gained": 32,
+    "lost": 8,
+    "pp": [
+     6.0,
+     3.0,
+     9.25
+    ]
+   },
+   "burst/P5": {
+    "gained": 38,
+    "lost": 2,
+    "pp": [
+     9.0,
+     6.25,
+     12.0
+    ]
+   },
+   "burst/W2": {
+    "gained": 37,
+    "lost": 4,
+    "pp": [
+     8.25,
+     5.25,
+     11.25
+    ]
+   },
+   "minimum_pp": [
+    8.25,
+    5.25,
+    9.75
+   ],
+   "solo/P5": {
+    "gained": 16,
+    "lost": 0,
+    "pp": [
+     4.0,
+     2.25,
+     6.0
+    ]
+   },
+   "solo/W2": {
+    "gained": 21,
+    "lost": 0,
+    "pp": [
+     5.25,
+     3.25,
+     7.5
+    ]
+   },
+   "weak/P5": {
+    "gained": 39,
+    "lost": 2,
+    "pp": [
+     9.25,
+     6.25,
+     12.25
+    ]
+   },
+   "weak/W2": {
+    "gained": 36,
+    "lost": 1,
+    "pp": [
+     8.75,
+     6.0,
+     11.5
+    ]
+   }
+  },
+  "D2": {
+   "both/P5": {
+    "gained": 52,
+    "lost": 8,
+    "pp": [
+     11.0,
+     7.5,
+     14.5
+    ]
+   },
+   "both/W2": {
+    "gained": 48,
+    "lost": 11,
+    "pp": [
+     9.25,
+     5.75,
+     13.0
+    ]
+   },
+   "burst/P5": {
+    "gained": 98,
+    "lost": 3,
+    "pp": [
+     23.75,
+     19.5,
+     28.25
+    ]
+   },
+   "burst/W2": {
+    "gained": 71,
+    "lost": 6,
+    "pp": [
+     16.25,
+     12.25,
+     20.25
+    ]
+   },
+   "minimum_pp": [
+    9.0,
+    5.5,
+    12.5
+   ],
+   "solo/P5": {
+    "gained": 98,
+    "lost": 0,
+    "pp": [
+     24.5,
+     21.0,
+     28.0
+    ]
+   },
+   "solo/W2": {
+    "gained": 70,
+    "lost": 0,
+    "pp": [
+     17.5,
+     14.25,
+     20.75
+    ]
+   },
+   "weak/P5": {
+    "gained": 59,
+    "lost": 7,
+    "pp": [
+     13.0,
+     9.5,
+     16.5
+    ]
+   },
+   "weak/W2": {
+    "gained": 45,
+    "lost": 9,
+    "pp": [
+     9.0,
+     5.5,
+     12.5
+    ]
+   }
+  },
+  "ceiling": {
+   "both/P5": {
+    "gained": 30,
+    "lost": 7,
+    "pp": [
+     5.75,
+     3.0,
+     8.75
+    ]
+   },
+   "both/W2": {
+    "gained": 32,
+    "lost": 8,
+    "pp": [
+     6.0,
+     3.0,
+     9.25
+    ]
+   },
+   "burst/P5": {
+    "gained": 38,
+    "lost": 2,
+    "pp": [
+     9.0,
+     6.25,
+     12.0
+    ]
+   },
+   "burst/W2": {
+    "gained": 37,
+    "lost": 4,
+    "pp": [
+     8.25,
+     5.25,
+     11.25
+    ]
+   },
+   "minimum_pp": [
+    8.25,
+    5.25,
+    9.75
+   ],
+   "solo/P5": {
+    "gained": 16,
+    "lost": 0,
+    "pp": [
+     4.0,
+     2.25,
+     6.0
+    ]
+   },
+   "solo/W2": {
+    "gained": 21,
+    "lost": 0,
+    "pp": [
+     5.25,
+     3.25,
+     7.5
+    ]
+   },
+   "weak/P5": {
+    "gained": 39,
+    "lost": 2,
+    "pp": [
+     9.25,
+     6.25,
+     12.25
+    ]
+   },
+   "weak/W2": {
+    "gained": 36,
+    "lost": 1,
+    "pp": [
+     8.75,
+     6.0,
+     11.5
+    ]
+   }
+  }
+ },
+ "engineering": false,
+ "primary": true,
+ "rates": {
+  "H400/both/P5/abstain": [
+   56.25,
+   53.375,
+   59.128125
+  ],
+  "H400/both/P5/background": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/both/P5/edges": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/both/P5/false": [
+   0.35,
+   0.15,
+   0.575
+  ],
+  "H400/both/P5/miss1": [
+   0.25,
+   0.0,
+   0.75
+  ],
+  "H400/both/P5/miss2": [
+   0.125,
+   0.0,
+   0.375
+  ],
+  "H400/both/P5/miss3": [
+   0.25,
+   0.0,
+   0.625
+  ],
+  "H400/both/P5/miss4": [
+   0.625,
+   0.125,
+   1.25
+  ],
+  "H400/both/P5/miss5": [
+   0.5,
+   0.0,
+   1.25
+  ],
+  "H400/both/P5/pairs": [
+   42.75,
+   39.75,
+   45.75
+  ],
+  "H400/both/P5/swap": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/both/P5/wrong": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/both/W2/abstain": [
+   55.5,
+   52.375,
+   58.625
+  ],
+  "H400/both/W2/background": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/both/W2/edges": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/both/W2/false": [
+   0.25,
+   0.1,
+   0.45
+  ],
+  "H400/both/W2/miss1": [
+   0.125,
+   0.0,
+   0.375
+  ],
+  "H400/both/W2/miss2": [
+   0.25,
+   0.0,
+   0.625
+  ],
+  "H400/both/W2/miss3": [
+   0.125,
+   0.0,
+   0.375
+  ],
+  "H400/both/W2/miss4": [
+   0.25,
+   0.0,
+   0.625
+  ],
+  "H400/both/W2/miss5": [
+   0.5,
+   0.0,
+   1.25
+  ],
+  "H400/both/W2/pairs": [
+   44.0,
+   41.0,
+   47.25
+  ],
+  "H400/both/W2/swap": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/both/W2/wrong": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/burst/P5/abstain": [
+   27.875,
+   24.746875,
+   31.0
+  ],
+  "H400/burst/P5/background": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/burst/P5/edges": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/burst/P5/false": [
+   0.5,
+   0.25,
+   0.775
+  ],
+  "H400/burst/P5/miss1": [
+   0.5,
+   0.0,
+   1.25
+  ],
+  "H400/burst/P5/miss2": [
+   0.375,
+   0.0,
+   1.0
+  ],
+  "H400/burst/P5/miss3": [
+   0.5,
+   0.125,
+   1.0
+  ],
+  "H400/burst/P5/miss4": [
+   0.625,
+   0.125,
+   1.25
+  ],
+  "H400/burst/P5/miss5": [
+   0.5,
+   0.0,
+   1.25
+  ],
+  "H400/burst/P5/pairs": [
+   67.25,
+   64.0,
+   70.75
+  ],
+  "H400/burst/P5/swap": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/burst/P5/wrong": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/burst/W2/abstain": [
+   27.5,
+   24.5,
+   30.625
+  ],
+  "H400/burst/W2/background": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/burst/W2/edges": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/burst/W2/false": [
+   0.45,
+   0.225,
+   0.7
+  ],
+  "H400/burst/W2/miss1": [
+   0.375,
+   0.0,
+   1.0
+  ],
+  "H400/burst/W2/miss2": [
+   0.5,
+   0.125,
+   1.0
+  ],
+  "H400/burst/W2/miss3": [
+   0.5,
+   0.125,
+   1.0
+  ],
+  "H400/burst/W2/miss4": [
+   0.375,
+   0.0,
+   0.875
+  ],
+  "H400/burst/W2/miss5": [
+   0.5,
+   0.0,
+   1.25
+  ],
+  "H400/burst/W2/pairs": [
+   66.75,
+   63.5,
+   70.0
+  ],
+  "H400/burst/W2/swap": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/burst/W2/wrong": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/solo/P5/abstain": [
+   2.875,
+   1.5,
+   4.5
+  ],
+  "H400/solo/P5/background": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/solo/P5/edges": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/solo/P5/false": [
+   0.325,
+   0.15,
+   0.525
+  ],
+  "H400/solo/P5/miss1": [
+   0.5,
+   0.0,
+   1.25
+  ],
+  "H400/solo/P5/miss2": [
+   0.5,
+   0.125,
+   1.0
+  ],
+  "H400/solo/P5/miss3": [
+   0.375,
+   0.0,
+   0.875
+  ],
+  "H400/solo/P5/miss4": [
+   0.25,
+   0.0,
+   0.625
+  ],
+  "H400/solo/P5/miss5": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/solo/P5/pairs": [
+   96.0,
+   94.0,
+   97.75
+  ],
+  "H400/solo/P5/swap": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/solo/P5/wrong": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/solo/W2/abstain": [
+   2.25,
+   1.125,
+   3.625
+  ],
+  "H400/solo/W2/background": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/solo/W2/edges": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/solo/W2/false": [
+   0.325,
+   0.15,
+   0.525
+  ],
+  "H400/solo/W2/miss1": [
+   0.375,
+   0.0,
+   1.0
+  ],
+  "H400/solo/W2/miss2": [
+   0.375,
+   0.0,
+   0.875
+  ],
+  "H400/solo/W2/miss3": [
+   0.5,
+   0.125,
+   1.0
+  ],
+  "H400/solo/W2/miss4": [
+   0.375,
+   0.0,
+   0.875
+  ],
+  "H400/solo/W2/miss5": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/solo/W2/pairs": [
+   96.75,
+   95.0,
+   98.25
+  ],
+  "H400/solo/W2/swap": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/solo/W2/wrong": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/weak/P5/abstain": [
+   25.75,
+   22.25,
+   29.375
+  ],
+  "H400/weak/P5/background": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/weak/P5/edges": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/weak/P5/false": [
+   0.275,
+   0.125,
+   0.45
+  ],
+  "H400/weak/P5/miss1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/weak/P5/miss2": [
+   0.25,
+   0.0,
+   0.625
+  ],
+  "H400/weak/P5/miss3": [
+   0.375,
+   0.0,
+   0.875
+  ],
+  "H400/weak/P5/miss4": [
+   0.5,
+   0.125,
+   1.0
+  ],
+  "H400/weak/P5/miss5": [
+   0.25,
+   0.0,
+   0.75
+  ],
+  "H400/weak/P5/pairs": [
+   74.0,
+   70.5,
+   77.5
+  ],
+  "H400/weak/P5/swap": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/weak/P5/wrong": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/weak/W2/abstain": [
+   25.125,
+   21.625,
+   28.625
+  ],
+  "H400/weak/W2/background": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/weak/W2/edges": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/weak/W2/false": [
+   0.3,
+   0.15,
+   0.475
+  ],
+  "H400/weak/W2/miss1": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/weak/W2/miss2": [
+   0.625,
+   0.125,
+   1.25
+  ],
+  "H400/weak/W2/miss3": [
+   0.5,
+   0.125,
+   1.0
+  ],
+  "H400/weak/W2/miss4": [
+   0.375,
+   0.0,
+   0.875
+  ],
+  "H400/weak/W2/miss5": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H400/weak/W2/pairs": [
+   74.75,
+   71.25,
+   78.25
+  ],
+  "H400/weak/W2/swap": [
+   0.125,
+   0.0,
+   0.375
+  ],
+  "H400/weak/W2/wrong": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "results": {
+  "H400": {
+   "both/P5": {
+    "counts": {
+     "CC": 171,
+     "CR": 4,
+     "CW": 0,
+     "RC": 4,
+     "RR": 221,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 450,
+     "background": 0,
+     "edges": 0,
+     "forward": 4,
+     "issued_f": 175,
+     "issued_r": 175,
+     "miss1": 2,
+     "miss2": 1,
+     "miss3": 2,
+     "miss4": 5,
+     "miss5": 4,
+     "pairs": 171,
+     "refused": 221,
+     "reverse": 4,
+     "right": 350,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 348,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "excess_pp": 0.0,
+    "failed": [
+     "pairs"
+    ]
+   },
+   "both/W2": {
+    "counts": {
+     "CC": 176,
+     "CR": 2,
+     "CW": 0,
+     "RC": 2,
+     "RR": 220,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 444,
+     "background": 0,
+     "edges": 0,
+     "forward": 2,
+     "issued_f": 178,
+     "issued_r": 178,
+     "miss1": 1,
+     "miss2": 2,
+     "miss3": 1,
+     "miss4": 2,
+     "miss5": 4,
+     "pairs": 176,
+     "refused": 220,
+     "reverse": 2,
+     "right": 356,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 354,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "excess_pp": 0.0,
+    "failed": [
+     "pairs"
+    ]
+   },
+   "burst/P5": {
+    "counts": {
+     "CC": 269,
+     "CR": 22,
+     "CW": 0,
+     "RC": 17,
+     "RR": 92,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 223,
+     "background": 0,
+     "edges": 0,
+     "forward": 22,
+     "issued_f": 291,
+     "issued_r": 286,
+     "miss1": 4,
+     "miss2": 3,
+     "miss3": 4,
+     "miss4": 5,
+     "miss5": 4,
+     "pairs": 269,
+     "refused": 92,
+     "reverse": 17,
+     "right": 577,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 577,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "excess_pp": 0.0,
+    "failed": [
+     "pairs",
+     "unilateral"
+    ]
+   },
+   "burst/W2": {
+    "counts": {
+     "CC": 267,
+     "CR": 19,
+     "CW": 0,
+     "RC": 27,
+     "RR": 87,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 220,
+     "background": 0,
+     "edges": 0,
+     "forward": 19,
+     "issued_f": 286,
+     "issued_r": 294,
+     "miss1": 3,
+     "miss2": 4,
+     "miss3": 4,
+     "miss4": 3,
+     "miss5": 4,
+     "pairs": 267,
+     "refused": 87,
+     "reverse": 27,
+     "right": 580,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 580,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "excess_pp": 0.0,
+    "failed": [
+     "pairs",
+     "unilateral"
+    ]
+   },
+   "solo/P5": {
+    "counts": {
+     "CC": 384,
+     "CR": 4,
+     "CW": 0,
+     "RC": 5,
+     "RR": 7,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 23,
+     "background": 0,
+     "edges": 0,
+     "forward": 4,
+     "issued_f": 388,
+     "issued_r": 389,
+     "miss1": 4,
+     "miss2": 4,
+     "miss3": 3,
+     "miss4": 2,
+     "miss5": 0,
+     "pairs": 384,
+     "refused": 7,
+     "reverse": 5,
+     "right": 777,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 777,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "excess_pp": 0.0,
+    "failed": []
+   },
+   "solo/W2": {
+    "counts": {
+     "CC": 387,
+     "CR": 5,
+     "CW": 0,
+     "RC": 3,
+     "RR": 5,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 18,
+     "background": 0,
+     "edges": 0,
+     "forward": 5,
+     "issued_f": 392,
+     "issued_r": 390,
+     "miss1": 3,
+     "miss2": 3,
+     "miss3": 4,
+     "miss4": 3,
+     "miss5": 0,
+     "pairs": 387,
+     "refused": 5,
+     "reverse": 3,
+     "right": 782,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 782,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "excess_pp": 0.0,
+    "failed": []
+   },
+   "weak/P5": {
+    "counts": {
+     "CC": 296,
+     "CR": 1,
+     "CW": 0,
+     "RC": 1,
+     "RR": 102,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 206,
+     "background": 0,
+     "edges": 0,
+     "forward": 1,
+     "issued_f": 297,
+     "issued_r": 297,
+     "miss1": 0,
+     "miss2": 2,
+     "miss3": 3,
+     "miss4": 4,
+     "miss5": 2,
+     "pairs": 296,
+     "refused": 102,
+     "reverse": 1,
+     "right": 594,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 594,
+     "swap_f": 0,
+     "swap_r": 0,
+     "wrong": 0
+    },
+    "excess_pp": 0.0,
+    "failed": [
+     "pairs"
+    ]
+   },
+   "weak/W2": {
+    "counts": {
+     "CC": 299,
+     "CR": 1,
+     "CW": 0,
+     "RC": 0,
+     "RR": 100,
+     "RW": 0,
+     "WC": 0,
+     "WR": 0,
+     "WW": 0,
+     "abstain": 201,
+     "background": 0,
+     "edges": 0,
+     "forward": 1,
+     "issued_f": 300,
+     "issued_r": 299,
+     "miss1": 0,
+     "miss2": 5,
+     "miss3": 4,
+     "miss4": 3,
+     "miss5": 0,
+     "pairs": 299,
+     "refused": 100,
+     "reverse": 0,
+     "right": 599,
+     "s12": 0,
+     "s13": 0,
+     "s14": 0,
+     "s23": 0,
+     "s24": 0,
+     "s34": 0,
+     "span_ok": 599,
+     "swap_f": 0,
+     "swap_r": 1,
+     "wrong": 0
+    },
+    "excess_pp": 0.0,
+    "failed": [
+     "pairs"
+    ]
+   }
+  }
+ },
+ "totals": {
+  "B": {
+   "both/P5": 148,
+   "both/W2": 152,
+   "burst/P5": 233,
+   "burst/W2": 234,
+   "solo/P5": 368,
+   "solo/W2": 366,
+   "weak/P5": 259,
+   "weak/W2": 264
+  },
+  "D2": {
+   "both/P5": 127,
+   "both/W2": 139,
+   "burst/P5": 174,
+   "burst/W2": 202,
+   "solo/P5": 286,
+   "solo/W2": 317,
+   "weak/P5": 244,
+   "weak/W2": 263
+  },
+  "H400": {
+   "both/P5": 171,
+   "both/W2": 176,
+   "burst/P5": 269,
+   "burst/W2": 267,
+   "solo/P5": 384,
+   "solo/W2": 387,
+   "weak/P5": 296,
+   "weak/W2": 299
+  },
+  "R": {
+   "both/P5": 148,
+   "both/W2": 152,
+   "burst/P5": 233,
+   "burst/W2": 234,
+   "solo/P5": 368,
+   "solo/W2": 366,
+   "weak/P5": 259,
+   "weak/W2": 264
+  },
+  "S": {
+   "both/P5": 148,
+   "both/W2": 152,
+   "burst/P5": 233,
+   "burst/W2": 234,
+   "solo/P5": 368,
+   "solo/W2": 366,
+   "weak/P5": 259,
+   "weak/W2": 264
+  },
+  "ceiling": {
+   "both/P5": 148,
+   "both/W2": 152,
+   "burst/P5": 233,
+   "burst/W2": 234,
+   "solo/P5": 368,
+   "solo/W2": 366,
+   "weak/P5": 259,
+   "weak/W2": 264
+  },
+  "common": {
+   "both/P5": 148,
+   "both/W2": 152,
+   "burst/P5": 233,
+   "burst/W2": 234,
+   "solo/P5": 368,
+   "solo/W2": 366,
+   "weak/P5": 259,
+   "weak/W2": 264
+  }
+ },
+ "winner": "H400"
+}

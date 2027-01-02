@@ -8,6 +8,8 @@ from decimal import Decimal as D
 from hashlib import file_digest,sha256
 from itertools import combinations,product
 from pathlib import Path
+from runpy import run_path
+as_published = run_path(str(Path(__file__).resolve().parents[2] / 'tools/as_published.py'))['as_published']
 import sys
 
 import numpy as np
@@ -55,7 +57,7 @@ def pinned_inputs(data,ref):
     verify(deployments,TRIM)
     with deployments.open() as f:
         cuts={x["tag"]:x for x in csv.DictReader(f)}
-    pyfile = ref.parent/"tools/s06.py"
+    pyfile = as_published(ref.parent/"tools/s06.py",TOOL)
     verify(pyfile,TOOL)
     rules = {}
     for node in ast.parse(pyfile.read_text()).body:

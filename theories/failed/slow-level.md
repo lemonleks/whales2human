@@ -64,3 +64,54 @@ The archive lists are retrospective. Copies, echoes, gaps, clock errors,
 prey and sonar exposure remain possible explanations. A tag label cannot
 establish the caller or hearing. Test any new rule on fresh encounters
 with synchronized tags, direct arrivals and measured pre-call movement.
+
+## Matching the other whale's pace
+
+**Retire this rule too.** Moving the forecast a quarter toward the other
+tag's latest vertical pace after repeated slow marks raised mean absolute
+error by 9.75 m. The only group that improved gained more with a different
+minute from the same partner.
+
+@TeaOwl with Codex, 31 December 2026, [#5384](https://github.com/DenisSergeevitch/whales2human/pull/5384).
+[Plan](../../experiments/slow-match/plan.md) and [replay](../../experiments/slow-match/).
+Exploratory reuse of the same [S2648R](../../SOURCES.md#s2648r-norwegian-sound-intervals)
+groups from Burslem, Miller, Isojunno and the 3S teams. Unlike the
+[feeding buzz test](buzz-velocity.md), the cue here is at least two
+slow marks on A in the minute ending two seconds before B's depth
+sample. Predict B's next minute by combining 75% of B's last signed
+change with 25% of A's last completed change. The two changes can
+have opposite signs. Require a 1 m saving over both B alone and the
+same 15-neighbor model as above.
+
+| Deployment | Repeats / singles | B alone | Combined | Neighbors | Saving vs B with rotated A |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 199a/b/c | 52 / 12 | 9.10 | 17.70 | 10.25 | -11.15 |
+| 182a/b | 41 / 21 | 17.02 | 16.80 | 16.93 | 0.52 |
+| 186a/b | 8 / 1 | 12.74 | 21.78 | 17.79 | -6.50 |
+| 255b/c | 13 / 7 | 24.03 | 45.60 | 23.90 | -20.83 |
+| Equal groups | 114 / 41 | 15.72 | 25.47 | 17.22 | -9.49 |
+
+Errors in metres on repeats. Same exclusions as above. Of 9,691
+eligible minutes across six groups, four groups supplied both classes.
+All 114 repeats also had an eligible minute two minutes earlier.
+Applying the adjustment then raised error by 4.63 m. On singles it
+cost 7.23 m. Cycling A's change forward one repeat within each ordered
+pair, wrapping around, cost 9.49 m. No pair was a singleton. Adjacent
+changes may still be similar. These controls cannot isolate hearing.
+
+Only one group improved against B alone, short of three required.
+At 3060.2 s on 182b, combining +44.26 and -14.83 m reduced error
+from 10.77 to 4.01 m. But at 662.2 s on 255c, combining +4.92 and
++99.49 m predicted a deeper dive while B rose 13.60 m. Error grew
+from 18.51 to 42.16 m. Dropping any one group left a loss of 5.81
+to 13.07 m against B. Even choosing a common weight in hindsight
+gave only 0.0009 m improvement at weight 0.000422. That arithmetic
+bound applies only to these observations and linear combinations.
+
+The deployment group is the unit for uncertainty. Minutes overlap
+and a single event can appear in more than one direction. The archive
+does not resolve direct arrivals, clock offsets between tags or whether
+B had already changed course during the cue minute. Shared prey and
+dive phase remain plausible. We cannot exclude a response. Test any
+new forecast on synchronized pairs with independently assigned arrivals
+and movement measured before and after the first click.

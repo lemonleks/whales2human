@@ -1,0 +1,409 @@
+081356 0 common rows 470
+081356 0 3000 ratio and count 33.3256 445
+081356 0 shift peak-ms dB 0 0 46.20
+081356 0 shift peak-ms dB 50 -50 46.03
+081356 0 shift peak-ms dB 123 -100 2.86
+081356 0 5000 ratio and count 27.9740 443
+081356 channel 0 triggers 846
+081356 1 common rows 470
+081356 1 3000 ratio and count 32.3516 447
+081356 1 shift peak-ms dB 0 0 46.66
+081356 1 shift peak-ms dB 50 -50 46.32
+081356 1 shift peak-ms dB 123 7 2.95
+081356 1 5000 ratio and count 26.3448 442
+081356 2 common rows 470
+081356 2 3000 ratio and count 0.0136 7
+081356 2 shift peak-ms dB 0 10 41.16
+081356 2 shift peak-ms dB 50 -40 41.13
+081356 2 shift peak-ms dB 123 -100 11.74
+081356 2 5000 ratio and count 0.0169 8
+081356 channel 2 triggers 851
+081356 3 common rows 470
+081356 3 3000 ratio and count 0.0102 6
+081356 3 shift peak-ms dB 0 10 43.87
+081356 3 shift peak-ms dB 50 -40 43.87
+081356 3 shift peak-ms dB 123 -100 12.92
+081356 3 5000 ratio and count 0.0146 7
+081356 channel 3 triggers 897
+081356 4 common rows 470
+081356 4 3000 ratio and count 31.8406 445
+081356 4 shift peak-ms dB 0 0 42.67
+081356 4 shift peak-ms dB 50 -50 42.44
+081356 4 shift peak-ms dB 123 7 2.62
+081356 4 5000 ratio and count 24.1365 440
+085315 0 common rows 867
+085315 0 3000 ratio and count 32.3187 798
+085315 0 shift peak-ms dB 0 0 43.52
+085315 0 shift peak-ms dB 50 -50 43.43
+085315 0 shift peak-ms dB 123 -4 5.23
+085315 0 5000 ratio and count 28.5780 777
+085315 channel 0 triggers 1309
+085315 1 common rows 867
+085315 1 3000 ratio and count 32.5293 796
+085315 1 shift peak-ms dB 0 0 43.24
+085315 1 shift peak-ms dB 50 -50 43.20
+085315 1 shift peak-ms dB 123 -4 5.51
+085315 1 5000 ratio and count 28.2567 779
+085315 2 common rows 867
+085315 2 3000 ratio and count 2.2058 346
+085315 2 shift peak-ms dB 0 -8 34.92
+085315 2 shift peak-ms dB 50 -58 33.97
+085315 2 shift peak-ms dB 123 -100 10.20
+085315 2 5000 ratio and count 2.2846 357
+085315 channel 2 triggers 1911
+085315 3 common rows 867
+085315 3 3000 ratio and count 1.9904 314
+085315 3 shift peak-ms dB 0 -9 35.60
+085315 3 shift peak-ms dB 50 -59 34.81
+085315 3 shift peak-ms dB 123 -100 10.06
+085315 3 5000 ratio and count 2.1633 345
+085315 channel 3 triggers 1797
+085315 4 common rows 867
+085315 4 3000 ratio and count 24.2402 795
+085315 4 shift peak-ms dB 0 0 39.78
+085315 4 shift peak-ms dB 50 -50 39.70
+085315 4 shift peak-ms dB 123 -4 4.80
+085315 4 5000 ratio and count 20.1344 777
+085452 0 common rows 329
+085452 0 3000 ratio and count 47.4735 319
+085452 0 shift peak-ms dB 0 0 45.67
+085452 0 shift peak-ms dB 50 -50 45.56
+085452 0 shift peak-ms dB 123 -7 3.28
+085452 0 5000 ratio and count 44.0512 320
+085452 channel 0 triggers 471
+085452 1 common rows 329
+085452 1 3000 ratio and count 47.7677 318
+085452 1 shift peak-ms dB 0 0 45.62
+085452 1 shift peak-ms dB 50 -50 45.25
+085452 1 shift peak-ms dB 123 -98 4.08
+085452 1 5000 ratio and count 45.3662 317
+085452 2 common rows 329
+085452 2 3000 ratio and count 0.5328 89
+085452 2 shift peak-ms dB 0 -9 42.90
+085452 2 shift peak-ms dB 50 -59 42.64
+085452 2 shift peak-ms dB 123 -100 3.57
+085452 2 5000 ratio and count 0.8370 99
+085452 channel 2 triggers 690
+085452 3 common rows 329
+085452 3 3000 ratio and count 0.2519 78
+085452 3 shift peak-ms dB 0 -9 44.50
+085452 3 shift peak-ms dB 50 -59 44.27
+085452 3 shift peak-ms dB 123 -96 2.61
+085452 3 5000 ratio and count 0.3690 80
+085452 channel 3 triggers 648
+085452 4 common rows 329
+085452 4 3000 ratio and count 58.7391 321
+085452 4 shift peak-ms dB 0 0 45.35
+085452 4 shift peak-ms dB 50 -50 45.16
+085452 4 shift peak-ms dB 123 -5 1.52
+085452 4 5000 ratio and count 44.3034 319
+channel 2 peak n support [(2463, 88, 81), (-2001, 258, 198)]
+channel 3 peak n support [(2494, 88, 84), (-2028, 258, 204)]
+081356-loc-start 2 outside extra rows on same trigger med medabs counts 0 2 83.5 85.0 10 10 80 81 82
+081356-loc-start 3 outside extra rows on same trigger med medabs counts 0 1 16.0 16.5 77 81 84 84 86
+081356-loc-start n joint zero constant shifts 88 78 0 79 0 0 0 0 9 0 0 0 0 0 0 0
+081356-loc-start hit 82262 87 21
+081356-loc-start miss 132607 522 363
+081356-loc-start pass True
+081356-loc-later 2 outside extra rows on same trigger med medabs counts 0 3 90.0 90.0 18 34 352 368 369
+081356-loc-later 3 outside extra rows on same trigger med medabs counts 0 5 19.0 21.0 285 347 366 367 367
+081356-loc-later n joint zero constant shifts 383 344 3 339 0 0 0 3 0 0 1 4 0 1 2 4
+081356-loc-later hit 8480325 124 17
+081356-loc-later miss 9469337 -1365 -1595
+081356-loc-later pass True
+081356-loc-all 2 outside extra rows on same trigger med medabs counts 0 5 87.0 88.0 28 44 432 449 451
+081356-loc-all 3 outside extra rows on same trigger med medabs counts 0 6 18.0 20.0 362 428 450 451 453
+081356-loc-all n joint zero constant shifts 471 422 3 418 0 0 0 3 9 0 1 4 0 1 2 4
+081356-loc-all hit 82262 87 21
+081356-loc-all miss 132607 522 363
+081356-loc-all pass True
+081356-validated-start 2 outside extra rows on same trigger med medabs counts 0 18 92.0 94.0 28 34 108 114 115
+081356-validated-start 3 outside extra rows on same trigger med medabs counts 0 26 32.0 37.0 56 92 103 103 105
+081356-validated-start n joint zero constant shifts 137 94 0 95 0 0 2 0 9 0 0 0 0 0 0 0
+081356-validated-start hit 82251 98 32
+081356-validated-start miss 132561 568 409
+081356-validated-start pass True
+081356-validated-later 2 outside extra rows on same trigger med medabs counts 0 127 99.0 106.0 12 38 474 525 539
+081356-validated-later 3 outside extra rows on same trigger med medabs counts 0 80 25.0 33.0 346 518 558 565 579
+081356-validated-later n joint zero constant shifts 698 462 5 484 8 0 7 5 2 2 2 5 4 6 4 4
+081356-validated-later hit 8480326 123 16
+081356-validated-later miss 8931890 -3394 48
+081356-validated-later pass True
+081356-validated-all 2 outside extra rows on same trigger med medabs counts 0 145 98.0 104.0 40 72 582 639 654
+081356-validated-all 3 outside extra rows on same trigger med medabs counts 0 106 27.0 34.0 402 610 661 668 684
+081356-validated-all n joint zero constant shifts 835 556 5 579 8 0 9 5 11 2 2 5 4 6 4 4
+081356-validated-all hit 82251 98 32
+081356-validated-all miss 132561 568 409
+081356-validated-all pass True
+085315-loc-start 2 outside extra rows on same trigger med medabs counts 0 6 -62.0 70.0 10 86 199 205 211
+085315-loc-start 3 outside extra rows on same trigger med medabs counts 0 6 -70.0 74.0 4 40 203 209 215
+085315-loc-start n joint zero constant shifts 258 196 5 2 4 1 5 2 3 1 4 0 3 2 2 10
+085315-loc-start hit 50610 -80 -84
+085315-loc-start miss 42662 7868 7864
+085315-loc-start pass True
+085315-loc-later 2 outside extra rows on same trigger med medabs counts 0 26 -60.0 87.5 7 200 409 439 487
+085315-loc-later 3 outside extra rows on same trigger med medabs counts 0 28 -67.0 74.0 12 136 427 450 495
+085315-loc-later n joint zero constant shifts 612 400 9 3 21 9 26 8 9 4 10 6 7 10 16 14
+085315-loc-later hit 8192891 -64 -72
+085315-loc-later miss 8197770 -544 -477
+085315-loc-later pass True
+085315-loc-all 2 outside extra rows on same trigger med medabs counts 0 32 -61.0 80.5 17 286 608 644 698
+085315-loc-all 3 outside extra rows on same trigger med medabs counts 0 34 -68.0 74.0 16 176 630 659 710
+085315-loc-all n joint zero constant shifts 870 596 14 5 25 10 31 10 12 5 14 6 10 12 18 24
+085315-loc-all hit 50610 -80 -84
+085315-loc-all miss 42662 7868 7864
+085315-loc-all pass True
+085315-validated-start 2 outside extra rows on same trigger med medabs counts 0 12 -55.0 65.0 21 155 248 254 265
+085315-validated-start 3 outside extra rows on same trigger med medabs counts 0 11 -62.0 70.0 12 105 248 258 267
+085315-validated-start n joint zero constant shifts 333 241 7 5 7 0 13 2 4 3 5 1 4 3 6 11
+085315-validated-start hit 50557 -27 -31
+085315-validated-start miss 42638 7892 7888
+085315-validated-start pass True
+085315-validated-later 2 outside extra rows on same trigger med medabs counts 0 86 -55.0 84.0 31 344 590 628 693
+085315-validated-later 3 outside extra rows on same trigger med medabs counts 0 86 -61.0 70.0 32 311 610 647 702
+085315-validated-later n joint zero constant shifts 928 573 16 7 31 9 38 7 16 6 13 10 9 16 20 24
+085315-validated-later hit 8192887 -60 -68
+085315-validated-later miss 8197766 -540 -473
+085315-validated-later pass True
+085315-validated-all 2 outside extra rows on same trigger med medabs counts 0 98 -55.0 75.0 52 499 838 882 958
+085315-validated-all 3 outside extra rows on same trigger med medabs counts 0 97 -61.0 70.0 44 416 858 905 969
+085315-validated-all n joint zero constant shifts 1261 814 23 12 38 9 51 9 20 9 18 11 13 19 26 35
+085315-validated-all hit 50557 -27 -31
+085315-validated-all miss 42638 7892 7888
+085315-validated-all pass True
+085452-loc-start 2 outside extra rows on same trigger med medabs counts 0 4 -48.5 86.5 7 73 96 115 129
+085452-loc-start 3 outside extra rows on same trigger med medabs counts 0 4 -57.0 78.0 3 62 100 119 132
+085452-loc-start n joint zero constant shifts 172 92 3 1 10 10 7 2 2 0 1 0 1 1 1 0
+085452-loc-start hit 19274 -48 -53
+085452-loc-start miss 22122 -217 -231
+085452-loc-start pass True
+085452-loc-later 2 outside extra rows on same trigger med medabs counts 0 5 -34.0 66.0 22 78 100 110 121
+085452-loc-later 3 outside extra rows on same trigger med medabs counts 0 2 -46.0 63.0 5 83 108 116 124
+085452-loc-later n joint zero constant shifts 159 97 1 0 7 4 1 1 2 0 0 0 0 2 0 0
+085452-loc-later hit 8305532 -103 -110
+085452-loc-later miss 8246917 -259 -269
+085452-loc-later pass True
+085452-loc-all 2 outside extra rows on same trigger med medabs counts 0 9 -40.0 70.0 29 151 196 225 250
+085452-loc-all 3 outside extra rows on same trigger med medabs counts 0 6 -52.0 70.0 8 145 208 235 256
+085452-loc-all n joint zero constant shifts 331 189 4 1 17 14 8 3 4 0 1 0 1 3 1 0
+085452-loc-all hit 19274 -48 -53
+085452-loc-all miss 22122 -217 -231
+085452-loc-all pass True
+085452-validated-start 2 outside extra rows on same trigger med medabs counts 0 7 -36.0 71.0 15 107 131 146 167
+085452-validated-start 3 outside extra rows on same trigger med medabs counts 0 6 -43.0 66.0 15 110 137 153 169
+085452-validated-start n joint zero constant shifts 227 129 2 1 17 4 10 1 2 1 2 0 1 1 1 0
+085452-validated-start hit 19263 -37 -42
+085452-validated-start miss 59570 6448 6441
+085452-validated-start pass True
+085452-validated-later 2 outside extra rows on same trigger med medabs counts 0 15 -23.0 57.0 61 120 133 140 158
+085452-validated-later 3 outside extra rows on same trigger med medabs counts 0 15 -31.0 57.0 33 125 144 148 160
+085452-validated-later n joint zero constant shifts 231 133 1 0 10 0 7 0 5 0 1 0 0 3 1 0
+085452-validated-later hit 8208282 -44 -50
+085452-validated-later miss 8217826 1027 1074
+085452-validated-later pass True
+085452-validated-all 2 outside extra rows on same trigger med medabs counts 0 22 -27.5 65.5 76 227 264 286 325
+085452-validated-all 3 outside extra rows on same trigger med medabs counts 0 21 -35.0 61.5 48 235 281 301 329
+085452-validated-all n joint zero constant shifts 458 262 3 1 27 4 17 1 7 1 3 0 1 4 2 0
+085452-validated-all hit 19263 -37 -42
+085452-validated-all miss 59570 6448 6441
+085452-validated-all pass True
+081356 2 ties lo hi 93 2463 2555
+085315 2 ties lo hi 24 -2032 -2001
+081356 3 ties lo hi 115 2494 2608
+085315 3 ties lo hi 8 -2035 -2028
+081356 oracle 2428 2410 joint 358
+corners hits min max, worst margin 324.0000 359.0000 0.8381
+085315 oracle -2130 -2122 joint 407
+corners hits min max, worst margin 400.0000 404.0000 0.6111
+085452 oracle -2268 -2331 joint 201
+corners hits min max, worst margin 189.0000 193.0000 0.5136
+pooled line, single-column ceilings 933 605 632
+fits [[2463, -2001], [2494, -2028]]
+081356 total complete hit complete_hit 471 471 422 422
+085315 total complete hit complete_hit 870 870 596 596
+085452 total complete hit complete_hit 331 331 189 189
+support True
+train 274 best 0 -30.3712
+fit 0 -12.7122 0.6240 0.0345 const -27.8013
+fit 1 -17.1142 0.1769 -0.1878 const -10.0745
+fit 2 0.6595 0.2091 0.1751 const -0.7026
+fit 3 8.5451 0.6034 0.2403 const -0.4781
+081356 test 344
+lag 0 q05 50 95 count near zero -64.8276 -32.9348 65.2131 2
+raw correlations, median absolute deltas -0.1048 0.1048 0.0155 -0.0155 0.1110 -0.1110 43.3247 35.9710 21.0291 68.2504 21.1494 66.4285
+ols min max mae med le3 -70.2676 27.0079 34.5219 29.5275 0.0552 over10 282
+lag 1 q05 50 95 count near zero -67.5100 -0.3328 77.3332 56
+raw correlations, median absolute deltas -0.0261 0.0261 0.0378 -0.0378 0.0520 -0.0520 23.8551 27.1301 39.3508 45.0802 43.9946 47.9577
+ols min max mae med le3 -29.8552 -4.3142 30.8835 23.2739 0.0494 over10 241
+lag 2 q05 50 95 count near zero -66.0336 -0.1919 74.2010 46
+raw correlations, median absolute deltas 0.0008 -0.0008 0.0712 -0.0712 0.0481 -0.0481 25.7175 28.1557 41.4782 43.6280 46.2681 46.9959
+ols min max mae med le3 -26.0397 29.8139 30.1156 23.2394 0.0901 over10 239
+lag 3 q05 50 95 count near zero -64.5069 -0.1728 77.7776 35
+raw correlations, median absolute deltas 0.0979 -0.0979 0.0706 -0.0706 -0.0491 0.0491 28.0496 32.3298 38.5638 42.6587 47.8341 47.7766
+ols min max mae med le3 -56.3117 66.9912 34.7625 27.3772 0.0552 over10 270
+median 26.4727 14.6150 0.0291 copy 33.9831 19.1494 0.0959 previous 30.7356 11.5671 0.3866
+plus minus 34.5427 29.5375 0.0320 34.1154 29.3648 0.0407
+first miss 91 52.9354 -12.9906
+passed False half False
+085315 test 400
+lag 0 q05 50 95 count near zero -59.8955 -23.5488 84.3993 3
+raw correlations, median absolute deltas -0.0787 0.0787 -0.1374 0.1374 -0.1195 0.1195 34.3266 33.2557 30.4831 66.5605 32.8058 60.9625
+ols min max mae med le3 -43.5893 3.5350 35.2814 25.5962 0.0500 over10 324
+lag 1 q05 50 95 count near zero -62.3203 -9.8699 77.7802 19
+raw correlations, median absolute deltas -0.0193 0.0193 0.0735 -0.0735 0.0793 -0.0793 28.8153 31.2791 37.2511 55.5825 38.0824 55.4131
+ols min max mae med le3 -25.9364 -2.9322 32.4233 27.0064 0.0600 over10 328
+lag 2 q05 50 95 count near zero -68.9429 -14.2907 60.0230 60
+raw correlations, median absolute deltas 0.0104 -0.0104 0.0595 -0.0595 0.0556 -0.0556 26.9032 27.0312 34.4143 60.0713 34.7719 58.3166
+ols min max mae med le3 -19.3034 10.9105 28.8297 20.6423 0.0800 over10 302
+lag 3 q05 50 95 count near zero -70.6763 -14.9253 70.8871 26
+raw correlations, median absolute deltas -0.0754 0.0754 -0.0563 0.0563 -0.0120 0.0120 31.9204 32.4467 34.3810 59.8364 34.7933 57.5646
+ols min max mae med le3 -33.1496 27.2883 36.1429 29.7989 0.0525 over10 332
+median 34.3974 21.4267 0.1825 copy 36.4681 20.3064 0.0925 previous 37.5651 21.9957 0.2600
+plus minus 35.2134 24.5692 0.0300 35.3138 26.5368 0.0450
+first miss 730 -46.7972 -17.6161
+passed False half False
+085452 test 189
+lag 0 q05 50 95 count near zero -68.3934 -54.3061 -2.8365 3
+raw correlations, median absolute deltas 0.1482 -0.1482 0.1824 -0.1824 -0.0068 0.0068 48.4160 46.8765 23.0639 82.7685 21.5707 83.9980
+ols min max mae med le3 -62.8899 14.4153 31.0883 37.5175 0.0688 over10 136
+lag 1 q05 50 95 count near zero -65.8492 -8.2594 57.7153 26
+raw correlations, median absolute deltas 0.1218 -0.1218 0.0870 -0.0870 -0.0953 0.0953 20.8302 18.2856 26.3867 39.5006 29.2778 43.5265
+ols min max mae med le3 -14.6738 -8.2939 25.2923 11.9206 0.1376 over10 116
+lag 2 q05 50 95 count near zero -66.2680 -0.3709 43.5912 60
+raw correlations, median absolute deltas -0.1127 0.1127 -0.1456 0.1456 0.0451 -0.0451 16.7836 14.1679 30.1063 32.9477 31.9375 34.5213
+ols min max mae med le3 -31.3529 9.6214 22.3927 10.4991 0.2169 over10 98
+lag 3 q05 50 95 count near zero -65.2811 -7.2882 77.2213 23
+raw correlations, median absolute deltas 0.0016 -0.0016 0.0447 -0.0447 0.0253 -0.0253 19.1573 18.8306 27.6174 40.4721 28.4250 42.6085
+ols min max mae med le3 -59.1944 34.6106 29.1909 19.1786 0.0476 over10 134
+median 24.5597 27.7078 0.0582 copy 24.2385 23.0310 0.0423 previous 23.2675 7.9695 0.3333
+plus minus 31.7009 39.3992 0.0847 31.4476 39.1408 0.0794
+first miss 1342 -54.1614 -1.0983
+passed False half False
+pooled test 744
+lag 0 q05 50 95 count near zero -60.4721 -25.2117 75.8581 5
+raw correlations, median absolute deltas -0.0817 0.0817 -0.0917 0.0917 -0.0257 0.0257 38.7950 33.8741 25.2935 67.1081 27.9231 64.6591
+ols min max mae med le3 -70.2676 27.0079 34.9303 28.9416 0.0524 over10 606
+lag 1 q05 50 95 count near zero -64.2792 -1.9028 77.6952 75
+raw correlations, median absolute deltas -0.0227 0.0227 0.0623 -0.0623 0.0689 -0.0689 26.7796 29.5220 38.1542 48.4719 41.9224 51.0441
+ols min max mae med le3 -29.8552 -2.9322 31.7113 26.4269 0.0551 over10 569
+lag 2 q05 50 95 count near zero -67.5172 -2.2875 73.7473 106
+raw correlations, median absolute deltas 0.0009 -0.0009 0.0799 -0.0799 0.0666 -0.0666 26.5229 27.6633 37.5057 50.7600 40.9962 51.4943
+ols min max mae med le3 -26.0397 29.8139 29.4243 22.0984 0.0847 over10 541
+lag 3 q05 50 95 count near zero -69.2787 -6.2678 76.6375 61
+raw correlations, median absolute deltas 0.0337 -0.0337 0.0123 -0.0123 -0.0166 0.0166 30.3886 32.4244 36.9239 49.6523 40.6878 51.6803
+ols min max mae med le3 -56.3117 66.9912 35.5046 28.6640 0.0538 over10 602
+median 30.7333 16.5802 0.1116 copy 35.3191 19.6257 0.0941 previous 34.4074 18.5879 0.3185
+plus minus 34.9033 27.9096 0.0309 34.7597 27.9957 0.0430
+first miss 91 52.9354 -12.9906
+passed False half False
+support False
+train 346 best 0 -26.3615
+fit 0 -6.2071 0.5821 0.1133 const -26.7583
+fit 1 -17.2568 0.2296 -0.1202 const -15.1537
+fit 2 -1.6302 0.2498 0.1327 const -0.8510
+fit 3 5.3180 0.7833 0.2214 const -0.9245
+081356 test 383
+lag 0 q05 50 95 count near zero -67.1497 -32.8411 64.3364 2
+raw correlations, median absolute deltas -0.1273 0.1273 -0.0088 0.0088 0.1191 -0.1191 43.4249 36.1390 21.6492 67.6335 21.3056 66.4391
+ols min max mae med le3 -63.5070 38.7033 36.5382 34.1660 0.0157 over10 334
+lag 1 q05 50 95 count near zero -64.9574 -0.0899 76.1021 64
+raw correlations, median absolute deltas 0.0003 -0.0003 0.0592 -0.0592 0.0402 -0.0402 24.2240 28.6903 39.3309 44.6939 44.5369 47.5128
+ols min max mae med le3 -32.6163 -4.8705 31.5884 23.5095 0.0470 over10 302
+lag 2 q05 50 95 count near zero -65.5730 -0.0900 74.1316 54
+raw correlations, median absolute deltas 0.0109 -0.0109 0.0668 -0.0668 0.0342 -0.0342 26.3611 28.0858 41.4407 43.4254 45.3328 46.5321
+ols min max mae med le3 -29.9594 25.7844 29.6300 22.8728 0.0914 over10 265
+lag 3 q05 50 95 count near zero -64.5156 -0.0988 76.7309 39
+raw correlations, median absolute deltas 0.0757 -0.0757 0.0572 -0.0572 -0.0398 0.0398 27.8919 32.6579 39.5056 40.5434 47.7214 47.4369
+ols min max mae med le3 -74.8554 72.4280 35.9078 27.5039 0.0444 over10 302
+median 26.7124 15.9196 0.0235 copy 35.7963 24.1418 0.0809 previous 30.4006 10.5885 0.3838
+plus minus 35.9358 32.2648 0.0157 35.8652 32.1298 0.0235
+first miss 91 52.9354 -9.7065
+passed False half False
+085315 test 612
+lag 0 q05 50 95 count near zero -60.6806 -20.1281 83.8586 12
+raw correlations, median absolute deltas -0.0430 0.0430 -0.1389 0.1389 -0.1305 0.1305 32.5982 33.0327 31.9631 63.6793 35.3690 60.0205
+ols min max mae med le3 -39.3235 8.1357 36.0046 27.6928 0.0490 over10 514
+lag 1 q05 50 95 count near zero -64.6856 -11.8723 82.0151 22
+raw correlations, median absolute deltas 0.0116 -0.0116 0.0614 -0.0614 0.0500 -0.0500 30.2573 32.5036 35.6342 57.7856 35.8815 57.1375
+ols min max mae med le3 -25.5050 -6.7913 33.2416 27.1272 0.0523 over10 492
+lag 2 q05 50 95 count near zero -66.9854 -8.8188 71.1642 82
+raw correlations, median absolute deltas 0.0038 -0.0038 0.0499 -0.0499 0.0422 -0.0422 27.6843 29.7924 36.6365 56.3005 37.5087 55.5030
+ols min max mae med le3 -20.8852 7.4875 30.7186 22.4420 0.0735 over10 475
+lag 3 q05 50 95 count near zero -67.6364 -13.1705 70.4556 53
+raw correlations, median absolute deltas -0.0503 0.0503 -0.0328 0.0328 0.0002 -0.0002 28.8900 31.0927 34.9341 60.2605 34.3322 57.2028
+ols min max mae med le3 -43.3809 25.9511 34.2025 26.4521 0.0523 over10 502
+median 35.2217 24.6870 0.1650 copy 36.4765 23.3349 0.1176 previous 43.1099 31.6711 0.1879
+plus minus 35.7685 27.5373 0.0310 36.0033 28.3049 0.0425
+first miss 730 -46.7972 -14.0823
+passed False half False
+085452 test 331
+lag 0 q05 50 95 count near zero -66.2438 -26.8142 30.3371 12
+raw correlations, median absolute deltas 0.0890 -0.0890 0.0856 -0.0856 -0.0381 0.0381 38.6064 39.4381 23.0566 60.8022 23.6616 62.1656
+ols min max mae med le3 -60.5520 21.9031 32.9427 36.8652 0.0514 over10 266
+lag 1 q05 50 95 count near zero -68.0971 -10.8912 64.3402 37
+raw correlations, median absolute deltas 0.1217 -0.1217 0.0745 -0.0745 -0.0862 0.0862 21.9910 21.5148 24.9934 40.9028 28.1725 45.0483
+ols min max mae med le3 -27.2432 -5.4155 26.8512 14.2312 0.1239 over10 212
+lag 2 q05 50 95 count near zero -66.6807 -0.6223 52.1377 93
+raw correlations, median absolute deltas -0.0636 0.0636 -0.0413 0.0413 0.0747 -0.0747 19.1893 14.7051 29.4955 33.2483 32.2659 35.3065
+ols min max mae med le3 -32.7609 10.0483 24.0461 11.6145 0.1420 over10 175
+lag 3 q05 50 95 count near zero -65.2188 -6.2819 70.8448 49
+raw correlations, median absolute deltas 0.0030 -0.0030 0.0432 -0.0432 0.0011 -0.0011 19.4758 18.8306 27.3437 39.4760 29.1116 42.0934
+ols min max mae med le3 -74.2152 42.8302 29.1330 18.2084 0.0937 over10 231
+median 26.3391 28.1287 0.0755 copy 26.8214 24.3932 0.0876 previous 32.9514 32.4926 0.2477
+plus minus 33.2809 37.2030 0.0665 33.5573 37.3473 0.0634
+first miss 1342 -54.1614 2.8812
+passed False half False
+pooled test 995
+lag 0 q05 50 95 count near zero -62.5863 -23.1475 77.5134 14
+raw correlations, median absolute deltas -0.0765 0.0765 -0.1129 0.1129 -0.0463 0.0463 37.9757 33.6997 28.3502 65.9272 30.5731 63.0548
+ols min max mae med le3 -63.5070 38.7033 36.2100 31.2064 0.0362 over10 848
+lag 1 q05 50 95 count near zero -64.9473 -5.2090 80.7667 86
+raw correlations, median absolute deltas 0.0039 -0.0039 0.0674 -0.0674 0.0516 -0.0516 28.2568 31.1791 36.6097 50.1973 40.4030 51.7448
+ols min max mae med le3 -32.6163 -4.8705 32.6052 25.8681 0.0503 over10 794
+lag 2 q05 50 95 count near zero -66.4016 -1.6516 73.9268 136
+raw correlations, median absolute deltas 0.0065 -0.0065 0.0667 -0.0667 0.0484 -0.0484 26.8542 28.8268 38.2705 49.5078 41.8060 49.9073
+ols min max mae med le3 -29.9594 25.7844 30.2996 22.5330 0.0804 over10 740
+lag 3 q05 50 95 count near zero -66.8823 -6.0574 73.8740 92
+raw correlations, median absolute deltas 0.0228 -0.0228 0.0137 -0.0137 -0.0042 0.0042 28.5601 31.8424 36.6907 50.6822 39.7111 51.8455
+ols min max mae med le3 -74.8554 72.4280 34.8589 26.9202 0.0492 over10 804
+median 31.9463 18.3675 0.1106 copy 36.2147 23.5702 0.1035 previous 38.2178 24.7588 0.2633
+plus minus 35.8329 30.0419 0.0251 35.9501 30.1544 0.0352
+first miss 91 52.9354 -9.7065
+passed False half False
+081356 excluded 0
+081356 named 0 n groups 344 1 median scores 0.6426 0.5497 0.5423
+wins, rate, median difference 253.0000 0.7355 0.0714 near and nonwins 0 0
+wins, rate, median difference 270.0000 0.7849 0.0711 near and nonwins 0 0
+beats both 212
+081356 named 1 n groups 297 6 median scores 0.6435 0.5714 0.5669
+wins, rate, median difference 213.0000 0.7172 0.0525 near and nonwins 0 0
+wins, rate, median difference 219.0000 0.7374 0.0558 near and nonwins 0 0
+beats both 171
+named lag MAE original previous next 32.5536 32.8526 33.0626
+085315 excluded 0
+085315 named 0 n groups 400 1 median scores 0.6528 0.5473 0.5515
+wins, rate, median difference 302.0000 0.7550 0.0695 near and nonwins 1 1
+wins, rate, median difference 289.0000 0.7225 0.0666 near and nonwins 1 0
+beats both 241
+085452 excluded 0
+085452 named 0 n groups 189 1 median scores 0.7023 0.5790 0.5746
+wins, rate, median difference 155.0000 0.8201 0.1007 near and nonwins 0 0
+wins, rate, median difference 155.0000 0.8201 0.1090 near and nonwins 0 0
+beats both 136
+085452 named 1 n groups 156 5 median scores 0.7052 0.6077 0.6040
+wins, rate, median difference 123.0000 0.7885 0.0821 near and nonwins 0 0
+wins, rate, median difference 117.0000 0.7500 0.0924 near and nonwins 0 0
+beats both 100
+named lag MAE original previous next 30.6792 30.9282 31.0335
+loc 128 081356 383 hits min max 324 359 min margin count 321
+loc 128 085315 612 hits min max 400 405 min margin count 374
+loc 128 085452 331 hits min max 188 193 min margin count 170
+pass all three 2053440 of 2053440
+loc 64 081356 383 hits min max 0 342 min margin count -1
+loc 64 085315 612 hits min max 88 266 min margin count 73
+loc 64 085452 331 hits min max 124 161 min margin count 116
+pass all three 0 of 2053440
+validated 128 081356 698 hits min max 443 508 min margin count 437
+validated 128 085315 928 hits min max 572 575 min margin count 527
+validated 128 085452 458 hits min max 261 263 min margin count 234
+pass all three 2053440 of 2053440

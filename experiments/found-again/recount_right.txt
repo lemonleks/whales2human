@@ -1,0 +1,9 @@
+version 3: voted places 290 of 739 = 39.2, faint 62 of 339 = 18.3, Gulf of Maine 21 of 78 = 26.9
+  distance: 73 whales, learned within a factor of 1.5 68.5, always 2.31 km 69.9
+version 4: voted places 427 of 739 = 57.8, faint 155 of 339 = 45.7, Gulf of Maine 29 of 78 = 37.2; as reliable as version 3 (limit -1.59): 419 = 56.7
+  distance: 97 whales, learned within a factor of 1.5 69.1, always 2.31 km 68.0
+mended: voted places 451 of 739 = 61.0, faint 164 of 339 = 48.4, Gulf of Maine 29 of 78 = 37.2; as reliable as version 3 (limit -1.80): 451 = 61.0
+  distance: 102 whales, learned within a factor of 1.5 70.6, always 2.31 km 65.7
+T-4255: 865 of 2187 = 39.6; fewer than 15 clicks 84 of 309 = 27.2, 60 or more 263 of 495 = 53.1; under 50 ms 76 of 310 = 24.5, 200 ms or more 296 of 562 = 52.7
+  without help, minutes with one whale: 328, a line in 248, the right whale's in 146
+  without help, minutes with one or more: 727, a line in 606, the right whale's in 277

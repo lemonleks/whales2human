@@ -1,0 +1,3202 @@
+{
+ "draws": 200,
+ "seed": 20270101,
+ "studies": {
+  "T-5001": {
+   "folder": "partner-click-count-convergence",
+   "not_reproduced": [],
+   "numbers_compared": 549,
+   "published": {
+    "headline": {
+     "beta_conv": [
+      0.0659397719993989,
+      0.11888111888111888,
+      [
+       -0.01968904087769621,
+       0.18762693913637613
+      ]
+     ]
+    },
+    "conditions": {
+     "beta>0": true,
+     "CI low>0": false,
+     "p<.025": false,
+     "LODO gain>0": false,
+     "drop both beta>0": true,
+     "drop both p<.05": false,
+     "drop second tag beta>0": true,
+     "drop second tag p<.05": false
+    },
+    "also": {
+     "lodo_delta_mse": -0.01060561956472786,
+     "scored": 244
+    }
+   },
+   "repairs": {
+    "s19a-click-twice": {
+     "rows_touched": 51,
+     "verdict_class": "moves",
+     "numbers_moved": 334,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "beta_conv": [
+       0.06850210943819998,
+       0.10989010989010989,
+       [
+        -0.013334903811172735,
+        0.19252174870587196
+       ]
+      ]
+     },
+     "conditions": {
+      "beta>0": true,
+      "CI low>0": false,
+      "p<.025": false,
+      "LODO gain>0": false,
+      "drop both beta>0": true,
+      "drop both p<.05": false,
+      "drop second tag beta>0": true,
+      "drop second tag p<.05": false
+     },
+     "also": {
+      "lodo_delta_mse": -0.00010511698308790878,
+      "scored": 244
+     },
+     "control": {
+      "beta_conv": {
+       "range": [
+        0.017931421347117702,
+        0.1414810822926896
+       ],
+       "outside": false
+      }
+     }
+    },
+    "s19a-joined-codas": {
+     "rows_touched": 24,
+     "verdict_class": "crosses",
+     "numbers_moved": 374,
+     "flipped": [
+      "CI low>0",
+      "LODO gain>0"
+     ],
+     "sign_changed": [],
+     "headline": {
+      "beta_conv": [
+       0.05351120293606978,
+       0.12487512487512488,
+       [
+        0.0028440247135361027,
+        0.17384641300227532
+       ]
+      ]
+     },
+     "conditions": {
+      "beta>0": true,
+      "CI low>0": true,
+      "p<.025": false,
+      "LODO gain>0": true,
+      "drop both beta>0": true,
+      "drop both p<.05": false,
+      "drop second tag beta>0": true,
+      "drop second tag p<.05": false
+     },
+     "also": {
+      "lodo_delta_mse": 0.012184278721823018,
+      "scored": 247
+     },
+     "control": {
+      "beta_conv": {
+       "range": [
+        0.03991732877707865,
+        0.08901336957527613
+       ],
+       "outside": false
+      }
+     }
+    },
+    "s19a-joined-codas (2)": {
+     "rows_touched": 24,
+     "verdict_class": "crosses",
+     "numbers_moved": 373,
+     "flipped": [
+      "LODO gain>0"
+     ],
+     "sign_changed": [],
+     "headline": {
+      "beta_conv": [
+       0.06280955530322155,
+       0.10789210789210789,
+       [
+        -0.00995149972843992,
+        0.17194866802774858
+       ]
+      ]
+     },
+     "conditions": {
+      "beta>0": true,
+      "CI low>0": false,
+      "p<.025": false,
+      "LODO gain>0": true,
+      "drop both beta>0": true,
+      "drop both p<.05": false,
+      "drop second tag beta>0": true,
+      "drop second tag p<.05": false
+     },
+     "also": {
+      "lodo_delta_mse": 0.005626859275540064,
+      "scored": 246
+     },
+     "control": {
+      "beta_conv": {
+       "range": [
+        0.03991732877707865,
+        0.08901336957527613
+       ],
+       "outside": false
+      }
+     }
+    },
+    "dialogue-lost-clicks": {
+     "rows_touched": 2,
+     "verdict_class": "nothing",
+     "numbers_moved": 0,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "beta_conv": [
+       0.0659397719993989,
+       0.11888111888111888,
+       [
+        -0.01968904087769621,
+        0.18762693913637613
+       ]
+      ]
+     },
+     "conditions": {
+      "beta>0": true,
+      "CI low>0": false,
+      "p<.025": false,
+      "LODO gain>0": false,
+      "drop both beta>0": true,
+      "drop both p<.05": false,
+      "drop second tag beta>0": true,
+      "drop second tag p<.05": false
+     },
+     "also": {
+      "lodo_delta_mse": -0.01060561956472786,
+      "scored": 244
+     },
+     "control": {
+      "beta_conv": {
+       "range": [
+        0.06493608952587926,
+        0.06805462870151181
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-two-dates": {
+     "rows_touched": 0,
+     "verdict_class": "nothing",
+     "numbers_moved": 0,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "beta_conv": [
+       0.0659397719993989,
+       0.11888111888111888,
+       [
+        -0.01968904087769621,
+        0.18762693913637613
+       ]
+      ]
+     },
+     "conditions": {
+      "beta>0": true,
+      "CI low>0": false,
+      "p<.025": false,
+      "LODO gain>0": false,
+      "drop both beta>0": true,
+      "drop both p<.05": false,
+      "drop second tag beta>0": true,
+      "drop second tag p<.05": false
+     },
+     "also": {
+      "lodo_delta_mse": -0.01060561956472786,
+      "scored": 244
+     }
+    },
+    "coda-second-tag": {
+     "rows_touched": 454,
+     "verdict_class": "moves",
+     "numbers_moved": 254,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "beta_conv": [
+       0.06957049929752276,
+       0.13486513486513488,
+       [
+        -0.02025407137643201,
+        0.19550693050929946
+       ]
+      ]
+     },
+     "conditions": {
+      "beta>0": true,
+      "CI low>0": false,
+      "p<.025": false,
+      "LODO gain>0": false,
+      "drop both beta>0": true,
+      "drop both p<.05": false,
+      "drop second tag beta>0": true,
+      "drop second tag p<.05": false
+     },
+     "also": {
+      "lodo_delta_mse": -0.011480209769991864,
+      "scored": 231
+     },
+     "control": {
+      "beta_conv": {
+       "range": [
+        -0.058435579481664654,
+        0.22620921135720665
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-second-tag (2)": {
+     "rows_touched": 454,
+     "verdict_class": "moves",
+     "numbers_moved": 360,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "beta_conv": [
+       0.06753650932560559,
+       0.11688311688311688,
+       [
+        -0.02065323015005132,
+        0.1943041714799445
+       ]
+      ]
+     },
+     "conditions": {
+      "beta>0": true,
+      "CI low>0": false,
+      "p<.025": false,
+      "LODO gain>0": false,
+      "drop both beta>0": true,
+      "drop both p<.05": false,
+      "drop second tag beta>0": true,
+      "drop second tag p<.05": false
+     },
+     "also": {
+      "lodo_delta_mse": -0.010996046451405554,
+      "scored": 228
+     },
+     "control": {
+      "beta_conv": {
+       "range": [
+        -0.058435579481664654,
+        0.22620921135720665
+       ],
+       "outside": false
+      }
+     }
+    },
+    "s19a-hour-early": {
+     "rows_touched": 0,
+     "verdict_class": "nothing",
+     "numbers_moved": 0,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "beta_conv": [
+       0.0659397719993989,
+       0.11888111888111888,
+       [
+        -0.01968904087769621,
+        0.18762693913637613
+       ]
+      ]
+     },
+     "conditions": {
+      "beta>0": true,
+      "CI low>0": false,
+      "p<.025": false,
+      "LODO gain>0": false,
+      "drop both beta>0": true,
+      "drop both p<.05": false,
+      "drop second tag beta>0": true,
+      "drop second tag p<.05": false
+     },
+     "also": {
+      "lodo_delta_mse": -0.01060561956472786,
+      "scored": 244
+     }
+    },
+    "coda-two-wearers": {
+     "rows_touched": 102,
+     "verdict_class": "moves",
+     "numbers_moved": 235,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "beta_conv": [
+       0.06593960543232219,
+       0.13986013986013987,
+       [
+        -0.019702799474715895,
+        0.18762693577406356
+       ]
+      ]
+     },
+     "conditions": {
+      "beta>0": true,
+      "CI low>0": false,
+      "p<.025": false,
+      "LODO gain>0": false,
+      "drop both beta>0": true,
+      "drop both p<.05": false,
+      "drop second tag beta>0": true,
+      "drop second tag p<.05": false
+     },
+     "also": {
+      "lodo_delta_mse": -0.010919035664693062,
+      "scored": 243
+     },
+     "control": {
+      "beta_conv": {
+       "range": [
+        0.0031582246587968355,
+        0.23277551199526375
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-two-wearers (2)": {
+     "rows_touched": 102,
+     "verdict_class": "moves",
+     "numbers_moved": 234,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "beta_conv": [
+       0.06593960543232219,
+       0.13986013986013987,
+       [
+        -0.019702799474715895,
+        0.18762693577406356
+       ]
+      ]
+     },
+     "conditions": {
+      "beta>0": true,
+      "CI low>0": false,
+      "p<.025": false,
+      "LODO gain>0": false,
+      "drop both beta>0": true,
+      "drop both p<.05": false,
+      "drop second tag beta>0": true,
+      "drop second tag p<.05": false
+     },
+     "also": {
+      "lodo_delta_mse": -0.010919035664693062,
+      "scored": 243
+     },
+     "control": {
+      "beta_conv": {
+       "range": [
+        0.0031582246587968355,
+        0.23277551199526375
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-after-tag-off": {
+     "rows_touched": 59,
+     "verdict_class": "moves",
+     "numbers_moved": 6,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "beta_conv": [
+       0.0659397719993989,
+       0.11888111888111888,
+       [
+        -0.01968904087769621,
+        0.18762693913637613
+       ]
+      ]
+     },
+     "conditions": {
+      "beta>0": true,
+      "CI low>0": false,
+      "p<.025": false,
+      "LODO gain>0": false,
+      "drop both beta>0": true,
+      "drop both p<.05": false,
+      "drop second tag beta>0": true,
+      "drop second tag p<.05": false
+     },
+     "also": {
+      "lodo_delta_mse": -0.01060561956472786,
+      "scored": 244
+     },
+     "control": {
+      "beta_conv": {
+       "range": [
+        0.019398429695986832,
+        0.15964276816121697
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-after-tag-off (2)": {
+     "rows_touched": 59,
+     "verdict_class": "nothing",
+     "numbers_moved": 0,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "beta_conv": [
+       0.0659397719993989,
+       0.11888111888111888,
+       [
+        -0.01968904087769621,
+        0.18762693913637613
+       ]
+      ]
+     },
+     "conditions": {
+      "beta>0": true,
+      "CI low>0": false,
+      "p<.025": false,
+      "LODO gain>0": false,
+      "drop both beta>0": true,
+      "drop both p<.05": false,
+      "drop second tag beta>0": true,
+      "drop second tag p<.05": false
+     },
+     "also": {
+      "lodo_delta_mse": -0.01060561956472786,
+      "scored": 244
+     },
+     "control": {
+      "beta_conv": {
+       "range": [
+        0.019398429695986832,
+        0.15964276816121697
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-numbers-restart": {
+     "rows_touched": 0,
+     "verdict_class": "nothing",
+     "numbers_moved": 0,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "beta_conv": [
+       0.0659397719993989,
+       0.11888111888111888,
+       [
+        -0.01968904087769621,
+        0.18762693913637613
+       ]
+      ]
+     },
+     "conditions": {
+      "beta>0": true,
+      "CI low>0": false,
+      "p<.025": false,
+      "LODO gain>0": false,
+      "drop both beta>0": true,
+      "drop both p<.05": false,
+      "drop second tag beta>0": true,
+      "drop second tag p<.05": false
+     },
+     "also": {
+      "lodo_delta_mse": -0.01060561956472786,
+      "scored": 244
+     }
+    },
+    "all": {
+     "rows_touched": 627,
+     "verdict_class": "crosses",
+     "numbers_moved": 392,
+     "flipped": [
+      "CI low>0",
+      "LODO gain>0"
+     ],
+     "sign_changed": [],
+     "headline": {
+      "beta_conv": [
+       0.05706708017776337,
+       0.12787212787212787,
+       [
+        0.002455477052479804,
+        0.18531373598963194
+       ]
+      ]
+     },
+     "conditions": {
+      "beta>0": true,
+      "CI low>0": true,
+      "p<.025": false,
+      "LODO gain>0": true,
+      "drop both beta>0": true,
+      "drop both p<.05": false,
+      "drop second tag beta>0": true,
+      "drop second tag p<.05": false
+     },
+     "also": {
+      "lodo_delta_mse": 0.013415482723906674,
+      "scored": 233
+     },
+     "control": {
+      "beta_conv": {
+       "range": [
+        -0.06611838227486949,
+        0.2105779877751925
+       ],
+       "outside": false
+      }
+     },
+     "post_hoc_control_removed": {
+      "rows_removed": 564,
+      "ranges": {
+       "beta_conv": {
+        "range": [
+         -0.06297159730772305,
+         0.20415443731669428
+        ],
+        "outside": false
+       }
+      }
+     }
+    }
+   }
+  },
+  "T-4571": {
+   "folder": "partner-bout-termination",
+   "not_reproduced": [],
+   "numbers_compared": 60,
+   "published": {
+    "headline": {
+     "ln_dur_partner": [
+      -0.00036214995580048133,
+      0.986013986013986,
+      [
+       -0.04205768172419371,
+       0.08824859813311342
+      ]
+     ],
+     "type_match": [
+      -0.00389926739344078,
+      0.8241758241758241,
+      [
+       -0.037146447159593296,
+       0.061423303936158254
+      ]
+     ]
+    },
+    "conditions": {
+     "ln_dur_partner CI excl 0": false,
+     "ln_dur_partner p<.025": false,
+     "ln_dur_partner LODO sign": false,
+     "type_match CI excl 0": false,
+     "type_match p<.025": false,
+     "type_match LODO sign": false
+    },
+    "also": {
+     "ln_dur_partner n": 729,
+     "type_match n": 729
+    }
+   },
+   "repairs": {
+    "s19a-click-twice": {
+     "rows_touched": 54,
+     "verdict_class": "moves",
+     "numbers_moved": 42,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "ln_dur_partner": [
+       -0.000361376127130167,
+       0.986013986013986,
+       [
+        -0.042057441762019594,
+        0.08825125000011129
+       ]
+      ],
+      "type_match": [
+       -0.005210484173707617,
+       0.8051948051948052,
+       [
+        -0.03981155691618898,
+        0.06547530955966
+       ]
+      ]
+     },
+     "conditions": {
+      "ln_dur_partner CI excl 0": false,
+      "ln_dur_partner p<.025": false,
+      "ln_dur_partner LODO sign": false,
+      "type_match CI excl 0": false,
+      "type_match p<.025": false,
+      "type_match LODO sign": false
+     },
+     "also": {
+      "ln_dur_partner n": 729,
+      "type_match n": 728
+     },
+     "control": {
+      "ln_dur_partner": {
+       "range": [
+        -0.008480018412512436,
+        0.0064581324873584445
+       ],
+       "outside": false
+      },
+      "type_match": {
+       "range": [
+        -0.010844982918752653,
+        0.0023209997631516836
+       ],
+       "outside": false
+      }
+     }
+    },
+    "s19a-joined-codas": {
+     "rows_touched": 24,
+     "verdict_class": "crosses",
+     "numbers_moved": 46,
+     "flipped": [],
+     "sign_changed": [
+      "ln_dur_partner"
+     ],
+     "headline": {
+      "ln_dur_partner": [
+       0.002326335511241997,
+       0.9010989010989011,
+       [
+        -0.04256939226282812,
+        0.09376766334737877
+       ]
+      ],
+      "type_match": [
+       -0.003972458770937608,
+       0.8561438561438561,
+       [
+        -0.037090445852423534,
+        0.0615721868739966
+       ]
+      ]
+     },
+     "conditions": {
+      "ln_dur_partner CI excl 0": false,
+      "ln_dur_partner p<.025": false,
+      "ln_dur_partner LODO sign": false,
+      "type_match CI excl 0": false,
+      "type_match p<.025": false,
+      "type_match LODO sign": false
+     },
+     "also": {
+      "ln_dur_partner n": 733,
+      "type_match n": 733
+     },
+     "control": {
+      "ln_dur_partner": {
+       "range": [
+        -0.0047777394770292195,
+        0.005760269556756498
+       ],
+       "outside": false
+      },
+      "type_match": {
+       "range": [
+        -0.008405904741071144,
+        0.0006646121911907572
+       ],
+       "outside": false
+      }
+     }
+    },
+    "s19a-joined-codas (2)": {
+     "rows_touched": 24,
+     "verdict_class": "crosses",
+     "numbers_moved": 46,
+     "flipped": [],
+     "sign_changed": [
+      "ln_dur_partner"
+     ],
+     "headline": {
+      "ln_dur_partner": [
+       0.0012903707712355163,
+       0.949050949050949,
+       [
+        -0.04238672832003481,
+        0.09298097860802836
+       ]
+      ],
+      "type_match": [
+       -0.005082790589529018,
+       0.8041958041958042,
+       [
+        -0.038782361019895,
+        0.06117899173278009
+       ]
+      ]
+     },
+     "conditions": {
+      "ln_dur_partner CI excl 0": false,
+      "ln_dur_partner p<.025": false,
+      "ln_dur_partner LODO sign": false,
+      "type_match CI excl 0": false,
+      "type_match p<.025": false,
+      "type_match LODO sign": false
+     },
+     "also": {
+      "ln_dur_partner n": 721,
+      "type_match n": 721
+     },
+     "control": {
+      "ln_dur_partner": {
+       "range": [
+        -0.0047777394770292195,
+        0.005760269556756498
+       ],
+       "outside": false
+      },
+      "type_match": {
+       "range": [
+        -0.008405904741071144,
+        0.0006646121911907572
+       ],
+       "outside": false
+      }
+     }
+    },
+    "dialogue-lost-clicks": {
+     "rows_touched": 2,
+     "verdict_class": "moves",
+     "numbers_moved": 18,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "ln_dur_partner": [
+       -0.0004654100751554762,
+       0.981018981018981,
+       [
+        -0.04220237033608407,
+        0.08824859813311342
+       ]
+      ],
+      "type_match": [
+       -0.00389926739344078,
+       0.8241758241758241,
+       [
+        -0.037146447159593296,
+        0.061423303936158254
+       ]
+      ]
+     },
+     "conditions": {
+      "ln_dur_partner CI excl 0": false,
+      "ln_dur_partner p<.025": false,
+      "ln_dur_partner LODO sign": false,
+      "type_match CI excl 0": false,
+      "type_match p<.025": false,
+      "type_match LODO sign": false
+     },
+     "also": {
+      "ln_dur_partner n": 729,
+      "type_match n": 729
+     },
+     "control": {
+      "ln_dur_partner": {
+       "range": [
+        -0.0010793074968778091,
+        0.00047831784801101825
+       ],
+       "outside": false
+      },
+      "type_match": {
+       "range": [
+        -0.004267982580361015,
+        -0.0033204310062480086
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-two-dates": {
+     "rows_touched": 0,
+     "verdict_class": "nothing",
+     "numbers_moved": 0,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "ln_dur_partner": [
+       -0.00036214995580048133,
+       0.986013986013986,
+       [
+        -0.04205768172419371,
+        0.08824859813311342
+       ]
+      ],
+      "type_match": [
+       -0.00389926739344078,
+       0.8241758241758241,
+       [
+        -0.037146447159593296,
+        0.061423303936158254
+       ]
+      ]
+     },
+     "conditions": {
+      "ln_dur_partner CI excl 0": false,
+      "ln_dur_partner p<.025": false,
+      "ln_dur_partner LODO sign": false,
+      "type_match CI excl 0": false,
+      "type_match p<.025": false,
+      "type_match LODO sign": false
+     },
+     "also": {
+      "ln_dur_partner n": 729,
+      "type_match n": 729
+     }
+    },
+    "coda-second-tag": {
+     "rows_touched": 454,
+     "verdict_class": "moves",
+     "numbers_moved": 36,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "ln_dur_partner": [
+       -0.00031940053673680047,
+       0.987012987012987,
+       [
+        -0.04201722389174359,
+        0.08825024875825689
+       ]
+      ],
+      "type_match": [
+       -0.003897011684811497,
+       0.8241758241758241,
+       [
+        -0.037146447159593296,
+        0.061423303936158254
+       ]
+      ]
+     },
+     "conditions": {
+      "ln_dur_partner CI excl 0": false,
+      "ln_dur_partner p<.025": false,
+      "ln_dur_partner LODO sign": false,
+      "type_match CI excl 0": false,
+      "type_match p<.025": false,
+      "type_match LODO sign": false
+     },
+     "also": {
+      "ln_dur_partner n": 729,
+      "type_match n": 729
+     },
+     "control": {
+      "ln_dur_partner": {
+       "range": [
+        -0.022479590645752664,
+        0.02272974420999535
+       ],
+       "outside": false
+      },
+      "type_match": {
+       "range": [
+        -0.02524120752952411,
+        0.014048376152784843
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-second-tag (2)": {
+     "rows_touched": 454,
+     "verdict_class": "crosses",
+     "numbers_moved": 46,
+     "flipped": [],
+     "sign_changed": [
+      "type_match"
+     ],
+     "headline": {
+      "ln_dur_partner": [
+       -0.009142810050959233,
+       0.6803196803196803,
+       [
+        -0.044737674137259736,
+        0.07261959690651831
+       ]
+      ],
+      "type_match": [
+       0.0008109395426516672,
+       0.9690309690309691,
+       [
+        -0.02987996418615119,
+        0.06837919124390712
+       ]
+      ]
+     },
+     "conditions": {
+      "ln_dur_partner CI excl 0": false,
+      "ln_dur_partner p<.025": false,
+      "ln_dur_partner LODO sign": false,
+      "type_match CI excl 0": false,
+      "type_match p<.025": false,
+      "type_match LODO sign": false
+     },
+     "also": {
+      "ln_dur_partner n": 732,
+      "type_match n": 732
+     },
+     "control": {
+      "ln_dur_partner": {
+       "range": [
+        -0.022479590645752664,
+        0.02272974420999535
+       ],
+       "outside": false
+      },
+      "type_match": {
+       "range": [
+        -0.02524120752952411,
+        0.014048376152784843
+       ],
+       "outside": false
+      }
+     }
+    },
+    "s19a-hour-early": {
+     "rows_touched": 0,
+     "verdict_class": "nothing",
+     "numbers_moved": 0,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "ln_dur_partner": [
+       -0.00036214995580048133,
+       0.986013986013986,
+       [
+        -0.04205768172419371,
+        0.08824859813311342
+       ]
+      ],
+      "type_match": [
+       -0.00389926739344078,
+       0.8241758241758241,
+       [
+        -0.037146447159593296,
+        0.061423303936158254
+       ]
+      ]
+     },
+     "conditions": {
+      "ln_dur_partner CI excl 0": false,
+      "ln_dur_partner p<.025": false,
+      "ln_dur_partner LODO sign": false,
+      "type_match CI excl 0": false,
+      "type_match p<.025": false,
+      "type_match LODO sign": false
+     },
+     "also": {
+      "ln_dur_partner n": 729,
+      "type_match n": 729
+     }
+    },
+    "coda-two-wearers": {
+     "rows_touched": 102,
+     "verdict_class": "moves",
+     "numbers_moved": 44,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "ln_dur_partner": [
+       -0.0004029513666227671,
+       0.9820179820179821,
+       [
+        -0.04229560723321366,
+        0.08924815996748481
+       ]
+      ],
+      "type_match": [
+       -0.003982808946531847,
+       0.8231768231768232,
+       [
+        -0.03744656802332476,
+        0.061551586385772974
+       ]
+      ]
+     },
+     "conditions": {
+      "ln_dur_partner CI excl 0": false,
+      "ln_dur_partner p<.025": false,
+      "ln_dur_partner LODO sign": false,
+      "type_match CI excl 0": false,
+      "type_match p<.025": false,
+      "type_match LODO sign": false
+     },
+     "also": {
+      "ln_dur_partner n": 725,
+      "type_match n": 725
+     },
+     "control": {
+      "ln_dur_partner": {
+       "range": [
+        -0.010767334543512799,
+        0.00994130924823918
+       ],
+       "outside": false
+      },
+      "type_match": {
+       "range": [
+        -0.016170752817060593,
+        0.0038988830227578977
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-two-wearers (2)": {
+     "rows_touched": 102,
+     "verdict_class": "moves",
+     "numbers_moved": 44,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "ln_dur_partner": [
+       -0.0004029513666227671,
+       0.9820179820179821,
+       [
+        -0.04229560723321366,
+        0.08924815996748481
+       ]
+      ],
+      "type_match": [
+       -0.003982808946531847,
+       0.8231768231768232,
+       [
+        -0.03744656802332476,
+        0.061551586385772974
+       ]
+      ]
+     },
+     "conditions": {
+      "ln_dur_partner CI excl 0": false,
+      "ln_dur_partner p<.025": false,
+      "ln_dur_partner LODO sign": false,
+      "type_match CI excl 0": false,
+      "type_match p<.025": false,
+      "type_match LODO sign": false
+     },
+     "also": {
+      "ln_dur_partner n": 725,
+      "type_match n": 725
+     },
+     "control": {
+      "ln_dur_partner": {
+       "range": [
+        -0.010767334543512799,
+        0.00994130924823918
+       ],
+       "outside": false
+      },
+      "type_match": {
+       "range": [
+        -0.016170752817060593,
+        0.0038988830227578977
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-after-tag-off": {
+     "rows_touched": 59,
+     "verdict_class": "crosses",
+     "numbers_moved": 45,
+     "flipped": [
+      "type_match LODO sign"
+     ],
+     "sign_changed": [],
+     "headline": {
+      "ln_dur_partner": [
+       -0.003839424522375835,
+       0.8671328671328671,
+       [
+        -0.04626103900848759,
+        0.08878963595345772
+       ]
+      ],
+      "type_match": [
+       -0.009944930062986164,
+       0.6433566433566433,
+       [
+        -0.046679345804673714,
+        0.04768125043289617
+       ]
+      ]
+     },
+     "conditions": {
+      "ln_dur_partner CI excl 0": false,
+      "ln_dur_partner p<.025": false,
+      "ln_dur_partner LODO sign": false,
+      "type_match CI excl 0": false,
+      "type_match p<.025": false,
+      "type_match LODO sign": true
+     },
+     "also": {
+      "ln_dur_partner n": 719,
+      "type_match n": 719
+     },
+     "control": {
+      "ln_dur_partner": {
+       "range": [
+        -0.006931696281968804,
+        0.008077912768517355
+       ],
+       "outside": false
+      },
+      "type_match": {
+       "range": [
+        -0.01109696150962642,
+        0.0024000031392921927
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-after-tag-off (2)": {
+     "rows_touched": 59,
+     "verdict_class": "moves",
+     "numbers_moved": 42,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "ln_dur_partner": [
+       -0.004308213992317729,
+       0.8401598401598401,
+       [
+        -0.04541536699109675,
+        0.0870371002659682
+       ]
+      ],
+      "type_match": [
+       -0.009891249383128277,
+       0.6183816183816184,
+       [
+        -0.04616325345337549,
+        0.04861950990946054
+       ]
+      ]
+     },
+     "conditions": {
+      "ln_dur_partner CI excl 0": false,
+      "ln_dur_partner p<.025": false,
+      "ln_dur_partner LODO sign": false,
+      "type_match CI excl 0": false,
+      "type_match p<.025": false,
+      "type_match LODO sign": false
+     },
+     "also": {
+      "ln_dur_partner n": 729,
+      "type_match n": 729
+     },
+     "control": {
+      "ln_dur_partner": {
+       "range": [
+        -0.006931696281968804,
+        0.008077912768517355
+       ],
+       "outside": false
+      },
+      "type_match": {
+       "range": [
+        -0.01109696150962642,
+        0.0024000031392921927
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-numbers-restart": {
+     "rows_touched": 0,
+     "verdict_class": "nothing",
+     "numbers_moved": 0,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "ln_dur_partner": [
+       -0.00036214995580048133,
+       0.986013986013986,
+       [
+        -0.04205768172419371,
+        0.08824859813311342
+       ]
+      ],
+      "type_match": [
+       -0.00389926739344078,
+       0.8241758241758241,
+       [
+        -0.037146447159593296,
+        0.061423303936158254
+       ]
+      ]
+     },
+     "conditions": {
+      "ln_dur_partner CI excl 0": false,
+      "ln_dur_partner p<.025": false,
+      "ln_dur_partner LODO sign": false,
+      "type_match CI excl 0": false,
+      "type_match p<.025": false,
+      "type_match LODO sign": false
+     },
+     "also": {
+      "ln_dur_partner n": 729,
+      "type_match n": 729
+     }
+    },
+    "all": {
+     "rows_touched": 628,
+     "verdict_class": "moves",
+     "numbers_moved": 46,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "ln_dur_partner": [
+       -0.0014166990472041544,
+       0.9470529470529471,
+       [
+        -0.048140715131288814,
+        0.10005542980134761
+       ]
+      ],
+      "type_match": [
+       -0.01125627321472893,
+       0.5574425574425574,
+       [
+        -0.04834864635574975,
+        0.049502937981744176
+       ]
+      ]
+     },
+     "conditions": {
+      "ln_dur_partner CI excl 0": false,
+      "ln_dur_partner p<.025": false,
+      "ln_dur_partner LODO sign": false,
+      "type_match CI excl 0": false,
+      "type_match p<.025": false,
+      "type_match LODO sign": false
+     },
+     "also": {
+      "ln_dur_partner n": 719,
+      "type_match n": 719
+     },
+     "control": {
+      "ln_dur_partner": {
+       "range": [
+        -0.027059355625505495,
+        0.030531890131100206
+       ],
+       "outside": false
+      },
+      "type_match": {
+       "range": [
+        -0.02990890486243762,
+        0.018291250984334054
+       ],
+       "outside": false
+      }
+     },
+     "post_hoc_control_removed": {
+      "rows_removed": 564,
+      "ranges": {
+       "ln_dur_partner": {
+        "range": [
+         -0.02401947676619436,
+         0.02903466412135324
+        ],
+        "outside": false
+       },
+       "type_match": {
+        "range": [
+         -0.032767759572762296,
+         0.02022200058298358
+        ],
+        "outside": false
+       }
+      }
+     }
+    }
+   }
+  },
+  "T-4560": {
+   "folder": "post-overlap-perturbation",
+   "not_reproduced": [],
+   "numbers_compared": 111,
+   "published": {
+    "headline": {
+     "P1_Delta_tempo": [
+      0.015563463026662862,
+      0.18240879560219891,
+      [
+       -0.0068590739649883065,
+       0.04702620886193731
+      ]
+     ],
+     "P2_Delta_abs_tempo": [
+      0.004056731841076443,
+      0.7016491754122939,
+      [
+       -0.012885774520268938,
+       0.024930935973284895
+      ]
+     ],
+     "P3_Delta_switch": [
+      0.010177031020708065,
+      0.6351824087956022,
+      [
+       -0.02120913547146189,
+       0.05150755647953776
+      ]
+     ]
+    },
+    "conditions": {
+     "P1 p<.0167": false,
+     "P1 CI excl 0": false,
+     "P1 LODO sign": true,
+     "P2 p<.0167": false,
+     "P2 CI excl 0": false,
+     "P2 LODO sign": false,
+     "P3 p<.0167": false,
+     "P3 CI excl 0": false,
+     "P3 LODO sign": true
+    },
+    "also": {
+     "transitions": 1090,
+     "P1 LODO range": [
+      0.006791201433834555,
+      0.02109238515109217
+     ],
+     "P2 LODO range": [
+      -0.0010172588315463286,
+      0.006846933785280783
+     ],
+     "P3 LODO range": [
+      0.003212027418048532,
+      0.020254718067749474
+     ]
+    }
+   },
+   "repairs": {
+    "s19a-click-twice": {
+     "rows_touched": 52,
+     "verdict_class": "moves",
+     "numbers_moved": 83,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "P1_Delta_tempo": [
+       0.01111012988186721,
+       0.3008495752123938,
+       [
+        -0.01117298260252786,
+        0.0480841124587685
+       ]
+      ],
+      "P2_Delta_abs_tempo": [
+       0.003533355110626004,
+       0.7211394302848576,
+       [
+        -0.013275685455433322,
+        0.025364271047326952
+       ]
+      ],
+      "P3_Delta_switch": [
+       0.0066614765528130535,
+       0.7981009495252374,
+       [
+        -0.022900407687308815,
+        0.03648042538448191
+       ]
+      ]
+     },
+     "conditions": {
+      "P1 p<.0167": false,
+      "P1 CI excl 0": false,
+      "P1 LODO sign": true,
+      "P2 p<.0167": false,
+      "P2 CI excl 0": false,
+      "P2 LODO sign": false,
+      "P3 p<.0167": false,
+      "P3 CI excl 0": false,
+      "P3 LODO sign": true
+     },
+     "also": {
+      "transitions": 1088,
+      "P1 LODO range": [
+       0.0014097161497733258,
+       0.021719161967082384
+      ],
+      "P2 LODO range": [
+       -0.001885372525587416,
+       0.00657119661413608
+      ],
+      "P3 LODO range": [
+       0.0015108916725550094,
+       0.01252933595747694
+      ]
+     },
+     "control": {
+      "P1_Delta_tempo": {
+       "range": [
+        0.008614545967712283,
+        0.020713729471965717
+       ],
+       "outside": false
+      },
+      "P2_Delta_abs_tempo": {
+       "range": [
+        -0.0030001906850925355,
+        0.007645813241419306
+       ],
+       "outside": false
+      },
+      "P3_Delta_switch": {
+       "range": [
+        -0.0032972184375196566,
+        0.01927661410442531
+       ],
+       "outside": false
+      }
+     }
+    },
+    "s19a-joined-codas": {
+     "rows_touched": 24,
+     "verdict_class": "crosses",
+     "numbers_moved": 87,
+     "flipped": [
+      "P1 LODO sign",
+      "P2 LODO sign",
+      "P3 LODO sign"
+     ],
+     "sign_changed": [
+      "P2_Delta_abs_tempo",
+      "P3_Delta_switch"
+     ],
+     "headline": {
+      "P1_Delta_tempo": [
+       0.0027576133844679535,
+       0.8170914542728636,
+       [
+        -0.012659850517666759,
+        0.02947122935800557
+       ]
+      ],
+      "P2_Delta_abs_tempo": [
+       -0.015759104135323963,
+       0.08845577211394302,
+       [
+        -0.02780076539327242,
+        0.013601158401900909
+       ]
+      ],
+      "P3_Delta_switch": [
+       -0.00609854289648654,
+       0.8150924537731135,
+       [
+        -0.03236063739251576,
+        0.03792804599297322
+       ]
+      ]
+     },
+     "conditions": {
+      "P1 p<.0167": false,
+      "P1 CI excl 0": false,
+      "P1 LODO sign": false,
+      "P2 p<.0167": false,
+      "P2 CI excl 0": false,
+      "P2 LODO sign": true,
+      "P3 p<.0167": false,
+      "P3 CI excl 0": false,
+      "P3 LODO sign": false
+     },
+     "also": {
+      "transitions": 1101,
+      "P1 LODO range": [
+       -0.0014000013286408265,
+       0.006308753760998893
+      ],
+      "P2 LODO range": [
+       -0.020264593940810968,
+       -0.006687492407182716
+      ],
+      "P3 LODO range": [
+       -0.013579681178991141,
+       0.0077101511100406165
+      ]
+     },
+     "control": {
+      "P1_Delta_tempo": {
+       "range": [
+        0.008630027817615174,
+        0.01891064341053315
+       ],
+       "outside": true
+      },
+      "P2_Delta_abs_tempo": {
+       "range": [
+        -0.0011887911162041,
+        0.00647631375016245
+       ],
+       "outside": true
+      },
+      "P3_Delta_switch": {
+       "range": [
+        0.0026742947870171765,
+        0.01664695443105319
+       ],
+       "outside": true
+      }
+     }
+    },
+    "s19a-joined-codas (2)": {
+     "rows_touched": 24,
+     "verdict_class": "crosses",
+     "numbers_moved": 88,
+     "flipped": [
+      "P2 LODO sign",
+      "P3 LODO sign"
+     ],
+     "sign_changed": [
+      "P2_Delta_abs_tempo"
+     ],
+     "headline": {
+      "P1_Delta_tempo": [
+       0.008775809014688758,
+       0.34632683658170915,
+       [
+        -0.009062729490021812,
+        0.034142793641901245
+       ]
+      ],
+      "P2_Delta_abs_tempo": [
+       -0.0062545410179164875,
+       0.4432783608195902,
+       [
+        -0.017341677980697988,
+        0.015420473009506455
+       ]
+      ],
+      "P3_Delta_switch": [
+       0.007502781058341214,
+       0.7301349325337332,
+       [
+        -0.02291754112236673,
+        0.04854629511018589
+       ]
+      ]
+     },
+     "conditions": {
+      "P1 p<.0167": false,
+      "P1 CI excl 0": false,
+      "P1 LODO sign": true,
+      "P2 p<.0167": false,
+      "P2 CI excl 0": false,
+      "P2 LODO sign": true,
+      "P3 p<.0167": false,
+      "P3 CI excl 0": false,
+      "P3 LODO sign": false
+     },
+     "also": {
+      "transitions": 1081,
+      "P1 LODO range": [
+       0.004622520093414596,
+       0.012767253989344857
+      ],
+      "P2 LODO range": [
+       -0.010720488028019294,
+       -0.0029486239971340637
+      ],
+      "P3 LODO range": [
+       -0.00011788076123511183,
+       0.01908613485856719
+      ]
+     },
+     "control": {
+      "P1_Delta_tempo": {
+       "range": [
+        0.008630027817615174,
+        0.01891064341053315
+       ],
+       "outside": false
+      },
+      "P2_Delta_abs_tempo": {
+       "range": [
+        -0.0011887911162041,
+        0.00647631375016245
+       ],
+       "outside": true
+      },
+      "P3_Delta_switch": {
+       "range": [
+        0.0026742947870171765,
+        0.01664695443105319
+       ],
+       "outside": false
+      }
+     }
+    },
+    "dialogue-lost-clicks": {
+     "rows_touched": 2,
+     "verdict_class": "nothing",
+     "numbers_moved": 0,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "P1_Delta_tempo": [
+       0.015563463026662862,
+       0.18240879560219891,
+       [
+        -0.0068590739649883065,
+        0.04702620886193731
+       ]
+      ],
+      "P2_Delta_abs_tempo": [
+       0.004056731841076443,
+       0.7016491754122939,
+       [
+        -0.012885774520268938,
+        0.024930935973284895
+       ]
+      ],
+      "P3_Delta_switch": [
+       0.010177031020708065,
+       0.6351824087956022,
+       [
+        -0.02120913547146189,
+        0.05150755647953776
+       ]
+      ]
+     },
+     "conditions": {
+      "P1 p<.0167": false,
+      "P1 CI excl 0": false,
+      "P1 LODO sign": true,
+      "P2 p<.0167": false,
+      "P2 CI excl 0": false,
+      "P2 LODO sign": false,
+      "P3 p<.0167": false,
+      "P3 CI excl 0": false,
+      "P3 LODO sign": true
+     },
+     "also": {
+      "transitions": 1090,
+      "P1 LODO range": [
+       0.006791201433834555,
+       0.02109238515109217
+      ],
+      "P2 LODO range": [
+       -0.0010172588315463286,
+       0.006846933785280783
+      ],
+      "P3 LODO range": [
+       0.003212027418048532,
+       0.020254718067749474
+      ]
+     },
+     "control": {
+      "P1_Delta_tempo": {
+       "range": [
+        0.014180651647006475,
+        0.015990287844311012
+       ],
+       "outside": false
+      },
+      "P2_Delta_abs_tempo": {
+       "range": [
+        0.003645881215248476,
+        0.004619535204276494
+       ],
+       "outside": false
+      },
+      "P3_Delta_switch": {
+       "range": [
+        0.006349610571065989,
+        0.011599006197576603
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-two-dates": {
+     "rows_touched": 0,
+     "verdict_class": "nothing",
+     "numbers_moved": 0,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "P1_Delta_tempo": [
+       0.015563463026662862,
+       0.18240879560219891,
+       [
+        -0.0068590739649883065,
+        0.04702620886193731
+       ]
+      ],
+      "P2_Delta_abs_tempo": [
+       0.004056731841076443,
+       0.7016491754122939,
+       [
+        -0.012885774520268938,
+        0.024930935973284895
+       ]
+      ],
+      "P3_Delta_switch": [
+       0.010177031020708065,
+       0.6351824087956022,
+       [
+        -0.02120913547146189,
+        0.05150755647953776
+       ]
+      ]
+     },
+     "conditions": {
+      "P1 p<.0167": false,
+      "P1 CI excl 0": false,
+      "P1 LODO sign": true,
+      "P2 p<.0167": false,
+      "P2 CI excl 0": false,
+      "P2 LODO sign": false,
+      "P3 p<.0167": false,
+      "P3 CI excl 0": false,
+      "P3 LODO sign": true
+     },
+     "also": {
+      "transitions": 1090,
+      "P1 LODO range": [
+       0.006791201433834555,
+       0.02109238515109217
+      ],
+      "P2 LODO range": [
+       -0.0010172588315463286,
+       0.006846933785280783
+      ],
+      "P3 LODO range": [
+       0.003212027418048532,
+       0.020254718067749474
+      ]
+     }
+    },
+    "coda-second-tag": {
+     "rows_touched": 454,
+     "verdict_class": "moves",
+     "numbers_moved": 60,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "P1_Delta_tempo": [
+       0.015509760077676658,
+       0.18490754622688654,
+       [
+        -0.0069113729129691446,
+        0.04687714056583745
+       ]
+      ],
+      "P2_Delta_abs_tempo": [
+       0.004003028892090237,
+       0.7051474262868566,
+       [
+        -0.013002351347344924,
+        0.024929150739920386
+       ]
+      ],
+      "P3_Delta_switch": [
+       0.012232149757838975,
+       0.5507246376811594,
+       [
+        -0.018261442774071487,
+        0.051886680846127624
+       ]
+      ]
+     },
+     "conditions": {
+      "P1 p<.0167": false,
+      "P1 CI excl 0": false,
+      "P1 LODO sign": true,
+      "P2 p<.0167": false,
+      "P2 CI excl 0": false,
+      "P2 LODO sign": false,
+      "P3 p<.0167": false,
+      "P3 CI excl 0": false,
+      "P3 LODO sign": true
+     },
+     "also": {
+      "transitions": 1090,
+      "P1 LODO range": [
+       0.006726203242861993,
+       0.021008911742322223
+      ],
+      "P2 LODO range": [
+       -0.001082257022518892,
+       0.0067895162385693065
+      ],
+      "P3 LODO range": [
+       0.005592921944271269,
+       0.023449100679016874
+      ]
+     },
+     "control": {
+      "P1_Delta_tempo": {
+       "range": [
+        -0.004954845932940812,
+        0.03047123937717282
+       ],
+       "outside": false
+      },
+      "P2_Delta_abs_tempo": {
+       "range": [
+        -0.011845462218830705,
+        0.015078810164291842
+       ],
+       "outside": false
+      },
+      "P3_Delta_switch": {
+       "range": [
+        -0.01944865953933366,
+        0.037448064516744664
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-second-tag (2)": {
+     "rows_touched": 454,
+     "verdict_class": "moves",
+     "numbers_moved": 71,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "P1_Delta_tempo": [
+       0.01629406010838325,
+       0.1679160419790105,
+       [
+        -0.005401297754523539,
+        0.0476316040516261
+       ]
+      ],
+      "P2_Delta_abs_tempo": [
+       0.0037796674558273667,
+       0.7176411794102948,
+       [
+        -0.013515870933845348,
+        0.024833161882078385
+       ]
+      ],
+      "P3_Delta_switch": [
+       0.013754096266604282,
+       0.5767116441779111,
+       [
+        -0.014803055075657903,
+        0.05495152070064858
+       ]
+      ]
+     },
+     "conditions": {
+      "P1 p<.0167": false,
+      "P1 CI excl 0": false,
+      "P1 LODO sign": true,
+      "P2 p<.0167": false,
+      "P2 CI excl 0": false,
+      "P2 LODO sign": false,
+      "P3 p<.0167": false,
+      "P3 CI excl 0": false,
+      "P3 LODO sign": true
+     },
+     "also": {
+      "transitions": 1084,
+      "P1 LODO range": [
+       0.007646427778165322,
+       0.022253690120255437
+      ],
+      "P2 LODO range": [
+       -0.0013698881504814375,
+       0.006558948573313795
+      ],
+      "P3 LODO range": [
+       0.007169124102852494,
+       0.02586697618558422
+      ]
+     },
+     "control": {
+      "P1_Delta_tempo": {
+       "range": [
+        -0.004954845932940812,
+        0.03047123937717282
+       ],
+       "outside": false
+      },
+      "P2_Delta_abs_tempo": {
+       "range": [
+        -0.011845462218830705,
+        0.015078810164291842
+       ],
+       "outside": false
+      },
+      "P3_Delta_switch": {
+       "range": [
+        -0.01944865953933366,
+        0.037448064516744664
+       ],
+       "outside": false
+      }
+     }
+    },
+    "s19a-hour-early": {
+     "rows_touched": 0,
+     "verdict_class": "nothing",
+     "numbers_moved": 0,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "P1_Delta_tempo": [
+       0.015563463026662862,
+       0.18240879560219891,
+       [
+        -0.0068590739649883065,
+        0.04702620886193731
+       ]
+      ],
+      "P2_Delta_abs_tempo": [
+       0.004056731841076443,
+       0.7016491754122939,
+       [
+        -0.012885774520268938,
+        0.024930935973284895
+       ]
+      ],
+      "P3_Delta_switch": [
+       0.010177031020708065,
+       0.6351824087956022,
+       [
+        -0.02120913547146189,
+        0.05150755647953776
+       ]
+      ]
+     },
+     "conditions": {
+      "P1 p<.0167": false,
+      "P1 CI excl 0": false,
+      "P1 LODO sign": true,
+      "P2 p<.0167": false,
+      "P2 CI excl 0": false,
+      "P2 LODO sign": false,
+      "P3 p<.0167": false,
+      "P3 CI excl 0": false,
+      "P3 LODO sign": true
+     },
+     "also": {
+      "transitions": 1090,
+      "P1 LODO range": [
+       0.006791201433834555,
+       0.02109238515109217
+      ],
+      "P2 LODO range": [
+       -0.0010172588315463286,
+       0.006846933785280783
+      ],
+      "P3 LODO range": [
+       0.003212027418048532,
+       0.020254718067749474
+      ]
+     }
+    },
+    "coda-two-wearers": {
+     "rows_touched": 102,
+     "verdict_class": "moves",
+     "numbers_moved": 72,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "P1_Delta_tempo": [
+       0.015694996462108105,
+       0.1809095452273863,
+       [
+        -0.006876122921750976,
+        0.0473539901347906
+       ]
+      ],
+      "P2_Delta_abs_tempo": [
+       0.003911531375966718,
+       0.7166416791604198,
+       [
+        -0.01361709321575442,
+        0.02513237640385475
+       ]
+      ],
+      "P3_Delta_switch": [
+       0.010644592884780412,
+       0.6526736631684158,
+       [
+        -0.020958382510954013,
+        0.05162039504842643
+       ]
+      ]
+     },
+     "conditions": {
+      "P1 p<.0167": false,
+      "P1 CI excl 0": false,
+      "P1 LODO sign": true,
+      "P2 p<.0167": false,
+      "P2 CI excl 0": false,
+      "P2 LODO sign": false,
+      "P3 p<.0167": false,
+      "P3 CI excl 0": false,
+      "P3 LODO sign": true
+     },
+     "also": {
+      "transitions": 1047,
+      "P1 LODO range": [
+       0.006845343646348713,
+       0.02138356000866475
+      ],
+      "P2 LODO range": [
+       -0.0012543241852098048,
+       0.006721153621259408
+      ],
+      "P3 LODO range": [
+       0.003695435547109875,
+       0.021141506103869223
+      ]
+     },
+     "control": {
+      "P1_Delta_tempo": {
+       "range": [
+        0.004873794551749859,
+        0.0216333228377361
+       ],
+       "outside": false
+      },
+      "P2_Delta_abs_tempo": {
+       "range": [
+        -0.004775800431037263,
+        0.008737582662285638
+       ],
+       "outside": false
+      },
+      "P3_Delta_switch": {
+       "range": [
+        -0.003345300733665416,
+        0.01973050287760262
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-two-wearers (2)": {
+     "rows_touched": 102,
+     "verdict_class": "moves",
+     "numbers_moved": 71,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "P1_Delta_tempo": [
+       0.015694996462108105,
+       0.1809095452273863,
+       [
+        -0.006876122921750976,
+        0.0473539901347906
+       ]
+      ],
+      "P2_Delta_abs_tempo": [
+       0.003911531375966718,
+       0.7166416791604198,
+       [
+        -0.01361709321575442,
+        0.02513237640385475
+       ]
+      ],
+      "P3_Delta_switch": [
+       0.010644592884780412,
+       0.6526736631684158,
+       [
+        -0.020958382510954013,
+        0.05162039504842643
+       ]
+      ]
+     },
+     "conditions": {
+      "P1 p<.0167": false,
+      "P1 CI excl 0": false,
+      "P1 LODO sign": true,
+      "P2 p<.0167": false,
+      "P2 CI excl 0": false,
+      "P2 LODO sign": false,
+      "P3 p<.0167": false,
+      "P3 CI excl 0": false,
+      "P3 LODO sign": true
+     },
+     "also": {
+      "transitions": 1047,
+      "P1 LODO range": [
+       0.006845343646348713,
+       0.02138356000866475
+      ],
+      "P2 LODO range": [
+       -0.0012543241852098048,
+       0.006721153621259408
+      ],
+      "P3 LODO range": [
+       0.003695435547109875,
+       0.021141506103869223
+      ]
+     },
+     "control": {
+      "P1_Delta_tempo": {
+       "range": [
+        0.004873794551749859,
+        0.0216333228377361
+       ],
+       "outside": false
+      },
+      "P2_Delta_abs_tempo": {
+       "range": [
+        -0.004775800431037263,
+        0.008737582662285638
+       ],
+       "outside": false
+      },
+      "P3_Delta_switch": {
+       "range": [
+        -0.003345300733665416,
+        0.01973050287760262
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-after-tag-off": {
+     "rows_touched": 59,
+     "verdict_class": "moves",
+     "numbers_moved": 82,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "P1_Delta_tempo": [
+       0.014617236824441288,
+       0.2128935532233883,
+       [
+        -0.007465584410075583,
+        0.04600103079013014
+       ]
+      ],
+      "P2_Delta_abs_tempo": [
+       0.004896562311768236,
+       0.6591704147926037,
+       [
+        -0.012376298824284229,
+        0.026871867627885796
+       ]
+      ],
+      "P3_Delta_switch": [
+       0.01461088510718731,
+       0.4642678660669665,
+       [
+        -0.020334101532430038,
+        0.06620080594255866
+       ]
+      ]
+     },
+     "conditions": {
+      "P1 p<.0167": false,
+      "P1 CI excl 0": false,
+      "P1 LODO sign": true,
+      "P2 p<.0167": false,
+      "P2 CI excl 0": false,
+      "P2 LODO sign": false,
+      "P3 p<.0167": false,
+      "P3 CI excl 0": false,
+      "P3 LODO sign": true
+     },
+     "also": {
+      "transitions": 1072,
+      "P1 LODO range": [
+       0.005507792692853507,
+       0.01972102768930446
+      ],
+      "P2 LODO range": [
+       -7.621129664330987e-05,
+       0.007820639707256976
+      ],
+      "P3 LODO range": [
+       0.0034386832958786108,
+       0.027395521436915003
+      ]
+     },
+     "control": {
+      "P1_Delta_tempo": {
+       "range": [
+        0.008622935753294,
+        0.020040830365307957
+       ],
+       "outside": false
+      },
+      "P2_Delta_abs_tempo": {
+       "range": [
+        -0.002369743347859919,
+        0.007436646996072488
+       ],
+       "outside": false
+      },
+      "P3_Delta_switch": {
+       "range": [
+        -0.00193581243261029,
+        0.019150158927180076
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-after-tag-off (2)": {
+     "rows_touched": 59,
+     "verdict_class": "moves",
+     "numbers_moved": 77,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "P1_Delta_tempo": [
+       0.015762598860696656,
+       0.1724137931034483,
+       [
+        -0.00682837556460464,
+        0.04702620886193731
+       ]
+      ],
+      "P2_Delta_abs_tempo": [
+       0.0037076117490842794,
+       0.7306346826586707,
+       [
+        -0.013410699814476613,
+        0.024556908980968264
+       ]
+      ],
+      "P3_Delta_switch": [
+       0.009921094341899117,
+       0.6596701649175413,
+       [
+        -0.02122901068751356,
+        0.050485858923084735
+       ]
+      ]
+     },
+     "conditions": {
+      "P1 p<.0167": false,
+      "P1 CI excl 0": false,
+      "P1 LODO sign": true,
+      "P2 p<.0167": false,
+      "P2 CI excl 0": false,
+      "P2 LODO sign": false,
+      "P3 p<.0167": false,
+      "P3 CI excl 0": false,
+      "P3 LODO sign": true
+     },
+     "also": {
+      "transitions": 1096,
+      "P1 LODO range": [
+       0.007072643257880187,
+       0.02136842488069912
+      ],
+      "P2 LODO range": [
+       -0.0014159758736965063,
+       0.006462345855713125
+      ],
+      "P3 LODO range": [
+       0.00293475763077538,
+       0.019797900043994093
+      ]
+     },
+     "control": {
+      "P1_Delta_tempo": {
+       "range": [
+        0.008622935753294,
+        0.020040830365307957
+       ],
+       "outside": false
+      },
+      "P2_Delta_abs_tempo": {
+       "range": [
+        -0.002369743347859919,
+        0.007436646996072488
+       ],
+       "outside": false
+      },
+      "P3_Delta_switch": {
+       "range": [
+        -0.00193581243261029,
+        0.019150158927180076
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-numbers-restart": {
+     "rows_touched": 2510,
+     "verdict_class": "nothing",
+     "numbers_moved": 0,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "P1_Delta_tempo": [
+       0.015563463026662862,
+       0.18240879560219891,
+       [
+        -0.0068590739649883065,
+        0.04702620886193731
+       ]
+      ],
+      "P2_Delta_abs_tempo": [
+       0.004056731841076443,
+       0.7016491754122939,
+       [
+        -0.012885774520268938,
+        0.024930935973284895
+       ]
+      ],
+      "P3_Delta_switch": [
+       0.010177031020708065,
+       0.6351824087956022,
+       [
+        -0.02120913547146189,
+        0.05150755647953776
+       ]
+      ]
+     },
+     "conditions": {
+      "P1 p<.0167": false,
+      "P1 CI excl 0": false,
+      "P1 LODO sign": true,
+      "P2 p<.0167": false,
+      "P2 CI excl 0": false,
+      "P2 LODO sign": false,
+      "P3 p<.0167": false,
+      "P3 CI excl 0": false,
+      "P3 LODO sign": true
+     },
+     "also": {
+      "transitions": 1090,
+      "P1 LODO range": [
+       0.006791201433834555,
+       0.02109238515109217
+      ],
+      "P2 LODO range": [
+       -0.0010172588315463286,
+       0.006846933785280783
+      ],
+      "P3 LODO range": [
+       0.003212027418048532,
+       0.020254718067749474
+      ]
+     },
+     "control": {
+      "P1_Delta_tempo": {
+       "range": [
+        -0.04633347907950139,
+        0.06380521292677896
+       ],
+       "outside": false
+      },
+      "P2_Delta_abs_tempo": {
+       "range": [
+        -0.04341956114892725,
+        0.05347087261554943
+       ],
+       "outside": false
+      },
+      "P3_Delta_switch": {
+       "range": [
+        -0.11096644356826073,
+        0.11393289155603761
+       ],
+       "outside": false
+      }
+     }
+    },
+    "all": {
+     "rows_touched": 2726,
+     "verdict_class": "crosses",
+     "numbers_moved": 90,
+     "flipped": [
+      "P1 LODO sign",
+      "P2 LODO sign",
+      "P3 LODO sign"
+     ],
+     "sign_changed": [
+      "P2_Delta_abs_tempo",
+      "P3_Delta_switch"
+     ],
+     "headline": {
+      "P1_Delta_tempo": [
+       0.0022903636736164258,
+       0.8355822088955522,
+       [
+        -0.013208035529523814,
+        0.030077649428466156
+       ]
+      ],
+      "P2_Delta_abs_tempo": [
+       -0.015868057098853826,
+       0.09245377311344327,
+       [
+        -0.02818282062673794,
+        0.015654307502597522
+       ]
+      ],
+      "P3_Delta_switch": [
+       -0.005202047474262498,
+       0.7961019490254873,
+       [
+        -0.03447553734499165,
+        0.04214642797321905
+       ]
+      ]
+     },
+     "conditions": {
+      "P1 p<.0167": false,
+      "P1 CI excl 0": false,
+      "P1 LODO sign": false,
+      "P2 p<.0167": false,
+      "P2 CI excl 0": false,
+      "P2 LODO sign": true,
+      "P3 p<.0167": false,
+      "P3 CI excl 0": false,
+      "P3 LODO sign": false
+     },
+     "also": {
+      "transitions": 1040,
+      "P1 LODO range": [
+       -0.0020309504560542617,
+       0.005895839562097013
+      ],
+      "P2 LODO range": [
+       -0.020501762799071885,
+       -0.006041792422824728
+      ],
+      "P3 LODO range": [
+       -0.014509664200979409,
+       0.0042161924027087115
+      ]
+     },
+     "control": {
+      "P1_Delta_tempo": {
+       "range": [
+        -0.05572851493914846,
+        0.07525722898848887
+       ],
+       "outside": false
+      },
+      "P2_Delta_abs_tempo": {
+       "range": [
+        -0.07080476941036275,
+        0.06209246135873967
+       ],
+       "outside": false
+      },
+      "P3_Delta_switch": {
+       "range": [
+        -0.13466801284114457,
+        0.11096652662778791
+       ],
+       "outside": false
+      }
+     },
+     "post_hoc_control_removed": {
+      "rows_removed": 564,
+      "ranges": {
+       "P1_Delta_tempo": {
+        "range": [
+         -0.004021206327349,
+         0.029696109986309543
+        ],
+        "outside": false
+       },
+       "P2_Delta_abs_tempo": {
+        "range": [
+         -0.015344605441111084,
+         0.017416285260858963
+        ],
+        "outside": true
+       },
+       "P3_Delta_switch": {
+        "range": [
+         -0.02143022668254925,
+         0.03905883722375793
+        ],
+        "outside": false
+       }
+      }
+     }
+    }
+   }
+  },
+  "T-4553": {
+   "folder": "match-response-latency",
+   "not_reproduced": [],
+   "numbers_compared": 51,
+   "published": {
+    "headline": {
+     "E3b_adj": [
+      -0.16636948093107007,
+      0.30134932533733133,
+      [
+       -0.40231349125187194,
+       0.19715534250865335
+      ]
+     ]
+    },
+    "conditions": {
+     "|E3b|>.05": true,
+     "CI excl 0": false,
+     "p<=.05": false,
+     "LODO sign": false,
+     "E3a same sign": false,
+     "E4 same sign": true
+    },
+    "also": {
+     "pairs": 837,
+     "E3a": 0.01007332536412099,
+     "E4": -0.16751722762430377,
+     "LODO range": [
+      -0.23390267259784736,
+      0.01798949562409064
+     ]
+    }
+   },
+   "repairs": {
+    "s19a-click-twice": {
+     "rows_touched": 54,
+     "verdict_class": "crosses",
+     "numbers_moved": 45,
+     "flipped": [
+      "LODO sign",
+      "E3a same sign"
+     ],
+     "sign_changed": [],
+     "headline": {
+      "E3b_adj": [
+       -0.17233794430770777,
+       0.3003498250874563,
+       [
+        -0.41855269773619785,
+        0.22529827207198702
+       ]
+      ]
+     },
+     "conditions": {
+      "|E3b|>.05": true,
+      "CI excl 0": false,
+      "p<=.05": false,
+      "LODO sign": true,
+      "E3a same sign": true,
+      "E4 same sign": true
+     },
+     "also": {
+      "pairs": 837,
+      "E3a": -0.0009341961304853055,
+      "E4": -0.1712054139288593,
+      "LODO range": [
+       -0.23882388628242243,
+       -0.0014086825054902552
+      ]
+     },
+     "control": {
+      "E3b_adj": {
+       "range": [
+        -0.24442147094240127,
+        -0.11096128189104827
+       ],
+       "outside": false
+      }
+     }
+    },
+    "s19a-joined-codas": {
+     "rows_touched": 24,
+     "verdict_class": "moves",
+     "numbers_moved": 43,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "E3b_adj": [
+       -0.1724433019009679,
+       0.2843578210894553,
+       [
+        -0.4438711384825588,
+        0.18995492861904012
+       ]
+      ]
+     },
+     "conditions": {
+      "|E3b|>.05": true,
+      "CI excl 0": false,
+      "p<=.05": false,
+      "LODO sign": false,
+      "E3a same sign": false,
+      "E4 same sign": true
+     },
+     "also": {
+      "pairs": 843,
+      "E3a": 0.0017484070853201056,
+      "E4": -0.18466220026906016,
+      "LODO range": [
+       -0.24965138864552944,
+       0.014009099062444031
+      ]
+     },
+     "control": {
+      "E3b_adj": {
+       "range": [
+        -0.2173885324525361,
+        -0.129560612103235
+       ],
+       "outside": false
+      }
+     }
+    },
+    "s19a-joined-codas (2)": {
+     "rows_touched": 24,
+     "verdict_class": "crosses",
+     "numbers_moved": 43,
+     "flipped": [
+      "E3a same sign"
+     ],
+     "sign_changed": [],
+     "headline": {
+      "E3b_adj": [
+       -0.18061794068075854,
+       0.26036981509245377,
+       [
+        -0.4667141187018953,
+        0.17631874433704484
+       ]
+      ]
+     },
+     "conditions": {
+      "|E3b|>.05": true,
+      "CI excl 0": false,
+      "p<=.05": false,
+      "LODO sign": false,
+      "E3a same sign": true,
+      "E4 same sign": true
+     },
+     "also": {
+      "pairs": 829,
+      "E3a": -0.009803127486850421,
+      "E4": -0.2021821623345317,
+      "LODO range": [
+       -0.2560843795322044,
+       0.00283086001787526
+      ]
+     },
+     "control": {
+      "E3b_adj": {
+       "range": [
+        -0.2173885324525361,
+        -0.129560612103235
+       ],
+       "outside": false
+      }
+     }
+    },
+    "dialogue-lost-clicks": {
+     "rows_touched": 2,
+     "verdict_class": "nothing",
+     "numbers_moved": 0,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "E3b_adj": [
+       -0.16636948093107007,
+       0.30134932533733133,
+       [
+        -0.40231349125187194,
+        0.19715534250865335
+       ]
+      ]
+     },
+     "conditions": {
+      "|E3b|>.05": true,
+      "CI excl 0": false,
+      "p<=.05": false,
+      "LODO sign": false,
+      "E3a same sign": false,
+      "E4 same sign": true
+     },
+     "also": {
+      "pairs": 837,
+      "E3a": 0.01007332536412099,
+      "E4": -0.16751722762430377,
+      "LODO range": [
+       -0.23390267259784736,
+       0.01798949562409064
+      ]
+     },
+     "control": {
+      "E3b_adj": {
+       "range": [
+        -0.17487421746811144,
+        -0.15561055688255065
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-two-dates": {
+     "rows_touched": 0,
+     "verdict_class": "nothing",
+     "numbers_moved": 0,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "E3b_adj": [
+       -0.16636948093107007,
+       0.30134932533733133,
+       [
+        -0.40231349125187194,
+        0.19715534250865335
+       ]
+      ]
+     },
+     "conditions": {
+      "|E3b|>.05": true,
+      "CI excl 0": false,
+      "p<=.05": false,
+      "LODO sign": false,
+      "E3a same sign": false,
+      "E4 same sign": true
+     },
+     "also": {
+      "pairs": 837,
+      "E3a": 0.01007332536412099,
+      "E4": -0.16751722762430377,
+      "LODO range": [
+       -0.23390267259784736,
+       0.01798949562409064
+      ]
+     }
+    },
+    "coda-second-tag": {
+     "rows_touched": 454,
+     "verdict_class": "moves",
+     "numbers_moved": 43,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "E3b_adj": [
+       -0.1631148496510297,
+       0.3053473263368316,
+       [
+        -0.40154551887788953,
+        0.1995377615219142
+       ]
+      ]
+     },
+     "conditions": {
+      "|E3b|>.05": true,
+      "CI excl 0": false,
+      "p<=.05": false,
+      "LODO sign": false,
+      "E3a same sign": false,
+      "E4 same sign": true
+     },
+     "also": {
+      "pairs": 838,
+      "E3a": 0.01457913955678806,
+      "E4": -0.16348353943961624,
+      "LODO range": [
+       -0.23058800345510014,
+       0.021263574595475784
+      ]
+     },
+     "control": {
+      "E3b_adj": {
+       "range": [
+        -0.34438317573741234,
+        -0.0143392533137355
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-second-tag (2)": {
+     "rows_touched": 454,
+     "verdict_class": "moves",
+     "numbers_moved": 42,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "E3b_adj": [
+       -0.16932031448593934,
+       0.2848575712143928,
+       [
+        -0.40059150015638945,
+        0.1892137090470595
+       ]
+      ]
+     },
+     "conditions": {
+      "|E3b|>.05": true,
+      "CI excl 0": false,
+      "p<=.05": false,
+      "LODO sign": false,
+      "E3a same sign": false,
+      "E4 same sign": true
+     },
+     "also": {
+      "pairs": 839,
+      "E3a": 0.020482077076890686,
+      "E4": -0.1675121354196673,
+      "LODO range": [
+       -0.2371348024528843,
+       0.01006038222366816
+      ]
+     },
+     "control": {
+      "E3b_adj": {
+       "range": [
+        -0.34438317573741234,
+        -0.0143392533137355
+       ],
+       "outside": false
+      }
+     }
+    },
+    "s19a-hour-early": {
+     "rows_touched": 0,
+     "verdict_class": "nothing",
+     "numbers_moved": 0,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "E3b_adj": [
+       -0.16636948093107007,
+       0.30134932533733133,
+       [
+        -0.40231349125187194,
+        0.19715534250865335
+       ]
+      ]
+     },
+     "conditions": {
+      "|E3b|>.05": true,
+      "CI excl 0": false,
+      "p<=.05": false,
+      "LODO sign": false,
+      "E3a same sign": false,
+      "E4 same sign": true
+     },
+     "also": {
+      "pairs": 837,
+      "E3a": 0.01007332536412099,
+      "E4": -0.16751722762430377,
+      "LODO range": [
+       -0.23390267259784736,
+       0.01798949562409064
+      ]
+     }
+    },
+    "coda-two-wearers": {
+     "rows_touched": 102,
+     "verdict_class": "moves",
+     "numbers_moved": 42,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "E3b_adj": [
+       -0.1704756147366951,
+       0.30884557721139433,
+       [
+        -0.4122772186348508,
+        0.19184434370626
+       ]
+      ]
+     },
+     "conditions": {
+      "|E3b|>.05": true,
+      "CI excl 0": false,
+      "p<=.05": false,
+      "LODO sign": false,
+      "E3a same sign": false,
+      "E4 same sign": true
+     },
+     "also": {
+      "pairs": 831,
+      "E3a": 0.004387010435527933,
+      "E4": -0.1880617813701576,
+      "LODO range": [
+       -0.2388917148242086,
+       0.006928237112432394
+      ]
+     },
+     "control": {
+      "E3b_adj": {
+       "range": [
+        -0.25470263177062097,
+        -0.09338566573184708
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-two-wearers (2)": {
+     "rows_touched": 102,
+     "verdict_class": "moves",
+     "numbers_moved": 42,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "E3b_adj": [
+       -0.1704756147366951,
+       0.30884557721139433,
+       [
+        -0.4122772186348508,
+        0.19184434370626
+       ]
+      ]
+     },
+     "conditions": {
+      "|E3b|>.05": true,
+      "CI excl 0": false,
+      "p<=.05": false,
+      "LODO sign": false,
+      "E3a same sign": false,
+      "E4 same sign": true
+     },
+     "also": {
+      "pairs": 831,
+      "E3a": 0.004387010435527933,
+      "E4": -0.1880617813701576,
+      "LODO range": [
+       -0.2388917148242086,
+       0.006928237112432394
+      ]
+     },
+     "control": {
+      "E3b_adj": {
+       "range": [
+        -0.25470263177062097,
+        -0.09338566573184708
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-after-tag-off": {
+     "rows_touched": 59,
+     "verdict_class": "crosses",
+     "numbers_moved": 44,
+     "flipped": [
+      "LODO sign"
+     ],
+     "sign_changed": [],
+     "headline": {
+      "E3b_adj": [
+       -0.20921063359495334,
+       0.2098950524737631,
+       [
+        -0.4114062097781613,
+        0.16687068460542198
+       ]
+      ]
+     },
+     "conditions": {
+      "|E3b|>.05": true,
+      "CI excl 0": false,
+      "p<=.05": false,
+      "LODO sign": true,
+      "E3a same sign": false,
+      "E4 same sign": true
+     },
+     "also": {
+      "pairs": 824,
+      "E3a": 0.006631797532732666,
+      "E4": -0.16977914150265652,
+      "LODO range": [
+       -0.28023266370914574,
+       -0.017011220180859016
+      ]
+     },
+     "control": {
+      "E3b_adj": {
+       "range": [
+        -0.23002304406420296,
+        -0.11353376386079368
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-after-tag-off (2)": {
+     "rows_touched": 59,
+     "verdict_class": "moves",
+     "numbers_moved": 3,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "E3b_adj": [
+       -0.16636948093107007,
+       0.30134932533733133,
+       [
+        -0.40231349125187194,
+        0.19715534250865335
+       ]
+      ]
+     },
+     "conditions": {
+      "|E3b|>.05": true,
+      "CI excl 0": false,
+      "p<=.05": false,
+      "LODO sign": false,
+      "E3a same sign": false,
+      "E4 same sign": true
+     },
+     "also": {
+      "pairs": 837,
+      "E3a": 0.01007332536412099,
+      "E4": -0.1681921534062234,
+      "LODO range": [
+       -0.23390267259784736,
+       0.01798949562409064
+      ]
+     },
+     "control": {
+      "E3b_adj": {
+       "range": [
+        -0.23002304406420296,
+        -0.11353376386079368
+       ],
+       "outside": false
+      }
+     }
+    },
+    "coda-numbers-restart": {
+     "rows_touched": 2510,
+     "verdict_class": "moves",
+     "numbers_moved": 4,
+     "flipped": [],
+     "sign_changed": [],
+     "headline": {
+      "E3b_adj": [
+       -0.16636948093107007,
+       0.30134932533733133,
+       [
+        -0.40231349125187194,
+        0.19715534250865335
+       ]
+      ]
+     },
+     "conditions": {
+      "|E3b|>.05": true,
+      "CI excl 0": false,
+      "p<=.05": false,
+      "LODO sign": false,
+      "E3a same sign": false,
+      "E4 same sign": true
+     },
+     "also": {
+      "pairs": 837,
+      "E3a": 0.01007332536412099,
+      "E4": -0.11492479062629025,
+      "LODO range": [
+       -0.23390267259784736,
+       0.01798949562409064
+      ]
+     },
+     "control": {
+      "E3b_adj": {
+       "range": [
+        -0.6927172867059809,
+        0.3614934888699701
+       ],
+       "outside": false
+      }
+     }
+    },
+    "all": {
+     "rows_touched": 2726,
+     "verdict_class": "crosses",
+     "numbers_moved": 46,
+     "flipped": [
+      "LODO sign",
+      "E3a same sign"
+     ],
+     "sign_changed": [],
+     "headline": {
+      "E3b_adj": [
+       -0.22532097735334206,
+       0.1774112943528236,
+       [
+        -0.47733416956748165,
+        0.17571990507558
+       ]
+      ]
+     },
+     "conditions": {
+      "|E3b|>.05": true,
+      "CI excl 0": false,
+      "p<=.05": false,
+      "LODO sign": true,
+      "E3a same sign": true,
+      "E4 same sign": true
+     },
+     "also": {
+      "pairs": 825,
+      "E3a": -0.02033828150058217,
+      "E4": -0.14626266998526208,
+      "LODO range": [
+       -0.3038334015053084,
+       -0.046103325162808136
+      ]
+     },
+     "control": {
+      "E3b_adj": {
+       "range": [
+        -0.7985031770567208,
+        0.3840734873341651
+       ],
+       "outside": false
+      }
+     },
+     "post_hoc_control_removed": {
+      "rows_removed": 564,
+      "ranges": {
+       "E3b_adj": {
+        "range": [
+         -0.37284560108990356,
+         0.0010193690060533334
+        ],
+        "outside": false
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

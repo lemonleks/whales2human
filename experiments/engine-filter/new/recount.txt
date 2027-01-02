@@ -1,0 +1,6 @@
+ships: {'asked': 5014, 'old': 4315, 'new': 4381, 'x_old': 1392, 'x_new': 826}
+quiet: {'asked': 1505, 'old': 1289, 'new': 1289, 'lost': 0}
+mark 1 gain 1.32 0.28 2.53 held
+mark 2 left 59.34 33.17 98.03 not held
+mark 3 lost 0.00 0.00 0.00 held
+mark 4 rows {'quick': 0.0, 'steady': 0.1} held

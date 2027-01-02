@@ -1,0 +1,3 @@
+sideways speed, m/s: true gap planted, full program 5.58%, short cut 5.55% (each +- 0.17). Planted on the measured gap, as published: 9.95%
+speed up or down, m/s: true gap planted, full program 5.46%, short cut 5.44% (each +- 0.17). Planted on the measured gap, as published: 9.45%
+depth, m: true gap planted, full program 5.47%, short cut 5.45% (each +- 0.16). Planted on the measured gap, as published: 8.80%

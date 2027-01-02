@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="922" viewBox="0 0 1220 922" role="img">
+<title>Weight comparison with and without matching on the current RMS gap</title>
+<desc>Gain for histories crossing upward, gain for histories staying high, and the difference between them. The same scale applies throughout. See tight29.txt for full results.</desc>
+<rect width="1220" height="922" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#17324d" font-size="18">
+<text x="28" y="46" text-anchor="start" font-size="30" font-weight="bold">Does the advantage of the constant weight differ between groups?</text>
+<text x="28" y="83" text-anchor="start" font-size="18" font-weight="normal">Gain is RMSE with the upper weight minus RMSE with the constant, in millionths of a correlation unit.</text>
+<text x="28" y="112" text-anchor="start" font-size="18" font-weight="normal">Positive gains favor the constant. A positive difference means its relative advantage is greater for crossings.</text>
+<text x="958" y="156" text-anchor="end" font-size="18" font-weight="bold">Estimate</text>
+<text x="1192" y="156" text-anchor="end" font-size="18" font-weight="bold">95% interval</text>
+<text x="302.0" y="156" text-anchor="middle" font-size="18" font-weight="normal">-150</text>
+<text x="368.25" y="156" text-anchor="middle" font-size="18" font-weight="normal">-100</text>
+<text x="434.5" y="156" text-anchor="middle" font-size="18" font-weight="normal">-50</text>
+<text x="500.75" y="156" text-anchor="middle" font-size="18" font-weight="normal">0</text>
+<text x="567.0" y="156" text-anchor="middle" font-size="18" font-weight="normal">50</text>
+<text x="633.25" y="156" text-anchor="middle" font-size="18" font-weight="normal">100</text>
+<text x="699.5" y="156" text-anchor="middle" font-size="18" font-weight="normal">150</text>
+<text x="765.75" y="156" text-anchor="middle" font-size="18" font-weight="normal">200</text>
+<text x="832.0" y="156" text-anchor="middle" font-size="18" font-weight="normal">250</text>
+<text x="28" y="201" text-anchor="start" font-size="21" font-weight="bold">Before matching (1,037,010 crossed upward and 293,071 stayed high)</text>
+<path d="M302.0 219V367" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M368.25 219V367" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M434.5 219V367" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M500.75 219V367" stroke="#425970" stroke-width="2"/>
+<path d="M567.0 219V367" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M633.25 219V367" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M699.5 219V367" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M765.75 219V367" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M832.0 219V367" stroke="#d3dfe9" stroke-width="1"/>
+<text x="28" y="250" text-anchor="start" font-size="18" font-weight="normal">Crossed upward</text>
+<path d="M563.25 244H572.45" stroke="#006f68" stroke-width="5" stroke-linecap="round"/>
+<circle cx="567.85" cy="244" r="7" fill="#006f68" stroke="white"/>
+<text x="958" y="250" text-anchor="end" font-size="18" font-weight="normal">+50.643</text>
+<text x="1192" y="250" text-anchor="end" font-size="18" font-weight="normal">[+47.170, +54.117]</text>
+<text x="28" y="299" text-anchor="start" font-size="18" font-weight="normal">Stayed high</text>
+<path d="M435.28 293H454.24" stroke="#a84419" stroke-width="5" stroke-linecap="round"/>
+<circle cx="444.76" cy="293" r="7" fill="#a84419" stroke="white"/>
+<text x="958" y="299" text-anchor="end" font-size="18" font-weight="normal">-42.256</text>
+<text x="1192" y="299" text-anchor="end" font-size="18" font-weight="normal">[-49.410, -35.102]</text>
+<text x="28" y="348" text-anchor="start" font-size="18" font-weight="bold">Difference</text>
+<path d="M613.28 342H634.4" stroke="#17324d" stroke-width="5" stroke-linecap="round"/>
+<circle cx="623.84" cy="342" r="7" fill="#17324d" stroke="white"/>
+<text x="958" y="348" text-anchor="end" font-size="18" font-weight="bold">+92.899</text>
+<text x="1192" y="348" text-anchor="end" font-size="18" font-weight="normal">[+84.929, +100.869]</text>
+<text x="28" y="419" text-anchor="start" font-size="21" font-weight="bold">Wider comparison within 0.00005 (11,321 pairs)</text>
+<path d="M302.0 437V585" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M368.25 437V585" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M434.5 437V585" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M500.75 437V585" stroke="#425970" stroke-width="2"/>
+<path d="M567.0 437V585" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M633.25 437V585" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M699.5 437V585" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M765.75 437V585" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M832.0 437V585" stroke="#d3dfe9" stroke-width="1"/>
+<text x="28" y="468" text-anchor="start" font-size="18" font-weight="normal">Crossed upward</text>
+<path d="M495.49 462H584.16" stroke="#006f68" stroke-width="5" stroke-linecap="round"/>
+<circle cx="539.82" cy="462" r="7" fill="#006f68" stroke="white"/>
+<text x="958" y="468" text-anchor="end" font-size="18" font-weight="normal">+29.488</text>
+<text x="1192" y="468" text-anchor="end" font-size="18" font-weight="normal">[-3.972, +62.947]</text>
+<text x="28" y="517" text-anchor="start" font-size="18" font-weight="normal">Stayed high</text>
+<path d="M326.13 511H416.97" stroke="#a84419" stroke-width="5" stroke-linecap="round"/>
+<circle cx="371.55" cy="511" r="7" fill="#a84419" stroke="white"/>
+<text x="958" y="517" text-anchor="end" font-size="18" font-weight="normal">-97.508</text>
+<text x="1192" y="517" text-anchor="end" font-size="18" font-weight="normal">[-131.786, -63.229]</text>
+<text x="28" y="566" text-anchor="start" font-size="18" font-weight="bold">Difference</text>
+<path d="M602.84 560H735.2" stroke="#17324d" stroke-width="5" stroke-linecap="round"/>
+<circle cx="669.02" cy="560" r="7" fill="#17324d" stroke="white"/>
+<text x="958" y="566" text-anchor="end" font-size="18" font-weight="bold">+126.995</text>
+<text x="1192" y="566" text-anchor="end" font-size="18" font-weight="normal">[+77.048, +176.943]</text>
+<text x="28" y="637" text-anchor="start" font-size="21" font-weight="bold">Primary comparison within 0.00001 (6,361 pairs)</text>
+<path d="M302.0 655V803" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M368.25 655V803" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M434.5 655V803" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M500.75 655V803" stroke="#425970" stroke-width="2"/>
+<path d="M567.0 655V803" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M633.25 655V803" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M699.5 655V803" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M765.75 655V803" stroke="#d3dfe9" stroke-width="1"/>
+<path d="M832.0 655V803" stroke="#d3dfe9" stroke-width="1"/>
+<text x="28" y="686" text-anchor="start" font-size="18" font-weight="normal">Crossed upward</text>
+<path d="M478.76 680H600.95" stroke="#006f68" stroke-width="5" stroke-linecap="round"/>
+<circle cx="539.86" cy="680" r="7" fill="#006f68" stroke="white"/>
+<text x="958" y="686" text-anchor="end" font-size="18" font-weight="normal">+29.513</text>
+<text x="1192" y="686" text-anchor="end" font-size="18" font-weight="normal">[-16.596, +75.623]</text>
+<text x="28" y="735" text-anchor="start" font-size="18" font-weight="normal">Stayed high</text>
+<path d="M304.13 729H417.32" stroke="#a84419" stroke-width="5" stroke-linecap="round"/>
+<circle cx="360.72" cy="729" r="7" fill="#a84419" stroke="white"/>
+<text x="958" y="735" text-anchor="end" font-size="18" font-weight="normal">-105.681</text>
+<text x="1192" y="735" text-anchor="end" font-size="18" font-weight="normal">[-148.393, -62.968]</text>
+<text x="28" y="784" text-anchor="start" font-size="18" font-weight="bold">Difference</text>
+<path d="M592.83 778H766.93" stroke="#17324d" stroke-width="5" stroke-linecap="round"/>
+<circle cx="679.88" cy="778" r="7" fill="#17324d" stroke="white"/>
+<text x="958" y="784" text-anchor="end" font-size="18" font-weight="bold">+135.194</text>
+<text x="1192" y="784" text-anchor="end" font-size="18" font-weight="normal">[+69.496, +200.892]</text>
+<text x="28" y="858" text-anchor="start" font-size="18" font-weight="normal">All scores use shift 0.50. The group labels also use the gap at shift 0.45. The cutoff is 0.580.</text>
+<text x="28" y="889" text-anchor="start" font-size="18" font-weight="normal">Intervals account for 341 comparisons across 256 independent pools. The tight sample is primary.</text>
+</g>
+</svg>

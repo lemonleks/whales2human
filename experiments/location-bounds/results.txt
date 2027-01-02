@@ -1,0 +1,92 @@
+w 0.5 grid 50515 impossible boundary strict 30656 12 19847
+w=0.5 strict unbounded R 4562
+endpoints N 19847 one degree yes/no/unresolved 2 19845 0 side +/-/abstain 9050 10045 752
+width median/max 2.85247489 3.96913241 example 0 162 487 650 degrees 0.81994170 4.78907411
+four N 19847 one degree yes/no/unresolved 18323 1524 0 side +/-/abstain 9348 10377 122
+width median/max 0.53400927 3.44020777 example 0 163 488 651 degrees 0.00000000 3.44020777
+all N 19847 full yes 18323 baseline possible 2 minimum gain pp 92.311181 both targets True
+n sign -1 N 10066 full yes 9339 baseline possible 1 minimum gain pp 92.767733 both targets True
+omit sign -1 N 9781 full yes 8984 baseline possible 1 minimum gain pp 91.841325 both targets True
+n sign 0 N 22 full yes 22 baseline possible 0 minimum gain pp 100.000000 both targets True
+omit sign 0 N 19825 full yes 18301 baseline possible 2 minimum gain pp 92.302648 both targets True
+n sign 1 N 9759 full yes 8962 baseline possible 1 minimum gain pp 91.822933 both targets True
+omit sign 1 N 10088 full yes 9361 baseline possible 1 minimum gain pp 92.783505 both targets True
+same decision True (0, -163, -489, -652) widths four/two 0.81994170 0.81994170
+same decision False (0, -163, -487, -648) widths four/two 0.35130609 2.07488685
+known metres 1000 infeasible 15285
+fixed endpoints N 4562 one degree yes/no/unresolved 4485 77 0 side +/-/abstain 2164 2391 7
+width median/max 0.20323557 3.92911327 example 0 162 487 650 degrees 0.85996085 4.78907411
+fixed four N 4562 one degree yes/no/unresolved 4528 34 0 side +/-/abstain 2164 2394 4
+width median/max 0.13033916 3.44020777 example 0 163 488 651 degrees 0.00000000 3.44020777
+free four on these marks N 4562 one degree yes/no/unresolved 4037 525 0 side +/-/abstain 2164 2382 16
+width median/max 0.47923307 3.44020777 example 0 163 488 651 degrees 0.00000000 3.44020777
+lost one degree by freeing range 491 first [(0, -161, -485, -647)]
+known metres 2000 infeasible 15285
+fixed endpoints N 4562 one degree yes/no/unresolved 4489 73 0 side +/-/abstain 2220 2335 7
+width median/max 0.20328845 3.83887507 example 0 162 487 650 degrees 0.84018956 4.67906463
+fixed four N 4562 one degree yes/no/unresolved 4528 34 0 side +/-/abstain 2220 2338 4
+width median/max 0.12598719 3.36114862 example 0 163 488 651 degrees 0.00000000 3.36114862
+free four on these marks N 4562 one degree yes/no/unresolved 3256 1306 0 side +/-/abstain 2207 2326 29
+width median/max 0.84648780 3.44020777 example 0 163 488 651 degrees 0.00000000 3.44020777
+lost one degree by freeing range 1272 first [(0, -161, -485, -647)]
+known metres 10000 infeasible 15285
+fixed endpoints N 4562 one degree yes/no/unresolved 4486 76 0 side +/-/abstain 2265 2290 7
+width median/max 0.20323955 3.76513197 example 0 162 487 650 degrees 0.82403108 4.58916305
+fixed four N 4562 one degree yes/no/unresolved 4528 34 0 side +/-/abstain 2267 2291 4
+width median/max 0.12938023 3.29653804 example 0 163 488 651 degrees 0.00000000 3.29653804
+free four on these marks N 4562 one degree yes/no/unresolved 3817 745 0 side +/-/abstain 2255 2281 26
+width median/max 0.68938234 3.44020777 example 0 163 488 651 degrees 0.00000000 3.44020777
+lost one degree by freeing range 711 first [(0, -162, -485, -646)]
+without 75 m N 19847 one degree yes/no/unresolved 13650 6197 0 side +/-/abstain 9300 10349 198
+width median/max 0.94731732 3.62022147 example 0 162 487 650 degrees 0.81994170 4.44016318
+unbounded 5939 lost degree 4673 first [(0, -162, -487, -648)]
+w 0.6 grid 57746 impossible boundary strict 32801 0 24945
+w=0.6 original strict marks unbounded R 4562
+endpoints N 19847 one degree yes/no/unresolved 0 19847 0 side +/-/abstain 9050 10045 752
+width median/max 2.89037603 5.01555941 example 0 162 487 650 degrees 0.00000000 5.01555941
+four N 19847 one degree yes/no/unresolved 15648 4199 0 side +/-/abstain 9328 10353 166
+width median/max 0.72344560 4.03759911 example 0 162 488 650 degrees 0.00000000 4.03759911
+all N 19847 full yes 15648 baseline possible 0 minimum gain pp 78.843150 both targets False
+n sign -1 N 10066 full yes 7995 baseline possible 0 minimum gain pp 79.425790 both targets False
+omit sign -1 N 9781 full yes 7653 baseline possible 0 minimum gain pp 78.243533 both targets False
+n sign 0 N 22 full yes 17 baseline possible 0 minimum gain pp 77.272727 both targets False
+omit sign 0 N 19825 full yes 15631 baseline possible 0 minimum gain pp 78.844893 both targets False
+n sign 1 N 9759 full yes 7636 baseline possible 0 minimum gain pp 78.245722 both targets False
+omit sign 1 N 10088 full yes 8012 baseline possible 0 minimum gain pp 79.421094 both targets False
+same decision True (0, -163, -489, -652) widths four/two 1.63992539 1.63992539
+same decision False (0, -163, -487, -648) widths four/two 0.82032054 2.44581200
+lost by widening boxes 2675 first [(0, -163, -489, -652)]
+w=0.6 own strict marks unbounded R 6187
+endpoints N 24945 one degree yes/no/unresolved 0 24945 0 side +/-/abstain 11413 12609 923
+width median/max 2.88233128 5.01555941 example 0 162 487 650 degrees 0.00000000 5.01555941
+four N 24945 one degree yes/no/unresolved 20742 4203 0 side +/-/abstain 11776 12990 179
+width median/max 0.65802230 4.03759911 example 0 162 488 650 degrees 0.00000000 4.03759911
+all N 24945 full yes 20742 baseline possible 0 minimum gain pp 83.150932 both targets False
+n sign -1 N 12638 full yes 10565 baseline possible 0 minimum gain pp 83.597088 both targets False
+omit sign -1 N 12307 full yes 10177 baseline possible 0 minimum gain pp 82.692776 both targets False
+n sign 0 N 25 full yes 20 baseline possible 0 minimum gain pp 80.000000 both targets False
+omit sign 0 N 24920 full yes 20722 baseline possible 0 minimum gain pp 83.154093 both targets False
+n sign 1 N 12282 full yes 10157 baseline possible 0 minimum gain pp 82.698258 both targets False
+omit sign 1 N 12663 full yes 10585 baseline possible 0 minimum gain pp 83.589987 both targets False
+same decision True (0, -163, -489, -652) widths four/two 1.63992539 1.63992539
+same decision False (0, -163, -486, -649) widths four/two 0.81516986 2.93695345
+third shift -1 N 19847 rejected strict boundary 7747 12094 6 provably disjoint from original 0
+third shift 1 N 19847 rejected strict boundary 7747 12094 6 provably disjoint from original 0
+closed only: marks, metres, alpha degrees
+0 -7 -6 -1 119272445/117192 92.8159525586
+0 -6 -5 -1 23851189/19532 92.3466631039
+0 -5 -4 -1 119242445/78128 91.8773540532
+0 -4 -3 -1 119231945/58596 91.4080293008
+0 -3 -2 -1 119224445/39064 90.9386927575
+0 -2 -1 -1 119219945/19532 90.4693483467
+0 -5 -6 1 119272445/117192 92.8159525586
+0 -4 -5 1 23851189/19532 92.3466631039
+0 -3 -4 1 119242445/78128 91.8773540532
+0 -2 -3 1 119231945/58596 91.4080293008
+0 -1 -2 1 119224445/39064 90.9386927575
+0 0 -1 1 119219945/19532 90.4693483467
+known example 0.1 0.1000000 162.8664248 488.3993082 651.1657652
+known example 2.5 0.1000000 162.7155256 487.9676579 650.6033071
+range and phase degrees 0.0000000000 2.7196077902
+range only degrees 0.0000000000 3.4402077674
+neither degrees 0.0000000000 3.4402077674

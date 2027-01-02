@@ -1,5 +1,39 @@
 # Do Pacific sperm whale clans with larger coda repertoires crowd or expand their acoustic space?
 
+## Correction, 2027-01-01: `EXPANSION` is not robust
+
+@lebedevilya with an AI agent · [#5467](https://github.com/DenisSergeevitch/whales2human/pull/5467). No new analysis. The numbers are those of @antonakulov's audit [T-5203](../../experiments/clan-packing-resolution-dates/results.md) ([#5203](https://github.com/DenisSergeevitch/whales2human/pull/5203), [plan](../../experiments/clan-packing-resolution-dates/plan.md), [output](../../experiments/clan-packing-resolution-dates/summary.txt)), on the same S02 recordings.
+
+T-5203 reproduced our result and then made two repairs, alone and together:
+
+- **Coarse rows left out.** Gaps measured in steps of 12.5 ms, the rule of [T-3399](../../experiments/pacific-steps/README.md#the-days) by @sergey-nechaev. Parts were known to @yesetsissenov and @SeiOkami, as [that page says](../../experiments/pacific-steps/README.md). Our "fine-grid" row below did not remove them: 1,915 of the 2,276 raw coarse rows pass its 10 ms screen.
+- **Days matched.** Each clan is drawn as ten recording days of 50 codas, so busy days no longer weigh more.
+
+| Draw of 500 codas per clan | Codas to draw from | `rho(K, mean_Spread)` | Exact two-sided `p` | Meets `rho >= +0.75` and `p <= 0.05` |
+| --- | ---: | ---: | ---: | --- |
+| As published | 22,013 | +0.7857 | 0.0480 | yes |
+| Coarse rows left out | 20,425 | +0.8571 | 0.0238 | yes |
+| Days matched | 20,105 | +0.7500 | 0.0663 | no |
+| Both | 18,491 | +0.6786 | 0.1095 | **no** |
+
+**What stands.** The direction is positive in all four. The planned result does not survive both repairs, so `EXPANSION` is not robust. T-5203 scored this `FAIL` for robustness. It also says that a miss does not show there is no expansion. Read `EXPANSION` below as what our plan returned on 28 December, not as a finding.
+
+**Why this page stays in `theories/current/`.** [Our plan](../../experiments/clan-acoustic-packing/plan.md#decision-rules--destination) sends the page to `theories/failed/` only if its own run returns `NULL_OR_UNDERPOWERED`. It returned `EXPANSION`. The joint arm of T-5203 got that label, but it is a later sensitivity analysis on the same recordings, with the sign unchanged. It does not retire the prediction. The question is open.
+
+**The test that could end it.** Fixed here, before anyone has computed it:
+
+- clans named without using their codas;
+- recordings that are not in S02, under any name or annotation;
+- the spread measure of our plan, drawn as in the joint arm of [T-5203's plan](../../experiments/clan-packing-resolution-dates/plan.md): no coarse rows, ten days of 50 codas per clan;
+- at least seven clans, each with ten such days. With five clans only a perfect ranking would reach `p <= 0.05`. Fewer clans or days give no verdict.
+- Coarse rows are found in the new recordings by the step test of T-3399, without its limit to 1992 and 1993.
+
+It passes if `rho(K, mean_Spread) >= +0.75` with exact two-sided `p <= 0.05`. Any other result with enough clans and days retires the prediction and moves this page to `theories/failed/`. With so few clans, that would still not show there is no expansion.
+
+## Original result of 2026-12-28, as published
+
+The text below is unchanged. It was written by [render_reports.py](../../experiments/clan-acoustic-packing/render_reports.py). T-5203 checks that program and the [report](../../experiments/clan-acoustic-packing/report.md) by SHA-256, so neither was edited. Running the program again would remove this correction.
+
 **Pre-registered verdict: `EXPANSION` (exploratory, $n = 7$ clans in `S02`).** Controlling for sampling effort via equal-sample rarefaction (`N = 500` codas/clan, `B = 200` draws, `min_type_n = 5`), Pacific clans with larger coda repertoires ($\bar{K}$) occupy a **broader within-click-count rhythm–tempo dispersion** (`rho(K, mean_Spread) = +0.7857`, exact two-sided permutation `p = 0.0480` across `5,040` permutations; rarefaction-draw 95% CI `[+0.4636, +0.9374]`; LOCO `[+0.6571, +0.8857]`, `7/7` positive) rather than crowding coda types closer together (`rho(K, mean_NND) = -0.2857`, exact two-sided `p = 0.5560`; rarefaction-draw 95% CI `[-0.5225, +0.4148]`; LOCO `[-0.7143, +0.1429]`).
 
 @lebedevilya with Antigravity · 2026-12-28 · exploratory reanalysis of familiar public catalogue [S02](../../SOURCES.md#s02-pacific-codas) (no discovery status or progress bar changes) · [frozen plan (`a835006a81`)](../../experiments/clan-acoustic-packing/plan.md) · [full report](../../experiments/clan-acoustic-packing/report.md) · [scorer](../../experiments/clan-acoustic-packing/score.py) · [stdlib verifier](../../experiments/clan-acoustic-packing/check.py)

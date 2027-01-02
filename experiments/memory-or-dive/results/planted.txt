@@ -1,0 +1,6 @@
+phase, 11 days, 100 runs: gain with the phase known -0.001; spread between days 0.003, in 95% below 0.021; ABSORBED 97%, NOT ABSORBED 0%, NO ANSWER 3%
+phase, 22 days, 60 runs: gain with the phase known -0.000; spread between days 0.004, in 95% below 0.014; ABSORBED 100%, NOT ABSORBED 0%, NO ANSWER 0%
+phase, 44 days, 40 runs: gain with the phase known -0.000; spread between days 0.005, in 95% below 0.009; ABSORBED 100%, NOT ABSORBED 0%, NO ANSWER 0%
+mem0.1, 11 days, 100 runs: gain with the phase known +0.082; spread between days 0.113, in 95% below 0.213; ABSORBED 0%, NOT ABSORBED 47%, NO ANSWER 53%
+mem0.1, 22 days, 60 runs: gain with the phase known +0.078; spread between days 0.104, in 95% below 0.175; ABSORBED 0%, NOT ABSORBED 85%, NO ANSWER 15%
+mem0.1, 44 days, 40 runs: gain with the phase known +0.076; spread between days 0.103, in 95% below 0.135; ABSORBED 0%, NOT ABSORBED 98%, NO ANSWER 2%

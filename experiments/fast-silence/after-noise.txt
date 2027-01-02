@@ -1,0 +1,20 @@
+6. GULF
+  ends, all: +5.0 in 100 (-0.9 to +9.7), p 0.016, near ends 40 of 227 pairs, 28.6 expected, 24 groups
+    with another end within 2 minutes: 68, background +0.15 dB in the middle, up by 1 dB or more at 26%, by 2 at 18%, by 3 at 12%
+    other ends of pairs: 166, background -0.12 dB in the middle, up by 1 dB or more at 15%, by 2 at 6%, by 3 at 5%
+    without 43 ends in a rise of 1 dB or more: +2.8 in 100 (-3.5 to +7.4), p 0.150, near ends 25 of 165 pairs, 20.4 expected, 23 groups; as many at random +2.2 (+0.6 to +4.2)
+    without 22 ends in a rise of 2 dB or more: +1.6 in 100 (-3.3 to +5.2), p 0.263, near ends 27 of 194 pairs, 24.0 expected, 24 groups; as many at random +2.5 (+1.3 to +3.7)
+    without 17 ends in a rise of 3 dB or more: +2.8 in 100 (-1.9 to +6.2), p 0.114, near ends 31 of 203 pairs, 25.3 expected, 24 groups; as many at random +3.5 (+2.4 to +4.5)
+  confirmed ends, all: +21.5 in 100 (+4.9 to +39.0), p 0.000, near ends 12 of 35 pairs, 4.5 expected, 14 groups
+    with another end within 2 minutes: 19, background +1.59 dB in the middle, up by 1 dB or more at 53%, by 2 at 47%, by 3 at 26%
+    other ends of pairs: 34, background -0.14 dB in the middle, up by 1 dB or more at 15%, by 2 at 12%, by 3 at 9%
+    without 24 ends in a rise of 1 dB or more: +10.3 in 100 (-5.1 to +29.9), p 0.079, near ends 4 of 20 pairs, 1.9 expected, 10 groups; as many at random +5.5 (-2.7 to +14.7)
+    without 17 ends in a rise of 2 dB or more: +9.7 in 100 (-5.0 to +29.7), p 0.074, near ends 4 of 21 pairs, 2.0 expected, 10 groups; as many at random +6.6 (-0.7 to +15.4)
+    without 12 ends in a rise of 3 dB or more: +14.3 in 100 (+1.0 to +33.9), p 0.017, near ends 6 of 24 pairs, 2.6 expected, 12 groups; as many at random +15.1 (+9.5 to +21.7)
+7. OREGON
+  ends, all: +0.6 in 100 (-0.3 to +3.1), p 0.221, near ends 130 of 1268 pairs, 121.9 expected, 15 groups
+    with another end within 2 minutes: 228, background -0.10 dB in the middle, up by 1 dB or more at 7%, by 2 at 4%, by 3 at 1%
+    other ends of pairs: 866, background -0.07 dB in the middle, up by 1 dB or more at 5%, by 2 at 1%, by 3 at 0%
+    without 80 ends in a rise of 1 dB or more: +1.0 in 100 (-0.0 to +3.1), p 0.124, near ends 121 of 1138 pairs, 109.7 expected, 15 groups; as many at random +0.3 (+0.0 to +0.6)
+    without 20 ends in a rise of 2 dB or more: +0.7 in 100 (-0.1 to +3.0), p 0.174, near ends 126 of 1230 pairs, 116.8 expected, 15 groups; as many at random +0.3 (+0.1 to +0.4)
+    without 6 ends in a rise of 3 dB or more: +0.7 in 100 (-0.2 to +3.0), p 0.168, near ends 129 of 1250 pairs, 119.7 expected, 15 groups; as many at random +0.5 (+0.4 to +0.7)

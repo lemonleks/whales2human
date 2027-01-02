@@ -81,3 +81,58 @@ discard the response interpretation for this case. Even correct order
 would leave common dive conditions and switching to a buzz open.
 The [earlier population result](../../discoveries/slow-click-listeners.md)
 and the failed seven-group prediction stand.
+
+## One beat on time, then a late second
+
+**The pivotal case fits that sequence. The comparison across groups
+ties at one case against one control in 15 pairs.** The trio falls
+short of the five required pairs. The forecast fails to transfer and
+the order of arrival at the whale remains unresolved.
+
+@TeaOwl with Codex, 31 December 2026, [#5387](https://github.com/DenisSergeevitch/whales2human/pull/5387).
+[Plan](../../experiments/two-beats/plan.md) and [replay](../../experiments/two-beats/).
+Exploratory on the same groups as above. The interval ending and the
+[199c click timing](trio-click-clock.md) were known. Use both the
+[Marques S429C list](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)
+and [Burslem, Miller and Isojunno S2648R tables](../../SOURCES.md#s2648r-norwegian-sound-intervals).
+
+At the slow mark on A, ask whether the next listed click on B arrives
+on schedule and the one after it falls late. Measure one period as
+the median of B's last five gaps, each between 0.3 and 2 seconds within
+the regular run. Abstain if more than a period has already passed since
+the last click. From that click allow 1.5 periods for the first return
+and 2.5 for the second. Require both returns on the list and a list
+extending beyond both deadlines. Compare earlier runs at the same age
+with both movement histories matched as above.
+
+| Group | Earlier depth matches | Usable matches | Sequence at cue | At control |
+| --- | ---: | ---: | ---: | ---: |
+| 199a/b/c | 9 | 4 | 1 | 0 |
+| 182a/b | 11 | 9 | 0 | 1 |
+| 255b/c | 2 | 2 | 0 | 0 |
+
+Every maximum assignment gives these totals. The other four groups
+had no depth matches. On 182a one case was already overdue. On that
+pair, control history and competition for runs left nine matches.
+In the trio all five lost cases were on 199a. A [later check](../../experiments/two-beats/coverage.md)
+placed every one outside the span of that tag's click list. This
+does not show that the animal stopped clicking.
+
+* At 199b mark 7 on 199c run 153 the first listed return beat its
+  deadline by 0.53 periods. The next listed return was 266.88 periods
+  past the second deadline. Both were timely at control 104. Without
+  this case the trio ties on three matches.
+* At 182b mark 7 both returns on 182a run 12 were timely. In control
+  11 the second missed by only 0.06 periods. This small miss offsets
+  the entire trio excess in the binary score.
+
+Leaving out each group in table order gives excess counts of -1, +1
+and zero. Five seconds earlier the trio ties on four comparisons and
+the pooled excess is +1 to +2 on 15. Moving issue half a second earlier
+preserves the nominal totals. Half a second later puts the pivotal
+case outside its run and leaves -1 on 14. These are scenarios on the
+same records. Even three independent favorable signs would give 1/8
+under fair signs. Long detection gaps can reflect missing marks,
+different activity or lost coverage. Test the pivotal sequence against
+direct arrivals and regular clicks on synchronized raw audio before
+drawing conclusions about an interruption.

@@ -1,0 +1,19 @@
+1 chance per second that the wearer's next call starts, by seconds since the start of its last one: 1 to 2 s 0.006, 2 to 3 s 0.026, 3 to 4 s 0.263, 4 to 5 s 0.774, 5 to 6 s 0.415, 6 to 8 s 0.104, 8 to 10 s 0.089 ; no call within 10 s after 15% of 1226 calls
+1 the measure of the plan with the spans moved, 4 to 6 s over 2 to 4 s: +1.41
+1 the measure of the plan without the last call of each tag, which the program kept as a call with no next one: -0.328, 1205 calls
+2 calls again within 10 s: after an overlap 89% of 287, after a clean answer 87% of 117, before the sorting by its own earlier calls
+5 with the echo screen: of the moments within 5%, 11.1% are within 0.5% at once and 10.4% shifted
+5 without the echo screen: of the moments within 5%, 12.3% are within 0.5% at once and 10.4% shifted
+5 the 282 pairs that the echo screen removes: 16.4% at once and 10.7% shifted
+3 clicks per doubling of the pressure, as planned: -0.482, 1296 calls
+3 clicks per doubling of the pressure, without the one longest call: -0.443, 1295 calls
+3 clicks per doubling of the pressure, without calls of 13 clicks or more: +0.021, 1250 calls
+3 calls of exactly 5 clicks: 1043 of 1296. Calls of 13 clicks or more: 46, by tag {'061b': 34, '091a': 6, '100b': 3, '085a': 2, '078a': 1}, the longest has 54 clicks. Depth readings of 0 m or less, counted as 0 m: 1
+1 the measure day by day: above 0 on 4 days, below on 10, no value on 0
+2 the measure day by day: above 0 on 2 days, below on 7, no value on 5
+3 the measure day by day: above 0 on 4 days, below on 9, no value on 1
+5 with the echo screen the measure day by day: above 0 on 16 days, below on 16, no value on 4
+6 the measure day by day: above 0 on 64 days, below on 38, no value on 0
+6 made-up pace, held to a set point and back in 5 clicks: exponent 1.20
+6 made-up pace, held to a set point and back in 50 clicks: exponent 1.46
+6 made-up pace, a random walk whose every interval also jitters by 3.3 steps: exponent 0.89

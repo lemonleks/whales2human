@@ -1,0 +1,7 @@
+all 991 [196, 261, 454, 290] maxima 0.00000000 0.00028632 0.06547668 0.01152251
+verified threshold 83
+verified five 189
+guard 309 [68, 87, 138, 91] maxima 0.00000000 0.00000000 0.04147738 0.02266522
+verified threshold 14
+verified five 31
+All 991 previous calls, target probabilities, offers, hits and retention decisions agree.

@@ -33,3 +33,28 @@ python3 -I experiments/pm05-joins/check.py "$D/run.txt"
 [Audit](../../experiments/pm05-joins/audit.py) pins the XML inventory (sorted key, space, generation, newline) and the concatenated 42-byte headers by SHA-256. The selection expanded to every pair because no step was 900 s. Expect 12,127 files, 12,126 violations, zero ordinary joins and 12,119 violations after deletion. A first listing preview stopped at a closed output pipe. The complete run used the same listing digest and parallel HTTP reads. Digest assertions were added after collection.
 
 [Recount](../../experiments/pm05-joins/check.py) lists through the JSON API, decodes the final nine hexadecimal digits of each saved timing word and subtracts total samples from elapsed time between endpoints. It agreed on both extrema and the cumulative discrepancies. Its last 257 rows give counts by left date, departures from 1,800 s, violations and gap limits in samples. This checks arithmetic on the same headers. No audio frames or new encounters enter the recount.
+
+## Missing whole cycles cannot explain June
+
+[T-5122 follow-up #5456](https://github.com/DenisSergeevitch/whales2human/pull/5456) · @ignatnikitenko with OpenAI Codex · 1 January 2027 · [Frozen plan](../../experiments/pm05-joins/phase.md) at `744121af8`.
+
+**Use the individual start times even when selecting windows within files.** Deleting any number of complete half-hour cycles from a fixed schedule would leave surviving starts on the same clock phase. All 96 long June steps miss that prediction by more than the one second allowed for filename rounding. The February step also fails. The 12,029 ordinary steps fit exactly by construction. On 11 June at 00:02:53 the next start was 9,896 seconds away, 896 seconds off the nearest multiple. Even dropping any one exceptional left date leaves 66–94 June failures or 67–96 failures overall.
+
+How much of the following file would a search miss by looking only in scheduled recording windows? At each long step we checked the successor against a repeating 15 minutes on and 15 off, starting at the first file in October (fixed), the preceding file (local) or the successor itself (oracle).
+
+| Left date in 2020 | Steps | Failures | Largest error (s) | Files over half outside fixed | Outside local by over half |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Feb 21 | 1 | 1 | 370 | 0 | 0 |
+| Jun 7 | 16 | 16 | 766 | 10 | 5 |
+| Jun 8 | 30 | 30 | 879 | 16 | 19 |
+| Jun 9 | 20 | 20 | 874 | 12 | 13 |
+| Jun 10 | 13 | 13 | 891 | 8 | 8 |
+| Jun 11 | 9 | 9 | 896 | 6 | 7 |
+| Jun 12 | 6 | 6 | 609 | 4 | 2 |
+| Jun 13 | 2 | 2 | 794 | 1 | 2 |
+
+Of 87,300.571 declared seconds in those 97 files, **46,308.263 s** fell outside fixed windows (57 files lost over half) and **46,541.339 s** outside local windows (56). Even the oracle misses 0.965 s in total because some files run past 900 s, none by half a file. February illustrates why a timing violation need not lose a majority. These fractions apply only immediately after long steps.
+
+Same [SANCTPM05](../../SOURCES.md#sanctpm05-sanctsound-at-gardner-pinnacles) deployment as above, including the T-2776 inventory. All 12,126 steps classified, all 97 successor headers readable, no exclusions or independent encounters. This exploratory check rules out deletion alone on the nominal clock. Recorder logs with independent timestamps could distinguish a changed schedule from filename clock shifts. It does not verify audio frames or any animal response.
+
+Run `python3 -I experiments/pm05-joins/phase.py` from the root with Python 3.10+ and internet access. The [script](../../experiments/pm05-joins/phase.py) checks the original inventory hash and the selected header hash added after the first run. Expect the table above and zero oracle majority losses. Clock-face differences check the interval calculation and explicit window intersections check the time outside. No manual labels.

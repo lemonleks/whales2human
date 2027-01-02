@@ -1,0 +1,15 @@
+Gulf of Mexico: 550 hunts in 93 blocks, 45 groups, length 12, 16, 26 min (quartiles)
+off Oregon: 1478 hunts in 35 blocks, 15 groups, length 14, 22, 31 min (quartiles)
+off Norway: 218 hunts in 32 blocks, 26 groups, length 40, 68, 136 min (quartiles)
+
+200 made-up worlds a line. Local chance: verdicts of the plan, and the excess it finds. Dealt chance: ends within 5 minutes, how often the first condition of the owners (p .05 and range above 0) is met
+own 0: faster 0%, no fast habit 72%, pooled -0.1 (-1.1 to +1.3), each +0.1, -0.0, +0.1 | dealt: Gulf +0.2, met in 2%; Oregon +0.2, 2%
+slow 0.5 over 60 min: faster 0%, no fast habit 71%, pooled +0.0 (-1.1 to +1.2), each +0.1, +0.2, +0.1 | dealt: Gulf +2.1, met in 12%; Oregon +1.7, 34%
+slow 1 over 60 min: faster 16%, no fast habit 52%, pooled +0.6 (-0.4 to +1.5), each +0.7, +0.6, +1.7 | dealt: Gulf +6.9, met in 62%; Oregon +5.8, 100%
+slow 1 over 120 min: faster 2%, no fast habit 87%, pooled +0.2 (-0.6 to +1.0), each +0.1, +0.2, +1.1 | dealt: Gulf +4.5, met in 42%; Oregon +3.5, 99%
+slow 1 over 30 min: faster 38%, no fast habit 14%, pooled +1.2 (+0.3 to +2.3), each +1.4, +1.2, +2.4 | dealt: Gulf +8.8, met in 82%; Oregon +8.4, 100%
+joint 0.05: faster 56%, no fast habit 1%, pooled +2.2 (+0.6 to +3.6), each +2.3, +2.1, +3.2 | dealt: Gulf +3.1, met in 17%; Oregon +3.6, 73%
+joint 0.1: faster 96%, no fast habit 0%, pooled +4.6 (+3.0 to +6.5), each +4.3, +4.5, +6.0 | dealt: Gulf +7.1, met in 48%; Oregon +7.3, 100%
+joint 0.2: faster 100%, no fast habit 0%, pooled +9.5 (+7.4 to +11.9), each +8.9, +9.3, +12.5 | dealt: Gulf +14.0, met in 96%; Oregon +15.5, 100%
+joint 0.1, half of the ends false: faster 68%, no fast habit 0%, pooled +2.3 (+0.8 to +4.1), each +2.1, +2.0, +6.5 | dealt: Gulf +3.4, met in 18%; Oregon +3.4, 72%
+joint 0.2, half of the ends false: faster 97%, no fast habit 0%, pooled +4.6 (+2.6 to +6.8), each +4.1, +3.9, +12.1 | dealt: Gulf +6.0, met in 44%; Oregon +6.4, 99%

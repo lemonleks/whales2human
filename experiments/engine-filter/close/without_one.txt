@@ -1,0 +1,11 @@
+lines over those of quiet recordings that are left, of 100: first filter, mended filter
+
+all eight ships                           68.8  46.1
+without CHB2018-507_20181227T165913Z      72.1  46.4
+without HAT2018-501_20190628T232105Z      66.0  43.6
+without HAT2018-501_20190804T080105Z      64.3  38.5
+without HAT2019-378_20191115T094101Z      75.7  52.9
+without JAX2018-511_20190507T032104Z      64.1  44.8
+without JAX2018-511_20191029T110104Z      64.9  39.3
+without JAX2018-511_20191110T182104Z      77.4  52.9
+without WIL2018-504_20190409T165454Z      65.1  49.8

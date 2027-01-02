@@ -1,0 +1,17 @@
+40937 trains 22812 clear 27483 sure 17088 both 12896 firm
+R  +0.128 (+0.108 to +0.152), 85259 pairs | less 24 to 72 h: +0.085 (+0.063 to +0.108), 85259 pairs
+RS +0.209 (+0.182 to +0.240), 40656 pairs | less 24 to 72 h: +0.148 (+0.119 to +0.180), 40656 pairs
+   R, recordings of up to 600 clicks (split of @cheack, after the score) +0.152 (+0.129 to +0.177), 53981 pairs
+   R, recordings of up to 300 clicks (split of @cheack, after the score) +0.213 (+0.173 to +0.254), 9004 pairs
+made-up sums of 2: 1313 pairs kept, 169 copies, both from one recording 8.8%
+   less the mean of the firm trains, as planned: +0.061 (+0.008 to +0.114); the same trains read alone +0.059; from two recordings +0.044, from one +0.358
+   less their own means, after the score: -0.047 (-0.103 to +0.010); the same trains read alone -0.009; from two recordings -0.066, from one +0.288
+made-up sums of 3: 2405 pairs kept, 255 copies, both from one recording 8.8%
+   less the mean of the firm trains, as planned: +0.055 (+0.012 to +0.099); the same trains read alone +0.068; from two recordings +0.036, from one +0.301
+   less their own means, after the score: +0.007 (-0.034 to +0.048); the same trains read alone -0.007; from two recordings -0.012, from one +0.256
+2844 overlaps of firm trains: {'kept': 1453, 'copy': 1203, 'copy-pace': 188}
+T1 nothing taken off +0.238 (+0.178 to +0.300), 1453 pairs
+T1 less +0.061 +0.177 (+0.100 to +0.259), 1453 pairs
+T1 less the control +0.110 (+0.023 to +0.197), 1453 pairs
+T1 less the control, nothing else taken off +0.172 (+0.101 to +0.244), 1453 pairs
+   of these more than 7 dB apart +0.033 (-0.098 to +0.165), 286 pairs

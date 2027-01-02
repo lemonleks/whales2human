@@ -1,0 +1,46 @@
+marks starts placed unplaced 5731 119 52 67
+unplaced file:count [(286, 13), (287, 8), (288, 13), (289, 17), (290, 11), (291, 1), (293, 3), (294, 1)]
+before spacing [(277, 12), (278, 16), (279, 9), (280, 2), (281, 0), (282, 0), (283, 5), (285, 7), (292, 1)]
+symmetric, nominal/file-min/file-max/common-min/common-max/always/possible 14 9 18 12 15 4 19
+key file isolated nominal min max always possible
+277 8 2 0 2 0 2
+278 8 0 0 0 0 0
+279 9 6 5 7 1 9
+280 2 1 1 2 1 2
+281 0 0 0 0 0 0
+282 0 0 0 0 0 0
+283 5 4 3 5 2 5
+285 7 0 0 0 0 0
+292 1 0 0 1 0 1
+key nominal/file-min/file-max/common-min/common-max/always/possible 13 9 17 12 15 4 19
+omit clip (Explorer order, 1-based), same columns as total
+1 13 9 17 12 15 4 19
+2 13 9 17 12 15 4 19
+3 13 9 17 12 15 4 19
+4 11 9 15 10 13 4 17
+5 13 9 17 12 15 4 19
+6 13 9 17 12 15 4 19
+7 13 9 17 12 15 4 19
+8 11 8 16 10 15 4 17
+9 13 9 17 12 15 4 19
+10 12 8 17 11 15 4 18
+11 10 5 14 8 12 3 15
+12 12 8 16 10 13 3 18
+13 13 9 17 12 14 4 19
+14 13 9 17 12 15 4 19
+15 12 9 16 11 14 4 19
+16 10 6 14 9 12 2 16
+17 13 9 16 12 14 4 18
+file maximum reaches 15 True flips [11, 16]
+display file isolated nominal min max always possible
+277 8 1 0 2 0 2
+278 8 0 0 0 0 0
+279 9 6 5 7 1 9
+280 2 2 1 2 1 2
+281 0 0 0 0 0 0
+282 0 0 0 0 0 0
+283 5 3 3 5 2 5
+285 7 0 0 0 0 0
+292 1 0 0 1 0 1
+display nominal/file-min/file-max/common-min/common-max/always/possible 12 9 17 12 15 4 19
+direct recounts and boundary tests passed

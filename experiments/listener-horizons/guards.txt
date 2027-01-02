@@ -1,0 +1,59 @@
+2022 bouts / eligible / with listeners 439 310 271
+2024 bouts / eligible / with listeners 298 202 178
+interior prepaired listener rows outside 60 s 0
+entrance published panel
+round cases / files / weeks 1047 417 54
+30s -1.7033 [-4.0331,+0.4663] meets=False
+35s -1.8147 [-4.0229,+0.2021] meets=False
+40s -1.6953 [-3.8145,+0.1874] meets=True
+60s -0.9949 [-2.7128,+0.4813] meets=True
+frontiers seeds 0 through 9 40 30 40 30 40 25 40 25 30 30
+changed vs seed 0 at 30/35/40/60 s of 9 9 6 0 0
+same complete windows for three alignments
+round cases / files / weeks 1035 412 54
+30s -1.7713 [-4.0969,+0.3937] meets=False
+35s -1.8772 [-4.0839,+0.1395] meets=False
+40s -1.7150 [-3.8442,+0.1691] meets=True
+60s -0.9340 [-2.6802,+0.5481] meets=True
+floor cases / files / weeks 1035 412 54
+30s -1.6908 [-3.9694,+0.4400] meets=True
+35s -1.7667 [-3.9486,+0.2099] meets=True
+40s -1.6667 [-3.6993,+0.1733] meets=True
+60s -0.7568 [-2.4573,+0.7188] meets=True
+ceil cases / files / weeks 1035 412 54
+30s -1.4010 [-3.6367,+0.6895] meets=True
+35s -1.4907 [-3.6795,+0.4812] meets=True
+40s -1.2560 [-3.4034,+0.6384] meets=True
+60s -0.7166 [-2.4193,+0.7895] meets=True
+interior published panel
+round cases / files / weeks 386 214 81
+30s +0.0432 [-3.0462,+2.9108] meets=True
+35s +0.0740 [-2.9225,+2.8952] meets=True
+40s +0.2267 [-2.5466,+2.7952] meets=True
+60s -0.8420 [-3.4397,+1.6667] meets=True
+frontiers seeds 0 through 9 10 10 10 10 10 10 10 10 10 10
+changed vs seed 0 at 30/35/40/60 s of 9 0 0 0 0
+same complete windows for three alignments
+round cases / files / weeks 385 214 81
+30s +0.0433 [-3.0462,+2.9161] meets=True
+35s +0.0742 [-2.9298,+2.9049] meets=True
+40s +0.2273 [-2.5525,+2.7961] meets=True
+60s -0.8009 [-3.3926,+1.7085] meets=True
+floor cases / files / weeks 385 214 81
+30s +0.6494 [-2.3513,+3.4005] meets=True
+35s +1.1132 [-1.7422,+3.8451] meets=True
+40s +1.1364 [-1.6737,+3.7535] meets=True
+60s -0.6277 [-3.1524,+1.8432] meets=True
+ceil cases / files / weeks 385 214 81
+30s +0.3030 [-2.7301,+3.1448] meets=True
+35s +0.4082 [-2.6163,+3.2063] meets=True
+40s +0.0974 [-2.7143,+2.6577] meets=True
+60s -0.5411 [-3.2192,+2.0094] meets=True
+interior outside 290 entrance bout dates
+round cases / files / weeks 232 125 58
+30s +0.0000 [-3.3967,+3.1580] meets=False
+35s +0.0000 [-3.4248,+3.1749] meets=False
+40s -0.2694 [-3.5378,+2.7394] meets=False
+60s -2.1911 [-5.6088,+0.7128] meets=False
+frontiers seeds 0 through 9 None None None None None None None None None None
+changed vs seed 0 at 30/35/40/60 s of 9 0 0 0 0

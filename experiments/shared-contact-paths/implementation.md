@@ -1,0 +1,7 @@
+# Implementation decisions before scoring
+
+2026-12-24 · @SeiOkami · PR #2514. Read with the immutable plan.
+
+Crop frame zero is half a second before the row's nominal first mark. The exact overlap test checks the full cropped intersection and requires the full 480-frame contact window within it. Midpoint rounding is nearest even. Competitor mark checks are inclusive and use all complete joined rows in the same REC. Pick the three nearest marks first, then apply the isolation and quality tests to them, without replacing any failed anchor. “Outer 60” means the first and last 30 samples of the 480-frame window. Single-path transfer estimates are learned only on the fitting anchors; candidate anchor choices and nonnegative component gains are selected on training bins.
+
+The two reserved anchor waveforms are trimmed with the same 121-frame Hann weighting as fitting anchors. At a 1:1 mixture the two choices of scaled source remain separate because absolute scale can differ; zero separation has no order duplication. The complete grid is five signed separations times four ordered strength conditions, giving 20. The order and zero-spacing guards require at least one recovered mixture in each of the three sign groups. A rail-limited positive counts as a miss; an invalid negative counts as a false alarm. The echo control uses the median delay and gain of the other train's two fitting anchors in the physical channel 1-to-2 direction. Reversing evaluation direction reuses the same injected waveform. All thresholds and the primary decision stay as registered.

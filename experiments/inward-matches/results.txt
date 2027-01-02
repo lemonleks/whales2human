@@ -1,0 +1,31 @@
+broadband BCDA 6333 6275 6364 6424
+marked B peaks, unambiguous 467 463
+ambiguous histories, unique, A confirmed, in range, clear B, distinct ends, kept, blocks
+11 121 112 102 102 100 99 7
+shifts_s -10 -9 -8 -7 -6 -5 -4 -3 -2 -1 1 2 3 4 5 6 7 8 9 10
+C 8 4 2 2 2 7 4 7 0 0 2 7 0 9 6 2 2 8 3 7 mean 4.1 max 9
+D 2 7 4 2 2 10 4 8 6 4 6 11 4 4 12 6 8 8 5 8 mean 6.05 max 12
+A 0 4 5 4 6 2 0 2 7 6 0 2 2 4 2 9 0 5 0 3 mean 3.15 max 9
+CDA 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 mean 0.0 max 0
+Link screen passed
+side slots B_pairs exact_pairs extra_pairs B_slots exact_slots multiple_exact
+1 99 66 66 0 66 66 0
+4 99 66 66 0 66 66 0
+unique_keys keys_sharing_local_marks 192 6
+control_slots keys both_orientations 48 46 2
+targets controls tolerance_dB 7 46 1.505149978
+sorted_nearest_rms_dB 0.431399 1.111735 1.202980 1.477271 1.478616 3.356769
+mean_only_pairs extra_over_rms 9 1
+panel pairs targets controls sides blocks close_pairs targets controls sides blocks max_unique max_close min_required_dB chosen
+primary 39 6 23 2 3 8 5 6 2 3 6 5 1.478616 5
+unflagged 29 5 23 2 3 5 4 5 2 3 5 4 3.356769 0
+no_reused_marks 39 6 23 2 3 8 5 6 2 3 5 3 3.356769 0
+prior39 3 1 3 1 1 1 1 1 1 1 1 1 NA 0
+chosen_first_fourth 4 1
+outcomes both target_only control_only neither difference
+all 4 0 1 0 -0.2
+omit_34 3 0 1 0 -0.25
+omit_208 2 0 1 0 -0.3333333333333333
+omit_237 3 0 0 0 0.0
+unflagged 4 0 0 0 0.0
+Stable target advantage False

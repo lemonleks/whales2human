@@ -1,0 +1,23 @@
+angle 2058540 1182895 1182893
+gap 218780 87140
+groups 16254 4624
+pairs 180 103
+means 0.627275149802 0.627275998376 0.989240973505 1.001855355238
+exploratory ownLH 0.000055640402
+exploratory ownHH -0.000030327265
+exploratory ownD 0.000085967667
+exploratory mixLH 0.000059159437
+exploratory mixHH -0.000029429853
+exploratory mixD 0.000088589290
+exploratory swapLH 0.000062678584
+exploratory swapHH -0.000028532554
+exploratory swapD 0.000091211137
+exploratory centerLH 0.000060902660
+exploratory centerHH -0.000029139220
+exploratory centerD 0.000090041879
+exploratory effect 0.000002621624
+exploratory exchange 0.000005243471
+exploratory centers 0.000004074213
+exploratory endpoint 0.000001169258
+exploratory scale -0.012614381732
+exploratory rank 0.131067961165

@@ -1,0 +1,23 @@
+    # Frozen Plan: Within-date coda duration vs. within-coda first-peak dispersion (meandist_pk1) in S03
+
+    - **Dataset (reused):** `S03` (`s03_galapagos_2023.csv` / OSF `codasp.galapagos.20260423.csv`, SHA-256 `7836c5e6c051927f2f4ead31414ad3250603664ceaadcb43edde3c5aa34c638d`, 687 codas across 23 recording dates in 2023). No separate dataset license was apparent in the project metadata; local analysis only.
+    - **Earlier looks on `S03`:** T-201, T-229, T-560, T-2462, T-2466, T-2489, T-2631. Because `S03` has been examined repeatedly in this repository, any positive result is strictly **exploratory on reused data** (not a confirmation) and requires independent encounters to confirm.
+    - **Stage & scope:** Stage 2 (within-call acoustic/spectral structure); zero listener, recipient, or next-move forecast claim.
+    - **Question:** Within each 2023 Galápagos recording date in reused `S03`, does coda duration (`codadur`) predict within-coda first-peak frequency dispersion (`meandist_pk1`)?
+    - **Closest prior result & distinction:** Closest prior result is `T-2466` (spectral peak vs. tempo in `S03`, failed) and `T-2489` (endpoint vowel labels in `S03`). Here we test a distinct spectral/timing relationship on the same 23 dates (`S03`), explicitly naming shared encounters and requiring all four guards to hold.
+    - **Strongest competing explanation:** Head rotation or movement over longer codas causing greater off-axis spectral variation, or larger click count inflating dispersion estimates.
+    - **Unit of comparison & inclusion rule:** Recording date (`date`); a date qualifies if it has `>= 6` codas with finite positive `codadur` and finite `meandist_pk1 >= 0`.
+    - **Statistic:** Within-date tie-averaged Spearman rank correlation `rho(codadur, meandist_pk1)`.
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: All codas with finite positive `codadur` and finite `meandist_pk1 >= 0` (`>= 6` codas/date).
+- **`G1`**: Restricted to `mismatchN == 0` (`>= 6` codas/date).
+- **`G2`**: Restricted to `nClicks >= 5` (`>= 6` codas/date).
+- **`G3`**: Restricted to `autovbycoda == 'a'` (`>= 6` codas/date).
+- **`G4`**: Restricted to `autovbycoda == 'i'` (`>= 6` codas/date).
+    - **Exact statistical inference (all specifications):**
+      - Let `x_1, ..., x_U` be the per-date statistics across the `U` qualifying dates (sorted lexicographically by `date`).
+      - Summary statistic: `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` independent random sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% confidence interval: `N_BOOT = 5000` percentile bootstrap draws with replacement over the `U` dates (`[2.5, 97.5]` percentiles).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612304` and `idx = 0, 1, 2, 3, 4` for `P1, G1, G2, G3, G4` respectively.
+      - Abstain / fail rule: if any of `P1, G1, G2, G3, G4` has `U < 6` qualifying dates, `p_val >= 0.01`, or opposite sign to `P1`, the hypothesis fails (`NOT_SUPPORTED`). If all five pass (`U >= 6`, `p_val < 0.01`, same sign), record as `EXPLORATORY_SIGNAL` (exploratory descriptive pattern on reused `S03` data).

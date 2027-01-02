@@ -50,23 +50,6 @@ without them, blocks of 2 s: 60 pairs, by chance 45.0 (35 to 55), as many or mor
     without sw134: 59 pairs, by chance 44.5 (35 to 55), as many or more in 3 of 1000
 
 $ python3 -I experiments/join-starts-s01/single-view.py sperm-whale-dialogues.csv
-day  kept tag  kept rows / all tags of the day
-sw078 sw078a 264 / {'sw078a': 185, 'sw078b': 20, 'sw078c': 59}
-sw085 sw085a 436 / {'sw085a': 436}
-sw090 sw090a 631 / {'sw090a': 334, 'sw090b': 297}
-sw091 sw091b 249 / {'sw091a': 119, 'sw091b': 130}
-sw097 sw097a 44 / {'sw097a': 44}
-sw100 sw100b 220 / {'sw100a': 47, 'sw100b': 173}
-sw106 sw106a 175 / {'sw106a': 107, 'sw106b': 68}
-sw114 sw114b 51 / {'sw114a': 1, 'sw114b': 50}
-sw115 sw115b 45 / {'sw115b': 45}
-sw119 sw119a 189 / {'sw119a': 95, 'sw119b': 94}
-sw133 sw133b 210 / {'sw133a': 52, 'sw133b': 158}
-sw134 sw134a 42 / {'sw134a': 42}
-observed (single view per day, cleaned): 43
-by chance: 37.081 (29 to 46), as many or more in 118 of 1000
-
-$ python3 -I experiments/join-starts-s01/single-view.py sperm-whale-dialogues.csv
 day  kept tag  rows(kept/total tags)
 sw061 sw061b 1284 / {'sw061b': 1284}
 sw078 sw078a 264 / {'sw078a': 185, 'sw078b': 20, 'sw078c': 59}

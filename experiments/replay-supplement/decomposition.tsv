@@ -1,0 +1,14 @@
+source	join	same_A	N	contribution
+strict	both	False	6	0.015071669179485844
+strict	both	True	572	0.009294780963348197
+strict	left_only	False	3	0.0028595270740585967
+strict	right_only	False	21	-0.012489822488168097
+output	both	False	9	0.03184564645725435
+output	both	True	562	0.04305370605181744
+output	right_only	False	16	-0.009369351079662257
+motion	both	False	9	0.02512989071877049
+motion	both	True	562	0.025398268259771675
+motion	right_only	False	16	-0.00886304419830483
+retrospective	both	False	9	0.01691183409993839
+retrospective	both	True	575	0.012209447796745385
+retrospective	right_only	False	18	-0.011994382729864656

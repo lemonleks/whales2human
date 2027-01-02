@@ -1,0 +1,106 @@
+depth 199a 1055
+depth 199b 799
+depth 199c 772
+depth 182a 1208
+depth 182b 752
+depth 186a 1004
+depth 186b 828
+depth 241a 1257
+depth 241b 0
+depth 244a 1890
+depth 245a 748
+depth 255b 1036
+depth 255c 491
+depth 259a 346
+depth 259b 1298
+age, movement, matched 199a 199b 199c 18 9 9
+age, movement, matched 182a 182b 15 12 11
+age, movement, matched 186a 186b 1 0 0
+age, movement, matched 241a 241b 15 0 0
+age, movement, matched 244a 245a 1 0 0
+age, movement, matched 255b 255c 3 2 2
+age, movement, matched 259a 259b 1 0 0
+Nonfinite click rows {}
+full 199a links 10 excluded {'case-short': 46}
+199a 4 best [2] cost 5458499 extra None all [(1, 5780041), (2, 5458499)]
+edge 199a 199b 22 246 158 1569729 1 1
+edge 199b 199c 7 153 104 3217979 1 0
+edge 199a 199c 18 197 62 864605 1 0
+edge 199a 199c 18 197 106 1454261 1 1
+edge 199a 199c 18 197 107 2301250 1 1
+edge 199a 199c 18 197 108 798219 1 1
+edge 199a 199c 18 197 156 476677 1 0
+edge 199a 199c 26 359 236 1201480 0 0
+edge 199a 199c 26 359 357 194114 0 0
+edge 199a 199c 26 359 358 742855 0 0
+witness 199a 1 ends 3 2 edge numbers 1 2 6 9
+witness 199a 2 ends 3 1 edge numbers 1 2 7 9
+full 182a links 19 excluded {'control-irregular': 1, 'case-overdue': 4, 'control-overdue': 1}
+182a 9 best [1] cost 11169354 extra 234076 all [(-1, 11690373), (0, 11403430), (1, 11169354)]
+edge 182b 182a 7 12 11 1733166 0 0
+edge 182b 182a 14 45 9 2126316 0 0
+edge 182b 182a 14 45 25 555291 0 0
+edge 182b 182a 69 163 9 4553908 1 0
+edge 182b 182a 84 218 29 776533 0 0
+edge 182b 182a 84 218 203 708241 0 0
+edge 182a 182b 64 24 19 706226 0 0
+edge 182a 182b 71 57 22 478242 0 0
+edge 182a 182b 71 57 34 624883 0 0
+edge 182a 182b 71 57 43 592876 0 1
+edge 182a 182b 71 57 53 305933 0 0
+edge 182a 182b 72 81 19 904003 0 0
+edge 182a 182b 81 97 96 1006972 0 0
+edge 182a 182b 91 245 19 1224210 0 0
+edge 182a 182b 91 245 78 1319476 0 0
+edge 182a 182b 91 245 133 1611555 0 0
+edge 182a 182b 93 259 50 514217 0 1
+edge 182a 182b 93 259 116 479311 0 0
+edge 182a 182b 93 259 238 280141 0 0
+witness 182a -1 ends 1 2 edge numbers 1 3 4 6 7 10 13 15 17
+witness 182a 0 ends 1 1 edge numbers 1 3 4 6 7 11 13 15 17
+witness 182a 1 ends 1 0 edge numbers 1 3 4 6 7 11 13 15 19
+full 255b links 2 excluded {}
+255b 2 best [1] cost 2414973 extra None all [(1, 2414973)]
+edge 255c 255b 25 482 480 470715 1 0
+edge 255b 255c 8 292 121 1944258 1 1
+witness 255b 1 ends 2 1 edge numbers 1 2
+pooled 15 best [4] cost 19042826 extra None all [(1, 19885387), (2, 19563845), (3, 19276902), (4, 19042826)]
+no pivot 14 best [3] cost 15824847 extra 842561 all [(0, 16667408), (1, 16345866), (2, 16058923), (3, 15824847)]
+omit 199a 11 best [2] cost 13584327 extra 521019 all [(0, 14105346), (1, 13818403), (2, 13584327)]
+omit 182a 6 best [3] cost 7873472 extra None all [(2, 8195014), (3, 7873472)]
+omit 255b 13 best [3] cost 16627853 extra 842561 all [(0, 17470414), (1, 17148872), (2, 16861929), (3, 16627853)]
+gaps 199a links 10 excluded {'case-short': 46}
+199a 4 best [2] cost 4689457 extra None all [(1, 4888447), (2, 4689457)]
+gaps 182a links 19 excluded {'control-irregular': 1, 'case-overdue': 4, 'control-overdue': 1}
+182a 9 best [1] cost 6748530 extra 156893 all [(-1, 7114798), (0, 6905423), (1, 6748530)]
+gaps 255b links 2 excluded {}
+255b 2 best [1] cost 1924332 extra None all [(1, 1924332)]
+pooled 15 best [4] cost 13362319 extra None all [(1, 13927577), (2, 13718202), (3, 13519212), (4, 13362319)]
+elapsed 199a links 10 excluded {'case-short': 46}
+199a 4 best [2] cost 727105 extra None all [(1, 849657), (2, 727105)]
+elapsed 182a links 19 excluded {'control-irregular': 1, 'case-overdue': 4, 'control-overdue': 1}
+182a 9 best [1] cost 3837605 extra 77183 all [(-1, 3992356), (0, 3914788), (1, 3837605)]
+elapsed 255b links 2 excluded {}
+255b 2 best [1] cost 490641 extra None all [(1, 490641)]
+pooled 15 best [4] cost 5055351 extra None all [(1, 5332654), (2, 5210102), (3, 5132534), (4, 5055351)]
+prior 199a links 10 excluded {'case-short': 46}
+199a 4 best [2] cost 5875540 extra None all [(1, 6073634), (2, 5875540)]
+prior 182a links 21 excluded {'control-irregular': 3, 'control-overdue': 1}
+182a 9 best [1] cost 9221578 extra 42291 all [(-2, 10237685), (-1, 9670101), (0, 9263869), (1, 9221578)]
+prior 255b links 2 excluded {}
+255b 2 best [1] cost 1291782 extra None all [(1, 1291782)]
+pooled 15 best [4] cost 16388900 extra 1214201 all [(0, 17603101), (1, 17035517), (2, 16629285), (3, 16431191), (4, 16388900)]
+early 199a links 10 excluded {'case-short': 46}
+199a 4 best [2] cost 5198677 extra None all [(1, 5687833), (2, 5198677)]
+early 182a links 21 excluded {'control-irregular': 2, 'case-overdue': 2}
+182a 9 best [1] cost 7862285 extra 34091 all [(-1, 8011010), (0, 7896376), (1, 7862285)]
+early 255b links 2 excluded {}
+255b 2 best [1] cost 2392885 extra None all [(1, 2392885)]
+pooled 15 best [4] cost 15453847 extra None all [(1, 16091728), (2, 15602572), (3, 15487938), (4, 15453847)]
+late 199a links 9 excluded {'case-short': 46, 'case-outside': 1}
+199a 3 best [1] cost 2217303 extra 324000 all [(0, 2541303), (1, 2217303)]
+late 182a links 20 excluded {'control-irregular': 1, 'case-overdue': 4}
+182a 9 best [1] cost 7204385 extra 94710 all [(-2, 8941645), (-1, 7950570), (0, 7299095), (1, 7204385)]
+late 255b links 2 excluded {}
+255b 2 best [1] cost 2184952 extra None all [(1, 2184952)]
+pooled 14 best [3] cost 11606640 extra 1070185 all [(-1, 13667900), (0, 12676825), (1, 12025350), (2, 11701350), (3, 11606640)]

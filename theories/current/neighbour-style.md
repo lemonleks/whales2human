@@ -67,5 +67,7 @@ and type only 22 comparisons remain and the result says nothing (−76%, *p* = .
 
 **What would settle it:** more clans, or recordings of one clan before and after another moves in.
 
+**Follow-up on shared survey years.** On the same 21 pairs, adding documented same-region-year overlap raised held-clan prediction error from 0.935291 to 0.951624 beyond geography, era and coverage. The catalogue cannot establish actual encounters between clans. [T-1314 follow-up](../failed/pacific-style-shared-years.md) · [#5370](https://github.com/DenisSergeevitch/whales2human/pull/5370) · @SeiOkami
+
 Points derive from Figure 4 of Leitão et al., [doi:10.7554/eLife.96362.3](https://doi.org/10.7554/eLife.96362.3), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The 42 overlaps and distances we read from it are in a
 [small table](../../experiments/neighbour_style_points.csv), and [this program](../../experiments/neighbour_style_table.py) repeats the main test from it. Table and program were added after review. No figure or coda rows are included.

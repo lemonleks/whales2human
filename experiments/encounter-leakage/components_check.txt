@@ -1,0 +1,3 @@
+5 ms eligible 6910 components 3411 scenes 178 query lines 2983
+100 ms eligible 6910 components 3233 scenes 173 query lines 2886
+500 ms eligible 6910 components 2788 scenes 173 query lines 2551

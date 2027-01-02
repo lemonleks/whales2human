@@ -7,6 +7,8 @@ from fractions import Fraction as Q
 from hashlib import sha256
 from math import isnan
 from pathlib import Path
+from runpy import run_path
+as_published = run_path(str(Path(__file__).resolve().parents[2] / 'tools/as_published.py'))['as_published']
 from random import Random
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -25,7 +27,7 @@ HASHES = {
 def inputs():
     rows = {}
     for name, expected in HASHES.items():
-        raw = (ROOT / name).read_bytes()
+        raw = as_published(ROOT / name, expected).read_bytes()
         if sha256(raw).hexdigest() != expected:
             raise ValueError("Wrong digest for " + name)
         if name.endswith(".csv"):

@@ -39,7 +39,7 @@ def profile_errors(cache, profiles):
 
 def replay(cache):
     minutes = audit.groups()
-    bottom = pd.read_csv(audit.WM / "recorders.csv").set_index("recorder").depth_m
+    bottom = pd.read_csv(audit.TABLES["../whale-minutes/recorders.csv"]).set_index("recorder").depth_m
     profiles = audit.profiles(cache)
     profile_errors(cache, profiles)
     for h, profile in profiles.items():

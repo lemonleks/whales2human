@@ -1,0 +1,17 @@
+a15 b19 radius n fast max_control recovered_A_rows 30 85 21 0 [2, 3, 4, 5]
+a15 b19 radius n fast max_control recovered_A_rows 60 111 41 0 [2, 3, 4, 5]
+a15 b19 radius n fast max_control recovered_A_rows 120 141 51 0 [2, 4]
+a16 b21 radius n fast max_control recovered_A_rows 30 14 10 0 [7, 18, 19, 21]
+row7 same start 30 A 1186889 1189795 1193891 1197320 1200567 B 90405 93312 97408 100841 104088 spread_samples 5
+a16 b21 radius n fast max_control recovered_A_rows 60 19 11 0 [7, 18, 19, 21]
+row7 same start 60 A 1186889 1189795 1193891 1197320 1200567 B 90405 93312 97408 100841 104088 spread_samples 5
+a16 b21 radius n fast max_control recovered_A_rows 120 26 17 0 [18, 19, 21]
+row7 same start 120 A 1186889 1189795 1192445 1193891 1197320 B 90405 93312 96046 97408 100841 spread_samples 85
+a15 7743738 peak/row/click 3/9/1
+b19 7815143 peak/row/click 1/9/1 5/9/2
+a15 7964265 peak/row/click 1/12/1 5/12/2 3/13/1
+b19 8035716 peak/row/click 3/10/1 1/11/1 5/11/2
+S429C groups 9 9
+groups and counts (90 s) 8 7 108 108
+A-B min median max (s) 2093.458400 2093.459133 2093.460267
+within 2 ms 108

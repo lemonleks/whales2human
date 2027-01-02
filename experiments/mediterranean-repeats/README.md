@@ -58,16 +58,58 @@ Most moves are small. Of the numbers with a decimal point on these pages 1,034 m
 | [T-858](../../theories/failed/yield-diversity.md) | Side check, only recordings with at least five calls of five clicks | +2.31 points | −0.48 points | Stays. But here the sign no longer turns, and the page asks what turns it |
 | | The main comparison in the Mediterranean | −10.95 points | −11.59 points | Stays. +5 were asked |
 | [T-1925](../../theories/failed/tempo-repeats.md) | Margin, 5 points asked | 3.08 points | 2.99 points | Failed either way |
-| [T-1237](../../theories/current/coda-1237.md) | Most that the new rule could gain, 1 point asked | 0.372 points | 0.340 points | Cannot pass either way. It moves as much without 33 other rows |
+| [T-1237](../../theories/current/coda-1237.md) | Most that the new rule could gain, 1 point asked | 0.372 points | 0.340 points | Cannot pass either way. It moves at least as far in 16 of [twenty draws](#a-control-that-was-too-weak) of other rows |
 | [#2360](../../theories/failed/local-file-span.md) | Agreement, 50% is chance | 46.53% | 47.54% | Failed either way |
 | [T-1882](../../theories/current/file-tempo.md) | Agreement between two types of coda | 64.35% | 64.37% | Stays |
-| [T-782](../../theories/current/typeexpiry.md) | Gain in the Mediterranean, main reading and with equal first counts | −4.44 and −7.01 points | −3.64 and −4.80 points | Stays. The first moves as much without 33 other rows, the second does not |
+| [T-782](../../theories/current/typeexpiry.md) | Gain in the Mediterranean, main reading and with equal first counts | −4.44 and −7.01 points | −3.64 and −4.80 points | Stays. On [twenty fairer draws](#a-control-that-was-too-weak) of other rows the first moves at least as far in 9 of 20, the second in 7 |
 | [T-2631](../../theories/current/cross-ocean-gap-elasticity.md) | p of the Mediterranean value | .0054 | .0073 | Stays, the limit is .0125 |
 | [T-1479](../../theories/failed/greeting.md) | Second question (G2), p in the Pacific, one-sided p in the Mediterranean | .011 and .034 | .008 and .024 | Stays "not shown". One stream of random numbers runs through both seas, so the Pacific value moves too |
 
 **Why T-858 moves:** on 31 July 2004 file 18 was the largest of its day, with 14 typed calls of five clicks. Seven of them are second copies. Without them it is one of the smaller files, and the day goes from +15.0 to −7.3 points in the side check. A short program of our own gives the same means ([one_day.py](one_day.py)).
 
-In 22 commands the change moves a word such as "fails", a p across a limit or a sign. There we also tried other changes. In 15 of them a table without 33 *other* rows does the same: these outputs are touchy, and the repeats are not to blame. In the other 7 it takes the repeats. We read the output, the page and the rule of all 22.
+The runner marked 22 commands, because without the second rows a word such as "fails", a p across a limit or a sign seems to move in them. We read the output, the page and the rule of all 22. There we also tried other changes. Until 1 January 2027 this page said of 15 of them that a table without 33 *other* rows does the same, so that the repeats are not to blame, and of the other 7 that it takes the repeats. Both said too much, see [the next section](#a-control-that-was-too-weak).
+
+### A control that was too weak
+
+*Added on 1 January 2027 ([#5559](https://github.com/DenisSergeevitch/whales2human/pull/5559)), after all results were known.* @lebedevilya used our changed tables again in [#5526](https://github.com/DenisSergeevitch/whales2human/pull/5526), and a look at three of those studies showed a gap in our control. The three draws of other rows (`sham1` to `sham3`) hold no clean coda of five clicks or more. The repeats hold eight. For the stretch of 14 rows we had put in 14 neighbours from another file, and nearly all of these have four clicks. A study that reads only longer codas saw nothing of this control, and "it takes the repeats" was more than we could say.
+
+[fair.py](fair.py) draws twenty new sets. Here every second row has a stand-in of its own, with the same region, number of clicks and mark of contamination, from a recording without repeats. We ran all 22 commands on them. A printed line can hold several statistics, so each number is compared only with itself: in how many of the draws does it turn its sign or cross the same limit, as it does without the repeats ([every number](fair.csv))? First the 7 commands:
+
+| Study | What moves without the repeats | On how many of the 20 draws |
+| --- | --- | ---: |
+| [T-1298](../../theories/current/longer-faster.md), second program | p of the slope in Greece with one of 17 social units left out (2 of 40 dates), .0270 → .0247 | 15 |
+| [T-1374](../../theories/current/inner-clock.md), second program of the follow-up | p of the model "Sections", .063 → .047 | 5 |
+| [T-1139](../../theories/failed/coda-1139.md) | In the check that keeps copies, the lowest gain over the alternative neighbours with one whole year of scores left out (9 years, 24 cases in all), +.008 → −.039 | 14 |
+| [T-2631](../../theories/current/cross-ocean-gap-elasticity.md) | p of a shuffled control, .010 → .012 | 11 |
+| | The means of the two shuffled controls, +.008 → −.003 and −.010 → +.002 | 0 and 0 |
+| [T-938](../../theories/failed/choice-pairs.md) | A mean over 47 dates, +.00015 → −.00018 | 14 |
+| | The lowest value of another mean with one of the 47 dates left out, −.0004 → +.0002 | 8 |
+| [T-893](../../theories/failed/crossings.md) | The upper end of a range over 47 dates, drawn anew as whole dates, +.0003 → −.0005 | 2 |
+| [T-858](../../theories/failed/yield-diversity.md) | The side check, +2.31 → −0.48 points | **0** |
+| | 31 July 2004 in the main comparison, +1.0 → −11.8 points, and the upper ends of two ranges with one year left out | 2, 1 and 0 |
+
+**Other rows move most of these numbers too.** In T-1298, T-1139 and T-938 and for the p of T-2631 they do so in 8 to 15 of the 20 draws, so these are touchy. In T-1374 they do so in five draws and in T-893 in two, and there the repeats may have a part. The side check of T-858 turns in none, and we know why (above). The two means of T-2631 turn in none either. They belong to 500 shuffles and lie near zero by design. None of these numbers decides a verdict, so "no page changes its verdict" stands.
+
+**The other 15 commands.** Here one mark of the same kind anywhere in the output of an older draw was enough for "touchy". Number by number:
+
+| Study | What moves without the repeats | On how many of the 20 draws |
+| --- | --- | ---: |
+| [T-882](../../theories/failed/file-vote.md) | The highest mean gain with one year left out, −.0001 → +.0002 | 15 |
+| [T-782](../../theories/current/typeexpiry.md) | The gain with one year left out, for 2014 −.0005 → +.0086 and for 2017 −.004 → +.004 | 13 and 6 |
+| [T-1237](../../theories/current/coda-1237.md) | The upper end of a range, the gain over one alternative with 2014 left out, +.0002 → −.0013 | 13 |
+| [T-2673](../../theories/failed/residual-profile-tempo-coupling.md) | Three means of shuffles, all between −.0008 and +.0006 | 13, 12 and 6 |
+| [T02, #1841](../../theories/current/fourth-return.md), run without its assert statements | Returns beyond those expected, summed with one date left out. The lowest sum in three versions, −.19 → +.24, −.25 → +.19 and −.05 → +.43, and one more date, −.14 → +.30 | 10 to 12 |
+| [T-1479](../../theories/failed/greeting.md) | Second question (G2): p in the Pacific .0106 → .0082. In the Mediterranean the two-sided p .061 → .043, and the upper end of the range +.018 → −.004 | 9, 5 and 4 |
+| [T-881](../../theories/failed/skew-sign.md) | The highest mean gain with one year left out, +.005 → −.005 | 7 |
+| [T-1985](../../theories/current/long-hello.md) | The mean of calls dealt anew in Dominica, −.01 → +.01 clicks. One stream of random numbers runs through all seas | 4 |
+| [T-1924](../../theories/failed/tempo-edges.md), its check | Agreement by the last gaps minus agreement by the first, in three of its means: +.5 → −.04, +.6 → −.9 and +.5 → −.2 points | 3, 3 and 3 |
+| [T-1852](../../theories/current/coda-order-reversibility.md) | In the slow dialect alone, which the study itself marks "insufficient support", the lowest gain with one of five days left out, +.0023 → −.0045 bits | 3 |
+| [T-1221](../../theories/failed/coda-1221.md) | The upper end of a range, the gain over one alternative with 2013 left out, +.003 → −.002 | 2 |
+| [T-840](../../theories/current/type-flags.md) | The gain of one year, 2019, −.0004 → +.0004 | **0** |
+| [T-782](../../theories/current/typeexpiry.md), its check | One pair of years in one dialect, −.04 → +.11 | **0** |
+| [T-845](../../theories/current/hellenic-budget.md) and [T-3018](../../theories/current/disjoint-coda-tilt.md) | No sign turns and no p crosses a limit. Our runner had compared lines that do not belong together | |
+
+**"Not to blame" was too much as well.** In T-840 and the check of T-782 no draw of other rows does the same. In T-1221 two do, in T-1852 and T-1924 three. There the repeats may have a part. T-1924 leaves out both rows of an exact copy, so without the second rows 19 codas come back into it, and no other rows can do that. The numbers in this table are means with a year or a date left out, ends of ranges, means of shuffles, single years, side means and p values that cross no limit of their own study. None decides a verdict. [commands.csv](commands.csv) keeps the marks of December.
 
 ## Can this check find a fault at all?
 
@@ -140,6 +182,18 @@ python3 -I $E/again.py list
 python3 -I $E/again.py run "$WORK" "$D" once="$FIX/once" nothing="$FIX/nothing" sure="$FIX/sure" first="$FIX/first" sham1="$FIX/sham1" sham2="$FIX/sham2" sham3="$FIX/sham3" --jobs 4 --limit 60
 python3 -I $E/again.py collect commands.csv "$WORK"
 python3 -I $E/moves.py moves.csv studies.csv "$WORK"
+```
+
+The twenty fairer draws, on the 22 commands (about two hours here with one program at a time, one of them for `coda_order_reversibility.py --all`). `S01.csv` has to be `DominicaCodas.csv` for them. `fourth-return/extra.py` stops on the copies at its own checks, so it runs once more without them, in a folder of its own:
+
+```sh
+python3 -I $E/fair.py tables "$D/S782M.csv" "$D" "$FIX"                                   # fair01 to fair20 beside once
+draws() { echo "once=$FIX/once"; for i in $(seq -w 1 20); do echo "fair$i=$FIX/fair$i"; done; }
+{ tail -n +2 $E/fair.csv | cut -d, -f1; echo experiments/hellenic_budget.py; } | sort -u > programs.txt
+python3 -I $E/again.py run "$WORK2" "$D" $(draws) --programs programs.txt --jobs 1 --limit 300
+echo experiments/fourth-return/extra.py > extra.txt
+python3 -I $E/again.py run "$WORK3" "$D" $(draws) --programs extra.txt --jobs 1 --limit 300 --bare
+python3 -I $E/fair.py count fair.csv "$WORK2" "$WORK3"                                    # every number of the two tables above
 ```
 
 The eleven commands that no page gives in a form that the runner reads:

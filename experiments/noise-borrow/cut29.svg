@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="584" viewBox="0 0 1220 584" role="img">
+<title>Testing a fitted scale cutoff against two fixed weights</title>
+<desc>Paired gains and gains beyond a 0.01% reduction in error, with simultaneous 95% intervals. Positive favors the fitted rule. See cut29.txt for full results.</desc>
+<rect width="1220" height="584" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#17324d" font-size="18">
+<text x="28" y="48" text-anchor="start" font-size="31" font-weight="bold">Does the fitted cutoff save at least 0.01% in error?</text>
+<text x="28" y="86" text-anchor="start" font-size="18" font-weight="normal">116,084 new test histories. Estimates are in millionths of a correlation unit. Positive favors the fitted rule.</text>
+<text x="28" y="116" text-anchor="start" font-size="18" font-weight="normal">The gain is the fixed weight's RMSE minus the fitted rule's RMSE. The margin subtracts 0.01% of the fixed RMSE.</text>
+<text x="960" y="171" text-anchor="end" font-size="18" font-weight="bold">Estimate</text>
+<text x="1192" y="171" text-anchor="end" font-size="18" font-weight="bold">95% interval</text>
+<text x="278.0" y="171" text-anchor="middle" font-size="18" font-weight="normal">-20</text>
+<path d="M278.0 186V463" stroke="#d3dfe9" stroke-width="1"/>
+<text x="388.0" y="171" text-anchor="middle" font-size="18" font-weight="normal">-10</text>
+<path d="M388.0 186V463" stroke="#d3dfe9" stroke-width="1"/>
+<text x="498.0" y="171" text-anchor="middle" font-size="18" font-weight="normal">0</text>
+<path d="M498.0 186V463" stroke="#425970" stroke-width="2"/>
+<text x="608.0" y="171" text-anchor="middle" font-size="18" font-weight="normal">10</text>
+<path d="M608.0 186V463" stroke="#d3dfe9" stroke-width="1"/>
+<text x="718.0" y="171" text-anchor="middle" font-size="18" font-weight="normal">20</text>
+<path d="M718.0 186V463" stroke="#d3dfe9" stroke-width="1"/>
+<text x="828.0" y="171" text-anchor="middle" font-size="18" font-weight="normal">30</text>
+<path d="M828.0 186V463" stroke="#d3dfe9" stroke-width="1"/>
+<text x="28" y="228" text-anchor="start" font-size="18" font-weight="normal">Gain vs constant</text>
+<path d="M450.83 222H525.4" stroke="#176a78" stroke-width="5" stroke-linecap="round"/>
+<circle cx="488.12" cy="222" r="8" fill="#176a78" stroke="white"/>
+<text x="960" y="228" text-anchor="end" font-size="18" font-weight="bold">-0.899</text>
+<text x="1192" y="228" text-anchor="end" font-size="18" font-weight="normal">[-4.288, +2.491]</text>
+<text x="28" y="288" text-anchor="start" font-size="18" font-weight="normal">Gain vs upper</text>
+<path d="M696.82 282H826.44" stroke="#176a78" stroke-width="5" stroke-linecap="round"/>
+<circle cx="761.63" cy="282" r="8" fill="#176a78" stroke="white"/>
+<text x="960" y="288" text-anchor="end" font-size="18" font-weight="bold">+23.967</text>
+<text x="1192" y="288" text-anchor="end" font-size="18" font-weight="normal">[+18.075, +29.858]</text>
+<text x="28" y="374" text-anchor="start" font-size="18" font-weight="bold">Margin vs constant</text>
+<path d="M371.85 368H446.43" stroke="#9c431b" stroke-width="5" stroke-linecap="round"/>
+<circle cx="409.14" cy="368" r="8" fill="#9c431b" stroke="white"/>
+<text x="960" y="374" text-anchor="end" font-size="18" font-weight="bold">-8.078</text>
+<text x="1192" y="374" text-anchor="end" font-size="18" font-weight="normal">[-11.468, -4.689]</text>
+<text x="28" y="434" text-anchor="start" font-size="18" font-weight="bold">Margin vs upper</text>
+<path d="M617.82 428H747.44" stroke="#9c431b" stroke-width="5" stroke-linecap="round"/>
+<circle cx="682.63" cy="428" r="8" fill="#9c431b" stroke="white"/>
+<text x="960" y="434" text-anchor="end" font-size="18" font-weight="bold">+16.784</text>
+<text x="1192" y="434" text-anchor="end" font-size="18" font-weight="normal">[+10.893, +22.676]</text>
+<text x="28" y="513" text-anchor="start" font-size="18" font-weight="normal">Both margin intervals must lie entirely above zero to meet the stated goal.</text>
+<text x="28" y="547" text-anchor="start" font-size="18" font-weight="normal">Intervals account for four comparisons. The cutoff was frozen before the independent test.</text>
+</g>
+</svg>

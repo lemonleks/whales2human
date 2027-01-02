@@ -1,0 +1,25 @@
+path,why,sha256
+jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar377.9.250000.hti-99-hf/audio/AMAR377.9.20151006T195611Z.flac,overlap kept,f92c37f498f92ffbf09fa31cc70a65e4c9cd8af99c32e6b1e8646269dca621c9
+jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar383.9.250000.hti-99-hf/audio/AMAR383.9.20151103T044759Z.flac,overlap kept,16ec2ef23fd7e13944cee39afd584f0f1b9b7b2ff761c0e09dafda644a31587f
+jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar383.9.250000.hti-99-hf/audio/AMAR383.9.20160224T130759Z.flac,overlap kept,a62c7f03c5bd532e97165d44f9ffa9a0977d37c2ea183711d91d27f98c13b55c
+jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.9.250000.m36-v35-100/audio/AMAR505.9.20170329T123922Z.flac,overlap kept,1f91a4f1011ae5d4129bcebbb98b013b0a656d0afc83006e339c65546c651484
+jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar509.9.250000.m36-v35-100/audio/AMAR509.9.20161107T135852Z.flac,overlap kept,bbefe8a28e067e03a32da33f830a8a911fb056a2da2da2aef2da2d5517708a08
+jasco/audio/jasco-esrf/stn4/jasco-esrf_stn4_amar511.9.250000.m36-v35-100/audio/AMAR511.9.20170617T115527Z.flac,overlap kept,784198b088783e87f4737573c28167855c7ed7cd3baf1233bb7f2aa022cc90cd
+jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.9.250000.m36-v35-100/audio/AMAR505.9.20170212T051922Z.flac,overlap left out as a copy,5772a7dd1b1ed7e4e4a6de2543219cdab2f2da16bbdf67e0dedc4d738154f74c
+jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.9.250000.m36-v35-100/audio/AMAR505.9.20170714T101922Z.flac,overlap left out as a copy,3f103488ea7495b59c06ebee3f3fde52565c0de390ec3c50cbc3b7ca67331b72
+jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar385.9.250000.hti-99-hf/audio/AMAR385.9.20151210T201619Z.flac,overlap left out as a copy,5e7ba8f509797acee5e2f95f009ddc453aa47d215347468a9404cd7ee8462973
+jasco/audio/jasco-esrf/stn4/jasco-esrf_stn4_amar373.9.250000.hti-99-hf/audio/AMAR373.9.20150905T211516Z.flac,overlap left out as a copy,4ed7eeb06f546867b0daad3df75f23b649102db31dc77d8bfb2926bbb3f2e19e
+jasco/audio/jasco-esrf/stn5/jasco-esrf_stn5_amar501.9.250000.m36-v35-100/audio/AMAR501.9.20170603T110629Z.flac,overlap left out as a copy,738dbb04bdcf5aa521a3fc13b51b9f850f6aba1d441bcbe0da2c0a9f4b8cf25b
+jasco/audio/jasco-esrf/stn6/jasco-esrf_stn6_amar508.9.250000.m36-v35-100/audio/AMAR508.9.20170508T060205Z.flac,overlap left out as a copy,e33f1e15e345466c0cb7fef871ca1e110f7e2605cf63e3f253475b3ce3c63468
+jasco/audio/jasco-esrf/stn13/jasco-esrf_stn13_amar386.9.250000.hti-99-hf/audio/AMAR386.9.20151001T113632Z.flac,more than 600 clicks,563be61cbd74b2c99f1a7d747c0f117159ed78efa4f31a449a24277d9d65e805
+jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.9.250000.m36-v35-100/audio/AMAR505.9.20160921T185922Z.flac,more than 600 clicks,5dcc6331fdf6ac548e9dd84093408f827efe19616b46f20dbf51b14a3f545000
+jasco/audio/jasco-esrf/stn4/jasco-esrf_stn4_amar511.9.250000.m36-v35-100/audio/AMAR511.9.20160912T021527Z.flac,more than 600 clicks,f53cc6aba359f3be374ca1607ebbc5082ba7533e4e50f5628782ce1675cddb24
+jasco/audio/jasco-esrf/stn5/jasco-esrf_stn5_amar501.9.250000.m36-v35-100/audio/AMAR501.9.20160801T134629Z.flac,more than 600 clicks,3d95f051b787ce361d13d20ca86cea577a73f1f1696779bda4edaf00d0929e6e
+jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.9.250000.m36-v35-100/audio/AMAR506.9.20160818T053031Z.flac,only chance trains,680b6e209b7c6dedc32381cb93bd37acaf0ad78dbddcfbd342c2efae4610e6d9
+jasco/audio/jasco-esrf/stn16/jasco-esrf_stn16_amar510.9.250000.m36-v35-100/audio/AMAR510.9.20161220T155723Z.flac,only chance trains,b0e4fad8deb03b4975bedd600ddcceaf51eafa2cb0c8038f853f73359cea576f
+jasco/audio/jasco-esrf/stn4/jasco-esrf_stn4_amar511.9.250000.m36-v35-100/audio/AMAR511.9.20161014T145527Z.flac,only chance trains,508511109401f646df341d20b04d87213498895f5303756e24de93e990b87a9a
+jasco/audio/jasco-esrf/stn5/jasco-esrf_stn5_amar501.9.250000.m36-v35-100/audio/AMAR501.9.20160726T154629Z.flac,only chance trains,b452a617507283c55babc5b2e34ff7ad4ce38d39e9d7a2990088f7421c7b2e3a
+jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.9.250000.m36-v35-100/audio/AMAR506.9.20160821T015031Z.flac,no train,77d8706eba645a9c1f55323b92ad7ec57022457ed9de521992f264d7457672d4
+jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar383.9.250000.hti-99-hf/audio/AMAR383.9.20160116T092759Z.flac,no train,841f4fe23bebb754060bb671b54b6372c48552b8fd31a823ca93e7799158311c
+jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.9.250000.m36-v35-100/audio/AMAR505.9.20161126T151922Z.flac,no train,571ad380fed14c7f765d05d072d25160232eae674c73885ee45e1104403c329c
+jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.9.250000.m36-v35-100/audio/AMAR505.9.20170712T001922Z.flac,no train,0bc590ba1af0ded3b33f5f3215f3b2e4d7de87935089894a48f2d3fa05e9ab67

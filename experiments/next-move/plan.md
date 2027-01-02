@@ -47,3 +47,5 @@ Everything is frozen in `model.json`. Only the general level of the hazard is re
 **Limits known now.** Reused dates. A tag at the surface lists few calls (T-1487), so codas near a departure are undercounted. The turn is defined with the greatest depth of the whole dive, known only afterwards, though no forecast uses it. A cue that forecasts is not yet a signal: both whales may answer the same thing.
 
 **Note of 22 December 2026, after the review of #1577.** The program prints 60 departures. There are 61: the count kept only the last companion of `sw15_078a`. Plan, model, scorer and scores are unchanged.
+
+**Note of 1 January 2027, after a recount for [#2407](https://github.com/DenisSergeevitch/whales2human/pull/2407).** Test 2 does not say which way the codas slide. The program draws the direction at random for each date, earlier or later. With the recording gap of `sw15_091a` left in, this matters: see [the page](../../theories/current/next-move.md). The predictors of the own forecast are listed there too.

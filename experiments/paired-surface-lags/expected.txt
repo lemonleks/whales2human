@@ -1,0 +1,54 @@
+frame power low_us high_us
+48386 13984 24.038510 24.041908
+51617 70470 9.942361 10.088709
+103106 19852 24.700265 25.190570
+104455 12936 10.200158 10.379752
+155869 33280 24.082655 24.431086
+158344 4500 10.846110 11.154929
+206869 39716 24.183421 24.353525
+212190 3077 11.536083 11.645782
+frames contrast_us old_us refined_us margin_us residual_limit_us
+48386 51617 13.949801 5.887119 5.817344 4.132457 4.066229
+103106 104455 14.320513 3.918977 3.870066 6.450447 5.225224
+155869 158344 12.927726 5.096516 5.035121 3.892605 3.946302
+206869 212190 12.537639 8.072781 7.979836 0.557803 2.278901
+At 2.0 us: 24 by time and 4 by lag
+At 2.5 us: 24 by time and 3 by lag
+Common-route range caps (m) 3.219012 1.807580 3.048460 5.635978
+Six changes of surface label excluded. First-pair delay floor (ms) 37.901493
+frame route threshold projected retained
+51617 S 676 [(4017, 47974)] [(40385, 44114)]
+155869 D 320 [(35094, 49684)] []
+terminal centers and maximum 190480 206036 170
+51617 D 676 [(4017, 47974)] [(6969, 10038), (15603, 17752), (34569, 36974)]
+103106 S 191 [(4611, 12234), (13512, 19716), (33064, 38361)] [(9585, 11561), (13512, 17249), (33064, 36178)]
+104455 D 125 [(8305, 18806), (31080, 38320)] [(8532, 15425), (31597, 34711)]
+155869 S 320 [(6224, 17457), (30003, 36164)] [(7727, 12345), (17417, 17457), (30003, 30762)]
+206869 S 381 [(5153, 14813), (14843, 19925), (27429, 33230)] []
+terminal centers and maximum 191573 202199 140
+terminal centers and maximum 186461 192509 372
+terminal centers and maximum 173156 179923 116
+Conditional lower bound on largest selected/partner energy ratio: 3234/31, 20.183783 dB
+Review checks: pick_ms residual_us time lag margin_us floor_frames cap_m energy
+4 2.00 24 4 0.557803 4548 5.635978 empty
+4 2.05 24 4 0.457803 4492 5.716700 empty
+4 2.20 24 4 0.157803 4324 5.973432 empty
+4 2.25 24 4 0.057803 4268 6.064236 inconclusive
+4 2.50 24 3 -0.442197 3988 6.563284 inconclusive
+5 2.00 24 4 0.309478 4538 5.840077 empty
+One-sample check: input energy_at_142898 exact_ratio round_20dB
+original 124 empty empty
+modified 128 inconclusive empty
+Interpolated depth min/max (m), speed bounds (m/s) midpoint and phone
+253.396005 259.672316 2.400507 2.401286
+Proxy |vertical|, close-pair change bound and one-tick change
+0.031426 0.001551 0.002964
+Eight emissions: maximum lag error 1.047848 us, minimum interval 164.716778 ms
+radius available strongest any moved_max_strongest moved_max_any
+120 7 0 0 0 0
+300 7 0 0 1 1
+600 7 0 0 1 1
+1200 7 0 0 1 1
+2400 7 0 0 1 1
+Variable spacing: depth (m), last two spacings (mm) and phone speed cap (m/s)
+126.394327 34.263648 17.378086 2.576951

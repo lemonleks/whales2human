@@ -1,0 +1,25 @@
+study,copy,changes,note
+clock-bound,without,no,953 of 1330 same-second pairs leave room for separate codas; published 948 of 1325
+clock-bound,loose,no,separable pairs remain
+clock-bound,sham1,no,separable pairs remain
+clock-bound,sham2,no,separable pairs remain
+gap-contrast,without,no,planned Pacific test passes; lower interval end .000032 (published .000189)
+gap-contrast,loose,no,passes; lower end .000171
+gap-contrast,sham1,yes,planned Pacific test fails; lower end -.000821
+gap-contrast,sham2,no,passes; lower end .000135
+gap-factorization,without,no,"prints the shared departure as False, as published"
+gap-factorization,loose,no,"prints the shared departure as False, as published"
+gap-factorization,sham1,no,"prints the shared departure as False, as published"
+gap-factorization,sham2,no,"prints the shared departure as False, as published"
+recheck-pacific-identity-placement,without,no,"verdict UNRESOLVED, as published"
+recheck-pacific-identity-placement,loose,no,"verdict UNRESOLVED, as published"
+recheck-pacific-identity-placement,sham1,no,"verdict UNRESOLVED, as published"
+recheck-pacific-identity-placement,sham2,no,"verdict UNRESOLVED, as published"
+recheck-s02-local-tempo-scale,without,no,"verdict useful scale transfer retired, as published"
+recheck-s02-local-tempo-scale,loose,no,"verdict useful scale transfer retired, as published"
+recheck-s02-local-tempo-scale,sham1,no,"verdict useful scale transfer retired, as published"
+recheck-s02-local-tempo-scale,sham2,no,"verdict useful scale transfer retired, as published"
+step-mixture,without,no,the joint criterion fails: the Dominica interval that fails it uses no S02 row
+step-mixture,loose,no,the joint criterion fails: the Dominica interval that fails it uses no S02 row
+step-mixture,sham1,no,the joint criterion fails: the Dominica interval that fails it uses no S02 row
+step-mixture,sham2,no,the joint criterion fails: the Dominica interval that fails it uses no S02 row

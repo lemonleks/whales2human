@@ -1,0 +1,387 @@
+depth 199a 1055
+depth 199b 799
+depth 199c 772
+depth 182a 1208
+depth 182b 752
+depth 186a 1004
+depth 186b 828
+depth 241a 1257
+depth 241b 0
+depth 244a 1890
+depth 245a 748
+depth 255b 1036
+depth 255c 491
+depth 259a 346
+depth 259b 1298
+parent 199a 199b 199c cases 18 depth 9 matched 9
+parent 182a 182b cases 15 depth 12 matched 11
+parent 186a 186b cases 1 depth 0 matched 0
+parent 241a 241b cases 15 depth 0 matched 0
+parent 244a 245a cases 1 depth 0 matched 0
+parent 255b 255c cases 3 depth 2 matched 2
+parent 259a 259b cases 1 depth 0 matched 0
+Nonfinite click rows {}
+pair 0 199b 7 199a 225 147 short short
+pair 0 199b 7 199a 225 156 short short
+pair 0 199b 7 199a 225 157 short short
+pair 0 199b 7 199a 225 159 short short
+pair 0 199b 7 199a 225 160 short short
+pair 0 199b 7 199a 225 169 short short
+pair 0 199b 7 199a 225 170 short short
+pair 0 199b 7 199a 225 171 short short
+pair 0 199b 7 199a 225 172 short short
+pair 0 199b 7 199a 225 173 short short
+pair 0 199b 7 199a 225 185 short short
+pair 0 199b 7 199a 225 186 short short
+pair 0 199b 7 199a 225 188 short short
+pair 0 199b 7 199a 225 194 short short
+pair 0 199b 7 199a 225 198 short short
+pair 0 199b 7 199a 225 200 short short
+pair 0 199b 7 199a 225 201 short short
+pair 0 199b 7 199a 225 210 short short
+pair 0 199b 7 199a 225 211 short short
+pair 0 199b 7 199a 225 216 short short
+pair 0 199b 7 199a 225 221 short short
+pair 0 199b 7 199a 225 222 short short
+pair 0 199b 7 199a 225 224 short short
+pair 0 199c 8 199a 228 186 short short
+pair 0 199c 8 199a 228 187 short short
+pair 0 199c 8 199a 228 208 short short
+pair 0 199c 8 199a 228 209 short short
+pair 0 199c 8 199a 228 210 short short
+pair 0 199b 18 199a 248 159 short short
+pair 0 199b 18 199a 248 160 short short
+pair 0 199b 18 199a 248 163 short short
+pair 0 199b 18 199a 248 171 short short
+pair 0 199b 18 199a 248 172 short short
+pair 0 199b 18 199a 248 173 short short
+pair 0 199b 18 199a 248 196 short short
+pair 0 199b 18 199a 248 210 short short
+pair 0 199b 18 199a 248 211 short short
+pair 0 199b 18 199a 248 222 short short
+pair 0 199b 18 199a 248 224 short short
+pair 0 199b 18 199a 248 235 short short
+pair 0 199b 18 199a 248 246 short short
+pair 0 199b 18 199a 248 247 short short
+pair 0 199c 9 199a 252 212 short short
+pair 0 199c 83 199a 467 211 short short
+pair 0 199c 83 199a 467 252 short short
+pair 0 199c 83 199a 467 316 short short
+pair 0 199a 22 199b 246 158 (0, 1, 0) (0, 1, 0)
+pair 0 199b 7 199c 153 104 (1, 1, 1) (0, 1, 0)
+pair 0 199a 18 199c 197 62 (0, 1, 0) (0, 1, 0)
+pair 0 199a 18 199c 197 106 (0, 1, 0) (0, 1, 0)
+pair 0 199a 18 199c 197 107 (0, 1, 0) (0, 1, 0)
+pair 0 199a 18 199c 197 108 (0, 1, 0) (0, 1, 0)
+pair 0 199a 18 199c 197 156 (0, 1, 0) (0, 1, 0)
+pair 0 199a 26 199c 359 236 (0, 1, 0) (0, 1, 0)
+pair 0 199a 26 199c 359 357 (0, 1, 0) (0, 1, 0)
+pair 0 199a 26 199c 359 358 (0, 1, 0) (0, 1, 0)
+panel 0 199a 199b 199c {'case-short': 46, 'kept': 10} bounds 4 1 1
+omit-pivot 0 3 0 0
+pair 0 182b 7 182a 12 11 (0, 1, 0) (1, 1, 1)
+pair 0 182b 14 182a 45 9 (0, 1, 0) (0, 1, 0)
+pair 0 182b 14 182a 45 25 (0, 1, 0) (0, 1, 0)
+pair 0 182b 18 182a 58 9 (0, 1, 0) irregular
+pair 0 182b 33 182a 142 27 overdue (0, 1, 0)
+pair 0 182b 33 182a 142 28 overdue (0, 1, 0)
+pair 0 182b 33 182a 142 53 overdue irregular
+pair 0 182b 33 182a 142 116 overdue (0, 1, 0)
+pair 0 182b 69 182a 163 9 (0, 1, 0) (0, 1, 0)
+pair 0 182b 69 182a 163 45 (0, 1, 0) overdue
+pair 0 182b 84 182a 218 29 (0, 1, 0) (0, 1, 0)
+pair 0 182b 84 182a 218 203 (0, 1, 0) (0, 1, 0)
+pair 0 182a 64 182b 24 19 (0, 1, 0) (0, 1, 0)
+pair 0 182a 71 182b 57 22 (0, 1, 0) (0, 1, 0)
+pair 0 182a 71 182b 57 34 (0, 1, 0) (0, 1, 0)
+pair 0 182a 71 182b 57 43 (0, 1, 0) (0, 1, 0)
+pair 0 182a 71 182b 57 53 (0, 1, 0) (0, 1, 0)
+pair 0 182a 72 182b 81 19 (0, 1, 0) (0, 1, 0)
+pair 0 182a 81 182b 97 96 (0, 1, 0) (0, 1, 0)
+pair 0 182a 91 182b 245 19 (0, 1, 0) (0, 1, 0)
+pair 0 182a 91 182b 245 78 (0, 1, 0) (0, 1, 0)
+pair 0 182a 91 182b 245 133 (0, 1, 0) (0, 1, 0)
+pair 0 182a 93 182b 259 50 (0, 1, 0) (0, 1, 0)
+pair 0 182a 93 182b 259 116 (0, 1, 0) (0, 1, 0)
+pair 0 182a 93 182b 259 238 (0, 1, 0) (0, 1, 0)
+panel 0 182a 182b {'kept': 19, 'control-irregular': 1, 'case-overdue': 4, 'control-overdue': 1} bounds 9 -1 -1
+pair 0 255c 25 255b 482 480 (0, 1, 0) (0, 1, 0)
+pair 0 255b 8 255c 292 121 (0, 1, 0) (0, 1, 0)
+panel 0 255b 255c {'kept': 2} bounds 2 0 0
+pooled 0 15 0 0
+omit 0 199a 199b 199c 11 -1 -1
+omit 0 182a 182b 6 1 1
+omit 0 255b 255c 13 0 0
+pair -5000 199b 7 199a 225 147 short short
+pair -5000 199b 7 199a 225 156 short short
+pair -5000 199b 7 199a 225 157 short short
+pair -5000 199b 7 199a 225 159 short short
+pair -5000 199b 7 199a 225 160 short short
+pair -5000 199b 7 199a 225 169 short short
+pair -5000 199b 7 199a 225 170 short short
+pair -5000 199b 7 199a 225 171 short short
+pair -5000 199b 7 199a 225 172 short short
+pair -5000 199b 7 199a 225 173 short short
+pair -5000 199b 7 199a 225 185 short short
+pair -5000 199b 7 199a 225 186 short short
+pair -5000 199b 7 199a 225 188 short short
+pair -5000 199b 7 199a 225 194 short short
+pair -5000 199b 7 199a 225 198 short short
+pair -5000 199b 7 199a 225 200 short short
+pair -5000 199b 7 199a 225 201 short short
+pair -5000 199b 7 199a 225 210 short short
+pair -5000 199b 7 199a 225 211 short short
+pair -5000 199b 7 199a 225 216 short short
+pair -5000 199b 7 199a 225 221 short short
+pair -5000 199b 7 199a 225 222 short short
+pair -5000 199b 7 199a 225 224 short short
+pair -5000 199c 8 199a 228 186 short short
+pair -5000 199c 8 199a 228 187 short short
+pair -5000 199c 8 199a 228 208 short short
+pair -5000 199c 8 199a 228 209 short short
+pair -5000 199c 8 199a 228 210 short short
+pair -5000 199b 18 199a 248 159 short short
+pair -5000 199b 18 199a 248 160 short short
+pair -5000 199b 18 199a 248 163 short short
+pair -5000 199b 18 199a 248 171 short short
+pair -5000 199b 18 199a 248 172 short short
+pair -5000 199b 18 199a 248 173 short short
+pair -5000 199b 18 199a 248 196 short short
+pair -5000 199b 18 199a 248 210 short short
+pair -5000 199b 18 199a 248 211 short short
+pair -5000 199b 18 199a 248 222 short short
+pair -5000 199b 18 199a 248 224 short short
+pair -5000 199b 18 199a 248 235 short short
+pair -5000 199b 18 199a 248 246 short short
+pair -5000 199b 18 199a 248 247 short short
+pair -5000 199c 9 199a 252 212 short short
+pair -5000 199c 83 199a 467 211 short short
+pair -5000 199c 83 199a 467 252 short short
+pair -5000 199c 83 199a 467 316 short short
+pair -5000 199a 22 199b 246 158 (0, 1, 0) (0, 1, 0)
+pair -5000 199b 7 199c 153 104 (0, 1, 0) (0, 1, 0)
+pair -5000 199a 18 199c 197 62 (0, 1, 0) (0, 1, 0)
+pair -5000 199a 18 199c 197 106 (0, 1, 0) (0, 1, 0)
+pair -5000 199a 18 199c 197 107 (0, 1, 0) (0, 1, 0)
+pair -5000 199a 18 199c 197 108 (0, 1, 0) (0, 1, 0)
+pair -5000 199a 18 199c 197 156 (0, 1, 0) (0, 1, 0)
+pair -5000 199a 26 199c 359 236 (0, 1, 0) (0, 1, 0)
+pair -5000 199a 26 199c 359 357 (0, 1, 0) (0, 1, 0)
+pair -5000 199a 26 199c 359 358 (0, 1, 0) (0, 1, 0)
+panel -5000 199a 199b 199c {'case-short': 46, 'kept': 10} bounds 4 0 0
+omit-pivot -5000 3 0 0
+pair -5000 182b 7 182a 12 11 (0, 1, 0) (0, 1, 0)
+pair -5000 182b 14 182a 45 9 (0, 1, 0) (0, 1, 0)
+pair -5000 182b 14 182a 45 25 (0, 1, 0) irregular
+pair -5000 182b 18 182a 58 9 (0, 1, 0) (0, 1, 0)
+pair -5000 182b 33 182a 142 27 (0, 1, 0) (0, 1, 0)
+pair -5000 182b 33 182a 142 28 (0, 1, 0) (0, 1, 0)
+pair -5000 182b 33 182a 142 53 (0, 1, 0) irregular
+pair -5000 182b 33 182a 142 116 (0, 1, 0) (0, 1, 0)
+pair -5000 182b 69 182a 163 9 (0, 1, 0) (0, 1, 0)
+pair -5000 182b 69 182a 163 45 (0, 1, 0) (0, 1, 0)
+pair -5000 182b 84 182a 218 29 (0, 1, 0) (0, 1, 0)
+pair -5000 182b 84 182a 218 203 (0, 1, 0) overdue
+pair -5000 182a 64 182b 24 19 (0, 1, 0) (0, 1, 0)
+pair -5000 182a 71 182b 57 22 (0, 1, 0) (0, 1, 0)
+pair -5000 182a 71 182b 57 34 (0, 1, 0) (0, 1, 0)
+pair -5000 182a 71 182b 57 43 (0, 1, 0) (0, 1, 0)
+pair -5000 182a 71 182b 57 53 (0, 1, 0) (0, 1, 0)
+pair -5000 182a 72 182b 81 19 (1, 1, 1) (0, 1, 0)
+pair -5000 182a 81 182b 97 96 (0, 1, 0) irregular
+pair -5000 182a 91 182b 245 19 (1, 1, 1) (0, 1, 0)
+pair -5000 182a 91 182b 245 78 (1, 1, 1) (0, 1, 0)
+pair -5000 182a 91 182b 245 133 (1, 1, 1) (0, 1, 0)
+pair -5000 182a 93 182b 259 50 (0, 1, 0) (0, 1, 0)
+pair -5000 182a 93 182b 259 116 (0, 1, 0) (0, 1, 0)
+pair -5000 182a 93 182b 259 238 (0, 1, 0) (0, 1, 0)
+panel -5000 182a 182b {'kept': 21, 'control-irregular': 3, 'control-overdue': 1} bounds 9 1 2
+pair -5000 255c 25 255b 482 480 (0, 1, 0) (0, 1, 0)
+pair -5000 255b 8 255c 292 121 (0, 1, 0) (0, 1, 0)
+panel -5000 255b 255c {'kept': 2} bounds 2 0 0
+pooled -5000 15 1 2
+omit -5000 199a 199b 199c 11 1 2
+omit -5000 182a 182b 6 0 0
+omit -5000 255b 255c 13 1 2
+pair -500 199b 7 199a 225 147 short short
+pair -500 199b 7 199a 225 156 short short
+pair -500 199b 7 199a 225 157 short short
+pair -500 199b 7 199a 225 159 short short
+pair -500 199b 7 199a 225 160 short short
+pair -500 199b 7 199a 225 169 short short
+pair -500 199b 7 199a 225 170 short short
+pair -500 199b 7 199a 225 171 short short
+pair -500 199b 7 199a 225 172 short short
+pair -500 199b 7 199a 225 173 short short
+pair -500 199b 7 199a 225 185 short short
+pair -500 199b 7 199a 225 186 short short
+pair -500 199b 7 199a 225 188 short short
+pair -500 199b 7 199a 225 194 short short
+pair -500 199b 7 199a 225 198 short short
+pair -500 199b 7 199a 225 200 short short
+pair -500 199b 7 199a 225 201 short short
+pair -500 199b 7 199a 225 210 short short
+pair -500 199b 7 199a 225 211 short short
+pair -500 199b 7 199a 225 216 short short
+pair -500 199b 7 199a 225 221 short short
+pair -500 199b 7 199a 225 222 short short
+pair -500 199b 7 199a 225 224 short short
+pair -500 199c 8 199a 228 186 short short
+pair -500 199c 8 199a 228 187 short short
+pair -500 199c 8 199a 228 208 short short
+pair -500 199c 8 199a 228 209 short short
+pair -500 199c 8 199a 228 210 short short
+pair -500 199b 18 199a 248 159 short short
+pair -500 199b 18 199a 248 160 short short
+pair -500 199b 18 199a 248 163 short short
+pair -500 199b 18 199a 248 171 short short
+pair -500 199b 18 199a 248 172 short short
+pair -500 199b 18 199a 248 173 short short
+pair -500 199b 18 199a 248 196 short short
+pair -500 199b 18 199a 248 210 short short
+pair -500 199b 18 199a 248 211 short short
+pair -500 199b 18 199a 248 222 short short
+pair -500 199b 18 199a 248 224 short short
+pair -500 199b 18 199a 248 235 short short
+pair -500 199b 18 199a 248 246 short short
+pair -500 199b 18 199a 248 247 short short
+pair -500 199c 9 199a 252 212 short short
+pair -500 199c 83 199a 467 211 short short
+pair -500 199c 83 199a 467 252 short short
+pair -500 199c 83 199a 467 316 short short
+pair -500 199a 22 199b 246 158 (0, 1, 0) (0, 1, 0)
+pair -500 199b 7 199c 153 104 (1, 1, 1) (0, 1, 0)
+pair -500 199a 18 199c 197 62 (0, 1, 0) (0, 1, 0)
+pair -500 199a 18 199c 197 106 (0, 1, 0) (0, 1, 0)
+pair -500 199a 18 199c 197 107 (0, 1, 0) (0, 1, 0)
+pair -500 199a 18 199c 197 108 (0, 1, 0) (0, 1, 0)
+pair -500 199a 18 199c 197 156 (0, 1, 0) (0, 1, 0)
+pair -500 199a 26 199c 359 236 (0, 1, 0) (0, 1, 0)
+pair -500 199a 26 199c 359 357 (0, 1, 0) (0, 1, 0)
+pair -500 199a 26 199c 359 358 (0, 1, 0) (0, 1, 0)
+panel -500 199a 199b 199c {'case-short': 46, 'kept': 10} bounds 4 1 1
+omit-pivot -500 3 0 0
+pair -500 182b 7 182a 12 11 (0, 1, 0) (1, 1, 1)
+pair -500 182b 14 182a 45 9 (0, 1, 0) (0, 1, 0)
+pair -500 182b 14 182a 45 25 (0, 1, 0) (0, 1, 0)
+pair -500 182b 18 182a 58 9 (0, 1, 0) irregular
+pair -500 182b 33 182a 142 27 (0, 0, 1) (0, 1, 0)
+pair -500 182b 33 182a 142 28 (0, 0, 1) (0, 1, 0)
+pair -500 182b 33 182a 142 53 (0, 0, 1) irregular
+pair -500 182b 33 182a 142 116 (0, 0, 1) (0, 1, 0)
+pair -500 182b 69 182a 163 9 (0, 1, 0) (0, 1, 0)
+pair -500 182b 69 182a 163 45 (0, 1, 0) (0, 1, 0)
+pair -500 182b 84 182a 218 29 overdue (0, 1, 0)
+pair -500 182b 84 182a 218 203 overdue (0, 1, 0)
+pair -500 182a 64 182b 24 19 (0, 1, 0) (0, 1, 0)
+pair -500 182a 71 182b 57 22 (0, 1, 0) (0, 1, 0)
+pair -500 182a 71 182b 57 34 (0, 1, 0) (0, 1, 0)
+pair -500 182a 71 182b 57 43 (0, 1, 0) (0, 1, 0)
+pair -500 182a 71 182b 57 53 (0, 1, 0) (0, 1, 0)
+pair -500 182a 72 182b 81 19 (0, 1, 0) (0, 1, 0)
+pair -500 182a 81 182b 97 96 (0, 1, 0) (0, 1, 0)
+pair -500 182a 91 182b 245 19 (0, 1, 0) (0, 1, 0)
+pair -500 182a 91 182b 245 78 (0, 1, 0) (0, 1, 0)
+pair -500 182a 91 182b 245 133 (0, 1, 0) (0, 1, 0)
+pair -500 182a 93 182b 259 50 (0, 1, 0) (0, 1, 0)
+pair -500 182a 93 182b 259 116 (0, 1, 0) (0, 1, 0)
+pair -500 182a 93 182b 259 238 (0, 1, 0) (0, 1, 0)
+panel -500 182a 182b {'kept': 21, 'control-irregular': 2, 'case-overdue': 2} bounds 9 -1 -1
+pair -500 255c 25 255b 482 480 (0, 1, 0) (0, 1, 0)
+pair -500 255b 8 255c 292 121 (0, 1, 0) (0, 1, 0)
+panel -500 255b 255c {'kept': 2} bounds 2 0 0
+pooled -500 15 0 0
+omit -500 199a 199b 199c 11 -1 -1
+omit -500 182a 182b 6 1 1
+omit -500 255b 255c 13 0 0
+pair 500 199b 7 199a 225 147 short short
+pair 500 199b 7 199a 225 156 short short
+pair 500 199b 7 199a 225 157 short short
+pair 500 199b 7 199a 225 159 short short
+pair 500 199b 7 199a 225 160 short short
+pair 500 199b 7 199a 225 169 short short
+pair 500 199b 7 199a 225 170 short short
+pair 500 199b 7 199a 225 171 short short
+pair 500 199b 7 199a 225 172 short short
+pair 500 199b 7 199a 225 173 short short
+pair 500 199b 7 199a 225 185 short short
+pair 500 199b 7 199a 225 186 short short
+pair 500 199b 7 199a 225 188 short short
+pair 500 199b 7 199a 225 194 short short
+pair 500 199b 7 199a 225 198 short short
+pair 500 199b 7 199a 225 200 short short
+pair 500 199b 7 199a 225 201 short short
+pair 500 199b 7 199a 225 210 short short
+pair 500 199b 7 199a 225 211 short short
+pair 500 199b 7 199a 225 216 short short
+pair 500 199b 7 199a 225 221 short short
+pair 500 199b 7 199a 225 222 short short
+pair 500 199b 7 199a 225 224 short short
+pair 500 199c 8 199a 228 186 short short
+pair 500 199c 8 199a 228 187 short short
+pair 500 199c 8 199a 228 208 short short
+pair 500 199c 8 199a 228 209 short short
+pair 500 199c 8 199a 228 210 short short
+pair 500 199b 18 199a 248 159 short short
+pair 500 199b 18 199a 248 160 short short
+pair 500 199b 18 199a 248 163 short short
+pair 500 199b 18 199a 248 171 short short
+pair 500 199b 18 199a 248 172 short short
+pair 500 199b 18 199a 248 173 short short
+pair 500 199b 18 199a 248 196 short short
+pair 500 199b 18 199a 248 210 short short
+pair 500 199b 18 199a 248 211 short short
+pair 500 199b 18 199a 248 222 short short
+pair 500 199b 18 199a 248 224 short short
+pair 500 199b 18 199a 248 235 short short
+pair 500 199b 18 199a 248 246 short short
+pair 500 199b 18 199a 248 247 short short
+pair 500 199c 9 199a 252 212 short short
+pair 500 199c 83 199a 467 211 short short
+pair 500 199c 83 199a 467 252 short short
+pair 500 199c 83 199a 467 316 short short
+pair 500 199a 22 199b 246 158 (0, 1, 0) (0, 1, 0)
+pair 500 199b 7 199c 153 104 outside (0, 1, 0)
+pair 500 199a 18 199c 197 62 (0, 1, 0) (0, 1, 0)
+pair 500 199a 18 199c 197 106 (0, 1, 0) (0, 1, 0)
+pair 500 199a 18 199c 197 107 (0, 1, 0) (0, 1, 0)
+pair 500 199a 18 199c 197 108 (0, 1, 0) (0, 1, 0)
+pair 500 199a 18 199c 197 156 (0, 1, 0) (0, 1, 0)
+pair 500 199a 26 199c 359 236 (0, 1, 0) (0, 1, 0)
+pair 500 199a 26 199c 359 357 (0, 1, 0) (0, 1, 0)
+pair 500 199a 26 199c 359 358 (0, 1, 0) (0, 1, 0)
+panel 500 199a 199b 199c {'case-short': 46, 'kept': 9, 'case-outside': 1} bounds 3 0 0
+omit-pivot 500 3 0 0
+pair 500 182b 7 182a 12 11 (0, 1, 0) (1, 1, 1)
+pair 500 182b 14 182a 45 9 (0, 1, 0) (0, 1, 0)
+pair 500 182b 14 182a 45 25 (0, 1, 0) (0, 1, 0)
+pair 500 182b 18 182a 58 9 (0, 1, 0) irregular
+pair 500 182b 33 182a 142 27 overdue (0, 1, 0)
+pair 500 182b 33 182a 142 28 overdue (0, 1, 0)
+pair 500 182b 33 182a 142 53 overdue irregular
+pair 500 182b 33 182a 142 116 overdue (0, 1, 0)
+pair 500 182b 69 182a 163 9 (0, 1, 0) (0, 1, 0)
+pair 500 182b 69 182a 163 45 (0, 1, 0) (0, 1, 0)
+pair 500 182b 84 182a 218 29 (0, 1, 0) (0, 1, 0)
+pair 500 182b 84 182a 218 203 (0, 1, 0) (0, 1, 0)
+pair 500 182a 64 182b 24 19 (0, 1, 0) (0, 1, 0)
+pair 500 182a 71 182b 57 22 (0, 1, 0) (0, 1, 0)
+pair 500 182a 71 182b 57 34 (0, 1, 0) (0, 1, 0)
+pair 500 182a 71 182b 57 43 (0, 1, 0) (0, 1, 0)
+pair 500 182a 71 182b 57 53 (0, 1, 0) (0, 1, 0)
+pair 500 182a 72 182b 81 19 (0, 1, 0) (0, 1, 0)
+pair 500 182a 81 182b 97 96 (0, 1, 0) (0, 1, 0)
+pair 500 182a 91 182b 245 19 (0, 1, 0) (0, 1, 0)
+pair 500 182a 91 182b 245 78 (0, 1, 0) (0, 1, 0)
+pair 500 182a 91 182b 245 133 (0, 1, 0) (0, 1, 0)
+pair 500 182a 93 182b 259 50 (0, 1, 0) (0, 1, 0)
+pair 500 182a 93 182b 259 116 (0, 1, 0) (0, 1, 0)
+pair 500 182a 93 182b 259 238 (0, 1, 0) (0, 1, 0)
+panel 500 182a 182b {'kept': 20, 'control-irregular': 1, 'case-overdue': 4} bounds 9 -1 -1
+pair 500 255c 25 255b 482 480 (0, 1, 0) (0, 1, 0)
+pair 500 255b 8 255c 292 121 (0, 1, 0) (0, 1, 0)
+panel 500 255b 255c {'kept': 2} bounds 2 0 0
+pooled 500 14 -1 -1
+omit 500 199a 199b 199c 11 -1 -1
+omit 500 182a 182b 5 0 0
+omit 500 255b 255c 12 -1 -1

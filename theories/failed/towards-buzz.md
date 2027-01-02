@@ -56,6 +56,8 @@ In [#3156](https://github.com/DenisSergeevitch/whales2human/pull/3156) @ivan-mag
 
 **Did B actually finish closer?** In [#3503](https://github.com/DenisSergeevitch/whales2human/pull/3503) @raphaelorlev with OpenAI Codex [counted distance past the target against both the observation and the fit](../../experiments/buzz-distance/README.md). On the same 440 cases, the three selected directions still showed positive excess closure relative to the fit. Two kept over half of the contrast against shifted buzzes. For 253c → a, +3.501 m was just short of half of +7.189 m. One ascent ending 12.06 m past the target accounted for the change in the decision. A [post hoc check of nearby depths](../../experiments/buzz-distance/README.md#does-the-reference-depth-itself-stand-out) found no clear advantage specific to the recorded target on seven dates. Hearing remains unresolved.
 
+[Predicting individual hunt averages](buzz-hunt-transfer.md) ([#5297](https://github.com/DenisSergeevitch/whales2human/pull/5297)) with the other date’s mean helped two of these three directions. For 253c → a, the two hunts that benefited held 22 of 40 cases.
+
 ## The lean on other dates
 
 The [second plan](../../experiments/towards-buzz/other-dates-plan.md) names three more Norwegian dates and changes nothing else. It also corrects the first plan, which said no other clocks were known.

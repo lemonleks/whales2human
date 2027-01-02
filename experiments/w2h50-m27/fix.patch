@@ -1,0 +1,8 @@
+--- a/tools/blinded_pilot.py
++++ b/tools/blinded_pilot.py
+@@ -71,4 +71,4 @@
+     def setup_failure(batch, request, *, no_scoring, no_access):
+         record(batch, request, "setup-failed")
+-        cleared = no_scoring and no_access
++        cleared = no_scoring is True and no_access is True
+         record(batch, request, "retry-cleared" if cleared else "consumed-uncertain")

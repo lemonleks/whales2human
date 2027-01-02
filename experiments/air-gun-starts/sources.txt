@@ -1,0 +1,26 @@
+Long recordings that T-2565 left out, stations 13, 15, 17 and 19: 13270 files, 122.00 GB, last changed in the archive on 2026-03-02
+  SHA-256 of all names and MD5: 6f21099e958ff0b5c6ef299e01aeed5a0bae2118f7ff2e1aee18275b509b2c32
+Long recordings of station 7: 10061 files, 89.91 GB, last changed in the archive on 2026-02-09
+  SHA-256 of all names and MD5: cee8da5506370fba2eaf67975f58da1bfcc31581c16447fbb2623a3721e92cb0
+The 64 s at 250,000 samples a second after each of twelve long recordings, the test stations: 4252 files, 35.63 GB, last changed in the archive on 2026-03-03
+  SHA-256 of all names and MD5: f5974f6f1d9b0925907127842820561cf5efa77f167c5bd1bafc170bb9947a9f
+The 64 s at 250,000 samples a second after each of twelve long recordings, stations 14 and 16: 840 files, 7.26 GB, last changed in the archive on 2026-03-02
+  SHA-256 of all names and MD5: 1b9f4dd7d0602a52a75cc8d8bfb0d04490d2e0e6c8ba7a64106501d6e15c1562
+The 64 s at 250,000 samples a second after each of twelve long recordings, station 7: 276 files, 2.67 GB, last changed in the archive on 2026-02-09
+  SHA-256 of all names and MD5: e05b510e313df51fd7b6dad6823082194d32e858a1caa54d669186003f5417db
+Sound levels of each minute: 14 files, 0.61 GB, last changed in the archive on 2026-10-09
+  SHA-256 of all names and MD5: 5f30f74c7def18c8378c4ed7e1d0f1414c6a042a173824bec1dac3b5c814fde7
+  d3e897c8f2131ad9953ba585cb5cea58  jasco/products/sound_level_metrics/jasco-esrf/stn13/jasco_esrf_sound_level_metrics_stn13/data/stn13_AMAR386.1.8000.HTI-99-HF_60.0secondMeans.csv
+  c95ebe7c1294323287638ff2088221a6  jasco/products/sound_level_metrics/jasco-esrf/stn13/jasco_esrf_sound_level_metrics_stn13/data/stn13_AMAR507.1.8000.M36-V35-100_60.0secondMeans.csv
+  f55d87ad9f7b0a8796f893012b9f78b7  jasco/products/sound_level_metrics/jasco-esrf/stn14/jasco_esrf_sound_level_metrics_stn14/data/stn14_AMAR376.1.8000.HTI-99-HF_60.0secondMeans.csv
+  db883860d285c2e538cbb22355cc5e11  jasco/products/sound_level_metrics/jasco-esrf/stn14/jasco_esrf_sound_level_metrics_stn14/data/stn14_AMAR504.1.8000.M36-V35-100_60.0secondMeans.csv
+  0e5c6a38447702bab1fc0240689638f3  jasco/products/sound_level_metrics/jasco-esrf/stn15/jasco_esrf_sound_level_metrics_stn15/data/stn15_AMAR377.1.8000.HTI-99-HF_60.0secondMeans.csv
+  bbd06c865d226d310878e5d664a846ae  jasco/products/sound_level_metrics/jasco-esrf/stn15/jasco_esrf_sound_level_metrics_stn15/data/stn15_AMAR506.1.8000.M36-V35-100_60.0secondMeans.csv
+  c464b32ccd460c06140ec85932ec6b87  jasco/products/sound_level_metrics/jasco-esrf/stn16/jasco_esrf_sound_level_metrics_stn16/data/stn16_AMAR384.1.8000.HTI-99-HF_60.0secondMeans.csv
+  c630bfe2f90e348fef320e88a64ba9ce  jasco/products/sound_level_metrics/jasco-esrf/stn16/jasco_esrf_sound_level_metrics_stn16/data/stn16_AMAR510.1.8000.M36-V35-100_60.0secondMeans.csv
+  745d0df8a3640b09c6fe6c96e0dcbf35  jasco/products/sound_level_metrics/jasco-esrf/stn17/jasco_esrf_sound_level_metrics_stn17/data/stn17_AMAR383.1.8000.HTI-99-HF_60.0secondMeans.csv
+  00b98d251b60234ec70dc19e6896e8da  jasco/products/sound_level_metrics/jasco-esrf/stn17/jasco_esrf_sound_level_metrics_stn17/data/stn17_AMAR505.1.8000.M36-V35-100_60.0secondMeans.csv
+  a6cc4c3579a31e110558cac9b71c1c37  jasco/products/sound_level_metrics/jasco-esrf/stn19a/jasco_esrf_sound_level_metrics_stn19a/data/stn19_AMAR385.1.8000.HTI-99-HF_60.0secondMeans.csv
+  5b32089fabeb73be79afef8d67f25e7c  jasco/products/sound_level_metrics/jasco-esrf/stn19b/jasco_esrf_sound_level_metrics_stn19b/data/stn19_AMAR509.1.8000.M36-V35-100_60.0secondMeans.csv
+  d42972e9e3740c6790e171de264405d5  jasco/products/sound_level_metrics/jasco-esrf/stn7/jasco_esrf_sound_level_metrics_stn7/data/stn7_AMAR427.1.8000.HTI-99-HF_60.0secondMeans.csv
+  57fc9d81b0f8f5cd96890fea39e385c0  jasco/products/sound_level_metrics/jasco-esrf/stn7/jasco_esrf_sound_level_metrics_stn7/data/stn7_AMAR430.1.8000.HTI-99-HF_60.0secondMeans.csv

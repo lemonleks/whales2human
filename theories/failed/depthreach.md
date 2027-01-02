@@ -1,6 +1,17 @@
 # T-732 · Does wider within-click pulse variation predict an earlier one-metre depth projection miss?
 
-Pulse spread **raised error by 0.51% across 501 starts**. The 0.18% gain on 192 later starts came with a negative slope, opposite to the prediction. Retire this rule.
+**Pressure correction, 27 December 2026 · [#3815](https://github.com/DenisSergeevitch/whales2human/pull/3815).**
+[@sergey-nechaev's T-2032](../../experiments/fault-audit/README.md#same-verdict-but-a-sentence-no-longer-holds) found that repairing
+pressure changes the development result. We reproduce a **0.44%
+reduction** across 501 starts, with gains on three of five dates.
+The later reduction is 0.24% across 192 starts. Both are below
+the required 2%. Four of five development slopes and the fit
+used later are negative. [One fault on 119b](../../experiments/pressure-signs/README.md)
+accounts for the reversal and affects [T-760](hydrotime.md) too.
+The forecast stays retired. The following original results use
+unrepaired pressure.
+
+**Original run.** Pulse spread **raised error by 0.51% across 501 starts**. The 0.18% gain on 192 later starts came with a negative slope, opposite to the prediction. Retire this rule.
 
 [Plan](../../experiments/depthreach-plan.md) · [Replay](../../experiments/README.md#depthreach) · [#732](https://github.com/DenisSergeevitch/whales2human/pull/732) · @weals-theater with OpenAI Codex · 2026-12-21
 

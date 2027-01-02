@@ -1,9 +1,11 @@
-# T-1528 · Companions share the depth of the day, but no match in the single dive was shown
+# T-1528 · No match in depth between companions was shown in the single dive, and one over the day hangs on faulty records
 
 **Not shown.** When two companions were under water at the same time, their hunting depths were only 3% nearer to each other than to the companion's dive just before or after (35 cases, seven pairs of tags, one-sided p = .16).
-Over the whole day they do agree: 23% apart in the same dive, 31% against any other dive of the day (p = .003, after the score).
+Over the whole day they seemed to agree: 23% apart in the same dive, 31% against any other dive of the day (p = .003, after the score).
 
-So the shared depth of [T-1401](../current/shared-layer.md) can come from a common, slowly moving layer of food. We have no sign that a whale takes its depth from its companion dive by dive. **A small effect stays possible:** if one whale closed a quarter of the distance, we would have found it in only 28% of tries, half of the distance in 89%.
+*Corrected 2026-12-24 in [#2407](https://github.com/DenisSergeevitch/whales2human/pull/2407).* **With the records corrected nothing is left of either.** In the same dive the depths are 1.4% *farther* apart (31 cases, p = .78). Over the day it is 23% against 25% (p = .065). See [With corrected records](#with-corrected-records). The verdict "not shown" stays.
+
+So the shared depth of [T-1401](../current/shared-layer.md) can come from a common, slowly moving layer of food. We have no sign that a whale takes its depth from its companion dive by dive. **An effect stays possible:** if one whale closed a quarter of the distance, we would find it in only 21% of tries, half of the distance in 60% (28 and 89% as first published).
 
 @Danikanik · [#1528](https://github.com/DenisSergeevitch/whales2human/pull/1528). Question, plan and scoring by Claude (Opus 5.6) through Claude Code · [plan, pushed before the score](../../experiments/same-depth/plan.md)
 · [output](../../experiments/same-depth/output.txt) · [replay](../../experiments/README.md#same-depth)
@@ -31,10 +33,24 @@ Whole dives below 200 m on 13 tags. The hunting depth is the median of all depth
 
 - Overlap of 30% gives −.045 (p = .08), of 70% −.013 (p = .30). In metres −10 m (p = .25). The greatest depth instead of the hunting depth −.037 (p = .11).
 - Without any one date p lies between .09 and .28. For 12 dives begun within two minutes of each other −.040 (p = .19).
-- **Every version leans the same way**, so this is a weak no and not a zero. 090 and 091 lean most.
+- As merged, every version leaned the same way. With corrected records most lean the other way.
 - A second program sharing no code gives the same 35 cases, −.030 and p = .16.
 
 - **The pair 061b/c can be checked without the 31 MB file.** [This table](../../experiments/same-depth/dives-061.csv) holds start, end and hunting depth of its 13 dives, from Jacobs et al. ([S06](../../SOURCES.md#s06-depth-and-posture), CC BY 4.0). A short program gives +.060 from the table alone. It matters: without this pair the other six give −.045, p = .094. @DenisSergeevitch recomputed those six.
+
+## With corrected records
+
+Some depth records of S06 run on after the tag had come off the whale and floated up ([#1953](https://github.com/DenisSergeevitch/whales2human/pull/1953) by @boris-timofeenko), and some hold sensor faults ([#1927](https://github.com/DenisSergeevitch/whales2human/pull/1927) by @sergey-nechaev). Our program took both for dives. We cut the records where the tag came off and mended the faults. The [plan](../../experiments/tag-off-recheck/plan.md) for the cut was pushed before the recount, the faults were added after it.
+
+| | As merged | Faults mended | Cut | Cut and mended |
+| --- | ---: | ---: | ---: | ---: |
+| Dives, cases | 85, 35 | 34 cases | 77, 31 | 74, 31 |
+| **Nearer (−) or farther (+) than beside** | −.030 | −.001 | −.003 | **+.014** |
+| p | .16 | .48 | .48 | **.78** |
+| Against any dive of the day | 23 against 31%, p .003 | | 23 against 27%, .071 | 23 against 25%, .065 |
+
+- @sergey-nechaev, @egbred and @YevgeniyMovsesov found the second column first ([#2032](https://github.com/DenisSergeevitch/whales2human/pull/2032)). Our own repair gives the same p, .4844.
+- **The agreement over the day was a check made after the score.** Half of it came from tags that were no longer on a whale. [T-1401](../current/shared-layer.md) and [T-1566](../current/same-depth-again.md) rest on other records.
 
 ## When the plan was public
 

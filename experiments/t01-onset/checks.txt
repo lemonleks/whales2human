@@ -1,0 +1,47 @@
+synthetic: start, flat, 60 s and 120 s limits, motion, coverage passed
+S01 rows 3840 edges 462 excluded [('competing', 21), ('gaps', 43), ('roles', 220), ('shared/partial', 15), ('short', 6), ('tiny', 3)]
+Directed 154
+flat/planted 1350 1501 0 1
+flat/planted 2157 2442 0 1
+flat/planted 2180 2468 0 1
+flat/planted 2210 2498 0 1
+prefixes 1515 eligible rows F/S 56 281
+listed B: tag ticks positive_ticks fast_max slow_max union_max pair_bound
+119a 15 0 0 2 2 0
+119b 3 0 0 2 2 0
+078a 101 0 2 5 5 2
+078b 0 0 0 0 0 0
+078c 30 0 2 1 2 1
+090a 76 0 2 7 7 2
+090b 78 0 4 7 7 3
+091a 0 0 0 0 0 0
+091b 0 0 0 0 0 0
+133a 2 0 0 1 1 0
+133b 26 0 1 2 2 1
+total 331 0 11 27 28 9
+margin_s 1 B ticks positives decisions positive_max pairs discordant_bound
+119a 59390 5641 37 9 18 9
+119b 48095 5005 30 8 15 8
+078a 53279 2494 35 4 17 4
+078b 59052 1784 39 3 19 3
+078c 61893 1828 38 3 19 3
+090a 76405 4398 51 7 25 7
+090b 82505 4318 55 7 27 7
+091a 0 0 0 0 0 0
+091b 0 0 0 0 0 0
+133a 21433 2462 14 4 7 4
+133b 101238 4022 61 7 30 7
+total 563290 31952 360 52 177 52
+margin_s 60 B ticks positives decisions positive_max pairs discordant_bound
+119a 59597 5641 37 9 18 9
+119b 48095 5005 30 8 15 8
+078a 53575 2494 36 4 18 4
+078b 59052 1784 39 3 19 3
+078c 61893 1828 38 3 19 3
+090a 76418 4398 52 7 26 7
+090b 82505 4318 55 7 27 7
+091a 0 0 0 0 0 0
+091b 0 0 0 0 0 0
+133a 21433 2462 14 4 7 4
+133b 101238 4022 61 7 30 7
+total 563806 31952 362 52 179 52

@@ -1,0 +1,3 @@
+4. as scored: 356 whale-minutes of 148 tracks, wrong by 0.679 (0.573 to 0.805), a fifth 3.0%, a tenth 2.5%
+4. pairs that share 30 clicks and three in ten: 348 whale-minutes of 144 tracks, wrong by 0.672 (0.566 to 0.798), a fifth 3.1%, a tenth 2.5%
+4. the same, and only the common clicks: 330 whale-minutes of 142 tracks, wrong by 0.66 (0.547 to 0.798), a fifth 3.3%, a tenth 2.6%

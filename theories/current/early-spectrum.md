@@ -10,6 +10,8 @@ Use 1,236 complete codas on 14 Dominica dates. An artificial shared maximum chan
 
 **After review.** The planned rule retained 98.24% nonterminal agreement. Post hoc, six bins instead of seven corrected all 120 disagreements with zero new errors across 6,456 released spectra. Real-time availability remains untested.
 
+**Raw waveform follow-up.** [Conditional replay](../../experiments/raw-vowel-stability/README.md) uses 25 isolated tag-wearer-labelled codas, 136 clicks, from one already examined recorder day. All five rate/grid variants agreed with 135/136 released letters and did not flip, but the breadth gate was missed and the prior-letter control tied on interiors. All 136 conditional sample-dependency checks agreed; actual acquisition, detection and delivery still remain untested. Inconclusive, no discovery changed.
+
 **Next check**
 
 Test the full measurement from raw waveforms with independently timed detection and label delivery.

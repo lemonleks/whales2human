@@ -1,0 +1,70 @@
+kind,recorder,recording,place,depth_m,ship,length_m,knots,nearest_m,blocks_from_ship,blocks,file,bytes,md5
+close,CHB2018-507,20181227T165913Z,Charleston Bump,401,51,304,21.2,689,90,107,adeon/audio/chb/adeon_chb_amar507.1-2-3-4.16/audio/AMAR507.20181227T165913Z.flac,42711918,KPWfCCCx0GONsqske/DObA==
+close,CHB2018-507,20190212T161913Z,Charleston Bump,401,53,199,13.5,184,32,59,adeon/audio/chb/adeon_chb_amar507.1-2-3-4.16/audio/AMAR507.20190212T161913Z.flac,20882097,7Rf23kmlNEaeVEm6Dm0Iig==
+close,CHB2018-507,20190214T055913Z,Charleston Bump,401,54,175,15.1,24,89,107,adeon/audio/chb/adeon_chb_amar507.1-2-3-4.16/audio/AMAR507.20190214T055913Z.flac,36676432,MIHAwFygMvr3x0QAReTarw==
+close,CHB2018-507,20190312T165913Z,Charleston Bump,401,56,185,15.3,411,82,107,adeon/audio/chb/adeon_chb_amar507.1-2-3-4.16/audio/AMAR507.20190312T165913Z.flac,39400781,b7jvaU4CKIf+mjFe2yPwKQ==
+close,CHB2018-507,20190604T003913Z,Charleston Bump,401,61,0,6.6,962,84,107,adeon/audio/chb/adeon_chb_amar507.1-2-3-4.16/audio/AMAR507.20190604T003913Z.flac,27791882,toyTrqoONsVpDEErOx90vA==
+close,HAT2018-501,20190409T142105Z,Cape Hatteras,291,152,175,6.9,878,79,107,adeon/audio/hat/adeon_hat_amar501.1-2-3-4.16/audio/AMAR501.20190409T142105Z.flac,34207456,E5ZZ+3hMvzwfhcCUaEgnOQ==
+close,HAT2018-501,20190507T222105Z,Cape Hatteras,291,152,175,10.0,380,104,107,adeon/audio/hat/adeon_hat_amar501.1-2-3-4.16/audio/AMAR501.20190507T222105Z.flac,33121648,Ek7haXZ3MyTObbBAS47GqA==
+close,HAT2018-501,20190628T232105Z,Cape Hatteras,291,161,366,13.9,803,73,107,adeon/audio/hat/adeon_hat_amar501.1-2-3-4.16/audio/AMAR501.20190628T232105Z.flac,40861824,USAybutJvns7++m262oBQA==
+close,HAT2018-501,20190702T120105Z,Cape Hatteras,291,152,175,10.6,637,71,107,adeon/audio/hat/adeon_hat_amar501.1-2-3-4.16/audio/AMAR501.20190702T120105Z.flac,32382387,2yhM66iw5r3kDNF63Dx10g==
+close,HAT2018-501,20190730T202105Z,Cape Hatteras,291,163,147,13.0,479,79,107,adeon/audio/hat/adeon_hat_amar501.1-2-3-4.16/audio/AMAR501.20190730T202105Z.flac,40492797,Yp/a/8ugOx0WzW0RoMz0fw==
+close,HAT2018-501,20190804T080105Z,Cape Hatteras,291,102,332,8.0,265,54,107,adeon/audio/hat/adeon_hat_amar501.1-2-3-4.16/audio/AMAR501.20190804T080105Z.flac,33786642,UH7fqzLHzdHNsLApATYkjg==
+close,HAT2019-378,20191101T200101Z,Cape Hatteras,291,170,73,8.1,14,89,107,adeon/audio/hat/adeon_hat_amar378.1-2-3-4.16/audio/AMAR378.20191101T200101Z.flac,37910921,AjAnCCwdDfIGv1vIaqchTQ==
+close,HAT2019-378,20191105T080103Z,Cape Hatteras,291,171,66,11.9,327,107,107,adeon/audio/hat/adeon_hat_amar378.1-2-3-4.16/audio/AMAR378.20191105T080103Z.flac,36488667,FJkE3ulPHnmV7fBGKwrICQ==
+close,HAT2019-378,20191113T224101Z,Cape Hatteras,291,172,300,16.0,219,59,59,adeon/audio/hat/adeon_hat_amar378.1-2-3-4.16/audio/AMAR378.20191113T224101Z.flac,24130255,Y1qVJqUpBkHsj0p7iUUCnA==
+close,HAT2019-378,20191115T094101Z,Cape Hatteras,291,173,0,17.0,24,53,59,adeon/audio/hat/adeon_hat_amar378.1-2-3-4.16/audio/AMAR378.20191115T094101Z.flac,26009394,CEsjxhW+XW2oxnrT0EyAcA==
+close,HAT2019-378,20191201T070103Z,Cape Hatteras,291,147,179,11.4,210,107,107,adeon/audio/hat/adeon_hat_amar378.1-2-3-4.16/audio/AMAR378.20191201T070103Z.flac,37190771,76JEphtNRMkEcQPO3zSTJQ==
+close,HAT2019-378,20191221T012101Z,Cape Hatteras,291,174,366,14.0,939,100,107,adeon/audio/hat/adeon_hat_amar378.1-2-3-4.16/audio/AMAR378.20191221T012101Z.flac,37518038,k/3MyG8Q7bctRaLz5aCBXw==
+close,HAT2019-378,20200502T070101Z,Cape Hatteras,291,181,366,12.8,959,84,107,adeon/audio/hat/adeon_hat_amar378.1-2-3-4.16/audio/AMAR378.20200502T070101Z.flac,36576404,jTjXaMgZH8bnf4d3aRXk1A==
+close,HAT2019-378,20200604T072103Z,Cape Hatteras,291,182,299,10.4,824,103,107,adeon/audio/hat/adeon_hat_amar378.1-2-3-4.16/audio/AMAR378.20200604T072103Z.flac,36063352,KOdJvubFhR8vlkwQZcp6zQ==
+close,HAT2019-378,20200810T142101Z,Cape Hatteras,291,139,179,14.8,681,89,107,adeon/audio/hat/adeon_hat_amar378.1-2-3-4.16/audio/AMAR378.20200810T142101Z.flac,36856163,pOaA6175+6RZKsMZ1RaMZA==
+close,HAT2019-378,20201101T142103Z,Cape Hatteras,291,187,0,13.9,388,103,107,adeon/audio/hat/adeon_hat_amar378.1-2-3-4.16/audio/AMAR378.20201101T142103Z.flac,37515297,ice22yyVsMALmiI4xgWJGQ==
+close,JAX2018-511,20181120T010104Z,Jacksonville,317,227,199,9.2,361,106,107,adeon/audio/jax/adeon_jax_amar511.1-2-3-4.16/audio/AMAR511.20181120T010104Z.flac,30430195,VJeUpBVJUkcxUfwfKsuoMw==
+close,JAX2018-511,20190320T232104Z,Jacksonville,317,238,139,13.4,645,107,107,adeon/audio/jax/adeon_jax_amar511.1-2-3-4.16/audio/AMAR511.20190320T232104Z.flac,39159271,U32+nhiqfB+aY9sold90vQ==
+close,JAX2018-511,20190507T032104Z,Jacksonville,317,240,199,19.1,996,73,107,adeon/audio/jax/adeon_jax_amar511.1-2-3-4.16/audio/AMAR511.20190507T032104Z.flac,36088243,hvdrCESteAoE3ddooer+iA==
+close,JAX2018-511,20190702T092104Z,Jacksonville,317,243,45,9.8,900,107,107,adeon/audio/jax/adeon_jax_amar511.1-2-3-4.16/audio/AMAR511.20190702T092104Z.flac,36794565,wDlWSqaPU7/U4/fKuU4weQ==
+close,JAX2018-511,20191029T110104Z,Jacksonville,317,170,73,11.4,336,57,107,adeon/audio/jax/adeon_jax_amar511.1-2-3-4.16/audio/AMAR511.20191029T110104Z.flac,28157011,U8f5ONGbiGTNNaemFzYKQA==
+close,JAX2018-511,20191029T150104Z,Jacksonville,317,170,73,3.5,39,94,107,adeon/audio/jax/adeon_jax_amar511.1-2-3-4.16/audio/AMAR511.20191029T150104Z.flac,39641124,u9VErnUmWFse4+41g9d6ew==
+close,JAX2018-511,20191030T022104Z,Jacksonville,317,170,73,6.7,13,92,107,adeon/audio/jax/adeon_jax_amar511.1-2-3-4.16/audio/AMAR511.20191030T022104Z.flac,37901352,az6t98ml5r/1T90LNqtK9A==
+close,JAX2018-511,20191030T044104Z,Jacksonville,317,170,73,6.7,13,53,59,adeon/audio/jax/adeon_jax_amar511.1-2-3-4.16/audio/AMAR511.20191030T044104Z.flac,21059611,9ff6m4Qe/7O5qH+8JXZzeQ==
+close,JAX2018-511,20191110T182104Z,Jacksonville,317,225,299,24.6,116,87,107,adeon/audio/jax/adeon_jax_amar511.1-2-3-4.16/audio/AMAR511.20191110T182104Z.flac,38231956,HXnydxlayO5kf2fHyi89gw==
+close,VAC2018-510,20190312T102139Z,Virginia Canyons,212,305,204,18.0,690,101,107,adeon/audio/vac/amar510.1-2-3-4.16/audio/AMAR510.20190312T102139Z.flac,38303042,e18ibNdlU5nwAdxE1DtGyg==
+close,VAC2018-510,20190315T080139Z,Virginia Canyons,212,326,63,3.0,179,76,107,adeon/audio/vac/amar510.1-2-3-4.16/audio/AMAR510.20190315T080139Z.flac,34188574,n8rwO96wrMe2c3jpvD5TRA==
+close,VAC2018-510,20190702T074139Z,Virginia Canyons,212,333,29,5.4,324,41,59,adeon/audio/vac/amar510.1-2-3-4.16/audio/AMAR510.20190702T074139Z.flac,20205529,5mW0uPzE9mrfR1Xv6Xhz+Q==
+close,VAC2019-510,20191030T142101Z,Virginia Canyons,212,333,29,7.7,916,103,107,adeon/audio/vac/adeon_vac_amar510.1-2-3-4.16/audio/AMAR510.20191030T142101Z.flac,38898848,OTZ2yJwi+1ClNfPeumbfuA==
+close,VAC2019-510,20191104T222101Z,Virginia Canyons,212,332,224,11.8,906,99,107,adeon/audio/vac/adeon_vac_amar510.1-2-3-4.16/audio/AMAR510.20191104T222101Z.flac,38503976,9MeBRzG+Kui9ot6lr0s1OA==
+close,VAC2019-510,20191114T180101Z,Virginia Canyons,212,72,199,17.8,942,81,107,adeon/audio/vac/adeon_vac_amar510.1-2-3-4.16/audio/AMAR510.20191114T180101Z.flac,41445080,xuBN2fX2pYoe+n+6mTLosQ==
+close,VAC2019-510,20191221T182101Z,Virginia Canyons,212,341,0,18.5,444,95,107,adeon/audio/vac/adeon_vac_amar510.1-2-3-4.16/audio/AMAR510.20191221T182101Z.flac,37789021,Ri/I4SKt+euB1oWzVDEI8w==
+close,WIL2018-504,20190409T165454Z,Wilmington,460,377,0,15.1,647,106,107,adeon/audio/wil/adeon_wil_amar504.1-2-3-4.16/audio/AMAR504.20190409T165454Z.flac,38857017,1On9m0ySs3D11NqAk5Wo6A==
+close,WIL2018-504,20190804T121454Z,Wilmington,460,382,196,15.4,314,104,107,adeon/audio/wil/adeon_wil_amar504.1-2-3-4.16/audio/AMAR504.20190804T121454Z.flac,46972765,VU6figRgs/zljqN8d1mN7g==
+quiet,BLE2018-384,20190330T114618Z,Blake Escarpment,868,,,,,,,adeon/audio/ble/adeon_ble_amar384.1-2-3-4.16/audio/AMAR384.20190330T114618Z.flac,19550918,aHSn3cIwmBASL0/tpAdmmw==
+quiet,BLE2019-705,20200611T181956Z,Blake Escarpment,868,,,,,,,adeon/audio/ble/adeon_ble_amar705.1-2-3-4.16/audio/AMAR705.20200611T181956Z.flac,14169880,w9YEkAFQtIXJWpPbO7gkmQ==
+quiet,CHB2018-507,20190705T085913Z,Charleston Bump,401,,,,,,,adeon/audio/chb/adeon_chb_amar507.1-2-3-4.16/audio/AMAR507.20190705T085913Z.flac,23707252,k6gH+w38LtIMYUv0oBPIhQ==
+quiet,CHB2019-706,20191121T235634Z,Charleston Bump,401,,,,,,,adeon/audio/chb/adeon_chb_amar706.1-2-3-4.16/audio/AMAR706.20191121T235634Z.flac,17721262,lqiGQG7OnXyabaOoSLZw4g==
+quiet,HAT2018-501,20190519T114105Z,Cape Hatteras,291,,,,,,,adeon/audio/hat/adeon_hat_amar501.1-2-3-4.16/audio/AMAR501.20190519T114105Z.flac,15482922,o0ziYRMST4vWjfR4lXBbOw==
+quiet,HAT2019-378,20200824T062101Z,Cape Hatteras,291,,,,,,,adeon/audio/hat/adeon_hat_amar378.1-2-3-4.16/audio/AMAR378.20200824T062101Z.flac,26792779,MgFvjLwvx+0fCaZimtaUzQ==
+quiet,JAX2018-511,20190216T022104Z,Jacksonville,317,,,,,,,adeon/audio/jax/adeon_jax_amar511.1-2-3-4.16/audio/AMAR511.20190216T022104Z.flac,18988380,3qMUPs4WSJDQoEt2uMi5zg==
+quiet,JAX2020-495,20200414T032101Z,Jacksonville,317,,,,,,,adeon/audio/jax/adeon_jax_amar495.1-2-3-4.16/audio/AMAR495.20200414T032101Z.flac,19599581,h3QWN1nDikyT36t3H9EU+A==
+quiet,SAV2018-509,20190616T110141Z,Savannah Deep,790,,,,,,,adeon/audio/sav/adeon_sav_amar509.1-2-3-4.16/audio/AMAR509.20190616T110141Z.flac,19547800,KKrqpcSU1NrBfEKvCTzXTQ==
+quiet,VAC2018-510,20190320T014139Z,Virginia Canyons,212,,,,,,,adeon/audio/vac/amar510.1-2-3-4.16/audio/AMAR510.20190320T014139Z.flac,17846695,sFWWCO6vJR+fI9PRVy83gQ==
+quiet,VAC2019-510,20200318T052101Z,Virginia Canyons,212,,,,,,,adeon/audio/vac/adeon_vac_amar510.1-2-3-4.16/audio/AMAR510.20200318T052101Z.flac,30439373,7Y1qz4mtVoqHbksQK3Rtlg==
+quiet,WIL2018-504,20190510T123454Z,Wilmington,460,,,,,,,adeon/audio/wil/adeon_wil_amar504.1-2-3-4.16/audio/AMAR504.20190510T123454Z.flac,11662909,8v/p03v09LzFRhVHqaXb9w==
+quiet,WIL2019-532,20200717T205729Z,Wilmington,460,,,,,,,adeon/audio/wil/adeon_wil_amar532.1-2-3-4.16/audio/AMAR532.20200717T205729Z.flac,16934516,aHdajYL/0DVjZDdSnUvbhQ==
+quiet,BLE2018-384,20190207T052618Z,Blake Escarpment,868,,,,,,,adeon/audio/ble/adeon_ble_amar384.1-2-3-4.16/audio/AMAR384.20190207T052618Z.flac,10987692,zD7IwlXn5ypmwcaXDrkQiQ==
+quiet,BLE2019-705,20191128T055956Z,Blake Escarpment,868,,,,,,,adeon/audio/ble/adeon_ble_amar705.1-2-3-4.16/audio/AMAR705.20191128T055956Z.flac,27714907,yXw5LlPF2BISlaS8HYEmWQ==
+quiet,CHB2018-507,20190307T095913Z,Charleston Bump,401,,,,,,,adeon/audio/chb/adeon_chb_amar507.1-2-3-4.16/audio/AMAR507.20190307T095913Z.flac,21094687,f9BoVleUPrV9O8pSrTLyMg==
+quiet,CHB2019-706,20191126T183634Z,Charleston Bump,401,,,,,,,adeon/audio/chb/adeon_chb_amar706.1-2-3-4.16/audio/AMAR706.20191126T183634Z.flac,9890015,dS0iZhVvyHqOCFB4AYbD2Q==
+quiet,HAT2018-501,20190921T222105Z,Cape Hatteras,291,,,,,,,adeon/audio/hat/adeon_hat_amar501.1-2-3-4.16/audio/AMAR501.20190921T222105Z.flac,25483003,3Uc8Hl0Tccx0Z4nVe92wwg==
+quiet,HAT2019-378,20200409T112101Z,Cape Hatteras,291,,,,,,,adeon/audio/hat/adeon_hat_amar378.1-2-3-4.16/audio/AMAR378.20200409T112101Z.flac,26302443,yj2AjrEn4CVSzCQaCA9d+g==
+quiet,JAX2018-511,20190720T154104Z,Jacksonville,317,,,,,,,adeon/audio/jax/adeon_jax_amar511.1-2-3-4.16/audio/AMAR511.20190720T154104Z.flac,10344713,1cpUR6pR85B7Im3ft82Pfw==
+quiet,JAX2020-495,20200818T090101Z,Jacksonville,317,,,,,,,adeon/audio/jax/adeon_jax_amar495.1-2-3-4.16/audio/AMAR495.20200818T090101Z.flac,18378297,ytAFsWa3m6JdEUlQ3ejJeQ==
+quiet,SAV2018-509,20190923T230141Z,Savannah Deep,790,,,,,,,adeon/audio/sav/adeon_sav_amar509.1-2-3-4.16/audio/AMAR509.20190923T230141Z.flac,17364156,4uKAxxcSGCpJjeBjT8o7ug==
+quiet,VAC2018-510,20190704T024139Z,Virginia Canyons,212,,,,,,,adeon/audio/vac/amar510.1-2-3-4.16/audio/AMAR510.20190704T024139Z.flac,18327777,DbxhmLBUer6cjaKaejK3TQ==
+quiet,VAC2019-510,20200118T170103Z,Virginia Canyons,212,,,,,,,adeon/audio/vac/adeon_vac_amar510.1-2-3-4.16/audio/AMAR510.20200118T170103Z.flac,27035453,SPZ+xgmHb+qyyQqjVsl3WQ==
+quiet,WIL2018-504,20190911T055454Z,Wilmington,460,,,,,,,adeon/audio/wil/adeon_wil_amar504.1-2-3-4.16/audio/AMAR504.20190911T055454Z.flac,18931305,gWZk2jOemTV2IGaL0Mei4Q==
+quiet,WIL2019-532,20191127T051729Z,Wilmington,460,,,,,,,adeon/audio/wil/adeon_wil_amar532.1-2-3-4.16/audio/AMAR532.20191127T051729Z.flac,18913745,uD2vjpBlVUyYa72KEOAr/Q==
+quiet,BLE2018-384,20181130T092618Z,Blake Escarpment,868,,,,,,,adeon/audio/ble/adeon_ble_amar384.1-2-3-4.16/audio/AMAR384.20181130T092618Z.flac,10463527,lOnPMZOwx2jsSFJ23B5l0Q==
+quiet,BLE2019-705,20200626T023956Z,Blake Escarpment,868,,,,,,,adeon/audio/ble/adeon_ble_amar705.1-2-3-4.16/audio/AMAR705.20200626T023956Z.flac,25027156,TuiDtrVrJ3nkHtvqKw9mGw==
+quiet,CHB2018-507,20190404T015913Z,Charleston Bump,401,,,,,,,adeon/audio/chb/adeon_chb_amar507.1-2-3-4.16/audio/AMAR507.20190404T015913Z.flac,19985134,5XKH8ZiC2Tz6VrebgwF6HQ==
+quiet,CHB2019-706,20200720T135634Z,Charleston Bump,401,,,,,,,adeon/audio/chb/adeon_chb_amar706.1-2-3-4.16/audio/AMAR706.20200720T135634Z.flac,18864504,5bxYhrkrWbKE0EDq4iERLA==

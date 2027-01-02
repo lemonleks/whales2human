@@ -93,3 +93,12 @@ pauses first. Count false insertions per verified pause as well as
 recovered omissions and abstentions per encounter. Drop the timing cue
 if it recovers no more independently verified omissions than local pace
 at the same false insertion rate. Until that check, keep hits as review leads.
+
+## Bearing and recovery
+
+In [a matched comparison](../../experiments/gap-competition/README.md)
+by @TeaOwl with Codex, [#5426](https://github.com/DenisSergeevitch/whales2human/pull/5426), shortening detector spacing vs shifting
+noise blocks returned more marks when a mark at least 20 degrees away
+was present than when the window was empty (29.93 vs 25.48 points).
+Removing 28 October reversed that ordering. Can both arrivals be
+recovered after injecting pairs of known separation into new recordings?

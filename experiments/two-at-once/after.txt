@@ -1,0 +1,98 @@
+T1 without AMAR505_stn17 (lowest)                                  +0.211 (+0.149 to +0.274), 1151 pairs, 1987 trains, 292 weeks worth 131, error 0.033
+T1 without AMAR385_stn19 (highest)                                 +0.249 (+0.187 to +0.313), 1384 pairs, 2384 trains, 318 weeks worth 137, error 0.032
+   T1 AMAR370_stn6 alone                                           only 14 pairs
+   T1 AMAR373_stn4 alone                                           +0.198 (+0.098 to +0.488), 50 pairs, 88 trains, 17 weeks worth 9, error 0.098
+   T1 AMAR374_stn5 alone                                           +0.084 (-0.122 to +0.340), 78 pairs, 137 trains, 21 weeks worth 14, error 0.118
+   T1 AMAR377_stn15 alone                                          +0.203 (-0.013 to +0.459), 46 pairs, 76 trains, 14 weeks worth 10, error 0.123
+   T1 AMAR383_stn17 alone                                          +0.222 (+0.074 to +0.398), 239 pairs, 410 trains, 39 weeks worth 19, error 0.084
+   T1 AMAR384_stn16 alone                                          +0.344 (-0.328 to +0.568), 23 pairs, 36 trains, 11 weeks worth 6, error 0.255
+   T1 AMAR385_stn19 alone                                          +0.045 (-0.147 to +0.239), 69 pairs, 117 trains, 15 weeks worth 10, error 0.101
+   T1 AMAR386_stn13 alone                                          only 10 pairs
+   T1 AMAR501_stn5 alone                                           +0.339 (+0.147 to +0.530), 84 pairs, 155 trains, 20 weeks worth 14, error 0.097
+   T1 AMAR505_stn17 alone                                          +0.322 (+0.191 to +0.463), 302 pairs, 514 trains, 41 weeks worth 21, error 0.070
+   T1 AMAR506_stn15 alone                                          +0.172 (-0.089 to +0.433), 101 pairs, 179 trains, 28 weeks worth 20, error 0.132
+   T1 AMAR507_stn13 alone                                          +0.055 (-0.181 to +0.463), 38 pairs, 58 trains, 15 weeks worth 12, error 0.164
+   T1 AMAR508_stn6 alone                                           +0.164 (-0.281 to +0.676), 27 pairs, 45 trains, 15 weeks worth 13, error 0.244
+   T1 AMAR509_stn19 alone                                          +0.215 (+0.097 to +0.358), 245 pairs, 426 trains, 32 weeks worth 16, error 0.068
+   T1 AMAR510_stn16 alone                                          +0.189 (-0.022 to +0.401), 46 pairs, 82 trains, 21 weeks worth 14, error 0.108
+   T1 AMAR511_stn4 alone                                           +0.439 (+0.187 to +0.664), 81 pairs, 131 trains, 28 weeks worth 19, error 0.122
+T1, whole stations drawn                                           +0.238 (+0.178 to +0.274), 1453 pairs, 2501 trains, 8 weeks worth 5, error 0.026
+T1, 28 days drawn                                                  +0.238 (+0.168 to +0.308), 1453 pairs, 2501 trains, 152 weeks worth 61, error 0.036
+T2 without AMAR383_stn17 (lowest)                                  +0.138 (-0.016 to +0.290), 173 pairs, 265 trains, 56 weeks worth 35, error 0.079
+T2 without AMAR505_stn17 (highest)                                 +0.222 (+0.042 to +0.385), 147 pairs, 223 trains, 51 weeks worth 31, error 0.087
+   T2 AMAR370_stn6 alone                                           only 3 pairs
+   T2 AMAR373_stn4 alone                                           only 0 pairs
+   T2 AMAR374_stn5 alone                                           only 1 pairs
+   T2 AMAR377_stn15 alone                                          only 1 pairs
+   T2 AMAR383_stn17 alone                                          +0.293 (+0.020 to +0.610), 57 pairs, 86 trains, 17 weeks worth 10, error 0.150
+   T2 AMAR384_stn16 alone                                          only 1 pairs
+   T2 AMAR385_stn19 alone                                          only 5 pairs
+   T2 AMAR386_stn13 alone                                          only 0 pairs
+   T2 AMAR501_stn5 alone                                           only 2 pairs
+   T2 AMAR505_stn17 alone                                          +0.114 (-0.120 to +0.332), 83 pairs, 128 trains, 22 weeks worth 14, error 0.115
+   T2 AMAR506_stn15 alone                                          only 7 pairs
+   T2 AMAR507_stn13 alone                                          only 1 pairs
+   T2 AMAR508_stn6 alone                                           only 0 pairs
+   T2 AMAR509_stn19 alone                                          +0.160 (-0.119 to +0.421), 60 pairs, 88 trains, 17 weeks worth 11, error 0.137
+   T2 AMAR510_stn16 alone                                          only 3 pairs
+   T2 AMAR511_stn4 alone                                           only 6 pairs
+T2, whole stations drawn                                           +0.179 (-0.039 to +0.224), 230 pairs, 351 trains, 8 weeks worth 2, error 0.062
+T2, 28 days drawn                                                  +0.179 (+0.028 to +0.324), 230 pairs, 351 trains, 45 weeks worth 21, error 0.076
+R without AMAR383_stn17 (lowest)                                   +0.120 (+0.097 to +0.143), 67499 pairs, 16866 trains, 475 weeks worth 140, error 0.012
+R without AMAR509_stn19 (highest)                                  +0.136 (+0.114 to +0.161), 73689 pairs, 17409 trains, 486 weeks worth 145, error 0.012
+   R AMAR370_stn6 alone                                            +0.148 (-0.007 to +0.381), 404 pairs, 277 trains, 27 weeks worth 14, error 0.101
+   R AMAR373_stn4 alone                                            +0.142 (+0.067 to +0.296), 1631 pairs, 626 trains, 27 weeks worth 9, error 0.058
+   R AMAR374_stn5 alone                                            +0.108 (+0.055 to +0.163), 2485 pairs, 1057 trains, 29 weeks worth 17, error 0.027
+   R AMAR377_stn15 alone                                           +0.060 (+0.009 to +0.116), 1452 pairs, 541 trains, 24 weeks worth 11, error 0.027
+   R AMAR383_stn17 alone                                           +0.169 (+0.124 to +0.230), 17760 pairs, 3285 trains, 47 weeks worth 24, error 0.028
+   R AMAR384_stn16 alone                                           +0.153 (-0.014 to +0.338), 362 pairs, 263 trains, 29 weeks worth 19, error 0.090
+   R AMAR385_stn19 alone                                           +0.175 (+0.096 to +0.279), 1859 pairs, 701 trains, 21 weeks worth 12, error 0.047
+   R AMAR386_stn13 alone                                           +0.033 (-0.299 to +0.417), 74 pairs, 66 trains, 12 weeks worth 9, error 0.185
+   R AMAR501_stn5 alone                                            +0.096 (+0.038 to +0.151), 6135 pairs, 1856 trains, 31 weeks worth 18, error 0.029
+   R AMAR505_stn17 alone                                           +0.139 (+0.089 to +0.203), 30505 pairs, 4836 trains, 54 weeks worth 23, error 0.029
+   R AMAR506_stn15 alone                                           +0.156 (+0.088 to +0.232), 4943 pairs, 1335 trains, 43 weeks worth 21, error 0.037
+   R AMAR507_stn13 alone                                           +0.076 (-0.065 to +0.241), 431 pairs, 323 trains, 26 weeks worth 17, error 0.077
+   R AMAR508_stn6 alone                                            +0.153 (-0.039 to +0.319), 356 pairs, 290 trains, 30 weeks worth 18, error 0.093
+   R AMAR509_stn19 alone                                           +0.075 (+0.035 to +0.123), 11570 pairs, 2742 trains, 36 weeks worth 19, error 0.023
+   R AMAR510_stn16 alone                                           +0.134 (+0.055 to +0.214), 1050 pairs, 519 trains, 38 weeks worth 21, error 0.041
+   R AMAR511_stn4 alone                                            +0.114 (+0.043 to +0.201), 4242 pairs, 1434 trains, 48 weeks worth 19, error 0.040
+R, whole stations drawn                                            +0.128 (+0.102 to +0.145), 85259 pairs, 20151 trains, 8 weeks worth 4, error 0.012
+R, 28 days drawn                                                   +0.128 (+0.104 to +0.158), 85259 pairs, 20151 trains, 193 weeks worth 60, error 0.014
+T1 less the mean of deployment and hour                            +0.197 (+0.137 to +0.258), 1453 pairs, 2501 trains, 333 weeks worth 146, error 0.031
+T2 less the mean of deployment and hour                            +0.150 (+0.019 to +0.281), 230 pairs, 351 trains, 73 weeks worth 44, error 0.068
+T1 less the mean of 28 days                                        +0.195 (+0.134 to +0.257), 1453 pairs, 2501 trains, 333 weeks worth 146, error 0.032
+T1, copies from 0.35 at any pace                                   +0.296 (+0.233 to +0.360), 1094 pairs, 1929 trains, 295 weeks worth 131, error 0.032
+T1, copies from 0.4 at any pace                                    +0.285 (+0.225 to +0.347), 1377 pairs, 2392 trains, 322 weeks worth 139, error 0.031
+copies alone                                                       +0.940 (+0.908 to +0.967), 1391 pairs, 2487 trains, 384 weeks worth 201, error 0.015
+T1, spacing within 0.15 ms                                         +0.479 (+0.332 to +0.613), 178 pairs, 339 trains, 118 weeks worth 88, error 0.072
+T1, spacing 0.15 to 1 ms                                           +0.157 (+0.022 to +0.295), 234 pairs, 443 trains, 146 weeks worth 106, error 0.070
+T1, spacing 1 ms or more                                           +0.245 (+0.090 to +0.391), 181 pairs, 354 trains, 102 weeks worth 61, error 0.077
+T1, spacing not clear in one or both                               +0.209 (+0.136 to +0.282), 860 pairs, 1506 trains, 270 weeks worth 140, error 0.037
+T1, levels apart up to 3 dB                                        +0.297 (+0.222 to +0.372), 801 pairs, 1466 trains, 281 weeks worth 141, error 0.038
+T1, levels apart 3 to 7 dB                                         +0.215 (+0.119 to +0.316), 366 pairs, 689 trains, 175 weeks worth 109, error 0.051
+T1, levels apart more than 7 dB                                    +0.144 (+0.026 to +0.261), 286 pairs, 538 trains, 151 weeks worth 101, error 0.060
+T1, two firm trains in the file                                    +0.193 (+0.119 to +0.269), 718 pairs, 1436 trains, 272 weeks worth 127, error 0.038
+T1, three firm trains in the file                                  +0.275 (+0.183 to +0.370), 515 pairs, 789 trains, 173 weeks worth 115, error 0.048
+T1, four or more firm trains in the file                           +0.347 (+0.181 to +0.505), 220 pairs, 276 trains, 64 weeks worth 56, error 0.083
+T1 pairs by ratio of the paces: within 3% 11.0% 10% 44.3% double within 5% 1.4%
+T1 without paces within 3% of each other                           +0.201 (+0.142 to +0.262), 1293 pairs, 2249 trains, 316 weeks worth 141, error 0.031
+T1, paces 0.45 to 1.0 s only                                       +0.328 (+0.256 to +0.400), 977 pairs, 1698 trains, 288 weeks worth 125, error 0.036
+T1, both with under 10% missed clicks                              +0.317 (+0.236 to +0.398), 688 pairs, 1248 trains, 256 weeks worth 146, error 0.041
+R at 0.5 to 1.6 h                                                  +0.144 (+0.119 to +0.172), 39044 pairs, 17884 trains, 502 weeks worth 151, error 0.013
+R at 1.6 to 3.1 h                                                  +0.100 (+0.079 to +0.123), 46215 pairs, 16401 trains, 439 weeks worth 128, error 0.011
+R at 3.1 to 6.1 h                                                  +0.062 (+0.043 to +0.083), 61281 pairs, 15184 trains, 373 weeks worth 112, error 0.010
+R at 6.1 to 12 h                                                   +0.027 (+0.008 to +0.045), 98773 pairs, 16197 trains, 375 weeks worth 111, error 0.009
+R at 12 to 24 h                                                    +0.050 (+0.033 to +0.067), 175689 pairs, 18037 trains, 394 weeks worth 125, error 0.009
+R at 24 to 72 h                                                    +0.044 (+0.031 to +0.057), 607497 pairs, 21587 trains, 470 weeks worth 158, error 0.007
+R, spacings within 0.15 ms                                         +0.117 (+0.090 to +0.145), 15642 pairs, 10786 trains, 464 weeks worth 150, error 0.014
+R, 1 ms or more apart                                              +0.130 (+0.106 to +0.157), 50650 pairs, 16342 trains, 439 weeks worth 126, error 0.013
+R, second spacing                                                  +0.123 (+0.101 to +0.146), 71746 pairs, 17736 trains, 499 weeks worth 152, error 0.012
+R, both spacings agree                                             +0.134 (+0.110 to +0.159), 56497 pairs, 15648 trains, 489 weeks worth 151, error 0.013
+T2, limits 0.5 and 0.15                                            +0.145 (+0.001 to +0.284), 376 pairs, 540 trains, 94 weeks worth 54, error 0.072
+T2, limits 1.0 and 0.10                                            +0.160 (-0.001 to +0.322), 164 pairs, 262 trains, 60 weeks worth 41, error 0.083
+companion X itself with B (probably one whale)                     +0.208 (+0.066 to +0.348), 232 pairs, 346 trains, 73 weeks worth 45, error 0.072
+slopes of the pace of B on Y +0.16 and on X +0.21 together
+first program: trains that overlap 10 s, copies not removed, all   +0.300 (+0.240 to +0.359), 2241 pairs, 4065 trains, 398 weeks worth 162, error 0.031
+first program: trains that overlap 10 s, copies not removed, 1 ms or more apart +0.175 (+0.066 to +0.289), 468 pairs, 894 trains, 186 weeks worth 76, error 0.057
+trains whose pace repeats five times in a day: 0 ; step below 0.002: 0
+T1 without them                                                    +0.238 (+0.178 to +0.300), 1453 pairs, 2501 trains, 333 weeks worth 146, error 0.031

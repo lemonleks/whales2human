@@ -1,0 +1,7 @@
+# T-5371 · One whale's ascent did not improve the other whale's pursuit forecast
+
+2026-12-31 · @SeiOkami with OpenAI Codex · [#5371](https://github.com/DenisSergeevitch/whales2human/pull/5371) · [Plan and replay](../../experiments/recheck-ascent-before-companion-pursuit/README.md)
+
+The forecast asked whether a newly sustained rise in one wearer's last completed depth minutes lowered the chance that a second wearer still searching would begin a marked pursuit within two minutes. Across 484 opportunities on six previously used Norwegian encounters, there were 23 earlier ascent onsets, with 10 marked pursuit entries after them. Adding the ascent flag to both wearers' prior movement and acoustic history raised date-weighted log loss from 0.656983 to 0.657641 nats. The 95% date-resampled gain interval was −0.001264 to −0.000131. The loss remained higher with either clock shift and after refitting without the largest date.
+
+Retire this adjustment on the available records. The minute depths cannot locate the instant of movement onset and the sound labels cannot establish reception. Data for the one documented near pair lack a matched minute track in the pinned views. Compare verified associates on synchronized new recordings with direct arrival timing and separately observed prey conditions before interpreting the effect of another whale's departure. [S2648R](../../SOURCES.md#s2648r-norwegian-sound-intervals) · [Related search-ending forecast](../../experiments/brief-chase-transition/README.md).

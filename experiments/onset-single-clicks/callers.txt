@@ -1,0 +1,213 @@
+hash file=2022.parquet status=ok
+hash file=2023.parquet status=ok
+hash file=2024.parquet status=ok
+hash file=BLE2018-384.parquet status=ok
+hash file=BLE2019-705.parquet status=ok
+hash file=HAT2018-501.parquet status=ok
+hash file=HAT2019-378.parquet status=ok
+hash file=JAX2018-511.parquet status=ok
+hash file=JAX2020-495.parquet status=ok
+hash file=SAV2018-509.parquet status=ok
+hash file=SAV2019-679.parquet status=ok
+hash file=CHB2018-507.parquet status=ok
+hash file=CHB2019-706.parquet status=ok
+hash file=WIL2018-504.parquet status=ok
+hash file=WIL2019-532.parquet status=ok
+hash file=WIL2020-371.parquet status=ok
+hash file=BLE2017-501.parquet status=ok
+hash file=BLE2018-508.parquet status=ok
+hash file=HAT2017-509.parquet status=ok
+hash file=HAT2018-381.parquet status=ok
+hash file=JAX2017-504.parquet status=ok
+hash file=JAX2018-494.parquet status=ok
+hash file=SAV2017-510.parquet status=ok
+hash file=SAV2018-505.parquet status=ok
+hash file=CHB2017-507.parquet status=ok
+hash file=CHB2018-493.parquet status=ok
+hash file=WIL2017-511.parquet status=ok
+hash file=WIL2018-379.parquet status=ok
+hash file=VAC2018-510.parquet status=ok
+hash file=VAC2019-510.parquet status=ok
+hash file=VAC2018-506.parquet status=ok
+hash file=AE22023-705.parquet status=ok
+hash file=2022.csv.gz status=ok
+hash file=2023.csv.gz status=ok
+hash file=2024.csv.gz status=ok
+hash file=BLE2018-384.csv.gz status=ok
+hash file=BLE2019-705.csv.gz status=ok
+hash file=HAT2018-501.csv.gz status=ok
+hash file=HAT2019-378.csv.gz status=ok
+hash file=JAX2018-511.csv.gz status=ok
+hash file=JAX2020-495.csv.gz status=ok
+hash file=SAV2018-509.csv.gz status=ok
+hash file=SAV2019-679.csv.gz status=ok
+hash file=CHB2018-507.csv.gz status=ok
+hash file=CHB2019-706.csv.gz status=ok
+hash file=WIL2018-504.csv.gz status=ok
+hash file=WIL2019-532.csv.gz status=ok
+hash file=WIL2020-371.csv.gz status=ok
+hash file=BLE2017-501.csv.gz status=ok
+hash file=BLE2018-508.csv.gz status=ok
+hash file=HAT2017-509.csv.gz status=ok
+hash file=HAT2018-381.csv.gz status=ok
+hash file=JAX2017-504.csv.gz status=ok
+hash file=JAX2018-494.csv.gz status=ok
+hash file=SAV2017-510.csv.gz status=ok
+hash file=SAV2018-505.csv.gz status=ok
+hash file=CHB2017-507.csv.gz status=ok
+hash file=CHB2018-493.csv.gz status=ok
+hash file=WIL2017-511.csv.gz status=ok
+hash file=WIL2018-379.csv.gz status=ok
+hash file=VAC2018-510.csv.gz status=ok
+hash file=VAC2019-510.csv.gz status=ok
+hash file=VAC2018-506.csv.gz status=ok
+hash file=AE22023-705.csv.gz status=ok
+frame deployment=2022 rows=427 mean=1.0000 status=pass
+callers deployment=2022 set=spent applied=no committed=427 sounder=0 marked=0 steady=0 caller=427
+rebuilt deployment=2022 set=spent table_rows=428 committed=427 rebuilt=456 matched=369
+low deployment=2022 rate=16000 admitted=2117486 over=1094890 share=0.5171 scope=file
+frame deployment=2023 rows=342 mean=1.0000 status=pass
+callers deployment=2023 set=spent applied=no committed=342 sounder=0 marked=0 steady=0 caller=342
+rebuilt deployment=2023 set=spent table_rows=343 committed=342 rebuilt=334 matched=272
+low deployment=2023 rate=16000 admitted=2061060 over=1004348 share=0.4873 scope=file
+frame deployment=2024 rows=306 mean=1.0000 status=pass
+callers deployment=2024 set=spent applied=no committed=306 sounder=0 marked=0 steady=0 caller=306
+rebuilt deployment=2024 set=spent table_rows=308 committed=306 rebuilt=318 matched=250
+low deployment=2024 rate=16000 admitted=1514301 over=831990 share=0.5494 scope=file
+frame deployment=BLE2018-384 rows=2 mean=1.0000 status=pass
+callers deployment=BLE2018-384 set=primary applied=yes committed=2 sounder=0 marked=0 steady=0 caller=2
+rebuilt deployment=BLE2018-384 set=primary table_rows=2 committed=2 rebuilt=3 matched=2
+low deployment=BLE2018-384 rate=16000 admitted=4108179 over=3076661 share=0.7489 scope=file
+frame deployment=BLE2019-705 rows=15 mean=1.0000 status=pass
+callers deployment=BLE2019-705 set=primary applied=yes committed=15 sounder=0 marked=0 steady=0 caller=15
+rebuilt deployment=BLE2019-705 set=primary table_rows=15 committed=15 rebuilt=17 matched=11
+low deployment=BLE2019-705 rate=16000 admitted=3092752 over=2276920 share=0.7362 scope=file
+frame deployment=HAT2018-501 rows=7 mean=1.0000 status=pass
+callers deployment=HAT2018-501 set=primary applied=yes committed=7 sounder=4 marked=0 steady=0 caller=3
+rebuilt deployment=HAT2018-501 set=primary table_rows=24 committed=7 rebuilt=9 matched=0
+low deployment=HAT2018-501 rate=16000 admitted=793776 over=576202 share=0.7259 scope=file
+frame deployment=HAT2019-378 rows=19 mean=1.0000 status=pass
+callers deployment=HAT2019-378 set=primary applied=yes committed=19 sounder=6 marked=0 steady=0 caller=13
+rebuilt deployment=HAT2019-378 set=primary table_rows=32 committed=19 rebuilt=29 matched=9
+low deployment=HAT2019-378 rate=16000 admitted=1003543 over=681396 share=0.6790 scope=file
+frame deployment=JAX2018-511 rows=6 mean=1.0000 status=pass
+callers deployment=JAX2018-511 set=primary applied=yes committed=6 sounder=3 marked=0 steady=0 caller=3
+rebuilt deployment=JAX2018-511 set=primary table_rows=11 committed=6 rebuilt=5 matched=3
+low deployment=JAX2018-511 rate=16000 admitted=1068670 over=435555 share=0.4076 scope=file
+frame deployment=JAX2020-495 rows=35 mean=1.0000 status=pass
+callers deployment=JAX2020-495 set=primary applied=yes committed=35 sounder=0 marked=0 steady=0 caller=35
+rebuilt deployment=JAX2020-495 set=primary table_rows=37 committed=35 rebuilt=35 matched=24
+low deployment=JAX2020-495 rate=16000 admitted=1137062 over=455451 share=0.4006 scope=file
+frame deployment=SAV2018-509 rows=2 mean=1.0000 status=pass
+callers deployment=SAV2018-509 set=primary applied=yes committed=2 sounder=0 marked=0 steady=0 caller=2
+rebuilt deployment=SAV2018-509 set=primary table_rows=2 committed=2 rebuilt=1 matched=0
+low deployment=SAV2018-509 rate=16000 admitted=623783 over=391518 share=0.6277 scope=file
+frame deployment=SAV2019-679 rows=4 mean=1.0000 status=pass
+callers deployment=SAV2019-679 set=primary applied=yes committed=4 sounder=0 marked=0 steady=0 caller=4
+rebuilt deployment=SAV2019-679 set=primary table_rows=4 committed=4 rebuilt=3 matched=2
+low deployment=SAV2019-679 rate=16000 admitted=337059 over=200789 share=0.5957 scope=file
+frame deployment=CHB2018-507 rows=6 mean=1.0000 status=pass
+callers deployment=CHB2018-507 set=primary applied=yes committed=6 sounder=0 marked=0 steady=0 caller=6
+rebuilt deployment=CHB2018-507 set=primary table_rows=7 committed=6 rebuilt=7 matched=3
+low deployment=CHB2018-507 rate=16000 admitted=966455 over=710540 share=0.7352 scope=file
+frame deployment=CHB2019-706 rows=10 mean=1.0000 status=pass
+callers deployment=CHB2019-706 set=primary applied=yes committed=10 sounder=0 marked=0 steady=0 caller=10
+rebuilt deployment=CHB2019-706 set=primary table_rows=10 committed=10 rebuilt=9 matched=5
+low deployment=CHB2019-706 rate=16000 admitted=679359 over=334422 share=0.4923 scope=file
+frame deployment=WIL2018-504 rows=4 mean=1.0000 status=pass
+callers deployment=WIL2018-504 set=primary applied=yes committed=4 sounder=0 marked=0 steady=0 caller=4
+rebuilt deployment=WIL2018-504 set=primary table_rows=4 committed=4 rebuilt=4 matched=2
+low deployment=WIL2018-504 rate=16000 admitted=1218745 over=519622 share=0.4264 scope=file
+frame deployment=WIL2019-532 rows=2 mean=1.0000 status=pass
+callers deployment=WIL2019-532 set=primary applied=yes committed=2 sounder=0 marked=0 steady=0 caller=2
+rebuilt deployment=WIL2019-532 set=primary table_rows=2 committed=2 rebuilt=3 matched=2
+low deployment=WIL2019-532 rate=16000 admitted=1297154 over=627930 share=0.4841 scope=file
+frame deployment=WIL2020-371 rows=5 mean=1.0000 status=pass
+callers deployment=WIL2020-371 set=primary applied=yes committed=5 sounder=0 marked=0 steady=0 caller=5
+rebuilt deployment=WIL2020-371 set=primary table_rows=5 committed=5 rebuilt=6 matched=2
+low deployment=WIL2020-371 rate=16000 admitted=1253541 over=593678 share=0.4736 scope=file
+frame deployment=BLE2017-501 rows=6 mean=1.0000 status=pass
+callers deployment=BLE2017-501 set=primary applied=yes committed=6 sounder=0 marked=0 steady=0 caller=6
+rebuilt deployment=BLE2017-501 set=primary table_rows=6 committed=6 rebuilt=3 matched=1
+low deployment=BLE2017-501 rate=8000 admitted=689250 over=689250 share=1.0000 scope=file
+frame deployment=BLE2018-508 rows=8 mean=1.0000 status=pass
+callers deployment=BLE2018-508 set=primary applied=yes committed=8 sounder=0 marked=0 steady=0 caller=8
+rebuilt deployment=BLE2018-508 set=primary table_rows=8 committed=8 rebuilt=11 matched=1
+low deployment=BLE2018-508 rate=8000 admitted=4039920 over=4039920 share=1.0000 scope=file
+frame deployment=HAT2017-509 rows=2 mean=1.0000 status=pass
+callers deployment=HAT2017-509 set=primary applied=yes committed=2 sounder=1 marked=0 steady=0 caller=1
+rebuilt deployment=HAT2017-509 set=primary table_rows=7 committed=2 rebuilt=5 matched=1
+low deployment=HAT2017-509 rate=8000 admitted=200018 over=200018 share=1.0000 scope=file
+frame deployment=HAT2018-381 rows=36 mean=1.0000 status=pass
+callers deployment=HAT2018-381 set=primary applied=yes committed=36 sounder=2 marked=0 steady=0 caller=34
+rebuilt deployment=HAT2018-381 set=primary table_rows=37 committed=36 rebuilt=30 matched=15
+low deployment=HAT2018-381 rate=8000 admitted=846284 over=846284 share=1.0000 scope=file
+frame deployment=JAX2017-504 rows=2 mean=1.0000 status=pass
+callers deployment=JAX2017-504 set=primary applied=yes committed=2 sounder=0 marked=0 steady=0 caller=2
+rebuilt deployment=JAX2017-504 set=primary table_rows=2 committed=2 rebuilt=2 matched=1
+low deployment=JAX2017-504 rate=8000 admitted=99155 over=99155 share=1.0000 scope=file
+frame deployment=JAX2018-494 rows=27 mean=1.0000 status=pass
+callers deployment=JAX2018-494 set=primary applied=yes committed=27 sounder=0 marked=0 steady=0 caller=27
+rebuilt deployment=JAX2018-494 set=primary table_rows=27 committed=27 rebuilt=36 matched=5
+low deployment=JAX2018-494 rate=8000 admitted=1279576 over=1279576 share=1.0000 scope=file
+frame deployment=SAV2017-510 rows=3 mean=1.0000 status=pass
+callers deployment=SAV2017-510 set=primary applied=yes committed=3 sounder=0 marked=0 steady=0 caller=3
+rebuilt deployment=SAV2017-510 set=primary table_rows=3 committed=3 rebuilt=4 matched=2
+low deployment=SAV2017-510 rate=8000 admitted=156037 over=156037 share=1.0000 scope=file
+frame deployment=SAV2018-505 rows=2 mean=1.0000 status=pass
+callers deployment=SAV2018-505 set=primary applied=yes committed=2 sounder=0 marked=0 steady=0 caller=2
+rebuilt deployment=SAV2018-505 set=primary table_rows=3 committed=2 rebuilt=4 matched=0
+low deployment=SAV2018-505 rate=8000 admitted=159875 over=159875 share=1.0000 scope=file
+frame deployment=CHB2017-507 rows=0 mean=none status=pass
+callers deployment=CHB2017-507 set=primary applied=yes committed=0 sounder=0 marked=0 steady=0 caller=0
+rebuilt deployment=CHB2017-507 set=primary table_rows=0 committed=0 rebuilt=0 matched=0
+low deployment=CHB2017-507 rate=8000 admitted=24575 over=24575 share=1.0000 scope=file
+frame deployment=CHB2018-493 rows=9 mean=1.0000 status=pass
+callers deployment=CHB2018-493 set=primary applied=yes committed=9 sounder=0 marked=0 steady=0 caller=9
+rebuilt deployment=CHB2018-493 set=primary table_rows=10 committed=9 rebuilt=9 matched=5
+low deployment=CHB2018-493 rate=8000 admitted=911140 over=911140 share=1.0000 scope=file
+frame deployment=WIL2017-511 rows=34 mean=1.0000 status=pass
+callers deployment=WIL2017-511 set=primary applied=yes committed=34 sounder=0 marked=0 steady=0 caller=34
+rebuilt deployment=WIL2017-511 set=primary table_rows=36 committed=34 rebuilt=34 matched=12
+low deployment=WIL2017-511 rate=8000 admitted=329260 over=329260 share=1.0000 scope=file
+frame deployment=WIL2018-379 rows=38 mean=1.0000 status=pass
+callers deployment=WIL2018-379 set=primary applied=yes committed=38 sounder=0 marked=0 steady=0 caller=38
+rebuilt deployment=WIL2018-379 set=primary table_rows=38 committed=38 rebuilt=37 matched=7
+low deployment=WIL2018-379 rate=8000 admitted=1252139 over=1252139 share=1.0000 scope=file
+frame deployment=VAC2018-510 rows=477 mean=0.9992 status=pass
+callers deployment=VAC2018-510 set=virginia applied=yes committed=477 sounder=13 marked=0 steady=400 caller=64
+rebuilt deployment=VAC2018-510 set=virginia table_rows=484 committed=477 rebuilt=81 matched=23
+low deployment=VAC2018-510 rate=16000 admitted=3303947 over=2414756 share=0.7309 scope=file
+frame deployment=VAC2019-510 rows=321 mean=1.0000 status=pass
+callers deployment=VAC2019-510 set=virginia applied=yes committed=321 sounder=1 marked=0 steady=264 caller=56
+rebuilt deployment=VAC2019-510 set=virginia table_rows=348 committed=321 rebuilt=62 matched=22
+low deployment=VAC2019-510 rate=16000 admitted=2191617 over=1558324 share=0.7110 scope=file
+frame deployment=VAC2018-506 rows=33 mean=1.0000 status=pass
+callers deployment=VAC2018-506 set=virginia applied=yes committed=33 sounder=0 marked=0 steady=29 caller=4
+rebuilt deployment=VAC2018-506 set=virginia table_rows=39 committed=33 rebuilt=9 matched=1
+low deployment=VAC2018-506 rate=8000 admitted=380913 over=380913 share=1.0000 scope=file
+frame deployment=AE22023-705 rows=29 mean=1.0000 status=pass
+callers deployment=AE22023-705 set=uncertain applied=yes committed=29 sounder=0 marked=0 steady=0 caller=29
+rebuilt deployment=AE22023-705 set=uncertain table_rows=37 committed=29 rebuilt=32 matched=23
+low deployment=AE22023-705 rate=16000 admitted=930266 over=664643 share=0.7145 scope=file
+frame_left_out count=0
+callers set=primary applied=yes committed=284 sounder=16 marked=0 steady=0 caller=268
+rebuilt set=primary table_rows=332 committed=284 rebuilt=306 matched=115
+callers set=virginia applied=yes committed=831 sounder=14 marked=0 steady=693 caller=124
+rebuilt set=virginia table_rows=871 committed=831 rebuilt=152 matched=46
+callers set=uncertain applied=yes committed=29 sounder=0 marked=0 steady=0 caller=29
+rebuilt set=uncertain table_rows=37 committed=29 rebuilt=32 matched=23
+callers set=spent applied=no committed=1075 sounder=0 marked=0 steady=0 caller=1075
+rebuilt set=spent table_rows=1079 committed=1075 rebuilt=1108 matched=891
+sounder_cross rows class=beat marked=0 unmarked=1
+sounder_cross rows class=short marked=0 unmarked=0
+sounder_cross rows class=none marked=0 unmarked=3
+sounder_cross rows class=unlisted marked=57 unmarked=2258
+sounder_cross recordings_with_mark class=beat recordings=0
+sounder_cross recordings_with_mark class=short recordings=0
+sounder_cross recordings_with_mark class=none recordings=0
+sounder_cross recordings_with_mark class=unlisted recordings=57
+low rate=8000 admitted=10368142 over=10368142 share=1.0000 scope=file
+low rate=16000 admitted=29698755 over=18449635 share=0.6212 scope=file
+low_values rate=8000 admitted=10368142 not_1.00=782858 share=0.0755 lowest=0.56 not_admitted=6748504 not_admitted_not_over=3 scope=file
+low_values rate=16000 admitted=29698755 not_1.00=29690069 share=0.9997 lowest=0.00 not_admitted=2756323 not_admitted_not_over=775669 scope=file

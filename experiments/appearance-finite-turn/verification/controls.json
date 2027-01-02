@@ -1,0 +1,109 @@
+{
+  "pin": "9da3b0fdc72d731b9937a58a6850235c36b1ea31",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "numba": "0.63.1",
+    "llvmlite": "0.46.0"
+  },
+  "plant_onset_s": 240,
+  "first_new_source_click_s": 240.78125,
+  "same_ici_constant_lag_control": {
+    "direction_tracks": 2,
+    "final_tracks": 1
+  },
+  "low_snr_tracks": 0,
+  "control": {
+    "null": {
+      "tracks": 2,
+      "first": 240,
+      "clicks_per_track": [
+        600,
+        339
+      ],
+      "minute_degrees": [
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0
+      ],
+      "g5": [
+        60.0,
+        60.0,
+        60.0,
+        60.0,
+        60.0
+      ],
+      "parent": 0.0,
+      "separated": 0.0,
+      "steady_slope": 0.0
+    },
+    "persistent_+2": {
+      "tracks": 2,
+      "first": 240,
+      "clicks_per_track": [
+        600,
+        339
+      ],
+      "minute_degrees": [
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        21.0,
+        23.0,
+        25.0,
+        27.0,
+        29.0,
+        31.0
+      ],
+      "g5": [
+        60.0,
+        60.0,
+        59.0,
+        57.0,
+        55.0
+      ],
+      "parent": 1.0,
+      "separated": 2.0,
+      "steady_slope": 2.0
+    },
+    "persistent_-2": {
+      "tracks": 2,
+      "first": 240,
+      "clicks_per_track": [
+        600,
+        339
+      ],
+      "minute_degrees": [
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        19.0,
+        17.0,
+        15.0,
+        13.0,
+        11.0,
+        9.0
+      ],
+      "g5": [
+        60.0,
+        60.0,
+        61.0,
+        63.0,
+        65.0
+      ],
+      "parent": -1.0,
+      "separated": -2.0,
+      "steady_slope": -2.0
+    }
+  }
+}

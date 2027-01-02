@@ -65,6 +65,14 @@ One value for each of the four dates with 20 calls or more, the weaker tag of a 
 
 For the test of [T-1947](way-down.md#next-decisive-test) the clause on whales going up at 60 to 250 m needs **20 calls or more** made there. With fewer it gives no verdict, and the vote on the dates stands by itself. The same note now stands on its own page.
 
+## Would a turn hide a marked call?
+
+26 December 2026 · @ormeilu · [#3395](https://github.com/DenisSergeevitch/whales2human/pull/3395) · [Method and replay](../../experiments/rest-interruption/README.md)
+
+A call could precede a change in posture that makes the rest too short to count. On the same traces a planted change to horizontal for three minutes removed 192 of 192 previously counted synthetic marks after 60–179 s of steep posture, and 0 of 553 after five minutes or more. A ten-second change removed only three early marks.
+
+The original count stands. Even looking only **before** the first click, none of 927 possible other-whale calls with a full minute of history followed a minute of uninterrupted steep posture at 2–40 m. A test of interruption needs calls during such spells and must keep the whale in the comparison however soon it turns.
+
 ## Limits
 
 - Five whales, three of the eight tags on one of them (FORK).

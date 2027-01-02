@@ -1,0 +1,14 @@
+A15/B19 insert 6 {'step': 6}
+  strict 6 size 6 in bracket 6
+A15/B19 delete 6 {'step': 6}
+  strict 6 size 6 in bracket 5
+A15/B19 mute 6 {'constant': 6}
+A16/B21 insert 6 {'step': 6}
+  strict 4 size 6 in bracket 6
+A16/B21 delete 6 {'step': 6}
+  strict 4 size 6 in bracket 6
+A16/B21 mute 6 {'constant': 6}
+review A16/B21 insert 30 75 step interval_only 0 None
+review A16/B21 delete 30 -75 step interval_only 0 None
+review A16/B21 insert 30 450 step interval_only 0 None
+review A16/B21 delete 30 -450 step interval_only 0 None

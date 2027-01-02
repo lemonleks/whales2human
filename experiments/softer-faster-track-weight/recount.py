@@ -8,6 +8,8 @@ from hashlib import file_digest
 from itertools import combinations, groupby, islice
 from math import fsum, isfinite, log
 from pathlib import Path
+from runpy import run_path
+as_published = run_path(str(Path(__file__).resolve().parents[2] / 'tools/as_published.py'))['as_published']
 from statistics import quantiles
 from struct import unpack
 
@@ -32,7 +34,7 @@ def manifest():
     check(len(records) == 49, 'input count')
     for record in records:
         expected, filename = record.split()
-        check(digest(base / filename) == expected, filename)
+        check(digest(as_published(base / filename, expected)) == expected, filename)
 
 
 def table(path):
@@ -285,7 +287,8 @@ def tails(items):
 def screens(items):
     print('fault scope (tracks on listed deployments)')
     counts = Counter(t.recorder for t in items)
-    for name, source, scope, *_ in table(base/'tools/known-faults.csv'):
+    for name, source, scope, *_ in table(as_published(base/'tools/known-faults.csv',
+                                                  'ed537ed2999cc279830cafca421fe6d26ceda0210f13296c2ba57771d68d4049')):
         origins = source.split()
         if 'SADEON' not in origins and 'S-AEON' not in origins:
             continue

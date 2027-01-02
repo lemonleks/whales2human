@@ -2,12 +2,14 @@
 
 python3 replay.py write TABLES OUT    after both counts: trains.csv.gz, every train of the 1,506 days that was fetched, with all digits
 python3 replay.py days                what ../monterey-days/days.py told, from every-day.csv, and a line that was added after the count
-python3 replay.py quiet               the other loud sounds of quiet-until-2024.csv and quiet-from-2025.csv, on all days without even trains as planned, and on those without any row of clicks
+python3 replay.py quiet               the controls of quiet-until-2024.csv and quiet-from-2025.csv: stretches of 40 s, five by lot of each of 162 and 148 days without an even train. They are a sample, not all such days.
+                                      Told of those with 16 loud sounds or more: all of them as planned, and those on days without a row, too
+python3 replay.py rules [TABLES ...]  on how many days the rule for rows and the rule for trains agree, and each day with a train and no row. With folders of tables also why
 python3 replay.py pace                what ../monterey-sizes/pace.py told of the new days, from new-pace.csv
 python3 replay.py lengths             what ../monterey-lengths/lengths.py told of 2023 to 2026, from trains.csv.gz
 python3 replay.py stay                what ../monterey-stay/stay.py told of 2016 and 2023 to 2026, from trains.csv.gz
 
-date, begin_s and end_s of the train, pace_s from click to click, loud_clicks, and spacing_ms from pulse to pulse. Empty: fewer than 16 loud clicks, or no spacing that the odd and the even clicks share. Days without a row had no even train, see every-day.csv.
+date, begin_s and end_s of the train, pace_s from click to click, loud_clicks, and spacing_ms from pulse to pulse. Empty: fewer than 16 loud clicks, or no spacing that the odd and the even clicks share. A day that is missing had no even train, see every-day.csv.
 """
 
 import pathlib
@@ -84,6 +86,22 @@ def quiet():
             print(f"{name}, {title}: {(s.spacing_ms[k] >= l.LARGE).sum()} of {k.sum()} stretches on {s.date[k].nunique()} days have {l.LARGE} ms or more")
 
 
+def rules(*folders):
+    q = pd.read_csv(HERE / "every-day.csv", index_col="date")
+    q = q[q.sound == "counted"]
+    row, train = q.rows > 0, q.trains > 0
+    print(f"{len(q):,} days: {(row & train).sum():,} with a row and a train, {(~row & ~train).sum():,} with neither, {(row & ~train).sum()} with a row and no train, {(~row & train).sum()} with a train and no row")
+    for date, r in q[~row & train].iterrows():
+        print(f"{date}: rows {r.rows:.0f}, whales {r.whales:.0f}, trains {r.trains:.0f}, {r.pace_s:.2f} s from click to click")
+        for f in (f for x in folders for f in pathlib.Path(x).rglob(f"MARS-{date.replace('-', '')}T*.txt")):
+            t = pd.read_csv(f, sep="\t")["Begin Time (s)"].drop_duplicates().sort_values().to_numpy()
+            for c in l.trains(f):
+                x = np.diff(t[(t > c[0] - 1e-6) & (t < c[-1] + 1e-6)])
+                x = np.round(np.where(x < 0.4, np.nan, x) / 0.25) * 0.25  # as in whales() of ../monterey-2016/detector.py
+                same = [len(k) for k in np.split(x, np.flatnonzero(np.diff(x)) + 1) if 0.5 <= k[0] <= 2]
+                print(f"   {len(c)} clicks, {np.diff(c).min():.2f} to {np.diff(c).max():.2f} s apart. By the rule for rows at most {max(same, default=0)} distances in a row are the same, it asks for 6 and leaves out those under 0.4 s")
+
+
 def pace():
     import pace as p
 
@@ -98,4 +116,4 @@ def pace():
 
 
 if __name__ == "__main__":
-    {"write": write, "days": days, "quiet": quiet, "pace": pace, "lengths": lengths, "stay": again}[sys.argv[1]](*sys.argv[2:])
+    {"write": write, "days": days, "quiet": quiet, "rules": rules, "pace": pace, "lengths": lengths, "stay": again}[sys.argv[1]](*sys.argv[2:])

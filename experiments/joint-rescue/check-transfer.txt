@@ -1,0 +1,15 @@
+dev rank cutoff 25.649403041151444 alarms immediately below and at 28 27
+dev B Silent N 0 0 0 0 of 275
+dev B Silent V 0 0 0 0 of 290
+dev H Silent N 0 0 0 0 of 275
+dev H Silent V 0 0 0 0 of 290
+dev E background weak strong 23 9 27
+dev K beyond E background weak strong 4 5 0
+dev 32000 views per rule verified
+check B Silent N 0 0 0 0 of 292
+check B Silent V 0 0 0 0 of 292
+check H Silent N 0 0 0 0 of 292
+check H Silent V 0 0 0 0 of 292
+check E background weak strong 102 64 52
+check K beyond E background weak strong 0 0 0
+check 64000 views per rule verified

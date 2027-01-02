@@ -1,0 +1,12 @@
+sha256 pacific_coda_data.csv OK
+sha256 codasp.galapagos.20260423.csv OK
+S02 rows 24237 (cap 10); dropped {'n<3 or n>cap': 808, 'gap pattern': 0}; kept 23429
+S03 rows 687; dropped {'n<3 or n>10': 28, 'gap pattern': 0}; kept 659
+S03 dates 23
+ADDENDUM (K=50, ridge 1, date clusters; column 'C' is a placeholder equal to R2)
+S03 Galapagos 2023 [date]: codas 659 opps 1933 ends 652 clusters 23 | R2 2.40930 T 2.24841 Tonly 2.24034 C 2.40930 | gain +0.16088 (+6.68% of R2) | 95% -0.01647 to +0.31422
+   coda-weighted gain +0.15033; leave-one-cluster-out +0.13455 to +0.21012; clusters won/lost/tied 17/6/0
+ADDENDUM VERDICT: INCONCLUSIVE
+Sensitivities (not deciding)
+S03 K=20 [date]: codas 659 opps 1933 ends 652 clusters 23 | R2 2.40930 T 2.24001 Tonly 2.25062 C 2.40930 | gain +0.16929 (+7.03% of R2) | 95% +0.00147 to +0.31965
+S03 K=100 [date]: codas 659 opps 1933 ends 652 clusters 23 | R2 2.40930 T 2.27628 Tonly 2.26364 C 2.40930 | gain +0.13301 (+5.52% of R2) | 95% -0.03250 to +0.27371

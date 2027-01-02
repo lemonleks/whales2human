@@ -1,0 +1,27 @@
+region,deployment,folder,place,lat,lon,depth_m,mic_m,every
+Point Sur,ps01,mbarc_ps/audio/mbarc_lmr_ps01-ps1/audio/,Point Sur deep,36.2991,-122.3938,1392,20,18
+Point Sur,ps02,mbarc_ps/audio/mbarc_lmr_ps02-ps1/audio/,Point Sur deep,36.2987,-122.3931,1390,20,18
+Point Sur,ps03,mbarc_ps/audio/mbarc_lmr_ps03-ps1/audio/,Point Sur deep,36.2987,-122.3933,1386,20,18
+Point Sur,ps04,mbarc_ps/audio/mbarc_lmr_ps04-ps1/audio/,Point Sur deep,36.3146,-122.3911,1386,20,18
+Point Sur,ps05,mbarc_ps/audio/mbarc_lmr_ps05-ps1/audio/,Point Sur upper,36.3905,-122.3059,833,20,18
+Point Sur,ps06,mbarc_ps/audio/mbarc_lmr_ps06-ps1/audio/,Point Sur deep,36.2987,-122.3933,1386,20,18
+Point Sur,ps07,mbarc_ps/audio/mbarc_lmr_ps07-ps1/audio/,Point Sur upper,36.3889,-122.3068,847,20,18
+Point Sur,ps08,mbarc_ps/audio/mbarc_lmr_ps08-ps1/audio/,Point Sur upper,36.3894,-122.3076,843,20,18
+Point Sur,ps09,mbarc_ps/audio/mbarc_lmr_ps09-ps1/audio/,Point Sur upper,36.3913,-122.3075,837,20,18
+Point Sur,ps11,mbarc_ps/audio/mbarc_lmr_ps11-ps1/audio/,Point Sur upper,36.3912,-122.307,850,20,18
+Point Sur,ps12,mbarc_ps/audio/mbarc_lmr_ps12-ps1/audio/,Point Sur deep,36.2991,-122.3939,1412,20,18
+Onslow Bay,uswtr06e,mbarc_onslowbay/audio/swal_uswtr06-e/audio/,Onslow Bay E,33.7779,-75.9264,952,20,3
+Onslow Bay,uswtr07e,mbarc_onslowbay/audio/swal_uswtr07-e/audio/,Onslow Bay E,33.7867,-75.9292,914,20,3
+Blake Plateau,wat_bp_02,nefsc/audio/nefsc_shelf_break_harps/nefsc_sc_201706_wat-bp/audio/,Blake Plateau,32.107,-77.0901,961,20,9
+American Samoa,amsam_a_01,pifsc/audio/pipan_200/amsam_a/pipan_amsam_a_01_200/audio/,American Samoa,-14.2894,-170.4532,750,10,16
+Line Islands,equator_a_01,pifsc/audio/pipan_200/equator_a/pipan_equator_a_01_200/audio/,Equator,0.4435,-164.1347,1266,10,15
+Line Islands,kingman_a_01,pifsc/audio/pipan_200/kingman_a/pipan_kingman_a_01_200/audio/,Kingman,6.3651,-162.2923,859,10,15
+Line Islands,palmyra_ns_07,pifsc/audio/pipan_200/palmyra_ns/pipan_palmyra_ns_07_200/audio/,Palmyra north,5.9042,-162.037,1085,10,15
+Line Islands,palmyra_ns_08,pifsc/audio/pipan_200/palmyra_ns/pipan_palmyra_ns_08_200/audio/,Palmyra north,5.8953,-162.0205,718,10,15
+Line Islands,palmyra_ns_09,pifsc/audio/pipan_200/palmyra_ns/pipan_palmyra_ns_09_200/audio/,Palmyra north,5.8948,-162.0371,700,10,15
+Line Islands,palmyra_ns_10,pifsc/audio/pipan_200/palmyra_ns/pipan_palmyra_ns_10_200/audio/,Palmyra north,5.8951,-162.0373,700,10,15
+Line Islands,palmyra_wt_02,pifsc/audio/pipan_200/palmyra_wt/pipan_palmyra_wt_02_200/audio/,Palmyra west,5.8641,-162.1651,620,10,15
+Line Islands,palmyra_wt_03,pifsc/audio/pipan_200/palmyra_wt/pipan_palmyra_wt_03_200/audio/,Palmyra west,5.8647,-162.156,550,10,15
+Line Islands,palmyra_wt_05,pifsc/audio/pipan_200/palmyra_wt/pipan_palmyra_wt_05_200/audio/,Palmyra west,5.8651,-162.1582,520,10,15
+Line Islands,palmyra_wt_06,pifsc/audio/pipan_200/palmyra_wt/pipan_palmyra_wt_06_200/audio/,Palmyra west,5.863,-162.1564,599,10,15
+Tinian,tinian_a_07,pifsc/audio/pipan_200/tinian_a/pipan_tinian_a_07_200/audio/,Tinian,15.04,145.7563,1000,10,8

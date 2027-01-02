@@ -17,6 +17,8 @@ not know how often both paths survive peak picking and tracking.
 
 ## Why two bearings can be misleading
 
+[Alternating-path follow-up](../current/hawaii-exclusive-path.md) asks whether one search-click sequence can supply complementary subsets to both lines, even when few clicks appear twice. The distinction remains open.
+
 One emitted click may reach a towed array along two paths. Both the
 direction and the delay can differ, and the lag may change as the
 whale and recorder move. A test at a fixed delay could miss a copy.

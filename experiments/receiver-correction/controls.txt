@@ -1,0 +1,83 @@
+081356 all/selected/blocks 835 413 84
+081356 only scene3
+series/targets 38 100
+3.5 ms raw corrected gain 6.61325 7.69634 -0.93513 wins 14
+leave-one gain -0.99993 -0.87033
+borrowed gain, excess -2.31554 1.38041 as good incl zero 1/38
+2 ms raw corrected gain 6.41499 7.30135 -0.92693 wins 13
+leave-one gain -1.12490 -0.72896
+borrowed gain, excess -2.27792 1.35099 as good incl zero 1/38
+081356 omit scene3
+series/targets 42 136
+3.5 ms raw corrected gain 5.79156 6.57742 -0.66746 wins 9
+leave-one gain -0.67570 -0.65921
+borrowed gain, excess -1.94692 1.27947 as good incl zero 1/42
+2 ms raw corrected gain 5.21848 5.45444 -0.48194 wins 13
+leave-one gain -0.50904 -0.45484
+borrowed gain, excess -1.61380 1.13187 as good incl zero 1/42
+081356 only scene4
+series/targets 42 136
+3.5 ms raw corrected gain 5.79156 6.57742 -0.66746 wins 9
+leave-one gain -0.67570 -0.65921
+borrowed gain, excess -1.94692 1.27947 as good incl zero 1/42
+2 ms raw corrected gain 5.21848 5.45444 -0.48194 wins 13
+leave-one gain -0.50904 -0.45484
+borrowed gain, excess -1.61380 1.13187 as good incl zero 1/42
+081356 omit scene4
+series/targets 38 100
+3.5 ms raw corrected gain 6.61325 7.69634 -0.93513 wins 14
+leave-one gain -0.99993 -0.87033
+borrowed gain, excess -2.31554 1.38041 as good incl zero 1/38
+2 ms raw corrected gain 6.41499 7.30135 -0.92693 wins 13
+leave-one gain -1.12490 -0.72896
+borrowed gain, excess -2.27792 1.35099 as good incl zero 1/38
+081356 within 0.5 ms 307 excluded 13 unused 4
+series/targets 79 224
+3.5 ms raw corrected gain 6.06245 6.74092 -0.73759 wins 22
+leave-one gain -0.75467 -0.70665
+borrowed gain, excess -2.45253 1.71493 as good incl zero 1/79
+2 ms raw corrected gain 5.37119 5.79545 -0.52296 wins 25
+leave-one gain -0.57417 -0.51735
+borrowed gain, excess -2.22284 1.69988 as good incl zero 1/79
+085452 all/selected/blocks 458 263 54
+085452 only scene8
+series/targets 27 92
+3.5 ms raw corrected gain 5.84620 7.81093 -1.44228 wins 1
+leave-one gain -1.54814 -1.40320
+borrowed gain, excess -2.27483 0.83254 as good incl zero 1/27
+2 ms raw corrected gain 5.60143 6.71356 -1.02214 wins 4
+leave-one gain -1.04949 -0.94384
+borrowed gain, excess -2.15900 1.13686 as good incl zero 1/27
+085452 omit scene8
+series/targets 26 80
+3.5 ms raw corrected gain 5.95204 8.04352 -1.53973 wins 0
+leave-one gain -1.58862 -1.49084
+borrowed gain, excess -2.58755 1.04782 as good incl zero 1/26
+2 ms raw corrected gain 6.06847 7.34405 -1.29252 wins 2
+leave-one gain -1.35236 -1.23267
+borrowed gain, excess -2.11901 0.82649 as good incl zero 1/26
+085452 only scene9
+series/targets 26 80
+3.5 ms raw corrected gain 5.95204 8.04352 -1.53973 wins 0
+leave-one gain -1.58862 -1.49084
+borrowed gain, excess -2.58755 1.04782 as good incl zero 1/26
+2 ms raw corrected gain 6.06847 7.34405 -1.29252 wins 2
+leave-one gain -1.35236 -1.23267
+borrowed gain, excess -2.11901 0.82649 as good incl zero 1/26
+085452 omit scene9
+series/targets 27 92
+3.5 ms raw corrected gain 5.84620 7.81093 -1.44228 wins 1
+leave-one gain -1.54814 -1.40320
+borrowed gain, excess -2.27483 0.83254 as good incl zero 1/27
+2 ms raw corrected gain 5.60143 6.71356 -1.02214 wins 4
+leave-one gain -1.04949 -0.94384
+borrowed gain, excess -2.15900 1.13686 as good incl zero 1/27
+085452 within 0.5 ms 179 excluded 47 unused 4
+series/targets 49 126
+3.5 ms raw corrected gain 5.61678 7.44375 -1.36412 wins 1
+leave-one gain -1.39819 -1.32787
+borrowed gain, excess -2.21267 0.84855 as good incl zero 1/49
+2 ms raw corrected gain 4.95994 6.13020 -0.79843 wins 9
+leave-one gain -0.81142 -0.76638
+borrowed gain, excess -2.02168 1.22326 as good incl zero 1/49
+strict sensitivity fail

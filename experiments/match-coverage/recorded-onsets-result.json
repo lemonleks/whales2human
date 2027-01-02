@@ -1,0 +1,7114 @@
+{
+  "baseline": {
+    "base": 0.5312650281535288,
+    "dates": [
+      {
+        "base": 0.22016189805663458,
+        "date": "20140416",
+        "full": 0.22940887183751824,
+        "gain": -0.009246973780883655,
+        "n": 9
+      },
+      {
+        "base": 0.9885676126595515,
+        "date": "20140424",
+        "full": 0.9959364199954946,
+        "gain": -0.007368807335943139,
+        "n": 7
+      },
+      {
+        "base": 0.54187810322446,
+        "date": "20140429",
+        "full": 0.5221224104356477,
+        "gain": 0.019755692788812285,
+        "n": 3
+      },
+      {
+        "base": 0.6250995891619381,
+        "date": "20150302",
+        "full": 0.6250002714939,
+        "gain": 9.931766803805697e-05,
+        "n": 435
+      },
+      {
+        "base": 0.404843027203812,
+        "date": "20150319",
+        "full": 0.4116527049969889,
+        "gain": -0.006809677793176927,
+        "n": 49
+      },
+      {
+        "base": 0.4948160082088797,
+        "date": "20150326",
+        "full": 0.49257977400932684,
+        "gain": 0.002236234199552878,
+        "n": 67
+      },
+      {
+        "base": 0.4434889585594257,
+        "date": "20150331",
+        "full": 0.45331910464521047,
+        "gain": -0.009830146085784752,
+        "n": 28
+      }
+    ],
+    "delete_date": {
+      "20140416": -0.0003195644264169332,
+      "20140424": -0.0006325921672403525,
+      "20140429": -0.005153342188032923,
+      "20150302": -0.0018772796679038851,
+      "20150319": -0.0007257804243680546,
+      "20150326": -0.0022334324231563555,
+      "20150331": -0.00022236904226675033
+    },
+    "full": 0.532859936773441,
+    "gain": -0.0015949086199121792,
+    "n": 598
+  },
+  "candidates": [
+    {
+      "rec": "sw061b001_124",
+      "role": "2",
+      "s01": 52,
+      "s19": [
+        {
+          "bout": "1",
+          "first_two_gap_deltas_ns": [
+            0,
+            0
+          ],
+          "line": 52,
+          "onset_delta_ns": 0
+        }
+      ],
+      "start_ns": 273366100000,
+      "status": "unique"
+    },
+    {
+      "rec": "sw061b001_3872",
+      "role": "2",
+      "s01": 129,
+      "s19": [
+        {
+          "bout": "4",
+          "first_two_gap_deltas_ns": [
+            0,
+            0
+          ],
+          "line": 129,
+          "onset_delta_ns": 0
+        }
+      ],
+      "start_ns": 3978608700000,
+      "status": "unique"
+    },
+    {
+      "rec": "sw119b001_1020",
+      "role": "2",
+      "s01": 3514,
+      "s19": [
+        {
+          "bout": "3",
+          "first_two_gap_deltas_ns": [
+            0,
+            0
+          ],
+          "line": 3608,
+          "onset_delta_ns": 0
+        }
+      ],
+      "start_ns": 1033363600000,
+      "status": "unique"
+    }
+  ],
+  "cleanup": "cleanup {'removed marks': 15, 'rows kept': 2391, 'clicks kept': 13393, 'after tag cutoff': 59, 'known faults': 3}",
+  "controls": {
+    "absent_role": {
+      "changed": 0,
+      "score": {
+        "base": 0.5312650281535288,
+        "dates": [
+          {
+            "base": 0.22016189805663458,
+            "date": "20140416",
+            "full": 0.22940887183751824,
+            "gain": -0.009246973780883655,
+            "n": 9
+          },
+          {
+            "base": 0.9885676126595515,
+            "date": "20140424",
+            "full": 0.9959364199954946,
+            "gain": -0.007368807335943139,
+            "n": 7
+          },
+          {
+            "base": 0.54187810322446,
+            "date": "20140429",
+            "full": 0.5221224104356477,
+            "gain": 0.019755692788812285,
+            "n": 3
+          },
+          {
+            "base": 0.6250995891619381,
+            "date": "20150302",
+            "full": 0.6250002714939,
+            "gain": 9.931766803805697e-05,
+            "n": 435
+          },
+          {
+            "base": 0.404843027203812,
+            "date": "20150319",
+            "full": 0.4116527049969889,
+            "gain": -0.006809677793176927,
+            "n": 49
+          },
+          {
+            "base": 0.4948160082088797,
+            "date": "20150326",
+            "full": 0.49257977400932684,
+            "gain": 0.002236234199552878,
+            "n": 67
+          },
+          {
+            "base": 0.4434889585594257,
+            "date": "20150331",
+            "full": 0.45331910464521047,
+            "gain": -0.009830146085784752,
+            "n": 28
+          }
+        ],
+        "delete_date": {
+          "20140416": -0.0003195644264169332,
+          "20140424": -0.0006325921672403525,
+          "20140429": -0.005153342188032923,
+          "20150302": -0.0018772796679038851,
+          "20150319": -0.0007257804243680546,
+          "20150326": -0.0022334324231563555,
+          "20150331": -0.00022236904226675033
+        },
+        "full": 0.532859936773441,
+        "gain": -0.0015949086199121792,
+        "n": 598
+      }
+    },
+    "shift_30s": {
+      "changed": 3,
+      "score": {
+        "base": 0.5312650281535288,
+        "dates": [
+          {
+            "base": 0.22016189805663458,
+            "date": "20140416",
+            "full": 0.22940887183751824,
+            "gain": -0.009246973780883655,
+            "n": 9
+          },
+          {
+            "base": 0.9885676126595515,
+            "date": "20140424",
+            "full": 0.9959364199954946,
+            "gain": -0.007368807335943139,
+            "n": 7
+          },
+          {
+            "base": 0.54187810322446,
+            "date": "20140429",
+            "full": 0.5221224104356477,
+            "gain": 0.019755692788812285,
+            "n": 3
+          },
+          {
+            "base": 0.6250995891619381,
+            "date": "20150302",
+            "full": 0.6250002714939,
+            "gain": 9.931766803805697e-05,
+            "n": 435
+          },
+          {
+            "base": 0.404843027203812,
+            "date": "20150319",
+            "full": 0.4116527049969889,
+            "gain": -0.006809677793176927,
+            "n": 49
+          },
+          {
+            "base": 0.4948160082088797,
+            "date": "20150326",
+            "full": 0.49257977400932684,
+            "gain": 0.002236234199552878,
+            "n": 67
+          },
+          {
+            "base": 0.4434889585594257,
+            "date": "20150331",
+            "full": 0.45331910464521047,
+            "gain": -0.009830146085784752,
+            "n": 28
+          }
+        ],
+        "delete_date": {
+          "20140416": -0.0003195644264169332,
+          "20140424": -0.0006325921672403525,
+          "20140429": -0.005153342188032923,
+          "20150302": -0.0018772796679038851,
+          "20150319": -0.0007257804243680546,
+          "20150326": -0.0022334324231563555,
+          "20150331": -0.00022236904226675033
+        },
+        "full": 0.532859936773441,
+        "gain": -0.0015949086199121792,
+        "n": 598
+      }
+    }
+  },
+  "cross_tag_check": {
+    "first_four_gap_deltas_ns": [
+      40000,
+      21900,
+      1100,
+      10700
+    ],
+    "s01": [
+      3514,
+      3419
+    ]
+  },
+  "distinct_targets": 397,
+  "ledger_digest": "ff448825d7f8a1becfbc53b8f15a1e0e86cfb145fd70f72e6dc5366585770bbb",
+  "offered": 1256,
+  "s01_sha256": "1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2",
+  "s19_sha256": "17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856",
+  "scenarios": {
+    "129": {
+      "anchor_failures": [
+        {
+          "a": 3134,
+          "original": "scored",
+          "p": 3133,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 3135,
+          "original": "scored",
+          "p": 3133,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 3136,
+          "original": "scored",
+          "p": 3135,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 177,
+          "original": "unresolved",
+          "p": 172,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 178,
+          "original": "scored",
+          "p": 177,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 178,
+          "original": "unresolved",
+          "p": 172,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 179,
+          "original": "scored",
+          "p": 177,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 450,
+          "original": "scored",
+          "p": 449,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 403,
+          "original": "scored",
+          "p": 402,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 630,
+          "original": "unresolved",
+          "p": 628,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 631,
+          "original": "scored",
+          "p": 628,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 652,
+          "original": "scored",
+          "p": 649,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 652,
+          "original": "scored",
+          "p": 651,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 653,
+          "original": "scored",
+          "p": 652,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 654,
+          "original": "scored",
+          "p": 652,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 689,
+          "original": "unresolved",
+          "p": 687,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 717,
+          "original": "unresolved",
+          "p": 716,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 718,
+          "original": "unresolved",
+          "p": 716,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 748,
+          "original": "scored",
+          "p": 746,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 749,
+          "original": "scored",
+          "p": 746,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 844,
+          "original": "unresolved",
+          "p": 842,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 844,
+          "original": "unresolved",
+          "p": 843,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 845,
+          "original": "unresolved",
+          "p": 842,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 845,
+          "original": "unresolved",
+          "p": 843,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 846,
+          "original": "unresolved",
+          "p": 842,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 846,
+          "original": "unresolved",
+          "p": 843,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 847,
+          "original": "unresolved",
+          "p": 842,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 847,
+          "original": "unresolved",
+          "p": 843,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 923,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 923,
+          "original": "scored",
+          "p": 916,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 924,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 925,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 926,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 927,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 928,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 930,
+          "original": "scored",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 931,
+          "original": "scored",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 962,
+          "original": "unresolved",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 963,
+          "original": "unresolved",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 964,
+          "original": "unresolved",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 965,
+          "original": "scored",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 966,
+          "original": "scored",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 967,
+          "original": "scored",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1002,
+          "original": "scored",
+          "p": 1000,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1002,
+          "original": "scored",
+          "p": 995,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1002,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1003,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1004,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1005,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1006,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1007,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1008,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1026,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1027,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1028,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1030,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1031,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1032,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1033,
+          "original": "unresolved",
+          "p": 1029,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1034,
+          "original": "unresolved",
+          "p": 1029,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1035,
+          "original": "unresolved",
+          "p": 1029,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1151,
+          "original": "scored",
+          "p": 1148,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1207,
+          "original": "unresolved",
+          "p": 1205,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1219,
+          "original": "scored",
+          "p": 1218,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1220,
+          "original": "unresolved",
+          "p": 1219,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1251,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1252,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1254,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1255,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1256,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1257,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1258,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1259,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1260,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1261,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1262,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1263,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1394,
+          "original": "scored",
+          "p": 1389,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1394,
+          "original": "unresolved",
+          "p": 1388,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1782,
+          "original": "scored",
+          "p": 1779,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1783,
+          "original": "scored",
+          "p": 1779,
+          "reason": "A nonunique link"
+        }
+      ],
+      "anchors": [
+        {
+          "n": 9,
+          "original": "scored",
+          "reason": "A nonunique link"
+        },
+        {
+          "n": 13,
+          "original": "scored",
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "n": 5,
+          "original": "scored",
+          "reason": "P nonunique link"
+        },
+        {
+          "n": 571,
+          "original": "scored",
+          "reason": "eligible"
+        },
+        {
+          "n": 6,
+          "original": "unresolved",
+          "reason": "A nonunique link"
+        },
+        {
+          "n": 36,
+          "original": "unresolved",
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "n": 12,
+          "original": "unresolved",
+          "reason": "P nonunique link"
+        },
+        {
+          "n": 604,
+          "original": "unresolved",
+          "reason": "eligible"
+        }
+      ],
+      "breakdown": [
+        {
+          "change": "unchanged",
+          "date": "20140416",
+          "match": 0,
+          "n": 9,
+          "original": "scored",
+          "rec": "sw106a002_9999"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140416",
+          "match": 0,
+          "n": 10,
+          "original": "unresolved",
+          "rec": "sw106a002_9999"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140416",
+          "match": 1,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw106a002_9999"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140424",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw114b001_3534"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140424",
+          "match": 0,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw114b001_3762"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140424",
+          "match": 1,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw114b001_3534"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140424",
+          "match": 1,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw114b001_3534"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140424",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw114b001_3762"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140429",
+          "match": 0,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw119b001_1020"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140429",
+          "match": 0,
+          "n": 7,
+          "original": "unresolved",
+          "rec": "sw119b001_1020"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140429",
+          "match": 0,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw119b001_1690"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140429",
+          "match": 1,
+          "n": 17,
+          "original": "unresolved",
+          "rec": "sw119b001_1690"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw061b001_124"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw061b001_124"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw061b001_3872"
+        },
+        {
+          "change": "changed",
+          "date": "20150302",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw061b001_3872"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 4,
+          "original": "unresolved",
+          "rec": "sw061b001_3872"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw061b001_4333"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 5,
+          "original": "unresolved",
+          "rec": "sw061b001_4333"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw061b001_513"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw061b001_513"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw061b001_629"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw061b001_7071"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw061b001_7071"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw061b001_7223"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw061b001_7223"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 24,
+          "original": "scored",
+          "rec": "sw061b002"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 26,
+          "original": "unresolved",
+          "rec": "sw061b002"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw061b002_11093"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 7,
+          "original": "unresolved",
+          "rec": "sw061b002_11093"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw061b002_13766"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 9,
+          "original": "unresolved",
+          "rec": "sw061b002_13766"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw061b002_13901"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw061b002_13975"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 57,
+          "original": "scored",
+          "rec": "sw061b002_14375"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 32,
+          "original": "unresolved",
+          "rec": "sw061b002_14375"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw061b002_7968"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 132,
+          "original": "scored",
+          "rec": "sw061b003"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 149,
+          "original": "unresolved",
+          "rec": "sw061b003"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 4,
+          "original": "scored",
+          "rec": "sw061b004"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 14,
+          "original": "unresolved",
+          "rec": "sw061b004"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw061b001_7071"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 24,
+          "original": "unresolved",
+          "rec": "sw061b001_7071"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw061b001_7223"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw061b001_7223"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw061b002"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 18,
+          "original": "unresolved",
+          "rec": "sw061b002"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 6,
+          "original": "scored",
+          "rec": "sw061b002_13766"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw061b002_13975"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 27,
+          "original": "scored",
+          "rec": "sw061b002_14375"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 25,
+          "original": "unresolved",
+          "rec": "sw061b002_14375"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw061b002_7968"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 125,
+          "original": "scored",
+          "rec": "sw061b003"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 120,
+          "original": "unresolved",
+          "rec": "sw061b003"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw061b004"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw061b004"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw078a001_308"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 0,
+          "n": 15,
+          "original": "scored",
+          "rec": "sw078a001_3209"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 0,
+          "n": 29,
+          "original": "unresolved",
+          "rec": "sw078a001_3209"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 0,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw078a001_848"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw078a001_848"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 10,
+          "original": "scored",
+          "rec": "sw078a001_3209"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 6,
+          "original": "unresolved",
+          "rec": "sw078a001_3209"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw078a001_688"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw078a001_688"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 12,
+          "original": "scored",
+          "rec": "sw078a001_848"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw078a002_8636"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 23,
+          "original": "unresolved",
+          "rec": "sw078a002_8636"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a001_1109"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw085a001_1109"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a001_2121"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 6,
+          "original": "unresolved",
+          "rec": "sw085a001_2121"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw085a001_2714"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a001_51"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw085a001_51"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a002_10006"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw085a002_10006"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw085a002_10097"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 6,
+          "original": "scored",
+          "rec": "sw085a002_9376"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 6,
+          "original": "unresolved",
+          "rec": "sw085a002_9376"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 5,
+          "original": "unresolved",
+          "rec": "sw085a003_20645"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw085a001_1109"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a001_116"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw085a001_1851"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 4,
+          "original": "scored",
+          "rec": "sw085a001_2121"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a001_51"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a001_795"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a001_850"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 4,
+          "original": "unresolved",
+          "rec": "sw085a001_894"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a002_10006"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw085a002_10006"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a002_10097"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 4,
+          "original": "scored",
+          "rec": "sw085a002_10505"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 21,
+          "original": "scored",
+          "rec": "sw085a002_9376"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 9,
+          "original": "unresolved",
+          "rec": "sw085a002_9376"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a003_20590"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a003_20645"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw085a003_20645"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw085a003_20753"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 6,
+          "original": "scored",
+          "rec": "sw085a003_21827"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw085a003_21827"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b001_3269"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b002_10922"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw090b002_10922"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b002_11617"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b002_11715"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b002_13178"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b002_13178"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b004_27614"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b004_27879"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw090b005_31535"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw090b005_31535"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b005_31618"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw090b001_3269"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b001_3269"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw090b001_3663"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw090b001_3663"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b001_3840"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b001_4418"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 4,
+          "original": "unresolved",
+          "rec": "sw090b001_4418"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 11,
+          "original": "unresolved",
+          "rec": "sw090b002_10922"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b002_11617"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 5,
+          "original": "unresolved",
+          "rec": "sw090b002_11617"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b002_13178"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 4,
+          "original": "scored",
+          "rec": "sw090b004_27614"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b004_27614"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw090b004_27750"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw090b004_27879"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b004_28424"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b004_28424"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 4,
+          "original": "unresolved",
+          "rec": "sw090b004_28460"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b005_31535"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw090b005_31535"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw090b005_31618"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b005_31618"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 6,
+          "original": "unresolved",
+          "rec": "sw090b005_32219"
+        }
+      ],
+      "changed": [
+        {
+          "a": 128,
+          "anchor": "eligible",
+          "date": "20150302",
+          "decision_ns": 3976440616600,
+          "match": 0,
+          "new_delay": 2.6680834,
+          "new_x": 129,
+          "old_delay": null,
+          "old_x": 0,
+          "onset_ns": 3978608700000,
+          "original": "unresolved",
+          "p": 126,
+          "rec": "sw061b001_3872",
+          "role": "2"
+        }
+      ],
+      "score": {
+        "base": 0.5312650281535288,
+        "dates": [
+          {
+            "base": 0.22016189805663458,
+            "date": "20140416",
+            "full": 0.22940887183751824,
+            "gain": -0.009246973780883655,
+            "n": 9
+          },
+          {
+            "base": 0.9885676126595515,
+            "date": "20140424",
+            "full": 0.9959364199954946,
+            "gain": -0.007368807335943139,
+            "n": 7
+          },
+          {
+            "base": 0.54187810322446,
+            "date": "20140429",
+            "full": 0.5221224104356477,
+            "gain": 0.019755692788812285,
+            "n": 3
+          },
+          {
+            "base": 0.6250995891619381,
+            "date": "20150302",
+            "full": 0.6250002714939,
+            "gain": 9.931766803805697e-05,
+            "n": 435
+          },
+          {
+            "base": 0.404843027203812,
+            "date": "20150319",
+            "full": 0.4116527049969889,
+            "gain": -0.006809677793176927,
+            "n": 49
+          },
+          {
+            "base": 0.4948160082088797,
+            "date": "20150326",
+            "full": 0.49257977400932684,
+            "gain": 0.002236234199552878,
+            "n": 67
+          },
+          {
+            "base": 0.4434889585594257,
+            "date": "20150331",
+            "full": 0.45331910464521047,
+            "gain": -0.009830146085784752,
+            "n": 28
+          }
+        ],
+        "delete_date": {
+          "20140416": -0.0003195644264169332,
+          "20140424": -0.0006325921672403525,
+          "20140429": -0.005153342188032923,
+          "20150302": -0.0018772796679038851,
+          "20150319": -0.0007257804243680546,
+          "20150326": -0.0022334324231563555,
+          "20150331": -0.00022236904226675033
+        },
+        "full": 0.532859936773441,
+        "gain": -0.0015949086199121792,
+        "n": 598
+      },
+      "unchanged": 1255
+    },
+    "3514": {
+      "anchor_failures": [
+        {
+          "a": 3134,
+          "original": "scored",
+          "p": 3133,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 3135,
+          "original": "scored",
+          "p": 3133,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 3136,
+          "original": "scored",
+          "p": 3135,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 177,
+          "original": "unresolved",
+          "p": 172,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 178,
+          "original": "scored",
+          "p": 177,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 178,
+          "original": "unresolved",
+          "p": 172,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 179,
+          "original": "scored",
+          "p": 177,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 450,
+          "original": "scored",
+          "p": 449,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 403,
+          "original": "scored",
+          "p": 402,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 630,
+          "original": "unresolved",
+          "p": 628,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 631,
+          "original": "scored",
+          "p": 628,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 652,
+          "original": "scored",
+          "p": 649,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 652,
+          "original": "scored",
+          "p": 651,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 653,
+          "original": "scored",
+          "p": 652,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 654,
+          "original": "scored",
+          "p": 652,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 689,
+          "original": "unresolved",
+          "p": 687,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 717,
+          "original": "unresolved",
+          "p": 716,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 718,
+          "original": "unresolved",
+          "p": 716,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 748,
+          "original": "scored",
+          "p": 746,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 749,
+          "original": "scored",
+          "p": 746,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 844,
+          "original": "unresolved",
+          "p": 842,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 844,
+          "original": "unresolved",
+          "p": 843,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 845,
+          "original": "unresolved",
+          "p": 842,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 845,
+          "original": "unresolved",
+          "p": 843,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 846,
+          "original": "unresolved",
+          "p": 842,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 846,
+          "original": "unresolved",
+          "p": 843,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 847,
+          "original": "unresolved",
+          "p": 842,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 847,
+          "original": "unresolved",
+          "p": 843,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 923,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 923,
+          "original": "scored",
+          "p": 916,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 924,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 925,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 926,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 927,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 928,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 930,
+          "original": "scored",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 931,
+          "original": "scored",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 962,
+          "original": "unresolved",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 963,
+          "original": "unresolved",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 964,
+          "original": "unresolved",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 965,
+          "original": "scored",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 966,
+          "original": "scored",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 967,
+          "original": "scored",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1002,
+          "original": "scored",
+          "p": 1000,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1002,
+          "original": "scored",
+          "p": 995,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1002,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1003,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1004,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1005,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1006,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1007,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1008,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1026,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1027,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1028,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1030,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1031,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1032,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1033,
+          "original": "unresolved",
+          "p": 1029,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1034,
+          "original": "unresolved",
+          "p": 1029,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1035,
+          "original": "unresolved",
+          "p": 1029,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1151,
+          "original": "scored",
+          "p": 1148,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1207,
+          "original": "unresolved",
+          "p": 1205,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1219,
+          "original": "scored",
+          "p": 1218,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1220,
+          "original": "unresolved",
+          "p": 1219,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1251,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1252,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1254,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1255,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1256,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1257,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1258,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1259,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1260,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1261,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1262,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1263,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1394,
+          "original": "scored",
+          "p": 1389,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1394,
+          "original": "unresolved",
+          "p": 1388,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1782,
+          "original": "scored",
+          "p": 1779,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1783,
+          "original": "scored",
+          "p": 1779,
+          "reason": "A nonunique link"
+        }
+      ],
+      "anchors": [
+        {
+          "n": 9,
+          "original": "scored",
+          "reason": "A nonunique link"
+        },
+        {
+          "n": 13,
+          "original": "scored",
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "n": 5,
+          "original": "scored",
+          "reason": "P nonunique link"
+        },
+        {
+          "n": 571,
+          "original": "scored",
+          "reason": "eligible"
+        },
+        {
+          "n": 6,
+          "original": "unresolved",
+          "reason": "A nonunique link"
+        },
+        {
+          "n": 36,
+          "original": "unresolved",
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "n": 12,
+          "original": "unresolved",
+          "reason": "P nonunique link"
+        },
+        {
+          "n": 604,
+          "original": "unresolved",
+          "reason": "eligible"
+        }
+      ],
+      "breakdown": [
+        {
+          "change": "unchanged",
+          "date": "20140416",
+          "match": 0,
+          "n": 9,
+          "original": "scored",
+          "rec": "sw106a002_9999"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140416",
+          "match": 0,
+          "n": 10,
+          "original": "unresolved",
+          "rec": "sw106a002_9999"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140416",
+          "match": 1,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw106a002_9999"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140424",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw114b001_3534"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140424",
+          "match": 0,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw114b001_3762"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140424",
+          "match": 1,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw114b001_3534"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140424",
+          "match": 1,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw114b001_3534"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140424",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw114b001_3762"
+        },
+        {
+          "change": "changed",
+          "date": "20140429",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw119b001_1020"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140429",
+          "match": 0,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw119b001_1020"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140429",
+          "match": 0,
+          "n": 7,
+          "original": "unresolved",
+          "rec": "sw119b001_1020"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140429",
+          "match": 0,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw119b001_1690"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140429",
+          "match": 1,
+          "n": 17,
+          "original": "unresolved",
+          "rec": "sw119b001_1690"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw061b001_124"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw061b001_124"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw061b001_3872"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 5,
+          "original": "unresolved",
+          "rec": "sw061b001_3872"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw061b001_4333"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 5,
+          "original": "unresolved",
+          "rec": "sw061b001_4333"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw061b001_513"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw061b001_513"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw061b001_629"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw061b001_7071"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw061b001_7071"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw061b001_7223"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw061b001_7223"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 24,
+          "original": "scored",
+          "rec": "sw061b002"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 26,
+          "original": "unresolved",
+          "rec": "sw061b002"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw061b002_11093"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 7,
+          "original": "unresolved",
+          "rec": "sw061b002_11093"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw061b002_13766"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 9,
+          "original": "unresolved",
+          "rec": "sw061b002_13766"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw061b002_13901"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw061b002_13975"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 57,
+          "original": "scored",
+          "rec": "sw061b002_14375"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 32,
+          "original": "unresolved",
+          "rec": "sw061b002_14375"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw061b002_7968"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 132,
+          "original": "scored",
+          "rec": "sw061b003"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 149,
+          "original": "unresolved",
+          "rec": "sw061b003"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 4,
+          "original": "scored",
+          "rec": "sw061b004"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 14,
+          "original": "unresolved",
+          "rec": "sw061b004"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw061b001_7071"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 24,
+          "original": "unresolved",
+          "rec": "sw061b001_7071"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw061b001_7223"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw061b001_7223"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw061b002"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 18,
+          "original": "unresolved",
+          "rec": "sw061b002"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 6,
+          "original": "scored",
+          "rec": "sw061b002_13766"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw061b002_13975"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 27,
+          "original": "scored",
+          "rec": "sw061b002_14375"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 25,
+          "original": "unresolved",
+          "rec": "sw061b002_14375"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw061b002_7968"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 125,
+          "original": "scored",
+          "rec": "sw061b003"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 120,
+          "original": "unresolved",
+          "rec": "sw061b003"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw061b004"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw061b004"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw078a001_308"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 0,
+          "n": 15,
+          "original": "scored",
+          "rec": "sw078a001_3209"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 0,
+          "n": 29,
+          "original": "unresolved",
+          "rec": "sw078a001_3209"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 0,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw078a001_848"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw078a001_848"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 10,
+          "original": "scored",
+          "rec": "sw078a001_3209"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 6,
+          "original": "unresolved",
+          "rec": "sw078a001_3209"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw078a001_688"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw078a001_688"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 12,
+          "original": "scored",
+          "rec": "sw078a001_848"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw078a002_8636"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 23,
+          "original": "unresolved",
+          "rec": "sw078a002_8636"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a001_1109"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw085a001_1109"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a001_2121"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 6,
+          "original": "unresolved",
+          "rec": "sw085a001_2121"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw085a001_2714"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a001_51"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw085a001_51"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a002_10006"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw085a002_10006"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw085a002_10097"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 6,
+          "original": "scored",
+          "rec": "sw085a002_9376"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 6,
+          "original": "unresolved",
+          "rec": "sw085a002_9376"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 5,
+          "original": "unresolved",
+          "rec": "sw085a003_20645"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw085a001_1109"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a001_116"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw085a001_1851"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 4,
+          "original": "scored",
+          "rec": "sw085a001_2121"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a001_51"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a001_795"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a001_850"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 4,
+          "original": "unresolved",
+          "rec": "sw085a001_894"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a002_10006"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw085a002_10006"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a002_10097"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 4,
+          "original": "scored",
+          "rec": "sw085a002_10505"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 21,
+          "original": "scored",
+          "rec": "sw085a002_9376"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 9,
+          "original": "unresolved",
+          "rec": "sw085a002_9376"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a003_20590"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a003_20645"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw085a003_20645"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw085a003_20753"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 6,
+          "original": "scored",
+          "rec": "sw085a003_21827"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw085a003_21827"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b001_3269"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b002_10922"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw090b002_10922"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b002_11617"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b002_11715"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b002_13178"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b002_13178"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b004_27614"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b004_27879"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw090b005_31535"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw090b005_31535"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b005_31618"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw090b001_3269"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b001_3269"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw090b001_3663"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw090b001_3663"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b001_3840"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b001_4418"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 4,
+          "original": "unresolved",
+          "rec": "sw090b001_4418"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 11,
+          "original": "unresolved",
+          "rec": "sw090b002_10922"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b002_11617"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 5,
+          "original": "unresolved",
+          "rec": "sw090b002_11617"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b002_13178"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 4,
+          "original": "scored",
+          "rec": "sw090b004_27614"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b004_27614"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw090b004_27750"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw090b004_27879"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b004_28424"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b004_28424"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 4,
+          "original": "unresolved",
+          "rec": "sw090b004_28460"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b005_31535"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw090b005_31535"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw090b005_31618"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b005_31618"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 6,
+          "original": "unresolved",
+          "rec": "sw090b005_32219"
+        }
+      ],
+      "changed": [
+        {
+          "a": 3512,
+          "anchor": "eligible",
+          "date": "20140429",
+          "decision_ns": 1030070633400,
+          "match": 0,
+          "new_delay": 3.7929666,
+          "new_x": 3514,
+          "old_delay": 9.5221666,
+          "old_x": 3516,
+          "onset_ns": 1033363600000,
+          "original": "scored",
+          "p": 3511,
+          "rec": "sw119b001_1020",
+          "role": "2"
+        }
+      ],
+      "score": {
+        "base": 0.47642851542241593,
+        "dates": [
+          {
+            "base": 0.22016189805663458,
+            "date": "20140416",
+            "full": 0.22940887183751824,
+            "gain": -0.009246973780883655,
+            "n": 9
+          },
+          {
+            "base": 0.9885676126595515,
+            "date": "20140424",
+            "full": 0.9959364199954946,
+            "gain": -0.007368807335943139,
+            "n": 7
+          },
+          {
+            "base": 0.15802251410667004,
+            "date": "20140429",
+            "full": 0.15340353490677577,
+            "gain": 0.004618979199894263,
+            "n": 3
+          },
+          {
+            "base": 0.6250995891619381,
+            "date": "20150302",
+            "full": 0.6250002714939,
+            "gain": 9.931766803805697e-05,
+            "n": 435
+          },
+          {
+            "base": 0.404843027203812,
+            "date": "20150319",
+            "full": 0.4116527049969889,
+            "gain": -0.006809677793176927,
+            "n": 49
+          },
+          {
+            "base": 0.4948160082088797,
+            "date": "20150326",
+            "full": 0.49257977400932684,
+            "gain": 0.002236234199552878,
+            "n": 67
+          },
+          {
+            "base": 0.4434889585594257,
+            "date": "20150331",
+            "full": 0.45331910464521047,
+            "gain": -0.009830146085784752,
+            "n": 28
+          }
+        ],
+        "delete_date": {
+          "20140416": -0.002842350024569937,
+          "20140424": -0.003155377765393356,
+          "20140429": -0.005153342188032923,
+          "20150302": -0.004400065266056889,
+          "20150319": -0.003248566022521058,
+          "20150326": -0.004756218021309359,
+          "20150331": -0.0027451546404197538
+        },
+        "full": 0.4801858116978878,
+        "gain": -0.0037572962754718964,
+        "n": 598
+      },
+      "unchanged": 1255
+    },
+    "52": {
+      "anchor_failures": [
+        {
+          "a": 3134,
+          "original": "scored",
+          "p": 3133,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 3135,
+          "original": "scored",
+          "p": 3133,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 3136,
+          "original": "scored",
+          "p": 3135,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 177,
+          "original": "unresolved",
+          "p": 172,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 178,
+          "original": "scored",
+          "p": 177,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 178,
+          "original": "unresolved",
+          "p": 172,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 179,
+          "original": "scored",
+          "p": 177,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 450,
+          "original": "scored",
+          "p": 449,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 403,
+          "original": "scored",
+          "p": 402,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 630,
+          "original": "unresolved",
+          "p": 628,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 631,
+          "original": "scored",
+          "p": 628,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 652,
+          "original": "scored",
+          "p": 649,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 652,
+          "original": "scored",
+          "p": 651,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 653,
+          "original": "scored",
+          "p": 652,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 654,
+          "original": "scored",
+          "p": 652,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 689,
+          "original": "unresolved",
+          "p": 687,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 717,
+          "original": "unresolved",
+          "p": 716,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 718,
+          "original": "unresolved",
+          "p": 716,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 748,
+          "original": "scored",
+          "p": 746,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 749,
+          "original": "scored",
+          "p": 746,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 844,
+          "original": "unresolved",
+          "p": 842,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 844,
+          "original": "unresolved",
+          "p": 843,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 845,
+          "original": "unresolved",
+          "p": 842,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 845,
+          "original": "unresolved",
+          "p": 843,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 846,
+          "original": "unresolved",
+          "p": 842,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 846,
+          "original": "unresolved",
+          "p": 843,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 847,
+          "original": "unresolved",
+          "p": 842,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 847,
+          "original": "unresolved",
+          "p": 843,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 923,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 923,
+          "original": "scored",
+          "p": 916,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 924,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 925,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 926,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 927,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 928,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 930,
+          "original": "scored",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 931,
+          "original": "scored",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 962,
+          "original": "unresolved",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 963,
+          "original": "unresolved",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 964,
+          "original": "unresolved",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 965,
+          "original": "scored",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 966,
+          "original": "scored",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 967,
+          "original": "scored",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1002,
+          "original": "scored",
+          "p": 1000,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1002,
+          "original": "scored",
+          "p": 995,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1002,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1003,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1004,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1005,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1006,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1007,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1008,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1026,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1027,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1028,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1030,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1031,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1032,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1033,
+          "original": "unresolved",
+          "p": 1029,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1034,
+          "original": "unresolved",
+          "p": 1029,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1035,
+          "original": "unresolved",
+          "p": 1029,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1151,
+          "original": "scored",
+          "p": 1148,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1207,
+          "original": "unresolved",
+          "p": 1205,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1219,
+          "original": "scored",
+          "p": 1218,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1220,
+          "original": "unresolved",
+          "p": 1219,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1251,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1252,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1254,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1255,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1256,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1257,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1258,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1259,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1260,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1261,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1262,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1263,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1394,
+          "original": "scored",
+          "p": 1389,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1394,
+          "original": "unresolved",
+          "p": 1388,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1782,
+          "original": "scored",
+          "p": 1779,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1783,
+          "original": "scored",
+          "p": 1779,
+          "reason": "A nonunique link"
+        }
+      ],
+      "anchors": [
+        {
+          "n": 9,
+          "original": "scored",
+          "reason": "A nonunique link"
+        },
+        {
+          "n": 13,
+          "original": "scored",
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "n": 5,
+          "original": "scored",
+          "reason": "P nonunique link"
+        },
+        {
+          "n": 571,
+          "original": "scored",
+          "reason": "eligible"
+        },
+        {
+          "n": 6,
+          "original": "unresolved",
+          "reason": "A nonunique link"
+        },
+        {
+          "n": 36,
+          "original": "unresolved",
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "n": 12,
+          "original": "unresolved",
+          "reason": "P nonunique link"
+        },
+        {
+          "n": 604,
+          "original": "unresolved",
+          "reason": "eligible"
+        }
+      ],
+      "breakdown": [
+        {
+          "change": "unchanged",
+          "date": "20140416",
+          "match": 0,
+          "n": 9,
+          "original": "scored",
+          "rec": "sw106a002_9999"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140416",
+          "match": 0,
+          "n": 10,
+          "original": "unresolved",
+          "rec": "sw106a002_9999"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140416",
+          "match": 1,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw106a002_9999"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140424",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw114b001_3534"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140424",
+          "match": 0,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw114b001_3762"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140424",
+          "match": 1,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw114b001_3534"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140424",
+          "match": 1,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw114b001_3534"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140424",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw114b001_3762"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140429",
+          "match": 0,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw119b001_1020"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140429",
+          "match": 0,
+          "n": 7,
+          "original": "unresolved",
+          "rec": "sw119b001_1020"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140429",
+          "match": 0,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw119b001_1690"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140429",
+          "match": 1,
+          "n": 17,
+          "original": "unresolved",
+          "rec": "sw119b001_1690"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw061b001_124"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw061b001_124"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw061b001_3872"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 5,
+          "original": "unresolved",
+          "rec": "sw061b001_3872"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw061b001_4333"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 5,
+          "original": "unresolved",
+          "rec": "sw061b001_4333"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw061b001_513"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw061b001_513"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw061b001_629"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw061b001_7071"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw061b001_7071"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw061b001_7223"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw061b001_7223"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 24,
+          "original": "scored",
+          "rec": "sw061b002"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 26,
+          "original": "unresolved",
+          "rec": "sw061b002"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw061b002_11093"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 7,
+          "original": "unresolved",
+          "rec": "sw061b002_11093"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw061b002_13766"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 9,
+          "original": "unresolved",
+          "rec": "sw061b002_13766"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw061b002_13901"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw061b002_13975"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 57,
+          "original": "scored",
+          "rec": "sw061b002_14375"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 32,
+          "original": "unresolved",
+          "rec": "sw061b002_14375"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw061b002_7968"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 132,
+          "original": "scored",
+          "rec": "sw061b003"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 149,
+          "original": "unresolved",
+          "rec": "sw061b003"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 4,
+          "original": "scored",
+          "rec": "sw061b004"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 14,
+          "original": "unresolved",
+          "rec": "sw061b004"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw061b001_7071"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 24,
+          "original": "unresolved",
+          "rec": "sw061b001_7071"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw061b001_7223"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw061b001_7223"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw061b002"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 18,
+          "original": "unresolved",
+          "rec": "sw061b002"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 6,
+          "original": "scored",
+          "rec": "sw061b002_13766"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw061b002_13975"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 27,
+          "original": "scored",
+          "rec": "sw061b002_14375"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 25,
+          "original": "unresolved",
+          "rec": "sw061b002_14375"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw061b002_7968"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 125,
+          "original": "scored",
+          "rec": "sw061b003"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 120,
+          "original": "unresolved",
+          "rec": "sw061b003"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw061b004"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw061b004"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw078a001_308"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 0,
+          "n": 15,
+          "original": "scored",
+          "rec": "sw078a001_3209"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 0,
+          "n": 29,
+          "original": "unresolved",
+          "rec": "sw078a001_3209"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 0,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw078a001_848"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw078a001_848"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 10,
+          "original": "scored",
+          "rec": "sw078a001_3209"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 6,
+          "original": "unresolved",
+          "rec": "sw078a001_3209"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw078a001_688"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw078a001_688"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 12,
+          "original": "scored",
+          "rec": "sw078a001_848"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw078a002_8636"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 23,
+          "original": "unresolved",
+          "rec": "sw078a002_8636"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a001_1109"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw085a001_1109"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a001_2121"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 6,
+          "original": "unresolved",
+          "rec": "sw085a001_2121"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw085a001_2714"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a001_51"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw085a001_51"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a002_10006"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw085a002_10006"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw085a002_10097"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 6,
+          "original": "scored",
+          "rec": "sw085a002_9376"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 6,
+          "original": "unresolved",
+          "rec": "sw085a002_9376"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 5,
+          "original": "unresolved",
+          "rec": "sw085a003_20645"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw085a001_1109"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a001_116"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw085a001_1851"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 4,
+          "original": "scored",
+          "rec": "sw085a001_2121"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a001_51"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a001_795"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a001_850"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 4,
+          "original": "unresolved",
+          "rec": "sw085a001_894"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a002_10006"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw085a002_10006"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a002_10097"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 4,
+          "original": "scored",
+          "rec": "sw085a002_10505"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 21,
+          "original": "scored",
+          "rec": "sw085a002_9376"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 9,
+          "original": "unresolved",
+          "rec": "sw085a002_9376"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a003_20590"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a003_20645"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw085a003_20645"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw085a003_20753"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 6,
+          "original": "scored",
+          "rec": "sw085a003_21827"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw085a003_21827"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b001_3269"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b002_10922"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw090b002_10922"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b002_11617"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b002_11715"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b002_13178"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b002_13178"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b004_27614"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b004_27879"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw090b005_31535"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw090b005_31535"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b005_31618"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw090b001_3269"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b001_3269"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw090b001_3663"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw090b001_3663"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b001_3840"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b001_4418"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 4,
+          "original": "unresolved",
+          "rec": "sw090b001_4418"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 11,
+          "original": "unresolved",
+          "rec": "sw090b002_10922"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b002_11617"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 5,
+          "original": "unresolved",
+          "rec": "sw090b002_11617"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b002_13178"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 4,
+          "original": "scored",
+          "rec": "sw090b004_27614"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b004_27614"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw090b004_27750"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw090b004_27879"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b004_28424"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b004_28424"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 4,
+          "original": "unresolved",
+          "rec": "sw090b004_28460"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b005_31535"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw090b005_31535"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw090b005_31618"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b005_31618"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 6,
+          "original": "unresolved",
+          "rec": "sw090b005_32219"
+        }
+      ],
+      "changed": [],
+      "score": {
+        "base": 0.5312650281535288,
+        "dates": [
+          {
+            "base": 0.22016189805663458,
+            "date": "20140416",
+            "full": 0.22940887183751824,
+            "gain": -0.009246973780883655,
+            "n": 9
+          },
+          {
+            "base": 0.9885676126595515,
+            "date": "20140424",
+            "full": 0.9959364199954946,
+            "gain": -0.007368807335943139,
+            "n": 7
+          },
+          {
+            "base": 0.54187810322446,
+            "date": "20140429",
+            "full": 0.5221224104356477,
+            "gain": 0.019755692788812285,
+            "n": 3
+          },
+          {
+            "base": 0.6250995891619381,
+            "date": "20150302",
+            "full": 0.6250002714939,
+            "gain": 9.931766803805697e-05,
+            "n": 435
+          },
+          {
+            "base": 0.404843027203812,
+            "date": "20150319",
+            "full": 0.4116527049969889,
+            "gain": -0.006809677793176927,
+            "n": 49
+          },
+          {
+            "base": 0.4948160082088797,
+            "date": "20150326",
+            "full": 0.49257977400932684,
+            "gain": 0.002236234199552878,
+            "n": 67
+          },
+          {
+            "base": 0.4434889585594257,
+            "date": "20150331",
+            "full": 0.45331910464521047,
+            "gain": -0.009830146085784752,
+            "n": 28
+          }
+        ],
+        "delete_date": {
+          "20140416": -0.0003195644264169332,
+          "20140424": -0.0006325921672403525,
+          "20140429": -0.005153342188032923,
+          "20150302": -0.0018772796679038851,
+          "20150319": -0.0007257804243680546,
+          "20150326": -0.0022334324231563555,
+          "20150331": -0.00022236904226675033
+        },
+        "full": 0.532859936773441,
+        "gain": -0.0015949086199121792,
+        "n": 598
+      },
+      "unchanged": 1256
+    },
+    "all": {
+      "anchor_failures": [
+        {
+          "a": 3134,
+          "original": "scored",
+          "p": 3133,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 3135,
+          "original": "scored",
+          "p": 3133,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 3136,
+          "original": "scored",
+          "p": 3135,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 177,
+          "original": "unresolved",
+          "p": 172,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 178,
+          "original": "scored",
+          "p": 177,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 178,
+          "original": "unresolved",
+          "p": 172,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 179,
+          "original": "scored",
+          "p": 177,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 450,
+          "original": "scored",
+          "p": 449,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 403,
+          "original": "scored",
+          "p": 402,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 630,
+          "original": "unresolved",
+          "p": 628,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 631,
+          "original": "scored",
+          "p": 628,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 652,
+          "original": "scored",
+          "p": 649,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 652,
+          "original": "scored",
+          "p": 651,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 653,
+          "original": "scored",
+          "p": 652,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 654,
+          "original": "scored",
+          "p": 652,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 689,
+          "original": "unresolved",
+          "p": 687,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 717,
+          "original": "unresolved",
+          "p": 716,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 718,
+          "original": "unresolved",
+          "p": 716,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 748,
+          "original": "scored",
+          "p": 746,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 749,
+          "original": "scored",
+          "p": 746,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 844,
+          "original": "unresolved",
+          "p": 842,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 844,
+          "original": "unresolved",
+          "p": 843,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 845,
+          "original": "unresolved",
+          "p": 842,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 845,
+          "original": "unresolved",
+          "p": 843,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 846,
+          "original": "unresolved",
+          "p": 842,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 846,
+          "original": "unresolved",
+          "p": 843,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 847,
+          "original": "unresolved",
+          "p": 842,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 847,
+          "original": "unresolved",
+          "p": 843,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 923,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 923,
+          "original": "scored",
+          "p": 916,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 924,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 925,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 926,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 927,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 928,
+          "original": "unresolved",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 930,
+          "original": "scored",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 931,
+          "original": "scored",
+          "p": 919,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 962,
+          "original": "unresolved",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 963,
+          "original": "unresolved",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 964,
+          "original": "unresolved",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 965,
+          "original": "scored",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 966,
+          "original": "scored",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 967,
+          "original": "scored",
+          "p": 961,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1002,
+          "original": "scored",
+          "p": 1000,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1002,
+          "original": "scored",
+          "p": 995,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1002,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1003,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1004,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1005,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1006,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1007,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1008,
+          "original": "unresolved",
+          "p": 993,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1026,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1027,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1028,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1030,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1031,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1032,
+          "original": "unresolved",
+          "p": 1023,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1033,
+          "original": "unresolved",
+          "p": 1029,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1034,
+          "original": "unresolved",
+          "p": 1029,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1035,
+          "original": "unresolved",
+          "p": 1029,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1151,
+          "original": "scored",
+          "p": 1148,
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "a": 1207,
+          "original": "unresolved",
+          "p": 1205,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1219,
+          "original": "scored",
+          "p": 1218,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1220,
+          "original": "unresolved",
+          "p": 1219,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1251,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1252,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1254,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1255,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1256,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1257,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1258,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1259,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1260,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1261,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1262,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1263,
+          "original": "unresolved",
+          "p": 1250,
+          "reason": "P nonunique link"
+        },
+        {
+          "a": 1394,
+          "original": "scored",
+          "p": 1389,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1394,
+          "original": "unresolved",
+          "p": 1388,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1782,
+          "original": "scored",
+          "p": 1779,
+          "reason": "A nonunique link"
+        },
+        {
+          "a": 1783,
+          "original": "scored",
+          "p": 1779,
+          "reason": "A nonunique link"
+        }
+      ],
+      "anchors": [
+        {
+          "n": 9,
+          "original": "scored",
+          "reason": "A nonunique link"
+        },
+        {
+          "n": 13,
+          "original": "scored",
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "n": 5,
+          "original": "scored",
+          "reason": "P nonunique link"
+        },
+        {
+          "n": 571,
+          "original": "scored",
+          "reason": "eligible"
+        },
+        {
+          "n": 6,
+          "original": "unresolved",
+          "reason": "A nonunique link"
+        },
+        {
+          "n": 36,
+          "original": "unresolved",
+          "reason": "A/P empty or different bouts"
+        },
+        {
+          "n": 12,
+          "original": "unresolved",
+          "reason": "P nonunique link"
+        },
+        {
+          "n": 604,
+          "original": "unresolved",
+          "reason": "eligible"
+        }
+      ],
+      "breakdown": [
+        {
+          "change": "unchanged",
+          "date": "20140416",
+          "match": 0,
+          "n": 9,
+          "original": "scored",
+          "rec": "sw106a002_9999"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140416",
+          "match": 0,
+          "n": 10,
+          "original": "unresolved",
+          "rec": "sw106a002_9999"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140416",
+          "match": 1,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw106a002_9999"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140424",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw114b001_3534"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140424",
+          "match": 0,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw114b001_3762"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140424",
+          "match": 1,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw114b001_3534"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140424",
+          "match": 1,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw114b001_3534"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140424",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw114b001_3762"
+        },
+        {
+          "change": "changed",
+          "date": "20140429",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw119b001_1020"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140429",
+          "match": 0,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw119b001_1020"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140429",
+          "match": 0,
+          "n": 7,
+          "original": "unresolved",
+          "rec": "sw119b001_1020"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140429",
+          "match": 0,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw119b001_1690"
+        },
+        {
+          "change": "unchanged",
+          "date": "20140429",
+          "match": 1,
+          "n": 17,
+          "original": "unresolved",
+          "rec": "sw119b001_1690"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw061b001_124"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw061b001_124"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw061b001_3872"
+        },
+        {
+          "change": "changed",
+          "date": "20150302",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw061b001_3872"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 4,
+          "original": "unresolved",
+          "rec": "sw061b001_3872"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw061b001_4333"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 5,
+          "original": "unresolved",
+          "rec": "sw061b001_4333"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw061b001_513"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw061b001_513"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw061b001_629"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw061b001_7071"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw061b001_7071"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw061b001_7223"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw061b001_7223"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 24,
+          "original": "scored",
+          "rec": "sw061b002"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 26,
+          "original": "unresolved",
+          "rec": "sw061b002"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw061b002_11093"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 7,
+          "original": "unresolved",
+          "rec": "sw061b002_11093"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw061b002_13766"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 9,
+          "original": "unresolved",
+          "rec": "sw061b002_13766"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw061b002_13901"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw061b002_13975"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 57,
+          "original": "scored",
+          "rec": "sw061b002_14375"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 32,
+          "original": "unresolved",
+          "rec": "sw061b002_14375"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw061b002_7968"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 132,
+          "original": "scored",
+          "rec": "sw061b003"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 149,
+          "original": "unresolved",
+          "rec": "sw061b003"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 4,
+          "original": "scored",
+          "rec": "sw061b004"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 0,
+          "n": 14,
+          "original": "unresolved",
+          "rec": "sw061b004"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw061b001_7071"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 24,
+          "original": "unresolved",
+          "rec": "sw061b001_7071"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw061b001_7223"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw061b001_7223"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 7,
+          "original": "scored",
+          "rec": "sw061b002"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 18,
+          "original": "unresolved",
+          "rec": "sw061b002"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 6,
+          "original": "scored",
+          "rec": "sw061b002_13766"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw061b002_13975"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 27,
+          "original": "scored",
+          "rec": "sw061b002_14375"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 25,
+          "original": "unresolved",
+          "rec": "sw061b002_14375"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw061b002_7968"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 125,
+          "original": "scored",
+          "rec": "sw061b003"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 120,
+          "original": "unresolved",
+          "rec": "sw061b003"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw061b004"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150302",
+          "match": 1,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw061b004"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw078a001_308"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 0,
+          "n": 15,
+          "original": "scored",
+          "rec": "sw078a001_3209"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 0,
+          "n": 29,
+          "original": "unresolved",
+          "rec": "sw078a001_3209"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 0,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw078a001_848"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw078a001_848"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 10,
+          "original": "scored",
+          "rec": "sw078a001_3209"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 6,
+          "original": "unresolved",
+          "rec": "sw078a001_3209"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw078a001_688"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw078a001_688"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 12,
+          "original": "scored",
+          "rec": "sw078a001_848"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw078a002_8636"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150319",
+          "match": 1,
+          "n": 23,
+          "original": "unresolved",
+          "rec": "sw078a002_8636"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a001_1109"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw085a001_1109"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a001_2121"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 6,
+          "original": "unresolved",
+          "rec": "sw085a001_2121"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw085a001_2714"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a001_51"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw085a001_51"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a002_10006"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw085a002_10006"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw085a002_10097"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 6,
+          "original": "scored",
+          "rec": "sw085a002_9376"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 6,
+          "original": "unresolved",
+          "rec": "sw085a002_9376"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 0,
+          "n": 5,
+          "original": "unresolved",
+          "rec": "sw085a003_20645"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw085a001_1109"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a001_116"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw085a001_1851"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 4,
+          "original": "scored",
+          "rec": "sw085a001_2121"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a001_51"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a001_795"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a001_850"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 4,
+          "original": "unresolved",
+          "rec": "sw085a001_894"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a002_10006"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw085a002_10006"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a002_10097"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 4,
+          "original": "scored",
+          "rec": "sw085a002_10505"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 21,
+          "original": "scored",
+          "rec": "sw085a002_9376"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 9,
+          "original": "unresolved",
+          "rec": "sw085a002_9376"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw085a003_20590"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw085a003_20645"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw085a003_20645"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw085a003_20753"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 6,
+          "original": "scored",
+          "rec": "sw085a003_21827"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150326",
+          "match": 1,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw085a003_21827"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b001_3269"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b002_10922"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw090b002_10922"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b002_11617"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b002_11715"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b002_13178"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b002_13178"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b004_27614"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b004_27879"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw090b005_31535"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw090b005_31535"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 0,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b005_31618"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 5,
+          "original": "scored",
+          "rec": "sw090b001_3269"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b001_3269"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 3,
+          "original": "scored",
+          "rec": "sw090b001_3663"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw090b001_3663"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b001_3840"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b001_4418"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 4,
+          "original": "unresolved",
+          "rec": "sw090b001_4418"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 11,
+          "original": "unresolved",
+          "rec": "sw090b002_10922"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b002_11617"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 5,
+          "original": "unresolved",
+          "rec": "sw090b002_11617"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b002_13178"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 4,
+          "original": "scored",
+          "rec": "sw090b004_27614"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b004_27614"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw090b004_27750"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 2,
+          "original": "unresolved",
+          "rec": "sw090b004_27879"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b004_28424"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b004_28424"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 4,
+          "original": "unresolved",
+          "rec": "sw090b004_28460"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "scored",
+          "rec": "sw090b005_31535"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 3,
+          "original": "unresolved",
+          "rec": "sw090b005_31535"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 2,
+          "original": "scored",
+          "rec": "sw090b005_31618"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 1,
+          "original": "unresolved",
+          "rec": "sw090b005_31618"
+        },
+        {
+          "change": "unchanged",
+          "date": "20150331",
+          "match": 1,
+          "n": 6,
+          "original": "unresolved",
+          "rec": "sw090b005_32219"
+        }
+      ],
+      "changed": [
+        {
+          "a": 3512,
+          "anchor": "eligible",
+          "date": "20140429",
+          "decision_ns": 1030070633400,
+          "match": 0,
+          "new_delay": 3.7929666,
+          "new_x": 3514,
+          "old_delay": 9.5221666,
+          "old_x": 3516,
+          "onset_ns": 1033363600000,
+          "original": "scored",
+          "p": 3511,
+          "rec": "sw119b001_1020",
+          "role": "2"
+        },
+        {
+          "a": 128,
+          "anchor": "eligible",
+          "date": "20150302",
+          "decision_ns": 3976440616600,
+          "match": 0,
+          "new_delay": 2.6680834,
+          "new_x": 129,
+          "old_delay": null,
+          "old_x": 0,
+          "onset_ns": 3978608700000,
+          "original": "unresolved",
+          "p": 126,
+          "rec": "sw061b001_3872",
+          "role": "2"
+        }
+      ],
+      "score": {
+        "base": 0.47642851542241593,
+        "dates": [
+          {
+            "base": 0.22016189805663458,
+            "date": "20140416",
+            "full": 0.22940887183751824,
+            "gain": -0.009246973780883655,
+            "n": 9
+          },
+          {
+            "base": 0.9885676126595515,
+            "date": "20140424",
+            "full": 0.9959364199954946,
+            "gain": -0.007368807335943139,
+            "n": 7
+          },
+          {
+            "base": 0.15802251410667004,
+            "date": "20140429",
+            "full": 0.15340353490677577,
+            "gain": 0.004618979199894263,
+            "n": 3
+          },
+          {
+            "base": 0.6250995891619381,
+            "date": "20150302",
+            "full": 0.6250002714939,
+            "gain": 9.931766803805697e-05,
+            "n": 435
+          },
+          {
+            "base": 0.404843027203812,
+            "date": "20150319",
+            "full": 0.4116527049969889,
+            "gain": -0.006809677793176927,
+            "n": 49
+          },
+          {
+            "base": 0.4948160082088797,
+            "date": "20150326",
+            "full": 0.49257977400932684,
+            "gain": 0.002236234199552878,
+            "n": 67
+          },
+          {
+            "base": 0.4434889585594257,
+            "date": "20150331",
+            "full": 0.45331910464521047,
+            "gain": -0.009830146085784752,
+            "n": 28
+          }
+        ],
+        "delete_date": {
+          "20140416": -0.002842350024569937,
+          "20140424": -0.003155377765393356,
+          "20140429": -0.005153342188032923,
+          "20150302": -0.004400065266056889,
+          "20150319": -0.003248566022521058,
+          "20150326": -0.004756218021309359,
+          "20150331": -0.0027451546404197538
+        },
+        "full": 0.4801858116978878,
+        "gain": -0.0037572962754718964,
+        "n": 598
+      },
+      "unchanged": 1254
+    }
+  },
+  "scored": 598,
+  "unresolved": 658,
+  "verdict": "EXCLUDED ONSET REPRODUCED"
+}

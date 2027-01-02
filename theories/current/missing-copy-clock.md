@@ -29,6 +29,18 @@ The [first plan](https://github.com/ormeilu/whales2human/blob/c159be40dbed3f3686
 
 A [separate arithmetic check](../../experiments/missing-copy-clock/README.md#if-recording-boundaries-are-available) recovered 7.0090667 and 17.8844834 seconds of overlap on two published pressure windows with indexed audio fragments on 061b. Those fragments are from another date and cannot fill gaps on this pair.
 
+## Did the marks preserve the rhythm?
+
+31 December 2026, @TeaOwl with Codex, [#5422](https://github.com/DenisSergeevitch/whales2human/pull/5422).
+The [Three-click search](../../experiments/copy-shape/README.md) allowed a separate six-second shift per coda,
+with missing and extra detections. Four of the 25 robust windows
+had room for three marks at 1 ms tolerance. None matched.
+The first local fit across all 41 required 46 ms per mark.
+Even on the credited side the separate list had no mark within
+six seconds of the series in any case. Check how the two products
+align on continuous recordings before using marks as evidence of
+a particular sound.
+
 ## What remains open
 
 [Movement and hunting](listener-summary.md) asks what a listener does next. These checks are retrospective. They do not validate a ten-second response label, establish an attachment independently of motion or separate emitters from echoes. No timing here establishes reception, a causal order or even continuous recording of either channel. Empty intervals remain unknown. The original natural experiment still lacks a comparison group. [T-3737](../failed/listing-motion.md) checked pressure after unmatched marks on five other dates. Here none of the 41 has certified continuous audio, including the 25 with positive click evidence.

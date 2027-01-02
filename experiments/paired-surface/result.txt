@@ -1,0 +1,15 @@
+All links, directed / both credited / neither / blank: 213 51 187 10
+Directed dates before screening: 4
+Second views of the two included blank labels: 0
+day, published entries, candidate ceiling
+061 3 0
+085 1 0
+090 8 1
+091 3 1
+100 2 0
+103 2 0
+133 2 0
+day, both worn, full wear, skip in window, B reached 200, B shallow, A shallow
+090 True True False True False False
+091 True False True False False False
+Credited links in receiver sample: 1/21. In surface subset: 0/9.

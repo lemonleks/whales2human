@@ -1,0 +1,22 @@
+study,pages,commands,outcome,moves,numbers_move,counts_move,stay
+coda-profile-transfer-cross-ocean,theories/current/coda-profile-transfer-cross-ocean.md,1,a number moves,,53,0,193
+coda-transition-irreversibility,experiments/coda-transition-irreversibility/report.md theories/failed/coda-transition-irreversibility.md,1,a number moves,sign,58,9,401
+cross-ocean-coda-click-count-vs-tempo-cv,theories/failed/cross-ocean-coda-click-count-vs-tempo-cv.md,2,a number moves,,6,4,47
+cross-ocean-coda-duration-cv,theories/current/cross-ocean-coda-duration-cv.md,2,a number moves,,8,3,83
+cross-ocean-coda-duration-kurtosis,theories/failed/cross-ocean-coda-duration-kurtosis.md,2,a number moves,,15,1,56
+cross-ocean-coda-duration-skewness,theories/failed/cross-ocean-coda-duration-skewness.md,2,a number moves,,12,0,70
+cross-ocean-coda-final-lengthening,theories/failed/cross-ocean-coda-final-lengthening.md,2,nothing changes,,0,0,0
+cross-ocean-coda-first-vs-second-ici,theories/failed/cross-ocean-coda-first-vs-second-ici.md,2,nothing changes,,0,0,0
+cross-ocean-coda-interior-step-asymmetry,theories/failed/cross-ocean-coda-interior-step-asymmetry.md,2,nothing changes,,0,0,0
+cross-ocean-coda-max-ici-position,theories/failed/cross-ocean-coda-max-ici-position.md,2,nothing changes,,0,0,0
+cross-ocean-coda-penultimate-vs-final-ici,theories/failed/cross-ocean-coda-penultimate-vs-final-ici.md,2,nothing changes,,0,0,0
+cross-ocean-even-coda-first-vs-last-var,theories/failed/cross-ocean-even-coda-first-vs-last-var.md,2,nothing changes,,0,0,0
+frequency-precision-law,experiments/frequency-precision-law/report.md theories/failed/README.md theories/failed/frequency-precision-law.md,2,a number moves,,33,11,2944
+gap-entropy-scaling,experiments/gap-entropy-scaling/report.md theories/failed/gap-entropy-scaling.md,3,a number moves,sign,32,2,600
+marking-error-4click,theories/current/marking-error-4click.md,2,only counts move,,0,0,10
+opening-tempo-cross-ocean,theories/current/opening-tempo-cross-ocean.md,2,a number moves,,58,5,150
+recheck-interior-jitter-type,experiments/recheck-interior-jitter-type/README.md theories/failed/interior-jitter-type.md,4,a number moves,sign word,47,4,20
+recheck-s782m-shared-type-regional-rhythm-block-transfer,experiments/recheck-s782m-shared-type-regional-rhythm-block-transfer/README.md theories/current/README.md theories/current/mediterranean-regional-rhythm.md,3,a number moves,sign,41,8,67
+recheck-tempo-shape-architecture-transfer,experiments/recheck-tempo-shape-architecture-transfer/README.md theories/current/coda-form-coverage.md,1,a number moves,,1,0,9
+rhythm-ratio-quantization,theories/failed/rhythm-ratio-quantization.md,2,a number moves,word,18,3,299
+within-type-tempo-bimodality,experiments/within-type-tempo-bimodality/report.md theories/failed/within-type-tempo-bimodality.md,1,only counts move,sign,0,2,423

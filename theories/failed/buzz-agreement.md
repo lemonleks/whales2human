@@ -6,6 +6,16 @@ of a new buzz reduced next-minute forecast error slightly. The gain
 fell short of the target in all 81 clock settings. It disappeared on
 the reported clocks when we left out one of four pairs.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):*
+with the [missing feeding
+marks](../../experiments/buzz-marks/README.md#the-verdicts-that-change)
+put back from the plots the error falls by .0017 instead of .0008, and
+by more than .001 in all 81 clock settings. With the affected dives
+dropped it falls by .0013, with marks from click lists by .0010. This is
+inconclusive, no longer retired: the rule without the clock check still
+does better (.4818 against .4831).
+
 T01 · @maximlafe with Codex · 22 December 2026 · exploratory · [#1295](https://github.com/DenisSergeevitch/whales2human/pull/1295)
 · [Plan](../../experiments/buzz-agreement/plan.md)
 · [Decisions](../../experiments/buzz-agreement/decisions.md)

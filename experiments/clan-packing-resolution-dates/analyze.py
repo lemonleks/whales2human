@@ -10,6 +10,8 @@ from datetime import date
 from hashlib import sha256
 from itertools import permutations
 from pathlib import Path
+from runpy import run_path
+as_published = run_path(str(Path(__file__).resolve().parents[2] / 'tools/as_published.py'))['as_published']
 from statistics import fmean
 from typing import NamedTuple
 
@@ -35,7 +37,7 @@ def verify():
     require(len(pins) == 9, 'manifest')
     paths = {}
     for expected, name in pins:
-        path = (data if name.startswith('S02/') else ROOT) / name
+        path = as_published((data if name.startswith('S02/') else ROOT) / name, expected)
         require(path.is_file() and sha256(path.read_bytes()).hexdigest() == expected, name)
         paths[path.name] = path
     with paths['known-faults.csv'].open() as source:

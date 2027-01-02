@@ -1,0 +1,31 @@
+original same 664/691 1561/1575 1991/2022
+tag candidates 0-first 1-first compatible_opposites within_one_run
+sw061b 21 21 0 0 0
+gap sw078a 144 valid shallow 144
+sw078a 2 2 0 0 0
+sw078b 0 0 0 0 0
+sw078c 0 0 0 0 0
+sw085a 408 34 374 6812 0
+same-balanced sw085a pairs 6 schedules 774960
+first 0 4.504796 5.988361
+first 1 -3.487023 0.409901
+common ends 1537 1779 1805 1901
+common pairs (1779, 1805)
+later failing extension 1632 1633 1634 1635 1636 1637 1638 1639 1722 1723 1724 1805
+largest minimum depth (m) 1.179778
+least time shallower than 10 m (s) 391.8
+forced R (m) 8.745565
+balanced four without forced pair 250308 -2.838150 3.153980
+extended-balanced sw085a pairs 4 schedules 18812
+first 0 1.666877 3.548106
+first 1 -2.895843 1.698200
+clear-balanced sw085a pairs 6 schedules 255360
+first 0 4.960335 5.858773
+first 1 -3.487023 0.409901
+sw090a 39 28 11 0 0
+sw090b 0 0 0 0 0
+sw100b 0 0 0 0 0
+sw119a 3 3 0 0 0
+sw119b 0 0 0 0 0
+both orders on 1 dates 2015-03-26
+All capacities, optimization bounds and saved witnesses verified.

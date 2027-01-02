@@ -52,7 +52,7 @@ Our test with made-up ends dealt lengths over the whole record and could not sho
 
 No pair is new. [T-2405](up-together.md) had counted 30 joint returns of the same four whales after dives begun more than five minutes apart, 19 to 24 by chance. [T-2477](companion-done.md) found that they stop half a minute to a minute sooner once a companion has finished. [T-1434](../failed/end-together.md) had the pairs off Dominica at p = .22 with its stricter choice of dives. New here: all pairs in one count, chance from the same hours, and what the next start gives away.
 
-[T-2599](joint-silence.md) found +8.0 (-0.7 to +16.9) in the Gulf of Mexico in the same unit, [#2782](https://github.com/DenisSergeevitch/whales2human/pull/2782) +1.1 (-0.9 to +3.2) off Oregon, each with its own way to set the chance. We did not check these for the same fault.
+[T-2599](joint-silence.md) found +8.0 (-0.7 to +16.9) in the Gulf of Mexico in the same unit, [#2782](https://github.com/DenisSergeevitch/whales2human/pull/2782) +1.1 (-0.9 to +3.2) off Oregon, each with its own way to set the chance. We did not check these for the same fault. *Added 2027-01-01:* [checked](fast-silence.md) by @rashevskiivv ([#5536](https://github.com/DenisSergeevitch/whales2human/pull/5536)). Where nobody follows anybody, their chance leaves only +0.2, so they do not have it. But if all hunts share a strong hour, running long or short together, it leaves +6 to +7, as the chance of this page might.
 
 ## For the next test
 

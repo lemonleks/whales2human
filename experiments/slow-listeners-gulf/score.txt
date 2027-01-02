@@ -1,0 +1,20 @@
+all                    -0.008  95% [-0.034, +0.017]  random moments +0.007 [-0.015, +0.031]  386 listeners, 81 weeks, clicking 0.358 of the time before
+steady row             +0.007  95% [-0.032, +0.058]  random moments +0.004 [-0.038, +0.039]  136 listeners, 45 weeks, clicking 0.355 of the time before
+listener with a beat   +0.005  95% [-0.039, +0.053]  random moments -0.006 [-0.058, +0.044]  127 listeners, 41 weeks, clicking 0.377 of the time before
+both                   +0.050  95% [-0.009, +0.121]  random moments -0.002 [-0.082, +0.066]  58 listeners, 21 weeks, clicking 0.366 of the time before
+-> THEY GO ON HUNTING HERE TOO
+Without a vote
+  the caller's own usual clicks  -0.044  95% [-0.064, -0.027]  226 cases
+  30 s before and after          +0.000  95% [-0.030, +0.029]  386 cases
+  120 s before and after         -0.007  95% [-0.039, +0.023]  261 cases
+  without basin2021              -0.009  95% [-0.035, +0.016]  2 left out
+  without basin2023              -0.004  95% [-0.030, +0.024]  25 left out
+  without georges2022            -0.015  95% [-0.041, +0.009]  34 left out
+  without georges2024            -0.002  95% [-0.035, +0.031]  111 left out
+  without jordan2021a            -0.007  95% [-0.034, +0.018]  4 left out
+  without jordan2021b            +0.002  95% [-0.027, +0.031]  63 left out
+  without jordan2022             -0.000  95% [-0.027, +0.026]  39 left out
+  without jordan2023             -0.022  95% [-0.051, +0.004]  57 left out
+  without wilkinson2021          -0.010  95% [-0.036, +0.016]  14 left out
+  without wilkinson2023          -0.010  95% [-0.036, +0.016]  5 left out
+  without wilkinson2024          -0.014  95% [-0.042, +0.012]  32 left out

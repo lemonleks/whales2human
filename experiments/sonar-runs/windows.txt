@@ -1,0 +1,114 @@
+depth 199a 1055
+depth 199b 799
+depth 199c 772
+depth 182a 1208
+depth 182b 752
+depth 186a 1004
+depth 186b 828
+depth 241a 1257
+depth 241b 0
+depth 244a 1890
+depth 245a 748
+depth 255b 1036
+depth 255c 491
+depth 259a 346
+depth 259b 1298
+checked rows, baseline, flagged baseline 37301 18951 715
+group 199a 199b 199c first tag and fields 199a UPAS
+age before cases and matches 0 0
+issue 199b 7 199a 225 0 short ('199c-UPAS',) full ('199c-UPAS',)
+199c blocks 225 [(1, 228)]
+issue 199c 8 199a 228 0 short ('199c-UPAS',) full ('199c-UPAS',)
+199c blocks 228 [(1, 228)]
+issue 199b 18 199a 248 0 short ('199c-UPAS',) full ('199c-UPAS',)
+199c blocks 248 [(1, 228)]
+issue 199c 9 199a 252 1 short ('199c-UPAS',) full ('199c-UPAS',)
+199c blocks 252 [(1, 228)]
+issue 199c 83 199a 467 0 short () full ()
+199c blocks 467 []
+issue 199a 22 199b 246 1 short () full ()
+199c blocks 246 []
+issue 199b 7 199c 153 1 short ('199c-UPAS',) full ('199c-UPAS',)
+199c blocks 153 [(1, 228)]
+199c control blocks [(1, 228)]
+control 104 short ('199b-UPAS', '199c-UPAS') full ('199b-UPAS', '199c-UPAS')
+issue 199a 18 199c 197 1 short ('199c-UPAS',) full ('199c-UPAS',)
+199c blocks 197 [(1, 228)]
+issue 199a 26 199c 359 0 short () full ()
+199c blocks 359 []
+before 0 -1 ends 0 0
+before 0 1 ends 0 0
+local 3 -1 ends 1 1
+local 3 1 ends 1 1
+same 9 -1 ends 4 3
+same 9 1 ends 4 1
+zero 3 -1 ends 1 1
+zero 3 1 ends 1 1
+sixty 3 -1 ends 1 1
+sixty 3 1 ends 1 1
+pair-local 5 -1 ends 1 1
+pair-local 5 1 ends 1 1
+both-local-flags 6 -1 ends 3 2
+both-local-flags 6 1 ends 3 0
+both-short-flags 6 -1 ends 3 2
+both-short-flags 6 1 ends 3 0
+pad13 3 -1 ends 1 1
+pad13 3 1 ends 1 1
+group 182a 182b first tag and fields 182a UPAS+SON
+age before cases and matches 9 9
+issue 182b 7 182a 12 0 short () full ()
+issue 182b 14 182a 45 0 short () full ()
+missing 182b 14 182a 45 9 [('control', '182a', 10359)]
+issue 182b 18 182a 58 0 short () full ()
+missing 182b 18 182a 58 9 [('control', '182a', 4159)]
+issue 182b 33 182a 142 0 short () full ()
+issue 182b 69 182a 163 1 short () full ()
+163 possible controls [9, 45]
+missing 182b 69 182a 163 9 [('control', '182b', 32759), ('control', '182a', 51559)]
+issue 182b 84 182a 218 0 short ('182a-SON', '182b-SON+session') full ('182a-SON', '182a-SON+session', '182a-session', '182b-SON+session')
+issue 182a 64 182b 24 0 short () full ()
+issue 182a 71 182b 57 0 short () full ()
+issue 182a 72 182b 81 0 short () full ()
+issue 182a 81 182b 97 0 short () full ()
+issue 182a 91 182b 245 0 short () full ()
+issue 182a 93 182b 259 0 short () full ()
+before 6 -1 ends 0 1
+before 6 1 ends 0 0
+local 9 -1 ends 1 2
+local 9 1 ends 1 0
+same 10 -1 ends 1 2
+same 10 1 ends 1 0
+zero 9 -1 ends 1 2
+zero 9 1 ends 1 0
+sixty 9 -1 ends 1 2
+sixty 9 1 ends 1 0
+pair-local 9 -1 ends 1 2
+pair-local 9 1 ends 1 0
+both-local-flags 1 -1 ends 0 0
+both-local-flags 1 1 ends 0 0
+both-short-flags 1 -1 ends 0 0
+both-short-flags 1 1 ends 0 0
+pad13 9 -1 ends 1 2
+pad13 9 1 ends 1 0
+group 255b 255c first tag and fields 255b UPAS+SON
+age before cases and matches 0 0
+issue 255c 25 255b 482 1 short () full ('255b-UPAS+SON', '255b-UPAS+SON+session', '255c-SON', '255c-UPAS+SON+session')
+issue 255b 8 255c 292 1 short () full ()
+before 0 -1 ends 0 0
+before 0 1 ends 0 0
+local 1 -1 ends 1 1
+local 1 1 ends 1 1
+same 2 -1 ends 2 1
+same 2 1 ends 2 1
+zero 2 -1 ends 2 1
+zero 2 1 ends 2 1
+sixty 2 -1 ends 2 1
+sixty 2 1 ends 2 1
+pair-local 1 -1 ends 1 1
+pair-local 1 1 ends 1 1
+both-local-flags 1 -1 ends 1 0
+both-local-flags 1 1 ends 1 0
+both-short-flags 0 -1 ends 0 0
+both-short-flags 0 1 ends 0 0
+pad13 2 -1 ends 2 1
+pad13 2 1 ends 2 1

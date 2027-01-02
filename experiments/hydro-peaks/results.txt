@@ -1,0 +1,62 @@
+primary 20240512 12 minutes 348 peaks per list
+stamp fixed_ms local_ms fixed_pair local_pair wrong_pair (band then broadband)
+20240512_092900 5 4 11 9 11 9 1 0
+20240512_093000 5 4 7 0 7 0 0 0
+20240512_093100 5 3 7 17 7 21 0 0
+20240512_093300 5 4 12 2 13 3 0 0
+20240512_095800 6 7 13 1 13 1 0 0
+20240512_095900 6 6 11 0 11 0 1 0
+20240512_100000 6 7 14 0 14 0 0 0
+20240512_100100 6 7 12 1 12 1 0 0
+20240512_100200 6 7 8 0 8 0 1 0
+20240512_100300 6 8 16 0 16 0 0 0
+20240512_100400 6 8 15 3 15 3 1 0
+20240512_100600 6 7 11 0 11 0 0 0
+fixed hits 137 33 unmatched per device 211 315
+fixed 0.375000 0.131466 gain +24.3534 pp
+local 0.379310 0.153017 gain +22.6293 pp
+wrong 0.010776 0.000000 gain +1.0776 pp
+omit one, pp +19.8994 +31.3937
+offsets >= observed for band, gain 70 89 of 1392000
+date supported here
+primary 20240613 6 minutes 174 peaks per list
+stamp fixed_ms local_ms fixed_pair local_pair wrong_pair (band then broadband)
+20240613_125900 -304 -304 10 0 10 0 0 0
+20240613_130000 -304 -305 11 0 11 0 0 0
+20240613_130100 -304 -304 4 0 4 0 0 0
+20240613_130200 -304 -304 4 0 4 0 1 0
+20240613_130300 -304 -304 1 0 1 0 0 0
+20240613_130500 -304 -304 5 0 5 0 0 2
+fixed hits 35 0 unmatched per device 139 174
+fixed 0.201149 0.000000 gain +20.1149 pp
+local 0.201149 0.000000 gain +20.1149 pp
+wrong 0.005747 0.011494 gain -0.5747 pp
+omit one, pp +16.5517 +23.4483
+offsets >= observed for band, gain 206 43 of 1392000
+date supported here
+reused 20240512 6 minutes 174 peaks per list
+stamp fixed_ms local_ms fixed_pair local_pair wrong_pair (band then broadband)
+20240512_092700 5 3 7 2 8 2 0 0
+20240512_092800 5 4 9 3 9 3 0 1
+20240512_093200 5 4 15 17 15 17 0 0
+20240512_095600 6 7 11 12 11 12 0 0
+20240512_095700 6 7 1 2 2 2 0 0
+20240512_100500 6 7 8 1 5 1 0 0
+fixed hits 51 37 unmatched per device 123 137
+fixed 0.293103 0.212644 gain +8.0460 pp
+local 0.287356 0.212644 gain +7.4713 pp
+wrong 0.000000 0.005747 gain -0.5747 pp
+omit one, pp +3.4483 +12.3563
+offsets >= observed for band, gain 74 401 of 1392000
+reused 20240613 3 minutes 87 peaks per list
+stamp fixed_ms local_ms fixed_pair local_pair wrong_pair (band then broadband)
+20240613_125700 -304 -303 16 5 16 5 1 0
+20240613_125800 -304 -303 19 3 19 3 0 0
+20240613_130400 -304 -305 9 0 9 0 0 1
+fixed hits 44 8 unmatched per device 43 79
+fixed 0.505747 0.091954 gain +41.3793 pp
+local 0.505747 0.091954 gain +41.3793 pp
+wrong 0.011494 0.011494 gain +0.0000 pp
+omit one, pp +34.4828 +46.5517
+offsets >= observed for band, gain 186 120 of 1392000
+Cross-date prediction supported here

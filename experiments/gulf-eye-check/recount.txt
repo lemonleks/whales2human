@@ -1,0 +1,5 @@
+look call 18, not 32, abstain 3
+coverage left out 0, no rest-and-quiet moment 1
+scored 17 on 17 dates
+PRIMARY rest and quiet: 17 encounters, mean +0.016 (-0.094 to +0.142), positive 7 of 17
+VERDICT inconclusive

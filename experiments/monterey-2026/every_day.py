@@ -17,9 +17,11 @@ finds_of            whose finds are counted: `authors`, the tables of Oestreich 
 hours               of sound. For our scans also stretches, the number of pieces of 2.000375 s with sound: 41,393 or more are 23 hours, which the count on El Niño asks for
 noise               the middle of the detector's noise levels, 1,400 to 4,000 Hz, dB without a reference, only for our scans
 finds, rows         of the detector, and rows of even distances by the rule of Oestreich and others 2024
+                    A row: six distances or more between one find and the next are the same, rounded to a quarter of a second, and lie between 0.5 and 2 s. Those under 0.4 s are left out
 rows_on_a_clock     rows that keep the beat of a clock, minutes_with_a_clock the minutes with such a beat (../monterey-2016/clocks.py)
-whales              1 if the day has a row, by the settings of Table S3 in all years, 2016 too
-trains, pace_s      even trains of 20 clicks or more, and the mean time from click to click
+whales              1 if the day has a row, by the settings of Table S3 in all years, 2016 too. It does not ask for a train
+trains, pace_s      even trains of 20 clicks or more, and the mean time from click to click. Another rule, that of ../monterey_pace.py: from 0.35 to 2.5 s, the distance may drift slowly,
+                    other finds may lie between, the train stands alone and does not keep the beat of a machine. So 567 days have a row and no train. Three have a train and no row: 19 July 2018, 7 May and 24 August 2023
 fetched             trains whose sound was fetched to measure the time between the pulses, at most 24 of a day. Empty for the days on which nobody tried: 10 to 31 December 2018 and 31 December 2022
 loud                those with 16 loud clicks or more. The others cannot be measured. with_spacing those of them that have a time between the pulses, large those with 7 ms or more
 visit               days with trains and no more than one day without between them have one number

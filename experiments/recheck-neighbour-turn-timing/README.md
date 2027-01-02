@@ -4,6 +4,8 @@ T-3401 · @SeiOkami with Codex · 30 December 2026 · [#5161](https://github.com
 
 On 15 of 35 reused video anchors, received peak counts ranked the visual neighbour's new turn more concordantly than its prior movement. The planned directional criterion held at both peak spacings. Three single-anchor deletions removed the support needed to compare the outcomes in one group. The lead was unstable under deletion.
 
+[Follow-up #5440](../turn-rank-bounds/README.md) included seven unresolved ratings. New still outranks prior in all 128 assignments, but 24 lose the positive Dominica ranking. [Within individual recordings](../turn-rank-bounds/within.md), Mauritius has no comparison informative about prior motion.
+
 ## Same count, different visual outcomes
 
 The [frozen plan](https://github.com/SeiOkami/whales2human/blob/c405b20dd9ef854ce154136afdf91aa58326ef3a/experiments/recheck-neighbour-turn-timing/plan.md) compares two labels against one received peak count in the three seconds preceding the anchor. Prior movement means noticeable projected heading or tilt change in those same three seconds. New turn means that two judges agreed the neighbour began a turn of roughly 20 degrees or more in the following four seconds. Continuation scored zero for the turn label. The [parent #3401](https://github.com/DenisSergeevitch/whales2human/pull/3401) used prior movement as a predictor and retired its forecast. [#4631](https://github.com/DenisSergeevitch/whales2human/pull/4631) kept that forecast fixed and examined unresolved turns. Here only the visual outcome changes. The comparison tests whether the same count also tracks visible activity during the counting window.

@@ -1,0 +1,86 @@
+links 462 excluded {'reused': 15, 'clash': 21, 'roles': 220, 'gaps': 43, 'tiny': 3, 'short': 6} directed 154
+before motion: A B fast slow pairs
+078a 078c 1 0 0
+078c 078a 0 3 0
+090a 090b 15 44 15
+090b 090a 9 4 4
+091a 091b 24 0 0
+091b 091a 24 0 0
+119a 119b 0 6 0
+119b 119a 0 15 0
+133a 133b 0 9 0
+speed ticks hits max max_hits pairs discordant_bound
+078a 86313 5002 58 8 29 8
+078b 59052 1784 39 3 19 3
+078c 61893 1828 38 3 19 3
+090a 84043 4398 58 7 29 7
+090b 82505 4318 55 7 27 7
+091a 20616 628 13 1 6 1
+091b 40557 4370 26 7 13 7
+119a 63313 6110 40 10 20 10
+119b 48095 5005 30 8 15 8
+133a 33264 3798 22 7 11 7
+133b 101238 4022 61 7 30 7
+all 680889 41263 440 68 218 68 date ceilings {'078': 67, '090': 56, '091': 19, '119': 35, '133': 41}
+without largest date 151
+no-speed ticks hits max max_hits pairs discordant_bound
+078a 88826 5713 58 8 29 8
+078b 61072 2149 40 3 20 3
+078c 63330 2152 38 3 19 3
+090a 87856 5091 59 7 29 7
+090b 85379 5027 55 7 27 7
+091a 21176 709 13 1 6 1
+091b 41253 5066 26 7 13 7
+119a 64693 7140 42 10 21 10
+119b 49285 5690 31 8 15 8
+133a 34015 4482 23 7 11 7
+133b 104904 5144 64 8 32 8
+all 701789 48363 449 69 222 69 date ceilings {'078': 68, '090': 56, '091': 19, '119': 36, '133': 43}
+without largest date 154
+shift 0 pitch True swap False
+1350 1501 078a 078c fast 1 hit 0 prior 0
+2157 2442 090a 090b fast 0 hit 0 prior 0
+2180 2468 090a 090b fast 0 hit 0 prior 0
+2210 2498 090a 090b fast 0 hit 0 prior 0
+excluded {'pitch': 9, 'deep': 60, 'speed': 2, 'follow-up': 4, 'history': 69, 'spacing': 6} kept 4 pairs 0
+shift -10 pitch True swap False
+1350 1501 078a 078c fast 1 hit 0 prior 0
+2157 2442 090a 090b fast 0 hit 0 prior 0
+2182 2470 090a 090b fast 0 hit 0 prior 0
+2210 2498 090a 090b fast 0 hit 0 prior 0
+excluded {'pitch': 9, 'deep': 61, 'speed': 2, 'follow-up': 4, 'history': 69, 'spacing': 5} kept 4 pairs 0
+shift 10 pitch True swap False
+1350 1501 078a 078c fast 1 hit 0 prior 0
+2156 2441 090a 090b fast 0 hit 0 prior 0
+2180 2468 090a 090b fast 0 hit 0 prior 0
+2210 2498 090a 090b fast 0 hit 0 prior 0
+excluded {'pitch': 10, 'deep': 59, 'speed': 2, 'follow-up': 4, 'history': 69, 'spacing': 6} kept 4 pairs 0
+shift 0 pitch False swap False
+1350 1501 078a 078c fast 1 hit 0 prior 0
+1498 1347 078c 078a fast 0 hit 0 prior 0
+3537 3443 119b 119a fast 0 hit 0 prior 0
+2157 2442 090a 090b fast 0 hit 0 prior 0
+2179 2467 090a 090b fast 0 hit 0 prior 0
+2210 2498 090a 090b fast 0 hit 0 prior 0
+2256 2544 090a 090b fast 0 hit 0 prior 0
+excluded {'deep': 60, 'speed': 2, 'follow-up': 4, 'history': 69, 'spacing': 12} kept 7 pairs 0
+shift 0 pitch True swap True
+1501 1350 078c 078a fast 1 hit 0 prior 0
+2447 2162 090b 090a fast 0 hit 0 prior 0
+2543 2255 090b 090a fast 0 hit 0 prior 0
+excluded {'deep': 64, 'pitch': 9, 'speed': 2, 'history': 69, 'spacing': 7} kept 3 pairs 0
+listed prefixes 1515 fast slow ticks positive max pairs
+078a 18 84 101 0 5 2
+078b 0 0 0 0 0 0
+078c 6 25 30 0 2 1
+090a 11 65 76 0 7 2
+090b 17 63 78 0 7 3
+091a 0 0 0 0 0 0
+091b 0 0 0 0 0 0
+119a 0 16 15 0 2 0
+119b 0 3 3 0 2 0
+133a 0 2 2 0 1 0
+133b 4 23 26 0 2 1
+total 56 281 331 0 28 9
+margin_s 1 total 563290 31952 360 52 177 52
+margin_s 60 total 563806 31952 362 52 179 52

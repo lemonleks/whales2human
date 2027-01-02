@@ -1,0 +1,59 @@
+
+published | types listed | depth file | codas on two tags by rule: 1396 codas, 0 without depth, 1001 targets, 11 days, 14 kinds
+  bits per coda: last coda only 1.173, with older codas 0.997; with the phase 1.106 and 1.039
+  saved by older codas: phase unknown +0.176 [+0.082, +0.269], phase known +0.068 [-0.017, +0.152], 10/11 days; taken by the phase +0.108 [+0.049, +0.168], 11/11 days; the rule of the plan: NO ANSWER
+  without sw103: phase known +0.072 [-0.022, +0.166], NO ANSWER
+  phase known, by day (targets): sw061 (375) +0.026 sw078 (79) +0.066 sw085 (153) +0.056 sw090 (125) +0.005 sw091 (70) -0.013 sw100 (62) +0.019 sw103 (25) +0.028 sw106 (43) +0.434 sw114 (19) +0.014 sw119 (30) +0.012 sw133 (20) +0.097
+
+clicks | types listed | depth file | codas on two tags by rule: 1398 codas, 0 without depth, 1003 targets, 11 days, 14 kinds
+  bits per coda: last coda only 1.127, with older codas 0.924; with the phase 1.095 and 0.957
+  saved by older codas: phase unknown +0.203 [+0.027, +0.380], phase known +0.139 [-0.040, +0.317], 10/11 days; taken by the phase +0.064 [+0.029, +0.100], 10/11 days; the rule of the plan: NO ANSWER
+  without sw103: phase known +0.071 [-0.037, +0.180], NO ANSWER
+  phase known, by day (targets): sw061 (377) +0.039 sw078 (79) +0.066 sw085 (153) +0.029 sw090 (125) +0.007 sw091 (70) -0.021 sw100 (62) +0.020 sw103 (25) +0.813 sw106 (43) +0.496 sw114 (19) +0.008 sw119 (30) +0.011 sw133 (20) +0.061
+
+both | types listed | depth file | codas on two tags by rule: 1409 codas, 0 without depth, 1014 targets, 11 days, 13 kinds
+  bits per coda: last coda only 1.107, with older codas 0.914; with the phase 1.074 and 0.940
+  saved by older codas: phase unknown +0.192 [+0.018, +0.367], phase known +0.133 [-0.021, +0.287], 10/11 days; taken by the phase +0.059 [+0.025, +0.093], 11/11 days; the rule of the plan: NO ANSWER
+  without sw103: phase known +0.079 [-0.029, +0.187], NO ANSWER
+  phase known, by day (targets): sw061 (383) +0.047 sw078 (80) +0.117 sw085 (157) +0.049 sw090 (125) +0.008 sw091 (70) -0.021 sw100 (62) +0.020 sw103 (25) +0.673 sw106 (43) +0.495 sw114 (19) +0.006 sw119 (30) +0.012 sw133 (20) +0.060
+  taken by a phase read elsewhere on the tag: -0.029, p 0.005 of 200
+
+both but line 3137 | types listed | depth file | codas on two tags by rule: 1409 codas, 0 without depth, 1014 targets, 11 days, 13 kinds
+  bits per coda: last coda only 1.053, with older codas 0.913; with the phase 1.012 and 0.945
+  saved by older codas: phase unknown +0.140 [+0.038, +0.242], phase known +0.067 [-0.014, +0.147], 10/11 days; taken by the phase +0.073 [+0.018, +0.128], 11/11 days; the rule of the plan: NO ANSWER
+  without sw103: phase known +0.071 [-0.019, +0.161], NO ANSWER
+  phase known, by day (targets): sw061 (383) +0.047 sw078 (80) +0.117 sw085 (157) +0.049 sw090 (125) +0.008 sw091 (70) -0.021 sw100 (62) +0.020 sw103 (25) +0.028 sw106 (43) +0.411 sw114 (19) +0.006 sw119 (30) +0.012 sw133 (20) +0.060
+
+without the changed rows | types listed | depth file | codas on two tags by rule: 1379 codas, 0 without depth, 984 targets, 11 days, 13 kinds
+  bits per coda: last coda only 1.036, with older codas 0.888; with the phase 0.992 and 0.928
+  saved by older codas: phase unknown +0.148 [+0.031, +0.264], phase known +0.064 [-0.029, +0.157], 10/11 days; taken by the phase +0.084 [+0.022, +0.145], 11/11 days; the rule of the plan: NO ANSWER
+  without sw103: phase known +0.068 [-0.036, +0.172], NO ANSWER
+  phase known, by day (targets): sw061 (371) +0.037 sw078 (78) +0.041 sw085 (148) +0.058 sw090 (123) +0.005 sw091 (68) -0.025 sw100 (62) +0.019 sw103 (24) +0.021 sw106 (42) +0.474 sw114 (18) +0.002 sw119 (30) +0.010 sw133 (20) +0.060
+
+both | types listed | depth file | codas on two tags by list: 1409 codas, 0 without depth, 1014 targets, 11 days, 13 kinds
+  bits per coda: last coda only 1.107, with older codas 0.914; with the phase 1.074 and 0.940
+  saved by older codas: phase unknown +0.192 [+0.018, +0.367], phase known +0.133 [-0.021, +0.287], 10/11 days; taken by the phase +0.059 [+0.025, +0.093], 11/11 days; the rule of the plan: NO ANSWER
+  without sw103: phase known +0.079 [-0.029, +0.187], NO ANSWER
+  phase known, by day (targets): sw061 (383) +0.047 sw078 (80) +0.117 sw085 (157) +0.049 sw090 (125) +0.008 sw091 (70) -0.021 sw100 (62) +0.020 sw103 (25) +0.673 sw106 (43) +0.495 sw114 (19) +0.006 sw119 (30) +0.012 sw133 (20) +0.060
+
+both | types listed | depth repaired | codas on two tags by rule: 1409 codas, 0 without depth, 1014 targets, 11 days, 13 kinds
+  bits per coda: last coda only 1.107, with older codas 0.914; with the phase 1.074 and 0.940
+  saved by older codas: phase unknown +0.192 [+0.018, +0.367], phase known +0.133 [-0.021, +0.287], 10/11 days; taken by the phase +0.059 [+0.025, +0.093], 11/11 days; the rule of the plan: NO ANSWER
+  without sw103: phase known +0.079 [-0.029, +0.187], NO ANSWER
+  phase known, by day (targets): sw061 (383) +0.047 sw078 (80) +0.117 sw085 (157) +0.049 sw090 (125) +0.008 sw091 (70) -0.021 sw100 (62) +0.020 sw103 (25) +0.673 sw106 (43) +0.495 sw114 (19) +0.006 sw119 (30) +0.012 sw133 (20) +0.060
+
+both | types listed | depth posture | codas on two tags by rule: 1409 codas, 0 without depth, 1014 targets, 11 days, 13 kinds
+  bits per coda: last coda only 1.107, with older codas 0.914; with the phase 1.079 and 0.941
+  saved by older codas: phase unknown +0.192 [+0.018, +0.367], phase known +0.138 [-0.015, +0.291], 10/11 days; taken by the phase +0.055 [+0.027, +0.083], 11/11 days; the rule of the plan: NO ANSWER
+  without sw103: phase known +0.084 [-0.023, +0.191], NO ANSWER
+  phase known, by day (targets): sw061 (383) +0.040 sw078 (80) +0.118 sw085 (157) +0.011 sw090 (125) +0.006 sw091 (70) -0.014 sw100 (62) +0.021 sw103 (25) +0.675 sw106 (43) +0.492 sw114 (19) +0.097 sw119 (30) +0.013 sw133 (20) +0.058
+
+both | types rhythm | depth file | codas on two tags by rule: 1409 codas, 0 without depth, 1014 targets, 11 days, 10 kinds
+  bits per coda: last coda only 1.310, with older codas 1.194; with the phase 1.247 and 1.160
+  saved by older codas: phase unknown +0.117 [+0.014, +0.220], phase known +0.087 [-0.004, +0.177], 8/11 days; taken by the phase +0.030 [-0.026, +0.087], 9/11 days; the rule of the plan: NO ANSWER
+  without sw103: phase known +0.061 [-0.017, +0.139], NO ANSWER
+  phase known, by day (targets): sw061 (383) +0.065 sw078 (80) -0.132 sw085 (157) +0.014 sw090 (125) +0.075 sw091 (70) -0.009 sw100 (62) -0.027 sw103 (25) +0.345 sw106 (43) +0.219 sw114 (19) +0.118 sw119 (30) +0.062 sw133 (20) +0.223
+
+published, sw103, bits by coda: 3100:4R2 0.5/0.6 3102:5R3 8.4/5.3 3103:5R3 0.5/1.0 3111:4R2 0.5/0.6 3123:5R3 0.5/0.7 3125:5R3 0.5/0.5 3128:5R3 0.9/1.0 3129:5R3 0.8/0.9 3132:5R3 0.6/0.6 3137:10R 0.6/1.0 3139:10R 0.5/0.6 3141:10R 0.5/0.4 3144:9R 10.9/6.6 3145:5R3 11.1/11.4 3148:5R3 0.5/0.4 3193:5R3 0.5/0.5 3195:5R3 0.5/0.4 3198:5R3 0.5/0.4 3200:5R3 0.5/0.4 3207:5R3 1.6/6.8 3208:5R3 0.5/0.5 3209:5R3 0.5/0.4 3212:5R3 0.6/0.5 3216:5R3 0.5/0.9 3219:5R3 0.5/0.6
+
+both, sw103, bits by coda: 3100:4R2 0.5/0.6 3102:5R3 8.4/5.3 3103:5R3 0.5/1.0 3111:4R2 0.5/0.6 3123:5R3 0.5/0.7 3125:5R3 0.5/0.5 3128:5R3 0.9/1.0 3129:5R3 0.8/0.9 3132:5R3 0.6/0.6 3137:9R 10.7/2.4 3139:10R 7.3/2.5 3141:10R 0.5/0.8 3144:9R 10.8/3.5 3145:5R3 11.0/11.4 3148:5R3 0.5/0.4 3193:5R3 0.5/0.5 3195:5R3 0.5/0.4 3198:5R3 0.5/0.4 3200:5R3 0.5/0.4 3207:5R3 1.6/6.8 3208:5R3 0.5/0.5 3209:5R3 0.5/0.4 3212:5R3 0.6/0.5 3216:5R3 0.5/0.9 3219:5R3 0.5/0.6

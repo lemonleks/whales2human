@@ -1,0 +1,36 @@
+93127 recordings of 16 stretches: 33157 with shots, 47068 without, 12902 unclear
+THE COUNT, whales of 14 dB or more: 355 changes in 46 weeks, 24.6% of the minutes without shots and 24.5% with them, -0.1 points (-2.5 to +2.3), -0% of them (-10% to +9%)
+  by itself: no loss of a fifth
+  all whales: 355 changes in 46 weeks, 35.2% of the minutes without shots and 34.7% with them, -0.5 points (-3.1 to +2.0), -2% of them (-9% to +6%)
+  all whales of other days: +0.03 points, spread 1.19, 295 starts on average, 31.1% of them as low as those of these days
+  laid whales that count: 78.2% without shots and 77.2% with them, 0.987 times as many (0.963 to 1.012)
+  shallow station: 23 starts in 11 weeks, 2.31% of the minutes without shots and 1.58% with them. False whales can take 1.88 points away and add 0.79
+  with all of this at once: no loss of a fifth
+  mistakes of the rule with the sides of each week turned by a coin: a loss without one in 1.30% of the trials, no loss of a fifth where a fifth is lost in 1.75%
+ANSWER: no loss of a fifth
+
+Beside it, no verdict. Whales of 14 dB or more, if not said otherwise:
+whales of 12 dB or more: 355 changes in 46 weeks, 30.4% of the minutes without shots and 30.0% with them, -0.4 points (-2.9 to +2.1), -1% of them (-10% to +7%)
+whales of 16 dB or more: 355 changes in 46 weeks, 17.9% of the minutes without shots and 18.5% with them, +0.6 points (-1.8 to +3.1), +4% of them (-10% to +17%)
+station 13: 46 changes in 16 weeks, 14.7% of the minutes without shots and 12.8% with them, -1.9 points (-8.7 to +4.9), -13% of them (-59% to +33%)
+station 15: 121 changes in 35 weeks, 16.8% of the minutes without shots and 13.0% with them, -3.8 points (-7.4 to -0.2), -23% of them (-44% to -1%)
+station 17: 85 changes in 25 weeks, 33.5% of the minutes without shots and 35.8% with them, +2.2 points (-2.3 to +6.7), +7% of them (-7% to +20%)
+station 19: 103 changes in 35 weeks, 30.9% of the minutes without shots and 34.1% with them, +3.2 points (-1.5 to +7.9), +10% of them (-5% to +25%)
+year 2015: 97 changes in 13 weeks, 31.2% of the minutes without shots and 30.8% with them, -0.4 points (-6.6 to +5.9), -1% of them (-21% to +19%)
+year 2016: 179 changes in 24 weeks, 24.5% of the minutes without shots and 24.9% with them, +0.4 points (-2.6 to +3.4), +2% of them (-11% to +14%)
+year 2017: 79 changes in 9 weeks, 16.9% of the minutes without shots and 16.1% with them, -0.9 points (-4.8 to +3.1), -5% of them (-28% to +18%)
+the louder half, shots of 20 dB and more over the background: 178 changes in 39 weeks, 23.1% of the minutes without shots and 21.7% with them, -1.3 points (-4.6 to +2.0), -6% of them (-20% to +9%)
+the fainter half: 177 changes in 42 weeks, 26.2% of the minutes without shots and 27.4% with them, +1.2 points (-2.3 to +4.6), +4% of them (-9% to +18%)
+no shot heard in the click band: 249 changes in 45 weeks, 23.7% of the minutes without shots and 24.1% with them, +0.4 points (-2.7 to +3.5), +2% of them (-12% to +15%)
+the click band within 1 dB of before: 147 changes in 43 weeks, 22.3% of the minutes without shots and 22.4% with them, +0.1 points (-3.5 to +3.7), +0% of them (-16% to +17%)
+after eight hours or more without shots: 39 changes in 25 weeks, 19.9% of the minutes without shots and 21.4% with them, +1.6 points (-7.2 to +10.3), +8% of them (-36% to +52%)
+only days that T-2565 has: 320 changes in 46 weeks, 27.3% of the minutes without shots and 27.2% with them, -0.1 points (-2.7 to +2.6), -0% of them (-10% to +9%)
+
+All whales that the program finds:
+stops: 385 changes in 45 weeks, 33.0% of the minutes without shots and 31.8% with them, -1.2 points (-3.9 to +1.6), -4% of them (-12% to +5%)
+slow: after four hours of shooting, against eight without, blocks of two hours: 446 changes in 34 weeks, 29.3% of the minutes without shots and 35.3% with them, +6.0 points (-1.9 to +13.9), +20% of them (-7% to +47%)
+hours two to six after a start, against the two before it: 258 changes in 44 weeks, 35.8% of the minutes without shots and 32.7% with them, -3.0 points (-8.3 to +2.2), -9% of them (-23% to +6%)
+starts, no unclear recording bridged: 218 changes in 45 weeks, 38.1% of the minutes without shots and 36.9% with them, -1.3 points (-4.4 to +1.8), -3% of them (-12% to +5%)
+starts, no unclear recording between the sides: 241 changes in 45 weeks, 37.0% of the minutes without shots and 35.7% with them, -1.2 points (-3.8 to +1.3), -3% of them (-10% to +4%)
+the click band, 2 to 3.15 kHz, at the starts: 91.4 dB re 1 uPa in the middle without shots, 91.7 with them. The difference at each start: +0.1 dB (quarters -1.1 and +1.3)
+the band of the shots, 40 to 160 Hz, at the starts: 98.2 dB re 1 uPa in the middle without shots, 111.7 with them. The difference at each start: +13.7 dB (quarters +8.5 and +18.4)

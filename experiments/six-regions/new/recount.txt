@@ -1,0 +1,25 @@
+all: half-minutes confirmed 995 and 1624, 73 ms later 18 and 24, more less those +63.8 (+42.1 to +92.1)
+   lines confirmed: old +56.1 (+44.7 to +70.1) new +71.2 (+64.5 to +77.1) | shaken, of 100: 1.2
+   as reliable as the old one: limit -1.8, half-minutes 1624, +63.2 of 100
+   take out at a confirmed line: old +27.4 (+21.3 to +42.0) new +31.1 (+24.8 to +46.8) | at no line: old +0.8 (+0.3 to +1.5) new +1.3 (+0.6 to +2.2) difference +0.5 (+0.2 to +0.8)
+   more gone, less 40 ms later: +3.1 (+0.5 to +7.5)
+American Samoa: half-minutes confirmed 279 and 521, 73 ms later 1 and 3, more less those +86.3 (+57.6 to +136.3)
+   lines confirmed: old +50.9 (+35.2 to +71.0) new +63.4 (+49.9 to +76.1) | shaken, of 100: 0.7
+   as reliable as the old one: limit -1.8, half-minutes 521, +86.7 of 100
+   take out at a confirmed line: old +16.7 (+8.1 to +19.2) new +20.8 (+15.9 to +25.6) | at no line: old +1.1 (+0.1 to +2.5) new +1.7 (+0.3 to +3.3) difference +0.6 (+0.1 to +1.1)
+   more gone, less 40 ms later: +2.7 (+0.1 to +11.7)
+Blake Plateau: half-minutes confirmed 226 and 332, 73 ms later 14 and 6, more less those +53.8 (+6.1 to +157.2)
+   lines confirmed: old +43.9 (+27.4 to +69.2) new +78.6 (+73.0 to +84.7) | shaken, of 100: 0.6
+   as reliable as the old one: limit -1.8, half-minutes 332, +46.9 of 100
+   take out at a confirmed line: old +41.0 (+19.2 to +65.8) new +47.3 (+22.1 to +75.5) | at no line: old +0.7 (+0.1 to +1.9) new +0.9 (+0.1 to +2.5) difference +0.2 (-0.2 to +0.8)
+   more gone, less 40 ms later: +5.9 (-0.8 to +16.3)
+Onslow Bay: half-minutes confirmed 145 and 302, 73 ms later 0 and 3, more less those +106.2 (+44.3 to +230.3)
+   lines confirmed: old +51.2 (+25.8 to +88.2) new +68.1 (+52.5 to +81.1) | shaken, of 100: 0.0
+   as reliable as the old one: limit -1.8, half-minutes 302, +108.3 of 100
+   take out at a confirmed line: old +54.9 (+30.5 to +65.0) new +45.8 (+24.8 to +67.1) | at no line: old +0.4 (+0.1 to +0.9) new +0.3 (+0.1 to +0.7) difference -0.1 (-0.3 to +0.1)
+   more gone, less 40 ms later: -5.7 (-28.0 to +9.3)
+Point Sur: half-minutes confirmed 345 and 469, 73 ms later 3 and 12, more less those +33.6 (+12.5 to +77.9)
+   lines confirmed: old +78.0 (+64.3 to +87.8) new +75.5 (+67.3 to +83.2) | shaken, of 100: 2.8
+   as reliable as the old one: limit -1.47, half-minutes 452, +31.0 of 100
+   take out at a confirmed line: old +52.2 (+38.4 to +66.5) new +58.0 (+44.4 to +70.5) | at no line: old +0.6 (+0.2 to +1.0) new +1.5 (+0.4 to +2.8) difference +0.9 (+0.0 to +2.2)
+   more gone, less 40 ms later: +6.1 (+0.7 to +12.1)

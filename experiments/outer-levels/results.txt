@@ -1,0 +1,44 @@
+broadband BCDA 6333 6275 6364 6424
+marked B peaks, unambiguous 467 463
+ambiguous histories, unique, A confirmed, in range, clear B, distinct ends, kept, blocks
+11 121 112 102 102 100 99 7
+shifts_s -10 -9 -8 -7 -6 -5 -4 -3 -2 -1 1 2 3 4 5 6 7 8 9 10
+C 8 4 2 2 2 7 4 7 0 0 2 7 0 9 6 2 2 8 3 7 mean 4.1 max 9
+D 2 7 4 2 2 10 4 8 6 4 6 11 4 4 12 6 8 8 5 8 mean 6.05 max 12
+A 0 4 5 4 6 2 0 2 7 6 0 2 2 4 2 9 0 5 0 3 mean 3.15 max 9
+CDA 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 mean 0.0 max 0
+Link screen passed
+side slots B_pairs exact_pairs extra_pairs B_slots exact_slots multiple_exact
+1 99 66 66 0 66 66 0
+4 99 66 66 0 66 66 0
+unique_keys keys_sharing_local_marks 192 6
+control_slots keys both_orientations 48 46 2
+panel n positive_0 1 2 3 4 positive_B C D A ties_B C D A any_tie mixed_no_tie all_at_margin
+selected 7 0 1 0 1 5 5 6 7 6 0 0 0 0 0 2 1
+first 5 0 1 0 0 4 4 4 5 4 0 0 0 0 0 1 1
+fourth 2 0 0 0 1 1 1 2 2 2 0 0 0 0 0 1 0
+prior39 1 0 0 0 0 1 1 1 1 1 0 0 0 0 0 0 0
+disjoint 6 0 1 0 1 4 4 5 6 5 0 0 0 0 0 2 1
+omit_34 6 0 1 0 1 4 4 5 6 5 0 0 0 0 0 2 0
+omit_92 6 0 1 0 0 5 5 5 6 5 0 0 0 0 0 1 1
+omit_208 4 0 1 0 1 2 2 3 4 3 0 0 0 0 0 2 1
+omit_237 5 0 0 0 1 4 4 5 5 5 0 0 0 0 0 1 1
+sorted_minimum_dB -1.518532 -0.968974 1.134046 1.198669 1.963782 2.575380 11.519011
+drop_buoy remaining_all_positive remaining_all_negative
+B 6 0
+C 5 0
+D 5 1
+A 5 0
+panel lower upper denominator
+covered 5 5 7
+covered_masked 5 6 7
+inward 5 13 15
+inward_masked 5 14 15
+Covered majority True
+Across checks not stable
+controls 46 6 3 2 5 30 35 35 37 35 0 0 0 0 0 10 6
+matched omitted controls pairs max_reuse selected_rate control_rate
+6 1 23 39 2 5/6 13/18
+failed_controls 40 0 3 2 5 30 35 35 37 35 0 0 0 0 0 10 6
+matched omitted controls pairs max_reuse selected_rate control_rate
+6 1 22 38 2 5/6 7/9

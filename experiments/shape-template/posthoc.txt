@@ -1,0 +1,47 @@
+POST HOC (after the frozen verdict; nothing here decides)
+
+1. H1: gain by click k (bits summed over opportunities / codas; coda-weighted)
+   k=3: opps   2888 ends     32 R2 0.0989 T 0.0938 gain +0.0051
+   k=4: opps   2856 ends    333 R2 0.4310 T 0.3238 gain +0.1071
+   k=5: opps   2523 ends   1910 R2 0.6622 T 0.4907 gain +0.1714
+   k=6: opps    613 ends    131 R2 0.1982 T 0.1029 gain +0.0953
+   k=7: opps    482 ends    237 R2 0.1352 T 0.1618 gain -0.0266
+   k=8: opps    245 ends    116 R2 0.0886 T 0.0791 gain +0.0095
+   k=9: opps    129 ends     85 R2 0.0490 T 0.0424 gain +0.0066
+
+2. H1 gain by final CodaType label (coda-weighted, types with >= 40 codas)
+   1+1+3    codas   722 mean gain +0.1516 share of total +0.103
+   5R1      codas   675 mean gain +0.2901 share of total +0.184
+   5R3      codas   380 mean gain +0.2220 share of total +0.079
+   7D1      codas   149 mean gain +0.3529 share of total +0.049
+   4D       codas   118 mean gain +2.6384 share of total +0.293
+   5R2      codas    93 mean gain +0.0792 share of total +0.007
+   6i       codas    89 mean gain +0.1434 share of total +0.012
+   8i       codas    79 mean gain +1.2039 share of total +0.089
+   7i       codas    66 mean gain +0.7562 share of total +0.047
+   9i       codas    63 mean gain +1.4734 share of total +0.087
+   4R1      codas    59 mean gain +0.1161 share of total +0.006
+   4R2      codas    58 mean gain -1.1388 share of total -0.062
+   1+32     codas    56 mean gain -0.6822 share of total -0.036
+   1+31     codas    42 mean gain -2.5423 share of total -0.100
+   6R       codas    42 mean gain -0.4042 share of total -0.016
+   2+3      codas    40 mean gain +0.3095 share of total +0.012
+
+1. H2: gain by click k (bits summed over opportunities / codas; coda-weighted)
+   k=3: opps  23429 ends   3989 R2 1.2648 T 1.3654 gain -0.1006
+   k=4: opps  19440 ends   3449 R2 0.6253 T 0.6961 gain -0.0708
+   k=5: opps  15991 ends   7005 R2 0.9255 T 0.9831 gain -0.0576
+   k=6: opps   8986 ends   3157 R2 0.4115 T 0.3606 gain +0.0509
+   k=7: opps   5829 ends   2371 R2 0.2665 T 0.2521 gain +0.0143
+   k=8: opps   3458 ends   2061 R2 0.1546 T 0.1565 gain -0.0019
+   k=9: opps   1397 ends    933 R2 0.0670 T 0.0588 gain +0.0081
+
+3. H2 recalibrated (weights refitted on S02, leave one year out; features built on Dominica)
+   [date] clusters 256 R2' 2.65838 T' 2.65952 gain -0.00114 (-0.04%) 95% -0.01034 to +0.00838 won/lost 134/122
+   [year] clusters 26 R2' 2.57814 T' 2.58550 gain -0.00736 (-0.29%) 95% -0.02783 to +0.01122 won/lost 14/12
+
+4. H2 with a PACIFIC template: pool = S02 codas of other years (leave own year out, K=50);
+   R2 and T weights refitted leave one year out. Training rows' template values may use
+   neighbours from the held-out year (small leak into the weights only).
+   [date] clusters 256 R2' 2.65838 T' 2.36764 gain +0.29074 (+10.94%) 95% +0.21989 to +0.36106 won/lost 190/66
+   [year] clusters 26 R2' 2.57814 T' 2.30666 gain +0.27148 (+10.53%) 95% +0.09156 to +0.43759 won/lost 20/6

@@ -1,0 +1,94 @@
+S01 rows 3840 edges 462 excluded [('competing', 21), ('gaps', 43), ('roles', 220), ('shared/partial', 15), ('short', 6), ('tiny', 3)]
+Directed 154
+S19A rows 3933 edges 461 excluded [('competing', 20), ('gaps', 42), ('roles', 214), ('shared/partial', 16), ('short', 6), ('tiny', 11)]
+Directed 152
+shift_ticks 0 pitch True reverse False
+rejected [('deep', 58), ('followup', 4), ('overlap', 6), ('pitch', 9), ('prior', 69), ('speed', 2)]
+kept 4 fast 1 starts 0
+A_line B_line A B tempo prior outcome
+rows 1336 1477 078a 078c fast 0 0
+rows 2123 2408 090a 090b slow 0 0
+rows 2146 2434 090a 090b slow 0 0
+rows 2176 2463 090a 090b slow 0 0
+direction eligible_before_motion_F_S retained_F_S
+078a 078c 1 0 1 0
+078c 078a 0 3 0 0
+090a 090b 15 42 0 3
+090b 090a 9 4 0 0
+091a 091b 24 0 0 0
+091b 091a 24 0 0 0
+119a 119b 0 6 0 0
+119b 119a 0 15 0 0
+133a 133b 0 9 0 0
+pairs 0 paired_dates 0 dates_with_starts 0
+insufficient support; no Brier score
+shift_ticks -10 pitch True reverse False
+rejected [('deep', 59), ('followup', 4), ('overlap', 5), ('pitch', 10), ('prior', 69), ('speed', 1)]
+kept 4 fast 1 starts 0
+A_line B_line A B tempo prior outcome
+rows 1336 1477 078a 078c fast 0 0
+rows 2123 2408 090a 090b slow 0 0
+rows 2148 2436 090a 090b slow 0 0
+rows 2176 2463 090a 090b slow 0 0
+pairs 0 paired_dates 0 dates_with_starts 0
+insufficient support; no Brier score
+shift_ticks 10 pitch True reverse False
+rejected [('deep', 57), ('followup', 4), ('overlap', 6), ('pitch', 10), ('prior', 69), ('speed', 2)]
+kept 4 fast 1 starts 0
+A_line B_line A B tempo prior outcome
+rows 1336 1477 078a 078c fast 0 0
+rows 2122 2407 090a 090b slow 0 0
+rows 2146 2434 090a 090b slow 0 0
+rows 2176 2463 090a 090b slow 0 0
+pairs 0 paired_dates 0 dates_with_starts 0
+insufficient support; no Brier score
+shift_ticks 0 pitch False reverse False
+rejected [('deep', 58), ('followup', 4), ('overlap', 12), ('prior', 69), ('speed', 2)]
+kept 7 fast 1 starts 0
+A_line B_line A B tempo prior outcome
+rows 1336 1477 078a 078c fast 0 0
+rows 1474 1333 078c 078a slow 0 0
+rows 3631 3537 119b 119a slow 0 0
+rows 2123 2408 090a 090b slow 0 0
+rows 2145 2433 090a 090b slow 0 0
+rows 2176 2463 090a 090b slow 0 0
+rows 2222 2509 090a 090b slow 0 0
+pairs 0 paired_dates 0 dates_with_starts 0
+insufficient support; no Brier score
+shift_ticks 0 pitch True reverse True
+rejected [('deep', 62), ('overlap', 7), ('pitch', 9), ('prior', 69), ('speed', 2)]
+kept 3 fast 1 starts 0
+A_line B_line A B tempo prior outcome
+rows 1477 1336 078c 078a fast 0 0
+rows 2413 2128 090b 090a slow 0 0
+rows 2508 2221 090b 090a slow 0 0
+pairs 0 paired_dates 0 dates_with_starts 0
+insufficient support; no Brier score
+same A and B first/fifth ticks and tempos 4
+all pressure windows and eligible ticks 406 680889
+view rows prefixes fast slow ticks new lost hits
+S01 1543 1515 56 281 331 0 0 0
+S19A 1527 1498 52 278 324 0 7 0
+S81A 1535 1498 52 278 324 0 7 0
+S82R 1535 1498 52 278 324 0 7 0
+any listed click: distinct ticks, eligible, hits 7334 1843 0
+nearest gap, tag, mark (0.1 s) 319 090b 321691
+observed links inside +1 s 154 of 154
+role_1 unlinked pad_s lines projections eligible with_hit ticks hit_ticks spaced_hits
+0 0 1 1515 1766 478 0 7630 0 0
+0 0 60 1515 1766 780 33 37749 1438 8
+minimum extra ticks, A line, B, unexpanded range 318 2294 090b 321690 321693
+0 1 1 651 853 325 0 5230 0 0
+0 1 60 651 853 348 1 22148 23 1
+minimum extra ticks, A line, B, unexpanded range 578 1470 078c 70095 70096
+1 0 1 528 625 171 0 3824 0 0
+1 0 60 528 625 253 15 27882 519 4
+minimum extra ticks, A line, B, unexpanded range 383 3479 119b 25721 25722
+1 1 1 217 304 125 0 2806 0 0
+1 1 60 217 304 137 1 17707 23 1
+minimum extra ticks, A line, B, unexpanded range 578 1470 078c 70095 70096
+S429C distinct before cuts [('078a', 33511), ('078b', 12204), ('078c', 11767), ('090a', 28071), ('090b', 25531), ('091a', 2817), ('091b', 24453), ('119a', 34648), ('119b', 23139), ('133a', 29543), ('133b', 0)]
+excluded [('cut 091a', 24), ('no list 133b', 9)]
+tested bracketed individual five minus10 plus10 anchor aligned injected
+all 121 85 0 0 0 0 2 0 121
+retained 4 3 0 0 0 0 0 0 4

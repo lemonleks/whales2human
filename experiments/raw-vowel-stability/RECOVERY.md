@@ -1,0 +1,16 @@
+# Recovery record (2 January 2027)
+
+The first run was completed and independently reproduced before the local cloud workspace reset. The original workspace and commits are no longer available. Prior observed base: `9929470a7f0d18a3eb11a462065125112b5bfb1c` (tree `93b61152863388f09ab4dd0ba0d2d4d07d068b26`). The first plan and implementation were read and their contents retained by the independent reviewer before reset. We restored the text (including whitespace) and rebuilt the original public WAV manifest from the pinned HF LFS metadata. The recovered Git trees exactly match the previously observed trees:
+
+| Original local commit (reported before reset) | Tree (reproduced exactly) | Contents |
+|---|---|---|
+| `3f7e0cf0858e351fcf7609edca11091754b34906` | `c889c582499d9356e18b78cb581656527aed14c1` | Frozen plan |
+| `c09a2574bdd74faa27cef43ec30dc6321af427ad` | `8e591e6f4ed381ed42b6937ed84943fb00820e23` | Frozen plan, scoring program and fixed 200-WAV manifest |
+
+Our new commits were created **after** the original scores were known, not new prospective registration; their commit IDs and timestamps differ from the originals. The original reported final HEAD was `2df12dcfb5191f8c35e7025475bb55838644db2d`, tree `bb75a88aec3bd36106c99e1a315ef293537f163c`; we do not claim to have restored that final tree or the original patch. The plan and scorer/inventory trees are exact, verified by the hash comparison, not approximate code recreations. The acquisition helper and the independently implemented checker have been recreated from the pinned specifications; the report and repository ledger are reconstructed, with explicit provenance here. The original outcome was INCONCLUSIVE, on the one already examined recorder day, and the known outcome is not fresh validation. No original source labels or waveforms are retained in the published files. No decision or threshold may be adjusted in this replay.
+
+The independent reviewer also added `independent_compare.py` after the first result was known and before this rerun's scoring: it checks each clip/ordinal decision and sample timing against the primary local replay, not thresholds. This is post-result verification of arithmetic and reproducibility, not a held-out test.
+
+The reconstructed rerun acquired 204/204 pinned files. The exact scorer ran twice; aggregate `results.json`, local eligibility and local replay all matched byte-for-byte between those two executions, and all retained original aggregate metrics matched. The independent comparison passed 200/200 exclusion decisions and 136/136 record comparisons (680 spectral and 544 flip decisions, truth, baseline, sample timings and peak/mark indices; RMS within tolerance), all 25 padded components, and synthetic truth checks. Aggregate result digest `c9604a2d2a5102b38a807e707cc1639f80cf9450aa73dfe9d3ddac3518131a57`. The result stays INCONCLUSIVE. The original lost first run is not claimed to be byte-identical beyond the verified plan/implementation trees and preserved metrics.
+
+The final working-tree plan has only trailing whitespace removed, and the manifest CRLF lines converted to LF, as in the original final cleanup. The earlier exact recovered Git trees remain preserved in the first two commits.

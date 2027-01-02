@@ -1,0 +1,35 @@
+# ADEON cross-label detector-error co-occurrence — plan
+
+## Question and closest work
+
+On the ADEON development worksheet hours already selected by #1857, are sperm-whale detector errors unusually aligned with fin-whale detector errors, and does matching the deployment and time strata account for that alignment? This is a measurement-condition audit. The worksheet validation labels are comparators, not perfect truth; no result will establish animal co-occurrence, synchrony, communication, or biological replication.
+
+The closest result is #2008 / T-1857's within-sperm-whale automated-versus-validated day/night and quarter audit, whose intended cell contrasts were not estimable because validated sperm positives were sparse. This plan uses exactly its eligible hours and exclusion rules, but asks a distinct cross-label error question. #1524's selection of hours based on sperm-whale presence and incomplete hourly recording is a rival limitation.
+
+## Data and eligibility
+
+Use SADEONP's four hourly presence worksheets (Figshare v2, CC BY 4.0), exactly #2008's source files and row selection. Verify SHA-256: `ADEON3_2018-11_BLE.csv` `ee4af8fe2342b33f6733c93ab237b010f13b383f0c2536c98e1be0f8406bf047`; `ADEON3_2018-11_SAV.csv` `2438cd0d5dc01a4fbdef7e58c6b16d791b74154054eba10f66af5e5477525960`; `ADEON4_2019-10_BLE.csv` `11893f45ba8ba0ec2cb4c26a64c42cb54bdd54c6e99dca7479f9af1765f86a6b`; `ADEON4_2019-10_SAV.csv` `716fd2f324ddbe43481a3026cd37177801e7cda9cace84f4db3664a7148b544b`. Use #1857's frozen `experiments/adeon-trains/dates.csv` at `c40e0cf23139af78eca6f34fe0b5c036086f491b`, SHA-256 `ccdeff6202496391d4bf63a02b21dca0a54322ca935405f9e9f64faebf9cbeb6`.
+
+Retain only `part=dev` site-dates. Exclude all `held` and `marked` groups and any dev site-date within two calendar days of any held date, across either site. Join worksheet rows by site and calendar date in `Time(UTC)`; floor UTC to the hour. Remove every source row for a duplicated site/UTC-hour key, without selecting a preferred deployment copy. The frozen #2008 inventory is 1,704 rows before duplicate removal, 192 duplicated keys (384 rows removed), then 1,320 unique rows across 55 site-dates and 53 date clusters. Preserve #2008's inferential split: BLE is confirmatory; SAV is descriptive only. No holdout or other date is eligible.
+
+## Measure and comparison
+
+For each retained BLE hour with nonblank automated and validated values for both species, define `E_SW = 1` if `AutomatedSpermWhale != ValidatedSpermWhale`, otherwise 0; define `E_FIN` analogously for `AutomatedFinWhale` and `ValidatedFinWhale`. A literal 0 is negative; blank/missing is unknown and excluded from paired analysis with counts reported. Unit is one unique site/UTC-hour; all rows from a calendar date stay together for uncertainty. The fin-whale pair is the only adjacent-species comparator; no fallback species or new selection is allowed.
+
+Primary statistic is the excess joint-error probability after time/deployment matching: `D_cond = P(E_SW=1 and E_FIN=1) - sum_s(w_s * p_SW,s * p_FIN,s)`, where strata `s` are ADEON3/4 × UTC calendar quarter × local day/night; `w_s` is each stratum's share of paired rows, and `p` values are stratum error proportions. Also report unstratified excess `D_raw = P(both errors) - P(E_SW=1)*P(E_FIN=1)` and attenuation `A = D_raw - D_cond`. Positive `D_raw` with materially smaller `D_cond` is compatible with deployment/time conditions accounting for shared errors; positive `D_cond` indicates residual co-error not explained by these strata. These are descriptive error associations only.
+
+A BLE deployment × quarter × day/night stratum is supported only with at least 10 paired hours, at least 10 errors and 10 agreements for each species, and at least five contributing calendar dates. Do not pool unsupported strata. The primary result is not estimable unless each ADEON deployment has at least two supported quarters represented in both day and night, and both deployments together have at least eight supported strata. Report every cell, confusion counts and missing/excluded rows. No fallback sample, species, boundary, or coarser grouping is permitted.
+
+## Uncertainty, failure and verification
+
+Resample BLE calendar-date clusters with replacement, retaining all rows on each selected date, for 10,000 bootstrap draws (seed `20261223`). Report percentile 95% intervals for `D_raw`, `D_cond`, and `A`. A material shared-strata explanation requires `D_raw >= 0.02`, `A >= 0.02`, and the interval for `A` excluding zero. A material attenuation is ruled out only when the whole 95% interval for `A` lies within `[-0.02, +0.02]`; otherwise report inconclusive. Unsupported cells or insufficient complete paired rows yield a negative feasibility result, not an alternate analysis. Do not tune thresholds.
+
+Planned replay after a Draft exists: `python3 -I experiments/adeon_detector_error_cooccurrence.py --inputs "$ADEON_META" --dates "$ADEON_META/dates.csv"`. It will recheck the five hashes, date selection, duplicate-key exclusions and per-cell support, then emit aggregate confusion counts and bootstrap results only. A separate standard-library checker will independently reconstruct eligibility and the three statistics from the original worksheet columns and compare the outputs. No worksheet rows will be committed or redistributed. Until a real Draft PR is confirmed, this commit fixes only the plan; outcomes are not opened.
+
+Pre-score input clarification. Place the dates.csv file from #1857 (commit c40e0cf23139af78eca6f34fe0b5c036086f491b, path experiments/adeon-trains/dates.csv) alongside the four external worksheets. The file is outside this checkout. Verify its checksum before use.
+
+## 2026-12-24 · Correction after owner review
+
+The [owner review](https://github.com/DenisSergeevitch/whales2human/pull/2039#pullrequestreview-6490013329) identified a misreading of the worksheet comparator. As in the [#2008 correction](https://github.com/DenisSergeevitch/whales2human/pull/2008#pullrequestreview-6488980391), a validated value of 1 records a validated mark. A literal 0 means no mark and leaves manual-review coverage unknown. The binary comparisons above are worksheet label mismatches and agreements. They do not classify detector errors or establish checked absences. The numeric rules and the selected development hours are unchanged.
+
+The [#2008 cell inventory](https://github.com/SeiOkami/whales2human/blob/3de4bac3c252484950c77c0dfca144c87fd7b0db/experiments/adeon-presence-concordance.json) was available before this plan. Its sperm-whale mismatch margins allow at most four cells to reach ten mismatches, one quarter per deployment with both periods represented. The required minimum was eight supported cells, with two quarters per deployment. That pre-existing bound made the original development-hour comparison infeasible even before checking fin-whale marks. The later full BLE worksheet inventory describes available marks only and does not add hours to the frozen cohort.

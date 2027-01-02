@@ -102,6 +102,8 @@ The review raised three choices: the collision reading, the rarity counting and 
 
 With all 22 files, both rarity versions are identical, because every development date now has a retained case. No row passes all four criteria under the frozen seed. The closest rows are the whole-mark readings on the 15 original files (93–94.5% of placebo runs). The reviewer, with a different random draw, put the mark reading at or above 95% and called it a pass. Under the plan's seed it is not. Even so, those rows rest on 38–44 later cases on three dates and exclude the newly available files. On every configuration that includes them, the pooled gain is at most +0.0005 and beats at most 61% of placebo runs.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):* with the [drifting posture put right](../../experiments/posture-audit/README.md#same-verdict-but-a-sentence-no-longer-holds) two rows of this table just pass all four criteria (95.0% and 96.0% of placebo runs), both with only 15 sensor files. The planned row still fails: rarity raises the error by .0182 instead of .0082. The two gains of +.00049 become −.01385 and −.01397, and the gain without 2016-05-12 is −.0028, not +.0064.
+
 ## Rivals and sensitivity
 
 All on the primary configuration unless stated.

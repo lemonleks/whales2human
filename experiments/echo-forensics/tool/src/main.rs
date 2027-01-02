@@ -1,4 +1,4 @@
-use echo_forensics::{head, call, count, ear, gate, mark, model, reflect, ship, signal, track, water};
+use echo_forensics::{head, call, count, ear, gate, mark, model, place, reflect, ship, signal, track, water};
 use rayon::prelude::*;
 use std::io::{BufRead, Write};
 type Res<T> = Result<T, Box<dyn std::error::Error>>;
@@ -7,6 +7,9 @@ const HELP: &str = "echo-forensics check [from=MS upto=MS lo=HZ hi=HZ draws=N] <
 echo-forensics mark SOUND [lo=HZ hi=HZ] < 'id t1 t2 ...'   which clicks of a group are only echoes of an earlier click? Then what chance marks. Look before naming a rhythm
 echo-forensics ear SOUND [SOUND ...] depth=M [height=M height_err=M fast=M_S slow=M_S ask=N least=MIN clicks=1]
                                                           a microphone near the seabed, minutes long: every whale with its distance, depth, up or down and head pulse. depth: of the microphone
+echo-forensics calibrate water=FILE|speed=M_S [predict=1] < rows: [seconds] source_m target_m range_m [return_depth_m return_range_m]. Omit seconds for prediction.
+echo-forensics place MICS seabed=FILE speed=M_S [from=S to=S clicks=FILE found=FILE half=M areas=FILE]
+                                                          THREE microphones over a known seabed: where was each clicking whale? Finds and sorts the clicks itself. MICS: rows 'name second x y depth sound-file[,second-channel]', more rows per name if it drifts. seabed: rows 'x y depth', even grid. Metres; one clock. Always runs the control
 echo-forensics clicks SOUND [lo hi min_dB]            t,level,sharp for every click
 echo-forensics size SOUND < rows of click times          one line of 200 values (0 to 20 ms) for each row
 echo-forensics count [key=value ...] < 'id t level' rows  id, whales at once, rows, delays
@@ -16,6 +19,7 @@ echo-forensics paths DELAY_MS WATER HEIGHT [SPEED FAR]    what one echo delay ca
 echo-forensics locate LINE_MS BOUNCE_MS WATER HEIGHT [SPEED]  depth and range from a line and the short seabed bounce
 echo-forensics track depth=M [seabed=FILE] [water=FILE | speed=M_S] [far=M] [height=LO-HI] [late=CHANCE] [shared=SHARE] < 't line_ms bounce_ms [angle=DEG:ERR] [echo_angle=DEG:ERR] [range=M:ERR] [depth=M:ERR]'
                                                           where the whale can have been (- = not known). depth: of the microphone's seabed. seabed: rows of distance and depths by direction. water: rows of depth and speed of sound
+echo-forensics ipi SOUND < 'id t1 t2 ...'                  check pulse spacing against the envelope, halves and shifted controls. 12 usable clicks, 48–384 kHz
 echo-forensics head SOUND < 'id t1 t2 ...'                 has a group of 6 or more hunting clicks a second pulse at one delay, 2.5 to 9.5 ms: the head of a large whale, and a length as a hint
 echo-forensics tag [water=FILE | speed=M_S] < delays ms     depth of a recorder that rides on the CALLING whale. If another whale calls it is only a least depth for both whales
 echo-forensics call SOUND [from=MS upto=MS lo=HZ hi=HZ draws=N shift=S curve=1 steady=1] < 'id t1 t2 ...'  id p delay_ms strength_db limit_db click_db: has this call an echo of its own? shift = control: look away from the call
@@ -128,6 +132,40 @@ fn main() -> Res<()> {
     let num = |i: usize, d: f64| a.get(i).and_then(|v| v.parse().ok()).unwrap_or(d);
     let mut out = std::io::BufWriter::new(std::io::stdout().lock());
     match a.first().map(|s| s.as_str()) {
+        Some("calibrate") => {
+            use echo_forensics::calibration::{fit, Path};
+            let o = options(&a[1..])?;
+            known(&o, &["speed", "water", "predict"])?;
+            if o.contains_key("water") == o.contains_key("speed") {
+                return Err("give exactly one of water=FILE or speed=M_S".into());
+            }
+            let water = profile(&o)?;
+            if water.0.iter().any(|(_, v)| !(1350.0..1700.0).contains(v)) {
+                return Err("invalid sound speed".into());
+            }
+            let predict = match o.get("predict").map(String::as_str) {
+                Some("1") => true, None | Some("0") => false, _ => return Err("use predict=0 or 1".into())
+            };
+            let mut rows = Vec::new();
+            for (i, line) in std::io::stdin().lock().lines().enumerate() {
+                let line = line?;
+                let line = line.split('#').next().unwrap().trim();
+                if line.is_empty() { continue; }
+                let v = line.split_whitespace().map(str::parse::<f64>).collect::<Result<Vec<_>, _>>()
+                    .map_err(|_| format!("invalid number on line {}", i+1))?;
+                let path = Path::parse(&v[usize::from(!predict)..]).map_err(|e| format!("line {}: {e}", i+1))?;
+                rows.push((path, v[0]));
+            }
+            if rows.is_empty() { return Err("no transmission rows".into()); }
+            if predict {
+                let times = rows.par_iter().map(|(p, _)| p.seconds(&water)).collect::<Result<Vec<_>,_>>()?;
+                for t in times { writeln!(out, "{t:.12}")?; }
+            } else {
+                let (fitted, scale, mad) = fit(&water, &rows)?;
+                eprintln!("{} shots, speed factor {scale:.9}, median absolute deviation {mad:.9}. Validate on later shots before use.",rows.len());
+                for (z, v) in fitted.0 { writeln!(out, "{z} {v:.9}")?; }
+            }
+        }
         Some("clicks") if a.len() > 1 => {
             let (fs, x) = read(&a[1])?;
             let (lo, hi, min) = (num(2, 1800.0), num(3, 4800.0), num(4, 11.0));
@@ -136,6 +174,19 @@ fn main() -> Res<()> {
                 signal::clicks(&x[u..v], fs, lo, hi, min, 0.02).into_iter().map(|c| signal::Click { t: c.t + off, ..c }).filter(|c| c.t >= s as f64 / fs && c.t < e as f64 / fs).collect()
             }).collect();
             for c in r.iter().flatten() { writeln!(out, "{:.4},{:.2},{:.3}", c.t, c.level, c.sharp)?; }
+        }
+        Some("ipi") => {
+            if a.len()!=2 { return Err("use ipi SOUND < groups.txt".into()); }
+            let (fs,x) = read(&a[1])?;
+            writeln!(out,"# id usable result | diagnostic ms: ensemble envelope odd even earlier later. Candidate spacing only. No length or species inference.")?;
+            for (id, times) in named()? {
+                let v=echo_forensics::ipi::verify(&x,fs,&times).map_err(|e|format!("{id}: {e}"))?;
+                write!(out,"{id} {} {} |",v.used,v.reason)?;
+                for d in v.ms {
+                    if d.is_finite() {write!(out," {d:.5}")?;} else {write!(out," -")?;}
+                }
+                writeln!(out)?;
+            }
         }
         Some("head") if a.len() > 1 => {
             let (fs, x) = read(&a[1])?;
@@ -225,6 +276,84 @@ fn main() -> Res<()> {
             for (n, late) in [("surface", false), ("seabed then surface", true)] {
                 let r = reflect::locate(num(1, 0.0) / 1e3, num(2, 0.0) / 1e3, num(3, 0.0), num(4, 10.0), num(5, 1490.0), late);
                 writeln!(out, "if the line is {n}: {}", if r.is_empty() { "no place fits".into() } else { r.iter().map(|q| format!("{:.0} m deep, {:.0} m away", q.0, q.1)).collect::<Vec<_>>().join(" or ") })?;
+            }
+        }
+        Some("place") if a.len() > 1 => {
+            let o = options(&a[2..])?;
+            known(&o, &["seabed", "speed", "from", "to", "clicks", "half", "areas", "found"])?;
+            let f = |k: &str, d: f64| -> Res<f64> { Ok(o.get(k).map(|v| v.parse()).transpose()?.unwrap_or(d)) };
+            let (Some(sea), Some(_)) = (o.get("seabed"), o.get("speed")) else { return Err("place needs seabed=FILE and speed=M_S (the speed of sound there; tested at 1472)".into()) };
+            let s = place::Set { speed: f("speed", 0.0)?, half: (f("half", 2000.0)? / 100.0).round().max(5.0) * 100.0, ..Default::default() };
+            let mut r = vec![];
+            for l in std::fs::read_to_string(sea)?.lines() { let v: Vec<f64> = l.split_whitespace().map(|v| v.parse()).collect::<Result<_, _>>().map_err(|_| format!("bad seabed row: {l}"))?; if v.len() == 3 { r.push([v[0], v[1], v[2]]); } }
+            let map = place::Map::rows(&r)?;
+            let mut m: Vec<(String, String, f64, Vec<(f64, f64, f64)>)> = vec![];
+            for l in std::fs::read_to_string(&a[1])?.lines() {
+                let w: Vec<&str> = l.split_whitespace().collect();
+                if w.is_empty() || w[0].starts_with('#') { continue; }
+                if w.len() != 6 { return Err(format!("a microphone row is 'name second x y depth sound-file', got: {l}").into()); }
+                let v: Vec<f64> = w[1..5].iter().map(|v| v.parse()).collect::<Result<_, _>>().map_err(|_| format!("bad microphone row: {l}"))?;
+                match m.iter_mut().find(|q| q.0 == w[0]) { Some(q) => q.3.push((v[0], v[1], v[2])), None => m.push((w[0].into(), w[5].into(), v[3], vec![(v[0], v[1], v[2])])) }
+            }
+            if m.len() != 3 { return Err(format!("{} microphones: give exactly three. One or two cannot place a whale (two leave a mirror place on the other side). With four, leave one out and compare its answer: that is the best check there is", m.len()).into()); }
+            let (from, to) = (f("from", 0.0)?, f("to", f64::INFINITY)?);
+            let (mut mics, mut rate) = (vec![], 0.0);
+            for q in &mut m {
+                q.3.sort_by(|a, b| a.0.total_cmp(&b.0));
+                let mut p = vec![];
+                for c in q.1.split(',') {
+                    let (fs, x) = if to.is_finite() || from > 0.0 { let (fs, mut v) = stretches(c, &[(from, to.min(1e7))])?; (fs, v.remove(0).x) } else { read(c)? };
+                    if fs < 48_000.0 { return Err(format!("{c}: {fs} samples a second; the method uses 3 to 20 kHz and needs 48,000 or more").into()); }
+                    if rate == 0.0 { rate = fs; } else if rate != fs { return Err("all sounds must have the same sample rate".into()); }
+                    if !p.is_empty() && p.len() != x.len() { return Err(format!("{c}: the channels of one microphone have different lengths").into()); }
+                    place::add_power(&mut p, &x, fs, &s);
+                }
+                mics.push(place::Mic { way: q.3.iter().map(|w| (w.0 - from, w.1, w.2)).collect(), depth: q.2, power: p });
+            }
+            let mics: [place::Mic; 3] = mics.try_into().map_err(|_| "three microphones")?;
+            let sec = mics.iter().map(|q| q.power.len()).min().unwrap() as f64 / rate;
+            let at = |t: f64| -> (f64, f64) { let p = mics.iter().map(|q| q.at(t)).collect::<Vec<_>>(); (p.iter().map(|v| v.0).sum::<f64>() / 3.0, p.iter().map(|v| v.1).sum::<f64>() / 3.0) };
+            let mid = at(sec / 2.0);
+            let mut g: Vec<(String, f64, Vec<[f64; 3]>)> = vec![];
+            if let Some(c) = o.get("clicks") {
+                for l in std::fs::read_to_string(c)?.lines() {
+                    let w: Vec<&str> = l.split_whitespace().collect(); if w.is_empty() { continue; }
+                    if w.len() != 4 { return Err(format!("a click row is 'id t1 t2 t3', in the order of the microphones, got: {l}").into()); }
+                    let v: Vec<f64> = w[1..].iter().map(|v| v.parse::<f64>().map(|t| t - from)).collect::<Result<_, _>>().map_err(|_| format!("bad click row: {l}"))?;
+                    match g.iter_mut().find(|q| q.0 == w[0]) { Some(q) => q.2.push([v[0], v[1], v[2]]), None => g.push((w[0].into(), 0.0, vec![[v[0], v[1], v[2]]])) }
+                }
+                for q in &mut g { q.1 = signal::median(&mut q.2.iter().map(|v| v[0]).collect::<Vec<_>>()); }
+            } else {
+                let c: Vec<Vec<place::Click>> = mics.iter().map(|q| place::clicks(&q.power, rate)).collect();
+                let w: Vec<f64> = (0..(sec / s.every) as usize).map(|k| k as f64 * s.every).collect();
+                let v: Vec<Vec<Vec<[f64; 3]>>> = w.par_iter().map(|&t| {
+                    let x = [0, 1, 2].map(|k: usize| c[k].iter().filter(|q| q.t >= t && q.t < t + s.every + 1.0).copied().collect::<Vec<_>>());
+                    let b = [0, 1, 2].map(|k: usize| { let p = mics[k].at(t + s.every / 2.0); (p.0, p.1, mics[k].depth) });
+                    place::sort(x, &b, &s)
+                }).collect();
+                for (t, v) in w.iter().zip(v) { for (k, c) in v.into_iter().enumerate() { g.push((format!("{:.0}.{}", t + from, k + 1), t + s.every / 2.0, c)); } }
+            }
+            if let Some(p) = o.get("found") { let mut f = std::io::BufWriter::new(std::fs::File::create(p)?); for q in &g { for t in &q.2 { writeln!(f, "{} {:.5} {:.5} {:.5}", q.0, t[0] + from, t[1] + from, t[2] + from)?; } } }
+            let v = place::whales(&g.iter().map(|q| (q.1, q.2.clone())).collect::<Vec<_>>(), &mics, rate, &map, mid, &s);
+            writeln!(out, "# {} groups of clicks; searched {:.0} m each way from x {:.0} y {:.0}", g.len(), s.half, mid.0, mid.1)?;
+            let (mut off, mut dry, mut all) = (0, 0, 0);
+            let k = (s.half / 100.0) as i64;
+            for i in -k..=k { for j in -k..=k { let (x, y) = (mid.0 + 100.0 * i as f64, mid.1 + 100.0 * j as f64); all += 1; if !map.inside(x, y) { off += 1 } else if map.at(x, y) <= 0.0 { dry += 1 } } }
+            if off * 100 > all { writeln!(out, "# CAUTION: {:.0}% of the searched square lies off the seabed map. No whale can be placed there, and one that is there gets a WRONG place inside the map. Give a larger map or a smaller half=", 100.0 * off as f64 / all as f64)?; }
+            if dry * 100 > all { writeln!(out, "# {:.0}% of the searched square is land or has no depth in the map", 100.0 * dry as f64 / all as f64)?; }
+            writeln!(out, "# id second clicks | x y area_km2 (with echoes) | x y (arrival times alone) | x y (control: sound before the clicks) | note")?;
+            writeln!(out, "# Supplied clicks only, one Norwegian fjord system (11 Jan 2024 / 29 Dec 2023), tracks weighted equally. Within 200 m of the four-buoy reference on a 5 m grid:")?;
+            writeln!(out, "# Rust with echoes 93/98%, arrivals alone 65/80%. Python with echoes 97/98%, arrivals alone 65/81%. Automatic sorting accuracy remains unverified.")?;
+            writeln!(out, "# area_km2 covers 90% of Rust model mass. Exact-cell coverage of 99/83% was measured for Python only. No depth estimate. Multiple rows may describe one whale.")?;
+            let mut areas = o.get("areas").map(|p| std::fs::File::create(p).map(std::io::BufWriter::new)).transpose()?;
+            let n = (2.0 * s.half / s.step).round() as usize + 1;
+            for (q, w) in g.iter().zip(&v) {
+                let Some(w) = w else { writeln!(out, "{} {:.0} {} | - - - | - - | - - | no answer: fewer than 8 usable clicks at a microphone or no valid position on the seabed grid", q.0, q.1 + from, q.2.len())?; continue };
+                let (e, l, c) = (w.echoes, w.alone, w.control);
+                let far = |a: place::Spot, b: place::Spot| (a.x - b.x).hypot(a.y - b.y);
+                let note = if e.edge { "EDGE: the whale may be outside, raise half=" } else if far(e, l) < 200.0 { "echoes agree with the arrival times" } else if far(e, c) < 200.0 { "careful: the control moves the place just as far" } else { "echoes move the place" };
+                writeln!(out, "{} {:.0} {} | {:.0} {:.0} {:.3} | {:.0} {:.0} | {:.0} {:.0} | {}", q.0, w.t + from, w.clicks, e.x, e.y, e.area, l.x, l.y, c.x, c.y, note)?;
+                if let Some(f) = &mut areas { for (i, p) in w.map.iter().enumerate().filter(|v| *v.1 > 0.0) { writeln!(f, "{} {:.0} {:.0} {:.6}", q.0, mid.0 - s.half + s.step * (i / n) as f64, mid.1 - s.half + s.step * (i % n) as f64, p)?; } }
             }
         }
         Some("ship") if a.len() > 1 => {
@@ -318,7 +447,7 @@ fn main() -> Res<()> {
             for p in &f { let (r, y) = read(p)?; if fs > 0.0 && r != fs { return Err("the sounds have different sampling rates".into()); } fs = r; x.extend(y); }
             if fs < 16000.0 { return Err("ear needs 16,000 samples a second or more".into()); }
             let w = ear::whales(&x, fs, &s);
-            if fs < 40000.0 || s.depth < 1300.0 { writeln!(out, "# CAUTION: proven only on microphones 1,360 to 1,690 m deep at 48,000 samples a second. On landers (400 to 870 m, 16,000) the late copy was NOT the seabed: it came at the same time at two heights. Do not use distance and depth")?; }
+            if fs < 40000.0 || s.depth < 1300.0 { writeln!(out, "# CAUTION: proven only on microphones 1,360 to 1,690 m deep at 48,000 samples a second. On landers (400 to 870 m, 16,000) the late copies as a group did not follow the seabed when the height changed; why is open. Do not use distance and depth")?; }
             writeln!(out, "# m/s down is not proven: 5 of 5 right against a second way (10 asked), but two microphones agreed in only 3 of 5. Length is a hint. Under about 10 degrees above the horizon the seabed copy hides in the click")?;
             writeln!(out, "# whale N score (4 or more = the seabed copy is clear) | m/s down 5% 50% 95% | head pulse ms, strength after click and surface echo, taken off or not, length m by two formulas")?;
             writeln!(out, "# N t surface_ms drift_ms_s copy_ms clicks distance 5% best 95% depth 5% best 95%")?;
@@ -336,6 +465,7 @@ fn main() -> Res<()> {
             let o = options(&a[1..])?;
             known(&o, &["water", "speed"])?;
             let w = profile(&o)?;
+            writeln!(out, "# delay_ms depth_m. The depth of the recorder only if its own whale calls. If another whale may have called: both whales were at least this deep, and a match with one of them does not say whose depth it is")?;
             for l in std::io::stdin().lock().lines() { let l = l?; if l.trim().is_empty() { continue; } let d: f64 = l.trim().parse().map_err(|_| format!("bad delay: {l}"))?; writeln!(out, "{d} {:.1}", w.depth_of(d / 1e3))?; }
         }
         Some("mark") if a.len() > 1 => {
@@ -347,7 +477,7 @@ fn main() -> Res<()> {
             let want: Vec<(f64, f64)> = rows.iter().map(|(_, t)| if t.len() < 3 { (0.0, 0.0) } else { (t[0] - 3.1, t[t.len() - 1] + 3.1) }).collect();
             let (fs, x) = stretches(&a[1], &want)?;
             let r: Vec<_> = rows.par_iter().zip(&x).map(|((_, t), x)| if t.len() < 3 { None } else { mark::group(x, fs, t, lo, hi) }).collect();
-            writeln!(out, "# id clicks that_are_echoes(number:ms after the click it copies) chance(share of 4 moved distances that also mark). Unmarked is not proven to be a click: the rule finds one echo in four")?;
+            writeln!(out, "# id clicks that_are_echoes(number:ms after the click it copies) chance(share of 4 moved distances that also mark). For looking, not for proof: 71 of 87 marks of known origin were echoes, 118 more marks had no known origin. Unmarked is not proven to be a click: the rule finds one echo in four")?;
             let (mut n, mut hit, mut luck) = (0, 0, 0.0);
             for ((id, t), r) in rows.iter().zip(&r) {
                 let Some(r) = r else { writeln!(out, "{id} {} - -", t.len())?; continue };
@@ -422,6 +552,7 @@ fn main() -> Res<()> {
                 v.push((w[0].parse()?, w[1].into(), w[5].parse()?, w[7].parse()?, w[8..].iter().map(|x| x.parse()).collect::<Result<_, _>>()?));
             }
             v.sort_by(|a, b| a.0.total_cmp(&b.0));
+            writeln!(out, "# t id delay_ms share_of_limit p. A delay that grows means going down OR coming nearer; only fast changes (.3 ms/s or more) mostly show depth")?;
             let mut s = 0;
             while s < v.len() {
                 let mut e = s + 1;

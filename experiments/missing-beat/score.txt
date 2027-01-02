@@ -1,0 +1,28 @@
+BLE2018-384 {'files': 1861, 'day': 832, 'company': 526, 'fit': 1, 'kept': 500, 'tracks': 1810, 'slow': 2, 'marks': 673593, 'quartets': 668163, 'flanks': 489679, 'ordinary_unbracketed_20': 55779, 'ordinary_unbracketed_40': 84858, 'ratio': 37613, 'double_unbracketed_40': 6801, 'double_unbracketed_20': 4233}
+BLE 20 degrees
+double dates 29 weeks 19 n left centre right 6554 580 840 555
+excess 4.1578 pp
+95% [3.0383, 6.0590] invalid 0 omit [3.8474, 4.9182]
+ordinary dates 30 weeks 19 n left centre right 74305 6894 7003 6986
+excess 0.0848 pp
+BLE 40 degrees
+double dates 24 weeks 15 n left centre right 3986 325 487 321
+excess 4.1144 pp
+95% [2.6721, 6.7573] invalid 0 omit [3.5900, 5.2871]
+ordinary dates 24 weeks 15 n left centre right 45226 3853 3958 3941
+excess 0.1349 pp
+2022 {'files': 3654, 'day': 375, 'slow': 334, 'fit': 174, 'company': 2421, 'kept': 350, 'tracks': 840, 'marks': 208276, 'quartets': 205756, 'ordinary_unbracketed_20': 57358, 'ordinary_unbracketed_40': 62699, 'flanks': 121201, 'ratio': 4464, 'double_unbracketed_20': 2833, 'double_unbracketed_40': 3159}
+2023 {'files': 3030, 'day': 249, 'company': 2019, 'fit': 119, 'kept': 366, 'tracks': 846, 'slow': 277, 'marks': 202671, 'quartets': 200133, 'ordinary_unbracketed_20': 65329, 'ordinary_unbracketed_40': 70015, 'flanks': 111335, 'ratio': 4551, 'double_unbracketed_20': 2998, 'double_unbracketed_40': 3316}
+2024 {'files': 2695, 'day': 559, 'company': 1553, 'fit': 122, 'kept': 216, 'tracks': 501, 'slow': 245, 'marks': 113625, 'quartets': 112122, 'flanks': 62853, 'ordinary_unbracketed_20': 37526, 'ordinary_unbracketed_40': 39280, 'double_unbracketed_20': 1526, 'double_unbracketed_40': 1613, 'ratio': 2371}
+NEC 20 degrees
+double dates 166 weeks 59 n left centre right 2444 164 375 110
+excess 9.7381 pp
+95% [7.6235, 11.6922] invalid 0 omit [9.2152, 10.1296]
+ordinary dates 178 weeks 63 n left centre right 41222 2906 2879 2746
+excess 0.1286 pp
+NEC 40 degrees
+double dates 138 weeks 55 n left centre right 1713 113 258 69
+excess 9.7490 pp
+95% [7.6789, 11.6312] invalid 0 omit [9.4137, 10.1311]
+ordinary dates 148 weeks 57 n left centre right 29441 2032 2021 1950
+excess 0.1019 pp

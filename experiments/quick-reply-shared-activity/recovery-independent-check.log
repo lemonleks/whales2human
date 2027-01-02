@@ -1,0 +1,17 @@
+all pinned source hashes pass
+independent first-world calculations completed 55
+comparisons 935 mismatch 0
+all rows 26200
+0 global 50 1000 rate 0.05 99% (0.03502507572253244, 0.0709069726905337) accepted/chosen None
+1 global 96 1000 rate 0.096 99% (0.07459836881745233, 0.1227272924245004) accepted/chosen None
+1 matched 59 1000 rate 0.059 99% (0.04255770346910581, 0.08125570397569899) accepted/chosen None
+1 widened 85 1000 rate 0.085 99% (0.0649294153573046, 0.11054125151252307) accepted/chosen None
+2 global 60 1000 rate 0.06 99% (0.04340261647727607, 0.08239760863772193) accepted/chosen None
+2 matched 47 1000 rate 0.047 99% (0.032546191768159684, 0.06742540363432689) accepted/chosen None
+2 widened 45 1000 rate 0.045 99% (0.030903682638183678, 0.06509427742391653) accepted/chosen None
+23 global 192 400 rate 0.48 99% (0.4165084001701381, 0.544144263598415) accepted/chosen 0.9598571792909972
+23 matched 167 400 rate 0.4175 99% (0.3558389307778658, 0.4818533072674159) accepted/chosen 0.9598571792909972
+23 widened 153 400 rate 0.3825 99% (0.32230799575387653, 0.44652640388637327) accepted/chosen 0.9598571792909972
+all row keys, thresholds, guards and count constraints correct
+summary measurements 1650 mismatches 0
+paired invariants verified 314400

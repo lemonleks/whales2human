@@ -1,0 +1,11 @@
+kind day slots chains predecessor-only target-only both affected-edges
+raw 119 0 0 0 0 0 0
+raw 078 0 0 0 0 0 0
+raw 090 4 4 4 3 0 7
+raw 091 2 1 2 2 0 4
+raw 133 0 0 0 0 0 0
+binned 119 0 0 0 0 0 0
+binned 078 0 0 0 0 0 0
+binned 090 4 4 4 3 0 7
+binned 091 2 1 2 2 0 4
+binned 133 0 0 0 0 0 0

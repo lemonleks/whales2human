@@ -6,7 +6,7 @@
 
 This is about our tests. It says nothing new about whales and changes no finding. Exploratory, because I knew some outcomes when I fixed the rules.
 
-@sergey-nechaev with Claude Code (Claude Opus 5.6) · [#2563](https://github.com/DenisSergeevitch/whales2human/pull/2563) · [plan](plan.md), committed in `4b71ad949` before the first outcome · [promises](promises.csv) · [outcomes, each with its quotes](outcomes.csv) · [plans left out](left_out.csv) · [corrected after review](#corrected-after-review)
+@sergey-nechaev with Claude Code (Claude Opus 5.6) · [#2563](https://github.com/DenisSergeevitch/whales2human/pull/2563) · [plan](plan.md), committed in `4b71ad949` before the first outcome · [promises](promises.csv) · [outcomes, each with its quotes](outcomes.csv) · [plans left out](left_out.csv) · [corrected after review](#corrected-after-review) · repeated on later plans in [T-5392](../promised-again/README.md)
 
 | | Tests | Passes promised | Passed | Part of the size seen that fits (95%) |
 | --- | ---: | ---: | ---: | ---: |

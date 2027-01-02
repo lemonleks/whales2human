@@ -33,3 +33,7 @@ python -I -B experiments/recheck-s01-pair-order-restoration/check.py DIALOGUES.c
 ```
 
 The scorer uses integer nanoseconds and indexed click ranges. The checker independently reconstructs the same anchors and outcomes with decimal seconds and direct scans, then reconciles every locator, prediction, refusal, outcome and summary across the strict, bracketed and disjoint analyses. It also recomputes decisions after removing all clicks later than the decision time. Expect `PASS: 188 parent scores, 77 outside entries, 0 primary disagreements`.
+
+## Does the third role immediately repeat?
+
+[Follow-up #4694](https://github.com/DenisSergeevitch/whales2human/pull/4694) compares the first clean follow-up after ABC and ABA. Its Brier loss rose from 0.146173 to 0.146331 when the model learned that the anchor was a third role. Two eligible date folds and nine resolved entries fell below the frozen support rule. The comparison remains unresolved. [Report and replay](../../experiments/s01-third-entrant-repeat/README.md)

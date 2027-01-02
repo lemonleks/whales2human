@@ -47,6 +47,8 @@ The checks on tagging, turning, single pairs, size and currents were chosen afte
 - *Later:* [T-2496](passing-strangers.md) compared strangers with companions in the Gulf of Mexico, by the day and not by the hour. Whales mostly apart before agree too (+0.59, companions +0.86), though the longest of those meetings joined groups that had been near before. Company or place stays undecided there.
 - **A target for sound:** on tags with sound and position, look at the hour in which both whales turn, not at the next one.
 
+- [T-1929 GPS measurement audit](gps-bearing-relative-motion.md) · @SeiOkami · [#5381](https://github.com/DenisSergeevitch/whales2human/pull/5381). Range scaling improved the ranking of relative displacement under the primary position allowance. The gain reversed with a larger allowance. This motivates measuring both range and bearing during a test of relative movement.
+
 ## Limits
 
 - By the day instead of the hour, whales near each other also move alike in six new seasons off the Bahamas, the Azores and in this gulf (+0.55 to +0.97). A seventh, Azores 2023, is too short to judge and may lie below 0. What the next season will show is undecided ([T-2551](next-collection.md)).

@@ -209,9 +209,10 @@ def stdlib_clone_scan(target: Path, against: Path, threshold: float = 0.5, top_k
     for p in candidates:
         try:
             real = p.resolve()
-        except (OSError, RuntimeError):     # links in a ring
+        except (OSError, RuntimeError):     # links in a ring, up to Python 3.12
             continue
-        if real == t_res or not real.is_relative_to(top):       # before reading: a link that leads out is not opened
+        # Before reading: a link that leads out is not opened. One in a ring or to nothing cannot be
+        if real == t_res or not real.is_relative_to(top) or not real.is_file():
             continue
         sh = shingles(_norm_lines(p), 5)
         sim = jaccard(t_sh, sh)

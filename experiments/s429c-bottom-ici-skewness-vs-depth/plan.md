@@ -1,0 +1,22 @@
+    # Frozen Plan: Within-whale bottom-phase depth vs. Bowley skewness of ln(ICI) in S429C
+
+    - **Dataset (reused):** `S429C` (`clall.txt` SHA-256 `266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2`, `ListOfTagsUsed.txt` SHA-256 `4756564011fa6dbadb4ede563cff1a285bfb3eccf4001f0fda25c4308ad58eb6`, 118 listed tags across 7 regions; excludes 32 unlisted sonar-exposed tags). No separate license identified. Local analysis only.
+    - **Earlier looks on `S429C`:** T-2463, T-2465, T-2630, T-3524, T-3619–T-3630, T-4086–T-4090, T-4121–T-4125, T-4163–T-4167. Any positive result is strictly **exploratory on reused data** (not a confirmation).
+    - **Stage & scope:** Stage 3 (individual foraging click-segment dynamics with explicit depth & buzz-approach controls); zero listener, recipient, or next-move forecast claim.
+    - **Question:** Within deep bottom-phase clicks (`z >= 0.80 * max_seg_z`, `>= 20` intervals in `(0.20, 2.50] s`) in `S429C`, does median bottom depth (`med_z_bot`) predict the Bowley skewness `(q75 + q25 - 2*q50) / (q75 - q25)` of `ln(ICI)` within each whale?
+    - **Closest prior result & distinction:** Directly extends `T-2463`, `T-4089`, `T-4090`, and `T-4121`–`T-4122` by combining explicit depth matching and `> 0.50 s` buzz-approach exclusion, with every rule written verbatim before scoring.
+    - **Strongest competing explanation:** Short buzz-approach intervals (`<= 0.50 s`, explicitly excluded in `G4`) creating a left tail at preferred foraging depths.
+    - **Exact segment definition:** Listed tags from column 2 of `ListOfTagsUsed.txt`; finite `(time_s, depth_m)` from columns 2 & 4 of `clall.txt`, sorted ascending by `time_s`; split at gaps `> 120.0 s`; keep iff `>= 30` clicks, `t[-1] - t[0] >= 300.0 s`, and `max(z) >= 200.0 m` (or spec threshold).
+    - **Statistic:** Within-tag tie-averaged Spearman `rho(med_z_bot, bowley_skew(ln ICI))`.
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: Bottom clicks `z >= 0.80 * max_seg_z`, `>= 20` intervals in `(0.20, 2.50] s`, `q75 > q25` (`>= 6` segs/tag).
+- **`G1`**: Stricter bottom zone `z >= 0.85 * max_seg_z` (`>= 6` segs/tag).
+- **`G2`**: Recording-day clustering (`tag[:-1]`) on `P1` tag correlations.
+- **`G3`**: Deeper segments `max_seg_z >= 400 m` (`>= 6` segs/tag).
+- **`G4`**: Exclude buzz-approach intervals (`<= 0.50 s`), keeping only `(0.50, 2.50] s` (`>= 20` intervals, `>= 6` segs/tag).
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying units lexicographically (`tag`, or `tag[:-1]` in `G2`); `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% CI: `N_BOOT = 5000` percentile bootstrap draws (`[2.5, 97.5]`).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612491` and `idx = 0..4` for `P1..G4`.
+      - Abstain / fail rule: fails (`NOT_SUPPORTED`) if any of `P1..G4` has `U < 6`, `p_val >= 0.01`, or opposite sign to `P1`; otherwise `EXPLORATORY_SIGNAL`.

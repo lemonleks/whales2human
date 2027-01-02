@@ -1,0 +1,10 @@
+primary inventory (all clean rows on both recorders)
+BLE2018-384: clean beginnings 104, with_listener 62, raw_listener_votes 138, d 0.1377, effective_votes 102.6
+SAV2019-679: clean beginnings 18, with_listener 2, raw_listener_votes 4, d 0.1500, effective_votes 2.9
+pooled: clean beginnings 122, with_listener 64, raw_listener_votes 142, d 0.1380, effective_votes 105.5
+frozen_floor effective_votes 910
+primary_floor_met False
+
+sensitivity: drop clean rows whose begin.csv.gz kind is empty (Blake 14, Savannah 11 of 104 and 18 clean)
+pooled_without_empty_kind: clean beginnings 97, with_listener 63, raw_listener_votes 141, d 0.1379, effective_votes 104.8
+sensitivity_floor_met False

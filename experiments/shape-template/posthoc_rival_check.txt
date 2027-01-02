@@ -1,0 +1,31 @@
+POST HOC recount (decides nothing)
+H1: codas 2888 dates 40 R2 - T +0.38978 95% +0.22817 to +0.57195
+H1: codas 2888 dates 40 R2 - F +0.34418 95% +0.20978 to +0.50349
+H1: codas 2888 dates 40 R2 - M +0.39199 95% +0.22949 to +0.57482
+H1: codas 2888 dates 40 F - T +0.04560 95% -0.01899 to +0.10744
+H1: codas 2888 dates 40 M - T -0.00221 95% -0.00542 to +0.00012
+H1 units in development: codas 1996 dates 35 R2 - T +0.42755 95% +0.25032 to +0.62985
+H1 units in development: codas 1996 dates 35 R2 - F +0.39522 95% +0.24435 to +0.56867
+H1 units in development: codas 1996 dates 35 R2 - M +0.42928 95% +0.25165 to +0.63249
+H1 units in development: codas 1996 dates 35 F - T +0.03233 95% -0.03513 to +0.10036
+H1 units in development: codas 1996 dates 35 M - T -0.00174 95% -0.00542 to +0.00091
+H1 units absent from development: codas 892 dates 8 R2 - T +0.04592 95% -0.93375 to +0.81063
+H1 units absent from development: codas 892 dates 8 R2 - F -0.23836 95% -1.48093 to +0.60513
+H1 units absent from development: codas 892 dates 8 R2 - M +0.04746 95% -0.93004 to +0.80645
+H1 units absent from development: codas 892 dates 8 F - T +0.28428 95% +0.06103 to +0.60697
+H1 units absent from development: codas 892 dates 8 M - T -0.00154 95% -0.00578 to +0.00393
+H2: codas 23429 dates 256 R2 - T -0.04978 95% -0.18018 to +0.08892
+H2: codas 23429 dates 256 R2 - F -0.11290 95% -0.23088 to +0.01449
+H2: codas 23429 dates 256 R2 - M -0.05064 95% -0.18143 to +0.08796
+H2: codas 23429 dates 256 F - T +0.06313 95% +0.01337 to +0.11498
+H2: codas 23429 dates 256 M - T +0.00086 95% -0.00088 to +0.00286
+S03: codas 659 dates 23 R2 - T +0.16088 95% -0.01647 to +0.31422
+S03: codas 659 dates 23 R2 - F +0.19113 95% +0.07828 to +0.29018
+S03: codas 659 dates 23 R2 - M +0.17962 95% +0.01851 to +0.32437
+S03: codas 659 dates 23 F - T -0.03025 95% -0.12071 to +0.04131
+S03: codas 659 dates 23 M - T -0.01873 95% -0.05113 to +0.00489
+inside S02: codas 23429 dates 256 R2 - T +0.29074 95% +0.21989 to +0.36106
+inside S02: codas 23429 dates 256 R2 - F +0.23334 95% +0.17114 to +0.29346
+inside S02: codas 23429 dates 256 R2 - M +0.28845 95% +0.21771 to +0.35839
+inside S02: codas 23429 dates 256 F - T +0.05740 95% +0.03291 to +0.08133
+inside S02: codas 23429 dates 256 M - T +0.00229 95% -0.00087 to +0.00525

@@ -51,7 +51,9 @@ Rule 2 asked about a whale that moves a fifth of the way to what its companion j
 | Speed up or down | 5.1% | 0.1% |
 | Click pace | 10.5% | 0.7% |
 
-**Excluded for all four, but only by this straight-line test.** The learner below was tried on the same reaction and leaves it open for both speeds: up or down reaches +5.4% against a planted 4.1%, and for the sideways speed we took the exclusion back. For a tenth of the way the planted numbers are 4.9, 3.5, 0.9 and 4.6%, also above the upper ends. That comparison was not planned.
+> **Corrected on 1 January 2027: the sideways speed is no longer excluded.** The planted whales moved towards the *measured* value of their companion, errors included, and a real whale can only follow the true one. Two recorders that heard the same whales show how large the errors are. A whale that closes a fifth of the **true** gap would have added 3.0% (2.5 to 4.4) in the sideways speed, not 9.0%, where up to 3.9% was found: **we cannot tell.** One that closes a tenth **could have hidden**, 2.5% (2.2 to 3.1). For the speed up or down (3.0%), the depth (7.6%) and the click pace (9.6%) a fifth is still excluded. A tenth is for depth and pace, and not for the speed up or down. No forecast above changes, and no whale is shown to follow. [T-5544](../theories/current/true-gap.md), @rashevskiivv, [#5544](https://github.com/DenisSergeevitch/whales2human/pull/5544).
+
+**First published: excluded for all four, but only by this straight-line test.** *Corrected above.* The learner below was tried on the same reaction and leaves it open for both speeds: up or down reaches +5.4% against a planted 4.1%, and for the sideways speed we took the exclusion back. For a tenth of the way the planted numbers are 4.9, 3.5, 0.9 and 4.6%, also above the upper ends. That comparison was not planned.
 
 ## A learner finds no more than a straight line
 

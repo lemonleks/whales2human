@@ -1,0 +1,9 @@
+Same-host complete output replay:
+- Original producer files: 11 of 11 SHA-256 verified at 9929470a7f0d18a3eb11a462065125112b5bfb1c, byte-identical to #5557.
+- Python 3.12.16; NumPy 2.3.5; SciPy 1.17.0; Numba 0.63.1; llvmlite 0.46.0. Linux x86_64; OPENBLAS_NUM_THREADS=1; OMP_NUM_THREADS=1.
+- The complete initial successful run and full independent fresh-output replay returned exit code 0.
+- diff -r FULL FIRST_REPLAY: exit 0, no output, all 29 per-scene traces, environment, both level summaries and decision match.
+- diff -u FIRST_LOG REPLAY_LOG: exit 0, no output.
+- Export compact data independently from the repeat; diff -r BASE_COMPACT REPLAY_COMPACT: exit 0, no output.
+- Independent recount script copied from reviewer and only its plan-file lookup changed to bundle-relative; rerun transcript identical.
+No cross-machine bit identity is claimed. No human or biological replication.

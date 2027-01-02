@@ -1,0 +1,59 @@
+start sw15_061b 444 1 1 0 0
+start sw15_061b 457 1 1 0 0
+start sw15_061b 665 0 -1 0 0
+start sw15_061b 690 0 1 0 0
+start sw15_061b 817 1 0 0 0
+start sw15_061b 840 1 1 0 0
+start sw15_061b 1092 1 1 0 1
+flow sw15_061b 863 {'moving-or-band': 802, 'suspect': 27, 'kept': 7, 'spacing': 27}
+start sw15_078a 1290 1 0 0 0
+start sw15_078a 1410 1 0 0 0
+start sw15_078a 1426 1 1 0 1
+flow sw15_078a 112 {'moving-or-band': 87, 'kept': 3, 'spacing': 17, 'suspect': 5}
+start sw15_078b 1456 1 1 0 1
+flow sw15_078b 5 {'moving-or-band': 2, 'kept': 1, 'spacing': 1, 'suspect': 1}
+start sw15_078c 1470 0 1 0 1
+flow sw15_078c 36 {'moving-or-band': 30, 'kept': 1, 'suspect': 1, 'history': 4}
+start sw15_085a 1537 1 0 0 0
+start sw15_085a 1561 1 0 0 1
+start sw15_085a 1573 1 0 0 0
+changed side 1573 0 1
+start sw15_085a 1585 1 0 1 0
+start sw15_085a 1587 0 0 0 0
+start sw15_085a 1628 0 0 1 0
+start sw15_085a 1642 1 1 0 1
+start sw15_085a 1696 1 0 0 0
+start sw15_085a 1720 1 1 0 0
+start sw15_085a 1779 1 0 0 0
+start sw15_085a 1806 1 1 1 1
+start sw15_085a 1825 1 0 0 0
+changed side 1825 0 1
+start sw15_085a 1916 0 0 1 0
+start sw15_085a 1935 0 1 0 1
+flow sw15_085a 228 {'moving-or-band': 124, 'kept': 14, 'spacing': 83, 'suspect': 7}
+start sw15_090a 2006 1 0 0 0
+start sw15_090a 2124 1 1 0 1
+start sw15_090a 2212 1 0 0 0
+flow sw15_090a 191 {'moving-or-band': 177, 'kept': 3, 'spacing': 10, 'suspect': 1}
+start sw15_090b 2332 0 0 0 1
+start sw15_090b 2406 0 0 0 1
+start sw15_090b 2499 1 0 0 0
+flow sw15_090b 255 {'moving-or-band': 235, 'kept': 3, 'spacing': 12, 'suspect': 5}
+start sw15_100b 3020 1 0 1 0
+start sw15_100b 3034 1 0 0 0
+start sw15_100b 3071 1 1 0 0
+flow sw15_100b 118 {'moving-or-band': 83, 'kept': 3, 'spacing': 32}
+start sw14_119a 3557 1 -1 1 0
+flow sw14_119a 36 {'moving-or-band': 32, 'kept': 1, 'spacing': 3}
+start sw14_119b 3655 1 0 0 0
+flow sw14_119b 40 {'history': 5, 'moving-or-band': 25, 'suspect': 1, 'kept': 1, 'spacing': 8}
+original n, up, down 38 18 2 accuracy 0.413624 0.761706 0.654762 0.576323
+reissued n, up, down 37 14 2 accuracy 0.457672 0.769841 0.620370
+omit sw14_119 n, up, down 35 14 1 accuracy 0.449206 0.723810 0.544444
+omit sw15_061 n, up, down 30 9 1 accuracy 0.492063 0.838095 0.687302
+omit sw15_078 n, up, down 32 11 2 accuracy 0.504762 0.723810 0.700000
+omit sw15_085 n, up, down 23 10 2 accuracy 0.434921 0.752381 0.601587
+omit sw15_090 n, up, down 31 13 2 accuracy 0.382540 0.790476 0.577778
+omit sw15_100 n, up, down 34 13 2 accuracy 0.482540 0.790476 0.611111
+shared outcome j n, up, down 28 11 1 accuracy 0.811111 0.727778
+shared outcome i n, up, down 28 13 1 accuracy 0.777778 0.694444

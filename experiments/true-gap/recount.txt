@@ -1,0 +1,16 @@
+289 tracks on both landers
+side  356 whale-minutes on 10 days, one minute wrong by 0.679 (0.573 to 0.805), 1565 forecasts
+      cap 0.718 from 1795 pairs of minutes
+      a fifth: measured gap 9.0%, true gap 3.0%, found at most 3.9%: without the cap 1.4 to 4.4% CANNOT TELL | with the cap 2.5 to 4.4% CANNOT TELL
+      a tenth: measured gap 4.9%, true gap 2.5%, found at most 3.9%: without the cap 1.7 to 3.1% COULD HAVE HIDDEN | with the cap 2.2 to 3.1% COULD HAVE HIDDEN
+rate  237 whale-minutes on 10 days, one minute wrong by 0.326 (0.181 to 0.509), 1468 forecasts
+      cap 0.421 from 1711 pairs of minutes
+      a fifth: measured gap 5.1%, true gap 3.0%, found at most 0.1%: without the cap 0.7 to 4.4% STILL EXCLUDED | with the cap 1.8 to 4.4% STILL EXCLUDED
+      a tenth: measured gap 0.9%, true gap 0.4%, found at most 0.1%: without the cap -0.2 to 0.8% CANNOT TELL | with the cap 0.1 to 0.8% CANNOT TELL
+depth 237 whale-minutes on 10 days, one minute wrong by 63.6 (36.5 to 93.7), 1449 forecasts
+      cap 27.6 from 1711 pairs of minutes, BROKEN: below the lower end
+      a fifth: measured gap 8.8%, true gap 7.6%, found at most 2.4%: without the cap 6.4 to 8.4% STILL EXCLUDED | with the cap 8.4 to 8.4% STILL EXCLUDED
+      a tenth: measured gap 3.5%, true gap 3.2%, found at most 2.4%: without the cap 2.8 to 3.4% STILL EXCLUDED | with the cap 3.4 to 3.4% STILL EXCLUDED
+pace  778 whale-minutes on 12 days, one minute wrong by 0.0609 (0.0486 to 0.0736), 25777 forecasts
+      a fifth: measured gap 10.5%, true gap 9.6%, found at most 0.7%: without the cap 9.2 to 10.0% STILL EXCLUDED
+      a tenth: measured gap 4.6%, true gap 4.3%, found at most 0.7%: without the cap 4.1 to 4.4% STILL EXCLUDED

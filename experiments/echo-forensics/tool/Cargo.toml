@@ -1,6 +1,6 @@
 [package]
 name = "echo-forensics"
-version = "0.4.0"
+version = "0.6.0"
 edition = "2021"
 description = "Echoes, whale size and the least number of clicking whales from one underwater microphone"
 publish = false

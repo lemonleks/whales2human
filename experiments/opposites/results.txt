@@ -1,0 +1,32 @@
+2027-01-01T15:04:46Z
+commit 26abd59147
+17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856  S19A/dswp-2014-2016-retagged-maor-2025.csv
+266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2  S429C/clall.txt
+62b76270ea71e14b6c351869a531d89278e9d0a54fbae6f3a67f228ab01d4065  all depth files in name order
+the numbers below are those of that run (its own print is kept in commit 66b8a606df). Printed again on 2 January 2027 by the corrected program: a verdict word stands only on a line that votes
+case: a call in pairs 1 to 3, a dive in pair 4, a pair of whales in pair 5, a tag in pair 6. strict: the 99.17% interval, which shares 0.05 among the six pairs
+1 kinetics of calling. + the chance of the next call rises with the silence (clock), - it falls (one call brings the next)
+  chance per second at 6 to 10 s over that at 2 to 4 s, logarithm: -0.404 (-0.762 to +0.189; strict -0.885 to +0.431), 1226 cases, 14 days, without the heaviest day (061, 390) -0.199: undecided
+2 after another whale calls over the wearer's call. + it calls again (repair), - it falls silent (yields)
+  share that call again within 10 s, overlapped less cleanly answered: +0.018 (-0.020 to +0.067; strict -0.046 to +0.095), 404 cases, 14 days, without the heaviest day (061, 143) +0.036: undecided
+  without a vote, the same type again: +0.039 (-0.055 to +0.118; strict -0.094 to +0.153), 404 cases, 14 days, without the heaviest day (061, 143) +0.034
+3 clicks in a call and pressure. + more clicks deeper, - fewer (air is short)
+  clicks per doubling of the pressure, within a tag: -0.482 (-0.765 to +0.027; strict -0.829 to +0.077), 1296 cases, 14 days, without the heaviest day (061, 407) -0.183: undecided
+  without a vote, seconds of the call per doubling: -0.077 (-0.141 to -0.039; strict -0.151 to -0.031), 1296 cases, 14 days, without the heaviest day (061, 407) -0.111
+4 the last call before a deep dive. + a longer call before a longer dive (the sign is like the thing), - a shorter one
+  rank correlation of the length of the call with the time below 30 m: no verdict, too few: 4 cases on 2 days
+  without a vote, clicks of the call with the depth of the dive: no verdict, too few: 4 cases on 2 days
+5 two hunting whales at nearly the same pace. + they stay on it (lock), - they keep off it (avoid)
+  with the echo screen, the reading for lock: 2252 pairs, moments within 5% 7424, shifted 24939
+    share within 0.2% of the moments within 5%, at once less shifted, without a vote: +0.000 (-0.004 to +0.004; strict -0.006 to +0.006), 2252 cases, 33 days, without the heaviest day (2018-09-17, 475) -0.000
+    share within 0.5% of the moments within 5%, at once less shifted: +0.007 (-0.002 to +0.015; strict -0.005 to +0.018), 2252 cases, 33 days, without the heaviest day (2018-09-17, 475) +0.007: undecided
+    share within 1.0% of the moments within 5%, at once less shifted, without a vote: +0.011 (-0.005 to +0.020; strict -0.014 to +0.022), 2252 cases, 33 days, without the heaviest day (2018-09-17, 475) +0.007
+    share within 2.0% of the moments within 5%, at once less shifted, without a vote: +0.016 (-0.006 to +0.029; strict -0.014 to +0.032), 2252 cases, 33 days, without the heaviest day (2018-09-17, 475) +0.005
+  without the echo screen, the reading for avoid: 2534 pairs, moments within 5% 9408, shifted 29706
+    share within 0.2% of the moments within 5%, at once less shifted, without a vote: +0.006 (-0.001 to +0.010; strict -0.004 to +0.012), 2534 cases, 36 days, without the heaviest day (2018-09-17, 538) +0.003
+    share within 0.5% of the moments within 5%, at once less shifted: +0.018 (+0.002 to +0.026; strict -0.004 to +0.028), 2534 cases, 36 days, without the heaviest day (2018-09-17, 538) +0.013: no vote, this line speaks only for "avoid"
+    share within 1.0% of the moments within 5%, at once less shifted, without a vote: +0.026 (+0.000 to +0.039; strict -0.008 to +0.042), 2534 cases, 36 days, without the heaviest day (2018-09-17, 538) +0.017
+    share within 2.0% of the moments within 5%, at once less shifted, without a vote: +0.039 (+0.000 to +0.059; strict -0.011 to +0.063), 2534 cases, 36 days, without the heaviest day (2018-09-17, 538) +0.026
+6 memory of the pace of hunting clicks. + it wanders like a random walk (above 1), - it is held to a set point (below 1)
+  exponent less 1, mean of the tags: +0.038 (+0.007 to +0.070; strict -0.002 to +0.080), 139 cases, 102 days, without the heaviest day (sw15_078, 4) +0.041: lead, wanders
+  tags 139, exponent quartiles 0.95 1.04 1.14, share of tags above 1: 60%

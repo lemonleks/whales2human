@@ -1,0 +1,6 @@
+Input tags 150; clicks 7,559,858; 32/32 listed sonar IDs present.
+Tags with at least 200 gaps 150; nonpositive gaps 10,425.
+13-gap windows 7,557,908; pass [0.1,4] 3,913,250 (0.517769); unusable scale bins 10.
+All tags: 144 support-eligible; beta_cov 0.4882094446 (95% 0.3768242597–0.6046562993); beta_no_cov 0.4065387295 (0.2460799335–0.5743949224); paired delta +0.0816707151 (−0.0175032546–+0.1794472534).
+All 32 sonar omitted: 112 support-eligible; beta_cov 0.4871538046 (0.3506619278–0.6268464906); beta_no_cov 0.3695127488 (0.1701438558–0.5746110298); paired delta +0.1176410558 (−0.0035008009–+0.2340432972).
+Gate: FAIL; post-score diagnosis found q <= 0 in all 10 unusable bins. Hold/inconclusive.

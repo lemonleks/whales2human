@@ -1,0 +1,133 @@
+131 recordings, could not be read: none; 384 mixes
+
+SHIPS
+all: 98 recordings, 44 dates, engine in 26 | known whale lines 5014: found 4315 old, 4381 new, +1.3 points (+0.3 to +2.5), lost 23 | other lines 1392 old, 826 new, left 59 of 100 (33 to 98)
+  deep: 38 recordings, 20 dates, engine in 12 | known whale lines 1914: found 1625 old, 1641 new, +0.8 points (-0.2 to +2.9), lost 8 | other lines 329 old, 272 new, left 83 of 100 (73 to 94)
+  shallow: 60 recordings, 38 dates, engine in 14 | known whale lines 3100: found 2690 old, 2740 new, +1.6 points (+0.2 to +3.6), lost 15 | other lines 1063 old, 554 new, left 52 of 100 (23 to 107)
+  an engine was found: 26 recordings, 21 dates, engine in 26 | known whale lines 840: found 604 old, 670 new, +7.9 points (+2.2 to +14.2), lost 23 | other lines 761 old, 195 new, left 26 of 100 (8 to 93)
+  no engine was found: 92 recordings, 43 dates, engine in 0 | known whale lines 4174: found 3711 old, 3711 new, +0.0 points (+0.0 to +0.0), lost 0 | other lines 631 old, 631 new, left 100 of 100 (100 to 100)
+  ship within 2 km: 34 recordings, 27 dates, engine in 13 | known whale lines 1714: found 1396 old, 1441 new, +2.6 points (+0.2 to +5.7), lost 13 | other lines 826 old, 324 new, left 39 of 100 (15 to 114)
+  ship farther off: 64 recordings, 33 dates, engine in 13 | known whale lines 3300: found 2919 old, 2940 new, +0.6 points (-0.1 to +1.8), lost 10 | other lines 566 old, 502 new, left 89 of 100 (83 to 96)
+
+QUIET
+all: 30 recordings, 30 dates, engine in 0 | known whale lines 1505: found 1289 old, 1289 new, +0.0 points (+0.0 to +0.0), lost 0 | other lines 200 old, 200 new, left 100 of 100 (100 to 100)
+lost of the lines found before: 0.00 of 100 (0.00 to 0.00)
+made-up hunting rows, quick: 54450 clicks, 53937 heard, 53937 left, lost 0.00 of 100; taken for an engine in 0 of 30 recordings
+made-up hunting rows, steady: 313128 clicks, 310171 heard, 309860 left, lost 0.10 of 100; taken for an engine in 1 of 30 recordings
+
+MARK 1 more known whale lines found, whole range above 0: HELD
+MARK 2 at most half of the other lines left, also at the upper end: NOT HELD
+MARK 3 without a ship at most 1 of 100 found whale lines lost, upper end at most 3: HELD
+MARK 4 made-up hunting rows, at most 5 of 100 clicks lost, for both kinds: HELD
+
+BESIDE, no vote
+engine found in 45 of 98 ship recordings, 3626 of 15430 blocks; whole turns a second: 4.01, 4.83, 4.9, 5.34, 5.4, 5.4, 5.4, 5.59, 5.72, 5.79, 5.85, 5.85, 5.85, 5.91, 5.91, 5.91, 6.1, 6.1, 6.42, 6.48, 6.48, 6.55, 6.68, 6.87, 6.87, 6.93, 6.93, 7.06, 7.06, 7.06, 7.18, 7.18, 7.31, 7.44, 7.44, 7.88, 7.95, 7.95, 8.2, 11.95, 18.63, 41.52, 41.58, 41.64, 42.79
+engine found in 0 of 30 quiet recordings
+cannot tell (the new version finds under a third of the known whale lines): 0 of 98 ship recordings
+other lines that went where an engine was found: 622, on a whole number of beats 126, by chance 33
+sounds kept where an engine was found, with a direction: 31895, from within 20 degrees of the ship 29984 = 94 of 100 (chance 11)
+sounds gone where an engine was found, with a direction: 12028, from within 20 degrees of the ship 11329 = 94 of 100 (chance 11)
+real whales while a ship passes:
+  HAT2018-501_20190730T200105Z: engine blocks 95 of 178; straight clicks by four microphones 0, in the list 0, left 0; old: 0 lines, 0 backed, new: 0 lines, 0 backed
+  VAC2018-510_20190409T184139Z: engine blocks 0 of 98; straight clicks by four microphones 0, in the list 0, left 0; old: 6 lines, 1 backed, new: 6 lines, 1 backed
+  VAC2018-510_20190409T190139Z: engine blocks 0 of 178; straight clicks by four microphones 198, in the list 194, left 194; old: 56 lines, 14 backed, new: 56 lines, 14 backed
+
+each ship recording: known lines asked, found old, new; other lines old, new; engine blocks; whole turns a second; nearest m
+  deep    BLE2018-384_20190312T062618Z    33  28  28     1   1     0/98        -   7325
+  deep    BLE2018-384_20190507T072618Z    31  25  26     6   6    97/98     6.55   3281
+  deep    BLE2018-384_20190528T044618Z    63  63  63     6   6     0/178       -   4824
+  deep    BLE2018-384_20190528T050618Z    55  54  54     9   9     0/178       -   4691
+  deep    BLE2018-384_20190528T102618Z    37  33  33     8   8     0/98        -   1957
+  deep    BLE2018-384_20190528T150618Z    68  66  66    11  11     0/178       -   9177
+  deep    BLE2018-384_20190602T010618Z    46  43  43     2   2     0/178       -   9087
+  deep    BLE2018-384_20190602T012618Z    45  38  38     4   4    22/98     5.91   4949
+  deep    BLE2018-384_20190701T174618Z    56  51  51     4   4     0/178       -   2071
+  deep    BLE2018-384_20190702T042618Z    31  26  26     7   7     0/98        -   5389
+  deep    BLE2018-384_20190702T044618Z    63  59  59     8   8   113/178     4.9   1063
+  deep    BLE2018-384_20190702T102618Z    35  30  30     2   2     0/98        -   9663
+  deep    BLE2018-384_20190702T104618Z    50  42  42    15  15     0/178       -   7181
+  deep    BLE2019-705_20191125T205956Z    68  64  64     8   8    27/178    6.48   5907
+  deep    BLE2019-705_20191125T211956Z    30  22  22     7   6    69/98     6.42   2877
+  deep    BLE2019-705_20191226T153956Z    62  58  58    12  12   138/178     5.4   4193
+  deep    BLE2019-705_20191226T155956Z    56  50  50    18   7    86/178     5.4   4817
+  deep    BLE2019-705_20200330T095958Z    47  42  42    11  11     0/177       -   5779
+  deep    BLE2019-705_20200331T043958Z    63  22  39    35  18   177/177    6.93   2605
+  deep    BLE2019-705_20200331T045956Z    55  33  33    10  10    59/178    6.87   7367
+  deep    BLE2019-705_20200603T045956Z    50  27  27     5   4   146/178    7.31   2804
+  deep    BLE2019-705_20200712T143956Z    68  50  50     6   6     0/178       -   2696
+  deep    BLE2019-705_20200810T215958Z    46  35  35     3   5   102/177    5.91   1872
+  deep    BLE2019-705_20200810T221958Z    45  32  32    26  16    97/97     5.85   2539
+  deep    SAV2018-509_20181227T064141Z    56  55  55     8   7    59/178    5.91   2465
+  deep    SAV2018-509_20190217T230141Z    47  32  32     2   4   133/178    6.48    180
+  deep    SAV2018-509_20190217T232141Z    44  37  37     1   1     0/98        -   5274
+  deep    SAV2018-509_20190410T182141Z    35  30  30     1   1    63/98    11.95   4872
+  deep    SAV2018-509_20190410T184141Z    50  44  44     8   8    19/178   41.58   6135
+  deep    SAV2018-509_20190424T190141Z    68  63  63     8   8     0/178       -   3598
+  deep    SAV2018-509_20190424T230141Z    46  40  40     6   6   130/178     5.4   3821
+  deep    SAV2018-509_20190602T042141Z    45  40  40     8   8     0/98        -   8084
+  deep    SAV2018-509_20190602T044141Z    56  55  53    14   4    18/178   41.52   4553
+  deep    SAV2018-509_20190701T220141Z    47  43  43     9   9     0/178       -   4325
+  deep    SAV2018-509_20190701T222141Z    44  30  30     2   2    93/98     5.85   1598
+  deep    SAV2018-509_20190819T000141Z    55  52  52     8   8     0/178       -   8136
+  deep    SAV2018-509_20190908T080141Z    50  46  46    13  13     0/178       -   9195
+  deep    SAV2018-509_20190925T064141Z    68  65  65    17   7    16/178   41.64   7363
+  shallow HAT2018-501_20190507T132105Z    46  41  41     5   5    87/178    7.06   1438
+  shallow HAT2019-378_20191102T022103Z    62  51  51     7   7     0/177       -     27
+  shallow HAT2018-501_20190410T024105Z    33  26  26     1   1     0/98        -    381
+  shallow HAT2018-501_20190410T062105Z    47  44  44     6   6    79/178    5.79    612
+  shallow HAT2019-378_20191112T160103Z    63  62  62     9   9     0/177       -   3643
+  shallow HAT2019-378_20191221T210101Z    55  53  53     7   7     0/178       -   2870
+  shallow HAT2018-501_20190122T140105Z    50  38  40     8   5   150/178    5.85   1064
+  shallow HAT2019-378_20200330T084103Z    42  32  32     3   3    34/97     5.34    712
+  shallow HAT2018-501_20190409T224105Z    30  25  21     9   0    49/98     6.93   1398
+  shallow HAT2018-501_20190602T194105Z    45  40  40     5   5     0/98        -    740
+  shallow HAT2018-501_20190915T182105Z    56  37  37    12  12    58/178     8.2   1165
+  shallow HAT2019-378_20200123T102101Z    47  40  40    14  14     0/178       -     97
+  shallow CHB2019-706_20200502T151636Z    63  62  62     7   7     0/177       -   2017
+  shallow CHB2019-706_20201015T105634Z    55  55  55    12  12     0/178       -   2568
+  shallow CHB2018-507_20190312T081913Z    37  29  29     3   3     0/98        -   4543
+  shallow CHB2019-706_20200604T215634Z    68  67  67     9   9     0/178       -   5290
+  shallow CHB2018-507_20190724T075913Z    46  38  40     3   4    81/178    7.18   1484
+  shallow CHB2018-507_20190628T055913Z    62  55  55    16  16     0/178       -   2451
+  shallow CHB2019-706_20191112T201636Z    56  56  56    10  10     0/177       -   4448
+  shallow CHB2019-706_20200330T155636Z    47  44  44     9   9     0/177       -   6376
+  shallow CHB2019-706_20200912T135636Z    63  60  60     4   4     0/177       -   1690
+  shallow CHB2018-507_20190702T125913Z    55  53  53     9   9   113/178    6.87   2662
+  shallow CHB2018-507_20190320T025913Z    50  45  45    11  11     0/178       -    994
+  shallow CHB2019-706_20200806T085634Z    68  63  63     6   6     0/178       -   1870
+  shallow JAX2018-511_20190312T234104Z    30  26  26     1   1     0/98        -   4202
+  shallow JAX2018-511_20190925T152104Z    62  60  60    27  27     0/178       -   2388
+  shallow JAX2020-495_20200712T124103Z    33  27  27     2   2     0/97        -   4573
+  shallow JAX2020-495_20200502T064101Z    31  17  17     4   4     0/98        -   2373
+  shallow JAX2018-511_20181208T000104Z    63  61  61     8   8     0/178       -   1720
+  shallow JAX2018-511_20190315T120104Z    55  51  51    18  18     0/178       -   1692
+  shallow JAX2020-495_20200707T052101Z    50  46  46    10  10     0/178       -   2606
+  shallow JAX2018-511_20190217T122104Z    68  65  65     7   7     0/178       -   1919
+  shallow JAX2020-495_20200502T230102Z    46  46  46     6   6     5/178    7.95   1104
+  shallow JAX2020-495_20200707T234102Z    45  40  40     8   8     0/98        -   4393
+  shallow JAX2020-495_20200330T032101Z    56  51  51     6   6    27/178    6.68   5837
+  shallow JAX2018-511_20190507T150104Z    47  42  42    15  15     0/178       -   2947
+  shallow VAC2019-510_20200604T172211Z    63  62  62     7   7    64/178    5.59   2925
+  shallow VAC2019-510_20191102T122103Z    55  53  53    10  10     0/177       -   2453
+  shallow VAC2019-510_20200127T172101Z    50  34  42    52  58   163/178    7.88   1518
+  shallow VAC2018-510_20190602T042139Z    68  39  48    29  49   161/178    7.44   1451
+  shallow VAC2018-510_20181208T232104Z    46  44  44     4   4    30/178    4.83   2108
+  shallow VAC2018-510_20190507T112139Z    62  60  60     7   7     0/178       -   5382
+  shallow VAC2019-510_20191029T072101Z    56  54  54     6   6     0/178       -   1513
+  shallow VAC2019-510_20200502T120211Z    47  37  37    15  15     9/178    7.06   1293
+  shallow VAC2018-510_20190702T230139Z    63  27  52   515   4   178/178   18.63    218
+  shallow VAC2018-510_20190424T070139Z    55  43  43    11   6    48/178     6.1    521
+  shallow VAC2019-510_20191106T104101Z    37  30  30     2   2     0/98        -   5414
+  shallow VAC2019-510_20191118T070101Z    68  64  64     5   5     0/178       -   4118
+  shallow WIL2018-504_20190925T151454Z    46  39  39     3   3   106/178    7.06   1676
+  shallow WIL2018-504_20190424T213454Z    45  35  35     7   7    96/98      6.1   1036
+  shallow WIL2019-532_20200810T055729Z    56  51  51    18  18    12/178    7.44   3092
+  shallow WIL2019-532_20200331T155729Z    47  28  28     7   7     0/178       -   2994
+  shallow WIL2018-504_20190908T235454Z    63  55  59     5   5    99/178    4.01   2919
+  shallow WIL2018-504_20190315T103454Z    35  31  31     3   3     0/98        -   3910
+  shallow WIL2018-504_20190730T125454Z    50  44  44    19  19     0/178       -   1645
+  shallow WIL2019-532_20201015T225731Z    68  67  67     9   9     0/177       -   5020
+  shallow WIL2018-504_20190915T161454Z    46  44  44     6   6     6/178   42.79   5111
+  shallow WIL2019-532_20201015T011729Z    62  49  50    13  10    72/178    5.72   4321
+  shallow WIL2018-504_20190212T193454Z    33  19  22     4   3    94/98     7.95   1977
+  shallow WIL2018-504_20190528T115454Z    47  33  33     9   5   141/178    7.18    330

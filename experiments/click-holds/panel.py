@@ -7,6 +7,8 @@ from decimal import Decimal as D, getcontext
 from hashlib import sha256
 from itertools import accumulate
 from pathlib import Path
+from runpy import run_path
+as_published = run_path(str(Path(__file__).resolve().parents[2] / 'tools/as_published.py'))['as_published']
 import csv
 import io
 import re
@@ -25,7 +27,7 @@ FILES = {
 
 
 def data(path, name):
-    raw = Path(path).read_bytes()
+    raw = as_published(path, FILES[name]).read_bytes()
     if name != 'S19A':
         raw = raw.replace(b'\r\n', b'\n')
     if sha256(raw).hexdigest() != FILES[name]:

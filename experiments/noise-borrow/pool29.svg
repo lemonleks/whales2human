@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1254" viewBox="0 0 1120 1254" role="img">
+<title>Calibration with the same 29 training sets per comparison</title>
+<desc>Positive reductions in RMSE favor the switch. Each row leaves out one training set. Intervals are simultaneous across all 31 comparisons. See pool29.txt for the full table.</desc>
+<rect width="1120" height="1254" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#193551" font-size="18">
+<text x="30" y="44" text-anchor="start" font-weight="bold" font-size="30">Two averaged weights versus one averaged constant</text>
+<text x="30" y="81" text-anchor="start" >RMSE reduction in millionths of a correlation unit. Positive values favor the split at 0.580.</text>
+<text x="30" y="110" text-anchor="start" >Both rules use the same 29 training sets. The intervals include a correction for 31 comparisons. Zero lies off scale.</text>
+<text x="30" y="161" text-anchor="start" font-weight="bold">Omitted</text>
+<text x="850" y="161" text-anchor="end" font-weight="bold">Gain</text>
+<text x="1082" y="161" text-anchor="end" font-weight="bold">95% interval</text>
+<rect x="18" y="1173" width="1084" height="52" fill="#e0f2f4"/>
+<path d="M130.0 176V1225" stroke="#d5e1ec" stroke-width="1"/>
+<text x="130.0" y="161" text-anchor="middle" >4.2</text>
+<path d="M251.2 176V1225" stroke="#d5e1ec" stroke-width="1"/>
+<text x="251.2" y="161" text-anchor="middle" >4.4</text>
+<path d="M372.4 176V1225" stroke="#d5e1ec" stroke-width="1"/>
+<text x="372.4" y="161" text-anchor="middle" >4.6</text>
+<path d="M493.6 176V1225" stroke="#d5e1ec" stroke-width="1"/>
+<text x="493.6" y="161" text-anchor="middle" >4.8</text>
+<path d="M614.8 176V1225" stroke="#d5e1ec" stroke-width="1"/>
+<text x="614.8" y="161" text-anchor="middle" >5</text>
+<path d="M736.0 176V1225" stroke="#d5e1ec" stroke-width="1"/>
+<text x="736.0" y="161" text-anchor="middle" >5.2</text>
+<text x="30" y="202" text-anchor="start" >1</text>
+<path d="M193.07 196H696.1" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="444.59" cy="196" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="202" text-anchor="end" >+4.719</text>
+<text x="1082" y="202" text-anchor="end" >[+4.304, +5.134]</text>
+<text x="30" y="235" text-anchor="start" >2</text>
+<path d="M194.74 229H696.73" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="445.73" cy="229" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="235" text-anchor="end" >+4.721</text>
+<text x="1082" y="235" text-anchor="end" >[+4.307, +5.135]</text>
+<text x="30" y="268" text-anchor="start" >3</text>
+<path d="M193.06 262H706.65" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="449.85" cy="262" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="268" text-anchor="end" >+4.728</text>
+<text x="1082" y="268" text-anchor="end" >[+4.304, +5.152]</text>
+<text x="30" y="301" text-anchor="start" >4</text>
+<path d="M194.65 295H710.53" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="452.59" cy="295" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="301" text-anchor="end" >+4.732</text>
+<text x="1082" y="301" text-anchor="end" >[+4.307, +5.158]</text>
+<text x="30" y="334" text-anchor="start" >5</text>
+<path d="M193.16 328H712.44" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="452.8" cy="328" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="334" text-anchor="end" >+4.733</text>
+<text x="1082" y="334" text-anchor="end" >[+4.304, +5.161]</text>
+<text x="30" y="367" text-anchor="start" >6</text>
+<path d="M190.22 361H722.62" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="456.42" cy="361" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="367" text-anchor="end" >+4.739</text>
+<text x="1082" y="367" text-anchor="end" >[+4.299, +5.178]</text>
+<text x="30" y="400" text-anchor="start" >7</text>
+<path d="M190.63 394H719.68" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="455.16" cy="394" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="400" text-anchor="end" >+4.737</text>
+<text x="1082" y="400" text-anchor="end" >[+4.300, +5.173]</text>
+<text x="30" y="433" text-anchor="start" >8</text>
+<path d="M193.77 427H705.01" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="449.39" cy="427" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="433" text-anchor="end" >+4.727</text>
+<text x="1082" y="433" text-anchor="end" >[+4.305, +5.149]</text>
+<text x="30" y="466" text-anchor="start" >9</text>
+<path d="M193.35 460H709.22" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="451.29" cy="460" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="466" text-anchor="end" >+4.730</text>
+<text x="1082" y="466" text-anchor="end" >[+4.305, +5.156]</text>
+<text x="30" y="499" text-anchor="start" >10</text>
+<path d="M193.1 493H715.54" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="454.32" cy="493" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="499" text-anchor="end" >+4.735</text>
+<text x="1082" y="499" text-anchor="end" >[+4.304, +5.166]</text>
+<text x="30" y="532" text-anchor="start" >11</text>
+<path d="M193.26 526H692.46" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="442.86" cy="526" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="532" text-anchor="end" >+4.716</text>
+<text x="1082" y="532" text-anchor="end" >[+4.304, +5.128]</text>
+<text x="30" y="565" text-anchor="start" >12</text>
+<path d="M194.01 559H709.11" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="451.56" cy="559" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="565" text-anchor="end" >+4.731</text>
+<text x="1082" y="565" text-anchor="end" >[+4.306, +5.156]</text>
+<text x="30" y="598" text-anchor="start" >13</text>
+<path d="M193.86 592H705.44" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="449.65" cy="592" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="598" text-anchor="end" >+4.727</text>
+<text x="1082" y="598" text-anchor="end" >[+4.305, +5.150]</text>
+<text x="30" y="631" text-anchor="start" >14</text>
+<path d="M193.13 625H711.68" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="452.41" cy="625" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="631" text-anchor="end" >+4.732</text>
+<text x="1082" y="631" text-anchor="end" >[+4.304, +5.160]</text>
+<text x="30" y="664" text-anchor="start" >15</text>
+<path d="M191.49 658H716.48" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="453.99" cy="658" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="664" text-anchor="end" >+4.735</text>
+<text x="1082" y="664" text-anchor="end" >[+4.301, +5.168]</text>
+<text x="30" y="697" text-anchor="start" >16</text>
+<path d="M193.91 691H696.18" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="445.04" cy="691" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="697" text-anchor="end" >+4.720</text>
+<text x="1082" y="697" text-anchor="end" >[+4.305, +5.134]</text>
+<text x="30" y="730" text-anchor="start" >17</text>
+<path d="M190.56 724H721.41" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="455.99" cy="724" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="730" text-anchor="end" >+4.738</text>
+<text x="1082" y="730" text-anchor="end" >[+4.300, +5.176]</text>
+<text x="30" y="763" text-anchor="start" >18</text>
+<path d="M191.02 757H718.99" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="455.0" cy="757" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="763" text-anchor="end" >+4.736</text>
+<text x="1082" y="763" text-anchor="end" >[+4.301, +5.172]</text>
+<text x="30" y="796" text-anchor="start" >19</text>
+<path d="M194.2 790H711.81" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="453.0" cy="790" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="796" text-anchor="end" >+4.733</text>
+<text x="1082" y="796" text-anchor="end" >[+4.306, +5.160]</text>
+<text x="30" y="829" text-anchor="start" >20</text>
+<path d="M194.87 823H702.55" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="448.71" cy="823" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="829" text-anchor="end" >+4.726</text>
+<text x="1082" y="829" text-anchor="end" >[+4.307, +5.145]</text>
+<text x="30" y="862" text-anchor="start" >21</text>
+<path d="M194.81 856H705.92" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="450.36" cy="856" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="862" text-anchor="end" >+4.729</text>
+<text x="1082" y="862" text-anchor="end" >[+4.307, +5.150]</text>
+<text x="30" y="895" text-anchor="start" >22</text>
+<path d="M194.55 889H700.19" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="447.37" cy="889" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="895" text-anchor="end" >+4.724</text>
+<text x="1082" y="895" text-anchor="end" >[+4.307, +5.141]</text>
+<text x="30" y="928" text-anchor="start" >23</text>
+<path d="M194.81 922H707.88" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="451.34" cy="922" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="928" text-anchor="end" >+4.730</text>
+<text x="1082" y="928" text-anchor="end" >[+4.307, +5.154]</text>
+<text x="30" y="961" text-anchor="start" >24</text>
+<path d="M190.14 955H718.87" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="454.5" cy="955" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="961" text-anchor="end" >+4.735</text>
+<text x="1082" y="961" text-anchor="end" >[+4.299, +5.172]</text>
+<text x="30" y="994" text-anchor="start" >25</text>
+<path d="M194.22 988H717.28" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="455.75" cy="988" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="994" text-anchor="end" >+4.738</text>
+<text x="1082" y="994" text-anchor="end" >[+4.306, +5.169]</text>
+<text x="30" y="1027" text-anchor="start" >26</text>
+<path d="M194.09 1021H712.48" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="453.29" cy="1021" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="1027" text-anchor="end" >+4.733</text>
+<text x="1082" y="1027" text-anchor="end" >[+4.306, +5.161]</text>
+<text x="30" y="1060" text-anchor="start" >27</text>
+<path d="M188.32 1054H720.53" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="454.42" cy="1054" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="1060" text-anchor="end" >+4.735</text>
+<text x="1082" y="1060" text-anchor="end" >[+4.296, +5.174]</text>
+<text x="30" y="1093" text-anchor="start" >28</text>
+<path d="M189.26 1087H719.35" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="454.31" cy="1087" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="1093" text-anchor="end" >+4.735</text>
+<text x="1082" y="1093" text-anchor="end" >[+4.298, +5.173]</text>
+<text x="30" y="1126" text-anchor="start" >29</text>
+<path d="M191.33 1120H718.86" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="455.09" cy="1120" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="1126" text-anchor="end" >+4.736</text>
+<text x="1082" y="1126" text-anchor="end" >[+4.301, +5.172]</text>
+<text x="30" y="1159" text-anchor="start" >30</text>
+<path d="M192.92 1153H715.21" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="454.07" cy="1153" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="1159" text-anchor="end" >+4.735</text>
+<text x="1082" y="1159" text-anchor="end" >[+4.304, +5.166]</text>
+<text x="30" y="1205" text-anchor="start" font-weight="bold">Mean</text>
+<path d="M192.82 1199H710.57" stroke="#00706c" stroke-width="4" stroke-linecap="round"/>
+<circle cx="451.7" cy="1199" r="6" fill="#00706c" stroke="white"/>
+<text x="850" y="1205" text-anchor="end" font-weight="bold">+4.731</text>
+<text x="1082" y="1205" text-anchor="end" font-weight="bold">[+4.304, +5.158]</text>
+</g>
+</svg>

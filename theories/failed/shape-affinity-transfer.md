@@ -7,3 +7,7 @@ A physical four-shape vocabulary within each count (3–10 clicks) avoids equati
 Fitting shape affinity to outside→wearer rather than 281 same-wearer pairs gives +0.01698 nats, below 0.02 threshold, and only +0.00869 beyond the cross-role count model. Actual cue shape beats just 1/199 locally rotated, same-count alternative shape draws (11.8% mean changed cues). Both role-shaped models lose to the simple history/copy baseline; all-tag sensitivity reverses the role advantage. Not evidence of specific response content.
 
 Preserve the count-mass-matched representation and negative control, not a claim about a different whale's intent or action. Anonymous Pacific calls, uncertain focal/outside labels in the Dominica table, unknown receiver audibility and reuse of archives preclude an independent behavioral inference. The hypothesis only predicts conditional next marks; it cannot test silence or movement. Fresh independently identified pairs with synchronized sound and movement measurements could distinguish acoustic effects from shared state. No discovery changed.
+
+## Earlier and later agreement in S01
+
+An [S01 timing comparison](../../experiments/t4511-s01-mirrored-shape/README.md) kept the target, flanking source label and flanking click count fixed. The two flanks differed in shape on 2 of 23 eligible triples, with one earlier-only match and one later-only match on separate days. The planned minimum of 30 such triples across six groups was unmet. The follow-up leaves #4511's frozen transport and role results in place.

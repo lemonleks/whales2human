@@ -1,0 +1,32 @@
+American Samoa     all              721 looked at,  0 not read, clicks enough in  512: a whale's rhythm 482 on 267 days, an exact clock   1
+American Samoa     amsam_a_01       721 looked at,  0 not read, clicks enough in  512: a whale's rhythm 482 on 267 days, an exact clock   1
+Blake Plateau      all             1498 looked at,  0 not read, clicks enough in   43: a whale's rhythm  26 on  23 days, an exact clock   2
+Blake Plateau      wat_bp_02       1498 looked at,  0 not read, clicks enough in   43: a whale's rhythm  26 on  23 days, an exact clock   2
+Line Islands       all             1543 looked at,  0 not read, clicks enough in  204: a whale's rhythm 129 on  89 days, an exact clock   0
+Line Islands       equator_a_01     262 looked at,  0 not read, clicks enough in    3: a whale's rhythm   2 on   2 days, an exact clock   0
+Line Islands       kingman_a_01     314 looked at,  0 not read, clicks enough in   16: a whale's rhythm   7 on   6 days, an exact clock   0
+Line Islands       palmyra_ns_07     76 looked at,  0 not read, clicks enough in    0: a whale's rhythm   0 on   0 days, an exact clock   0
+Line Islands       palmyra_ns_08     25 looked at,  0 not read, clicks enough in    0: a whale's rhythm   0 on   0 days, an exact clock   0
+Line Islands       palmyra_ns_09    191 looked at,  0 not read, clicks enough in   42: a whale's rhythm  30 on  18 days, an exact clock   0
+Line Islands       palmyra_ns_10    269 looked at,  0 not read, clicks enough in  143: a whale's rhythm  90 on  63 days, an exact clock   0
+Line Islands       palmyra_wt_02    116 looked at,  0 not read, clicks enough in    0: a whale's rhythm   0 on   0 days, an exact clock   0
+Line Islands       palmyra_wt_03    105 looked at,  0 not read, clicks enough in    0: a whale's rhythm   0 on   0 days, an exact clock   0
+Line Islands       palmyra_wt_05     74 looked at,  0 not read, clicks enough in    0: a whale's rhythm   0 on   0 days, an exact clock   0
+Line Islands       palmyra_wt_06    111 looked at,  0 not read, clicks enough in    0: a whale's rhythm   0 on   0 days, an exact clock   0
+Onslow Bay         all             1187 looked at,  0 not read, clicks enough in  132: a whale's rhythm  81 on  55 days, an exact clock   1
+Onslow Bay         uswtr06e         670 looked at,  0 not read, clicks enough in   70: a whale's rhythm  45 on  31 days, an exact clock   1
+Onslow Bay         uswtr07e         517 looked at,  0 not read, clicks enough in   62: a whale's rhythm  36 on  24 days, an exact clock   0
+Point Sur          all             1502 looked at,  0 not read, clicks enough in  101: a whale's rhythm  52 on  50 days, an exact clock   0
+Point Sur          ps01              31 looked at,  0 not read, clicks enough in    1: a whale's rhythm   0 on   0 days, an exact clock   0
+Point Sur          ps02              94 looked at,  0 not read, clicks enough in   10: a whale's rhythm   7 on   7 days, an exact clock   0
+Point Sur          ps03              56 looked at,  0 not read, clicks enough in    1: a whale's rhythm   1 on   1 days, an exact clock   0
+Point Sur          ps04              88 looked at,  0 not read, clicks enough in    4: a whale's rhythm   0 on   0 days, an exact clock   0
+Point Sur          ps05             115 looked at,  0 not read, clicks enough in    8: a whale's rhythm   3 on   3 days, an exact clock   0
+Point Sur          ps06             103 looked at,  0 not read, clicks enough in   13: a whale's rhythm   5 on   5 days, an exact clock   0
+Point Sur          ps07              72 looked at,  0 not read, clicks enough in    1: a whale's rhythm   1 on   1 days, an exact clock   0
+Point Sur          ps08             118 looked at,  0 not read, clicks enough in    8: a whale's rhythm   4 on   4 days, an exact clock   0
+Point Sur          ps09             107 looked at,  0 not read, clicks enough in    8: a whale's rhythm   8 on   8 days, an exact clock   0
+Point Sur          ps11             275 looked at,  0 not read, clicks enough in   11: a whale's rhythm   6 on   6 days, an exact clock   0
+Point Sur          ps12             443 looked at,  0 not read, clicks enough in   36: a whale's rhythm  17 on  16 days, an exact clock   0
+Tinian             all              549 looked at,  0 not read, clicks enough in  202: a whale's rhythm 174 on  83 days, an exact clock   0
+Tinian             tinian_a_07      549 looked at,  0 not read, clicks enough in  202: a whale's rhythm 174 on  83 days, an exact clock   0

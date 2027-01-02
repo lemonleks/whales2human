@@ -1,0 +1,56 @@
+hash file=2022.parquet status=ok
+hash file=2023.parquet status=ok
+hash file=2024.parquet status=ok
+hash file=BLE2018-384.parquet status=ok
+hash file=BLE2019-705.parquet status=ok
+hash file=HAT2018-501.parquet status=ok
+hash file=HAT2019-378.parquet status=ok
+hash file=JAX2018-511.parquet status=ok
+hash file=JAX2020-495.parquet status=ok
+hash file=SAV2018-509.parquet status=ok
+hash file=SAV2019-679.parquet status=ok
+hash file=CHB2018-507.parquet status=ok
+hash file=CHB2019-706.parquet status=ok
+hash file=WIL2018-504.parquet status=ok
+hash file=WIL2019-532.parquet status=ok
+hash file=WIL2020-371.parquet status=ok
+hash file=BLE2017-501.parquet status=ok
+hash file=BLE2018-508.parquet status=ok
+hash file=HAT2017-509.parquet status=ok
+hash file=HAT2018-381.parquet status=ok
+hash file=JAX2017-504.parquet status=ok
+hash file=JAX2018-494.parquet status=ok
+hash file=SAV2017-510.parquet status=ok
+hash file=SAV2018-505.parquet status=ok
+hash file=CHB2017-507.parquet status=ok
+hash file=CHB2018-493.parquet status=ok
+hash file=WIL2017-511.parquet status=ok
+hash file=WIL2018-379.parquet status=ok
+hash file=VAC2018-510.parquet status=ok
+hash file=VAC2019-510.parquet status=ok
+hash file=VAC2018-506.parquet status=ok
+hash file=AE22023-705.parquet status=ok
+hash file=2022-bouts.csv status=ok
+hash file=2022-listeners.csv status=ok
+hash file=2022-recordings.csv status=ok
+hash file=2023-bouts.csv status=ok
+hash file=2023-listeners.csv status=ok
+hash file=2023-recordings.csv status=ok
+hash file=2024-bouts.csv status=ok
+hash file=2024-listeners.csv status=ok
+hash file=2024-recordings.csv status=ok
+published_cases pool=2022+2024 cases=1047 expected=1047
+published_cases pool=2023 cases=559 expected=559
+offset deployment=2022 matched=378 status=ok median=-23.3500
+coverage deployment=2022 published_cases=591 in_kept_recordings=590 screened_out=1 absent=0 length_mismatch=0 recovered=467
+offset deployment=2023 matched=269 status=gap median=
+coverage deployment=2023 published_cases=559 in_kept_recordings=558 screened_out=1 absent=0 length_mismatch=0 recovered=0
+offset deployment=2024 matched=242 status=gap median=
+coverage deployment=2024 published_cases=456 in_kept_recordings=456 screened_out=0 absent=0 length_mismatch=0 recovered=0
+recovery pool=2022+2024 recovered=467 of=1047 floor=943 pass=no
+h2 pool=2022+2024 points=-0.7720 band=-1.16,-0.16 pass=yes cases=1099 beginnings=480 weeks=53 dropped_onset=0
+fp pool=2022+2024 p=0.087950 band=0.1529,0.2529 pass=no
+recovery pool=2023 recovered=0 of=559 floor=476 pass=no
+h2 pool=2023 points=-1.1384 band=-1.35,-0.35 pass=yes cases=550 beginnings=204 weeks=26 dropped_onset=0
+fp pool=2023 p=0.106000 band=0.1327,0.2327 pass=no
+pipeline pass=no

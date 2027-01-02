@@ -20,6 +20,8 @@ import gzip
 import hashlib
 import math
 import pathlib
+from runpy import run_path
+as_published = run_path(str(pathlib.Path(__file__).resolve().parents[2] / 'tools/as_published.py'))['as_published']
 import random
 import sys
 
@@ -825,13 +827,13 @@ def parse_kv(tokens: list[str]) -> dict[str, str]:
 def main() -> int:
     # 1. Verify all 10 SHA-256 digests independently
     for rel, exp in EXPECTED_HASHES.items():
-        got = hashlib.sha256((ROOT / rel).read_bytes()).hexdigest().lower()
+        got = hashlib.sha256(as_published(ROOT / rel, exp).read_bytes()).hexdigest().lower()
         if got != exp:
             raise SystemExit(f"RECOUNT FAIL: SHA-256 mismatch on {rel}")
 
     # 2. Known-faults scan
     kf_hits = 0
-    with (ROOT / "tools/known-faults.csv").open("r", encoding="utf-8", newline="") as f:
+    with as_published(ROOT / "tools/known-faults.csv", EXPECTED_HASHES["tools/known-faults.csv"]).open("r", encoding="utf-8", newline="") as f:
         for row in csv.reader(f):
             joined = " ".join(row)
             if any(tok in joined for tok in ("S2184", "2565", "air-gun-pause")):

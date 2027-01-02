@@ -1,0 +1,154 @@
+passes foretold by the cuts of 24 December
+  elsewhere         7.1 of 57, passed 12
+  same place       27.1 of 45, passed 26
+  some new places   2.4 of 6, passed 3
+  all with .368    37.1 of 108, passed 41
+what the tests ask, by place: {('itself', 'elsewhere'): 20, ('itself', 'same place'): 14, ('itself', 'some new places'): 1, ('no animal', 'elsewhere'): 1, ('no animal', 'same place'): 17, ('others', 'elsewhere'): 36, ('others', 'same place'): 14, ('others', 'some new places'): 5}
+  others                                       55 tests of 13 owners,  43.6 promised,  16 passed; f 0.36 (0.15 to 0.64)
+  itself                                       35 tests of 13 owners,  28.7 promised,  11 passed; f 0.43 (0.26 to 0.62)
+  no animal                                    18 tests of  3 owners,  17.4 promised,  14 passed; f 0.69 (0.60 to 1.00)
+  all about animals                            90 tests of 19 owners,  72.3 promised,  27 passed; f 0.40 (0.27 to 0.58)
+
+Only tests about animals
+  elsewhere                                    56 tests of 15 owners,  44.8 promised,  11 passed; f 0.28 (0.12 to 0.41)
+  same place                                   28 tests of 11 owners,  23.0 promised,  13 passed; f 0.58 (0.37 to 0.90)
+  same place less elsewhere: 95% +0.11 to +0.65
+  squared error, only animals
+  promise       0.492
+  cut .368      0.257
+  flat .29      0.210
+  cut by place  0.230
+  promise is nearer than the flat rate in 0.5% of the draws
+  cut .368 is nearer than the flat rate in 11.8% of the draws
+  cut by place is nearer than the flat rate in 36.8% of the draws
+  not shown that the place helps
+
+Only tests about others
+  elsewhere                                    36 tests of  9 owners,  28.1 promised,   7 passed; f 0.27 (0.00 to 0.47)
+  same place                                   14 tests of  8 owners,  11.5 promised,   6 passed; f 0.46 (0.09 to 0.96)
+  same place less elsewhere: 95% -0.12 to +0.69
+
+Only outcomes not known beforehand
+  elsewhere                                    34 tests of 11 owners,  27.5 promised,   6 passed; f 0.26 (0.00 to 0.41)
+  same place                                   30 tests of 10 owners,  26.2 promised,  15 passed; f 0.53 (0.34 to 0.78)
+  same place less elsewhere: 95% +0.10 to +0.62
+
+Animals, and only outcomes not known beforehand
+  elsewhere                                    34 tests of 11 owners,  27.5 promised,   6 passed; f 0.26 (0.00 to 0.41)
+  same place                                   21 tests of  7 owners,  17.5 promised,   8 passed; f 0.52 (0.26 to 0.86)
+  same place less elsewhere: 95% +0.02 to +0.67
+
+Doubtful outcomes towards a pass
+  elsewhere                                    58 tests of 15 owners,  46.4 promised,  15 passed; f 0.34 (0.21 to 0.45)
+  same place                                   47 tests of 14 owners,  41.2 promised,  30 passed; f 0.69 (0.47 to 1.00)
+  same place less elsewhere: 95% +0.14 to +0.65
+
+Doubtful outcomes against a pass
+  elsewhere                                    60 tests of 16 owners,  47.5 promised,   8 passed; f 0.20 (0.09 to 0.30)
+  same place                                   51 tests of 14 owners,  44.5 promised,  18 passed; f 0.40 (0.23 to 0.52)
+  same place less elsewhere: 95% +0.01 to +0.39
+
+Without plans begun before the cutoff
+  elsewhere                                    54 tests of 15 owners,  42.9 promised,  11 passed; f 0.28 (0.17 to 0.41)
+  same place                                   45 tests of 13 owners,  39.4 promised,  26 passed; f 0.60 (0.42 to 0.81)
+  same place less elsewhere: 95% +0.15 to +0.55
+  squared error, without plans begun before the cutoff
+  promise       0.437
+  cut .368      0.263
+  flat .29      0.246
+  cut by place  0.231
+  promise is nearer than the flat rate in 7.9% of the draws
+  cut .368 is nearer than the flat rate in 37.3% of the draws
+  cut by place is nearer than the flat rate in 60.4% of the draws
+  not shown that the place helps
+
+Only the tests that the last search for overlooked ones added
+  elsewhere                                    14 tests of  4 owners,  11.7 promised,   4 passed; f 0.30 (0.00 to 0.56)
+  same place                                   13 tests of  6 owners,  10.5 promised,   4 passed; f 0.45 (0.18 to 0.70)
+  same place less elsewhere: 95% -0.32 to +0.65
+  all                                          27 tests of  9 owners,  22.2 promised,   8 passed; f 0.36 (0.21 to 0.63)
+
+Without them
+  elsewhere                                    43 tests of 14 owners,  34.1 promised,   8 passed; f 0.28 (0.11 to 0.44)
+  same place                                   32 tests of 11 owners,  28.9 promised,  22 passed; f 0.69 (0.48 to 1.00)
+  same place less elsewhere: 95% +0.21 to +0.69
+  all                                          81 tests of 17 owners,  67.5 promised,  33 passed; f 0.44 (0.29 to 0.64)
+
+Does the place add to one cut for all? Whole owners drawn
+  cut by place against flat .29: squared error less by +0.011 (-0.074 to +0.128), nearer in 58.1% of the draws
+  cut by place against cut .368: squared error less by +0.027 (-0.004 to +0.066), nearer in 95.8% of the draws
+
+What does the third answer hang on?
+  all 108 tests: nearer in 58.1% of the draws
+  without the tests that have no size: 56.6%
+  without A61, whales hours apart have a similar pace: 54.6%
+  without A19, different whales hours apart have a similar pace: 54.7%
+  without A120, right whales answer a call within 10 to 30 seconds: 62.0%
+  without A126, minke whales answer a boing: 63.1%
+  without A118, Bryde's whales fall quiet after a minke whale's call: 64.5%
+  without A94, the level of the gap in a new summer is the same: 64.6%
+  of 108 single tests 0 bring it to 97.5% when left out
+
+Owners with tests on the same recordings drawn together (links.csv): 15 units, the largest holds 46 of 108 tests
+  all tests: f 0.42 (0.28 to 0.56), Repeats
+  same place less elsewhere: 95% +0.070 to +0.490
+  cut by place against flat .29: squared error less by +0.011 (-0.105 to +0.104), nearer in 55.2% of the draws
+  cut by place against cut .368: squared error less by +0.027 (-0.021 to +0.056), nearer in 88.1% of the draws
+
+Without the largest of these groups
+  elsewhere                                    37 tests of  9 owners,  30.8 promised,   8 passed; f 0.28 (0.17 to 0.47)
+  same place                                   24 tests of  9 owners,  19.9 promised,   9 passed; f 0.49 (0.29 to 0.77)
+  same place less elsewhere: 95% +0.01 to +0.49
+  all                                          62 tests of 14 owners,  51.2 promised,  17 passed; f 0.35 (0.26 to 0.60)
+
+Places drawn anew in place of owners, places of one test together: 25 units, the largest holds 36 of 108 tests
+  all tests: f 0.42 (0.34 to 0.49), Repeats
+  same place less elsewhere: 95% +0.155 to +0.490
+  cut by place against flat .29: squared error less by +0.011 (-0.067 to +0.059), nearer in 66.1% of the draws
+  cut by place against cut .368: squared error less by +0.027 (-0.011 to +0.054), nearer in 93.8% of the draws
+
+First counted test of each plan, whole owners drawn: 20 units, the largest holds 29 of 90 tests
+  all tests: f 0.40 (0.29 to 0.57), Repeats
+  same place less elsewhere: 95% +0.100 to +0.550
+  cut by place against flat .29: squared error less by +0.002 (-0.079 to +0.133), nearer in 54.5% of the draws
+  cut by place against cut .368: squared error less by +0.021 (-0.014 to +0.069), nearer in 89.2% of the draws
+
+Animals only, same place less elsewhere without each owner
+  without 1nkfox              +0.09 to +0.67
+  without NikitaZhidkov       +0.27 to +0.71
+  without Tenischev           +0.07 to +0.59
+  without abarsegov           +0.08 to +0.67
+  without aklto               +0.10 to +0.65
+  without apodgaiko           +0.09 to +0.64
+  without boris-timofeenko    +0.09 to +0.64
+  without cheack              +0.08 to +0.60
+  without codeproger          +0.09 to +0.61
+  without crimeacs            +0.07 to +0.67
+  without gulldan             +0.08 to +0.68
+  without kirill-developer    +0.10 to +0.62
+  without lemonleks           +0.06 to +0.68
+  without makifag             +0.11 to +0.68
+  without maksim201242        +0.08 to +0.64
+  without sergekzhr           +0.10 to +0.62
+  without sergey-nechaev      +0.10 to +0.61
+  without solucas1            +0.10 to +0.62
+  without vectorvp            +0.11 to +0.68
+
+Together with the 48 tests of T-2563
+  all                                         156 tests of 29 owners, 126.4 promised,  55 passed; f 0.41 (0.32 to 0.51)
+
+Together, by place
+  elsewhere                                    80 tests of 21 owners,  64.0 promised,  15 passed; f 0.25 (0.17 to 0.32)
+  same place                                   63 tests of 20 owners,  52.8 promised,  34 passed; f 0.59 (0.45 to 0.74)
+  same place less elsewhere: 95% +0.20 to +0.52
+
+Together, by place, without the tests on no animal here
+  elsewhere                                    79 tests of 21 owners,  63.0 promised,  14 passed; f 0.24 (0.14 to 0.32)
+  same place                                   46 tests of 18 owners,  36.4 promised,  21 passed; f 0.58 (0.41 to 0.76)
+  same place less elsewhere: 95% +0.17 to +0.55
+
+What a promise is worth with these parts: promise, elsewhere (0.25 of the size), same place (0.59)
+  80%: 10%, 38%
+  90%: 13%, 49%
+  95%: 14%, 57%
+  99%: 19%, 72%

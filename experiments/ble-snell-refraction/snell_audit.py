@@ -6,6 +6,7 @@ import re
 import sys
 from itertools import combinations
 from pathlib import Path
+from runpy import run_path
 from types import SimpleNamespace
 
 import numpy as np
@@ -21,12 +22,21 @@ Z = np.arange(2.0, 1500.0, 2)
 R = np.arange(2.0, 6502.0, 2)
 SPEEDS = range(1470, 1531, 5)
 MODELS = ["flat", "tuned", "snell", "reverse"]
+as_published = run_path(str(HERE.parents[1] / "tools/as_published.py"))["as_published"]
+TABLES = {
+    f"../whale-minutes/{name}": as_published(WM / name, sha)
+    for name, sha in (
+        ("recorders.csv", "637fe5fc14e8ea93b43a0b6aef68ae3355b984a856d78b776a1943786c976da1"),
+        ("days.csv", "fcee32a0aad62fc88d7bd7cd75db8f8ff3fb4c261dc82912148551de8bac3b82"),
+    )
+}
 
 
 def verify(cache):
     for line in (HERE / "inputs.tsv").read_text().splitlines():
         digest, _, name, url = line.split("\t")
-        with ((HERE if url == "git" else cache) / name).open("rb") as f:
+        file = TABLES.get(name) or (HERE if url == "git" else cache) / name
+        with file.open("rb") as f:
             if hashlib.file_digest(f, "sha256").hexdigest() != digest:
                 raise ValueError(name)
 
@@ -211,7 +221,7 @@ def association(x):
 
 def observe(cache, k, m):
     rec = pd.read_csv(WM / "recordings" / (k + ".csv.gz")).set_index("recording")
-    days = pd.read_csv(WM / "days.csv", dtype=str).query("recorder == @k").set_index("day")
+    days = pd.read_csv(TABLES["../whale-minutes/days.csv"], dtype=str).query("recorder == @k").set_index("day")
     valid = (m.recording.map(rec.fit) >= 70) & (m.date.map(days.kind) != "other")
     fields = ["recording", "whale", "second", "echo", "height", "bearing"]
     q = pd.read_parquet(cache / (k + ".parquet"), columns=fields)
@@ -383,7 +393,7 @@ def audit(cache, mode, c):
     verify(cache)
     units = DEV if mode == "dev" else TEST
     minutes = groups()
-    bottom = pd.read_csv(WM / "recorders.csv").set_index("recorder").depth_m
+    bottom = pd.read_csv(TABLES["../whale-minutes/recorders.csv"]).set_index("recorder").depth_m
     prof = profiles(cache)
     frames = {k: observe(cache, k, minutes[k]) for k in units}
     if mode == "dev":

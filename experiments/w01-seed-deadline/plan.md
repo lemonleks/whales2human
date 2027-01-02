@@ -1,0 +1,21 @@
+# W01: Can the second Gulf reader warn before it has its opening?
+
+26 December's [T-3250](https://github.com/DenisSergeevitch/whales2human/pull/3250) applied W01 to rapid click rows with a 30–60 ms opening median. The first gap of at least 100 ms ending at click nine or later predicts at most two further clicks in the row. The caller is the putative source followed by the single-microphone reader. We test the reader's warning clock, with no assigned whale recipient or inferred response. T-3250 already checked a final-length filter on peers and found 733/1,226 nominally timely and sure second-reader forecasts right in the Gulf. It did not use seed availability in its timing classifier.
+
+## Clock comparison
+
+[The live code](https://github.com/DenisSergeevitch/whales2human/blob/17a427defdd6b1d084c02b253203027dbef7eb91/experiments/own-clicks/live.py) stores nine clicks at the first accepted arrival T and hands that seed to its second reader. The table's `since_ms` is T relative to row start. `second_end_ms` uses the same origin and marks the arrival ending the second reader's trigger gap. Both branches permit 21 ms of sound after their arrival, so this allowance cancels in the comparison. The rival predictions are that every credited timely forecast has a seed by its credited processing deadline, or that at least one credits a trigger before the seed could be handed over.
+
+Use all Gulf rows (`sea=gulf`) in the parent live exports, once per row. Join the three parts as independent CSV reads with their own headers. Check row-key uniqueness by deployment, encounter, file, start and kind. Withhold `dep04_s9` files with filename date 2020-04-02 or later per [#2700](https://github.com/DenisSergeevitch/whales2human/pull/2700). Nominally timely and sure means nonempty `second_click`, `second_after=0`, `second_sure=1`, nonempty `second_left` and kind other than lost, as in the parent's classifier. Classify these rows by `since_ms − second_end_ms` in exact 0.1 ms units. Above +0.1 ms is definitely pre-seed. Below −0.1 ms, the seed precedes the trigger. The inclusive band between them is unresolved, including ties. The band conservatively covers combined export rounding. This is a necessary bound on availability, since computing a decision can take longer or use other information. Report counts and shares in all three categories, median and maximum positive deficit, and bounds on the surviving share with the uncertainty band assigned either way.
+
+The comparison is the parent's nominal classification on the identical rows. Report the original right count (`second_left<=2`) and the right counts by category. Keep the original endpoint and label even for pre-seed forecasts. The export cannot relabel the outcome at a delayed emission. Group by published encounter and separately by UTC file date. Show the result without the encounter contributing the most nominal forecasts, breaking ties by lowest numeric encounter. Any definite pre-seed row demonstrates a clock defect on its recorded row. With none, report no definite contradiction. Missing or ambiguous inputs stop the audit. This retrospective check cannot establish timely warnings outside those rows.
+
+## Inputs and replay
+
+Use public derived [SRHGOM](https://github.com/DenisSergeevitch/whales2human/blob/17a427defdd6b1d084c02b253203027dbef7eb91/SOURCES.md#srhgom-gulf-rockhopper-recordings) exports from the Gulf test stretches of T-3250, previously used in [T-2871](https://github.com/DenisSergeevitch/whales2human/pull/2871). Credit BOEM, Cornell University, WHOI and the T-3250 authors. Read no audio and republish no source rows. Pin the three parts under `experiments/own-clicks/` at `17a427defdd6b1d084c02b253203027dbef7eb91`. SHA-256 in part order follows.
+
+- `a559654b55335acf80512ca3ace4cc79962a5852de3d80b960468659daea2e37`
+- `91f85e1351313b2e1130f8111285c97d76c4de61955b257d3fbbf072ed3a972a`
+- `53b7efb11ac4bb2301c0387385a1d88ebf6b602ca02ca585e1d4f30df86ca540`
+
+Run `python -I experiments/w01-seed-deadline/score.py` and `python -I experiments/w01-seed-deadline/check.py` from the repository root. Verify the raw parent totals before the date exclusion and independently recompute classifications and totals. Keep an exception list privately.

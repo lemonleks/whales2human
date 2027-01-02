@@ -58,11 +58,14 @@ error with the category. Each date gets equal weight in an average.
 ([#4592](https://github.com/DenisSergeevitch/whales2human/pull/4592)):*
 with [two faults in the rows of
 S19A](../../experiments/s19a-rows/README.md) repaired the later dates
-lose 0.721 ms with every click listed once, where they had gained 0.385
-ms. With the joined codas cut apart too they gain 0.546 ms. Shifted by
-one call it is −0.357 and +0.848 ms (published +0.743), and for the date
-in the middle −0.934 and −0.116 ms (published +0.447). Fails as before
-on every table.
+lose 0.721 degrees squared with every click listed once, where they had
+gained 0.385. With the joined codas cut apart too they gain 0.546.
+Shifted by one call it is −0.357 and +0.848 (published +0.743), and for
+the date in the middle −0.934 and −0.116 (published +0.447). Fails as
+before on every table. *Corrected 1 January 2027
+([#5542](https://github.com/DenisSergeevitch/whales2human/pull/5542)):*
+this note first gave these gains in ms. @egbred noticed that they are in
+degrees squared, like the table above.
 
 When April 29 itself was held out, error fell from 77.646 to 57.051
 on seven calls (+20.595). Including that test fold gives the earlier

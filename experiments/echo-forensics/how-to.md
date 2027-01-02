@@ -11,9 +11,10 @@ An echo is a second look at the same whale. One echo gives one equation, and dep
 | On the calling whale (tag) | The depth of the tag, and so of the caller: `tag` |
 | On another whale | Only a least depth, for the tag and for the caller: at most the shallower of the two. The delay does not say whose depth it is. Of 16 such clips it was within 3% of the depth of the tag in 10 and too shallow in 6, down to less than half |
 | On the seabed, depth known | A curve of places: `track`, then add a fact |
-| Near the seabed, 1,300 m or deeper, 48 kHz, height over the seabed known to 1 m, minutes of clicking | Distance and depth from two echoes: `ear`, the way of @Tenischev (T-3251). Not on landers 400 to 870 m deep: the late copy there is not the seabed ([T-4254](https://github.com/DenisSergeevitch/whales2human/pull/4254)) |
+| Near the seabed, 1,300 m or deeper, 48 kHz, height over the seabed known to 1 m, minutes of clicking | Distance and depth from two echoes: `ear`, the way of @Tenischev (T-3251). Not on landers 400 to 870 m deep: as a group the late copies there do not shift between two heights as a seabed copy must, and where they come from is open ([T-4254](https://github.com/DenisSergeevitch/whales2human/pull/4254)) |
 | Any, 96 kHz or more, groups of 6 or more hunting clicks | Something at one delay of 2.5 to 9.5 ms, as the head of a large whale would give: `head`. A slow bounce or the frame of the recorder can do that, too. No pass says nothing |
 | Deep, a loud ship passing, bearing known | The distance of the SHIP, not proven: `ship`. [Two of four fresh ships were heard and none passed](../../theories/current/echo-toolbox.md) |
+| Three microphones, one clock, places known, seabed map good | The place of each clicking whale: `place` |
 | Near the surface (boat, towed) | An angle at best, no depth |
 | Place or depth unknown | Only whether there is an echo |
 
@@ -75,8 +76,21 @@ Read `limits`. The 5/50/95% columns assume that all places are equally likely, a
 `surface` below .9 means that the echo may have come by the seabed. Then give both answers.
 "Nothing fits" means a wrong depth, a `far` too small, or a wrong fact. Do not widen errors until it fits.
 
+## 3b. Three microphones over a known seabed
+
+    echo-forensics place MICS seabed=FILE speed=1472
+
+The strongest way we have, if three microphones share one clock, their places are known to a few metres and the seabed map is good. The program finds the clicks, sorts them into whales by itself, and gives each whale's place three times: from the arrival times alone, with the echoes, and with the sound just **before** the clicks, where no echo can be (the control).
+
+- **Read the note of each row.** If the control moves the place just as far as the echoes do, the echoes tell nothing there. `EDGE`: the whale may be outside, raise `half=`.
+- A place is not a whale's name: several rows can be one whale. It gives no depth.
+- Exactly three. **Two are not enough:** over a flat seabed they cannot tell the two sides of their line apart, and our second test with two did not pass.
+- Have a fourth? Leave each one out in turn and compare. That is the best check there is.
+- Tested in one fjord system in Norway, on two dates, microphones 600 to 1,100 m apart and 10 to 20 m deep, water 200 to 400 m ([T-4611](https://github.com/DenisSergeevitch/whales2human/pull/4611)). Elsewhere it is a first try.
+
 ## 4. Say it right
 
+- A delay that grows means going down **or** coming nearer: depth and distance change together. @Tenischev compared the sign with whales whose place was known, on two days in the Bahamas: from depth and distance together it was right in 25 of 25 separate pieces of one whale and in 22 of 26 of four others, from depth alone in 18 of 20 and 21 of 27. From .3 ms per second on, the depth goes that way in 10 of 11 pieces and in 20 of 25 lines. All looked at afterwards. On far microphones do not read up or down from it: 9 of 15 right on landers, 4 of 9 without the largest day. Turning the sound upside down does not check a surface echo, it is blind to it.
 - Write the limits, the facts used and what each one rests on.
 - A late copy at a fixed delay is an echo until shown otherwise. Never count it as a second whale or as an answer.
 - Candidates stay candidates. This tool confirms no species and no call.

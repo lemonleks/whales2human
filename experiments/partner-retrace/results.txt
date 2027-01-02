@@ -1,0 +1,136 @@
+tag input kept runs
+sw02_254a 48449 27618 7
+sw02_254b 35533 14726 4
+sw02_254c 44602 20020 5
+sw14_119a 34648 34492 9
+sw14_119b 23139 23139 5
+sw15_061b 22812 22684 7
+sw15_061c 24058 24058 6
+sw15_078a 33511 33439 8
+sw15_078b 12204 12204 3
+sw15_090a 28071 28071 7
+sw15_090b 25531 25531 7
+sw15_091a 25788 25686 9
+sw15_091b 24453 24376 7
+sw18_140a 73166 73166 9
+sw18_140b 64724 64724 9
+sw21_215a 55700 55700 10
+sw21_215b 28300 28300 8
+miss sw14_119b 5640 6000 0.000000 0.000000 0.000000
+miss sw14_119b 26280 26040 5.682178 0.000000 -5.682178
+miss sw14_119a 29040 29280 5.935585 0.000000 -5.935585
+miss sw14_119a 29520 29880 0.000000 0.000000 0.000000
+main sw14_119 {'grid': 456, 'fresh': 117, 'copy': 13, 'eligible': 104, 'matched': 7, 'lostH': 0, 'lostL': 0, 'unused': 90} complete 7 positive 3 B bouts 5 recent 7
+pre now next change high low -1.980989 1.331607 2.174543 0.842935 2.534985 0.360442
+change by future mark coverage, retained then lost 0.842935 -
+miss sw15_061c 8880 8640 7.189062 0.000000 -7.189062
+miss sw15_061c 19320 19440 1.658894 -2.745741 -4.404635
+miss sw15_061c 20160 20400 0.000000 -2.801128 -2.801128
+miss sw15_061b 6480 5760 0.000000 0.000000 0.000000
+miss sw15_061b 8640 8880 0.000000 0.000000 0.000000
+miss sw15_061b 12960 13080 0.797707 0.000000 -0.797707
+miss sw15_061b 13440 13200 0.000000 -0.839960 -0.839960
+miss sw15_061b 19680 19320 -2.196401 -8.675522 -6.479121
+miss sw15_061b 20400 20160 0.356739 0.000000 -0.356739
+main sw15_061 {'grid': 384, 'fresh': 120, 'copy': 12, 'eligible': 108, 'matched': 13, 'lostH': 0, 'lostL': 0, 'unused': 82} complete 13 positive 4 B bouts 7 recent 9
+pre now next change high low -0.869271 -1.258823 0.490562 1.749385 1.649204 1.158642
+change by future mark coverage, retained then lost 3.340120 -1.829770
+miss sw15_078b 14880 15000 3.422416 0.392067 -3.030349
+miss sw15_078b 16560 16440 0.477416 -0.428712 -0.906128
+miss sw15_078a 11400 11520 -7.437274 -8.973632 -1.536358
+miss sw15_078a 16440 16560 0.000000 -18.487345 -18.487345
+miss sw15_078a 18360 18000 1.899840 -3.223480 -5.123320
+main sw15_078 {'grid': 292, 'fresh': 50, 'eligible': 50, 'matched': 7, 'lostH': 0, 'lostL': 0, 'unused': 36} complete 7 positive 2 B bouts 4 recent 7
+pre now next change high low -0.875254 -1.473875 -4.122082 -2.648207 3.397256 7.519338
+change by future mark coverage, retained then lost -2.648207 -
+miss sw15_090b 11280 10920 -1.385562 -16.133256 -14.747694
+miss sw15_090b 25800 25920 4.310314 0.000000 -4.310314
+miss sw15_090b 27000 26520 9.287086 0.000000 -9.287086
+miss sw15_090b 31200 31320 0.000000 0.000000 0.000000
+miss sw15_090a 10680 11160 0.000000 -6.134204 -6.134204
+miss sw15_090a 23040 22560 1.737217 0.000000 -1.737217
+miss sw15_090a 30720 31200 0.000000 0.000000 0.000000
+main sw15_090 {'grid': 549, 'fresh': 168, 'eligible': 160, 'copy': 8, 'matched': 16, 'lostH': 0, 'lostL': 0, 'unused': 128} complete 16 positive 9 B bouts 9 recent 11
+pre now next change high low -0.771760 -0.954719 -1.422674 -0.467955 0.906527 2.329201
+change by future mark coverage, retained then lost -0.228796 -0.994106
+miss sw15_091b 9600 9480 0.440473 0.000000 -0.440473
+miss sw15_091b 16680 16440 0.000000 0.000000 0.000000
+miss sw15_091b 16920 16800 8.757370 -0.623634 -9.381004
+miss sw15_091a 12360 13080 0.000000 0.000000 0.000000
+main sw15_091 {'grid': 419, 'fresh': 146, 'copy': 8, 'eligible': 138, 'matched': 12, 'lostH': 0, 'lostL': 1, 'unused': 114} complete 11 positive 7 B bouts 9 recent 9
+pre now next change high low -0.105843 -1.353245 0.739049 2.092294 1.179872 0.440823
+change by future mark coverage, retained then lost 1.778275 3.505380
+main equal dates -0.920623 -0.741811 -0.428121 0.313690 1.933569 2.361689 block sizes [7, 13, 7, 27] tail 7 16
+omit 0.181379 -0.045233 1.054165 -0.018629 equal blocks 0.189071 recent dates 5 0.616866
+-60 sw14_119 {'grid': 456, 'fresh': 115, 'eligible': 110, 'matched': 8, 'lostH': 0, 'lostL': 0, 'copy': 5, 'unused': 94} complete 8 positive 4 B bouts 7 recent 4
+pre now next change high low 0.845905 -1.523919 -0.060453 1.463467 0.026985 0.087438
+-60 sw15_061 {'grid': 384, 'fresh': 120, 'eligible': 120, 'matched': 10, 'lostH': 0, 'lostL': 0, 'unused': 100} complete 10 positive 5 B bouts 6 recent 6
+pre now next change high low 0.607635 -1.953630 -0.882483 1.071147 0.636266 1.518749
+-60 sw15_078 {'grid': 292, 'fresh': 49, 'eligible': 49, 'matched': 4, 'lostH': 0, 'lostL': 0, 'unused': 41} complete 4 positive 1 B bouts 4 recent 3
+pre now next change high low 2.350586 0.908335 0.177095 -0.731240 7.432617 7.255522
+-60 sw15_090 {'grid': 549, 'fresh': 166, 'eligible': 165, 'matched': 14, 'lostH': 0, 'lostL': 0, 'copy': 1, 'unused': 137} complete 14 positive 6 B bouts 11 recent 10
+pre now next change high low 0.796815 -1.063392 -1.282953 -0.219561 0.148595 1.431548
+-60 sw15_091 {'grid': 419, 'fresh': 147, 'eligible': 147, 'matched': 14, 'lostH': 0, 'lostL': 0, 'unused': 119} complete 14 positive 5 B bouts 10 recent 9
+pre now next change high low -0.189175 0.922787 0.117637 -0.805150 0.529417 0.411779
+-60 equal dates 0.882353 -0.541964 -0.386231 0.155732 1.754776 2.141007 block sizes [8, 10, 4, 28] tail 6 16
+omit -0.171201 -0.073121 0.377476 0.601124 equal blocks 0.322754 recent dates 5 0.904638
+60 sw14_119 {'grid': 456, 'fresh': 116, 'eligible': 106, 'copy': 10, 'matched': 9, 'lostH': 0, 'lostL': 0, 'unused': 88} complete 9 positive 3 B bouts 6 recent 7
+pre now next change high low 1.147305 0.072274 -0.909074 -0.981347 1.028470 1.937543
+60 sw15_061 {'grid': 384, 'fresh': 117, 'eligible': 117, 'matched': 12, 'lostH': 0, 'lostL': 0, 'unused': 93} complete 12 positive 3 B bouts 8 recent 3
+pre now next change high low 2.567465 -0.217750 -1.762868 -1.545118 1.286191 3.049059
+60 sw15_078 {'grid': 292, 'fresh': 49, 'eligible': 49, 'matched': 2, 'lostH': 0, 'lostL': 0, 'unused': 45} complete 2 positive 0 B bouts 2 recent 1
+pre now next change high low 1.196051 2.223490 0.196034 -2.027457 1.092502 0.896469
+60 sw15_090 {'grid': 549, 'fresh': 166, 'eligible': 166, 'matched': 15, 'lostH': 0, 'lostL': 0, 'unused': 136} complete 15 positive 7 B bouts 8 recent 11
+pre now next change high low -2.157320 0.493570 0.625825 0.132256 1.969265 1.343439
+60 sw15_091 {'grid': 419, 'fresh': 150, 'eligible': 147, 'matched': 11, 'lostH': 0, 'lostL': 0, 'copy': 3, 'unused': 125} complete 11 positive 1 B bouts 8 recent 8
+pre now next change high low -1.092821 0.403085 -1.033627 -1.436713 0.601314 1.634941
+60 equal dates 0.332136 0.594934 -0.576742 -1.171676 1.195548 1.772290 block sizes [9, 12, 2, 26] tail 16 16
+omit -1.219258 -1.078315 -0.957730 -1.517974 equal blocks -1.301537 recent dates 5 -1.425490
+-300 sw14_119 {'grid': 456, 'fresh': 114, 'eligible': 111, 'matched': 8, 'lostH': 0, 'lostL': 0, 'copy': 3, 'unused': 95} complete 8 positive 3 B bouts 6 recent 7
+pre now next change high low -0.333994 0.657680 0.516749 -0.140930 1.181461 0.664711
+-300 sw15_061 {'grid': 384, 'fresh': 113, 'eligible': 110, 'matched': 10, 'lostH': 0, 'lostL': 0, 'copy': 3, 'unused': 90} complete 10 positive 3 B bouts 8 recent 7
+pre now next change high low -0.944578 3.625444 -0.358741 -3.984185 1.332308 1.691050
+-300 sw15_078 {'grid': 292, 'fresh': 45, 'eligible': 44, 'matched': 5, 'lostH': 0, 'lostL': 0, 'unused': 34, 'copy': 1} complete 5 positive 0 B bouts 5 recent 3
+pre now next change high low 3.506711 2.848441 -2.359523 -5.207964 1.049165 3.408688
+-300 sw15_090 {'grid': 549, 'fresh': 162, 'eligible': 160, 'matched': 15, 'lostH': 0, 'lostL': 0, 'copy': 2, 'unused': 130} complete 15 positive 7 B bouts 8 recent 7
+pre now next change high low 0.223541 -1.306513 -1.926544 -0.620032 1.393383 3.319927
+-300 sw15_091 {'grid': 419, 'fresh': 135, 'eligible': 133, 'matched': 8, 'lostH': 0, 'lostL': 0, 'copy': 2, 'unused': 117} complete 8 positive 3 B bouts 6 recent 5
+pre now next change high low -0.349436 4.988909 0.271333 -4.717576 0.327549 0.056216
+-300 equal dates 0.420449 2.162792 -0.771345 -2.934137 1.056773 1.828118 block sizes [8, 10, 5, 23] tail 16 16
+omit -3.632439 -2.671626 -2.365681 -3.111026 equal blocks -3.000471 recent dates 5 -3.140164
+300 sw14_119 {'grid': 456, 'fresh': 113, 'eligible': 108, 'copy': 5, 'matched': 10, 'lostH': 0, 'lostL': 0, 'unused': 88} complete 10 positive 5 B bouts 7 recent 6
+pre now next change high low -0.302053 0.268450 1.703348 1.434898 2.004162 0.300814
+300 sw15_061 {'grid': 384, 'fresh': 114, 'eligible': 113, 'matched': 11, 'lostH': 0, 'lostL': 0, 'unused': 91, 'copy': 1} complete 11 positive 6 B bouts 6 recent 4
+pre now next change high low -2.258884 -0.985896 0.896051 1.881947 1.776063 0.880012
+300 sw15_078 {'grid': 292, 'fresh': 47, 'eligible': 46, 'matched': 4, 'lostH': 0, 'lostL': 0, 'copy': 1, 'unused': 38} complete 4 positive 1 B bouts 3 recent 3
+pre now next change high low -1.337149 3.673971 0.120891 -3.553080 1.248332 1.127442
+300 sw15_090 {'grid': 549, 'fresh': 161, 'eligible': 160, 'matched': 16, 'lostH': 0, 'lostL': 0, 'copy': 1, 'unused': 128} complete 16 positive 10 B bouts 11 recent 8
+pre now next change high low -1.861763 -2.742331 -0.240085 2.502246 3.023791 3.263876
+300 sw15_091 {'grid': 419, 'fresh': 137, 'eligible': 136, 'matched': 7, 'lostH': 0, 'lostL': 0, 'unused': 122, 'copy': 1} complete 7 positive 2 B bouts 7 recent 5
+pre now next change high low 0.122691 1.876867 -0.877619 -2.754486 0.171895 1.049514
+300 equal dates -1.127432 0.418212 0.320517 -0.097695 1.644849 1.324332 block sizes [10, 11, 4, 23] tail 10 16
+omit -0.480844 -0.592606 0.766151 -0.078745 equal blocks -0.090589 recent dates 5 0.329402
+raw sw14_119 {'grid': 456, 'fresh': 117, 'copy': 13, 'eligible': 104, 'matched': 7, 'lostH': 0, 'lostL': 0, 'unused': 90} complete 7 positive 3 B bouts 5 recent 7
+pre now next change high low -1.980989 1.331607 2.174543 0.842935 2.534985 0.360442
+raw sw15_061 {'grid': 384, 'fresh': 120, 'copy': 12, 'eligible': 108, 'matched': 13, 'lostH': 0, 'lostL': 0, 'unused': 82} complete 13 positive 4 B bouts 7 recent 9
+pre now next change high low -0.869271 -1.258823 0.490562 1.749385 1.649204 1.158642
+raw sw15_078 {'grid': 292, 'fresh': 50, 'eligible': 50, 'matched': 7, 'lostH': 0, 'lostL': 0, 'unused': 36} complete 7 positive 2 B bouts 4 recent 7
+pre now next change high low -0.875254 -1.473875 -4.122082 -2.648207 3.397256 7.519338
+raw sw15_090 {'grid': 549, 'fresh': 168, 'eligible': 160, 'copy': 8, 'matched': 15, 'lostH': 0, 'lostL': 0, 'unused': 130} complete 15 positive 8 B bouts 8 recent 10
+pre now next change high low -1.185491 -0.812972 -1.517519 -0.704547 0.966962 2.484481
+raw sw15_091 {'grid': 419, 'fresh': 146, 'copy': 8, 'eligible': 138, 'matched': 12, 'lostH': 0, 'lostL': 1, 'unused': 114} complete 11 positive 7 B bouts 9 recent 9
+pre now next change high low -0.105843 -1.353245 0.739049 2.092294 1.179872 0.440823
+raw equal dates -1.003370 -0.713462 -0.447090 0.266372 1.945656 2.392745 block sizes [7, 13, 7, 26] tail 7 16
+omit 0.122231 -0.104381 0.995017 -0.018629 equal blocks 0.159497 recent dates 5 0.550671
+wide sw14_119 {'grid': 456, 'fresh': 117, 'copy': 21, 'eligible': 96, 'matched': 6, 'lostH': 0, 'lostL': 0, 'unused': 84} complete 6 positive 2 B bouts 4 recent 6
+pre now next change high low -1.664037 1.553542 1.990418 0.436876 2.310366 0.319948
+wide sw15_061 {'grid': 384, 'fresh': 120, 'copy': 14, 'eligible': 106, 'matched': 13, 'lostH': 0, 'lostL': 0, 'unused': 80} complete 13 positive 4 B bouts 7 recent 9
+pre now next change high low -0.869271 -1.258823 0.490562 1.749385 1.649204 1.158642
+wide sw15_078 {'grid': 292, 'fresh': 50, 'eligible': 50, 'matched': 7, 'lostH': 0, 'lostL': 0, 'unused': 36} complete 7 positive 2 B bouts 4 recent 7
+pre now next change high low -0.875254 -1.473875 -4.122082 -2.648207 3.397256 7.519338
+wide sw15_090 {'grid': 549, 'fresh': 168, 'eligible': 156, 'copy': 12, 'matched': 16, 'lostH': 0, 'lostL': 0, 'unused': 124} complete 16 positive 9 B bouts 9 recent 11
+pre now next change high low -0.771760 -0.954719 -1.422674 -0.467955 0.906527 2.329201
+wide sw15_091 {'grid': 419, 'fresh': 146, 'copy': 12, 'eligible': 134, 'matched': 12, 'lostH': 0, 'lostL': 1, 'unused': 110} complete 11 positive 7 B bouts 9 recent 9
+pre now next change high low -0.105843 -1.353245 0.739049 2.092294 1.179872 0.440823
+wide equal dates -0.857233 -0.697424 -0.464945 0.232478 1.888645 2.353590 block sizes [6, 13, 7, 27] tail 7 16
+omit 0.181379 -0.146748 0.952650 -0.153982 equal blocks 0.087556 recent dates 5 0.535654

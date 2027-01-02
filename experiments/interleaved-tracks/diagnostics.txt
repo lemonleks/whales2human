@@ -1,0 +1,8 @@
+S07 {'bad_line': 9, 'candidates': 136, 'clip_components': 148, 'coincident': 7, 'disjoint': 7, 'joined': 58, 'multi_clip': 3, 'pairs': 44, 'short': 53, 'singles': 24, 'tiny': 1}
+S130 {'candidates': 70, 'focal': 882, 'listed': 1293, 'other_bin': 41, 'pairs': 27, 'short': 30, 'singles': 13}
+S04 {'candidates': 147, 'files': 9, 'pairs': 25, 'rows': 172, 'short': 102, 'singles': 18, 'tiny': 2}
+S62R {'candidates': 896, 'coincident': 10, 'crowded': 12, 'disjoint': 1, 'duplicates': 78, 'files': 33, 'pairs': 166, 'rows': 1184, 'short': 500, 'singles': 154, 'tiny': 53}
+S07 {'windows': 44, 'marks': 520, 'picks': 2220, 'matched': 493, 'complete': 27, 'extras': 1727, 'complete_top_count': 11}
+S130 {'windows': 27, 'marks': 408, 'picks': 920, 'matched': 187, 'complete': 1, 'extras': 733, 'complete_top_count': 1}
+S04 {'windows': 25, 'marks': 248, 'picks': 1096, 'matched': 216, 'complete': 16, 'extras': 880, 'complete_top_count': 10}
+S62R {'windows': 166, 'marks': 1684, 'picks': 3471, 'matched': 1565, 'complete': 118, 'extras': 1906, 'complete_top_count': 73}

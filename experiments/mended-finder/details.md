@@ -6,6 +6,7 @@ To the [page](../../discoveries/version-4.md). Outputs: [the locked test](../ech
 
 ## Finding, US Atlantic
 
+**Corrected on 1 January 2027:** this table has the old rule for "found", which called good lines missed when the delay moved. The right count of every place, old and new side by side, is in [right_line.txt](../found-again/right_line.txt), the reason on the [page](../../discoveries/version-4.md#correction-of-1-january-the-count-of-found). Voted places: 290, 427 and 451 of 739. Gulf of Maine: 21, 29 and 29 of 78.
 | Minutes of a known whale with a line | Of | Version 3 | Version 4 | Mended | Mended less version 4 | Mended less version 3 |
 | --- | ---: | ---: | ---: | ---: | --- | --- |
 | places that voted | 739 | 239 = 32.3 | 336 = 45.5 | 357 = 48.3 | +2.8 (+0.5 to +6.7) | +16.0 (+9.6 to +24.6) |

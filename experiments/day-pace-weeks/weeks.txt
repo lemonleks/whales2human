@@ -1,0 +1,30 @@
+pace    -0.009254 (-0.024878 to +0.005055), 239 weeks, 6381 by day, 3893 in the evening
+company -0.021129 (-0.040242 to -0.001982), 184 weeks, 5556 by day, 3988 in the evening
+corrected lower end -0.035322, line -0.035627, room +0.000305
+GATE PASS, at most 0.0000017 from the published numbers
+
+Weeks, by the day on which they start (UTC): blocks for pace and company, ends of the range
+Friday        239 184  pace -0.024590 to +0.005199  company -0.040132  corrected -0.035014  room +0.000613 (error 0.000054)  no
+Saturday      233 182  pace -0.023951 to +0.004777  company -0.042035  corrected -0.034717  room +0.000910 (error 0.000065)  no
+Sunday        232 189  pace -0.023726 to +0.004670  company -0.041117  corrected -0.034327  room +0.001300 (error 0.000050)  no
+Monday        232 192  pace -0.024236 to +0.005310  company -0.042230  corrected -0.035038  room +0.000590 (error 0.000059)  no
+Tuesday       228 185  pace -0.024358 to +0.005324  company -0.042805  corrected -0.035263  room +0.000364 (error 0.000047)  no
+Wednesday     233 188  pace -0.024190 to +0.005119  company -0.041142  corrected -0.034795  room +0.000832 (error 0.000048)  no
+Thursday      239 187  pace -0.024397 to +0.005268  company -0.042003  corrected -0.035157  room +0.000470 (error 0.000056)  no
+VERDICT ROBUST
+
+Blocks of 14 days, no vote
+Friday        142 112  pace -0.026402 to +0.006848  company -0.042175  corrected -0.037194  room -0.001567 (error 0.000068)  not clear
+Saturday      137 111  pace -0.025899 to +0.006613  company -0.044187  corrected -0.037053  room -0.001426 (error 0.000068)  not clear
+Sunday        135 111  pace -0.025752 to +0.006498  company -0.042213  corrected -0.036551  room -0.000923 (error 0.000050)  not clear
+Monday        134 114  pace -0.025603 to +0.006718  company -0.043768  corrected -0.036681  room -0.001054 (error 0.000050)  not clear
+Tuesday       132 115  pace -0.025839 to +0.006914  company -0.042379  corrected -0.036667  room -0.001040 (error 0.000044)  not clear
+Wednesday     135 114  pace -0.026031 to +0.007136  company -0.042205  corrected -0.036828  room -0.001201 (error 0.000055)  not clear
+Thursday      133 109  pace -0.026635 to +0.007340  company -0.041544  corrected -0.037313  room -0.001686 (error 0.000065)  not clear
+Friday +7     131 109  pace -0.026718 to +0.007282  company -0.040653  corrected -0.037236  room -0.001608 (error 0.000065)  not clear
+Saturday +7   131 110  pace -0.026434 to +0.007062  company -0.041689  corrected -0.037138  room -0.001511 (error 0.000047)  not clear
+Sunday +7     133 112  pace -0.026223 to +0.006848  company -0.040893  corrected -0.036784  room -0.001157 (error 0.000065)  not clear
+Monday +7     134 113  pace -0.026923 to +0.007495  company -0.041512  corrected -0.037595  room -0.001968 (error 0.000048)  not clear
+Tuesday +7    132 111  pace -0.026662 to +0.007256  company -0.042582  corrected -0.037526  room -0.001899 (error 0.000059)  not clear
+Wednesday +7  133 112  pace -0.026834 to +0.007207  company -0.041545  corrected -0.037512  room -0.001885 (error 0.000052)  not clear
+Thursday +7   138 113  pace -0.026734 to +0.006849  company -0.042779  corrected -0.037634  room -0.002007 (error 0.000057)  not clear

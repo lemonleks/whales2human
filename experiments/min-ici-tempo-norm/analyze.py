@@ -11,6 +11,8 @@ import statistics
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
+from runpy import run_path
+as_published = run_path(str(Path(__file__).resolve().parents[2] / 'tools/as_published.py'))['as_published']
 
 HERE = Path(__file__).resolve().parent
 PLAN = "de75db5459c820cf26ef98289a4b06e351b4441a85eba207f7f79371927c756a"
@@ -29,7 +31,7 @@ def verify(directory):
         raise ValueError("Plan mismatch")
     paths = {}
     for digest, name in re.findall(r"^([a-f0-9]{64})  (.+)$", plan.decode(), re.M):
-        path = (directory if name.startswith("S") else HERE.parents[1]) / name
+        path = as_published((directory if name.startswith("S") else HERE.parents[1]) / name, digest)
         if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
             raise ValueError(f"Wrong input: {name}")
         paths[name.split("/")[0] if name.startswith("S") else path.name] = path

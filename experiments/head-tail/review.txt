@@ -1,0 +1,11 @@
+# head_tail_review.py output (POST HOC AFTER REVIEW, separate code)
+tau 0.5310
+all dates: Delta -0.0040 [-0.0069, +0.0000]  E +0.1479  E/3 +0.0493  upper<E/3 True  point<E/3 True
+later dates: Delta +0.0000 [+0.0000, +0.0000]  E +0.0238  E/3 +0.0079  upper<E/3 True  point<E/3 True
+development dates: Delta -0.0045 [-0.0076, +0.0000]  E +0.1605  E/3 +0.0535  upper<E/3 True  point<E/3 True
+own plants (50 x 61 lost last clicks): share classed H 0.019; plants still 'ruled out' 50/50
+size-matched: keeps 1109 of 1960 non-wearer rows; Delta -0.0002 [-0.0038, +0.0054]; E +0.1088
+4-click rows matching a 4-click row on another tag of the day within 2 ms: 0 of 312
+non-wearer 4-click rows on sw061b 2015-03-02: 207 of 271
+without sw061b 2015-03-02: non-wearer 4-click 32 per 782 1+1+3, wearer 33 per 544; E -0.0197
+post hoc rule: non-wearer H = 2; one-sided 95% Poisson upper bound 6.30; / recall 0.580 = 10.9 calls, 0.87% of 1246 non-wearer 1+1+3 (an optimistic recall makes this bound too low)

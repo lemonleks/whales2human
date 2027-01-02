@@ -1,0 +1,2 @@
+dev 24 groups 20736 reader positions 42 paired summaries and 36 event rows agree
+check 80 groups 69120 reader positions 42 paired summaries and 36 event rows agree

@@ -14,6 +14,16 @@ buzz on the other tag (20.5%), versus **235 of 1,372** comparison minutes
 in log loss against both animals' histories. We required 1%. Moving the
 first whale's clock back 20 seconds turned the gain into a loss.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):*
+with the [missing feeding
+marks](../../experiments/buzz-marks/README.md#the-verdicts-that-change)
+put back from the plots the forecast improves on two of four pairs. The
+plan asks for three, so the 2019 part is now retired. With the affected
+dives dropped it is two as well, with marks from click lists three, one
+by only .00002. The page's verdict stays: it rests on the whales of 2005
+and 2017.
+
 [Plan](../../experiments/stroke-high-plan.md) · [first plan](https://github.com/zelibobi4/whales2human/commit/c603e1b180b90ffb291e90d748d5d413d15a2bd6) ·
 [Replay and audit](../../experiments/README.md#stroke-highs) ·
 [Related reversal test](../failed/repeated-buzz.md) ·

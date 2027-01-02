@@ -1,0 +1,81 @@
+kind,length,step,lost,seen
+fainter10,long,150 to 250 ms,17,6
+fainter10,long,22 to 24 dB,10,2
+fainter10,long,24 to 26 dB,31,17
+fainter10,long,250 ms and more,7,0
+fainter10,long,26 to 32 dB,132,81
+fainter10,long,32 dB and more,96,65
+fainter10,long,another wide gap,9,3
+fainter10,long,below 150 ms,236,156
+fainter10,short,150 to 250 ms,54,30
+fainter10,short,22 to 24 dB,2,1
+fainter10,short,24 to 26 dB,33,16
+fainter10,short,250 ms and more,41,5
+fainter10,short,26 to 32 dB,145,83
+fainter10,short,32 dB and more,144,94
+fainter10,short,another wide gap,3,1
+fainter10,short,below 150 ms,226,158
+louder10,long,150 to 250 ms,16,6
+louder10,long,22 to 24 dB,3,0
+louder10,long,24 to 26 dB,25,19
+louder10,long,250 ms and more,8,0
+louder10,long,26 to 32 dB,92,70
+louder10,long,32 dB and more,73,52
+louder10,long,another wide gap,8,2
+louder10,long,below 150 ms,161,133
+louder10,short,150 to 250 ms,41,27
+louder10,short,22 to 24 dB,6,5
+louder10,short,24 to 26 dB,15,10
+louder10,short,250 ms and more,25,4
+louder10,short,26 to 32 dB,78,46
+louder10,short,32 dB and more,68,41
+louder10,short,another wide gap,5,1
+louder10,short,below 150 ms,96,70
+louder20,long,150 to 250 ms,18,9
+louder20,long,22 to 24 dB,13,9
+louder20,long,24 to 26 dB,45,39
+louder20,long,250 ms and more,9,0
+louder20,long,26 to 32 dB,150,126
+louder20,long,32 dB and more,126,98
+louder20,long,another wide gap,9,3
+louder20,long,below 150 ms,298,260
+louder20,short,150 to 250 ms,64,50
+louder20,short,22 to 24 dB,9,8
+louder20,short,24 to 26 dB,34,28
+louder20,short,250 ms and more,41,8
+louder20,short,26 to 32 dB,157,125
+louder20,short,32 dB and more,146,105
+louder20,short,another wide gap,5,1
+louder20,short,below 150 ms,236,207
+other_louder10,long,150 to 250 ms,21,4
+other_louder10,long,22 to 24 dB,11,6
+other_louder10,long,24 to 26 dB,37,29
+other_louder10,long,250 ms and more,8,0
+other_louder10,long,26 to 32 dB,167,126
+other_louder10,long,32 dB and more,133,90
+other_louder10,long,another wide gap,8,3
+other_louder10,long,below 150 ms,311,244
+other_louder10,short,150 to 250 ms,70,43
+other_louder10,short,22 to 24 dB,12,9
+other_louder10,short,24 to 26 dB,35,24
+other_louder10,short,250 ms and more,42,7
+other_louder10,short,26 to 32 dB,184,117
+other_louder10,short,32 dB and more,184,131
+other_louder10,short,another wide gap,4,1
+other_louder10,short,below 150 ms,299,230
+other_louder20,long,150 to 250 ms,22,9
+other_louder20,long,22 to 24 dB,13,8
+other_louder20,long,24 to 26 dB,51,44
+other_louder20,long,250 ms and more,9,0
+other_louder20,long,26 to 32 dB,171,140
+other_louder20,long,32 dB and more,142,103
+other_louder20,long,another wide gap,8,2
+other_louder20,long,below 150 ms,338,284
+other_louder20,short,150 to 250 ms,73,53
+other_louder20,short,22 to 24 dB,12,10
+other_louder20,short,24 to 26 dB,42,30
+other_louder20,short,250 ms and more,46,10
+other_louder20,short,26 to 32 dB,213,160
+other_louder20,short,32 dB and more,199,152
+other_louder20,short,another wide gap,5,1
+other_louder20,short,below 150 ms,342,288

@@ -1,0 +1,12 @@
+forward keys ff448825d7f8a1becfbc53b8f15a1e0e86cfb145fd70f72e6dc5366585770bbb
+source onset 52 S19A 52 role 2 onset_delta_ns 0 gap_deltas_ns [0, 0]
+source onset 129 S19A 129 role 2 onset_delta_ns 0 gap_deltas_ns [0, 0]
+source onset 3514 S19A 3608 role 2 onset_delta_ns 0 gap_deltas_ns [0, 0]
+baseline changed 0 locators [] gain=-0.0015949086
+52 changed 0 locators [] gain=-0.0015949086
+129 changed 1 locators [(128, 126, 0, 129)] gain=-0.0015949086
+3514 changed 1 locators [(3512, 3511, 3516, 3514)] gain=-0.0037572963
+all changed 2 locators [(128, 126, 0, 129), (3512, 3511, 3516, 3514)] gain=-0.0037572963
+absent_role changed 0 locators [] gain=-0.0015949086
+shift_30s changed 3 locators [(3522, 3519, 0, 3514), (3523, 3519, 0, 3514), (3524, 3519, 0, 3514)] gain=-0.0015949086
+CHECK OK: every target in all seven scenarios; seven-date losses; max prediction difference 7.73e-12 ; all three source matches and cross-tag gap check agree

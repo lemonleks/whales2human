@@ -1,0 +1,149 @@
+Archived E U K J 17.702244478286897 25.52679638870103 21.332690142451156 20.41487601038272
+cal primary changed components 1 1 0 0
+native calibration under archived cuts B H R 68 75 81
+dev primary changed components 0 0 0 0
+dev silent changed components 0 0 0 0
+check primary changed components 0 0 0 0
+check silent changed components 0 0 0 0
+dev {"totals": {"B": [9, 31, 27, 12], "H": [32, 30, 49, 33], "R": [43, 39, 77, 49]}, "paired": [23, 0, 3, 4, 26, 4], "unchanged": [17, 0], "equal": {"B": [27, 25.649403041151444, 25.526796682263797, 14, 9, 5, 0], "R": [49, 21.33269008676456, 22.374328634813978, 32, 28, 23, 19]}, "reduction": {"frozen": [0.2878238017769991, 0.05006257822277847, 0.5880273980654684], "matched": [0.06257039169065198, 0.0, 0.17526289434151227]}}
+check {"totals": {"B": [84, 62, 131, 85], "H": [86, 68, 153, 93], "R": [81, 68, 141, 88]}, "paired": [22, 20, 16, 10, 51, 29], "unchanged": [1, 0], "equal": {"B": [131, 22.214971767560023, 25.526796682263797, 82, 84, 18, 20], "R": [141, 21.7377624327183, 20.41487525365992, 85, 81, 20, 16]}, "reduction": {"frozen": [0.012565971349585323, -0.20100976431987033, 0.2197688356169111], "matched": [-0.012565971349585323, -0.21385295575108307, 0.1817888385013759]}}
+dev eligible per strength 8000 backgrounds 16000
+fixed
+B cut 25.52679638870103 alarms 27 weak 9 weak misses 7991 strong 31
+B weak unchanged views 6 groups 2 absent on background 0 groups 0
+B weak replacement views 3 groups 2 absent on background 0 groups 0
+B strong unchanged views 7 groups 2 absent on background 3 groups 1
+B strong replacement views 24 groups 6 absent on background 14 groups 4
+H cut 21.332690142451156 alarms 49 weak 32 weak misses 7968 strong 30
+H weak unchanged views 23 groups 6 absent on background 0 groups 0
+H weak replacement views 9 groups 3 absent on background 0 groups 0
+H strong unchanged views 5 groups 2 absent on background 3 groups 1
+H strong replacement views 25 groups 7 absent on background 14 groups 4
+R cut 20.41487601038272 alarms 77 weak 43 weak misses 7957 strong 39
+R weak unchanged views 28 groups 7 absent on background 0 groups 0
+R weak replacement views 15 groups 4 absent on background 0 groups 0
+R strong unchanged views 14 groups 5 absent on background 3 groups 1
+R strong replacement views 25 groups 7 absent on background 14 groups 4
+H vs B weak gained 23 lost 0
+H-only weak unchanged views 17 groups 4 absent on background 0 groups 0
+H-only weak replacement views 6 groups 1 absent on background 0 groups 0
+B-only weak unchanged views 0 groups 0 absent on background 0 groups 0
+B-only weak replacement views 0 groups 0 absent on background 0 groups 0
+H vs B strong gained 3 lost 4
+H-only strong unchanged views 2 groups 1 absent on background 0 groups 0
+H-only strong replacement views 1 groups 1 absent on background 0 groups 0
+B-only strong unchanged views 4 groups 1 absent on background 0 groups 0
+B-only strong replacement views 0 groups 0 absent on background 0 groups 0
+H vs B alarms gained 26 lost 4
+H vs R weak gained 23 lost 34
+H vs R strong gained 3 lost 12
+H vs R alarms gained 26 lost 54
+matched H B
+H cut 25.649403041151444 alarms 27 weak 14 weak misses 7986 strong 27
+H weak unchanged views 11 groups 4 absent on background 1 groups 1
+H weak replacement views 3 groups 2 absent on background 0 groups 0
+H strong unchanged views 3 groups 1 absent on background 3 groups 1
+H strong replacement views 24 groups 6 absent on background 14 groups 4
+B cut 25.52679638870103 alarms 27 weak 9 weak misses 7991 strong 31
+B weak unchanged views 6 groups 2 absent on background 0 groups 0
+B weak replacement views 3 groups 2 absent on background 0 groups 0
+B strong unchanged views 7 groups 2 absent on background 3 groups 1
+B strong replacement views 24 groups 6 absent on background 14 groups 4
+H vs B weak gained 5 lost 0
+H-only weak unchanged views 5 groups 2 absent on background 1 groups 1
+H-only weak replacement views 0 groups 0 absent on background 0 groups 0
+B-only weak unchanged views 0 groups 0 absent on background 0 groups 0
+B-only weak replacement views 0 groups 0 absent on background 0 groups 0
+H vs B strong gained 0 lost 4
+H-only strong unchanged views 0 groups 0 absent on background 0 groups 0
+H-only strong replacement views 0 groups 0 absent on background 0 groups 0
+B-only strong unchanged views 4 groups 1 absent on background 0 groups 0
+B-only strong replacement views 0 groups 0 absent on background 0 groups 0
+H vs B alarms gained 4 lost 4
+matched H R
+H cut 21.332690142451156 alarms 49 weak 32 weak misses 7968 strong 30
+R cut 22.374328634813978 alarms 49 weak 28 weak misses 7972 strong 32
+H vs R weak gained 23 lost 19
+H vs R strong gained 3 lost 5
+H vs R alarms gained 26 lost 26
+standalone K U J
+K cut 25.649403041151444 alarms 4 weak 5 weak misses 7995 strong 0
+U cut 25.52679638870103 alarms 4 weak 0 weak misses 8000 strong 4
+J cut 23.827322965882807 alarms 4 weak 2 weak misses 7998 strong 0
+K vs J weak gained 5 lost 2
+K vs J strong gained 0 lost 0
+K vs J alarms gained 4 lost 4
+K vs U weak gained 5 lost 0
+K vs U strong gained 0 lost 4
+K vs U alarms gained 4 lost 4
+frozen and matched reductions {'frozen': [0.2878238017769991, 0.05006257822277847, 0.5880273980654684], 'matched': [0.06257039169065198, 0.0, 0.17526289434151227]}
+check eligible per strength 16000 backgrounds 32000
+fixed
+B cut 25.52679638870103 alarms 131 weak 84 weak misses 15916 strong 62
+B weak unchanged views 41 groups 9 absent on background 0 groups 0
+B weak replacement views 43 groups 6 absent on background 1 groups 1
+B strong unchanged views 41 groups 8 absent on background 20 groups 3
+B strong replacement views 21 groups 4 absent on background 0 groups 0
+H cut 21.332690142451156 alarms 153 weak 86 weak misses 15914 strong 68
+H weak unchanged views 30 groups 8 absent on background 0 groups 0
+H weak replacement views 56 groups 9 absent on background 0 groups 0
+H strong unchanged views 54 groups 11 absent on background 20 groups 3
+H strong replacement views 14 groups 4 absent on background 1 groups 1
+R cut 20.41487601038272 alarms 141 weak 81 weak misses 15919 strong 68
+R weak unchanged views 38 groups 10 absent on background 0 groups 0
+R weak replacement views 43 groups 8 absent on background 0 groups 0
+R strong unchanged views 49 groups 12 absent on background 20 groups 3
+R strong replacement views 19 groups 5 absent on background 2 groups 1
+H vs B weak gained 22 lost 20
+H-only weak unchanged views 1 groups 1 absent on background 0 groups 0
+H-only weak replacement views 21 groups 4 absent on background 0 groups 0
+B-only weak unchanged views 12 groups 2 absent on background 0 groups 0
+B-only weak replacement views 8 groups 2 absent on background 1 groups 1
+H vs B strong gained 16 lost 10
+H-only strong unchanged views 13 groups 3 absent on background 0 groups 0
+H-only strong replacement views 3 groups 2 absent on background 1 groups 1
+B-only strong unchanged views 0 groups 0 absent on background 0 groups 0
+B-only strong replacement views 10 groups 2 absent on background 0 groups 0
+H vs B alarms gained 51 lost 29
+H vs R weak gained 21 lost 16
+H vs R strong gained 16 lost 16
+H vs R alarms gained 50 lost 38
+matched H B
+H cut 22.214971767560023 alarms 131 weak 82 weak misses 15918 strong 57
+H weak unchanged views 29 groups 7 absent on background 0 groups 0
+H weak replacement views 53 groups 8 absent on background 2 groups 1
+H strong unchanged views 44 groups 10 absent on background 20 groups 3
+H strong replacement views 13 groups 3 absent on background 2 groups 1
+B cut 25.52679638870103 alarms 131 weak 84 weak misses 15916 strong 62
+B weak unchanged views 41 groups 9 absent on background 0 groups 0
+B weak replacement views 43 groups 6 absent on background 1 groups 1
+B strong unchanged views 41 groups 8 absent on background 20 groups 3
+B strong replacement views 21 groups 4 absent on background 0 groups 0
+H vs B weak gained 18 lost 20
+H-only weak unchanged views 0 groups 0 absent on background 0 groups 0
+H-only weak replacement views 18 groups 3 absent on background 2 groups 1
+B-only weak unchanged views 12 groups 2 absent on background 0 groups 0
+B-only weak replacement views 8 groups 2 absent on background 1 groups 1
+H vs B strong gained 5 lost 10
+H-only strong unchanged views 3 groups 2 absent on background 0 groups 0
+H-only strong replacement views 2 groups 1 absent on background 2 groups 1
+B-only strong unchanged views 0 groups 0 absent on background 0 groups 0
+B-only strong replacement views 10 groups 2 absent on background 0 groups 0
+H vs B alarms gained 29 lost 29
+matched H R
+H cut 21.7377624327183 alarms 141 weak 85 weak misses 15915 strong 61
+R cut 20.41487601038272 alarms 141 weak 81 weak misses 15919 strong 68
+H vs R weak gained 20 lost 16
+H vs R strong gained 9 lost 16
+H vs R alarms gained 38 lost 38
+standalone K U J
+K cut 22.12514043404836 alarms 36 weak 22 weak misses 15978 strong 9
+U cut 25.52679638870103 alarms 36 weak 27 weak misses 15973 strong 10
+J cut 20.50378309125778 alarms 36 weak 17 weak misses 15983 strong 15
+K vs J weak gained 22 lost 17
+K vs J strong gained 9 lost 15
+K vs J alarms gained 36 lost 36
+K vs U weak gained 22 lost 27
+K vs U strong gained 9 lost 10
+K vs U alarms gained 36 lost 36
+frozen and matched reductions {'frozen': [0.012565971349585323, -0.20100976431987033, 0.2197688356169111], 'matched': [-0.012565971349585323, -0.21385295575108307, 0.1817888385013759]}

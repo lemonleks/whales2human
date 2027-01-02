@@ -1,0 +1,12 @@
+Counter({'kept': 291, 'unknown': 235, 'early': 111, 'late': 77, 'audio': 11, 'short': 6})
+Counter({'kept': 100, 'timing/count': 79, 'assignment/bout': 35, 'audio': 3})
+0 all 45 3 9 25 24 29
+0 to wearer 10 0 1 1 0 1
+0 to others 35 3 8 24 24 28
+0 both past 42 0 8 23 22 28
+0 omit largest 34 2 3 18 18 23
+1 all 45 3 9 25 25 29
+1 to wearer 10 0 1 1 1 1
+1 to others 35 3 8 24 24 28
+1 both past 42 0 8 23 23 28
+1 omit largest 34 2 3 18 19 23

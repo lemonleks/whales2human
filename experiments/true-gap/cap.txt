@@ -1,0 +1,9 @@
+sideways speed, m/s: error 0.679 (0.573 to 0.805), cap 0.718 from 1795 pairs, neighbouring errors alike by -0.11. cap above the lower end
+  a fifth, found at most 3.9%: with the cap 2.5 to 4.4% CANNOT TELL | without 1.4 to 4.4% CANNOT TELL
+  a tenth, found at most 3.9%: with the cap 2.2 to 3.1% COULD HAVE HIDDEN | without 1.7 to 3.1% COULD HAVE HIDDEN
+speed up or down, m/s: error 0.326 (0.189 to 0.508), cap 0.421 from 1711 pairs, neighbouring errors alike by -0.09. cap above the lower end
+  a fifth, found at most 0.1%: with the cap 1.8 to 4.3% STILL EXCLUDED | without 0.7 to 4.3% STILL EXCLUDED
+  a tenth, found at most 0.1%: with the cap 0.1 to 0.7% CANNOT TELL | without -0.2 to 0.7% CANNOT TELL
+depth, m: error 63.6 (37 to 93.6), cap 27.6 from 1711 pairs, neighbouring errors alike by +0.73. CAP BROKEN, below the lower end
+  a fifth, found at most 2.4%: with the cap 8.4 to 8.4% STILL EXCLUDED | without 6.4 to 8.4% STILL EXCLUDED
+  a tenth, found at most 2.4%: with the cap 3.4 to 3.4% STILL EXCLUDED | without 2.8 to 3.4% STILL EXCLUDED

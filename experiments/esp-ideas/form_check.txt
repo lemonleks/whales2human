@@ -1,0 +1,5 @@
+183 5R1 calls, 19 dives, 9 whales
+length on speed     -0.08 (-11.11 to +11.57) % per 1 m/s
+first gap on speed  -0.13 (-5.63 to +3.10) points per 1 m/s
+first gap on depth  -0.57 (-1.63 to +0.40) points per 100 m
+length on depth     +1.13 (-1.23 to +3.76) % per 100 m

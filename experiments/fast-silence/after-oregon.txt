@@ -1,0 +1,4 @@
+Gulf, ends drawn on their own grid of 30 s: +5.0 in 100 (-0.9 to +9.7), p 0.016, near ends 40 of 227 pairs, 28.6 expected, 24 groups
+  and chance added up over all days, with a pair or not: 28.9 expected
+Oregon, without tracks whose clicks go on at 50% of the rate or more, 1086 tracks: +1.6 in 100 (-0.2 to +5.7), p 0.067, near ends 78 of 682 pairs, 67.0 expected, 15 groups
+Oregon, without tracks whose clicks go on at 30% of the rate or more, 931 tracks: +2.1 in 100 (-0.7 to +6.7), p 0.067, near ends 57 of 465 pairs, 47.3 expected, 13 groups

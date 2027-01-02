@@ -1,0 +1,26 @@
+American Samoa  all             1232 looked at again, 0 not read; a whale's sound and rhythm in  41 on  35 days; a whale's sound alone in  38, an exact clock 0
+American Samoa  amsam_a_01      1232 looked at again, 0 not read; a whale's sound and rhythm in  41 on  35 days; a whale's sound alone in  38, an exact clock 0
+Blake Plateau   all             1541 looked at again, 0 not read; a whale's sound and rhythm in  52 on  42 days; a whale's sound alone in  25, an exact clock 4
+Blake Plateau   wat_bp_02       1541 looked at again, 0 not read; a whale's sound and rhythm in  52 on  42 days; a whale's sound alone in  25, an exact clock 4
+Line Islands    all              204 looked at again, 0 not read; a whale's sound and rhythm in   4 on   4 days; a whale's sound alone in   6, an exact clock 0
+Line Islands    equator_a_01       3 looked at again, 0 not read; a whale's sound and rhythm in   1 on   1 days; a whale's sound alone in   1, an exact clock 0
+Line Islands    kingman_a_01      16 looked at again, 0 not read; a whale's sound and rhythm in   2 on   2 days; a whale's sound alone in   5, an exact clock 0
+Line Islands    palmyra_ns_09     42 looked at again, 0 not read; a whale's sound and rhythm in   1 on   1 days; a whale's sound alone in   0, an exact clock 0
+Line Islands    palmyra_ns_10    143 looked at again, 0 not read; a whale's sound and rhythm in   0 on   0 days; a whale's sound alone in   0, an exact clock 0
+Onslow Bay      all              132 looked at again, 0 not read; a whale's sound and rhythm in  58 on  41 days; a whale's sound alone in  35, an exact clock 0
+Onslow Bay      uswtr06e          70 looked at again, 0 not read; a whale's sound and rhythm in  34 on  24 days; a whale's sound alone in  17, an exact clock 0
+Onslow Bay      uswtr07e          62 looked at again, 0 not read; a whale's sound and rhythm in  24 on  17 days; a whale's sound alone in  18, an exact clock 0
+Point Sur       all              101 looked at again, 0 not read; a whale's sound and rhythm in  48 on  46 days; a whale's sound alone in  34, an exact clock 0
+Point Sur       ps01               1 looked at again, 0 not read; a whale's sound and rhythm in   0 on   0 days; a whale's sound alone in   1, an exact clock 0
+Point Sur       ps02              10 looked at again, 0 not read; a whale's sound and rhythm in   7 on   7 days; a whale's sound alone in   1, an exact clock 0
+Point Sur       ps03               1 looked at again, 0 not read; a whale's sound and rhythm in   1 on   1 days; a whale's sound alone in   0, an exact clock 0
+Point Sur       ps04               4 looked at again, 0 not read; a whale's sound and rhythm in   0 on   0 days; a whale's sound alone in   4, an exact clock 0
+Point Sur       ps05               8 looked at again, 0 not read; a whale's sound and rhythm in   3 on   3 days; a whale's sound alone in   5, an exact clock 0
+Point Sur       ps06              13 looked at again, 0 not read; a whale's sound and rhythm in   4 on   4 days; a whale's sound alone in   7, an exact clock 0
+Point Sur       ps07               1 looked at again, 0 not read; a whale's sound and rhythm in   1 on   1 days; a whale's sound alone in   0, an exact clock 0
+Point Sur       ps08               8 looked at again, 0 not read; a whale's sound and rhythm in   3 on   3 days; a whale's sound alone in   4, an exact clock 0
+Point Sur       ps09               8 looked at again, 0 not read; a whale's sound and rhythm in   8 on   8 days; a whale's sound alone in   0, an exact clock 0
+Point Sur       ps11              11 looked at again, 0 not read; a whale's sound and rhythm in   5 on   5 days; a whale's sound alone in   4, an exact clock 0
+Point Sur       ps12              36 looked at again, 0 not read; a whale's sound and rhythm in  16 on  15 days; a whale's sound alone in   8, an exact clock 0
+Tinian          all              202 looked at again, 0 not read; a whale's sound and rhythm in   4 on   2 days; a whale's sound alone in   2, an exact clock 0
+Tinian          tinian_a_07      202 looked at again, 0 not read; a whale's sound and rhythm in   4 on   2 days; a whale's sound alone in   2, an exact clock 0

@@ -4,6 +4,8 @@
 - **Pre-registered plan:** [`experiments/match-response-latency/plan.md`](../../experiments/match-response-latency/plan.md) (frozen at `6d44f4b2e0`).
 - **Full report & verifier:** [`report.md`](../../experiments/match-response-latency/report.md) · [`score.py`](../../experiments/match-response-latency/score.py) · [`check.py`](../../experiments/match-response-latency/check.py).
 
+**Added 1 January 2027** (post hoc, [#5472](https://github.com/DenisSergeevitch/whales2human/pull/5472)): [S19A's known faults repaired](../../experiments/s19a-faults-own-studies/README.md), one at a time and together. The verdict stays: E3b runs from −0.163 to −0.225, p from .18 to .31, and every interval includes zero. But "flips sign under leave-one-date-out" below does not hold in three versions (repeated clicks repaired, codas after the tag came off removed, all nine repairs). We rebuilt no null world. @sergey-nechaev [rebuilt them with the joined rows cut apart](https://github.com/DenisSergeevitch/whales2human/pull/5472#issuecomment-8277008695): every calibration gate still passes.
+
 ## Summary
 
 Across **837** two-tag-deduplicated (`454` duplicate rows excluded via [`tools/coda-pairs.csv`](../../tools/coda-pairs.csv)) non-overlapping **gaps between annotated focal and non-focal roles** (`0 < onset_B - offset_A <= 10 s`, `14` canonical ISO calendar dates after normalizing `17` mixed numeric/Hebrew raw `Date` strings in the pair set and `18` across all `23` tags, `19` tags, `435` matches / `402` switches; neither listener identity nor acoustic arrival is verified), vocal type matching does **not** reliably reduce inter-role gap (`ln lag`) once calendar date and coda-type marginals are controlled:

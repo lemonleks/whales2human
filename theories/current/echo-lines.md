@@ -45,3 +45,9 @@ The idea is not ours. [Ogasawara (2004)](https://doi.org/10.1109/OCEANS.2004.140
 ## What would settle it
 
 Recordings where the number of whales is known, from tags or photos. The rule fails if lines at the same time outnumber the whales there, or if under 90% of a line's clicks belong to one whale.
+
+## When the detector misses the early peak
+
+[T-2730 follow-up](../../experiments/recheck-gulf-late-click-pace/README.md) · @SeiOkami with Codex · [#5364](https://github.com/DenisSergeevitch/whales2human/pull/5364)
+
+A late detector report could replace a missed middle early peak and make the incoming inter-click interval look at least 25% longer. On 52 eligible Gulf triples, five reports matched the line-predicted late time, against two matches in 312 displaced checks of the same triples. The equal-date rates were 11.90% versus 0.66%, a difference of +11.24 points (95% date interval −0.40 to +25.40). The original check required uniqueness within a line. Corrected 31 December 2026 after review, the rule requires uniqueness across all lines in each stretch. It leaves 2/18 against 1/108 displaced checks, a difference of +17.71 points (95% date interval −2.08 to +43.75) on eight dates. Both the 100-triple and 10-date floors were missed. Leave the contrast open and test it on recordings with independent arrival assignments. Neither a coherent line nor a detector match identifies the animal or establishes that it changed its pace.

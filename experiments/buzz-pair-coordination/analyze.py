@@ -16,6 +16,8 @@ from dataclasses import dataclass
 from datetime import date
 from fractions import Fraction
 from pathlib import Path
+from runpy import run_path
+as_published = run_path(str(Path(__file__).resolve().parents[2] / 'tools/as_published.py'))['as_published']
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT_SUMMARY = Path(__file__).resolve().parent / "summary.txt"
@@ -75,7 +77,7 @@ class Row:
 
 
 def verify_and_read_csv(rel_path: str) -> list[dict[str, str]]:
-    path = ROOT / rel_path
+    path = as_published(ROOT / rel_path, EXPECTED_SHA256[rel_path])
     digest = hashlib.sha256(path.read_bytes()).hexdigest()
     expected = EXPECTED_SHA256[rel_path]
     if digest != expected:

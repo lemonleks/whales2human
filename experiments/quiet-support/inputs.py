@@ -4,6 +4,7 @@ import csv
 import hashlib
 from io import StringIO
 from pathlib import Path
+from runpy import run_path
 import subprocess
 import sys
 
@@ -20,11 +21,13 @@ SOURCE_PATHS = {
     "experiments/inputs.sha256": "2ca525a5127ac0554baa6b31da005111811aa941",
     "tools/s06.py": "0a6fc0e2dd61b680d58764960fd4912506855804",
 }
+INPUTS = "8b8f1088ce7c7d3f60a476c839350a12c2680c49f4d7087fe890307aaebb742e"
+as_published = run_path(str(ROOT / "tools/as_published.py"))["as_published"]
 
 
 def source(path):
     if (ROOT / path).is_file():
-        data = (ROOT / path).read_bytes()
+        data = (as_published(ROOT / path, INPUTS) if path == "experiments/inputs.sha256" else ROOT / path).read_bytes()
     else:
         data = subprocess.check_output(["git", "-C", str(ROOT), "show", "HEAD:" + path])
     data = data.replace(b"\r\n", b"\n")

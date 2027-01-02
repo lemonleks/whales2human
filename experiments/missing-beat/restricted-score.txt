@@ -1,0 +1,32 @@
+BLE2018-384 {'files': 1861, 'day': 832, 'company': 526, 'fit': 1, 'kept': 500, 'tracks': 1810, 'slow': 2, 'retained_files': 461, 'retained_tracks': 1675, 'marks': 618678, 'quartets': 613653, 'flanks': 448706, 'ordinary_unbracketed_20': 50273, 'ordinary_unbracketed_40': 78704, 'ratio': 34427, 'double_unbracketed_40': 6418, 'double_unbracketed_20': 3937}
+BLE held matches 25 dates 3 excluded files 39
+BLE 20 degrees
+double dates 28 weeks 19 n left centre right 6161 530 773 502
+excess 4.1714 pp
+95% [2.9731, 6.2075] invalid 0 omit [3.8406, 5.0137]
+ordinary dates 29 weeks 19 n left centre right 70149 6420 6444 6461
+excess 0.0050 pp
+BLE 40 degrees
+double dates 23 weeks 15 n left centre right 3680 296 443 284
+excess 4.1576 pp
+95% [2.5645, 6.9489] invalid 0 omit [3.5895, 5.5205]
+ordinary dates 23 weeks 15 n left centre right 41718 3547 3594 3591
+excess 0.0599 pp
+2022 {'files': 3654, 'day': 375, 'slow': 334, 'fit': 174, 'company': 2421, 'kept': 350, 'tracks': 840, 'retained_files': 188, 'retained_tracks': 442, 'marks': 108044, 'quartets': 106718, 'ordinary_unbracketed_20': 30124, 'ordinary_unbracketed_40': 32171, 'flanks': 63967, 'ratio': 2374, 'double_unbracketed_20': 1513, 'double_unbracketed_40': 1638}
+2023 {'files': 3030, 'day': 249, 'company': 2019, 'fit': 119, 'kept': 366, 'tracks': 846, 'slow': 277, 'retained_files': 106, 'retained_tracks': 246, 'marks': 61456, 'quartets': 60718, 'ordinary_unbracketed_20': 19461, 'ordinary_unbracketed_40': 20827, 'flanks': 34022, 'ratio': 1494, 'double_unbracketed_20': 804, 'double_unbracketed_40': 898}
+2024 {'files': 2695, 'day': 559, 'company': 1553, 'fit': 122, 'kept': 216, 'tracks': 501, 'slow': 245, 'retained_files': 180, 'retained_tracks': 425, 'marks': 99566, 'quartets': 98291, 'flanks': 55293, 'ordinary_unbracketed_20': 32530, 'ordinary_unbracketed_40': 34024, 'double_unbracketed_20': 1358, 'double_unbracketed_40': 1436, 'ratio': 2015}
+NEC held matches 437 dates 105 excluded files 458
+NEC 20 degrees
+double dates 90 weeks 43 n left centre right 1145 87 174 50
+excess 9.2140 pp
+95% [6.5642, 11.8853] invalid 0 omit [8.7743, 9.8182]
+ordinary dates 95 weeks 44 n left centre right 19627 1387 1347 1293
+excess 0.0357 pp
+NEC 40 degrees
+double dates 76 weeks 39 n left centre right 848 66 127 32
+excess 9.1981 pp
+95% [6.1077, 12.2438] invalid 0 omit [8.7008, 9.9631]
+ordinary dates 79 weeks 39 n left centre right 14720 1059 1025 968
+excess 0.0781 pp
+BLE excluded scoring dates 1 doubles 393
+NEC excluded scoring dates 83 doubles 1299

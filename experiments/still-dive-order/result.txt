@@ -1,0 +1,263 @@
+day tag listed pool0 pool1 slots0 slots1
+2015-03-02 sw061b 1270 35 9 7 3
+2015-03-19 sw078a 182 19 15 3 2
+2015-03-19 sw078b 14 3 0 1 0
+2015-03-19 sw078c 58 2 0 1 0
+2015-03-26 sw085a 427 99 56 15 12
+2015-03-31 sw090a 333 14 13 4 4
+2015-03-31 sw090b 295 16 0 2 0
+2015-04-01 sw091a 119 0 0 0 0
+2015-04-01 sw091b 128 0 0 0 0
+2015-04-07 sw097a 44 0 0 0 0
+2015-04-10 sw100a 47 0 0 0 0
+2015-04-10 sw100b 173 34 0 3 0
+2016-04-12 sw103a 134 0 0 0 0
+2014-04-16 sw106a 105 0 0 0 0
+2014-04-16 sw106b 68 0 0 0 0
+2014-04-24 sw114a 1 0 0 0 0
+2014-04-24 sw114b 50 0 0 0 0
+2016-04-24 sw115b 45 0 0 0 0
+2014-04-29 sw119a 95 3 2 1 2
+2014-04-29 sw119b 94 7 1 1 1
+2016-05-12 sw133a 52 0 0 0 0
+2016-05-13 sw134a 42 0 0 0 0
+exclusions and eligibility 0-band=775 0-coverage=45 0-moving=1301 0-still=232 1-band=476 1-coverage=54 1-moving=797 1-still=96 all=3933 unused=157
+lost 0 0 lost after spacing 0
+lost 1 0 lost after spacing 0
+parent date tag other/wearer first lag_s R_m bridge through_followup
+pair 2015-03-02 sw061b 444/458 0 123.665 5.702236 shallow shallow
+pair 2015-03-02 sw061b 664/691 0 108.948 12.390079 same same
+pair 2015-03-19 sw078a 1290/1416 0 7860.577 0.973296 gap gap
+pair 2015-03-26 sw085a 1537/1901 0 20569.422 -1.451978 shallow shallow
+pair 2015-03-26 sw085a 1561/1575 0 66.738 1.218747 same same
+pair 2015-03-26 sw085a 1585/1805 0 8567.778 8.838981 shallow shallow
+pair 2015-03-26 sw085a 1586/1695 0 1073.874 0.333503 shallow shallow
+pair 2015-03-26 sw085a 1598/1919 0 19608.685 0.514778 shallow shallow
+pair 2015-03-26 sw085a 1631/1719 0 1012.114 2.770574 shallow shallow
+pair 2015-03-26 sw085a 1642/1550 1 1714.320 1.477879 shallow shallow
+pair 2015-03-26 sw085a 1779/1824 0 541.972 3.140813 shallow shallow
+pair 2015-03-31 sw090a 1991/2022 0 135.202 -0.283308 same shallow
+pair 2015-03-31 sw090a 2006/2122 0 11932.800 -3.236282 shallow shallow
+pair 2014-04-29 sw119a 3557/3533 1 656.676 4.216365 shallow shallow
+pair 2014-04-29 sw119b 3655/3628 1 860.827 1.821450 shallow shallow
+parent all both 15 5 2.676795
+parent all 0-first 12 4 2.613679
+parent all 1-first 3 2 2.248393
+parent same both 3 3 4.441839
+parent same 0-first 3 3 4.441839
+parent same 1-first 0 0 NA
+candidate mode tag 0-first 1-first
+excluded sw061b gap 0 shallow 60
+candidate any sw061b 43 38
+candidate same sw061b 21 0
+candidate extended sw061b 21 0
+candidate clear sw061b 21 0
+excluded sw078a gap 144 shallow 0
+candidate any sw078a 58 88
+candidate same sw078a 2 0
+candidate extended sw078a 2 0
+candidate clear sw078a 2 0
+excluded sw078b gap 0 shallow 0
+candidate any sw078b 0 0
+candidate same sw078b 0 0
+candidate extended sw078b 0 0
+candidate clear sw078b 0 0
+excluded sw078c gap 0 shallow 0
+candidate any sw078c 0 0
+candidate same sw078c 0 0
+candidate extended sw078c 0 0
+candidate clear sw078c 0 0
+excluded sw085a gap 0 shallow 4539
+candidate any sw085a 2672 2275
+candidate same sw085a 34 374
+candidate extended sw085a 21 285
+candidate clear sw085a 25 340
+excluded sw090a gap 0 shallow 101
+candidate any sw090a 42 98
+candidate same sw090a 28 11
+candidate extended sw090a 4 11
+candidate clear sw090a 22 9
+excluded sw090b gap 0 shallow 0
+candidate any sw090b 0 0
+candidate same sw090b 0 0
+candidate extended sw090b 0 0
+candidate clear sw090b 0 0
+excluded sw100b gap 0 shallow 0
+candidate any sw100b 0 0
+candidate same sw100b 0 0
+candidate extended sw100b 0 0
+candidate clear sw100b 0 0
+excluded sw119a gap 0 shallow 3
+candidate any sw119a 3 3
+candidate same sw119a 3 0
+candidate extended sw119a 0 0
+candidate clear sw119a 0 0
+excluded sw119b gap 0 shallow 7
+candidate any sw119b 0 7
+candidate same sw119b 0 0
+candidate extended sw119b 0 0
+candidate clear sw119b 0 0
+max any-free sw061b 2 444/458 664/691
+max any-free sw078a 1 1290/1416
+max any-free sw078b 0 -
+max any-free sw078c 0 -
+max any-free sw085a 8 1537/1550 1585/1805 1586/1701 1601/1562 1634/1575 1642/1901 1825/1934 1920/1723
+max any-free sw090a 2 1991/2026 2212/2008
+max any-free sw090b 0 -
+max any-free sw100b 0 -
+max any-free sw119a 1 3557/3533
+max any-free sw119b 1 3655/3628
+capacity any-free 15 6 5
+max any-balanced sw061b 2 664/691 817/458
+max any-balanced sw078a 0 -
+max any-balanced sw078b 0 -
+max any-balanced sw078c 0 -
+max any-balanced sw085a 8 1573/1550 1585/1699 1586/1538 1634/1805 1642/1901 1779/1724 1825/1559 1920/1934
+max any-balanced sw090a 2 2010/2122 2212/2025
+max any-balanced sw090b 0 -
+max any-balanced sw100b 0 -
+max any-balanced sw119a 0 -
+max any-balanced sw119b 0 -
+capacity any-balanced 12 3 3
+max same-free sw061b 1 664/691
+witness same-free sw061b R min 12256481 665/691
+witness same-free sw061b R max 14556475 670/694
+max same-free sw078a 1 1410/1425
+witness same-free sw078a R min 5253 1410/1425
+witness same-free sw078a R max 2336102 1411/1425
+max same-free sw078b 0 -
+max same-free sw078c 0 -
+max same-free sw085a 6 1537/1550 1594/1575 1632/1559 1696/1719 1779/1805 1920/1901
+witness same-free sw085a R min -15532001 1537/1551 1586/1562 1639/1580 1720/1695 1806/1778 1920/1901
+witness same-free sw085a R max 19194787 1537/1550 1587/1575 1627/1559 1704/1724 1779/1805 1925/1901
+max same-free sw090a 1 1991/2007
+witness same-free sw090a R min -3675042 2012/1993
+witness same-free sw090a R max 7759031 2014/2026
+max same-free sw090b 0 -
+max same-free sw100b 0 -
+max same-free sw119a 1 3557/3572
+witness same-free sw119a R min -31782 3557/3572
+witness same-free sw119a R max 431638 3558/3572
+max same-free sw119b 0 -
+capacity same-free 10 5 5
+date same-free R 2014-04-29 -0.031782 0.431638
+date same-free R 2015-03-02 12.256481 14.556475
+date same-free R 2015-03-19 0.005253 2.336102
+date same-free R 2015-03-26 -2.588667 3.199131
+date same-free R 2015-03-31 -3.675042 7.759031
+range same-free R all 1.193249 5.656475
+range same-free R omit-2014-04-29 1.499506 6.962685
+range same-free R omit-2015-03-02 -1.572559 3.431476
+range same-free R omit-2015-03-19 1.490248 6.486569
+range same-free R omit-2015-03-26 2.138728 6.270812
+range same-free R omit-2015-03-31 2.410321 5.130837
+max same-balanced sw061b 0 -
+max same-balanced sw078a 0 -
+max same-balanced sw078b 0 -
+max same-balanced sw078c 0 -
+max same-balanced sw085a 6 1537/1550 1587/1580 1631/1567 1696/1719 1779/1805 1920/1901
+witness same-balanced sw085a R min 3053318 1537/1551 1586/1562 1639/1580 1696/1719 1779/1805 1920/1901
+witness same-balanced sw085a R max 19194787 1537/1550 1587/1575 1627/1559 1704/1724 1779/1805 1925/1901
+witness same-balanced sw085a order min 12284683 1537/1551 1587/1559 1627/1575 1696/1719 1779/1805 1925/1901
+witness same-balanced sw085a order max 28426152 1537/1550 1586/1580 1639/1562 1704/1724 1779/1805 1920/1901
+max same-balanced sw090a 0 -
+max same-balanced sw090b 0 -
+max same-balanced sw100b 0 -
+max same-balanced sw119a 0 -
+max same-balanced sw119b 0 -
+capacity same-balanced 6 1 1
+below four dates True
+date same-balanced R 2015-03-26 0.508886 3.199131
+range same-balanced R all 0.508886 3.199131
+range same-balanced R omit-2015-03-26 NA
+date same-balanced order 2015-03-26 2.047447 4.737692
+range same-balanced order all 2.047447 4.737692
+range same-balanced order omit-2015-03-26 NA
+max extended-free sw061b 1 664/691
+witness extended-free sw061b R min 12256481 665/691
+witness extended-free sw061b R max 14556475 670/694
+max extended-free sw078a 1 1410/1425
+witness extended-free sw078a R min 5253 1410/1425
+witness extended-free sw078a R max 2336102 1411/1425
+max extended-free sw078b 0 -
+max extended-free sw078c 0 -
+max extended-free sw085a 5 1537/1550 1586/1575 1598/1559 1696/1719 1920/1901
+witness extended-free sw085a R min -4447438 1537/1551 1586/1580 1599/1562 1720/1695 1920/1901
+witness extended-free sw085a R max 8325917 1537/1550 1587/1575 1627/1559 1697/1721 1925/1901
+max extended-free sw090a 1 1991/2007
+witness extended-free sw090a R min -3675042 2012/1993
+witness extended-free sw090a R max 1247920 2014/1992
+max extended-free sw090b 0 -
+max extended-free sw100b 0 -
+max extended-free sw119a 0 -
+max extended-free sw119b 0 -
+capacity extended-free 8 4 4
+date extended-free R 2015-03-02 12.256481 14.556475
+date extended-free R 2015-03-19 0.005253 2.336102
+date extended-free R 2015-03-26 -0.889488 1.665183
+date extended-free R 2015-03-31 -3.675042 1.247920
+range extended-free R all 1.924301 4.951420
+range extended-free R omit-2015-03-02 -1.519759 1.749735
+range extended-free R omit-2015-03-19 2.563984 5.823193
+range extended-free R omit-2015-03-26 2.862231 6.046832
+range extended-free R omit-2015-03-31 3.790749 6.185920
+max extended-balanced sw061b 0 -
+max extended-balanced sw078a 0 -
+max extended-balanced sw078b 0 -
+max extended-balanced sw078c 0 -
+max extended-balanced sw085a 4 1537/1550 1627/1559 1696/1719 1920/1901
+witness extended-balanced sw085a R min -1022864 1537/1551 1586/1580 1696/1719 1920/1901
+witness extended-balanced sw085a R max 10492613 1537/1550 1587/1559 1627/1575 1697/1721
+max extended-balanced sw090a 0 -
+max extended-balanced sw090b 0 -
+max extended-balanced sw100b 0 -
+max extended-balanced sw119a 0 -
+max extended-balanced sw119b 0 -
+capacity extended-balanced 4 1 1
+date extended-balanced R 2015-03-26 -0.255716 2.623153
+range extended-balanced R all -0.255716 2.623153
+range extended-balanced R omit-2015-03-26 NA
+max clear-free sw061b 1 664/691
+witness clear-free sw061b R min 12256481 665/691
+witness clear-free sw061b R max 14556475 670/694
+max clear-free sw078a 1 1410/1425
+witness clear-free sw078a R min 5253 1410/1425
+witness clear-free sw078a R max 2336102 1411/1425
+max clear-free sw078b 0 -
+max clear-free sw078c 0 -
+max clear-free sw085a 6 1537/1550 1586/1559 1627/1575 1697/1721 1779/1805 1920/1901
+witness clear-free sw085a R min -12871603 1537/1551 1586/1562 1639/1580 1697/1721 1806/1778 1920/1901
+witness clear-free sw085a R max 18806023 1537/1550 1587/1559 1627/1575 1702/1723 1779/1805 1925/1901
+max clear-free sw090a 1 1991/2007
+witness clear-free sw090a R min -3675042 2012/1993
+witness clear-free sw090a R max 7759031 2014/2026
+max clear-free sw090b 0 -
+max clear-free sw100b 0 -
+max clear-free sw119a 0 -
+max clear-free sw119b 0 -
+capacity clear-free 9 4 4
+date clear-free R 2015-03-02 12.256481 14.556475
+date clear-free R 2015-03-19 0.005253 2.336102
+date clear-free R 2015-03-26 -2.145267 3.134337
+date clear-free R 2015-03-31 -3.675042 7.759031
+range clear-free R all 1.610356 6.946486
+range clear-free R omit-2015-03-02 -1.938352 4.409823
+range clear-free R omit-2015-03-19 2.145391 8.483281
+range clear-free R omit-2015-03-26 2.862231 8.217203
+range clear-free R omit-2015-03-31 3.372156 6.675638
+max clear-balanced sw061b 0 -
+max clear-balanced sw078a 0 -
+max clear-balanced sw078b 0 -
+max clear-balanced sw078c 0 -
+max clear-balanced sw085a 6 1537/1550 1585/1575 1594/1559 1697/1721 1779/1805 1920/1901
+witness clear-balanced sw085a R min 4419937 1537/1551 1586/1562 1639/1580 1697/1721 1779/1805 1920/1901
+witness clear-balanced sw085a R max 18806023 1537/1550 1587/1559 1627/1575 1702/1723 1779/1805 1925/1901
+max clear-balanced sw090a 0 -
+max clear-balanced sw090b 0 -
+max clear-balanced sw100b 0 -
+max clear-balanced sw119a 0 -
+max clear-balanced sw119b 0 -
+capacity clear-balanced 6 1 1
+date clear-balanced R 2015-03-26 0.736656 3.134337
+range clear-balanced R all 0.736656 3.134337
+range clear-balanced R omit-2015-03-26 NA

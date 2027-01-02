@@ -1,0 +1,51 @@
+sw140 files=18 raw=3468 duplicates=0 outside=336 short=1 blocks 77
+setting both wide_only narrow_only neither | wide narrow total | narrow_minus_wide_pp
+2 986 295 206 1645 | 1281 1192 3132 | -2.8416
+0 0 21 24 3087 | 21 24 3132 | 0.0958
+5 1104 224 218 1586 | 1328 1322 3132 | -0.1916
+wrong 7 2 2 3121 | 9 9 3132 | 0.0000
+unclipped 758 226 168 1510 | 984 926 2662 | -2.1788
+pooled 986 295 206 1644 | 1281 1192 3131 | -2.8425
+picks per band 2233 unmatched wide narrow 952 1041
+omit one block pp -2.9866 -2.3833
+omit one file pp -3.2330 -2.2230
+sw140a_Coda_15 43 5 4 44 | 48 47 96 | -1.0417
+sw140a_Coda_16 41 4 1 54 | 45 42 100 | -3.0000
+sw140a_Coda_2 79 3 2 67 | 82 81 151 | -0.6623
+sw140a_Coda_3 17 0 0 32 | 17 17 49 | 0.0000
+sw140b_Coda_11 61 29 16 94 | 90 77 200 | -6.5000
+sw140b_Coda_12 31 7 7 36 | 38 38 81 | 0.0000
+sw140b_Coda_13 31 25 3 59 | 56 34 118 | -18.6441
+sw140b_Coda_14 20 2 1 13 | 22 21 36 | -2.7778
+sw140b_Coda_25 88 51 22 309 | 139 110 470 | -6.1702
+sw140b_Coda_27 145 52 50 194 | 197 195 441 | -0.4535
+sw140b_Coda_28 141 32 25 234 | 173 166 432 | -1.6204
+sw140b_Coda_30 60 17 16 52 | 77 76 145 | -0.6897
+sw140b_Coda_31 43 14 14 50 | 57 57 121 | 0.0000
+sw140b_Coda_33 46 11 10 60 | 57 56 127 | -0.7874
+sw140b_Coda_36 97 34 27 307 | 131 124 465 | -1.5054
+sw140b_Coda_7 30 4 4 26 | 34 34 64 | 0.0000
+sw140b_Coda_8 13 5 4 14 | 18 17 36 | -2.7778
+extra files=1 raw=348 duplicates=0 outside=29 short=0 blocks 6
+sw140b_Coda_26 104 43 33 139 | 147 137 319 | -3.1348
+with_b26 1090 338 239 1784 | 1428 1329 3451 | -2.8687
+sw143 files=9 raw=953 duplicates=0 outside=181 short=1 blocks 30
+setting both wide_only narrow_only neither | wide narrow total | narrow_minus_wide_pp
+2 360 48 39 325 | 408 399 772 | -1.1658
+0 2 0 8 762 | 2 10 772 | 1.0363
+5 393 44 42 293 | 437 435 772 | -0.2591
+wrong 3 0 1 768 | 3 4 772 | 0.1295
+unclipped 164 19 19 222 | 183 183 424 | 0.0000
+pooled 360 48 39 325 | 408 399 772 | -1.1658
+picks per band 870 unmatched wide narrow 462 471
+omit one block pp -1.3755 -0.6748
+omit one file pp -1.5060 -0.7215
+sw143a_Coda_2 64 5 1 9 | 69 65 79 | -5.0633
+sw143a_Coda_3 26 15 16 51 | 41 42 108 | 0.9259
+sw143a_Coda_4 12 0 0 28 | 12 12 40 | 0.0000
+sw143a_Coda_5 18 4 3 35 | 22 21 60 | -1.6667
+sw143a_Coda_6 3 1 1 11 | 4 4 16 | 0.0000
+sw143a_Coda_7 144 12 9 146 | 156 153 311 | -0.9646
+sw143a_Coda_8 81 11 9 45 | 92 90 146 | -1.3699
+sw143a_Coda_9 12 0 0 0 | 12 12 12 | 0.0000
+Narrow lead on both dates failed

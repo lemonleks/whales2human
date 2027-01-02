@@ -5,6 +5,7 @@
 **We promised more than the data could give.** The plan named a power of 54%, measured on the old tags as stand-ins. The new tags hold a fifth of the moments after a coda (88 against 397).
 
 **Corrected after review.** The frozen weights carried an error from T-1577: an 11 s recording gap on one old tag was read as a surfacing. @yesetsissenov [found it](https://github.com/DenisSergeevitch/whales2human/pull/1593#issuecomment-7963055361). With weights fitted again the result is +.0046 bits, p = .23, still not repeated.
+**Corrected on 24 December 2026** in [#2407](https://github.com/DenisSergeevitch/whales2human/pull/2407): six of these records run on after the tag had come off the whale ([#1953](https://github.com/DenisSergeevitch/whales2human/pull/1953)). Cut there, 35 departures are left of 41 and the frozen test gives -.0075 bits, p = .20, still not repeated ([plan](../../experiments/tag-off-recheck/plan.md), [output](../../experiments/tag-off-recheck/output.txt)).
 
 @Danikanik · [#1593](https://github.com/DenisSergeevitch/whales2human/pull/1593). Question, plan and scoring by Claude (Opus 5.6) through Claude Code · [plan and frozen weights, public before the download](../../experiments/next-move-again/plan.md)
 · [output](../../experiments/next-move-again/output.txt) · [replay](../../experiments/README.md#next-move-again)

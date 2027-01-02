@@ -1,0 +1,22 @@
+    # Frozen Plan: Within-whale bottom-phase depth vs. rapid-click interval share in S429C
+
+    - **Dataset (reused):** `S429C` (`clall.txt` SHA-256 `266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2`, `ListOfTagsUsed.txt` SHA-256 `4756564011fa6dbadb4ede563cff1a285bfb3eccf4001f0fda25c4308ad58eb6`, 118 listed tags across 7 regions; excludes 32 unlisted sonar-exposed tags). No separate license identified. Local analysis only.
+    - **Earlier looks on `S429C`:** T-2463, T-2465, T-2630, T-3524, T-3619–T-3630, T-4086–T-4090, T-4121–T-4125. Any positive result is strictly **exploratory on reused data** (not a confirmation).
+    - **Stage & scope:** Stage 3 (individual foraging click-segment dynamics); zero listener, recipient, or next-move forecast claim.
+    - **Question:** Within deep bottom-phase clicks (`z >= 0.80 * max_seg_z`, `>= 20` intervals `<= 2.50 s`) in `S429C`, does median bottom depth (`med_z_bot`) predict the fraction of rapid/buzz intervals (`dt < 0.20 s`, or `<= 0.50 s` in `G4`) within each whale?
+    - **Closest prior result & distinction:** Closest prior results are `T-4086`–`T-4090` and `T-4121`–`T-4125`. Here we state every segment filter and statistical parameter explicitly before scoring and test a distinct dive-geometry / bottom-zone / duration-persistence hypothesis.
+    - **Strongest competing explanation:** Inconsistent rapid-click/buzz inclusion across regional tag teams in `S429C` (`T-3619`: only 29/118 tags have `>= 10%` rapid clicks).
+    - **Exact segment definition:** Listed tags from column 2 of `ListOfTagsUsed.txt`; finite `(time_s, depth_m)` from columns 2 & 4 of `clall.txt`, sorted by `time_s`; split at gaps `> 120.0 s`; keep iff `>= 30` clicks, `t[-1] - t[0] >= 300.0 s`, and `max(z) >= 200.0 m` (`>= 400.0 m` in `G3`).
+    - **Statistic:** Within-tag tie-averaged Spearman `rho(med_z_bot, frac(dt < 0.20 s))`.
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: Bottom clicks `z >= 0.80 * max_seg_z`, `>= 20` intervals in `(0, 2.50] s`, rapid share `dt < 0.20 s` (`>= 6` segs/tag).
+- **`G1`**: Stricter bottom zone `z >= 0.85 * max_seg_z` (`>= 6` segs/tag).
+- **`G2`**: Recording-day clustering (`tag[:-1]`) on `P1` tag correlations.
+- **`G3`**: Deeper segments `max_seg_z >= 400 m` (`>= 6` segs/tag).
+- **`G4`**: Wider buzz-approach threshold `dt <= 0.50 s` (`>= 6` segs/tag).
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying units lexicographically (`tag`, or `tag[:-1]` in `G2`); `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% CI: `N_BOOT = 5000` percentile bootstrap draws (`[2.5, 97.5]`).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612414` and `idx = 0..4` for `P1..G4`.
+      - Abstain / fail rule: fails (`NOT_SUPPORTED`) if any of `P1..G4` has `U < 6`, `p_val >= 0.01`, or opposite sign to `P1`; otherwise `EXPLORATORY_SIGNAL`.

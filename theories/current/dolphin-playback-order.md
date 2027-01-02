@@ -1,0 +1,9 @@
+# T-5382 · Does closer association predict more turns in dolphin playback?
+
+@SeiOkami with OpenAI Codex · [#5382](https://github.com/DenisSergeevitch/whales2human/pull/5382) · 31 December 2026 · [Plan](../../experiments/recheck-dolphin-nonsignature-order/plan.md) · [Reproduction and bounds](../../experiments/recheck-dolphin-nonsignature-order/README.md).
+
+The published order summaries and Table 1 cannot both describe the same counts for the 26 unflagged trials. The table has 317 turns to relatives and 375 to known unrelated callers, for 692 total. The rounded first- and second-playback means require at least 374 and 319 turns, or 693 total. Every pair contributes one count to each classification. Independent readings of the PMC table and the authors' PDF agree. The planned contrast has no feasible presentation order.
+
+With the incompatible means omitted, the exploratory position-standardized difference on 35 trials across 33 receivers runs from −6.03 to +1.04 turns. Adding the full and unflagged signed-rank summaries under standard midranks narrows that range to −3.23 to −0.27 turns. The signed-rank range crosses zero when scoring only unflagged trials or dropping the receiver with the largest paired difference. The unadjusted full-sample paired difference was −1.92 turns. These are bounds on the published cases under the retained order summaries. The comparison cannot separate recent association from kinship, caller differences or previous behavior.
+
+The authors describe eight capture–release sessions between February 2004 and May 2014. The plan used the 2006 start of the later equipment period. Table 1 gives neither dates nor positions by trial. The comparison needs corrected order margins, trial-level position, caller and tape IDs, and preplayback behavior. The Shark Bay alliance experiments in [T-2555](who-calls.md) used different playbacks and outcomes. [Source](../../SOURCES.md#s5382s-sarasota-dolphin-nonsignature-playbacks).

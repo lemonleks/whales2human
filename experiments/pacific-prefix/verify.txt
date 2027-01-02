@@ -1,0 +1,3 @@
+primary 51 dates 2433 marks gain 0.059395118855
+specificity 50 dates 1746 marks gain -0.001518710449
+Matched dates, donor weights by date, sets, predictions and losses to 1e-10.

@@ -1,0 +1,26 @@
+original E U 160 max error 0.0
+reversed K J 160 max error 0.0
+inversion 320 max error 0.0
+zero delays 80 max error 0.0
+direct path comparisons 320
+cuts E U K J 18.07918467935014 25.708813328847096 19.686615134496982 19.04655465721691
+cal per 2000 E U K J B H R
+NF0 3 1 0 3 3 3 6
+NF1 2 1 0 3 2 2 5
+NF2 3 1 0 3 3 3 6
+NF3 3 2 0 3 4 3 6
+ND0 5 4 5 5 8 9 10
+ND1 5 4 5 5 8 9 10
+ND2 5 5 5 5 8 9 10
+ND3 5 5 5 5 8 9 10
+VF0 4 0 1 1 4 4 5
+VF1 3 0 1 1 3 3 4
+VF2 3 0 1 1 3 3 4
+VF3 3 0 1 1 3 3 4
+VD0 5 1 2 1 6 6 6
+VD1 4 1 2 3 5 5 7
+VD2 4 1 2 3 5 5 7
+VD3 4 1 2 1 5 5 5
+pooled per 32000 61 27 32 44 78 81 105
+cal strict ties excluded 1 1 1 1
+cal scores 8ec203cc1fb8302f18cdc1f23b2039ee87b5872fa8b20f1d9b6e27ba57a676ba

@@ -1,0 +1,11 @@
+group,deployment,device,wearer,stream,start_ms,end_ms,error_ms
+G,A,1,X,attached,0,12000,0
+G,A,1,X,audio,0,12000,0
+G,A,1,X,motion,0,12000,0
+G,B,2,Y,attached,0,12000,0
+G,B,2,Y,audio,0,6000,100
+G,B,2,Y,audio,7000,12000,100
+G,B,2,Y,motion,0,12000,0
+G,C,3,Z,attached,3000,9000,0
+G,C,3,Z,audio,3000,9000,0
+G,C,3,Z,motion,3000,9000,0

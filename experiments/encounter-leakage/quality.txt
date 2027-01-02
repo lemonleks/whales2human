@@ -1,0 +1,9 @@
+flagged components shared-click 362
+flagged components repair-list 72
+flagged components sw061b 1227
+flagged components late-sw078c 16
+flagged components incomplete-or-tiny 51
+union 1501 queries removed 1239 references removed 1414
+lost dates ['2015-03-02']
+case n dates natural-file event block matched-file event block matched-event-minus-file
+retrospective 1647 12 0.000000000 0.065957931 0.076915877 0.005868827 0.065503448 0.076915877 0.059634620

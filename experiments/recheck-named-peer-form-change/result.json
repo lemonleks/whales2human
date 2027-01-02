@@ -1,0 +1,849 @@
+{
+  "verdict": "MISSES_BENCHMARK",
+  "failed_gates": [
+    "shared-change minimum",
+    "common direction or interval",
+    "common omission",
+    "shifted direction or interval",
+    "focal direction or interval",
+    "focal omission"
+  ],
+  "coverage": {
+    "cases": 38,
+    "dates": 22,
+    "units": 3,
+    "years": 4,
+    "focals": 11,
+    "peers": 13,
+    "peer_slots": 164,
+    "labels": 81,
+    "unseen": 9,
+    "different_common_cases": 38,
+    "different_shifted_cases": 38,
+    "jointly_different_cases": 38,
+    "jointly_different_dates": 22
+  },
+  "input_rows": 8719,
+  "retained_rows": 1500,
+  "row_exclusions": {
+    "key": 3789,
+    "linked": 0,
+    "date": 0,
+    "id": 3311,
+    "label": 107,
+    "count": 0,
+    "gaps": 8,
+    "repeat": 4
+  },
+  "case_exclusions": {
+    "focal history": 52,
+    "focal unit": 0,
+    "target unit": 0,
+    "peer count": 2,
+    "prior overlap": 4,
+    "weights": 3
+  },
+  "scores": {
+    "named": 1.6148626135994002,
+    "common": 1.6140159719226426,
+    "shifted": 1.6337010359073139,
+    "focal": 1.6051670963413411,
+    "gain_common": -0.0008466416767576312,
+    "gain_shifted": 0.01883842230791366,
+    "gain_focal": -0.009695517258059061
+  },
+  "year_intervals": {
+    "named": [
+      1.0921827900355179,
+      1.9408272119310053
+    ],
+    "common": [
+      1.094465513630246,
+      1.9399890474148351
+    ],
+    "shifted": [
+      1.1396515470151685,
+      1.9706461093193965
+    ],
+    "focal": [
+      1.02002582333868,
+      2.010264900727799
+    ],
+    "gain_common": [
+      -0.0036864334658741516,
+      0.003975325241882599
+    ],
+    "gain_shifted": [
+      -0.008981048588294764,
+      0.04553360658825647
+    ],
+    "gain_focal": [
+      -0.12399903711506832,
+      0.10599098311805012
+    ]
+  },
+  "by_date": {
+    "2005-02-15": {
+      "named": 0.9827249881766255,
+      "common": 0.9830507596079177,
+      "shifted": 0.9845337573430419,
+      "focal": 0.7103395811003181,
+      "gain_common": 0.0003257714312921989,
+      "gain_shifted": 0.0018087691664164796,
+      "gain_focal": -0.2723854070763073,
+      "cases": 1,
+      "labels": 1,
+      "unseen": 0,
+      "ties_or_misses": {
+        "common": 0,
+        "shifted": 0,
+        "focal": 1
+      }
+    },
+    "2005-02-17": {
+      "named": 1.313248839128224,
+      "common": 1.3183116453617416,
+      "shifted": 1.361931405636304,
+      "focal": 1.259971574223463,
+      "gain_common": 0.005062806233517625,
+      "gain_shifted": 0.048682566508080116,
+      "gain_focal": -0.053277264904761035,
+      "cases": 2,
+      "labels": 4,
+      "unseen": 0,
+      "ties_or_misses": {
+        "common": 0,
+        "shifted": 0,
+        "focal": 1
+      }
+    },
+    "2005-02-18": {
+      "named": 1.3035938652164032,
+      "common": 1.3059676030481855,
+      "shifted": 1.290029314937502,
+      "focal": 1.1097362735029286,
+      "gain_common": 0.0023737378317822966,
+      "gain_shifted": -0.013564550278901244,
+      "gain_focal": -0.1938575917134746,
+      "cases": 2,
+      "labels": 5,
+      "unseen": 0,
+      "ties_or_misses": {
+        "common": 1,
+        "shifted": 1,
+        "focal": 2
+      }
+    },
+    "2005-03-02": {
+      "named": 1.966721807979999,
+      "common": 1.9649708874379286,
+      "shifted": 1.9581897283597476,
+      "focal": 1.7204964492065644,
+      "gain_common": -0.0017509205420704888,
+      "gain_shifted": -0.008532079620251487,
+      "gain_focal": -0.24622535877343465,
+      "cases": 1,
+      "labels": 1,
+      "unseen": 0,
+      "ties_or_misses": {
+        "common": 1,
+        "shifted": 1,
+        "focal": 1
+      }
+    },
+    "2005-03-06": {
+      "named": 1.8542540754947754,
+      "common": 1.8428542914968464,
+      "shifted": 1.743055144748804,
+      "focal": 2.0210093716101802,
+      "gain_common": -0.011399783997928958,
+      "gain_shifted": -0.11119893074597131,
+      "gain_focal": 0.16675529611540485,
+      "cases": 1,
+      "labels": 2,
+      "unseen": 0,
+      "ties_or_misses": {
+        "common": 1,
+        "shifted": 1,
+        "focal": 0
+      }
+    },
+    "2005-03-09": {
+      "named": 0.5817282801962063,
+      "common": 0.5784126522949543,
+      "shifted": 0.5421528325830174,
+      "focal": 0.3421702577358507,
+      "gain_common": -0.0033156279012519496,
+      "gain_shifted": -0.039575447613188874,
+      "gain_focal": -0.23955802246035557,
+      "cases": 1,
+      "labels": 1,
+      "unseen": 0,
+      "ties_or_misses": {
+        "common": 1,
+        "shifted": 1,
+        "focal": 1
+      }
+    },
+    "2008-02-23": {
+      "named": 3.240775820559119,
+      "common": 3.2874542210853153,
+      "shifted": 3.3112329040197785,
+      "focal": 3.784189633918261,
+      "gain_common": 0.046678400526196206,
+      "gain_shifted": 0.07045708346065949,
+      "gain_focal": 0.543413813359142,
+      "cases": 1,
+      "labels": 3,
+      "unseen": 0,
+      "ties_or_misses": {
+        "common": 0,
+        "shifted": 0,
+        "focal": 0
+      }
+    },
+    "2008-02-24": {
+      "named": 1.07447415349699,
+      "common": 1.0734706471583344,
+      "shifted": 1.0726562795458412,
+      "focal": 0.8035709981743183,
+      "gain_common": -0.0010035063386555354,
+      "gain_shifted": -0.0018178739511487407,
+      "gain_focal": -0.2709031553226716,
+      "cases": 1,
+      "labels": 1,
+      "unseen": 0,
+      "ties_or_misses": {
+        "common": 1,
+        "shifted": 1,
+        "focal": 1
+      }
+    },
+    "2008-03-23": {
+      "named": 1.2311198249084332,
+      "common": 1.2217587426109449,
+      "shifted": 1.3351923842399285,
+      "focal": 1.3259166559397215,
+      "gain_common": -0.009361082297488332,
+      "gain_shifted": 0.10407255933149528,
+      "gain_focal": 0.09479683103128833,
+      "cases": 2,
+      "labels": 3,
+      "unseen": 0,
+      "ties_or_misses": {
+        "common": 2,
+        "shifted": 0,
+        "focal": 1
+      }
+    },
+    "2008-05-05": {
+      "named": 1.7701508078226837,
+      "common": 1.76059028636548,
+      "shifted": 1.766994987790642,
+      "focal": 2.064403664315295,
+      "gain_common": -0.009560521457203652,
+      "gain_shifted": -0.003155820032041845,
+      "gain_focal": 0.29425285649261146,
+      "cases": 1,
+      "labels": 1,
+      "unseen": 0,
+      "ties_or_misses": {
+        "common": 1,
+        "shifted": 1,
+        "focal": 0
+      }
+    },
+    "2009-01-31": {
+      "named": 0.4291816347254805,
+      "common": 0.4372207478447784,
+      "shifted": 0.5592497719499406,
+      "focal": 0.503905180921417,
+      "gain_common": 0.008039113119297892,
+      "gain_shifted": 0.13006813722446015,
+      "gain_focal": 0.07472354619593652,
+      "cases": 1,
+      "labels": 1,
+      "unseen": 0,
+      "ties_or_misses": {
+        "common": 0,
+        "shifted": 0,
+        "focal": 0
+      }
+    },
+    "2009-02-09": {
+      "named": 1.1987741888041517,
+      "common": 1.1963826844648362,
+      "shifted": 1.2059074950579534,
+      "focal": 1.0593414581017933,
+      "gain_common": -0.0023915043393154534,
+      "gain_shifted": 0.007133306253801708,
+      "gain_focal": -0.1394327307023584,
+      "cases": 2,
+      "labels": 2,
+      "unseen": 0,
+      "ties_or_misses": {
+        "common": 1,
+        "shifted": 1,
+        "focal": 2
+      }
+    },
+    "2009-02-18": {
+      "named": 0.6659960643618703,
+      "common": 0.6613224943480931,
+      "shifted": 0.6779739181924396,
+      "focal": 0.4532622636456056,
+      "gain_common": -0.004673570013777217,
+      "gain_shifted": 0.011977853830569263,
+      "gain_focal": -0.2127338007162647,
+      "cases": 2,
+      "labels": 2,
+      "unseen": 0,
+      "ties_or_misses": {
+        "common": 2,
+        "shifted": 1,
+        "focal": 2
+      }
+    },
+    "2010-01-23": {
+      "named": 1.2194767949721643,
+      "common": 1.2134003163033653,
+      "shifted": 1.2016941908334529,
+      "focal": 1.1049607322243857,
+      "gain_common": -0.0060764786687990124,
+      "gain_shifted": -0.017782604138711466,
+      "gain_focal": -0.11451606274777859,
+      "cases": 2,
+      "labels": 3,
+      "unseen": 0,
+      "ties_or_misses": {
+        "common": 2,
+        "shifted": 1,
+        "focal": 2
+      }
+    },
+    "2010-02-02": {
+      "named": 2.122722304893127,
+      "common": 2.1211390039102214,
+      "shifted": 2.114215087245884,
+      "focal": 2.0210093716101802,
+      "gain_common": -0.001583300982905822,
+      "gain_shifted": -0.00850721764724316,
+      "gain_focal": -0.10171293328294695,
+      "cases": 1,
+      "labels": 2,
+      "unseen": 1,
+      "ties_or_misses": {
+        "common": 1,
+        "shifted": 1,
+        "focal": 1
+      }
+    },
+    "2010-02-06": {
+      "named": 2.7793406597935166,
+      "common": 2.769432036675065,
+      "shifted": 2.67173460226613,
+      "focal": 2.944435423199973,
+      "gain_common": -0.009908623118451754,
+      "gain_shifted": -0.1076060575273865,
+      "gain_focal": 0.16509476340645657,
+      "cases": 1,
+      "labels": 3,
+      "unseen": 1,
+      "ties_or_misses": {
+        "common": 1,
+        "shifted": 1,
+        "focal": 0
+      }
+    },
+    "2010-02-11": {
+      "named": 1.3295581736049635,
+      "common": 1.3353561843067325,
+      "shifted": 1.3845056265690894,
+      "focal": 1.2359892933462666,
+      "gain_common": 0.005798010701768996,
+      "gain_shifted": 0.05494745296412584,
+      "gain_focal": -0.09356888025869692,
+      "cases": 3,
+      "labels": 7,
+      "unseen": 1,
+      "ties_or_misses": {
+        "common": 0,
+        "shifted": 0,
+        "focal": 2
+      }
+    },
+    "2010-02-12": {
+      "named": 2.453417668975927,
+      "common": 2.4635451074763726,
+      "shifted": 2.467377240462217,
+      "focal": 2.6527089726114035,
+      "gain_common": 0.010127438500445507,
+      "gain_shifted": 0.013959571486290123,
+      "gain_focal": 0.19929130363547642,
+      "cases": 3,
+      "labels": 13,
+      "unseen": 3,
+      "ties_or_misses": {
+        "common": 1,
+        "shifted": 0,
+        "focal": 0
+      }
+    },
+    "2010-03-03": {
+      "named": 3.4778989588521356,
+      "common": 3.4460857935561497,
+      "shifted": 3.6844340825585906,
+      "focal": 4.0943445622221,
+      "gain_common": -0.03181316529598588,
+      "gain_shifted": 0.206535123706455,
+      "gain_focal": 0.6164456033699648,
+      "cases": 1,
+      "labels": 3,
+      "unseen": 0,
+      "ties_or_misses": {
+        "common": 1,
+        "shifted": 0,
+        "focal": 0
+      }
+    },
+    "2010-03-04": {
+      "named": 2.0997331030739614,
+      "common": 2.0938667856928412,
+      "shifted": 2.1178439491863026,
+      "focal": 2.0307991187118426,
+      "gain_common": -0.005866317381120201,
+      "gain_shifted": 0.01811084611234115,
+      "gain_focal": -0.06893398436211884,
+      "cases": 4,
+      "labels": 16,
+      "unseen": 3,
+      "ties_or_misses": {
+        "common": 4,
+        "shifted": 1,
+        "focal": 3
+      }
+    },
+    "2010-03-30": {
+      "named": 1.501630788967906,
+      "common": 1.5031292044513502,
+      "shifted": 1.538974153344009,
+      "focal": 1.3537543492660347,
+      "gain_common": 0.0014984154834443153,
+      "gain_shifted": 0.037343364376103194,
+      "gain_focal": -0.14787643970187125,
+      "cases": 3,
+      "labels": 5,
+      "unseen": 0,
+      "ties_or_misses": {
+        "common": 0,
+        "shifted": 1,
+        "focal": 3
+      }
+    },
+    "2010-04-13": {
+      "named": 0.9304546951821423,
+      "common": 0.9306292868006836,
+      "shifted": 0.9515439330902902,
+      "focal": 0.7173609339215993,
+      "gain_common": 0.00017459161854127547,
+      "gain_shifted": 0.021089237908147873,
+      "gain_focal": -0.21309376126054302,
+      "cases": 2,
+      "labels": 2,
+      "unseen": 0,
+      "ties_or_misses": {
+        "common": 1,
+        "shifted": 0,
+        "focal": 2
+      }
+    }
+  },
+  "largest": {
+    "year": 2010,
+    "unit": "EC1/F",
+    "date": "2010-03-04",
+    "caller": 2
+  },
+  "omissions": {
+    "year": {
+      "2005": {
+        "removed_cases": 8,
+        "remaining_dates": 16,
+        "gains": {
+          "common": -0.0006201312465006215,
+          "shifted": 0.033551560209869935,
+          "focal": 0.03907793557097672
+        }
+      },
+      "2008": {
+        "removed_cases": 5,
+        "remaining_dates": 18,
+        "gains": {
+          "common": -0.0025210781845286245,
+          "shifted": 0.013604963442507723,
+          "focal": -0.048603429179870705
+        }
+      },
+      "2009": {
+        "removed_cases": 5,
+        "remaining_dates": 19,
+        "gains": {
+          "common": -0.0010315871397301724,
+          "shifted": 0.013961368077119563,
+          "focal": 0.003375873976072974
+        }
+      },
+      "2010": {
+        "removed_cases": 20,
+        "remaining_dates": 13,
+        "gains": {
+          "common": 0.0014633317118766254,
+          "shifted": 0.015104274887229208,
+          "focal": -0.034956229882711076
+        }
+      }
+    },
+    "unit": {
+      "EC1/F": {
+        "removed_cases": 29,
+        "remaining_dates": 5,
+        "gains": {
+          "common": 0.0016689009404999844,
+          "shifted": 0.02865575375899332,
+          "focal": -0.03445116341724663
+        }
+      },
+      "EC1/J": {
+        "removed_cases": 7,
+        "remaining_dates": 18,
+        "gains": {
+          "common": -0.001023867443972204,
+          "shifted": 0.018530589377376616,
+          "focal": -0.005119416017626666
+        }
+      },
+      "EC1/U": {
+        "removed_cases": 2,
+        "remaining_dates": 22,
+        "gains": {
+          "common": -0.0010960050311121794,
+          "shifted": 0.01816236468523047,
+          "focal": -0.013555967670103364
+        }
+      }
+    },
+    "date": {
+      "2005-02-15": {
+        "removed_cases": 1,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.0009024708723790464,
+          "shifted": 0.019649358171794473,
+          "focal": 0.002813525114238269
+        }
+      },
+      "2005-02-17": {
+        "removed_cases": 2,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.0011280439581993207,
+          "shifted": 0.0174172725840962,
+          "focal": -0.007620195941549612
+        }
+      },
+      "2005-02-18": {
+        "removed_cases": 2,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.0009999930819259983,
+          "shifted": 0.020381421002523936,
+          "focal": -0.0009258946649439714
+        }
+      },
+      "2005-03-02": {
+        "removed_cases": 1,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.000803580778409474,
+          "shifted": 0.020141779542588223,
+          "focal": 0.0015678085283872267
+        }
+      },
+      "2005-03-06": {
+        "removed_cases": 1,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.0003441110900350708,
+          "shifted": 0.025030677215241548,
+          "focal": -0.01809793694250983
+        }
+      },
+      "2005-03-09": {
+        "removed_cases": 1,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.000729070904162743,
+          "shifted": 0.0216200351612994,
+          "focal": 0.0012503163230024317
+        }
+      },
+      "2008-02-23": {
+        "removed_cases": 1,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.00310973892451738,
+          "shifted": 0.01638039082444953,
+          "focal": -0.036034056811259374
+        }
+      },
+      "2008-02-24": {
+        "removed_cases": 1,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.0008391719309530643,
+          "shifted": 0.019822055463107002,
+          "focal": 0.0027429416973985266
+        }
+      },
+      "2008-03-23": {
+        "removed_cases": 2,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.0004411921233895555,
+          "shifted": 0.014779653878219223,
+          "focal": -0.014671343367075762
+        }
+      },
+      "2008-05-05": {
+        "removed_cases": 1,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.0004316950205458525,
+          "shifted": 0.019885767181244907,
+          "focal": -0.024169249341424504
+        }
+      },
+      "2009-01-31": {
+        "removed_cases": 1,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.0012697728575221667,
+          "shifted": 0.013541769216649735,
+          "focal": -0.013715472660630335
+        }
+      },
+      "2009-02-09": {
+        "removed_cases": 2,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.0007730767880642642,
+          "shifted": 0.019395808786681012,
+          "focal": -0.0035175547130925633
+        }
+      },
+      "2009-02-18": {
+        "removed_cases": 2,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.0006644069940424657,
+          "shifted": 0.019165116044929986,
+          "focal": -2.7027569573290222e-05
+        }
+      },
+      "2010-01-23": {
+        "removed_cases": 2,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.0005976018199937982,
+          "shifted": 0.020582280710133904,
+          "focal": -0.004704062710929602
+        }
+      },
+      "2010-02-02": {
+        "removed_cases": 1,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.0008115626621789662,
+          "shifted": 0.020140595639111636,
+          "focal": -0.005313735542588294
+        }
+      },
+      "2010-02-06": {
+        "removed_cases": 1,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.00041511875096267303,
+          "shifted": 0.024859588014356504,
+          "focal": -0.018018863956369646
+        }
+      },
+      "2010-02-11": {
+        "removed_cases": 3,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.0011630536947828674,
+          "shifted": 0.017118944657617874,
+          "focal": -0.0057015475913622105
+        }
+      },
+      "2010-02-12": {
+        "removed_cases": 3,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.0013692169232910611,
+          "shifted": 0.01907074853751478,
+          "focal": -0.019647270633941893
+        }
+      },
+      "2010-03-03": {
+        "removed_cases": 1,
+        "remaining_dates": 21,
+        "gains": {
+          "common": 0.0006279546860628038,
+          "shifted": 0.009900484146078359,
+          "focal": -0.039511761097488884
+        }
+      },
+      "2010-03-04": {
+        "removed_cases": 4,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.0006076095003595405,
+          "shifted": 0.018873068793417103,
+          "focal": -0.00687463787215159
+        }
+      },
+      "2010-03-30": {
+        "removed_cases": 3,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.0009583110653386129,
+          "shifted": 0.0179572345903809,
+          "focal": -0.003115473332163221
+        }
+      },
+      "2010-04-13": {
+        "removed_cases": 2,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.0008952718336765475,
+          "shifted": 0.018731240612664513,
+          "focal": -9.886591274099743e-06
+        }
+      }
+    },
+    "caller": {
+      "1": {
+        "removed_cases": 1,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.0009024708723790464,
+          "shifted": 0.019649358171794473,
+          "focal": 0.002813525114238269
+        }
+      },
+      "2": {
+        "removed_cases": 9,
+        "remaining_dates": 19,
+        "gains": {
+          "common": 0.0008697834602522381,
+          "shifted": 0.024719508178814742,
+          "focal": -0.009197446379274998
+        }
+      },
+      "3": {
+        "removed_cases": 5,
+        "remaining_dates": 20,
+        "gains": {
+          "common": -1.911160989886973e-05,
+          "shifted": 0.014703225541006448,
+          "focal": -0.02343575007400145
+        }
+      },
+      "4": {
+        "removed_cases": 1,
+        "remaining_dates": 22,
+        "gains": {
+          "common": -0.0007245605641481578,
+          "shifted": 0.019546525129005454,
+          "focal": -0.008915319652432752
+        }
+      },
+      "5": {
+        "removed_cases": 1,
+        "remaining_dates": 22,
+        "gains": {
+          "common": -0.000692486953971061,
+          "shifted": 0.0200738030891483,
+          "focal": -0.009170574544205667
+        }
+      },
+      "6": {
+        "removed_cases": 7,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.0006816958221453895,
+          "shifted": 0.021215125295952486,
+          "focal": 0.012734923522403463
+        }
+      },
+      "7": {
+        "removed_cases": 6,
+        "remaining_dates": 20,
+        "gains": {
+          "common": -0.003161624492501458,
+          "shifted": 0.016229089238444017,
+          "focal": -0.06043621573317193
+        }
+      },
+      "8": {
+        "removed_cases": 1,
+        "remaining_dates": 22,
+        "gains": {
+          "common": -0.0008904441217958414,
+          "shifted": 0.01732866525627097,
+          "focal": -0.011514889717526344
+        }
+      },
+      "9": {
+        "removed_cases": 3,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.0013104520095692518,
+          "shifted": 0.01513357204564314,
+          "focal": -0.013206799998072505
+        }
+      },
+      "10": {
+        "removed_cases": 3,
+        "remaining_dates": 21,
+        "gains": {
+          "common": -0.00032855132316123026,
+          "shifted": 0.02484943542994089,
+          "focal": -0.016621527375676015
+        }
+      },
+      "11": {
+        "removed_cases": 1,
+        "remaining_dates": 22,
+        "gains": {
+          "common": -0.0010934044665444898,
+          "shifted": 0.01779229067548016,
+          "focal": -0.012405940069707855
+        }
+      }
+    }
+  },
+  "latest_gap_days": {
+    "focal_latest": [
+      1,
+      20.0,
+      1433
+    ],
+    "peer_latest": [
+      1,
+      323.0,
+      1843
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+without the half-minutes of ships, as the plan asks
+   version 3: 49 days of 9 recorders; steepness +0.24, chance 0.064; height +0.15, chance 0.173
+   newest version: 48 days of 9 recorders; steepness +0.26, chance 0.050; height +0.22, chance 0.088
+with them, as first counted
+   version 3: 53 days of 9 recorders; steepness +0.17, chance 0.125; height +0.14, chance 0.181
+   newest version: 50 days of 9 recorders; steepness +0.32, chance 0.022; height +0.16, chance 0.150

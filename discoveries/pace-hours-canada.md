@@ -57,7 +57,7 @@ Chosen after the score, none votes ([program](../experiments/pace-hours-canada/a
 - Trains at other stations are alike by +0.03 to +0.04 at every distance in time up to ten days: a slow level of the region, with little more within the same half hour. Distances between the stations were not looked up.
 - That the checks were chosen after the score cannot be shown from git: program and output of `after.py` were committed together with the score.
 - No identities. "Different" rests on size alone, one hydrophone gives no direction, and whales of one size are left out.
-- One program read the sound. No second program has rebuilt the table of trains from the recordings.
+- One program read the sound here. A second one has since read the same recordings again ([T-5600](../theories/current/two-at-once.md)): +0.13 (0.11 to 0.15) with all its clear trains, +0.21 (0.18 to 0.24) with those that beat shuffled clicks, a stricter choice that also leaves out crowded recordings. Two whales or one heard again stays open there too.
 - The bootstrap draws weeks of a deployment; weeks next to each other are not independent, so the ranges are likely too narrow. The agreement of all stations carries more than the range.
 
 ## Recordings

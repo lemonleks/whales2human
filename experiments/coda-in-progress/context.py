@@ -6,6 +6,7 @@ from collections import defaultdict
 import csv
 import hashlib
 import importlib.util
+import runpy
 from itertools import combinations
 from pathlib import Path
 from statistics import median, mean
@@ -43,8 +44,10 @@ def verify(path, h):
 
 
 def pressure(root):
-    path = ROOT.parents[1] / "tools/s06.py"
-    verify(path, "7dfe2926e01b40ab0552cba2aaf760402dd727e9675e2101cb70e132d12fd139")
+    pin = "7dfe2926e01b40ab0552cba2aaf760402dd727e9675e2101cb70e132d12fd139"
+    as_published = runpy.run_path(str(Path(__file__).resolve().parents[2] / "tools/as_published.py"))["as_published"]
+    path = as_published(ROOT.parents[1] / "tools/s06.py", pin)
+    verify(path, pin)
     spec = importlib.util.spec_from_file_location("s06", path)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)

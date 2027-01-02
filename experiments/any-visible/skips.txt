@@ -1,0 +1,8 @@
+rows 2992 B 1116
+Sections 153 flow {'first B': 109, 'keep': 311, 'acoustic': 242, 'long gap': 16, 'intervals': 1, 'repair': 93, 'only A': 44, 'link': 97, 'tag': 225, 'stop': 22}
+all-offer guard {'keep': 309, 'acoustic': 240, 'intervals': 1, 'repair': 97, 'link': 97, 'tag': 225, 'stop': 22}
+panel N cued multi distinct repeat latest any five relaxed movable shift10 | gain10 weight gainBest for latest / any / five / relaxed
+skips all threshold 83 0.01977043 0.02012798 {'2014-04-24': 1, '2014-04-16': 28, '2015-03-19': 24, '2014-04-29': 3, '2015-03-31': 25, '2015-03-26': 2}
+skips all five 189 0.06534958 0.06587822 {'2014-04-24': 1, '2014-04-16': 28, '2015-03-19': 24, '2014-04-29': 3, '2015-03-31': 25, '2015-03-26': 38, '2015-03-02': 70}
+skips guard threshold 14 0.01992342 0.02143360 {'2014-04-16': 5, '2015-03-19': 3, '2015-03-26': 6}
+skips guard five 31 0.04127106 0.04241038 {'2014-04-16': 5, '2015-03-19': 3, '2015-03-26': 11, '2015-03-02': 12}

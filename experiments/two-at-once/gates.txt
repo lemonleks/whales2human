@@ -1,0 +1,28 @@
+G2: 17179 of 17179 files read, MD5 right (the reader stops otherwise)
+40937 counted trains in 14889 of 16179 files of the table, 22812 with a clear spacing, 27483 sure, 17088 both, 12896 firm; in the 1000 others 173 in 76 files, 35 clear
+G3: of 612 trains of the table in 500 files 78.6% found with a pace within 8% (61.4% within 3%); 347 clear in both, spacing within 0.15 ms in 81.6%: passed
+pairs at once: 2844, copies 1391, T1 1453 in 1112 files and 333 weeks
+G4: halves of a clear train within 0.15 ms: 80.0% of 11503; pairs of T1 clear in both 593, within 0.15 ms of each other 30.0%, 1 ms or more 181: FAILED
+   clear trains of one deployment more than 10 days apart read within 0.15 ms in 7.3%; copies clear in both: 61.2% within 0.15 ms
+T2: 230 pairs, 136 trains Y, 71 weeks, heaviest 7%; by deployment {'AMAR370_stn6': 3, 'AMAR373_stn4': 0, 'AMAR374_stn5': 1, 'AMAR377_stn15': 1, 'AMAR383_stn17': 57, 'AMAR384_stn16': 1, 'AMAR385_stn19': 5, 'AMAR386_stn13': 0, 'AMAR501_stn5': 2, 'AMAR505_stn17': 83, 'AMAR506_stn15': 7, 'AMAR507_stn13': 1, 'AMAR508_stn6': 0, 'AMAR509_stn19': 60, 'AMAR510_stn16': 3, 'AMAR511_stn4': 6}
+G5: 12000 sums of 2 recordings with one train each, 11993 of 600 clicks or fewer: 1313 pairs by the rules of T1, 11.4% more called copies; likeness +0.061 (+0.008 to +0.114), the trains read alone +0.059, difference +0.003; both trains mostly from one recording 8.8% of the pairs, their likeness +0.358; paces within 3% 5.6%: passed
+   AFTER THE SCORE, each set on its own means of deployments: made-up pairs -0.047 (-0.103 to +0.010), the trains read alone -0.009, difference -0.038; pairs of two recordings -0.066, both from one +0.288: ABOVE 0.03
+G5: 12000 sums of 3 recordings with one train each, 11993 of 600 clicks or fewer: 2405 pairs by the rules of T1, 9.6% more called copies; likeness +0.055 (+0.012 to +0.099), the trains read alone +0.068, difference -0.013; both trains mostly from one recording 8.8% of the pairs, their likeness +0.301; paces within 3% 7.2%: passed
+   AFTER THE SCORE, each set on its own means of deployments: made-up pairs +0.007 (-0.034 to +0.048), the trains read alone -0.007, difference +0.014; pairs of two recordings -0.012, both from one +0.256: within 0.03
+   taken off T1: +0.061, sums of 2
+G6: made-up echoes called copies 100.0%, unrelated trains 2.2%: passed | at 0.4 11.3% at 0.6 100.0% 0.2%
+G7 with the first rule, lower end less the control above 0 (seed 1):
+   normal paces, no link: mean -0.002, error 0.037, yes 0.0%, no 85.5%: passed
+   normal paces, no link but a level that fades in ten days, +0.20: mean +0.181, error 0.039, yes 29.6%, no 0.0%: FAILED
+   normal paces, +0.20 within hours: mean +0.198, error 0.037, yes 99.6%, no 0.0%: passed
+   normal paces, +0.20 on average, in half of the deployments: mean +0.196, error 0.041, yes 87.3%, no 0.0%: passed
+   real paces, strangers (control not used): mean +0.013, error 0.037, yes 0.0%, no 70.0%: passed
+   real paces, +0.20 (control not used): mean +0.195, error 0.040, yes 98.2%, no 0.0%: passed
+G7 T1: 1453 pairs, 333 weeks worth 146 equal weeks; control of other days 9421 pairs
+   normal paces, no link: mean -0.001, error 0.037, yes 0.0%, no 85.2%: passed
+   normal paces, no link but a level that fades in ten days, +0.20: mean +0.183, error 0.039, yes 1.7%, no 0.0%: passed
+   normal paces, +0.20 within hours: mean +0.198, error 0.037, yes 99.6%, no 0.0%: passed
+   normal paces, +0.20 on average, in half of the deployments: mean +0.197, error 0.041, yes 86.7%, no 0.0%: passed
+   real paces, strangers (control not used): mean +0.013, error 0.037, yes 0.0%, no 70.2%: passed
+   real paces, +0.20 (control not used): mean +0.197, error 0.040, yes 98.7%, no 0.0%: passed
+G8: 2000 recordings, those of 600 clicks or fewer, real: counted 4014, sure 3389; clicks moved by up to 3 s: counted 1011, sure 28, 0.8% of the real: passed

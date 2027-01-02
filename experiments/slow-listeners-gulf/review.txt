@@ -1,0 +1,23 @@
+386 cases, 372 directions in 214 recordings, 11 deployments
+  centre 13.7 degrees from a row: georges2024 AMAR507.20240824T052135Z -151.0, change +0.000
+  centre 12.1 degrees from a row: georges2024 AMAR507.20240919T000135Z -163.0, change -0.083
+  centre 12.4 degrees from a row: georges2024 AMAR507.20241029T130135Z -148.0, change +0.000
+  as scored, clicks within 15 degrees of a row taken out, all                    -0.0084 [-0.034, +0.017]  386
+  as scored, clicks within 15 degrees of a row taken out, steady row             +0.0067 [-0.032, +0.058]  136
+  as scored, clicks within 15 degrees of a row taken out, listener with a beat   +0.0052 [-0.039, +0.053]  127
+     -> THEY GO ON HUNTING HERE TOO
+  centres more than 15 degrees from every row, all                               -0.0083 [-0.035, +0.017]  383
+  centres more than 15 degrees from every row, steady row                        +0.0074 [-0.031, +0.058]  135
+  centres more than 15 degrees from every row, listener with a beat              +0.0060 [-0.039, +0.054]  124
+     -> THEY GO ON HUNTING HERE TOO
+  each direction once, its first case, all                                       -0.0081 [-0.035, +0.018]  372
+  each direction once, its first case, steady row                                +0.0085 [-0.032, +0.063]  128
+  each direction once, its first case, listener with a beat                      +0.0081 [-0.038, +0.057]  124
+     -> THEY GO ON HUNTING HERE TOO
+  both, all                                                                      -0.0079 [-0.035, +0.018]  369
+  both, steady row                                                               +0.0092 [-0.031, +0.064]  127
+  both, listener with a beat                                                     +0.0090 [-0.038, +0.058]  121
+     -> THEY GO ON HUNTING HERE TOO
+  deployments drawn      -0.0084 [-0.046, +0.037]  11
+  places drawn           -0.0084 [-0.029, +0.026]  4
+  days drawn             -0.0084 [-0.036, +0.019]  131

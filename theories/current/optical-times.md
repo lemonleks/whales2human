@@ -22,6 +22,16 @@ Three rows, two of them named, need more than 10 cm of joint correction to fit e
 
 **The displacement check depends on the acoustic axes.** [#3081](https://github.com/DenisSergeevitch/whales2human/pull/3081) compared the direction of acoustic displacement with the corresponding manual displacement and earlier and later displacements of the same named animal. Across 178 scored pairs the equal-weight means were 0.012 versus 0.052 for the preceding comparison and −0.006 for the following one. With the released display axes, matching lost to the preceding comparison in both files. In the post hoc bearing check, undoing the half turn changed the overall order to 0.128 matching versus 0.097 preceding and 0.052 following. Reversing only the displayed vertical axis put matching ahead of preceding in both files. The full file-wise criterion failed under every convention tested. The [replay](../../experiments/recheck-mauritius-displacement/README.md) uses the released display axes and click-conditioned labels on the same encounter. Independently timed anatomical marks and calibrated camera registration would let a new recording test the physical displacement.
 
+## When only one recent name remains
+
+2026-12-26 · @alitsvin · [#3225](https://github.com/DenisSergeevitch/whales2human/pull/3225)
+
+Following @SeiOkami and @eugeneasib (#3011, #3204 and #2948), we checked whether distance from the last direction helps decide when to withhold a name. In the [one-second replay](../../experiments/id-bandnull-solo.md), 183 of 191 sole names already agreed with the archive. Keeping half per scene gave 89/94 matches by distance, 88/94 by recency and 90.09 expected at random. The difference disappeared without scene 3.
+
+A separate [masked comparison](../../experiments/id-bandcopy-solo.md) retained the same name across two different queries with similar history ages. Distance ranked the correct assignment first in 13/30 disjoint pairs, recency in 12/30. Removing scene 3 gave 4/12 and 6/12. Both tests reuse one encounter and labels informed by acoustic localization. Neither supports a reliable rejection rule. A new encounter with independently established sources is needed.
+
+## Independent receiver test
+
 **Open test.** Can another receiver, placed outside the plane of the three sensors with known delays and attitude, predictably distinguish their two possible arrival directions? On a different encounter, freeze the pulse choices on the first three sensors, then forecast the signed arrival time at the fourth for each candidate. Check whether the forecast survives removing the proposed partner and substituting nearby clicks. An independent video track sampled even between clicks would still be needed for a recipient forecast. [T-2717](mauritius-optical-coverage.md) explains why the current table cannot supply one. The earlier [timing](../failed/sparring-raw.md) and [position](../failed/sparring-view.md) studies used the released tables. This audit changes no labels or behavioral result.
 
 **25 December follow-up.** In [#3011](https://github.com/DenisSergeevitch/whales2human/pull/3011), comparing current direction with two prior optical positions recovered 174/275 adjudicated sender labels versus 187/275 for rhythm and recency. See the [failed directional advantage](../failed/mauritius-sender.md) on the same encounter.

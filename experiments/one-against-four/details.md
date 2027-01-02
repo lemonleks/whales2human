@@ -24,7 +24,7 @@ At Charleston Bump, Hatteras and Jacksonville a handful of clean recordings stan
 
 - **One place left out:** false lines 3.5 to 4.8 of 100, true lines 68.8 to 71.5, lines gone 97.0 to 98.4, straight clicks lost 0.3 to 0.7, faint strangers kept 93.8 to 94.4, distance +.64 to +.79. Every rule still holds, with its range.
 - **Crowds:** the more whales at once, the fewer single echoes leave the list, 42, 31 and 19 of 100 with one, two or three, four or more whales.
-- **What one microphone misses:** of the minutes in which a whale has 8 to 14 clicks with an echo it finds 20 of 100, with 60 or more 48. With a delay of 26 to 50 ms 23, from 200 ms on 45. 197 whale-minutes with a delay under 26 ms are not counted at all, because our finder starts at 25 ms.
+- **What one microphone misses:** of the minutes in which a whale has 8 to 14 clicks with an echo it finds 27 of 100, with 60 or more 53. With a delay of 26 to 50 ms 25, from 200 ms on 53. These four are corrected on 1 January 2027 ([right_line.txt](../found-again/right_line.txt)), more.txt has the old count, 20, 48, 23 and 45. 197 whale-minutes with a delay under 26 ms are not counted at all, because our finder starts at 25 ms.
 
 ## The distance without help
 

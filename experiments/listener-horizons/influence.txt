@@ -1,0 +1,25 @@
+2022 bouts / eligible / with listeners 439 310 271
+2024 bouts / eligible / with listeners 298 202 178
+interior prepaired listener rows outside 60 s 0
+entrance net pp from 5 through 60 s
+equal_file -0.909 -1.799 -2.887 -2.670 -2.409 -2.553 -2.888 -2.924 -2.723 -2.613 -2.488 -2.344
+equal_block -3.308 -2.582 -3.096 -3.685 -3.574 -4.479 -4.729 -4.338 -3.972 -3.565 -3.198 -3.151
+omit_block_min -0.701 -0.937 -2.213 -2.219 -2.224 -2.275 -2.369 -2.199 -1.989 -1.850 -1.553 -1.357
+omit_block_max +0.000 -0.148 -1.385 -1.311 -1.306 -1.286 -1.441 -1.385 -1.196 -1.125 -0.915 -0.774
+block largest group 2849 81
+block low/high after deleting, 60s 2741 2732
+omit_unit_min -1.184 -1.015 -2.193 -2.577 -2.588 -2.230 -2.099 -1.755 -1.579 -1.523 -1.431 -1.424
+omit_unit_max +0.877 +0.110 -1.523 -1.184 -1.083 -1.297 -1.595 -1.617 -1.413 -1.228 -0.758 -0.439
+unit largest group AMAR511 591
+unit low/high after deleting, 60s AMAR370 AMAR511
+interior net pp from 5 through 60 s
+equal_file +2.033 -1.385 +0.057 +0.422 -0.577 -0.521 -0.433 -0.169 -0.606 -1.020 -1.735 -1.563
+equal_block +3.653 +0.080 +0.113 -0.288 -1.196 -0.519 -0.630 -0.911 -0.977 -1.322 -1.907 -2.093
+omit_block_min +1.305 -0.679 -0.725 -0.272 -0.652 -0.543 -0.466 -0.238 -0.362 -0.598 -1.285 -1.223
+omit_block_max +2.394 +0.528 +0.440 +0.923 +0.475 +0.704 +0.678 +0.693 +0.466 +0.223 -0.533 -0.526
+block largest group 2860 30
+block low/high after deleting, 60s 2800 2739
+omit_unit_min +0.304 -1.824 -1.317 -1.140 -1.520 -1.874 -1.693 -1.330 -1.554 -1.702 -2.266 -2.229
+omit_unit_max +3.273 +1.636 +1.212 +1.545 +0.945 +1.273 +1.351 +1.189 +1.025 +0.807 +0.056 +0.206
+unit largest group georges2024 111
+unit low/high after deleting, 60s jordan2023 jordan2021b

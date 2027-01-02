@@ -1,0 +1,9 @@
+# T-2565 · Do detections dip after seismic shots?
+
+@SeiOkami with Codex · [#5365](https://github.com/DenisSergeevitch/whales2human/pull/5365) · 31 December 2026 · [Frozen plan](../../experiments/recheck-airgun-quiet-carryover/plan.md) · [Evidence and replay](../../experiments/recheck-airgun-quiet-carryover/README.md)
+
+[The original study](../../discoveries/air-guns.md) followed whales that still clicked while shots were present and found no recurring change tied to each shot. A whale that fell quiet or left would drop out of that analysis. The follow-up asks about the first low-shot sample after an isolated shot-positive recording. It matched deployed recorder, clock time, nearby dates, sampling effort and earlier detector state using previously studied Canadian deployments.
+
+In 235 matched pairs across 26 regional 14-day blocks, the detector marked sperm-whale click chains in 101 exposed-side targets and 105 controls. Block-weighted rates were 41.13% and 45.45%. The difference was −4.32 percentage points (95% interval −10.35 to +1.06). Grouping adjacent blocks gave −11.84 to +1.94. The 10-point deficit remains possible. Removing station 17 reverses the point estimate to +0.93. Comparing with an earlier pre-exposure sample on a separate matched roster gives a change of −5.83 points (−14.43 to +1.80). The planned verdict is inconclusive.
+
+The target had to contain fewer than eight detected shots, screened retrospectively. The gaps between samples leave effort incomplete. The recordings cannot establish a whale’s received sound level, continuous clicking or identity. Residual noise and changes in detectability or whale range remain plausible explanations. Continuous, contemporaneous measurements of shot exposure, detector recoverability and whale state at several other deployments would test whether a lag represents a change in behavior.

@@ -1,0 +1,97 @@
+number,mark,station,day,clock,place,minute,from_s,sea,background,whale,file,one,two
+1,0,stn19,2016-05-29,164459,-3,0,26.9,-77.17,-77.97,,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar385.1.8000.hti-99-hf/audio/AMAR385.1.20160529T154459Z.flac,none,none
+2,0,stn13,2016-08-21,012527,3,5,37.7,-72.53,-73.46,,jasco/audio/jasco-esrf/stn13/jasco-esrf_stn13_amar507.1.8000.m36-v35-100/audio/AMAR507.1.20160821T022527Z.flac,none,none
+3,1,stn17,2016-10-29,182802,-2,8,36.0,-67.26,-67.88,-52.72,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20161029T174802Z.flac,row,row
+4,1,stn19,2017-06-28,192732,2,2,18.0,-75.18,-75.66,-58.08,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar509.1.8000.m36-v35-100/audio/AMAR509.1.20170628T200732Z.flac,none,none
+5,1,stn17,2016-08-06,094802,-6,9,12.0,-69.25,-69.75,-50.95,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20160806T074802Z.flac,none,cannot tell
+6,0,stn15,2017-07-03,145911,-6,4,17.2,-74.91,-74.84,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20170703T123911Z.flac,none,none
+7,0,stn15,2016-07-15,154451,-1,1,0.3,-74.12,-74.92,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar377.1.8000.hti-99-hf/audio/AMAR377.1.20160715T152451Z.flac,none,none
+8,1,stn17,2017-05-22,162802,4,4,29.0,-69.49,-69.49,-46.39,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20170522T174802Z.flac,row,row
+9,1,stn15,2016-10-06,021911,3,2,41.0,-73.49,-73.61,-59.24,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20161006T031911Z.flac,cannot tell,row
+10,1,stn17,2016-09-18,060802,0,5,33.0,-68.73,-70.34,-42.49,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20160918T060802Z.flac,row,row
+11,0,stn19,2017-06-22,154732,-6,2,10.4,-74.81,-74.49,,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar509.1.8000.m36-v35-100/audio/AMAR509.1.20170622T134732Z.flac,none,none
+12,1,stn19,2015-09-30,044459,-5,10,34.0,-79.06,-81.94,-57.84,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar385.1.8000.hti-99-hf/audio/AMAR385.1.20150930T030459Z.flac,row,row
+13,1,stn19,2017-07-13,154732,-2,10,27.0,-70.23,-72.33,-53.53,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar509.1.8000.m36-v35-100/audio/AMAR509.1.20170713T144732Z.flac,row,row
+14,1,stn19,2015-09-22,120459,3,1,0.0,-85.08,-86.08,-70.24,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar385.1.8000.hti-99-hf/audio/AMAR385.1.20150922T130459Z.flac,cannot tell,none
+15,1,stn19,2015-10-25,224459,-6,1,0.0,-72.39,-73.96,-57.69,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar385.1.8000.hti-99-hf/audio/AMAR385.1.20151025T204459Z.flac,cannot tell,row
+16,1,stn19,2016-07-25,040732,3,3,40.0,-71.27,-71.76,-56.65,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar509.1.8000.m36-v35-100/audio/AMAR509.1.20160725T050732Z.flac,none,cannot tell
+17,1,stn17,2016-08-21,202802,5,1,39.0,-73.6,-74.34,-49.24,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20160821T220802Z.flac,row,row
+18,1,stn19,2015-10-08,174459,-1,6,25.0,-76.47,-77.0,-60.78,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar385.1.8000.hti-99-hf/audio/AMAR385.1.20151008T172459Z.flac,row,row
+19,0,stn13,2015-08-18,224512,4,7,26.4,-69.53,-71.1,,jasco/audio/jasco-esrf/stn13/jasco-esrf_stn13_amar386.1.8000.hti-99-hf/audio/AMAR386.1.20150819T000512Z.flac,none,none
+20,0,stn15,2015-09-21,072451,2,2,37.6,-74.54,-74.67,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar377.1.8000.hti-99-hf/audio/AMAR377.1.20150921T080451Z.flac,none,none
+21,1,stn17,2016-09-22,024802,3,0,0.0,-66.95,-66.84,-37.53,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20160922T034802Z.flac,row,cannot tell
+22,1,stn17,2016-08-20,180802,0,8,40.0,-71.98,-74.03,-56.2,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20160820T180802Z.flac,none,none
+23,0,stn19,2016-06-05,174459,1,6,11.4,-81.89,-82.28,,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar385.1.8000.hti-99-hf/audio/AMAR385.1.20160605T180459Z.flac,none,none
+24,0,stn15,2015-08-24,034451,-1,2,17.7,-78.98,-84.8,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar377.1.8000.hti-99-hf/audio/AMAR377.1.20150824T024451Z.flac,none,none
+25,1,stn19,2016-09-22,174732,2,4,1.0,-68.66,-69.28,-43.9,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar509.1.8000.m36-v35-100/audio/AMAR509.1.20160922T182732Z.flac,row,row
+26,0,stn17,2017-06-11,092802,-3,0,27.5,-71.53,-73.18,,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20170611T074802Z.flac,none,none
+27,1,stn19,2017-07-02,152732,-5,6,35.0,-71.4,-71.66,-56.38,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar509.1.8000.m36-v35-100/audio/AMAR509.1.20170702T134732Z.flac,row,cannot tell
+28,0,stn15,2016-05-29,164451,-5,8,35.1,-81.22,-81.54,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar377.1.8000.hti-99-hf/audio/AMAR377.1.20160529T150451Z.flac,none,none
+29,0,stn13,2016-08-10,142527,-2,8,19.5,-76.69,-78.45,,jasco/audio/jasco-esrf/stn13/jasco-esrf_stn13_amar507.1.8000.m36-v35-100/audio/AMAR507.1.20160810T132527Z.flac,none,none
+30,0,stn15,2016-07-20,173911,5,1,12.3,-80.64,-91.23,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20160720T191911Z.flac,cannot tell,cannot tell
+31,0,stn19,2016-09-09,050732,-1,6,6.8,-55.77,-62.64,,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar509.1.8000.m36-v35-100/audio/AMAR509.1.20160909T042732Z.flac,none,none
+32,1,stn19,2015-09-01,060459,2,0,24.0,-80.1,-81.88,-60.88,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar385.1.8000.hti-99-hf/audio/AMAR385.1.20150901T064459Z.flac,row,row
+33,1,stn15,2016-07-31,135911,-2,5,11.0,-77.39,-77.41,-58.96,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20160731T125911Z.flac,row,row
+34,1,stn17,2016-08-02,164802,-3,1,0.0,-79.96,-82.88,-63.18,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20160802T150802Z.flac,cannot tell,none
+35,0,stn15,2016-10-08,203911,-5,3,4.9,-76.22,-76.33,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20161008T185911Z.flac,none,none
+36,0,stn19,2017-07-14,124732,-5,9,19.1,-76.59,-76.41,,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar509.1.8000.m36-v35-100/audio/AMAR509.1.20170714T110732Z.flac,cannot tell,cannot tell
+37,0,stn15,2016-09-12,061911,-1,10,9.3,-65.62,-69.24,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20160912T055911Z.flac,none,none
+38,0,stn17,2017-05-29,114802,-1,1,4.7,-64.89,-65.63,,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20170529T112802Z.flac,none,none
+39,1,stn17,2016-10-29,084802,4,4,26.0,-72.25,-72.74,-53.92,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20161029T100802Z.flac,none,none
+40,1,stn17,2016-10-31,202802,-3,6,34.0,-79.44,-80.7,-61.76,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20161031T192802Z.flac,row,cannot tell
+41,1,stn15,2016-07-29,191911,-2,9,0.0,-85.69,-89.04,-62.62,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20160729T181911Z.flac,row,cannot tell
+42,1,stn17,2016-08-16,122802,1,0,20.0,-76.88,-77.17,-49.37,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20160816T124802Z.flac,row,row
+43,0,stn19,2017-06-14,174732,0,7,4.6,-67.56,-68.61,,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar509.1.8000.m36-v35-100/audio/AMAR509.1.20170614T174732Z.flac,none,none
+44,0,stn15,2016-06-22,172451,-1,3,37.0,-75.31,-76.59,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar377.1.8000.hti-99-hf/audio/AMAR377.1.20160622T162451Z.flac,none,none
+45,0,stn19,2017-06-18,174732,-5,5,1.9,-75.46,-76.62,,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar509.1.8000.m36-v35-100/audio/AMAR509.1.20170618T160732Z.flac,none,none
+46,1,stn19,2016-10-08,082732,4,5,26.0,-65.09,-66.43,-45.55,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar509.1.8000.m36-v35-100/audio/AMAR509.1.20161008T094732Z.flac,row,row
+47,1,stn19,2015-09-23,014459,0,7,0.0,-82.34,-82.37,-48.87,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar385.1.8000.hti-99-hf/audio/AMAR385.1.20150923T014459Z.flac,row,row
+48,0,stn15,2017-06-17,173911,-2,1,21.9,-85.74,-90.72,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20170617T165911Z.flac,none,none
+49,0,stn13,2016-07-28,104527,2,4,13.3,-81.28,-86.48,,jasco/audio/jasco-esrf/stn13/jasco-esrf_stn13_amar507.1.8000.m36-v35-100/audio/AMAR507.1.20160728T112527Z.flac,none,none
+50,0,stn17,2016-10-26,032802,-4,6,20.1,-75.93,-79.25,,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20161026T014802Z.flac,cannot tell,none
+51,0,stn15,2016-09-27,113911,4,6,29.3,-71.41,-71.62,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20160927T125911Z.flac,none,none
+52,1,stn17,2015-09-26,041639,-1,6,0.0,-76.01,-76.54,-51.64,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar383.1.8000.hti-99-hf/audio/AMAR383.1.20150926T031639Z.flac,row,row
+53,0,stn17,2016-09-13,054802,-5,10,8.3,-71.95,-72.06,,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20160913T040802Z.flac,none,none
+54,0,stn19,2016-10-24,002732,5,4,30.5,-66.43,-67.38,,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar509.1.8000.m36-v35-100/audio/AMAR509.1.20161024T020732Z.flac,none,none
+55,1,stn19,2016-09-26,180732,2,4,7.0,-65.71,-67.33,-44.33,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar509.1.8000.m36-v35-100/audio/AMAR509.1.20160926T184732Z.flac,row,row
+56,0,stn19,2015-10-21,050459,0,9,2.5,-69.97,-71.61,,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar385.1.8000.hti-99-hf/audio/AMAR385.1.20151021T050459Z.flac,none,none
+57,0,stn13,2015-08-16,112512,3,7,25.2,-77.83,-80.93,,jasco/audio/jasco-esrf/stn13/jasco-esrf_stn13_amar386.1.8000.hti-99-hf/audio/AMAR386.1.20150816T122512Z.flac,none,none
+58,1,stn13,2015-08-23,230512,-6,7,1.0,-87.11,-91.95,-72.92,jasco/audio/jasco-esrf/stn13/jasco-esrf_stn13_amar386.1.8000.hti-99-hf/audio/AMAR386.1.20150823T210512Z.flac,row,none
+59,1,stn15,2015-10-04,072451,-3,7,19.0,-74.19,-74.47,-59.37,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar377.1.8000.hti-99-hf/audio/AMAR377.1.20151004T054451Z.flac,row,row
+60,0,stn15,2016-07-23,121911,0,1,19.0,-71.44,-71.58,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20160723T121911Z.flac,none,none
+61,1,stn15,2015-09-20,014451,1,7,40.0,-77.46,-79.28,-58.62,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar377.1.8000.hti-99-hf/audio/AMAR377.1.20150920T020451Z.flac,row,cannot tell
+62,1,stn17,2016-10-22,170802,-2,3,22.0,-73.77,-74.69,-56.17,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20161022T162802Z.flac,row,row
+63,1,stn15,2016-08-22,055911,4,7,15.0,-77.06,-77.92,-61.38,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20160822T071911Z.flac,row,row
+64,0,stn15,2016-07-25,035911,-4,9,30.7,-85.69,-89.29,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20160725T021911Z.flac,none,none
+65,1,stn19,2015-08-27,084459,5,2,23.0,-78.72,-78.25,-63.15,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar385.1.8000.hti-99-hf/audio/AMAR385.1.20150827T102459Z.flac,cannot tell,cannot tell
+66,1,stn19,2017-07-06,082732,-5,7,31.0,-78.49,-81.8,-62.9,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar509.1.8000.m36-v35-100/audio/AMAR509.1.20170706T062732Z.flac,row,row
+67,0,stn17,2017-06-06,190802,3,2,17.1,-70.07,-71.27,,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20170606T200802Z.flac,none,none
+68,1,stn19,2016-09-13,160732,-2,4,28.0,-68.86,-69.09,-52.01,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar509.1.8000.m36-v35-100/audio/AMAR509.1.20160913T150732Z.flac,cannot tell,cannot tell
+69,1,stn17,2016-08-15,134802,-2,7,0.0,-74.59,-74.92,-42.12,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20160815T124802Z.flac,row,row
+70,0,stn17,2016-09-27,124802,4,6,30.3,-71.86,-74.03,,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20160927T140802Z.flac,none,none
+71,1,stn15,2015-09-20,144451,-4,10,23.0,-79.49,-79.57,-60.12,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar377.1.8000.hti-99-hf/audio/AMAR377.1.20150920T132451Z.flac,row,row
+72,1,stn15,2016-08-21,075911,-1,1,10.0,-75.27,-75.27,-61.26,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20160821T073911Z.flac,cannot tell,row
+73,0,stn15,2016-10-09,235911,0,0,33.4,-68.1,-68.57,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20161009T235911Z.flac,none,none
+74,0,stn13,2015-08-28,182512,3,9,26.6,-78.36,-78.1,,jasco/audio/jasco-esrf/stn13/jasco-esrf_stn13_amar386.1.8000.hti-99-hf/audio/AMAR386.1.20150828T192512Z.flac,none,none
+75,0,stn15,2017-07-14,125911,-5,2,11.5,-79.72,-80.55,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20170714T111911Z.flac,row,cannot tell
+76,0,stn15,2016-09-27,193911,2,1,8.4,-70.92,-73.34,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20160927T201911Z.flac,none,none
+77,1,stn19,2015-10-11,094459,-2,3,0.0,-67.63,-67.59,-48.89,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar385.1.8000.hti-99-hf/audio/AMAR385.1.20151011T090459Z.flac,row,row
+78,1,stn19,2015-08-31,162459,0,0,31.0,-82.38,-85.95,-66.28,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar385.1.8000.hti-99-hf/audio/AMAR385.1.20150831T162459Z.flac,row,cannot tell
+79,0,stn15,2016-09-06,081911,2,0,6.7,-71.63,-72.19,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20160906T085911Z.flac,none,none
+80,1,stn17,2015-09-15,011639,3,0,5.0,-82.79,-84.64,-60.94,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar383.1.8000.hti-99-hf/audio/AMAR383.1.20150915T021639Z.flac,row,row
+81,0,stn19,2016-09-17,042732,5,2,9.6,-70.51,-70.96,,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar509.1.8000.m36-v35-100/audio/AMAR509.1.20160917T060732Z.flac,none,none
+82,0,stn13,2015-09-30,154512,-2,4,11.5,-83.85,-86.94,,jasco/audio/jasco-esrf/stn13/jasco-esrf_stn13_amar386.1.8000.hti-99-hf/audio/AMAR386.1.20150930T150512Z.flac,none,none
+83,1,stn15,2016-08-03,071911,2,5,5.0,-75.57,-75.67,-55.77,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20160803T075911Z.flac,cannot tell,cannot tell
+84,1,stn17,2016-09-25,042802,3,8,4.0,-75.57,-76.39,-61.47,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20160925T052802Z.flac,cannot tell,none
+85,1,stn13,2015-10-01,162512,2,4,0.0,-79.27,-80.72,-63.43,jasco/audio/jasco-esrf/stn13/jasco-esrf_stn13_amar386.1.8000.hti-99-hf/audio/AMAR386.1.20151001T170512Z.flac,row,cannot tell
+86,0,stn15,2016-06-20,174451,-5,8,9.2,-83.89,-86.61,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar377.1.8000.hti-99-hf/audio/AMAR377.1.20160620T154451Z.flac,none,none
+87,0,stn13,2016-08-05,032527,2,1,11.3,-73.34,-74.7,,jasco/audio/jasco-esrf/stn13/jasco-esrf_stn13_amar507.1.8000.m36-v35-100/audio/AMAR507.1.20160805T040527Z.flac,none,none
+88,0,stn15,2017-06-14,175911,5,8,10.0,-76.24,-76.23,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20170614T193911Z.flac,none,none
+89,0,stn15,2016-09-09,051911,-6,10,39.5,-80.73,-83.18,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20160909T031911Z.flac,none,none
+90,0,stn15,2016-07-19,191911,0,8,29.4,-88.11,-89.85,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20160719T191911Z.flac,row,none
+91,0,stn19,2016-05-26,104459,1,0,12.2,-79.03,-79.95,,jasco/audio/jasco-esrf/stn19/jasco-esrf_stn19_amar385.1.8000.hti-99-hf/audio/AMAR385.1.20160526T110459Z.flac,none,none
+92,1,stn15,2016-08-15,101911,-5,0,13.0,-76.34,-76.54,-54.84,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20160815T083911Z.flac,row,row
+93,0,stn15,2016-09-25,233911,4,5,28.8,-71.73,-72.42,,jasco/audio/jasco-esrf/stn15/jasco-esrf_stn15_amar506.1.8000.m36-v35-100/audio/AMAR506.1.20160926T005911Z.flac,cannot tell,none
+94,1,stn17,2016-08-21,060802,-2,5,0.0,-69.18,-70.64,-40.04,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20160821T052802Z.flac,row,cannot tell
+95,0,stn17,2017-05-21,044802,-4,0,39.2,-68.3,-69.99,,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20170521T032802Z.flac,none,none
+96,1,stn17,2017-05-24,042802,-5,1,5.0,-76.87,-77.14,-54.53,jasco/audio/jasco-esrf/stn17/jasco-esrf_stn17_amar505.1.8000.m36-v35-100/audio/AMAR505.1.20170524T024802Z.flac,row,row

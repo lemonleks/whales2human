@@ -1,0 +1,131 @@
+listed 3840 flags 151 links 462 REC 219 blocks 258 scenes by versions [(1, 171), (2, 39), (3, 1)] panels 1649267441664
+g 0 drop both False common coverage False
+before choosing one recorder per scene {'all': 3840, 'controls': 2709, 'edge': 968, 'flags': 89, 'matched': 52, 'shape': 38, 'tie/role': 36, 'unmatched': 37, 'uses': 834}
+matched examples sign (line, reference count, contrast) {-1: (22, 15, '-1'), 0: (11, 15, '0'), 1: (140, 7, '1')}
+all denominators 0 81:5,5 82:5,6 83:5,7 84:5,7 85:5,7 86:5,7 87:6,7 88:7,7
+all 0 n 81 88 empty 0 limits 5/86 7/83 +0.058140 +0.084337
+all denominators 1 49:315404651/458017560,315404651/458017560 50:544413431/458017560,544413431/458017560 51:340375843/2290087800,340375843/2290087800 52:1485419743/2290087800,1485419743/2290087800
+all 1 n 49 52 empty 0 limits 340375843/116794477800 544413431/22900878000 +0.002914 +0.023773
+day 061 0 n 45 45 empty 0 limits 0 0 +0.000000 +0.000000
+day 061 1 n 31 31 empty 0 limits -452815711/14198544360 -452815711/14198544360 -0.031892 -0.031892
+day 078 0 n 4 7 empty 0 limits 1/7 1/4 +0.142857 +0.250000
+day 078 1 n 1 3 empty 0 limits -9/50 0 -0.180000 +0.000000
+day 085 0 n 9 9 empty 0 limits 2/9 2/9 +0.222222 +0.222222
+day 085 1 n 5 5 empty 0 limits 19/55 19/55 +0.345455 +0.345455
+day 090 0 n 1 4 empty 131072 limits 0 1 +0.000000 +1.000000
+day 090 1 n 1 1 empty 1048576 limits 1/2 1/2 +0.500000 +0.500000
+day 091 0 n 2 2 empty 0 limits -1/2 -1/2 -0.500000 -0.500000
+day 091 1 undefined empty 128
+day 097 0 n 1 1 empty 0 limits 0 0 +0.000000 +0.000000
+day 097 1 undefined empty 1
+day 100 0 n 1 1 empty 0 limits 1 1 +1.000000 +1.000000
+day 100 1 n 1 1 empty 0 limits 1/2 1/2 +0.500000 +0.500000
+day 106 0 n 11 11 empty 0 limits 1/11 1/11 +0.090909 +0.090909
+day 106 1 n 5 5 empty 0 limits -17/60 -17/60 -0.283333 -0.283333
+day 114 0 undefined empty 1
+day 114 1 undefined empty 1
+day 115 0 n 3 3 empty 0 limits 0 0 +0.000000 +0.000000
+day 115 1 n 2 2 empty 0 limits -1/15 -1/15 -0.066667 -0.066667
+day 119 0 undefined empty 256
+day 119 1 undefined empty 256
+day 133 0 n 3 3 empty 0 limits 0 0 +0.000000 +0.000000
+day 133 1 n 2 2 empty 0 limits -1/3 -1/3 -0.333333 -0.333333
+day 134 0 n 2 2 empty 0 limits 1/2 1/2 +0.500000 +0.500000
+day 134 1 n 2 2 empty 0 limits 5/6 5/6 +0.833333 +0.833333
+omit 061 0 n 36 43 empty 0 limits 5/41 7/38 +0.121951 +0.184211
+omit 061 1 n 18 21 empty 0 limits 1251/22000 479/4180 +0.056864 +0.114593
+omit 078 0 n 77 81 empty 0 limits 4/79 6/79 +0.050633 +0.075949
+omit 078 1 n 48 49 empty 0 limits 315404651/21984842880 544413431/22442860440 +0.014346 +0.024258
+omit 085 0 n 72 79 empty 0 limits 3/77 5/74 +0.038961 +0.067568
+omit 085 1 n 44 47 empty 0 limits -3615230357/105344038800 -246707809/20610790200 -0.034318 -0.011970
+omit 090+091 0 n 79 82 empty 0 limits 3/41 6/79 +0.073171 +0.075949
+omit 090+091 1 n 49 51 empty 0 limits 340375843/116794477800 315404651/22442860440 +0.002914 +0.014054
+omit 097 0 n 80 87 empty 0 limits 1/17 7/82 +0.058824 +0.085366
+omit 097 1 n 49 52 empty 0 limits 340375843/116794477800 544413431/22900878000 +0.002914 +0.023773
+omit 100 0 n 80 87 empty 0 limits 4/85 3/41 +0.047059 +0.073171
+omit 100 1 n 48 51 empty 0 limits -804668057/114504390000 315404651/22442860440 -0.007027 +0.014054
+omit 106 0 n 70 77 empty 0 limits 4/75 1/12 +0.053333 +0.083333
+omit 106 1 n 44 47 empty 0 limits 3584666893/105344038800 1193271641/20610790200 +0.034028 +0.057895
+omit 114 0 n 81 88 empty 0 limits 5/86 7/83 +0.058140 +0.084337
+omit 114 1 n 49 52 empty 0 limits 340375843/116794477800 544413431/22900878000 +0.002914 +0.023773
+omit 115 0 n 78 85 empty 0 limits 5/83 7/80 +0.060241 +0.087500
+omit 115 1 n 47 50 empty 0 limits 645720883/112214302200 605482439/21984842880 +0.005754 +0.027541
+omit 119 0 n 81 88 empty 0 limits 5/86 7/83 +0.058140 +0.084337
+omit 119 1 n 49 52 empty 0 limits 340375843/116794477800 544413431/22900878000 +0.002914 +0.023773
+omit 133 0 n 78 85 empty 0 limits 5/83 7/80 +0.060241 +0.087500
+omit 133 1 n 47 50 empty 0 limits 1867101043/112214302200 849758471/21984842880 +0.016639 +0.038652
+omit 134 0 n 79 86 empty 0 limits 1/21 2/27 +0.047619 +0.074074
+omit 134 1 n 47 50 empty 0 limits -3476437157/112214302200 -218949169/21984842880 -0.030980 -0.009959
+g 0.205 drop both False common coverage False
+before choosing one recorder per scene {'all': 3840, 'controls': 2681, 'edge': 998, 'flags': 87, 'matched': 51, 'shape': 38, 'tie/role': 36, 'unmatched': 36, 'uses': 822}
+matched examples sign (line, reference count, contrast) {-1: (22, 15, '-1'), 0: (11, 15, '0'), 1: (140, 7, '1')}
+all denominators 0 79:2,2 80:2,3 81:2,4 82:2,4 83:2,4 84:2,4 85:3,4 86:4,4
+all 0 n 79 86 empty 0 limits 1/42 4/81 +0.023810 +0.049383
+all denominators 1 48:-683447/255255,-683447/255255 49:-1111639/510510,-1111639/510510 50:-7906541/2552550,-7906541/2552550 51:-3315133/1276275,-3315133/1276275
+all 1 n 48 51 empty 0 limits -7906541/127627500 -1111639/25014990 -0.061950 -0.044439
+day 061 0 n 45 45 empty 0 limits -1/45 -1/45 -0.022222 -0.022222
+day 061 1 n 31 31 empty 0 limits -13756/155155 -13756/155155 -0.088660 -0.088660
+day 078 0 n 3 6 empty 0 limits 1/6 1/3 +0.166667 +0.333333
+day 078 1 n 1 3 empty 0 limits -7/50 0 -0.140000 +0.000000
+day 085 0 n 9 9 empty 0 limits 0 0 +0.000000 +0.000000
+day 085 1 n 5 5 empty 0 limits -74/935 -74/935 -0.079144 -0.079144
+day 090 0 n 1 4 empty 131072 limits 0 1 +0.000000 +1.000000
+day 090 1 n 1 1 empty 1048576 limits 1/2 1/2 +0.500000 +0.500000
+day 091 0 n 2 2 empty 0 limits -1/2 -1/2 -0.500000 -0.500000
+day 091 1 undefined empty 128
+day 097 0 n 1 1 empty 0 limits 0 0 +0.000000 +0.000000
+day 097 1 undefined empty 1
+day 100 0 n 1 1 empty 0 limits 1 1 +1.000000 +1.000000
+day 100 1 n 1 1 empty 0 limits 1/2 1/2 +0.500000 +0.500000
+day 106 0 n 11 11 empty 0 limits 1/11 1/11 +0.090909 +0.090909
+day 106 1 n 5 5 empty 0 limits -17/60 -17/60 -0.283333 -0.283333
+day 114 0 undefined empty 1
+day 114 1 undefined empty 1
+day 115 0 n 3 3 empty 0 limits 0 0 +0.000000 +0.000000
+day 115 1 n 2 2 empty 0 limits -1/10 -1/10 -0.100000 -0.100000
+day 119 0 undefined empty 256
+day 119 1 undefined empty 256
+day 133 0 n 2 2 empty 0 limits 0 0 +0.000000 +0.000000
+day 133 1 n 1 1 empty 0 limits -1/12 -1/12 -0.083333 -0.083333
+day 134 0 n 2 2 empty 0 limits 1/2 1/2 +0.500000 +0.500000
+day 134 1 n 2 2 empty 0 limits 5/6 5/6 +0.833333 +0.833333
+omit 061 0 n 34 41 empty 0 limits 1/13 5/36 +0.076923 +0.138889
+omit 061 1 n 17 20 empty 0 limits -9791/532950 3203/100980 -0.018371 +0.031719
+omit 078 0 n 76 80 empty 0 limits 1/78 1/26 +0.012821 +0.038462
+omit 078 1 n 47 48 empty 0 limits -683447/11996985 -1111639/24504480 -0.056968 -0.045365
+omit 085 0 n 70 77 empty 0 limits 2/75 1/18 +0.026667 +0.055556
+omit 085 1 n 43 46 empty 0 limits -405673/6756750 -53507/1321320 -0.060040 -0.040495
+omit 090+091 0 n 77 80 empty 0 limits 3/80 3/77 +0.037500 +0.038961
+omit 090+091 1 n 48 50 empty 0 limits -7906541/127627500 -683447/12252240 -0.061950 -0.055781
+omit 097 0 n 78 85 empty 0 limits 2/83 1/20 +0.024096 +0.050000
+omit 097 1 n 48 51 empty 0 limits -7906541/127627500 -1111639/25014990 -0.061950 -0.044439
+omit 100 0 n 78 85 empty 0 limits 1/83 3/80 +0.012048 +0.037500
+omit 100 1 n 47 50 empty 0 limits -4591408/62537475 -683447/12252240 -0.073419 -0.055781
+omit 106 0 n 68 75 empty 0 limits 1/73 3/70 +0.013699 +0.042857
+omit 106 1 n 43 46 empty 0 limits -8580857/229729500 -776833/44924880 -0.037352 -0.017292
+omit 114 0 n 79 86 empty 0 limits 1/42 4/81 +0.023810 +0.049383
+omit 114 1 n 48 51 empty 0 limits -7906541/127627500 -1111639/25014990 -0.061950 -0.044439
+omit 115 0 n 76 83 empty 0 limits 2/81 2/39 +0.024691 +0.051282
+omit 115 1 n 46 49 empty 0 limits -7396031/122522400 -1009537/23993970 -0.060365 -0.042075
+omit 119 0 n 79 86 empty 0 limits 1/42 4/81 +0.023810 +0.049383
+omit 119 1 n 48 51 empty 0 limits -7906541/127627500 -1111639/25014990 -0.061950 -0.044439
+omit 133 0 n 77 84 empty 0 limits 1/41 4/79 +0.024390 +0.050633
+omit 133 1 n 47 50 empty 0 limits -5129219/83383300 -237577/5445440 -0.061514 -0.043629
+omit 134 0 n 77 84 empty 0 limits 1/82 3/79 +0.012195 +0.037975
+omit 134 1 n 46 49 empty 0 limits -1351199/13613600 -654163/7997990 -0.099254 -0.081791
+robust positive across both guards and omissions False
+g 0 drop both True common coverage False
+before choosing one recorder per scene {'all': 3840, 'controls': 2709, 'edge': 968, 'flags': 89, 'matched': 26, 'shape': 38, 'tie/role': 36, 'unmatched': 63, 'uses': 228}
+matched examples sign (line, reference count, contrast) {-1: (46, 1, '-1'), 0: (121, 1, '0'), 1: (829, 2, '1')}
+drop both 0 n 81 88 empty 0 limits 5/86 7/83 +0.058140 +0.084337
+drop both 1 n 25 26 empty 0 limits -324957/7855120 -281797/7553000 -0.041369 -0.037309
+g 0.205 drop both True common coverage False
+before choosing one recorder per scene {'all': 3840, 'controls': 2681, 'edge': 998, 'flags': 87, 'matched': 26, 'shape': 38, 'tie/role': 36, 'unmatched': 61, 'uses': 228}
+matched examples sign (line, reference count, contrast) {-1: (46, 1, '-1'), 0: (376, 3, '0'), 1: (386, 21, '6/7')}
+drop both 0 n 79 86 empty 0 limits 1/42 4/81 +0.023810 +0.049383
+drop both 1 n 25 26 empty 0 limits -3511/94640 -2991/91000 -0.037098 -0.032868
+g 0 drop both False common coverage True
+before choosing one recorder per scene {'all': 3840, 'controls': 2681, 'edge': 998, 'flags': 87, 'matched': 51, 'shape': 38, 'tie/role': 36, 'unmatched': 36, 'uses': 822}
+matched examples sign (line, reference count, contrast) {-1: (22, 15, '-1'), 0: (11, 15, '0'), 1: (140, 7, '1')}
+intersection g=0 0 n 79 86 empty 0 limits 5/84 7/81 +0.059524 +0.086420
+intersection g=0 1 n 48 51 empty 0 limits 1103738443/114504390000 697085951/22442860440 +0.009639 +0.031060

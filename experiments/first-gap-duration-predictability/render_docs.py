@@ -387,6 +387,36 @@ def render_report(data: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
+# Added by hand on the page in #5412 by @ignatnikitenko. Kept here so that --check passes.
+CATALOGUE_HOLDOUTS = (
+    "[Holding out whole catalogues](../../experiments/gap-catalogue/README.md) gave mean absolute error 0.24363 in cohort r "
+    "with random effects and 0.24259 with equal catalogue weights. The small advantage reversed under some single omissions. "
+    "The positive direction travels more reliably than the magnitude across these four collections."
+)
+CATALOGUE_CREDIT = f" (@ignatnikitenko with OpenAI Codex, [#5412]({REPO_URL}/pull/5412).)"
+
+
+def click_two_section() -> list[str]:
+    """The dated section on every coda, from the results of that experiment."""
+    folder = "experiments/opening-gap-all-starts"
+    r = json.loads((Path(__file__).resolve().parents[2] / folder / "results.json").read_text(encoding="utf-8"))
+    v, p, short = r["verdict"], r["pooled"]["squared"], r["by_final_count"]
+    rows = sum(g["rows"] for g in r["groups"].values())
+    return [
+        "## Added 1 January 2027: every coda at click two",
+        "",
+        f"[T-5078]({REPO_URL}/pull/5078) by @loglapa pointed out that the scores above choose codas by their final count and asked to test all eligible prefixes. "
+        f"[We did](../../{folder}/README.md), for {rows:,} rows of the same twelve cohorts: every catalogue row that reached click two and passed the record rules of the new plan. Most of these cohorts list no coda that stops at click two. "
+        f"The target is the time left in seconds and the score is squared error. Exploratory. By the plan the forecast **{v['word']}**: "
+        f"skill {p['skill']:.3f} over the training mean (95% interval {p['skill_95'][0]:.3f} to {p['skill_95'][1]:.3f}), "
+        f"above 0 in {v['groups_above_zero']} of {v['groups']} cohorts, where the plan asked for at least 9. "
+        f"Described after scoring: for the {short['2']['rows']:,} codas that ended at click two and the {short['3']['rows']:,} of three clicks, "
+        "the forecast was worse than the mean. These numbers are not comparable with the `R^2` above. "
+        "A catalogue row exists only because somebody marked a whole coda, so this is not a live forecast.",
+        "",
+    ]
+
+
 def render_theory(data: dict[str, Any]) -> str:
     plan_sha = data["frozen_plan_commit"]
     shas = data["pinned_shas"]
@@ -474,10 +504,13 @@ def render_theory(data: dict[str, Any]) -> str:
         "",
         "## Limits & next step",
         "",
+        CATALOGUE_HOLDOUTS + CATALOGUE_CREDIT,
+        "",
         "- **Retrospective catalogue reanalysis:** All five datasets are familiar public catalogues (`S19A` overlaps `S01` and is therefore kept strictly separate from the 12-cohort meta-analysis).",
         f"- **Selected sample:** These scores are retrospective. Within the selected codas, prediction without `nClicks` (`R^2_LODO,uncond` median `{f4(lodo_u['median'])}`) is substantially weaker than length-conditioned predictability (`R^2_LODO` median `{f4(lodo_c['median'])}`) whenever `ICI_1` trades off against click count.",
         "- **Next test:** Evaluate opening-gap tempo vs click-count forecasting jointly on unseen, caller-attributed multi-tag deployments where acoustic timing precision and click-count boundaries are independently verified.",
         "",
+        *click_two_section(),
         "## Data",
         "",
         f"- Hersh et al. (2022) [S02](../../SOURCES.md#s02-pacific-codas) (`pacific_coda_data.csv`, SHA-256 `{shas['S02']}`).",

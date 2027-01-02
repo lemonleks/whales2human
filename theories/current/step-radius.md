@@ -66,6 +66,16 @@ Omissions also hold the forecasts fixed.
 | Future minus earlier | +.001875 | +.000016 to +.003729 | +.001231 to +.002578 |
 | Future vs log A₁ | +.000201 | −.000870 to +.001207 | −.000155 to +.000558 |
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):*
+with the [drifting posture put
+right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides)
+the range of "Future minus earlier" reaches below zero, −.001048 to
++.004636. The plan asks for a lower end above zero. The future gain
+alone had missed that already and still does (−.001526, before
+−.000152). So the forecast stays open, now with two conditions missed
+instead of one.
+
 The future gain exceeded the earlier gain on eight dates and the
 mean standardized slope was +.048193 for the future. The future
 gain itself missed the required positive lower bound. Omitting

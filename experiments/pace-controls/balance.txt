@@ -1,0 +1,81 @@
+depth 199a 1055
+depth 199b 799
+depth 199c 772
+depth 182a 1208
+depth 182b 752
+depth 186a 1004
+depth 186b 828
+depth 241a 1257
+depth 241b 0
+depth 244a 1890
+depth 245a 748
+depth 255b 1036
+depth 255c 491
+depth 259a 346
+depth 259b 1298
+age, movement, matched 199a 199b 199c 18 9 9
+age, movement, matched 182a 182b 15 12 11
+age, movement, matched 186a 186b 1 0 0
+age, movement, matched 241a 241b 15 0 0
+age, movement, matched 244a 245a 1 0 0
+age, movement, matched 255b 255c 3 2 2
+age, movement, matched 259a 259b 1 0 0
+Nonfinite click rows {}
+positive 199c 153 104 case minus control in periods 0.4857 0.3908 0.4437 0.3881 0.4065 0.1761
+positive 199c 197 62 case minus control in periods 0.0866 0.0958 0.1064 0.1396 0.1562 0.4526
+positive 199c 197 156 case minus control in periods -0.0989 -0.1104 -0.1001 -0.0534 -0.0327 0.1764
+positive edge 199b 199c 7 153 104 0.48568
+positive edge 199a 199c 18 197 62 0.45258
+positive edge 199a 199c 18 197 156 0.17643
+positive 182a 163 9 case minus control in periods -0.5335 -0.4786 -0.6311 -0.8643 -0.8339 -1.2948
+positive edge 182b 182a 69 163 9 1.29484
+positive 255b 482 480 case minus control in periods -0.1304 -0.1437 -0.0932 -0.1215 -0.0641 0.4713
+positive edge 255c 255b 25 482 480 0.47129
+verified full 15 {3: 19276902, 2: 19563845, 4: 19042826, 1: 19885387}
+verified gaps 15 {3: 13519212, 2: 13718202, 4: 13362319, 1: 13927577}
+verified elapsed 15 {3: 5132534, 2: 5210102, 4: 5055351, 1: 5332654}
+verified prior 15 {3: 16431191, 2: 16629285, 1: 17035517, 4: 16388900, 0: 17603101}
+verified early 15 {3: 15487938, 2: 15602572, 4: 15453847, 1: 16091728}
+verified late 14 {2: 11701350, 1: 12025350, 0: 12676825, 3: 11606640, -1: 13667900}
+joint None 15 {3: 19276902, 2: 19563845, 1: 19885387, 4: 19042826}
+joint pivot 14 {2: 16058923, 1: 16345866, 0: 16667408, 3: 15824847}
+joint 199a 11 {1: 13818403, 0: 14105346, 2: 13584327}
+joint 182a 6 {3: 7873472, 2: 8195014}
+joint 255b 13 {2: 16861929, 1: 17148872, 0: 17470414, 3: 16627853}
+cut 60646/569385 0.10651 sizes 1 0 0 total 1 best [0] range 0 0
+cut 125141/1074258 0.11649 sizes 1 1 0 total 2 best [0] range 0 0
+cut 56866/412379 0.1379 sizes 1 2 0 total 3 best [0] range 0 0
+cut 156275/1074258 0.14547 sizes 1 2 0 total 3 best [0] range 0 0
+cut 147073/833615 0.17643 sizes 2 2 0 total 4 best [1] range 1 1
+cut 202709/1074258 0.1887 sizes 2 2 0 total 4 best [1] range 0 1
+cut 193983/1006550 0.19272 sizes 2 3 0 total 5 best [1] range 0 1
+cut 183567/863042 0.2127 sizes 2 4 0 total 6 best [1] range 0 1
+cut 235475/1074258 0.2192 sizes 2 4 0 total 6 best [1] range 0 1
+cut 92175/412379 0.22352 sizes 2 4 0 total 6 best [1] range -1 1
+cut 9007/37959 0.23728 sizes 2 4 0 total 6 best [1] range -1 1
+cut 1/4 0.25 sizes 2 4 0 total 6 best [1] range -1 1
+cut 79952/280529 0.285 sizes 2 4 0 total 6 best [1] range -1 1
+cut 243567/824758 0.29532 sizes 2 4 0 total 6 best [1] range -1 1
+cut 53925/166723 0.32344 sizes 2 4 0 total 6 best [1] range -2 1
+cut 314000/941823 0.3334 sizes 3 4 0 total 7 best [1] range -2 1
+cut 13853/37829 0.3662 sizes 3 5 0 total 8 best [1] range -2 1
+cut 170121/431521 0.39424 sizes 3 5 0 total 8 best [1] range -2 1
+cut 111393/280529 0.39708 sizes 3 6 0 total 9 best [1] range -2 1
+cut 377281/833615 0.45258 sizes 3 6 0 total 9 best [1] range -2 1
+cut 216616/459625 0.47129 sizes 3 6 1 total 10 best [2] range -1 2
+cut 682229/1404677 0.48568 sizes 4 6 1 total 11 best [3] range 0 3
+cut 2625/5293 0.49594 sizes 4 6 1 total 11 best [3] range 0 3
+cut 1/2 0.5 sizes 4 6 1 total 11 best [3] range 0 3
+cut 429979/833615 0.5158 sizes 4 6 1 total 11 best [3] range 0 3
+cut 32677/63265 0.51651 sizes 4 6 1 total 11 best [3] range 0 3
+cut 530485/985642 0.53821 sizes 4 6 1 total 11 best [3] range 0 3
+cut 369082/649909 0.5679 sizes 4 6 2 total 12 best [3] range 0 3
+cut 475766/835791 0.56924 sizes 4 7 2 total 13 best [3] range 0 3
+cut 25452/37829 0.67282 sizes 4 7 2 total 13 best [3] range 0 3
+cut 676792/833615 0.81188 sizes 4 7 2 total 13 best [3] range 0 3
+cut 17303/20035 0.86364 sizes 4 8 2 total 14 best [3] range 0 3
+unit low 199b-246/158 199c-153/104 199c-197/108 199c-359/357 ends 3 2
+unit low 182a-12/11 182a-45/25 182a-218/203 182b-24/19 182b-57/43 182b-97/96 182b-245/78 182b-259/50 ends 0 2
+unit low 255b-482/480 255c-292/121 ends 2 1
+cut 1 1.0 sizes 4 8 2 total 14 best [3] range 0 3
+cut 50873/39289 1.29484 sizes 4 9 2 total 15 best [4] range 1 4

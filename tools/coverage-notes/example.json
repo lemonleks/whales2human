@@ -1,0 +1,1576 @@
+{
+  "attest": {
+    "approved_aggregates": true,
+    "disjoint_slices": true,
+    "independent_groups": true,
+    "no_personal_data": true
+  },
+  "purpose": "synthetic",
+  "schema": "w2h-groups-1.0",
+  "studies": [
+    {
+      "attest": {
+        "independent_reference": true,
+        "paired_windows": true,
+        "reviewed_without_trigger": true
+      },
+      "condition": "overlap",
+      "groups": [
+        {
+          "absent": [
+            [
+              2,
+              6,
+              0
+            ],
+            [
+              4,
+              38,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "group": 100,
+          "present": [
+            [
+              30,
+              4,
+              0
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "absent": [
+            [
+              2,
+              6,
+              0
+            ],
+            [
+              4,
+              39,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "group": 101,
+          "present": [
+            [
+              31,
+              4,
+              0
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "absent": [
+            [
+              2,
+              6,
+              0
+            ],
+            [
+              4,
+              40,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "group": 102,
+          "present": [
+            [
+              32,
+              4,
+              0
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "absent": [
+            [
+              2,
+              6,
+              0
+            ],
+            [
+              4,
+              41,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "group": 103,
+          "present": [
+            [
+              33,
+              4,
+              0
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "absent": [
+            [
+              2,
+              6,
+              0
+            ],
+            [
+              4,
+              42,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "group": 104,
+          "present": [
+            [
+              34,
+              4,
+              0
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "absent": [
+            [
+              2,
+              6,
+              0
+            ],
+            [
+              4,
+              43,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "group": 105,
+          "present": [
+            [
+              35,
+              4,
+              0
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "absent": [
+            [
+              2,
+              6,
+              0
+            ],
+            [
+              4,
+              44,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "group": 106,
+          "present": [
+            [
+              36,
+              4,
+              0
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "absent": [
+            [
+              2,
+              6,
+              0
+            ],
+            [
+              4,
+              45,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "group": 107,
+          "present": [
+            [
+              37,
+              4,
+              0
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "absent": [
+            [
+              2,
+              6,
+              0
+            ],
+            [
+              4,
+              46,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "group": 108,
+          "present": [
+            [
+              38,
+              4,
+              0
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "absent": [
+            [
+              2,
+              6,
+              0
+            ],
+            [
+              4,
+              47,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "group": 109,
+          "present": [
+            [
+              39,
+              4,
+              0
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "absent": [
+            [
+              2,
+              6,
+              0
+            ],
+            [
+              4,
+              48,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "group": 110,
+          "present": [
+            [
+              40,
+              4,
+              0
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "absent": [
+            [
+              2,
+              6,
+              0
+            ],
+            [
+              4,
+              49,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "group": 111,
+          "present": [
+            [
+              41,
+              4,
+              0
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "absent": [
+            [
+              2,
+              6,
+              0
+            ],
+            [
+              4,
+              50,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "group": 112,
+          "present": [
+            [
+              42,
+              4,
+              0
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "absent": [
+            [
+              2,
+              6,
+              0
+            ],
+            [
+              4,
+              51,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "group": 113,
+          "present": [
+            [
+              43,
+              4,
+              0
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "absent": [
+            [
+              2,
+              6,
+              0
+            ],
+            [
+              4,
+              52,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "group": 114,
+          "present": [
+            [
+              44,
+              4,
+              0
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "absent": [
+            [
+              2,
+              6,
+              0
+            ],
+            [
+              4,
+              53,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ],
+          "group": 115,
+          "present": [
+            [
+              45,
+              4,
+              0
+            ],
+            [
+              6,
+              10,
+              1
+            ],
+            [
+              0,
+              2,
+              2
+            ]
+          ]
+        }
+      ],
+      "kind": "P3",
+      "truth": "insertion",
+      "versions": {
+        "detector_A": "v0003",
+        "detector_B": "v0004",
+        "protocol": "v0001",
+        "reference": "v0002"
+      }
+    },
+    {
+      "attest": {
+        "independent_test": true,
+        "known_clock": true,
+        "known_source": true
+      },
+      "clock_mode": "utc",
+      "condition": "buoy",
+      "groups": [
+        {
+          "clock_ms": [
+            0,
+            5,
+            13,
+            6,
+            3,
+            2,
+            1
+          ],
+          "direction_deg": [
+            3,
+            8,
+            7,
+            5,
+            1,
+            0
+          ],
+          "empty": 1,
+          "group": 200,
+          "inside": 27,
+          "multiple": 5,
+          "order": [
+            20,
+            1,
+            9
+          ],
+          "position_m": [
+            8,
+            6,
+            5,
+            3,
+            2,
+            0
+          ],
+          "single": 24
+        },
+        {
+          "clock_ms": [
+            0,
+            5,
+            14,
+            6,
+            3,
+            2,
+            1
+          ],
+          "direction_deg": [
+            3,
+            9,
+            7,
+            5,
+            1,
+            0
+          ],
+          "empty": 1,
+          "group": 201,
+          "inside": 28,
+          "multiple": 5,
+          "order": [
+            21,
+            1,
+            9
+          ],
+          "position_m": [
+            8,
+            7,
+            5,
+            3,
+            2,
+            0
+          ],
+          "single": 25
+        },
+        {
+          "clock_ms": [
+            0,
+            5,
+            15,
+            6,
+            3,
+            2,
+            1
+          ],
+          "direction_deg": [
+            3,
+            10,
+            7,
+            5,
+            1,
+            0
+          ],
+          "empty": 1,
+          "group": 202,
+          "inside": 29,
+          "multiple": 5,
+          "order": [
+            22,
+            1,
+            9
+          ],
+          "position_m": [
+            8,
+            8,
+            5,
+            3,
+            2,
+            0
+          ],
+          "single": 26
+        },
+        {
+          "clock_ms": [
+            0,
+            5,
+            16,
+            6,
+            3,
+            2,
+            1
+          ],
+          "direction_deg": [
+            3,
+            11,
+            7,
+            5,
+            1,
+            0
+          ],
+          "empty": 1,
+          "group": 203,
+          "inside": 30,
+          "multiple": 5,
+          "order": [
+            23,
+            1,
+            9
+          ],
+          "position_m": [
+            8,
+            9,
+            5,
+            3,
+            2,
+            0
+          ],
+          "single": 27
+        },
+        {
+          "clock_ms": [
+            0,
+            5,
+            17,
+            6,
+            3,
+            2,
+            1
+          ],
+          "direction_deg": [
+            3,
+            12,
+            7,
+            5,
+            1,
+            0
+          ],
+          "empty": 1,
+          "group": 204,
+          "inside": 31,
+          "multiple": 5,
+          "order": [
+            24,
+            1,
+            9
+          ],
+          "position_m": [
+            8,
+            10,
+            5,
+            3,
+            2,
+            0
+          ],
+          "single": 28
+        },
+        {
+          "clock_ms": [
+            0,
+            5,
+            18,
+            6,
+            3,
+            2,
+            1
+          ],
+          "direction_deg": [
+            3,
+            13,
+            7,
+            5,
+            1,
+            0
+          ],
+          "empty": 1,
+          "group": 205,
+          "inside": 32,
+          "multiple": 5,
+          "order": [
+            25,
+            1,
+            9
+          ],
+          "position_m": [
+            8,
+            11,
+            5,
+            3,
+            2,
+            0
+          ],
+          "single": 29
+        },
+        {
+          "clock_ms": [
+            0,
+            5,
+            19,
+            6,
+            3,
+            2,
+            1
+          ],
+          "direction_deg": [
+            3,
+            14,
+            7,
+            5,
+            1,
+            0
+          ],
+          "empty": 1,
+          "group": 206,
+          "inside": 33,
+          "multiple": 5,
+          "order": [
+            26,
+            1,
+            9
+          ],
+          "position_m": [
+            8,
+            12,
+            5,
+            3,
+            2,
+            0
+          ],
+          "single": 30
+        },
+        {
+          "clock_ms": [
+            0,
+            5,
+            20,
+            6,
+            3,
+            2,
+            1
+          ],
+          "direction_deg": [
+            3,
+            15,
+            7,
+            5,
+            1,
+            0
+          ],
+          "empty": 1,
+          "group": 207,
+          "inside": 34,
+          "multiple": 5,
+          "order": [
+            27,
+            1,
+            9
+          ],
+          "position_m": [
+            8,
+            13,
+            5,
+            3,
+            2,
+            0
+          ],
+          "single": 31
+        },
+        {
+          "clock_ms": [
+            0,
+            5,
+            21,
+            6,
+            3,
+            2,
+            1
+          ],
+          "direction_deg": [
+            3,
+            16,
+            7,
+            5,
+            1,
+            0
+          ],
+          "empty": 1,
+          "group": 208,
+          "inside": 35,
+          "multiple": 5,
+          "order": [
+            28,
+            1,
+            9
+          ],
+          "position_m": [
+            8,
+            14,
+            5,
+            3,
+            2,
+            0
+          ],
+          "single": 32
+        },
+        {
+          "clock_ms": [
+            0,
+            5,
+            22,
+            6,
+            3,
+            2,
+            1
+          ],
+          "direction_deg": [
+            3,
+            17,
+            7,
+            5,
+            1,
+            0
+          ],
+          "empty": 1,
+          "group": 209,
+          "inside": 36,
+          "multiple": 5,
+          "order": [
+            29,
+            1,
+            9
+          ],
+          "position_m": [
+            8,
+            15,
+            5,
+            3,
+            2,
+            0
+          ],
+          "single": 33
+        },
+        {
+          "clock_ms": [
+            0,
+            5,
+            23,
+            6,
+            3,
+            2,
+            1
+          ],
+          "direction_deg": [
+            3,
+            18,
+            7,
+            5,
+            1,
+            0
+          ],
+          "empty": 1,
+          "group": 210,
+          "inside": 37,
+          "multiple": 5,
+          "order": [
+            30,
+            1,
+            9
+          ],
+          "position_m": [
+            8,
+            16,
+            5,
+            3,
+            2,
+            0
+          ],
+          "single": 34
+        },
+        {
+          "clock_ms": [
+            0,
+            5,
+            24,
+            6,
+            3,
+            2,
+            1
+          ],
+          "direction_deg": [
+            3,
+            19,
+            7,
+            5,
+            1,
+            0
+          ],
+          "empty": 1,
+          "group": 211,
+          "inside": 38,
+          "multiple": 5,
+          "order": [
+            31,
+            1,
+            9
+          ],
+          "position_m": [
+            8,
+            17,
+            5,
+            3,
+            2,
+            0
+          ],
+          "single": 35
+        },
+        {
+          "clock_ms": [
+            0,
+            5,
+            25,
+            6,
+            3,
+            2,
+            1
+          ],
+          "direction_deg": [
+            3,
+            20,
+            7,
+            5,
+            1,
+            0
+          ],
+          "empty": 1,
+          "group": 212,
+          "inside": 39,
+          "multiple": 5,
+          "order": [
+            32,
+            1,
+            9
+          ],
+          "position_m": [
+            8,
+            18,
+            5,
+            3,
+            2,
+            0
+          ],
+          "single": 36
+        },
+        {
+          "clock_ms": [
+            0,
+            5,
+            26,
+            6,
+            3,
+            2,
+            1
+          ],
+          "direction_deg": [
+            3,
+            21,
+            7,
+            5,
+            1,
+            0
+          ],
+          "empty": 1,
+          "group": 213,
+          "inside": 40,
+          "multiple": 5,
+          "order": [
+            33,
+            1,
+            9
+          ],
+          "position_m": [
+            8,
+            19,
+            5,
+            3,
+            2,
+            0
+          ],
+          "single": 37
+        },
+        {
+          "clock_ms": [
+            0,
+            5,
+            27,
+            6,
+            3,
+            2,
+            1
+          ],
+          "direction_deg": [
+            3,
+            22,
+            7,
+            5,
+            1,
+            0
+          ],
+          "empty": 1,
+          "group": 214,
+          "inside": 41,
+          "multiple": 5,
+          "order": [
+            34,
+            1,
+            9
+          ],
+          "position_m": [
+            8,
+            20,
+            5,
+            3,
+            2,
+            0
+          ],
+          "single": 38
+        },
+        {
+          "clock_ms": [
+            0,
+            5,
+            28,
+            6,
+            3,
+            2,
+            1
+          ],
+          "direction_deg": [
+            3,
+            23,
+            7,
+            5,
+            1,
+            0
+          ],
+          "empty": 1,
+          "group": 215,
+          "inside": 42,
+          "multiple": 5,
+          "order": [
+            35,
+            1,
+            9
+          ],
+          "position_m": [
+            8,
+            21,
+            5,
+            3,
+            2,
+            0
+          ],
+          "single": 39
+        }
+      ],
+      "kind": "P4",
+      "versions": {
+        "clock": "v0004",
+        "geometry": "v0003",
+        "localizer": "v0005",
+        "protocol": "v0001",
+        "reference": "v0002"
+      },
+      "with_order": true
+    },
+    {
+      "attest": {
+        "frozen_predictions": true,
+        "future_excluded": true,
+        "identical_masks": true,
+        "paired_tags": true,
+        "verified_quiet": true
+      },
+      "condition": "primary",
+      "flow_only": false,
+      "groups": [
+        {
+          "assigned": 12,
+          "candidates": 15,
+          "covered": 11,
+          "dives_all": 7,
+          "dives_sound": 5,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 300,
+          "n_all": 15,
+          "n_sound": 10,
+          "quiet": 9,
+          "retained": 5,
+          "sse_0_all": 3.45,
+          "sse_1_all": 3.225,
+          "sse_1_sound": 2.2,
+          "sse_2_sound": 2.1,
+          "surface_lost": 1,
+          "synced": 13
+        },
+        {
+          "assigned": 13,
+          "candidates": 16,
+          "covered": 12,
+          "dives_all": 8,
+          "dives_sound": 6,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 301,
+          "n_all": 18,
+          "n_sound": 12,
+          "quiet": 10,
+          "retained": 6,
+          "sse_0_all": 4.158,
+          "sse_1_all": 3.87,
+          "sse_1_sound": 2.64,
+          "sse_2_sound": 2.496,
+          "surface_lost": 1,
+          "synced": 14
+        },
+        {
+          "assigned": 14,
+          "candidates": 17,
+          "covered": 13,
+          "dives_all": 9,
+          "dives_sound": 7,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 302,
+          "n_all": 21,
+          "n_sound": 14,
+          "quiet": 11,
+          "retained": 7,
+          "sse_0_all": 4.872,
+          "sse_1_all": 4.515,
+          "sse_1_sound": 3.08,
+          "sse_2_sound": 2.884,
+          "surface_lost": 1,
+          "synced": 15
+        },
+        {
+          "assigned": 15,
+          "candidates": 18,
+          "covered": 14,
+          "dives_all": 10,
+          "dives_sound": 8,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 303,
+          "n_all": 24,
+          "n_sound": 16,
+          "quiet": 12,
+          "retained": 8,
+          "sse_0_all": 5.592,
+          "sse_1_all": 5.16,
+          "sse_1_sound": 3.52,
+          "sse_2_sound": 3.264,
+          "surface_lost": 1,
+          "synced": 16
+        },
+        {
+          "assigned": 16,
+          "candidates": 19,
+          "covered": 15,
+          "dives_all": 11,
+          "dives_sound": 9,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 304,
+          "n_all": 27,
+          "n_sound": 18,
+          "quiet": 13,
+          "retained": 9,
+          "sse_0_all": 6.318,
+          "sse_1_all": 5.805,
+          "sse_1_sound": 3.96,
+          "sse_2_sound": 3.636,
+          "surface_lost": 1,
+          "synced": 17
+        },
+        {
+          "assigned": 17,
+          "candidates": 20,
+          "covered": 16,
+          "dives_all": 12,
+          "dives_sound": 10,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 305,
+          "n_all": 30,
+          "n_sound": 20,
+          "quiet": 14,
+          "retained": 10,
+          "sse_0_all": 7.05,
+          "sse_1_all": 6.45,
+          "sse_1_sound": 4.4,
+          "sse_2_sound": 4.0,
+          "surface_lost": 1,
+          "synced": 18
+        },
+        {
+          "assigned": 18,
+          "candidates": 21,
+          "covered": 17,
+          "dives_all": 13,
+          "dives_sound": 11,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 306,
+          "n_all": 33,
+          "n_sound": 22,
+          "quiet": 15,
+          "retained": 11,
+          "sse_0_all": 7.788,
+          "sse_1_all": 7.095,
+          "sse_1_sound": 4.84,
+          "sse_2_sound": 4.356,
+          "surface_lost": 1,
+          "synced": 19
+        },
+        {
+          "assigned": 19,
+          "candidates": 22,
+          "covered": 18,
+          "dives_all": 14,
+          "dives_sound": 12,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 307,
+          "n_all": 36,
+          "n_sound": 24,
+          "quiet": 16,
+          "retained": 12,
+          "sse_0_all": 8.532,
+          "sse_1_all": 7.74,
+          "sse_1_sound": 5.28,
+          "sse_2_sound": 4.704,
+          "surface_lost": 1,
+          "synced": 20
+        },
+        {
+          "assigned": 20,
+          "candidates": 23,
+          "covered": 19,
+          "dives_all": 15,
+          "dives_sound": 13,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 308,
+          "n_all": 39,
+          "n_sound": 26,
+          "quiet": 17,
+          "retained": 13,
+          "sse_0_all": 9.282,
+          "sse_1_all": 8.385,
+          "sse_1_sound": 5.72,
+          "sse_2_sound": 5.044,
+          "surface_lost": 1,
+          "synced": 21
+        },
+        {
+          "assigned": 21,
+          "candidates": 24,
+          "covered": 20,
+          "dives_all": 16,
+          "dives_sound": 14,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 309,
+          "n_all": 42,
+          "n_sound": 28,
+          "quiet": 18,
+          "retained": 14,
+          "sse_0_all": 10.038,
+          "sse_1_all": 9.03,
+          "sse_1_sound": 6.16,
+          "sse_2_sound": 5.376,
+          "surface_lost": 1,
+          "synced": 22
+        },
+        {
+          "assigned": 22,
+          "candidates": 25,
+          "covered": 21,
+          "dives_all": 17,
+          "dives_sound": 15,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 310,
+          "n_all": 45,
+          "n_sound": 30,
+          "quiet": 19,
+          "retained": 15,
+          "sse_0_all": 10.8,
+          "sse_1_all": 9.675,
+          "sse_1_sound": 6.6,
+          "sse_2_sound": 5.7,
+          "surface_lost": 1,
+          "synced": 23
+        },
+        {
+          "assigned": 23,
+          "candidates": 26,
+          "covered": 22,
+          "dives_all": 18,
+          "dives_sound": 16,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 311,
+          "n_all": 48,
+          "n_sound": 32,
+          "quiet": 20,
+          "retained": 16,
+          "sse_0_all": 11.568,
+          "sse_1_all": 10.32,
+          "sse_1_sound": 7.04,
+          "sse_2_sound": 6.016,
+          "surface_lost": 1,
+          "synced": 24
+        },
+        {
+          "assigned": 24,
+          "candidates": 27,
+          "covered": 23,
+          "dives_all": 19,
+          "dives_sound": 17,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 312,
+          "n_all": 51,
+          "n_sound": 34,
+          "quiet": 21,
+          "retained": 17,
+          "sse_0_all": 12.342,
+          "sse_1_all": 10.965,
+          "sse_1_sound": 7.48,
+          "sse_2_sound": 6.324,
+          "surface_lost": 1,
+          "synced": 25
+        },
+        {
+          "assigned": 25,
+          "candidates": 28,
+          "covered": 24,
+          "dives_all": 20,
+          "dives_sound": 18,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 313,
+          "n_all": 54,
+          "n_sound": 36,
+          "quiet": 22,
+          "retained": 18,
+          "sse_0_all": 13.122,
+          "sse_1_all": 11.61,
+          "sse_1_sound": 7.92,
+          "sse_2_sound": 6.624,
+          "surface_lost": 1,
+          "synced": 26
+        },
+        {
+          "assigned": 26,
+          "candidates": 29,
+          "covered": 25,
+          "dives_all": 21,
+          "dives_sound": 19,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 314,
+          "n_all": 57,
+          "n_sound": 38,
+          "quiet": 23,
+          "retained": 19,
+          "sse_0_all": 13.908,
+          "sse_1_all": 12.255,
+          "sse_1_sound": 8.36,
+          "sse_2_sound": 6.916,
+          "surface_lost": 1,
+          "synced": 27
+        },
+        {
+          "assigned": 27,
+          "candidates": 30,
+          "covered": 26,
+          "dives_all": 22,
+          "dives_sound": 20,
+          "early_triples": 3,
+          "early_windows": 4,
+          "group": 315,
+          "n_all": 60,
+          "n_sound": 40,
+          "quiet": 24,
+          "retained": 20,
+          "sse_0_all": 14.7,
+          "sse_1_all": 12.9,
+          "sse_1_sound": 8.8,
+          "sse_2_sound": 7.2,
+          "surface_lost": 1,
+          "synced": 28
+        }
+      ],
+      "kind": "P5",
+      "versions": {
+        "M0": "v0004",
+        "M1": "v0005",
+        "M2": "v0006",
+        "attribution": "v0003",
+        "clock": "v0002",
+        "protocol": "v0001"
+      }
+    }
+  ]
+}

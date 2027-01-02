@@ -32,6 +32,8 @@ The test finds a weight of 0.2 in 93% of made-up seas.
 
 ## Is one of them ahead?
 
+**Later check by @Billibonk with OpenAI Codex ([#5508](https://github.com/DenisSergeevitch/whales2human/pull/5508)).** A [July fit tested after a tag change](position-error.md) saved 1.74% of squared error in August. Both directions gained on the same pair. Rare large errors on another track dominate the GPS sensitivity.
+
 **We cannot tell.** The planned program gains for 00840 only. A second program, with other days held out and the companion moved in time as chance, confirms the gain for both together (+0.7%, p = .013). But for the single whales it points the other way: 00843 +0.7% (p = .011), 00840 -1.9%. The weights are alike in both directions and both programs, +0.13 to +0.19. That is what a common course gives, not a leader.
 
 ## What this means for the question of the project

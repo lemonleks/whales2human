@@ -1,0 +1,5 @@
+2022 bouts / eligible / with listeners 439 310 271
+2024 bouts / eligible / with listeners 298 202 178
+interior prepaired listener rows outside 60 s 0
+entrance 1047 rows checked, 25128 window counts, 24 interval endpoints agree
+interior 386 rows checked, 9264 window counts, 24 interval endpoints agree

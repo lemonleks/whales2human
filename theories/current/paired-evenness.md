@@ -121,3 +121,20 @@ audio, depth and acceleration through multiple dives. Verify attachment,
 caller identity, direct paths and sensor latency before scoring. Require
 both rhythms within each recipient and compare against rotation within
 the same dive phase. Keep the 0.05 threshold.
+
+## Keeping all five seconds fixed
+
+2027-01-02 · @AlexandrYZ with OpenAI Codex · [#5576](https://github.com/DenisSergeevitch/whales2human/pull/5576) · [Measurement audit](../../experiments/evenness-bins/README.md)
+
+On the same 81 calls the original gain and 5,836 rotations reproduced.
+Changing only the grouping of the same 50 acceleration changes left a gain
+over history at all ten positions. Only two beat the one-step shift with
+at most 5% of joint rotations doing as well. Omitting recipient 090b
+turned the average gain over history from +.0190 to −.0165 effective seconds.
+
+The cyclic shift gives the first case on a tag its last label. In a
+[follow-up](../../experiments/evenness-bins/README.md#a-cyclic-shift-is-a-poor-stand-in-for-a-previous-call-at-the-start)
+on 75 cases with a preceding call, the current label gave lower error
+at all ten positions (.32483 vs .33974 on average). Keep the original
+verdict open. Compare truly earlier calls in the same dive phase on new
+pairs with verified arrivals.

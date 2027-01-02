@@ -1,0 +1,5 @@
+actual nominal worst 0.003200705 0.000271392
+masks n win_all nominal_at_least worst_at_least both_at_least
+all 48620 3198 2523 2314 1295
+burst 240 115 46 92 33
+minimum after one omission -0.001324912 3449

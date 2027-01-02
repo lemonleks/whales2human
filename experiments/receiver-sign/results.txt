@@ -1,0 +1,38 @@
+broadband BCDA 6333 6275 6364 6424
+marked B peaks, unambiguous 467 463
+ambiguous histories, unique, A confirmed, in range, clear B, distinct ends, kept, blocks
+11 121 112 102 102 100 99 7
+shifts_s -10 -9 -8 -7 -6 -5 -4 -3 -2 -1 1 2 3 4 5 6 7 8 9 10
+C 8 4 2 2 2 7 4 7 0 0 2 7 0 9 6 2 2 8 3 7 mean 4.1 max 9
+D 2 7 4 2 2 10 4 8 6 4 6 11 4 4 12 6 8 8 5 8 mean 6.05 max 12
+A 0 4 5 4 6 2 0 2 7 6 0 2 2 4 2 9 0 5 0 3 mean 3.15 max 9
+CDA 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 mean 0.0 max 0
+Link screen passed
+channel earlier tied later wide_edge narrow_edge
+B 26 13 60 0 0
+C 31 9 59 0 0
+D 38 7 54 0 0
+A 25 10 64 0 0
+set events linked_pct other_pct delta_pp
+main 99 50.5051 45.1492 5.3559
+BC 99 57.5758 46.0818 11.4940
+BD 99 45.4545 40.1368 5.3178
+BA 99 48.4848 49.2290 -0.7441
+5 5 33.3333 25.0000 8.3333
+omit_5 94 51.4184 46.2209 5.1975
+34 10 50.0000 39.6296 10.3704
+omit_34 89 50.5618 45.7694 4.7924
+92 10 43.3333 38.1481 5.1852
+omit_92 89 51.3109 45.9358 5.3751
+121 6 77.7778 44.4444 33.3333
+omit_121 93 48.7455 45.1946 3.5509
+179 5 46.6667 45.0000 1.6667
+omit_179 94 50.7092 45.1571 5.5521
+208 24 48.6111 50.5435 -1.9324
+omit_208 75 51.1111 43.4230 7.6881
+237 39 52.1368 47.7508 4.3860
+omit_237 60 49.4444 43.4581 5.9863
+one_tick_tie 99 36.0269 28.5704 7.4565
+excluded_disjoint 60
+disjoint 39 53.8462 41.9943 11.8519
+Linked order advantage unresolved

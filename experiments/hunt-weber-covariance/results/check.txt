@@ -1,0 +1,4 @@
+Independent raw-text parser: exact match for input tag/click totals, 32 exposed IDs, 150 tags with at least 200 gaps, 10,425 nonpositive gaps, 7,557,908 windows, 3,913,250 passing windows, 144 fitted tags, and fitted exposure counts.
+All-tag beta_cov 0.4882094445643321; beta_no_cov 0.4065387295090643; paired delta +0.0816707150552679.
+All-32-omitted beta_cov 0.4871538045992415; beta_no_cov 0.3695127488086829; paired delta +0.1176410557905586.
+Differences from scorer are below 1e-15.

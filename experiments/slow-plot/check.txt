@@ -1,0 +1,28 @@
+depth 199a 1055
+depth 199b 799
+depth 199c 772
+depth 182a 1208
+depth 182b 752
+depth 186a 1004
+depth 186b 828
+depth 241a 1257
+depth 241b 0
+depth 244a 1890
+depth 245a 748
+depth 255b 1036
+depth 255c 491
+depth 259a 346
+depth 259b 1298
+all 39 (-476.641, 479.197)
+joint 8 None
+rank 8 S23 then S2648R nearest minus mark s, depth m 10.3 -0.1 10.5 -0.0
+joint 9 None
+rank 9 S23 then S2648R nearest minus mark s, depth m -5.6 168.2 -5.4 169.3
+joint 83 None
+rank 83 S23 then S2648R nearest minus mark s, depth m 9.7 170.4 9.9 170.9
+full 30 mask False nearest s 7718.23 3922.33 2664.96
+full 30 mask True nearest s 7718.23 3922.33 10811.51
+full 60 mask False nearest s 7718.23 3922.33 2664.96
+full 60 mask True nearest s 7718.23 3922.33 10811.51
+full 90 mask False nearest s 7718.23 3922.33 2664.96
+full 90 mask True nearest s 7718.23 3922.33 10865.82

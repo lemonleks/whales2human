@@ -7,6 +7,8 @@ import re
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
+from runpy import run_path
+as_published = run_path(str(Path(__file__).resolve().parents[2] / 'tools/as_published.py'))['as_published']
 from statistics import fmean
 from typing import NamedTuple
 
@@ -27,7 +29,7 @@ def verify():
     entries = re.findall(r'^([0-9a-f]{64})  (.+)$', plan.decode(), re.M)
     require(len(entries) == 49, 'manifest')
     for digest, name in entries:
-        require(hashlib.sha256((ROOT / name).read_bytes()).hexdigest() == digest, name)
+        require(hashlib.sha256(as_published(ROOT / name, digest).read_bytes()).hexdigest() == digest, name)
 
 
 def rows(path):
@@ -250,7 +252,8 @@ def influence(data, raw):
 
 def faults(data, meta):
     print('fault scope (tracks on listed deployments)')
-    for r in rows(ROOT / 'tools/known-faults.csv'):
+    for r in rows(as_published(ROOT / 'tools/known-faults.csv',
+                               'ed537ed2999cc279830cafca421fe6d26ceda0210f13296c2ba57771d68d4049')):
         sources = set(r['sources'].split())
         if sources & {'SADEON', 'S-AEON'}:
             names = {s.split('/')[-1] for s in r['recordings'].split()}

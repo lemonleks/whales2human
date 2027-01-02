@@ -1,0 +1,59 @@
+broadband BCDA 6333 6275 6364 6424
+marked B peaks, unambiguous 467 463
+ambiguous histories, unique, A confirmed, in range, clear B, distinct ends, kept, blocks
+11 121 112 102 102 100 99 7
+shifts_s -10 -9 -8 -7 -6 -5 -4 -3 -2 -1 1 2 3 4 5 6 7 8 9 10
+C 8 4 2 2 2 7 4 7 0 0 2 7 0 9 6 2 2 8 3 7 mean 4.1 max 9
+D 2 7 4 2 2 10 4 8 6 4 6 11 4 4 12 6 8 8 5 8 mean 6.05 max 12
+A 0 4 5 4 6 2 0 2 7 6 0 2 2 4 2 9 0 5 0 3 mean 3.15 max 9
+CDA 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 mean 0.0 max 0
+Link screen passed
+marks passed L L_with_other uses max_reuse 759 741 12 10 15 3
+marks_with_boundary_winner 0
+sample cases pairs missing controls max_reuse overlap control_low changed_sensor already centre_only background_only either neither
+dB sample centre background total difference fixed_difference
+primary 12 12 0 12 1 0 0 8 0 4 2 5 1
+dB primary 6.441061 3.700298 10.141359 2.740763 3.153674
+earlier 12 10 2 10 1 0 0 4 0 5 2 2 1
+dB earlier 7.727977 3.924751 11.652728 3.803227 4.687283
+later 12 11 1 11 1 0 0 9 0 4 2 5 0
+dB later 7.282812 4.925147 12.207959 2.357665 2.603138
+passing 12 12 0 12 1 1 0 7 0 4 2 5 1
+dB passing 6.574243 3.559063 10.133306 3.015180 3.373531
+left 12 12 0 12 1 0 0 7 1 4 3 4 0
+dB left 6.257897 5.288396 11.546292 0.969501 1.320933
+right 12 12 0 12 1 0 2 8 0 4 2 4 2
+dB right 6.426112 2.869874 9.295986 3.556238 4.110423
+appearances in_conflict 9
+in_conflict 6 6 0 6 1 0 0 5 0 4 0 2 0
+dB in_conflict 9.869122 0.075917 9.945040 9.793205 10.840010
+appearances other 6
+other 6 6 0 6 1 0 0 3 0 0 2 3 1
+dB other 3.012999 7.324678 10.337678 -4.311679 -4.532663
+disjoint 12 12 0 12 1 0 0 8 0 4 2 5 1
+dB disjoint 6.441061 3.700298 10.141359 2.740763 3.153674
+strata in_conflict other shared
+buoy 2 4 2
+block 4 2 0
+buoy_block 4 6 0
+omit_buoy_A 10 10 0 10 1 0 0 6 0 4 1 4 1
+dB omit_buoy_A 6.856480 2.623053 9.479532 4.233427 4.618491
+omit_buoy_B 11 11 0 11 1 0 0 8 0 4 1 5 1
+dB omit_buoy_B 7.040462 3.536539 10.577001 3.503924 3.954372
+omit_buoy_C 9 9 0 9 1 0 0 6 0 2 2 4 1
+dB omit_buoy_C 5.279275 3.901213 9.180488 1.378063 1.769745
+omit_buoy_D 6 6 0 6 1 0 0 4 0 2 2 2 0
+dB omit_buoy_D 6.392471 5.494559 11.887031 0.897912 1.320258
+omit_block_0 8 8 0 8 1 0 0 7 0 4 0 4 0
+dB omit_block_0 8.287505 0.646557 8.934062 7.640948 7.925486
+omit_block_4 10 10 0 10 1 0 0 7 0 3 2 4 1
+dB omit_block_4 6.812182 4.145032 10.957215 2.667150 3.065019
+omit_block_5 10 10 0 10 1 0 0 6 0 4 2 3 1
+dB omit_block_5 7.020742 3.968662 10.989405 3.052080 3.948025
+omit_block_6 11 11 0 11 1 0 0 7 0 3 2 5 1
+dB omit_block_6 5.487088 4.176568 9.663656 1.310520 1.605617
+omit_block_7 11 11 0 11 1 0 0 7 0 4 2 4 1
+dB omit_block_7 6.413878 3.934448 10.348327 2.479430 2.732973
+omit_block_8 10 10 0 10 1 0 0 6 0 2 2 5 1
+dB omit_block_8 5.092373 4.648729 9.741102 0.443645 0.796159
+Dominant component unresolved

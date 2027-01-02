@@ -33,7 +33,19 @@ def pick(values,two_sided):
     return [next(m for m in order if m<0),next(m for m in order if m>0)]
 
 
+def classify(supported, low, avg, lo):
+    if not supported or len(low)!=4:
+        return 'INCONCLUSIVE'
+    if avg<=0:
+        return 'FAIL'
+    return 'PASS' if min(low)>0 and lo>0 else 'INCONCLUSIVE'
+
+
 def tests():
+    assert classify(1,[0]*4,0,0)=='FAIL'
+    assert classify(0,[0]*4,0,0)=='INCONCLUSIVE'
+    assert classify(1,[0]*3,0,0)=='INCONCLUSIVE'
+    assert classify(1,[1]*4,1,1)=='PASS'
     assert not intersect(390,0) and intersect(391,0)
     assert intersect(2009,0) and not intersect(2010,0)
     assert intersect(0,-1260) and not intersect(0,1260)
@@ -126,18 +138,13 @@ def summarize(a,b,arm,out,dates,labels,primary,old):
     print('D lower upper',a.points(avg,lo,hi))
     low = []
     for j,name in enumerate(('date','deployment','instrument','site')):
-        values = {label[j] for label in labels.values()}
+        values = {labels[i][j] for i in votes}
         if len(values)<2:
             continue
         d = [mean(v for i,v in votes.items() if labels[i][j]!=g) for g in values]
         low.append(min(d))
         print('omit',name,len(d),a.points(min(d),max(d)))
-    decision = 'INCONCLUSIVE'
-    if supported and len(low)==4 and any(d for d,k,v in out.values()):
-        if avg<=0:
-            decision = 'FAIL'
-        elif min(low)>0 and lo>0:
-            decision = 'PASS'
+    decision = classify(supported, low, avg, lo)
     print(arm,decision)
 
 

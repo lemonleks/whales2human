@@ -1,0 +1,21 @@
+pace -0.009255, company -0.021106
+blocks of  7 days: room +0.000629 to +0.001602, above the line at 7 of 7 boundaries
+blocks of 14 days: room -0.001401 to -0.000511, above the line at 0 of 14 boundaries
+
+Post hoc: error of the pace with 14-day blocks, beside weeks of one recorder paired at random
+  boundary  0: 14 days 0.008450, paired at random 0.008219 (95% 0.007645 to 0.008794), as large by chance 20.5%, random pairs below the line 84%
+  boundary  1: 14 days 0.008286, paired at random 0.007986 (95% 0.007442 to 0.008534), as large by chance 13.6%, random pairs below the line 81%
+  boundary  2: 14 days 0.008186, paired at random 0.007916 (95% 0.007385 to 0.008450), as large by chance 17.2%, random pairs below the line 48%
+  boundary  3: 14 days 0.008192, paired at random 0.008152 (95% 0.007536 to 0.008710), as large by chance 44.5%, random pairs below the line 88%
+  boundary  4: 14 days 0.008335, paired at random 0.008219 (95% 0.007647 to 0.008828), as large by chance 34.8%, random pairs below the line 86%
+  boundary  5: 14 days 0.008397, paired at random 0.008113 (95% 0.007549 to 0.008664), as large by chance 16.7%, random pairs below the line 77%
+  boundary  6: 14 days 0.008629, paired at random 0.008172 (95% 0.007617 to 0.008710), as large by chance 4.7%, random pairs below the line 74%
+  boundary  7: 14 days 0.008620, paired at random 0.008223 (95% 0.007666 to 0.008795), as large by chance 8.2%, random pairs below the line 69%
+  boundary  8: 14 days 0.008491, paired at random 0.007979 (95% 0.007439 to 0.008539), as large by chance 3.6%, random pairs below the line 50%
+  boundary  9: 14 days 0.008401, paired at random 0.007926 (95% 0.007377 to 0.008422), as large by chance 2.9%, random pairs below the line 33%
+  boundary 10: 14 days 0.008723, paired at random 0.008140 (95% 0.007545 to 0.008736), as large by chance 2.8%, random pairs below the line 67%
+  boundary 11: 14 days 0.008599, paired at random 0.008212 (95% 0.007616 to 0.008801), as large by chance 10.2%, random pairs below the line 84%
+  boundary 12: 14 days 0.008623, paired at random 0.008114 (95% 0.007517 to 0.008684), as large by chance 4.2%, random pairs below the line 64%
+  boundary 13: 14 days 0.008484, paired at random 0.008180 (95% 0.007601 to 0.008714), as large by chance 14.2%, random pairs below the line 82%
+  as large by chance, over the 14 boundaries: 2.8 to 44.5%
+  random pairs below the line, over the 14 boundaries: 33 to 88%

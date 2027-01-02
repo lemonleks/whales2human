@@ -1,0 +1,26 @@
+Counter({'kept': 291, 'unknown': 235, 'early': 111, 'late': 77, 'audio': 11, 'short': 6})
+Counter({'kept': 100, 'timing/count': 79, 'assignment/bout': 35, 'audio': 3})
+0 switch constant 100 0.691031 55
+0 switch base 100 0.670339 67
+0 switch four 100 0.688534 69
+0 switch full 100 0.691806 70
+0 delay constant 45 0.954529 -
+0 delay base 45 1.087301 -
+0 delay four 45 1.123064 -
+0 delay full 45 1.117762 -
+0 rhythm constant 45 2.012125 9
+0 rhythm base 45 2.150171 25
+0 rhythm four 45 2.074691 25
+0 rhythm full 45 2.204356 24
+1 switch constant 100 0.691031 55
+1 switch base 100 0.673753 67
+1 switch four 100 0.688965 68
+1 switch full 100 0.691421 70
+1 delay constant 45 0.954529 -
+1 delay base 45 1.102792 -
+1 delay four 45 1.125299 -
+1 delay full 45 1.119192 -
+1 rhythm constant 45 2.012125 9
+1 rhythm base 45 2.155969 25
+1 rhythm four 45 2.053198 25
+1 rhythm full 45 2.125839 25

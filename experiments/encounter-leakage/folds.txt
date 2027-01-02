@@ -1,0 +1,9 @@
+queries 2886 extra eligible query rows 543 references 3481 dates 13 blocks 10
+split training-min training-max queries-exposed-to event scene date block
+file 3481 3481 2884 2886 2886 2886
+rec 3387 3481 1202 1272 2886 2886
+tag 2451 3471 420 488 1331 1411
+event 3475 3481 0 2875 2886 2886
+scene 2780 3480 0 0 2886 2886
+date 2451 3444 0 0 0 992
+block 2451 3444 0 0 0 0

@@ -1,0 +1,11 @@
+2022 bouts / eligible / with listeners 439 310 271
+2024 bouts / eligible / with listeners 298 202 178
+interior prepaired listener rows outside 60 s 0
+entrance cases affected 406 bins erased 799
+15s forced mean pp -27.252 [-29.718,-24.803] shift -25.438
+30s forced mean pp -14.422 [-16.440,-12.608] shift -12.719
+60s forced mean pp -7.354 [-8.938,-6.011] shift -6.359
+interior cases affected 186 bins erased 401
+15s forced mean pp -34.715 [-39.087,-30.908] shift -34.629
+30s forced mean pp -17.271 [-20.000,-14.752] shift -17.314
+60s forced mean pp -9.499 [-11.946,-7.214] shift -8.657

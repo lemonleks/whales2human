@@ -20,6 +20,8 @@ from datetime import date
 from decimal import Decimal
 from fractions import Fraction
 from pathlib import Path
+from runpy import run_path
+as_published = run_path(str(Path(__file__).resolve().parents[2] / 'tools/as_published.py'))['as_published']
 
 ROOT = Path(__file__).resolve().parents[2]
 SUMMARY_PATH = Path(__file__).resolve().parent / "summary.txt"
@@ -33,7 +35,7 @@ BLAKE = {"BLE2018-384", "BLE2019-705"}
 
 
 def sha256_file(rel: str) -> str:
-    return hashlib.sha256((ROOT / rel).read_bytes()).hexdigest()
+    return hashlib.sha256(as_published(ROOT / rel, SHA_SPEC.get(rel)).read_bytes()).hexdigest()
 
 
 def to_frac(raw: str) -> Fraction:

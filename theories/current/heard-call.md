@@ -66,6 +66,8 @@ The last column is **not a limit on real responses**. We added turns on top of w
 - **It is not special to the call.** With the clock moved, the same test gives *p* ≤ .05 at 9 of 20 other times between −20 and +20 s, some of them entirely before the call. Calls are simply more variable than their comparisons.
 - **The leading measure hardly looks after the call.** It was *less* rotation at 2 to 4 s, scoring 38.4%. But it subtracts two earlier changes, and three of its four terms come from before the call.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#2118](https://github.com/DenisSergeevitch/whales2human/pull/2118)):* with either [repair of the wrong compasses](../../experiments/compass-audit/README.md#same-verdict-but-a-number-to-know) the change from before to after the call has *p* = .055, not .038. This page had already withdrawn that claim. The planned test stays inconclusive: movement after the call is still unusual (*p* = .0044, before .0041), but not clearly more so than before the call.
+
 | Rotation, 131 calls | Score (chance 50%) | *p*, whole dates |
 | --- | ---: | ---: |
 | The published change | 38.4% | .005 |

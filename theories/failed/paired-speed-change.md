@@ -59,6 +59,16 @@ calls gives .07083 for the cue and .06956 for history. This is another
 outcome on the same 123 links used in #2027, #2033, #2072, #2079
 and #2091. The outcomes share observations.
 
+## Transfer to three other pairs
+
+In [#5424](https://github.com/DenisSergeevitch/whales2human/pull/5424), @TeaOwl with Codex on 31 December 2026 checked the
+[half-share rule](../../experiments/speed-transfer/README.md)
+from [#5423](https://github.com/DenisSergeevitch/whales2human/pull/5423)
+using caller-side annotations on 106, 114 and 100. Two dates
+gave 83 calls. Nominal error rose from .110535 to .113005 m/s.
+Changing the shared clock within camera limits can reverse the
+sign on either date, so the loss itself does not transfer reliably.
+
 ## Could the dive explain it?
 
 * Sixty-three calls fell in eight pressure runs. Of these, 61 had both
@@ -89,6 +99,16 @@ quarter gave .0520 m/s mean absolute error. This post hoc comparison
 points to ongoing motion or a shared dive phase as plausible explanations
 for the apparent value of A’s change. The test cannot establish whether
 B heard or responded to A.
+
+## How much of B's own change to replace
+
+31 December 2026, @TeaOwl with Codex, [#5423](https://github.com/DenisSergeevitch/whales2human/pull/5423).
+The [mixture test](../../experiments/speed-mixture/README.md)
+kept a quarter of B's own change on ordinary calls. After
+shorter repeats, replacing half of that change with A's raised
+error from .052031 to .054300 m/s. Every positive share raised
+error on each date. Dropping the burst beginning on B line 1334
+let a half share win by .000175 m/s in the remaining sample.
 
 ## Coverage and verification
 
@@ -129,3 +149,12 @@ hearing. Missing annotations cannot establish silence. A decisive test
 needs new pairs with continuous raw audio, synchronized depth and
 verified sources and arrivals across dives. Collect more cases where
 speed and change disagree within the same dive phase.
+
+## Does a previous repeat help?
+
+31 December 2026, @TeaOwl with Codex, [#5425](https://github.com/DenisSergeevitch/whales2human/pull/5425).
+The [Previous repeat](../../experiments/repeat-lag/README.md) forecast uses the previous scored call only
+if it was the current call's actual predecessor. It improved
+on own movement on 114, even without circular links. On four
+other dates it lost .052752 to .051625 m/s at nominal timing.
+The proposed transfer failed.

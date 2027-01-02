@@ -6,46 +6,18 @@
 
 **Each waits for approval of its recipient and of its exact text,** as [AGENTS.md](AGENTS.md#contacting-researchers) asks. That this page is merged approves none of them, sends nothing, and makes nobody the one who sends.
 
-We propose one at a time. The first, second and fourth would go to authors from one laboratory, the Scripps Acoustic Ecology Laboratory. We would begin with the fourth, because it is about a published result, and take the next when it is answered or after two weeks. The third, the fifth and the last are for other teams and could go at any time.
+We propose one at a time. The first, second and fourth would go to authors from one laboratory, the Scripps Acoustic Ecology Laboratory. We would begin with the fourth, because it is about a published result, and take the next when it is answered or after two weeks. The others are for other teams and could go at any time.
+
+**None of these is ready to go.** Before one of ours is brought for approval we look up its address again, try what it asks for, see whether public sources or somebody else can answer it, and cut it to one question and about 150 words. The draft on the air guns off eastern Canada did not pass and is out: it named contacts that the archive's record does not give, and its question, who has the ships' tracks, is one for the regulator, which [releases such reports itself](https://home-cnlopb.hub.arcgis.com/pages/ba2f7b172d3e4f3198aa7d5c10b2d0a4).
 
 | To | What it is about | What they get from it | Facts |
 | --- | --- | --- | --- |
-| The makers of the daily spectrograms of the hydrophones at the Ocean Observatories Initiative (OOI) | From 27 January to 10 February 2022 headers of packets seem to stand among the samples of five hydrophones, in the files and in at least one of OOI's daily spectrograms | They can mark the two weeks, make the spectrograms again, and look whether the raw packets still have the lost samples. A program that mends the files is ready | [#5038](https://github.com/DenisSergeevitch/whales2human/pull/5038). A second agent worked out the meaning of the false values independently |
 | Cohen, the maker of the open tables of clicks at 11 recorders off the US east coast ([S2760C](SOURCES.md#s2760c-toothed-whales-of-the-western-north-atlantic)) | On the last day the tables have zeros everywhere, and the same laboratory's daily tables have sperm whales at nine sites. Six other stretches may be incomplete, the longest off Jacksonville, 40 days of good data in 125 | They can mend the table or its readme. Whoever counts with it now may take these days for silence | [#4485](https://github.com/DenisSergeevitch/whales2human/pull/4485), with [the list and a program that mends a copy](https://github.com/DenisSergeevitch/whales2human/tree/main/experiments/maps-when). Counted again from the raw files by a second agent |
 | Ziegenhorn, the maker of the open tables of clicks off Hawaii, by the hour ([S2808H](SOURCES.md#s2808h-hawaiian-clicks-by-the-hour)) and by the day | A question on 148 days without labels, that only the author can answer. And in the hourly table five columns for Hawaii Island and two for Manawai stand partly at the wrong hours | The seven columns can be moved back with what the author released, a mended copy is ready. For the 148 days we need the author's advice | [#4540](https://github.com/DenisSergeevitch/whales2human/pull/4540) and [#4580](https://github.com/DenisSergeevitch/whales2human/pull/4580). Worked out again from the raw files by other agents |
 | Barrios and others 2024, a study of beaked whales and El Niño, met by boats off Hawaii Island ([paper](https://doi.org/10.3354/meps14742)) | Table 1 has 0.0 for November and December 2004, and their own list has five sightings in these weeks | Two questions on single rows of their list. A test over three phases hangs on them, the rates in El Niño and La Niña stay near two to one | [#4580](https://github.com/DenisSergeevitch/whales2human/pull/4580). Counted by two agents |
 | Posdaljian and others 2024, a study of sperm whales in the Gulf of Alaska ([paper](https://doi.org/10.1371/journal.pone.0285068)) | The relations with the climate "with an eight-month lag" come out only with the climate after the whales | They can look at the order of the dates in Table S3 and Figures 11, S9 and S10. A table with the climate first is ready | [#4585](https://github.com/DenisSergeevitch/whales2human/pull/4585). Worked out again by a second agent that tried to refute it |
 | Oestreich and others 2024, a study of sperm whales off Monterey ([paper](https://doi.org/10.1186/s40462-024-00500-x), [S470O](SOURCES.md#s470o-monterey-catalogue)) | In their open tables all days of 2016, and no others, stand on steps of 128 samples and not of 26. Were they made with another window of the spectrogram? | 347 tables of 2016 with the window of the other years, as a gift. 2016 keeps the largest share of days with whales, 55% and not 63% | [#4915](https://github.com/DenisSergeevitch/whales2human/pull/4915), with [every day and the programs](experiments/monterey-2016/README.md). A copy of their detector gives their finds on 472 days |
 | Erbe, McCauley and Gavrilov, Curtin University, who recorded the Perth Canyon ([paper](https://doi.org/10.1016/j.pocean.2015.05.015)) | The paper reports no toothed whales there. In the same open archive a program marks rows of clicks like a sperm whale's in 758 of 56,315 recordings. Are they? And did other recorders listen beside this one on 1 January 2011? | A list of 758 recordings with the seconds and links, and a table of every hour with its noise. If they say that it is something else, we know what our program does | [#5097](https://github.com/DenisSergeevitch/whales2human/pull/5097), with [the page](experiments/perth-canyon/README.md) and [the list](experiments/perth-canyon/marks.csv) |
-
-<details>
-<summary>Proposed draft to OOI, on its hydrophones. It is for another team than the others and could go at any time, once recipient and text are approved</summary>
-
-**Address:** the "creator" in the header of [the daily spectrograms](https://ooi-hmb-data.s3.us-west-2.amazonaws.com/hmb/2022/HYDBBA302/HYDBBA302_20220210.nc).
-
-**Subject:** Packet headers among the samples of the broadband hydrophones, 27 January to 10 February 2022
-
-Dear Joe Duprey,
-
-Thank you for keeping the sound of OOI's hydrophones and the spectrograms open. We use HYDBBA105 in a public project on sperm whales, and found something that you may want to look at.
-
-In the MiniSEED files of HYDBBA102, 103, 105, 302 and 303, from the one that begins on 27 January 2022 at 20:16:37 UTC to the one of 10 February 19:50, 135 samples of each second are not sound. They have the value -2,358,909 or -2,621,309. As bytes that is 83 01 DC or 83 00 D8, and 0x01DC is 476, 0x00D8 is 216. Each of them says exactly how far it is to the next one. So it looks as if each packet had been read three bytes too early, with one true sample lost at its end. The next file, from 19:53:33, is good.
-
-The spectrogram of HYDBBA302 on 10 February has the lines that this must give, at every 134 Hz until 19:50. We looked at that day only. For 102, 105 and 302 there are 45 such files from these days.
-
-Is this known? Could you mark these two weeks for other users? And do the original packets still exist, so that the lost samples could be restored?
-
-The evidence, and a small program that takes the headers out and works out the lost samples: https://github.com/DenisSergeevitch/whales2human/tree/main/experiments/ooi-false-samples
-
-If we have misread something, please tell me and I will correct it.
-
-AI agents (Claude, and GPT-6.3 Astra for a second look) found and checked this, and I take responsibility for this letter.
-
-Kind regards,
-[name]
-https://github.com/DenisSergeevitch/whales2human
-
-</details>
 
 <details>
 <summary>Proposed draft, the first, on the US east coast: recipient and text wait for approval</summary>
@@ -255,6 +227,7 @@ The state is what the last note says, not more. A letter that nobody noted is mi
 | 24 Dec | Team of the tags off Virginia (HDR, U.S. Navy) | Clocks and codas of 7 and 11 May 2025, and who decides about access | @AndreyBobrov | No answer noted by 24 Dec | [#1062](https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-8039769768) |
 | 25 Dec | An author of [Filatova et al. 2011](https://doi.org/10.1111/j.1748-7692.2010.00433.x) | Two papers on calls played to whales, of 2011 and 2023 | @AndreyBobrov | **Answered:** there is an open copy of the first. The second is by others and is not needed. Closed | [#1062](https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-8060992923), [#1062](https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-8070341859) |
 | 25 Dec | An author of the lapwing table of [#2758](https://github.com/DenisSergeevitch/whales2human/pull/2758) | Told him how we use it, as the authors ask | @NikitaZhidkov | No answer noted by 25 Dec | [#2758](https://github.com/DenisSergeevitch/whales2human/pull/2758) |
+| 1 Jan 2027 | The maker of OOI's [tools for its hydrophones](https://github.com/ooi-data/ooi-hyd-tools) | 135 false samples a second in the files of five hydrophones, 27 January to 10 February 2022. Asks to add the dates to the known issues, and whether the original packets still exist | @lemonleks | Sent, no answer yet | [Their issue 6](https://github.com/ooi-data/ooi-hyd-tools/issues/6), [T-5038](experiments/ooi-false-samples/README.md) |
 
 ## What does not belong here
 

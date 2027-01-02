@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="908" viewBox="0 0 1220 908" role="img">
+<title>Noise scale and the difference in gains between matched groups</title>
+<desc>Crossings minus histories that stayed high, followed by changes in this difference. The second panel has its own scale. See scale29.txt for the complete results.</desc>
+<rect width="1220" height="908" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#17324d" font-size="18">
+<text x="28" y="46" text-anchor="start" font-size="30" font-weight="bold">Does balancing noise scales change the gap between groups?</text>
+<text x="28" y="83" text-anchor="start" font-size="18" font-weight="normal">Gain is RMSE with the upper weight minus RMSE with the constant, in millionths of a correlation unit.</text>
+<text x="28" y="112" text-anchor="start" font-size="18" font-weight="normal">A positive difference means the constant does relatively better on crossings than on histories that stayed high.</text>
+<text x="28" y="165" text-anchor="start" font-size="22" font-weight="bold">Difference in gains across 6,451 matched pairs</text>
+<text x="958" y="205" text-anchor="end" font-size="18" font-weight="bold">Estimate</text>
+<text x="1192" y="205" text-anchor="end" font-size="18" font-weight="bold">95% interval</text>
+<text x="302.0" y="205" text-anchor="middle" font-size="18" font-weight="normal">0</text>
+<path d="M302.0 221V423" stroke="#425970" stroke-width="2"/>
+<text x="368.25" y="205" text-anchor="middle" font-size="18" font-weight="normal">25</text>
+<path d="M368.25 221V423" stroke="#d3dfe9" stroke-width="1"/>
+<text x="434.5" y="205" text-anchor="middle" font-size="18" font-weight="normal">50</text>
+<path d="M434.5 221V423" stroke="#d3dfe9" stroke-width="1"/>
+<text x="500.75" y="205" text-anchor="middle" font-size="18" font-weight="normal">75</text>
+<path d="M500.75 221V423" stroke="#d3dfe9" stroke-width="1"/>
+<text x="567.0" y="205" text-anchor="middle" font-size="18" font-weight="normal">100</text>
+<path d="M567.0 221V423" stroke="#d3dfe9" stroke-width="1"/>
+<text x="633.25" y="205" text-anchor="middle" font-size="18" font-weight="normal">125</text>
+<path d="M633.25 221V423" stroke="#d3dfe9" stroke-width="1"/>
+<text x="699.5" y="205" text-anchor="middle" font-size="18" font-weight="normal">150</text>
+<path d="M699.5 221V423" stroke="#d3dfe9" stroke-width="1"/>
+<text x="765.75" y="205" text-anchor="middle" font-size="18" font-weight="normal">175</text>
+<path d="M765.75 221V423" stroke="#d3dfe9" stroke-width="1"/>
+<text x="832.0" y="205" text-anchor="middle" font-size="18" font-weight="normal">200</text>
+<path d="M832.0 221V423" stroke="#d3dfe9" stroke-width="1"/>
+<text x="28" y="250" text-anchor="start" font-size="18" font-weight="normal">Original scales</text>
+<path d="M421.55 244H779.08" stroke="#006f68" stroke-width="5" stroke-linecap="round"/>
+<circle cx="600.32" cy="244" r="7" fill="#006f68" stroke="white"/>
+<text x="958" y="250" text-anchor="end" font-size="18" font-weight="normal">+112.572</text>
+<text x="1192" y="250" text-anchor="end" font-size="18" font-weight="normal">[+45.114, +180.029]</text>
+<text x="28" y="302" text-anchor="start" font-size="18" font-weight="normal">Balanced scales</text>
+<path d="M442.39 296H800.06" stroke="#006f68" stroke-width="5" stroke-linecap="round"/>
+<circle cx="621.23" cy="296" r="7" fill="#006f68" stroke="white"/>
+<text x="958" y="302" text-anchor="end" font-size="18" font-weight="normal">+120.463</text>
+<text x="1192" y="302" text-anchor="end" font-size="18" font-weight="normal">[+52.978, +187.949]</text>
+<text x="28" y="354" text-anchor="start" font-size="18" font-weight="normal">Exchanged scales</text>
+<path d="M463.09 348H821.19" stroke="#006f68" stroke-width="5" stroke-linecap="round"/>
+<circle cx="642.14" cy="348" r="7" fill="#006f68" stroke="white"/>
+<text x="958" y="354" text-anchor="end" font-size="18" font-weight="normal">+128.355</text>
+<text x="1192" y="354" text-anchor="end" font-size="18" font-weight="normal">[+60.789, +195.920]</text>
+<text x="28" y="406" text-anchor="start" font-size="18" font-weight="normal">Changed center only</text>
+<path d="M460.46 400H818.69" stroke="#006f68" stroke-width="5" stroke-linecap="round"/>
+<circle cx="639.58" cy="400" r="7" fill="#006f68" stroke="white"/>
+<text x="958" y="406" text-anchor="end" font-size="18" font-weight="normal">+127.388</text>
+<text x="1192" y="406" text-anchor="end" font-size="18" font-weight="normal">[+59.798, +194.979]</text>
+<text x="28" y="485" text-anchor="start" font-size="22" font-weight="bold">Changes in that difference (expanded scale)</text>
+<text x="958" y="525" text-anchor="end" font-size="18" font-weight="bold">Estimate</text>
+<text x="1192" y="525" text-anchor="end" font-size="18" font-weight="bold">95% interval</text>
+<text x="302.0" y="525" text-anchor="middle" font-size="18" font-weight="normal">0</text>
+<path d="M302.0 541V743" stroke="#425970" stroke-width="2"/>
+<text x="368.25" y="525" text-anchor="middle" font-size="18" font-weight="normal">2.5</text>
+<path d="M368.25 541V743" stroke="#d3dfe9" stroke-width="1"/>
+<text x="434.5" y="525" text-anchor="middle" font-size="18" font-weight="normal">5</text>
+<path d="M434.5 541V743" stroke="#d3dfe9" stroke-width="1"/>
+<text x="500.75" y="525" text-anchor="middle" font-size="18" font-weight="normal">7.5</text>
+<path d="M500.75 541V743" stroke="#d3dfe9" stroke-width="1"/>
+<text x="567.0" y="525" text-anchor="middle" font-size="18" font-weight="normal">10</text>
+<path d="M567.0 541V743" stroke="#d3dfe9" stroke-width="1"/>
+<text x="633.25" y="525" text-anchor="middle" font-size="18" font-weight="normal">12.5</text>
+<path d="M633.25 541V743" stroke="#d3dfe9" stroke-width="1"/>
+<text x="699.5" y="525" text-anchor="middle" font-size="18" font-weight="normal">15</text>
+<path d="M699.5 541V743" stroke="#d3dfe9" stroke-width="1"/>
+<text x="765.75" y="525" text-anchor="middle" font-size="18" font-weight="normal">17.5</text>
+<path d="M765.75 541V743" stroke="#d3dfe9" stroke-width="1"/>
+<text x="832.0" y="525" text-anchor="middle" font-size="18" font-weight="normal">20</text>
+<path d="M832.0 541V743" stroke="#d3dfe9" stroke-width="1"/>
+<text x="28" y="570" text-anchor="start" font-size="18" font-weight="bold">Balanced minus original</text>
+<path d="M461.57 564H560.68" stroke="#a84419" stroke-width="5" stroke-linecap="round"/>
+<circle cx="511.12" cy="564" r="7" fill="#a84419" stroke="white"/>
+<text x="958" y="570" text-anchor="end" font-size="18" font-weight="bold">+7.891</text>
+<text x="1192" y="570" text-anchor="end" font-size="18" font-weight="normal">[+6.021, +9.761]</text>
+<text x="28" y="622" text-anchor="start" font-size="18" font-weight="normal">Exchange minus original</text>
+<path d="M621.13 616H819.35" stroke="#17324d" stroke-width="5" stroke-linecap="round"/>
+<circle cx="720.24" cy="616" r="7" fill="#17324d" stroke="white"/>
+<text x="958" y="622" text-anchor="end" font-size="18" font-weight="normal">+15.783</text>
+<text x="1192" y="622" text-anchor="end" font-size="18" font-weight="normal">[+12.043, +19.523]</text>
+<text x="28" y="674" text-anchor="start" font-size="18" font-weight="normal">Center minus original</text>
+<path d="M597.0 668H792.28" stroke="#17324d" stroke-width="5" stroke-linecap="round"/>
+<circle cx="694.64" cy="668" r="7" fill="#17324d" stroke="white"/>
+<text x="958" y="674" text-anchor="end" font-size="18" font-weight="normal">+14.817</text>
+<text x="1192" y="674" text-anchor="end" font-size="18" font-weight="normal">[+11.132, +18.501]</text>
+<text x="28" y="726" text-anchor="start" font-size="18" font-weight="normal">Exchange minus center</text>
+<path d="M315.96 720H339.25" stroke="#17324d" stroke-width="5" stroke-linecap="round"/>
+<circle cx="327.6" cy="720" r="7" fill="#17324d" stroke="white"/>
+<text x="958" y="726" text-anchor="end" font-size="18" font-weight="normal">+0.966</text>
+<text x="1192" y="726" text-anchor="end" font-size="18" font-weight="normal">[+0.527, +1.406]</text>
+<text x="28" y="806" text-anchor="start" font-size="18" font-weight="normal">Balancing gives each partner both scales and averages squared errors before taking the square root.</text>
+<text x="28" y="838" text-anchor="start" font-size="18" font-weight="normal">The last two rows split the full exchange into a change of center and a change of starting sample.</text>
+<text x="28" y="870" text-anchor="start" font-size="18" font-weight="normal">Intervals account for 498 comparisons across 256 independent pools. All scores use shift 0.50.</text>
+</g>
+</svg>

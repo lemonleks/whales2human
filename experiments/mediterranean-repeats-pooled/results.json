@@ -1,0 +1,230 @@
+{
+ "classes": {
+  "cannot run": 3,
+  "a number moves": 12,
+  "nothing changes": 6,
+  "verdict changes": 1,
+  "only counts move": 1
+ },
+ "studies": {
+  "coda-copies-recount": {
+   "class": "cannot run",
+   "why": "more than 600 seconds"
+  },
+  "coda-profile-transfer-cross-ocean": {
+   "class": "a number moves"
+  },
+  "coda-transition-irreversibility": {
+   "class": "a number moves"
+  },
+  "cross-ocean-coda-click-count-vs-tempo-cv": {
+   "class": "a number moves"
+  },
+  "cross-ocean-coda-duration-cv": {
+   "class": "a number moves"
+  },
+  "cross-ocean-coda-duration-kurtosis": {
+   "class": "a number moves"
+  },
+  "cross-ocean-coda-duration-skewness": {
+   "class": "a number moves"
+  },
+  "cross-ocean-coda-final-lengthening": {
+   "class": "nothing changes"
+  },
+  "cross-ocean-coda-first-vs-second-ici": {
+   "class": "nothing changes"
+  },
+  "cross-ocean-coda-interior-step-asymmetry": {
+   "class": "nothing changes"
+  },
+  "cross-ocean-coda-max-ici-position": {
+   "class": "nothing changes"
+  },
+  "cross-ocean-coda-penultimate-vs-final-ici": {
+   "class": "nothing changes"
+  },
+  "cross-ocean-even-coda-first-vs-last-var": {
+   "class": "nothing changes"
+  },
+  "frequency-precision-law": {
+   "class": "a number moves"
+  },
+  "gap-entropy-scaling": {
+   "class": "a number moves"
+  },
+  "marking-error-4click": {
+   "class": "cannot run",
+   "why": "more than 600 seconds"
+  },
+  "null-bench": {
+   "class": "cannot run",
+   "why": "more than 600 seconds"
+  },
+  "opening-tempo-cross-ocean": {
+   "class": "a number moves"
+  },
+  "recheck-interior-jitter-type": {
+   "class": "a number moves"
+  },
+  "recheck-s782m-shared-type-regional-rhythm-block-transfer": {
+   "class": "a number moves"
+  },
+  "recheck-tempo-shape-architecture-transfer": {
+   "class": "a number moves"
+  },
+  "rhythm-ratio-quantization": {
+   "class": "verdict changes",
+   "verdicts": {
+    "experiments/rhythm-ratio-quantization/results.json/summary/overall_verdict": {
+     "plain": "ISOCHRONY_ONLY",
+     "once": "MIXED",
+     "sure": "ISOCHRONY_ONLY",
+     "first": "MIXED",
+     "sham1": "ISOCHRONY_ONLY",
+     "sham2": "MIXED",
+     "sham3": "ISOCHRONY_ONLY"
+    }
+   }
+  },
+  "within-type-tempo-bimodality": {
+   "class": "only counts move"
+  }
+ },
+ "verdicts that another copy turns": {
+  "gap-entropy-scaling": {
+   "results.json/verdict": {
+    "sham3": "CONSISTENT_NEGATIVE"
+   }
+  },
+  "rhythm-ratio-quantization": {
+   "experiments/rhythm-ratio-quantization/results.json/summary/overall_verdict": {
+    "once": "MIXED",
+    "first": "MIXED",
+    "sham2": "MIXED"
+   }
+  }
+ },
+ "items": {
+  "rhythm: verdict": {
+   "plain": "ISOCHRONY_ONLY",
+   "once": "MIXED",
+   "sure": "ISOCHRONY_ONLY",
+   "first": "MIXED",
+   "sham1": "ISOCHRONY_ONLY",
+   "sham2": "MIXED",
+   "sham3": "ISOCHRONY_ONLY"
+  },
+  "rhythm: S782M H2 p": {
+   "plain": 0.06,
+   "once": 0.04,
+   "sure": 0.06,
+   "first": 0.04,
+   "sham1": 0.065,
+   "sham2": 0.03,
+   "sham3": 0.095
+  },
+  "transition: S782M_BAL p_rev_tv": {
+   "plain": 0.04295704295704296,
+   "once": 0.053946053946053944,
+   "sure": 0.053946053946053944,
+   "first": 0.04295704295704296,
+   "sham1": 0.03196803196803197,
+   "sham2": 0.08891108891108891,
+   "sham3": 0.06593406593406594
+  },
+  "jitter: verdict": {
+   "plain": "gain_below_target",
+   "once": "gain_below_target",
+   "sure": "gain_below_target",
+   "first": "gain_below_target",
+   "sham1": "gain_below_target",
+   "sham2": "gain_below_target",
+   "sham3": "gain_below_target"
+  },
+  "jitter: gain": {
+   "plain": 0.006769035492323465,
+   "once": 0.006433063204868895,
+   "sure": 0.006460540955497276,
+   "first": 0.0064454011764983376,
+   "sham1": 0.007277839860533447,
+   "sham2": 0.007402392815588954,
+   "sham3": 0.007621634215415575
+  },
+  "jitter: interval low": {
+   "plain": 0.0038543345080052412,
+   "once": 0.0035829898842250356,
+   "sure": 0.0035684344149122505,
+   "first": 0.0036042561333824094,
+   "sham1": 0.004072047008123242,
+   "sham2": 0.004413983396802938,
+   "sham3": 0.004550455063045552
+  },
+  "jitter: interval high": {
+   "plain": 0.009904000114772656,
+   "once": 0.009549600901908355,
+   "sure": 0.00956715468759476,
+   "first": 0.009563346363811885,
+   "sham1": 0.010768483460281052,
+   "sham2": 0.010854790937060998,
+   "sham3": 0.01134270606812101
+  },
+  "regional: decision": {
+   "plain": "insufficient",
+   "once": "insufficient",
+   "sure": "insufficient",
+   "first": "insufficient",
+   "sham1": "insufficient",
+   "sham2": "insufficient",
+   "sham3": "insufficient"
+  },
+  "regional: matched": {
+   "plain": 5,
+   "once": 5,
+   "sure": 5,
+   "first": 5,
+   "sham1": 5,
+   "sham2": 5,
+   "sham3": 5
+  },
+  "regional: scored": {
+   "plain": 3,
+   "once": 3,
+   "sure": 3,
+   "first": 3,
+   "sham1": 3,
+   "sham2": 3,
+   "sham3": 3
+  },
+  "shape: S782M uneven score": {
+   "plain": -0.19458792510325798,
+   "once": -0.19619413424144336,
+   "sure": -0.19579266941253473,
+   "first": -0.1969225792257008,
+   "sham1": -0.1933370907038104,
+   "sham2": -0.19502573297180278,
+   "sham3": -0.19111005045540191
+  }
+ },
+ "control": {
+  "published": {
+   "mean": 2.31,
+   "31 July 2004": 15.0,
+   "rows": 5291
+  },
+  "once": {
+   "mean": -0.48,
+   "31 July 2004": -7.3,
+   "rows": 5258
+  }
+ },
+ "commands": {
+  "error": 3,
+  "too slow": 6,
+  "stops": 11,
+  "differs": 23,
+  "same": 19,
+  "not read": 10
+ },
+ "changed on the same bytes under another path": 0
+}

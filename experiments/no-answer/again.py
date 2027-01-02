@@ -6,8 +6,9 @@
   python3 -I experiments/no-answer/again.py run STAGE WORK INPUTS LAID [--jobs 4] [--limit 60] [--only FILE]
 
 Start it in the root of a checkout. INPUTS holds the inputs under the names that the commands use, LAID what `lay` wrote. WORK is a new
-folder outside the checkout. tools/rerun.py (T-2643) runs the commands, the file of experiments/one-day-two-names (T-2793) reads from the
-pages what to fill in for a variable. The stages, one after the other in the same WORK:
+folder outside the checkout, or one that this program has made: it writes and removes files there. tools/rerun.py (T-2643) runs the
+commands, the file of experiments/one-day-two-names (T-2793) reads from the pages what to fill in for a variable. The stages, one after the
+other in the same WORK:
 
   plain    the published tables only
   screen   also the first eight tables of `family` and `turned`. Only the first of each if no p and no range of a difference moves on them
@@ -28,6 +29,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 import threading
 import time
 from pathlib import Path
@@ -308,9 +310,40 @@ def blocks():
     return every, number
 
 
+MARK, MADE = "made-by.txt", "experiments/no-answer/again.py of whales2human made this folder. It writes and removes files in it.\n"
+
+
+def ours(work):
+    """Did this program make the folder? Then MARK says so. A WORK from before #5414 has no MARK and is refused like any other folder."""
+    try:
+        return (work / MARK).read_text() == MADE
+    except (OSError, ValueError):
+        return False
+
+
+def whole(repo, fill):
+    """A copy of the repository gets its name only when it is whole. Until then it lies in a new folder `part-…` of its own. That one is removed
+    at the end, also if something fails, and no other. If the program is killed, it stays."""
+    with tempfile.TemporaryDirectory(prefix="part-", dir=repo.parent) as new:
+        fill(Path(new, "repo"))
+        Path(new, "repo").rename(repo)
+
+
+def unpack(to, work):
+    to.mkdir()
+    with subprocess.Popen(["git", "archive", "HEAD"], stdout=subprocess.PIPE) as head:     # more than 1 GB: straight on to tar, not into our memory
+        subprocess.run(["tar", "-x", "-C", str(to)], stdin=head.stdout, check=True)
+    if head.returncode:
+        sys.exit("git archive HEAD failed")
+    rerun.history(to, work)                                        # some programs read an older revision with git
+
+
 def run(work, inputs, tables, jobs, limit, stage, only):
+    if work.is_dir() and any(work.iterdir()) and not ours(work):
+        sys.exit("WORK is not empty and was not made by this program. Take a new folder.")
     every, number = blocks()
     work.mkdir(parents=True, exist_ok=True)
+    (work / MARK).write_text(MADE)
     rerun.os = Quick()                                             # here and not at the top: rerun.child changes os.stat
     place, changed = rerun.trees(inputs, {t.name: t for t in sorted(tables.iterdir())}, work)
     names = {}
@@ -319,11 +352,7 @@ def run(work, inputs, tables, jobs, limit, stage, only):
     names.pop("may", None)                                         # a folder of S04, but the only command with this word means a sample by it
     (work / "runs").mkdir(exist_ok=True)
     if not (work / "repo").exists():
-        (work / "repo").mkdir()
-        tar = subprocess.run(["git", "archive", "HEAD"], capture_output=True, check=True).stdout
-        subprocess.run(["tar", "-x", "-C", str(work / "repo")], input=tar, check=True)
-        git = subprocess.run(["git", "rev-parse", "--absolute-git-dir"], capture_output=True, text=True, check=True).stdout
-        (work / "repo/.git").write_text("gitdir: " + git)          # some programs read an older revision with git. The fence lets them write nothing there
+        whole(work / "repo", lambda to: unpack(to, work))
     todo, ran = queue.Queue(), {}
     for n, (page, line, steps) in enumerate(every):
         f = work / "runs" / f"{n:04d}.gz"
@@ -340,9 +369,9 @@ def run(work, inputs, tables, jobs, limit, stage, only):
 
     def worker(i):
         home = work / f"w{i}"
-        if not (home / "repo").exists():
-            shutil.copytree(work / "repo", home / "repo")
         (home / "home").mkdir(parents=True, exist_ok=True)
+        if not (home / "repo").exists():
+            whole(home / "repo", lambda to: shutil.copytree(work / "repo", to))
         while True:
             try:
                 n, page, line, steps, before = todo.get_nowait()

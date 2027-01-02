@@ -1,0 +1,11 @@
+11. Pairs beyond dealt hunts, for 100 pairs heard at once, ends up to 2, up to 5 and 5 to 15 minutes apart
+   real ends, Gulf: +6.2, +6.6, -2.5
+   real ends, Oregon: +1.0, +0.9, +0.3
+   shared hour of size 0, Gulf: +0.1 (as low as real in 100%, as high in 0%), +0.2 (as low as real in 96%, as high in 4%), +0.8 (as low as real in 16%, as high in 84%)
+   shared hour of size 0, Oregon: +0.0 (as low as real in 87%, as high in 13%), +0.2 (as low as real in 71%, as high in 29%), +0.2 (as low as real in 52%, as high in 48%)
+   shared hour of size 0.5, Gulf: +0.7 (as low as real in 99%, as high in 1%), +2.1 (as low as real in 92%, as high in 8%), +2.5 (as low as real in 10%, as high in 90%)
+   shared hour of size 0.5, Oregon: +0.8 (as low as real in 57%, as high in 43%), +2.0 (as low as real in 13%, as high in 87%), +2.0 (as low as real in 7%, as high in 93%)
+   shared hour of size 1, Gulf: +3.1 (as low as real in 98%, as high in 2%), +7.4 (as low as real in 39%, as high in 61%), +7.7 (as low as real in 1%, as high in 99%)
+   shared hour of size 1, Oregon: +2.7 (as low as real in 0%, as high in 100%), +6.3 (as low as real in 0%, as high in 100%), +6.7 (as low as real in 0%, as high in 100%)
+   shared hour of size 1, half of the ends false, Gulf: +1.0 (as low as real in 99%, as high in 1%), +2.3 (as low as real in 94%, as high in 6%), +2.9 (as low as real in 4%, as high in 96%)
+   shared hour of size 1, half of the ends false, Oregon: +1.0 (as low as real in 49%, as high in 51%), +2.2 (as low as real in 7%, as high in 93%), +2.5 (as low as real in 3%, as high in 97%)

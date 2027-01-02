@@ -1,0 +1,141 @@
+old rule beside the published tables, minutes that differ: version 3 0, version 4 0, mended 0
+
+T-4607 FIND, US Atlantic
+ places that voted, 739 minutes, 51 days
+   version 3 old rule 239 = 32.3 (24.8 to 39.4) | right rule 290 = 39.2 (32.1 to 46.3)
+   version 4 old rule 336 = 45.5 (35.1 to 56.5) | right rule 427 = 57.8 (47.7 to 68.2) | more than version 3: old rule +13.1 (+6.3 to +21.8), right rule +18.5 (+11.4 to +27.0)
+   mended    old rule 357 = 48.3 (38.2 to 59.4) | right rule 451 = 61.0 (51.9 to 70.9) | more than version 3: old rule +16.0 (+9.6 to +24.6), right rule +21.8 (+15.7 to +29.9)
+   mended less version 4: old rule +2.8 (+0.5 to +6.7), right rule +3.2 (+0.5 to +7.4)
+ faint, middle under 21 dB, 339 minutes, 41 days
+   version 3 old rule  51 = 15.0 (9.1 to 20.8) | right rule  62 = 18.3 (12.1 to 24.9)
+   version 4 old rule 131 = 38.6 (27.9 to 50.2) | right rule 155 = 45.7 (35.0 to 58.2) | more than version 3: old rule +23.6 (+15.7 to +33.2), right rule +27.4 (+19.4 to +37.5)
+   mended    old rule 138 = 40.7 (29.7 to 52.9) | right rule 164 = 48.4 (37.3 to 61.9) | more than version 3: old rule +25.7 (+17.5 to +36.0), right rule +30.1 (+21.5 to +41.2)
+   mended less version 4: old rule +2.1 (+0.3 to +5.1), right rule +2.7 (+0.3 to +6.4)
+ several whales at once, 450 minutes, 22 days
+   version 3 old rule 128 = 28.4 (17.8 to 37.7) | right rule 168 = 37.3 (28.3 to 46.5)
+   version 4 old rule 152 = 33.8 (19.4 to 46.1) | right rule 220 = 48.9 (33.9 to 61.3) | more than version 3: old rule +5.3 (-1.8 to +13.5), right rule +11.6 (+2.2 to +19.8)
+   mended    old rule 158 = 35.1 (21.6 to 46.5) | right rule 228 = 50.7 (37.9 to 61.7) | more than version 3: old rule +6.7 (+0.9 to +14.1), right rule +13.3 (+6.8 to +20.3)
+   mended less version 4: old rule +1.3 (+0.0 to +4.8), right rule +1.8 (+0.0 to +6.3)
+ Gulf of Maine, 78 minutes, 7 days
+   version 3 old rule  29 = 37.2 (20.9 to 51.2) | right rule  21 = 26.9 (12.9 to 47.6)
+   version 4 old rule  47 = 60.3 (43.5 to 95.0) | right rule  29 = 37.2 (16.5 to 87.5) | more than version 3: old rule +23.1 (+3.8 to +65.5), right rule +10.3 (-8.8 to +59.1)
+   mended    old rule  47 = 60.3 (43.5 to 95.0) | right rule  29 = 37.2 (16.5 to 87.5) | more than version 3: old rule +23.1 (+3.8 to +65.5), right rule +10.3 (-8.8 to +59.1)
+   mended less version 4: old rule +0.0 (+0.0 to +0.0), right rule +0.0 (+0.0 to +0.0)
+ 2022, 2 minutes, 1 days
+   version 3 old rule   1 = 50.0 (50.0 to 50.0) | right rule   1 = 50.0 (50.0 to 50.0)
+   version 4 old rule   1 = 50.0 (50.0 to 50.0) | right rule   1 = 50.0 (50.0 to 50.0) | more than version 3: old rule +0.0 (+0.0 to +0.0), right rule +0.0 (+0.0 to +0.0)
+   mended    old rule   1 = 50.0 (50.0 to 50.0) | right rule   1 = 50.0 (50.0 to 50.0) | more than version 3: old rule +0.0 (+0.0 to +0.0), right rule +0.0 (+0.0 to +0.0)
+   mended less version 4: old rule +0.0 (+0.0 to +0.0), right rule +0.0 (+0.0 to +0.0)
+ AE22023-705, 76 minutes, 6 days
+   version 3 old rule  28 = 36.8 (19.5 to 50.0) | right rule  20 = 26.3 (11.9 to 46.5)
+   version 4 old rule  46 = 60.5 (43.7 to 97.4) | right rule  28 = 36.8 (16.1 to 89.5) | more than version 3: old rule +23.7 (+3.8 to +71.1), right rule +10.5 (-8.6 to +63.2)
+   mended    old rule  46 = 60.5 (43.7 to 97.4) | right rule  28 = 36.8 (16.1 to 89.5) | more than version 3: old rule +23.7 (+3.8 to +71.1), right rule +10.5 (-8.6 to +63.2)
+   mended less version 4: old rule +0.0 (+0.0 to +0.0), right rule +0.0 (+0.0 to +0.0)
+ BLE2018-384, 459 minutes, 25 days
+   version 3 old rule 140 = 30.5 (19.9 to 38.4) | right rule 171 = 37.3 (26.7 to 46.0)
+   version 4 old rule 191 = 41.6 (29.6 to 51.6) | right rule 246 = 53.6 (39.7 to 64.7) | more than version 3: old rule +11.1 (+2.9 to +21.2), right rule +16.3 (+6.7 to +26.6)
+   mended    old rule 200 = 43.6 (33.1 to 52.9) | right rule 257 = 56.0 (44.4 to 66.0) | more than version 3: old rule +13.1 (+5.8 to +22.8), right rule +18.7 (+11.3 to +28.0)
+   mended less version 4: old rule +2.0 (+0.0 to +5.3), right rule +2.4 (+0.0 to +6.8)
+ BLE2019-705, 74 minutes, 8 days
+   version 3 old rule  27 = 36.5 (22.2 to 48.9) | right rule  35 = 47.3 (27.3 to 60.2)
+   version 4 old rule  51 = 68.9 (38.7 to 92.8) | right rule  65 = 87.8 (71.2 to 95.8) | more than version 3: old rule +32.4 (+7.2 to +54.8), right rule +40.5 (+26.2 to +54.8)
+   mended    old rule  52 = 70.3 (41.0 to 93.2) | right rule  68 = 91.9 (82.9 to 97.8) | more than version 3: old rule +33.8 (+8.6 to +56.2), right rule +44.6 (+29.5 to +62.5)
+   mended less version 4: old rule +1.4 (+0.0 to +5.7), right rule +4.1 (+0.0 to +17.0)
+ HAT2018-501, 9 minutes, 2 days
+   version 3 old rule   3 = 33.3 (0.0 to 42.9) | right rule   4 = 44.4 (0.0 to 57.1)
+   version 4 old rule   6 = 66.7 (57.1 to 100.0) | right rule   6 = 66.7 (57.1 to 100.0) | more than version 3: old rule +33.3 (+14.3 to +100.0), right rule +22.2 (+0.0 to +100.0)
+   mended    old rule   7 = 77.8 (71.4 to 100.0) | right rule   7 = 77.8 (71.4 to 100.0) | more than version 3: old rule +44.4 (+28.6 to +100.0), right rule +33.3 (+14.3 to +100.0)
+   mended less version 4: old rule +11.1 (+0.0 to +14.3), right rule +11.1 (+0.0 to +14.3)
+ HAT2019-378, 5 minutes, 2 days
+   version 3 old rule   0 = 0.0 (0.0 to 0.0) | right rule   0 = 0.0 (0.0 to 0.0)
+   version 4 old rule   5 = 100.0 (100.0 to 100.0) | right rule   5 = 100.0 (100.0 to 100.0) | more than version 3: old rule +100.0 (+100.0 to +100.0), right rule +100.0 (+100.0 to +100.0)
+   mended    old rule   5 = 100.0 (100.0 to 100.0) | right rule   5 = 100.0 (100.0 to 100.0) | more than version 3: old rule +100.0 (+100.0 to +100.0), right rule +100.0 (+100.0 to +100.0)
+   mended less version 4: old rule +0.0 (+0.0 to +0.0), right rule +0.0 (+0.0 to +0.0)
+ SAV2018-509, 66 minutes, 3 days
+   version 3 old rule  14 = 21.2 (11.3 to 66.7) | right rule  21 = 31.8 (24.5 to 75.0)
+   version 4 old rule   5 = 7.6 (0.0 to 25.0) | right rule  16 = 24.2 (0.0 to 75.0) | more than version 3: old rule -13.6 (-66.7 to -3.8), right rule -7.6 (-55.6 to +0.0)
+   mended    old rule  14 = 21.2 (7.5 to 100.0) | right rule  25 = 37.9 (24.5 to 100.0) | more than version 3: old rule +0.0 (-25.0 to +33.3), right rule +6.1 (+0.0 to +44.4)
+   mended less version 4: old rule +13.6 (+0.0 to +100.0), right rule +13.6 (+0.0 to +100.0)
+ VAC2018-510, 35 minutes, 4 days
+   version 3 old rule  23 = 65.7 (58.8 to 77.8) | right rule  22 = 62.9 (55.0 to 75.0)
+   version 4 old rule  30 = 85.7 (75.0 to 100.0) | right rule  28 = 80.0 (65.0 to 100.0) | more than version 3: old rule +20.0 (+8.3 to +33.3), right rule +17.1 (+0.0 to +40.0)
+   mended    old rule  30 = 85.7 (75.0 to 100.0) | right rule  28 = 80.0 (65.0 to 100.0) | more than version 3: old rule +20.0 (+8.3 to +33.3), right rule +17.1 (+0.0 to +40.0)
+   mended less version 4: old rule +0.0 (+0.0 to +0.0), right rule +0.0 (+0.0 to +0.0)
+ VAC2019-510, 16 minutes, 3 days
+   version 3 old rule  12 = 75.0 (50.0 to 100.0) | right rule  11 = 68.8 (0.0 to 100.0)
+   version 4 old rule  15 = 93.8 (50.0 to 100.0) | right rule  16 = 100.0 (100.0 to 100.0) | more than version 3: old rule +18.8 (+0.0 to +27.3), right rule +31.2 (+0.0 to +100.0)
+   mended    old rule  16 = 100.0 (100.0 to 100.0) | right rule  16 = 100.0 (100.0 to 100.0) | more than version 3: old rule +25.0 (+0.0 to +50.0), right rule +31.2 (+0.0 to +100.0)
+   mended less version 4: old rule +6.2 (+0.0 to +50.0), right rule +0.0 (+0.0 to +0.0)
+ WIL2018-504, 75 minutes, 4 days
+   version 3 old rule  20 = 26.7 (8.1 to 70.0) | right rule  26 = 34.7 (15.6 to 70.0)
+   version 4 old rule  33 = 44.0 (18.9 to 91.3) | right rule  45 = 60.0 (43.8 to 91.5) | more than version 3: old rule +17.3 (+2.0 to +66.7), right rule +25.3 (+12.5 to +63.3)
+   mended    old rule  33 = 44.0 (18.9 to 91.3) | right rule  45 = 60.0 (43.8 to 91.5) | more than version 3: old rule +17.3 (+2.0 to +66.7), right rule +25.3 (+12.5 to +63.3)
+   mended less version 4: old rule +0.0 (+0.0 to +0.0), right rule +0.0 (+0.0 to +0.0)
+ minutes that the old rule found and the right one does not: version 3 11, version 4 13, mended 13
+ chance, version 3, a line 40 ms aside, voted places: up old rule 28, right rule 19; down 17, 11
+ chance, version 4, a line 40 ms aside, voted places: up old rule 35, right rule 22; down 23, 18
+ chance, mended, a line 40 ms aside, voted places: up old rule 35, right rule 22; down 23, 18
+ version 4, more found than version 3 less those 40 ms up, old rule: +12.2 (+5.5 to +20.9)
+ version 4, more found than version 3 less those 40 ms up, right rule: +18.1 (+11.0 to +26.7)
+ mended, more found than version 3 less those 40 ms up, old rule: +15.0 (+8.7 to +23.8)
+ mended, more found than version 3 less those 40 ms up, right rule: +21.4 (+15.2 to +29.6)
+ places that voted: in 0 of 739 minutes no straight line, whatever its slope up to 2 ms a second, comes within 4 ms of more than half of the echoes that the four give to one whale, so they are most likely from several. Found there: version 3 old rule 0, right rule 0, version 4 old rule 0, right rule 0, mended old rule 0, right rule 0
+   in the other 739: version 3 old rule 239 = 32.3, right rule 290 = 39.2, version 4 old rule 336 = 45.5, right rule 427 = 57.8, mended old rule 357 = 48.3, right rule 451 = 61.0
+ Gulf of Maine: in 12 of 78 minutes no straight line, whatever its slope up to 2 ms a second, comes within 4 ms of more than half of the echoes that the four give to one whale, so they are most likely from several. Found there: version 3 old rule 6, right rule 0, version 4 old rule 7, right rule 0, mended old rule 7, right rule 0
+   in the other 66: version 3 old rule 23 = 34.8, right rule 21 = 31.8, version 4 old rule 40 = 60.6, right rule 29 = 43.9, mended old rule 40 = 60.6, right rule 29 = 43.9
+
+T-4607 THE SAME RELIABILITY
+ places that voted, version 4, old rule: version 3 32.3 (24.8 to 39.6), version 4 45.1 (24.5 to 55.4), difference +12.7 (-7.8 to +21.3)
+ places that voted, version 4, right rule: version 3 39.2 (32.0 to 46.3), version 4 56.7 (29.3 to 66.7), difference +17.5 (-10.0 to +26.2)
+ places that voted, mended, old rule: version 3 32.3 (24.8 to 39.6), mended 48.3 (35.0 to 59.5), difference +16.0 (+3.8 to +24.7)
+ places that voted, mended, right rule: version 3 39.2 (32.0 to 46.3), mended 61.0 (45.6 to 70.6), difference +21.8 (+6.4 to +29.7)
+ Gulf of Maine, version 4, old rule: version 3 37.2 (19.0 to 52.6), version 4 60.3 (41.8 to 96.0), difference +23.1 (+1.4 to +69.0)
+ Gulf of Maine, version 4, right rule: version 3 26.9 (10.7 to 52.0), version 4 37.2 (14.3 to 90.9), difference +10.3 (-9.9 to +64.7)
+ Gulf of Maine, mended, old rule: version 3 37.2 (19.0 to 52.6), mended 60.3 (41.9 to 96.0), difference +23.1 (+1.4 to +69.0)
+ Gulf of Maine, mended, right rule: version 3 26.9 (10.7 to 52.0), mended 37.2 (14.3 to 90.9), difference +10.3 (-9.8 to +64.7)
+
+T-4607 DISTANCE, Blake, Savannah, Wilmington, places that voted
+ version 3, old rule: 66 of 161 whales; rank tie +0.68 (+0.39 to +0.87, 2,000 draws); within a factor of 1.5: assumed depth 43.9 (30.3 to 58.7), learned 74.2 (60.3 to 85.1), always 2.31 km 68.2 (50.0 to 81.4); learned less assumed +30.3 (+10.4 to +47.8), learned less always +6.1 (-5.9 to +21.4)
+ version 3, right rule: 73 of 161 whales; rank tie +0.62 (+0.33 to +0.82, 2,000 draws); within a factor of 1.5: assumed depth 43.8 (30.0 to 56.5), learned 68.5 (51.2 to 82.7), always 2.31 km 69.9 (51.2 to 84.7); learned less assumed +24.7 (+6.2 to +42.1), learned less always -1.4 (-13.8 to +11.8)
+ version 4, old rule: 89 of 161 whales; rank tie +0.71 (+0.47 to +0.84, 2,000 draws); within a factor of 1.5: assumed depth 42.7 (28.4 to 55.7), learned 69.7 (55.4 to 80.6), always 2.31 km 68.5 (52.4 to 81.0); learned less assumed +27.0 (+10.7 to +42.4), learned less always +1.1 (-13.8 to +17.3)
+ version 4, right rule: 97 of 161 whales; rank tie +0.71 (+0.48 to +0.85, 2,000 draws); within a factor of 1.5: assumed depth 40.2 (24.7 to 53.0), learned 69.1 (54.3 to 81.1), always 2.31 km 68.0 (52.7 to 80.4); learned less assumed +28.9 (+14.4 to +44.2), learned less always +1.0 (-13.3 to +16.2)
+ mended, old rule: 94 of 161 whales; rank tie +0.74 (+0.51 to +0.86, 2,000 draws); within a factor of 1.5: assumed depth 41.5 (27.6 to 53.9), learned 71.3 (58.2 to 81.9), always 2.31 km 66.0 (50.0 to 79.0); learned less assumed +29.8 (+14.1 to +45.5), learned less always +5.3 (-10.3 to +22.7)
+ mended, right rule: 102 of 161 whales; rank tie +0.74 (+0.51 to +0.87, 2,000 draws); within a factor of 1.5: assumed depth 39.2 (24.5 to 51.7), learned 70.6 (56.8 to 82.3), always 2.31 km 65.7 (50.6 to 78.4); learned less assumed +31.4 (+17.2 to +47.0), learned less always +4.9 (-9.6 to +20.9)
+
+T-4255, version 3 of that day, both looks; old rule beside the published table, minutes that differ: 3
+ in 10 of 2187 minutes no straight line, whatever its slope up to 2 ms a second, comes within 4 ms of more than half of the echoes; found there: old rule 0, right rule 0
+ whale-minutes found: old rule 790 of 2187 = 36.1 of 100 (32.3 to 40.1), 123 recordings, 94 days | right rule 865 of 2187 = 39.6 of 100 (35.7 to 43.5), 123 recordings, 94 days
+ 40 ms up: old rule 68 of 2187 = 3.1 of 100 (2.1 to 4.1), 123 recordings, 94 days | right rule 56 of 2187 = 2.6 of 100 (1.6 to 3.5), 123 recordings, 94 days
+ 40 ms down: old rule 27 of 2187 = 1.2 of 100 (0.6 to 1.9), 123 recordings, 94 days | right rule 16 of 2187 = 0.7 of 100 (0.3 to 1.2), 123 recordings, 94 days
+ of all 2384 minutes, those with an early echo as missed: right rule 865 = 36.3 of 100
+ 1 to 1 whales at once: old rule 271 of 664 = 40.8 of 100 (33.7 to 48.1), 103 recordings, 85 days | right rule 292 of 664 = 44.0 of 100 (36.4 to 51.8), 103 recordings, 85 days
+ 2 to 3 whales at once: old rule 280 of 843 = 33.2 of 100 (28.2 to 37.8), 63 recordings, 51 days | right rule 307 of 843 = 36.4 of 100 (31.6 to 40.8), 63 recordings, 51 days
+ 4 to 6 whales at once: old rule 210 of 587 = 35.8 of 100 (29.5 to 40.9), 21 recordings, 16 days | right rule 237 of 587 = 40.4 of 100 (34.3 to 45.1), 21 recordings, 16 days
+ 7 to 99 whales at once: old rule 29 of 93 = 31.2 of 100 (28.6 to 31.4), 2 recordings, 2 days | right rule 29 of 93 = 31.2 of 100 (14.3 to 32.6), 2 recordings, 2 days
+ 26 to 50 ms: old rule 72 of 310 = 23.2 of 100 (12.1 to 34.3), 55 recordings, 43 days | right rule 76 of 310 = 24.5 of 100 (13.0 to 36.2), 55 recordings, 43 days
+ 50 to 100 ms: old rule 208 of 619 = 33.6 of 100 (26.8 to 40.8), 80 recordings, 66 days | right rule 214 of 619 = 34.6 of 100 (27.7 to 41.7), 80 recordings, 66 days
+ 100 to 200 ms: old rule 259 of 696 = 37.2 of 100 (30.3 to 44.1), 70 recordings, 54 days | right rule 279 of 696 = 40.1 of 100 (33.5 to 46.6), 70 recordings, 54 days
+ 200 to 900 ms: old rule 251 of 560 = 44.8 of 100 (40.0 to 51.1), 37 recordings, 33 days | right rule 296 of 560 = 52.9 of 100 (47.0 to 60.8), 37 recordings, 33 days
+ 8 to 14 clicks: old rule 64 of 309 = 20.7 of 100 (14.8 to 27.2), 98 recordings, 77 days | right rule 84 of 309 = 27.2 of 100 (20.2 to 34.9), 98 recordings, 77 days
+ 15 to 29 clicks: old rule 167 of 637 = 26.2 of 100 (21.4 to 31.5), 112 recordings, 87 days | right rule 195 of 637 = 30.6 of 100 (25.2 to 36.7), 112 recordings, 87 days
+ 30 to 59 clicks: old rule 321 of 746 = 43.0 of 100 (38.3 to 47.9), 97 recordings, 75 days | right rule 323 of 746 = 43.3 of 100 (38.5 to 48.2), 97 recordings, 75 days
+ 60 to 998 clicks: old rule 238 of 495 = 48.1 of 100 (41.8 to 53.9), 62 recordings, 48 days | right rule 263 of 495 = 53.1 of 100 (46.1 to 59.5), 62 recordings, 48 days
+ BLE: old rule 515 of 1402 = 36.7 of 100 (32.3 to 41.1), 60 recordings, 40 days | right rule 553 of 1402 = 39.4 of 100 (34.7 to 44.0), 60 recordings, 40 days
+ CHB: old rule 21 of 70 = 30.0 of 100 (21.1 to 100.0), 4 recordings, 3 days | right rule 28 of 70 = 40.0 of 100 (35.1 to 80.0), 4 recordings, 3 days
+ HAT: old rule 16 of 27 = 59.3 of 100 (0.0 to 100.0), 3 recordings, 3 days | right rule 16 of 27 = 59.3 of 100 (0.0 to 100.0), 3 recordings, 3 days
+ JAX: old rule 7 of 25 = 28.0 of 100 (23.8 to 50.0), 3 recordings, 2 days | right rule 8 of 25 = 32.0 of 100 (28.6 to 50.0), 3 recordings, 2 days
+ SAV: old rule 83 of 245 = 33.9 of 100 (22.4 to 44.4), 22 recordings, 18 days | right rule 98 of 245 = 40.0 of 100 (26.1 to 52.7), 22 recordings, 18 days
+ VAC: old rule 78 of 131 = 59.5 of 100 (46.3 to 71.7), 15 recordings, 15 days | right rule 75 of 131 = 57.3 of 100 (41.5 to 71.2), 15 recordings, 15 days
+ WIL: old rule 70 of 287 = 24.4 of 100 (15.5 to 38.0), 16 recordings, 13 days | right rule 87 of 287 = 30.3 of 100 (20.7 to 43.7), 16 recordings, 13 days
+
+T-4255 DISTANCE with help
+ old rule, all: 155 whales, tie +0.67 (+0.50 to +0.78), middle of one over four 1.00 (0.83 to 1.24), within a factor of 1.5: 89, always 2.31 km: 103
+ old rule, one says up to 3 km: 85 whales, tie +0.72 (+0.45 to +0.86), middle of one over four 0.78 (0.70 to 0.86), within a factor of 1.5: 58, always 2.31 km: 56
+ old rule, one says beyond 3 km: 70 whales, tie +0.23 (-0.05 to +0.52), middle of one over four 1.47 (1.27 to 2.00), within a factor of 1.5: 31, always 2.31 km: 47
+ right rule, all: 167 whales, tie +0.67 (+0.49 to +0.78), middle of one over four 0.99 (0.84 to 1.23), within a factor of 1.5: 98, always 2.31 km: 108
+ right rule, one says up to 3 km: 94 whales, tie +0.71 (+0.46 to +0.86), middle of one over four 0.80 (0.71 to 0.93), within a factor of 1.5: 64, always 2.31 km: 61
+ right rule, one says beyond 3 km: 73 whales, tie +0.20 (-0.05 to +0.49), middle of one over four 1.39 (1.25 to 1.98), within a factor of 1.5: 34, always 2.31 km: 47
+
+T-4255 WITHOUT HELP: is the strongest line that of the right whale? The distances do not hang on this rule and stay
+ minutes with one whale: 328, a line in 248, the right whale: old rule 130 = 52.4, right rule 146 = 58.9 of 100 lines, 44.5 of 100 minutes
+ minutes with one whale or more: 727, a line in 606, the right whale: old rule 255 = 42.1, right rule 277 = 45.7 of 100 lines, 38.1 of 100 minutes

@@ -1,0 +1,20 @@
+published: 9R 10 codas, 2 of them on sw103
+  rare kinds pooled over all days: phase known +0.068 [-0.017, +0.152]
+  rare kinds pooled over the training days: phase unknown +0.161 [+0.075, +0.248], phase known +0.056 [-0.036, +0.147], 9/11 days; the rule of the plan: NO ANSWER
+  phase known, by day, all days/training days: sw061 +0.026/+0.042 sw078 +0.066/+0.066 sw085 +0.056/+0.053 sw090 +0.005/+0.005 sw091 -0.013/-0.013 sw100 +0.019/+0.019 sw103 +0.028/-0.116 sw106 +0.434/+0.434 sw114 +0.014/+0.014 sw119 +0.012/+0.012 sw133 +0.097/+0.097
+without the changed rows: 9R 10 codas, 2 of them on sw103
+  rare kinds pooled over all days: phase known +0.064 [-0.029, +0.157]
+  rare kinds pooled over the training days: phase unknown +0.113 [+0.003, +0.224], phase known +0.058 [-0.044, +0.160], 9/11 days; the rule of the plan: NO ANSWER
+  phase known, by day, all days/training days: sw061 +0.037/+0.048 sw078 +0.041/+0.121 sw085 +0.058/+0.059 sw090 +0.005/+0.005 sw091 -0.025/-0.025 sw100 +0.019/+0.019 sw103 +0.021/-0.136 sw106 +0.474/+0.474 sw114 +0.002/+0.002 sw119 +0.010/+0.010 sw133 +0.060/+0.060
+clicks: 9R 11 codas, 3 of them on sw103
+  rare kinds pooled over all days: phase known +0.139 [-0.040, +0.317]
+  rare kinds pooled over the training days: phase unknown +0.142 [+0.029, +0.256], phase known +0.055 [-0.048, +0.159], 9/11 days; the rule of the plan: NO ANSWER
+  phase known, by day, all days/training days: sw061 +0.039/+0.055 sw078 +0.066/+0.065 sw085 +0.029/+0.026 sw090 +0.007/+0.007 sw091 -0.021/-0.021 sw100 +0.020/+0.020 sw103 +0.813/-0.116 sw106 +0.496/+0.496 sw114 +0.008/+0.008 sw119 +0.011/+0.011 sw133 +0.061/+0.061
+both: 9R 11 codas, 3 of them on sw103
+  rare kinds pooled over all days: phase known +0.133 [-0.021, +0.287]
+  rare kinds pooled over the training days: phase unknown +0.138 [+0.021, +0.254], phase known +0.074 [-0.033, +0.182], 9/11 days; the rule of the plan: NO ANSWER
+  phase known, by day, all days/training days: sw061 +0.047/+0.108 sw078 +0.117/+0.197 sw085 +0.049/+0.049 sw090 +0.008/+0.008 sw091 -0.021/-0.021 sw100 +0.020/+0.020 sw103 +0.673/-0.114 sw106 +0.495/+0.495 sw114 +0.006/+0.006 sw119 +0.012/+0.012 sw133 +0.060/+0.060
+both but line 3137: 9R 10 codas, 2 of them on sw103
+  rare kinds pooled over all days: phase known +0.067 [-0.014, +0.147]
+  rare kinds pooled over the training days: phase unknown +0.126 [+0.031, +0.220], phase known +0.067 [-0.026, +0.160], 9/11 days; the rule of the plan: NO ANSWER
+  phase known, by day, all days/training days: sw061 +0.047/+0.108 sw078 +0.117/+0.197 sw085 +0.049/+0.050 sw090 +0.008/+0.008 sw091 -0.021/-0.021 sw100 +0.020/+0.020 sw103 +0.028/-0.114 sw106 +0.411/+0.411 sw114 +0.006/+0.006 sw119 +0.012/+0.012 sw133 +0.060/+0.060

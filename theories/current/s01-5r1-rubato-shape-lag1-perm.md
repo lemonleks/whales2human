@@ -31,6 +31,8 @@ Strictly within `5R1` codas in `S01`, does final-to-opening ratio `ln(ICI4 / ICI
 
 **By the clock (added 29 December 2026, [#4716](https://github.com/DenisSergeevitch/whales2human/pull/4716)).** `S01` is not in time order. Its rows of 2005 to 2010 are sorted by number of clicks ([T-1459](../failed/session-trend.md)), those of 2014 to 2016 by whale inside a bout ([#4681](https://github.com/DenisSergeevitch/whales2human/pull/4681)). On 353 matched `5R1` calls of 2014 to 2016 (10 dates, one tag per date) the date-level score `P1` is **`0.321` by the clock of `S19A`** and `0.413` in list order. It stays above zero by the clock (exact sign flips, p = 0.0020). On 10 dates the difference between the two orders is less sure (p = 0.0605). We have no clock for the earlier years. `G2` was not repeated. [Check](../../experiments/s01-clock-neighbors/README.md)
 
+**Within the same wearer and minute (31 December 2026, [#5399](https://github.com/DenisSergeevitch/whales2human/pull/5399)).** The [local-control follow-up](../failed/wearer-5r1-shape.md) found a mean shape difference of 0.145371 for 93 adjacent wearer pairs and 0.140058 when ratios were reassigned within the same wearer's one-minute bout blocks. The improvement was −0.005313 (95% date interval −0.016861 to +0.003738), below the frozen +0.02 target. This estimates excess similarity over a local control on eight reused S19A dates.
+
 ## Reproduction
 
 ```bash

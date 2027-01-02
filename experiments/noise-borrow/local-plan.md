@@ -1,0 +1,42 @@
+# Can the frozen switch beat a constant fitted at 0.45?
+
+T-2648 · @ivanbaluta · 31 December 2026 · before training or testing
+
+[In #5335](https://github.com/ivanbaluta/whales2human/blob/7e670c7790af59133548bca6b1f6c9a1596bde52/theories/current/shift-transfer.md), the simplified switch reduced root mean squared error (RMSE) by 0.0242% at a shift of 0.45 relative to a constant fitted at 0.50. The full rule's gain was uncertain. This new test shares no histories or field encounters. We challenge the prediction that the simplified switch will still beat a constant trained at 0.45. A single better mean weight could instead explain away the previous advantage, as happened with [an earlier switch](../../theories/failed/tuned-weight.md).
+
+This tests synthetic background calibration for [click matching](../../discoveries/click-imprint.md). No recordings, callers, recipients, behaviors or translation milestones enter the study.
+
+## Rules and split
+
+Both rules weight the older 30 seconds by w and the recent 10 seconds by 1-w. The [simplified switch U](https://github.com/ivanbaluta/whales2human/blob/398cd438d4e4e29cfbc12f2bf00963e45a369d0d/theories/current/upper-only.md) uses 0.07806 when the current RMS gap is below 0.580 and 0.21013 at or above 0.580. Keep the [threshold](../../theories/current/gap-choice.md) and [weights](https://github.com/ivanbaluta/whales2human/blob/efc1ebbf0851b812c2f75738734304c3d0bb22da/theories/current/two-weights.md) frozen. The challenger C uses one weight for every eligible history, trained from scratch at the test shift. Neither rule sees future samples when choosing a weight at test time.
+
+- Train on 64 blocks of 327,680 new candidates, IDs 1876396096-1897367615. Use one continuation per eligible history as in [#5326](tuned-plan.md).
+- Record the fitted grid index in local-fit.txt in a separate commit before drawing any test history. Check it independently. A disagreement stops testing until resolved and documented.
+- Evaluate on 512 further blocks of 327,680, IDs 1897367616-2065139775. Use 64 independent continuations per eligible history as in [#5335](https://github.com/ivanbaluta/whales2human/blob/3d74acf4502fa36559b718dbddaeba0f9bd1d326/experiments/noise-borrow/transfer-plan.md). These reduce simulation error while keeping the prediction horizon at four seconds.
+
+At the #5335 yield, expect about 159,389 eligible training and 1,275,111 eligible test histories. Its [paired standard error](https://github.com/ivanbaluta/whales2human/blob/7e670c7790af59133548bca6b1f6c9a1596bde52/experiments/noise-borrow/transfer.txt) for U against the old constant was 0.000000366. If it carries over, a normal approximation gives about 80% power for a gain of 0.00000103 at the two-sided 5% level. A separate reader then used only the first 16 old #5335 blocks (40,098 eligible histories) to check the scale with a newly fitted constant. On these same pilot rows a weight near 0.147 gave a gain for U of about -0.000025 and a paired SD near 0.000685. That suggests a more conservative detectable difference of 0.00000170 (2.802 times the SD divided by the square root of the expected test count). The pilot favored the constant but fitted and scored on the same histories. It sets no weight or limit for this test.
+
+Keep the one-continuation training design for comparability with #5326. Inference is conditional on a single training set. The learned weight could change both the gain and its variance. No sample changes after scoring.
+
+## New noise and eligibility
+
+Use Python 3.12.10, NumPy 2.2.6, binary64 and one BLAS thread. Apply the 0.45 column of the [conditional generator](near.py) to 500 samples at 12.5 Hz on three independent stationary Gaussian axes, unit variance and lag-one correlation 0.5. For each block use independent NumPy default_rng (PCG64) streams [seed, first ID of block, 25] with standard normals in row-major order by ascending ID. Use one shift of RMS 0.45 across axes, s = (sqrt(3) times 0.45, 0, 0) by rotational symmetry.
+
+1. Using zero-based half-open slices, L takes mean(0:187) minus mean(375:437) and mean(188:375) minus mean(438:500). For R[i,j] = 0.5 to the power |i-j| use K = L R L-transpose and P = R L-transpose inverse(K). Draw Z of shape (2,3) per ID from seed 5135. Set D = lower Cholesky(K) times Z. Add s to each row of D for the angle test. Require their cosine clipped to [-1,1] strictly below 0.5.
+2. For angle survivors only draw u of shape (500,3) with seed 5290. Start X0[0] = u[0] then X0[i] = 0.5 X0[i-1] + sqrt(0.75) u[i]. Restore X = X0 + P (D - L X0) using unshifted D. Check L P = identity, (I - P L) R (I - P L)-transpose + P K P-transpose = R and L X = D within 1e-12.
+3. Add s to rows 0-374. A and B are per-axis means of those 375 shifted rows and the last 125 unchanged rows respectively. Divide sqrt(mean((A-B)^2)) across axes by the RMS of all 1,500 residuals around their segment means. Require [this current gap](rms.py) at least 0.475. Use unrounded values for all decisions. Both methods score every eligible history.
+4. For test IDs choose both weights before observing any continuation. From seed 5143 take an array of shape (1,50,3) for training or (64,50,3) for testing per eligible ID in order of continuation, time and axis. Restart each continuation from X[499] including the first fresh innovation in the same recursion. Use the identical samples across methods. Subtract w A + (1-w) B. Estimate lag-one correlation as twice the sum of adjacent products divided by the sum of squared endpoints over all axes and 49 pairs. Check against one minus the sum of squared adjacent differences over that denominator to 1e-12. Keep negative estimates. Stop on invalid shapes, nonfinite values, zero norms, nonpositive scale or energy, absolute correlation at least one or failed checks.
+
+## Fit and lock
+
+Use the [#5326 grid](tune.py) of 100,001 weights k/100000 for integers k from 0 through 100000. For each candidate sum the squared differences between estimated and true correlation 0.5 on the training histories. Select the smallest k attaining the minimum. Use ascending ID order, split into four contiguous parts with NumPy array_split, add the four loss curves in order and check the result against an independent numerical search. This defines a training optimum on the grid only.
+
+For speed subtract B from the continuation and let p, q be the arrays of adjacent endpoints. Let d = A - B, repeated for each pair. Subtracting w d from both endpoints leaves the sum of squared differences V unchanged. The denominator becomes E(w) = sum(p² + q²) - 2 w sum((p + q) d) + 98 w² sum over the three axes of d². The estimate is 1 - V/E(w). Check direct centering and estimates against this calculation at the chosen and switched weights to 1e-12. Report the winner on the grid, adjacent grid scores, the older constant and U on training for context. Training scores cannot determine the test verdict.
+
+## Test and decision
+
+For each history and each rule average the 64 squared errors first. Then take the root of the mean of those losses across histories. The single primary contrast is G = RMSE(C) minus RMSE(U). For rule j with mean squared error Mj, let Ij = (history loss - Mj)/(2 sqrt(Mj)). Use the sample standard deviation of IC - IU (ddof 1) divided by sqrt(number of eligible histories) as SE. Report G plus or minus 1.959963984540054 SE. A positive lower bound supports U. A negative upper bound favors C and rejects the prediction. Otherwise the result is unresolved. Require both groups and positive SE for a directional verdict.
+
+Report counts through both filters, RMSE overall and on each side of the cutoff, wins, ties and losses by history MSE, largest saving and largest cost for U (lowest ID on ties). Give the range and most influential first ID over 512 single-block omissions. Draw block indices with default_rng([5135,1897367616,90]).integers(512, size=(20000,512), dtype=int64). Recompute G with each draw's actual eligible count and show linear percentiles 2.5 and 97.5. Neither check changes the decision. The weight stays frozen throughout.
+
+Independently verify both samples, losses, intervals and resampling. Run `python3 -I experiments/noise-borrow/test_local.py`, then `python3 -I experiments/noise-borrow/local.py train` and `python3 -I experiments/noise-borrow/local.py test`. Either stage can append `--records PATH` to save ascending ID, gap, cosine and MSEs for C and U in that order. Publish SHA-256 for UTF-8, header, 15 decimals and LF including the final newline.

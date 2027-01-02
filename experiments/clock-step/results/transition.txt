@@ -1,0 +1,39 @@
+delete A15/B19 6 {'step': 6} strict 6
+delete A16/B21 6 {'ambiguous': 4, 'step': 2} strict 2
+drift A15/B19 6 {'drift': 6} strict 0
+drift A16/B21 6 {'drift': 6} strict 0
+fresh A15/B19 24 {'step': 24} strict 24
+fresh A16/B21 24 {'ambiguous': 22, 'step': 2} strict 0
+gap A15/B19 6 {'constant': 6} strict 0
+gap A16/B21 6 {'constant': 6} strict 0
+insert A15/B19 6 {'step': 6} strict 6
+insert A16/B21 6 {'ambiguous': 4, 'step': 2} strict 2
+loss A15/B19 24 {'step': 24} strict 24
+loss A16/B21 24 {'ambiguous': 22, 'step': 2} strict 0
+loss_only A15/B19 1 {'constant': 1} strict 0
+loss_only A16/B21 1 {'constant': 1} strict 0
+mute A15/B19 6 {'constant': 6} strict 0
+mute A16/B21 6 {'constant': 6} strict 0
+original A15/B19 1 {'constant': 1} strict 0
+original A16/B21 1 {'constant': 1} strict 0
+other all 62 {'insufficient': 62} strict 0
+pilot A15/B19 9 {'step': 9} strict 9
+pilot A16/B21 9 {'ambiguous': 6, 'step': 3} strict 3
+ramp A15/B19 4 {'ambiguous': 4} strict 0
+ramp A16/B21 4 {'ambiguous': 4} strict 0
+reversal all 64 {'insufficient': 64} strict 0
+step A15/B19 32 {'step': 25, 'ambiguous': 7} strict 24
+step A16/B21 32 {'ambiguous': 18, 'step': 14} strict 14
+transition_0 A15/B19 12 {'ambiguous': 3, 'step': 9} strict 9
+transition_0 A16/B21 12 {'ambiguous': 4, 'step': 8} strict 8
+transition_12 A15/B19 12 {'ambiguous': 12} strict 0
+transition_12 A16/B21 12 {'ambiguous': 11, 'insufficient': 1} strict 0
+transition_24 A15/B19 12 {'ambiguous': 12} strict 0
+transition_24 A16/B21 12 {'ambiguous': 12} strict 0
+transition_36 A15/B19 12 {'ambiguous': 11, 'insufficient': 1} strict 0
+transition_36 A16/B21 12 {'insufficient': 2, 'ambiguous': 10} strict 0
+review A15/B19 step 35 1200 interval_only 4
+review A16/B21 fresh 75 -900 interval_only 6
+review A16/B21 loss 75 -900 interval_only 7
+review A16/B21 fresh 75 -300 interval_only 4
+review A16/B21 loss 75 -300 interval_only 4

@@ -7,7 +7,7 @@
 - **A click twice, 53 rows.** A click is entered again less than 1 ms later. A coda of five clicks then stands there with six, or with twelve.
 - **Two or three codas in one row, 24 rows.** Another table of the same recordings lists them as separate codas, one after the other, by the same caller.
 
-One row has both. We repaired the rows and ran the published commands that can open this table again, as far as they run here. 2,611 programs opened it and came to an end, and 2,099 of them print something else.
+One row has both. We repaired the rows and ran the published commands that can open this table again, as far as they run here. 2,608 programs opened it and came to an end, and 2,115 of them print something else.
 
 This is the second version of the page. The first, of the same day, had 20 such words and 122 places. A second reading found 119 more places, three of them words ([what the first had missed](#what-was-run)). On 30 December one number changed, the p of T-314. @kotinder had found that our repair leaves [the columns that name other codas](#what-was-run) as they were.
 
@@ -99,18 +99,18 @@ Owners who counted their own studies again on the repaired tables:
 
 | Result | Picked by the plan | All |
 | --- | ---: | ---: |
-| **Another output** | 1,575 | 2,099 |
+| **Another output** | 1,590 | 2,115 |
 | The same output | 307 | 423 |
-| Stops on a repaired table | 58 | 89 |
-| Too slow here | 71 | 100 |
+| Stops on a repaired table | 41 | 70 |
+| Too slow here | 72 | 101 |
 | Runs, but does not open the table | 82 | 327 |
-| Does not run here: a file, a sound or a step by hand is missing | 254 | 984 |
+| Does not run here: a file, a sound or a step by hand is missing | 255 | 986 |
 | Needs the 417 MB click list of S429C or sound | 74 | 290 |
 | No command that starts it | 225 | 225 |
 | Not started, or only starts other programs | 13 | 34 |
 | Together | 2,659 | 4,571 |
 
-- **Past their own checks.** 385 programs stop on every repaired table at a check of their own. Nearly all of these ask for a number, a list of lines or a file of the published table. We ran the programs again without them. Such a run counts only if the program then still prints the published output on the published table. Some do not, because a check of theirs also sorts the rows, and they stand as `stops`. [role-envelope](../role-envelope/check.py) skips a call with a gap of zero in that way. For the pages of [id-rolecert](../id-rolecert/README.md), which build on it, we left out only the checks of counts and of the table's checksum. The published table then gives the published numbers.
+- **Past their own checks.** 400 programs stop on every repaired table at a check of their own. Nearly all of these ask for a number, a list of lines or a file of the published table. We ran the programs again without them. For 101 commands we had no such run on file and made it on 1 January ([below](#use-it)). Such a run counts only if the program then still prints the published output on the published table. Some do not, because a check of theirs also sorts the rows, and they stand as `stops`. [role-envelope](../role-envelope/check.py) skips a call with a gap of zero in that way. For the pages of [id-rolecert](../id-rolecert/README.md), which build on it, we left out only the checks of counts and of the table's checksum. The published table then gives the published numbers.
 - **Some checks are right to stop.** [tempo_window.py](../tempo_window.py) and [benchmark.py](../prefix-order/benchmark.py) ask for a known type in every row, and line 396 has none until its three codas are cut apart. [partner_bits_marks.py](../partner_bits_marks.py), [id_sourceconflict.py](../id_sourceconflict.py), [splice-slot_check.py](../splice-slot_check.py) and [analyze.py](../prefix-order/analyze.py) compare S19A with a table that keeps its doubled clicks.
 - **How the outputs were read.** The runner marks an output in which a word, a p or a sign moved. We read all of these beside their pages, and 240 random ones of the rest. None of the 240 hid a changed word. But no mark had pointed to T-1268. So we also read every line in which a word of verdict changed, and searched all outputs five more times for what the marks cannot see: tails given as counts, ratios around 1, numbers written as words, every sentence before the first section of a page, and small counts in titles and first lines. The last search still found two places, sorting the checks one.
 - **What this reading had missed.** It had set 4,264 changed lines aside because their number did not stand on the page. Often it did, with fewer digits. And where the words of a line had changed, two lines no longer stood side by side and nobody saw them. On 29 December we searched the pages for all of these again, and read every place where a sign, a p or a range could turn. 80 of the 119 added places come from there, 22 from programs that had been missing on our list, had stopped or "did not run here", six from programs that write their results into a file and print none, and eleven from programs that read an older file with `git show`. They had stopped, because our copies of the repository had no history. So we do not claim that this list is complete either.
@@ -147,9 +147,38 @@ python3 experiments/s19a-rows/replay.py ORIGINALS WORK --lot 40 --seed 1
 
 The second line draws 40 of the 2,755 commands and compares each result with the list. The first two such draws, 80 commands, found three wrong words in our list. So on the evening of 29 December we ran 390 commands again, each in a clean folder. 47 had a wrong word and have the right one now. The faults were ours. Our copies of the runner had credited a command with files that they had only put back after the command before ([#5108](https://github.com/DenisSergeevitch/whales2human/pull/5108) mends the same in the shared runner), and had counted the name of the input folder, which one program prints. Some runs came from before the small letter was mended. 13 commands named a wrong folder. Programs that read an older file with `git show` had stopped, because our copies had no history. And of the commands that we had started by hand we had compared only what is printed. 14 programs write their results into a file and print none, so they had stood under "the same output". Six of the listed places come from them. 19 others had stood there although they stop here on every table, because a sound or a file is missing. Six commands are gone from the list, because they need a folder or a step that only we had, or write among their inputs. Two more draws then gave the word of the list for all 80 commands. The last 8 wrong folders came to light after them, in the record of the files that each command had opened and in more clean runs. A draw from the finished list (seed 889, taken because it is short) gave its word for 39 of 40 commands. The other one, [view-history](../view-history/run.py), had stopped, because `replay.py` did not bring a file that one older program reads beside another. It does now, and the command gives its word. All 29 commands that are handed an older file have run since, each from an empty store of such files.
 
+**1 January 2027: 12 programs run again, and a run that failed is no longer compared.** On 31 December the shared runner closed the home of the reader on a Mac ([#4618](https://github.com/DenisSergeevitch/whales2human/pull/4618)), and with it the git folder of a checkout that lies there. 12 programs of the list cannot do without an older file that they read with git. Inside `replay.py` they then broke off, on the published table and on the repaired ones alike, and it called that `same`, with the error beside it. They read the file again now, from a copy of the history in WORK ([how](../../tools/rerun.md#how-it-works)), and each gives the words of the list. The list itself was made before that day.
+
+`replay.py` now gives a word only where the published table gives something to compare with. There the command has to end with exit code 0, and so does every earlier command that it needs. For a star the run without its own checks has to give some text, and the published output too, in print and in files. Where two outputs differ, a second run on the published table shows what changes by itself, such as a running time. That does not count. But the second run has to end as well as the first, and for the word `same` a line has to be the same in both. What could not be compared stands beside the word. The word `same` also needs that the command, or an earlier one that it needs, opened a repaired file in that run, since a program can keep what it read before. Otherwise it says why the command does not run here or is not compared, and its last line keeps these results apart from those that it gives again. If an earlier command fails on a repaired table only, the word is `stops`. Before, `replay.py` looked for an error text of Python, and a program that gives up with `sys.exit("missing input")` leaves none. If a program printed something else without its checks, it only said so and gave a word all the same. No command of the list ends with another code on purpose. Should one be added, its code goes into `INTENDED` in the program. [test_replay.py](test_replay.py) tries this on made-up programs, one for each way to fail.
+
+**The list, corrected on the same day.** We asked the same of the list itself.
+
+- *Did the run on the published table work?* In two commands it had not.
+- *Does a program with a star give the published output without its checks?* 627 of the 629 commands do.
+- *Does a program with a star stop at its own checks?* For 579 of 1,340 stars, most of them on the table without the changed rows, we had only the run without the checks on file. They have run with them now, but for 1452, which needs 2 GB for it, and 2566, which stops there because an earlier command does. 90 stars of 73 rows are not needed: the program ends there by itself, with the same word.
+- *Had we tried every `stops` without the checks?* Not as far as our files show, although this page said so. Of 329 rows with a plain `stops` 101 have no such run on file. They have run now. 43 of them give a result, and so do 10 whose run we had made and not entered. The others stop without their checks too, are too slow then, or give another output on the published table.
+
+So 145 rows had a fault of ours and are right now. No place in [sentences.csv](sentences.csv) reads differently for it. **We have not yet read beside their pages what all the programs of the first line below print.**
+
+| Rows | What was wrong | Now |
+| --- | --- | --- |
+| 26, 196, 261, 263, 284, 285, 320, 323, 324, 325, 326, 476, 840, 841, 844, 849, 850, 851, 852, 857, 864, 869, 887, 1200, 1242, 1243, 1251, 1252, 1280, 1648, 1689, 1863, 1868, 2089, 2090, 2092, 2094, 2095, 2097, 2098, 2100, 2192, 2196, 2221, 2349, 2385, 2391, 2419, 2434, 2458, 2560, 2604, 2609 | They stood as `stops`, and without its checks the program gives a result | `other*` in 48 and `same*` in 5 |
+| 272, 608 | They stood as `stops`, and without its checks the program is too slow here | `slow*` |
+| 381, 385 | They stood as `stops`, and the program ends on every table | `same` |
+| 763, 2382, 2703 | They stood as `stops` and had never started without their checks. `replay.py` took the `sys.exit(main())` at the end of a program, which starts it, for one of its checks | `same*`: on every table they find again what they print on the published one |
+| 1386, 2321 | Their run on the published table had failed. 1386 prints its results and then misses the sound files of S07, and 2321 stops at a check of its own before it prints anything | No word. Both programs count as not running here |
+| 68, 658, 2566 | They had a word for a table on which an earlier command that they need fails | `stops` there |
+| 20, 35, 157, 158, 159, 160, 202, 203, 204, 206, 213, 243, 358, 359, 360, 539, 611, 627, 629, 658, 666, 767, 768, 811, 837, 1015, 1017, 1018, 1164, 1165, 1372, 1545, 1634, 1697, 1709, 1710, 1713, 1714, 1717, 1721, 1722, 1723, 1724, 1725, 1726, 1729, 1732, 1733, 1735, 1743, 1746, 1747, 1748, 1749, 1753, 1754, 1758, 1782, 1818, 1840, 2163, 2175, 2233, 2299, 2356, 2517, 2518, 2523, 2524, 2602, 2651, 2652, 2703 | They had a star on a table where their own checks do not stop them | The same word without the star |
+| 134, 136, 1881, 2385, 2387, 2388, 2392, 2393 | `needs` lacked an earlier command, or named two in the wrong order | `needs` is right |
+| 480, 1229 | 480 had lost the quotes around `'one tag'`, and 1229 wrote among its inputs | The argument is right, the words stay |
+
+1833 ([quiet.py](../quiet-support/quiet.py)) wants an earlier version of [inputs.sha256](../inputs.sha256) and stops on `main` by now. Its words come from our run in December.
+
 ## Limits
 
 - **The same output does not show that a study is right,** and a changed word does not show that a whale did anything.
+- `replay.py` knows a failed run by its exit code. A program that misses an input, says so and still ends with exit code 0 looks like a good one.
+- `same*` says little about a program that does nothing but check. Without its checks it prints its last line on any table.
 - Programs that came to `main` after `c311eadb09` of 28 December are not covered. 86 that name the table had come by `49bf75c2db` of 29 December.
 - **Not run:** what the last rows of the table above name. Among them are programs that start more processes at once than we could give them, such as nine parts of [coda-in-progress](../coda-in-progress/README.md), and some whose pages name an input in words of their own. A result that rests on one of these has not been checked.
 - A click [marked for two whales](../../theories/current/second-voice.md) (T-2524) is another fault, and this repair leaves it.

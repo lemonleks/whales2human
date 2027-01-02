@@ -3,6 +3,7 @@
     python3 -I tools/test_audio_overlap.py
 """
 import contextlib
+from fractions import Fraction
 import io
 import sys
 import tempfile
@@ -38,6 +39,52 @@ class Overlap(unittest.TestCase):
         self.assertEqual((code, err), (0, ""))
         return out
 
+    def test_exact_grid_across_the_epoch_and_zone_changes(self):
+        # The integer-ratio oracle shares no decimal parsing or datetime arithmetic.
+        cases = [
+            (0, "1970-01-01T00:00:00", "Z"),
+            (-1, "1969-12-31T23:59:59", "+00:00"),
+            (0, "1970-01-01T05:30:00", "+05:30"),
+            (-1, "1969-12-31T19:59:59", "-04:00"),
+        ]
+        for sec, clock, zone in cases:
+            for fraction in [*range(200), *range(9999800, 10000000)]:
+                units = sec * 10000000 + fraction
+                expected = round(Fraction(units, 10))
+                stamp = f"{clock}.{fraction:07d}{zone}"
+                decimal = ("-" if units < 0 else "") + f"{abs(units) // 10000000}.{abs(units) % 10000000:07d}"
+                self.assertEqual(ao.ticks(stamp, "ISO"), expected)
+                self.assertEqual(ao.ticks(decimal, "decimal"), expected)
+
+    def test_invalid_zone_fields_cannot_move_a_boundary(self):
+        for suffix in ("", ".0", ".0000009"):
+            stamp = "1970-01-01T00:00:00" + suffix
+            for sign in ("+", "-"):
+                for bad in ("00:60", "00:00:60", "0061", "000099", "24:00"):
+                    with self.subTest(stamp=stamp, offset=sign + bad), self.assertRaises(ao.Fault):
+                        ao.ticks(stamp + sign + bad, "offset")
+                expected = (1 if sign == "-" else -1) * 3599 * ao.TICKS
+                self.assertEqual(ao.ticks(stamp + sign + "00:59:59", "offset"),
+                                 expected + int(suffix == ".0000009"))
+
+    def test_clock_error_is_a_duration_before_rounding(self):
+        for value in ("-0.0000001", "-0.0000005", "-1", "NaN", "Infinity",
+                      "1970-01-01T00:00:01Z", "one"):
+            for side in ("used", "windows"):
+                u = value if side == "used" else ""
+                w = value if side == "windows" else ""
+                code, out, err = self.run_it(
+                    [f"A,0,1,search,read,,x,{u}"], [f"A,1,2,X,d,b,target,{w}"],
+                    head=USED + ",clock_s", whead=WINDOWS + ",clock_s")
+                self.assertNotEqual(code, 0)
+                self.assertIn(f"{side}.csv line 2: clock_s", err)
+                self.assertEqual(out, "")
+        for value, uncertain in (("", False), ("0", False), ("-0", False),
+                                 ("5e-7", False), ("0.00000051", True)):
+            output = self.text([f"A,0,1,search,read,,x,{value}"],
+                               ["A,1,2,X,d,b,target"], "--all", head=USED + ",clock_s")
+            self.assertEqual("clock or name decides" in output, uncertain)
+
     def test_a_short_look_inside_the_target(self):
         out = self.text([f"A,{DAY}15:20:09.058Z,{DAY}15:21:09.058Z,search,planned,,x"],
                         [f"A,{DAY}15:16:36.807Z,{DAY}15:21:36.807Z,6,2018-06-04,B+1,target"])
@@ -63,8 +110,28 @@ class Overlap(unittest.TestCase):
         self.assertIn("used 0.000 of 200.000 s", out)
         self.assertIn("target: 0 encounters on 0 dates", out)
 
+        # A microsecond is invisible in a duration printed to three decimal places.
+        # Check the selection itself for all four pairs of end and start formats.
+        for digits, expected in (("0000004", 0), ("0000009", 1), ("9999999", 1000000), ("000001", 1)):
+            times = ("0." + digits, "1970-01-01T00:00:00." + digits + "Z")
+            for end in times:
+                self.assertEqual(ao.ticks(end, "test"), expected, end)
+                for start in times:
+                    with self.subTest(end=end, start=start):
+                        out = self.text([f"A,-1,{end},search,read,,x"], [f"A,{start},2,1,d,b,target"],
+                                        "--exclude", "target:search")
+                        self.assertIn("without target:search: 1 encounters on 1 dates, 0 encounters go", out)
+
     def test_thirds_of_a_second_do_not_add_up_to_an_overlap(self):
         self.assertIn("used 0.000 of 0.200 s", self.text(["A,0.1,0.3,search,read,,x"], ["A,0.3,0.5,1,d,b,target"], "--all"))
+
+        # Check ties, a carry and a long decimal just past a tie, also before the epoch.
+        for digits, ticks in (("0000005", 0), ("0000015", 2), ("0000025", 2), ("9999995", 1000000),
+                              ("00000050000000000000000000000000000001", 1)):
+            for form in ("0." + digits, "1970-01-01T01:00:00." + digits + "+01:00"):
+                self.assertEqual(ao.ticks(form, "test"), ticks, form)
+            before = "1969-12-31T23:59:59." + digits + "Z"
+            self.assertEqual(ao.ticks(before, "test"), ticks - 1000000, before)
 
     def test_an_encounter_counts_once(self):
         out = self.text(["A,0,9999,search,read,,x"], [f"A,{i * 600},{i * 600 + 300},{e},{d},B{i},{r}" for e, d in (("1", "d1"), ("2", "d1"))
@@ -122,6 +189,11 @@ class Overlap(unittest.TestCase):
             code, out, err = self.run_it(used, windows)
             self.assertEqual((code, out), (2, ""), word)
             self.assertIn(word, err)
+        for bad in ("NaN", "bad", DAY + "10:00:00.0000009", DAY + "10:00:00.2+01:00:00.1",
+                    DAY + "10:00.2Z", DAY + "10:00:00.0xZ"):
+            code, out, err = self.run_it(good_u + [f"A,{bad},2000000000,search,read,,x"], good_w)
+            self.assertEqual((code, out), (2, ""), bad)
+            self.assertIn("used.csv line 3:", err)
         self.assertIn("no column stream", self.run_it(good_u, good_w, head="recording," + USED[7:])[2])
         self.assertIn("write role:purpose", self.run_it(good_u, good_w, "--exclude", "target")[2])
         self.assertEqual(ao.main([str(self.dir / "used.csv"), str(self.dir / "absent.csv")]), 2)

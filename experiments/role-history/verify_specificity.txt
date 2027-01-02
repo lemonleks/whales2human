@@ -1,0 +1,3 @@
+123 line pairs, 246 exact mask checks, 492 log ratios, common 0
+a [('multiple', 42), ('unchanged one bin', 34)]
+b [('multiple', 12), ('unchanged one bin', 10)]

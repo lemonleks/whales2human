@@ -1,0 +1,11 @@
+direct recount of 3000 primary series passed
+planned 1000 clean/placed/relocated >= observed [63, 51, 51]
+fractions [0.063, 0.051, 0.051] binomial MC SE [0.0076832, 0.0069569, 0.0069569]
+paired delta p05/p50/p95 [-0.0124102, 0.0002181, 0.0151383]
+placement-minus-clean median -0.0019794
+of 1 consecutive 1000-trial batches, rate >= .05 and median delta > 0 1
+extra 20000 clean/placed/relocated >= observed [1227, 977, 896]
+fractions [0.06135, 0.04885, 0.0448] binomial MC SE [0.0016969, 0.0015242, 0.0014628]
+paired delta p05/p50/p95 [-0.0126432, 0.0001522, 0.0141295]
+placement-minus-clean median -0.002171
+of 20 consecutive 1000-trial batches, rate >= .05 and median delta > 0 10

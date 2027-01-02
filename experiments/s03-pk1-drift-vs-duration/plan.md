@@ -1,0 +1,23 @@
+    # Frozen Plan: Within-date coda duration vs. first-peak click-to-click difference (meandiff_pk1) in S03
+
+    - **Dataset (reused):** `S03` (`s03_galapagos_2023.csv` / `codasp.galapagos.20260423.csv`, SHA-256 `7836c5e6c051927f2f4ead31414ad3250603664ceaadcb43edde3c5aa34c638d`, 687 codas across 23 dates in 2023; Gašper Beguš, OSF `xbaur`). No separate dataset license was apparent in the project metadata; local analysis only.
+    - **Earlier looks on `S03`:** T-201, T-229, T-560, T-2462, T-2466, T-2489, T-2631, T-4104, T-4106–T-4109. Any positive result is strictly **exploratory on reused data** (not a confirmation).
+    - **Stage & scope:** Stage 2 (within-call spectral/timing structure); zero listener, recipient, or next-move forecast claim.
+    - **Question:** Within each 2023 Galápagos recording date in reused `S03`, does coda duration (`codadur`) predict within-coda first-peak step difference (`meandiff_pk1`)?
+    - **Closest prior result & distinction:** Closest prior results are `T-2466` and `T-4104`, `T-4106`–`T-4109`. Here we test a distinct spectral-drift / formant-spacing / edge-ICI coupling on the same 23 `S03` dates.
+    - **Strongest competing explanation:** Longer codas spanning more head rotation or off-axis beam shift across clicks.
+    - **Unit of comparison & inclusion rule:** Recording date (`date`); a date qualifies if it has `>= 6` codas with finite positive `codadur` and finite `meandiff_pk1`.
+    - **Statistic:** Within-date tie-averaged Spearman `rho(codadur, meandiff_pk1)`.
+    - **Pre-registered specifications (`P1` and `G1`–`G4`):**
+    - **`P1`**: All codas with finite `codadur > 0` and `meandiff_pk1` (`>= 6` codas/date).
+- **`G1`**: Restricted to `mismatchN == 0`.
+- **`G2`**: Restricted to `nClicks >= 5`.
+- **`G3`**: Restricted to `autovbycoda == 'a'`.
+- **`G4`**: Restricted to `autovbycoda == 'i'`.
+    - **Exact statistical inference (all specifications):**
+      - Sort qualifying dates lexicographically; compute per-date statistic `x_1, ..., x_U`.
+      - Summary statistic: `mean_stat = mean(x)`.
+      - Two-sided sign-flip permutation test: `N_PERM = 10000` random sign vectors in `{-1, +1}^U`, `p_val = (1 + count(|mean(sign * x)| >= |mean_stat| - 1e-15)) / (N_PERM + 1)`.
+      - 95% CI: `N_BOOT = 5000` percentile bootstrap draws over the `U` dates (`[2.5, 97.5]`).
+      - RNG seed scheme: `numpy.random.default_rng(SEED + idx * 100)` with `SEED = 202612381` and `idx = 0..4` for `P1..G4`.
+      - Abstain / fail rule: fails (`NOT_SUPPORTED`) if any of `P1..G4` has `U < 6`, `p_val >= 0.01`, or opposite sign to `P1`; otherwise `EXPLORATORY_SIGNAL`.

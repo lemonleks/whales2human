@@ -1,0 +1,5 @@
+unit components largest both-exports multiple-tags supported-by-either
+onset 3672 6 3631 0 3358
+event 3233 10 3195 427 2927
+event rows per component [(1, 38), (2, 2645), (4, 520), (6, 5), (7, 1), (8, 23), (10, 1)]
+scene 173 1684 173 38 167

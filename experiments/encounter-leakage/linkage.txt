@@ -1,0 +1,5 @@
+case n dates natural-file event block matched-file event block matched-event-minus-file
+onset-0.005 2983 13 0.002954324 0.072280881 0.084417918 0.009078110 0.072416700 0.084417918 0.063338590
+components 3411 queries whose nearest reference is linked 2939
+onset-0.500 2551 13 0.002803521 0.073988841 0.085506212 0.009004265 0.073995579 0.085506212 0.064991314
+components 2788 queries whose nearest reference is linked 2549

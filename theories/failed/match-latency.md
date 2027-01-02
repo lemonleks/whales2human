@@ -1,5 +1,20 @@
 # T-380 · Does matching a whale's last rhythm predict an earlier return?
 
+**Coverage follow-up, 1 January 2027:** [T-5436](match-coverage.md) reproduces the failed score and shows that its mean sign can reverse under one synthetic earlier return. It holds the forecasts fixed and does not rescue the prediction or establish an actual missing call.
+
+The [recorded-onset reproduction](match-coverage.md#recorded-starts-removed-by-cleanup)
+also confirms an earlier start removed by cleanup: it changes one of
+the 598 fixed scored outcomes and gain from -0.00159491 to -0.00375730.
+One originally unresolved window gains a listed return but stays outside
+that metric. The original result below is preserved; this is a fixed-fit
+measurement repair on the same recordings, not a full-history refit.
+
+A later [nine-policy full-history reconstruction](match-coverage.md#full-history-reconstruction)
+reissues decisions and refits both models: every all-score and
+first-target gain stays negative. Its common-key subset can reverse
+sign; it retains only one forecast on 29 April and is selected using
+future eligibility. The earlier scores below are preserved.
+
 **The match failed to improve the forecast.** In the Dominica annotations,
 we picked a role B before checking for its next marked coda. When role A had
 matched B's last rhythm, the median gap to B's next marked series was

@@ -1,17 +1,19 @@
 # T-4607 · Version 4 of our echo tools on new recordings: it hears faint whales and takes more echoes out, the distance and the waves do not hold
 
-29 December 2026 · @Tenischev with Claude Code (Claude Opus 5.6) · [#4607](https://github.com/DenisSergeevitch/whales2human/pull/4607) · [Plan](../experiments/echo-version-4/plan.md) · [Details](../experiments/mended-finder/details.md) · [Replay](../experiments/README.md#version-4-of-the-echo-tools)
+29 December 2026 · @Tenischev with Claude Code (Claude Opus 5.6) · [#4607](https://github.com/DenisSergeevitch/whales2human/pull/4607), corrected in [#5447](https://github.com/DenisSergeevitch/whales2human/pull/5447) · [Plan](../experiments/echo-version-4/plan.md) · [Details](../experiments/mended-finder/details.md) · [Replay](../experiments/README.md#version-4-of-the-echo-tools)
 
 **A microphone near the sea floor hears a whale's click twice: straight, and again as an echo from the surface. Our tools find whales by the line that these echoes make, take the echoes out of the sound, and read the distance and the sea from them. The version so far, version 3, listened only to clicks 18 dB over the noise. @Tenischev asked why, and there was no reason. Version 4 listens to everything from 6 dB on. We locked it in public and only then read 392 recordings that no echo tool of ours had met, with the old and the new version side by side.**
 
+**Corrected on 1 January 2027: our own count of "found" was wrong.** Off the United States version 4 finds a known whale in 58 of 100 minutes, not in 45, and version 3 in 39, not in 32. In the Gulf of Maine both find fewer than we wrote. No verdict of the test changes. [What was wrong](#correction-of-1-january-the-count-of-found), old and new side by side.
+
 - **Taking echoes out holds in both regions.** Off the United States 43 of 100 loud echoes go instead of 30. Of the clicks known as straight 203 of 13,970 go with them, 191 before. That is within what the plan allowed. The islands have no such known clicks.
-- **Finding holds at the Pacific islands and not off the United States.** At the islands there are more lines, and fewer are left when the sound is shaken. But 1,906 of them stand in six recordings flagged for a steady tick, and many are second lines in the same half-minute (found on 29 December, see below): half-minutes with a line are 16 of 100 more, not twice as many. No microphone there can say how many of the lines are true. Off the United States it finds whales in 45 of 100 whale-minutes instead of 32, and of faint whales in 39 instead of 15. But we had also asked for more at the same reliability, and there the gain of 13 could be chance (−9 to +21).
+- **Finding holds at the Pacific islands and not off the United States.** At the islands there are more lines, and fewer are left when the sound is shaken. But 1,906 of them stand in six recordings flagged for a steady tick, and many are second lines in the same half-minute (found on 29 December, see below): half-minutes with a line are 16 of 100 more, not twice as many. No microphone there can say how many of the lines are true. Off the United States it finds whales in 58 of 100 whale-minutes instead of 39, and of faint whales in 46 instead of 18 (corrected). But we had also asked for more at the same reliability, and there the gain of 17 could be chance (−10 to +26).
 - **The distance and the waves do not hold.** The new way to reckon the distance is no better than always saying 2.31 km. The tail of the echo does not follow the height of the waves in both regions.
-- **Three faults came to light.** The new finder threw away one of the best whales because its echo was too strong, it took an echosounder for whales, and it had no way to look back from a loud echo to a faint click. Three mends for this, made on the same sound, bring it to 48 of 100 whale-minutes off the United States. At the islands they change next to nothing. **That is practice and no proof.**
+- **Three faults came to light.** The new finder threw away one of the best whales because its echo was too strong, it took an echosounder for whales, and it had no way to look back from a loud echo to a faint click. Three mends for this, made on the same sound, bring it to 61 of 100 whale-minutes off the United States (corrected). At the islands they change next to nothing. **That is practice and no proof.**
 
 ![Two panels, one row for each place. Found: version 4 lies right of version 3 at eight of nine places off the United States, at Savannah left of it, and the mended version brings Savannah back to version 3. Taken out: version 4 takes more loud echoes than version 3 nearly everywhere, but not at Saipan](../experiments/mended-finder/mended-finder.png)
 
-*How to read it: each row is a place. Grey is version 3, blue version 4, orange version 4 with the three mends. Farther to the right is better. The bracket says of how many: Hatteras 2019 has only five minutes. Each version is shown by its own reading.*
+*How to read it: the left panel still shows the old count of "found", the corrected one is [below](#correction-of-1-january-the-count-of-found). Each row is a place. Grey is version 3, blue version 4, orange version 4 with the three mends. Farther to the right is better. The bracket says of how many: Hatteras 2019 has only five minutes. Each version is shown by its own reading.*
 
 ## The locked test, step by step
 
@@ -49,6 +51,34 @@
 
 The program had put backed lines first among lines of one score and could stop in the middle of them. Then it counted the minutes with all of them. Now a limit is tried only where a score ends, in every draw. This changed 1,800 of 10,000 draws. And it had drawn the first range 4,000 times and the second 2,000 times, where the plan says 10,000.
 
+## Correction of 1 January: the count of "found"
+
+A line of echoes has a delay and a slope. A whale that dives or swims changes its delay, sometimes by more than 1 ms in a second. **Our rule took the middle of all delays that the four microphones know in a minute and asked whether the line passes within 4 ms of it at the middle of the minute.** But if the whale clicked more in the first half, that middle belongs to an earlier moment. A line that ran through every echo then counted as missed. We found this when we sorted the missed minutes by cause.
+
+**The right rule** lays the line beside each known echo, at that echo's own time, and asks whether the middle of these differences is under 4 ms. All else is as before. It was made after the test and with the result known, so it has no vote.
+
+![Left, one whale at Blake: the delay of its echo grows from 80 to 500 ms, and the lines of version 4 lie on it. Of 13 minutes the old rule missed 7, the right rule 2. Right, for nine places the share found by both rules: at Blake, Savannah and Wilmington all three versions gain, in the Gulf of Maine all three lose](../experiments/found-again/found-again.png)
+
+*How to read it: left, each cross is a minute that the old rule called missed, although the blue line follows the grey echoes. Right, hollow marks are the old count and full ones the new.*
+
+| Whale-minutes found, US Atlantic | Old rule: version 3, 4, mended | Right rule: version 3, 4, mended | Version 4 less version 3, right rule |
+| --- | --- | --- | --- |
+| places that voted, 739 | 239, 336, 357 | **290, 427, 451** = 39.2, 57.8, 61.0 | +18.5 (+11.4 to +27.0) |
+| faint, 339 | 51, 131, 138 | 62, 155, 164 | +27.4 (+19.4 to +37.5) |
+| Savannah, 66 | 14, 5, 14 | 21, 16, 25 | −7.6 (−55.6 to 0.0) |
+| Gulf of Maine, 78 | 29, 47, 47 | 21, 29, 29 | +10.3 (−8.8 to +59.1) |
+| 40 ms too late, 739 (chance) | 28 (27 in the locked count, by rounding), 35, 35 | 19, 22, 22 | |
+| 40 ms too early, 739 (chance) | 17, 23, 23 | 11, 18, 18 | |
+| found, equally reliable, of 100 | 32.3, 45.1, 48.3 | 39.2, 56.7, 61.0 | +17.5 (−10.0 to +26.2) |
+
+- **No verdict changes.** The gain less chance is +18.1 (+11.0 to +26.7) instead of +12.2, counted the same way. At the same reliability it is still **not shown**. The mended version has +21.8 there (+6.4 to +29.7), but it had seen this sound.
+- **It also takes away.** In the Gulf of Maine 18 of the 47 minutes do not pass the right rule. In 12 of the 78 minutes there no straight line, whatever its slope up to 2 ms a second, comes within 4 ms of more than half of the echoes that the four microphones give to one whale, so these most likely come from several. The middle of such a mixture belongs to nobody, and the old rule could be met by accident. **So the gain there is no longer shown.** At the voting places 13 minutes of version 4 fell away and 104 came in.
+- **Distance: still not shown.** 97 of 161 whales have a distance instead of 89. The rank tie stays at +.71 (+.48 to +.85). Within a factor of 1.5: 69.1 of 100, and always 2.31 km 68.0.
+- **Without the two recordings with a propeller** ([#5228](https://github.com/DenisSergeevitch/whales2human/pull/5228)) the gain at the same reliability is +18.5 (+7.7 to +26.7). They were left out after the fact, so this has no vote.
+- **Not touched:** taking out, the lines that four microphones back, the islands, waves and ground. They do not use this rule.
+
+[Program](../experiments/found-again/right_line.py), [every number and place](../experiments/found-again/right_line.txt), [a second program](../experiments/found-again/recount_right.txt), [without the propellers](../experiments/found-again/propeller.txt). The tables above and below keep the locked count where they say so.
+
 **What the shaken sound says and what not.** We shake the times of all sounds, so echoes should no longer make a line. Fewer lines left means that fewer come from chance. But a strong echo can survive the shaking, and a machine or a wrong delay is not noticed by it. So these numbers are no count of false detections. How many of the lines at the islands are false stays open.
 
 **Found by us on 29 December, after the test: ticking recorders.** Six of the 187 island recordings are flagged for periodicity: taken together, the delays of version 4's lines in each of them lie close to steps of 20 ms. These six recordings hold 1,906 of its 8,756 lines. **That is a count of all lines in flagged recordings, not of ticks.** A single line there need not follow the clock: one at Saipan in July 2012 has a corrected delay of 289.4 ms, about midway between 280 and 300. How many of the 1,906 come from the recorder is open. In four of the six the sound itself, in the two short pieces that we looked at, has a tick 50 times a second, 6 to 8 dB over the noise. That is a device, most likely the recorder. Version 3 never hears it, because it starts at 18 dB. Version 4 can take such a row of ticks for echoes, and shaking the sounds does not give it away. We looked for this after the count, so the rule that flags a recording was made with the numbers known ([program](../experiments/mended-finder/ticks.py), [output](../experiments/mended-finder/ticks.txt), [the sound](../experiments/mended-finder/ticks_sound.txt)).
@@ -67,13 +97,15 @@ The program had put backed lines first among lines of one score and could stop i
 
 [The T-4607 reanalysis](../experiments/recheck-atlantic-finder-cutoff/README.md) screened propeller recordings and set each v4 cutoff using other UTC date groups. V4 matched 333 of 736 reference whale-minutes and v3 matched 236 (gain +13.18 points, 95% date interval +6.19 to +22.24). Four-microphone backing among issued lines that could be judged changed by +0.21 points (−4.02 to +4.37), leaving a loss beyond the planned three-point margin possible. The joint verdict remains inconclusive on these reused recordings. [#5251](https://github.com/DenisSergeevitch/whales2human/pull/5251)
 
+*Added by @Tenischev on 1 January: 333 and 236 come from our tables and so from our old rule. We have not counted this reanalysis again with the right one.*
+
 ## Better and worse, both
 
-**Better.** Faint whales (middle under 21 dB): 131 of 339 minutes instead of 51. Faint strange clicks that we laid into the places of echoes are lost in 16 of 100 cases instead of 24, at the islands in 16 instead of 30. The Gulf of Maine, where no echo tool of ours had been and which had no vote: 47 of 78 minutes instead of 29.
+**Better.** Faint whales (middle under 21 dB): 155 of 339 minutes instead of 62 (corrected). Faint strange clicks that we laid into the places of echoes are lost in 16 of 100 cases instead of 24, at the islands in 16 instead of 30. The Gulf of Maine, where no echo tool of ours had been and which had no vote: 29 of 78 minutes instead of 21, which can be chance (corrected).
 
 **Worse.**
 
-- **Savannah:** 5 of 66 whale-minutes instead of 14.
+- **Savannah:** 16 of 66 whale-minutes instead of 21 (corrected).
 - **Fainter echoes** do not go more often: 14 to 18 dB 32 of 100 instead of 34, 10 to 14 dB 22 instead of 27.
 - **Loud sounds that the judge does not know** are taken off twice as often, 10 of 100 instead of 5. Many may be echoes. Nobody can say.
 - **Strange loud clicks** in the places of echoes: 3.4 of 100 lost instead of 1.8.
@@ -95,10 +127,10 @@ Nothing else changed. The weights and the limit of version 4 stay as they were l
 
 | All of the same 392 recordings | Version 3 | Version 4 | Mended | Mended less version 4 |
 | --- | --- | --- | --- | --- |
-| Whale-minutes found, US Atlantic, of 739 | 239 = 32.3 | 336 = 45.5 | **357 = 48.3** | +2.8 (+0.5 to +6.7) |
-| of them faint, of 339 | 51 = 15.0 | 131 = 38.6 | **138 = 40.7** | +2.1 (+0.3 to +5.1) |
-| Savannah, of 66 | 14 | 5 | **14** | |
-| Gulf of Maine, of 78 | 29 | 47 | 47 | none |
+| Whale-minutes found, US Atlantic, of 739, right rule | 290 = 39.2 | 427 = 57.8 | **451 = 61.0** | +3.2 (+0.5 to +7.4) |
+| of them faint, of 339 | 62 = 18.3 | 155 = 45.7 | **164 = 48.4** | +2.7 (+0.3 to +6.4) |
+| Savannah, of 66 | 21 | 16 | **25** | |
+| Gulf of Maine, of 78 | 21 | 29 | 29 | none |
 | Lines that four microphones back | 771 of 1,141 = 67.6 | 1,187 of 1,774 = 66.9 | **1,480 of 2,158 = 68.6** | |
 | Lines at the islands | 4,069 | 8,756 | **8,999** | |
 | the same, 114 recordings not looked at for the mends | 2,433 | **4,505** | 4,490 | −0.3 of 100 (−1.4 to +0.5) |
@@ -106,11 +138,11 @@ Nothing else changed. The weights and the limit of version 4 stay as they were l
 | Loud echoes gone, US Atlantic, of 4,736 | 1,407 = 29.7 | 2,052 = 43.3 | **2,147 = 45.3** | +2.0 (+0.3 to +4.4) |
 | Loud straight clicks lost, of 13,970 | **191 = 1.4** | 203 = 1.5 | 226 = 1.6 | +0.2 (0.0 to +0.5) |
 | Loud clicks at a line gone, islands, sound that both cleaned | 17.9 of 100 | 22.2 | 22.4 | +0.2 (−0.2 to +0.7) |
-| Distance within a factor of 1.5, own lines | 74.2 of 66 whales | 69.7 of 89 | 71.3 of 94 | |
-| the same, always 2.31 km | 68.2 | 68.5 | 66.0 | |
+| Distance within a factor of 1.5, own lines | 68.5 of 73 whales | 69.1 of 97 | 70.6 of 102 | |
+| the same, always 2.31 km | 69.9 | 68.0 | 65.7 | |
 | Tail against height, US Atlantic and islands | +.02, **+.39** | +.05, +.19 | +.13, +.22 | |
 
-- **Off the United States they help a little.** Nearly half of the gain is the one recording at Savannah. If the mended version is made as reliable as version 3, it finds 48.3 instead of 32.3, and here the range stays above zero (+3.8 to +24.7, counted the corrected way). The locked version had missed exactly this question. But the mends had seen this sound, so it does not turn the "no" into a "yes".
+- **Off the United States they help a little.** 9 of the 24 minutes that they add come from one recording at Savannah. If the mended version is made as reliable as version 3, it finds 61.0 instead of 39.2, and here the range stays above zero (+6.4 to +29.7). The locked version had missed exactly this question. But the mends had seen this sound, so it does not turn the "no" into a "yes".
 - **At the islands they do nothing for a recording that we had not looked at.** All of the 243 additional lines come from the recordings on which the mends were chosen.
 - **What got worse:** 23 more straight clicks are lost. At Pearl and Hermes A 18 of 557 lines are left when the sound is shaken (1 of 477 before, by the milder shaking).
 - **Shaking by 20 ms had been too hard on version 3.** By 40 ms 4.3 of 100 of its lines at the islands are left, not 9.9. Its smeared strong echoes had been counted with the chance lines. The verdict of the test does not hang on it.
@@ -126,7 +158,7 @@ The sounder is also in [one microphone against four](one-against-four.md). We co
 - **How far away a whale is.** One delay fits a near deep whale and a far shallow one. A better curve does not help. The depth of the whale is needed.
 - **How high the waves are.** Asked afterwards, the tail goes with how steep the waves are (+.41 to +.45 off the United States and +.35 to +.44 at the islands, chance .003 or less for each version). The noise of the sea is not taken out there. That is a lead for a planned test.
 - **How many lines at the islands are false.** Nobody there can judge them.
-- **That it finds most whales.** Off the United States more than half of the whale-minutes stay unheard.
+- **That it hears every whale.** Off the United States version 4 misses 42 of 100 whale-minutes and the mended one 39. We had written "more than half", by the old rule.
 - **Other places.** The recorders were known to us, but for the Gulf of Maine. Only days and whales are new.
 - **Anything about what whales say or do.**
 
@@ -142,4 +174,4 @@ Plan, programs, weights and lists were public at 18:14:03 UTC on 28 December ([v
 
 - **The judge** stands on @abarsegov's [four-microphone tracks](../experiments/adeon) and on @lemonleks' [tables and shapes of the recorders](../tools/whale-minutes.md) (T-2986). It is the one of [T-4255](one-against-four.md).
 - **The sound:** ADEON and AEON, University of New Hampshire and partners, and the Pacific Islands recorders of NOAA, from NOAA's archive. Weather: ERA5 ([Hersbach and colleagues 2020](https://doi.org/10.1002/qj.3803)).
-- **Next:** version 3, version 4 and the mended one side by side at a place where none of them has been, with a plan before the sound is opened. **Done on 29 December off California** ([T-5021](california-test.md)): taking out passes, finding misses one of its four marks, the steepness of the waves does not pass.
+- **Next:** version 3, version 4 and the mended one side by side at a place where none of them has been, with a plan before the sound is opened. **Done on 29 December off California** ([T-5021](california-test.md)): taking out passes, finding misses one of its four marks, the steepness of the waves does not pass. **And on 1 January in four more regions** ([T-5592](four-regions.md)): finding and taking out pass, the waves do not.

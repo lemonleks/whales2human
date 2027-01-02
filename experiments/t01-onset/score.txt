@@ -1,0 +1,92 @@
+S01 rows 3840 edges 462 excluded [('competing', 21), ('gaps', 43), ('roles', 220), ('shared/partial', 15), ('short', 6), ('tiny', 3)]
+Directed 154
+shift_ticks 0 pitch True reverse False
+rejected [('deep', 60), ('followup', 4), ('overlap', 6), ('pitch', 9), ('prior', 69), ('speed', 2)]
+kept 4 fast 1 starts 0
+A_line B_line A B tempo prior outcome
+rows 1350 1501 078a 078c fast 0 0
+rows 2157 2442 090a 090b slow 0 0
+rows 2180 2468 090a 090b slow 0 0
+rows 2210 2498 090a 090b slow 0 0
+direction eligible_before_motion_F_S retained_F_S
+078a 078c 1 0 1 0
+078c 078a 0 3 0 0
+090a 090b 15 44 0 3
+090b 090a 9 4 0 0
+091a 091b 24 0 0 0
+091b 091a 24 0 0 0
+119a 119b 0 6 0 0
+119b 119a 0 15 0 0
+133a 133b 0 9 0 0
+pairs 0 paired_dates 0 dates_with_starts 0
+insufficient support; no Brier score
+shift_ticks -10 pitch True reverse False
+rejected [('deep', 61), ('followup', 4), ('overlap', 5), ('pitch', 10), ('prior', 69), ('speed', 1)]
+kept 4 fast 1 starts 0
+A_line B_line A B tempo prior outcome
+rows 1350 1501 078a 078c fast 0 0
+rows 2157 2442 090a 090b slow 0 0
+rows 2182 2470 090a 090b slow 0 0
+rows 2210 2498 090a 090b slow 0 0
+pairs 0 paired_dates 0 dates_with_starts 0
+insufficient support; no Brier score
+shift_ticks 10 pitch True reverse False
+rejected [('deep', 59), ('followup', 4), ('overlap', 6), ('pitch', 10), ('prior', 69), ('speed', 2)]
+kept 4 fast 1 starts 0
+A_line B_line A B tempo prior outcome
+rows 1350 1501 078a 078c fast 0 0
+rows 2156 2441 090a 090b slow 0 0
+rows 2180 2468 090a 090b slow 0 0
+rows 2210 2498 090a 090b slow 0 0
+pairs 0 paired_dates 0 dates_with_starts 0
+insufficient support; no Brier score
+shift_ticks 0 pitch False reverse False
+rejected [('deep', 60), ('followup', 4), ('overlap', 12), ('prior', 69), ('speed', 2)]
+kept 7 fast 1 starts 0
+A_line B_line A B tempo prior outcome
+rows 1350 1501 078a 078c fast 0 0
+rows 1498 1347 078c 078a slow 0 0
+rows 3537 3443 119b 119a slow 0 0
+rows 2157 2442 090a 090b slow 0 0
+rows 2179 2467 090a 090b slow 0 0
+rows 2210 2498 090a 090b slow 0 0
+rows 2256 2544 090a 090b slow 0 0
+pairs 0 paired_dates 0 dates_with_starts 0
+insufficient support; no Brier score
+shift_ticks 0 pitch True reverse True
+rejected [('deep', 64), ('overlap', 7), ('pitch', 9), ('prior', 69), ('speed', 2)]
+kept 3 fast 1 starts 0
+A_line B_line A B tempo prior outcome
+rows 1501 1350 078c 078a fast 0 0
+rows 2447 2162 090b 090a slow 0 0
+rows 2543 2255 090b 090a slow 0 0
+pairs 0 paired_dates 0 dates_with_starts 0
+insufficient support; no Brier score
+speed True tag ticks positive_ticks decisions positives pairs discordant_bound
+119a 63313 6110 40 10 20 10
+119b 48095 5005 30 8 15 8
+078a 86313 5002 58 8 29 8
+078b 59052 1784 39 3 19 3
+078c 61893 1828 38 3 19 3
+090a 84043 4398 58 7 29 7
+090b 82505 4318 55 7 27 7
+091a 20616 628 13 1 6 1
+091b 40557 4370 26 7 13 7
+133a 33264 3798 22 7 11 7
+133b 101238 4022 61 7 30 7
+all 680889 41263 440 68 218 68
+without 078 473631 32649 305 54 151 54
+speed False tag ticks positive_ticks decisions positives pairs discordant_bound
+119a 64693 7140 42 10 21 10
+119b 49285 5690 31 8 15 8
+078a 88826 5713 58 8 29 8
+078b 61072 2149 40 3 20 3
+078c 63330 2152 38 3 19 3
+090a 87856 5091 59 7 29 7
+090b 85379 5027 55 7 27 7
+091a 21176 709 13 1 6 1
+091b 41253 5066 26 7 13 7
+133a 34015 4482 23 7 11 7
+133b 104904 5144 64 8 32 8
+all 701789 48363 449 69 222 69
+without 078 488561 38349 313 55 154 55

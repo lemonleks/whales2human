@@ -1,0 +1,83 @@
+1 fresh 48 {'step': 46, 'insufficient': 2}
+  A15/B19 strict 24 size 24 interval-only 0 in bracket 0
+  A16/B21 strict 20 size 22 interval-only 0 in bracket 0
+1 loss 48 {'step': 46, 'insufficient': 2}
+  A15/B19 strict 24 size 24 interval-only 0 in bracket 0
+  A16/B21 strict 20 size 22 interval-only 0 in bracket 0
+1 loss_only 2 {'constant': 2}
+1 ramp 8 {'step': 7, 'insufficient': 1}
+2 drift 12 {'drift': 12}
+2 fresh 48 {'step': 48}
+  A15/B19 strict 24 size 24 interval-only 0 in bracket 24
+  A16/B21 strict 0 size 24 interval-only 24 in bracket 24
+2 gap 12 {'constant': 12}
+2 loss 48 {'step': 48}
+  A15/B19 strict 24 size 24 interval-only 0 in bracket 24
+  A16/B21 strict 0 size 24 interval-only 24 in bracket 24
+2 loss_only 2 {'constant': 2}
+2 original 2 {'constant': 2}
+2 other 62 {'insufficient': 62}
+2 pilot 18 {'step': 18}
+  A15/B19 strict 9 size 9 interval-only 0 in bracket 9
+  A16/B21 strict 6 size 9 interval-only 3 in bracket 9
+2 ramp 8 {'step': 8}
+2 reversal 64 {'insufficient': 64}
+2 step 64 {'step': 64}
+  A15/B19 strict 24 size 32 interval-only 8 in bracket 32
+  A16/B21 strict 15 size 32 interval-only 17 in bracket 32
+review A15/B19 ramp 50 -300 step interval_only None None
+review A15/B19 ramp 50 -60 step interval_only None None
+review A15/B19 ramp 50 60 step interval_only None None
+review A15/B19 ramp 50 300 step interval_only None None
+review A16/B21 fresh 25 -900 step interval_only 0 None
+review A16/B21 loss 25 -900 step interval_only 0 None
+review A16/B21 fresh 25 -300 step interval_only 0 None
+review A16/B21 loss 25 -300 step interval_only 3 None
+review A16/B21 fresh 25 -60 step interval_only 0 None
+review A16/B21 loss 25 -60 step interval_only 3 None
+review A16/B21 fresh 25 60 step interval_only 0 None
+review A16/B21 loss 25 60 step interval_only 3 None
+review A16/B21 fresh 25 300 step interval_only 0 None
+review A16/B21 loss 25 300 step interval_only 3 None
+review A16/B21 fresh 25 900 step interval_only 0 None
+review A16/B21 loss 25 900 step interval_only 3 None
+review A16/B21 fresh 45 -900 step interval_only -3 None
+review A16/B21 loss 45 -900 step interval_only 7 None
+review A16/B21 fresh 45 -300 step interval_only 0 None
+review A16/B21 loss 45 -300 step interval_only 7 None
+review A16/B21 fresh 45 -60 step interval_only 0 None
+review A16/B21 loss 45 -60 step interval_only 3 None
+review A16/B21 fresh 45 60 step interval_only 0 None
+review A16/B21 loss 45 60 step interval_only 7 None
+review A16/B21 fresh 45 300 step interval_only 0 None
+review A16/B21 loss 45 300 step interval_only 7 None
+review A16/B21 fresh 45 900 step interval_only 3 None
+review A16/B21 loss 45 900 step interval_only 7 None
+review A16/B21 fresh 55 -900 step interval_only -3 None
+review A16/B21 loss 55 -900 step interval_only 5 None
+review A16/B21 fresh 55 -300 step interval_only -3 None
+review A16/B21 loss 55 -300 step interval_only 5 None
+review A16/B21 fresh 55 -60 step interval_only -3 None
+review A16/B21 loss 55 -60 step interval_only 5 None
+review A16/B21 fresh 55 60 step interval_only -3 None
+review A16/B21 loss 55 60 step interval_only 5 None
+review A16/B21 fresh 55 300 step interval_only -3 None
+review A16/B21 loss 55 300 step interval_only 5 None
+review A16/B21 fresh 55 900 step interval_only -3 None
+review A16/B21 loss 55 900 step interval_only 5 None
+review A16/B21 fresh 75 -900 step interval_only 2 None
+review A16/B21 loss 75 -900 step interval_only 8 None
+review A16/B21 fresh 75 -300 step interval_only -3 None
+review A16/B21 loss 75 -300 step interval_only 5 None
+review A16/B21 fresh 75 -60 step interval_only -3 None
+review A16/B21 loss 75 -60 step interval_only 5 None
+review A16/B21 fresh 75 60 step interval_only -3 None
+review A16/B21 loss 75 60 step interval_only 5 None
+review A16/B21 fresh 75 300 step interval_only -3 None
+review A16/B21 loss 75 300 step interval_only 5 None
+review A16/B21 fresh 75 900 step interval_only -3 None
+review A16/B21 loss 75 900 step interval_only 5 None
+review A16/B21 ramp 50 -300 step interval_only None None
+review A16/B21 ramp 50 -60 step both_sides None None
+review A16/B21 ramp 50 60 step interval_only None None
+review A16/B21 ramp 50 300 step both_sides None None

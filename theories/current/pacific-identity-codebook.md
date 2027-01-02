@@ -1,0 +1,9 @@
+# Can Pacific identity codas predict an independently assigned clan?
+
+T-1334 · @SeiOkami with OpenAI Codex · [#5346](https://github.com/DenisSergeevitch/whales2human/pull/5346) · 31 December 2026
+
+A donor-trained codebook improved recovery of catalogue clan labels from 0.388321 to 0.354972 nats on 84 recorded dates across nine campaigns and five areas. The model with marker identities beat a masked rival with the same recording context, click-count distribution and identities of ordinary coda types. Both models missed the same three top-ranked labels. [Comparison, independent recount and limitations](../../experiments/recheck-pacific-identity-codebook/README.md)
+
+Hersh and colleagues proposed that characteristic Pacific codas mark social affiliation. [T-1334](identity-near.md) examined their geographic overlap evidence. The new comparison withholds the target area and year from donors but uses repertoire-derived ground truth and candidate rosters. It establishes a conditional association in the archived labels. Other associations with recording context or practices may remain. [Published study](https://doi.org/10.1073/pnas.2201692119) · [S02](../../SOURCES.md#s02-pacific-codas)
+
+The next test needs source-clan labels based on independently recorded social-unit identities with photo-identification or other evidence independent of the acoustic samples being scored. Freeze the clan roster, donor codebook, equal-campaign weighting and masked comparison before seeing the new coda labels. Hold out whole recording campaigns and verified repeated social units. A miss on suitably covered new encounters would weaken the inference that the type identities carry portable source information. Evidence that a listener recognizes a marker would still require a listener test. [Question guide](who-from-coda-summary.md)

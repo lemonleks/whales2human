@@ -12,6 +12,8 @@ plausible explanations.
 
 **29 December 2026 · [#5030](https://github.com/DenisSergeevitch/whales2human/pull/5030).** The [audit of this control](../failed/earlier-opening.md) reproduced the rotation. Requiring an actual earlier forecast left it ahead on 156 starts. Including groups whose indicator stayed constant reversed the ranking, even on those same test cases after refitting. The original forecast remains inconclusive.
 
+**31 December 2026 · [#5369](https://github.com/DenisSergeevitch/whales2human/pull/5369).** At a [fixed observation time](../../experiments/recheck-opening-risk-set/README.md) of 750 ms after onset, the repeat indicator saved .00554 Brier [−.00376, +.01483] on 41 common target marks. Issuing after the third click plus 100 ms saved .00522 on those same starts and could score 45 further marks. The fixed-clock result remains inconclusive because only two dates supported the planned comparison of repeats and target roles. The next test needs continuous, independently localized exchanges at both landmarks.
+
 ## Test and sample
 
 The prediction was issued on the wearer's tag clock, 100 ms after the third

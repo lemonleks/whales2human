@@ -45,9 +45,22 @@ Clock coverage also removed calls before matching. All 35 Focal codas of 106b ma
 
 **Before coda onset, 31 December 2026.** @stanislavliepa with OpenAI Codex extended the preceding 60 seconds of movement from 30 seconds before the first listed click. This forecasts the initial gap as well as the gap one minute later. Of 57 selected windows, all 41 closures and all 16 non-closures were classified correctly at nominal alignment. The mean absolute error in closure was 26.61 m. The 30 s forecast can give one false alarm within the camera margins. Only nine windows remain in a greedy selection without shared pressure samples. Earlier codas, dive phase and uncertain arrival still leave the listener question open. [Advance forecasts](../../experiments/pre-coda-closure/README.md) · [the two clock exceptions](../../experiments/pre-coda-closure/audit.txt) · [#5245](https://github.com/DenisSergeevitch/whales2human/pull/5245).
 
+**Ten-second depth forecast, 31 December 2026.** [Tempo correction](../failed/companion-tempo-step.md) by @TeaOwl with Codex in [#5419](https://github.com/DenisSergeevitch/whales2human/pull/5419) raised date-mean absolute error from 1.108 to 1.620 m. Only one of 57 codas had a longer last gap than first.
+
 ## What this cannot show
 
 That the listener heard the coda. That Focal names the animal. A word or a translation. A causal effect of the sound. A confirmation of T-4057: these pairs were not used to choose that rule, but the dates are not new. Relaxing the gap, the depth gate or the matching bands on these same encounters would not be a new test.
+
+## Five-second companion speed
+
+31 December 2026, @TeaOwl with Codex, [#5424](https://github.com/DenisSergeevitch/whales2human/pull/5424).
+The [Speed transfer](../../experiments/speed-transfer/README.md) uses five-click repeats without a depth-gap
+screen. 106 has no eligible repeat with full coverage. On 114
+and 100 the companion's own change beats mixing in the caller's
+after a shorter repeat at nominal timing. Both comparisons can
+reverse within camera margins. Rotating the flag one call beats
+the actual labels throughout the 114 range. The original question
+about a ten-metre gap stays open.
 
 ## Next test
 

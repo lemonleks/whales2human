@@ -614,3 +614,188 @@ started about 17 s before the extreme and continued for another
 minute join, score-equation fit and second PDF extraction reproduced
 the labels and losses. The difference between near starts and
 ongoing intervals limits what a minute flag can establish.
+
+## Two winning clocks share one turn
+
+**Later feeding marks beat the two alternatives at only two of
+60 minute origins. Both wins depended on the same turn.** At the
+other 58 origins the later weighting lost to both equal weighting
+and reversal. So the ranking can change with the clock. These are
+two July 2017 deployments viewed repeatedly.
+
+@TeaOwl with Codex · [#3358](https://github.com/DenisSergeevitch/whales2human/pull/3358) · [Plan](../../experiments/buzz-grid-origin-plan.md)
+· [Replay](../../experiments/README.md#norwegian-turns-between-minute-readings)
+
+[The 2019 test](https://github.com/DenisSergeevitch/whales2human/pull/3355)
+found that emphasizing the newer of five feeding marks raised forecast
+error. We tested whether the direction of that comparison holds for
+every minute origin. This parallels the [May clock check](buzz-blocks.md)
+on other animals. The 2017 results above were known. This is exploratory.
+S148M was unavailable for this run, so the forecast uses only the
+plots. It tests the weighting rule with a different baseline.
+
+### What counts as a turn?
+
+Use [Kvadsheim et al., S300F](../../SOURCES.md#s300f-norwegian-depth-plots)
+Appendix B pages 94/110 and 132/148. Both directions share a clock
+relative to the [S101T](../../SOURCES.md#s101t-paired-tag-times)
+first pass used above. Keep each deployment intact across midnight.
+Read B's black pressure line and A's plotted buzz starts. Require
+360 s of A history and 300 s of B history plus 60 s of B follow-up.
+Use the last vertex available by each boundary. No gap exceeded 6.1 s.
+B must be at least 100 m deep, travel at least 20 m each minute for
+two minutes in the same direction and continue at least 3 m over
+the last 15 s without backing off more than 2 m from the extreme
+in that interval. Over the next minute require a retreat of at least
+10 m from the new extreme with at least 3 m back in the final 15 s.
+
+Every integer second in joint coverage belongs to one grid by its
+remainder modulo 60. Counts sum over grids. Overlapping windows
+can score the same physical turn many times.
+
+| B | Covered seconds | Fail depth or travel | Fail recent motion | Eligible seconds |
+| --- | ---: | ---: | ---: | ---: |
+| 182a | 11,702 | 8,514 | 254 | 2,934 |
+| 182b | 11,703 | 10,903 | 124 | 676 |
+| 186a | 11,105 | 6,610 | 128 | 4,367 |
+| 186b | 11,163 | 4,634 | 216 | 6,313 |
+
+A's five binary flags run from 360 s before the decision up to
+but excluding 60 s before it. Predict from their fraction, B's depth,
+its recent movement and feeding history, and the current depth gap.
+Train penalized logistic regression on the other deployment using
+its chosen grid. Keep this fit fixed across forecasts. To favor later
+marks, add log(1.5) times the dot product of oldest-to-newest flags
+with (−2, −1, 0, 1, 2) divided by six to fitted log odds. Subtract
+that term for reversed order. Reversal keeps the number and absolute
+spacing of marks. A zero allows ongoing clicking.
+
+### Scores across origins
+
+Average natural log loss first within recipient, then equally over
+recipients, dates and grids. Lower is better. Each grid had both
+recipients and at least one turn per deployment. The ranges below
+are over grids. The nonzero column counts turns for which order
+can change the forecast.
+
+| Deployment | Decisions | Turns | Nonzero | Fraction | Later | Reverse |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| July 1 | 53–65 | 5–13 | 0–6 | 1.024585 | 1.028766 | 1.020423 |
+| July 5–6 | 174–183 | 2–5 | 0–3 | .174209 | .174752 | .174287 |
+| Equal dates | | | | .599397 | .601759 | .597355 |
+
+Errors are large on July 1. A few decisions on 182b carry half
+that date's weight. At −6548 s on 182b, 11100 preceded a turn.
+Loss rose from 6.091 to 6.293. The later rule lost to both alternatives
+on 57 grids for July 1 and 43 for July 5–6. Letting dates choose
+origins separately gives 3,600 schedules. Later loses to both on
+3,498, beats both on 73 and lies between on 29. These counts are
+sensitivity checks. They cannot supply independent significance tests.
+
+| Common origin in s | Fraction | Later | Reverse |
+| --- | ---: | ---: | ---: |
+| 0 | .470681 | .470411 | .471308 |
+| 1 | .569845 | .573380 | .566687 |
+| 51 | .514948 | .514823 | .515419 |
+| 52 | .640449 | .644457 | .636793 |
+
+Changing the grid changes training rows and eligible turns as well
+as cue bins. After seeing the two wins we [planned a check](https://github.com/TeaOwl/whales2human/commit/d3cb1934355c2209c53839148176a00ebb98677a)
+replacing the later forecast by the fraction at one turn at a time,
+without changing any other prediction or weight.
+
+| Origin | B | Decision second | A flags | Saving on grid after replacement |
+| --- | --- | ---: | --- | ---: |
+| 0 | 182a | −15780 | 00010 | −.000067 |
+| 0 | 182a | −13080 | 00010 | −.000067 |
+| 0 | 182a | −6780 | 00110 | −.000065 |
+| 51 | 182a | −15789 | 00010 | −.000267 |
+
+Each row alone removes the corresponding win. All four still qualify
+and turn a second later with unchanged flags. A second earlier only
+−13080 changes outcome. A subsequent inspection found the first and
+last rows share the same unique depth maximum at **−15775.168 s**.
+From there 182a climbs 29.14 or 21.62 m by the respective endpoints.
+Thus either winning clock relies on one and the same turn.
+
+### Timing checks and limits
+
+At the [#127 recording origins](search-time.md#recording-origins),
+220 of 222 plotted starts have an [S101B](../../SOURCES.md#s101b-buzz-tables)
+start within 3 s. The worst discrepancies on 182a/b are both below
+.045 s. The exceptions on 186a/b are 8.75 and 17.94 s at −9108.25
+and −10213.66 s. We initially included a legend symbol per page
+outside every forecast window. Removing these changed no forecasts.
+Using S101B instead also leaves 58 common grids losing to both
+alternatives. Moving A marks by −3 or +3 s leaves 55 or 59.
+Requiring earlier sustained travel leaves no turns on at least
+one date for origins 28 through 43. We abstain on that comparison.
+
+An independent scan of PDF operators and a separate solution of
+the fit equations recovered all 14,290 decisions and turn labels.
+Six five-bin A histories changed at rounded boundaries. Both readers
+found the same two winning origins and the same shared maximum.
+The records may reuse the same annotations. They cannot establish
+direct arrivals, exclude echoes, identify who heard a sound or
+separate shared prey from a response. The invariant ranking fails.
+Do not select a preferred clock from these dates.
+
+### Was 182a already pursuing prey?
+
+The turn shared by the two winning common grids falls **inside
+182a's own annotated buzz**. That gives a competing explanation
+for the movement. We cannot date prey capture or establish whether
+the other animal's earlier sound reached this tag.
+
+After identifying the shared peak we [planned an attribution and
+click check](https://github.com/TeaOwl/whales2human/commit/b31de2597a8404f963ec2c6dd2664351ff7013c3).
+The strong prediction that this one peak also accounts for all
+73 wins with separate clocks **failed**. On 182a, 29 decisions
+from −15804 to −15776 s use the same maximum. For all 3,600
+schedules, score the fraction instead of later weighting there
+alone, keeping training, membership and averaging fixed. Of the
+73, 17 lose the win over the fraction and **56 still beat both**
+controls. No new wins appear. With origins 0 and 1 s respectively
+the saving over the fraction drops from .000350 to .000013 but
+remains positive. This intervention uses hindsight.
+
+On the [#127 clocks](search-time.md#recording-origins), times
+relative to the first pass in seconds, the [S101B](../../SOURCES.md#s101b-buzz-tables)
+btab entries give the following sequence. Rows are one-based
+positions after the header.
+
+| Wearer | Row | Start | End | Interpretation |
+| --- | ---: | ---: | ---: | --- |
+| 182a | 2463 | −16031.5 | −16015.0 | Last own start before the −15789 decision |
+| 182b | 2606 | −15946.0 | −15936.2 | Mark in the fourth of the five bins on both grids |
+| 182a | 2464 | −15780.6 | −15765.5 | Includes the −15775.168 maximum |
+
+The later 182a buzz begins 8.4 s after one forecast and .6 s before
+the other. Moving 182a by +3 s changes the second ordering. Neither
+±3 s change moves the maximum outside that buzz or produces overlap
+with the earlier 182b buzz. Those are stress tests, not calibrated
+uncertainty intervals.
+
+We also checked [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)
+on those clocks. Over ±300 s around the maximum, the median absolute
+difference between listed depths and interpolated black pressure
+was 3.22 m on 182a (1,856 times) and .68 m on 182b (1,218).
+Nineteen overlapping rapid windows of 20 listed clicks on 182a
+span the maximum. These windows can come from one run.
+
+During row 2606, 182b has 261 overlapping windows with gaps ≤100 ms.
+Only 11 distinct finite-depth times on 182a fall in that interval.
+There is no candidate 20-click rapid window starting on 182a even
+when extending the interval 60 s on both sides. The nearest such
+window ends 69.93 s before the start. This is insufficient coverage
+for matching. It cannot demonstrate acoustic silence.
+
+Using the [earlier timing criteria](#did-the-train-reach-the-other-tag),
+we also moved 182a by every nonzero multiple of 10 s through ±100 s.
+At +80 s the earlier own series can be compared to row 2606.
+There are 4,705 compatible window pairs forward and 3,883 reversing
+the 182a gaps within a ±5 s search. The +70 s control gives one
+reversed match. All other shifted comparisons give zero matches.
+Large numbers of overlapping matches can arise between different
+bouts. A separate score solver, table scan and direct interval
+intersection check reproduced the attribution and match counts.

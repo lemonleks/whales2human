@@ -1,0 +1,82 @@
+hash file=BLE2018-384.parquet status=ok
+hash file=BLE2019-705.parquet status=ok
+hash file=HAT2018-501.parquet status=ok
+hash file=HAT2019-378.parquet status=ok
+hash file=JAX2018-511.parquet status=ok
+hash file=JAX2020-495.parquet status=ok
+hash file=SAV2018-509.parquet status=ok
+hash file=SAV2019-679.parquet status=ok
+hash file=CHB2018-507.parquet status=ok
+hash file=CHB2019-706.parquet status=ok
+hash file=WIL2018-504.parquet status=ok
+hash file=WIL2019-532.parquet status=ok
+hash file=WIL2020-371.parquet status=ok
+hash file=BLE2017-501.parquet status=ok
+hash file=BLE2018-508.parquet status=ok
+hash file=HAT2017-509.parquet status=ok
+hash file=HAT2018-381.parquet status=ok
+hash file=JAX2017-504.parquet status=ok
+hash file=JAX2018-494.parquet status=ok
+hash file=SAV2017-510.parquet status=ok
+hash file=SAV2018-505.parquet status=ok
+hash file=CHB2017-507.parquet status=ok
+hash file=CHB2018-493.parquet status=ok
+hash file=WIL2017-511.parquet status=ok
+hash file=WIL2018-379.parquet status=ok
+hash file=VAC2018-510.parquet status=ok
+hash file=VAC2019-510.parquet status=ok
+hash file=VAC2018-506.parquet status=ok
+hash file=BLE2018-384.csv.gz status=ok
+hash file=BLE2019-705.csv.gz status=ok
+hash file=HAT2018-501.csv.gz status=ok
+hash file=HAT2019-378.csv.gz status=ok
+hash file=JAX2018-511.csv.gz status=ok
+hash file=JAX2020-495.csv.gz status=ok
+hash file=SAV2018-509.csv.gz status=ok
+hash file=SAV2019-679.csv.gz status=ok
+hash file=CHB2018-507.csv.gz status=ok
+hash file=CHB2019-706.csv.gz status=ok
+hash file=WIL2018-504.csv.gz status=ok
+hash file=WIL2019-532.csv.gz status=ok
+hash file=WIL2020-371.csv.gz status=ok
+hash file=BLE2017-501.csv.gz status=ok
+hash file=BLE2018-508.csv.gz status=ok
+hash file=HAT2017-509.csv.gz status=ok
+hash file=HAT2018-381.csv.gz status=ok
+hash file=JAX2017-504.csv.gz status=ok
+hash file=JAX2018-494.csv.gz status=ok
+hash file=SAV2017-510.csv.gz status=ok
+hash file=SAV2018-505.csv.gz status=ok
+hash file=CHB2017-507.csv.gz status=ok
+hash file=CHB2018-493.csv.gz status=ok
+hash file=WIL2017-511.csv.gz status=ok
+hash file=WIL2018-379.csv.gz status=ok
+hash file=VAC2018-510.csv.gz status=ok
+hash file=VAC2019-510.csv.gz status=ok
+hash file=VAC2018-506.csv.gz status=ok
+pipeline_from_check pass=no
+frame_left_out count=0
+deciding set=primary weeks=33 cases=351
+study set=primary status=ok recordings=210 with_listeners=116
+deciding set=virginia weeks=22 cases=90
+study set=virginia status=ok recordings=112 with_listeners=57
+deciding set=primary16 weeks=16 cases=68
+side set=primary16 decides=no
+study set=primary16 status=ok recordings=82 with_listeners=38
+level set=primary kind=nothing world=R found=406 of=8000 wilson_low=0.044293 wilson_high=0.058091 flag=level seeds=30000000
+level set=primary kind=nothing world=U found=435 of=8000 wilson_low=0.047687 wilson_high=0.061940 flag=level seeds=30100000
+level set=primary kind=silence5 world=R found=196 of=2000 wilson_low=0.080886 wilson_high=0.118269 flag=generous seeds=32000000
+level set=primary kind=silence5 world=U found=349 of=2000 wilson_low=0.151967 wilson_high=0.199587 flag=generous seeds=32100000
+level set=primary kind=silence10 world=R found=610 of=2000 wilson_low=0.276913 wilson_high=0.334617 flag=generous seeds=32200000
+level set=primary kind=silence10 world=U found=809 of=2000 wilson_low=0.374127 wilson_high=0.435622 flag=generous seeds=32300000
+rule1 set=primary reading=no reason=pipeline check failed; silence of one listener in ten found in fewer than 1000 of 2000 in U
+level set=virginia kind=nothing world=R found=437 of=8000 wilson_low=0.047921 wilson_high=0.062205 flag=level seeds=31000000
+level set=virginia kind=nothing world=U found=382 of=8000 wilson_low=0.041491 wilson_high=0.054899 flag=level seeds=31100000
+level set=virginia kind=silence5 world=R found=198 of=2000 wilson_low=0.081798 wilson_high=0.119349 flag=generous seeds=33000000
+level set=virginia kind=silence5 world=U found=144 of=2000 wilson_low=0.057400 wilson_high=0.089959 flag=generous seeds=33100000
+level set=virginia kind=silence10 world=R found=390 of=2000 wilson_low=0.171348 wilson_high=0.221045 flag=generous seeds=33200000
+level set=virginia kind=silence10 world=U found=305 of=2000 wilson_low=0.131302 wilson_high=0.176426 flag=generous seeds=33300000
+rule1 set=virginia reading=no reason=pipeline check failed; silence of one listener in ten found in fewer than 1000 of 2000 in U
+level set=primary16 kind=nothing world=R found=401 of=8000 wilson_low=0.043709 wilson_high=0.057427 flag=level seeds=34000000
+level set=primary16 kind=nothing world=U found=411 of=8000 wilson_low=0.044877 wilson_high=0.058755 flag=level seeds=34100000
+level set=primary16 kind=silence10 world=U found=295 of=2000 wilson_low=0.126627 wilson_high=0.171140 flag=generous seeds=34300000

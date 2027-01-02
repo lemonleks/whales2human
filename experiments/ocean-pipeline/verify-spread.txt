@@ -1,0 +1,2 @@
+dev all 12 energy and occupancy rows and the paired interval agree
+check all 12 energy and occupancy rows and the paired interval agree

@@ -5,6 +5,8 @@ import csv
 import hashlib
 import math
 from pathlib import Path
+from runpy import run_path
+as_published = run_path(str(Path(__file__).resolve().parents[2] / 'tools/as_published.py'))['as_published']
 import sys
 
 import numpy as np
@@ -19,6 +21,7 @@ READER = "7dfe2926e01b40ab0552cba2aaf760402dd727e9675e2101cb70e132d12fd139"
 
 
 def checked(path, sha, text=False):
+    path = as_published(path, sha)
     with path.open("rb") as f:
         digest = hashlib.file_digest(f, "sha256").hexdigest()
     if text:

@@ -1,0 +1,86 @@
+tag, first red columns, seconds per pixel a [1515 1696 1783 1901 1978] 77.58620689655173
+clock a 1039 mean [195.834   0.913 169.164] median [24.23   0.883 21.771]
+tag, first red columns, seconds per pixel b [297 397 431 471 663 982] 54.310344827586206
+clock b 759 mean [455.919  36.337 439.418] median [73.562  0.786 64.624]
+tag, first red columns, seconds per pixel c [1483 1801] 54.310344827586206
+clock c 759 mean [537.351   0.798 573.805] median [171.441   0.652 193.158]
+depth 199a 1055
+depth 199b 799
+depth 199c 772
+depth 182a 1208
+depth 182b 752
+depth 186a 1004
+depth 186b 828
+depth 241a 1257
+depth 241b 0
+depth 244a 1890
+depth 245a 748
+depth 255b 1036
+depth 255c 491
+depth 259a 346
+depth 259b 1298
+cases age, motion, marks 18 9 8
+listed 199a 36
+distance 199a 18 pixels 0.087 seconds 6.724
+distance 199a 22 pixels 0.265 seconds 20.579
+distance 199a 26 pixels 0.394 seconds 30.607
+screen 199a 1 0 19 -
+screen 199a 6 0 19 -
+screen 199a 7 0 19 -
+screen 199a 6 -1800 0 -
+screen 199a 6 1800 0 -
+screen 199a 6 -1730 19 -
+screen 199a 6 1730 19 -
+listed 199b 38
+distance 199b 7 pixels 0.272 seconds 14.748
+distance 199b 18 pixels 0.038 seconds 2.086
+screen 199b 1 0 35 -
+screen 199b 6 0 36 -
+screen 199b 7 0 36 -
+screen 199b 6 -1800 13 -
+screen 199b 6 1800 11 -
+screen 199b 6 -1730 36 -
+screen 199b 6 1730 36 -
+listed 199c 84
+all 39 offsets seconds [(-476.641, 479.197)]
+joint 8 False
+joint 9 False
+joint 83 False
+distance 199c 8 pixels 142.113 seconds 7718.231
+distance 199c 9 pixels 72.221 seconds 3922.331
+distance 199c 83 pixels 199.069 seconds 10811.507
+screen 199c 1 0 60 39
+screen 199c 6 0 60 39
+screen 199c 7 0 60 39
+screen 199c 6 -1800 3 0
+screen 199c 6 1800 3 0
+screen 199c 6 -1730 3 0
+screen 199c 6 1730 3 0
+panel 1 0 [('199a', 18), ('199a', 22), ('199a', 26), ('199b', 7), ('199b', 18)] all (6, 0, 2)
+omit 199a (4, 1, 2)
+omit 199b (5, 0, 2)
+omit 199c (3, -1, 0)
+panel 6 0 [('199a', 18), ('199a', 22), ('199a', 26), ('199b', 7), ('199b', 18)] all (6, 0, 2)
+omit 199a (4, 1, 2)
+omit 199b (5, 0, 2)
+omit 199c (3, -1, 0)
+panel 7 0 [('199a', 18), ('199a', 22), ('199a', 26), ('199b', 7), ('199b', 18)] all (6, 0, 2)
+omit 199a (4, 1, 2)
+omit 199b (5, 0, 2)
+omit 199c (3, -1, 0)
+panel 6 -1800 [('199b', 18)] all (1, 0, 0)
+omit 199a (0, 0, 0)
+omit 199b (1, 0, 0)
+omit 199c (1, 0, 0)
+panel 6 1800 [('199b', 7)] all (2, 0, 1)
+omit 199a (1, 1, 1)
+omit 199b (2, 0, 1)
+omit 199c (1, -1, 0)
+panel 6 -1730 [('199a', 18), ('199a', 22), ('199a', 26), ('199b', 7), ('199b', 18)] all (6, 0, 2)
+omit 199a (4, 1, 2)
+omit 199b (5, 0, 2)
+omit 199c (3, -1, 0)
+panel 6 1730 [('199a', 18), ('199a', 22), ('199a', 26), ('199b', 7), ('199b', 18)] all (6, 0, 2)
+omit 199a (4, 1, 2)
+omit 199b (5, 0, 2)
+omit 199c (3, -1, 0)

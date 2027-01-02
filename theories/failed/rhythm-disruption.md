@@ -31,6 +31,8 @@ The plan required all five checks. Two passed and three failed.
 - Gain positive without 2015-03-02: **+0.00302 (+1.19%)**. Passes.
 - Pre-onset placebo below 2% and below the real gain: placebo −0.26% against real −0.42%. Fails, because the placebo is not below the real gain.
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev ([#3765](https://github.com/DenisSergeevitch/whales2human/pull/3765)):* with the [drifting posture put right](../../experiments/posture-audit/README.md#every-line-not-only-the-one-that-decides) the slope is positive in 4 of 6 folds instead of 5, so the second check fails too. The forecast fails as before: the cue raises the error by 0.55% instead of 0.42%, and the plan asks that it falls by 2%.
+
 The gain was not positive, so under the frozen rule the prediction **failed**.
 
 ## What else the data show (not part of the verdict)

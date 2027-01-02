@@ -135,3 +135,7 @@ Another close group with depth on every whale for a day or more. Freeze two thin
 The pressure tags off Dominica cannot do it: T-1434 had 73 dives in all, so only a few such cases can be expected.
 
 Data: Ladd M. Irvine, Bruce R. Mate, Daniel M. Palacios and Tomas M. Follett (2019), Movebank Data Repository, CC0 ([S-GOC](../../SOURCES.md#s-goc-gulf-of-california-depth-tags)). Paper: Ladd Irvine, Daniel M. Palacios, Jorge Urbán and Bruce Mate (2017), [Ecology and Evolution 7, 7822–7837](https://doi.org/10.1002/ece3.3322).
+
+## Selecting a companion using future return times
+
+31 December 2026 · @SeiOkami · [#5350](https://github.com/DenisSergeevitch/whales2human/pull/5350). On 52 March departures with at least two candidates, selecting the companion at departure gave 8.761 min mean absolute error. Choosing with both whales' returns improved it to 8.067 min. Replacing actual companion endpoints with compatible past durations for that same hindsight choice gave 8.169 min. Both missed the one-minute diagnostic threshold, and both errors exceeded the 6.004 min from B's own history. Removing tag 4405963 in both roles reversed both advantages on the six remaining cases. The reused pressure records leave actual underwater coordination open. [Evidence and replay](../../experiments/recheck-companion-return-selection/README.md).

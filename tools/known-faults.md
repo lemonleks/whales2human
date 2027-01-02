@@ -41,7 +41,8 @@ On 26 December 2026 we ran the lookup over the pages, programs and log rows of a
 - **It finds names, not uses.** A text that says S06 and no tag gets every fault of S06 that holds for all tags, and a line with the number of the others.
 - **A row is a pointer.** Read the page behind it before you leave anything out.
 - Faults that are known only from open pull requests are not on the list yet.
+- **It holds faults, not limits.** What was recorded and when, what a column means and what the terms allow stand in the source's entry in [SOURCES.md](../SOURCES.md). Read that too. On 31 December 2026 the list lacked 51 faults that those entries and the pages here reported already ([#5431](https://github.com/DenisSergeevitch/whales2human/pull/5431)). We searched for them by words, so others may still be missing.
 
 ## Tools beside it
 
-[s06.py](s06.md) opens the movement files with three of these faults mended. [affected.py](affected.md) asks the other way round: which studies did one fault touch? [check_corpus_hygiene.py](corpus-hygiene.md) counts odd rows in your copy of a coda table. [answer_faults.py](answer-faults.md) is an optional diagnostic for programs that name these tables.
+[s06.py](s06.md) opens the movement files with three of these faults mended. [affected.py](affected.md) asks the other way round: which studies did one fault touch? [check_corpus_hygiene.py](corpus-hygiene.md) counts odd rows in your copy of a coda table. [answer_faults.py](answer-faults.md) is an optional diagnostic for programs that name these tables. [try_faults.py](try-faults.md) runs your program on S19A with one fault put right at a time and shows what changes.

@@ -1,0 +1,13 @@
+$ python3 wide.py tell
+355 starts in 46 weeks, 4252 recordings of 64 s. Missing: 6 before and 2 with shots, 0 of them after a loud whale
+1. a whale in 37.9% of them before and in 37.0% with shots, 354 starts with all twelve: -0.9 points (-3.9 to +2.1)
+   by the rule of the count, by itself: no loss of a fifth
+   the background between 4 and 16 kHz: -0.12 dB with shots, error 0.08
+2. a loud whale in the last minute before them: a whale in 90.0% of 518 before and in 88.6% of 527 with shots, 0.985 times as often (0.935 to 1.035)
+   no loud whale in it: a whale in 21.2% of 1606 before and in 20.2% of 1601 with shots, 0.953 times as often (0.762 to 1.143)
+
+$ python3 wide.py tell shallow
+23 starts in 11 weeks, 276 recordings of 64 s. Missing: 0 before and 0 with shots, 0 of them after a loud whale
+1. a whale in 0.0% of them before and in 0.0% with shots, 23 starts with all twelve: +0.0 points (+0.0 to +0.0)
+   by the rule of the count, by itself: undecided
+   the background between 4 and 16 kHz: -2.07 dB with shots, error 0.33

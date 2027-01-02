@@ -1,0 +1,26 @@
+3c6b030a 13981 depth temperature time
+6965854a 210771 depth temperature time
+7999363d 181793 depth temperature time
+da23d6e1 32000 depth temperature time water_speed
+f64bed83 110395 depth temperature time
+common UTC samples 6965854a 7999363d 181793
+threshold_m gap_between_spans_s 5 11677
+threshold_m gap_between_spans_s 10 11683
+threshold_m gap_between_spans_s 20 11700
+threshold_m gap_between_spans_s 50 11731
+threshold_m gap_between_spans_s 100 11805
+WAV count 8
+identical files False
+channels bytes Hz frames SHA256 2 2 48000 3414016 964a644e0a374c4e3d3bc750b5dcc269cf944586e6a90af90b08f74ff6989255
+channels bytes Hz frames SHA256 2 2 48000 3414016 964a644e0a374c4e3d3bc750b5dcc269cf944586e6a90af90b08f74ff6989255
+identical audio True
+Navy CSV sha256 bfb3f9956173be68ff8a94243c5fa9da230f596c8eb40e501ac9875f00a48ee3
+Navy total sperm_whale dates repeated_dates 473 52 31 13
+tag_types [('LIMPET-F', 1), ('SPLASH-292A', 6), ('SPLASH-292B', 9), ('SPLASH10', 21), ('SPLASH10-292B', 3), ('SPLASH10-333', 1), ('SPLASH10-F', 1), ('SPOT', 2), ('SPOT-6', 8)]
+2025-05-07 [('229396', 'SPLASH10')]
+NCEI layer rows raw 0 41 40
+fields sha256 0ef59c9b635e56812b2d7c418182e9113bccfbec07d966c2144134d40db3324b
+raw platforms [('Drifter', 34), ('Glider', 3), ('Slocum Glider', 1), ('Towed Array', 2)]
+NCEI layer rows raw 1 3964 1718
+fields sha256 d3ef104c80ecda81afeb1411891bd29fcbfa77d002bfeaf784b853b84ca5be64
+raw platforms [('Bottom-lander', 112), ('Drifter', 1), ('Lander', 232), ('Mooring', 904), ('Popup', 126), ('Shoreline Attachment', 295), ('Sonobuoy', 48)]

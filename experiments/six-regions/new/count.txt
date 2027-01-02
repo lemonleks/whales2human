@@ -1,0 +1,176 @@
+1 FIND, all regions together (vote)
+  120 recordings, 96 weeks of a recorder, 117 days of a recorder; half-minutes with a line 3621, out as a ship's 257, by lot 58; under 30 sounds 20
+   half-minutes with a confirmed line: old 995, new 1624; 73 ms later: old 18, new 24; more, less those: +63.8 (+42.2 to +93.2) of 100
+   lines confirmed: old 1112 of 1983 = 56.1 (44.7 to 69.4), new 2143 of 3011 = 71.2 (64.5 to 77.1); shaken lines: old 215 of 2313, new 42 of 3580 = 1.2 (0.5 to 2.2)
+   the new one made as reliable as the old one, more half-minutes: +63.2 (+42.0 to +91.0) of 100
+   best line of each half-minute, old: 964 of 1667 confirmed = 57.8
+   best line of each half-minute, new: 1560 of 2033 confirmed = 76.7
+ quiet recordings
+  20 recordings, 18 weeks of a recorder, 20 days of a recorder; half-minutes with a line 2, out as a ship's 0, by lot 0; under 30 sounds 0
+   half-minutes with a confirmed line: old 0, new 0; 73 ms later: old 0, new 0; more, less those: -100.0 (-100.0 to -100.0) of 100
+   lines confirmed: old 0 of 0 = 0.0 (0.0 to 0.0), new 0 of 3 = 0.0 (0.0 to 0.0); shaken lines: old 0 of 0, new 0 of 3 = 0.0 (0.0 to 0.0)
+   under 20 old lines, no look at equal reliability
+ with the half-minutes of ships, no vote
+  120 recordings, 96 weeks of a recorder, 117 days of a recorder; half-minutes with a line 3621, out as a ship's 0, by lot 58; under 30 sounds 20
+   half-minutes with a confirmed line: old 1081, new 1753; 73 ms later: old 18, new 32; more, less those: +61.9 (+40.8 to +90.5) of 100
+   lines confirmed: old 1225 of 2313 = 53.0 (42.3 to 65.8), new 2486 of 3580 = 69.4 (62.9 to 75.8); shaken lines: old 215 of 2313, new 42 of 3580 = 1.2 (0.5 to 2.2)
+   the new one made as reliable as the old one, more half-minutes: +62.2 (+41.4 to +89.8) of 100
+ a line with as much at twice the delay may be confirmed, too, no vote
+  120 recordings, 96 weeks of a recorder, 117 days of a recorder; half-minutes with a line 3621, out as a ship's 257, by lot 58; under 30 sounds 20
+   half-minutes with a confirmed line: old 1397, new 1679; 73 ms later: old 20, new 31; more, less those: +19.7 (-1.7 to +46.0) of 100
+   lines confirmed: old 1672 of 1983 = 84.3 (72.2 to 92.9), new 2257 of 3011 = 75.0 (68.0 to 81.1); shaken lines: old 215 of 2313, new 42 of 3580 = 1.2 (0.5 to 2.2)
+   the new one made as reliable as the old one, more half-minutes: -13.4 (-35.7 to +34.6) of 100
+ each region by itself
+ American Samoa
+  30 recordings, 20 weeks of a recorder, 28 days of a recorder; half-minutes with a line 1202, out as a ship's 52, by lot 6; under 30 sounds 0
+   half-minutes with a confirmed line: old 279, new 521; 73 ms later: old 1, new 3; more, less those: +86.3 (+57.1 to +136.9) of 100
+   lines confirmed: old 282 of 554 = 50.9 (34.5 to 70.7), new 579 of 913 = 63.4 (49.1 to 76.3); shaken lines: old 51 of 655, new 8 of 1200 = 0.7 (0.0 to 1.2)
+   the new one made as reliable as the old one, more half-minutes: +86.7 (+57.7 to +136.7) of 100
+   best line of each half-minute, old: 273 of 524 confirmed = 52.1
+   best line of each half-minute, new: 501 of 720 confirmed = 69.6
+ Blake Plateau
+  30 recordings, 27 weeks of a recorder, 30 days of a recorder; half-minutes with a line 803, out as a ship's 67, by lot 19; under 30 sounds 0
+   half-minutes with a confirmed line: old 226, new 332; 73 ms later: old 14, new 6; more, less those: +53.8 (+7.3 to +150.5) of 100
+   lines confirmed: old 264 of 601 = 43.9 (27.7 to 69.4), new 482 of 613 = 78.6 (72.9 to 84.5); shaken lines: old 46 of 662, new 4 of 705 = 0.6 (0.0 to 1.3)
+   the new one made as reliable as the old one, more half-minutes: +46.9 (+3.4 to +125.3) of 100
+   best line of each half-minute, old: 207 of 445 confirmed = 46.5
+   best line of each half-minute, new: 314 of 377 confirmed = 83.3
+ Onslow Bay
+  30 recordings, 19 weeks of a recorder, 29 days of a recorder; half-minutes with a line 649, out as a ship's 52, by lot 16; under 30 sounds 8
+   half-minutes with a confirmed line: old 145, new 302; 73 ms later: old 0, new 3; more, less those: +106.2 (+45.1 to +236.1) of 100
+   lines confirmed: old 152 of 297 = 51.2 (25.0 to 87.7), new 361 of 530 = 68.1 (52.3 to 80.9); shaken lines: old 14 of 396, new 0 of 613 = 0.0 (0.0 to 0.0)
+   the new one made as reliable as the old one, more half-minutes: +108.3 (+33.9 to +236.8) of 100
+   best line of each half-minute, old: 142 of 258 confirmed = 55.0
+   best line of each half-minute, new: 294 of 392 confirmed = 75.0
+ Point Sur
+  30 recordings, 30 weeks of a recorder, 30 days of a recorder; half-minutes with a line 967, out as a ship's 86, by lot 17; under 30 sounds 12
+   half-minutes with a confirmed line: old 345, new 469; 73 ms later: old 3, new 12; more, less those: +33.6 (+12.0 to +81.4) of 100
+   lines confirmed: old 414 of 531 = 78.0 (63.5 to 88.0), new 721 of 955 = 75.5 (66.9 to 82.9); shaken lines: old 104 of 600, new 30 of 1062 = 2.8 (0.9 to 6.1)
+   the new one made as reliable as the old one, more half-minutes: +31.0 (-2.7 to +83.1) of 100
+   best line of each half-minute, old: 342 of 440 confirmed = 77.7
+   best line of each half-minute, new: 451 of 544 confirmed = 82.9
+ without one region
+   without American Samoa: more +54.8 (+29.2 to +94.0)
+   without Blake Plateau: more +66.5 (+43.4 to +99.3)
+   without Onslow Bay: more +56.4 (+33.9 to +86.6)
+   without Point Sur: more +80.0 (+51.1 to +121.6)
+
+2 TAKE OUT as first counted, with the half-minutes of ships still in it. That is not what the plan says, the right count is in count_clean.txt
+  89 recordings with three lines or more, one piece of each
+   gone at a confirmed line, 18 dB or more        of  25265: old 27.4 (21.2 to 42.7), new 31.1 (24.5 to 47.4), difference +3.8 (+1.1 to +7.8)
+   gone 40 ms later, 18 dB or more                of   2118: old 2.7 (1.2 to 3.8), new 3.4 (1.4 to 4.8), difference +0.7 (-0.5 to +1.4)
+   gone at a line not confirmed, 18 dB or more    of   9335: old 16.6 (7.6 to 25.9), new 13.3 (7.5 to 18.8), difference -3.3 (-7.5 to +1.4)
+   lost at no line, 18 dB or more                 of  62387: old 0.8 (0.3 to 1.5), new 1.3 (0.6 to 2.2), difference +0.5 (+0.2 to +0.8)
+   all sounds of 10 to 18 dB                      of 226307: old 15.4 (10.2 to 21.7), new 12.4 (8.1 to 17.9), difference -3.0 (-4.5 to -1.5)
+   strange loud clicks laid in the places of echoes, lost of   1513: old 2.5 (1.1 to 4.1), new 2.8 (1.3 to 4.6), difference +0.3 (-0.4 to +1.1)
+   strange faint clicks laid in the places of echoes, lost of   1358: old 28.7 (24.1 to 33.5), new 16.6 (13.5 to 19.9), difference -12.2 (-15.8 to -8.7)
+   strange loud clicks laid anywhere, lost        of   1694: old 0.5 (0.1 to 0.9), new 0.4 (0.1 to 0.7), difference -0.1 (-0.3 to +0.1)
+   strange faint clicks laid anywhere, lost       of   1733: old 3.3 (2.1 to 4.8), new 2.1 (1.1 to 3.1), difference -1.3 (-2.1 to -0.5)
+   more gone at a confirmed line, less what is more gone 40 ms later: +3.1 (+0.5 to +7.3)
+ American Samoa
+  24 recordings with three lines or more, one piece of each
+   gone at a confirmed line, 18 dB or more        of  17020: old 16.7 (6.7 to 19.2), new 20.8 (15.5 to 24.9), difference +4.2 (+2.0 to +12.3)
+   gone 40 ms later, 18 dB or more                of   1298: old 2.9 (0.4 to 3.9), new 4.3 (1.0 to 5.7), difference +1.5 (+0.3 to +2.2)
+   gone at a line not confirmed, 18 dB or more    of   3564: old 8.6 (3.4 to 13.8), new 11.8 (6.1 to 16.9), difference +3.1 (+1.3 to +7.0)
+   lost at no line, 18 dB or more                 of  29326: old 1.1 (0.1 to 2.4), new 1.7 (0.3 to 3.3), difference +0.6 (+0.2 to +1.1)
+   all sounds of 10 to 18 dB                      of  96527: old 13.8 (4.1 to 27.2), new 11.3 (3.6 to 23.3), difference -2.5 (-4.3 to -0.3)
+   strange loud clicks laid in the places of echoes, lost of    454: old 3.5 (0.4 to 7.6), new 4.4 (1.2 to 8.2), difference +0.9 (-0.7 to +2.7)
+   strange faint clicks laid in the places of echoes, lost of    389: old 26.2 (17.0 to 35.4), new 15.7 (10.2 to 21.7), difference -10.5 (-17.4 to -4.2)
+   strange loud clicks laid anywhere, lost        of    455: old 0.9 (0.0 to 2.1), new 0.4 (0.0 to 1.2), difference -0.4 (-1.0 to +0.0)
+   strange faint clicks laid anywhere, lost       of    447: old 3.6 (1.6 to 5.9), new 1.8 (0.2 to 3.6), difference -1.8 (-3.8 to -0.4)
+   more gone at a confirmed line, less what is more gone 40 ms later: +2.7 (+0.1 to +11.8)
+ Blake Plateau
+  21 recordings with three lines or more, one piece of each
+   gone at a confirmed line, 18 dB or more        of   2403: old 41.0 (19.3 to 65.8), new 47.3 (22.0 to 75.3), difference +6.2 (-0.4 to +15.9)
+   gone 40 ms later, 18 dB or more                of    279: old 1.1 (0.0 to 2.2), new 1.4 (0.0 to 3.4), difference +0.4 (+0.0 to +1.1)
+   gone at a line not confirmed, 18 dB or more    of   3044: old 29.8 (1.4 to 40.3), new 20.2 (3.5 to 27.2), difference -9.7 (-13.4 to +5.9)
+   lost at no line, 18 dB or more                 of  10571: old 0.7 (0.1 to 1.9), new 0.9 (0.1 to 2.6), difference +0.2 (-0.2 to +0.8)
+   all sounds of 10 to 18 dB                      of  39486: old 20.7 (8.1 to 30.0), new 17.1 (9.0 to 25.3), difference -3.6 (-8.9 to +2.6)
+   strange loud clicks laid in the places of echoes, lost of    347: old 2.9 (0.5 to 6.0), new 2.6 (0.0 to 6.5), difference -0.3 (-2.6 to +1.6)
+   strange faint clicks laid in the places of echoes, lost of    294: old 32.3 (22.5 to 42.1), new 15.3 (10.7 to 20.0), difference -17.0 (-25.7 to -8.5)
+   strange loud clicks laid anywhere, lost        of    380: old 0.3 (0.0 to 0.8), new 0.3 (0.0 to 0.8), difference +0.0 (+0.0 to +0.0)
+   strange faint clicks laid anywhere, lost       of    435: old 3.9 (0.9 to 7.7), new 2.5 (0.5 to 5.3), difference -1.4 (-3.5 to +0.2)
+   more gone at a confirmed line, less what is more gone 40 ms later: +5.9 (-1.1 to +15.9)
+ Onslow Bay
+  19 recordings with three lines or more, one piece of each
+   gone at a confirmed line, 18 dB or more        of   1669: old 54.9 (28.3 to 65.4), new 45.8 (23.3 to 66.6), difference -9.0 (-28.6 to +8.6)
+   gone 40 ms later, 18 dB or more                of    120: old 8.3 (0.0 to 16.4), new 5.0 (0.0 to 10.9), difference -3.3 (-7.3 to +0.0)
+   gone at a line not confirmed, 18 dB or more    of   1446: old 14.0 (5.5 to 30.4), new 7.2 (4.1 to 14.3), difference -6.8 (-17.9 to +0.5)
+   lost at no line, 18 dB or more                 of   9469: old 0.4 (0.0 to 1.0), new 0.3 (0.0 to 0.7), difference -0.1 (-0.3 to +0.1)
+   all sounds of 10 to 18 dB                      of  38043: old 13.9 (6.6 to 23.0), new 10.2 (4.1 to 18.7), difference -3.7 (-6.2 to -1.1)
+   strange loud clicks laid in the places of echoes, lost of    320: old 2.2 (0.0 to 6.0), new 2.8 (0.0 to 7.7), difference +0.6 (-0.6 to +2.4)
+   strange faint clicks laid in the places of echoes, lost of    303: old 25.7 (16.7 to 34.0), new 13.9 (7.8 to 21.6), difference -11.9 (-18.3 to -4.5)
+   strange loud clicks laid anywhere, lost        of    361: old 0.3 (0.0 to 0.9), new 0.6 (0.0 to 1.4), difference +0.3 (+0.0 to +1.0)
+   strange faint clicks laid anywhere, lost       of    375: old 2.4 (0.0 to 6.0), new 1.3 (0.0 to 3.5), difference -1.1 (-3.2 to +0.6)
+   more gone at a confirmed line, less what is more gone 40 ms later: -5.7 (-28.0 to +9.0)
+ Point Sur
+  25 recordings with three lines or more, one piece of each
+   gone at a confirmed line, 18 dB or more        of   4173: old 52.2 (38.4 to 66.5), new 58.0 (44.8 to 70.4), difference +5.8 (-1.3 to +12.0)
+   gone 40 ms later, 18 dB or more                of    421: old 1.9 (0.0 to 3.5), new 1.7 (0.0 to 2.2), difference -0.2 (-3.5 to +0.3)
+   gone at a line not confirmed, 18 dB or more    of   1281: old 10.3 (4.4 to 13.7), new 8.1 (3.3 to 12.2), difference -2.2 (-4.0 to +2.0)
+   lost at no line, 18 dB or more                 of  13021: old 0.6 (0.2 to 1.0), new 1.5 (0.4 to 2.8), difference +0.9 (+0.0 to +2.2)
+   all sounds of 10 to 18 dB                      of  52251: old 15.3 (8.4 to 24.7), new 12.3 (7.0 to 19.6), difference -3.0 (-5.9 to -0.8)
+   strange loud clicks laid in the places of echoes, lost of    392: old 1.3 (0.3 to 2.6), new 1.3 (0.3 to 2.6), difference +0.0 (+0.0 to +0.0)
+   strange faint clicks laid in the places of echoes, lost of    372: old 30.9 (21.5 to 41.0), new 20.7 (14.0 to 27.7), difference -10.2 (-16.9 to -4.5)
+   strange loud clicks laid anywhere, lost        of    498: old 0.4 (0.0 to 1.0), new 0.2 (0.0 to 0.6), difference -0.2 (-0.6 to +0.0)
+   strange faint clicks laid anywhere, lost       of    476: old 3.4 (1.3 to 5.8), new 2.5 (0.8 to 4.4), difference -0.8 (-2.0 to +0.2)
+   more gone at a confirmed line, less what is more gone 40 ms later: +6.1 (+1.0 to +12.3)
+
+3 DISTANCE, no vote
+ American Samoa
+   old: 282 confirmed lines, 2.4 km in the middle, 80 of 100 between 1.3 and 4.8; 41 of 100 over 3 km, where our distance was never borne out
+   new: 579 confirmed lines, 3.8 km in the middle, 80 of 100 between 1.2 and 5.6; 57 of 100 over 3 km, where our distance was never borne out
+ Blake Plateau
+   old: 264 confirmed lines, 2.5 km in the middle, 80 of 100 between 1.4 and 4.1; 29 of 100 over 3 km, where our distance was never borne out
+   new: 482 confirmed lines, 2.6 km in the middle, 80 of 100 between 1.6 and 5.5; 38 of 100 over 3 km, where our distance was never borne out
+ Onslow Bay
+   old: 152 confirmed lines, 2.4 km in the middle, 80 of 100 between 1.4 and 3.9; 33 of 100 over 3 km, where our distance was never borne out
+   new: 361 confirmed lines, 2.9 km in the middle, 80 of 100 between 1.7 and 5.1; 47 of 100 over 3 km, where our distance was never borne out
+ Point Sur
+   old: 414 confirmed lines, 3.2 km in the middle, 80 of 100 between 2.0 and 4.8; 62 of 100 over 3 km, where our distance was never borne out
+   new: 721 confirmed lines, 3.5 km in the middle, 80 of 100 between 2.0 and 5.9; 64 of 100 over 3 km, where our distance was never borne out
+
+4 WAVES, the tail of the echo against the steepness of the waves, days of one recorder against each other (vote)
+   all lines, old: 53 days of 9 recorders; steepness +0.17, chance 0.12747; height +0.14, chance 0.18058; wind +0.11
+   all lines, new: 50 days of 9 recorders; steepness +0.32, chance 0.02048; height +0.16, chance 0.15097; wind +0.22
+   confirmed lines only, old: 46 days of 9 recorders; steepness +0.24, chance 0.07260; height +0.28, chance 0.04785; wind +0.22
+   confirmed lines only, new: 48 days of 9 recorders; steepness +0.26, chance 0.05430; height +0.18, chance 0.13906; wind +0.21
+ American Samoa
+   all lines, old: 13 days of 1 recorders; steepness +0.05, chance 0.43701; height +0.38, chance 0.09812; wind +0.08
+   all lines, new: 12 days of 1 recorders; steepness +0.43, chance 0.08470; height +0.63, chance 0.01644; wind +0.41
+   confirmed lines only, old: 12 days of 1 recorders; steepness +0.39, chance 0.10573; height +0.58, chance 0.02710; wind +0.36
+   confirmed lines only, new: 12 days of 1 recorders; steepness +0.46, chance 0.06794; height +0.69, chance 0.00792; wind +0.41
+ Blake Plateau
+   all lines, old: 16 days of 1 recorders; steepness +0.16, chance 0.27686; height +0.18, chance 0.25145; wind +0.24
+   all lines, new: 16 days of 1 recorders; steepness +0.03, chance 0.45703; height +0.04, chance 0.44717; wind +0.23
+   confirmed lines only, old: 14 days of 1 recorders; steepness +0.31, chance 0.13988; height +0.21, chance 0.23261; wind +0.51
+   confirmed lines only, new: 14 days of 1 recorders; steepness +0.03, chance 0.46215; height -0.08, chance 0.61443; wind +0.27
+ Onslow Bay
+   all lines, old: 13 days of 2 recorders; steepness +0.26, chance 0.20547; height -0.17, chance 0.70347; wind +0.14
+   all lines, new: 10 days of 2 recorders; steepness +0.67, chance 0.02982; height -0.05, chance 0.54478; wind +0.42
+   confirmed lines only, old: 10 days of 2 recorders; steepness -0.08, chance 0.57441; height +0.16, chance 0.32865; wind -0.12
+   confirmed lines only, new: 10 days of 2 recorders; steepness +0.24, chance 0.25318; height +0.09, chance 0.40005; wind +0.27
+ Point Sur
+   all lines, old: 11 days of 5 recorders; steepness +0.36, chance 0.23897; height +0.04, chance 0.50122; wind -0.28
+   all lines, new: 12 days of 5 recorders; steepness +0.43, chance 0.14857; height -0.13, chance 0.67495; wind -0.43
+   confirmed lines only, old: 10 days of 5 recorders; steepness +0.20, chance 0.50056; height -0.20, chance 0.81207; wind -0.60
+   confirmed lines only, new: 12 days of 5 recorders; steepness +0.43, chance 0.14857; height -0.13, chance 0.67495; wind -0.43
+
+5 THE TWO NUMBERS of the ground, no vote
+   American Samoa, lines of version 1: 5 whales followed, 3 can be used
+   Blake Plateau, lines of version 1: 14 whales followed, 3 can be used
+   Onslow Bay, lines of version 1: 0 whales followed, 0 can be used
+   Point Sur, lines of version 1: 13 whales followed, 8 can be used
+   American Samoa, lines of the newest version: 6 whales followed, 2 can be used
+   Blake Plateau, lines of the newest version: 5 whales followed, 0 can be used
+   Onslow Bay, lines of the newest version: 2 whales followed, 1 can be used
+   Point Sur, lines of the newest version: 13 whales followed, 8 can be used
+
+VERDICTS
+1 find: yes {'more': True, 'half confirmed': True, 'few when shaken': True, 'more at equal reliability': True}
+2 take out, as first counted: yes
+4 waves: no
+   American Samoa: find more, sure, take out as first counted no
+   Blake Plateau: find more, sure, take out as first counted no
+   Onslow Bay: find more, sure, take out as first counted no
+   Point Sur: find not sure, take out as first counted no

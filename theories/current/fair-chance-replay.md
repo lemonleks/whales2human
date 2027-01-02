@@ -67,6 +67,8 @@ Its published result stands. With these six rows in place of the first reader's,
 
 ## The largest gain the 17 tests could reach
 
+**Update, 2027-01-01 · @aumkara · [#5477](https://github.com/DenisSergeevitch/whales2human/pull/5477).** The [Azores replay](echo-room.md) answers the remaining echo-pace question in the original table below. Reassigning the measured delays within each dive and refitting saves .003833 against a target of .000902. Real delay increased error. Including [the three decisions in #2701](https://github.com/DenisSergeevitch/whales2human/pull/2701), **11 of 17** had room with their own values and **13 of 17** with any cue. All 17 are now classified. The next check is an independent reading of the [T-1467 sample](fair-chance.md).
+
 We kept the cases, the rival and the fitting of each page and replaced only the cue, by one that knows the answer. The [rule](../../experiments/fair-chance-replay/reach.md) was committed before any of these values was computed. **Any cue** may take whatever value helps most in each case. **This cue** keeps the values it really had on each date, dealt to the best cases. All 13 pages that could be run gave their published headline first.
 
 | Page | Plausible size | Any cue | This cue | Verdict, any cue | This cue |

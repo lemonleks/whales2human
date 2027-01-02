@@ -1,0 +1,5 @@
+published [('A', 83), ('B', 405), ('all', 717), ('other', 140)]
+11 original equal-date triplets reproduced
+split [('A', 66), ('B', 360), ('all', 617), ('other', 110)]
+11 original equal-date triplets reproduced
+262 unchanged cases when 2 March leaves both training and testing

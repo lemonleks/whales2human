@@ -39,6 +39,8 @@ This draft has not been sent. Check the [archive request register](https://githu
 - [Vogt et al. S147C](../../SOURCES.md#s147c-logger) describe synchronized audio
   and sensors. Ask about existing paired deployments and independent source
   labels. The equipment paper does not establish access to suitable pairs.
+  The [flight table audit and private overlap check](../../experiments/tag-coverage/README.md)
+  distinguish device IDs from deployments and test for continuous coverage.
 - Coordinate with #64 on [S05](../../SOURCES.md#s05-birth-encounter). Establish
   the offset between each audio segment and video before testing turns. Even
   perfect alignment leaves one encounter.

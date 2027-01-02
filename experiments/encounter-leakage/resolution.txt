@@ -1,0 +1,7 @@
+case n dates natural-file event block matched-file event block matched-event-minus-file
+10ms 2886 13 0.052789827 0.091446061 0.099558598 0.052828383 0.087944560 0.099558598 0.035116177
+file ties 1355 file winner changed 817
+event winner changed 1979
+reverse-ties 2886 13 0.002598714 0.072035651 0.083099423 0.008576935 0.072191258 0.083099423 0.063614323
+file ties 0 file winner changed 0
+event winner changed 3

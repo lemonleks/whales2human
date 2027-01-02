@@ -1,0 +1,25 @@
+verified full 38 70 5
+crossings 5 tags 2
+weight 0.200914589 [('sw15_061b', -1)]
+weight 0.320346154 [('sw15_085a', -1)]
+weight 0.543573971 [('sw15_085a', 1)]
+weight 0.625566182 [('sw15_085a', 1)]
+weight 0.671748143 [('sw15_085a', 1)]
+test 0.000000000 0
+test 0.100457295 0
+test 0.200914589 -1/100
+test 0.260630372 -1/50
+test 0.320346154 -28/1275
+test 0.431960063 -61/2550
+test 0.543573971 -28/1275
+test 0.584570076 -1/50
+test 0.625566182 -23/1275
+test 0.648657162 -41/2550
+test 0.671748143 -6/425
+test 0.835874072 -31/2550
+test 1.000000000 -31/2550
+best 0 positive through omissions 0
+verified clear 28 50 5
+verified before 32 44 5
+verified single 38 70 5
+verified twenty 38 53 5

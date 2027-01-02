@@ -1,0 +1,6 @@
+a15-b19 primary series 7 later 33 verified
+a16-b21 primary series 12 later 32 verified
+081356 primary series 80 later 236 verified
+081356 strict series 79 later 224 verified
+085452 primary series 53 later 172 verified
+085452 strict series 49 later 126 verified

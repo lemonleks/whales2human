@@ -1,0 +1,39 @@
+Named in the plan
+  without recordings within 30 min of a row at the entrance      -0.012  95% [-0.038, +0.012]  359 
+Chosen after the score
+  without dates with a row at the entrance                       -0.022  95% [-0.056, +0.007]  232 
+  all: less the mean of random moments                           -0.015  95% [-0.039, +0.007]  386 
+  steady row: less the mean of random moments                    +0.005  95% [-0.031, +0.051]  136 
+  listener with a beat: less the mean of random moments          +0.011  95% [-0.031, +0.051]  127 
+  both: less the mean of random moments                          +0.055  95% [-0.001, +0.116]  58 
+  every beginning counts once                                    -0.015  95% [-0.045, +0.013]  224 
+  listeners heard in either minute                               -0.010  95% [-0.042, +0.020]  322 
+  the louder half of the callers                                 +0.014  95% [-0.022, +0.047]  193 
+  one week left out: -0.012 to -0.005
+  20 other draws of weeks: lower end -0.035 to -0.033, upper end +0.016 to +0.018
+  signs of whole weeks flipped: p 0.52
+Do some stop while others begin? Shares of the listeners, against 1000 random moments of the same recordings
+  all                    clicking before, silent after      0.057 against 0.057 [0.036, 0.078]
+  all                    silent before, clicking after      0.049 against 0.063 [0.041, 0.086]
+  all                    changes by half a minute or more   0.117 against 0.122 [0.091, 0.155]
+  steady row             clicking before, silent after      0.066 against 0.057 [0.022, 0.096]
+  steady row             silent before, clicking after      0.037 against 0.058 [0.022, 0.096]
+  steady row             changes by half a minute or more   0.147 against 0.115 [0.066, 0.169]
+  listener with a beat   clicking before, silent after      0.063 against 0.067 [0.031, 0.110]
+  listener with a beat   silent before, clicking after      0.063 against 0.072 [0.031, 0.118]
+  listener with a beat   changes by half a minute or more   0.126 against 0.147 [0.087, 0.213]
+  both                   clicking before, silent after      0.052 against 0.067 [0.017, 0.138]
+  both                   silent before, clicking after      0.069 against 0.072 [0.017, 0.138]
+  both                   changes by half a minute or more   0.155 against 0.142 [0.069, 0.241]
+Both places
+  entrance, the test years of T-2038                             -0.010  95% [-0.027, +0.005]  1047 
+    with the Gulf, calendar weeks shared                         -0.010  95% [-0.023, +0.004]  1433 
+  entrance, all its years                                        -0.010  95% [-0.023, +0.002]  1606 
+    with the Gulf, calendar weeks shared                         -0.010  95% [-0.022, +0.001]  1992 
+Silence planted in the clicks for the whole minute after, before listeners are looked for. 200 studies a row
+  25 of 386 listeners are no longer listed once their minute is empty
+    0% silent: change -0.008, 'go on here too' in 100%, interval below 0 in 0%
+    5% silent: change -0.024, 'go on here too' in 5%, interval below 0 in 25%
+   10% silent: change -0.039, 'go on here too' in 0%, interval below 0 in 98%
+   20% silent: change -0.072, 'go on here too' in 0%, interval below 0 in 100%
+   30% silent: change -0.104, 'go on here too' in 0%, interval below 0 in 100%

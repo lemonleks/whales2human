@@ -1,3 +1,4 @@
+# Answers of 404eadde37, the score that the plan asked for
 # score.py RESULTS.csv --first 1 --last 20 --each   (building)
 missed: 20 experiments/hear_catalogue_check.py coda-after-tag-off (not used +)
 programs 1 to 20: 20 read, 0 not on main 
@@ -69,3 +70,71 @@ seconds, four at a time: median 5, 5 to 8
 words up to the last group: median 984, 36 to 1985
 words in all: median 1120, 36 to 2166
 a lead to a parent: 3 of 40, a table found: 37 of 40
+
+# Answers of 93d1d65035, corrected in the review of #5294. Repeated on 31 December 2026
+# score.py RESULTS.csv --first 1 --last 20 --each   (building)
+missed: 20 experiments/hear_catalogue_check.py coda-after-tag-off (same +)
+programs 1 to 20: 20 read, 0 not on main 
+pairs of program and fault: 127 matter, 129 do not, 24 unknown
+missed by the short list: 1 of 127, 0.8% (at most 5%)
+questions that do not matter: 61 instead of 129, 52.7% fewer (at least 25%)
+  chosen after the score, decides nothing. What happens to the output when the fault is put right in S19A alone:
+    it changes in 100, missed 0
+    it stays, but another table has the fault too (+), in 24, missed 1
+    unknown, the program stops, but another table has the fault too (+), in 3, missed 0
+  + goes before stops in the count above. Without any program that stops: 1 of 124, 0.8%
+fault: matters, of these missed | does not matter, of these asked
+  s19a-click-twice: 14, 0 | 3, 2
+  s19a-joined-codas: 15, 0 | 1, 1
+  dialogue-lost-clicks: 9, 0 | 11, 11
+  coda-two-dates: 2, 0 | 18, 5
+  coda-second-tag: 16, 0 | 0, 0
+  s19a-hour-early: 1, 0 | 19, 0
+  coda-numbers-restart: 7, 0 | 10, 3
+  coda-two-wearers: 13, 0 | 5, 2
+  s19a-133b-focal: 0, 0 | 18, 15
+  coda-after-tag-off: 12, 1 | 8, 6
+  coda-loudness-label: 15, 0 | 3, 0
+  coda-ipi-of-others: 3, 0 | 17, 1
+  coda-shared-click: 13, 0 | 3, 2
+  s06-skipped-seconds: 7, 0 | 13, 13
+HOLDS
+# score.py RESULTS.csv --each   (these count)
+missed: 24 experiments/answer_rows.py coda-shared-click (changes)
+missed: 28 experiments/four-second-return/score.py coda-ipi-of-others (same +)
+missed: 30 experiments/early-arrival/primary.py coda-two-dates (same +)
+missed: 30 experiments/early-arrival/primary.py coda-after-tag-off (same +)
+missed: 30 experiments/early-arrival/primary.py coda-loudness-label (stops +)
+missed: 30 experiments/early-arrival/primary.py coda-ipi-of-others (same +)
+missed: 35 experiments/restart-clock/shared.py coda-ipi-of-others (same +)
+missed: 37 experiments/row_splice.py coda-ipi-of-others (same +)
+missed: 38 experiments/credit-consistent-alternation/check.py coda-numbers-restart (same +)
+missed: 48 experiments/count-bursts/score.py coda-shared-click (changes)
+missed: 52 experiments/number-scope/make.py coda-shared-click (changes)
+missed: 53 experiments/typical-pace/run.py coda-ipi-of-others (same +)
+missed: 54 experiments/coda-contour-may-transfer/score.py coda-ipi-of-others (same +)
+programs 21 to 60: 40 read, 0 not on main 
+pairs of program and fault: 245 matter, 240 do not, 75 unknown
+missed by the short list: 13 of 245, 5.3% (at most 5%)
+questions that do not matter: 125 instead of 240, 47.9% fewer (at least 25%)
+  chosen after the score, decides nothing. What happens to the output when the fault is put right in S19A alone:
+    it changes in 167, missed 3
+    it stays, but another table has the fault too (+), in 58, missed 9
+    unknown, the program stops, but another table has the fault too (+), in 20, missed 1
+  + goes before stops in the count above. Without any program that stops: 12 of 225, 5.3%
+fault: matters, of these missed | does not matter, of these asked
+  s19a-click-twice: 28, 0 | 3, 2
+  s19a-joined-codas: 23, 0 | 4, 4
+  dialogue-lost-clicks: 19, 0 | 19, 19
+  coda-two-dates: 8, 1 | 32, 16
+  coda-second-tag: 27, 0 | 1, 1
+  s19a-hour-early: 0, 0 | 40, 0
+  coda-numbers-restart: 15, 1 | 23, 7
+  coda-two-wearers: 23, 0 | 10, 6
+  s19a-133b-focal: 5, 0 | 29, 24
+  coda-after-tag-off: 26, 1 | 12, 8
+  coda-loudness-label: 24, 1 | 7, 3
+  coda-ipi-of-others: 11, 6 | 28, 5
+  coda-shared-click: 27, 3 | 1, 1
+  s06-skipped-seconds: 9, 0 | 31, 29
+DOES NOT HOLD

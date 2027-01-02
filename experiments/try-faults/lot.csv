@@ -1,0 +1,125 @@
+n,lot,program,arguments,only,audit
+1,A,experiments/paired_bend.py,$D,,other
+2,A,experiments/single-tag-edits/edit.py,$D,,other*
+3,A,experiments/swing.py,$D,,other
+4,A,experiments/paired_span.py,$D/S01/sperm-whale-dialogues.csv $D/S19A/retagged.csv,,other
+5,A,experiments/prefix-transitions/forecast.py,$D/dswp-2014-2016-retagged-maor-2025.csv --out $O,,other
+6,A,experiments/block-coverage/audit.py,$D/retag.csv tools/encounters.csv,,same
+7,A,experiments/recent_source.py,$D --output $O/comparisons.json,,other*
+8,A,experiments/closing-control/whale_again.py,$D/retag.csv,,other
+9,A,experiments/other_shape.py,$D/S01/sperm-whale-dialogues.csv $D/S19A/retagged.csv --out $O/shape,,other
+10,A,experiments/surface_opening_posthoc.py,$D,,other
+11,A,experiments/setting-dive/setting.py,$D/retag.csv $D/S06 --counts,,other
+12,A,experiments/role_clocks.py,$D/retagged.csv,,other*
+13,A,experiments/alignment.py,$D --details --audit,,other
+14,A,experiments/step_radius_check.py,$D,,other
+15,A,experiments/turn_reversal.py,$D/retag.csv $D/S06 --details --transfer,,other
+16,A,experiments/ipi_octave_recurrence.py,$D/retag.csv,,other
+17,A,experiments/check_dialogue/independent.py,$D/s01.csv $D/s19.csv,,same
+18,A,experiments/paired_spacing.py,$D,,other
+19,A,experiments/caller_dive.py,$D/S01/retag.csv $D/S06 experiments/w02-later.sha256 --dev,,same
+20,A,experiments/hear_catalogue_check.py,$D/S01/DominicaCodas.csv $D/S01/retag.csv,,other
+21,A,experiments/listener-shift/run.py,$D $D inventory,,other
+22,A,experiments/roll_return.py,$D --details $O/rows.tsv --s01 $D/S01/sperm-whale-dialogues.csv,,other
+23,A,experiments/third-coda/causal_path.py,$D,,other
+24,A,experiments/answer_rows.py,$D/dswp-2014-2016-retagged-maor-2025.csv --details --check,,same
+25,A,experiments/dive-to-coda-name/check.py,experiments/photo-names/output.txt $D/tag.csv experiments/behaviour-labels/deployments.csv,,other
+26,A,experiments/unfamiliar_turns.py,$D --details,,other
+27,A,experiments/paired_turns.py,$D $O/paired-results,,other
+28,A,experiments/four-second-return/score.py,$D,,other*
+29,A,experiments/ending-change/same_distance.py,$D/retagged/codas.csv,,other
+30,A,experiments/early-arrival/primary.py,$D,,other*
+31,A,experiments/recipient_sex.py,$D --details,,other
+32,A,experiments/role_clocks_check.py,$D/retagged.csv,,other*
+33,A,experiments/wearer_heard_type.py,$D/retagged.csv,,other
+34,A,experiments/cross-ocean-even-coda-first-vs-last-var/score.py,--data-dir $D --json-out $O/t3507.json,,other
+35,A,experiments/restart-clock/shared.py,$D,,other*
+36,A,experiments/within-coda-ipi-drift/check.py,--s19a $D/S19A/dswp-2014-2016-retagged-maor-2025.csv,,stops
+37,A,experiments/row_splice.py,$D,,other
+38,A,experiments/credit-consistent-alternation/check.py,$D/retag.csv $D/sperm-whale-dialogues.csv,,other
+39,A,experiments/pulse_rival.py,$D/S19A/roles.csv,,other
+40,A,experiments/id-centre-pathabsent.py,$D,,other
+41,A,experiments/pause_floor.py,$D,,same
+42,A,experiments/lag-parity/check.py,$D,,other
+43,A,experiments/variety_sex.py,$D --all --details --audit --tags,,other
+44,A,experiments/inside_opening.py,$D --details,,other
+45,A,experiments/hear-overlap-crossview/shared.py,$D/S19A.csv experiments/hear-overlap-crossview/out/split_rows.tsv --out experiments/hear-overlap-crossview/out,,other
+46,A,experiments/second_return_marks.py,$D,,other
+47,A,experiments/third_contour_bounds.py,$D,,stops
+48,A,experiments/count-bursts/score.py,$D/S19A.csv,,other
+49,A,experiments/joint_quiet_posthoc2.py,$D/retagged.csv $D/S06,,other*
+50,A,experiments/overlap-suite/iter02/check.py,$D,,other*
+51,A,experiments/clock-recovery/ceiling.py,$D,,other
+52,A,experiments/number-scope/make.py,$D/S01/sperm-whale-dialogues.csv $D/S19A/retagged.csv callers.csv --callers,,same
+53,A,experiments/typical-pace/run.py,$D --details,,other
+54,A,experiments/coda-contour-may-transfer/score.py,--data-dir $D --json-out $O/t2441.json,,stops
+55,A,experiments/id-bandnull-pathremove.py,$D,,other
+56,A,experiments/lag_window.py,$D/S19A/roles.csv --details --later,,other
+57,A,experiments/resurfacing.py,$D --details,,other
+58,A,experiments/paired-forecast/check.py,$D/retag.csv $D/S06,,other
+59,A,experiments/identified_floor.py,$D,,other
+60,A,experiments/caller_transfer.py,$D --out $O/identification.csv,,other
+61,B,experiments/tempo-merge/time_check.py,$D/R.csv $D/C.csv --compare $O/merge-local,s19a-click-twice,same
+62,B,experiments/track_refit.py,$D 1,s19a-click-twice,same
+63,B,experiments/recheck-s01-two-mark-participation/check.py,$D/names/DIALOGUES.csv $D/names/RETAG.csv,s19a-click-twice,same
+64,B,experiments/bout-links/run.py,$D/time.csv,s19a-click-twice,same
+65,B,experiments/eight-onsets/score.py,$D,s19a-click-twice,same
+66,B,experiments/next_role_recount.py,$D/S01.csv $D/S19A.csv --diagnostics,s19a-click-twice,same
+67,B,experiments/calls-after-leaving/supply.py,count $D/S06 $D/retag.csv tools/encounters.csv,s19a-click-twice,same
+68,B,experiments/calling-together/checks.py,$D/S06 $D/retag.csv,s19a-click-twice,same
+69,B,experiments/one-name/one_name.py,counts $D/S01/sperm-whale-dialogues.csv $D/S19A/dswp-2014-2016-retagged-maor-2025.csv,s19a-click-twice,same
+70,B,experiments/other_voice_strokes.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,s19a-click-twice,same
+71,B,experiments/listener-shift/review.py,$D,s19a-click-twice,same
+72,B,experiments/pair_partitions.py,$D/S19A/retag.csv --cases,s19a-click-twice,same
+73,B,experiments/pace_bracket_check.py,$D/retagged.csv,s19a-click-twice,same
+74,B,experiments/cold-head/spread.py,$D/S19A.csv $D/S06,s19a-click-twice,same
+75,B,experiments/heterogeneous_tempo.py,$D/Assayag/roles.csv --out $O/heterogeneous-tempo.json,s19a-click-twice,same
+76,B,experiments/switch-keys/check.py,$D/S19A/roles.csv,s19a-click-twice,same
+77,B,experiments/small_caller_rise_power.py,--retag $D/S19A/dswp-2014-2016-retagged-maor-2025.csv --tags $D/S06,s19a-click-twice,same
+78,B,experiments/one-date-out/less.py,$D --count,s19a-click-twice,same
+79,B,experiments/crowd_pause_check.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv,s19a-click-twice,same
+80,B,experiments/follower_age.py,$D/S19A/retag.csv --cases,s19a-click-twice,same
+81,B,experiments/pair-narrowing/score.py,$D/names/RETAG.csv --details,s19a-click-twice,same
+82,B,experiments/same-call/check_history.py,$D,s19a-click-twice,same
+83,B,experiments/onset_completion_order.py,$D/S19A/retag.csv,s19a-click-twice,same
+84,B,experiments/floor-transfer/bounds.py,$D,s19a-click-twice,same
+85,B,experiments/second-click-forecast/prefix.py,$D,s19a-click-twice,same
+86,B,experiments/target-clock-bouts/check.py,$D/S01.csv $D/S19A.csv,s19a-click-twice,same
+87,B,experiments/before-speaking/score.py,$D/retagged/codas.csv $D/S06 --real,s19a-click-twice,same
+88,B,experiments/small_caller_rise.py,--retag $D/S19A/dswp-2014-2016-retagged-maor-2025.csv --tags $D/S06,s19a-click-twice,same
+89,B,experiments/shared-script/local.py,$D/S19A.csv,s19a-click-twice,same
+90,B,experiments/role-budget/certify.py,$D/S19A.csv,s19a-click-twice,same
+91,C,experiments/caller_dive_inventory.py,$D/S01/retag.csv $D/S06,coda-two-dates,other
+92,C,experiments/contact_longest.py,$D $D/DominicaCodas.csv ../contact-output,coda-two-dates,other
+93,C,experiments/contact_signals.py,$D $D/DominicaCodas.csv ../contact-output,coda-two-dates,other
+94,C,experiments/count_convergence.py,$D --rows,coda-two-dates,other
+95,C,experiments/discovery-numbers/recount.py,$D,coda-two-dates,other
+96,C,experiments/far_groups.py,$D,coda-two-dates,other
+97,C,experiments/fast-call-surface/after.py,$D/Haifa_annotations.csv $D/DominicaCodas.csv $D/remote $D/dswp-2014-2016-retagged-maor-2025.csv,coda-two-dates,other
+98,C,experiments/id_pairlabels.py,$D experiments/id_pairnovel.py,coda-two-dates,other
+99,C,experiments/inner-clock/rivals.py,$D/S02.csv $D/S782M.csv $D/S01.csv $D/S19A.csv,coda-two-dates,other
+100,C,experiments/number-two/rerun.py,sort $D,coda-two-dates,other
+101,C,experiments/opening-voice/check.py,$D $O/out,coda-two-dates,other
+102,C,experiments/overlap-suite/iter04/score.py,$D --details,coda-two-dates,other
+103,C,experiments/overlap-suite/iter09/score.py,$D --details,coda-two-dates,other
+104,C,experiments/partner_bits_marks.py,$D/S01/sperm-whale-dialogues.csv $D/S19A/retagged.csv,coda-two-dates,other
+105,C,experiments/phrase-return/after_review.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S02/pacific_coda_data.csv conversation,coda-two-dates,other
+106,C,experiments/sequence_heldout.py,$D/Assayag/roles.csv,coda-two-dates,other
+107,C,experiments/sequence_heldout.py,$D/Assayag/roles.csv --details,coda-two-dates,other
+108,C,experiments/sequence_heldout_check.py,$D/Assayag/roles.csv,coda-two-dates,other
+109,C,experiments/silent-sleep/score.py,$D/S19A.csv $D/S06,coda-two-dates,other
+110,C,experiments/wearer_join_interval_check.py,$D --selftest,coda-two-dates,other
+111,C,experiments/width-library.py,$D --misses,coda-two-dates,other
+112,C,experiments/width_library_repair.py,$D $D,coda-two-dates,other
+113,C,experiments/within_rhythm.py,$D --details,coda-two-dates,other
+114,C,experiments/within_rhythm.py,$D --details --checks,coda-two-dates,other
+115,C,tools/check_corpus_hygiene.py,--corpus s19a $D/S19A/dswp-2014-2016-retagged-maor-2025.csv --verify-sha,coda-two-dates,other
+116,D,experiments/joint-starts-by-stage/posthoc.py,$D,s19a-hour-early,other
+117,D,experiments/offbeat.py,$D --details,s19a-hour-early,other
+118,D,experiments/two_listeners.py,$D/S19A/retagged.csv $D/S82R/Results.xlsx --cases,s19a-hour-early,other
+119,D,experiments/identity_coda_turn_check.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,s19a-hour-early,other
+120,D,experiments/identity_coda_turn.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,s19a-hour-early,other
+121,D,experiments/identity_coda_turn_review.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,s19a-hour-early,other
+122,D,experiments/playback-size/plays.py,structure $D/S19A.csv $D/S06,s19a-hour-early,other
+123,D,experiments/dive_depth.py,$D --test --details,s19a-hour-early,other
+124,D,experiments/unanswered_turn_latency.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,s19a-hour-early,other

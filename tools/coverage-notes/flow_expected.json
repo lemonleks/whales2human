@@ -1,0 +1,33 @@
+{
+  "omission_policy": "Small slices omitted. Never combine with overlapping releases.",
+  "purpose": "synthetic",
+  "schema": "w2h-groups-1.0",
+  "status": "LOCAL_DRAFT_REVIEW_REQUIRED",
+  "studies": [
+    {
+      "condition": "primary",
+      "independent_groups": 16,
+      "kind": "P5",
+      "metrics": {
+        "counts": {
+          "assigned": 312,
+          "candidates": 360,
+          "covered": 296,
+          "early_triples": 48,
+          "early_windows": 64,
+          "quiet": 264,
+          "retained": 200,
+          "surface_lost": 16,
+          "synced": 328
+        },
+        "eligible_groups": 16,
+        "fraction_retained": 0.55555556
+      },
+      "versions": {
+        "attribution": "v0003",
+        "clock": "v0002",
+        "protocol": "v0001"
+      }
+    }
+  ]
+}

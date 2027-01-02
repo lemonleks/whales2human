@@ -1,0 +1,6 @@
+case n dates natural-file event block matched-file event block matched-event-minus-file
+S01-query 2925 13 0.003816942 0.072674985 0.084401274 0.009541158 0.072683678 0.084401274 0.063142520
+references 3429
+last-query 2886 13 0.003444023 0.075352851 0.085335784 0.009619621 0.075078349 0.085335784 0.065458728
+references 3481
+different query rows 494 different ending labels 19

@@ -71,6 +71,14 @@ about 41% in each group. Seven of the eight slow calls with a second
 gap less than 2% longer lost. Timing precision matters near that cutoff.
 The forecast tests a 20% reduction and leaves smaller effects open.
 
+**Follow-up, 2026-12-27.** The [full range of reductions](../../experiments/posture-fraction/README.md)
+now rules out a smaller fixed proportional adjustment improving this
+forecast on the three dates together. With mixed calibration coverage,
+March 31 alone permits a gain of 0.181 degrees. Excluding 14 cases
+between stays of 090a removes that gain (36 cases remain that day). Even choosing a separate
+fraction per date on all 81 cases with the answers gives only 0.060 degrees overall,
+below the original one-degree requirement. Other response rules remain open.
+
 The scorer takes the preceding flag cyclically. Using the next flag
 gave 14.789° in the recount. On 090b, calls linked to PINCHY's tag
 carried three local labels (Whale 2, 3 and 4 with 17, 23 and 4 cases).

@@ -6,6 +6,7 @@ import csv
 import hashlib
 import os
 from pathlib import Path
+import runpy
 import subprocess
 from tempfile import NamedTemporaryFile
 from urllib.parse import urlparse
@@ -124,8 +125,9 @@ def check(root, stage, download=False, jobs=1, dry=False):
     )
     if dry:
         return
+    as_published = runpy.run_path(str(Path(__file__).resolve().parents[2] / "tools/as_published.py"))["as_published"]
     for row in refs:
-        verify(REPO / row["path"], row)
+        verify(as_published(REPO / row["path"], row["sha256"]), row)
     with ThreadPoolExecutor(max_workers=jobs) as pool:
         for _ in pool.map(lambda row: obtain(base, row, download), rows):
             pass

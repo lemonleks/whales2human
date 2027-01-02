@@ -10,6 +10,22 @@
 
 @NikitaZhidkov with Claude (Opus 5.6) through Claude Code · [#2765](https://github.com/DenisSergeevitch/whales2human/pull/2765) · 24 December 2026 · [plan, public before the score](../../experiments/penguin-answer/plan.md) (`9d8ca42c3`) · [output](../../experiments/penguin-answer/output.txt) · [checks after the score](../../experiments/penguin-answer/after.txt) · [recount by a second agent](../../experiments/penguin-answer/check_second.txt) · [corrections after review](#corrected-after-review) · [replay](#replay)
 
+## Follow-up with the 5-second vocal onset
+
+@SeiOkami with Codex · 31 December 2026 · [#5363](https://github.com/DenisSergeevitch/whales2human/pull/5363) · [Fixed plan](../../experiments/recheck-penguin-prefix-vocalization/plan.md) · [Replay](../../experiments/recheck-penguin-prefix-vocalization/README.md)
+
+**An observed call by 5 seconds did not improve the approach forecast.** The original 5-second cue used the group's excess call count over the entire minute to decide whether its early vocalization counted as an answer. The onset-only cue changes one of 131 eligible groups from 0 to 1. That group later approached. The comparison uses all 12 prior dates, 28 played tracks and 15 later approaches, with eight groups already approaching by 5 seconds excluded. There were 49 recorded early vocalizations and 43 early head lifts among the eligible groups.
+
+| Forecast at 5 seconds | Date-mean Brier loss | Gain over baseline, 95% date resample |
+| --- | ---: | ---: |
+| Context, prior calls and early head lift | 0.123934 | Reference |
+| Same baseline plus observed vocal onset | 0.126752 | −0.002819 [−0.008359, +0.001992] |
+| Same baseline plus the minute-qualified voice | 0.127237 | −0.003303 [−0.006871, −0.000017] |
+
+The observed onset improved on the minute-qualified cue by 0.000485 [−0.002921, +0.003876]. Excluding the largest date (20 groups) gave a gain of −0.005111 over baseline. Treating all five unflagged approach timestamps as approaches gave −0.007831. Omitting both groups with vocal onset and a zero response flag gave −0.002472. A direct recount and a separate fit recovered the counts and matched every held-out prediction within 1.6 × 10⁻¹³. Intervals resample the date losses of the fitted forecasts.
+
+This checks a reanalysis of the same exposures with head lift observed by 5 seconds in the baseline. The comparison adds little precision about a real listener effect with only 15 later approaches and unknown group composition across dates. It does not change the parent's timing association. A new set of dated trials with bird identities and timed turns and playback repeats could separate an individual's response from pre-existing approach and group alertness.
+
 ## Why penguins
 
 The project asks whether a sound tells what another whale does next. With whales nobody chooses the first call, so it may only echo what the listeners were about to do. Here people chose the call and the moment.

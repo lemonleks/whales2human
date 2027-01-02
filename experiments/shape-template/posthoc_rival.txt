@@ -1,0 +1,226 @@
+POST HOC (after the frozen verdict and a second review; nothing here decides)
+sha256 DominicaCodas.csv OK
+sha256 pacific_coda_data.csv OK
+sha256 codasp.galapagos.20260423.csv OK
+DominicaCodas rows 8719; dropped {'n<3 or n>10': 15, 'gap pattern': 5, 'NOISE': 580, 'duplicate': 2}; kept 8117
+S02 rows 24237 (cap 10); dropped {'n<3 or n>cap': 808, 'gap pattern': 0}; kept 23429
+S03 rows 687; dropped {'n<3 or n>10': 28, 'gap pattern': 0}; kept 659
+
+A. What R2's five inputs fix, rebuilt from those inputs alone on the development rows
+   click 3: one by one g1, g2; that is every gap; largest error 0.000000 ms
+   click 4: one by one g1, g2, g3; that is every gap; largest error 0.000000 ms
+   click 5: one by one g1, g2, g3, g4; that is every gap; largest error 0.000000 ms
+   click 6: one by one g1, g4, g5; only as sums g2+g3; largest error 0.000000 ms
+   click 7: one by one g1, g2, g5, g6; only as sums g3+g4; largest error 0.000000 ms
+   click 8: one by one g1, g6, g7; only as sums g2+g3 and g4+g5; largest error 0.000000 ms
+   click 9: one by one g1, g7, g8; only as sums g2+g3+g4 and g5+g6; largest error 0.000000 ms
+
+B. Same neighbour step on all gaps (T) and on what R2 knows (F and M). Bits per coda;
+   x - y is the loss of x minus the loss of y, so a positive number favours y.
+   R2 and T repeat score.txt, addendum.txt and posthoc.txt up to ties at the last neighbour.
+   K = 50 unless named. At clicks 3-5 all hold the same information (section A), and the
+   neighbour shares of M and T are the same number. F: distance on R2's five inputs.
+   M: distance on log gaps as in T, gaps known only as a sum replaced by their mean.
+   H1 Dominica 2010-2012              loss  R2 1.62164  T 1.23187  F 1.27747  M 1.22966  F+T 1.23151
+   H1 Dominica 2010-2012               R2 - T   +0.38978  95% +0.22817 to +0.57195  dates 40 won/lost 34/6
+   H1 Dominica 2010-2012               R2 - F   +0.34418  95% +0.20978 to +0.50349  dates 40 won/lost 33/7
+   H1 Dominica 2010-2012               R2 - M   +0.39199  95% +0.22949 to +0.57482  dates 40 won/lost 34/6
+   H1 Dominica 2010-2012                F - T   +0.04560  95% -0.01899 to +0.10744  dates 40 won/lost 30/10
+   H1 Dominica 2010-2012                M - T   -0.00221  95% -0.00542 to +0.00012  dates 40 won/lost 9/31
+   H1 Dominica 2010-2012                F - F+T +0.04596  95% -0.00470 to +0.09587  dates 40 won/lost 33/7
+     clicks 3-5 only                   R2 - T   +0.28525  95% +0.13842 to +0.45440  dates 40 won/lost 34/6
+     clicks 3-5 only                   R2 - F   +0.25869  95% +0.13902 to +0.40269  dates 40 won/lost 33/7
+     clicks 3-5 only                   R2 - M   +0.28533  95% +0.13856 to +0.45447  dates 40 won/lost 34/6
+     clicks 3-5 only                    F - T   +0.02656  95% -0.03818 to +0.08886  dates 40 won/lost 29/11
+     clicks 3-5 only                    M - T   -0.00007  95% -0.00033 to +0.00015  dates 40 won/lost 14/26
+     clicks 6-9 only                   R2 - T   +0.10453  95% +0.06663 to +0.14603  dates 40 won/lost 32/3
+     clicks 6-9 only                   R2 - F   +0.08548  95% +0.04678 to +0.12784  dates 40 won/lost 30/5
+     clicks 6-9 only                   R2 - M   +0.10666  95% +0.06793 to +0.15029  dates 40 won/lost 32/3
+     clicks 6-9 only                    F - T   +0.01904  95% +0.01190 to +0.02691  dates 40 won/lost 28/7
+     clicks 6-9 only                    M - T   -0.00213  95% -0.00533 to +0.00020  dates 40 won/lost 7/28
+   H2 Pacific                         loss  R2 4.22833  T 4.27811  F 4.34123  M 4.27897  F+T 4.28761
+   H2 Pacific                          R2 - T   -0.04978  95% -0.18018 to +0.08892  dates 256 won/lost 123/133
+   H2 Pacific                          R2 - F   -0.11290  95% -0.23088 to +0.01449  dates 256 won/lost 114/142
+   H2 Pacific                          R2 - M   -0.05064  95% -0.18143 to +0.08795  dates 256 won/lost 121/135
+   H2 Pacific                           F - T   +0.06313  95% +0.01337 to +0.11498  dates 256 won/lost 153/103
+   H2 Pacific                           M - T   +0.00086  95% -0.00088 to +0.00286  dates 256 won/lost 126/130
+   H2 Pacific                           F - F+T +0.05362  95% +0.01205 to +0.09629  dates 256 won/lost 148/108
+     clicks 3-5 only                   R2 - T   -0.16061  95% -0.26098 to -0.05736  dates 256 won/lost 113/143
+     clicks 3-5 only                   R2 - F   -0.22410  95% -0.31713 to -0.12894  dates 256 won/lost 88/168
+     clicks 3-5 only                   R2 - M   -0.16078  95% -0.26119 to -0.05744  dates 256 won/lost 113/143
+     clicks 3-5 only                    F - T   +0.06348  95% +0.01481 to +0.11394  dates 256 won/lost 156/100
+     clicks 3-5 only                    M - T   +0.00017  95% -0.00004 to +0.00038  dates 256 won/lost 127/129
+     clicks 6-9 only                   R2 - T   +0.11084  95% +0.05178 to +0.18063  dates 256 won/lost 150/76
+     clicks 6-9 only                   R2 - F   +0.11120  95% +0.05308 to +0.17906  dates 256 won/lost 151/75
+     clicks 6-9 only                   R2 - M   +0.11014  95% +0.05065 to +0.17956  dates 256 won/lost 151/75
+     clicks 6-9 only                    F - T   -0.00036  95% -0.00633 to +0.00591  dates 256 won/lost 113/113
+     clicks 6-9 only                    M - T   +0.00069  95% -0.00099 to +0.00263  dates 256 won/lost 107/119
+   S03, built on S02                  loss  R2 2.40930  T 2.24841  F 2.21817  M 2.22968  F+T 2.26181
+   S03, built on S02                   R2 - T   +0.16088  95% -0.01647 to +0.31422  dates 23 won/lost 17/6
+   S03, built on S02                   R2 - F   +0.19113  95% +0.07828 to +0.29018  dates 23 won/lost 19/4
+   S03, built on S02                   R2 - M   +0.17962  95% +0.01851 to +0.32437  dates 23 won/lost 18/5
+   S03, built on S02                    F - T   -0.03025  95% -0.12071 to +0.04131  dates 23 won/lost 10/13
+   S03, built on S02                    M - T   -0.01873  95% -0.05113 to +0.00489  dates 23 won/lost 10/13
+   S03, built on S02                    F - F+T -0.04365  95% -0.14402 to +0.03486  dates 23 won/lost 10/13
+     clicks 3-5 only                   R2 - T   +0.13902  95% -0.00481 to +0.27121  dates 23 won/lost 16/7
+     clicks 3-5 only                   R2 - F   +0.15176  95% +0.04400 to +0.24824  dates 23 won/lost 17/6
+     clicks 3-5 only                   R2 - M   +0.13948  95% -0.00405 to +0.27126  dates 23 won/lost 16/7
+     clicks 3-5 only                    F - T   -0.01274  95% -0.05941 to +0.03472  dates 23 won/lost 10/13
+     clicks 3-5 only                    M - T   -0.00046  95% -0.00131 to +0.00042  dates 23 won/lost 11/12
+     clicks 6-9 only                   R2 - T   +0.02186  95% -0.04731 to +0.08016  dates 23 won/lost 13/9
+     clicks 6-9 only                   R2 - F   +0.03937  95% +0.00741 to +0.07372  dates 23 won/lost 15/7
+     clicks 6-9 only                   R2 - M   +0.04013  95% -0.00613 to +0.08626  dates 23 won/lost 15/7
+     clicks 6-9 only                    F - T   -0.01751  95% -0.07448 to +0.02357  dates 23 won/lost 12/10
+     clicks 6-9 only                    M - T   -0.01827  95% -0.05060 to +0.00531  dates 23 won/lost 10/12
+   K=20, development rows with fewer than K neighbours on other dates: none
+   K=50, development rows with fewer than K neighbours on other dates: none
+   K=100, development rows with fewer than K neighbours on other dates: click 9: 62 of 62
+   Other K (not chosen by score; the plan's sensitivity values):
+   H1 K=20                             R2 - T   +0.49739  95% +0.34144 to +0.67581  dates 40 won/lost 36/4
+   H1 K=20                             R2 - F   +0.42146  95% +0.25560 to +0.61803  dates 40 won/lost 35/5
+   H1 K=20                             R2 - M   +0.50039  95% +0.34425 to +0.67847  dates 40 won/lost 36/4
+   H1 K=20                              F - T   +0.07593  95% -0.03627 to +0.15659  dates 40 won/lost 34/6
+   H1 K=20                              M - T   -0.00301  95% -0.00605 to -0.00010  dates 40 won/lost 17/23
+   H2 K=20                             R2 - T   -0.29993  95% -0.42663 to -0.17064  dates 256 won/lost 80/176
+   H2 K=20                             R2 - F   -0.25478  95% -0.37472 to -0.12685  dates 256 won/lost 89/167
+   H2 K=20                             R2 - M   -0.29893  95% -0.42525 to -0.17100  dates 256 won/lost 81/175
+   H2 K=20                              F - T   -0.04515  95% -0.09449 to +0.00316  dates 256 won/lost 127/129
+   H2 K=20                              M - T   -0.00100  95% -0.00440 to +0.00301  dates 256 won/lost 80/176
+   S03 K=20                            R2 - T   +0.16930  95% +0.00149 to +0.31965  dates 23 won/lost 18/5
+   S03 K=20                            R2 - F   +0.19332  95% +0.06201 to +0.31249  dates 23 won/lost 17/6
+   S03 K=20                            R2 - M   +0.17749  95% +0.01334 to +0.32696  dates 23 won/lost 17/6
+   S03 K=20                             F - T   -0.02402  95% -0.09066 to +0.03144  dates 23 won/lost 10/13
+   S03 K=20                             M - T   -0.00819  95% -0.02945 to +0.01193  dates 23 won/lost 11/12
+   H1 K=100                            R2 - T   +0.30717  95% +0.17354 to +0.46515  dates 40 won/lost 34/6
+   H1 K=100                            R2 - F   +0.23439  95% +0.11312 to +0.37628  dates 40 won/lost 32/8
+   H1 K=100                            R2 - M   +0.30766  95% +0.17392 to +0.46534  dates 40 won/lost 34/6
+   H1 K=100                             F - T   +0.07278  95% +0.02017 to +0.13239  dates 40 won/lost 31/9
+   H1 K=100                             M - T   -0.00049  95% -0.00212 to +0.00051  dates 40 won/lost 22/18
+   H2 K=100                            R2 - T   +0.10475  95% -0.02479 to +0.24334  dates 256 won/lost 145/111
+   H2 K=100                            R2 - F   -0.05284  95% -0.16860 to +0.07200  dates 256 won/lost 108/148
+   H2 K=100                            R2 - M   +0.10492  95% -0.02445 to +0.24348  dates 256 won/lost 145/111
+   H2 K=100                             F - T   +0.15759  95% +0.10429 to +0.20884  dates 256 won/lost 175/81
+   H2 K=100                             M - T   -0.00017  95% -0.00049 to +0.00017  dates 256 won/lost 101/155
+   S03 K=100                           R2 - T   +0.13301  95% -0.03250 to +0.27371  dates 23 won/lost 18/5
+   S03 K=100                           R2 - F   +0.15957  95% +0.05644 to +0.24470  dates 23 won/lost 20/3
+   S03 K=100                           R2 - M   +0.15070  95% +0.00667 to +0.27864  dates 23 won/lost 18/5
+   S03 K=100                            F - T   -0.02656  95% -0.13029 to +0.05146  dates 23 won/lost 10/13
+   S03 K=100                            M - T   -0.01769  95% -0.05224 to +0.00394  dates 23 won/lost 9/14
+
+   Inside S02, in the design of posthoc.py section 4: neighbours from other years, weights
+   refitted leaving one year out (training rows may use neighbours of the left-out year).
+   S02 by date                        loss  R2 2.65838  T 2.36764  F 2.42504  M 2.36993  F+T 2.36843
+   S02 by date                         R2 - T   +0.29074  95% +0.21989 to +0.36106  dates 256 won/lost 190/66
+   S02 by date                         R2 - F   +0.23334  95% +0.17114 to +0.29346  dates 256 won/lost 192/64
+   S02 by date                         R2 - M   +0.28845  95% +0.21771 to +0.35839  dates 256 won/lost 189/67
+   S02 by date                          F - T   +0.05740  95% +0.03291 to +0.08133  dates 256 won/lost 182/74
+   S02 by date                          M - T   +0.00229  95% -0.00087 to +0.00525  dates 256 won/lost 140/116
+   S02 by date                          F - F+T +0.05661  95% +0.03014 to +0.08273  dates 256 won/lost 185/71
+     clicks 3-5 only                   R2 - T   +0.20446  95% +0.14079 to +0.26673  dates 256 won/lost 184/72
+     clicks 3-5 only                   R2 - F   +0.17473  95% +0.11825 to +0.22971  dates 256 won/lost 183/73
+     clicks 3-5 only                   R2 - M   +0.20483  95% +0.14144 to +0.26684  dates 256 won/lost 185/71
+     clicks 3-5 only                    F - T   +0.02973  95% +0.01019 to +0.04931  dates 256 won/lost 168/88
+     clicks 3-5 only                    M - T   -0.00036  95% -0.00067 to -0.00006  dates 256 won/lost 133/123
+     clicks 6-9 only                   R2 - T   +0.08628  95% +0.06630 to +0.10574  dates 256 won/lost 184/42
+     clicks 6-9 only                   R2 - F   +0.05861  95% +0.04332 to +0.07439  dates 256 won/lost 165/61
+     clicks 6-9 only                   R2 - M   +0.08362  95% +0.06425 to +0.10277  dates 256 won/lost 180/46
+     clicks 6-9 only                    F - T   +0.02767  95% +0.01702 to +0.03749  dates 256 won/lost 171/55
+     clicks 6-9 only                    M - T   +0.00265  95% -0.00045 to +0.00557  dates 256 won/lost 133/93
+   S02 by year                        loss  R2 2.57814  T 2.30666  F 2.35946  M 2.30768  F+T 2.30771
+   S02 by year                         R2 - T   +0.27148  95% +0.09156 to +0.43759  years 26 won/lost 20/6
+   S02 by year                         R2 - F   +0.21868  95% +0.06221 to +0.35795  years 26 won/lost 21/5
+   S02 by year                         R2 - M   +0.27046  95% +0.09162 to +0.43673  years 26 won/lost 20/6
+   S02 by year                          F - T   +0.05280  95% +0.01419 to +0.08841  years 26 won/lost 20/6
+   S02 by year                          M - T   +0.00102  95% -0.00592 to +0.00592  years 26 won/lost 15/11
+   S02 by year                          F - F+T +0.05175  95% +0.01136 to +0.08831  years 26 won/lost 20/6
+     clicks 3-5 only                   R2 - T   +0.21555  95% +0.05257 to +0.36209  years 26 won/lost 21/5
+     clicks 3-5 only                   R2 - F   +0.18121  95% +0.03579 to +0.30556  years 26 won/lost 22/4
+     clicks 3-5 only                   R2 - M   +0.21573  95% +0.05331 to +0.36171  years 26 won/lost 21/5
+     clicks 3-5 only                    F - T   +0.03433  95% +0.00028 to +0.06681  years 26 won/lost 19/7
+     clicks 3-5 only                    M - T   -0.00018  95% -0.00084 to +0.00046  years 26 won/lost 12/14
+     clicks 6-9 only                   R2 - T   +0.05593  95% +0.01473 to +0.09906  years 26 won/lost 15/6
+     clicks 6-9 only                   R2 - F   +0.03746  95% +0.00397 to +0.07347  years 26 won/lost 15/6
+     clicks 6-9 only                   R2 - M   +0.05473  95% +0.01607 to +0.09634  years 26 won/lost 15/6
+     clicks 6-9 only                    F - T   +0.01846  95% +0.00472 to +0.03213  years 26 won/lost 15/6
+     clicks 6-9 only                    M - T   +0.00120  95% -0.00595 to +0.00619  years 26 won/lost 15/6
+
+C. H1 by social unit. Development units: A, D, F, J, N, P, R, T, U
+   units in development: 1996 of 2888 codas (69.1%), units A, D, F, J, N, P, T, U
+   units in development                R2 - T   +0.42755  95% +0.25032 to +0.62985  dates 35 won/lost 30/5
+   units in development                R2 - F   +0.39522  95% +0.24435 to +0.56867  dates 35 won/lost 30/5
+   units in development                R2 - M   +0.42928  95% +0.25165 to +0.63249  dates 35 won/lost 30/5
+   units in development                 F - T   +0.03233  95% -0.03513 to +0.10036  dates 35 won/lost 27/8
+   units in development                 M - T   -0.00174  95% -0.00542 to +0.00091  dates 35 won/lost 10/25
+   units absent from development: 892 of 2888 codas (30.9%), units K, V
+   units absent from development       R2 - T   +0.04592  95% -0.93375 to +0.81063  dates 8 won/lost 6/2
+   units absent from development       R2 - F   -0.23836  95% -1.48093 to +0.60513  dates 8 won/lost 5/3
+   units absent from development       R2 - M   +0.04746  95% -0.93004 to +0.80645  dates 8 won/lost 6/2
+   units absent from development        F - T   +0.28428  95% +0.06103 to +0.60697  dates 8 won/lost 6/2
+   units absent from development        M - T   -0.00154  95% -0.00578 to +0.00393  dates 8 won/lost 1/7
+   unit A   present codas  174 dates  5 R2 - T -0.17258
+   unit D   present codas  132 dates  5 R2 - T +0.64226
+   unit F   present codas  599 dates  6 R2 - T +1.30416
+   unit J   present codas  174 dates  3 R2 - T +0.22925
+   unit K   absent  codas  397 dates  2 R2 - T +0.57681
+   unit N   present codas  241 dates  3 R2 - T +0.07058
+   unit P   present codas  107 dates  1 R2 - T +0.24893
+   unit T   present codas  373 dates 11 R2 - T +0.43671
+   unit U   present codas  196 dates  3 R2 - T +0.39723
+   unit V   absent  codas  495 dates  6 R2 - T -0.13104
+   development units without F         R2 - T   +0.30847  95% +0.16671 to +0.45424  dates 30 won/lost 25/5
+   development units without F         R2 - F   +0.32141  95% +0.20375 to +0.45774  dates 30 won/lost 26/4
+   development units without F         R2 - M   +0.31002  95% +0.16735 to +0.45854  dates 30 won/lost 25/5
+   development units without F          F - T   -0.01294  95% -0.07717 to +0.03655  dates 30 won/lost 22/8
+   development units without F          M - T   -0.00156  95% -0.00566 to +0.00150  dates 30 won/lost 10/20
+   H1 by year
+   2010: 2384 codas (82.5%), 37 dates, units A, D, F, J, N, T, U, V
+   2010                                R2 - T   +0.38348  95% +0.21320 to +0.57768  dates 37 won/lost 31/6
+   2010                                R2 - F   +0.34661  95% +0.20433 to +0.51863  dates 37 won/lost 30/7
+   2010                                R2 - M   +0.38522  95% +0.21381 to +0.58025  dates 37 won/lost 31/6
+   2010                                 F - T   +0.03687  95% -0.03013 to +0.10406  dates 37 won/lost 27/10
+   2010                                 M - T   -0.00174  95% -0.00513 to +0.00068  dates 37 won/lost 9/28
+   2011 and 2012: 504 codas (17.5%), 3 dates, units K, P
+   2011 and 2012                       R2 - T   +0.46751  95% +0.24893 to +0.71488  dates 3 won/lost 3/0
+   2011 and 2012                       R2 - F   +0.31416  95% +0.11807 to +0.46079  dates 3 won/lost 3/0
+   2011 and 2012                       R2 - M   +0.47545  95% +0.25515 to +0.72546  dates 3 won/lost 3/0
+   2011 and 2012                        F - T   +0.15335  95% +0.07510 to +0.25409  dates 3 won/lost 3/0
+   2011 and 2012                        M - T   -0.00794  95% -0.01059 to -0.00622  dates 3 won/lost 0/3
+
+D. Dates and repeats
+   H3 date strings 18, real dates 14; written both ways: 02/03/2015, 12/05/2016, 19/03/2015, 31/03/2015
+   dash dates in 2005-2012 rows: 0
+   H3 rows within 2 ms on every gap of an earlier row, same date and count: 377 of 3529 (raw date strings: 186)
+   H3 rows with a gap below 0.01 ms: 3
+   the same in development, H1, S02 and S03: 0
+   H3 as scored                        R2 - T   +0.28048  95% +0.20689 to +0.35329  dates 18 won/lost 18/0
+   H3 as scored                        R2 - F   +0.21324  95% +0.12588 to +0.29606  dates 18 won/lost 15/3
+   H3 as scored                        R2 - M   +0.27918  95% +0.20543 to +0.35198  dates 18 won/lost 18/0
+   H3 as scored                         F - T   +0.06724  95% +0.00428 to +0.12679  dates 18 won/lost 14/4
+   H3 as scored                         M - T   +0.00129  95% +0.00036 to +0.00224  dates 18 won/lost 11/7
+   H3 one date format                  R2 - T   +0.29566  95% +0.22570 to +0.36279  dates 14 won/lost 14/0
+   H3 one date format                  R2 - F   +0.22026  95% +0.11866 to +0.31079  dates 14 won/lost 12/2
+   H3 one date format                  R2 - M   +0.29469  95% +0.22503 to +0.36153  dates 14 won/lost 14/0
+   H3 one date format                   F - T   +0.07540  95% -0.00322 to +0.14854  dates 14 won/lost 12/2
+   H3 one date format                   M - T   +0.00097  95% +0.00000 to +0.00196  dates 14 won/lost 8/6
+   H3 without near-repeats             R2 - T   +0.29477  95% +0.22478 to +0.36240  dates 14 won/lost 14/0
+   H3 without near-repeats             R2 - F   +0.21934  95% +0.11765 to +0.31066  dates 14 won/lost 12/2
+   H3 without near-repeats             R2 - M   +0.29372  95% +0.22375 to +0.36133  dates 14 won/lost 14/0
+   H3 without near-repeats              F - T   +0.07543  95% -0.00809 to +0.15075  dates 14 won/lost 12/2
+   H3 without near-repeats              M - T   +0.00104  95% +0.00000 to +0.00209  dates 14 won/lost 8/6
+   H3 without the tiny gaps            R2 - T   +0.27074  95% +0.19444 to +0.34356  dates 14 won/lost 14/0
+   H3 without the tiny gaps            R2 - F   +0.19885  95% +0.08789 to +0.29810  dates 14 won/lost 11/3
+   H3 without the tiny gaps            R2 - M   +0.26981  95% +0.19369 to +0.34256  dates 14 won/lost 14/0
+   H3 without the tiny gaps             F - T   +0.07189  95% -0.00529 to +0.14324  dates 14 won/lost 12/2
+   H3 without the tiny gaps             M - T   +0.00094  95% -0.00006 to +0.00195  dates 14 won/lost 8/6
+   near-repeats: development 22, H1 76
+   H1 without near-repeats             R2 - T   +0.38354  95% +0.21863 to +0.56789  dates 40 won/lost 34/6
+   H1 without near-repeats             R2 - F   +0.33520  95% +0.19705 to +0.49747  dates 40 won/lost 33/7
+   H1 without near-repeats             R2 - M   +0.38572  95% +0.22012 to +0.57158  dates 40 won/lost 34/6
+   H1 without near-repeats              F - T   +0.04834  95% -0.01847 to +0.11417  dates 40 won/lost 30/10
+   H1 without near-repeats              M - T   -0.00218  95% -0.00541 to +0.00020  dates 40 won/lost 9/31
+   S02 rows repeating an earlier row's date, click count and gaps: 728 (628 have three clicks)
+   H2 without those rows               R2 - T   -0.04465  95% -0.17437 to +0.09382  dates 256 won/lost 124/132
+   H2 without those rows               R2 - F   -0.11177  95% -0.22900 to +0.01554  dates 256 won/lost 114/142
+   H2 without those rows               R2 - M   -0.04550  95% -0.17513 to +0.09244  dates 256 won/lost 123/133
+   H2 without those rows                F - T   +0.06712  95% +0.01807 to +0.11821  dates 256 won/lost 156/100
+   H2 without those rows                M - T   +0.00085  95% -0.00089 to +0.00286  dates 256 won/lost 126/130

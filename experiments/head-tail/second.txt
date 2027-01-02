@@ -1,0 +1,92 @@
+# head_tail_second.py output (POST HOC, after a second review)
+tau 0.5310, Delta -0.0040, E +0.1479, E/3 +0.0493 (as in results.txt)
+
+# 1. The planted check, 200 plants x 200 date draws each. The plan allows 'ruled out' in at most 40.
+plants, rule                                 K  found  mean Delta  mean E/3  ruled out  same, bar held at 0.0493
+added, planned rule                         61  0.020     -0.0042   +0.0697    200/200  200/200
+added, post hoc rule                        61  0.581     +0.0285   +0.0697    200/200  153/200
+added, perfect rule                         61  1.000     +0.0473   +0.0697    181/200    0/200
+added, perfect rule and no other match      61  1.000     +0.0515   +0.0697    175/200    0/200
+added, perfect rule                         83  1.000     +0.0671   +0.0776     23/200    0/200
+added, perfect rule                        100  1.000     +0.0830   +0.0840      0/200    0/200
+swapped in, planned rule                    61  0.005     -0.0039   +0.0493    200/200  200/200
+swapped in, post hoc rule                   61  0.346     +0.0153   +0.0493    200/200  200/200
+swapped in, perfect rule                    61  1.000     +0.0459   +0.0493      0/200    0/200
+added, perfect rule, K 61, 'ruled out' with ten other seeds: 176, 171, 170, 175, 176, 174, 174, 177, 180, 163
+
+# 2. Second views. Clock of a tag pair from calls listed alike on both (4+ clicks, gaps within 1.5 ms);
+#    a second view shares three clicks within 5 ms at the median shift of the five nearest such calls.
+four-click rows with a role: 312; on dates with one tag: 251; on dates with more: 61
+  2014-04-16 sw106a/sw106b: 0 calls on one clock
+  2014-04-24 sw114a/sw114b: 0 calls on one clock
+  2014-04-29 sw119a/sw119b: 71 calls on one clock, shift -1870.16 s
+  2015-03-19 sw078a/sw078b: 0 calls on one clock
+  2015-03-19 sw078a/sw078c: 9 calls on one clock, shift -2466.84 s
+  2015-03-19 sw078b/sw078c: 4 calls on one clock, shift -1242.61 s
+  2015-03-31 sw090a/sw090b: 174 calls on one clock, shift -1449.71 s
+  2015-04-01 sw091a/sw091b: 53 calls on one clock, shift -2000.20 s
+  2015-04-10 sw100a/sw100b: 0 calls on one clock
+  2016-05-12 sw133a/sw133b: 9 calls on one clock, shift -109.24 s
+calls with a 4- or 5-click row on the first tag and a second view, by the two click counts: 4 and 5: 4, 5 and 5: 385, 5 and 6: 6, 5 and 7: 1, 5 and 13: 1
+four-click rows on a tag pair with a clock: 8; with a second view: 4
+  line 1355 sw078a (other, 4R1): no second view
+  line 1372 sw078a (other, 4R2): no second view
+  line 1435 sw078a (other, 4R2): no second view
+  line 1460 sw078b (wearer, 4R2): no second view
+  line 2194 sw090a (wearer, 4R2; post hoc class H): line 2481 sw090b (other, 1+1+3), 5 clicks, clicks agree within 0.03 ms
+      not in the four-click view: click 5 of 5; the same moment is marked in another row of sw090b: none; of sw090a: none
+  line 2411 sw090b (other, 4R2; post hoc class I): line 2126 sw090a (other, 1+1+3), 5 clicks, clicks agree within 0.24 ms
+      not in the four-click view: click 4 of 5; the same moment is marked in another row of sw090a: line 2127 (0.04 ms); of sw090b: line 2412 (0.32 ms)
+  line 2562 sw090b (other, 4R1; post hoc class -): line 2267 sw090a (other, 5R2), 5 clicks, clicks agree within 2.77 ms
+      not in the four-click view: click 1 of 5; the same moment is marked in another row of sw090a: line 2266 (0.00 ms); of sw090b: line 2561 (0.39 ms)
+  line 2683 sw091a (other, 4R1; post hoc class -): line 2753 sw091b (wearer, 5R1), 5 clicks, clicks agree within 0.82 ms
+      not in the four-click view: click 5 of 5; the same moment is marked in another row of sw091b: none; of sw091a: none
+
+# 3. Four-click rows per 1+1+3 row, and the excess E of other whales over wearers
+  dates with a template (the plan)                  other 239/1246, wearer 36/819, E +0.1479
+  all dates                                         other 271/1246, wearer 41/821, E +0.1676
+  dates with a template (the plan), without sw061b  other  32/ 782, wearer 33/544, E -0.0197
+  all dates, without sw061b                         other  64/ 782, wearer 38/546, E +0.0122
+  template dates, without sw061b and 2014-04-16     other  11/ 764, wearer  3/526, E +0.0087
+  four per five clicks, any type, all rows:       other 271/1689, wearer 41/1152, ratio 4.51
+  four per five clicks, any type, without sw061b: other 64/1173, wearer 38/834, ratio 1.20
+  four-click rows after 2015-03-31: 2015-04-01 other 1, 2015-04-10 other 1, 2016-04-12 other 31 (no template), 2016-04-12 wearer 5 (no template), 2016-04-24 other 1 (no template), 2016-05-13 other 1
+
+# 4. Post hoc rule on every 1+1+3 row of other whales with its last click cut off, template without that row
+  2014-04-16: 5 of 18 read as H (0.278)
+  2014-04-24: 17 of 22 read as H (0.773)
+  2014-04-29: 44 of 58 read as H (0.759)
+  2015-03-02: 155 of 464 read as H (0.334)
+  2015-03-19: 37 of 93 read as H (0.398)
+  2015-03-26: 132 of 177 read as H (0.746)
+  2015-03-31: 267 of 288 read as H (0.927)
+  2015-04-01: 4 of 22 read as H (0.182)
+  2015-04-10: 38 of 79 read as H (0.481)
+  2016-05-12: 17 of 18 read as H (0.944)
+  2016-05-13: 4 of 7 read as H (0.571)
+  all: 720 of 1246 (0.578)
+  2015-03-02: 1 H seen. 61 cut calls on that day would add 20.4 H. One-sided 95% Poisson bound 4.74 / 0.334 = 14.2 calls of 464 (3.1%)
+  the bound takes calls as independent; the 207 four-click rows of other whales that day come from 28 bouts
+
+# 5. Head matches on dates with a template, other whales / wearers, by cutoff (rows) and margin (columns)
+         0.00   0.05   0.10   0.15   0.20
+  0.150  0 / 1   0 / 1   0 / 1   0 / 1   0 / 1
+  0.200  1 / 1   1 / 1   1 / 1   1 / 1   1 / 1
+  0.250  2 / 1   2 / 1   2 / 1   1 / 1   1 / 1
+  0.300  4 / 1   3 / 1   3 / 1   1 / 1   1 / 1
+  0.400  5 / 2   3 / 2   3 / 1   1 / 1   1 / 1
+  0.531  6 / 3   3 / 2   3 / 1   1 / 1   1 / 1
+  0.600  6 / 3   3 / 2   3 / 1   1 / 1   1 / 1
+  0.800  6 / 3   3 / 2   3 / 1   1 / 1   1 / 1
+  range: other 0 to 6, wearer 1 to 3
+  rule without a template (first two gaps within 1.35 times of each other, both over 1.3 times the third):
+    finds 0.950 of cut 1+1+3 rows of other whales, 0.977 of wearers; four-click rows: other 6 (0.48% of 1246), wearer 5 (0.61% of 819)
+    lines: 600 w 4R2, 626 o 4R2, 683 o 1+31, 739 w 4R2, 897 o 4R2, 1096 o 4R2, 1460 w 4R2, 2194 w 4R2, 2980 o 4R2, 3369 w 4R2, 3901 o 1+31
+  lines read as H at 0.25 and 0.10: 683 o 1+31, 2194 w 4R2, 3901 o 1+31
+
+# 6. Labels and rows
+  4R2 rows with a role: 286; longest gap over 1.5 times the shortest: 12
+  sw061b four-click rows of other whales: 207, with caller number 2: 130
+  four-click rows on lines 2 to 219, the stereo clips of T-748: other 46, wearer 0
+  four-click rows with a gap under 0.1 ms: line 3165 (sw103a, 4D)
+  1+1+3 rows: 2067; alike on another tag of the day (2 ms): 350; joined, 1892 calls; wearer rows also counted as other: 75

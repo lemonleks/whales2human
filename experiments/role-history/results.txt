@@ -1,0 +1,63 @@
+guard .205 restricted False
+first exclusion a then b {'empty own': 62, 'only own': 13, 'short group': 220, 'tied': 2} paired 123 count disagreements 1
+view a blocks 2
+090 87 blind-own +0.00357150 role-blind +0.00005070 p_all 0.740 p_other 0.985
+091 15 blind-own +0.00625961 role-blind +0.00022485 p_all 0.410 p_other 1.000
+119 21 blind-own +0.00158939 role-blind -0.00025911 p_all 0.535 p_other 1.000
+all blind-own +0.00380683 role-blind +0.00000548 p_all 0.670 p_other 0.985 least role gain, target line -0.03471537 2117
+multiple others 42 2 dates blind-own +0.00958657 role-blind +0.00005456 p_all 0.780 p_other 0.985
+omit block role gains 090+091 -0.00025911 119 +0.00013777
+view b blocks 2
+090 87 blind-own +0.00509561 role-blind +0.00003008 p_all 0.435 p_other 0.860
+091 15 blind-own +0.01193970 role-blind -0.00034027 p_all 1.000 p_other 1.000
+119 21 blind-own +0.00122383 role-blind -0.00025933 p_all 0.530 p_other 1.000
+all blind-own +0.00608638 role-blind -0.00018984 p_all 0.715 p_other 0.860 least role gain, target line -0.02216460 2402
+multiple others 12 2 dates blind-own +0.00268484 role-blind -0.00008937 p_all 0.530 p_other 0.860
+omit block role gains 090+091 -0.00025933 119 -0.00015510
+primary ABSTAIN
+guard .605 restricted False
+first exclusion a then b {'empty own': 62, 'only own': 13, 'short group': 220, 'tied': 2} paired 123 count disagreements 1
+view a blocks 2
+090 87 blind-own +0.00357150 role-blind +0.00005070 p_all 0.740 p_other 0.985
+091 15 blind-own +0.00625961 role-blind +0.00013928 p_all 0.410 p_other 1.000
+119 21 blind-own +0.00158939 role-blind -0.00025911 p_all 0.535 p_other 1.000
+all blind-own +0.00380683 role-blind -0.00002304 p_all 0.690 p_other 0.985 least role gain, target line -0.03471537 2117
+multiple others 42 2 dates blind-own +0.00958657 role-blind +0.00005456 p_all 0.780 p_other 0.985
+omit block role gains 090+091 -0.00025911 119 +0.00009499
+view b blocks 2
+090 87 blind-own +0.00509561 role-blind +0.00003008 p_all 0.435 p_other 0.860
+091 15 blind-own +0.01082499 role-blind +0.00003273 p_all 0.435 p_other 1.000
+119 21 blind-own +0.00122383 role-blind -0.00025933 p_all 0.530 p_other 1.000
+all blind-own +0.00571481 role-blind -0.00006551 p_all 0.530 p_other 0.860 least role gain, target line -0.02216460 2402
+multiple others 12 2 dates blind-own +0.00268484 role-blind -0.00008937 p_all 0.530 p_other 0.860
+omit block role gains 090+091 -0.00025933 119 +0.00003140
+guard 2.505 restricted False
+first exclusion a then b {'empty own': 65, 'only own': 13, 'short group': 220, 'tied': 2} paired 120 count disagreements 1
+view a blocks 2
+090 85 blind-own +0.00427804 role-blind -0.00042227 p_all 0.955 p_other 0.985
+091 15 blind-own +0.00656095 role-blind +0.00013953 p_all 0.410 p_other 1.000
+119 20 blind-own +0.00170481 role-blind -0.00027477 p_all 0.585 p_other 1.000
+all blind-own +0.00418126 role-blind -0.00018583 p_all 0.810 p_other 0.985 least role gain, target line -0.03465037 2117
+multiple others 42 2 dates blind-own +0.00986124 role-blind +0.00005488 p_all 0.780 p_other 0.985
+omit block role gains 090+091 -0.00027477 119 -0.00014137
+view b blocks 2
+090 85 blind-own +0.00662590 role-blind +0.00021458 p_all 0.315 p_other 0.860
+091 15 blind-own +0.01113698 role-blind +0.00003294 p_all 0.435 p_other 1.000
+119 20 blind-own +0.00131877 role-blind -0.00027460 p_all 0.550 p_other 1.000
+all blind-own +0.00636055 role-blind -0.00000903 p_all 0.460 p_other 0.860 least role gain, target line -0.02212342 2402
+multiple others 12 2 dates blind-own +0.00291871 role-blind -0.00008962 p_all 0.530 p_other 0.860
+omit block role gains 090+091 -0.00027460 119 +0.00012376
+guard .205 restricted True
+first exclusion a then b {'empty own': 48, 'only own': 13, 'restricted': 84, 'short group': 167, 'tied': 1} paired 107 count disagreements 0
+view a blocks 2
+090 86 blind-own +0.00538050 role-blind +0.00005129 p_all 0.740 p_other 0.985
+119 21 blind-own +0.00161900 role-blind -0.00025910 p_all 0.535 p_other 1.000
+all blind-own +0.00349975 role-blind -0.00010390 p_all 0.795 p_other 0.985 least role gain, target line -0.03471537 2117
+multiple others 42 2 dates blind-own +0.00960509 role-blind +0.00005456 p_all 0.780 p_other 0.985
+omit block role gains 090+091 -0.00025910 119 +0.00005129
+view b blocks 2
+090 86 blind-own +0.00508790 role-blind +0.00003043 p_all 0.435 p_other 0.860
+119 21 blind-own +0.00182204 role-blind -0.00025910 p_all 0.530 p_other 1.000
+all blind-own +0.00345497 role-blind -0.00011434 p_all 0.550 p_other 0.860 least role gain, target line -0.02216460 2402
+multiple others 12 2 dates blind-own +0.00308407 role-blind -0.00008937 p_all 0.530 p_other 0.860
+omit block role gains 090+091 -0.00025910 119 +0.00003043

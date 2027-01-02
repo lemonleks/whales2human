@@ -1,0 +1,171 @@
+broadband BCDA 6333 6275 6364 6424
+marked B peaks, unambiguous 467 463
+ambiguous histories, unique, A confirmed, in range, clear B, distinct ends, kept, blocks
+11 121 112 102 102 100 99 7
+shifts_s -10 -9 -8 -7 -6 -5 -4 -3 -2 -1 1 2 3 4 5 6 7 8 9 10
+C 8 4 2 2 2 7 4 7 0 0 2 7 0 9 6 2 2 8 3 7 mean 4.1 max 9
+D 2 7 4 2 2 10 4 8 6 4 6 11 4 4 12 6 8 8 5 8 mean 6.05 max 12
+A 0 4 5 4 6 2 0 2 7 6 0 2 2 4 2 9 0 5 0 3 mean 3.15 max 9
+CDA 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 mean 0.0 max 0
+Link screen passed
+reference original in_blocks present supported 99 84 84 84
+spectral BCDA 1119 4755 4833 4875 windows 54 blocks 6
+spectral sha256 00dab7e767d8795be3b833ebce6c51b73cf25e27db3471252c0f6400b28cfe9b
+spectral C 2 8 4 4 4 9 2 6 4 2 2 9 2 7 7 5 8 7 8 5 mean 5.25 max 9
+spectral D 2 8 10 3 6 8 0 9 9 8 4 12 10 8 17 4 19 9 13 12 mean 8.55 max 19
+spectral A 0 0 3 0 3 3 0 2 2 0 0 0 0 3 2 3 0 0 0 5 mean 1.3 max 5
+spectral CDA 0 2 2 2 0 4 0 0 2 4 0 5 5 0 3 0 0 6 0 3 mean 1.9 max 6
+spectral link_screen True
+run candidates final_F X U all_separate_F X U joint_F X U
+unshifted 54 42 8 4 42 0 0 42 0 0
+pool 340 49 204 87 45 0 4 42 3 0
+C 105 23 66 16 21 0 2 20 1 0
+C-10 2 0 1 1 0 0 0 0 0 0
+C-9 8 1 6 1 1 0 0 1 0 0
+C-8 4 1 2 1 0 0 1 0 0 0
+C-7 4 0 3 1 0 0 0 0 0 0
+C-6 4 0 2 2 0 0 0 0 0 0
+C-5 9 4 4 1 4 0 0 4 0 0
+C-4 2 0 2 0 0 0 0 0 0 0
+C-3 6 1 4 1 1 0 0 1 0 0
+C-2 4 2 2 0 2 0 0 2 0 0
+C-1 2 1 1 0 1 0 0 1 0 0
+C+1 2 0 1 1 0 0 0 0 0 0
+C+2 9 0 8 1 0 0 0 0 0 0
+C+3 2 0 2 0 0 0 0 0 0 0
+C+4 7 2 4 1 2 0 0 2 0 0
+C+5 7 3 3 1 3 0 0 2 1 0
+C+6 5 0 5 0 0 0 0 0 0 0
+C+7 8 2 4 2 2 0 0 2 0 0
+C+8 7 2 4 1 2 0 0 2 0 0
+C+9 8 2 6 0 1 0 1 1 0 0
+C+10 5 2 2 1 2 0 0 2 0 0
+D 171 22 102 47 20 0 2 19 1 0
+D-10 2 0 0 2 0 0 0 0 0 0
+D-9 8 1 4 3 1 0 0 1 0 0
+D-8 10 2 5 3 2 0 0 2 0 0
+D-7 3 1 2 0 1 0 0 1 0 0
+D-6 6 0 4 2 0 0 0 0 0 0
+D-5 8 0 6 2 0 0 0 0 0 0
+D-4 0 0 0 0 0 0 0 0 0 0
+D-3 9 1 4 4 1 0 0 1 0 0
+D-2 9 3 4 2 3 0 0 3 0 0
+D-1 8 2 6 0 1 0 1 1 0 0
+D+1 4 0 3 1 0 0 0 0 0 0
+D+2 12 1 7 4 1 0 0 1 0 0
+D+3 10 1 5 4 1 0 0 1 0 0
+D+4 8 0 8 0 0 0 0 0 0 0
+D+5 17 2 9 6 2 0 0 2 0 0
+D+6 4 0 2 2 0 0 0 0 0 0
+D+7 19 5 7 7 4 0 1 3 1 0
+D+8 9 2 5 2 2 0 0 2 0 0
+D+9 13 0 12 1 0 0 0 0 0 0
+D+10 12 1 9 2 1 0 0 1 0 0
+A 26 0 13 13 0 0 0 0 0 0
+A-10 0 0 0 0 0 0 0 0 0 0
+A-9 0 0 0 0 0 0 0 0 0 0
+A-8 3 0 3 0 0 0 0 0 0 0
+A-7 0 0 0 0 0 0 0 0 0 0
+A-6 3 0 2 1 0 0 0 0 0 0
+A-5 3 0 1 2 0 0 0 0 0 0
+A-4 0 0 0 0 0 0 0 0 0 0
+A-3 2 0 1 1 0 0 0 0 0 0
+A-2 2 0 1 1 0 0 0 0 0 0
+A-1 0 0 0 0 0 0 0 0 0 0
+A+1 0 0 0 0 0 0 0 0 0 0
+A+2 0 0 0 0 0 0 0 0 0 0
+A+3 0 0 0 0 0 0 0 0 0 0
+A+4 3 0 1 2 0 0 0 0 0 0
+A+5 2 0 1 1 0 0 0 0 0 0
+A+6 3 0 2 1 0 0 0 0 0 0
+A+7 0 0 0 0 0 0 0 0 0 0
+A+8 0 0 0 0 0 0 0 0 0 0
+A+9 0 0 0 0 0 0 0 0 0 0
+A+10 5 0 1 4 0 0 0 0 0 0
+CDA 38 4 23 11 4 0 0 3 1 0
+CDA-10 0 0 0 0 0 0 0 0 0 0
+CDA-9 2 0 1 1 0 0 0 0 0 0
+CDA-8 2 0 2 0 0 0 0 0 0 0
+CDA-7 2 0 1 1 0 0 0 0 0 0
+CDA-6 0 0 0 0 0 0 0 0 0 0
+CDA-5 4 0 2 2 0 0 0 0 0 0
+CDA-4 0 0 0 0 0 0 0 0 0 0
+CDA-3 0 0 0 0 0 0 0 0 0 0
+CDA-2 2 0 2 0 0 0 0 0 0 0
+CDA-1 4 2 1 1 2 0 0 2 0 0
+CDA+1 0 0 0 0 0 0 0 0 0 0
+CDA+2 5 0 4 1 0 0 0 0 0 0
+CDA+3 5 0 4 1 0 0 0 0 0 0
+CDA+4 0 0 0 0 0 0 0 0 0 0
+CDA+5 3 0 3 0 0 0 0 0 0 0
+CDA+6 0 0 0 0 0 0 0 0 0 0
+CDA+7 0 0 0 0 0 0 0 0 0 0
+CDA+8 6 0 3 3 0 0 0 0 0 0
+CDA+9 0 0 0 0 0 0 0 0 0 0
+CDA+10 3 2 0 1 2 0 0 1 1 0
+run candidate joint block wrap same_B method
+C-9 1 F 92 0 1 point6
+C-5 3 F 208 0 0 point23
+C-5 5 F 208 0 1 point15
+C-5 6 F 208 0 0 point19
+C-5 7 F 208 0 0 point20
+C-3 3 F 208 0 1 point20
+C-2 3 F 208 0 0 point25
+C-2 4 F 208 0 0 point26
+C-1 2 F 208 0 0 point8
+C+4 6 F 237 0 0 point25
+C+4 7 F 237 0 0 point25
+C+5 2 F 208 0 1 point20
+C+5 5 F 208 0 0 point22
+C+5 7 X 237 0 0 cycle2
+C+7 1 F 208 0 0 point15
+C+7 4 F 208 0 0 point26
+C+8 1 F 208 0 0 point22
+C+8 5 F 237 0 0 point26
+C+9 6 F 208 0 0 point23
+C+10 4 F 237 0 1 point25
+C+10 5 F 237 0 0 point25
+D-9 8 F 208 0 0 point9
+D-8 4 F 208 0 0 point7
+D-8 7 F 208 0 0 point28
+D-7 2 F 208 0 0 point7
+D-3 2 F 121 0 0 point26
+D-2 1 F 63 0 0 point31
+D-2 2 F 63 0 0 point31
+D-2 7 F 208 0 0 point23
+D-1 6 F 237 0 0 point23
+D+2 2 F 63 0 0 point25
+D+3 5 F 208 0 0 point35
+D+5 5 F 208 0 0 point21
+D+5 10 F 208 0 0 point27
+D+7 1 F 92 0 1 point25
+D+7 2 F 92 0 0 point28
+D+7 3 F 208 0 0 point17
+D+7 14 X 208 0 0 cover41
+D+8 5 F 208 0 0 point19
+D+8 8 F 237 0 1 point29
+D+10 11 F 237 0 0 point23
+CDA-1 1 F 208 0 0 point22
+CDA-1 2 F 208 0 0 point26
+CDA+10 2 F 208 0 0 point24
+CDA+10 3 X 208 0 0 cover34
+set qualified F X U runs signs blocks B_trains original_marks
+pool 45 42 3 0 25 2 5 42 523
+C 21 20 1 0 11 2 3 21 250
+C_disjoint 12 11 1 0 9 2 3 12 192
+D 20 19 1 0 12 2 5 17 249
+D_disjoint 11 11 0 0 9 2 5 11 176
+A 0 0 0 0 0 0 0 0 0
+A_disjoint 0 0 0 0 0 0 0 0 0
+CDA 4 3 1 0 2 2 1 4 58
+CDA_disjoint 2 2 0 0 2 2 1 2 32
+disjoint 20 19 1 0 18 2 5 20 320
+no_wrap 45 42 3 0 25 2 5 42 523
+same_B 7 7 0 0 7 2 3 7 94
+omit_63 42 39 3 0 24 2 4 40 499
+omit_92 42 39 3 0 24 2 4 39 487
+omit_121 44 41 3 0 24 2 4 41 507
+omit_208 16 15 1 0 12 2 4 15 189
+omit_237 36 34 2 0 21 2 4 33 412
+broad_coverage False
+prediction robust bypass

@@ -1,0 +1,7 @@
+3,799 days: 1,275 with a row and a train, 1,954 with neither, 567 with a row and no train, 3 with a train and no row
+2018-07-19: rows 0, whales 0, trains 1, 2.09 s from click to click
+   24 clicks, 1.92 to 2.29 s apart. By the rule for rows at most 3 distances in a row are the same, it asks for 6 and leaves out those under 0.4 s
+2023-05-07: rows 0, whales 0, trains 1, 0.93 s from click to click
+   31 clicks, 0.75 to 1.14 s apart. By the rule for rows at most 5 distances in a row are the same, it asks for 6 and leaves out those under 0.4 s
+2023-08-24: rows 0, whales 0, trains 1, 0.39 s from click to click
+   45 clicks, 0.36 to 0.42 s apart. By the rule for rows at most 2 distances in a row are the same, it asks for 6 and leaves out those under 0.4 s

@@ -1,0 +1,6 @@
+tags 44 hunts 686 buzz in 10038 out 19 hours 701.53
+components 31 qualifying 29 qualifying tags 41
+W0 size=29 buzz: mean of study scores -0.001  Zb 145/2000 7.25% (6.2-8.5)  Zs 41/2000 2.05% (1.5-2.8)
+W0 size=29 click: mean of study scores -0.059  Zb 166/2000 8.30% (7.2-9.6)  Zs 72/2000 3.60% (2.9-4.5)
+W1 size=29 buzz: mean of study scores +0.002  Zb 118/2000 5.90% (4.9-7.0)  Zs 52/2000 2.60% (2.0-3.4)
+W1 size=29 click: mean of study scores -3.594  Zb 1995/2000 99.75% (99.4-99.9)  Zs 1991/2000 99.55% (99.1-99.8)

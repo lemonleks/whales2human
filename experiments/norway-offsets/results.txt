@@ -1,0 +1,21 @@
+box widths in ticks min median max 2 247 1020
+bound violations 0
+set pairs earlier tied later earlier_pct median_ticks median_abs_ticks
+main 139 43 24 72 30.9353 1 2
+one_tick_tie 139 28 52 59 20.1439 1 2
+within_4ms 136 43 24 69 31.6176 1.0 2.0
+beyond_4ms 3 0 0 3 0.0000 395 395
+locked 110 36 18 56 32.7273 1.0 2.0
+midpoint 110 36 18 56 32.7273 1.0 2.0
+same_row moved_pair lost added rows_with_changed_pairs 110 0 29 0 0
+5 13 3 4 6 23.0769 0 2
+34 18 2 2 14 11.1111 4.0 4.0
+63 8 5 0 3 62.5000 -1.0 3.0
+92 17 4 6 7 23.5294 0 2
+121 18 10 1 7 55.5556 -1.0 3.0
+150 1 1 0 0 100.0000 -40 40
+179 15 5 3 7 33.3333 0 2
+208 21 13 1 7 61.9048 -1 2
+237 28 0 7 21 0.0000 1.5 1.5
+omit one block earlier_pct 25.4237 38.7387
+Earlier narrow majority failed

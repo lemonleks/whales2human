@@ -1,0 +1,35 @@
+look call 18, not 32, abstain 3
+left out by look not 32, abstain 3, coverage 0
+eligible after coverage 18, phase spread 0.200 and 10.764
+abstained, no rest-and-quiet moment 1
+PRIMARY rest and quiet: 17 encounters, mean +0.016 (-0.094 to +0.142), positive 7 of 17
+side unmatched: 18 encounters, mean +0.048 (-0.069 to +0.174), positive 8 of 18
+side three nearest: 18 encounters, mean +0.112 (-0.043 to +0.277), positive 7 of 18
+side strict: 15 encounters, mean +0.006 (-0.100 to +0.107), positive 7 of 15
+primary dates 17
+  without dep01_s1: 15 encounters, mean +0.017 (-0.110 to +0.157), positive 6 of 15
+  without dep01_s6: 16 encounters, mean +0.030 (-0.087 to +0.160), positive 7 of 16
+  without dep01_s7: 15 encounters, mean +0.022 (-0.106 to +0.161), positive 7 of 15
+  without dep02_s6: 16 encounters, mean +0.047 (-0.051 to +0.168), positive 7 of 16
+  without dep02_s7: 16 encounters, mean +0.027 (-0.092 to +0.158), positive 7 of 16
+  without dep02_s9_2: 15 encounters, mean -0.047 (-0.135 to +0.035), positive 5 of 15
+  without dep03_s1: 16 encounters, mean +0.030 (-0.087 to +0.159), positive 7 of 16
+  without dep03_s6: 16 encounters, mean +0.011 (-0.108 to +0.144), positive 6 of 16
+  without dep04_s3: 14 encounters, mean -0.011 (-0.139 to +0.138), positive 5 of 14
+  without dep04_s6: 15 encounters, mean +0.029 (-0.098 to +0.168), positive 7 of 15
+  without dep04_s9: 16 encounters, mean +0.014 (-0.106 to +0.147), positive 6 of 16
+lowest leave-one-date mean -0.030 without 2019-01-12 (16 encounters)
+without strongest absolute difference: 16 encounters, mean -0.030 (-0.119 to +0.053), positive 6 of 16
+strongest encounter 23 20190112_024100@1581.0647 dep02_s9_2 2019-01-12 difference +0.749
+  only dep01_s1: 2 encounters, mean +0.006 (+0.000 to +0.012), positive 1 of 2
+  only dep01_s6: 1 encounters, mean -0.212 (-0.212 to -0.212), positive 0 of 1
+  only dep01_s7: 2 encounters, mean -0.029 (-0.058 to +0.000), positive 0 of 2
+  only dep02_s6: 1 encounters, mean -0.478 (-0.478 to -0.478), positive 0 of 1
+  only dep02_s7: 1 encounters, mean -0.158 (-0.158 to -0.158), positive 0 of 1
+  only dep02_s9_2: 2 encounters, mean +0.483 (+0.217 to +0.749), positive 2 of 2
+  only dep03_s1: 1 encounters, mean -0.210 (-0.210 to -0.210), positive 0 of 1
+  only dep03_s6: 1 encounters, mean +0.097 (+0.097 to +0.097), positive 1 of 1
+  only dep04_s3: 3 encounters, mean +0.142 (+0.000 to +0.238), positive 2 of 3
+  only dep04_s6: 2 encounters, mean -0.081 (-0.096 to -0.067), positive 0 of 2
+  only dep04_s9: 1 encounters, mean +0.048 (+0.048 to +0.048), positive 1 of 1
+VERDICT inconclusive

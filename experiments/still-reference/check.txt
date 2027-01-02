@@ -1,0 +1,20 @@
+primary singles, pairs 16 6
+no-phase singles, pairs 20 8
+same-dive singles, pairs 4 0
+later-clear singles, pairs 16 6
+latest singles, pairs 16 6
+original raw, adjusted, wearer upward 0.793302 -1.137067 0.283058
+gap 0 changes 2943
+adjusted range -3.213495 2.919060 flips 60
+least adjusted 0.011294577 1290 185 318 0.489049 0.283058
+detail 1290 185 0.305508 0.025304
+detail 1290 318 0.316803 -4.853044
+upward range -1.620494 1.713092 flips 75
+least upward 0.124775189 1919 8546 8895 -1.567164 -0.147038
+detail 1919 8546 0.014079 -0.206879
+detail 1919 8895 0.138854 -5.368040
+gap 60 changes 2160
+adjusted range -3.213495 2.919060 flips 30
+least adjusted 0.011294577 1290 185 318 0.489049 0.283058
+upward range -1.620494 1.713092 flips 67
+least upward 0.124775189 1919 8546 8895 -1.567164 -0.147038

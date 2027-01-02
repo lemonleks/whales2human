@@ -1,0 +1,84 @@
+broadband BCDA 6333 6275 6364 6424
+marked B peaks, unambiguous 467 463
+ambiguous histories, unique, A confirmed, in range, clear B, distinct ends, kept, blocks
+11 121 112 102 102 100 99 7
+shifts_s -10 -9 -8 -7 -6 -5 -4 -3 -2 -1 1 2 3 4 5 6 7 8 9 10
+C 8 4 2 2 2 7 4 7 0 0 2 7 0 9 6 2 2 8 3 7 mean 4.1 max 9
+D 2 7 4 2 2 10 4 8 6 4 6 11 4 4 12 6 8 8 5 8 mean 6.05 max 12
+A 0 4 5 4 6 2 0 2 7 6 0 2 2 4 2 9 0 5 0 3 mean 3.15 max 9
+CDA 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 mean 0.0 max 0
+Link screen passed
+flags n rival strong
+pass 741 0 0
+C 4 0 0
+CDT 1 1 0
+CT 1 1 0
+L 2 0 0
+LC 5 1 0
+LCD 1 0 0
+LCDT 2 1 0
+LCT 2 2 0
+sample n rival strong boundary median_level median_score median_gap
+failed 18 6 0 0 2.708423 0.452925 0.087836
+passed 741 0 0 0 14.274424 0.892602 0.450053
+time matched unique_controls unmatched 18 18 0
+level medians failed control 2.708423 7.020037
+margin medians failed control 0.087836 0.373532
+metric both failed_only control_only neither difference_pp
+rival 0 6 0 12 33.3333
+strong 0 0 0 18 0.0000
+level matched unique_controls unmatched 12 10 6
+level medians failed control 3.027335 3.676728
+margin medians failed control 0.119087 0.341137
+metric both failed_only control_only neither difference_pp
+rival 0 2 0 10 16.6667
+strong 0 0 0 12 0.0000
+full uses unique max_reuse failed_uses distinct_failed max_failed_reuse V L C D T
+all 1584 759 4 23 18 3 0 12 16 4 6
+B 396 189 4 3 3 1 0 1 3 1 0
+C 396 191 4 5 4 2 0 3 3 0 1
+D 396 190 4 12 8 3 0 6 7 2 4
+A 396 189 4 3 3 1 0 2 3 1 1
+1 396 396 1 9 9 1 0 5 9 2 2
+2 396 396 1 4 4 1 0 2 4 0 1
+3 396 396 1 3 3 1 0 1 3 0 1
+4 396 396 1 7 7 1 0 7 5 2 3
+excluded 144 108 3 8 6 2 0 6 5 0 1
+feasible 1424 656 4 14 12 2 0 6 11 4 5
+open 16 16 1 1 1 1 0 1 1 0 0
+group n complete one_missing multiple_missing clear_if_drop_L C D T
+excluded 9 2 6 1 1 0 0 0
+feasible 89 81 5 3 0 3 0 0
+open 1 0 1 0 0 0 0 0
+disjoint uses unique max_reuse failed_uses distinct_failed max_failed_reuse V L C D T
+all 624 624 1 17 17 1 0 12 15 4 6
+B 156 156 1 2 2 1 0 1 2 1 0
+C 156 156 1 4 4 1 0 3 3 0 1
+D 156 156 1 8 8 1 0 6 7 2 4
+A 156 156 1 3 3 1 0 2 3 1 1
+1 156 156 1 7 7 1 0 4 7 2 2
+2 156 156 1 2 2 1 0 1 2 0 0
+3 156 156 1 1 1 1 0 0 1 0 1
+4 156 156 1 7 7 1 0 7 5 2 3
+excluded 80 80 1 5 5 1 0 5 4 0 1
+feasible 528 528 1 11 11 1 0 6 10 4 5
+open 16 16 1 1 1 1 0 1 1 0 0
+group n complete one_missing multiple_missing clear_if_drop_L C D T
+excluded 5 1 3 1 1 0 0 0
+feasible 33 28 2 3 0 1 0 0
+open 1 0 1 0 0 0 0 0
+reuse_split strata fixed_strata fixed_marks fixed_losses 0 32 18 460 0
+group observed_lost expected_lost
+excluded 7 3.236992
+feasible 8 20.871660
+open 1 0.164662
+P(complete=0..9) 0.0002959569357 0.003430474399 0.0171231564 0.0550727466 0.1319105352 0.2161381252 0.2374609973 0.2029120802 0.1142741754 0.02138175231
+P(complete<=2) 0.02084958774
+reuse_split strata fixed_strata fixed_marks fixed_losses 1 100 87 604 3
+group observed_lost expected_lost
+excluded 7 3.326417
+feasible 8 15.299320
+open 1 0.229947
+P(complete=0..9) 0 0.004662004662 0.02014847897 0.06089557501 0.1389263677 0.2122906505 0.2435311747 0.2055291767 0.09726156197 0.0167550097
+P(complete<=2) 0.02481048363
+Unusual under both placements True

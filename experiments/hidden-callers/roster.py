@@ -9,6 +9,8 @@ from datetime import date
 from fractions import Fraction as Q
 from hashlib import sha256
 from pathlib import Path
+from runpy import run_path
+as_published = run_path(str(Path(__file__).resolve().parents[2] / 'tools/as_published.py'))['as_published']
 
 from assignments import Piece as AnalysisPiece
 
@@ -22,7 +24,7 @@ PINS = {
 
 
 def read(path, key):
-    raw = Path(path).read_bytes()
+    raw = as_published(path, PINS[key]).read_bytes()
     if key.endswith('.csv'):
         raw = raw.replace(b'\r\n', b'\n')
     if sha256(raw).hexdigest() != PINS[key]:

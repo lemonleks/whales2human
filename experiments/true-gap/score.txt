@@ -1,0 +1,73 @@
+
+SIDEWAYS SPEED, M/S
+356 whale-minutes on both landers, 148 tracks, 10 days
+  one minute is wrong by 0.679 (0.573 to 0.805) at 2 km
+  without the second lander: by 0.718 at most, if every change from minute to minute in the published table were error (1795 pairs)
+  of the companion's mean square over two minutes 35% is real (27% to 54%)
+  a fifth of the gap closed, critical error 0.612: true gap 3.0% (2.5% to 4.4%), measured gap, as published, 9.0%. Found at most 3.9%. CANNOT TELL
+  a tenth of the gap closed, critical error 0.412: true gap 2.5% (2.2% to 3.1%), measured gap, as published, 4.9%. Found at most 3.9%. COULD HAVE HIDDEN
+  smallest share still excluded: 0.4 (lower end of the error 0.2, upper end 0.8), as published 0.1
+  - error the same everywhere: 2.3%
+  - all of the difference is the fault of one lander: 1.0%
+  - every recording alike: 3.2%
+  - one day left out: 20191028 2.9%, 20191030 3.4%, 20191031 2.9%, 20191101 3.2%, 20191102 2.5%, 20191104 3.0%, 20191105 3.2%, 20191106 3.0%, 20191110 3.0%, 20191111 2.9%
+  - to 4 November: 3.1% (259)
+  - from 5 November, when AMAR384 leaned more: 2.8% (97)
+  - does the second lander see the same movement? Likeness of the two in the same minute +0.35, one minute off +0.30 (205)
+  - likeness of the errors of neighbouring minutes -0.11
+  - likeness of the errors of two whales in one minute +0.12 (221)
+  - the published values themselves against the second lander, 73 whale-minutes: wrong by 1.87, a fifth 1.0%, a tenth 1.5%
+
+SPEED UP OR DOWN, M/S
+237 whale-minutes on both landers, 106 tracks, 10 days
+  one minute is wrong by 0.326 (0.189 to 0.508)
+  without the second lander: by 0.421 at most, if every change from minute to minute in the published table were error (1711 pairs)
+  of the companion's mean square over two minutes 82% is real (71% to 94%)
+  a fifth of the gap closed, critical error 0.56: true gap 3.0% (1.8% to 4.3%), measured gap, as published, 5.1%. Found at most 0.1%. STILL EXCLUDED
+  a tenth of the gap closed, critical error 0.412: true gap 0.4% (0.1% to 0.7%), measured gap, as published, 0.9%. Found at most 0.1%. CANNOT TELL
+  smallest share still excluded: 0.1 (lower end of the error 0.1, upper end 0.15), as published 0.1
+  - error growing with the range: 3.3%
+  - all of the difference is the fault of one lander: 1.3%
+  - every recording alike: 2.6%
+  - one day left out: 20191028 2.9%, 20191030 3.2%, 20191031 2.7%, 20191101 2.8%, 20191102 3.6%, 20191104 2.9%, 20191105 2.9%, 20191106 2.9%, 20191110 3.0%, 20191111 2.9%
+  - to 4 November: 2.7% (183)
+  - from 5 November, when AMAR384 leaned more: 3.7% (54)
+  - does the second lander see the same movement? Likeness of the two in the same minute +0.76, one minute off +0.53 (126)
+  - likeness of the errors of neighbouring minutes -0.09
+  - likeness of the errors of two whales in one minute +0.00 (114)
+  - the published values themselves against the second lander, 63 whale-minutes: wrong by 0.262, a fifth 3.7%, a tenth 0.6%
+
+DEPTH, M
+237 whale-minutes on both landers, 106 tracks, 10 days
+  one minute is wrong by 63.6 (37 to 93.6)
+  without the second lander: by 27.6 at most, if every change from minute to minute in the published table were error (1711 pairs)
+  of the companion's mean square over two minutes 94% is real (98% to 98%)
+  a fifth of the gap closed, critical error 167: true gap 7.6% (8.4% to 8.4%), measured gap, as published, 8.8%. Found at most 2.4%. STILL EXCLUDED
+  a tenth of the gap closed, critical error 117: true gap 3.2% (3.4% to 3.4%), measured gap, as published, 3.5%. Found at most 2.4%. STILL EXCLUDED
+  smallest share still excluded: 0.1 (lower end of the error 0.1, upper end 0.1), as published 0.1
+  - error growing with the range: 7.8%
+  - all of the difference is the fault of one lander: 6.6%
+  - every recording alike: 7.5%
+  - one day left out: 20191028 7.6%, 20191030 7.9%, 20191031 7.4%, 20191101 7.6%, 20191102 7.9%, 20191104 7.6%, 20191105 7.6%, 20191106 7.6%, 20191110 7.6%, 20191111 7.7%
+  - to 4 November: 7.5% (183)
+  - from 5 November, when AMAR384 leaned more: 8.1% (54)
+  - does the second lander see the same movement? Likeness of the two in the same minute +0.90, one minute off +0.93 (126)
+  - likeness of the errors of neighbouring minutes +0.73
+  - likeness of the errors of two whales in one minute +0.32 (114)
+  - the published values themselves against the second lander, 63 whale-minutes: wrong by 121, a fifth 5.0%, a tenth 2.3%
+
+CLICK PACE, LOG
+778 whale-minutes on both landers, 289 tracks, 12 days
+  one minute is wrong by 0.0609 (0.0479 to 0.0736)
+  of the companion's mean square over two minutes 94% is real (92% to 96%)
+  a fifth of the gap closed, critical error 0.24: true gap 9.6% (9.2% to 10.0%), measured gap, as published, 10.5%. Found at most 0.7%. STILL EXCLUDED
+  a tenth of the gap closed, critical error 0.252: true gap 4.3% (4.1% to 4.4%), measured gap, as published, 4.6%. Found at most 0.7%. STILL EXCLUDED
+  smallest share still excluded: 0.05 (lower end of the error 0.05, upper end 0.05), as published 0.05
+  - all of the difference is the fault of one lander: 8.8%
+  - every recording alike: 9.7%
+  - one day left out: 20191028 9.6%, 20191029 9.6%, 20191030 9.6%, 20191031 9.7%, 20191101 9.6%, 20191102 9.8%, 20191103 9.6%, 20191104 9.6%, 20191105 9.6%, 20191106 9.6%, 20191110 9.6%, 20191111 9.6%
+  - to 4 November: 9.6% (562)
+  - from 5 November, when AMAR384 leaned more: 9.7% (216)
+  - does the second lander see the same movement? Likeness of the two in the same minute +0.84, one minute off +0.55 (487)
+  - likeness of the errors of neighbouring minutes +0.11
+  - likeness of the errors of two whales in one minute +0.02 (664)

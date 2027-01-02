@@ -1,0 +1,43 @@
+a15 frames peaks clipped 10143647 420 24
+b19 frames peaks clipped 13445304 735 8
+a16 frames peaks clipped 8552487 208 26
+b21 frames peaks clipped 7292818 185 5
+controls (s) [-1.0, -0.75, -0.5, -0.25, 0.25, 0.5, 0.75, 1.0]
+a15 b19 lag_ms corr 1191 0.48498595
+3000 1000 peaks 420 735 runs 319 535 unique kept 51 20 controls [0, 0, 0, 1, 0, 0, 0, 0] above 1
+kept fast clipped_either isolated_both 9 7 2
+3000 100 peaks 948 1615 runs 919 1544 unique kept 41 15 controls [0, 0, 0, 0, 0, 0, 0, 0] above 1
+3000 10000 peaks 171 301 runs 100 152 unique kept 37 14 controls [0, 0, 0, 0, 0, 0, 0, 0] above 1
+5000 1000 peaks 446 792 runs 342 577 unique kept 51 20 controls [0, 0, 0, 1, 0, 0, 0, 0] above 1
+a16 b21 lag_ms corr -18275 0.71723791
+3000 1000 peaks 208 185 runs 116 76 unique kept 4 3 controls [0, 0, 0, 0, 0, 0, 0, 0] above 1
+kept fast clipped_either isolated_both 0 2 0
+3000 100 peaks 476 276 runs 385 140 unique kept 8 4 controls [0, 0, 0, 0, 0, 0, 0, 0] above 1
+3000 10000 peaks 149 113 runs 73 49 unique kept 8 4 controls [0, 0, 0, 0, 0, 0, 0, 0] above 1
+5000 1000 peaks 186 191 runs 107 79 unique kept 3 2 controls [0, 0, 0, 0, 0, 0, 0, 0] above 1
+sw18_140a rows bins finite min_z shallow pitch 73166 73166 73166 206.336543885674 0 absent
+sw18_140b rows bins finite min_z shallow pitch 64724 64724 64724 91.7996195373582 0 absent
+a15 train test start_s best ties hits max_control 143 277 6436.300 36 1 2 6
+b19 train test start_s best ties hits max_control 241 494 14466.770 60 1 4 16
+a15 b19 signed_residual_ms timing_pass 10125121 0
+a16 train test start_s best ties hits max_control 115 93 6424.255 39 1 0 5
+b21 train test start_s best ties hits max_control 89 96 14467.830 37 1 3 9
+a16 b21 signed_residual_ms timing_pass 10118760 0
+a15 sheet n five run 17 13 0 run_rows []
+b19 sheet n five run 13 12 1 run_rows [2]
+a16 sheet n five run 8 8 2 run_rows [19, 21]
+b21 sheet n five run 5 3 2 run_rows [15, 17]
+A row B ref A_hits B_hits both_five matched
+a15 2 b19 1 5 5 1 0
+a15 3 b19 1 5 5 1 0
+a15 4 b19 1 5 5 1 0
+a15 5 b19 1 5 5 1 0
+a15 6 b19 1 5 5 1 0
+a15 7 b19 1 5 5 1 0
+a15 10 b19 1 5 5 1 0
+a15 13 b19 1 5 5 1 0
+a15 18 b19 1 5 5 1 0
+a16 7 b21 0 5 5 1 0
+a16 18 b21 1 5 5 1 0
+a16 19 b21 1 5 5 1 1
+a16 21 b21 1 5 5 1 1

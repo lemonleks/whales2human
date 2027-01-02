@@ -1,0 +1,349 @@
+tag-onset-bench rank reading: bands counted by the nearer side, the observed score as one more set
+CELL name=null world=W0 size=7 cue=buzz exposure=no how=- share=- studies=2000 sets=200 seeds=0-1999 cues=1226.0
+SCORE buzz
+Zb at05 288/2000  14.40% Wilson 12.9295-16.0070 too-generous at10 414/2000  20.70% Wilson 18.9813-22.5310 too-generous mean=-0.000356 entered=6.920
+Zf at05 79/2000   3.95% Wilson  3.1809- 4.8957 too-strict at10 205/2000  10.25% Wilson  8.9960-11.6564 holds mean=-0.000356 entered=6.920
+Zs at05 48/2000   2.40% Wilson  1.8149- 3.1676 too-strict at10 60/2000   3.00% Wilson  2.3378- 3.8424 too-strict mean=-0.000356 entered=6.920
+Ta at05 123/2000   6.15% Wilson  5.1788- 7.2893 too-generous at10 221/2000  11.05% Wilson  9.7499-12.4994 holds mean=-0.000356 entered=6.920
+Tn at05 123/2000   6.15% Wilson  5.1788- 7.2893 too-generous at10 226/2000  11.30% Wilson  9.9860-12.7624 holds mean=-0.000356 entered=6.920
+S2 at05 125/2000   6.25% Wilson  5.2707- 7.3971 too-generous at10 224/2000  11.20% Wilson  9.8916-12.6572 holds mean=-0.000356 entered=6.920
+S20 at05 119/2000   5.95% Wilson  4.9952- 7.0737 holds at10 228/2000  11.40% Wilson 10.0805-12.8675 too-generous mean=-0.000356 entered=6.920
+Ck at05 148/2000   7.40% Wilson  6.3326- 8.6307 too-generous at10 253/2000  12.65% Wilson 11.2644-14.1788 too-generous mean=-0.000356 entered=6.920
+In at05 120/2000   6.00% Wilson  5.0411- 7.1276 too-generous at10 242/2000  12.10% Wilson 10.7429-13.6025 too-generous mean=-0.000356 entered=6.920
+Me at05 268/2000  13.40% Wilson 11.9770-14.9634 too-generous at10 417/2000  20.85% Wilson 19.1263-22.6855 too-generous mean=-0.000356 entered=6.920
+Mp at05 167/2000   8.35% Wilson  7.2160- 9.6437 too-generous at10 292/2000  14.60% Wilson 13.1203-16.2154 too-generous mean=-0.000172 entered=1226.037
+Oh at05 189/2000   9.45% Wilson  8.2446-10.8109 too-generous at10 312/2000  15.60% Wilson 14.0758-17.2561 too-generous mean=+0.021066 entered=6.914
+Rf at05 109/2000   5.45% Wilson  4.5378- 6.5330 holds at10 214/2000  10.70% Wilson  9.4198-12.1309 holds mean=-0.000356 entered=6.920
+SCORE click
+Zb at05 265/2000  13.25% Wilson 11.8343-14.8066 too-generous at10 406/2000  20.30% Wilson 18.5948-22.1190 too-generous mean=-0.081270 entered=6.920
+Zf at05 85/2000   4.25% Wilson  3.4501- 5.2253 holds at10 170/2000   8.50% Wilson  7.3559- 9.8032 too-strict mean=-0.081270 entered=6.920
+Zs at05 32/2000   1.60% Wilson  1.1356- 2.2500 too-strict at10 32/2000   1.60% Wilson  1.1356- 2.2500 too-strict mean=-0.081270 entered=6.920
+Ta at05 90/2000   4.50% Wilson  3.6754- 5.4991 holds at10 194/2000   9.70% Wilson  8.4791-11.0754 holds mean=-0.081270 entered=6.920
+Tn at05 100/2000   5.00% Wilson  4.1281- 6.0444 holds at10 195/2000   9.75% Wilson  8.5260-11.1283 holds mean=-0.081270 entered=6.920
+S2 at05 99/2000   4.95% Wilson  4.0827- 5.9900 holds at10 190/2000   9.50% Wilson  8.2915-10.8638 holds mean=-0.081270 entered=6.920
+S20 at05 94/2000   4.70% Wilson  3.8561- 5.7176 holds at10 201/2000  10.05% Wilson  8.8079-11.4453 holds mean=-0.081270 entered=6.920
+Ck at05 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous at10 278/2000  13.90% Wilson 12.4529-15.4855 too-generous mean=-0.081270 entered=6.920
+In at05 162/2000   8.10% Wilson  6.9830- 9.3776 too-generous at10 284/2000  14.20% Wilson 12.7388-15.7985 too-generous mean=-0.081270 entered=6.920
+Me at05 361/2000  18.05% Wilson 16.4262-19.7963 too-generous at10 525/2000  26.25% Wilson 24.3685-28.2226 too-generous mean=-0.081270 entered=6.920
+Mp at05 279/2000  13.95% Wilson 12.5005-15.5377 too-generous at10 416/2000  20.80% Wilson 19.0780-22.6340 too-generous mean=-0.167146 entered=1226.037
+Oh at05 191/2000   9.55% Wilson  8.3384-10.9167 too-generous at10 306/2000  15.30% Wilson 13.7889-16.9441 too-generous mean=-0.505319 entered=6.914
+Rf at05 104/2000   5.20% Wilson  4.3100- 6.2618 holds at10 215/2000  10.75% Wilson  9.4669-12.1836 holds mean=-0.081270 entered=6.920
+CELL name=null world=W0 size=29 cue=buzz exposure=no how=- share=- studies=2000 sets=200 seeds=2000-3999 cues=5091.1
+SCORE buzz
+Zb at05 150/2000   7.50% Wilson  6.4253- 8.7376 too-generous at10 270/2000  13.50% Wilson 12.0721-15.0678 too-generous mean=-0.000696 entered=28.711
+Zf at05 98/2000   4.90% Wilson  4.0373- 5.9356 holds at10 195/2000   9.75% Wilson  8.5260-11.1283 holds mean=-0.000696 entered=28.711
+Zs at05 57/2000   2.85% Wilson  2.2062- 3.6745 too-strict at10 131/2000   6.55% Wilson  5.5468- 7.7198 too-strict mean=-0.000696 entered=28.711
+Ta at05 121/2000   6.05% Wilson  5.0870- 7.1815 too-generous at10 221/2000  11.05% Wilson  9.7499-12.4994 holds mean=-0.000696 entered=28.711
+Tn at05 117/2000   5.85% Wilson  4.9036- 6.9657 holds at10 236/2000  11.80% Wilson 10.4588-13.2877 too-generous mean=-0.000696 entered=28.711
+S2 at05 129/2000   6.45% Wilson  5.4547- 7.6123 too-generous at10 233/2000  11.65% Wilson 10.3169-13.1302 too-generous mean=-0.000696 entered=28.711
+S20 at05 123/2000   6.15% Wilson  5.1788- 7.2893 too-generous at10 220/2000  11.00% Wilson  9.7027-12.4468 holds mean=-0.000696 entered=28.711
+Ck at05 149/2000   7.45% Wilson  6.3790- 8.6842 too-generous at10 255/2000  12.75% Wilson 11.3593-14.2835 too-generous mean=-0.000696 entered=28.711
+In at05 114/2000   5.70% Wilson  4.7663- 6.8036 holds at10 234/2000  11.70% Wilson 10.3642-13.1827 too-generous mean=-0.000696 entered=28.711
+Me at05 270/2000  13.50% Wilson 12.0721-15.0678 too-generous at10 425/2000  21.25% Wilson 19.5131-23.0971 too-generous mean=-0.000696 entered=28.711
+Mp at05 171/2000   8.55% Wilson  7.4026- 9.8564 too-generous at10 278/2000  13.90% Wilson 12.4529-15.4855 too-generous mean=-0.000734 entered=5091.128
+Oh at05 213/2000  10.65% Wilson  9.3727-12.0782 too-generous at10 349/2000  17.45% Wilson 15.8494-19.1754 too-generous mean=+0.019506 entered=28.684
+Rf at05 105/2000   5.25% Wilson  4.3555- 6.3161 holds at10 224/2000  11.20% Wilson  9.8916-12.6572 holds mean=-0.000696 entered=28.711
+SCORE click
+Zb at05 167/2000   8.35% Wilson  7.2160- 9.6437 too-generous at10 259/2000  12.95% Wilson 11.5492-14.4928 too-generous mean=-0.086542 entered=28.711
+Zf at05 108/2000   5.40% Wilson  4.4922- 6.4788 holds at10 210/2000  10.50% Wilson  9.2314-11.9201 holds mean=-0.086542 entered=28.711
+Zs at05 60/2000   3.00% Wilson  2.3378- 3.8424 too-strict at10 141/2000   7.05% Wilson  6.0085- 8.2562 too-strict mean=-0.086542 entered=28.711
+Ta at05 87/2000   4.35% Wilson  3.5401- 5.3349 holds at10 186/2000   9.30% Wilson  8.1040-10.6521 holds mean=-0.086542 entered=28.711
+Tn at05 80/2000   4.00% Wilson  3.2257- 4.9507 too-strict at10 176/2000   8.80% Wilson  7.6361-10.1219 holds mean=-0.086542 entered=28.711
+S2 at05 85/2000   4.25% Wilson  3.4501- 5.2253 holds at10 181/2000   9.05% Wilson  7.8699-10.3871 holds mean=-0.086542 entered=28.711
+S20 at05 74/2000   3.70% Wilson  2.9575- 4.6200 too-strict at10 174/2000   8.70% Wilson  7.5426-10.0157 holds mean=-0.086542 entered=28.711
+Ck at05 134/2000   6.70% Wilson  5.6851- 7.8809 too-generous at10 253/2000  12.65% Wilson 11.2644-14.1788 too-generous mean=-0.086542 entered=28.711
+In at05 145/2000   7.25% Wilson  6.1936- 8.4703 too-generous at10 281/2000  14.05% Wilson 12.5958-15.6420 too-generous mean=-0.086542 entered=28.711
+Me at05 365/2000  18.25% Wilson 16.6186-20.0032 too-generous at10 528/2000  26.40% Wilson 24.5147-28.3758 too-generous mean=-0.086542 entered=28.711
+Mp at05 277/2000  13.85% Wilson 12.4053-15.4333 too-generous at10 427/2000  21.35% Wilson 19.6099-23.2000 too-generous mean=-0.181521 entered=5091.128
+Oh at05 168/2000   8.40% Wilson  7.2626- 9.6969 too-generous at10 319/2000  15.95% Wilson 14.4108-17.6198 too-generous mean=-0.536854 entered=28.684
+Rf at05 90/2000   4.50% Wilson  3.6754- 5.4991 holds at10 208/2000  10.40% Wilson  9.1372-11.8147 holds mean=-0.086542 entered=28.711
+CELL name=null world=W1 size=7 cue=buzz exposure=no how=- share=- studies=2000 sets=200 seeds=4000-5999 cues=1414.1
+SCORE buzz
+Zb at05 274/2000  13.70% Wilson 12.2625-15.2767 too-generous at10 393/2000  19.65% Wilson 17.9674-21.4490 too-generous mean=+0.000723 entered=7.000
+Zf at05 83/2000   4.15% Wilson  3.3602- 5.1156 holds at10 198/2000   9.90% Wilson  8.6669-11.2868 holds mean=+0.000723 entered=7.000
+Zs at05 36/2000   1.80% Wilson  1.3030- 2.4818 too-strict at10 38/2000   1.90% Wilson  1.3874- 2.5971 too-strict mean=+0.000723 entered=7.000
+Ta at05 182/2000   9.10% Wilson  7.9167-10.4401 too-generous at10 324/2000  16.20% Wilson 14.6502-17.8794 too-generous mean=+0.000723 entered=7.000
+Tn at05 184/2000   9.20% Wilson  8.0103-10.5461 too-generous at10 331/2000  16.55% Wilson 14.9857-18.2426 too-generous mean=+0.000723 entered=7.000
+S2 at05 188/2000   9.40% Wilson  8.1977-10.7580 too-generous at10 327/2000  16.35% Wilson 14.7940-18.0351 too-generous mean=+0.000723 entered=7.000
+S20 at05 194/2000   9.70% Wilson  8.4791-11.0754 too-generous at10 336/2000  16.80% Wilson 15.2254-18.5019 too-generous mean=+0.000723 entered=7.000
+Ck at05 103/2000   5.15% Wilson  4.2645- 6.2075 holds at10 206/2000  10.30% Wilson  9.0431-11.7092 holds mean=+0.000723 entered=7.000
+In at05 170/2000   8.50% Wilson  7.3559- 9.8032 too-generous at10 305/2000  15.25% Wilson 13.7411-16.8921 too-generous mean=+0.000723 entered=7.000
+Me at05 284/2000  14.20% Wilson 12.7388-15.7985 too-generous at10 449/2000  22.45% Wilson 20.6751-24.3305 too-generous mean=+0.000723 entered=7.000
+Mp at05 247/2000  12.35% Wilson 10.9798-13.8646 too-generous at10 392/2000  19.60% Wilson 17.9192-21.3974 too-generous mean=+0.003733 entered=1414.128
+Oh at05 152/2000   7.60% Wilson  6.5182- 8.8444 too-generous at10 284/2000  14.20% Wilson 12.7388-15.7985 too-generous mean=+0.000723 entered=7.000
+Rf at05 83/2000   4.15% Wilson  3.3602- 5.1156 holds at10 186/2000   9.30% Wilson  8.1040-10.6521 holds mean=+0.000723 entered=7.000
+SCORE click
+Zb at05 1616/2000  80.80% Wilson 79.0154-82.4665 too-generous at10 1719/2000  85.95% Wilson 84.3580-87.4042 too-generous mean=-3.597298 entered=7.000
+Zf at05 1307/2000  65.35% Wilson 63.2368-67.4043 too-generous at10 1540/2000  77.00% Wilson 75.1049-78.7916 too-generous mean=-3.597298 entered=7.000
+Zs at05 824/2000  41.20% Wilson 39.0617-43.3720 too-generous at10 824/2000  41.20% Wilson 39.0617-43.3720 too-generous mean=-3.597298 entered=7.000
+Ta at05 1301/2000  65.05% Wilson 62.9332-67.1091 too-generous at10 1543/2000  77.15% Wilson 75.2588-78.9371 too-generous mean=-3.597298 entered=7.000
+Tn at05 1305/2000  65.25% Wilson 63.1356-67.3059 too-generous at10 1529/2000  76.45% Wilson 74.5408-78.2578 too-generous mean=-3.597298 entered=7.000
+S2 at05 1307/2000  65.35% Wilson 63.2368-67.4043 too-generous at10 1536/2000  76.80% Wilson 74.8997-78.5975 too-generous mean=-3.597298 entered=7.000
+S20 at05 1348/2000  67.40% Wilson 65.3140-69.4193 too-generous at10 1551/2000  77.55% Wilson 75.6695-79.3249 too-generous mean=-3.597298 entered=7.000
+Ck at05 630/2000  31.50% Wilson 29.5013-33.5697 too-generous at10 954/2000  47.70% Wilson 45.5175-49.8913 too-generous mean=-3.597298 entered=7.000
+In at05 1281/2000  64.05% Wilson 61.9219-66.1243 too-generous at10 1463/2000  73.15% Wilson 71.1647-75.0466 too-generous mean=-3.597298 entered=7.000
+Me at05 904/2000  45.20% Wilson 43.0300-47.3884 too-generous at10 1055/2000  52.75% Wilson 50.5588-54.9307 too-generous mean=-3.597298 entered=7.000
+Mp at05 948/2000  47.40% Wilson 45.2187-49.5913 too-generous at10 1123/2000  56.15% Wilson 53.9656-58.3109 too-generous mean=-3.139272 entered=1414.128
+Oh at05 259/2000  12.95% Wilson 11.5492-14.4928 too-generous at10 418/2000  20.90% Wilson 19.1746-22.7369 too-generous mean=-3.597298 entered=7.000
+Rf at05 109/2000   5.45% Wilson  4.5378- 6.5330 holds at10 215/2000  10.75% Wilson  9.4669-12.1836 holds mean=-3.597298 entered=7.000
+CELL name=null world=W1 size=29 cue=buzz exposure=no how=- share=- studies=2000 sets=200 seeds=6000-7999 cues=5846.6
+SCORE buzz
+Zb at05 123/2000   6.15% Wilson  5.1788- 7.2893 too-generous at10 226/2000  11.30% Wilson  9.9860-12.7624 holds mean=+0.002241 entered=29.000
+Zf at05 82/2000   4.10% Wilson  3.3153- 5.0607 holds at10 163/2000   8.15% Wilson  7.0296- 9.4309 too-strict mean=+0.002241 entered=29.000
+Zs at05 47/2000   2.35% Wilson  1.7718- 3.1109 too-strict at10 119/2000   5.95% Wilson  4.9952- 7.0737 too-strict mean=+0.002241 entered=29.000
+Ta at05 156/2000   7.80% Wilson  6.7039- 9.0579 too-generous at10 292/2000  14.60% Wilson 13.1203-16.2154 too-generous mean=+0.002241 entered=29.000
+Tn at05 163/2000   8.15% Wilson  7.0296- 9.4309 too-generous at10 310/2000  15.50% Wilson 13.9802-17.1521 too-generous mean=+0.002241 entered=29.000
+S2 at05 165/2000   8.25% Wilson  7.1228- 9.5373 too-generous at10 299/2000  14.95% Wilson 13.4545-16.5799 too-generous mean=+0.002241 entered=29.000
+S20 at05 158/2000   7.90% Wilson  6.7969- 9.1645 too-generous at10 301/2000  15.05% Wilson 13.5500-16.6840 too-generous mean=+0.002241 entered=29.000
+Ck at05 81/2000   4.05% Wilson  3.2705- 5.0057 holds at10 179/2000   8.95% Wilson  7.7763-10.2811 holds mean=+0.002241 entered=29.000
+In at05 335/2000  16.75% Wilson 15.1775-18.4500 too-generous at10 525/2000  26.25% Wilson 24.3685-28.2226 too-generous mean=+0.002241 entered=29.000
+Me at05 261/2000  13.05% Wilson 11.6442-14.5974 too-generous at10 408/2000  20.40% Wilson 18.6914-22.2221 too-generous mean=+0.002241 entered=29.000
+Mp at05 236/2000  11.80% Wilson 10.4588-13.2877 too-generous at10 361/2000  18.05% Wilson 16.4262-19.7963 too-generous mean=+0.004859 entered=5846.646
+Oh at05 135/2000   6.75% Wilson  5.7313- 7.9345 too-generous at10 252/2000  12.60% Wilson 11.2169-14.1265 too-generous mean=+0.002241 entered=29.000
+Rf at05 90/2000   4.50% Wilson  3.6754- 5.4991 holds at10 200/2000  10.00% Wilson  8.7609-11.3925 holds mean=+0.002241 entered=29.000
+SCORE click
+Zb at05 1996/2000  99.80% Wilson 99.4869-99.9222 too-generous at10 1999/2000  99.95% Wilson 99.7173-99.9912 too-generous mean=-3.600256 entered=29.000
+Zf at05 1996/2000  99.80% Wilson 99.4869-99.9222 too-generous at10 1998/2000  99.90% Wilson 99.6361-99.9726 too-generous mean=-3.600256 entered=29.000
+Zs at05 1993/2000  99.65% Wilson 99.2793-99.8304 too-generous at10 1998/2000  99.90% Wilson 99.6361-99.9726 too-generous mean=-3.600256 entered=29.000
+Ta at05 1996/2000  99.80% Wilson 99.4869-99.9222 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-3.600256 entered=29.000
+Tn at05 1996/2000  99.80% Wilson 99.4869-99.9222 too-generous at10 1999/2000  99.95% Wilson 99.7173-99.9912 too-generous mean=-3.600256 entered=29.000
+S2 at05 1996/2000  99.80% Wilson 99.4869-99.9222 too-generous at10 1998/2000  99.90% Wilson 99.6361-99.9726 too-generous mean=-3.600256 entered=29.000
+S20 at05 1997/2000  99.85% Wilson 99.5599-99.9490 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-3.600256 entered=29.000
+Ck at05 1945/2000  97.25% Wilson 96.4377-97.8812 too-generous at10 1983/2000  99.15% Wilson 98.6429-99.4686 too-generous mean=-3.600256 entered=29.000
+In at05 1983/2000  99.15% Wilson 98.6429-99.4686 too-generous at10 1989/2000  99.45% Wilson 99.0178-99.6926 too-generous mean=-3.600256 entered=29.000
+Me at05 1722/2000  86.10% Wilson 84.5145-87.5471 too-generous at10 1800/2000  90.00% Wilson 88.6075-91.2391 too-generous mean=-3.600256 entered=29.000
+Mp at05 1839/2000  91.95% Wilson 90.6756-93.0635 too-generous at10 1902/2000  95.10% Wilson 94.0644-95.9627 too-generous mean=-3.135261 entered=5846.646
+Oh at05 249/2000  12.45% Wilson 11.0746-13.9693 too-generous at10 396/2000  19.80% Wilson 18.1121-21.6037 too-generous mean=-3.600256 entered=29.000
+Rf at05 106/2000   5.30% Wilson  4.4010- 6.3704 holds at10 215/2000  10.75% Wilson  9.4669-12.1836 holds mean=-3.600256 entered=29.000
+CELL name=null world=W0s size=7 cue=buzz exposure=no how=- share=- studies=2000 sets=200 seeds=8000-9999 cues=1447.9
+SCORE buzz
+Zb at05 305/2000  15.25% Wilson 13.7411-16.8921 too-generous at10 422/2000  21.10% Wilson 19.3680-22.9428 too-generous mean=+0.001730 entered=7.000
+Zf at05 82/2000   4.10% Wilson  3.3153- 5.0607 holds at10 196/2000   9.80% Wilson  8.5730-11.1811 holds mean=+0.001730 entered=7.000
+Zs at05 41/2000   2.05% Wilson  1.5147- 2.7691 too-strict at10 46/2000   2.30% Wilson  1.7288- 3.0541 too-strict mean=+0.001730 entered=7.000
+Ta at05 101/2000   5.05% Wilson  4.1735- 6.0988 holds at10 204/2000  10.20% Wilson  8.9490-11.6036 holds mean=+0.001730 entered=7.000
+Tn at05 100/2000   5.00% Wilson  4.1281- 6.0444 holds at10 196/2000   9.80% Wilson  8.5730-11.1811 holds mean=+0.001730 entered=7.000
+S2 at05 104/2000   5.20% Wilson  4.3100- 6.2618 holds at10 206/2000  10.30% Wilson  9.0431-11.7092 holds mean=+0.001730 entered=7.000
+S20 at05 104/2000   5.20% Wilson  4.3100- 6.2618 holds at10 199/2000   9.95% Wilson  8.7139-11.3397 holds mean=+0.001730 entered=7.000
+Ck at05 106/2000   5.30% Wilson  4.4010- 6.3704 holds at10 208/2000  10.40% Wilson  9.1372-11.8147 holds mean=+0.001730 entered=7.000
+In at05 107/2000   5.35% Wilson  4.4466- 6.4246 holds at10 222/2000  11.10% Wilson  9.7971-12.5520 holds mean=+0.001730 entered=7.000
+Me at05 234/2000  11.70% Wilson 10.3642-13.1827 too-generous at10 368/2000  18.40% Wilson 16.7629-20.1583 too-generous mean=+0.001730 entered=7.000
+Mp at05 170/2000   8.50% Wilson  7.3559- 9.8032 too-generous at10 294/2000  14.70% Wilson 13.2157-16.3196 too-generous mean=+0.002433 entered=1447.882
+Oh at05 185/2000   9.25% Wilson  8.0571-10.5991 too-generous at10 314/2000  15.70% Wilson 14.1715-17.3600 too-generous mean=+0.020056 entered=7.000
+Rf at05 108/2000   5.40% Wilson  4.4922- 6.4788 holds at10 209/2000  10.45% Wilson  9.1843-11.8674 holds mean=+0.001730 entered=7.000
+SCORE click
+Zb at05 274/2000  13.70% Wilson 12.2625-15.2767 too-generous at10 384/2000  19.20% Wilson 17.5335-20.9846 too-generous mean=+0.045677 entered=7.000
+Zf at05 98/2000   4.90% Wilson  4.0373- 5.9356 holds at10 183/2000   9.15% Wilson  7.9635-10.4931 holds mean=+0.045677 entered=7.000
+Zs at05 37/2000   1.85% Wilson  1.3451- 2.5395 too-strict at10 37/2000   1.85% Wilson  1.3451- 2.5395 too-strict mean=+0.045677 entered=7.000
+Ta at05 94/2000   4.70% Wilson  3.8561- 5.7176 holds at10 189/2000   9.45% Wilson  8.2446-10.8109 holds mean=+0.045677 entered=7.000
+Tn at05 97/2000   4.85% Wilson  3.9920- 5.8811 holds at10 191/2000   9.55% Wilson  8.3384-10.9167 holds mean=+0.045677 entered=7.000
+S2 at05 106/2000   5.30% Wilson  4.4010- 6.3704 holds at10 192/2000   9.60% Wilson  8.3853-10.9696 holds mean=+0.045677 entered=7.000
+S20 at05 103/2000   5.15% Wilson  4.2645- 6.2075 holds at10 186/2000   9.30% Wilson  8.1040-10.6521 holds mean=+0.045677 entered=7.000
+Ck at05 135/2000   6.75% Wilson  5.7313- 7.9345 too-generous at10 248/2000  12.40% Wilson 11.0272-13.9170 too-generous mean=+0.045677 entered=7.000
+In at05 176/2000   8.80% Wilson  7.6361-10.1219 too-generous at10 302/2000  15.10% Wilson 13.5978-16.7360 too-generous mean=+0.045677 entered=7.000
+Me at05 327/2000  16.35% Wilson 14.7940-18.0351 too-generous at10 478/2000  23.90% Wilson 22.0821-25.8180 too-generous mean=+0.045677 entered=7.000
+Mp at05 226/2000  11.30% Wilson  9.9860-12.7624 too-generous at10 363/2000  18.15% Wilson 16.5223-19.8998 too-generous mean=-0.001064 entered=1447.882
+Oh at05 220/2000  11.00% Wilson  9.7027-12.4468 too-generous at10 362/2000  18.10% Wilson 16.4742-19.8481 too-generous mean=-0.375646 entered=7.000
+Rf at05 95/2000   4.75% Wilson  3.9014- 5.7721 holds at10 196/2000   9.80% Wilson  8.5730-11.1811 holds mean=+0.045677 entered=7.000
+CELL name=null world=W0s size=29 cue=buzz exposure=no how=- share=- studies=2000 sets=200 seeds=10000-11999 cues=6029.1
+SCORE buzz
+Zb at05 141/2000   7.05% Wilson  6.0085- 8.2562 too-generous at10 248/2000  12.40% Wilson 11.0272-13.9170 too-generous mean=+0.001909 entered=29.000
+Zf at05 105/2000   5.25% Wilson  4.3555- 6.3161 holds at10 198/2000   9.90% Wilson  8.6669-11.2868 holds mean=+0.001909 entered=29.000
+Zs at05 62/2000   3.10% Wilson  2.4257- 3.9541 too-strict at10 146/2000   7.30% Wilson  6.2399- 8.5238 too-strict mean=+0.001909 entered=29.000
+Ta at05 102/2000   5.10% Wilson  4.2190- 6.1532 holds at10 189/2000   9.45% Wilson  8.2446-10.8109 holds mean=+0.001909 entered=29.000
+Tn at05 102/2000   5.10% Wilson  4.2190- 6.1532 holds at10 193/2000   9.65% Wilson  8.4322-11.0225 holds mean=+0.001909 entered=29.000
+S2 at05 106/2000   5.30% Wilson  4.4010- 6.3704 holds at10 200/2000  10.00% Wilson  8.7609-11.3925 holds mean=+0.001909 entered=29.000
+S20 at05 90/2000   4.50% Wilson  3.6754- 5.4991 holds at10 191/2000   9.55% Wilson  8.3384-10.9167 holds mean=+0.001909 entered=29.000
+Ck at05 106/2000   5.30% Wilson  4.4010- 6.3704 holds at10 189/2000   9.45% Wilson  8.2446-10.8109 holds mean=+0.001909 entered=29.000
+In at05 98/2000   4.90% Wilson  4.0373- 5.9356 holds at10 200/2000  10.00% Wilson  8.7609-11.3925 holds mean=+0.001909 entered=29.000
+Me at05 225/2000  11.25% Wilson  9.9388-12.7098 too-generous at10 346/2000  17.30% Wilson 15.7054-19.0200 too-generous mean=+0.001909 entered=29.000
+Mp at05 168/2000   8.40% Wilson  7.2626- 9.6969 too-generous at10 295/2000  14.75% Wilson 13.2635-16.3717 too-generous mean=+0.002458 entered=6029.141
+Oh at05 182/2000   9.10% Wilson  7.9167-10.4401 too-generous at10 307/2000  15.35% Wilson 13.8367-16.9961 too-generous mean=+0.020707 entered=29.000
+Rf at05 101/2000   5.05% Wilson  4.1735- 6.0988 holds at10 199/2000   9.95% Wilson  8.7139-11.3397 holds mean=+0.001909 entered=29.000
+SCORE click
+Zb at05 145/2000   7.25% Wilson  6.1936- 8.4703 too-generous at10 246/2000  12.30% Wilson 10.9324-13.8121 too-generous mean=+0.040394 entered=29.000
+Zf at05 97/2000   4.85% Wilson  3.9920- 5.8811 holds at10 193/2000   9.65% Wilson  8.4322-11.0225 holds mean=+0.040394 entered=29.000
+Zs at05 57/2000   2.85% Wilson  2.2062- 3.6745 too-strict at10 140/2000   7.00% Wilson  5.9622- 8.2026 too-strict mean=+0.040394 entered=29.000
+Ta at05 120/2000   6.00% Wilson  5.0411- 7.1276 too-generous at10 230/2000  11.50% Wilson 10.1750-12.9726 too-generous mean=+0.040394 entered=29.000
+Tn at05 125/2000   6.25% Wilson  5.2707- 7.3971 too-generous at10 247/2000  12.35% Wilson 10.9798-13.8646 too-generous mean=+0.040394 entered=29.000
+S2 at05 121/2000   6.05% Wilson  5.0870- 7.1815 too-generous at10 248/2000  12.40% Wilson 11.0272-13.9170 too-generous mean=+0.040394 entered=29.000
+S20 at05 131/2000   6.55% Wilson  5.5468- 7.7198 too-generous at10 234/2000  11.70% Wilson 10.3642-13.1827 too-generous mean=+0.040394 entered=29.000
+Ck at05 177/2000   8.85% Wilson  7.6828-10.1750 too-generous at10 288/2000  14.40% Wilson 12.9295-16.0070 too-generous mean=+0.040394 entered=29.000
+In at05 206/2000  10.30% Wilson  9.0431-11.7092 too-generous at10 339/2000  16.95% Wilson 15.3694-18.6574 too-generous mean=+0.040394 entered=29.000
+Me at05 387/2000  19.35% Wilson 17.6781-21.1394 too-generous at10 524/2000  26.20% Wilson 24.3198-28.1715 too-generous mean=+0.040394 entered=29.000
+Mp at05 234/2000  11.70% Wilson 10.3642-13.1827 too-generous at10 366/2000  18.30% Wilson 16.6667-20.0549 too-generous mean=-0.012232 entered=6029.141
+Oh at05 246/2000  12.30% Wilson 10.9324-13.8121 too-generous at10 382/2000  19.10% Wilson 17.4371-20.8814 too-generous mean=-0.369475 entered=29.000
+Rf at05 110/2000   5.50% Wilson  4.5835- 6.5872 holds at10 217/2000  10.85% Wilson  9.5612-12.2889 holds mean=+0.040394 entered=29.000
+CELL name=exposure world=W0 size=29 cue=buzz exposure=yes how=- share=- studies=2000 sets=200 seeds=12000-13999 cues=3160.5
+SCORE buzz
+Zb at05 159/2000   7.95% Wilson  6.8434- 9.2178 too-generous at10 276/2000  13.80% Wilson 12.3577-15.3811 too-generous mean=+0.002502 entered=26.622
+Zf at05 92/2000   4.60% Wilson  3.7657- 5.6084 holds at10 191/2000   9.55% Wilson  8.3384-10.9167 holds mean=+0.002502 entered=26.622
+Zs at05 62/2000   3.10% Wilson  2.4257- 3.9541 too-strict at10 137/2000   6.85% Wilson  5.8236- 8.0418 too-strict mean=+0.002502 entered=26.622
+Ta at05 115/2000   5.75% Wilson  4.8120- 6.8576 holds at10 233/2000  11.65% Wilson 10.3169-13.1302 too-generous mean=+0.002502 entered=26.622
+Tn at05 101/2000   5.05% Wilson  4.1735- 6.0988 holds at10 227/2000  11.35% Wilson 10.0333-12.8149 too-generous mean=+0.002502 entered=26.622
+S2 at05 119/2000   5.95% Wilson  4.9952- 7.0737 holds at10 234/2000  11.70% Wilson 10.3642-13.1827 too-generous mean=+0.002502 entered=26.622
+S20 at05 123/2000   6.15% Wilson  5.1788- 7.2893 too-generous at10 235/2000  11.75% Wilson 10.4115-13.2352 too-generous mean=+0.002502 entered=26.622
+Ck at05 151/2000   7.55% Wilson  6.4717- 8.7910 too-generous at10 247/2000  12.35% Wilson 10.9798-13.8646 too-generous mean=+0.002502 entered=26.622
+In at05 115/2000   5.75% Wilson  4.8120- 6.8576 holds at10 231/2000  11.55% Wilson 10.2223-13.0251 too-generous mean=+0.002502 entered=26.622
+Me at05 296/2000  14.80% Wilson 13.3112-16.4237 too-generous at10 449/2000  22.45% Wilson 20.6751-24.3305 too-generous mean=+0.002504 entered=26.622
+Mp at05 133/2000   6.65% Wilson  5.6390- 7.8272 too-generous at10 239/2000  11.95% Wilson 10.6008-13.4451 too-generous mean=-0.002416 entered=3160.095
+Oh at05 379/2000  18.95% Wilson 17.2925-20.7265 too-generous at10 520/2000  26.00% Wilson 24.1249-27.9671 too-generous mean=+0.028582 entered=25.534
+Rf at05 111/2000   5.55% Wilson  4.6291- 6.6413 holds at10 201/2000  10.05% Wilson  8.8079-11.4453 holds mean=+0.002502 entered=26.622
+SCORE click
+Zb at05 144/2000   7.20% Wilson  6.1473- 8.4168 too-generous at10 268/2000  13.40% Wilson 11.9770-14.9634 too-generous mean=-0.102879 entered=26.622
+Zf at05 84/2000   4.20% Wilson  3.4051- 5.1705 holds at10 189/2000   9.45% Wilson  8.2446-10.8109 holds mean=-0.102879 entered=26.622
+Zs at05 60/2000   3.00% Wilson  2.3378- 3.8424 too-strict at10 137/2000   6.85% Wilson  5.8236- 8.0418 too-strict mean=-0.102879 entered=26.622
+Ta at05 113/2000   5.65% Wilson  4.7205- 6.7495 holds at10 222/2000  11.10% Wilson  9.7971-12.5520 holds mean=-0.102879 entered=26.622
+Tn at05 109/2000   5.45% Wilson  4.5378- 6.5330 holds at10 219/2000  10.95% Wilson  9.6556-12.3942 holds mean=-0.102879 entered=26.622
+S2 at05 109/2000   5.45% Wilson  4.5378- 6.5330 holds at10 225/2000  11.25% Wilson  9.9388-12.7098 holds mean=-0.102879 entered=26.622
+S20 at05 103/2000   5.15% Wilson  4.2645- 6.2075 holds at10 227/2000  11.35% Wilson 10.0333-12.8149 too-generous mean=-0.102879 entered=26.622
+Ck at05 188/2000   9.40% Wilson  8.1977-10.7580 too-generous at10 287/2000  14.35% Wilson 12.8818-15.9549 too-generous mean=-0.102879 entered=26.622
+In at05 165/2000   8.25% Wilson  7.1228- 9.5373 too-generous at10 302/2000  15.10% Wilson 13.5978-16.7360 too-generous mean=-0.102879 entered=26.622
+Me at05 519/2000  25.95% Wilson 24.0762-27.9160 too-generous at10 653/2000  32.65% Wilson 30.6298-34.7367 too-generous mean=-0.113330 entered=26.622
+Mp at05 201/2000  10.05% Wilson  8.8079-11.4453 too-generous at10 348/2000  17.40% Wilson 15.8014-19.1236 too-generous mean=-0.125988 entered=3160.095
+Oh at05 370/2000  18.50% Wilson 16.8592-20.2616 too-generous at10 536/2000  26.80% Wilson 24.9047-28.7843 too-generous mean=-0.290157 entered=25.534
+Rf at05 100/2000   5.00% Wilson  4.1281- 6.0444 holds at10 206/2000  10.30% Wilson  9.0431-11.7092 holds mean=-0.102879 entered=26.622
+CELL name=exposure world=W1 size=29 cue=buzz exposure=yes how=- share=- studies=2000 sets=200 seeds=14000-15999 cues=4141.4
+SCORE buzz
+Zb at05 147/2000   7.35% Wilson  6.2863- 8.5773 too-generous at10 256/2000  12.80% Wilson 11.4068-14.3359 too-generous mean=+0.005662 entered=28.959
+Zf at05 92/2000   4.60% Wilson  3.7657- 5.6084 holds at10 195/2000   9.75% Wilson  8.5260-11.1283 holds mean=+0.005662 entered=28.959
+Zs at05 50/2000   2.50% Wilson  1.9014- 3.2807 too-strict at10 116/2000   5.80% Wilson  4.8578- 6.9117 too-strict mean=+0.005662 entered=28.959
+Ta at05 122/2000   6.10% Wilson  5.1329- 7.2354 too-generous at10 240/2000  12.00% Wilson 10.6481-13.4976 too-generous mean=+0.005662 entered=28.959
+Tn at05 112/2000   5.60% Wilson  4.6748- 6.6954 holds at10 248/2000  12.40% Wilson 11.0272-13.9170 too-generous mean=+0.005662 entered=28.959
+S2 at05 122/2000   6.10% Wilson  5.1329- 7.2354 too-generous at10 242/2000  12.10% Wilson 10.7429-13.6025 too-generous mean=+0.005662 entered=28.959
+S20 at05 134/2000   6.70% Wilson  5.6851- 7.8809 too-generous at10 266/2000  13.30% Wilson 11.8819-14.8588 too-generous mean=+0.005662 entered=28.959
+Ck at05 84/2000   4.20% Wilson  3.4051- 5.1705 holds at10 181/2000   9.05% Wilson  7.8699-10.3871 holds mean=+0.005662 entered=28.959
+In at05 208/2000  10.40% Wilson  9.1372-11.8147 too-generous at10 356/2000  17.80% Wilson 16.1858-19.5377 too-generous mean=+0.005662 entered=28.959
+Me at05 188/2000   9.40% Wilson  8.1977-10.7580 too-generous at10 351/2000  17.55% Wilson 15.9455-19.2789 too-generous mean=+0.005695 entered=28.959
+Mp at05 222/2000  11.10% Wilson  9.7971-12.5520 too-generous at10 362/2000  18.10% Wilson 16.4742-19.8481 too-generous mean=+0.007070 entered=4140.730
+Oh at05 326/2000  16.30% Wilson 14.7461-17.9832 too-generous at10 477/2000  23.85% Wilson 22.0335-25.7668 too-generous mean=+0.004566 entered=27.979
+Rf at05 94/2000   4.70% Wilson  3.8561- 5.7176 holds at10 200/2000  10.00% Wilson  8.7609-11.3925 holds mean=+0.005662 entered=28.959
+SCORE click
+Zb at05 1833/2000  91.65% Wilson 90.3563-92.7840 too-generous at10 1885/2000  94.25% Wilson 93.1424-95.1880 too-generous mean=-3.713733 entered=28.959
+Zf at05 1823/2000  91.15% Wilson 89.8250-92.3172 too-generous at10 1880/2000  94.00% Wilson 92.8724-94.9589 too-generous mean=-3.713733 entered=28.959
+Zs at05 1917/2000  95.85% Wilson 94.8844-96.6398 too-generous at10 1980/2000  99.00% Wilson 98.4604-99.3517 too-generous mean=-3.713733 entered=28.959
+Ta at05 1790/2000  89.50% Wilson 88.0799-90.7686 too-generous at10 1873/2000  93.65% Wilson 92.4953-94.6373 too-generous mean=-3.713733 entered=28.959
+Tn at05 1787/2000  89.35% Wilson 87.9218-90.6273 too-generous at10 1874/2000  93.70% Wilson 92.5491-94.6833 too-generous mean=-3.713733 entered=28.959
+S2 at05 1796/2000  89.80% Wilson 88.3964-91.0510 too-generous at10 1882/2000  94.10% Wilson 92.9803-95.0506 too-generous mean=-3.713733 entered=28.959
+S20 at05 1813/2000  90.65% Wilson 89.2950-91.8492 too-generous at10 1880/2000  94.00% Wilson 92.8724-94.9589 too-generous mean=-3.713733 entered=28.959
+Ck at05 1587/2000  79.35% Wilson 77.5205-81.0670 too-generous at10 1743/2000  87.15% Wilson 85.6118-88.5458 too-generous mean=-3.713733 entered=28.959
+In at05 1643/2000  82.15% Wilson 80.4106-83.7662 too-generous at10 1757/2000  87.85% Wilson 86.3451-89.2098 too-generous mean=-3.713733 entered=28.959
+Me at05 1080/2000  54.00% Wilson 51.8101-56.1746 too-generous at10 1248/2000  62.40% Wilson 60.2552-64.4972 too-generous mean=-3.725900 entered=28.959
+Mp at05 1636/2000  81.80% Wilson 80.0485-83.4296 too-generous at10 1745/2000  87.25% Wilson 85.7165-88.6407 too-generous mean=-3.224190 entered=4140.730
+Oh at05 500/2000  25.00% Wilson 23.1514-26.9445 too-generous at10 672/2000  33.60% Wilson 31.5631-35.6998 too-generous mean=-3.693042 entered=27.979
+Rf at05 86/2000   4.30% Wilson  3.4951- 5.2801 holds at10 188/2000   9.40% Wilson  8.1977-10.7580 holds mean=-3.713733 entered=28.959
+CELL name=hunt-end world=W0 size=7 cue=end exposure=no how=- share=- studies=2000 sets=200 seeds=16000-17999 cues=82.2
+SCORE buzz
+Zb at05 268/2000  13.40% Wilson 11.9770-14.9634 too-generous at10 388/2000  19.40% Wilson 17.7263-21.1910 too-generous mean=-0.004666 entered=6.893
+Zf at05 42/2000   2.10% Wilson  1.5573- 2.8263 too-strict at10 128/2000   6.40% Wilson  5.4087- 7.5585 too-strict mean=-0.004666 entered=6.893
+Zs at05 34/2000   1.70% Wilson  1.2191- 2.3661 too-strict at10 69/2000   3.45% Wilson  2.7352- 4.3433 too-strict mean=-0.004666 entered=6.893
+Ta at05 85/2000   4.25% Wilson  3.4501- 5.2253 holds at10 178/2000   8.90% Wilson  7.7296-10.2280 holds mean=-0.004666 entered=6.893
+Tn at05 82/2000   4.10% Wilson  3.3153- 5.0607 holds at10 165/2000   8.25% Wilson  7.1228- 9.5373 too-strict mean=-0.004666 entered=6.893
+S2 at05 87/2000   4.35% Wilson  3.5401- 5.3349 holds at10 171/2000   8.55% Wilson  7.4026- 9.8564 too-strict mean=-0.004666 entered=6.893
+S20 at05 88/2000   4.40% Wilson  3.5852- 5.3897 holds at10 178/2000   8.90% Wilson  7.7296-10.2280 holds mean=-0.004666 entered=6.893
+Ck at05 108/2000   5.40% Wilson  4.4922- 6.4788 holds at10 198/2000   9.90% Wilson  8.6669-11.2868 holds mean=-0.004666 entered=6.893
+In at05 82/2000   4.10% Wilson  3.3153- 5.0607 holds at10 152/2000   7.60% Wilson  6.5182- 8.8444 too-strict mean=-0.004666 entered=6.893
+Me at05 218/2000  10.90% Wilson  9.6084-12.3415 too-generous at10 311/2000  15.55% Wilson 14.0280-17.2041 too-generous mean=-0.004666 entered=6.893
+Mp at05 176/2000   8.80% Wilson  7.6361-10.1219 too-generous at10 288/2000  14.40% Wilson 12.9295-16.0070 too-generous mean=-0.004593 entered=82.212
+Oh at05 1936/2000  96.80% Wilson 95.9345-97.4861 too-generous at10 1952/2000  97.60% Wilson 96.8324-98.1851 too-generous mean=+0.009264 entered=6.817
+Rf at05 87/2000   4.35% Wilson  3.5401- 5.3349 holds at10 176/2000   8.80% Wilson  7.6361-10.1219 holds mean=-0.004666 entered=6.893
+SCORE click
+Zb at05 260/2000  13.00% Wilson 11.5967-14.5451 too-generous at10 379/2000  18.95% Wilson 17.2925-20.7265 too-generous mean=+0.308186 entered=6.893
+Zf at05 92/2000   4.60% Wilson  3.7657- 5.6084 holds at10 182/2000   9.10% Wilson  7.9167-10.4401 holds mean=+0.308186 entered=6.893
+Zs at05 37/2000   1.85% Wilson  1.3451- 2.5395 too-strict at10 38/2000   1.90% Wilson  1.3874- 2.5971 too-strict mean=+0.308186 entered=6.893
+Ta at05 93/2000   4.65% Wilson  3.8109- 5.6630 holds at10 178/2000   8.90% Wilson  7.7296-10.2280 holds mean=+0.308186 entered=6.893
+Tn at05 90/2000   4.50% Wilson  3.6754- 5.4991 holds at10 191/2000   9.55% Wilson  8.3384-10.9167 holds mean=+0.308186 entered=6.893
+S2 at05 83/2000   4.15% Wilson  3.3602- 5.1156 holds at10 187/2000   9.35% Wilson  8.1508-10.7050 holds mean=+0.308186 entered=6.893
+S20 at05 85/2000   4.25% Wilson  3.4501- 5.2253 holds at10 172/2000   8.60% Wilson  7.4492- 9.9095 too-strict mean=+0.308186 entered=6.893
+Ck at05 149/2000   7.45% Wilson  6.3790- 8.6842 too-generous at10 275/2000  13.75% Wilson 12.3101-15.3289 too-generous mean=+0.308186 entered=6.893
+In at05 91/2000   4.55% Wilson  3.7205- 5.5538 holds at10 189/2000   9.45% Wilson  8.2446-10.8109 holds mean=+0.308186 entered=6.893
+Me at05 333/2000  16.65% Wilson 15.0816-18.3463 too-generous at10 473/2000  23.65% Wilson 21.8393-25.5618 too-generous mean=+0.308186 entered=6.893
+Mp at05 295/2000  14.75% Wilson 13.2635-16.3717 too-generous at10 443/2000  22.15% Wilson 20.3844-24.0224 too-generous mean=-0.030554 entered=82.212
+Oh at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-0.055326 entered=6.817
+Rf at05 95/2000   4.75% Wilson  3.9014- 5.7721 holds at10 206/2000  10.30% Wilson  9.0431-11.7092 holds mean=+0.308186 entered=6.893
+CELL name=hunt-end world=W0 size=29 cue=end exposure=no how=- share=- studies=2000 sets=200 seeds=18000-19999 cues=340.9
+SCORE buzz
+Zb at05 151/2000   7.55% Wilson  6.4717- 8.7910 too-generous at10 258/2000  12.90% Wilson 11.5017-14.4405 too-generous mean=-0.006241 entered=28.526
+Zf at05 103/2000   5.15% Wilson  4.2645- 6.2075 holds at10 209/2000  10.45% Wilson  9.1843-11.8674 holds mean=-0.006241 entered=28.526
+Zs at05 61/2000   3.05% Wilson  2.3817- 3.8983 too-strict at10 137/2000   6.85% Wilson  5.8236- 8.0418 too-strict mean=-0.006241 entered=28.526
+Ta at05 89/2000   4.45% Wilson  3.6303- 5.4444 holds at10 188/2000   9.40% Wilson  8.1977-10.7580 holds mean=-0.006241 entered=28.526
+Tn at05 93/2000   4.65% Wilson  3.8109- 5.6630 holds at10 187/2000   9.35% Wilson  8.1508-10.7050 holds mean=-0.006241 entered=28.526
+S2 at05 95/2000   4.75% Wilson  3.9014- 5.7721 holds at10 185/2000   9.25% Wilson  8.0571-10.5991 holds mean=-0.006241 entered=28.526
+S20 at05 92/2000   4.60% Wilson  3.7657- 5.6084 holds at10 185/2000   9.25% Wilson  8.0571-10.5991 holds mean=-0.006241 entered=28.526
+Ck at05 109/2000   5.45% Wilson  4.5378- 6.5330 holds at10 180/2000   9.00% Wilson  7.8231-10.3341 holds mean=-0.006241 entered=28.526
+In at05 81/2000   4.05% Wilson  3.2705- 5.0057 holds at10 169/2000   8.45% Wilson  7.3092- 9.7501 too-strict mean=-0.006241 entered=28.526
+Me at05 181/2000   9.05% Wilson  7.8699-10.3871 too-generous at10 318/2000  15.90% Wilson 14.3629-17.5678 too-generous mean=-0.006241 entered=28.526
+Mp at05 172/2000   8.60% Wilson  7.4492- 9.9095 too-generous at10 287/2000  14.35% Wilson 12.8818-15.9549 too-generous mean=-0.004547 entered=340.922
+Oh at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=+0.009933 entered=28.238
+Rf at05 107/2000   5.35% Wilson  4.4466- 6.4246 holds at10 199/2000   9.95% Wilson  8.7139-11.3397 holds mean=-0.006241 entered=28.526
+SCORE click
+Zb at05 149/2000   7.45% Wilson  6.3790- 8.6842 too-generous at10 245/2000  12.25% Wilson 10.8850-13.7597 too-generous mean=+0.342097 entered=28.526
+Zf at05 103/2000   5.15% Wilson  4.2645- 6.2075 holds at10 193/2000   9.65% Wilson  8.4322-11.0225 holds mean=+0.342097 entered=28.526
+Zs at05 52/2000   2.60% Wilson  1.9882- 3.3935 too-strict at10 145/2000   7.25% Wilson  6.1936- 8.4703 too-strict mean=+0.342097 entered=28.526
+Ta at05 100/2000   5.00% Wilson  4.1281- 6.0444 holds at10 195/2000   9.75% Wilson  8.5260-11.1283 holds mean=+0.342097 entered=28.526
+Tn at05 93/2000   4.65% Wilson  3.8109- 5.6630 holds at10 182/2000   9.10% Wilson  7.9167-10.4401 holds mean=+0.342097 entered=28.526
+S2 at05 112/2000   5.60% Wilson  4.6748- 6.6954 holds at10 200/2000  10.00% Wilson  8.7609-11.3925 holds mean=+0.342097 entered=28.526
+S20 at05 99/2000   4.95% Wilson  4.0827- 5.9900 holds at10 191/2000   9.55% Wilson  8.3384-10.9167 holds mean=+0.342097 entered=28.526
+Ck at05 139/2000   6.95% Wilson  5.9160- 8.1490 too-generous at10 244/2000  12.20% Wilson 10.8376-13.7073 too-generous mean=+0.342097 entered=28.526
+In at05 106/2000   5.30% Wilson  4.4010- 6.3704 holds at10 190/2000   9.50% Wilson  8.2915-10.8638 holds mean=+0.342097 entered=28.526
+Me at05 314/2000  15.70% Wilson 14.1715-17.3600 too-generous at10 474/2000  23.70% Wilson 21.8878-25.6130 too-generous mean=+0.342097 entered=28.526
+Mp at05 283/2000  14.15% Wilson 12.6911-15.7463 too-generous at10 452/2000  22.60% Wilson 20.8205-24.4845 too-generous mean=-0.047573 entered=340.922
+Oh at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-0.113018 entered=28.238
+Rf at05 110/2000   5.50% Wilson  4.5835- 6.5872 holds at10 197/2000   9.85% Wilson  8.6200-11.2340 holds mean=+0.342097 entered=28.526
+CELL name=hunt-end world=W1 size=7 cue=end exposure=no how=- share=- studies=2000 sets=200 seeds=20000-21999 cues=90.0
+SCORE buzz
+Zb at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-0.626556 entered=7.000
+Zf at05 1809/2000  90.45% Wilson 89.0833-91.6616 too-generous at10 1980/2000  99.00% Wilson 98.4604-99.3517 too-generous mean=-0.626556 entered=7.000
+Zs at05 1809/2000  90.45% Wilson 89.0833-91.6616 too-generous at10 1980/2000  99.00% Wilson 98.4604-99.3517 too-generous mean=-0.626556 entered=7.000
+Ta at05 1995/2000  99.75% Wilson 99.4161-99.8932 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-0.626556 entered=7.000
+Tn at05 1996/2000  99.80% Wilson 99.4869-99.9222 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-0.626556 entered=7.000
+S2 at05 1996/2000  99.80% Wilson 99.4869-99.9222 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-0.626556 entered=7.000
+S20 at05 1996/2000  99.80% Wilson 99.4869-99.9222 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-0.626556 entered=7.000
+Ck at05 1991/2000  99.55% Wilson 99.1469-99.7631 too-generous at10 1998/2000  99.90% Wilson 99.6361-99.9726 too-generous mean=-0.626556 entered=7.000
+In at05 1992/2000  99.60% Wilson 99.2126-99.7972 too-generous at10 1997/2000  99.85% Wilson 99.5599-99.9490 too-generous mean=-0.626556 entered=7.000
+Me at05 1922/2000  96.10% Wilson 95.1594-96.8639 too-generous at10 1966/2000  98.30% Wilson 97.6339-98.7809 too-generous mean=-0.626556 entered=7.000
+Mp at05 1938/2000  96.90% Wilson 96.0459-97.5743 too-generous at10 1970/2000  98.50% Wilson 97.8667-98.9473 too-generous mean=-0.601775 entered=89.975
+Oh at05 39/2000   1.95% Wilson  1.4297- 2.6545 too-strict at10 81/2000   4.05% Wilson  3.2705- 5.0057 too-strict mean=-0.626556 entered=7.000
+Rf at05 95/2000   4.75% Wilson  3.9014- 5.7721 holds at10 198/2000   9.90% Wilson  8.6669-11.2868 holds mean=-0.626556 entered=7.000
+SCORE click
+Zb at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.301519 entered=7.000
+Zf at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.301519 entered=7.000
+Zs at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.301519 entered=7.000
+Ta at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.301519 entered=7.000
+Tn at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.301519 entered=7.000
+S2 at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.301519 entered=7.000
+S20 at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.301519 entered=7.000
+Ck at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.301519 entered=7.000
+In at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.301519 entered=7.000
+Me at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.301519 entered=7.000
+Mp at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.768535 entered=89.975
+Oh at05 42/2000   2.10% Wilson  1.5573- 2.8263 too-strict at10 97/2000   4.85% Wilson  3.9920- 5.8811 too-strict mean=-89.301519 entered=7.000
+Rf at05 102/2000   5.10% Wilson  4.2190- 6.1532 holds at10 204/2000  10.20% Wilson  8.9490-11.6036 holds mean=-89.301519 entered=7.000
+CELL name=hunt-end world=W1 size=29 cue=end exposure=no how=- share=- studies=2000 sets=200 seeds=22000-23999 cues=373.8
+SCORE buzz
+Zb at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-0.629106 entered=29.000
+Zf at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-0.629106 entered=29.000
+Zs at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-0.629106 entered=29.000
+Ta at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-0.629106 entered=29.000
+Tn at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-0.629106 entered=29.000
+S2 at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-0.629106 entered=29.000
+S20 at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-0.629106 entered=29.000
+Ck at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-0.629106 entered=29.000
+In at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-0.629106 entered=29.000
+Me at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-0.629106 entered=29.000
+Mp at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-0.605031 entered=373.786
+Oh at05 6/2000   0.30% Wilson  0.1376- 0.6530 too-strict at10 28/2000   1.40% Wilson  0.9704- 2.0160 too-strict mean=-0.629106 entered=29.000
+Rf at05 83/2000   4.15% Wilson  3.3602- 5.1156 holds at10 190/2000   9.50% Wilson  8.2915-10.8638 holds mean=-0.629106 entered=29.000
+SCORE click
+Zb at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.321340 entered=29.000
+Zf at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.321340 entered=29.000
+Zs at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.321340 entered=29.000
+Ta at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.321340 entered=29.000
+Tn at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.321340 entered=29.000
+S2 at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.321340 entered=29.000
+S20 at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.321340 entered=29.000
+Ck at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.321340 entered=29.000
+In at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.321340 entered=29.000
+Me at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.321340 entered=29.000
+Mp at05 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous at10 2000/2000 100.00% Wilson 99.8083-100.0000 too-generous mean=-89.870737 entered=373.786
+Oh at05 33/2000   1.65% Wilson  1.1773- 2.3081 too-strict at10 101/2000   5.05% Wilson  4.1735- 6.0988 too-strict mean=-89.321340 entered=29.000
+Rf at05 99/2000   4.95% Wilson  4.0827- 5.9900 holds at10 193/2000   9.65% Wilson  8.4322-11.0225 holds mean=-89.321340 entered=29.000

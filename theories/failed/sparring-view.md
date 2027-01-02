@@ -48,6 +48,8 @@ The two acoustic files contain 835 and 458 entries. Of these 676 are on the four
 
 ## Can one mark change the comparison?
 
+[Related energy test](../current/level-motion.md) found three scene 8 forecasts sharing one partner endpoint. The original tempo forecast remains retired.
+
 [After seeing the first scores](https://github.com/Shalimov04/whales2human/blob/d7eefa02332c61621125c8f0e1fb205795569e8b/experiments/sparring-view-plan.md#how-many-times-did-the-same-click-enter-the-small-gain), remove each cue or target in turn, keeping forecasts fixed. The 96 decisions used 60 distinct cue endpoints, up to five uses each, and 84 target positions, up to two uses. Deleting all uses of one cue gave gains over context from −0.022° to +0.078°. Daren's 44th mark in scene 8 gave the lowest gain. Deleting one target gave −0.008° to +0.078°, lowest for Daren's 46th in scene 8. Pooling decisions gave 2.319° with A against 2.290° for context. Weighting recipients equally within each scene gave 2.307° against 2.268°. **The gain was unstable.**
 
 Codex implemented the forecast. A separate local calculation with decimal clocks, direct interval summation and explicit rotations reproduced all 135 decisions, errors and deletion ranges. Truncating each input at t preserved its prediction. The authors' labels may use later information. Unknown paths, image alignment, visibility, camera motion, missed clicks and shared activity can all affect the scores. The two main scenes share one encounter and no fresh day was available. Retire this update. Test on continuous video with independently timed motion for both animals, scored at fixed frames even during pauses.

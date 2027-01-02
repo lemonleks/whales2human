@@ -1,0 +1,547 @@
+Each command as it is, with the records cut where the tag came off, and cut with the sensor faults mended. Python 3.12.16, numpy 2.2.6, scipy 1.18.1.
+
+$ end-together/end_together.py S06   (as it is)
+back at the surface: median 4.9 min apart, own dive times in another order 6.0, p 0.2216  -> not shown
+turn for the surface: median 5.3 min apart, own dive times in another order 6.8, p 0.2274
+
+$ end-together/end_together.py S06   (cut)
+back at the surface: median 4.3 min apart, own dive times in another order 5.8, p 0.1718  -> not shown
+turn for the surface: median 3.7 min apart, own dive times in another order 6.0, p 0.0806
+
+$ end-together/end_together.py S06   (cut and mended)
+back at the surface: median 4.3 min apart, own dive times in another order 5.8, p 0.1794  -> not shown
+turn for the surface: median 3.7 min apart, own dive times in another order 6.1, p 0.0736
+
+$ end-together/checks.py S06   (as it is)
+  as planned                           12 pairs, median  4.9 min apart, by chance  6.0, as near p 0.2205, as far p 0.7805
+  turn at 70% of the depth             12 pairs, median  4.0 min apart, by chance  6.1, as near p 0.1115, as far p 0.8895
+  turn at 90% of the depth             12 pairs, median  7.0 min apart, by chance  9.0, as near p 0.2320, as far p 0.7685
+  begun within 5 min                   16 pairs, median  3.8 min apart, by chance  6.7, as near p 0.0285, as far p 0.9720
+  without sw14_119                     11 pairs, median  5.4 min apart, by chance  5.8, as near p 0.4095, as far p 0.5950
+  without sw15_061                      8 pairs, median  7.2 min apart, by chance  9.0, as near p 0.1850, as far p 0.8155
+  without sw15_090                      8 pairs, median  3.7 min apart, by chance  6.0, as near p 0.0485, as far p 0.9520
+  without sw15_091                      9 pairs, median  3.1 min apart, by chance  4.3, as near p 0.2440, as far p 0.7585
+  a trend over the day taken out       12 pairs, median  5.4 min apart, by chance  5.9, as near p 0.4025, as far p 0.5980
+  dive times of the two whales, own mean taken out: r +0.42, p 0.1228
+  ends within 1 min in 3, 2 min 4, 5 min 6, 10 min 10 of 12
+  by date, median minutes apart: sw14_119 1.8 (1), sw15_061 1.9 (4), sw15_090 7.5 (4), sw15_091 8.4 (3)
+
+$ end-together/checks.py S06   (cut)
+  as planned                           11 pairs, median  4.3 min apart, by chance  5.8, as near p 0.1665, as far p 0.8385
+  turn at 70% of the depth             11 pairs, median  3.0 min apart, by chance  5.5, as near p 0.0685, as far p 0.9330
+  turn at 90% of the depth             11 pairs, median  6.5 min apart, by chance  8.7, as near p 0.1965, as far p 0.8065
+  begun within 5 min                   13 pairs, median  4.3 min apart, by chance  5.7, as near p 0.2200, as far p 0.7860
+  without sw14_119                     10 pairs, median  4.9 min apart, by chance  5.3, as near p 0.3725, as far p 0.6280
+  without sw15_061                      7 pairs, median  6.0 min apart, by chance  8.8, as near p 0.1030, as far p 0.9005
+  without sw15_090                      8 pairs, median  3.7 min apart, by chance  5.8, as near p 0.0540, as far p 0.9465
+  without sw15_091                      8 pairs, median  2.4 min apart, by chance  3.9, as near p 0.1145, as far p 0.8860
+  a trend over the day taken out       11 pairs, median  5.7 min apart, by chance  4.6, as near p 0.6800, as far p 0.3265
+  dive times of the two whales, own mean taken out: r -0.12, p 0.6148
+  ends within 1 min in 3, 2 min 4, 5 min 6, 10 min 10 of 11
+  by date, median minutes apart: sw14_119 1.8 (1), sw15_061 1.9 (4), sw15_090 6.0 (3), sw15_091 8.4 (3)
+
+$ end-together/checks.py S06   (cut and mended)
+  as planned                           11 pairs, median  4.3 min apart, by chance  5.8, as near p 0.1735, as far p 0.8315
+  turn at 70% of the depth             11 pairs, median  3.0 min apart, by chance  5.5, as near p 0.0625, as far p 0.9410
+  turn at 90% of the depth             11 pairs, median  6.5 min apart, by chance  8.9, as near p 0.1925, as far p 0.8095
+  begun within 5 min                   13 pairs, median  4.3 min apart, by chance  5.7, as near p 0.2215, as far p 0.7845
+  without sw14_119                     10 pairs, median  4.9 min apart, by chance  5.4, as near p 0.3390, as far p 0.6615
+  without sw15_061                      7 pairs, median  6.0 min apart, by chance  8.8, as near p 0.0940, as far p 0.9115
+  without sw15_090                      8 pairs, median  3.7 min apart, by chance  5.9, as near p 0.0420, as far p 0.9585
+  without sw15_091                      8 pairs, median  2.4 min apart, by chance  3.9, as near p 0.1060, as far p 0.8945
+  a trend over the day taken out       11 pairs, median  5.7 min apart, by chance  4.6, as near p 0.6750, as far p 0.3310
+  dive times of the two whales, own mean taken out: r -0.12, p 0.6086
+  ends within 1 min in 3, 2 min 4, 5 min 6, 10 min 10 of 11
+  by date, median minutes apart: sw14_119 1.8 (1), sw15_061 1.9 (4), sw15_090 6.0 (3), sw15_091 8.4 (3)
+
+$ end-together/end_together.py S06 --plan   (as it is)
+73 whole dives, 12 pairs begun within 60 s on 4 dates, 16 within 5 min
+  sw14_119a: 9 dives of 47 min, spread 7.0
+  sw14_119b: 8 dives of 55 min, spread 9.1
+  sw15_061b: 7 dives of 48 min, spread 2.7
+  sw15_061c: 6 dives of 45 min, spread 1.5
+  sw15_078a: 8 dives of 48 min, spread 11.5
+  sw15_078b: 3 dives of 46 min, spread 23.2
+  sw15_078c: 2 dives of 47 min, spread 2.0
+  sw15_090a: 7 dives of 53 min, spread 4.3
+  sw15_090b: 7 dives of 47 min, spread 7.6
+  sw15_091a: 9 dives of 41 min, spread 7.0
+  sw15_091b: 7 dives of 52 min, spread 3.8
+  if the ends lie 0% nearer than by chance: found in 4%
+  if the ends lie 25% nearer than by chance: found in 22%
+  if the ends lie 50% nearer than by chance: found in 75%
+  if the ends lie 75% nearer than by chance: found in 100%
+
+$ end-together/end_together.py S06 --plan   (cut)
+66 whole dives, 11 pairs begun within 60 s on 4 dates, 13 within 5 min
+  sw14_119a: 8 dives of 46 min, spread 2.2
+  sw14_119b: 7 dives of 53 min, spread 6.8
+  sw15_061b: 6 dives of 48 min, spread 2.9
+  sw15_061c: 6 dives of 45 min, spread 1.5
+  sw15_078a: 7 dives of 48 min, spread 2.0
+  sw15_078b: 3 dives of 46 min, spread 23.2
+  sw15_078c: 2 dives of 47 min, spread 2.0
+  sw15_090a: 7 dives of 53 min, spread 4.3
+  sw15_090b: 6 dives of 51 min, spread 5.0
+  sw15_091a: 8 dives of 40 min, spread 2.4
+  sw15_091b: 6 dives of 52 min, spread 1.9
+  if the ends lie 0% nearer than by chance: found in 7%
+  if the ends lie 25% nearer than by chance: found in 17%
+  if the ends lie 50% nearer than by chance: found in 60%
+  if the ends lie 75% nearer than by chance: found in 100%
+
+$ end-together/end_together.py S06 --plan   (cut and mended)
+65 whole dives, 11 pairs begun within 60 s on 4 dates, 13 within 5 min
+  sw14_119a: 8 dives of 46 min, spread 2.2
+  sw14_119b: 7 dives of 53 min, spread 6.8
+  sw15_061b: 6 dives of 48 min, spread 2.9
+  sw15_061c: 6 dives of 45 min, spread 1.5
+  sw15_078a: 7 dives of 48 min, spread 2.0
+  sw15_078b: 2 dives of 49 min, spread 2.7
+  sw15_078c: 2 dives of 47 min, spread 2.0
+  sw15_090a: 7 dives of 53 min, spread 4.3
+  sw15_090b: 6 dives of 51 min, spread 5.0
+  sw15_091a: 8 dives of 40 min, spread 2.4
+  sw15_091b: 6 dives of 52 min, spread 1.9
+  if the ends lie 0% nearer than by chance: found in 8%
+  if the ends lie 25% nearer than by chance: found in 15%
+  if the ends lie 50% nearer than by chance: found in 62%
+  if the ends lie 75% nearer than by chance: found in 100%
+
+$ end-together/recount.py S06   (as it is)
+73 dives, 12 pairs, median 4.9 min apart, by chance 6.0, as near in 877 of 4000
+
+$ end-together/recount.py S06   (cut)
+66 dives, 11 pairs, median 4.3 min apart, by chance 5.8, as near in 686 of 4000
+
+$ end-together/recount.py S06   (cut and mended)
+65 dives, 11 pairs, median 4.3 min apart, by chance 5.8, as near in 701 of 4000
+
+$ same-depth/same_depth.py S06   (as it is)
+35 cases: now nearer than beside in 23; mean over 7 pairs -0.030 log units (-2.9%), one-sided p 0.1562  -> not shown
+
+$ same-depth/same_depth.py S06   (cut)
+31 cases: now nearer than beside in 19; mean over 7 pairs -0.003 log units (-0.3%), one-sided p 0.4766  -> not shown
+
+$ same-depth/same_depth.py S06   (cut and mended)
+31 cases: now nearer than beside in 19; mean over 7 pairs +0.014 log units (+1.4%), one-sided p 0.7812  -> not shown
+
+$ same-depth/checks.py S06   (as it is)
+  as planned                   35 cases, 7 pairs: -0.030, p 0.156; every case alike -0.029
+  overlap of 30%               37 cases, 8 pairs: -0.045, p 0.078; every case alike -0.036
+  overlap of 70%               31 cases, 6 pairs: -0.013, p 0.297; every case alike -0.022
+  metres                       35 cases, 7 pairs: -10.473 m, p 0.250; every case alike -13.880
+  without sw14_119             27 cases, 6 pairs: -0.032, p 0.203; every case alike -0.033
+  without sw15_061             30 cases, 6 pairs: -0.045, p 0.094; every case alike -0.044
+  without sw15_078             31 cases, 5 pairs: -0.016, p 0.281; every case alike -0.025
+  without sw15_090             28 cases, 6 pairs: -0.022, p 0.281; every case alike -0.018
+  without sw15_091             28 cases, 6 pairs: -0.023, p 0.250; every case alike -0.019
+  without sw16_133             31 cases, 6 pairs: -0.038, p 0.109; every case alike -0.036
+  begun within two minutes     12 cases, 4 pairs: -0.040, p 0.188; every case alike -0.030
+  greatest depth               35 cases, 7 pairs: -0.037, p 0.109; every case alike -0.034
+after the score
+  14_119a 119b: 8 cases, apart now 7%, against neighbours -0.017
+  15_061b 061c: 5 cases, apart now 34%, against neighbours +0.060
+  15_078a 078c: 2 cases, apart now 13%, against neighbours +0.011
+  15_078b 078c: 2 cases, apart now 25%, against neighbours -0.139
+  15_090a 090b: 7 cases, apart now 10%, against neighbours -0.075
+  15_091a 091b: 7 cases, apart now 4%, against neighbours -0.070
+  16_133a 133b: 4 cases, apart now 139%, against neighbours +0.021
+  against any dive of the day: apart now 23%, by chance 31%, p 0.0030
+
+$ same-depth/checks.py S06   (cut)
+  as planned                   31 cases, 7 pairs: -0.003, p 0.477; every case alike -0.002
+  overlap of 30%               33 cases, 8 pairs: -0.021, p 0.270; every case alike -0.011
+  overlap of 70%               27 cases, 6 pairs: +0.020, p 0.781; every case alike +0.011
+  metres                       31 cases, 7 pairs: +1.819 m, p 0.570; every case alike +0.191
+  without sw14_119             24 cases, 6 pairs: +0.002, p 0.547; every case alike +0.008
+  without sw15_061             26 cases, 6 pairs: -0.016, p 0.297; every case alike -0.016
+  without sw15_078             27 cases, 5 pairs: +0.021, p 0.750; every case alike +0.008
+  without sw15_090             25 cases, 6 pairs: +0.001, p 0.531; every case alike +0.005
+  without sw15_091             25 cases, 6 pairs: -0.002, p 0.500; every case alike +0.000
+  without sw16_133             28 cases, 6 pairs: -0.022, p 0.281; every case alike -0.013
+  begun within two minutes     11 cases, 4 pairs: -0.018, p 0.312; every case alike +0.003
+  greatest depth               31 cases, 7 pairs: -0.010, p 0.375; every case alike -0.007
+after the score
+  14_119a 119b: 7 cases, apart now 6%, against neighbours -0.034
+  15_061b 061c: 5 cases, apart now 34%, against neighbours +0.071
+  15_078a 078c: 2 cases, apart now 13%, against neighbours +0.011
+  15_078b 078c: 2 cases, apart now 25%, against neighbours -0.139
+  15_090a 090b: 6 cases, apart now 8%, against neighbours -0.030
+  15_091a 091b: 6 cases, apart now 4%, against neighbours -0.009
+  16_133a 133b: 3 cases, apart now 169%, against neighbours +0.108
+  against any dive of the day: apart now 23%, by chance 27%, p 0.0714
+
+$ same-depth/checks.py S06   (cut and mended)
+  as planned                   31 cases, 7 pairs: +0.014, p 0.781; every case alike +0.005
+  overlap of 30%               33 cases, 8 pairs: +0.013, p 0.797; every case alike +0.006
+  overlap of 70%               27 cases, 6 pairs: +0.016, p 0.781; every case alike +0.008
+  metres                       31 cases, 7 pairs: +9.063 m, p 0.797; every case alike +3.539
+  without sw14_119             24 cases, 6 pairs: +0.022, p 0.844; every case alike +0.017
+  without sw15_061             26 cases, 6 pairs: +0.004, p 0.594; every case alike -0.007
+  without sw15_078             27 cases, 5 pairs: +0.017, p 0.750; every case alike +0.005
+  without sw15_090             25 cases, 6 pairs: +0.021, p 0.844; every case alike +0.014
+  without sw15_091             25 cases, 6 pairs: +0.017, p 0.812; every case alike +0.009
+  without sw16_133             28 cases, 6 pairs: +0.001, p 0.562; every case alike -0.004
+  begun within two minutes     11 cases, 4 pairs: -0.018, p 0.312; every case alike +0.003
+  greatest depth               31 cases, 7 pairs: +0.012, p 0.750; every case alike +0.003
+after the score
+  14_119a 119b: 7 cases, apart now 6%, against neighbours -0.034
+  15_061b 061c: 5 cases, apart now 34%, against neighbours +0.071
+  15_078a 078c: 2 cases, apart now 13%, against neighbours +0.011
+  15_078b 078c: 2 cases, apart now 25%, against neighbours +0.000
+  15_090a 090b: 6 cases, apart now 8%, against neighbours -0.030
+  15_091a 091b: 6 cases, apart now 4%, against neighbours -0.009
+  16_133a 133b: 3 cases, apart now 169%, against neighbours +0.087
+  against any dive of the day: apart now 23%, by chance 25%, p 0.0654
+
+$ same-depth/same_depth.py S06 --plan   (as it is)
+85 dives, 35 cases, 7 pairs of tags, 6 dates
+  dives per tag: 14_119a 9, 14_119b 8, 15_061b 7, 15_061c 6, 15_078a 8, 15_078b 3, 15_078c 2, 15_090a 7, 15_090b 7, 15_091a 9, 15_091b 7, 16_133a 7, 16_133b 5
+  if the second closes 0% of the distance: found in 3%
+  if the second closes 25% of the distance: found in 28%
+  if the second closes 50% of the distance: found in 89%
+  if the second closes 75% of the distance: found in 100%
+
+$ same-depth/same_depth.py S06 --plan   (cut)
+77 dives, 31 cases, 7 pairs of tags, 6 dates
+  dives per tag: 14_119a 8, 14_119b 7, 15_061b 6, 15_061c 6, 15_078a 7, 15_078b 3, 15_078c 2, 15_090a 7, 15_090b 6, 15_091a 8, 15_091b 6, 16_133a 6, 16_133b 5
+  if the second closes 0% of the distance: found in 3%
+  if the second closes 25% of the distance: found in 32%
+  if the second closes 50% of the distance: found in 91%
+  if the second closes 75% of the distance: found in 99%
+
+$ same-depth/same_depth.py S06 --plan   (cut and mended)
+74 dives, 31 cases, 7 pairs of tags, 6 dates
+  dives per tag: 14_119a 8, 14_119b 7, 15_061b 6, 15_061c 6, 15_078a 7, 15_078b 2, 15_078c 2, 15_090a 7, 15_090b 6, 15_091a 8, 15_091b 6, 16_133a 6, 16_133b 3
+  if the second closes 0% of the distance: found in 6%
+  if the second closes 25% of the distance: found in 21%
+  if the second closes 50% of the distance: found in 60%
+  if the second closes 75% of the distance: found in 85%
+
+$ same-depth/recount.py S06   (as it is)
+35 cases, 7 pairs: -0.030, p 0.1562
+
+$ same-depth/recount.py S06   (cut)
+31 cases, 7 pairs: -0.003, p 0.4766
+
+$ same-depth/recount.py S06   (cut and mended)
+31 cases, 7 pairs: +0.014, p 0.7812
+
+$ more_draws.py S06 retag.csv   (base)
+leaving, 60 events: a coda in the last minute adds +0.2115 bits per event, on slid codas +0.0009, p 0.0210 (limit .025)
+$ more_draws.py S06 retag.csv   (cut)
+leaving, 53 events: a coda in the last minute adds +0.2249 bits per event, on slid codas -0.0004, p 0.0233 (limit .025)
+$ more_draws.py S06 retag.csv   (both)
+leaving, 53 events: a coda in the last minute adds +0.2265 bits per event, on slid codas -0.0001, p 0.0237 (limit .025)
+
+$ next-move/gap.py next_move S06 retag.csv   (base)
+leave: 60 events of 13 listeners, 6 dates, a coda in the last minute in 10% of rows
+   movement: frozen model adds +0.0080 bits per event, on slid records -0.0083 (-0.0368 to +0.0230), p 0.1420 -> not transferred
+   sound: a coda in the last minute (weight learned x0.18) adds +0.1895 bits per event, on slid codas +0.0013 (-0.0998 to +0.0842), p 0.0010 -> sound adds
+turn: 76 events of 13 listeners, 6 dates, a coda in the last minute in 2% of rows
+   sound: a coda in the last minute (weight learned x2.04) adds +0.0104 bits per event, on slid codas -0.0079 (-0.0477 to +0.0277), p 0.1040 -> not shown
+$ next-move/review.py S06 retag.csv   (base)
+rests of the same date and age: 5.6 expected, 0 seen, chance of none 0.003
+  without joint departures: 3.1 expected, 0 seen, chance of none 0.045
+  also alike in the time since last at 10 m or deeper: 1.8 expected, 0 seen, chance of none 0.165
+$ listener-map/gap.py trimmed S06 clall.txt retag.csv   (base)
+as planned: largest began to click, 5 min / leaves the surface, |z| 3.55, needed 3.42, p of the whole map 0.0360
+trimmed: largest a pause in the clicks / next minute: towards the caller's depth, |z| 2.36, needed 3.44, p of the whole map 0.5510
+
+$ next-move/gap.py next_move S06 retag.csv   (cut)
+leave: 53 events of 13 listeners, 6 dates, a coda in the last minute in 10% of rows
+   movement: frozen model adds +0.0140 bits per event, on slid records -0.0077 (-0.0374 to +0.0266), p 0.0950 -> not transferred
+   sound: a coda in the last minute (weight learned x0.19) adds +0.2091 bits per event, on slid codas +0.0006 (-0.1099 to +0.0909), p 0.0010 -> sound adds
+turn: 68 events of 13 listeners, 6 dates, a coda in the last minute in 2% of rows
+   sound: a coda in the last minute (weight learned x2.12) adds +0.0132 bits per event, on slid codas -0.0085 (-0.0512 to +0.0283), p 0.0960 -> not shown
+$ next-move/review.py S06 retag.csv   (cut)
+rests of the same date and age: 5.1 expected, 0 seen, chance of none 0.006
+  without joint departures: 3.1 expected, 0 seen, chance of none 0.045
+  also alike in the time since last at 10 m or deeper: 1.4 expected, 0 seen, chance of none 0.234
+$ listener-map/gap.py trimmed S06 clall.txt retag.csv   (cut)
+as planned: largest began to click, 5 min / leaves the surface, |z| 3.67, needed 3.44, p of the whole map 0.0330
+trimmed: largest stopped clicking, 5 min / next minute: towards the caller's depth, |z| 2.75, needed 3.44, p of the whole map 0.2650
+
+$ next-move/gap.py next_move S06 retag.csv   (both)
+leave: 53 events of 13 listeners, 6 dates, a coda in the last minute in 11% of rows
+   movement: frozen model adds +0.0141 bits per event, on slid records -0.0076 (-0.0376 to +0.0267), p 0.0935 -> not transferred
+   sound: a coda in the last minute (weight learned x0.18) adds +0.2125 bits per event, on slid codas +0.0012 (-0.1101 to +0.0925), p 0.0010 -> sound adds
+turn: 68 events of 13 listeners, 6 dates, a coda in the last minute in 2% of rows
+   sound: a coda in the last minute (weight learned x2.12) adds +0.0132 bits per event, on slid codas -0.0085 (-0.0512 to +0.0283), p 0.0960 -> not shown
+$ next-move/review.py S06 retag.csv   (both)
+rests of the same date and age: 5.1 expected, 0 seen, chance of none 0.006
+  without joint departures: 3.1 expected, 0 seen, chance of none 0.045
+  also alike in the time since last at 10 m or deeper: 1.4 expected, 0 seen, chance of none 0.234
+$ listener-map/gap.py trimmed S06 clall.txt retag.csv   (both)
+as planned: largest began to click, 5 min / leaves the surface, |z| 3.68, needed 3.45, p of the whole map 0.0310
+trimmed: largest stopped clicking, 5 min / next minute: towards the caller's depth, |z| 2.75, needed 3.44, p of the whole map 0.2620
+
+$ next-move-again/again.py S06 retag.csv   (as it is, then cut)
+a coda in the last minute: 9 tags, 7 dates, 41 departures, cue on in 88 of 4110 moments, 0 departures then
+   adds +0.0002 bits per departure, on slid codas -0.0150 (to +0.0282), p 0.2085 -> not repeated
+another whale's coda, the wearer silent for five minutes: 9 tags, 7 dates, 41 departures, cue on in 2 of 3834 moments, 0 departures then
+   adds -0.0027 bits per departure, on slid codas -0.0046 (to +0.0155), p 0.4470 -> no decision
+
+a coda in the last minute: 9 tags, 7 dates, 35 departures, cue on in 88 of 3825 moments, 0 departures then
+   adds -0.0075 bits per departure, on slid codas -0.0245 (to +0.0180), p 0.1955 -> not repeated
+another whale's coda, the wearer silent for five minutes: 9 tags, 7 dates, 35 departures, cue on in 2 of 3565 moments, 0 departures then
+   adds -0.0044 bits per departure, on slid codas -0.0070 (to +0.0138), p 0.4445 -> no decision
+
+Unchanged in every line, cut or not: who-waits, last-minute, who-bends-first (scores), after-tagging (scores), leaving-or-hearing (score).
+
+# added after the review by @sergey-nechaev
+
+$ listener-map/recount.py S06 clall.txt retag.csv   (as it is)
+codas read 2622
+deeper: clicking -2.5 m (z -1.4, 95% within 6); began 1 +0.8 m (z +0.2, 95% within 8); began 5 +0.6 m (z +0.3, 95% within 5); stopped 1 +2.0 m (z +0.6, 95% within 9); stopped 5 -1.6 m (z -0.7, 95% within 6); pause +1.0 m (z +0.8, 95% within 3); faster -4.7 m (z -2.3, 95% within 9); own coda +3.4 m (z +1.2, 95% within 9); other coda +4.0 m (z +1.5, 95% within 9)
+moves more: clicking +0.6 m (z +0.4, 95% within 4); began 1 -1.4 m (z -0.5, 95% within 7); began 5 -0.9 m (z -0.6, 95% within 4); stopped 1 +2.3 m (z +0.9, 95% within 7); stopped 5 +2.9 m (z +1.8, 95% within 6); pause -0.3 m (z -0.3, 95% within 2); faster -0.6 m (z -0.4, 95% within 3); own coda -1.9 m (z -0.9, 95% within 6); other coda -3.9 m (z -2.0, 95% within 8)
+towards the caller: clicking +3.2 m (z +1.5, 95% within 7); began 1 -0.2 m (z -0.0, 95% within 8); began 5 +0.0 m (z +0.0, 95% within 5); stopped 1 -1.6 m (z -0.4, 95% within 9); stopped 5 +0.8 m (z +0.3, 95% within 6); pause +0.7 m (z +0.5, 95% within 3); faster +0.2 m (z +0.1, 95% within 4); own coda -10.5 m (z -1.3, 95% within 27); other coda -3.8 m (z -0.5, 95% within 18)
+largest |z| of 27: 2.32, needed 3.11, p 0.384
+
+$ listener-map/recount.py S06 clall.txt retag.csv   (cut)
+codas read 2622
+deeper: clicking -3.2 m (z -1.6, 95% within 7); began 1 +0.0 m (z +0.0, 95% within 7); began 5 -0.4 m (z -0.2, 95% within 5); stopped 1 +2.1 m (z +0.6, 95% within 9); stopped 5 -1.8 m (z -0.8, 95% within 7); pause +0.9 m (z +0.7, 95% within 3); faster -5.2 m (z -2.6, 95% within 9); own coda +2.9 m (z +1.1, 95% within 8); other coda +4.4 m (z +1.8, 95% within 9)
+moves more: clicking -0.5 m (z -0.3, 95% within 4); began 1 -2.0 m (z -0.8, 95% within 7); began 5 -1.6 m (z -1.1, 95% within 4); stopped 1 +2.3 m (z +0.9, 95% within 7); stopped 5 +2.1 m (z +1.2, 95% within 5); pause -0.3 m (z -0.3, 95% within 2); faster -0.5 m (z -0.3, 95% within 4); own coda -6.0 m (z -2.8, 95% within 10); other coda -12.0 m (z -6.1, 95% within 16)
+towards the caller: clicking +2.9 m (z +1.5, 95% within 7); began 1 -0.4 m (z -0.1, 95% within 7); began 5 -0.2 m (z -0.1, 95% within 5); stopped 1 -1.9 m (z -0.6, 95% within 8); stopped 5 +0.4 m (z +0.2, 95% within 6); pause +0.6 m (z +0.5, 95% within 3); faster +0.3 m (z +0.1, 95% within 4); own coda -11.7 m (z -1.5, 95% within 27); other coda -5.0 m (z -0.7, 95% within 18)
+largest |z| of 27: 6.14, needed 3.10, p 0.002
+
+$ listener-map/recount.py S06 clall.txt retag.csv   (cut and mended)
+codas read 2622
+deeper: clicking -3.3 m (z -1.6, 95% within 7); began 1 +0.0 m (z +0.0, 95% within 7); began 5 -0.4 m (z -0.2, 95% within 5); stopped 1 +2.1 m (z +0.6, 95% within 9); stopped 5 -1.8 m (z -0.7, 95% within 7); pause +0.9 m (z +0.7, 95% within 3); faster -5.3 m (z -2.6, 95% within 9); own coda +2.9 m (z +1.1, 95% within 8); other coda +4.4 m (z +1.8, 95% within 9)
+moves more: clicking -0.5 m (z -0.3, 95% within 4); began 1 -2.0 m (z -0.8, 95% within 7); began 5 -1.5 m (z -1.1, 95% within 4); stopped 1 +2.3 m (z +0.9, 95% within 7); stopped 5 +2.0 m (z +1.2, 95% within 5); pause -0.3 m (z -0.3, 95% within 2); faster -0.5 m (z -0.3, 95% within 4); own coda -6.0 m (z -2.8, 95% within 10); other coda -12.0 m (z -6.1, 95% within 16)
+towards the caller: clicking +3.0 m (z +1.5, 95% within 7); began 1 -0.4 m (z -0.1, 95% within 7); began 5 -0.2 m (z -0.1, 95% within 5); stopped 1 -1.9 m (z -0.6, 95% within 8); stopped 5 +0.4 m (z +0.2, 95% within 6); pause +0.6 m (z +0.5, 95% within 3); faster +0.3 m (z +0.1, 95% within 4); own coda -11.7 m (z -1.5, 95% within 27); other coda -5.0 m (z -0.7, 95% within 18)
+largest |z| of 27: 6.14, needed 3.09, p 0.002
+
+$ tag-off-recheck/one_bout.py S06 clall.txt retag.csv   (cut and mended)
+nothing left out: -12.0 m (z -6.1, 95% within 16); largest |z| of 27: 6.14, needed 3.09, p 0.002
+061c, 7,900 to 8,300 s: -12.2 m (z -6.2, 95% within 16); largest |z| of 27: 6.24, needed 3.06, p 0.002
+061c, 13,700 to 14,000 s: -11.8 m (z -6.1, 95% within 16); largest |z| of 27: 6.07, needed 3.08, p 0.002
+061c, 15,500 to 17,600 s: -8.8 m (z -4.5, 95% within 13); largest |z| of 27: 4.45, needed 3.10, p 0.002
+061c, 18,900 to 19,200 s: -13.3 m (z -6.9, 95% within 17); largest |z| of 27: 6.86, needed 3.09, p 0.002
+091a and 091b, 8,000 to 8,300 s: -12.5 m (z -6.4, 95% within 16); largest |z| of 27: 6.43, needed 3.11, p 0.002
+091a, 30,000 to 30,600 s: -11.7 m (z -6.0, 95% within 16); largest |z| of 27: 6.00, needed 3.10, p 0.002
+forecast without the caller's depth: -3.9 m (z -2.1, 95% within 7); largest |z| of 27: 2.63, needed 3.17, p 0.177
+forecast without 'caller above 10 m': -11.0 m (z -5.9, 95% within 15); largest |z| of 27: 5.89, needed 3.09, p 0.002
+
+$ tag-off-recheck/one_bout.py S06 clall.txt retag.csv   (as it is)
+nothing left out: -3.9 m (z -2.0, 95% within 8); largest |z| of 27: 2.32, needed 3.11, p 0.384
+061c, 7,900 to 8,300 s: -3.6 m (z -1.9, 95% within 7); largest |z| of 27: 2.31, needed 3.10, p 0.387
+061c, 13,700 to 14,000 s: -3.6 m (z -1.9, 95% within 7); largest |z| of 27: 2.31, needed 3.11, p 0.387
+061c, 15,500 to 17,600 s: -3.5 m (z -1.8, 95% within 7); largest |z| of 27: 2.50, needed 3.18, p 0.259
+061c, 18,900 to 19,200 s: -4.7 m (z -2.5, 95% within 8); largest |z| of 27: 2.48, needed 3.10, p 0.279
+091a and 091b, 8,000 to 8,300 s: -4.1 m (z -2.1, 95% within 8); largest |z| of 27: 2.38, needed 3.12, p 0.327
+091a, 30,000 to 30,600 s: -2.6 m (z -1.3, 95% within 6); largest |z| of 27: 2.38, needed 3.12, p 0.327
+forecast without the caller's depth: -2.7 m (z -1.4, 95% within 6); largest |z| of 27: 2.68, needed 3.13, p 0.165
+forecast without 'caller above 10 m': -2.8 m (z -1.5, 95% within 6); largest |z| of 27: 2.33, needed 3.12, p 0.369
+
+# added 24 December: nine more records cut (NINE=1 MEND=1)
+
+$ end-together/end_together.py S06
+(the same as with sixteen records cut)
+
+$ end-together/checks.py S06
+(the same as with sixteen records cut)
+
+$ end-together/recount.py S06
+(the same as with sixteen records cut)
+
+$ same-depth/same_depth.py S06
+(the same as with sixteen records cut)
+
+$ same-depth/checks.py S06
+(the same as with sixteen records cut)
+
+$ same-depth/recount.py S06
+(the same as with sixteen records cut)
+
+$ listener-map/gap.py trimmed S06 clall.txt retag.csv
+(the same as with sixteen records cut)
+
+$ next-move/gap.py next_move S06 retag.csv
+leave: 52 events of 13 listeners, 6 dates, a coda in the last minute in 11% of rows
+   movement: frozen model adds +0.0144 bits per event, on slid records -0.0075 (-0.0376 to +0.0275), p 0.0950 -> not transferred
+   by date: {'sw14_119': np.float64(-0.029), 'sw15_061': np.float64(0.136), 'sw15_078': np.float64(-0.03), 'sw15_090': np.float64(-0.0), 'sw15_091': np.float64(0.041), 'sw16_133': np.float64(-0.05)}
+   sound: a coda in the last minute (weight learned x0.18) adds +0.2162 bits per event, on slid codas +0.0013 (-0.1120 to +0.0928), p 0.0010 -> sound adds
+   by date: {'sw14_119': np.float64(0.032), 'sw15_061': np.float64(0.606), 'sw15_078': np.float64(0.076), 'sw15_090': np.float64(0.525), 'sw15_091': np.float64(0.078), 'sw16_133': np.float64(0.022)}
+turn: 67 events of 13 listeners, 6 dates, a coda in the last minute in 2% of rows
+   sound: a coda in the last minute (weight learned x2.11) adds +0.0136 bits per event, on slid codas -0.0087 (-0.0526 to +0.0288), p 0.0940 -> not shown
+   by date: {'sw14_119': np.float64(0.0), 'sw15_061': np.float64(0.047), 'sw15_078': np.float64(-0.018), 'sw15_090': np.float64(0.005), 'sw15_091': np.float64(-0.009), 'sw16_133': np.float64(0.099)}
+
+$ next-move/review.py S06 retag.csv
+moments within a minute after a coda, by date: {'sw14_119': 0, 'sw15_061': 251, 'sw15_078': 0, 'sw15_090': 201, 'sw15_091': 30, 'sw16_133': 19}
+  of these the whale was at 10 m or deeper in 190 of 501; departures in any 0
+rests of the same date and age: 5.1 expected, 0 seen, chance of none 0.006
+  without joint departures: 3.1 expected, 0 seen, chance of none 0.045
+  also alike in the time since last at 10 m or deeper: 1.4 expected, 0 seen, chance of none 0.234
+another whale's coda while the wearer is silent, without 061c, whose own codas are unknown
+  itself silent for 5 min, another whale's coda in the last 60 s, moved: slid             x0.61, +0.004 bits, by chance -0.001 (to +0.016), p 0.368, better on 4 dates; 0 of 51 departures in 3% of rows
+  itself silent for 5 min, another whale's coda in the last 60 s, moved: inside the rest  x0.61, +0.004 bits, by chance -0.006 (to +0.029), p 0.262, better on 4 dates; 0 of 51 departures in 3% of rows
+  itself silent for 5 min, another whale's coda in the last 120 s, moved: slid             x0.58, +0.006 bits, by chance -0.001 (to +0.027), p 0.334, better on 4 dates; 0 of 51 departures in 4% of rows
+  itself silent for 5 min, another whale's coda in the last 120 s, moved: inside the rest  x0.58, +0.006 bits, by chance -0.009 (to +0.035), p 0.196, better on 4 dates; 0 of 51 departures in 4% of rows
+
+$ next-move-again/again.py S06 retag.csv
+a coda in the last minute: 9 tags, 7 dates, 34 departures, cue on in 88 of 3539 moments, 0 departures then
+   adds -0.0179 bits per departure, on slid codas -0.0353 (to +0.0145), p 0.2120 -> not repeated
+   by date: {'sw14_106': -0.063, 'sw14_114': 0.022, 'sw15_085': -0.053, 'sw15_097': 0.051, 'sw15_100': -0.091, 'sw16_103': 0.034, 'sw16_134': 0.039}
+another whale's coda, the wearer silent for five minutes: 9 tags, 7 dates, 34 departures, cue on in 2 of 3279 moments, 0 departures then
+   adds -0.0065 bits per departure, on slid codas -0.0085 (to +0.0173), p 0.4395 -> no decision
+   by date: {'sw14_106': -0.016, 'sw14_114': 0.002, 'sw15_085': -0.018, 'sw15_097': 0.008, 'sw15_100': -0.022, 'sw16_103': 0.006, 'sw16_134': 0.005}
+
+$ tag-off-recheck/more_draws.py S06 retag.csv
+leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas -0.0003, p 0.0243 (limit .025)
+
+$ listener-map/recount.py S06 clall.txt retag.csv
+codas read 2622
+deeper: clicking -3.3 m (z -1.6, 95% within 7); began 1 +0.1 m (z +0.0, 95% within 7); began 5 -0.4 m (z -0.2, 95% within 5); stopped 1 +2.2 m (z +0.6, 95% within 9); stopped 5 -1.8 m (z -0.8, 95% within 6); pause +0.9 m (z +0.7, 95% within 3); faster -5.2 m (z -2.6, 95% within 9); own coda +3.0 m (z +1.1, 95% within 8); other coda +4.4 m (z +1.8, 95% within 9)
+moves more: clicking -0.5 m (z -0.3, 95% within 4); began 1 -1.9 m (z -0.8, 95% within 7); began 5 -1.5 m (z -1.0, 95% within 4); stopped 1 +2.4 m (z +1.0, 95% within 7); stopped 5 +2.1 m (z +1.2, 95% within 5); pause -0.4 m (z -0.4, 95% within 2); faster -0.5 m (z -0.3, 95% within 3); own coda -5.9 m (z -2.7, 95% within 10); other coda -11.9 m (z -6.3, 95% within 16)
+towards the caller: clicking +3.0 m (z +1.5, 95% within 7); began 1 -0.5 m (z -0.1, 95% within 7); began 5 -0.1 m (z -0.1, 95% within 4); stopped 1 -1.9 m (z -0.6, 95% within 8); stopped 5 +0.4 m (z +0.2, 95% within 6); pause +0.7 m (z +0.5, 95% within 3); faster +0.4 m (z +0.2, 95% within 4); own coda -11.6 m (z -1.5, 95% within 27); other coda -4.8 m (z -0.7, 95% within 18)
+largest |z| of 27: 6.30, needed 3.07, p 0.002
+
+$ tag-off-recheck/one_bout.py S06 clall.txt retag.csv
+nothing left out: -11.9 m (z -6.3, 95% within 16); largest |z| of 27: 6.30, needed 3.07, p 0.002
+061c, 7,900 to 8,300 s: -12.2 m (z -6.4, 95% within 16); largest |z| of 27: 6.40, needed 3.07, p 0.002
+061c, 13,700 to 14,000 s: -11.8 m (z -6.2, 95% within 16); largest |z| of 27: 6.23, needed 3.06, p 0.002
+061c, 15,500 to 17,600 s: -8.7 m (z -4.6, 95% within 12); largest |z| of 27: 4.59, needed 3.05, p 0.002
+061c, 18,900 to 19,200 s: -13.3 m (z -7.0, 95% within 17); largest |z| of 27: 7.03, needed 3.07, p 0.002
+091a and 091b, 8,000 to 8,300 s: -12.5 m (z -6.6, 95% within 16); largest |z| of 27: 6.60, needed 3.05, p 0.002
+091a, 30,000 to 30,600 s: -11.7 m (z -6.2, 95% within 15); largest |z| of 27: 6.16, needed 3.08, p 0.002
+forecast without the caller's depth: -3.9 m (z -2.2, 95% within 7); largest |z| of 27: 2.62, needed 3.02, p 0.200
+forecast without 'caller above 10 m': -11.0 m (z -6.0, 95% within 15); largest |z| of 27: 6.05, needed 3.09, p 0.002
+
+=== after the maintainer's review of 24 December: the planned score of T-1577 and all 27 cells of T-1667 ===
+
+$ next-move/next_move.py S06 retag.csv   (the planned score, 999 draws, as it is)
+   sound: a coda in the last minute (weight learned x0.16) adds +0.2115 bits per event, on slid codas +0.0002 (-0.1301 to +0.1983), p 0.0230 -> sound adds
+
+$ next-move/next_move.py S06 retag.csv   (sixteen cut and mended)
+   sound: a coda in the last minute (weight learned x0.16) adds +0.2265 bits per event, on slid codas -0.0012 (-0.1295 to +0.2209), p 0.0250 -> sound adds
+
+$ next-move/next_move.py S06 retag.csv   (NINE=1: twenty-five cut and mended)
+   sound: a coda in the last minute (weight learned x0.16) adds +0.2277 bits per event, on slid codas -0.0014 (-0.1323 to +0.2284), p 0.0270 -> not shown
+
+$ tag-off-recheck/more_draws.py S06 retag.csv SEED   (NINE=1, cut and mended, 9,999 draws)
+seed 5: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas -0.0003, p 0.0243 (limit .025)
+seed 1: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas +0.0008, p 0.0280 (limit .025)
+seed 2: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas -0.0004, p 0.0259 (limit .025)
+seed 3: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas +0.0010, p 0.0278 (limit .025)
+seed 4: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas +0.0003, p 0.0240 (limit .025)
+seed 6: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas +0.0004, p 0.0266 (limit .025)
+seed 7: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas +0.0005, p 0.0254 (limit .025)
+
+$ listener-map/gap.py listener_map S06 clall.txt retag.csv   (NINE=1, cut and mended)
+listener rows and events: {'leaves the surface': (4755, 57), 'turns up from depth': (14146, 74), 'next minute: deeper': (17273, '')}
+leaves the surface
+   clicking now                events beyond forecast  -0.9  z -0.65  p 0.517  threefold rise found in 80% -> could answer
+   began to click, 1 min       events beyond forecast  -1.9  z -1.51  p 0.100  threefold rise found in 24% -> blind
+   began to click, 5 min       events beyond forecast  -6.9  z -3.68  p 0.001  threefold rise found in 50% -> blind
+   stopped clicking, 1 min     events beyond forecast  +0.6  z +0.72  p 0.473  threefold rise found in 37% -> blind
+   stopped clicking, 5 min     events beyond forecast  +1.4  z +1.11  p 0.258  threefold rise found in 56% -> blind
+   a pause in the clicks       events beyond forecast  -1.8  z -1.77  p 0.069  threefold rise found in 80% -> could answer
+   clicks faster than before   events beyond forecast  -3.1  z -1.65  p 0.089  threefold rise found in 69% -> blind
+   its own coda, 1 min         events beyond forecast  -2.3  z -1.29  p 0.157  threefold rise found in 25% -> blind
+   another whale's coda, 1 min events beyond forecast  -3.6  z -1.65  p 0.094  threefold rise found in 54% -> blind
+turns up from depth
+   clicking now                events beyond forecast  -1.8  z -1.06  p 0.291  threefold rise found in 97% -> could answer
+   began to click, 1 min       events beyond forecast  +0.3  z +0.33  p 0.764  threefold rise found in 48% -> blind
+   began to click, 5 min       events beyond forecast  -0.2  z -0.11  p 0.927  threefold rise found in 92% -> could answer
+   stopped clicking, 1 min     events beyond forecast  +0.4  z +0.52  p 0.673  threefold rise found in 49% -> blind
+   stopped clicking, 5 min     events beyond forecast  +1.0  z +0.67  p 0.526  threefold rise found in 85% -> could answer
+   a pause in the clicks       events beyond forecast  +0.7  z +0.44  p 0.654  threefold rise found in 70% -> blind
+   clicks faster than before   events beyond forecast  +0.0  z -0.03  p 0.968  threefold rise found in 82% -> could answer
+   its own coda, 1 min         events beyond forecast  +1.4  z +2.01  p 0.042  threefold rise found in 64% -> blind
+   another whale's coda, 1 min events beyond forecast  +1.1  z +1.91  p 0.048  threefold rise found in 78% -> blind
+next minute: deeper
+   clicking now                  -0.3 m (  -2.5 to   +2.0)  z -0.23  p 0.821  10 m either way excluded
+   began to click, 1 min         -2.4 m (  -9.7 to   +5.0)  z -0.64  p 0.532  10 m either way excluded
+   began to click, 5 min         -1.5 m (  -5.4 to   +2.3)  z -0.78  p 0.412  10 m either way excluded
+   stopped clicking, 1 min       +0.5 m (  -5.5 to   +6.4)  z +0.16  p 0.872  10 m either way excluded
+   stopped clicking, 5 min       -3.1 m (  -7.5 to   +1.2)  z -1.41  p 0.162  10 m either way excluded
+   a pause in the clicks         +0.1 m (  -2.1 to   +2.3)  z +0.09  p 0.917  10 m either way excluded
+   clicks faster than before     -3.0 m (  -6.5 to   +0.5)  z -1.70  p 0.083  10 m either way excluded
+   its own coda, 1 min           -3.6 m ( -12.1 to   +5.0)  z -0.82  p 0.439  open
+   another whale's coda, 1 min   -1.4 m (  -9.5 to   +6.7)  z -0.33  p 0.731  10 m either way excluded
+next minute: moves more
+   clicking now                  +0.1 m (  -1.6 to   +1.8)  z +0.15  p 0.885  10 m either way excluded
+   began to click, 1 min         -3.4 m (  -8.7 to   +1.8)  z -1.29  p 0.212  10 m either way excluded
+   began to click, 5 min         -0.9 m (  -3.9 to   +2.1)  z -0.56  p 0.591  10 m either way excluded
+   stopped clicking, 1 min       +3.1 m (  -1.3 to   +7.5)  z +1.37  p 0.158  10 m either way excluded
+   stopped clicking, 5 min       +1.2 m (  -1.6 to   +4.0)  z +0.85  p 0.408  10 m either way excluded
+   a pause in the clicks         -0.8 m (  -2.5 to   +0.9)  z -0.92  p 0.361  10 m either way excluded
+   clicks faster than before     +1.3 m (  -1.4 to   +3.9)  z +0.93  p 0.367  10 m either way excluded
+   its own coda, 1 min           -3.8 m ( -10.2 to   +2.6)  z -1.17  p 0.236  open
+   another whale's coda, 1 min   -5.6 m ( -11.0 to   -0.2)  z -2.03  p 0.045  open
+next minute: towards the caller's depth
+   clicking now                  -1.6 m (  -5.1 to   +2.0)  z -0.87  p 0.376  10 m either way excluded
+   began to click, 1 min         -0.7 m (  -7.7 to   +6.3)  z -0.20  p 0.841  10 m either way excluded
+   began to click, 5 min         -1.0 m (  -4.7 to   +2.6)  z -0.54  p 0.610  10 m either way excluded
+   stopped clicking, 1 min       +2.0 m (  -3.8 to   +7.8)  z +0.68  p 0.498  10 m either way excluded
+   stopped clicking, 5 min       +6.4 m (  +1.8 to  +10.9)  z +2.75  p 0.007  open
+   a pause in the clicks         +2.8 m (  +0.6 to   +5.0)  z +2.52  p 0.014  10 m either way excluded
+   clicks faster than before     +0.4 m (  -2.8 to   +3.7)  z +0.26  p 0.805  10 m either way excluded
+   its own coda, 1 min           -9.6 m ( -26.4 to   +7.2)  z -1.12  p 0.265  open
+   another whale's coda, 1 min   +0.2 m ( -27.5 to  +27.9)  z +0.02  p 0.987  open
+largest of 45: began to click, 5 min / leaves the surface, |z| 3.68, needed 3.45, p of the whole map 0.0310 -> something is heard
+
+=== after the recount by @YevgeniyMovsesov of 1 January 2027 ===
+
+$ next-move/events.py S06   (departures and turns counted once per whale and time)
+as merged: leave different events 61 {'sw14_119a': 8, 'sw14_119b': 7, 'sw15_061b': 5, 'sw15_061c': 5, 'sw15_078a': 3, 'sw15_078b': 1, 'sw15_078c': 1, 'sw15_090a': 5, 'sw15_090b': 5, 'sw15_091a': 8, 'sw15_091b': 6, 'sw16_133a': 6, 'sw16_133b': 1}
+as merged: turn different events 76 {'sw14_119a': 9, 'sw14_119b': 8, 'sw15_061b': 6, 'sw15_061c': 6, 'sw15_078a': 3, 'sw15_078b': 2, 'sw15_078c': 2, 'sw15_090a': 7, 'sw15_090b': 7, 'sw15_091a': 9, 'sw15_091b': 7, 'sw16_133a': 7, 'sw16_133b': 3}
+sixteen cut and mended: leave different events 54 {'sw14_119a': 7, 'sw14_119b': 6, 'sw15_061b': 4, 'sw15_061c': 5, 'sw15_078a': 3, 'sw15_078b': 1, 'sw15_078c': 1, 'sw15_090a': 5, 'sw15_090b': 4, 'sw15_091a': 7, 'sw15_091b': 5, 'sw16_133a': 5, 'sw16_133b': 1}
+sixteen cut and mended: turn different events 68 {'sw14_119a': 8, 'sw14_119b': 7, 'sw15_061b': 5, 'sw15_061c': 6, 'sw15_078a': 3, 'sw15_078b': 2, 'sw15_078c': 2, 'sw15_090a': 6, 'sw15_090b': 6, 'sw15_091a': 8, 'sw15_091b': 6, 'sw16_133a': 6, 'sw16_133b': 3}
+twenty-five cut and mended: leave different events 53 {'sw14_119a': 7, 'sw14_119b': 6, 'sw15_061b': 4, 'sw15_061c': 5, 'sw15_078a': 3, 'sw15_078b': 1, 'sw15_078c': 1, 'sw15_090a': 5, 'sw15_090b': 4, 'sw15_091a': 7, 'sw15_091b': 5, 'sw16_133a': 4, 'sw16_133b': 1}
+twenty-five cut and mended: turn different events 67 {'sw14_119a': 8, 'sw14_119b': 7, 'sw15_061b': 5, 'sw15_061c': 6, 'sw15_078a': 3, 'sw15_078b': 2, 'sw15_078c': 2, 'sw15_090a': 6, 'sw15_090b': 6, 'sw15_091a': 8, 'sw15_091b': 6, 'sw16_133a': 5, 'sw16_133b': 3}
+
+$ tag-off-recheck/direction.py S06 retag.csv 9999   (as it is)
+61 departures, gain +0.2115 bits per event, 9999 draws each (limit .025)
+   most departures expected in one rest, sw15_091a from 7065 s: 17.1 expected without codas, 1 came
+   the rest after the gap, sw15_091a from 7065 s: 17.1 expected without codas, 1 came
+   codas slid later       by chance -0.0083, p 0.0036 (0.0024 to 0.0048)
+   codas slid earlier     by chance +0.0196, p 0.0538 (0.0494 to 0.0582)
+   codas slid either way  by chance +0.0030, p 0.0233 (0.0203 to 0.0263)
+
+$ tag-off-recheck/direction.py S06 retag.csv 9999   (sixteen cut and mended)
+54 departures, gain +0.2265 bits per event, 9999 draws each (limit .025)
+   most departures expected in one rest, sw15_091a from 7065 s: 16.9 expected without codas, 1 came
+   the rest after the gap, sw15_091a from 7065 s: 16.9 expected without codas, 1 came
+   codas slid later       by chance -0.0085, p 0.0045 (0.0032 to 0.0058)
+   codas slid earlier     by chance +0.0157, p 0.0547 (0.0502 to 0.0592)
+   codas slid either way  by chance +0.0021, p 0.0273 (0.0241 to 0.0305)
+
+$ tag-off-recheck/direction.py S06 retag.csv 9999   (NINE=1: twenty-five cut and mended)
+53 departures, gain +0.2277 bits per event, 9999 draws each (limit .025)
+   most departures expected in one rest, sw15_091a from 7065 s: 16.8 expected without codas, 1 came
+   the rest after the gap, sw15_091a from 7065 s: 16.8 expected without codas, 1 came
+   codas slid later       by chance -0.0087, p 0.0045 (0.0032 to 0.0058)
+   codas slid earlier     by chance +0.0151, p 0.0554 (0.0509 to 0.0599)
+   codas slid either way  by chance +0.0018, p 0.0284 (0.0251 to 0.0317)
+
+$ tag-off-recheck/direction.py S06 retag.csv 9999 gap   (as it is)
+61 departures, gain +0.1895 bits per event, 9999 draws each (limit .025)
+   most departures expected in one rest, sw15_061b from 14050 s: 3.8 expected without codas, 0 came
+   the rest after the gap, sw15_091a from 7065 s: 1.0 expected without codas, 1 came
+   codas slid later       by chance -0.0067, p 0.0001 (0.0000 to 0.0003)
+   codas slid earlier     by chance +0.0249, p 0.0001 (0.0000 to 0.0003)
+   codas slid either way  by chance +0.0016, p 0.0001 (0.0000 to 0.0003)
+
+$ tag-off-recheck/direction.py S06 retag.csv 9999 gap   (NINE=1: twenty-five cut and mended)
+53 departures, gain +0.2162 bits per event, 9999 draws each (limit .025)
+   most departures expected in one rest, sw15_061b from 14050 s: 3.7 expected without codas, 0 came
+   the rest after the gap, sw15_091a from 7065 s: 1.0 expected without codas, 1 came
+   codas slid later       by chance -0.0067, p 0.0001 (0.0000 to 0.0003)
+   codas slid earlier     by chance +0.0241, p 0.0001 (0.0000 to 0.0003)
+   codas slid either way  by chance +0.0020, p 0.0001 (0.0000 to 0.0003)
+
+$ tag-off-recheck/more_draws.py S06 retag.csv SEED   (NINE=1, cut and mended, 9,999 draws, ten more seeds; 'events' counts one companion of sw15_078a)
+seed 8: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas +0.0001, p 0.0246 (limit .025)
+seed 9: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas +0.0002, p 0.0248 (limit .025)
+seed 10: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas +0.0016, p 0.0265 (limit .025)
+seed 12: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas -0.0014, p 0.0257 (limit .025)
+seed 13: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas +0.0005, p 0.0255 (limit .025)
+seed 18: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas +0.0004, p 0.0249 (limit .025)
+seed 19: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas +0.0010, p 0.0272 (limit .025)
+seed 20: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas -0.0003, p 0.0279 (limit .025)
+seed 22: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas +0.0003, p 0.0234 (limit .025)
+seed 23: leaving, 52 events: a coda in the last minute adds +0.2277 bits per event, on slid codas -0.0002, p 0.0257 (limit .025)
+all eighteen seeds (seven above, ten here, direction.py either way): p .0258 (95% .0251 to .0266)

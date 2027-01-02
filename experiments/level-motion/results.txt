@@ -1,0 +1,60 @@
+01_data/ground_truth_acoustic/20230504_081356_validated_clicks.csv 835
+01_data/ground_truth_acoustic/20230504_085452_validated_clicks.csv 458
+01_data/ground_truth_optical/localization_optical_dataset.csv 1672
+MAE energy zero full half base reverse own paceA paceB shift
+3 Ali marks 102 lost {'pastB': 4, 'positionA': 18, 'positionB': 12, 'pastA': 9, 'paceA': 3, 'energyA': 24, 'energyB': 9, 'energyAB': 6} scored 17
+other issued 7 scored 7 mean prior 9.677091
+rise issued 10 scored 10 mean prior 6.103431
+Ali MAE 3.492575 6.170573 4.382269 3.224770 3.416856 3.341138 3.287776 3.657562 4.128243 3.421877
+3 Daren marks 95 lost {'pastB': 8, 'positionB': 40, 'paceB': 1, 'energyB': 16, 'energyA': 6, 'missing': 6, 'pastA': 1, 'energyAB': 2, 'positionA': 6} scored 9
+other issued 8 scored 4 mean prior 7.179812
+rise issued 7 scored 5 mean prior 7.936639
+Daren MAE 2.815134 4.368761 3.671763 2.648800 2.849202 2.883270 2.915251 3.364426 2.610506 2.857137
+3 all 26 3.258076 5.546869 4.136325 3.025396 3.220360 3.182645 3.158825 3.556092 3.602873 3.226390
+right slope 0.075431 knots 2 minimum error and weight 3.220360 0.000000
+nearest absolute residual 0.205020
+A endpoints 20 max uses 3
+slope omissions 0.022193 0.103126
+3 spaced 8 4.290441 6.537967 3.632637 4.230120 4.354760 4.419080 4.317849 4.737880 4.660208 4.294440
+right slope -0.128639 knots 2 minimum error and weight 4.226121 1.000000
+nearest absolute residual 0.526335
+A endpoints 8 max uses 1
+slope omissions -0.188305 -0.058880
+B j A-rank target-rank change base predicted actual gain Ali 94 69 99 -0.153680 3.617486 3.339519 5.299528 -0.277967
+B j A-rank target-rank change base predicted actual gain Daren 23 31 27 0.197522 3.123447 3.431922 9.320472 0.308475
+8 Ali marks 82 lost {'positionB': 18, 'pastB': 5, 'paceB': 2, 'positionA': 37, 'pastA': 8, 'energyA': 9} scored 3
+rise issued 3 scored 3 mean prior 6.428713
+Ali MAE 2.535232 6.039890 2.087806 2.825533 2.987137 3.439042 3.152706 2.771883 3.999240 2.535232
+8 Daren marks 53 lost {'pastB': 7, 'positionA': 27, 'positionB': 15, 'energyB': 3, 'missing': 1} scored 0
+rise issued 1 scored 0 mean prior 5.135882
+Daren MAE - - - - - - - - - -
+8 all 3 2.535232 6.039890 2.087806 2.825533 2.987137 3.439042 3.152706 2.771883 3.999240 2.535232
+right slope -0.903810 knots 3 minimum error and weight 2.237804 1.000000
+A endpoints 1 max uses 3
+8 spaced 1 4.706536 7.671147 2.496861 5.084004 5.088805 5.471074 5.074481 4.906720 5.743289 -
+right slope -0.764538 knots 2 minimum error and weight 4.324266 1.000000
+nearest absolute residual 4.324266
+A endpoints 1 max uses 1
+B j A-rank target-rank change base predicted actual gain Ali 31 49 36 0.296064 2.582343 2.964612 7.671147 0.382269
+B j A-rank target-rank change base predicted actual gain Ali 33 49 37 0.296064 3.790442 4.351548 4.680940 0.561106
+4 Ali marks 74 lost {'pastB': 7, 'positionB': 44, 'positionA': 8, 'pastA': 3, 'energyAB': 4, 'energyB': 6, 'missing': 1} scored 1
+rise issued 2 scored 1 mean prior 4.271431
+Ali MAE 0.870001 4.096059 2.974557 0.560751 0.891135 0.912268 0.901781 0.711328 1.244412 -
+4 Daren marks 142 lost {'pastB': 4, 'positionB': 37, 'paceB': 1, 'energyAB': 8, 'energyA': 8, 'positionA': 75, 'pastA': 9} scored 0
+Daren MAE - - - - - - - - - -
+4 all 1 0.870001 4.096059 2.974557 0.560751 0.891135 0.912268 0.901781 0.711328 1.244412 -
+4 spaced 1 0.870001 4.096059 2.974557 0.560751 0.891135 0.912268 0.901781 0.711328 1.244412 -
+9 Ali marks 49 lost {'positionB': 29, 'pastB': 3, 'positionA': 4, 'pastA': 2, 'paceA': 2, 'missing': 1, 'energyB': 2, 'energyAB': 4, 'energyA': 1} scored 1
+other issued 1 scored 0 mean prior 2.037677
+rise issued 1 scored 1 mean prior 1.801557
+Ali MAE 0.887946 2.245707 0.444150 1.344928 1.070448 1.252950 1.240587 1.605335 1.053193 -
+9 Daren marks 79 lost {'positionB': 22, 'pastB': 3, 'paceB': 3, 'missing': 1, 'energyAB': 10, 'positionA': 33, 'pastA': 1, 'energyB': 2, 'energyA': 1} scored 3
+other issued 4 scored 3 mean prior 3.296607
+Daren MAE 3.121895 4.443557 1.880777 2.827621 2.957840 2.793785 3.080917 2.862390 3.323416 3.142439
+9 all 4 2.563408 3.894095 1.521620 2.456948 2.485992 2.408576 2.620835 2.548127 2.755861 -
+9 spaced 2 1.034783 2.619734 0.723895 1.169994 1.111896 1.189009 1.054070 1.256285 1.522076 -
+equal scenes 2.896654 5.793379 3.112066 2.925465 3.103749 3.310844 3.155765 3.163988 3.801056 2.880811
+i empty after omission 8 Ali 49
+i distinct 21 max uses 3 gain range 0.200171 0.220404 minimum at 3 Daren 31
+h distinct 24 max uses 2 gain range 0.179794 0.261696 minimum at 8 Ali 37
+primary inconclusive

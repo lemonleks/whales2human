@@ -1,0 +1,34 @@
+sha256 DominicaCodas.csv OK
+sha256 pacific_coda_data.csv OK
+DominicaCodas rows 8719; dropped {'n<3 or n>10': 15, 'gap pattern': 5, 'NOISE': 580, 'duplicate': 2}; kept 8117
+S02 rows 24237 (cap 10); dropped {'n<3 or n>cap': 808, 'gap pattern': 0}; kept 23429
+dev codas 1700 dates 43; H1 2888 dates 40; H2 23429 dates 256; H3 3529 dates 18
+dev opportunities 5574, ends 1682
+weights R2 [-1.8583, 0.5874, 1.7895, 0.3876, 0.3492, 0.2763, 0.2763, -1.0228, 0.6479, 1.8267, -4.1428, 3.3728]
+weights T  [-2.3108, 0.2259, -0.1021, 0.0291, -0.0743, -0.1518, -0.1064, -1.0701, -0.4077, 1.8271, -0.6091, 0.1374, 3.4945]
+
+PRIMARY (K=50, ridge 1, date clusters, 9,999 bootstraps, seed 20261226)
+H1 Dominica 2010-2012 [date]: codas 2888 opps 9736 ends 2844 clusters 40 | R2 1.62164 T 1.23187 Tonly 1.24980 C 1.58945 | gain +0.38978 (+24.04% of R2) | 95% +0.22817 to +0.57195
+   coda-weighted gain +0.36836; leave-one-cluster-out +0.34382 to +0.41990; clusters won/lost/tied 34/6/0
+H2 Pacific n<=10 [date]: codas 23429 opps 78530 ends 22965 clusters 256 | R2 4.22833 T 4.27811 Tonly 3.97176 C 4.24473 | gain -0.04978 (-1.18% of R2) | 95% -0.18018 to +0.08892
+   coda-weighted gain -0.15763; leave-one-cluster-out -0.08215 to -0.03684; clusters won/lost/tied 123/133/0
+VERDICT: INCONCLUSIVE
+
+SENSITIVITIES (not deciding)
+H1 Dominica 2010-2012 [unit]: codas 2888 opps 9736 ends 2844 clusters 10 | R2 1.48615 T 1.19331 Tonly 1.21044 C 1.46550 | gain +0.29284 (+19.70% of R2) | 95% +0.13389 to +0.45235
+   coda-weighted gain +0.36836; leave-one-cluster-out +0.23922 to +0.34750; clusters won/lost/tied 9/1/0
+H2 Pacific n<=10 [year]: codas 23429 opps 78530 ends 22965 clusters 26 | R2 4.38015 T 4.60659 Tonly 4.18354 C 4.36841 | gain -0.22644 (-5.17% of R2) | 95% -0.54634 to +0.08020
+   coda-weighted gain -0.15763; leave-one-cluster-out -0.29384 to -0.14828; clusters won/lost/tied 11/15/0
+H3 Dominica 2014-2016 [date]: codas 3529 opps 10980 ends 3504 clusters 18 | R2 1.16117 T 0.88069 Tonly 0.84722 C 1.12537 | gain +0.28048 (+24.15% of R2) | 95% +0.20689 to +0.35329
+   coda-weighted gain +0.25719; leave-one-cluster-out +0.26444 to +0.29657; clusters won/lost/tied 18/0/0
+S02 rows 24237 (cap 0); dropped {'n<3 or n>cap': 136, 'gap pattern': 0}; kept 24101
+H2 Pacific no cap [date]: codas 24101 opps 83234 ends 22965 clusters 257 | R2 4.39865 T 4.35525 Tonly 4.03126 C 4.40845 | gain +0.04341 (+0.99% of R2) | 95% -0.09781 to +0.20718
+   coda-weighted gain -0.09763; leave-one-cluster-out -0.00346 to +0.05666; clusters won/lost/tied 126/131/0
+H1 K=20 ridge=1.0 [date]: codas 2888 opps 9736 ends 2844 clusters 40 | R2 1.62164 T 1.12426 Tonly 1.17487 C 1.58945 | gain +0.49739 (+30.67% of R2) | 95% +0.34144 to +0.67581
+H2 K=20 ridge=1.0 [date]: codas 23429 opps 78530 ends 22965 clusters 256 | R2 4.22833 T 4.52826 Tonly 4.27736 C 4.24473 | gain -0.29993 (-7.09% of R2) | 95% -0.42663 to -0.17064
+H1 K=100 ridge=1.0 [date]: codas 2888 opps 9736 ends 2844 clusters 40 | R2 1.62164 T 1.31447 Tonly 1.36118 C 1.58945 | gain +0.30717 (+18.94% of R2) | 95% +0.17354 to +0.46515
+H2 K=100 ridge=1.0 [date]: codas 23429 opps 78530 ends 22965 clusters 256 | R2 4.22833 T 4.12358 Tonly 3.96206 C 4.24473 | gain +0.10475 (+2.48% of R2) | 95% -0.02479 to +0.24334
+H1 K=50 ridge=0.1 [date]: codas 2888 opps 9736 ends 2844 clusters 40 | R2 1.61537 T 1.23138 Tonly 1.25503 C 1.59294 | gain +0.38398 (+23.77% of R2) | 95% +0.21276 to +0.57280
+H2 K=50 ridge=0.1 [date]: codas 23429 opps 78530 ends 22965 clusters 256 | R2 4.42782 T 4.42188 Tonly 4.00956 C 4.61684 | gain +0.00594 (+0.13% of R2) | 95% -0.14353 to +0.16932
+H1 K=50 ridge=10.0 [date]: codas 2888 opps 9736 ends 2844 clusters 40 | R2 1.67973 T 1.24453 Tonly 1.22264 C 1.67758 | gain +0.43520 (+25.91% of R2) | 95% +0.28890 to +0.61246
+H2 K=50 ridge=10.0 [date]: codas 23429 opps 78530 ends 22965 clusters 256 | R2 3.87137 T 3.97387 Tonly 3.71454 C 3.86757 | gain -0.10250 (-2.65% of R2) | 95% -0.18954 to -0.01323

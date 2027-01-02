@@ -1,0 +1,116 @@
+S06 version files bytes WAV dates 1 57 6334632120 30 ['20180413']
+S06 version files bytes WAV dates 2 57 6334632120 30 ['20180413']
+S06 movement files days rates 27 14 [(10.0, 25), (12.5, 2)]
+same day nominal pair S01 S19A
+sw14_106a sw14_106b 0 0
+sw14_114a sw14_114b 0 0
+sw14_119a sw14_119b 94 94
+sw15_061a sw15_061b 0 0
+sw15_061a sw15_061c 0 0
+sw15_061b sw15_061c 0 0
+sw15_078a sw15_078b 5 5
+sw15_078a sw15_078c 21 21
+sw15_078b sw15_078c 6 5
+sw15_090a sw15_090b 256 256
+sw15_090a sw15_090c 0 0
+sw15_090b sw15_090c 0 0
+sw15_091a sw15_091b 70 70
+sw15_100a sw15_100b 0 0
+sw16_115a sw16_115b 0 0
+sw16_133a sw16_133b 10 10
+pairs days with_links linked_days 16 10 7 5
+length short tiny target reverse rotate 218 59 5 146 3 6
+joint flags (target, reverse, rotate) [('000', 8), ('100', 140), ('101', 3), ('111', 3)]
+kept fast slow 140 45 95
+061c unique detection times 24058
+061c five-hit centre minus10 plus10 inserted 0 0 0 140
+B_is_recipient and C_is_recipient refer to scenarios only
+all n 140 coverage_C eligible_C coverage_B eligible_B
+zero 84 57 84 7
+any 84 69 84 7
+every 84 42 84 7
+fast n 45 coverage_C eligible_C coverage_B eligible_B
+zero 20 5 20 2
+any 20 5 20 2
+every 20 3 20 2
+slow n 95 coverage_C eligible_C coverage_B eligible_B
+zero 64 52 64 5
+any 64 64 64 5
+every 64 39 64 5
+clip S19A_line fast eligible_C_zero eligible_B_zero (any eligible shift)
+1300 109 0 1 1
+1301 111 0 1 0
+1302 113 0 1 1
+1303 114 0 1 1
+1304 116 0 1 1
+1305 119 1 1 1
+1306 121 1 1 1
+1307 123 1 1 0
+1308 124 1 1 0
+1309 127 0 1 0
+1310 128 0 1 0
+1311 130 0 1 0
+1312 131 0 1 0
+1313 132 0 1 0
+1314 133 0 1 1
+1326 110 0 1 0
+1335 129 1 1 0
+1359 173 0 0 0
+1360 174 0 1 0
+1361 176 0 0 0
+1362 177 0 1 0
+1363 179 0 1 0
+1364 180 0 1 0
+1366 184 0 0 0
+1367 185 0 1 0
+1368 187 0 1 0
+1369 188 0 1 0
+1370 157 0 1 0
+1371 158 0 1 0
+1372 159 0 0 0
+1373 161 0 0 0
+1374 162 0 0 0
+1375 163 0 0 0
+1377 165 0 1 0
+1378 167 0 1 0
+1380 171 0 1 0
+1381 175 0 1 0
+1382 178 0 1 0
+1383 160 0 0 0
+1385 168 0 1 0
+1386 170 0 1 0
+1387 172 0 0 0
+1388 181 0 1 0
+1389 183 0 0 0
+1391 186 0 0 0
+1392 190 0 1 0
+1393 192 0 1 0
+1394 194 0 1 0
+1395 196 0 1 0
+1396 205 0 1 0
+1397 206 0 1 0
+1398 207 0 1 0
+1399 209 0 1 0
+1400 211 0 1 0
+1401 214 0 1 0
+1402 216 0 1 0
+1403 218 0 1 0
+1408 197 0 1 0
+1411 200 0 1 0
+1412 201 0 1 0
+1413 202 0 1 0
+1414 203 0 0 0
+1415 204 0 1 0
+1416 208 0 1 0
+1417 210 0 1 0
+1418 212 0 1 0
+1419 213 0 1 0
+1420 215 0 1 0
+1421 217 0 1 0
+post hoc: subset recipient n fast spaced_count spaced_fast ordered_clips
+all 061c 57 5 3 0 [1300, 1370, 1418]
+all 061b 7 2 1 0 [1300]
+role 061c 34 4 2 0 [1300, 1360]
+role 061b 0 0 0 0 []
+role_clean 061c 33 4 2 0 [1300, 1360]
+role_clean 061b 0 0 0 0 []

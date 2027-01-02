@@ -1,0 +1,15 @@
+sideways speed, m/s, 1565 forecasts. Found at most 3.9%
+  20% of the measured gap adds 9.0% (published 9.0). Of the true gap it adds as little as was found if one minute is wrong by 0.612 at 2 km, growing with the range, when 47% of the companion's mean square is real
+  10% of the measured gap adds 4.9% (published 4.9). Of the true gap it adds as little as was found if one minute is wrong by 0.412 at 2 km, growing with the range, when 76% of the companion's mean square is real
+  the error of one minute is 0.718 at most (1795 pairs of neighbouring minutes)
+speed up or down, m/s, 1468 forecasts. Found at most 0.1%
+  20% of the measured gap adds 5.1% (published 5.1). Of the true gap it adds as little as was found if one minute is wrong by 0.56, when 48% of the companion's mean square is real
+  10% of the measured gap adds 0.9% (published 0.9). Of the true gap it adds as little as was found if one minute is wrong by 0.412, when 72% of the companion's mean square is real
+  the error of one minute is 0.421 at most (1711 pairs of neighbouring minutes)
+depth, m, 1449 forecasts. Found at most 2.4%
+  20% of the measured gap adds 8.8% (published 8.8). Of the true gap it adds as little as was found if one minute is wrong by 167, when 59% of the companion's mean square is real
+  10% of the measured gap adds 3.5% (published 3.5). Of the true gap it adds as little as was found if one minute is wrong by 117, when 80% of the companion's mean square is real
+  the error of one minute is 27.6 at most (1711 pairs of neighbouring minutes)
+click pace, log, 25777 forecasts. Found at most 0.7%
+  20% of the measured gap adds 10.5% (published 10.5). Of the true gap it adds as little as was found if one minute is wrong by 0.24, when 11% of the companion's mean square is real
+  10% of the measured gap adds 4.6% (published 4.6). Of the true gap it adds as little as was found if one minute is wrong by 0.252, when 3% of the companion's mean square is real

@@ -1,0 +1,9 @@
+all eight whales: known lines 5561, none 1675, mended 1640, -0.6 (-1.6 to +0.2) points; lost 96 = 5.7 (3.0 to 9.4) of 100
+without AE22023-705_20230921T212128Z: known lines 4670, none 1429, mended 1391, -0.8 (-2.0 to +0.1) points; lost 87 = 6.1 (3.1 to 10.2) of 100
+without BLE2018-384_20190416T040618Z: known lines 4553, none 1382, mended 1343, -0.9 (-1.9 to +0.0) points; lost 84 = 6.1 (3.1 to 10.1) of 100
+without BLE2019-705_20200504T063958Z: known lines 4938, none 1531, mended 1502, -0.6 (-1.6 to +0.2) points; lost 84 = 5.5 (2.8 to 9.2) of 100
+without HAT2018-501_20190729T230105Z: known lines 4830, none 1612, mended 1589, -0.5 (-1.5 to +0.4) points; lost 82 = 5.1 (2.5 to 8.5) of 100
+without HAT2019-378_20200127T230103Z: known lines 4962, none 1313, mended 1303, -0.2 (-1.0 to +0.5) points; lost 69 = 5.3 (2.8 to 8.4) of 100
+without VAC2018-510_20190210T220139Z: known lines 4967, none 1529, mended 1508, -0.4 (-1.3 to +0.3) points; lost 81 = 5.3 (2.9 to 8.3) of 100
+without VAC2019-510_20200304T110101Z: known lines 5001, none 1546, mended 1512, -0.7 (-1.7 to +0.2) points; lost 92 = 6.0 (3.1 to 9.8) of 100
+without WIL2018-504_20181225T231454Z: known lines 5006, none 1383, mended 1332, -1.0 (-2.0 to -0.2) points; lost 93 = 6.7 (3.5 to 11.0) of 100

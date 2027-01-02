@@ -1,0 +1,5 @@
+5 ms eligible 6910 components 3411 scenes 178 query lines 2983
+100 ms eligible 6910 components 3233 scenes 173 query lines 2886
+500 ms eligible 6910 components 2788 scenes 173 query lines 2551
+query and deletion combinations 28860 summaries 11
+primary penalty and deletion limits 0.063614323 0.052754200 0.073034908 PASS

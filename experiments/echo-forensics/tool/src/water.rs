@@ -12,7 +12,7 @@ impl Water {
         let mut v = vec![];
         for l in s.lines().filter(|l| !l.trim().is_empty() && !l.starts_with('#')) {
             let w: Vec<f64> = l.split_whitespace().map(|x| x.parse().map_err(|_| format!("bad profile row: {l}"))).collect::<Result<_, _>>()?;
-            if w.len() < 2 || !(1350.0..1700.0).contains(&w[1]) { return Err(format!("bad profile row: {l}")); }
+            if w.len() < 2 || !w[0].is_finite() || w[0]<0. || !(1350.0..1700.0).contains(&w[1]) { return Err(format!("bad profile row: {l}")); }
             v.push((w[0], w[1]));
         }
         if v.is_empty() || v.windows(2).any(|w| w[1].0 <= w[0].0) { return Err("profile depths must rise".into()); }

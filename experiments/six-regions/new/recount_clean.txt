@@ -1,0 +1,5 @@
+all: at a line 12207, old 31.3, new 37.4, +6.0 (+3.1 to +9.6), less 40 ms later +5.2 (+2.7 to +9.5); at no line 56593, old 0.8, new 1.0, +0.3 (+0.1 to +0.5)
+American Samoa: at a line 6322, old 13.7, new 21.6, +8.0 (+5.1 to +16.6), less 40 ms later +6.3 (+3.2 to +16.1); at no line 26836, old 1.1, new 1.5, +0.4 (+0.0 to +0.7)
+Blake Plateau: at a line 1768, old 45.2, new 53.7, +8.4 (+1.3 to +16.7), less 40 ms later +7.4 (-1.9 to +16.6); at no line 8999, old 0.5, new 0.6, +0.1 (-0.2 to +0.5)
+Onslow Bay: at a line 1131, old 48.6, new 50.5, +1.9 (-4.4 to +12.7), less 40 ms later +5.6 (+2.0 to +12.7); at no line 9069, old 0.3, new 0.3, +0.0 (-0.2 to +0.1)
+Point Sur: at a line 2986, old 54.0, new 56.0, +2.0 (-3.4 to +10.9), less 40 ms later +2.8 (-1.6 to +11.4); at no line 11689, old 0.5, new 1.0, +0.5 (-0.0 to +1.1)

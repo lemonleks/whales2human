@@ -1,0 +1,21 @@
+raw right derivative by date, positive means higher error
+078 13.597848
+090 2.329783
+091 0.985804
+1350 078c True forecast 146.8065 observed 82.8451
+1474 078a True forecast 90.7072 observed 100.2154
+whole right derivative by date, positive means higher error
+078 13.597848
+090 -1.953120
+091 0.660760
+1350 078c True forecast 146.8065 observed 82.8451
+1474 078a True forecast 90.7072 observed 100.2154
+omit-gap090a 67 32 best common gain zero
+090-omit-gap090a 36 16 best common gain zero
+cut right derivative by date, positive means higher error
+078 13.597848
+090 -1.953120
+091 0.660760
+1350 078c True forecast 146.8065 observed 82.8451
+1474 078a True forecast 90.7072 observed 100.2154
+verified 27 panels

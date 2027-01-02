@@ -1,0 +1,230 @@
+{
+  "omission_policy": "Small slices omitted. Never combine with overlapping releases.",
+  "purpose": "synthetic",
+  "schema": "w2h-groups-1.0",
+  "status": "LOCAL_DRAFT_REVIEW_REQUIRED",
+  "studies": [
+    {
+      "condition": "buoy",
+      "independent_groups": 16,
+      "kind": "P4",
+      "metrics": {
+        "clock_mode": "utc",
+        "empty": 16,
+        "fraction_inside": 0.92,
+        "fraction_multiple": 0.13333333,
+        "fraction_single": 0.84,
+        "histograms": {
+          "clock_ms": {
+            "counts": [
+              0,
+              80,
+              328,
+              96,
+              48,
+              32,
+              16
+            ],
+            "cutpoints": [
+              0.001,
+              0.1,
+              1,
+              3,
+              7,
+              10
+            ],
+            "n": 600
+          },
+          "direction_deg": {
+            "counts": [
+              48,
+              248,
+              112,
+              80,
+              16,
+              0
+            ],
+            "cutpoints": [
+              1,
+              5,
+              10,
+              20,
+              45
+            ],
+            "n": 504
+          },
+          "position_m": {
+            "counts": [
+              128,
+              216,
+              80,
+              48,
+              32,
+              0
+            ],
+            "cutpoints": [
+              0.5,
+              2,
+              5,
+              10,
+              50
+            ],
+            "n": 504
+          }
+        },
+        "inside": 552,
+        "multiple": 80,
+        "order": {
+          "abstain": 144,
+          "correct": 440,
+          "coverage": 0.76,
+          "risk": 0.03508772,
+          "wrong": 16
+        },
+        "single": 504,
+        "trials": 600
+      },
+      "versions": {
+        "clock": "v0004",
+        "geometry": "v0003",
+        "localizer": "v0005",
+        "protocol": "v0001",
+        "reference": "v0002"
+      }
+    },
+    {
+      "condition": "overlap",
+      "independent_groups": 16,
+      "kind": "P3",
+      "metrics": {
+        "absent": {
+          "coverage_A": 0.936,
+          "coverage_B": 0.952,
+          "coverage_both": 0.92,
+          "jointly_decided": 920,
+          "jointly_wrong": 32,
+          "matrix": [
+            [
+              32,
+              96,
+              0
+            ],
+            [
+              64,
+              728,
+              16
+            ],
+            [
+              0,
+              32,
+              32
+            ]
+          ],
+          "risk_A_given_B_wrong_and_both_decided": 0.33333333,
+          "risk_A_given_decided": 0.13913043,
+          "risk_B_given_A_wrong_and_both_decided": 0.25,
+          "risk_B_given_decided": 0.10434783,
+          "risk_both_given_decided": 0.03478261,
+          "windows": 1000
+        },
+        "axis_order": [
+          "yes",
+          "no",
+          "defer"
+        ],
+        "columns": "B",
+        "present": {
+          "coverage_A": 0.936,
+          "coverage_B": 0.952,
+          "coverage_both": 0.92,
+          "jointly_decided": 920,
+          "jointly_wrong": 160,
+          "matrix": [
+            [
+              600,
+              64,
+              0
+            ],
+            [
+              96,
+              160,
+              16
+            ],
+            [
+              0,
+              32,
+              32
+            ]
+          ],
+          "risk_A_given_B_wrong_and_both_decided": 0.71428571,
+          "risk_A_given_decided": 0.27826087,
+          "risk_B_given_A_wrong_and_both_decided": 0.625,
+          "risk_B_given_decided": 0.24347826,
+          "risk_both_given_decided": 0.17391304,
+          "windows": 1000
+        },
+        "rows": "A",
+        "truth": "insertion"
+      },
+      "versions": {
+        "detector_A": "v0003",
+        "detector_B": "v0004",
+        "protocol": "v0001",
+        "reference": "v0002"
+      }
+    },
+    {
+      "condition": "primary",
+      "independent_groups": 16,
+      "kind": "P5",
+      "metrics": {
+        "bootstrap_repetitions": 5000,
+        "brier": {
+          "M0_minus_M1_all": {
+            "base": 0.2375,
+            "descriptive_interval_95": [
+              0.02025,
+              0.02475
+            ],
+            "extended": 0.215,
+            "gain": 0.0225
+          },
+          "M1_minus_M2_sound": {
+            "base": 0.22,
+            "descriptive_interval_95": [
+              0.0205,
+              0.0295
+            ],
+            "extended": 0.195,
+            "gain": 0.025
+          }
+        },
+        "counts": {
+          "assigned": 312,
+          "candidates": 360,
+          "covered": 296,
+          "dives_all": 232,
+          "dives_sound": 200,
+          "early_triples": 48,
+          "early_windows": 64,
+          "n_all": 600,
+          "n_sound": 400,
+          "quiet": 264,
+          "retained": 200,
+          "surface_lost": 16,
+          "synced": 328
+        },
+        "fraction_retained": 0.55555556,
+        "scored_groups": 16
+      },
+      "versions": {
+        "M0": "v0004",
+        "M1": "v0005",
+        "M2": "v0006",
+        "attribution": "v0003",
+        "clock": "v0002",
+        "protocol": "v0001"
+      }
+    }
+  ]
+}

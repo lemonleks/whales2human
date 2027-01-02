@@ -1,0 +1,15 @@
+Budget 17 each per file, 68 each overall
+File windows both band_only broadband_only neither band broadband gain_pp
+A 14 11 1 0 2 12 11 +7.1429
+B 17 14 1 1 1 15 15 +0.0000
+C 9 9 0 0 0 9 9 +0.0000
+D 30 8 2 1 19 10 9 +3.3333
+All 70 42 4 2 22 46 44
+Unlabelled band, broadband 22 24
+Equal-file scores (%) and phase counts >= observed out of 1459200
+band 76.8207 5271 (0.003612)
+broadband 74.2017 5609 (0.003844)
+gain_pp 2.6190 107518 (0.073683)
+Omit A/B/C/D (pp) +1.1111 +3.4921 +3.4921 +2.3810
+Trim, omit linked (pp) +2.6190 +2.7857
+Prediction unresolved

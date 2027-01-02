@@ -1,0 +1,26 @@
+e u minimum_k transferred_k 17.702244478286897 25.52679638870103 21.332690142451156 25.649403041151444
+dev background B H H-only B-only 27 27 4 4
+dev weak B H H-only B-only 9 14 5 0
+H-only unchanged extra_views groups absent_views groups 5 2 1 1
+H-only replacement extra_views groups absent_views groups 0 0 0 0
+B-only unchanged extra_views groups absent_views groups 0 0 0 0
+B-only replacement extra_views groups absent_views groups 0 0 0 0
+dev strong B H H-only B-only 31 27 0 4
+H-only unchanged extra_views groups absent_views groups 0 0 0 0
+H-only replacement extra_views groups absent_views groups 0 0 0 0
+B-only unchanged extra_views groups absent_views groups 4 1 0 0
+B-only replacement extra_views groups absent_views groups 0 0 0 0
+dev weak reduction percent and limits 0.062570 0.000000 0.175263
+check background B H H-only B-only 131 102 0 29
+check weak B H H-only B-only 84 64 0 20
+H-only unchanged extra_views groups absent_views groups 0 0 0 0
+H-only replacement extra_views groups absent_views groups 0 0 0 0
+B-only unchanged extra_views groups absent_views groups 12 2 0 0
+B-only replacement extra_views groups absent_views groups 8 2 1 1
+check strong B H H-only B-only 62 52 0 10
+H-only unchanged extra_views groups absent_views groups 0 0 0 0
+H-only replacement extra_views groups absent_views groups 0 0 0 0
+B-only unchanged extra_views groups absent_views groups 0 0 0 0
+B-only replacement extra_views groups absent_views groups 10 2 0 0
+check weak reduction percent and limits -0.125660 -0.289637 -0.006264
+alarm gate True reduction gate False removal gate False

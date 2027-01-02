@@ -1,0 +1,53 @@
+short True unique matched 32/32
+high: 14 scenes, 12 pairs; controls 6/6; primary False; material 4
+raw: matched 13468/13468 retained; false/unmatched 0; rows 13468
+  R median abs angle by scene min..max 0.123848..0.140117 deg
+  N median abs angle by scene min..max 0.091321..0.092691 deg
+usable: matched 13468/13468 retained; false/unmatched 0; rows 13468
+  R median abs angle by scene min..max 0.123848..0.140117 deg
+  N median abs angle by scene min..max 0.091322..0.092691 deg
+qualified: matched 13468/13468 retained; false/unmatched 0; rows 13468
+  R median abs angle by scene min..max 0.123848..0.140117 deg
+  N median abs angle by scene min..max 0.091322..0.092691 deg
+high-195-30--1 knots 7/7: ideal 2.000000; full 0.016666; thinned 0.016666; waveform 0.225068
+high-195-30--1 minutes 3/3: ideal 2.000000; full -0.000000; thinned -0.000000; waveform 0.200000
+high-195-30-+1 knots 7/7: ideal 2.000000; full 0.016666; thinned 0.016666; waveform 0.266084
+high-195-30-+1 minutes 3/3: ideal 2.000000; full 0.000000; thinned 0.000000; waveform 0.300000
+high-195-60--1 knots 7/7: ideal 1.000000; full 1.004002; thinned 1.004002; waveform 1.060531
+high-195-60--1 minutes 3/3: ideal 1.000000; full 1.000000; thinned 1.000000; waveform 1.100000
+high-195-60-+1 knots 7/7: ideal 1.000000; full 1.003999; thinned 1.003999; waveform 0.944459
+high-195-60-+1 minutes 3/3: ideal 1.000000; full 1.000000; thinned 1.000000; waveform 0.900000
+high-210-30--1 knots 8/8: ideal 0.000000; full 0.012667; thinned 0.012667; waveform 0.324841
+high-210-30--1 minutes 4/4: ideal 0.000000; full -0.000000; thinned -0.000000; waveform 0.300000
+high-210-30-+1 knots 8/8: ideal 0.000000; full 0.012668; thinned 0.012668; waveform 0.238083
+high-210-30-+1 minutes 4/4: ideal 0.000000; full 0.000000; thinned 0.000000; waveform 0.200000
+high-210-60--1 knots 8/8: ideal 2.000000; full 0.976333; thinned 0.976333; waveform 0.979277
+high-210-60--1 minutes 4/4: ideal 0.000000; full -0.000000; thinned -0.000000; waveform 0.400000
+high-210-60-+1 knots 8/8: ideal 2.000000; full 0.976333; thinned 0.976333; waveform 1.016773
+high-210-60-+1 minutes 4/4: ideal 0.000000; full 0.000000; thinned 0.000000; waveform 0.200000
+noisy: 14 scenes, 12 pairs; controls 0/6; primary False; material 11
+raw: matched 13468/13468 retained; false/unmatched 0; rows 13468
+  R median abs angle by scene min..max 0.623527..0.663571 deg
+  N median abs angle by scene min..max 0.415938..0.439658 deg
+usable: matched 13413/13468 retained; false/unmatched 0; rows 13413
+  R median abs angle by scene min..max 0.620841..0.655284 deg
+  N median abs angle by scene min..max 0.415938..0.439658 deg
+qualified: matched 13402/13468 retained; false/unmatched 0; rows 13402
+  R median abs angle by scene min..max 0.620841..0.655284 deg
+  N median abs angle by scene min..max 0.415938..0.439658 deg
+noisy-195-30--1 knots 7/7: ideal 2.000000; full 0.016666; thinned 0.016666; waveform 0.523096
+noisy-195-30--1 minutes 3/3: ideal 2.000000; full -0.000000; thinned -0.000000; waveform 0.500000
+noisy-195-30-+1 knots 7/7: ideal 2.000000; full 0.016666; thinned 0.016666; waveform 0.481503
+noisy-195-30-+1 minutes 3/3: ideal 2.000000; full 0.000000; thinned 0.000000; waveform 0.500000
+noisy-195-60--1 knots 7/7: ideal 1.000000; full 1.004002; thinned 0.995334; waveform 0.870539
+noisy-195-60--1 minutes 3/3: ideal 1.000000; full 1.000000; thinned 1.000000; waveform 0.900000
+noisy-195-60-+1 knots 7/7: ideal 1.000000; full 1.003999; thinned 1.003999; waveform 0.848062
+noisy-195-60-+1 minutes 3/3: ideal 1.000000; full 1.000000; thinned 1.000000; waveform 0.700000
+noisy-210-30--1 knots 8/8: ideal 0.000000; full 0.012667; thinned 0.063332; waveform 0.565944
+noisy-210-30--1 minutes 4/4: ideal 0.000000; full -0.000000; thinned 0.100000; waveform 0.600000
+noisy-210-30-+1 knots 8/8: ideal 0.000000; full 0.012668; thinned 0.063334; waveform 0.590424
+noisy-210-30-+1 minutes 4/4: ideal 0.000000; full 0.000000; thinned 0.100000; waveform 0.500000
+noisy-210-60--1 knots 8/8: ideal 2.000000; full 0.976333; thinned 0.976333; waveform 0.977259
+noisy-210-60--1 minutes 4/4: ideal 0.000000; full -0.000000; thinned -0.000000; waveform 0.600000
+noisy-210-60-+1 knots 8/8: ideal 2.000000; full 0.976333; thinned 0.976333; waveform 0.921528
+noisy-210-60-+1 minutes 4/4: ideal 0.000000; full 0.000000; thinned 0.000000; waveform 0.500000

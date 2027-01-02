@@ -1,0 +1,40 @@
+14 recordings, could not be read: none; 39 mixes
+
+SHIPS
+all: 7 recordings, 7 dates, engine in 7 | known whale lines 364: found 222 old, 295 new, +20.1 points (+7.2 to +32.5), lost 8 | other lines 1415 old, 66 new, left 5 of 100 (2 to 28)
+  deep: 7 recordings, 7 dates, engine in 7 | known whale lines 364: found 222 old, 295 new, +20.1 points (+7.2 to +32.5), lost 8 | other lines 1415 old, 66 new, left 5 of 100 (2 to 28)
+  shallow: none
+  an engine was found: 7 recordings, 7 dates, engine in 7 | known whale lines 308: found 168 old, 241 new, +23.7 points (+9.5 to +35.8), lost 8 | other lines 1401 old, 52 new, left 4 of 100 (2 to 23)
+  no engine was found: 3 recordings, 3 dates, engine in 0 | known whale lines 56: found 54 old, 54 new, +0.0 points (+0.0 to +0.0), lost 0 | other lines 14 old, 14 new, left 100 of 100 (100 to 100)
+  ship within 2 km: none
+  ship farther off: none
+
+QUIET
+all: 6 recordings, 6 dates, engine in 0 | known whale lines 287: found 223 old, 223 new, +0.0 points (+0.0 to +0.0), lost 0 | other lines 26 old, 26 new, left 100 of 100 (100 to 100)
+lost of the lines found before: 0.00 of 100 (0.00 to 0.00)
+made-up hunting rows, quick: 11160 clicks, 11024 heard, 11024 left, lost 0.00 of 100; taken for an engine in 0 of 6 recordings
+made-up hunting rows, steady: 60321 clicks, 59554 heard, 59554 left, lost 0.00 of 100; taken for an engine in 0 of 6 recordings
+
+MARK 1 more known whale lines found, whole range above 0: HELD
+MARK 2 at most half of the other lines left, also at the upper end: HELD
+MARK 3 without a ship at most 1 of 100 found whale lines lost, upper end at most 3: HELD
+MARK 4 made-up hunting rows, at most 5 of 100 clicks lost, for both kinds: HELD
+
+BESIDE, no vote
+engine found in 7 of 7 ship recordings, 1001 of 1084 blocks; whole turns a second: 4.45, 4.72, 4.74, 4.75, 6.42, 8.71, 9.85
+engine found in 0 of 6 quiet recordings
+cannot tell (the new version finds under a third of the known whale lines): 0 of 7 ship recordings
+other lines that went where an engine was found: 1351, on a whole number of beats 402, by chance 75
+sounds kept where an engine was found, with a direction: 0, from within 20 degrees of the ship 0 = nan of 100 (chance 11)
+sounds gone where an engine was found, with a direction: 0, from within 20 degrees of the ship 0 = nan of 100 (chance 11)
+real whales while a ship passes:
+  VAC2018-510_20190328T190139Z: engine blocks 0 of 178; straight clicks by four microphones 178, in the list 165, left 165; old: 67 lines, 24 backed, new: 67 lines, 24 backed
+
+each ship recording: known lines asked, found old, new; other lines old, new; engine blocks; whole turns a second; nearest m
+  deep    VAC2019-510_20200222T230101Z    68  31  60   680  15   178/178    4.74       
+  deep    VAC2019-510_20200223T000101Z    46  31  39   524   7   178/178    4.72       
+  deep    AE22023-705_20230328T154128Z    45  16  33   129   2    96/96     4.75       
+  deep    WIL2018-504_20190831T011454Z    56  39  44    55  19   119/178    6.42       
+  deep    WIL2018-504_20190622T123454Z    31  25  24     3   3    97/98     4.45       
+  deep    BLE2019-705_20191215T135956Z    63  57  57    11   9   155/178    8.71       
+  deep    SAV2018-509_20190821T080141Z    55  23  38    13  11   178/178    9.85       

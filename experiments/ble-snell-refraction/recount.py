@@ -9,6 +9,7 @@ from collections import Counter, defaultdict
 from datetime import datetime, timedelta
 from itertools import combinations, pairwise
 from pathlib import Path
+from runpy import run_path
 from statistics import median
 
 import numpy as np
@@ -17,6 +18,14 @@ from scipy.interpolate import make_interp_spline
 
 ROOT = Path(__file__).resolve().parent
 WHALE = ROOT.parent / "whale-minutes"
+as_published = run_path(str(ROOT.parents[1] / "tools/as_published.py"))["as_published"]
+TABLES = {
+    f"../whale-minutes/{name}": as_published(WHALE / name, sha)
+    for name, sha in (
+        ("recorders.csv", "637fe5fc14e8ea93b43a0b6aef68ae3355b984a856d78b776a1943786c976da1"),
+        ("days.csv", "fcee32a0aad62fc88d7bd7cd75db8f8ff3fb4c261dc82912148551de8bac3b82"),
+    )
+}
 CACHE = Path(sys.argv[1])
 TRAIN = ("BLE2018-508", "SAV2018-509")
 HELD = ("BLE2017-501", "BLE2019-705", "SAV2019-679")
@@ -33,7 +42,8 @@ def validate():
     with (ROOT / "inputs.tsv").open() as f:
         for digest, _, file, source in csv.reader(f, delimiter="\t"):
             sha = hashlib.sha256()
-            with ((CACHE if source.startswith("https:") else ROOT) / file).open("rb") as data:
+            path = TABLES.get(file) or (CACHE if source.startswith("https:") else ROOT) / file
+            with path.open("rb") as data:
                 while chunk := data.read(2**20):
                     sha.update(chunk)
             if sha.hexdigest() != digest:
@@ -117,7 +127,7 @@ def rays(h, nodes, speeds, z):
 
 def click_matches(unit, rows, daymap):
     good = {r["recording"] for r in read(WHALE / "recordings" / (unit + ".csv.gz")) if float(r["fit"] or 0) >= 70}
-    other = {r["day"] for r in read(WHALE / "days.csv") if r["recorder"] == unit and r["kind"] == "other"}
+    other = {r["day"] for r in read(TABLES["../whale-minutes/days.csv"]) if r["recorder"] == unit and r["kind"] == "other"}
     accepted = {
         (row["recording"], int(row["whale"]), int(row["minute"])): float(row["bearing"])
         for row in rows
@@ -341,7 +351,7 @@ def run():
     data = {u: list(read(WHALE / "minutes" / (u + ".csv.gz"))) for u in TRAIN + HELD}
     date_map = dates(data)
     bottom = {
-        r["recorder"]: int(float(r["depth_m"])) for r in read(WHALE / "recorders.csv") if r["recorder"] in data
+        r["recorder"]: int(float(r["depth_m"])) for r in read(TABLES["../whale-minutes/recorders.csv"]) if r["recorder"] in data
     }
     obs = {u: click_matches(u, data[u], date_map) for u in data}
     options = list(range(1470, 1531, 5))

@@ -85,6 +85,18 @@ A separate agent of the same model wrote [its own program](../../experiments/gul
 
 **Credit.** The sound belongs to BOEM, Cornell University and Woods Hole Oceanographic Institution, archived by NOAA. Holger Klinck, Dimitri Ponirakis, Peter Dugan and Aaron Rice are named as its scientists.
 
+## Follow-up · Confirmation near hourly file edges
+
+In [#2024](https://github.com/DenisSergeevitch/whales2human/pull/2024), an exploratory reanalysis compared the two-judge confirmation of T-1765's already selected loud calls near hourly file edges with calls in the interior of the same hour. After excluding the first 50 seconds used to select hours, 19 of 45 edge calls and 71 of 393 interior calls were confirmed. The equal-hour difference (edge minus interior) was +0.055, with a 95% encounter-bootstrap interval of −0.062 to +0.201 across 14 paired hours. The interval spans zero, so the planned edge-deficit test is inconclusive. The labels were previously seen, the cards include only detected loud calls with clear spacing, and the hour list was selected by first-50-second activity; this cannot estimate missed-call sensitivity or establish an effect of the file boundary.
+
+**2026-12-24 · Correction after [review](https://github.com/DenisSergeevitch/whales2human/pull/2024#pullrequestreview-6488417808).** Both scripts previously merged repeated draws of an encounter under the original hour IDs, so each repeated hour contributed only once. Each draw now contributes all of its paired hours, including repeated hours when an encounter is drawn again. The corrected bounds are −0.062317 to +0.201252, replacing −0.059524 to +0.156887. The point estimate and verdict are unchanged.
+
+**Post-score influence check.** In the 28 June 2018 10:49 UTC file, both judges confirmed 14/14 edge calls and 2/8 interior calls, a difference of +0.750. Omitting that single hour leaves an equal-hour mean of +0.002 over the other 13 hours.
+
+**Next step.** Have an expert annotate new continuous hours selected without first-50-second screening, then compare detections and misses at edges and in interiors.
+
+Replay: `python -I experiments/gulf_boundary.py --cards experiments/gulf-codas-second.csv --hours experiments/gulf-codas-hours.csv`; independent recount: `python -I experiments/gulf_boundary_check.py --cards experiments/gulf-codas-second.csv --hours experiments/gulf-codas-hours.csv`.
+
 ## Follow-up: does the initial screen predict the later accepted-call rate?
 
 An exploratory reanalysis of all 40 selected files asked whether the count of candidate codas and runs in each file's first 50 seconds predicts the rate of later calls accepted by both judges. The outcome used only seconds 50–3,600; files therefore contributed the same 3,550 seconds. The four encounters with two files were combined, leaving 36 encounter units.

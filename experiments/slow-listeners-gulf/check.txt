@@ -1,0 +1,3 @@
+all                    -0.0088 [-0.034, +0.016]  387 listeners, 81 weeks
+steady row             +0.0067 [-0.034, +0.057]  136 listeners, 45 weeks
+listener with a beat   +0.0052 [-0.041, +0.052]  127 listeners, 41 weeks

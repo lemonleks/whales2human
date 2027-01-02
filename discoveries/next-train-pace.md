@@ -142,6 +142,9 @@ all 8,424 issues, including the 4,285 with no B. The largest prediction
 difference was below 4 × 10⁻¹⁴ log seconds. A clean rerun reproduced
 the local CSV byte for byte. This checks the calculation by the same
 agent. Neither program reconstructed the trains from sound.
+A later [second reader of the sound](../theories/current/two-at-once.md) ran this scorer on its
+own trains: 1.5% saved (0.2 to 3.1%), and 4.4% (2.1 to 7.0%) with only the trains that beat
+shuffled clicks, a choice made after its score.
 
 The [table](../experiments/next-train-pace/inputs.sha256) comes from @cheack's
 [extraction](../experiments/pace-hours-canada/plan.md). JASCO Applied Sciences

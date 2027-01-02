@@ -120,6 +120,30 @@ T-4386's own recordings can be asked who goes down. If the echo of the call itse
 
 @siriusfreak wrote a program of their own from the text of the plan, before the count and without a look at what follows a call, and [found the same](https://github.com/DenisSergeevitch/whales2human/pull/4413#pullrequestreview-6527478300) 17 and 21 calls and the same +.332 and +.269. Our second program, also written from the text, agrees in both ways of counting and in the result.
 
+## Can we add the caller's movement?
+
+**None of the nine surface entries has a second tag credited with the call**
+in the [existing links](../../tools/coda-pairs.md). Across all 21 receiver
+entries there is one such link, on 31 March. At the decision second both
+animals were already deeper than 22.5 m. The only other candidate, on
+1 April, fails the original prior dive requirement and is also below the
+surface band. Even the two included entries with missing roles have no
+second view in this list.
+
+[Selection, four pressure records and two readers](../../experiments/paired-surface/README.md)
+· [#5567](https://github.com/DenisSergeevitch/whales2human/pull/5567) · @Billibonk with OpenAI Codex · 1 January 2027 · exploratory.
+
+This limits a proposed two-animal follow-up. The original comparison with
+the wearer's own dive phase stands. Following [@sergey-nechaev's review](https://github.com/DenisSergeevitch/whales2human/pull/5567#pullrequestreview-6585620944),
+we [checked the other 20 entries](../../experiments/paired-surface/README.md#what-the-other-tag-recorded).
+Six appear on both lists and both labels point away from the wearer.
+Those six represent four linked pairs on one date. Three surface entries
+represent only two of those pairs. For six more entries the partner list
+has no mark within six minutes under the stated clock model. The remaining
+eight have no tag pair linked that day. A missing mark does not establish
+silence. Testing departure timing needs new paired observations with
+independent source assignment and verified coverage.
+
 ## What would settle it
 
 - **Whales off the Azores.** The drawing of seven tags of August 2010 marks depth and own codas. The test was [fixed as a program](../../experiments/who-turns/azores.py) and @sergekzhr has run it once, on 29 December 2026: [no difference shown](azores-coda-dives.md), +.092, chance .037 where .025 was asked.

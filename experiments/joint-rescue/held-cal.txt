@@ -1,0 +1,27 @@
+Ties, endpoints and skipped mark OK
+Selected paths unchanged after muting confirmation pair 80
+Direct U checks 80 direct K and J checks 160
+reference E 80 max error 0.0
+inversion 320 max error 0.0
+zero delays 80 max error 0.0
+cuts E U K J 17.702244478286897 25.52679638870103 21.332690142451156 20.41487601038272
+cal per 2000 E U K J B H R
+NF0 2 2 1 2 4 3 4
+NF1 1 2 1 2 3 2 3
+NF2 2 1 1 0 3 3 2
+NF3 2 1 1 2 3 3 4
+ND0 5 5 4 1 10 9 6
+ND1 5 5 5 3 10 10 8
+ND2 5 5 5 3 10 10 8
+ND3 4 5 5 4 9 9 8
+VF0 0 1 3 5 1 3 5
+VF1 0 1 3 4 1 3 4
+VF2 0 1 3 2 1 3 2
+VF3 0 1 4 3 1 4 3
+VD0 1 1 1 5 2 2 6
+VD1 1 1 1 5 2 2 6
+VD2 1 1 2 3 2 3 4
+VD3 3 1 2 4 4 5 7
+pooled per 32000 32 34 42 48 66 74 80
+cal strict ties excluded 1 1 1 1
+cal scores 64dd07f8d6814ce6fa9beb576e8581d2dc26cf5406e4de2b57c68e767b6d8277

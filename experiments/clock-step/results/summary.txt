@@ -1,0 +1,27 @@
+original 2 {'constant': 2}
+step 64 {'step': 53, 'insufficient': 11}
+pilot 18 {'step': 16, 'insufficient': 2}
+drift 12 {'drift': 12}
+gap 12 {'constant': 12}
+other 62 {'insufficient': 62}
+reversal 64 {'insufficient': 63, 'constant': 1}
+A15/B19 35 35 8 / 8
+A15/B19 120 1200 23 / 24
+A16/B21 35 35 5 / 8
+A16/B21 120 1200 15 / 24
+review A15/B19 step 65 -600 insufficient no_supported_model None None
+review A16/B21 step 15 -600 insufficient weak_or_distant_side None None
+review A16/B21 step 15 35 insufficient weak_or_distant_side None None
+review A16/B21 step 15 120 insufficient weak_or_distant_side None None
+review A16/B21 step 15 600 insufficient weak_or_distant_side None None
+review A16/B21 step 15 1200 insufficient weak_or_distant_side None None
+review A16/B21 step 35 -1200 insufficient weak_or_distant_side None None
+review A16/B21 step 35 -600 insufficient weak_or_distant_side None None
+review A16/B21 step 35 -120 step both_sides 0 8182
+review A16/B21 step 35 -35 insufficient weak_or_distant_side None None
+review A16/B21 step 35 35 insufficient weak_or_distant_side None None
+review A16/B21 step 35 120 step both_sides 0 8182
+review A16/B21 step 35 1200 insufficient weak_or_distant_side None None
+review A16/B21 pilot 20 50 step both_sides 0 -6586
+review A16/B21 pilot 20 250 insufficient weak_or_distant_side None None
+review A16/B21 pilot 20 1000 insufficient weak_or_distant_side None None

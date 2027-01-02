@@ -50,6 +50,10 @@ On 5 of the 7 unsettled days another clip of the same day got two sea lion votes
 
 **A mark we missed.** On held-out known clips the readers were right on 25 and 29 of 31 sea lion or seal clips and on 16 and 15 of 19 humpback clips. We had asked for 85% each and "cannot tell" counts as wrong. Two of the four numbers fall short clearly, one narrowly (81, 94, 84, 79%). So the third reading is not valid by its own rule, and "3 of 379 silent days with a humpback" is a count of votes, not a rate of missed calls. They named the wrong animal only once in each set. A classifier on spectral numbers reached 72% on days left out and does not count.
 
+## Can the references validate summer classification?
+
+In [#5402](https://github.com/DenisSergeevitch/whales2human/pull/5402), station and month alone reached 98.17% balanced accuracy on 479 reused humpback and pinniped reference clips across 78 held-out weeks. Adding the released detector score yielded a Brier gain of −0.000137 (95% week interval −0.001484 to +0.001518). The two shared station/month cells each had one pinniped week, and CI02 had no May–August humpback reference weeks. The reference assignments reflect which days or stretches supplied each clip. Summer discrimination and individual callers remain unresolved. [Seasonal reference audit](../../experiments/recheck-sanctsound-reference-season/README.md)
+
 ## What this gives others
 
 1. **A control must hold the animals that could fool you.** Ours came from an ocean without sea lions. It gave 1 in 60 and proved nothing about the one mistake that mattered. For sperm whale codas the like is a control place with the same dolphins, pilot whales and ships.

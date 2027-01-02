@@ -38,6 +38,8 @@ Rows weigh days, whales, pairs or clans differently: do not compare percentages 
 
 **Place alone did not explain the Pacific clans in one test.** Older codas of the same clan foretold how a coda begins better than other clans' from the same place and year, on 39 of 44 dates ([T-690](donorpairs.md)). On 33 other dates, used as references before, the gain was smaller. One range reached zero, but no longer without 21 coarsely timed days ([T-3399](../../experiments/pacific-steps/README.md)).
 
+**Can the first few codas predict other forms?** A [Pacific test](pacific-identity-codebook.md) recovered a catalogue clan more accurately from the day's repertoire. With no clan list for the target, [early markers](../failed/pacific-prefix.md) helped forecast different ordinary codas later on 13 dates, hurt on three and were absent on 35. The gain nearly vanished without Ecuador.
+
 ## What is it good for?
 
 - **Fair comparisons.** Stay within one clan ([T-1709](accent.md)). Compare callers under similar recording conditions ([T-2468](../failed/whale-accent.md)), then test on separate encounters.

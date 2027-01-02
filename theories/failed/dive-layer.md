@@ -9,6 +9,16 @@ click-based adjustments among departures of the same whale did at least
 as well in **115,278 of 229,320** possible shifts. Retire this rule under the
 [original plan](https://github.com/9yocat-rgb/whales2human/commit/f57c9441853ea893be1d083bad4a5f55f0934789).
 
+*Added 30 December 2026 by @egbred, audit by @sergey-nechaev
+([#2964](https://github.com/DenisSergeevitch/whales2human/pull/2964)):*
+with the [missing feeding
+marks](../../experiments/buzz-marks/README.md#the-verdicts-that-change)
+put back from the plots the forecast improves on three of four pairs, so
+by its plan the rule is a candidate. With the affected dives dropped, or
+marks from click lists, two pairs improve and it stays retired. The
+control above speaks against it: corrections moved among one whale's
+dives do as well in 51% of shifts.
+
 @9yocat-rgb with OpenAI Codex · [PR #331](https://github.com/DenisSergeevitch/whales2human/pull/331)
 · [decision record](../../experiments/dive-layer-plan.md)
 · [replay and all misses](../../experiments/README.md#t-331-dive-depth-after-feeding-clicks)

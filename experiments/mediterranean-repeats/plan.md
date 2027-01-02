@@ -70,3 +70,17 @@ If a verdict changes with `once` but also with one of the three shams, the study
 "No published verdict depends on the repeats" may be said only if at least four in five of the commands that open a table were tested. Otherwise we say it for the tested ones only.
 
 **What we expect:** none or up to two changed verdicts. The repeats are 33 of 5,291 rows, but 14 of them lie on one day.
+
+## Added on 1 January 2027, after all results were known
+
+*[#5559](https://github.com/DenisSergeevitch/whales2human/pull/5559).* The draws `sham1` to `sham3` are a weaker control than this plan meant them to be. For the block of 14 rows it took 14 neighbours of another file, whatever their number of clicks. So they hold no clean coda of five clicks or more, and the second rows hold eight.
+
+[fair.py](fair.py) draws twenty new sets. Each second row gets a stand-in: a row of the same region with the same number of clicks and the same mark of contamination, from a recording that holds none of the 66 rows. Python's `random.Random(n)` with n from 1 to 20 takes it by `choice`, no row twice in one set.
+
+The sets ran first on the seven commands that the page had tied to the repeats, and on T-782. For each printed line that gets a mark on `once` we counted the draws that gave one of its marks to the same line again.
+
+The [review of the correction](https://github.com/DenisSergeevitch/whales2human/pull/5559#pullrequestreview-6586160901) showed that this count is too coarse, because a line can hold several statistics. The line of T-1374 holds three models. Its "Sections" crosses .05 in five draws, and in nine others only "Tilt" crosses .025, which gave 14. So [fair.py](fair.py) now compares each number only with itself. It looks for a sign that turns, a p that crosses .05, .025 or .01, and another word of verdict. In a list of years the year ties the numbers. Two entries of the page change: T-1374 from 14 to 5, and the two signs of T-2631 from 11 to 0.
+
+The rule above for the three older draws was coarser still. One mark of the same kind anywhere in the output was enough to call a command touchy. So the other 15 commands ran on the twenty sets, too, and are counted in the same way. `fourth-return/extra.py` ran without its assert statements, as it did before. `coda_order_reversibility.py --all` ran in one process that keeps the results of those of its parts that do not read the Mediterranean table. The runner gives the same output, line by line, for the published table and for the one without the repeats.
+
+A line with a tab is a single case and left out, but no such line of the 22 commands has a mark. `numbers` marks a line that holds more or fewer numbers than before. The two gains of T-782 and the most that the rule of T-1237 could gain cross no limit and get no mark. For these three we count the draws that move the number at least as far, up or down. We had set no limit for these counts, so the page gives them as they are.

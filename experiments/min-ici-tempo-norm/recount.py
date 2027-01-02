@@ -9,6 +9,8 @@ import json
 from math import erfc, fsum, isclose, isfinite, log, sqrt
 from os import environ
 from pathlib import Path
+from runpy import run_path
+as_published = run_path(str(Path(__file__).resolve().parents[2] / 'tools/as_published.py'))['as_published']
 from random import Random
 
 BASE = Path(__file__).resolve().parent
@@ -40,7 +42,7 @@ def inputs():
         path = Path(filename)
         source = path.parts[0]
         external = source in GROUPS
-        content = ((folder if external else BASE.parent.parent) / path).read_bytes()
+        content = as_published((folder if external else BASE.parent.parent) / path, pin).read_bytes()
         if sha256(content).hexdigest() != pin:
             raise SystemExit("Invalid checksum for " + filename)
         buffers[source if external else path.stem] = content.decode("utf-8-sig")

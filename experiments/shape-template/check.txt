@@ -1,0 +1,4 @@
+check: dev 1700 codas, H1 2888, H2 23429
+H1: opps 9736 dates 40 R2 1.62164 T 1.23187 gain +0.38978 (+24.04%) 95% +0.22817 to +0.57195
+H2: opps 78530 dates 256 R2 4.22833 T 4.27811 gain -0.04978 (-1.18%) 95% -0.18018 to +0.08892
+check VERDICT: INCONCLUSIVE

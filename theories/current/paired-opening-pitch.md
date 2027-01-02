@@ -1,0 +1,9 @@
+# Can a slowing opening add to a recipient's prior pitch direction?
+
+[T01 · Dive intentions](dive-intention.md) · @SeiOkami with Codex · 2026-12-31 · [#5345](https://github.com/DenisSergeevitch/whales2human/pull/5345) · [Plan and replay](../../experiments/recheck-paired-opening-pitch/README.md)
+
+When a tagged animal is already pitching up, can a partner's lengthening second gap improve the forecast of a downward change in the recipient's pitch? The third click is the first opportunity to compare both intervals. A candidate response to that cue needs a change beginning after its direct arrival. A reversal predicted from the listener's recent pitch and pressure is a competing explanation.
+
+The three reused Dominica pairs produced 31 scored cases with a pitch-history error of 4.734034° and a cue-adjusted error of 4.742068°. The registered opposing subset had zero cases. Three slowing openings had opposite forecast signs, but their recipient pitch was already falling in the pre-first-mark interval. One sustained excursion in a nonslowing case was confirmed before the local third mark under a ±0.5 s clock stress. That run was already below threshold at the first searched tick. At ±0.5 s, none of the 29 slowing links had ten ticks available in the short early-third search, so the absence of witnesses on those openings was forced by design. The longer early-first window had room on all 29. This coverage difference does not change the pitch error comparison. The clock stress assesses assumed local mark uncertainty. There is no independent direct arrival, validated emitter or evidence of reception in this panel.
+
+Keep the directional question open. Use synchronized pairs with independently attributed callers and bounded arrival times, then require repeated cases across encounters where the prior pitch history signals upward motion and the acoustic cue predicts a downward change.

@@ -20,6 +20,11 @@ The [five-second pitch check](../failed/recipient-pitch.md) used the same develo
 
 ## What two tags showed
 
+The [nine surface entries in T-4413](../failed/who-goes-down.md#can-we-add-the-callers-movement)
+cannot supply the caller's previous movement through the published two-tag
+links. A new comparison needs a source identified independently of which tag
+recorded the call and movement from both animals before departure.
+
 [Comparing Fork with herself on earlier days](../failed/fork-swap.md),
 the fast-opening rule beat the substitute in six of 55 cases, each time
 by leaving the speed forecast alone. Requiring a second tag to support
@@ -30,6 +35,27 @@ downward movement came from four excursions on one date. The potential
 listener was already descending ten seconds before click one in each case.
 Only six openings qualified for the onset test. No date had both speeds,
 so there were **zero matched pairs**. The test still needs new encounters.
+
+[With 180 s of follow-up on five paired dates](../../experiments/t01-onset/README.md),
+one fast opening and three slower ones still give no comparison within a
+pair of animals in the same direction. Even allowing any role on B, none
+of 331 distinct eligible fifth-click times on the tag grid preceded the
+specified descent. This last check was added after the score. Checking
+A alone cannot fix that gap if B's listed arrivals stay fixed.
+
+[Repeating the screen with a second annotation table](../../experiments/t01-onset/recovery.md)
+kept the same four decisions. With A fixed, allowing any arrival on B
+within the observed offsets expanded by one second gives no eligible
+start either. [Searching both recordings independently](../../experiments/t01-onset/both.md)
+found 23 nonoverlapping five-peak matches on 20 May 2018. Only two
+of 12 reference sequences survived intact under that rule. Neither
+file pair passed the timing check against the click-depth list. Seek
+paired sound with continuous pressure, pitch and verified clocks.
+
+[Checking all 27 S06 records](../../experiments/t01-onset/bundle.md)
+identified a partial case on 2 March 2015. The 061b clips project onto
+both movement tracks for 84 candidate prefixes. No 061c recording
+could verify the arrivals. Stereo channels belong to one recorder.
 
 A [20-minute stay check](calf-stay.md) found the potential recipients
 already 589 and 890 m deep in both cases where tempo beat their speed.
@@ -114,6 +140,12 @@ combinations occur in a fixed direction and rhythm on just one of
 four recording dates. The nearest complete set spans over four hours.
 A test within a common dive phase needs more paired observations.
 The opening-speed question remains open.
+
+[Does the exchange end there?](../failed/turn-exit.md) On seven of the 19 fast
+W02 trips with a long stay, another role started again within ten seconds.
+Treating the opening as a stop lost one forecast against recent activity.
+Record exchange endings and physical departures separately, including ends
+where both animals stay and departures where the other keeps calling.
 
 ## Proposed test
 
