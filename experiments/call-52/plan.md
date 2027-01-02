@@ -104,5 +104,6 @@ On 29 December 2026 somebody else published [a page on short tones near 52 Hz of
 ## Changes after it was public
 
 - 2 January 2027, 16:08 UTC, step 3: the program stopped after four days, at a day whose records give the rate as 200.00003 and as 199.99998 samples a second. It rounds the rate to a whole number now, and all days run with this program from the beginning. No rule changed, and nobody had seen anything of the four days
+- 2 January 2027, 16:20 UTC, step 3: the middle of eight is worked out by a faster way. Two of the ten days of step 2 give the same file to the byte. The run went on after its 13th day, and nobody had seen anything of them
 
 GPT-6.3 Astra was asked to break this plan and did so three times. From it come the measured numbers of the voice, the check call by call, the sounds that could be taken for the whale, the ten days of winter, the known pictures, and the bounds of every read.

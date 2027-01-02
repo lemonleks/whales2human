@@ -113,17 +113,25 @@ def levels(x, fs, fall=FALL):
     return f[ok][::2], maximum_filter(db, (5, 5))[ok][::2]  # a call may stand 1/4 Hz and 1 s beside its place
 
 
-def scores(db):
+def middle(v):
+    """The middle one of eight arrays, as np.median gives it, by a sorting network"""
+    v = list(v)
+    for i, j in [(0, 1), (2, 3), (4, 5), (6, 7), (0, 2), (1, 3), (4, 6), (5, 7), (1, 2), (5, 6), (0, 4), (1, 5), (2, 6), (3, 7), (2, 4), (3, 5), (1, 2), (3, 4), (5, 6)]:
+        v[i], v[j] = np.minimum(v[i], v[j]), np.maximum(v[i], v[j])
+    return (v[3] + v[4]) / np.float32(2)
+
+
+def scores(db, step=16384):
     """For each pitch and half second the best sequence that begins there: its score and its rhythm in half seconds"""
     best, every = np.full(db.shape, -99, np.float32), np.zeros(db.shape, np.int8)
     for p in RHYTHM:
         n = db.shape[1] - (p * (CALLS - 1) + p // 2 + 1)
-        if n <= 0:
-            continue
-        on = np.median([db[:, j * p : j * p + n] for j in range(CALLS)], axis=0)
-        off = np.median([db[:, j * p + p // 2 + 1 : j * p + p // 2 + 1 + n] for j in range(CALLS)], axis=0)
-        better = on - off > best[:, :n]
-        best[:, :n][better], every[:, :n][better] = (on - off)[better], p
+        for r in range(db.shape[0] if n > 0 else 0):
+            for a in range(0, n, step):
+                b, off = min(n, a + step), p // 2 + 1
+                s = middle(db[r, j * p + a : j * p + b] for j in range(CALLS)) - middle(db[r, j * p + off + a : j * p + off + b] for j in range(CALLS))
+                better = s > best[r, a:b]
+                best[r, a:b][better], every[r, a:b][better] = s[better], p
     return best, every
 
 
