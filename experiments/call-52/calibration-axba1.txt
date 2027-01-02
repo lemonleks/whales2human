@@ -1,0 +1,40 @@
+2025-02-01 24.0 h as it is: highest scores 8.8 at 52.6 Hz, 8.5 at 46.9 Hz, 8.5 at 46.1 Hz. Places over 9.5 dB: 0, bouts: 0
+2024-11-20 24.0 h as it is: highest scores 8.1 at 49.2 Hz, 8.0 at 53.5 Hz, 7.9 at 52.5 Hz. Places over 9.5 dB: 0, bouts: 0
+2025-01-05 24.0 h as it is: highest scores 9.8 at 51.6 Hz, 9.4 at 44.4 Hz, 9.4 at 45.4 Hz. Places over 9.5 dB: 1, bouts: 0
+2024-11-01 24.0 h as it is: highest scores 9.8 at 45.8 Hz, 9.6 at 46.0 Hz, 9.3 at 49.8 Hz. Places over 9.5 dB: 3, bouts: 0
+2024-10-22 24.0 h as it is: highest scores 8.6 at 56.8 Hz, 8.6 at 44.0 Hz, 8.3 at 54.8 Hz. Places over 9.5 dB: 0, bouts: 0
+2025-02-14 24.0 h as it is: highest scores 12.0 at 44.2 Hz, 11.8 at 44.0 Hz, 10.8 at 44.2 Hz. Places over 9.5 dB: 14, bouts: 0
+2024-08-02 24.0 h as it is: highest scores 8.3 at 48.9 Hz, 8.3 at 55.1 Hz, 8.2 at 50.4 Hz. Places over 9.5 dB: 0, bouts: 0
+2024-08-04 24.0 h as it is: highest scores 8.6 at 48.2 Hz, 8.2 at 44.0 Hz, 8.0 at 52.5 Hz. Places over 9.5 dB: 0, bouts: 0
+2025-02-03 24.0 h as it is: highest scores 8.8 at 57.5 Hz, 8.5 at 50.8 Hz, 8.4 at 50.8 Hz. Places over 9.5 dB: 0, bouts: 0
+2024-11-11 24.0 h as it is: highest scores 9.7 at 54.5 Hz, 9.1 at 49.8 Hz, 9.1 at 54.5 Hz. Places over 9.5 dB: 1, bouts: 0
+10 days used. Bouts of their own: 0
+
+Laid into these days, 60 times each. Level: the call over the noise in 1 Hz. Found: every step of ear.py
+sequences by the measured numbers, 6 dB: 10
+sequences by the measured numbers, 9 dB: 44
+sequences by the measured numbers, 12 dB: 55
+sequences by the measured numbers, 15 dB: 58
+sequences by the measured numbers, 20 dB: 59
+sequences by the measured numbers, 25 dB: 59
+PMEL's recording, 6 dB: 0
+PMEL's recording, 9 dB: 7
+PMEL's recording, 12 dB: 28
+PMEL's recording, 15 dB: 46
+PMEL's recording, 20 dB: 55
+PMEL's recording, 25 dB: 56
+NOT THE WHALE, one blue whale, a call of 20 s every 48 s, 12, 18 and 24 dB: 0
+NOT THE WHALE, two blue whales, every 24 s, 12, 18 and 24 dB: 0
+NOT THE WHALE, two blue whales, 16 and 32 s apart, 12, 18 and 24 dB: 0
+NOT THE WHALE, three blue whales in turn, every 16 s, 12, 18 and 24 dB: 2
+NOT THE WHALE, level tones of 20 s, every 30 s, 12, 18 and 24 dB: 0
+NOT THE WHALE, the rhythm of the whale, calls that rise, 12, 18 and 24 dB: 0
+NOT THE WHALE, the rhythm of the whale, level calls, 12, 18 and 24 dB: 0
+NOT THE WHALE, five calls only, 12, 18 and 24 dB: 2
+NOT THE WHALE, pulses of 1 s, every 15 s, 12, 18 and 24 dB: 0
+NOT THE WHALE, falling tones of 2 s over 6 Hz, every 15 s, 12, 18 and 24 dB: 0
+NOT THE WHALE, a line that swells every 15 s, 12, 18 and 24 dB: 0
+NOT THE WHALE, a steady line, 12, 18 and 24 dB: 0
+
+The level of the answer: 15 dB
+GO
