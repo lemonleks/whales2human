@@ -1,0 +1,8 @@
+OO AXBA1 HDH, 2025-08-01 to 2026-02-28: 212 days, 210 with sound, 4,213 h of it, 4,209 h in which a sequence could begin
+no sound: 2025-10-01, 2025-10-11
+highest score of a day: middle 9.6 dB, highest 21.4
+a call that falls: 1260 places over 9.5 dB, 3 with calls of the right form. Between 8.5 and 9.5 dB 1934, of them 0 of the right form
+a call that rises: 1086 places over 9.5 dB, 1 with calls of the right form. Between 8.5 and 9.5 dB 1907, of them 1 of the right form
+3 finds in 2 bouts on 2 days. Each by its strongest find:
+   2025-10-21T05:45:37 55.25 Hz, 10.1 dB, one call every 17.0 s. 1 finds in 0 min, 55.25 to 55.25 Hz
+   2025-10-31T02:41:47 57.00 Hz, 10.9 dB, one call every 16.0 s. 2 finds in 11 min, 57.00 to 57.00 Hz
