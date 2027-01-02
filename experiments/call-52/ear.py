@@ -74,6 +74,9 @@ def pieces(net, sta, cha, day, begin=0, end=86400):
         return []
     st = obspy.read(io.BytesIO(raw))
     st.trim(a, b, nearest_sample=False)
+    for t in st:  # some records give the rate as 200.00003 or 199.99998
+        assert abs(t.stats.sampling_rate - round(t.stats.sampling_rate)) < 0.001
+        t.stats.sampling_rate = round(t.stats.sampling_rate)
     st.merge(method=0)
     return [(float(t.stats.starttime - day), float(t.stats.sampling_rate), t.data.astype(np.float32)) for t in st.split()]
 
