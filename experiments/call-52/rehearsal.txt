@@ -1,0 +1,83 @@
+1. Five series of a made whale and seven hours of sounds that are no such whale, laid into twelve days of H2O
+
+H2 H2O HDH, 2003-01-12 to 2003-01-24: 13 days, 12 with sound, 288 h of it, 288 h in which a sequence could begin
+no sound: 2003-01-19
+highest score of a day: middle 19.3 dB, highest 45.4
+a call that falls: 645 places over 9.5 dB, 71 with calls of the right form. Between 8.5 and 9.5 dB 62, of them 0 of the right form
+a call that rises: 607 places over 9.5 dB, 22 with calls of the right form. Between 8.5 and 9.5 dB 63, of them 0 of the right form
+71 finds in 6 bouts on 6 days. Each by its strongest find:
+   2003-01-13T00:05:39 47.50 Hz, 17.1 dB, one call every 17.0 s. 14 finds in 47 min, 46.75 to 48.00 Hz
+   2003-01-15T07:53:36 47.25 Hz, 13.3 dB, one call every 15.0 s. 12 finds in 42 min, 47.25 to 48.00 Hz
+   2003-01-17T14:54:42 47.50 Hz, 20.1 dB, one call every 14.5 s. 19 finds in 44 min, 47.50 to 48.00 Hz
+   2003-01-20T11:16:27 47.25 Hz, 16.1 dB, one call every 14.0 s. 17 finds in 53 min, 47.00 to 48.00 Hz
+   2003-01-21T16:59:11 45.50 Hz, 45.1 dB, one call every 16.0 s. 2 finds in 16 min, 45.50 to 46.00 Hz
+   2003-01-23T05:01:48 47.25 Hz, 23.1 dB, one call every 16.0 s. 7 finds in 28 min, 47.00 to 48.00 Hz
+
+begin,end,what,hz,level
+25920,28626,"three blue whales in turn, every 16 s",54,15
+85500,88515,the whale,47.2,12
+216000,218691,"three blue whales in turn, every 16 s",47.5,12
+241920,243698,"the rhythm of the whale, level calls",52,15
+285120,287698,the whale,47.29,9
+362880,366903,"three blue whales in turn, every 16 s",50,20
+414720,419294,"level tones of 20 s, every 30 s",54,18
+483840,486598,the whale,47.57,15
+699840,701581,"the rhythm of the whale, calls that rise",48,15
+730080,733335,the whale,47.26,11
+838080,842116,"three blue whales in turn, every 16 s",47.5,24
+898560,903296,a line that swells every 15 s,50,18
+967680,969514,the whale,47.28,18
+
+In this rehearsal 200 hours are enough for an answer
+made sequences: yes of each reader 20, 20, of both 20 of 20
+places that are no such whale: yes of each reader 0, 0, of both 0 of 20
+bouts: yes of each reader 5, 5, of both 5 of 6
+   2003-01-13T00:05:39 47.50 Hz 17.1 dB: confirmed
+   2003-01-15T07:53:36 47.25 Hz 13.3 dB: confirmed
+   2003-01-17T14:54:42 47.50 Hz 20.1 dB: confirmed
+   2003-01-20T11:16:27 47.25 Hz 16.1 dB: confirmed
+   2003-01-21T16:59:11 45.50 Hz 45.1 dB: not confirmed
+   2003-01-23T05:01:48 47.25 Hz 23.1 dB: confirmed
+HEARD: 5 confirmed bouts within 1 Hz, 47.25 to 47.50 Hz, on 5 days
+   in truth 2003-01-13T00:05:39 is: the whale, confirmed
+   in truth 2003-01-15T07:53:36 is: the whale, confirmed
+   in truth 2003-01-17T14:54:42 is: the whale, confirmed
+   in truth 2003-01-20T11:16:27 is: the whale, confirmed
+   in truth 2003-01-21T16:59:11 is: three blue whales in turn, every 16 s, not confirmed
+   in truth 2003-01-23T05:01:48 is: the whale, confirmed
+
+
+2. The same days without the whale
+
+H2 H2O HDH, 2003-01-12 to 2003-01-24: 13 days, 12 with sound, 288 h of it, 288 h in which a sequence could begin
+no sound: 2003-01-19
+highest score of a day: middle 12.4 dB, highest 45.4
+a call that falls: 522 places over 9.5 dB, 2 with calls of the right form. Between 8.5 and 9.5 dB 43, of them 0 of the right form
+a call that rises: 508 places over 9.5 dB, 22 with calls of the right form. Between 8.5 and 9.5 dB 42, of them 0 of the right form
+2 finds in 1 bouts on 1 days. Each by its strongest find:
+   2003-01-21T16:59:11 45.50 Hz, 45.1 dB, one call every 16.0 s. 2 finds in 16 min, 45.50 to 46.00 Hz
+
+In this rehearsal 200 hours are enough for an answer
+made sequences: yes of each reader 20, 20, of both 20 of 20
+places that are no such whale: yes of each reader 0, 0, of both 0 of 20
+bouts: yes of each reader 0, 0, of both 0 of 1
+   2003-01-21T16:59:11 45.50 Hz 45.1 dB: not confirmed
+NOT HEARD: no bout passed both stages in 288 h
+   in truth 2003-01-21T16:59:11 is: three blue whales in turn, every 16 s, not confirmed
+
+
+3. Without the whale, and four empty places are called bouts of 9.6 to 10.5 dB. The known sequences are as weak
+
+In this rehearsal 200 hours are enough for an answer
+made sequences: yes of each reader 20, 20, of both 20 of 20
+places that are no such whale: yes of each reader 0, 0, of both 0 of 20
+bouts: yes of each reader 0, 0, of both 0 of 4
+   2003-01-14T21:19:16 50.75 Hz 10.5 dB: not confirmed
+   2003-01-15T18:58:20 47.75 Hz 10.2 dB: not confirmed
+   2003-01-21T12:10:04 55.75 Hz 9.6 dB: not confirmed
+   2003-01-24T02:05:14 52.00 Hz 9.9 dB: not confirmed
+NOT HEARD: no bout passed both stages in 288 h
+   in truth 2003-01-14T21:19:16 is: nothing was laid in, not confirmed
+   in truth 2003-01-15T18:58:20 is: nothing was laid in, not confirmed
+   in truth 2003-01-21T12:10:04 is: nothing was laid in, not confirmed
+   in truth 2003-01-24T02:05:14 is: nothing was laid in, not confirmed

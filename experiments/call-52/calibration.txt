@@ -1,0 +1,33 @@
+2002-07-10 24.0 h as it is: highest scores 7.6 at 52.2 Hz, 7.5 at 46.8 Hz, 7.5 at 58.0 Hz. Places over 9.5 dB: 0, bouts: 0
+2003-01-15 24.0 h as it is: highest scores 8.6 at 53.8 Hz, 8.4 at 55.5 Hz, 8.2 at 52.8 Hz. Places over 9.5 dB: 0, bouts: 0
+2003-01-23 24.0 h as it is: highest scores 8.3 at 53.0 Hz, 8.3 at 55.8 Hz, 8.3 at 52.5 Hz. Places over 9.5 dB: 0, bouts: 0
+3 days used. Bouts of their own: 0
+
+Laid into these days, 60 times each. Level: the call over the noise in 1 Hz. Found: every step of ear.py
+sequences by the measured numbers, 6 dB: 7
+sequences by the measured numbers, 9 dB: 40
+sequences by the measured numbers, 12 dB: 58
+sequences by the measured numbers, 15 dB: 59
+sequences by the measured numbers, 20 dB: 59
+sequences by the measured numbers, 25 dB: 59
+PMEL's recording, 6 dB: 0
+PMEL's recording, 9 dB: 6
+PMEL's recording, 12 dB: 39
+PMEL's recording, 15 dB: 57
+PMEL's recording, 20 dB: 58
+PMEL's recording, 25 dB: 57
+NOT THE WHALE, one blue whale, a call of 20 s every 48 s, 12, 18 and 24 dB: 0
+NOT THE WHALE, two blue whales, every 24 s, 12, 18 and 24 dB: 0
+NOT THE WHALE, two blue whales, 16 and 32 s apart, 12, 18 and 24 dB: 0
+NOT THE WHALE, three blue whales in turn, every 16 s, 12, 18 and 24 dB: 0
+NOT THE WHALE, level tones of 20 s, every 30 s, 12, 18 and 24 dB: 0
+NOT THE WHALE, the rhythm of the whale, calls that rise, 12, 18 and 24 dB: 0
+NOT THE WHALE, the rhythm of the whale, level calls, 12, 18 and 24 dB: 0
+NOT THE WHALE, five calls only, 12, 18 and 24 dB: 0
+NOT THE WHALE, pulses of 1 s, every 15 s, 12, 18 and 24 dB: 0
+NOT THE WHALE, falling tones of 2 s over 6 Hz, every 15 s, 12, 18 and 24 dB: 0
+NOT THE WHALE, a line that swells every 15 s, 12, 18 and 24 dB: 1
+NOT THE WHALE, a steady line, 12, 18 and 24 dB: 0
+
+The level of the answer: 15 dB
+GO
