@@ -136,12 +136,10 @@ def votes(file, pictures):
     return {n: a == "yes" for n, a in rows}
 
 
-def tell(folder, key=None, digest=None, *files):
-    days, rows = e.load(folder)
-    bouts = {(r["day"], f"{r['s']:.3f}"): r for r in map(e.strongest, e.bouts(rows))}
-    if not bouts:
-        return print(answer([], [], True, days))
+def judged(bouts, key, digest, *files):
+    """What the two readers said: can they tell the known pictures apart, and the strongest finds of the bouts that both confirm"""
     assert hashlib.sha256(pathlib.Path(key).read_bytes()).hexdigest() == digest, "this is not the key that was published"
+    bouts = {(r["day"], f"{r['s']:.3f}"): r for r in bouts}
     key = list(csv.DictReader(open(key)))
     kinds = {w: [int(k["picture"]) for k in key if (k["what"] if k["what"] in ("find", "made") else "other") == w] for w in ("find", "made", "other")}
     place = {int(k["picture"]): (k["day"], k["second"]) for k in key}
@@ -150,12 +148,18 @@ def tell(folder, key=None, digest=None, *files):
     both = {i: all(s[i] for s in said) for i in place}
     for w, name in (("made", "made sequences"), ("other", "places that are no such whale"), ("find", "bouts")):
         print(f"{name}: yes of each reader {', '.join(str(sum(s[i] for i in kinds[w])) for s in said)}, of both {sum(both[i] for i in kinds[w])} of {len(kinds[w])}")
-    readers = sum(both[i] for i in kinds["made"]) >= 18 and sum(both[i] for i in kinds["other"]) <= 2
     yes = {place[i] for i in kinds["find"] if both[i]}
     for k, r in bouts.items():
         print(f"   {np.datetime64(int(e.clock(r)), 's')} {r['hz']:.2f} Hz {r['db']:.1f} dB: {'confirmed' if k in yes else 'not confirmed'}")
-    print(answer([r for k, r in bouts.items() if k in yes], list(bouts), readers, days))
-    return yes
+    return sum(both[i] for i in kinds["made"]) >= 18 and sum(both[i] for i in kinds["other"]) <= 2, [r for k, r in bouts.items() if k in yes]
+
+
+def tell(folder, *given):
+    days, rows = e.load(folder)
+    bouts = [e.strongest(b) for b in e.bouts(rows)]
+    readers, confirmed = judged(bouts, *given) if bouts else (True, [])
+    print(answer(confirmed, bouts, readers, days))
+    return {(r["day"], f"{r['s']:.3f}") for r in confirmed}
 
 
 if __name__ == "__main__":

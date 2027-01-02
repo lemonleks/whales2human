@@ -1,0 +1,6 @@
+made sequences: yes of each reader 20, 20, of both 20 of 20
+places that are no such whale: yes of each reader 0, 0, of both 0 of 20
+bouts: yes of each reader 0, 0, of both 0 of 2
+   2025-10-21T05:45:37 55.25 Hz 10.1 dB: not confirmed
+   2025-10-31T02:41:47 57.00 Hz 10.9 dB: not confirmed
+NOT HEARD: no bout passed both stages in 4,209 h
