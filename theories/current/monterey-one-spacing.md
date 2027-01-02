@@ -57,4 +57,13 @@ Who counts days with whales easily reads a full month as many whales. From Octob
 
 In `experiments/monterey-male`, without sound, with numpy, pandas and matplotlib: `python3 row.py` (three minutes, [output](../../experiments/monterey-male/row.txt)) and `python3 row.py picture`. The band, 8.5 to 9.0 ms, was chosen after we had seen the table, so the made-up years look for a row at any spacing.
 
+**From the sound, in a quarter of a minute:** `python3 sample.py`, with scipy and numba too, reads 16 MB of MBARI's files, by the bytes and SHA-256 in [`sample.csv`](../../experiments/monterey-male/sample.csv), and makes the finds, the train and the spacing of four trains again. They were drawn by lot:
+
+| Train | Spacing | Drawn from |
+| --- | ---: | --- |
+| 4 November 2025, 13,735 s | 8.68 ms | 358 trains in the band during the row |
+| 10 February 2026, 21,077 s | 8.92 ms | the same |
+| 4 June 2023, 70,648 s | 8.97 ms | 54 in the band from 15 April to 31 August 2023, on the second hydrophone |
+| 13 June 2026, 50,870 s | 7.83 ms | 42 of 7.4 to 8.0 ms from 11 to 25 June 2026, on the third one |
+
 *Credit:* the sound, MBARI, [Pacific Ocean Sound Recordings](https://registry.opendata.aws/pacific-sound/), CC BY 4.0. The times of the clicks until 2022, but for 2016, [Oestreich and others 2024](https://doi.org/10.1186/s40462-024-00500-x). Sightings, Ted Cheeseman, Happywhale and its contributors, through GBIF. GPT-6.3 Astra looked for what could be wrong, three times. It found the males of one size, and stopped a test with old photos that could not have decided anything.

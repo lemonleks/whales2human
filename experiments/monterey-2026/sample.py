@@ -29,8 +29,8 @@ K, BLOCK, MARGIN, PART = d.NEW, d.NEW["B"] * d.NEW["hop"], 6, 8 << 20  # samples
 HEAD = 4096
 
 
-def rows(name):
-    with open(HERE / name, newline="") as f:
+def rows(name, folder=HERE):
+    with open(folder / name, newline="") as f:
         return list(csv.DictReader(f))
 
 
@@ -69,9 +69,9 @@ def same(what, here, there):
         raise SystemExit(f"{what}: {here} here, {there} in the table")
 
 
-def main():
-    finds, trains = rows("sample-finds.csv"), pd.read_csv(HERE / "trains.csv.gz", float_precision="round_trip")
-    for r in rows("sample.csv"):
+def main(folder=HERE):
+    finds, trains = rows("sample-finds.csv", folder), pd.read_csv(HERE / "trains.csv.gz", float_precision="round_trip")
+    for r in rows("sample.csv", folder):
         date, a, z, url = r["date"], float(r["from_s"]), float(r["to_s"]), scan.URL.format(*r["date"].split("-"))
         same("key", key(date), r["key"])
         head, raw = l.fetch(url, 0, HEAD - 1), l.fetch(url, int(r["first_byte"]), int(r["last_byte"]))
@@ -99,8 +99,8 @@ def main():
             print(f"{date} {b} s, a control on a day without a row: {len(t)} finds, {n} loud sounds,", "no time between pulses" if np.isnan(ms) else f"{ms:.2f} ms", "as in the table")
             same(f"{date}, spacing", np.isnan(ms) or f"{ms:.3f}", q["spacing_ms"] == "" or f"{float(q['spacing_ms']):.3f}")
         else:
-            with tempfile.TemporaryDirectory() as folder:
-                f = pathlib.Path(folder) / f"MARS-{date.replace('-', '')}T000000Z-16kHz.wav.Table01.txt"
+            with tempfile.TemporaryDirectory() as other:
+                f = pathlib.Path(other) / f"MARS-{date.replace('-', '')}T000000Z-16kHz.wav.Table01.txt"
                 f.write_text(table(start, length), newline="")
                 c = next((c for c in l.trains(f) if abs(c[0] - float(r["begin_s"])) < 1e-6), None)
             if c is None:
@@ -151,6 +151,32 @@ def one_day(date):
     print(f"{date}: {n:,} bytes, SHA-256 {sha}. ETag and the digest of the table of finds are those of files.csv and new-days.sha256")
 
 
+def cut(what, date, a, z, tables_of):
+    """The piece of sound for one example, as a row of sample.csv, and the finds of the release in it"""
+    url = scan.URL.format(*date.split("-"))
+    head = l.fetch(url, 0, HEAD - 1)
+    at, _ = scan.where(head)
+    _, i, j = piece(date, a - 10, z + 10)
+    raw = l.fetch(url, at + 3 * i, at + 3 * j - 1)
+    row = [what, date, f"{a:.9f}", f"{z:.9f}", f"{a - 10:.3f}", f"{z + 10:.3f}", key(date), at + 3 * i, at + 3 * j - 1, hashlib.sha256(raw).hexdigest(), hashlib.sha256(head).hexdigest()]
+    f = next(pathlib.Path(tables_of).rglob(f"MARS-{date.replace('-', '')}T*.txt"))
+    assert hashlib.sha256(f.read_bytes()).hexdigest() == listed(date)[2]
+    times = (x.split("\t")[3:5] for x in f.read_text().splitlines()[1::2])
+    return row, [[date, b, e] for b, e in times if float(row[4]) <= float(b) <= float(row[5])]
+
+
+def keep(folder, out, finds):
+    for name, top, x in (("sample.csv", "what date begin_s end_s from_s to_s key first_byte last_byte sha256_sound sha256_head", out), ("sample-finds.csv", "date begin_s end_s", finds)):
+        write(folder / name, top, x)
+
+
+def write(path, top, x):
+    with open(path, "w", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(top.split())
+        w.writerows(x)
+
+
 def make(folder):
     day = pd.read_csv(HERE / "every-day.csv", index_col="date")
     q = pd.concat([pd.read_csv(HERE / f"quiet-{x}.csv") for x in ("until-2024", "from-2025")])
@@ -160,31 +186,15 @@ def make(folder):
     named = [t[(t.date == date) & (t.begin_s.astype(int) == s)].iloc[0] for date, s in (("2024-05-09", 51286), ("2025-08-22", 24271))]
     out, finds, days = [], [], []
     for what, date, a, z in [("train", r.date, r.begin_s, r.end_s) for r in named] + [("quiet", lot.date, float(lot.second), float(lot.second) + 40)]:
-        url = scan.URL.format(*date.split("-"))
-        head = l.fetch(url, 0, HEAD - 1)
-        at, _ = scan.where(head)
-        _, i, j = piece(date, a - 10, z + 10)
-        raw = l.fetch(url, at + 3 * i, at + 3 * j - 1)
-        out.append([what, date, f"{a:.9f}", f"{z:.9f}", f"{a - 10:.3f}", f"{z + 10:.3f}", key(date), at + 3 * i, at + 3 * j - 1, hashlib.sha256(raw).hexdigest(), hashlib.sha256(head).hexdigest()])
-        f = next(pathlib.Path(folder).rglob(f"MARS-{date.replace('-', '')}T*.txt"))
-        assert hashlib.sha256(f.read_bytes()).hexdigest() == listed(date)[2]
-        for x in f.read_text().splitlines()[1::2]:
-            b, e = x.split("\t")[3:5]
-            if float(out[-1][4]) <= float(b) <= float(out[-1][5]):
-                finds.append([date, b, e])
+        row, near = cut(what, date, a, z, folder)
+        out.append(row)
+        finds += near
         n, etag, sha, digest = whole(date)
         assert (n, etag, digest) == listed(date)
         days.append([date, key(date), n, etag, sha, digest])
         print(out[-1][:9], days[-1], flush=True)
-    for name, top, x in (
-        ("sample.csv", "what date begin_s end_s from_s to_s key first_byte last_byte sha256_sound sha256_head", out),
-        ("sample-finds.csv", "date begin_s end_s", finds),
-        ("sample-days.csv", "date key bytes etag sha256 sha256_of_the_table_of_finds", days),
-    ):
-        with open(HERE / name, "w", newline="") as f:
-            w = csv.writer(f, lineterminator="\n")
-            w.writerow(top.split())
-            w.writerows(x)
+    keep(HERE, out, finds)
+    write(HERE / "sample-days.csv", "date key bytes etag sha256 sha256_of_the_table_of_finds", days)
 
 
 if __name__ == "__main__":
