@@ -73,9 +73,10 @@ def quiet(days, rows, rng):
     raise SystemExit("not enough quiet sound for the known pictures: not decided")
 
 
-def make(folder, seed, pictures, key):
+def make(folder, seed, pictures, key, first=0, last=None):
+    """All bouts, or those from number first to before number last"""
     (days, rows), rng, pictures = e.load(folder), np.random.default_rng(int(seed)), pathlib.Path(pictures)
-    bouts = [e.strongest(b) for b in e.bouts(rows)]
+    bouts = [e.strongest(b) for b in e.bouts(rows)][int(first) : last and int(last)]
     if not bouts:
         return print("no bout, nothing to look at")
     todo = []

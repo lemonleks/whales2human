@@ -372,8 +372,8 @@ def listen(net, sta, cha, first, last, out, workers=4):
             print(time.strftime("%H:%M", time.gmtime()), i, "of", len(days), day, flush=True)  # it shows no counts
 
 
-def table(out, folder, first, last):
-    want, folder = list(np.arange(np.datetime64(first), np.datetime64(last) + 1).astype(str)), pathlib.Path(folder)
+def table(out, folder, first, last, without=()):
+    want, folder = [d for d in np.arange(np.datetime64(first), np.datetime64(last) + 1).astype(str) if d not in without], pathlib.Path(folder)
     days = [json.loads((pathlib.Path(out) / f"{d}.json").read_text()) for d in want]  # a missing day is an error
     assert [d["day"] for d in days] == want and len({d["station"] for d in days}) == 1, "files of other days or stations"
     with open(folder / "days.csv", "w", newline="") as f:
@@ -392,7 +392,7 @@ def table(out, folder, first, last):
 
 
 def load(folder):
-    number = lambda r: {k: v if k in ("day", "kind", "station") else float(v or "nan") for k, v in r.items()}
+    number = lambda r: {k: v if k in ("day", "kind", "station", "sha256") else float(v or "nan") for k, v in r.items()}
     return [[number(r) for r in csv.DictReader(open(pathlib.Path(folder) / f))] for f in ("days.csv", "finds.csv")]
 
 
